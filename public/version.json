@@ -2,7 +2,7 @@
   "version": "0.215.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih, Felsefe ve Coğrafya'da on beş derse tablo, ikişer çözümlü örnek, Kopya Kağıdı özeti ve bölüm figürü eklendi. Tarih'te Osmanlı kuruluşundan denge stratejisine on ders, Felsefe'de felsefeyi tanımadan bilim felsefesine beş ders, Coğrafya'da Dünya'nın şekli, coğrafi konum, harita, atmosfer katmanları ve nem-yağış. Tarihler dersin kendi metninden alınır; saat, ölçek, Güneş açısı ve nem hesapları kodda yapılır.",
-    "en": "Fifteen TYT history, philosophy and geography lessons gain a data table, two worked examples, a cheat-sheet summary and a section figure."
+    "tr": "TYT Tarih, Felsefe ve Coğrafya'da yirmi derse tablo, ikişer çözümlü örnek, Kopya Kağıdı özeti ve bölüm figürü eklendi. Tarih'te tarih ve zaman ile Osmanlı kuruluşundan denge stratejisine on ders, Felsefe'de felsefeyi tanımadan bilim felsefesine beş ders, Coğrafya'da Dünya'nın şekli, coğrafi konum, harita, atmosfer katmanları ve nem-yağış. Tarihler dersin kendi metninden alınır; saat, ölçek, Güneş açısı ve nem hesapları kodda yapılır.",
+    "en": "Twenty TYT history, philosophy and geography lessons gain a data table, two worked examples, a cheat-sheet summary and a section figure."
   }
 }

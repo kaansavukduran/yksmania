@@ -72,9 +72,15 @@ function regionOf(list: Place[]) {
 
 type XY = [number, number];
 
-/** Spread markers that would sit on top of each other. */
-function spread(points: readonly (readonly [number, number])[], min: number): XY[] {
-  const out: XY[] = points.map(([x, y]) => [x, y]);
+/** Spread markers that would sit on top of each other, staying inside the map box. */
+function spread(points: readonly (readonly [number, number])[], min: number, box: { x: number; y: number; w: number; h: number }): XY[] {
+  const pad = 28;
+  const x0 = box.x + pad;
+  const x1 = box.x + box.w - pad;
+  const y0 = box.y + pad;
+  const y1 = box.y + box.h - pad;
+  const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
+  const out: XY[] = points.map(([x, y]) => [clamp(x, x0, x1), clamp(y, y0, y1)]);
   for (let pass = 0; pass < 30; pass++) {
     let moved = false;
     for (let i = 0; i < out.length; i++)
@@ -86,10 +92,10 @@ function spread(points: readonly (readonly [number, number])[], min: number): XY
           const ux = d ? dx / d : Math.cos(j);
           const uy = d ? dy / d : Math.sin(j);
           const push = (min - d) / 2 + 0.5;
-          out[i][0] -= ux * push;
-          out[i][1] -= uy * push;
-          out[j][0] += ux * push;
-          out[j][1] += uy * push;
+          out[i][0] = clamp(out[i][0] - ux * push, x0, x1);
+          out[i][1] = clamp(out[i][1] - uy * push, y0, y1);
+          out[j][0] = clamp(out[j][0] + ux * push, x0, x1);
+          out[j][1] = clamp(out[j][1] + uy * push, y0, y1);
           moved = true;
         }
       }
@@ -158,7 +164,7 @@ export function PlaceMap({ places }: { places: Place[] }) {
       xy,
       land: pathOf(xy),
       grid: gridPath(world.region, xy),
-      spot: spread(places.map((p) => xy(p.lon, p.lat)), 38),
+      spot: spread(places.map((p) => xy(p.lon, p.lat)), 38, box),
     };
   }, [places, world.region, box]);
 
@@ -319,6 +325,18 @@ export function PlaceMap({ places }: { places: Place[] }) {
               const [sx, sy] = scale > 1.5 ? [x, y] : spot[i];
               const on = selected === i;
               const r = (on ? 21 : 17) / scale;
+              // When zoomed in, skip pins clipped by or outside the viewport so
+              // half-cut numbers and off-screen tab stops never hang on the edge.
+              if (view.w < W - 0.01) {
+                const margin = r + 12 / scale;
+                if (
+                  sx < view.x + margin ||
+                  sx > view.x + view.w - margin ||
+                  sy < view.y + margin ||
+                  sy > view.y + view.h - margin
+                )
+                  return null;
+              }
               return (
                 <g
                   key={p.id}
