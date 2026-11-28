@@ -337,6 +337,15 @@ export function PlaceMap({ places }: { places: Place[] }) {
                 )
                   return null;
               }
+              const offset = Math.hypot(sx - x, sy - y) > r + 4 / scale;
+              const dotClear =
+                offset &&
+                places.every((other, j) => {
+                  if (j === i) return true;
+                  const [ox, oy] = scale > 1.5 ? rxy(other.lon, other.lat) : spot[j];
+                  const or = (selected === j ? 21 : 17) / scale;
+                  return Math.hypot(ox - x, oy - y) > or + 4 / scale;
+                });
               return (
                 <g
                   key={p.id}
@@ -353,8 +362,8 @@ export function PlaceMap({ places }: { places: Place[] }) {
                     }
                   }}
                 >
-                  {(Math.abs(sx - x) > 1 || Math.abs(sy - y) > 1) && <line className="place-leader" x1={x} y1={y} x2={sx} y2={sy} style={{ strokeWidth: 1.5 / scale }} />}
-                  <circle className="place-pin-dot" cx={x} cy={y} r={3 / scale} />
+                  {dotClear && <line className="place-leader" x1={x} y1={y} x2={sx} y2={sy} style={{ strokeWidth: 1.5 / scale }} />}
+                  {dotClear && <circle className="place-pin-dot" cx={x} cy={y} r={3 / scale} />}
                   <circle className="place-pin" cx={sx} cy={sy} r={r} style={{ strokeWidth: 2.5 / scale }} />
                   <text className="place-pin-text" x={sx} y={sy + 6 / scale} style={{ fontSize: 18 / scale }}>
                     {i + 1}
