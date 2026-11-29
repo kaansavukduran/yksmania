@@ -1,8 +1,8 @@
 {
-  "version": "0.215.0",
+  "version": "0.216.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih, Felsefe ve Coğrafya'da yirmi derse tablo, ikişer çözümlü örnek, Kopya Kağıdı özeti ve bölüm figürü eklendi. Tarih'te tarih ve zaman ile Osmanlı kuruluşundan denge stratejisine on ders, Felsefe'de felsefeyi tanımadan bilim felsefesine beş ders, Coğrafya'da Dünya'nın şekli, coğrafi konum, harita, atmosfer katmanları ve nem-yağış. Tarihler dersin kendi metninden alınır; saat, ölçek, Güneş açısı ve nem hesapları kodda yapılır.",
-    "en": "Twenty TYT history, philosophy and geography lessons gain a data table, two worked examples, a cheat-sheet summary and a section figure."
+    "tr": "TYT Tarih ve TYT Felsefe derinleştirmesi tamamlandı; TYT Coğrafya'da beş ders daha eklendi (toplam yirmi bir ders). Tarih'te sosyoekonomik dönüşümden II. Dünya Savaşı sonrasına son yedi ders, Felsefe'de ahlak, din, siyaset, sanat, okuma-yazma ile İlk Çağ'dan Aydınlanma'ya son dokuz ders, Coğrafya'da doğa-insan, büyük iklim tipleri, Türkiye iklimi, tektonik oluşum ve iç kuvvetler tablo, ikişer çözümlü örnek, Kopya Kağıdı özeti ve bölüm figürü aldı. Harita yakınlaştırmasında gizli nokta çakışmaları giderildi.",
+    "en": "Twenty-one TYT Social lessons gain tables, two worked examples, cheat-sheet summaries and section figures, completing TYT History and TYT Philosophy alongside five Geography lessons."
   }
 }
