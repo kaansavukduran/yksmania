@@ -356,6 +356,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Delikli Köprüde Limit Tutanağı | Komşu noktalardaki yaklaşım değerini köprünün eksik tek noktasından ayır. | `ayt-limit-sureklilik` |
 | Zincirli Hız Matkabının İki Kolu | Bir bileşkede dış kuralın türevinden sonra iç kuralın değişimini de hesaba kat. | `ayt-turev-alma-kurallari` |
 | Teğet Ustasının İkinci Çivisi | Teğetin denklemini temas noktası ve türevden gelen eğimle kur. | `turev-teget` |
+| İntegral Ailesinin Asma Kilidi | Aynı türeve sahip eğrilerden verilen noktadan geçenini seç. | `ayt-belirsiz-integral` |
+| Geri Giden Vagonun Birikim Fişi | Hız grafiğinin eksen altı parçasını yer değiştirme ve toplam yol için farklı kullan. | `ayt-belirli-integral` |
+| Dikdörtgen İşçisinin Sol Ucu | Riemann toplamında genişlik ile örnek noktadan okunan yüksekliği ayır. | `ayt-alan-riemann` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -422,3 +425,5 @@ TTKB 2026 fiziksel 139, 140 ve 145. sayfalar metin ve görüntü olarak incelend
 TTKB 2026 fiziksel 144 ve 145. sayfalar metin ve görüntü olarak incelendi. 12.1.2.1 ve 12.2.1.3 üstel-logaritmik terslik ve aritmetik toplam için konu bağı verir.
 
 TTKB 2026 fiziksel 146 ve 147. sayfalar metin ve görüntü olarak incelendi. 12.5.1.1–3, 12.5.2.1 ve 12.5.2.4 ile delik, değişim oranı, zincir kuralı ve teğet görevlerinin konu bağı kuruldu.
+
+TTKB 2026 fiziksel 147 ve 148. sayfalar metin ve görüntü olarak incelendi. 12.6.1.1, 12.6.2.1–4 düzeyinde integral ailesi, işaretli birikim ve Riemann hesabı. Hız grafiği, görevdeki t − 1 kuralından üretilir.

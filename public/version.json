@@ -1,8 +1,8 @@
 {
-  "version": "0.286.0",
+  "version": "0.287.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi üç AYT göreviyle delikli grafikteki limiti, zincir kuralının iki çarpanını ve türevle teğetin nasıl kurulduğunu açıklıyor.",
-    "en": "Absurd Academy adds 3 AYT differential stories with worked examples and independent offline tasks."
+    "tr": "Absürd Akademi üç görevde integral sabitini, hız grafiğinde yer değiştirme ve yol farkını, sol uç Riemann toplamını çalıştırıyor. AYT Matematik 17/17 konu bağına ulaşıyor.",
+    "en": "Absurd Academy adds 3 AYT integral stories with worked examples and independent offline tasks."
   }
 }

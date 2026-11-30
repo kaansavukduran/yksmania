@@ -878,6 +878,9 @@ async function runAcademyOffline() {
         ["Delikli Köprüde Limit Tutanağı", "f(4) tanımsız, limit 8"],
         ["Zincirli Hız Matkabının İki Kolu", "12"],
         ["Teğet Ustasının İkinci Çivisi", "y = −2x"],
+        ["İntegral Ailesinin Asma Kilidi", "x³ + 2"],
+        ["Geri Giden Vagonun Birikim Fişi", "1,5 m ve 2,5 m"],
+        ["Dikdörtgen İşçisinin Sol Ucu", "24"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -893,7 +896,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("352 / 352 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("355 / 355 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
