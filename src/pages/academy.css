@@ -113,14 +113,18 @@
 .academy-table-scroll {
   max-inline-size: 100%;
   overflow-x: auto;
+  container-type: inline-size;
   border: 1px solid var(--border);
   border-radius: 0.55rem;
 }
 
 .academy-table {
-  inline-size: 100%;
-  border-collapse: collapse;
+  min-inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .academy-table caption,
@@ -130,13 +134,44 @@
   text-align: start;
 }
 
+.academy-table caption {
+  position: sticky;
+  inset-inline-start: 0;
+  inline-size: min(100%, 100cqi);
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
 .academy-table thead th {
   vertical-align: bottom;
 }
 
-.academy-table thead tr,
-.academy-table tbody tr + tr {
+.academy-table th[scope="row"],
+.academy-table thead th:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  background: var(--surface);
+}
+
+.academy-table td {
+  white-space: nowrap;
+}
+
+.academy-table thead th,
+.academy-table tbody tr + tr > * {
   border-block-start: 1px solid var(--border);
+}
+
+@container (width < 26em) {
+  .academy-table th[scope="row"],
+  .academy-table thead th:first-child {
+    position: static;
+  }
+
+  .academy-table th,
+  .academy-table td {
+    padding-inline: 0.32em;
+  }
 }
 
 .academy-answers legend {

@@ -3773,3 +3773,55 @@ test("the first Academy figure can open from its cached module in a fresh offlin
     page.getByRole("slider", { name: /Karşılaştırılan x/ }),
   ).toBeVisible();
 });
+
+test("Academy measurement tables keep words and values intact at 320px with large text", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
+  await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
+  await expect(page.locator(".save-status")).toContainText("Bu cihazda kaydedildi");
+  await context.setOffline(true);
+
+  await page.goto("./#/academy");
+  const title = "Sinir-Hackörün İki Eşik Bileti";
+  await page.getByRole("searchbox", { name: "Hikâye veya konu ara" }).fill(title);
+  await page.getByRole("link", { name: title, exact: true }).click();
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await page.getByRole("button", { name: "Göreve geç" }).click();
+
+  const name = "Bir saniyede akson ölçümleri";
+  const region = page.getByRole("region", { name, exact: true });
+  const table = region.getByRole("table", { name, exact: true });
+  await expect(table.getByRole("columnheader")).toHaveText([
+    "Ölçüm", "Uyaran düzeyi", "Bir impulsun genliği", "İmpuls sayısı",
+  ]);
+  const geometry = await region.evaluate((wrapper) => {
+    const brokenWords = [...wrapper.querySelectorAll("th, td")].flatMap((cell) => {
+      const text = cell.firstChild;
+      if (!text || text.nodeType !== Node.TEXT_NODE) return [];
+      return [...(text.textContent ?? "").matchAll(/\S+/g)].filter((word) => {
+        const start = word.index;
+        const range = document.createRange();
+        range.setStart(text, start);
+        range.setEnd(text, start + word[0].length);
+        return range.getClientRects().length > 1;
+      }).map(([word]) => word);
+    });
+    return { brokenWords, viewport: window.innerWidth, documentWidth: document.documentElement.scrollWidth };
+  });
+  expect(geometry.brokenWords).toEqual([]);
+  expect(geometry.documentWidth).toBe(geometry.viewport);
+  await region.focus();
+  await expect(region).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(() => region.evaluate((wrapper) => wrapper.scrollLeft)).toBeGreaterThan(0);
+  const lastValue = table.getByRole("cell", { name: "12", exact: true });
+  await lastValue.scrollIntoViewIfNeeded();
+  await expect(lastValue).toBeInViewport({ ratio: 1 });
+});
