@@ -252,6 +252,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Söğüt Arşivinin İki Kayıtçısı | Toprak ediniminde farklı ilişkiler | `osmanli-kurulus-siyaseti` |
 | Ocak ve Tımarın Ayrı Defterleri | Hizmet, bağlılık ve gelirin ilişkisi | `osmanli-askeri-teskilat` |
 | İlmiyenin Üç İmza Köşesi | İlmiye görev ve kurumları | `osmanli-medeniyeti` |
+| İstanbul Defterinin İki Sonucu | Fethin doğrudan siyasi sonucu | `dunya-gucu-osmanli` |
+| Divan Evrakının Yanlış Masası | Merkezi görevlerin ayrımı | `sultan-osmanli-merkez-teskilati` |
+| Vakıf Değirmeninin Gelir Oku | Vakıf geliri ve kamusal hizmet | `klasik-cag-osmanli-toplum-duzeni` |
+| Antlaşma Masasının Kaymayan Tarihleri | Antlaşma farkı, yer ve tarih | `degisen-dunya-dengeleri-osmanli` |
+| Matbaanın Denetimli Haberi | Sınırlı kanıttan ölçülü çıkarım | `degisim-caginda-avrupa-osmanli` |
 
 ## Kaynak uyarlama geçmişi
 

@@ -1,8 +1,8 @@
 {
-  "version": "0.262.0",
+  "version": "0.263.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tarih Arşivi'nde Hicret, Türklerin İslamiyet’i kabulü, Selçuklular ve Osmanlı kuruluş düzeni için altı kanıt görevi var.",
-    "en": "The History Archive adds six evidence missions on the Hijra, the adoption of Islam, the Seljuks and early Ottoman institutions."
+    "tr": "Tarih Arşivi 1453, Divan, vakıf, Osmanlı diplomasisi ve matbaa için beş belge okuma görevi ekliyor. İki antlaşmayı tarihleri ve sonuçları üzerinden karşılaştırabilirsin.",
+    "en": "The History Archive adds five missions on 1453, the imperial council, foundations, diplomacy and printing."
   }
 }

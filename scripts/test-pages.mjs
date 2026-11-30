@@ -774,6 +774,11 @@ async function runAcademyOffline() {
         ["Söğüt Arşivinin İki Kayıtçısı", "Evlilik bağıyla siyasi edinim"],
         ["Ocak ve Tımarın Ayrı Defterleri", "Tımar düzeni"],
         ["İlmiyenin Üç İmza Köşesi", "Kadı"],
+        ["İstanbul Defterinin İki Sonucu", "Doğu Roma İmparatorluğu’nun siyasi varlığının sona ermesi"],
+        ["Divan Evrakının Yanlış Masası", "Defterdar"],
+        ["Vakıf Değirmeninin Gelir Oku", "Değirmen gelirinin bir toplumsal hizmete bağlanması"],
+        ["Antlaşma Masasının Kaymayan Tarihleri", "Karlofça ve Pasarofça"],
+        ["Matbaanın Denetimli Haberi", "Dönemde kitap basımı ve bilgi aktarımında bir girişim vardır."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -789,7 +794,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("248 / 248 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("253 / 253 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
