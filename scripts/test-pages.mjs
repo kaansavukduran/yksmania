@@ -845,6 +845,10 @@ async function runAcademyOffline() {
         ["Akıl Fenerinin Kendi Prizi", "Görüşün dayanaklarını inceleyip kabul veya itiraz gerekçesini açıklamak"],
         ["Üç Anahtarın Ayrı Kapısı", "Yasama, yürütme, yargı"],
         ["Boş Kartın İlk Kararı", "Varoluşçu seçim ve sorumluluk anlayışı"],
+        ["Üç Damgalı Haber", "Güvenilir haber"],
+        ["İki Çekmeceli İbadet Defteri", "Meleklere iman"],
+        ["Yankısız Mikrofon", "Semî"],
+        ["Kararsız Pusulanın İki Sorusu", "Bu konuda kesin bilgiye erişilemeyeceği"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -860,7 +864,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("319 / 319 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("323 / 323 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

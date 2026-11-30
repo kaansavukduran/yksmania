@@ -406,8 +406,8 @@ AYT;Biyoloji;Fotosentez - solunum ilişkisi;detail-341;ayt-fotosentez-solunum;40
 AYT;Biyoloji;Bitkisel Dokular - Meristem Doku;detail-342;ayt-meristem-doku;405;13;4;13;4;1;2;
 AYT;Biyoloji;Bitkisel Dokular - Temel Doku;detail-343;ayt-temel-doku;406;13;4;13;4;1;2;
 AYT;Biyoloji;Bitkisel Dokular - İletim Doku;detail-344;ayt-iletim-doku;407;13;4;13;4;1;2;
-TYT;Din Kültürü;Bilgi ve inanç;detail-77;bilgi-ve-inanc;408;22;4;22;4;1;3;
-TYT;Din Kültürü;Din ve islam;detail-78;din-ve-islam;409;20;4;20;4;1;2;
+TYT;Din Kültürü;Bilgi ve inanç;detail-77;bilgi-ve-inanc;408;22;4;22;4;1;3;uc-damgali-haber
+TYT;Din Kültürü;Din ve islam;detail-78;din-ve-islam;409;20;4;20;4;1;2;iki-cekmeceli-ibadet-defteri
 TYT;Din Kültürü;İslam ve ibadet;detail-79;islam-ve-ibadet;410;22;4;22;4;1;3;
 TYT;Din Kültürü;Ahlak ve değerler - ahlaki tutum ve davranışlar;detail-80;ahlaki-tutum-ve-davranislar;411;24;4;24;4;1;2;
 AYT;Kimya;Sikloalkanlar ve izomerlik;detail-450;ayt-sikloalkanlar;412;18;5;18;5;1;3;
@@ -429,14 +429,14 @@ AYT;Kimya;Fonksiyonel gruplar / alkoller;detail-454;ayt-alkoller;427;25;5;25;5;1
 AYT;Matematik;Logaritma;detail-472;ayt-logaritma;428;18;6;18;6;1;7;
 TYT;Din Kültürü;Din ve hayat;detail-83;din-ve-hayat;429;25;4;25;4;1;1;
 TYT;Din Kültürü;Hz. muhammed ve gençler;detail-84;hz-muhammed-ve-gencler;430;22;6;22;6;1;1;
-TYT;Din Kültürü;Allah ve insan ilişkisi;detail-85;allah-ve-insan-iliskisi;431;23;6;23;6;1;1;
+TYT;Din Kültürü;Allah ve insan ilişkisi;detail-85;allah-ve-insan-iliskisi;431;23;6;23;6;1;1;yankisiz-mikrofon
 TYT;Din Kültürü;İslam düşüncesinde mezhepler;detail-86;islam-dusuncesinde-mezhepler;432;23;6;23;6;1;2;
 TYT;Din Kültürü;Kur'ana göre hz.muhammed;detail-87;kur-ana-gore-hz-muhammed;433;20;6;20;6;1;2;
 AYT;Biyoloji;Bitkisel Organlar - Kök;detail-346;bitki-kok-anatomisi;434;20;6;20;6;1;3;
 AYT;Matematik;Diziler;detail-473;ayt-diziler;435;16;6;16;6;1;7;
 AYT;Matematik;Limit ve süreklilik;detail-474;ayt-limit-sureklilik;436;18;6;18;6;1;5;
 TYT;Din Kültürü;Kur'anda geçen bazı kavramlar;detail-88;kur-anda-gecen-bazi-kavramlar;437;24;6;24;6;1;2;
-TYT;Din Kültürü;İnanç ile ilgili meseleler;detail-89;inanc-ile-ilgili-meseleler;438;25;6;25;6;1;1;
+TYT;Din Kültürü;İnanç ile ilgili meseleler;detail-89;inanc-ile-ilgili-meseleler;438;25;6;25;6;1;1;kararsiz-pusulanin-iki-sorusu
 TYT;Din Kültürü;Dünya ve ahiret;detail-90;dunya-ve-ahiret;439;20;6;20;6;1;1;
 TYT;Türkçe;Paragrafta çoklu sorular;detail-280;paragrafta-coklu-sorular;440;18;6;18;6;1;3;tek-metnin-iki-isaretcisi
 TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;konu-defterinin-daralan-cercevesi

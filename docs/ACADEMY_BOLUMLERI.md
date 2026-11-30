@@ -323,6 +323,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Akıl Fenerinin Kendi Prizi | Bir görüşü, sırf söylendiği için kabul etmekle gerekçesini denetlemeyi ayır. | `aydinlanma-felsefesi` |
 | Üç Anahtarın Ayrı Kapısı | Kural koyma, uygulama ve yargılama işlevlerinin farkını bir olayla göster. | `18-19-yuzyil-felsefesi` |
 | Boş Kartın İlk Kararı | Bir insanın kendisini seçimleriyle kurması fikrini hazır bir kimlik fikrinden ayır. | `cagdas-felsefe` |
+| Üç Damgalı Haber | Duyu, akıl ve doğru haberin aynı olayda üstlendiği farklı işleri ayır. | `bilgi-ve-inanc` |
+| İki Çekmeceli İbadet Defteri | İman esaslarıyla İslam'ın şartlarının soruda hangi yönü anlattığını belirle. | `din-ve-islam` |
+| Yankısız Mikrofon | Alîm, Basîr ve Semî isimlerini örnekte vurgulanan anlam üzerinden ayır. | `allah-ve-insan-iliskisi` |
+| Kararsız Pusulanın İki Sorusu | ‘Vardır’ ve ‘bilinebilir’ iddialarının farklı soruları yanıtladığını fark et. | `inanc-ile-ilgili-meseleler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -369,3 +373,5 @@ TTKB 2026 fiziksel 231–233. sayfalar metin ve görüntü olarak incelendi. 10.
 TTKB 2026 fiziksel 233–235. sayfalarda 11.1–3 metin ve görüntü olarak incelendi. İlk ilke ve tümellerde kavram ayrımı, Rönesans’ta erişim ile kabulün farkı, Hobbes’ta düşünce deneyi ile tarihsel olayın farkı özgün görevlerle sınanır.
 
 TTKB 2026 fiziksel 236–237. sayfalar, 11.4–5, metin ve görüntü olarak incelendi. Aydınlanma düşüncesi, Montesquieu’nün yetki ayrımı ve Sartre’ın seçim vurgusu için özgün görevlerle TYT Felsefe 17/17 konu bağına ulaştı.
+
+TTKB 2026 fiziksel 53, 54, 58 ve 66. sayfalar metin ve görüntü olarak incelendi. 9.1.1, 9.2.3–4, 10.1.3 ve 11.4.1 bilgi, İslam’ın şartları, isimler ve agnostisizm için konu bağı verir. Soru ve diyaloglar özgün öğretim örneğidir.
