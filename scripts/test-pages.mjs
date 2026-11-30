@@ -1188,14 +1188,14 @@ try {
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
-        await page.getByRole("link", { name: title, exact: true }).click();
-        await page.getByRole("button", { name: "İncelemeye geç" }).click();
-        await page.getByRole("button", { name: "Göreve geç" }).click();
-        await page.getByRole("radio", { name: answer, exact: true }).check();
-        await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
-        await page.getByRole("button", { name: "Bölümü bitir" }).click();
-        await expect(page.getByText("Hikâye bölümü tamamlandı.", { exact: true })).toBeVisible();
-        await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+          await page.getByRole("link", { name: title, exact: true }).click();
+          await page.getByRole("button", { name: "İncelemeye geç" }).click();
+          await page.getByRole("button", { name: "Göreve geç" }).click();
+          await page.getByRole("radio", { name: answer, exact: true }).check();
+          await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+          await page.getByRole("button", { name: "Bölümü bitir" }).click();
+          await expect(page.getByText("Hikâye bölümü tamamlandı.", { exact: true })).toBeVisible();
+          await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);

@@ -618,7 +618,7 @@ test("the first eight TYT mathematics and geometry chapters use their classic to
   await filters.selectOption("TYT");
   await expect(
     page.getByRole("list", { name: "Bölüm haritası" }).getByRole("listitem"),
-  ).toHaveCount(10);
+  ).toHaveCount(17);
   for (const [title, figure, answer] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();
     await page.getByRole("button", { name: "İncelemeye geç" }).click();
