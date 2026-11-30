@@ -143,9 +143,9 @@ TYT;Kimya;Sabit oranlar kanunu sınırlayıcı ( aşırı ) madde problemleri;de
 TYT;Kimya;Katlı oranlar kanunu;detail-170;katli-oranlar;142;10;6;10;6;1;3;oran-terazisinin-sabit-kefesi
 TYT;Kimya;Mol kavramı mol tanecik ilişkisi;detail-171;mol;143;8;5;8;5;1;4;avogadronun-sayim-bileti
 TYT;Kimya;Mol tanecik ilişkisi;detail-172;mol-tanecik-iliskisi;144;10;6;10;6;1;3;sayim-gisesinin-atom-listesi
-TYT;Coğrafya;Doğa ve insan - Coğrafyanın Bölümleri;detail-37;doga-insan-cografya;145;10;6;10;6;1;2;
-TYT;Coğrafya;Coğrafyanın Tarihi Gelişimi;detail-38;cografyanin-tarihi-gelisimi;146;8;8;8;8;1;1;
-TYT;Coğrafya;Yerel saat ve hesaplama;detail-39;yerel-saat;147;8;6;8;6;1;1;
+TYT;Coğrafya;Doğa ve insan - Coğrafyanın Bölümleri;detail-37;doga-insan-cografya;145;10;6;10;6;1;2;uc-cetvelli-akarsu-mufettisi
+TYT;Coğrafya;Coğrafyanın Tarihi Gelişimi;detail-38;cografyanin-tarihi-gelisimi;146;8;8;8;8;1;1;pusulanin-karisan-muze-etiketi
+TYT;Coğrafya;Yerel saat ve hesaplama;detail-39;yerel-saat;147;8;6;8;6;1;1;meridyen-vapurunun-kacirdigi-gece
 TYT;Matematik;Grafik Problemleri;detail-220;grafik-problemleri;148;15;6;15;6;1;6;bilet-sutunlari
 TYT;Matematik;Çarpanlara Ayırma;detail-221;carpanlara-ayirma;149;18;12;18;12;1;5;ozdeslik-kazani
 TYT;Matematik;Kümeler;detail-222;kumeler;150;13;6;13;6;1;7;calisan-kulupler
@@ -320,9 +320,9 @@ AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Kadın Üreme Organları;detail-322;ureme-kadin-organlar;319;11;4;11;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;12;4;12;4;1;2;
 AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;321;12;4;12;4;1;2;
-TYT;Coğrafya;Dünya'nın şekli ve hareketleri;detail-74;dunya-sekli-hareket;322;20;6;20;6;1;2;
-TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;
-TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;21;6;21;6;1;3;
+TYT;Coğrafya;Dünya'nın şekli ve hareketleri;detail-74;dunya-sekli-hareket;322;20;6;20;6;1;2;egik-masanin-golgesi
+TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;bir-derecelik-cift-bilet
+TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;21;6;21;6;1;3;harita-fotokopisinin-kucuk-daglari
 AYT;Kimya;Dengeye etki eden faktörler/basınç-hacim etkisi;detail-430;ayt-denge-basinc-hacim;325;12;4;12;4;1;2;
 AYT;Kimya;Sulu çözeltilerde denge/asit baz dengesi;detail-431;ayt-sulu-asit-baz-denge;326;12;4;12;4;1;4;
 TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;

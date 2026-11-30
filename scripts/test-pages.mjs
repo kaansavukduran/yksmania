@@ -788,6 +788,12 @@ async function runAcademyOffline() {
         ["Boğaz Defterinin Montrö Mührü", "Montrö Boğazlar Sözleşmesi"],
         ["Kriz Sayacının İki Göstergesi", "Üretim düşüşü ve işsizlik artışı"],
         ["Barış Arşivinin İkinci Kapısı", "Uluslararası barış ve güvenliğin korunmasına katkı sağlamak"],
+        ["Üç Cetvelli Akarsu Müfettişi", "Yerleşme dağılışı ile taşkın riski arasındaki ilişki"],
+        ["Pusulanın Karışan Müze Etiketi", "Dünya çevresinin gölge ve mesafe yardımıyla tahmin edilmesi"],
+        ["Eğik Masanın Gölgesi", "40°"],
+        ["Bir Derecelik Çift Bilet", "A yaklaşık 111 km, B yaklaşık 55,5 km’dir."],
+        ["Meridyen Vapurunun Kaçırdığı Gece", "Önceki gün 23.36"],
+        ["Harita Fotokopisinin Küçük Dağları", "4,8 km"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -803,7 +809,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("262 / 262 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("268 / 268 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
