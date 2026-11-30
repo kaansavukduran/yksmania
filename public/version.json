@@ -1,8 +1,8 @@
 {
-  "version": "0.237.0",
+  "version": "0.238.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kaldırma kuvveti, dalga boyu, sabit uçta yansıma, su dalgası ve yankı için beş yeni hikâye var. Öğrenci haritada ders seçip hikâye ya da klasik konu adına göre çevrimdışı arama yapabiliyor.",
-    "en": "Five physics stories teach buoyancy, wave motion and echoes. The chapter map gains offline subject and topic search."
+    "tr": "Yedi optik hikâyesi ışık, gölge, düzlem ve küresel ayna, kırılma, mercek ve renk filtrelerini çalıştırıyor. TYT Fizik çalışma planındaki 24 konunun her birine hikâye bağlandı.",
+    "en": "Seven optics episodes complete story links for all 24 classic TYT physics topics."
   }
 }

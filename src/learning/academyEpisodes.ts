@@ -17,6 +17,7 @@ import { academyTytCountingFinish } from "./academyTytCountingFinish";
 import { academyTytPhysicsStart } from "./academyTytPhysicsStart";
 import { academyTytHeatElectricity } from "./academyTytHeatElectricity";
 import { academyTytWaves } from "./academyTytWaves";
+import { academyTytOptics } from "./academyTytOptics";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -68,6 +69,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytPhysicsStart,
   ...academyTytHeatElectricity,
   ...academyTytWaves,
+  ...academyTytOptics,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

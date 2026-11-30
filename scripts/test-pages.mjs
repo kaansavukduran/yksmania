@@ -1251,6 +1251,13 @@ try {
         ["Sabit Ucun Ters Cevabı", "Sağa giden tepe"],
         ["Sığ Leğenin Dalga Aralığı", "3"],
         ["Yankının Dönüş Bileti", "68"],
+        ["Lüks Lambasının Uzaklığı", "10"],
+        ["Gölge Dekorunun Boyu", "6"],
+        ["Aynanın Normal Bekçisi", "65°"],
+        ["Çukur Aynanın Değişen Gösterisi", "Sanal, düz ve büyük"],
+        ["Cam Kapısında Yön Değişimi", "Açı küçülür, frekans korunur."],
+        ["Gözlükçünün İki Odağı", "Sanal, düz ve büyük"],
+        ["Filtrenin Renk Defteri", "Işık geçmez"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1265,7 +1272,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("109 / 109 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("116 / 116 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
