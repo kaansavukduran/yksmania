@@ -1,8 +1,8 @@
 {
-  "version": "0.323.0",
+  "version": "0.324.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Bitki İstasyonu beş görevde su sütununu, kök ortaklıklarını, hormon etkisini, yönelim hareketini ve kesintisiz karanlığı model ve soruda birleştiriyor.",
-    "en": "Five AYT plant stories cover water transport, root associations, hormones, tropism and photoperiod."
+    "tr": "BİYO-KAOS Çiçek Sahnesi üç yeni görevde çiçek organlarını, polenin taşınmasını ve iki döllenme ürününü şema üzerinde ayrı izlenebilir hale getiriyor.",
+    "en": "Three AYT flowering stories teach organ roles, pollination and double fertilization."
   }
 }
