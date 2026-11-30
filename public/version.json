@@ -1,8 +1,8 @@
 {
-  "version": "0.244.0",
+  "version": "0.245.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yedi Kimya Atölyesi hikâyesi molü, tanecik sayımını, normal koşulda gaz hacmini, denkleştirmeyi, çökelmeyi ve katsayı oranıyla miktar geçişini işliyor.",
-    "en": "Seven chemistry stories cover moles, particle counts, gas volumes, balancing and stoichiometric ratios."
+    "tr": "Altı Kimya Atölyesi hikâyesi sınırlayıcı bileşeni, katı kütlesindeki değişimi, yüzde verimi, saflığı, izotop bolluğunu ve tepkimeli karışımı işliyor.",
+    "en": "Six chemistry stories cover limiting reactants, solid mass changes, yield, purity, isotopes and reacting mixtures."
   }
 }

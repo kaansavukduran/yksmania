@@ -1297,6 +1297,12 @@ try {
         ["Atom Deposunun Mühürleri", "2, 1, 2"],
         ["Çözeltinin Çöken Dilekçesi", "Na⁺ ve Cl⁻"],
         ["Katsayı Köprüsünün Geçişi", "68 g"],
+        ["Az Görünen Malzemelerin Düellosu", "6 mol"],
+        ["Katının Kayıp Kütlesi", "8 g"],
+        ["Fırının Verim Fişi", "%75"],
+        ["Kireç Torbasının Saf Payı", "%75"],
+        ["İzotop Kefelerinin Oylaması", "10,8 u"],
+        ["İki Gazın Bilet Denetimi", "1 mol"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1311,7 +1317,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("155 / 155 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("161 / 161 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
