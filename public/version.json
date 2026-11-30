@@ -1,8 +1,8 @@
 {
-  "version": "0.226.0",
+  "version": "0.227.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı yeni TYT hikâyesi ortak payda, devirli ondalık, negatifle eşitsizlik, aralık kesişimi, Pisagor ve sinüs oranını çalıştırıyor. İki geometri sorusunda uzunluklar ve dik açı doğrudan çizimde görülüyor.",
-    "en": "Six new TYT chapters teach common denominators, repeating decimals, inequalities, interval intersections, Pythagoras and the sine ratio."
+    "tr": "Üç yeni TYT hikâyesi mutlak değeri sayı doğrusundaki uzaklıkla ve üçgenin ağırlık merkezini kenarortaylarla öğretiyor. Golemin görevinde verilen uzunluk ve eşit parçalar şeklin üzerinde.",
+    "en": "Three new TYT stories teach absolute value as distance and the centroid of a triangle, with a labelled practice diagram."
   }
 }

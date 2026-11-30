@@ -1191,6 +1191,9 @@ try {
         ["İki Kapılı Sayı Yolu", "−2 < x ≤ 4"],
         ["Hipotenüs Ekspresi", "13"],
         ["Sinüsün Bakım Katı", "24/25"],
+        ["Eksi Yutan Ayna Evi", "−5 ve 3"],
+        ["İki Posta Kutusu", "7 ve −2 ≤ x ≤ 5"],
+        ["Kenarortay Golemi", "15 cm"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1205,7 +1208,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("49 / 49 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("52 / 52 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
