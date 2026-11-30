@@ -804,6 +804,12 @@ async function runAcademyOffline() {
         ["Sarsıntı Postasının Dik İzi", "K odak, L dış merkezdir."],
         ["Kaya Fırınının Erimeyen Fişi", "Katı halde başkalaşma"],
         ["Fayın Yan Kayan Kaldırımları", "Baskın hareket yatay doğrultu atımıdır."],
+        ["Menderes Fırınının İki Kıyısı", "Dış kıyıda aşınma, iç kıyıda birikme baskın."],
+        ["Mağara Avizesinin Taban İkizi", "Sarkıt ve dikit"],
+        ["Moren Kuryesinin Kayıp Taşıyıcısı", "Moren"],
+        ["Kıyı Bağının İki Ucu", "Tombolo"],
+        ["Peri Bacasının Dayanıklı Şapkası", "A’daki tüf kısmen korunur, B daha hızlı aşınabilir."],
+        ["Platonun Kesik Kenarlı Tabağı", "Plato"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -819,7 +825,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("278 / 278 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("284 / 284 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -48,6 +48,7 @@ import { academyTytHistoryFinale } from "./academyTytHistoryFinale";
 import { academyTytGeographyOrientation } from "./academyTytGeographyOrientation";
 import { academyTytWeatherAndClimate } from "./academyTytWeatherAndClimate";
 import { academyTytTectonics } from "./academyTytTectonics";
+import { academyTytExternalForces } from "./academyTytExternalForces";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -130,6 +131,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytGeographyOrientation,
   ...academyTytWeatherAndClimate,
   ...academyTytTectonics,
+  ...academyTytExternalForces,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

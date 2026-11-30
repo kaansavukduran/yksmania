@@ -282,6 +282,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Sarsıntı Postasının Dik İzi | Odak, dış merkez ve düşey uzaklık | `ic-kuvvetler` |
 | Kaya Fırınının Erimeyen Fişi | Kayaç dönüşümünde katı hâl | `cografya-kayaclar` |
 | Fayın Yan Kayan Kaldırımları | Fayda göreli hareketin yönü | `turkiye-ic-kuvvetler` |
+| Menderes Fırınının İki Kıyısı | Mendereste aşınma ve birikme | `dis-kuvvetler-akarsular` |
+| Mağara Avizesinin Taban İkizi | Biriken mineralin büyüme yüzeyi | `karstik-sekiller` |
+| Moren Kuryesinin Kayıp Taşıyıcısı | Tortuyu bırakan buz veya su | `ruzgar-ve-buzul` |
+| Kıyı Bağının İki Ucu | Kıyıda bağlanan kara parçaları | `dalga-akinti-kiyi-tipleri` |
+| Peri Bacasının Dayanıklı Şapkası | Direnç ve aşınma farkı | `turkiye-dis-kuvvetler` |
+| Platonun Kesik Kenarlı Tabağı | Yüksek yüzey ve vadinin birlikte okunması | `turkiye-yer-sekilleri` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -312,3 +318,5 @@ TTKB 2026 Coğrafya fiziksel 112. sayfa metin ve görüntü olarak incelendi. 9.
 TTKB 2026 fiziksel 112–113. sayfalarda Coğrafya 9.1.9–13 metin ve görüntü olarak incelendi. Antalya görevi için MGM Köppen İklim Sınıflandırması belgesinin 9. fiziksel sayfasındaki Tablo 5 metin ve görüntüyle karşılaştırıldı. 1991–2020 ortalamalarından iki ayrı eksen çizildi. Soru, ağustos ve aralık yağışını aynı birimde karşılaştırır. [MGM kaynak belgesi](https://www.mgm.gov.tr/FILES/iklim/iklim_siniflandirmalari/koppen.pdf)
 
 TTKB 2026 Coğrafya fiziksel 114. sayfadaki 10.1.1 ve 10.1.3–5 satırları levha tektoniği, iç kuvvetler, kayaçlar ve Türkiye’deki faylar için metin ve görüntü olarak incelendi. Deprem kesiti ve fay yolu şeması görevdeki verilenleri gösterir. Her iki şema öğretim için üretilmiştir.
+
+TTKB 2026 fiziksel 114. sayfada Coğrafya 10.1.6–8 dış kuvvetler ve Türkiye’nin ana yer şekilleri için okundu. Yeni mağara ve kıyı şemaları, görevde verilen büyüme yönlerini ve tortu şeridinin iki ucunu gösterir.
