@@ -1265,6 +1265,12 @@ try {
         ["Folyodaki Az Sapan Yolcular", "Pozitif yük küçük bir çekirdekte yoğunlaşır."],
         ["Atom Kartındaki Üç Köşe", "13, 14 ve 10"],
         ["İzotop İkizlerinin Kimliği", "İzotop"],
+        ["Periyodik Tablonun Adres Kartı", "4"],
+        ["Elektron Katlarının Asansörü", "2, 8"],
+        ["Soy Gaz Locasının İki Koltuğu", "İkisi de 18. grupta, dış elektron sayıları farklı."],
+        ["Atom Balonunun Yeni Katmanı", "Cl > F"],
+        ["İyonlaşma Merdiveninin Büyük Basamağı", "2"],
+        ["Bağ Elektronunun Halat Oyunu", "Elektronegatiflik"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1279,7 +1285,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("123 / 123 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("129 / 129 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
