@@ -1020,6 +1020,9 @@ async function runAcademyOffline() {
         ["Kan Tüpünün Yanlış Toplamı", "%45"],
         ["Lenf Kapısının Tek Yönlü Fişi", "Sıvı birikebilir."],
         ["Bağışıklık Arşivinin Tanıdık Kartı", "Yeniden karşılaşılan X için"],
+        ["Alveolün İnce Gümrük Kapısı", "Gaz geçişi yavaşlayabilir."],
+        ["Diyaframın Ters Basınçlı Kubbesi", "Diyafram kasılır, göğüs hacmi artar, hava içeri girer."],
+        ["Karbondioksitin Üç Bavulu", "Bikarbonat iyonu"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1037,7 +1040,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("491 / 491 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("494 / 494 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

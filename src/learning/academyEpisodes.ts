@@ -93,6 +93,7 @@ import { academyAytSenses } from "./academyAytSenses";
 import { academyAytSupportMotion } from "./academyAytSupportMotion";
 import { academyAytDigestion } from "./academyAytDigestion";
 import { academyAytCirculation } from "./academyAytCirculation";
+import { academyAytRespiratorySystem } from "./academyAytRespiratorySystem";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -221,6 +222,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytSupportMotion,
   ...academyAytDigestion,
   ...academyAytCirculation,
+  ...academyAytRespiratorySystem,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

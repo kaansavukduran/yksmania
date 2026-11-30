@@ -1,8 +1,8 @@
 {
-  "version": "0.313.0",
+  "version": "0.314.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Dolaşım İstasyonu beş yeni görevde akciğer ve vücut dolaşımını, damar yönünü, kanın bileşenlerini, lenf geri dönüşünü ve bağışıklık belleğini ayırıyor.",
-    "en": "Five BİYO-KAOS AYT stories connect circulation, blood, lymph and immune memory."
+    "tr": "BİYO-KAOS Solunum İstasyonu üç yeni görevde hava yolunu, diyafram ve basınç ilişkisini ve kanın karbondioksit taşıma biçimlerini görsel modellerle gösteriyor.",
+    "en": "Three AYT respiratory stories cover gas exchange, ventilation and carbon dioxide transport."
   }
 }

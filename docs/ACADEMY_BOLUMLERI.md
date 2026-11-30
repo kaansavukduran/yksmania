@@ -495,6 +495,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kan Tüpünün Yanlış Toplamı | Hematokriti alyuvarların örnek hacmindeki payı olarak oku. | `dolasim-kan-doku` |
 | Lenf Kapısının Tek Yönlü Fişi | Doku sıvısının lenf damarına alınmasıyla yeniden kan dolaşımına dönmesini ilişkilendir. | `lenf-sistemi` |
 | Bağışıklık Arşivinin Tanıdık Kartı | Bağışıklık belleğini özgül tanımayla ve tekrar karşılaşmayla ilişkilendir. | `bagisiklik-sistemi` |
+| Alveolün İnce Gümrük Kapısı | Hava yolunun taşıma göreviyle alveollerdeki gaz değişimini ayır. | `solunum-organlar` |
+| Diyaframın Ters Basınçlı Kubbesi | Kas hareketi, hacim, basınç ve hava yönünü bir neden zincirinde sırala. | `soluk-alisverisi` |
+| Karbondioksitin Üç Bavulu | Karbondioksitin kanda farklı biçimlerde taşınabildiğini modelle. | `solunum-gaz-tasinmasi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -615,3 +618,5 @@ TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS E
 TTKB 2026 fiziksel 217 ve BİYO-KAOS EP16. Taşıma, protein sindirimi, emilim, hormon, safra ve iki pankreas çıkışı. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 217–218 ve BİYO-KAOS EP17. Kalp, damar yönü, kan doku, lenf ve özgül bağışıklık. Kan bağışı hakkında genel alıcı/verici çıkarımı yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 218–219 ve BİYO-KAOS EP18. Alveol sınırı, diyafram ve CO₂ taşınması. Müfredat sayfaları metin ve görüntü olarak incelendi.
