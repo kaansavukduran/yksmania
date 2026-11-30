@@ -1,8 +1,8 @@
 {
-  "version": "0.320.0",
+  "version": "0.321.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Kloroplast İstasyonu beş görevde ATP’yi, ışık ve karbon yollarını, hız grafiğini ve kemosentezin enerji kaynağını gerçek öğrenci akışına bağlıyor.",
-    "en": "Five AYT energy stories cover ATP, photosynthesis rates and chemosynthesis."
+    "tr": "BİYO-KAOS Hücresel Enerji Katı dört görevde mitokondri bölmelerini, son elektron alıcılarını, fermantasyonun rolünü ve fotosentezle solunumun net gaz sonucunu inceliyor.",
+    "en": "Four AYT cell-energy stories cover respiration, fermentation and net exchange."
   }
 }

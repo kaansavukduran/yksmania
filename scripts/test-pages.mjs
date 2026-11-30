@@ -1043,6 +1043,10 @@ async function runAcademyOffline() {
         ["İki Evrenin Gidiş Dönüş Fişi", "Gerekli enerji ve indirgeme taşıyıcıları yenilenmez."],
         ["Işığın Durmayan Platosu", "Işığı ve sıcaklığı sabit tutup CO₂ düzeyini değiştir."],
         ["Kemosentezin İki Ayrı Girdisi", "Kemosentez"],
+        ["Mitokondrinin Kayıp Giriş Katı", "Sitoplazma ve mitokondri iç zarı"],
+        ["Elektron Zincirinin Son Durak Etiketi", "Oksijensiz solunum"],
+        ["Fermantasyonun Geri Dönen Kuponu", "Bir aşamasında gereken NAD⁺ giderek eksilir."],
+        ["Yapraktaki İki Sayacın Sıfırı", "Fotosentezle üretilen oksijen, solunumla tüketilene yakın."],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1060,7 +1064,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("514 / 514 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("518 / 518 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

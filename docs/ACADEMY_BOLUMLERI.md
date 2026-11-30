@@ -518,6 +518,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İki Evrenin Gidiş Dönüş Fişi | Işığa bağlı tepkimelerin sağladığı taşıyıcıları karbon bağlama adımıyla ilişkilendir. | `ayt-fotosentez-tepkimeler` |
 | Işığın Durmayan Platosu | Bir grafikte ışık artışı sürerken hızın neden sabit kalabileceğini incele. | `fotosentez-hiz-faktorleri` |
 | Kemosentezin İki Ayrı Girdisi | Kemosentez modelinde enerji veren kimyasal olayla karbon kaynağını ayır. | `kemosentez-enerji-karbon` |
+| Mitokondrinin Kayıp Giriş Katı | Glikoliz, Krebs döngüsü ve elektron taşıma zincirini bölmeleriyle eşleştir. | `solunum-oksijenli-bilanco` |
+| Elektron Zincirinin Son Durak Etiketi | Solunum zincirinde oksijen yokken başka bir son alıcının mümkün olmasını açıkla. | `solunum-oksijensiz-alicilar` |
+| Fermantasyonun Geri Dönen Kuponu | Fermantasyonun NAD⁺ yenilenmesiyle glikolizin sürmesine nasıl yardım ettiğini açıkla. | `ayt-fermantasyon` |
+| Yapraktaki İki Sayacın Sıfırı | Net gaz farkı sıfır çıktığında iki sürecin eşit hızlarda yürüyor olabileceğini gör. | `ayt-fotosentez-solunum` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -652,3 +656,5 @@ TTKB 2026 fiziksel 221 ve BİYO-KAOS EP22. DNA yapısı, çift zincirli örnekte
 TTKB 2026 fiziksel 221 ve BİYO-KAOS EP23. Okuma çerçevesi, ürün bilgisi ve profil verisine dayalı çıkarımın sınırları. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 222–223 ve BİYO-KAOS EP24. ATP, karbon ve oksijen kaynağı, iki evrenin ürün bağı, ışık platosu ve kemosentez. Calvin basamak hesabı kullanılmaz. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 223–224 ve BİYO-KAOS EP25. Bölmeler, son alıcı, fermantasyon, net gaz değişimi. ATP için sayısal verim hesabı verilmez. Müfredat sayfaları metin ve görüntü olarak incelendi.
