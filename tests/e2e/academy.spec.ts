@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 13 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 13 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 13 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,7 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 13 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -327,6 +327,64 @@ test("four new Foundations experiments lead from the model to a different proble
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 13 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("geometry stories put the given geometry inside the offline challenge", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  const before = await storage(page);
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const chapters = [
+    [
+      "Açı Dedektifi",
+      "Açı çiftleri",
+      "Müfettişin Dosyası",
+      "Üstte 124 derece",
+      "124° ve 56°",
+    ],
+    [
+      "Fayans Deposunda Birim Krizi",
+      "Uzunluk, alan, hacim",
+      "Depo Etiketi",
+      "0,6 metre",
+      "3600 cm²",
+    ],
+    [
+      "181 Derecelik Çatı",
+      "İç açılar toplamı 180°",
+      "Yeni Çatı Planı",
+      "C iç açısı soru işareti",
+      "61°",
+    ],
+  ];
+  for (const [title, instruction, challenge, given, answer] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(
+      page.locator(`[data-section-figure="${instruction}"] svg`),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    const figure = page.locator(`[data-section-figure="${challenge}"]`);
+    const image = figure.getByRole("img");
+    await expect(image).toBeVisible();
+    await expect(image).toHaveAccessibleName(new RegExp(given));
+    await expect(image).not.toHaveAccessibleName(new RegExp(answer));
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await expect(page.getByText("3 / 13 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });

@@ -1138,7 +1138,7 @@ try {
     const source024Original = await withinDeadline("six original OGM question images", 120_000, () => runSource024OriginalSmoke(page, nav));
     progress("original-source-questions:passed", { questions: source024Original.questionIds.length });
     progress("academy-offline:begin");
-    const academyOffline = await withinDeadline("ten Academy chapters offline", 60_000, async () => {
+    const academyOffline = await withinDeadline("thirteen Academy chapters offline", 60_000, async () => {
       await nav("Absürd Akademi");
       const chapters = [
         ["Kantin Tostunun Hücre Krizi", "Su hücreye girer ve hücre şişer."],
@@ -1151,6 +1151,9 @@ try {
         ["Kuvvet Robotu ve Kök Kapısı", "9"],
         ["X’i Yalnız Bırak", "4"],
         ["Alanı Saklayan Korsan", "(x + 4)(x + 5)"],
+        ["Açı Dedektifi", "124° ve 56°"],
+        ["Fayans Deposunda Birim Krizi", "3600 cm²"],
+        ["181 Derecelik Çatı", "61°"],
       ];
       for (const [title, answer] of chapters) {
         await page.getByRole("link", { name: title, exact: true }).click();
@@ -1163,7 +1166,7 @@ try {
         await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("10 / 10 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("13 / 13 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     });
     progress("academy-offline:passed", { chapters: academyOffline.length });

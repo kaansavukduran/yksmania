@@ -1,8 +1,8 @@
 {
-  "version": "0.219.0",
+  "version": "0.220.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Temel İnşa’da dört yeni Absürd Akademi bölümü var. Ondalık sayıları yüz kareyle, üs ve karekökü kare alanıyla, denklemi teraziyle, çarpanlara ayırmayı dikdörtgen parçalarıyla çalış. Her hikâye bağımsız bir görevle bitiyor ve ilgili ön derse bağlanıyor.",
-    "en": "Four new Foundations stories cover decimals, powers and roots, linear equations and factoring through interactive classic models."
+    "tr": "Geometri Temel İnşa’da üç yeni Absürd Akademi bölümü var. Kesişen doğrular, alan birimi ve üçgenin iç açıları, adım adım modellerle ve sorunun içinde verileri gösteren üç özgün şekille çalışılıyor.",
+    "en": "Three Foundations geometry stories include interactive models and original question diagrams about intersecting lines, units of area and triangle angles."
   }
 }

@@ -226,6 +226,12 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <h3>{episode.challenge.title}</h3>
             <fieldset className="academy-answers">
               <legend>{episode.challenge.question}</legend>
+              {episode.challenge.figure && (
+                <SectionFigureView
+                  def={episode.challenge.figure}
+                  title={episode.challenge.title}
+                />
+              )}
               {episode.challenge.answers.map((option, index) => (
                 <label key={option.label}>
                   <input
