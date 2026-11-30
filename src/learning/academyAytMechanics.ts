@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyAytMechanics = [
+  {
+    id: "yay-bankasinin-dort-kat-fisi",
+    lessonId: "ayt-enerji-hareket",
+    title: "Yay Bankasının Dört Kat Fişi",
+    place: "Fizik Atölyesi esneklik masası",
+    hook: "Yay enerjisinin doğal boydan uzaklığın karesiyle değiştiğini çıkar.",
+    scene: [
+      { speaker: "Bankacı", text: "Yayı iki kat uzattım. Hesaba iki kat enerji yatırdım." },
+      { speaker: "Aion", text: "Kuvvet de uzadıkça artıyor. Kuvvet grafiğinin yüksekliğiyle genişliği birlikte değişir." },
+    ],
+    method: "Hooke bölgesinde yayın kuvvet büyüklüğü k|x| ile değişir. Yayı doğal boydan |x| kadar uzatmak veya sıkıştırmak için yapılan iş, kuvvet–uzama grafiğinin üçgen alanıdır. Depolanan enerji ½kx² olur.",
+    activity: { figureTitle: "Doğal boydan yay enerjisi", instructions: "Doğal boyu sıfır kabul et. Uzaklık artınca kuvvet ve enerji okumalarının nasıl farklı hızla arttığını izle." },
+    example: { question: "Aynı yay 1 cm yerine 2 cm uzatılırsa enerji kaç kat olur?", steps: ["k değişmez, x iki katına çıkar.", "x² dört katına çıkar. Enerji dört kat olur."] },
+    challenge: {
+      title: "İkinci Yay Hesabı",
+      question: "Aynı yay doğal boydan ilk durumda 3 cm sıkışıyor, ikinci durumda 6 cm uzuyor. İkinci enerji ilkinin kaç katıdır?",
+      answers: [
+        { label: "Dört katı", correct: true, feedback: "Enerji kx²/2 ile hesaplanır. İki kat uzaklığın karesi dört kat." },
+        { label: "İki katı", feedback: "Kuvvet büyüklüğü iki kat olur. Enerji uzamanın karesiyle değişir." },
+        { label: "Negatif dört katı", feedback: "Sıkışma ve uzama x’in işaretini değiştirir. Kareli enerji negatif olmaz." },
+      ],
+    },
+    ending: "Bankacı enerji fişini bir üçgenin alanından hesapladı.",
+  },
+  {
+    id: "geri-seken-kutunun-eksi-fisi",
+    lessonId: "itme-momentum",
+    title: "Geri Seken Kutunun Eksi Fişi",
+    place: "Fizik Atölyesi çarpışma kayıt alanı",
+    hook: "Nesne yön değiştirince son momentumdan ilk momentumu yönleriyle çıkar.",
+    scene: [
+      { speaker: "Kayıtçı", text: "Top aynı süratle döndü. Momentum değişimi hanesini sıfıra kapattım." },
+      { speaker: "Aion", text: "Büyüklük aynıdır. Ok bu kez hangi yöne bakıyor?" },
+    ],
+    method: "Momentum p = mv yönlüdür. İtme, toplam momentum değişimine eşittir. Bir eksende Δp = m(vson − vilk). Geri sekme varsa hızların işaretleri ters olur ve değişim büyüklüklerin farkından farklı çıkar.",
+    activity: { figureTitle: "Geri sıçramada son eksi ilk", instructions: "İlk ve son momentum oklarını karşılaştır. Son eksi ilk işleminin hangi yönde değişim verdiğini izle." },
+    example: { question: "0,5 kg top +4 m/s ile gelip −4 m/s ile dönüyor. Momentum değişimi nedir?", steps: ["İlk +2, son −2 kg·m/s.", "Değişim −2 − 2 = −4 kg·m/s."] },
+    challenge: {
+      title: "İkinci Sekme Kaydı",
+      question: "2 kg cisim +3 m/s ile ilerlerken bir etkiden sonra −1 m/s ile gidiyor. Net itme kaç N·s?",
+      answers: [
+        { label: "−4 N·s", feedback: "Bu hız değişiminin sayısal değeridir. Kütleyle çarpılması gerekir." },
+        { label: "−8 N·s", correct: true, feedback: "2[(−1) − 3] = −8 N·s. Eksi seçilen yönün tersini bildirir." },
+        { label: "+8 N·s", feedback: "Büyüklük doğru, yön ters. Son momentumdan ilk momentum çıkarılır." },
+      ],
+    },
+    ending: "Kayıtçı sekmenin büyüklüğünü ve yönünü ayrı kutulara yazdı.",
+  },
+  {
+    id: "simetrik-askinin-kalan-oku",
+    lessonId: "kesisen-kuvvetler-dengesi",
+    title: "Simetrik Askının Kalan Oku",
+    place: "Fizik Atölyesi sergi askısı",
+    hook: "Dengeyi denetlerken iki kuvvetin her eksendeki katkısını ayrı topla.",
+    scene: [
+      { speaker: "Askıcı", text: "İplerin yatay okları birbirini siliyor. O zaman ışık kutusu kesin dengede." },
+      { speaker: "Aion", text: "Düşey oklar hâlâ iki tane. Toplamları ağırlığa yetişiyor mu?" },
+    ],
+    method: "Bir noktada kesişen kuvvetlerle öteleme dengesi için ΣFx = 0 ve ΣFy = 0 olmalıdır. Simetrik iki ipte yatay bileşenler zıt, düşey bileşenler aynı yöndedir. İp yatayla θ yapıyorsa düşey bileşeni T sin θ’dır.",
+    activity: { figureTitle: "Simetrik askıda açı büyürken hangi açı?", instructions: "Açının yatayla mı düşeyle mi ölçüldüğünü kontrol et. Düşey bileşenlerin ağırlığı nasıl dengelediğini izle." },
+    example: { question: "Ağırlık 20 N, her ipin düşey bileşeni 10 N. Düşey net kuvvet nedir?", steps: ["Yukarı 10 + 10 = 20 N.", "Aşağı 20 N olduğundan düşey toplam 0."] },
+    challenge: {
+      title: "İkinci Sergi Askısı",
+      question: "20 N ağırlıklı bir kutu yatayla 30° yapan simetrik iki iple dengede. Bir ipin gerilmesi kaç N?",
+      answers: [
+        { label: "10 N", feedback: "10 N her ipin düşey bileşenidir. Gerilmenin tamamı değildir." },
+        { label: "40 N", feedback: "Yükü bir ipe paylaştırdın. İki düşey bileşen birlikte çalışır." },
+        { label: "20 N", correct: true, feedback: "2T sin30° = 20. sin30° = 1/2 olduğundan T = 20 N." },
+      ],
+    },
+    ending: "Askıcı her ipin düşey katkısını, yatay katkıdan ayrı çizdi.",
+  },
+  {
+    id: "kapi-kolunun-bos-uzantisi",
+    lessonId: "tork-denge",
+    title: "Kapı Kolunun Boş Uzantısı",
+    place: "Fizik Atölyesi dönme masası",
+    hook: "Tork hesabında dönme noktasıyla kuvvetin etki doğrusu arasındaki dik uzaklığı kullan.",
+    scene: [
+      { speaker: "Kapıcı", text: "Kapı kolunun ucu çok uzakta. Çekişim menteşeyi gösterse bile güçlü döner." },
+      { speaker: "Aion", text: "Kuvvet doğrusu menteşeden geçiyorsa dik mesafe kaç olur?" },
+    ],
+    method: "Torkun büyüklüğü F ile etki doğrusuna olan dik uzaklığın çarpımıdır. r uzunluğu ile kuvvet arasındaki açı θ ise büyüklük rF sin θ. Kuvvetin doğrusu dönme noktasından geçiyorsa tork sıfırdır.",
+    activity: { figureTitle: "Moment kolu çubuğun boyu değildir", instructions: "Kuvvet doğrusu değişince dik uzaklığın nasıl değiştiğini izle. Çubuğun uzunluğunun aynı kaldığı durumları karşılaştır." },
+    example: { question: "Dik uzaklık 0,4 m, kuvvet 10 N. Tork büyüklüğü nedir?", steps: ["T = F·d.", "10·0,4 = 4 N·m."] },
+    challenge: {
+      title: "İkinci Kapı Kolu",
+      question: "Kuvvet 12 N, kol yarıçapı 0,5 m. Kuvvetle kol arasındaki açı 30°. Tork büyüklüğü nedir?",
+      answers: [
+        { label: "3 N·m", correct: true, feedback: "12·0,5·sin30° = 3 N·m." },
+        { label: "6 N·m", feedback: "Kuvveti kola dik varsaydın. 30° için yalnız dik bileşen tork üretir." },
+        { label: "0 N·m", feedback: "Kuvvet doğrusu eksenden geçseydi sıfır olurdu. 30° için dik bileşen sıfır değil." },
+      ],
+    },
+    ending: "Kapıcı menteşe ile kuvvet doğrusu arasındaki kısa dik çizgiyi işaretledi.",
+  },
+  {
+    id: "agir-kutunun-kendi-merkezi",
+    lessonId: "kutle-agirlik-merkezi",
+    title: "Ağır Kutunun Kendi Merkezi",
+    place: "Fizik Atölyesi denge rayı",
+    hook: "Kütle merkezinde konumları kütlelerle ağırlıklandır.",
+    scene: [
+      { speaker: "Raycı", text: "İki kutuyu gördüm. Merkez her zaman tam orta noktadır." },
+      { speaker: "Aion", text: "Kutular farklı ağırlıktaysa aynı uzaklıkta aynı döndürme etkisini yapar mı?" },
+    ],
+    method: "Bir eksendeki noktasal kütlelerin merkezi xₘ = Σ(mx)/Σm ile bulunur. Eşit iki kütlede orta nokta çıkar. Farklı kütlelerde merkez daha büyük kütleye yaklaşır. Düzgün yerçekiminde ağırlık merkezi kütle merkeziyle çakışır.",
+    activity: { figureTitle: "İki kütlede uzaklıklar ters kütle oranında", instructions: "Denge noktasının iki kütleye uzaklığını karşılaştır. Büyük kütlenin neden daha yakın tarafta kaldığını belirle." },
+    example: { question: "x = 0 ve x = 8 noktasında eşit iki kütle varsa merkez nedir?", steps: ["Eşit katkılar orta noktayı verir.", "xₘ = 4."] },
+    challenge: {
+      title: "İkinci Ray Payı",
+      question: "1 kg kütle x = 0 m’de, 3 kg kütle x = 8 m’de. Başka kütle yok. Merkez nerededir?",
+      answers: [
+        { label: "x = 4 m", feedback: "Bu eşit kütlelerin ortası olurdu. 3 kg kutu daha güçlü etkiye sahip." },
+        { label: "x = 6 m", correct: true, feedback: "(1·0 + 3·8)/(1 + 3) = 6 m. Merkez büyük kütleye daha yakın." },
+        { label: "x = 8 m", feedback: "3 kg daha baskın ama 1 kg da katkı yapıyor. Merkez tam 8 olmaz." },
+      ],
+    },
+    ending: "Raycı ortalama hesabına her kutunun kütlesini yazdı.",
+  },
+  {
+    id: "makaranin-yari-kuvvet-sayaci",
+    lessonId: "basit-makineler-ayt",
+    title: "Makaranın Yarı Kuvvet Sayacı",
+    place: "Fizik Atölyesi yük asansörü",
+    hook: "Taşıyan ip kollarını sayıp çekilen ip yolunu ve işin korunmasını kontrol et.",
+    scene: [
+      { speaker: "Asansörcü", text: "Kuvvet yarıya indi. Hem iş yarıya iner hem ip aynı uzaklıkta kalır!" },
+      { speaker: "Aion", text: "Yük yükselirken iki ipin uzunluğu nasıl değişiyor? Çekilen ip boyunu yeniden ölç." },
+    ],
+    method: "İdeal, tek hareketli bir makarada yükü taşıyan iki düşey ip kolu varsa her koldaki gerilme eşittir. Denge için 2T = G. Yük h yükseldiğinde iki kol h kadar kısalır, serbest uçtan 2h ip çekilir. Kuvvet kazancı iş kazancı değildir.",
+    activity: { figureTitle: "Tek hareketli makarada gerçek taşıyıcı kollar", instructions: "Makarayla birlikte hareket eden yükü taşıyan kolları say. Serbest uçtaki yolun yükten neden uzun olduğunu incele." },
+    example: { question: "İdeal modelde 60 N yük 0,5 m yükseliyor. Uygulanan kuvvet ve çekilen ip yolu nedir?", steps: ["İki taşıyan kol olduğu için 30 N.", "İki kol toplam 1 m kısalır. Serbest uçtan 1 m çekilir."] },
+    challenge: {
+      title: "İkinci Asansör Sayacı",
+      question: "İki düşey kolu olan ideal hareketli makarada 80 N yük 2 m yükseliyor. Uygulanan kuvvet ve çekilen ip yolu nedir?",
+      answers: [
+        { label: "40 N ve 4 m", correct: true, feedback: "İki kol kuvveti paylaşır. Her biri 2 m kısalınca toplam 4 m ip çekilir." },
+        { label: "40 N ve 2 m", feedback: "Kuvvet doğru. Serbest uçtan iki kolun toplam kısalması çekilir." },
+        { label: "80 N ve 4 m", feedback: "İki taşıyıcı kol nedeniyle kuvvetin tamamı tek kola düşmez." },
+      ],
+    },
+    ending: "Asansörcü kuvvetin yanına çekilen ip yolunu da yazdı.",
+  },
+] satisfies AcademyEpisode[];

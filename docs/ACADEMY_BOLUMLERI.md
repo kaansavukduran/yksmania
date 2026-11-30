@@ -373,6 +373,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Tepede Duran Saatin Hatası | Topun en üst noktada hızının sıfır olmasına rağmen ivmesinin sürdüğünü gör. | `dusey-atis` |
 | İki Misketin Aynı Zili | Yatay hızın ve düşey başlangıç koşullarının uçuş süresindeki rollerini ayrı hesapla. | `yatay-atis` |
 | Birbirini Tamamlayan Top İzleri | Aynı yükseklikli ideal modelde eş yatay uzaklığın eş uçuş süresi olmadığını gör. | `egik-atis` |
+| Yay Bankasının Dört Kat Fişi | Yay enerjisinin doğal boydan uzaklığın karesiyle değiştiğini çıkar. | `ayt-enerji-hareket` |
+| Geri Seken Kutunun Eksi Fişi | Nesne yön değiştirince son momentumdan ilk momentumu yönleriyle çıkar. | `itme-momentum` |
+| Simetrik Askının Kalan Oku | Dengeyi denetlerken iki kuvvetin her eksendeki katkısını ayrı topla. | `kesisen-kuvvetler-dengesi` |
+| Kapı Kolunun Boş Uzantısı | Tork hesabında dönme noktasıyla kuvvetin etki doğrusu arasındaki dik uzaklığı kullan. | `tork-denge` |
+| Ağır Kutunun Kendi Merkezi | Kütle merkezinde konumları kütlelerle ağırlıklandır. | `kutle-agirlik-merkezi` |
+| Makaranın Yarı Kuvvet Sayacı | Taşıyan ip kollarını sayıp çekilen ip yolunu ve işin korunmasını kontrol et. | `basit-makineler-ayt` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -447,3 +453,5 @@ TTKB 2026 fiziksel 140, 145, 146 ve 148. sayfalar metin ve görüntü olarak inc
 TTKB 2026 fiziksel 168–169. sayfalar metin ve görüntü olarak incelendi. 11.1.1–4 kazanım ailesinde altı konu bağı. Vektör, ideal makara ve hız grafiği özgün görev görselleridir.
 
 TTKB 2026 fiziksel 169. sayfada 11.1.4.3–6 ve 11.1.5.1–2 metin ve görüntü olarak incelendi. İdeal modellerde hava direnci varsayımı ve ilk-son seviye koşulu açıkça verilir.
+
+TTKB 2026 fiziksel 170–171. sayfalar metin ve görüntü olarak incelendi. 11.1.6–10 enerji, momentum, kesişen kuvvet, tork, kütle merkezi ve makara konu bağlarını verir.

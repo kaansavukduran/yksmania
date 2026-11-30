@@ -240,7 +240,7 @@ AYT;Fizik;Eğik atış hareketi;detail-367;egik-atis;238;10;4;10;4;1;3;birbirini
 TYT;Kimya;Polimerler, Kozmetik Ürünler ve İlaçlar;detail-192;polimer-kozmetik-ilac;239;13;6;13;6;1;3;polimer-ustasinin-tekrar-kalibi
 TYT;Kimya;Polimer - hazır gıda - ilaç - yağ;detail-193;polimer-gida-ilac-yag;240;13;6;13;6;1;3;kantin-etiketinin-gizli-paydasi
 AYT;Biyoloji;Destek Hareket Sistemi Kas Doku;detail-304;kas-doku;241;15;4;15;4;2;4;
-AYT;Fizik;Enerji ve hareket;detail-368;ayt-enerji-hareket;242;15;4;15;4;2;2;
+AYT;Fizik;Enerji ve hareket;detail-368;ayt-enerji-hareket;242;15;4;15;4;2;2;yay-bankasinin-dort-kat-fisi
 AYT;Kimya;Modern atom teorisi / elektron dizilimi;detail-408;ayt-modern-atom-elektron-dizilimi;243;11;4;11;4;2;4;
 AYT;Kimya;Kuantum sayıları;detail-409;ayt-kuantum-sayilari;244;11;4;11;4;1;3;
 AYT;Kimya;Periyodik sisteme giriş ve atom çapı;detail-410;ayt-periyodik-sistem-atom-capi;245;10;4;10;4;1;4;
@@ -262,19 +262,19 @@ AYT;Biyoloji;Sindirim Sistemi Enzimler ve Hormonal Düzenleme;detail-308;sindiri
 AYT;Biyoloji;Sindirim Sistemi Karaciğer ve Safra Kesesi;detail-309;sindirim-karaciger-safra;261;11;4;11;4;1;3;
 TYT;Türkçe;Deyimler ve Atasözleri;detail-267;deyimler-ve-atasozleri;262;13;6;13;6;1;1;atasozu-ve-deyimin-iskele-kaydi
 TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;22;6;22;6;1;4;amac-isaretinin-basilmayan-muhru
-AYT;Fizik;İtme ve momentum;detail-369;itme-momentum;264;10;4;10;4;3;4;
-AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;10;4;10;4;2;3;
+AYT;Fizik;İtme ve momentum;detail-369;itme-momentum;264;10;4;10;4;3;4;geri-seken-kutunun-eksi-fisi
+AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;10;4;10;4;2;3;simetrik-askinin-kalan-oku
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;
 AYT;Biyoloji;Dolaşım Sistemi Kalp;detail-311;dolasim-kalp;267;10;4;10;4;2;4;
 AYT;Biyoloji;Dolaşım Sistemi Damarlar ve Starling;detail-312;dolasim-damarlar-starling;268;10;4;10;4;1;3;
-AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;10;4;10;4;2;4;
+AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;10;4;10;4;2;4;kapi-kolunun-bos-uzantisi
 AYT;Kimya;Kinetik teori, ideal gaz denklemi, yoğunluk;detail-415;ayt-kinetik-yogunluk;270;12;4;12;4;1;7;
 AYT;Kimya;Kısmi basınç/gaz karışımları/gazların su üstünde toplanması;detail-416;ayt-kismi-basinci-suustu;271;12;4;12;4;1;6;
 AYT;Kimya;Gerçek gaz / ideal gaz / faz diyagramı / kritik sıcaklık;detail-417;ayt-gercek-gaz-faz;272;12;4;12;4;1;4;
 TYT;Coğrafya;Dünya'da nüfusun dağılışı;detail-65;dunya-nufus-dagilisi;273;13;4;13;4;1;2;haritanin-kilometrekare-tartisi
 TYT;Coğrafya;Nüfus piramitleri;detail-66;nufus-piramitleri;274;10;4;10;4;1;3;piramitin-ayna-kutulari
 TYT;Coğrafya;Türkiye'de nüfus;detail-67;turkiye-nufusu;275;13;4;13;4;1;3;ortanca-sirasinin-kayip-bileti
-AYT;Fizik;Kütle ve ağırlık merkezi;detail-372;kutle-agirlik-merkezi;276;10;4;10;4;2;4;
+AYT;Fizik;Kütle ve ağırlık merkezi;detail-372;kutle-agirlik-merkezi;276;10;4;10;4;2;4;agir-kutunun-kendi-merkezi
 AYT;Kimya;Çözücü çözünen etkileşimleri ve çözeltilerde derişim;detail-418;ayt-cozucu-cozunen;277;11;4;11;4;1;6;
 AYT;Kimya;Molarite;detail-419;ayt-molarite;278;10;4;10;4;1;4;
 AYT;Kimya;Molarite / iyon derişimi;detail-420;ayt-iyon-derisimi;279;12;4;12;4;1;4;
@@ -282,7 +282,7 @@ TYT;Coğrafya;Dünya ve Türkiye'de göçler;detail-68;dunya-turkiye-gocler;280;
 TYT;Coğrafya;Ekonomik faaliyetler;detail-69;ekonomik-faaliyetler;281;12;4;12;4;1;2;peynir-zincirinin-yanlis-etiketi
 TYT;Geometri;Noktanın Analitiği;detail-138;noktanin-analitigi;282;19;6;19;6;1;4;koordinat-tapucusu
 TYT;Türkçe;Paragrafa Giriş;detail-269;paragrafa-giris;283;17;6;17;6;1;3;paragraf-gemisine-ilk-binilen-yer
-AYT;Fizik;Basit makineler;detail-373;basit-makineler-ayt;284;12;4;12;4;3;4;
+AYT;Fizik;Basit makineler;detail-373;basit-makineler-ayt;284;12;4;12;4;3;4;makaranin-yari-kuvvet-sayaci
 AYT;Fizik;Elektriksel kuvvet;detail-374;elektriksel-kuvvet-ayt;285;12;4;12;4;1;4;
 AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;11;4;11;4;1;3;
 AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;10;4;10;4;1;5;

@@ -70,6 +70,7 @@ import { academyAytIntegral } from "./academyAytIntegral";
 import { academyAytGeometry } from "./academyAytGeometry";
 import { academyAytMotion } from "./academyAytMotion";
 import { academyAytProjectiles } from "./academyAytProjectiles";
+import { academyAytMechanics } from "./academyAytMechanics";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -174,6 +175,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytGeometry,
   ...academyAytMotion,
   ...academyAytProjectiles,
+  ...academyAytMechanics,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

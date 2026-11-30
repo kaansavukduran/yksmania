@@ -895,6 +895,12 @@ async function runAcademyOffline() {
         ["Tepede Duran Saatin Hatası", "Hız sıfır, ivme aşağı yönlü."],
         ["İki Misketin Aynı Zili", "Süreler aynı, A'nın yatay uzaklığı iki kat."],
         ["Birbirini Tamamlayan Top İzleri", "Yatay uzaklıklar eşit, 70° olanın uçuşu daha uzun."],
+        ["Yay Bankasının Dört Kat Fişi", "Dört katı"],
+        ["Geri Seken Kutunun Eksi Fişi", "−8 N·s"],
+        ["Simetrik Askının Kalan Oku", "20 N"],
+        ["Kapı Kolunun Boş Uzantısı", "3 N·m"],
+        ["Ağır Kutunun Kendi Merkezi", "x = 6 m"],
+        ["Makaranın Yarı Kuvvet Sayacı", "40 N ve 4 m"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -910,7 +916,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("369 / 369 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("375 / 375 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
