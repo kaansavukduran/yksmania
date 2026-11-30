@@ -1,8 +1,8 @@
 {
-  "version": "0.322.0",
+  "version": "0.323.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Botanik Atölyesi yedi yeni görevde meristem, temel doku, iletim ve örtü doku ile kök, gövde ve yaprağın kesitlerini öğrenciye açıyor.",
-    "en": "Seven AYT plant-structure stories connect tissues with root, stem and leaf diagrams."
+    "tr": "BİYO-KAOS Bitki İstasyonu beş görevde su sütununu, kök ortaklıklarını, hormon etkisini, yönelim hareketini ve kesintisiz karanlığı model ve soruda birleştiriyor.",
+    "en": "Five AYT plant stories cover water transport, root associations, hormones, tropism and photoperiod."
   }
 }

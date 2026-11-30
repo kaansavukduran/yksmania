@@ -1054,6 +1054,11 @@ async function runAcademyOffline() {
         ["Kök Ucunun Ön Tamponu", "Kaliptra ve kök tüyü"],
         ["Gövde Haritasının Dağılan Demeti", "Y"],
         ["Yaprağın Üç Katlı İş Yeri", "Mezofil ve fotosentez"],
+        ["Ksilemin Yukarıdan Çeken İpi", "Çekimin su sütunuyla köke iletilmesini"],
+        ["Üç Bitki İşaretinin Karmaşası", "Mikoriza ilişkisinin mineral alımına katkısı"],
+        ["Sürgü Başkanının Yan Dalları", "Yan tomurcukların gelişimi artabilir."],
+        ["Sürgünün Kayıp Yön Oku", "Pozitif fototropizma"],
+        ["Bitkinin Bölünen Gece Fişi", "Yalnız A"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1071,7 +1076,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("525 / 525 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("530 / 530 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

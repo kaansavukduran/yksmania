@@ -529,6 +529,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kök Ucunun Ön Tamponu | Kök ucunun koruyucu bölümü ile büyüme ve emilim alanlarını ayır. | `bitki-kok-anatomisi` |
 | Gövde Haritasının Dağılan Demeti | Tipik otsu gövde kesitinde damar demetlerinin dağılışına bakarak modeli karşılaştır. | `ayt-govde-yapisi` |
 | Yaprağın Üç Katlı İş Yeri | Yaprakta koruma, fotosentez ve taşıma görevlerinin yerlerini farklı dokulara bağla. | `ayt-yaprak-yapisi` |
+| Ksilemin Yukarıdan Çeken İpi | Terleyen yapraktan başlayan çekimin köke kadar nasıl iletilebildiğini takip et. | `bitki-madde-tasinmasi` |
+| Üç Bitki İşaretinin Karmaşası | Stoma, nodül ve mikorizayı konum ve işlevle ayırt et. | `stoma-nodul-mikoriza` |
+| Sürgü Başkanının Yan Dalları | Tepe tomurcuğunun yan tomurcuklar üzerindeki baskınlığını bitki modelinde yorumla. | `bitki-hormonlari` |
+| Sürgünün Kayıp Yön Oku | Büyüme yönünün uyaran yönüne bağlı olup olmadığını deney modeliyle ayırt et. | `bitkilerde-hareket` |
+| Bitkinin Bölünen Gece Fişi | Çiçeklenme modelinde toplam karanlık ile kesintisiz karanlığı ayır. | `bitki-fotoperiyodizm` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -667,3 +672,5 @@ TTKB 2026 fiziksel 222–223 ve BİYO-KAOS EP24. ATP, karbon ve oksijen kaynağ�
 TTKB 2026 fiziksel 223–224 ve BİYO-KAOS EP25. Bölmeler, son alıcı, fermantasyon, net gaz değişimi. ATP için sayısal verim hesabı verilmez. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 224 ve BİYO-KAOS EP26. Meristem, temel doku, iletim, örtü, kök, gövde ve yaprak kesitleri. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 224–225 ve BİYO-KAOS EP26–27. Su sütunu, stoma ve kök ortaklıkları, hormon, tropizma ve fotoperiyot. Müfredat sayfaları metin ve görüntü olarak incelendi.
