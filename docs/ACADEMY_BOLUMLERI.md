@@ -409,6 +409,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Foton Kapısının Eşik Sonrası | Fotoelektrik olayda tek foton enerjisinden iş fonksiyonunu çıkar. | `fotoelektrik-olay` |
 | Saçılan Fotonun Uzayan İzi | Elektrona enerji aktaran fotonun daha düşük enerjiyle çıkmasının dalga boyuna etkisini düşün. | `compton-debroglie` |
 | Yankı Postasının Gidiş Dönüşü | Ultrasonda algılanan yankının gidiş ve dönüş yolunu birlikte içerdiğini ayırt et. | `modern-fizik-teknoloji` |
+| Orbital Pansiyonunun İlk Odası | Aynı enerjideki p orbitallerinde önce tekli yerleşimleri kur. | `ayt-modern-atom-elektron-dizilimi` |
+| Kuantum Arşivinin Yanlış Katı | Baş kuantum sayısına göre izin verilen alt kabuk ve yönelim değerlerini bul. | `ayt-kuantum-sayilari` |
+| On Elektronlu Çekmecenin Yarıçapı | Elektron sayıları aynı türleri çekirdekteki proton sayılarına göre karşılaştır. | `ayt-periyodik-sistem-atom-capi` |
+| Enerji Merdiveninin Üçüncü Basamağı | Bir sonraki elektrona geçerken görülen büyük enerji sıçramasını katmanla ilişkilendir. | `ayt-iyonlasma-elektron-ilgisi-en` |
+| Sülfat Defterinin Dört Eksisi | Çok atomlu iyonun toplam yüküne ulaşana kadar yükseltgenme basamaklarını say. | `ayt-elementler-yukseltgenme` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -495,3 +500,5 @@ TTKB 2026 fiziksel 174–176. sayfalar metin ve görüntü olarak incelendi. 12.
 TTKB 2026 fiziksel 177. sayfada 12.3.1–2 metin ve görüntü olarak incelendi. Kırınım, girişim, Doppler ve spektrum görevleri nitel çıkarım ister.
 
 TTKB 2026 fiziksel 177–181. sayfalar metin ve görüntü olarak incelendi. 12.4, 12.5 ve 12.6 bağlarıyla sekiz özgün görev. Radyoaktivitede yarı ömür nitel tamamlayıcı örnek. AYT Fizik 46/46 konu bağı.
+
+TTKB 2026 fiziksel 194–195. sayfalar metin ve görüntü olarak incelendi. 11.1.1–5 için orbital katman, periyodik özellik ve yükseltgenme sayısı konu bağları kuruldu.
