@@ -265,8 +265,8 @@ TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;22;6;22;6;1;4;amac-isar
 AYT;Fizik;İtme ve momentum;detail-369;itme-momentum;264;10;4;10;4;3;4;geri-seken-kutunun-eksi-fisi
 AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;10;4;10;4;2;3;simetrik-askinin-kalan-oku
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;pankreasin-iki-sevk-etiketi
-AYT;Biyoloji;Dolaşım Sistemi Kalp;detail-311;dolasim-kalp;267;10;4;10;4;2;4;
-AYT;Biyoloji;Dolaşım Sistemi Damarlar ve Starling;detail-312;dolasim-damarlar-starling;268;10;4;10;4;1;3;
+AYT;Biyoloji;Dolaşım Sistemi Kalp;detail-311;dolasim-kalp;267;10;4;10;4;2;4;kalbin-tek-seri-bileti
+AYT;Biyoloji;Dolaşım Sistemi Damarlar ve Starling;detail-312;dolasim-damarlar-starling;268;10;4;10;4;1;3;damar-tabelasinin-oksijen-hatasi
 AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;10;4;10;4;2;4;kapi-kolunun-bos-uzantisi
 AYT;Kimya;Kinetik teori, ideal gaz denklemi, yoğunluk;detail-415;ayt-kinetik-yogunluk;270;12;4;12;4;1;7;gaz-terazisinin-ayni-hacmi
 AYT;Kimya;Kısmi basınç/gaz karışımları/gazların su üstünde toplanması;detail-416;ayt-kismi-basinci-suustu;271;12;4;12;4;1;6;islak-gaz-fisinin-su-payi
@@ -284,9 +284,9 @@ TYT;Geometri;Noktanın Analitiği;detail-138;noktanin-analitigi;282;19;6;19;6;1;
 TYT;Türkçe;Paragrafa Giriş;detail-269;paragrafa-giris;283;17;6;17;6;1;3;paragraf-gemisine-ilk-binilen-yer
 AYT;Fizik;Basit makineler;detail-373;basit-makineler-ayt;284;12;4;12;4;3;4;makaranin-yari-kuvvet-sayaci
 AYT;Fizik;Elektriksel kuvvet;detail-374;elektriksel-kuvvet-ayt;285;12;4;12;4;1;4;coulomb-cetvelinin-kare-cizi
-AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;11;4;11;4;1;3;
-AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;10;4;10;4;1;5;
-AYT;Biyoloji;Bağışıklık Sistemi;detail-315;bagisiklik-sistemi;288;13;4;13;4;2;5;
+AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;11;4;11;4;1;3;kan-tupunun-yanlis-toplami
+AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;10;4;10;4;1;5;lenf-kapisinin-tek-yonlu-fisi
+AYT;Biyoloji;Bağışıklık Sistemi;detail-315;bagisiklik-sistemi;288;13;4;13;4;2;5;bagisiklik-arsivinin-tanidik-karti
 TYT;Türkçe;Paragrafta ana düşünce;detail-270;paragraf;289;17;8;17;8;1;3;ana-dusuncenin-kayip-kargosu
 TYT;Türkçe;Paragrafta yardımcı düşünce;detail-271;yardimci-dusunce;290;16;6;16;6;1;3;fotokopi-arsivi
 AYT;Geometri;Doğrunun Analitiği;detail-404;dogrunun-analitigi;291;21;8;21;8;1;4;egim-terazisinin-ters-orani

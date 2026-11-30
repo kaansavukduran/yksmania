@@ -1,8 +1,8 @@
 {
-  "version": "0.312.0",
+  "version": "0.313.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Sindirim Hattı ağızdan emilime kadar altı görev sunuyor. Öğrenci taşıma, enzim, hormon, safra ve pankreasın iki çıkışını görsel modellerle ayırıyor.",
-    "en": "Six BİYO-KAOS stories cover digestion, absorption, bile, hormones and pancreatic outputs."
+    "tr": "BİYO-KAOS Dolaşım İstasyonu beş yeni görevde akciğer ve vücut dolaşımını, damar yönünü, kanın bileşenlerini, lenf geri dönüşünü ve bağışıklık belleğini ayırıyor.",
+    "en": "Five BİYO-KAOS AYT stories connect circulation, blood, lymph and immune memory."
   }
 }

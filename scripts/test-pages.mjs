@@ -1015,6 +1015,11 @@ async function runAcademyOffline() {
         ["Sekretinin Asit Telegramı", "Bikarbonatça zengin olması"],
         ["Safra Kesesinin Üstlenmediği İş", "Karaciğer ve yağın emülsifiye edilmesi"],
         ["Pankreasın İki Sevk Etiketi", "Pankreas kanalı ve kan"],
+        ["Kalbin Tek Seri Bileti", "Sol kulakçık, sol karıncık"],
+        ["Damar Tabelasının Oksijen Hatası", "Toplardamar"],
+        ["Kan Tüpünün Yanlış Toplamı", "%45"],
+        ["Lenf Kapısının Tek Yönlü Fişi", "Sıvı birikebilir."],
+        ["Bağışıklık Arşivinin Tanıdık Kartı", "Yeniden karşılaşılan X için"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1032,7 +1037,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("486 / 486 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("491 / 491 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

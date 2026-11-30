@@ -490,6 +490,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Sekretinin Asit Telegramı | Bir hormonun hedef organa sinyal vermesini enzim etkisinden ayır. | `sindirim-enzimler-hormonlar` |
 | Safra Kesesinin Üstlenmediği İş | Safranın üretildiği organı, depolandığı yeri ve bağırsağa verdiği katkıyı ayırt et. | `sindirim-karaciger-safra` |
 | Pankreasın İki Sevk Etiketi | Aynı organın sindirim salgısını ve hormonlarını çıkış yollarıyla ayır. | `sindirim-pankreas` |
+| Kalbin Tek Seri Bileti | Kanı kalbin sağ ve sol tarafından geçirerek iki dolaşımın birleştiği yolu kur. | `dolasim-kalp` |
+| Damar Tabelasının Oksijen Hatası | Atardamar ve toplardamarı oksijen içeriğinden önce akış yönüne göre sınıflandır. | `dolasim-damarlar-starling` |
+| Kan Tüpünün Yanlış Toplamı | Hematokriti alyuvarların örnek hacmindeki payı olarak oku. | `dolasim-kan-doku` |
+| Lenf Kapısının Tek Yönlü Fişi | Doku sıvısının lenf damarına alınmasıyla yeniden kan dolaşımına dönmesini ilişkilendir. | `lenf-sistemi` |
+| Bağışıklık Arşivinin Tanıdık Kartı | Bağışıklık belleğini özgül tanımayla ve tekrar karşılaşmayla ilişkilendir. | `bagisiklik-sistemi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -608,3 +613,5 @@ TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS E
 TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP15 ile kemik bileşenleri, eklem bağlantıları ve kayan kas filamentleri üç göreve bağlandı.
 
 TTKB 2026 fiziksel 217 ve BİYO-KAOS EP16. Taşıma, protein sindirimi, emilim, hormon, safra ve iki pankreas çıkışı. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 217–218 ve BİYO-KAOS EP17. Kalp, damar yönü, kan doku, lenf ve özgül bağışıklık. Kan bağışı hakkında genel alıcı/verici çıkarımı yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
