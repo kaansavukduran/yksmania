@@ -1,8 +1,8 @@
 {
-  "version": "0.241.0",
+  "version": "0.242.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı kimya hikâyesi Lewis çiftleri, iyonik çekim, nötr formül, kovalent bağ ve adlandırma ile molekül geometrisini çalıştırıyor. Karbondioksitin eş ve zıt bağ okları görev kartında.",
-    "en": "Six chemistry stories teach Lewis structures, ionic formulas, covalent bonding, dipoles and naming."
+    "tr": "Yedi Kimya Atölyesi hikâyesinde London ve hidrojen bağı, kimlik değişimleri, kırağılaşma, viskozite, dinamik buhar dengesi ve basınca göre kaynama çalışılıyor.",
+    "en": "Seven chemistry stories teach intermolecular forces, state changes, viscosity and vapour equilibrium."
   }
 }

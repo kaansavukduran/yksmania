@@ -1277,6 +1277,13 @@ try {
         ["Paylaşılan Elektronların Halesi", "Apolar, polar"],
         ["Molekül Oklarının Yarışı", "Sıfır olur"],
         ["Ön Ek Yazıcısının Oyunu", "Kükürt dioksit"],
+        ["Kutupları Olmayan Komşular", "London"],
+        ["Hidrojen Telefonunun İki Ucu", "İki NH₃"],
+        ["Kar Tanesinin Kimlik Kartı", "Fiziksel, kimyasal"],
+        ["Kırağı Kapısının Asansörü", "Kırağılaşma, enerji verir"],
+        ["Bal Yarışının Kronometresi", "Y daha viskoz"],
+        ["Buhar Kabında İki Yön", "Buharlaşma ve yoğuşma aynı hızda sürer."],
+        ["Zirvenin Kaynama Derecesi", "B"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1291,7 +1298,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("135 / 135 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("142 / 142 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
