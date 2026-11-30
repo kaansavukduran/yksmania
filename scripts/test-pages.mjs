@@ -1209,6 +1209,12 @@ try {
         ["Kesir Devinin İkinci Tabağı", "1/2"],
         ["Köşegen Mimarbaşısı", "9 ve 8"],
         ["Yamuk İskelenin Orta Katı", "11 cm"],
+        ["Yaş Farkı Saatçisi", "50"],
+        ["Ustaların Hız Takımı", "24/5 saat"],
+        ["Kaçaklı Havuz Nöbeti", "6"],
+        ["İki Trenin Randevusu", "3"],
+        ["Çapın Kalkanı", "38°"],
+        ["Dairenin Dilimci Ustası", "12π"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1223,7 +1229,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("67 / 67 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("73 / 73 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

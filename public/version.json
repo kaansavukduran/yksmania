@@ -1,8 +1,8 @@
 {
-  "version": "0.230.0",
+  "version": "0.231.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sekiz TYT hikâyesi ters orantı, denklem, sayı ve kesir problemleri ile çokgen, dörtgen, paralelkenar ve yamuk konularına eklendi. Sekizgen, kiriş ve yamuk görevlerindeki şekiller verilenleri kendi kartında taşıyor.",
-    "en": "Eight stories cover proportion, equations, number and fraction problems, polygons and quadrilaterals."
+    "tr": "Altı TYT hikâyesi yaş, işçi, havuz, hareket, çemberde çevre açı ve daire dilimi konularına eklendi. İki çember görevinde açı ve yarıçap etiketleri, cevap verilmeden sorunun kendi şekli üzerinde.",
+    "en": "Six TYT stories cover age, work, tanks, motion, inscribed angles and the area of circular sectors."
   }
 }
