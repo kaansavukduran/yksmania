@@ -1,8 +1,8 @@
 {
-  "version": "0.255.0",
+  "version": "0.256.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe İskelesi’nin yedi yeni hikâyesi ses değişimlerini, kök ve ekleri, isim tamlamasını, sıfatı, zamiri, zarfı ve ile’nin iki görevini işliyor.",
-    "en": "Seven Turkish stories cover sound changes, stems and suffixes, noun phrases, adjectives, pronouns, adverbs and ile."
+    "tr": "Türkçe İskelesi’nin altı yeni hikâyesi kipleri, edilgen çatıyı, ek fiili, fiilimsileri, cümle ögelerini ve cümle türlerini işliyor.",
+    "en": "Six Turkish stories cover verb moods, voice, the copula, verbals, sentence components and sentence types."
   }
 }

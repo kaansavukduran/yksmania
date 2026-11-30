@@ -1355,6 +1355,12 @@ try {
         ["‘O’ Davasının Kayıp Adı", "Bunu"],
         ["Zarfın Bağlandığı Kapı", "Çocuk hızlı koştu."],
         ["İle Ajanı İki Görevde", "Araç bildirir"],
+        ["Kip Saatinin Beş Kolu", "Gelecek zaman"],
+        ["Çatıdaki Görünmeyen Boyacı", "İşten etkilenen özne"],
+        ["Ek Fiilin İki Turnikesi", "İsim soylu tabanı yüklem yapmak"],
+        ["Fiilimsi Atölyesinin Üç Kalıbı", "Zarf-fiil"],
+        ["Cümle Vincinin Tam Yükü", "Kalın kitabı"],
+        ["Cümlenin Dört Yönlü Bileti", "İsim cümlesi ve devrik"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1369,7 +1375,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("213 / 213 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("219 / 219 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
