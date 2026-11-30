@@ -64,6 +64,7 @@ import { academyTytReligionCulture } from "./academyTytReligionCulture";
 import { academyTytReligionTraditions } from "./academyTytReligionTraditions";
 import { academyAytAlgebra } from "./academyAytAlgebra";
 import { academyAytTrigonometry } from "./academyAytTrigonometry";
+import { academyAytSequences } from "./academyAytSequences";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -162,6 +163,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytReligionTraditions,
   ...academyAytAlgebra,
   ...academyAytTrigonometry,
+  ...academyAytSequences,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

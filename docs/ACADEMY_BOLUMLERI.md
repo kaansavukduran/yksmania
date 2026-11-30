@@ -351,6 +351,8 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Birim Çemberde Yanlış İşaret | Çemberin bölgesini okuyup sinüs ve kosinüsün işaretlerini ayrı belirle. | `ayt-trigonometri` |
 | İki Dönüşü Toplayan Kapı | Açıları topladıktan sonra sinüsü bulurken iki koordinat bileşeninin nasıl karıştığını gör. | `ayt-toplam-fark-yarim-aci` |
 | Ayna Bileti ve İki Tur | Aynı sinüsü veren yansımayı ve tam turun tekrarını birlikte kullan. | `ayt-trigonometrik-denklemler` |
+| Logaritma Aynasında Yanlış Adres | Üstel eşitliği ters yönde okuyup logaritmanın girdisini ve çıktısını ayır. | `ayt-logaritma` |
+| Ayna Sırasında Kayıp Paket | Aritmetik dizinin toplamında sıra başı ile sonunun neden eşleştiğini türet. | `ayt-diziler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -413,3 +415,5 @@ TTKB 2026 fiziksel 67 ve 73. sayfalar metin ve görüntü olarak incelendi. 74. 
 TTKB 2026 fiziksel 135, 136, 140 ve 141. sayfalar metin ve görüntü olarak incelendi. 10.2.1.3, 10.4.1.1–3, 11.3.1.1, 11.3.2.1 ve 11.4.2.1 konu bağı verir. Parçalı grafiğin açık ve dolu uçları soru için özgün, erişilebilir çizimdir.
 
 TTKB 2026 fiziksel 139, 140 ve 145. sayfalar metin ve görüntü olarak incelendi. 11.1.2.1, 12.3.1.1 ve 12.3.2.1 konu bağıyla birim çember, açı farkı ve sinüs denklemi için üç özgün görev eklendi.
+
+TTKB 2026 fiziksel 144 ve 145. sayfalar metin ve görüntü olarak incelendi. 12.1.2.1 ve 12.2.1.3 üstel-logaritmik terslik ve aritmetik toplam için konu bağı verir.

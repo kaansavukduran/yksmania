@@ -1,8 +1,8 @@
 {
-  "version": "0.284.0",
+  "version": "0.285.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi AYT trigonometrisini birim çember işaretleri, açı farkı ve iki tam turda sinüs denklemi üzerine üç özgün görevle açıyor.",
-    "en": "Absurd Academy adds 3 AYT trigonometry stories with worked examples and independent offline tasks."
+    "tr": "Absürd Akademi yeni AYT bölümlerinde logaritmanın üstel grafiğe tersliğini ve aritmetik toplamın neden ilk ve son terimi birleştirdiğini ayrı ayrı inceliyor.",
+    "en": "Absurd Academy adds 2 AYT sequences stories with worked examples and independent offline tasks."
   }
 }

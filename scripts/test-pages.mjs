@@ -873,6 +873,8 @@ async function runAcademyOffline() {
         ["Birim Çemberde Yanlış İşaret", "Pozitif, negatif"],
         ["İki Dönüşü Toplayan Kapı", "(√6 − √2)/4"],
         ["Ayna Bileti ve İki Tur", "210°, 330°, 570°, 690°"],
+        ["Logaritma Aynasında Yanlış Adres", "(1/25, −2)"],
+        ["Ayna Sırasında Kayıp Paket", "140"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -888,7 +890,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("347 / 347 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("349 / 349 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
