@@ -1,0 +1,266 @@
+# Absürd Akademi bölüm dizini
+
+Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın durumu commit ve Pages kanıtıyla doğrulanır.
+
+| Bölüm | Kazanım | Klasik ders |
+| --- | --- | --- |
+| Kantin Tostunun Hücre Krizi | Başlangıçtaki osmoz yönü ve hayvan hücresi hacmi | `hucre-zarinda-madde-alisverisleri` |
+| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `yardimci-dusunce` |
+| Kalan Kaçakçısı | İki farklı kökteki değerlerden polinom kalanını kurma | `ayt-polinomlar` |
+| Parantez İsyanı | İşlem önceliği ve aynı öncelikte soldan sağa işlem | `temel-mat-islem-onceligi` |
+| Bodrumun Eksi Katı | Negatif sayıyı çıkarırken sayı doğrusunda yön | `temel-mat-negatif-sayilar` |
+| Kesir Terazisi | Eşit parça büyüklüğü ve ortak payda | `temel-mat-kesirler` |
+| Kaçan Virgüller | Ondalık, kesir ve yüzde arasındaki eşitlik | `temel-mat-ondalik` |
+| Kuvvet Robotu ve Kök Kapısı | Kuvvetle verilen kare alanından kenarı bulma | `temel-mat-uslu-koklu-giris` |
+| X’i Yalnız Bırak | Denklemde iki tarafa aynı işlemi uygulama | `temel-mat-harfli-ifade-terazi` |
+| Alanı Saklayan Korsan | Toplam ve çarpımı kullanarak çarpan bulma | `temel-mat-carpanlara-ayirma-alan` |
+| Açı Dedektifi | Kesişen doğrularda ters ve doğrusal komşu açı | `temel-geo-nokta-dogru-aci` |
+| Fayans Deposunda Birim Krizi | Alan birimlerinde iki uzunluk ölçeği | `temel-geo-aciolcer-birimler` |
+| 181 Derecelik Çatı | Üçgende açı toplamı ve eksik açı | `temel-geo-ucgen-dortgen-tanima` |
+| Uzay Servisi | Hız birimini km/sa’dan m/s’ye çevirme | `temel-fiz-si-donusum` |
+| Tozun Bilimsel Etiketi | Standart katsayı ve eksi üs | `temel-fiz-bilimsel-gosterim` |
+| Musluk Orkestrası | Sabit işi ters orantıyla bölme | `temel-fiz-oranti` |
+| Grafik Kaçakçısı | Konum–zaman grafiğinden yönlü eğim | `temel-fiz-grafik-okuma` |
+| Şişelerin Kimlik Kontrolü | Atom ve tanecik türlerini ayrı sayma | `temel-kim-madde-siniflari` |
+| Buzun Mola Dakikaları | Isınma eğrisindeki yatay bölgeyi yorumlama | `temel-kim-hal-degisimi` |
+| Alaşım Fişi | Element sembolü ve kütlece yüzde | `temel-kim-sembol-yuzde` |
+| Kalbin Kadro Listesi | Doku, organ ve sistem ilişkisi | `temel-biy-canli-hiyerarsi` |
+| Mikrometre Sahnesi | Mikrometre ve nanometreyle büyüklük karşılaştırma | `temel-biy-olcek` |
+| Manşet Canavarı | Cümlelerden ortak ana düşünceyi çıkarma | `temel-tr-sozcuk-cumle-paragraf` |
+| Ek Bavulu | Kökü yapım ve çekim eklerinden ayırma | `temel-tr-kok-ek-aktif-okuma` |
+| Pusula Arızası | Harita ölçeğinden kilometreye geçme | `temel-cog-yon-olcek-koordinat` |
+| Yüzyıl Ayarcısı | Milattan sonra tam yüzlük sınır | `temel-tar-yuzyil-cag` |
+| Öncül Tamircisi | Doğru öncüllerden çıkmayan sonuç için karşı örnek | `temel-fel-arguman-okuma` |
+| Kavram Fişleri | Ahlak ilkesini bağlamdan seçme | `temel-din-kavram-haritasi` |
+| Sıfıra Bölen Gişe | Bölümü çarpmayla doğrulama ve sıfır bölen | `temel-kavramlar` |
+| Tek Turnike | Teklik, çiftlik ve çarpan | `tek-cift-isaret` |
+| Merdiven Numaracısı | Aralık ve terim sayısı | `ardisik-sayilar` |
+| Sahte Asallar Çadırı | Karekök sınırına kadar çarpan deneme | `asal-sayilar` |
+| Boş Raf Bekçisi | Ortak faktöriyeli ayırma | `faktoriyel` |
+| Rakam Turnikesi | Onlar basamağının katkısı | `sayi-basamaklari` |
+| Zikzaklı Paralel Korsanı | İç ters ve aynı yan iç açı | `tyt-geo-temel-acilar-031` |
+| Açının Adresi | Orta harf, köşe ve ışınlar | `tyt-geo-acilar-kaynak-pekitirme-032` |
+| Karekök Kontrol Kulesi | Asallık adaylarında karekökün dâhil olması | `tyt-mat-asal-kaynak-032` |
+| Sıfır Basma Sırası | Faktöriyelde asal 5 kuvveti | `tyt-mat-faktoriyel-kaynak-033` |
+| Kalan Treni | Bölüm, kalan ve 0 ≤ R < B | `bolme-bolunebilme` |
+| İki Zilin Buluşması | Pozitif en erken ortak kat | `ebob-ekok` |
+| Kare Fayans Zanaatı | Ortak kenar ölçüsü ve EBOB | `tyt-mat-ebob-ekok-kaynak-034` |
+| Dış Açının Kapısı | Uzak iç açıların toplamı | `tyt-geo-ucgende-acilar-031` |
+| Çubuk Kapanma Krizi | Üçgen eşitsizliğinde açık sınır | `tyt-geo-ucgen-esitsizligi-031` |
+| Kesir Pasta Tezgâhı | Toplama için ortak payda | `rasyonel-sayilar` |
+| Devreden Etiket | Devirleri hizalayarak kesir bulma | `tyt-mat-rasyonel-kaynak-035` |
+| Eksi Ayna Geçidi | Negatifle bölerken eşitsizlik yönü | `basit-esitsizlikler` |
+| İki Kapılı Sayı Yolu | Aralıkların ortak bölgesi | `tyt-mat-basit-esitsizlikler-kaynak-037` |
+| Hipotenüs Ekspresi | Pisagor ile hipotenüs | `tyt-geo-dik-ucgen-031` |
+| Sinüsün Bakım Katı | Karşı dik kenar bölü hipotenüs | `tyt-geo-trigonometrik-oranlar-040` |
+| Eksi Yutan Ayna Evi | Mutlak değerde iki eş uzaklık | `mutlak-deger` |
+| İki Posta Kutusu | İki uzaklık toplamının en küçük değeri | `tyt-mat-mutlak-deger-kaynak-038` |
+| Kenarortay Golemi | Ağırlık merkezinde köşeden 2 : 1 oranı | `tyt-geo-ucgen-merkezleri-031` |
+| Parantez Roketi | Üs hangi tabana uygulanır? | `uslu-sayilar` |
+| Virgül Kargosu | Bilimsel gösterimde miktarı koruma | `bilimsel-gosterim-katsayi` |
+| Ters Yakıt Musluğu | Negatif üs ve çarpmaya göre ters | `tyt-mat-uslu-sayilar-kaynak-039` |
+| Kelebek Klonlayıcı | Benzer üçgenlerde uzunluk ve alan ölçeği | `tyt-geo-eslik-benzerlik-031` |
+| Kök Ayıran Golem | Tam kare çarpanla kök sadeleştirme | `koklu-sayilar` |
+| Kayan Çatı, Sabit Alan | Taban ve dik yükseklikle alanı koruma | `alan-donusumleri` |
+| Koordinat Tapucusu | İki noktanın Öklid uzaklığı | `noktanin-analitigi` |
+| Ters Orantı Cambazı | Sabit işte pompa sayısıyla süre | `oran-oranti` |
+| Arı Kralının Sekizgeni | İç açı toplamından düzgün çokgen açısı | `tyt-geo-cokgenler-032` |
+| Dörtgen Soy Ağacı Davası | Gerekli ve yeterli dörtgen özellikleri | `tyt-geo-dortgen-hiyerarsi-032` |
+| Payda Freni | Denklemin tüm terimlerine ortak çarpan | `birinci-dereceden-denklemler` |
+| Sıra Tutan Parantez | Cümledeki işlem sırasını koruma | `sayi-problemleri` |
+| Kesir Devinin İkinci Tabağı | Bütün ve kalan üzerinden kesirleri ayırma | `kesir-problemleri` |
+| Köşegen Mimarbaşısı | Paralelkenarda köşegenleri ortalama | `tyt-geo-paralelkenar-ozel-dortgenler-032` |
+| Yamuk İskelenin Orta Katı | Orta tabanın iki tabandan hesaplanması | `tyt-geo-yamuk-deltoid-032` |
+| Yaş Farkı Saatçisi | Geçen zamanın toplamı ve yaş farkını ayırma | `yas-problemleri` |
+| Ustaların Hız Takımı | Toplam iş hızından süre | `isci-problemleri` |
+| Kaçaklı Havuz Nöbeti | Giriş ve çıkıştan net dolum hızı | `havuz-problemleri` |
+| İki Trenin Randevusu | Yaklaşma hızıyla buluşma süresi | `hiz-problemleri` |
+| Çapın Kalkanı | Yarım yayı gören çevre açı | `tyt-geo-cember-aci-040` |
+| Dairenin Dilimci Ustası | Merkez açı oranıyla dilim alanı | `tyt-geo-daire-040` |
+| Eski Etikete Dönmeyen Pazar | Ardışık yüzde değişimlerinde yeni taban | `yuzde-problemleri` |
+| Çifte Etiket Defteri | İndirim ve kâr yüzdesinin farklı tabanları | `kar-zarar-problemleri` |
+| Basit Faiz Kum Saati | Yıllık faiz oranıyla ay kesri | `faiz-problemleri` |
+| Şerbetin Şeker Sayacı | Kütlece yüzdede ağırlıklı pay | `karisim-problemleri` |
+| Bilet Kulübesinin Sütunları | Etiketli sütunlardan seçili günleri toplama | `grafik-problemleri` |
+| Prizma Kargo Laboratuvarı | Taban alanından dik prizma hacmi | `tyt-geo-dik-prizmalar-032` |
+| Firavunun Üç Kabı | Piramit hacminde dik yükseklik | `tyt-geo-piramitler-032` |
+| Konik Roket Kabini | Daire alanı ve koni hacmi | `tyt-geo-silindir-koni-kure-040` |
+| Venn Labirentindeki İki Kulüp | Birleşimde kesişimi bir kez sayma | `kumeler` |
+| Sıralı Bilet Tamircisi | A × B’de bileşenlerin sırası | `kartezyen-carpim` |
+| Mantık Kapısının Şalteri | Koşullu önermenin yanlış satırı | `mantik-onerme` |
+| Jeton Doğrusunun Başlangıcı | Doğrusal modelde eğim ve başlangıç | `tyt-mat-dogrusal-denklemler-kaynak-036` |
+| Özdeşlik Kazanının Kapağı | İki kare farkını çarpanlara ayırma | `carpanlara-ayirma` |
+| Sıralı Sahne Biletleri | Farklı roller için azalan seçim sayıları | `tyt-mat-permutasyon-kaynak-032` |
+| Etiketsiz İkiz Maskeler | Özdeşlerin iç sırasından doğan tekrar | `tyt-mat-tekrarli-permutasyon-kaynak-033` |
+| Kulübün Zorunlu Üyesi | Zorunlu ve yasak adaylarla grup kurma | `tyt-mat-kombinasyon-kaynak-034` |
+| Pascal Çadırının Katsayısı | Bir terimin katsayısı için parantez seçimi | `tyt-mat-binom-kaynak-035` |
+| Olasılık Çarkının Yazıları | Tam bir ile en az birin ayrı olaylar olması | `tyt-mat-olasilik-kaynak-036` |
+| Ortanca Bilet Kuyruğu | Sıralı veride orta değer | `veri-analizi` |
+| Sıfırı Kayıp Cetvel | İki konum okumasından uzunluk | `fizik-bilimine-giris` |
+| Dev Karıncanın Özkütle Krizi | Kütle ve hacim oranı | `madde-ozkutle` |
+| Koridor Sörfünün Hız Kaydı | Hız zaman eğiminden ivme | `dogrusal-hareket` |
+| İki Ekibin Çekiş Arabası | İşaretli net kuvvetten ivme | `newton` |
+| Çanta Taşıyan Kaykaycı | İş için kuvvetin hareket yönündeki bileşeni | `enerji-ve-hareket` |
+| Çay Bardaklarının Ateşkesi | Termal dengeye doğru net aktarım | `isi-ve-sicaklik` |
+| Rayın Bir Milimetresi | İlk uzunlukla boyca genleşme | `genlesme` |
+| Buzun Sabit Sıcaklık Satırı | Isıtma grafiğinde erime bölümü | `hal-degisimi` |
+| Yüklü Kürelerin Tokalaşması | Özdeş iletkenlerde toplam yük | `durgun-elektrik` |
+| Tek Yoldaki İki Direnç | Seri devrede eşdeğer direnç | `elektrik-akimi` |
+| İkiye Ayrılan Mıknatıs | Her parçada iki kutup | `miknatislar-ve-manyetik-alan` |
+| Su Cetvelinin Derinlik Ölçümü | Yüzeyle ölçülen düşey derinlik | `basinc` |
+| Taşırma Kabının Bileti | Batan hacim ve taşan suyun ağırlığı | `sivilarin-kaldirma-kuvveti` |
+| Dalga Mikserinin Tepeleri | Tepeler arası uzaklıktan dalga boyu | `dalgalara-giris` |
+| Sabit Ucun Ters Cevabı | Yansıyan atmanın yönü ve işareti | `yay-dalgalari` |
+| Sığ Leğenin Dalga Aralığı | Ortam değişince sabit frekansla dalga boyu | `su-dalgalari` |
+| Yankının Dönüş Bileti | Süreyi gidiş dönüşe ayırma | `ses-deprem-dalgalari` |
+| Lüks Lambasının Uzaklığı | Uzaklığın karesiyle ters orantı | `isik-bilgisi` |
+| Gölge Dekorunun Boyu | Benzer üçgenlerle tam gölge boyu | `golge-yari-golge` |
+| Aynanın Normal Bekçisi | Gelme ve yansıma açıları için ortak normal | `duzlem-ayna` |
+| Çukur Aynanın Değişen Gösterisi | Odak içinde sanal ve büyük görüntü | `kuresel-aynalar` |
+| Cam Kapısında Yön Değişimi | Ortam sınırında indis, açı ve frekans | `isigin-kirilmasi` |
+| Gözlükçünün İki Odağı | Yakınsak mercekte odak içi görüntü | `mercekler` |
+| Filtrenin Renk Defteri | Giriş bileşenleri ve filtre çıkışı | `prizmalar-renkler` |
+| Simyacının Kapalı Terazisi | Sistem sınırı ve kütle | `simyadan-kimyaya` |
+| Bileşim Dedektifinin İki Sorusu | Nitel ve nicel analiz | `kimya-disiplinleri` |
+| Harf Etiketinin Kapısı | Element sembolünde harf büyüklüğü | `sembolik-dil` |
+| Etiket Bekçisinin Tehlike İşareti | Tehlike, maruziyet ve risk | `kimya-guvenlik` |
+| Folyodaki Az Sapan Yolcular | Ölçümden çekirdek modeline | `atom-modelleri` |
+| Atom Kartındaki Üç Köşe | Proton, nötron, iyon ve elektron | `atomun-temel-tanecikleri` |
+| İzotop İkizlerinin Kimliği | Sabit proton sayısıyla element | `izotop-izoton-izobar` |
+| Periyodik Tablonun Adres Kartı | Atom numarası ve periyot | `periyodik-sistem` |
+| Elektron Katlarının Asansörü | İyon yükünden elektron yerleşimi | `katman-elektron-dizilimi` |
+| Soy Gaz Locasının İki Koltuğu | Helyumun dolu ilk katmanı | `elementlerin-siniflandirilmasi` |
+| Atom Balonunun Yeni Katmanı | Aynı grupta yarıçap eğilimi | `atom-capi-karsilastirma` |
+| İyonlaşma Merdiveninin Büyük Basamağı | Büyük sıçramadan önceki sıra | `iyonlasma-enerjisi` |
+| Bağ Elektronunun Halat Oyunu | Bağda elektron çekimi | `elektron-ilgisi-elektronegatiflik` |
+| Lewis Çiftlerinin Gişesi | Bağ çifti ve yalnız çift | `kimyasal-turler-lewis` |
+| Zıt Yüklerin Çekim Salonunda | İyon oluşumu ve iyonik çekim | `iyonik-bag-ve-guclu-etkilesimler` |
+| Tuz Etiketinin Nötr Hesabı | İyon adedi ve yük toplamı | `iyonik-bilesik-adlandirma` |
+| Paylaşılan Elektronların Halesi | Elektron paylaşımı ve bağ dipolü | `kovalent-bag-polar-apolar` |
+| Molekül Oklarının Yarışı | Geometri ve net dipol | `molekullerde-polarlik-apolarlik` |
+| Ön Ek Yazıcısının Oyunu | Kovalent bileşiklerin sayı ön ekleri | `kovalent-adlandirma-metalik-bag` |
+| Kutupları Olmayan Komşular | Geçici dipol ve London etkileşimi | `zayif-etkilesimler` |
+| Hidrojen Telefonunun İki Ucu | Hidrojen bağı verici ve alıcısı | `hidrojen-bagi` |
+| Kar Tanesinin Kimlik Kartı | Tür kimliği ve görünüş | `fiziksel-kimyasal-degisimler` |
+| Kırağı Kapısının Asansörü | Gazdan katıya geçiş ve enerji | `maddenin-halleri` |
+| Bal Yarışının Kronometresi | Akış süresi için eş koşullar | `katilar-viskozite` |
+| Buhar Kabında İki Yön | Dinamik buharlaşma–yoğuşma dengesi | `buharlasma-buhar-basinci` |
+| Zirvenin Kaynama Derecesi | Dış basınca göre kaynama | `kaynama-bagil-nem` |
+| Plazma Sahnesinin Yük Sayacı | Hareketli iyon ve elektron | `gazlar-hal-degisim-plazma` |
+| Gölün Oksijen Nöbeti | Besin fazlası ve oksijen | `doga-ve-kimya` |
+| Musluğun Su Bütçesi | Debi ve hacim | `su-hayat-cevre` |
+| Kapalı Kutunun Artanı | Ürün ve sistem kütlesi | `kutle-korunumu-sabit-oran` |
+| Kurabiye Modelinin Sınırı | Sınırlayıcı ve artan | `sinirlayici-artan-madde` |
+| Oran Terazisinin Sabit Kefesi | Eşit element kütlesinde oran | `katli-oranlar` |
+| Avogadro’nun Sayım Bileti | Mol ve tanecik adedi | `mol` |
+| Sayım Gişesinin Atom Listesi | Formülden hedef atom | `mol-tanecik-iliskisi` |
+| Terazinin Mol Etiketi | Kütle ile madde miktarı | `mol-kutle-iliskisi` |
+| Normal Koşulun Balon Kapısı | Normal koşulda gaz hacmi | `gercek-kutle-akb-nk` |
+| Atom Deposunun Mühürleri | Atom korunumu ve katsayı | `tepkimeler-denklemler` |
+| Çözeltinin Çöken Dilekçesi | Çökelme ve seyirci iyonlar | `tepkime-turleri` |
+| Katsayı Köprüsünün Geçişi | Katsayı ile birim geçişi | `denklemli-miktar-gecisi` |
+| Az Görünen Malzemelerin Düellosu | Girene göre ilerleme miktarı | `sinirlayici-bilesen` |
+| Katının Kayıp Kütlesi | Katı kütlesi ve gaz alışverişi | `kati-kutlesi-degisimi` |
+| Fırının Verim Fişi | Gerçek ve teorik ürün | `yuzde-verim` |
+| Kireç Torbasının Saf Payı | Numunede saf kütle | `safsizlik-problemleri` |
+| İzotop Kefelerinin Oylaması | İzotop bolluğu ve ortalama | `atom-kutlesi-hesaplari` |
+| İki Gazın Bilet Denetimi | Toplam mol ve ürün denklemi | `tepkimeli-karisim` |
+| Korsan Süspansiyon’un Lambası | Fazlar ve çözünme | `karisim-sinif-cozunme` |
+| Tuz Kulesinin Yüzde Defteri | Çözelti kütlesinde pay | `cozelti-derisimi` |
+| Damıtma Kulesinin Seçimi | Yöntem ve hedef ürün | `koligatif-ayirma` |
+| Turnusol Kontesi’nin Üç Kabı | İndikatör ve pH | `asit-baz-tuz-ozellikleri` |
+| Nötrleşme Masasının Seyircileri | Nötrleşme ve seyirci iyonlar | `asit-baz-tepkimeleri` |
+| Metal Kapısının Elektron Fişi | Koşula bağlı metal tepkimesi | `asit-baz-metaller` |
+| Kireç Arşivinin Üç Kimliği | Gündelik maddenin formülü | `hayatimizda-asit-baz` |
+| Yağlı Tabağın Kaçış Tüneli | Yağda kuyruk ve suda baş | `sabun-deterjan-temizlik` |
+| Polimer Ustasının Tekrar Kalıbı | Monomer ve zincir | `polimer-kozmetik-ilac` |
+| Kantin Etiketinin Gizli Paydası | Referans ve porsiyon hesabı | `polimer-gida-ilac-yag` |
+| Tostun Canlılık İfadesi | Canlılık kanıtı ve homeostazi | `canli-ozellikleri` |
+| Fasulye Dedektifinin İkinci Saksısı | Deneyde değişkenler | `bilimsel-yontem` |
+| Mineral Deposunun Kayıp Anahtarı | Mineral iyonunun etkinliğe katkısı | `mineraller` |
+| Şefin Isıyı Saklayan Suyu | Isı ve öz ısı | `su-asit-baz-tuz` |
+| Şeker Vagonlarının Gizli Bağlantısı | Birim ve bağ sayısı | `karbohidratlar` |
+| Yağ Limanının İki Yönlü Kapısı | Çift tabakada fosfolipit yönü | `lipitler` |
+| Baronun Kıvrımlı Yemeği | Protein dizisi ve üst yapı | `proteinler` |
+| Enzim Fırınının Sıcaklık Grafiği | Ölçülen tepkime hızlarının grafiği | `enzimler` |
+| İki Vitamin Çekmecesi | Vitaminlerin çözünürlük sınıfları | `vitaminler` |
+| Kütüphanenin Üç Parçalı Kartı | Nükleotidin üç parçası | `nukleik-asitler` |
+| Golgi’nin Kayıp Kargo Sırası | Üretim, işlem ve salgı | `hucre-organelleri` |
+| Yarasanın Uçuş Dosyasında Kök | Ağaçta ortak ata | `canlilarin-siniflandirilmasi` |
+| Hücre Kapısında Kapsit Kartı | Virüs parçacığı ve hücre yapısı | `virusler` |
+| Üç Üst Âlemin Gişe Kartı | Prokaryot ve üst âlem kanıtı | `bakteri-ve-arke` |
+| Tatlı Su Otobüsünün Kofulu | Kontraktil koful ve su dengesi | `protista` |
+| Tohum Pasaportunun Yumurtalık Mührü | Tohum ve yumurtalık | `bitkiler` |
+| Mantar Şefinin Dış Mutfağı | Dış sindirim ve emilim | `mantarlar` |
+| Altı Bacaklı Bilet Kontrolü | Böcek sınıfında vücut ve bacak | `omurgasizlar` |
+| Balığın Tek Turlu Kalbi | Solungaç ve tek dolaşım | `omurgalilar` |
+| Okul Kedisinin Kromozom Yoklaması | DNA miktarı ve kromozom sayımı | `mitoz` |
+| Tomurcuğun Tek Kişilik Bileti | Çoğalma biçimleri | `eseysiz-ureme` |
+| Kromozom Dansında İlk Ayrılış | Homolog ve kardeş ayrılışı | `mayoz` |
+| Zigot Gişesinin Takım Defteri | Zigot ve mitozda kromozom takımı | `eseyli-ureme` |
+| Lokusun Kütüphane Numarası | Lokus ve alel | `kalitima-giris` |
+| Bezelyenin Dört Kutulu Daveti | Tek lokusta çaprazlama | `mendel-genetigi` |
+| Çiçeğin Üç Renkli Kuralı | Eksik baskınlıkta ara fenotip | `mendelden-sapmalar` |
+| Kan Labının Üç Anahtarı | AB0 kalıtımı | `kan-gruplari` |
+| X ve Y Postasının Ayrı Rotaları | Kromozomu getiren gamet | `eseyin-belirlenmesi` |
+| Soy Ağacının Boş İşaretleri | Otozomal çekinik soy ağacı | `soy-agaclari` |
+| Göl Sayacının Dört Çerçevesi | Ekolojik inceleme birimi | `ekoloji-giris` |
+| Enerji Merdiveninin Eksik Jetonları | Beslenme düzeylerinde enerji | `besin-piramidi` |
+| Besin Ağının Ters Levhası | Ok üzerinden besin ağı | `besin-zinciri-agi` |
+| Su Döngüsünün Bulut Makbuzu | Suyun taşınması ve hâli | `madde-donguleri` |
+| Yeşil Jöle Gölünün Oksijen Alarmı | Ötrofikasyon ve gözlem | `guncel-cevre-sorunlari` |
+| Göl Bütçesinin Sızıntı Defteri | Kaynak dengesi | `dogal-kaynaklar-surdurulebilirlik` |
+| Şahap Gümrüğünde Sesin Yeri | Ses değişiminin yeri | `ses-bilgisi` |
+| Ek Fabrikasının İki Mührü | Yapım ve çekim eki | `sozcukte-yapi` |
+| Tamlamanın İskele Zinciri | İlgi ve iyelik ilişkisi | `isimler-isim-tamlamasi` |
+| Kırmızı Fenerin Adresi | Niteliği ada bağlama | `sifatlar` |
+| ‘O’ Davasının Kayıp Adı | Adın yerini tutma | `zamirler` |
+| Zarfın Bağlandığı Kapı | Fiile bağlanan zarf | `zarflar` |
+| İle Ajanı İki Görevde | Bağlama veya araç ilişkisi | `edat-baglac-unlem` |
+| Kip Saatinin Beş Kolu | Kip biçimi ve bağlam | `fiiller` |
+| Çatıdaki Görünmeyen Boyacı | Edilgen öznenin rolü | `fiilde-cati` |
+| Ek Fiilin İki Turnikesi | İsim soylu yüklem | `ek-fiil` |
+| Fiilimsi Atölyesinin Üç Kalıbı | Fiilimside bağlandığı öğe | `fiilimsiler` |
+| Cümle Vincinin Tam Yükü | Tam nesne öbeği | `cumlenin-ogeleri` |
+| Cümlenin Dört Yönlü Bileti | Yüklem türü ve yeri | `cumle-turleri` |
+| De ve Da İsyancılarının Kapı Kontrolü | Bağlaç ve bulunma eki | `yazim-kurallari` |
+| Soru İşaretinin Tek Mektubu | Doğrudan ve dolaylı soru | `noktalama-isaretleri` |
+| Cümle Doktorunun Çift Ölçüsü | Gereksiz tekrar denetimi | `anlatim-bozukluklari` |
+| Ağır Sözün Terazi Kaydı | Gerçek ve mecaz anlam | `sozcukte-anlam` |
+| Atasözü ve Deyimin İskele Kaydı | Kalıplaşmış sözün işlevi | `deyimler-ve-atasozleri` |
+| Amaç İşaretinin Basılmayan Mührü | Amaç ve gerçekleşme farkı | `cumlede-anlam` |
+| Paragraf Gemisine İlk Binilen Yer | Girişte gönderme ve öncül | `paragrafa-giris` |
+| Konu Defterinin Daralan Çerçevesi | Konu ve kapsam | `paragrafta-konu` |
+| Ana Düşüncenin Kayıp Kargosu | Ana düşünce ve kanıt | `paragraf` |
+| İki Paragraflı İskele Bölmesi | Yeni paragrafın odağı | `ikiye-bolme` |
+| Kaçak Cümlenin İki Komşusu | Akışı bozan cümle | `akisi-bozan-cumle` |
+| Gemi Günlüğünün Karışan Sayfaları | Cümle dizilimi ve öncül | `paragrafta-siralama` |
+| Metin Köprüsünün Eksik Tahtası | Önceki ve sonraki bağ | `paragrafta-cumle-ekleme` |
+| Boşluğun İki Anahtarı | Boşluğa iki yandan bağlanma | `paragrafta-bosluk-doldurma` |
+| Anlatım Kürsüsünün İki Feneri | Konu ile anlatım işlevini ayırma | `paragrafta-anlatim-bicimleri` |
+| Cevabın Kilitli Çekmecesi | Soruyu cevaplayan ifade | `paragrafta-soru-cevap` |
+| Röportaj Mikrofonunun İkinci Sorusu | Takip sorusu ve önceki yanıt | `paragrafta-roportaj` |
+| Tek Metnin İki İşaretçisi | Her soru için ayrı kanıt | `paragrafta-coklu-sorular` |
+| İnfografiğin Kayıp Ölçeği | Sütun grafiğinde veri farkı | `metin-tablo-gorsel-yorumlama` |
+| Takvim Gözcüsünün Dördüncü Kapısı | Takvim ve yüzyıl aralığı | `tarih-zaman` |
+| Kazı Çadırının Üç Ayrı İzi | Yerleşiklik için bulgu ve çıkarım | `insanligin-ilk-donemleri` |
+| Roma’nın İki Ayrı Damgası | Yönetsel ayrım ve siyasi devamlılık | `ortacag-dunya` |
+| Ötüken Arşivinin Taş Mektubu | Orhun yazıtını dönem ve kanıtla bağlama | `ilk-turk-dunyasi` |
+
+## Kaynak uyarlama geçmişi
+
+Prototip `fnd-01` işlem önceliği, negatif sayılar ve kesirler için üç ön derse bağlandı. `fnd-02` ondalık−yüzde, üs−kök, denklem ve çarpanlara ayırma için dört ön derse bağlandı. `fnd-03` üç Temel İnşa Geometri dersine bağlandı. `fnd-04` dört Temel İnşa Fizik dersine bağlandı. `fnd-05` ve `fnd-06` beş fen ön dersine bağlandı. `fnd-07`–`fnd-10` ile iki Türkçe ve dört sosyal ön ders de bağlandı. Temel İnşa kataloğu 25/25 hikâye bağına ulaştı. `tyt-matematik-01` ve `tyt-geometri-01` için sekiz klasik konu eklendi. `tyt-matematik-01` için iki kaynak pekiştirme konusu ile `tyt-matematik-02` ve `tyt-geometri-02` eklendi. `tyt-matematik-03` ve `tyt-geometri-03` altı konuya bağlandı. `tyt-matematik-04` ve `tyt-geometri-04` ile mutlak uzaklık, uzaklık toplamı ve ağırlık merkezi bağlandı. `tyt-matematik-05` ve `tyt-geometri-05` üs, bilimsel gösterim ve benzerlik bağları aldı. `tyt-matematik-06` ve `tyt-geometri-06` kök, alan ve noktanın analitiği bağları aldı. Yedinci ve sekizinci matematik ve geometri kaynakları oran, denklem, sayı ve kesir problemleri ile çokgen ve dörtgen bağları aldı. `tyt-matematik-09` ve `tyt-geometri-09` altı hikâyeye bağlandı. `tyt-matematik-10` ve `tyt-geometri-10` yüzde, karışım, grafik ve katı cisim hikâyelerini aldı. `tyt-matematik-11`–`tyt-matematik-14` paketlerinden beş kalan bağı hikâyelere eklendi. `tyt-matematik-15` ve `tyt-matematik-16` altı bağ ekledi. TYT Matematik 45/45 ve Geometri 19/19 hikâye bağına ulaştı. `tyt-fizik-01`–`tyt-fizik-03` ölçüm, madde, hareket, Newton ve iş için beş bağ aldı. `tyt-fizik-04`–`tyt-fizik-07` yedi bağ aldı. `tyt-fizik-08` ve `tyt-fizik-09` kaldırma ve dalgalarla beş bağ aldı. Harita ders ve konu aramasıyla çevrimdışı kullanılabilir. `tyt-fizik-10` ile 24/24 TYT Fizik konusuna hikâye bağlandı. `tyt-kimya-01` ve `tyt-kimya-02` ile Kimya Atölyesi yedi hikâyeye ulaştı. `tyt-kimya-03` periyodik ilişkilerle altı yeni bağ aldı. `tyt-kimya-04` bağlar ve adlandırma için altı bölüm aldı. `tyt-kimya-05` ve `tyt-kimya-06` yedi yeni bağ aldı. `tyt-kimya-07` ve `tyt-kimya-08` plazma, çevre ve temel kanunlar için altı bölüm aldı. `tyt-kimya-09` için mol, tanecik, kütle, gaz hacmi, denkleştirme, çökelme ve katsayı geçişi bağlandı. Aynı kaynak için sınırlayıcı, katı kütlesi, verim, safsızlık, atom kütlesi ve karışım bağı da eklendi. `tyt-kimya-10` ve `11` ile çözelti, ayırma ve asit–baz için yedi bölüm eklendi. `tyt-kimya-12` ile sabun, polimer ve gıda etiketleri bağlandı. TYT Kimya 55/55 hikâye bağına ulaştı. BİYO-KAOS EP01/02 ve Absürd Akademi `tyt-biyoloji-01`–`02` ile canlılık, deney, mineral, su, karbonhidrat ve lipit altı hikâyeye bağlandı. EP03/04 ve Absürd Akademi BİY03/04 için protein, enzim, vitamin, nükleotit ve salgı yolu bağlandı. EP06 ve BİY06 ile sınıflandırma, virüs yapısı, bakteri ve arke, protist dört hikâyeye bağlandı. EP07/BİY07 ile bitki, mantar, omurgasız ve omurgalı başlıkları bağlandı. EP08/09 ve BİY08/09 ile mitoz, mayoz, eşeysiz ve eşeyli üreme bağlandı. EP10/11 ile kalıtım, Mendel ve alternatif modeller, AB0, XX–XY ve soy ağacı altı hikâyeye bağlandı. EP12 ve BİY12 ile ekoloji, besin ağı, döngü, çevre sorunu ve sürdürülebilirlik bağlandı. TYT Biyoloji 36/36 hikâye bağına ulaştı. TRK01–03 ile ses bilgisi, sözcük yapısı ve sözcük türlerine yedi hikâye bağlandı. TRK04–05 ile fiil, çatı, ek fiil, fiilimsi ve cümle konularına altı hikâye bağlandı. TRK06, TRK07 ve TRK12 karşılıklarıyla yazım, noktalama, anlatım denetimi ve sözcük/cümle anlamında altı bölüm var. TRK08–09 ile paragrafın girişi, konu, ana düşünce, ikiye bölme ve akışı bozan cümle beş hikâyeye bağlandı. TRK10 ile cümle sıralama, ekleme ve paragraftaki boşluğu tamamlama üç göreve bağlandı. TRK11 ile anlatım biçimi, röportaj, kanıt ve grafik okuma beş göreve bağlandı. TYT Türkçe 33/33 konu bağına ulaştı. TAR01–02 ile dört görev tarih yöntemine, ilk yerleşimlere, Roma kronolojisine ve Orhun yazıtlarına bağlandı. Sırada TAR03–04 ile İslam tarihi, Selçuklular ve Osmanlı kuruluşu var. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
+
+## Okunan müfredat dayanağı
+
+TTKB 2026 YKS listesi `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`, 581 fiziksel sayfa. Pilot karşılıkları sayfa 12, A.4.12 (bilgilendirici metni kanıtla yorumlama), sayfa 136, 10.3.1.2 (polinom bölme ve kalan) ve sayfa 209, 9.2.1.3 (zar geçişinde derişim farkı). Her pilot ilgili kazanımın bir becerisini çalıştırır. 2027 sınavı için güncel liste teyidi açık. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831&slug=osym-tarafindan-2026-yilinda-gerceklestirilecek-quotyuksekogretim-kurumlari-sinavi-yksquotna-esas-derslere-ait-konu-ve-kazanimlar)
+
+Matematik ve geometri hikâyeleri için fiziksel 127–128 (denklem, uzaklık, üs, kök ve problemler), 130 (benzerlik ve kenarortay), 137–138 (çokgen, dörtgen, dik prizma ve piramit), 142–143 (çember, daire ve dönel cisimler) ile 150–153 (temel düzey) sayfalarının metni ve görselleri incelendi. 9.3.5.2 maddesindeki faiz, havuz ve saat sınırı nedeniyle faiz ve havuz hikâyeleri öğrenci ekranında ek pratik olarak belirtilir. Kapsam tablosu uygulamadaki çalışma planı bağlarını sayar.
+
+2026 TTKB belgesinin fiziksel 189–193. sayfaları metin ve görüntü olarak incelendi. 10.1.2–10.1.4 mol, tepkime ve miktar geçişlerini, 10.2 derişim ve ayırmayı, 10.3 asit–bazı, 10.4 temizlik, polimer ve gıda okuryazarlığını karşılaştırmak için kullanıldı. Ppm ve koligatif özelliklerde kapsamın dışında kalan hesaplar bu hikâye grubunun görevlerine eklenmedi. Bir konu bağı, o konuya ait her alt kazanımın hikâyede işlendiği anlamına gelmez.
+
+Fiziksel 208–209. sayfalar metin ve görüntü olarak BİYO-KAOS uyarlaması için incelendi. 9.1.1.1 canlılığın ortak özelliklerini, 9.1.2.1 temel bileşenleri, 9.2.1.3 kontrollü deney ve zar geçişini dayanaklandırır. Canlılık ve temel bileşen hikâyelerinin yaratıcı karşılıkları BİYO-KAOS EP01/02 ve Absürd Akademi BİY01/02'dir.
+
+TTKB 2026 fiziksel 210–214. sayfalar da metin ve görüntü olarak incelendi. 9.3 canlıların sınıflandırılması, 10.1 bölünme ve üreme, 10.2 kalıtım, 10.3 ekosistem ve çevre için kullanıldı. 10.2.1.1 eksik baskınlığı kapsam dışında tuttuğundan Çiçeğin Üç Renkli Kuralı ek pratik olarak etiketlenir.
+
+TTKB 2026 fiziksel 76–79. sayfalarda zaman ve takvim (9.1.3), yazı öncesi bulgular (9.2.1), İlk Çağ kronolojisi (9.2.3), Orta Çağ siyasi yapıları (9.3.1) ve Orhun yazıtlarını kullanan yönetim kazanımı (9.4.2) metin ve görüntü olarak incelendi. Roma görevi verilen iki kayıt üzerinden siyasi ayrımla sonu ayırt ettirir.

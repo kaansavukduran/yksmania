@@ -764,6 +764,10 @@ async function runAcademyOffline() {
         ["Röportaj Mikrofonunun İkinci Sorusu", "Sesin hangi mesafede kaybolduğunu nasıl belirlediniz?"],
         ["Tek Metnin İki İşaretçisi", "Gece güvenliğini artırmak ve reflektör dağıtmak"],
         ["İnfografiğin Kayıp Ölçeği", "12"],
+        ["Takvim Gözcüsünün Dördüncü Kapısı", "Birinci çeyrek"],
+        ["Kazı Çadırının Üç Ayrı İzi", "Aynı yerin uzun süre kullanıldığını"],
+        ["Roma’nın İki Ayrı Damgası", "Batı Roma İmparatorluğu’nun geleneksel sonu"],
+        ["Ötüken Arşivinin Taş Mektubu", "II. Göktürk Devleti"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -779,7 +783,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("238 / 238 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("242 / 242 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

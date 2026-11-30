@@ -1,8 +1,8 @@
 {
-  "version": "0.260.0",
+  "version": "0.261.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi'de TYT Türkçe'nin 33 başlığına hikâye bağlandı. Son beş görev anlatım, röportaj, paragraf kanıtı ve özgün grafik okumayı kapsıyor.",
-    "en": "Every TYT Turkish topic now has an Academy story. The final five missions cover narration, interviews, reading evidence and an original chart."
+    "tr": "Tarih Arşivi dört yeni hikâyeyle açılıyor. Takvim okumayı, yerleşim kanıtlarını, Roma kronolojisini ve Orhun yazıtlarını inceleyebilirsin.",
+    "en": "The History Archive opens with four stories about calendars, settlement evidence, Roman chronology and the Orkhon inscriptions."
   }
 }
