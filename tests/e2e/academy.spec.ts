@@ -107,12 +107,25 @@ test("Academy chapters share the classic save and finish offline without learnin
 
 test("paragraph evidence and the independent prompt fit a narrow large-text viewport", async ({
   page,
+  context,
 }) => {
   test.setTimeout(60_000);
   await page.setViewportSize({ width: 320, height: 810 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await prepare(page, true);
-  await page.goto("./#/academy?id=fotokopi-arsivi");
+  await context.setOffline(true);
+  await page.goto("./#/academy");
+  const cover = page.getByRole("img", { name: /Aion ve Akademi ekibi/ });
+  await expect(cover).toBeVisible();
+  await cover.evaluate((image: HTMLImageElement) => image.decode());
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page
+    .getByRole("link", { name: "Fotokopi Faciası", exact: true })
+    .press("Enter");
   await page.getByRole("button", { name: "İncelemeye geç" }).press("Enter");
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeFocused();
   await expect(page.locator(".academy-stage")).toHaveCSS(
