@@ -5,7 +5,7 @@
 | Bölüm | Kazanım | Klasik ders |
 | --- | --- | --- |
 | Kantin Tostunun Hücre Krizi | Başlangıçtaki osmoz yönü ve hayvan hücresi hacmi | `hucre-zarinda-madde-alisverisleri` |
-| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `paragraf` |
+| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `yardimci-dusunce` |
 | Kalan Kaçakçısı | İki farklı kökteki değerlerden polinom kalanını kurma | `ayt-polinomlar` |
 
 İlk üç bölüm özgün uyarlama. BİYO-KAOS `fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1` bölüm 05 ve Absürd Akademi `03a3bffe6914eb650af1a8b9c175aa5b3b108f7d` TYT Biyoloji 05, Türkçe 08 ve Temel İnşa 01 yaratıcı referanslardır. Bölüm haritasında aynı depodaki `public/art/hero_cover.webp` yerel olarak paketlenir. Pilotlar bütün kaynak bölümlerini kapsamaz. Osmoz ve polinom grafikleri klasik dersle aynı modelden üretilir. [BİYO-KAOS](https://github.com/kaansavukduran/biyoloji/tree/fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1) · [Absürd Akademi](https://github.com/kaansavukduran/yksmaniaabsurd/tree/03a3bffe6914eb650af1a8b9c175aa5b3b108f7d)
@@ -18,3 +18,7 @@
 ## Sıradaki içerik
 
 Temel İnşa'da prototip `fnd-01` içindeki işlem önceliği, negatif sayılar ve kesirleri ayrı kabul maddeleriyle eşleştir. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
+
+## Okunan müfredat dayanağı
+
+TTKB 2026 YKS listesi `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`, 581 fiziksel sayfa. Pilot karşılıkları sayfa 12, A.4.12 (bilgilendirici metni kanıtla yorumlama), sayfa 136, 10.3.1.2 (polinom bölme ve kalan) ve sayfa 209, 9.2.1.3 (zar geçişinde derişim farkı). Her pilot ilgili kazanımın bir becerisini çalıştırır. 2027 sınavı için güncel liste teyidi açık. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831&slug=osym-tarafindan-2026-yilinda-gerceklestirilecek-quotyuksekogretim-kurumlari-sinavi-yksquotna-esas-derslere-ait-konu-ve-kazanimlar)
