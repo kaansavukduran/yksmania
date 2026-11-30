@@ -477,6 +477,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Böbreküstünün Çatı Konseri | Böbreküstü bezinin kabuk ve öz bölümlerini ürettikleri hormonlara göre ayır. | `endokrin-bobrek-ustu` |
 | Glikoz Mikserinin Karşıt Sürgüleri | İnsülin ve glukagonun kan glikozu üzerindeki etkilerini verilen durumla eşleştir. | `endokrin-pankreas` |
 | Epifizin Gece Anonsu | Çevrenin ışık bilgisinin biyolojik zamanla ve melatoninle ilişkisini kur. | `endokrin-epifiz` |
+| Derinin Dört Ayrı Haber Zili | Deri tabakalarını dokunma, sıcaklık ve koruyucu bariyer görevleriyle ilişkilendir. | `duyu-organlari-deri` |
+| Aromanın İki Biletli Seferi | Temel tat ile yiyeceğin bütün aromasının farklı bilgiler içerdiğini gör. | `duyu-organlari-dil-burun` |
+| Mercek Projektörünün Erken Odağı | Miyop ve hipermetrop modelinde odağı retina konumuna göre ayırt et. | `duyu-organlari-goz` |
+| Kulağın İki Ayrı Mikseri | Kulakla ilgili bir örnekte sesin aktarımı ile baş hareketi bilgisini ayrı izle. | `duyu-organlari-kulak` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -589,3 +593,5 @@ Kimya 12.1.1–6 TTKB 2026 fiziksel 200–201. sayfalar metin ve görüntü olar
 TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP13 kaynak commit fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1 içindeki Sinir-Hackör ve impuls mekaniği kullanıldı. Prototipteki sinapsın yalnız kimyasal olduğu ve her refleks yayında ara nöron gerektiği genellemeleri taşınmadı. Altı özgün görev, aynı aksonun seçilebilir ölçüm tablosu ve kaynak kimliğini koruyan üç bağımsız hikâye çizimi.
 
 TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 Hormon DJ’i ve geri bildirim mikseri özgün içerikte kullanıldı. Prototipteki keyfî klinik yüzde hedefleri ve kendi tedavisini uygulama kurgusu kullanılmadı.
+
+TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 ile dört duyu dalı. Göz odağı, işitme ve denge modeli, deri uyarı sınıfı ve koku–tat ayrımı.

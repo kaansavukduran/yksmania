@@ -1002,6 +1002,10 @@ async function runAcademyOffline() {
         ["Böbreküstünün Çatı Konseri", "Böbreküstü kabuğu, böbreküstü özü"],
         ["Glikoz Mikserinin Karşıt Sürgüleri", "Glukagon"],
         ["Epifizin Gece Anonsu", "Melatonin"],
+        ["Derinin Dört Ayrı Haber Zili", "Mekanoreseptör ve termoreseptör"],
+        ["Aromanın İki Biletli Seferi", "Koku bilgisi"],
+        ["Mercek Projektörünün Erken Odağı", "Iraksak, kalın kenarlı"],
+        ["Kulağın İki Ayrı Mikseri", "Salyangoz ve yarım daire kanalları"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1019,7 +1023,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("473 / 473 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("477 / 477 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
