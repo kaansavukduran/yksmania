@@ -498,6 +498,8 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Alveolün İnce Gümrük Kapısı | Hava yolunun taşıma göreviyle alveollerdeki gaz değişimini ayır. | `solunum-organlar` |
 | Diyaframın Ters Basınçlı Kubbesi | Kas hareketi, hacim, basınç ve hava yönünü bir neden zincirinde sırala. | `soluk-alisverisi` |
 | Karbondioksitin Üç Bavulu | Karbondioksitin kanda farklı biçimlerde taşınabildiğini modelle. | `solunum-gaz-tasinmasi` |
+| İdrar Yolunun İki Benzer Tabelası | Üreter ve üretrayı idrar akışındaki ilk ve son bağlantılarıyla ayır. | `uriner-organlar` |
+| Nefronun Üç İşlemli Faturası | Süzülme, geri emilim ve salgılamanın tüp içindeki net madde miktarını nasıl değiştirdiğini hesapla. | `nefron-isleyisi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -620,3 +622,5 @@ TTKB 2026 fiziksel 217 ve BİYO-KAOS EP16. Taşıma, protein sindirimi, emilim, 
 TTKB 2026 fiziksel 217–218 ve BİYO-KAOS EP17. Kalp, damar yönü, kan doku, lenf ve özgül bağışıklık. Kan bağışı hakkında genel alıcı/verici çıkarımı yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 218–219 ve BİYO-KAOS EP18. Alveol sınırı, diyafram ve CO₂ taşınması. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 219 ve BİYO-KAOS EP19. İdrar ve kanın farklı yolları, nefron bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.

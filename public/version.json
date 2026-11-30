@@ -1,8 +1,8 @@
 {
-  "version": "0.314.0",
+  "version": "0.315.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Solunum İstasyonu üç yeni görevde hava yolunu, diyafram ve basınç ilişkisini ve kanın karbondioksit taşıma biçimlerini görsel modellerle gösteriyor.",
-    "en": "Three AYT respiratory stories cover gas exchange, ventilation and carbon dioxide transport."
+    "tr": "BİYO-KAOS Böbrek İstasyonu kan ile idrar yollarını, süzülme ve geri emilim ile salgılamanın net atılımdaki payını iki ayrı dokunulabilir görevde açıklıyor.",
+    "en": "Two AYT kidney stories teach the urinary route and the nephron mass balance."
   }
 }

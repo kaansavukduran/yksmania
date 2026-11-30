@@ -304,8 +304,8 @@ AYT;Fizik;Elektriksel potansiyel enerji;detail-376;elektriksel-potansiyel-enerji
 AYT;Kimya;Entalpi / bağ enerjileri/hess yasası;detail-424;ayt-entalpi-bag-hess;303;11;4;11;4;1;4;hess-haritasinin-ters-otobusu
 AYT;Kimya;Kimyasal tepkimelerde hız;detail-425;ayt-tepkime-hizi;304;12;4;12;4;3;4;hiz-tablosunun-kapali-sutunu
 AYT;Biyoloji;Solunum Sistemi Gazların Taşınması;detail-318;solunum-gaz-tasinmasi;305;12;4;12;4;1;4;karbondioksitin-uc-bavulu
-AYT;Biyoloji;Üriner Sistem Organlar;detail-319;uriner-organlar;306;13;4;13;4;1;3;
-AYT;Biyoloji;Üriner Sistem Nefronun İşleyişi;detail-320;nefron-isleyisi;307;15;4;15;4;1;3;
+AYT;Biyoloji;Üriner Sistem Organlar;detail-319;uriner-organlar;306;13;4;13;4;1;3;idrar-yolunun-iki-benzer-tabelasi
+AYT;Biyoloji;Üriner Sistem Nefronun İşleyişi;detail-320;nefron-isleyisi;307;15;4;15;4;1;3;nefronun-uc-islemli-faturasi
 AYT;Biyoloji;Üreme Sistemi Erkek Üreme Organları;detail-321;erkek-ureme-organlari;308;14;4;14;4;1;4;
 AYT;Kimya;Kimyasal tepkimelerde denge;detail-426;kimyasal-denge;309;20;9;20;9;1;4;denge-turnikesinin-iki-sayaci
 AYT;Kimya;Denge hesaplamaları;detail-427;ayt-denge-hesaplari;310;11;4;11;4;1;4;denge-sabitinin-kareli-karti

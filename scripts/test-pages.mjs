@@ -1023,6 +1023,8 @@ async function runAcademyOffline() {
         ["Alveolün İnce Gümrük Kapısı", "Gaz geçişi yavaşlayabilir."],
         ["Diyaframın Ters Basınçlı Kubbesi", "Diyafram kasılır, göğüs hacmi artar, hava içeri girer."],
         ["Karbondioksitin Üç Bavulu", "Bikarbonat iyonu"],
+        ["İdrar Yolunun İki Benzer Tabelası", "Üretra"],
+        ["Nefronun Üç İşlemli Faturası", "8"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1040,7 +1042,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("494 / 494 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("496 / 496 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
