@@ -863,6 +863,8 @@ async function runAcademyOffline() {
         ["İki Eksenli Yorum Çekmecesi", "Amelî-fıkhi yorum"],
         ["Tezgâh ve Dayanışma Defteri", "Ahilik"],
         ["Dönen Dosyanın İki Etiketi", "Semah"],
+        ["Kitaplığın Dört İnce Çekmecesi", "Yeni Ahit dört İncilin yanında başka metinler de içerir."],
+        ["Dört Gelenekli Harita Dolabı", "Budizm"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -878,7 +880,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("337 / 337 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("339 / 339 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -341,6 +341,8 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İki Eksenli Yorum Çekmecesi | Sorunun inançla mı, uygulamayla mı ilgili olduğunu bularak yorumların eksenini ayır. | `islam-dusuncesinde-mezhepler` |
 | Tezgâh ve Dayanışma Defteri | Ahilik örneğinde meslek öğrenimiyle iş ahlakı ve dayanışmanın bağını gör. | `anadoluda-islam` |
 | Dönen Dosyanın İki Etiketi | Sema ve semahın ait oldukları gelenekleri ad benzerliğine bakmadan ayır. | `islam-dusuncesinde-tasavvufi-yorumlar` |
+| Kitaplığın Dört İnce Çekmecesi | Bir kutsal kitabın bütününü, ana bölümlerini ve içlerindeki metinleri ayrı say. | `yahudilik-ve-hristiyanlik` |
+| Dört Gelenekli Harita Dolabı | Dört gelenek arasında ayırt edici kavramı kaynak ve coğrafya bağlamıyla eşleştir. | `hint-ve-cin-dinleri` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -397,3 +399,5 @@ TTKB 2026 fiziksel 56, 60, 61, 71 ve 72. sayfalar metin ve görüntü olarak inc
 TTKB 2026 fiziksel 59, 64 ve 68. sayfalar metin ve görüntü olarak incelendi. 10.2.5, 11.2.2 ve 12.1.3 konu bağları kullanıldı. Âl-i İmrân 159 için ilişki, danışma ve karar sırasını açan özgün SVG şeması yeni hikâyeden erişiliyor.
 
 TTKB 2026 fiziksel 57, 62, 69, 70 ve 71. sayfalar metin ve görüntü olarak incelendi. 9.5.1–2, 10.5.1–5, 12.2.1–2 ve 12.3.3–4 konu bağları kullanıldı.
+
+TTKB 2026 fiziksel 67 ve 73. sayfalar metin ve görüntü olarak incelendi. 74. fiziksel sayfa bölüm kapağı olarak görüntülendi. 11.5.1–2 ve 12.5.1–4 konu bağları iki özgün göreve kaynak oldu. TYT 313/313 konu bağına ulaştı.
