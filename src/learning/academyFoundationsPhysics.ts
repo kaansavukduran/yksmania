@@ -1,12 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
-import {
-  axes,
-  ball,
-  seg,
-  txt,
-  v,
-  type FigureDef,
-} from "./sectionFigures/figureKit";
+import { ball, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
+import { axes } from "./sectionFigures/physicsFigures058Kit";
 
 const observations = [
   { seconds: 2, metres: 6 },
@@ -20,7 +14,7 @@ const positionFigure: FigureDef = {
   maxHeight: 280,
   draw: () => ({
     els: [
-      ...axes(0, 6.7, 0, 7.4, "t (s)", "x (m)"),
+      ...axes(v(0, 0), 6.7, 7.4, "t (s)", "x (m)"),
       seg(v(start.seconds, start.metres / 3), v(end.seconds, end.metres / 3), {
         tone: "b",
         bold: true,
