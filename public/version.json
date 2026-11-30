@@ -1,8 +1,8 @@
 {
-  "version": "0.251.0",
+  "version": "0.252.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS’un dört yeni hikâyesi bitkilerde tohum yapısını, mantarlarda dış sindirimi, böceklerin gövdesini ve balığın tek dolaşımını işliyor.",
-    "en": "Four BİYO-KAOS stories cover seed structure, fungal nutrition, insect body plans and single circulation in fish."
+    "tr": "BİYO-KAOS’un dört yeni hikâyesi mitoz sayımını, tomurcuklanmayı, mayozda homolog ayrılışını ve zigotta kromozom takımını işliyor.",
+    "en": "Four BİYO-KAOS stories cover mitosis, budding, homolog separation in meiosis and chromosome sets in the zygote."
   }
 }

@@ -1332,6 +1332,10 @@ try {
         ["Mantar Şefinin Dış Mutfağı", "Enzim salgısı → dışarıda parçalanma → küçük ürünlerin emilimi"],
         ["Altı Bacaklı Bilet Kontrolü", "Böcekler"],
         ["Balığın Tek Turlu Kalbi", "Kalp → solungaç → vücut → kalp"],
+        ["Okul Kedisinin Kromozom Yoklaması", "8"],
+        ["Tomurcuğun Tek Kişilik Bileti", "Tomurcuklanma"],
+        ["Kromozom Dansında İlk Ayrılış", "6 iki kromatitli kromozom"],
+        ["Zigot Gişesinin Takım Defteri", "18 ve 18"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1346,7 +1350,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("190 / 190 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("194 / 194 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
