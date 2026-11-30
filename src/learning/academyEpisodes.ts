@@ -26,6 +26,7 @@ import { academyTytChemistryMeasures } from "./academyTytChemistryMeasures";
 import { academyTytStoichiometry } from "./academyTytStoichiometry";
 import { academyTytChemistryYield } from "./academyTytChemistryYield";
 import { academyTytSolutionsAcids } from "./academyTytSolutionsAcids";
+import { academyTytEverydayChemistry } from "./academyTytEverydayChemistry";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -86,6 +87,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytStoichiometry,
   ...academyTytChemistryYield,
   ...academyTytSolutionsAcids,
+  ...academyTytEverydayChemistry,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

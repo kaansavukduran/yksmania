@@ -1310,6 +1310,9 @@ try {
         ["Nötrleşme Masasının Seyircileri", "K⁺ ve NO₃⁻"],
         ["Metal Kapısının Elektron Fişi", "Yalnız Mg"],
         ["Kireç Arşivinin Üç Kimliği", "Sönmüş kireç"],
+        ["Yağlı Tabağın Kaçış Tüneli", "Kuyruklar yağa, başlar suya"],
+        ["Polimer Ustasının Tekrar Kalıbı", "−CH₂−CH₂−"],
+        ["Kantin Etiketinin Gizli Paydası", "4,8 g"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1324,7 +1327,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("168 / 168 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("171 / 171 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
