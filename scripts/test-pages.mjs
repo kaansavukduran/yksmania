@@ -838,6 +838,10 @@ async function runAcademyOffline() {
         ["Gerekçe Mutfağının İki Menüsü", "Sıra kuralı bütün öğrencilere eşit uygulanmalıdır."],
         ["Kural Kapısının Üç Mührü", "Normatif meşruiyeti"],
         ["Resmin İki Ayrı Gözü", "Eserin biçimsel özelliğini"],
+        ["Arkhe Torbasının İlk Maddesi", "Değişimi birden çok temel unsurla açıklar."],
+        ["Tümelin Sandalyeler Listesi", "Tümellerin varlık statüsünü"],
+        ["Çeviri Masasının Açılan Penceresi", "Metin erişimi karşılaştırmalı incelemeyi destekliyor."],
+        ["Sözleşme Salonunun Haritasız Ülkesi", "Siyasal otorite için gerekçe kuran bir düşünce deneyi oluyor."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -853,7 +857,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("312 / 312 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("316 / 316 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

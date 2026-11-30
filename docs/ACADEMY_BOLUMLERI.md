@@ -316,6 +316,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Gerekçe Mutfağının İki Menüsü | Olanı anlatan bir cümle ile yapılması gerekeni savunan bir cümleyi ayır. | `ahlak-felsefesi` |
 | Kural Kapısının Üç Mührü | Bir kuralın nasıl çıkarıldığı, kabul edilmesi ve haklı bulunması için ayrı kanıt ara. | `siyaset-felsefesi` |
 | Resmin İki Ayrı Gözü | Estetik yargının gerekçesinin izleyiciye mi, eserin niteliğine mi dayandığını bul. | `sanat-felsefesi` |
+| Arkhe Torbasının İlk Maddesi | Çeşitli doğa olaylarının altında hangi ortak ilkenin düşünüldüğünü ayır. | `ilk-cag-felsefesi` |
+| Tümelin Sandalyeler Listesi | Tek tek varlıklarla çok sayıda örneğe uygulanan ortak kavramı ayır. | `orta-cag-felsefesi` |
+| Çeviri Masasının Açılan Penceresi | Çeviriyle kaynaklara erişmenin düşünceyi nasıl genişletebildiğini incele. | `ronesans-felsefesi` |
+| Sözleşme Salonunun Haritasız Ülkesi | Bir düşünce deneyinin tarihsel kayıt ile gerekçe modeli arasındaki yerini ayırt et. | `15-17-yuzyil-felsefesi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -358,3 +362,5 @@ TTKB 2026 fiziksel 113, 115, 116 ve 120. sayfalar metin ve görüntü olarak inc
 TTKB 2026 fiziksel 228–231. sayfalarda 10.1.1–3, 10.2.1–4 ve 10.3.1–2 konu bağları metin ve görüntü olarak incelendi. Geçerlilik örneği, biçim ile ilk öncülün doğruluğunu ayrı denetliyor. Bilgi örneği, doğru tahminin gerekçe bakımından ayrıca incelenmesini istiyor. Sorular özgün öğretim örneğidir.
 
 TTKB 2026 fiziksel 231–233. sayfalar metin ve görüntü olarak incelendi. 10.3.3–7 ilişkili alanları kapsar. Beş özgün görevde sınanabilir iddia, panteizm ve panenteizm, olgudan değere geçiş, yasallık ile meşruiyet ve estetik gerekçe ayrı ele alınır.
+
+TTKB 2026 fiziksel 233–235. sayfalarda 11.1–3 metin ve görüntü olarak incelendi. İlk ilke ve tümellerde kavram ayrımı, Rönesans’ta erişim ile kabulün farkı, Hobbes’ta düşünce deneyi ile tarihsel olayın farkı özgün görevlerle sınanır.
