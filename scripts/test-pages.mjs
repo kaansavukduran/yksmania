@@ -891,6 +891,10 @@ async function runAcademyOffline() {
         ["Makara Bekçisinin Tek Denklemi", "8 N"],
         ["Yön Defterinin Kare Mührü", "−6 m/s"],
         ["Hız Grafiğinin Geri Bileti", "−6 m"],
+        ["Rüzgâr Kutusunun Sabit İbresi", "Net kuvvet sıfır, aşağı yönlü hız sabit."],
+        ["Tepede Duran Saatin Hatası", "Hız sıfır, ivme aşağı yönlü."],
+        ["İki Misketin Aynı Zili", "Süreler aynı, A'nın yatay uzaklığı iki kat."],
+        ["Birbirini Tamamlayan Top İzleri", "Yatay uzaklıklar eşit, 70° olanın uçuşu daha uzun."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -906,7 +910,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("365 / 365 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("369 / 369 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

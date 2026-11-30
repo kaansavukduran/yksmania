@@ -369,6 +369,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Makara Bekçisinin Tek Denklemi | Bağlı cisimler aynı büyüklükte ivmelenirken her cisme etki eden kuvvetleri ayrı yaz. | `ayt-newton-hareket-yasalari` |
 | Yön Defterinin Kare Mührü | Bir büyüklük karesinden yönü okumak için zaman veya hareket koşulunu da denetle. | `bir-boyutta-sabit-ivmeli-hareket` |
 | Hız Grafiğinin Geri Bileti | İşaretli alanı okuyup toplam yol ile yer değiştirmeyi ayır. | `sabit-ivmeli-hareket-grafikleri` |
+| Rüzgâr Kutusunun Sabit İbresi | Limit süratte hızın ve ivmenin aynı anda nasıl farklı davranabildiğini açıkla. | `serbest-dusme-limit-hiz` |
+| Tepede Duran Saatin Hatası | Topun en üst noktada hızının sıfır olmasına rağmen ivmesinin sürdüğünü gör. | `dusey-atis` |
+| İki Misketin Aynı Zili | Yatay hızın ve düşey başlangıç koşullarının uçuş süresindeki rollerini ayrı hesapla. | `yatay-atis` |
+| Birbirini Tamamlayan Top İzleri | Aynı yükseklikli ideal modelde eş yatay uzaklığın eş uçuş süresi olmadığını gör. | `egik-atis` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -441,3 +445,5 @@ TTKB 2026 fiziksel 147 ve 148. sayfalar metin ve görüntü olarak incelendi. 12
 TTKB 2026 fiziksel 140, 145, 146 ve 148. sayfalar metin ve görüntü olarak incelendi. 11.2.1, 12.4.1 ve 12.7.1 konu bağı verir. Dört görevde nokta, eksen, ayna veya çember verisi doğrudan karttaki özgün çizimde yer alır.
 
 TTKB 2026 fiziksel 168–169. sayfalar metin ve görüntü olarak incelendi. 11.1.1–4 kazanım ailesinde altı konu bağı. Vektör, ideal makara ve hız grafiği özgün görev görselleridir.
+
+TTKB 2026 fiziksel 169. sayfada 11.1.4.3–6 ve 11.1.5.1–2 metin ve görüntü olarak incelendi. İdeal modellerde hava direnci varsayımı ve ilk-son seviye koşulu açıkça verilir.
