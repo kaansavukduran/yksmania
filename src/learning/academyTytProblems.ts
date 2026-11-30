@@ -76,6 +76,7 @@ export const academyTytProblems = [
     title: "Ters Orantı Cambazı",
     place: "Sayılar Karnavalı pompa çadırı",
     hook: "Havuz sabit kaldığında pompa sayısıyla sürenin çarpımını izle.",
+    scopeNote: "Ek pratik. 2026 TTKB’nin 9.3.5.2 maddesi havuz problemlerini kapsam dışında tutuyor.",
     scene: [
       { speaker: "Cambaz", text: "Pompa sayısını ikiye katladım. Bekleme süresini de ikiye katlıyorum." },
       { speaker: "Aion", text: "Aynı havuzu, aynı hızdaki pompalarla dolduruyoruz. Daha çok pompa işi daha kısa sürede bitirir." },

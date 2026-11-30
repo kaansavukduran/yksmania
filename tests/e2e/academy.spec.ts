@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 81 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,7 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -327,7 +327,7 @@ test("four new Foundations experiments lead from the model to a different proble
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -385,7 +385,7 @@ test("geometry stories put the given geometry inside the offline challenge", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("3 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -437,7 +437,7 @@ test("physics dialogue is learner-controlled and the slope problem shows its own
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -496,7 +496,7 @@ test("chemistry and biology stories distinguish related quantities and preserve 
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("5 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("5 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -575,7 +575,7 @@ test("all Foundations are findable and the six verbal stories work offline", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("6 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("6 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -618,7 +618,7 @@ test("the first eight TYT mathematics and geometry chapters use their classic to
   await filters.selectOption("TYT");
   await expect(
     page.getByRole("list", { name: "Bölüm haritası" }).getByRole("listitem"),
-  ).toHaveCount(47);
+  ).toHaveCount(55);
   for (const [title, figure, answer] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();
     await page.getByRole("button", { name: "İncelemeye geç" }).click();
@@ -650,7 +650,7 @@ test("the first eight TYT mathematics and geometry chapters use their classic to
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("8 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("8 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -709,7 +709,7 @@ test("the divisibility and second triangle package follows each exact lesson bin
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("7 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("7 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -769,7 +769,7 @@ test("rational and right-triangle chapters use exact diagrams and save offline",
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("6 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("6 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -807,7 +807,7 @@ test("distance and centroid activities connect to their offline challenge withou
   }
 
   await page.reload();
-  await expect(page.getByText("3 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(before);
 });
 
@@ -845,7 +845,7 @@ test("powers and similarity use exact measurements in the offline Academy", asyn
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   await page.reload();
-  await expect(page.getByText("4 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(before);
 });
 
@@ -883,7 +883,7 @@ test("radicals, sliding triangles and distances work from the real offline map",
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   await page.reload();
-  await expect(page.getByText("3 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(before);
 });
 
@@ -908,6 +908,9 @@ test("number problems and polygon chapters keep scales and givens in offline tas
   ];
   for (const [title, figure, answer, problemDrawing] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();
+    if (title === "Ters Orantı Cambazı") {
+      await expect(page.getByText(/2026 TTKB.*havuz problemlerini/)).toBeVisible();
+    }
     await page.getByRole("button", { name: "İncelemeye geç" }).click();
     await expect(page.locator(`[data-section-figure="${figure}"] svg`)).toBeVisible();
     await page.getByRole("button", { name: "Göreve geç" }).click();
@@ -925,7 +928,7 @@ test("number problems and polygon chapters keep scales and givens in offline tas
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   await page.reload();
-  await expect(page.getByText("8 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("8 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(before);
 });
 
@@ -970,6 +973,51 @@ test("time problems and exact circle diagrams remain usable offline", async ({
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   await page.reload();
-  await expect(page.getByText("6 / 73 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("6 / 81 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+});
+
+test("markets, bar charts and solid figures teach through the normal offline journey", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(120_000);
+  await prepare(page);
+  const before = learning(await storage(page));
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const chapters: [string, string, string, [string, RegExp, string]?][] = [
+    ["Eski Etikete Dönmeyen Pazar", "Art arda yüzdelerde her aşama yeni taban alır", "198"],
+    ["Çifte Etiket Defteri", "İndirim etiket üzerinde yapılır", "%20"],
+    ["Basit Faiz Kum Saati", "Ayı ve günü oranla aynı döneme çevir", "60"],
+    ["Şerbetin Şeker Sayacı", "Karışırken şeker ve su kütlesini ayrı topla", "%25"],
+    ["Bilet Kulübesinin Sütunları", "Sütunlar kategorileri aynı ölçekle karşılaştırır", "35", ["İki Günün Toplamı", /Pazartesi 18.*Çarşamba 17/, "Çarşamba"]],
+    ["Prizma Kargo Laboratuvarı", "Hacmi taban alanından kur", "60", ["Kargonun Hacmi", /dört ve beş santimetre.*üç santimetre/, "5 cm"]],
+    ["Firavunun Üç Kabı", "Hacimde üçte bir neden vardır?", "48", ["Kare Tabanlı Kap", /altı santimetre.*dört santimetre/, "4 cm"]],
+    ["Konik Roket Kabini", "Koni: hacim silindirin üçte biri", "12π", ["İkinci Koni", /yarıçapı üç santimetre.*yükseklik dört santimetre/, "3 cm"]],
+  ];
+  for (const [title, figure, answer, problemDrawing] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    if (title === "Basit Faiz Kum Saati") {
+      await expect(page.getByText(/2026 TTKB.*faiz problemlerini/)).toBeVisible();
+    }
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(page.locator(`[data-section-figure="${figure}"] svg`)).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    if (problemDrawing) {
+      const [caption, described, given] = problemDrawing;
+      const drawing = page.locator(`[data-section-figure="${caption}"]`).getByRole("img");
+      await expect(drawing).toHaveAccessibleName(described);
+      await expect(drawing).not.toHaveAccessibleName(answer);
+      await expect(drawing.getByText(given, { exact: true })).toBeVisible();
+    }
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(page.getByText("Hikâye bölümü tamamlandı.", { exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await page.reload();
+  await expect(page.getByText("8 / 81 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(before);
 });

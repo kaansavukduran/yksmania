@@ -1215,6 +1215,14 @@ try {
         ["İki Trenin Randevusu", "3"],
         ["Çapın Kalkanı", "38°"],
         ["Dairenin Dilimci Ustası", "12π"],
+        ["Eski Etikete Dönmeyen Pazar", "198"],
+        ["Çifte Etiket Defteri", "%20"],
+        ["Basit Faiz Kum Saati", "60"],
+        ["Şerbetin Şeker Sayacı", "%25"],
+        ["Bilet Kulübesinin Sütunları", "35"],
+        ["Prizma Kargo Laboratuvarı", "60"],
+        ["Firavunun Üç Kabı", "48"],
+        ["Konik Roket Kabini", "12π"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1229,7 +1237,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("73 / 73 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("81 / 81 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

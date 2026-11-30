@@ -114,6 +114,7 @@ export const academyTytTimeCircles = [
     title: "Kaçaklı Havuz Nöbeti",
     place: "Sayılar Karnavalı su parkı",
     hook: "Giren su ile çıkan suyu ayrı işaretlerle say.",
+    scopeNote: "Ek pratik. 2026 TTKB’nin 9.3.5.2 maddesi havuz problemlerini kapsam dışında tutuyor.",
     scene: [
       { speaker: "Görevli", text: "Giriş açık, kaçak da açık. İkisi de suyu hareket ettiriyor diye debilerini topladım." },
       { speaker: "Aion", text: "Giriş havuzu dolduruyor, kaçak ise azaltıyor. Birinden diğerini çıkar." },

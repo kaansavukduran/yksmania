@@ -126,6 +126,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           </p>
           <h1>{episode.title}</h1>
           <p>{episode.hook}</p>
+          {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
         </div>
         <div className="academy-mascot">
           <Aion size={112} celebrate={phase === "done"} />
