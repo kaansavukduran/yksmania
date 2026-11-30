@@ -1328,6 +1328,10 @@ try {
         ["Hücre Kapısında Kapsit Kartı", "Kapsit"],
         ["Üç Üst Âlemin Gişe Kartı", "Bakteri ve arke olasılıkları açık"],
         ["Tatlı Su Otobüsünün Kofulu", "Fazla suyu uzaklaştırmak"],
+        ["Tohum Pasaportunun Yumurtalık Mührü", "Kapalı tohumlular"],
+        ["Mantar Şefinin Dış Mutfağı", "Enzim salgısı → dışarıda parçalanma → küçük ürünlerin emilimi"],
+        ["Altı Bacaklı Bilet Kontrolü", "Böcekler"],
+        ["Balığın Tek Turlu Kalbi", "Kalp → solungaç → vücut → kalp"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1342,7 +1346,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("186 / 186 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("190 / 190 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

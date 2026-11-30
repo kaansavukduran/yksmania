@@ -1,8 +1,8 @@
 {
-  "version": "0.250.0",
+  "version": "0.251.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS’un dört yeni hikâyesi akrabalık ağacını, virüsün temel yapılarını, bakteri ile arke ayrımını ve protistlerde su dengesini işliyor.",
-    "en": "Four BİYO-KAOS stories cover phylogenetic trees, viral structure, bacteria and archaea, and water balance in protists."
+    "tr": "BİYO-KAOS’un dört yeni hikâyesi bitkilerde tohum yapısını, mantarlarda dış sindirimi, böceklerin gövdesini ve balığın tek dolaşımını işliyor.",
+    "en": "Four BİYO-KAOS stories cover seed structure, fungal nutrition, insect body plans and single circulation in fish."
   }
 }
