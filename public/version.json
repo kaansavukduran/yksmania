@@ -1,8 +1,8 @@
 {
-  "version": "0.217.0",
+  "version": "0.218.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi açıldı. TYT Biyoloji osmoz, TYT Türkçe paragraftan çıkarım ve AYT Matematik polinom kalanı için üç hikâye, etkileşim ve soru var. Bölümler çevrimdışı yeniden açılır. Eski Absürd Akademi yedeğindeki tamamlanan bölümler isteğe bağlı olarak arşivlenebilir.",
-    "en": "Three optional story chapters cover osmosis, reading inference and polynomial remainders. Chapters resume offline, with optional archival import from legacy Absurd Academy backups."
+    "tr": "Absürd Akademi Temel İnşa’da üç yeni bölüm açıyor. Parantez İsyanı işlem sırasını, Bodrumun Eksi Katı negatif sayıları, Kesir Terazisi ortak paydayı çalıştırıyor. Her bölüm mevcut ön dersin görselini kullanıyor ve klasik derse geri bağlanıyor.",
+    "en": "Three optional Foundations stories connect operation order, negative numbers and fractions to their classic interactive lessons."
   }
 }

@@ -1,6 +1,9 @@
 import academyCover from "../assets/academy-cover.webp";
 import { useEffect, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
+import { lessonById, subjectById } from "../domain/content";
+import { foundationById } from "../learning/foundations";
+import { SectionFigureView } from "../learning/sectionFigures/figureKit";
 import { lessonTopic } from "../domain/studyPlan";
 import { academyEpisodes } from "../learning/academyEpisodes";
 import { SectionFigure } from "../learning/sectionFigures/registry";
@@ -12,11 +15,25 @@ type Episode = (typeof academyEpisodes)[number];
 type Stage = "intro" | "learn" | "challenge" | "done";
 
 const recordKey = (id: string) => `academy:${id}`;
-const worldLabels = {
-  bio: "TYT Biyoloji",
-  words: "TYT Türkçe",
-  math: "AYT Matematik",
-} as const;
+function describeCourse(episode: Episode) {
+  const foundation = episode.foundation
+    ? foundationById(episode.lessonId)
+    : undefined;
+  const lesson = foundation ? undefined : lessonById(episode.lessonId);
+  const subject = subjectById(foundation?.subjectId ?? lesson?.subjectId ?? "");
+  const subjectName = subject ? `${subject.exam} ${subject.name.tr}` : "";
+  const href = episode.foundation ? "#/foundations" : "#/lesson";
+  const studyId = foundation
+    ? foundation.prepares.find((id) => lessonTopic[id])
+    : episode.lessonId;
+  return {
+    foundation,
+    href: `${href}?id=${encodeURIComponent(episode.lessonId)}`,
+    label: foundation ? `Temel İnşa · ${subjectName}` : subjectName,
+    topic: studyId ? lessonTopic[studyId] : undefined,
+  };
+}
+
 const stageLabels: Record<Stage, string> = {
   intro: "Olay yeri",
   learn: "İnceleme",
@@ -43,8 +60,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const previousPhase = useRef(phase);
   const selected =
     answer === undefined ? undefined : episode.challenge.answers[answer];
-  const topic = lessonTopic[episode.lessonId];
-  const lessonLink = `#/lesson?id=${encodeURIComponent(episode.lessonId)}`;
+  const { foundation, href, label, topic } = describeCourse(episode);
 
   useEffect(() => {
     if (previousPhase.current !== phase) {
@@ -83,6 +99,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   }
 
   const activity = episode.activity;
+  const figure =
+    foundation && "figureTitle" in activity
+      ? foundation.pages.find((page) => page.title === activity.figureTitle)
+          ?.figure
+      : undefined;
   return (
     <>
       <a href="#/academy" className="back-link academy-back">
@@ -91,7 +112,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
       <header className="academy-hero panel">
         <div>
           <p className="eyebrow">
-            {worldLabels[episode.world]} · {episode.place}
+            {label} · {episode.place}
           </p>
           <h1>{episode.title}</h1>
           <p>{episode.hook}</p>
@@ -101,7 +122,9 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
         </div>
       </header>
       <nav aria-label="Klasik çalışma" className="academy-links">
-        <a href={lessonLink}>Konu anlatımı ve videolar</a>
+        <a href={href}>
+          {foundation ? "Klasik ön ders" : "Konu anlatımı ve videolar"}
+        </a>
         {topic && (
           <a href={`#/cheatsheets?topic=${encodeURIComponent(topic)}`}>
             Kopya Kağıtları
@@ -142,10 +165,19 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>{episode.method}</p>
             <p>{activity.instructions}</p>
             {"figureTitle" in activity ? (
-              <SectionFigure
-                guideId={episode.lessonId}
-                title={activity.figureTitle}
-              />
+              foundation ? (
+                figure && (
+                  <SectionFigureView
+                    def={figure}
+                    title={activity.figureTitle}
+                  />
+                )
+              ) : (
+                <SectionFigure
+                  guideId={episode.lessonId}
+                  title={activity.figureTitle}
+                />
+              )
             ) : (
               <>
                 <ol className="academy-evidence">
@@ -308,7 +340,7 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           const progress = state.explorations[recordKey(item.id)];
           return (
             <li className="panel" key={item.id}>
-              <p className="eyebrow">{worldLabels[item.world]}</p>
+              <p className="eyebrow">{describeCourse(item).label}</p>
               <h2>
                 <a href={`#/academy?id=${encodeURIComponent(item.id)}`}>
                   {item.title}
