@@ -450,6 +450,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Basit Formülün Küçük Fişi | En küçük atom oranından moleküldeki gerçek atom sayısına ortak katla geç. | `basit-ve-molekul-formul` |
 | p Orbitalinin Yan Koltuğu | Bir çift bağı sigma ve pi olarak ayırıp hangi orbitalin hibritleşmeden kaldığını gör. | `hibritlesme` |
 | Amonyak Fotoğrafına Girmeyen Çift | Elektron bölgelerinin düzeni ile atomların oluşturduğu molekül şeklini ayrı çiz. | `molekul-geometrisi` |
+| Hidrojen Sayacının Dallı Yolu | Dallanma değişse bile açık zincirli doymuş hidrokarbonun genel formülünü kur. | `alkanlar` |
+| Karbon Halkasının Eksik Durağı | Açık zincirin iki ucunu bağlamanın hidrojen sayısını nasıl değiştirdiğini bul. | `ayt-sikloalkanlar` |
+| Çift Bağ Kapıcısının İki Listesi | Cis–trans olasılığı için çift bağın iki ucundaki grupları ayrı değerlendir. | `ayt-alkenler` |
+| Asetilenin Yük Asansörü | Üçlü bağdaki iki pi katını takip ederek tam hidrojen katılmasını dengele. | `ayt-alkinler` |
+| Benzenin İki Sahte Fotoğrafı | Benzenin iki Kekulé çizimini tek bir delokalize yapının gösterimleri olarak yorumla. | `ayt-arenler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -550,3 +555,5 @@ TTKB 2026 fiziksel 198–199. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 199–200. sayfalar metin ve görüntü olarak incelendi. 11.6.3–6 ile suyun dengesi, nitel tampon, hidroliz, nötralleşme, titrasyon ve çözünürlük yedi göreve bağlandı. Titrasyonun erişilebilir ölçüm tablosu özgün hesaplarla kuruldu.
 
 TTKB 2026 fiziksel 201–202. sayfalar metin ve görüntü olarak incelendi. 12.2.1–5 içinden karbon yapıları, formül, orbitaller ve VSEPR örnekleri dört göreve bağlandı.
+
+TTKB 2026 fiziksel 202–203. sayfalar metin ve görüntü olarak incelendi. 12.3.1.1–5 ile açık zincir, kapalı iskelet, çift bağ, asetilen ve aromatik halkaya beş özgün görev.

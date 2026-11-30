@@ -975,6 +975,11 @@ async function runAcademyOffline() {
         ["Basit Formülün Küçük Fişi", "C₃H₆O₃"],
         ["p Orbitalinin Yan Koltuğu", "5 σ, 1 π"],
         ["Amonyak Fotoğrafına Girmeyen Çift", "Dört bölge, açısal"],
+        ["Hidrojen Sayacının Dallı Yolu", "C₇H₁₆"],
+        ["Karbon Halkasının Eksik Durağı", "C₆H₁₂. Bir açık zincirli alken de aynı formüle sahip olabilir."],
+        ["Çift Bağ Kapıcısının İki Listesi", "Yalnız I"],
+        ["Asetilenin Yük Asansörü", "1,00 mol"],
+        ["Benzenin İki Sahte Fotoğrafı", "π elektronları halka boyunca delokalizedir."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -990,7 +995,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("446 / 446 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("451 / 451 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -400,7 +400,7 @@ AYT;Matematik;Parabol;detail-468;ayt-parabol;398;20;9;20;9;1;6;parabol-koprusu-o
 AYT;Fizik;Su dalgalarında kırınım;detail-391;su-dalgalarinda-kirinim;399;13;4;13;4;1;3;kirinim-kapisinin-genis-omuzlari
 AYT;Fizik;Su dalgalarında girişim;detail-392;su-dalgalarinda-girisim;400;15;5;15;5;1;3;iki-tepenin-ayni-randevusu
 AYT;Matematik;Trigonometri;detail-469;ayt-trigonometri;401;35;14;35;14;1;7;birim-cemberde-yanlis-isaret
-AYT;Kimya;Alkanlar;detail-449;alkanlar;402;28;10;28;10;2;3;
+AYT;Kimya;Alkanlar;detail-449;alkanlar;402;28;10;28;10;2;3;hidrojen-sayacinin-dalli-yolu
 AYT;Biyoloji;Fermentasyon;detail-340;ayt-fermantasyon;403;12;4;12;4;2;4;
 AYT;Biyoloji;Fotosentez - solunum ilişkisi;detail-341;ayt-fotosentez-solunum;404;13;4;13;4;1;3;
 AYT;Biyoloji;Bitkisel Dokular - Meristem Doku;detail-342;ayt-meristem-doku;405;13;4;13;4;1;2;
@@ -410,8 +410,8 @@ TYT;Din Kültürü;Bilgi ve inanç;detail-77;bilgi-ve-inanc;408;22;4;22;4;1;3;uc
 TYT;Din Kültürü;Din ve islam;detail-78;din-ve-islam;409;20;4;20;4;1;2;iki-cekmeceli-ibadet-defteri
 TYT;Din Kültürü;İslam ve ibadet;detail-79;islam-ve-ibadet;410;22;4;22;4;1;3;niyet-kutusu-ve-alkis-sayaci
 TYT;Din Kültürü;Ahlak ve değerler - ahlaki tutum ve davranışlar;detail-80;ahlaki-tutum-ve-davranislar;411;24;4;24;4;1;2;iki-cetvelli-adalet-masasi
-AYT;Kimya;Sikloalkanlar ve izomerlik;detail-450;ayt-sikloalkanlar;412;18;5;18;5;1;3;
-AYT;Kimya;Alkenler;detail-451;ayt-alkenler;413;18;5;18;5;2;3;
+AYT;Kimya;Sikloalkanlar ve izomerlik;detail-450;ayt-sikloalkanlar;412;18;5;18;5;1;3;karbon-halkasinin-eksik-duragi
+AYT;Kimya;Alkenler;detail-451;ayt-alkenler;413;18;5;18;5;2;3;cift-bag-kapicisinin-iki-listesi
 TYT;Din Kültürü;Gençlik ve Değerler;detail-81;genclik-ve-degerler;414;16;4;16;4;1;0;gelenek-sandiginin-ucuncu-anahtari
 TYT;Din Kültürü;Gönül coğrafyamız;detail-82;gonul-cografyamiz;415;23;4;23;4;1;1;ters-duran-endulus-karti
 AYT;Matematik;Toplam-Fark ve Yarım Açı Formülleri;detail-470;ayt-toplam-fark-yarim-aci;416;14;6;14;6;1;4;iki-donusu-toplayan-kapi
@@ -423,8 +423,8 @@ AYT;Matematik;Trigonometrik Denklemler;detail-471;ayt-trigonometrik-denklemler;4
 TYT;Türkçe;Paragrafta soru cevap;detail-278;paragrafta-soru-cevap;422;18;6;18;6;1;2;cevabin-kilitli-cekmecesi
 TYT;Türkçe;Paragrafta röportaj;detail-279;paragrafta-roportaj;423;20;6;20;6;1;2;roportaj-mikrofonunun-ikinci-sorusu
 AYT;Biyoloji;Bitkisel Dokular - Örtü Doku;detail-345;bitki-ortu-doku;424;18;6;18;6;1;2;
-AYT;Kimya;Alkinler;detail-452;ayt-alkinler;425;19;5;19;5;2;3;
-AYT;Kimya;Aromatik bileşikler /arenler;detail-453;ayt-arenler;426;17;5;17;5;1;3;
+AYT;Kimya;Alkinler;detail-452;ayt-alkinler;425;19;5;19;5;2;3;asetilenin-yuk-asansoru
+AYT;Kimya;Aromatik bileşikler /arenler;detail-453;ayt-arenler;426;17;5;17;5;1;3;benzenin-iki-sahte-fotografi
 AYT;Kimya;Fonksiyonel gruplar / alkoller;detail-454;ayt-alkoller;427;25;5;25;5;1;3;
 AYT;Matematik;Logaritma;detail-472;ayt-logaritma;428;18;6;18;6;1;7;logaritma-aynasi-yanlis-adres
 TYT;Din Kültürü;Din ve hayat;detail-83;din-ve-hayat;429;25;4;25;4;1;1;nakkasin-cebinden-cikan-sayfa

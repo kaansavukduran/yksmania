@@ -1,8 +1,8 @@
 {
-  "version": "0.304.0",
+  "version": "0.305.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi karbon allotroplarını, basit ve molekül formülü arasındaki oranı, sigma ve pi bağını ve VSEPR geometrisini dört etkileşimli hikâyede işliyor.",
-    "en": "Four Absurd Academy AYT stories teach carbon structures, molecular formula, hybridization and geometry."
+    "tr": "Absürd Akademi beş AYT Kimya görevinde açık ve kapalı karbon zincirlerini, cis–trans koşulunu, asetilen katılmasını ve benzenin halka davranışını işliyor.",
+    "en": "Five AYT hydrocarbons stories cover chain and ring structures, cis–trans and aromatic bonding."
   }
 }
