@@ -1,8 +1,8 @@
 {
-  "version": "0.225.0",
+  "version": "0.226.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yedi yeni TYT hikâyesi, karekök sınırında asallık, faktöriyel sonundaki sıfırlar, bölme kalanı, EBOB–EKOK, üçgen dış açısı ve kenar eşitsizliğini çalıştırıyor. Görsel veriler klasik modeller ve yeni soru çizimleriyle sunuluyor.",
-    "en": "Seven new TYT chapters cover prime trial bounds, trailing zeros, remainders, greatest common divisors, least common multiples and triangle geometry."
+    "tr": "Altı yeni TYT hikâyesi ortak payda, devirli ondalık, negatifle eşitsizlik, aralık kesişimi, Pisagor ve sinüs oranını çalıştırıyor. İki geometri sorusunda uzunluklar ve dik açı doğrudan çizimde görülüyor.",
+    "en": "Six new TYT chapters teach common denominators, repeating decimals, inequalities, interval intersections, Pythagoras and the sine ratio."
   }
 }

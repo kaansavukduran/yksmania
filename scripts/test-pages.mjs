@@ -1185,6 +1185,12 @@ try {
         ["Kare Fayans Zanaatı", "42 cm"],
         ["Dış Açının Kapısı", "73°"],
         ["Çubuk Kapanma Krizi", "5 cm"],
+        ["Kesir Pasta Tezgâhı", "5/8"],
+        ["Devreden Etiket", "14/99"],
+        ["Eksi Ayna Geçidi", "x ≥ −4"],
+        ["İki Kapılı Sayı Yolu", "−2 < x ≤ 4"],
+        ["Hipotenüs Ekspresi", "13"],
+        ["Sinüsün Bakım Katı", "24/25"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1199,7 +1205,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("43 / 43 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("49 / 49 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
