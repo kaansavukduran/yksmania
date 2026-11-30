@@ -2,6 +2,10 @@
 
 [GitHub Pages](https://kaansavukduran.github.io/yksmania/) · [Cloudflare Pages](https://yksmania.pages.dev/)
 
+[Absürd Akademi](https://kaansavukduran.github.io/yksmania/#/academy) · [Bölüm dizini](docs/ACADEMY_BOLUMLERI.md)
+
+Ders, sınav ve Kopya Kağıdı akışlarının yanında 25 Temel İnşa, 313 TYT ve 197 AYT Sayısal başlığı için hikâye adayları var. Bölümde Aion ile olayı incele, görsel modeli kullan ve özgün görevi çöz. Canlı kapsamı sürüm kaydından kontrol et.
+
 [Geliştirici lore dizini](LORE/README.md) · [Konu kapsamı](docs/KONU_KAPSAMI.md)
 
 Canlı web sürümünü her yayının kendi sürüm kaydından takip edebilirsin. [GitHub Pages sürümü](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare Pages sürümü](https://yksmania.pages.dev/version.json)

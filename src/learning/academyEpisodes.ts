@@ -104,6 +104,7 @@ import { academyAytCellRespiration } from "./academyAytCellRespiration";
 import { academyAytPlantTissues } from "./academyAytPlantTissues";
 import { academyAytPlantTransport } from "./academyAytPlantTransport";
 import { academyAytPlantReproduction } from "./academyAytPlantReproduction";
+import { academyAytVariation } from "./academyAytVariation";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -243,6 +244,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytPlantTissues,
   ...academyAytPlantTransport,
   ...academyAytPlantReproduction,
+  ...academyAytVariation,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

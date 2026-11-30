@@ -1062,6 +1062,8 @@ async function runAcademyOffline() {
         ["Çiçeğin Kayıp Organ Takımı", "Çanak yaprak eksik olduğundan tam çiçek değildir."],
         ["Polenin Varış ve Birleşme Fişi", "Tozlaşma gerçekleşmiş olabilir. Döllenme için ek kanıt gerekir."],
         ["Çift Döllenmenin İki Ayrı Odası", "Triploit besi dokusunun başlangıcı"],
+        ["Çeşitliliğin Yeni Kutusu ve Eski Parçaları", "Var olan alellerin yeniden birleşimi"],
+        ["Kalenin Çeşitlilik Kapısı", "Sayı azalmış, sıklık artmış."],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1079,7 +1081,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("533 / 533 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("535 / 535 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

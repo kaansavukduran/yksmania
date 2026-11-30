@@ -537,6 +537,8 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Çiçeğin Kayıp Organ Takımı | Çiçekte yapıların sayılmasını, çiçeğin üreme görevleriyle doğru ilişkilendir. | `cicek-yapisi-ureme` |
 | Polenin Varış ve Birleşme Fişi | Polenin dişi organ tepeciğine ulaşmasıyla gametlerin birleşmesini ayır. | `bitki-tozlasma` |
 | Çift Döllenmenin İki Ayrı Odası | Çiçekli bitki modelinde zigot ve besi dokusunun hangi birleşmelerden oluştuğunu ayır. | `bitkilerde-dollenme-cimlenme` |
+| Çeşitliliğin Yeni Kutusu ve Eski Parçaları | Mutasyonla yeni bir alelin ortaya çıkmasını, mevcut alellerin yeniden birleşmesinden ayır. | `genetik-cesitlilik` |
+| Kalenin Çeşitlilik Kapısı | Bir özelliğin nesiller boyunca görülme sıklığını birey sayısıyla karıştırma. | `canlilar-ve-cevre` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -679,3 +681,5 @@ TTKB 2026 fiziksel 224 ve BİYO-KAOS EP26. Meristem, temel doku, iletim, örtü,
 TTKB 2026 fiziksel 224–225 ve BİYO-KAOS EP26–27. Su sütunu, stoma ve kök ortaklıkları, hormon, tropizma ve fotoperiyot. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 225 ve BİYO-KAOS EP28. Çiçek organları, tozlaşma sınırı ve tipik çift döllenme ürünleri. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 225 ve BİYO-KAOS EP29. Benign kelebek sayım modeli, sayı ve sıklık ilişkisi, alel ve rekombinasyon. Seçim modelinde yalnız gözleme dayalı çıkarım. Müfredat sayfaları metin ve görüntü olarak incelendi.
