@@ -1,8 +1,8 @@
 {
-  "version": "0.295.0",
+  "version": "0.296.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi su dalgalarında kırınım ve girişim, ışık saçakları, Doppler ve elektromanyetik spektrum için beş yeni AYT Fizik görevi ekliyor.",
-    "en": "Absurd Academy adds 5 AYT physics stories with worked examples and independent offline tasks."
+    "tr": "Absürd Akademi sekiz yeni görevde atom saçılması, kozmik tayf, bozunma, özel görelilik, siyah cisim, fotoelektrik, Compton ve görüntülemenin kanıtlarını okuyor. AYT Fizik 46/46.",
+    "en": "Absurd Academy adds 8 AYT stories with source-linked models and independent offline practice."
   }
 }

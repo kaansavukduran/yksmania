@@ -926,6 +926,14 @@ async function runAcademyOffline() {
         ["Saçak Terzisinin Dar Çifti", "Artar"],
         ["Hareketli Zilin Sıklaşan Halkası", "Daha düşük"],
         ["Spektrum Taksi Durağının Eşit Hızı", "Hızları eşit, morötesinin dalga boyu daha kısa."],
+        ["Altın Varağın Sekme Defteri", "Küçük yoğun pozitif çekirdek ve geniş boşluklu bölge"],
+        ["Kırmızıya Kayan Çizginin Eski Kaydı", "Kırmızıya kayma"],
+        ["Yarılanan Sayacın Kalan Mührü", "Yaklaşık yarısı kalabilir, hangilerinin kalacağı önceden kesin değildir."],
+        ["Işık Saatinin Uzun Çizgisi", "Dış gözlemci tik süresini daha uzun ölçer."],
+        ["Isınan Tayfın Sol Tepesi", "Daha kısa dalga boyuna kayar."],
+        ["Foton Kapısının Eşik Sonrası", "1,5 eV"],
+        ["Saçılan Fotonun Uzayan İzi", "Daha uzun"],
+        ["Yankı Postasının Gidiş Dönüşü", "B daha uzaktadır, süre gidiş ve dönüşü içerir."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -941,7 +949,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("397 / 397 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("405 / 405 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
