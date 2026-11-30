@@ -8,12 +8,12 @@
 
 - `academy:<bölüm>` kayıtları IndexedDB içindeki mevcut `explorations` alanındadır. Bölüm geçişi kalıcı yazım onayıyla görünür. Hikâyeyi yeniden oynatma eski tamamlanmayı korur. Soru denemeleri öğretim amaçlıdır. Ustalık için klasik bağımsız alıştırma kullanılır.
 - Eski Absürd Akademi v1 dışa aktarımı önizlenip onaylanır. Tanınan 114 bölüm kimliğinden geçerli tarihler `academy-legacy:<bölüm>` olarak eklenebilir. Eski ve yeni bölüm ilerlemesi ayrı tutulur. Kaydedilmiş arşiv girdileri tekrar içe almada korunur. Klasik notlar, ayarlar, puanlar, sınavlar ve tekrarlar aynı kalır.
-- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 242 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
+- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 248 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
 - Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototip başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
 
 ## Sıradaki içerik
 
-TAR01–02 ile dört görev tarih yöntemine, ilk yerleşimlere, Roma kronolojisine ve Orhun yazıtlarına bağlandı. Sırada TAR03–04 ile İslam tarihi, Selçuklular ve Osmanlı kuruluşu var.
+TAR01–02 ile dört görev tarih yöntemine, ilk yerleşimlere, Roma kronolojisine ve Orhun yazıtlarına bağlandı. TAR03–04 ile Hicret, farklı kabul süreçleri, Selçuklular ve Osmanlı kurumları altı yeni göreve bağlandı. Sırada TAR05–06 ile Osmanlı siyasi dönemeçleri ve yönetim kurumları var.
 
 Temel İnşa ile TYT Matematik, Geometri, Fizik, Kimya, Biyoloji ve Türkçe'nin klasik konu bağları uygulama kapsamı tablosunda yer alır. Tarih ardından Coğrafya, Felsefe, Din Kültürü ve AYT Sayısal sıradadır. Yeni bölümün kaynak sürümünü, görsel verisini, bağımsız sorusunu, öğrenci akışını ve yayın SHA’sını kaydet.
 

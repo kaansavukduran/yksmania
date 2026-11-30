@@ -246,6 +246,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kazı Çadırının Üç Ayrı İzi | Yerleşiklik için bulgu ve çıkarım | `insanligin-ilk-donemleri` |
 | Roma’nın İki Ayrı Damgası | Yönetsel ayrım ve siyasi devamlılık | `ortacag-dunya` |
 | Ötüken Arşivinin Taş Mektubu | Orhun yazıtını dönem ve kanıtla bağlama | `ilk-turk-dunyasi` |
+| Hicret Defterinin İki Şehri | Göç ve antlaşmayı kronolojide ayırma | `islam-medeniyetinin-dogusu` |
+| Talas Ekspresinin Çoklu Bileti | İslamiyet’i kabulün çok etkenli süreci | `turklerin-islamiyeti-kabulu` |
+| Selçuklu Çizelgesinin Üç Durağı | Moğol baskısını kronolojide izleme | `selcuklu-yerlesme-devletlesme` |
+| Söğüt Arşivinin İki Kayıtçısı | Toprak ediniminde farklı ilişkiler | `osmanli-kurulus-siyaseti` |
+| Ocak ve Tımarın Ayrı Defterleri | Hizmet, bağlılık ve gelirin ilişkisi | `osmanli-askeri-teskilat` |
+| İlmiyenin Üç İmza Köşesi | İlmiye görev ve kurumları | `osmanli-medeniyeti` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -264,3 +270,5 @@ Fiziksel 208–209. sayfalar metin ve görüntü olarak BİYO-KAOS uyarlaması i
 TTKB 2026 fiziksel 210–214. sayfalar da metin ve görüntü olarak incelendi. 9.3 canlıların sınıflandırılması, 10.1 bölünme ve üreme, 10.2 kalıtım, 10.3 ekosistem ve çevre için kullanıldı. 10.2.1.1 eksik baskınlığı kapsam dışında tuttuğundan Çiçeğin Üç Renkli Kuralı ek pratik olarak etiketlenir.
 
 TTKB 2026 fiziksel 76–79. sayfalarda zaman ve takvim (9.1.3), yazı öncesi bulgular (9.2.1), İlk Çağ kronolojisi (9.2.3), Orta Çağ siyasi yapıları (9.3.1) ve Orhun yazıtlarını kullanan yönetim kazanımı (9.4.2) metin ve görüntü olarak incelendi. Roma görevi verilen iki kayıt üzerinden siyasi ayrımla sonu ayırt ettirir.
+
+TTKB 2026 fiziksel 80–86. sayfalar metin ve görüntü olarak incelendi. 9.5.1–2 Hicret, diplomasi ve toplumsal düzeni, 9.6.2 aşamalı kabulü, 10.1.5 Moğol baskısının etkisini, 10.2.2–4 kuruluş yöntemlerini, 10.3.2 tımarı ve 10.4.2 ilmiye görevlerini dayanaklandırır. Bir olayın tarihini, olayın türünü veya kurumsal sonucunu saptamada destek olarak kullan.

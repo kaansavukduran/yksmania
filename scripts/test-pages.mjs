@@ -768,6 +768,12 @@ async function runAcademyOffline() {
         ["Kazı Çadırının Üç Ayrı İzi", "Aynı yerin uzun süre kullanıldığını"],
         ["Roma’nın İki Ayrı Damgası", "Batı Roma İmparatorluğu’nun geleneksel sonu"],
         ["Ötüken Arşivinin Taş Mektubu", "II. Göktürk Devleti"],
+        ["Hicret Defterinin İki Şehri", "Hicret"],
+        ["Talas Ekspresinin Çoklu Bileti", "Farklı topluluklarda farklı zaman ve etkenlerle gelişti."],
+        ["Selçuklu Çizelgesinin Üç Durağı", "Kösedağ"],
+        ["Söğüt Arşivinin İki Kayıtçısı", "Evlilik bağıyla siyasi edinim"],
+        ["Ocak ve Tımarın Ayrı Defterleri", "Tımar düzeni"],
+        ["İlmiyenin Üç İmza Köşesi", "Kadı"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -783,7 +789,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("242 / 242 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("248 / 248 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
