@@ -432,6 +432,13 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Denge Büfesinin Eklenen Girdisi | Giren bir tür sonradan eklenince ilk değişimle yeniden dengeye gidişi ayır. | `ayt-denge-derisim` |
 | Denge Kutusunun Yeni Sabiti | Sıcaklığın yalnız hızları değil, denge sabitini de değiştirebildiğini gör. | `ayt-denge-sicaklik-kesir` |
 | Pistonun Az Mollü Odası | Sıkıştırmada denklemin iki tarafındaki gaz katsayılarını ayrı say. | `ayt-denge-basinc-hacim` |
+| pH Cetvelinin Tamamlayıcı Parçası | Sıcaklığı belirtilen suda pH ve pOH toplamından çözeltinin türünü bul. | `ayt-sulu-asit-baz-denge` |
+| Tamponun Tepki Çekmecesi | Asit ile baz ilavesini ayrı tampon üyeleri karşılar. | `ayt-zayif-asit-baz-tampon` |
+| Asetat Rafına Gelen Proton | Asetatın sudan proton almasını ve eşlik eden hidroksiti izle. | `ayt-hidroliz` |
+| Nötralleşme Gişesinin Artan Fişi | Hacimle derişimden mol hesabına geçerek artan iyonu bul. | `ayt-notrallesme` |
+| Titrasyon Fişinin Dik Geçişi | Ölçüm tablosunda eşdeğerlikten bilinmeyen asit derişimine geç. | `ayt-titrasyon` |
+| Çözünürlük Çarpımının Çift İyonu | Molar çözünürlükten her iyonun katsayısını ve denge bağıntısındaki üssünü kur. | `ayt-cozunurluk-dengesi` |
+| Sıcak Kristalin İkinci Fişi | Sıcaklık değişimini çözünme entalpisinin işaretine bağla. | `cozunurluk-faktorleri` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -528,3 +535,5 @@ TTKB 2026 fiziksel 196–197. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 197–198. sayfalar metin ve görüntü olarak incelendi. 11.4.1–4 ve 11.5.1–2 ile işaret, Hess rotası ve deneysel hız derecesi. Yeni deney tablosunun başlık ve birimleri seçilebilir metin olarak görev kartında.
 
 TTKB 2026 fiziksel 198–199. sayfalar metin ve görüntü olarak incelendi. 11.6.1–2 ile dinamik denge, K ifadesi ve derişim, sıcaklık, hacim müdahaleleri.
+
+TTKB 2026 fiziksel 199–200. sayfalar metin ve görüntü olarak incelendi. 11.6.3–6 ile suyun dengesi, nitel tampon, hidroliz, nötralleşme, titrasyon ve çözünürlük yedi göreve bağlandı. Titrasyonun erişilebilir ölçüm tablosu özgün hesaplarla kuruldu.

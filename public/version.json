@@ -1,8 +1,8 @@
 {
-  "version": "0.301.0",
+  "version": "0.302.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi beş görevde dinamik dengeyi, katsayı ve üs ilişkisini, derişim, sıcaklık ve hacim değişiminin kimyasal dengeye etkilerini karşılaştırıyor.",
-    "en": "Absurd Academy adds 5 AYT stories with source-linked models and independent offline practice."
+    "tr": "Absürd Akademi pH ve tampon dengesini, asetat hidrolizini, nötralleşme stoklarını ve çözünürlük ilişkilerini yedi görevde işliyor. Titrasyonda ölçüm tablosu doğrudan soru kartından okunuyor.",
+    "en": "Seven Absurd Academy chemistry stories cover aqueous equilibrium, a titration data table and solubility."
   }
 }

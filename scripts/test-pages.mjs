@@ -957,6 +957,13 @@ async function runAcademyOffline() {
         ["Denge Büfesinin Eklenen Girdisi", "Ürün yönüne ilerler, K değişmez."],
         ["Denge Kutusunun Yeni Sabiti", "K büyür, denge ürün yönüne kayar."],
         ["Pistonun Az Mollü Odası", "Ürün yönü"],
+        ["pH Cetvelinin Tamamlayıcı Parçası", "pH 9, bazik"],
+        ["Tamponun Tepki Çekmecesi", "HA proton verir, A⁻ ve su oluşur."],
+        ["Asetat Rafına Gelen Proton", "OH⁻"],
+        ["Nötralleşme Gişesinin Artan Fişi", "0,001 mol H₃O⁺"],
+        ["Titrasyon Fişinin Dik Geçişi", "0,10 M"],
+        ["Çözünürlük Çarpımının Çift İyonu", "4s³"],
+        ["Sıcak Kristalin İkinci Fişi", "Çözünen tuz miktarı artabilir."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -972,7 +979,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("428 / 428 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("435 / 435 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

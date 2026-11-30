@@ -259,6 +259,7 @@ const guideSpecs023: (LessonGuide & { title: string })[] = [
           {
             label: "Kanıtı çıkar",
             explanation: "Üyelerden görüş alınması danışmadır.",
+            figureTitle: "Âl-i İmrân 159: istişare adımları",
           },
           {
             label: "İlişkiyi kur",

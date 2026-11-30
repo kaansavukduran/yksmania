@@ -1152,6 +1152,7 @@ const units020: Unit020[] = [
       },
       {
         title: "Tamponun iki bileşeni ne iş yapar?",
+        figureTitle: "Tampon çiftinin asit ve baz ilavesine yanıtı",
         paragraphs: [
           "Zayıf HA ile onun çözünür tuzu NaA birlikte yeterli miktarda bulunursa HA proton alan ek bazı, A⁻ ise ek asidi tüketebilir. Ek H₃O⁺ için A⁻+H₃O⁺→HA+H₂O; ek OH⁻ için HA+OH⁻→A⁻+H₂O dönüşümleri yazılır.",
           "Bu yüzden tamponda hem proton verebilen hem alabilen bir eşlenik çift bulunur. Sadece zayıf asit çözeltisine tampon denmez. Eklenen miktar sınırlı kaldığı sürece pH değişimi saf suya göre daha küçük olabilir; tamponun görevi pH'ı matematiksel olarak hiç değiştirmemek değildir.",

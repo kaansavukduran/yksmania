@@ -1,5 +1,6 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
+import { flowFig } from "./turkishFigures060Kit";
 
 /*
  * Forge059 AYT Kimya: sulu çözelti dengeleri. pH ölçeği ve on kat kuralı,
@@ -341,6 +342,19 @@ const weakVsStrong: FigureDef = {
   },
 };
 
+const qualitativeBuffer = flowFig({
+  caption: "Bir zayıf asit ve eşlenik bazı, az miktarda eklenen asit veya bazı karşılayabilir. İleri ile iki ilaveyi ayrı aç.",
+  alt: "İlk kart HA ve A⁻ çiftini gösterir. Asit ilavesinde A⁻, H₃O⁺ ile HA oluşturur. Baz ilavesinde HA, OH⁻ ile A⁻ oluşturur.",
+  nodes: [
+    { head: "Başlangıç", text: "zayıf asit HA ve eşlenik baz A⁻", tone: "c", note: "İki tür de çözeltide bulunur." },
+    { head: "Az asit ekle", text: "A⁻ eklenen H₃O⁺’yu karşılar", tone: "a", note: "A⁻, H₃O⁺’dan proton alır. HA ve su oluşur." },
+    { head: "Az baz ekle", text: "HA eklenen OH⁻’yi karşılar", tone: "b", note: "HA, OH⁻’ye proton verir. A⁻ ve su oluşur." },
+  ],
+  steps: ["Başlangıç", "Asit ilavesi", "Baz ilavesi"],
+  foot: "Asit ve baz ilaveleri aynı başlangıçtan ayrı deneylerdir. Küçük ilavelerde pH değişimi sınırlanır.",
+  reveal: true,
+});
+
 export const chemistryFigures059AcidBase: Record<string, Record<string, FigureDef>> = {
   "ayt-sulu-asit-baz-denge": {
     "pH küçük sayıları logaritmayla anlatır": phScale,
@@ -349,6 +363,7 @@ export const chemistryFigures059AcidBase: Record<string, Record<string, FigureDe
     "Çok seyreltikte su katkısını koru": dilute,
   },
   "ayt-zayif-asit-baz-tampon": {
+    "Tampon çiftinin asit ve baz ilavesine yanıtı": qualitativeBuffer,
     "Başlangıç, değişim ve denge tablosu": iceTable,
     "İyonlaşma yüzdesi ve seyreltme": ionPct,
     "Orandan pH'a: Henderson–Hasselbalch": hh,
