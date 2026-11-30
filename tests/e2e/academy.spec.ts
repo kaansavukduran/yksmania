@@ -1,0 +1,248 @@
+import { expect, test } from "@playwright/test";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+
+test("Academy chapters share the classic save and finish offline without learning credit", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  const before = await storage(page);
+  await page
+    .locator(".sidebar")
+    .getByRole("button", { name: "Absürd Akademi", exact: true })
+    .click();
+  await expect(page.getByText("0 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+  await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.getByRole("heading", { name: "İnceleme", exact: true }),
+  ).toBeFocused();
+  const osmose = page.locator(
+    '[data-section-figure="Aynı su yönü, iki farklı hücre sonucu"]',
+  );
+  await expect(osmose.locator("svg")).toBeVisible();
+  const controls = osmose.getByRole("button");
+  await expect(controls.first()).toBeVisible();
+  const diagramBefore = await osmose.locator("svg").innerHTML();
+  await controls.last().click();
+  await expect
+    .poll(() => osmose.locator("svg").innerHTML())
+    .not.toBe(diagramBefore);
+  await page.getByText("Çözümlü örnek", { exact: true }).click();
+  await expect(
+    page.getByText("Hayvan hücresi su kaybederek büzülür.", { exact: false }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Göreve geç" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Görev", exact: true }),
+  ).toBeFocused();
+  await page
+    .getByRole("radio", { name: "Su hücreden çıkar ve hücre büzülür." })
+    .check();
+  await page.getByRole("button", { name: "Cevabı kontrol et" }).click();
+  await expect(
+    page.getByText("Net su hareketinin yönünü ters okudun.", { exact: false }),
+  ).toBeVisible();
+  await expect(page.getByRole("button", { name: "Bölümü bitir" })).toHaveCount(
+    0,
+  );
+  await page
+    .getByRole("radio", { name: "Su hücreye girer ve hücre şişer." })
+    .check();
+  await page.getByRole("button", { name: "Cevabı kontrol et" }).click();
+  await page.getByRole("button", { name: "Bölümü bitir" }).click();
+  await expect(
+    page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Kopya Kağıtları", exact: true }),
+  ).toHaveAttribute("href", /#\/cheatsheets\?topic=detail-/);
+  const result = await storage(page);
+  expect(result.explorations["academy:kantin-tostu"]).toMatchObject({
+    stage: "done",
+    completed: true,
+  });
+  expect(learning(result)).toEqual(learning(before));
+  expect(result.notes).toEqual(before.notes);
+  expect(result.settings).toEqual(before.settings);
+
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(
+    page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  await expect(page.getByText("1 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+  await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
+  const remainder = page.locator(
+    '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"]',
+  );
+  await expect(remainder.locator("svg")).toBeVisible();
+  const slider = remainder.getByRole("slider").first();
+  const oldValue = await slider.inputValue();
+  await slider.press(
+    oldValue === (await slider.getAttribute("max"))
+      ? "ArrowLeft"
+      : "ArrowRight",
+  );
+  await expect.poll(() => slider.inputValue()).not.toBe(oldValue);
+  await page.getByRole("button", { name: "Göreve geç" }).click();
+  await page.getByRole("radio", { name: "4x − 2", exact: true }).check();
+  await page.getByRole("button", { name: "Cevabı kontrol et" }).click();
+  await page.getByRole("button", { name: "Bölümü bitir" }).click();
+  await expect(
+    page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Konu anlatımı ve videolar" }).click();
+  await expect(
+    page.getByRole("link", { name: "Hikâyeyle çalış · Kalan Kaçakçısı" }),
+  ).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("paragraph evidence and the independent prompt fit a narrow large-text viewport", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(60_000);
+  await page.setViewportSize({ width: 320, height: 810 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await page.goto("./#/academy");
+  const cover = page.getByRole("img", { name: /Aion ve Akademi ekibi/ });
+  await expect(cover).toBeVisible();
+  await cover.evaluate((image: HTMLImageElement) => image.decode());
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page
+    .getByRole("link", { name: "Fotokopi Faciası", exact: true })
+    .press("Enter");
+  await page.getByRole("button", { name: "İncelemeye geç" }).press("Enter");
+  await expect(page.getByRole("heading", { name: "İnceleme" })).toBeFocused();
+  await expect(page.locator(".academy-stage")).toHaveCSS(
+    "animation-name",
+    "none",
+  );
+  const evidence = page.getByRole("button", {
+    name: /Kayıp sayfanın aslı dolaptaydı/,
+  });
+  await evidence.press("Enter");
+  await expect(evidence).toHaveAttribute("aria-pressed", "true");
+  await expect(
+    page.getByText("Bu cümle aslın nerede olduğunu", { exact: false }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Göreve geç" }).press("Enter");
+  const right = page.getByRole("radio", {
+    name: "Ziyaretçiler giremezken görevliler içeride çalıştı.",
+  });
+  await right.press("Space");
+  await expect(right).toBeChecked();
+  const overflows = await page.evaluate(
+    () => document.documentElement.scrollWidth > innerWidth,
+  );
+  expect(overflows).toBe(false);
+  await page.getByRole("button", { name: "Cevabı kontrol et" }).press("Enter");
+  await page.getByRole("button", { name: "Bölümü bitir" }).press("Enter");
+  await expect(
+    page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Baştan izle" }).press("Enter");
+  await expect(page.getByRole("heading", { name: "Olay yeri" })).toBeFocused();
+  expect(
+    (await storage(page)).explorations["academy:fotokopi-arsivi"],
+  ).toMatchObject({ stage: "intro", completed: true });
+  await page.getByRole("link", { name: "Konu anlatımı ve videolar" }).click();
+  await expect(page).toHaveURL(/#\/lesson\?id=yardimci-dusunce$/);
+  await expect(
+    page.getByRole("link", { name: "Hikâyeyle çalış · Fotokopi Faciası" }),
+  ).toBeVisible();
+});
+
+test("legacy backup preview and retry archive only known episode dates", async ({
+  page,
+}) => {
+  await prepare(page);
+  const before = await storage(page);
+  await page.goto("./#/academy");
+  await page
+    .getByText("Eski Absürd Akademi yedeğini ekle", { exact: true })
+    .click();
+  const input = page.getByLabel("Absürd Akademi JSON yedeği");
+  const backup = (date: string) => ({
+    name: "osym-mania-absurd-yedek-2026-11-30.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(
+      JSON.stringify({
+        schemaVersion: 1,
+        completedEpisodes: {
+          "tyt-biyoloji-05": {
+            lastCompletedAt: date,
+            stars: 3,
+            completedReviews: [3, 7, 21],
+          },
+          "tyt-biyoloji-99": { lastCompletedAt: date },
+        },
+        xp: 90,
+        theme: "comic",
+      }),
+    ),
+  });
+  await input.setInputFiles(backup("2026-11-29"));
+  await expect(
+    page.getByText(
+      "1 yeni bölüm kaydı eklenecek. 1 bölüm kaydı doğrulanamadı.",
+    ),
+  ).toBeVisible();
+  expect(await storage(page)).toEqual(before);
+  await page.getByRole("button", { name: "Vazgeç", exact: true }).click();
+  await expect(input).toBeFocused();
+  expect(await storage(page)).toEqual(before);
+  await input.setInputFiles(backup("2026-11-30"));
+  await page.getByRole("button", { name: "Arşive ekle", exact: true }).click();
+  await expect(
+    page.getByText("1 eski bölüm arşivde", { exact: true }),
+  ).toBeVisible();
+  expect(await storage(page)).toEqual({
+    ...before,
+    explorations: {
+      ...before.explorations,
+      "academy-legacy:tyt-biyoloji-05": { completed: true, date: "2026-11-30" },
+    },
+  });
+  await input.setInputFiles(backup("2026-11-28"));
+  await expect(
+    page.getByText("0 yeni bölüm kaydı eklenecek.", { exact: false }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Arşive ekle" }),
+  ).toBeDisabled();
+  await expect(page.getByText("0 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+});
+
+test("the first Academy figure can open from its cached module in a fresh offline session", async ({
+  page,
+  context,
+}) => {
+  await prepare(page);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/academy?id=kalan-kacakcisi");
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.locator(
+      '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"] svg',
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("slider", { name: /Karşılaştırılan x/ }),
+  ).toBeVisible();
+});

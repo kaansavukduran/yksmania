@@ -10,6 +10,7 @@ const messages: Record<string, string> = {
   mistakes: "Yanlışlarım",
   library: "Kaynak dosyaları",
   world: "Dünyam",
+  academy: "Absürd Akademi",
   settings: "Ayarlar",
   learn: "Çalışmaya başla",
   continue: "Kaldığın yerden devam et",

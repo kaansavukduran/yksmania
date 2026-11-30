@@ -4,6 +4,7 @@ import {
   BookOpen,
   Blocks,
   Files,
+  Gamepad2,
   ClipboardCheck,
   ListChecks,
   CalendarDays,
@@ -26,6 +27,7 @@ import { useApp } from "./store";
 import { ExamDeadlineWatcher } from "./pages/ExamDeadlineWatcher";
 import { TrophyToasts } from "./components/Trophies";
 import {
+  Academy,
   Calendar,
   Cheatsheets,
   Courses,
@@ -52,6 +54,7 @@ const routes = [
   { route: "/calendar", key: "calendar", Icon: CalendarDays },
   { route: "/mistakes", key: "mistakes", Icon: Sprout },
   { route: "/world", key: "world", Icon: Compass },
+  { route: "/academy", key: "academy", Icon: Gamepad2 },
   { route: "/settings", key: "settings", Icon: Settings2 },
 ];
 const workerRegistrationRetryDelays = [400, 1200];
@@ -500,6 +503,8 @@ export default function App() {
               }}
               navigate={navigate}
             />
+          ) : path === "/academy" ? (
+            <Academy key={route} episodeId={new URLSearchParams(route.split("?")[1]).get("id")} />
           ) : path === "/foundations" ? (
             <Foundations key={route} route={route} navigate={navigate} />
           ) : path === "/courses" ? (
