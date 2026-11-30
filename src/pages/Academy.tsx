@@ -1,5 +1,5 @@
 import academyCover from "../assets/academy-cover.webp";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
@@ -76,6 +76,8 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const [checked, setChecked] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const tableCaptionId = useId();
+  const { table } = episode.challenge;
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const previousPhase = useRef(phase);
@@ -287,6 +289,35 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   def={episode.challenge.figure}
                   title={episode.challenge.title}
                 />
+              )}
+              {table && (
+                <div
+                  className="academy-table-scroll"
+                  role="region"
+                  aria-labelledby={tableCaptionId}
+                  tabIndex={0}
+                >
+                  <table className="academy-table">
+                    <caption id={tableCaptionId}>{table.caption}</caption>
+                    <thead>
+                      <tr>
+                        {table.columns.map((column) => (
+                          <th key={column} scope="col">{column}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {table.rows.map(([header, ...cells]) => (
+                        <tr key={header}>
+                          <th scope="row">{header}</th>
+                          {cells.map((cell, index) => (
+                            <td key={table.columns[index + 1]}>{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               )}
               {episode.challenge.answers.map((option, index) => (
                 <label key={option.label}>

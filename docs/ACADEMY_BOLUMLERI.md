@@ -424,6 +424,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İyon Rafına İki Anahtar | Formül katsayılarını kullanarak her iyonun molaritesini ayrı hesapla. | `ayt-iyon-derisimi` |
 | Molalite Terazisinin Kilogramı | Molalite paydasında çözücünün kilogramını kullan. | `ayt-molalite-koligatif` |
 | Doymuş Kabın Taban Fişi | Sabit sıcaklıkta çözeltinin taşıyabildiği çözünen miktarı hesapla ve fazla katıyı ayır. | `ayt-cozunurluk` |
+| Entalpi Asansörünün Alt Katı | Ürünlerin ve girenlerin entalpilerini doğru sırayla çıkar. | `ayt-tepkimelerde-enerji` |
+| Hess Haritasının Ters Otobüsü | Bir tepkimeyi ters çevirince entalpi işaretini ve denklemin yönünü birlikte değiştir. | `ayt-entalpi-bag-hess` |
+| Hız Tablosunun Kapalı Sütunu | Her karşılaştırmada yalnız bir derişimi değiştirerek deneyden hız derecesini çıkar. | `ayt-tepkime-hizi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -516,3 +519,5 @@ TTKB 2026 fiziksel 194–195. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 195–196. sayfalar metin ve görüntü olarak incelendi. 11.2.1–5 gaz ölçümü, yasa, yoğunluk, karışım ve gerçek gaz konu bağları kullanıldı.
 
 TTKB 2026 fiziksel 196–197. sayfalar metin ve görüntü olarak incelendi. 11.3.1–5 ile su-iyon, molarite, iyon derişimi, molalite ve doygunluk konu bağları.
+
+TTKB 2026 fiziksel 197–198. sayfalar metin ve görüntü olarak incelendi. 11.4.1–4 ve 11.5.1–2 ile işaret, Hess rotası ve deneysel hız derecesi. Yeni deney tablosunun başlık ve birimleri seçilebilir metin olarak görev kartında.

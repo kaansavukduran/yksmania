@@ -1,8 +1,8 @@
 {
-  "version": "0.299.0",
+  "version": "0.300.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi çözeltilerde hidrasyon yönünü, molarite ve molalite paydalarını, iyon katsayılarını ve doygunluk sınırını beş görevde çalıştırıyor.",
-    "en": "Absurd Academy adds 5 AYT stories with source-linked models and independent offline practice."
+    "tr": "Absürd Akademi entalpi düzeylerini özgün çizimle, Hess yolunu ters rota ile ve deneysel hız derecelerini erişilebilir, yerel veri tablosuyla işliyor.",
+    "en": "Absurd Academy adds 3 AYT stories with source-linked models and independent offline practice."
   }
 }

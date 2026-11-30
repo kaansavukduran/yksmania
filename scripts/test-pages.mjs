@@ -949,6 +949,9 @@ async function runAcademyOffline() {
         ["İyon Rafına İki Anahtar", "0,60 M"],
         ["Molalite Terazisinin Kilogramı", "0,40 mol/kg"],
         ["Doymuş Kabın Taban Fişi", "7 g"],
+        ["Entalpi Asansörünün Alt Katı", "+40 kJ, sistem çevreden ısı alır."],
+        ["Hess Haritasının Ters Otobüsü", "+50 kJ"],
+        ["Hız Tablosunun Kapalı Sütunu", "2 ve 0"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -964,7 +967,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("420 / 420 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("423 / 423 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

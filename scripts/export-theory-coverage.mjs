@@ -36,6 +36,18 @@ try {
     if (episode.challenge.answers.filter((answer) => answer.correct === true).length !== 1) {
       throw new Error("Hikâyenin tek doğru cevabı olmalı: " + episode.id);
     }
+    const { table } = episode.challenge;
+    if (table) {
+      const columnCount = table.columns.length;
+      const rowHeaders = table.rows.map(([header]) => header);
+      if (!table.caption.trim() || columnCount < 2 || !table.rows.length ||
+        new Set(table.columns).size !== columnCount ||
+        new Set(rowHeaders).size !== rowHeaders.length ||
+        table.columns.some((header) => !header.trim()) ||
+        table.rows.some((row) => row.length !== columnCount || row.some((cell) => !cell.trim()))) {
+        throw new Error("Hikâye tablosunda başlık ya da hücre eksik: " + episode.id);
+      }
+    }
     if (episode.foundation) {
       const lesson = foundations.foundationById(episode.lessonId);
       if (!lesson) throw new Error("Hikâyenin ön dersi bulunamadı: " + episode.id);

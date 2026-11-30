@@ -110,6 +110,35 @@
   padding: 0;
 }
 
+.academy-table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+}
+
+.academy-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.academy-table caption,
+.academy-table th,
+.academy-table td {
+  padding: 0.45em;
+  text-align: start;
+}
+
+.academy-table thead th {
+  vertical-align: bottom;
+}
+
+.academy-table thead tr,
+.academy-table tbody tr + tr {
+  border-block-start: 1px solid var(--border);
+}
+
 .academy-answers legend {
   margin-block-end: 0.6rem;
 }

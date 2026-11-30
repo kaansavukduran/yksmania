@@ -79,6 +79,7 @@ import { academyAytModernPhysics } from "./academyAytModernPhysics";
 import { academyAytAtomicStructure } from "./academyAytAtomicStructure";
 import { academyAytGases } from "./academyAytGases";
 import { academyAytSolutions } from "./academyAytSolutions";
+import { academyAytReactionEnergy } from "./academyAytReactionEnergy";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -106,6 +107,7 @@ export interface AcademyEpisode {
     question: string;
     answers: Answer[];
     figure?: FigureDef;
+    table?: { caption: string; columns: string[]; rows: string[][] };
   };
   ending: string;
 }
@@ -192,6 +194,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytAtomicStructure,
   ...academyAytGases,
   ...academyAytSolutions,
+  ...academyAytReactionEnergy,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
