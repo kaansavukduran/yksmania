@@ -181,7 +181,7 @@ TYT;Kimya;Sınırlayıcı bileşen hesaplamaları;detail-178;sinirlayici-bilesen
 TYT;Kimya;Kimyasal hesaplamalar katı kütlesi değişim problemleri;detail-179;kati-kutlesi-degisimi;180;9;6;9;6;1;1;katinin-kayip-kutlesi
 TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;9;6;9;6;1;3;iklim-jurisinin-iki-ekseni
 TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;9;6;9;6;1;3;dagin-yagmur-semsiyesi
-TYT;Coğrafya;Dünyanın Tektonik oluşumu;detail-46;dunyanin-tektonik-olusumu;183;10;6;10;6;1;2;
+TYT;Coğrafya;Dünyanın Tektonik oluşumu;detail-46;dunyanin-tektonik-olusumu;183;10;6;10;6;1;2;okyanus-sirtinin-cift-damgasi
 TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;9;6;9;6;1;4;cumle-vincinin-tam-yuku
 TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;9;6;9;6;1;4;cumlenin-dort-yonlu-bileti
 AYT;Biyoloji;Sinir Sistemi Orta ve Arka Beyin;detail-288;sinir-sistemi-orta-arka-beyin;186;8;4;8;4;1;3;
@@ -196,9 +196,9 @@ TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-18
 TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;9;6;9;6;1;4;tuz-kulesinin-yuzde-defteri
 AYT;Fizik;Nehir problemleri;detail-360;nehir-problemleri;196;8;4;8;4;1;3;
 TYT;Matematik;Veri Analizi (İstatistik);detail-225;veri-analizi;197;15;8;15;8;1;3;ortanca-bilet-kuyrugu
-TYT;Coğrafya;İç kuvvetler;detail-47;ic-kuvvetler;198;9;6;9;6;1;3;
-TYT;Coğrafya;Kayaçlar;detail-48;cografya-kayaclar;199;8;4;8;4;1;3;
-TYT;Coğrafya;Türkiye'de iç kuvvetler;detail-49;turkiye-ic-kuvvetler;200;8;4;8;4;1;2;
+TYT;Coğrafya;İç kuvvetler;detail-47;ic-kuvvetler;198;9;6;9;6;1;3;sarsinti-postasinin-dik-izi
+TYT;Coğrafya;Kayaçlar;detail-48;cografya-kayaclar;199;8;4;8;4;1;3;kaya-firininin-erimeyen-fisi
+TYT;Coğrafya;Türkiye'de iç kuvvetler;detail-49;turkiye-ic-kuvvetler;200;8;4;8;4;1;2;fayin-yan-kayan-kaldirimlari
 TYT;Coğrafya;Dış kuvvetler Akarsular;detail-50;dis-kuvvetler-akarsular;201;8;4;8;4;1;2;
 AYT;Biyoloji;Endokrin Sistem Hipotalamus;detail-291;endokrin-hipotalamus;202;10;4;10;4;1;3;
 AYT;Biyoloji;Endokrin Sistem Hipofiz;detail-292;endokrin-hipofiz;203;9;4;9;4;1;4;

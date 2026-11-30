@@ -800,6 +800,10 @@ async function runAcademyOffline() {
         ["Bulut Çaycısının Doygunluk Fişi", "%75"],
         ["İklim Jürisinin İki Ekseni", "258,9 mm"],
         ["Dağın Yağmur Şemsiyesi", "A yamacında yükselme ve soğuma yağışı destekler."],
+        ["Okyanus Sırtının Çift Damgası", "X ve Y benzer yaşta, Z daha yaşlı."],
+        ["Sarsıntı Postasının Dik İzi", "K odak, L dış merkezdir."],
+        ["Kaya Fırınının Erimeyen Fişi", "Katı halde başkalaşma"],
+        ["Fayın Yan Kayan Kaldırımları", "Baskın hareket yatay doğrultu atımıdır."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -815,7 +819,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("274 / 274 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("278 / 278 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

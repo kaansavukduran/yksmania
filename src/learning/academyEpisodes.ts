@@ -47,6 +47,7 @@ import { academyTytModernHistory } from "./academyTytModernHistory";
 import { academyTytHistoryFinale } from "./academyTytHistoryFinale";
 import { academyTytGeographyOrientation } from "./academyTytGeographyOrientation";
 import { academyTytWeatherAndClimate } from "./academyTytWeatherAndClimate";
+import { academyTytTectonics } from "./academyTytTectonics";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -128,6 +129,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytHistoryFinale,
   ...academyTytGeographyOrientation,
   ...academyTytWeatherAndClimate,
+  ...academyTytTectonics,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

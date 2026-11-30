@@ -278,6 +278,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Bulut Çaycısının Doygunluk Fişi | Doygunluk ile bağıl nem | `nem-yagis` |
 | İklim Jürisinin İki Ekseni | Antalya ölçümlerinde eksen ve fark | `buyuk-iklim-tipleri` |
 | Dağın Yağmur Şemsiyesi | Yağış gölgesi ve yamaç farkı | `turkiye-iklimi` |
+| Okyanus Sırtının Çift Damgası | Levha uzaklaşması ve taban yaşı | `dunyanin-tektonik-olusumu` |
+| Sarsıntı Postasının Dik İzi | Odak, dış merkez ve düşey uzaklık | `ic-kuvvetler` |
+| Kaya Fırınının Erimeyen Fişi | Kayaç dönüşümünde katı hâl | `cografya-kayaclar` |
+| Fayın Yan Kayan Kaldırımları | Fayda göreli hareketin yönü | `turkiye-ic-kuvvetler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -306,3 +310,5 @@ TTKB 2026 İnkılap Tarihi fiziksel 105–108. sayfalar metin ve görüntü olar
 TTKB 2026 Coğrafya fiziksel 112. sayfa metin ve görüntü olarak incelendi. 9.1.1–3 doğa–insan, bölümleme ve coğrafya tarihi, 9.1.4 Dünya’nın hareketleri, 9.1.5 koordinat, 9.1.6 ölçekte uzunluk ilişkisi için dayanak oldu. Güneş yönü şeması sorunun verileriyle oluşturulur ve ölçülecek açı soru işaretiyle gösterilir.
 
 TTKB 2026 fiziksel 112–113. sayfalarda Coğrafya 9.1.9–13 metin ve görüntü olarak incelendi. Antalya görevi için MGM Köppen İklim Sınıflandırması belgesinin 9. fiziksel sayfasındaki Tablo 5 metin ve görüntüyle karşılaştırıldı. 1991–2020 ortalamalarından iki ayrı eksen çizildi. Soru, ağustos ve aralık yağışını aynı birimde karşılaştırır. [MGM kaynak belgesi](https://www.mgm.gov.tr/FILES/iklim/iklim_siniflandirmalari/koppen.pdf)
+
+TTKB 2026 Coğrafya fiziksel 114. sayfadaki 10.1.1 ve 10.1.3–5 satırları levha tektoniği, iç kuvvetler, kayaçlar ve Türkiye’deki faylar için metin ve görüntü olarak incelendi. Deprem kesiti ve fay yolu şeması görevdeki verilenleri gösterir. Her iki şema öğretim için üretilmiştir.

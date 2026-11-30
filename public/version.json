@@ -1,8 +1,8 @@
 {
-  "version": "0.267.0",
+  "version": "0.268.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı yeni coğrafya hikâyesi atmosfer, ışın açısı, basınç, nem ve iklimi kapsıyor. Antalya görevinde MGM’nin ölçüm verilerinden çizilen grafik yer alıyor.",
-    "en": "Six new geography stories cover the atmosphere, incoming energy, pressure, humidity and climate, with an Antalya graph based on official data."
+    "tr": "İklim Takımadası'na levha hareketleri, deprem odağı, kayaç dönüşümü ve Türkiye'nin faylarıyla ilgili dört yeni coğrafya görevi eklendi.",
+    "en": "Four new geography missions cover moving plates, earthquake focus, rock transformations and faults."
   }
 }
