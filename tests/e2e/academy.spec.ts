@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 22 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,7 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -327,7 +327,7 @@ test("four new Foundations experiments lead from the model to a different proble
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -385,7 +385,7 @@ test("geometry stories put the given geometry inside the offline challenge", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("3 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -437,6 +437,65 @@ test("physics dialogue is learner-controlled and the slope problem shows its own
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 17 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("chemistry and biology stories distinguish related quantities and preserve their givens", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 375, height: 820 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const chapters = [
+    ["Şişelerin Kimlik Kontrolü", "Tanecik resmini oku", "Saf bileşik"],
+    ["Buzun Mola Dakikaları", "Isınma eğrisi", "Erime"],
+    ["Alaşım Fişi", "Yüzde: parça ÷ bütün", "Cu ve %25"],
+    [
+      "Kalbin Kadro Listesi",
+      "Hücreden organizmaya",
+      "Kalp kası dokusu → kalp → dolaşım sistemi",
+    ],
+    ["Mikrometre Sahnesi", "Önce birimi eşitle", "80"],
+  ];
+  for (const [title, figure, answer] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(
+      page.locator(`[data-section-figure="${figure}"] svg`),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    if (title === "Şişelerin Kimlik Kontrolü") {
+      await expect(
+        page.locator('[data-section-figure="Yeni Şişe"]').getByRole("img"),
+      ).toHaveAccessibleName(/ortada bir C, iki yanında birer O/);
+    }
+    if (title === "Buzun Mola Dakikaları") {
+      await expect(
+        page
+          .locator('[data-section-figure="Sabit Bölgenin Raporu"]')
+          .getByRole("img"),
+      ).toHaveAccessibleName(/2 ve 4 dakikada 0 derece/);
+    }
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await expect(page.getByText("5 / 22 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });

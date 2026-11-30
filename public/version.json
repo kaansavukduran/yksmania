@@ -1,8 +1,8 @@
 {
-  "version": "0.221.0",
+  "version": "0.222.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fizik Temel İnşa’da dört yeni Absürd Akademi bölümü var. Öğrenci replikleri kendi hızında açıp birim dönüşümü, bilimsel gösterim, ters orantı ve konum–zaman eğimini modellerle çalışıyor. Grafik Kaçakçısı’nın bağımsız sorusu işaretli bir grafik içeriyor.",
-    "en": "Four Foundations physics chapters add player-paced dialogue and interactive models for units, scientific notation, inverse proportion and graph slope."
+    "tr": "Kimya ve Biyoloji Temel İnşa’ya beş yeni Absürd Akademi bölümü eklendi. Tanecik sınıfları, erime grafiği, kütle yüzdesi, canlılarda organizasyon ve mikro ölçek, etkileşimli ön ders modelleriyle ve ayrı görevlerle çalışılıyor.",
+    "en": "Five chemistry and biology Foundations stories add particle diagrams, a melting graph, mass percentage, biological organization and microscale practice."
   }
 }
