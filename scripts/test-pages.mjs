@@ -865,6 +865,11 @@ async function runAcademyOffline() {
         ["Dönen Dosyanın İki Etiketi", "Semah"],
         ["Kitaplığın Dört İnce Çekmecesi", "Yeni Ahit dört İncilin yanında başka metinler de içerir."],
         ["Dört Gelenekli Harita Dolabı", "Budizm"],
+        ["Çift Kapı Sensörü", "2"],
+        ["Dokunmadan Dönen Kök Radarı", "Hiç"],
+        ["Sanal Bileşen Kargo Ayırıcı", "5 − 5i"],
+        ["İşaret Rayında Çift Teker", "x < −1"],
+        ["Parabol Köprüsünde Ortak Nokta", "Bir noktada"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -880,7 +885,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("339 / 339 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("344 / 344 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

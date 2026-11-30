@@ -343,6 +343,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Dönen Dosyanın İki Etiketi | Sema ve semahın ait oldukları gelenekleri ad benzerliğine bakmadan ayır. | `islam-dusuncesinde-tasavvufi-yorumlar` |
 | Kitaplığın Dört İnce Çekmecesi | Bir kutsal kitabın bütününü, ana bölümlerini ve içlerindeki metinleri ayrı say. | `yahudilik-ve-hristiyanlik` |
 | Dört Gelenekli Harita Dolabı | Dört gelenek arasında ayırt edici kavramı kaynak ve coğrafya bağlamıyla eşleştir. | `hint-ve-cin-dinleri` |
+| Çift Kapı Sensörü | Parçalı bir grafikte sınırdaki fonksiyon değerini açık ve dolu noktadan bul. | `ayt-fonksiyonlar` |
+| Dokunmadan Dönen Kök Radarı | İkinci derece denklemde diskriminantın işaretini ve farklı reel kök sayısını bağla. | `ayt-ikinci-dereceden-denklemler` |
+| Sanal Bileşen Kargo Ayırıcı | Karmaşık sayıları çıkarırken ikinci sayının reel ve sanal bileşenini birlikte çıkar. | `ayt-karmasik-sayilar` |
+| İşaret Rayında Çift Teker | Bir çarpanın kökünde ifadenin sıfır olmasını işaret değişimiyle karıştırma. | `ayt-esitsizlikler` |
+| Parabol Köprüsünde Ortak Nokta | Parabol ve doğrunun ortak noktalarını aynı x için iki y değerini eşitleyerek ara. | `ayt-parabol` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -401,3 +406,5 @@ TTKB 2026 fiziksel 59, 64 ve 68. sayfalar metin ve görüntü olarak incelendi. 
 TTKB 2026 fiziksel 57, 62, 69, 70 ve 71. sayfalar metin ve görüntü olarak incelendi. 9.5.1–2, 10.5.1–5, 12.2.1–2 ve 12.3.3–4 konu bağları kullanıldı.
 
 TTKB 2026 fiziksel 67 ve 73. sayfalar metin ve görüntü olarak incelendi. 74. fiziksel sayfa bölüm kapağı olarak görüntülendi. 11.5.1–2 ve 12.5.1–4 konu bağları iki özgün göreve kaynak oldu. TYT 313/313 konu bağına ulaştı.
+
+TTKB 2026 fiziksel 135, 136, 140 ve 141. sayfalar metin ve görüntü olarak incelendi. 10.2.1.3, 10.4.1.1–3, 11.3.1.1, 11.3.2.1 ve 11.4.2.1 konu bağı verir. Parçalı grafiğin açık ve dolu uçları soru için özgün, erişilebilir çizimdir.

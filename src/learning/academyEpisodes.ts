@@ -62,6 +62,7 @@ import { academyTytReligionEthics } from "./academyTytReligionEthics";
 import { academyTytReligionExamples } from "./academyTytReligionExamples";
 import { academyTytReligionCulture } from "./academyTytReligionCulture";
 import { academyTytReligionTraditions } from "./academyTytReligionTraditions";
+import { academyAytAlgebra } from "./academyAytAlgebra";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -158,6 +159,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytReligionExamples,
   ...academyTytReligionCulture,
   ...academyTytReligionTraditions,
+  ...academyAytAlgebra,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

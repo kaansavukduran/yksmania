@@ -1,8 +1,8 @@
 {
-  "version": "0.282.0",
+  "version": "0.283.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi, Yahudilik ve Hristiyanlık konusundaki metinleri, Hint ve Çin geleneklerindeki ayırıcı kavramları iki görevle işler. TYT 313 konu bağına ulaşır.",
-    "en": "Absurd Academy adds 2 religious culture stories with topic-linked evidence and offline practice."
+    "tr": "Absürd Akademi AYT Matematikte parçalı fonksiyon grafiği, ikinci derece denklem, karmaşık çıkarma, çift katlı kök ve parabol-doğru kesişimi için beş görev ekliyor.",
+    "en": "Absurd Academy adds five AYT algebra stories, including a piecewise function graph with marked endpoint inclusion."
   }
 }

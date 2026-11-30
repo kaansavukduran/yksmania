@@ -351,7 +351,7 @@ AYT;Fizik;Dönerek öteleme hareketi;detail-386;donerek-oteleme-hareketi;349;13;
 AYT;Geometri;Dönüşümler: Öteleme ve Dönme;detail-405;donusum-oteleme-donme;350;16;7;16;7;1;3;
 AYT;Geometri;Dönüşümler: Yansıma ve Simetri;detail-406;donusum-yansima-simetri;351;12;4;12;4;1;3;
 AYT;Geometri;Çemberin analitiği;detail-407;cemberin-analitigi;352;14;4;14;4;2;5;
-AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;21;4;21;4;1;7;
+AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;21;4;21;4;1;7;cift-kapi-sensoru
 TYT;Felsefe;Din Felsefesi;detail-103;din-felsefesi;354;19;6;19;6;1;1;iki-cemberin-tasan-kenari
 TYT;Felsefe;Siyaset Felsefesi;detail-104;siyaset-felsefesi;355;23;6;23;6;1;2;kural-kapisi-uc-muhur
 TYT;Felsefe;Sanat Felsefesi;detail-105;sanat-felsefesi;356;21;6;21;6;1;2;resmin-iki-ayri-gozu
@@ -377,8 +377,8 @@ AYT;Biyoloji;Kemosentez;detail-337;kemosentez-enerji-karbon;375;14;6;14;6;1;4;
 AYT;Biyoloji;Oksijenli Solunum;detail-338;solunum-oksijenli-bilanco;376;18;6;18;6;1;3;
 AYT;Biyoloji;Oksijensiz Solunum;detail-339;solunum-oksijensiz-alicilar;377;14;6;14;6;1;3;
 AYT;Kimya;Elektrokimya aktiflik;detail-439;metalik-aktiflik;378;16;4;16;4;1;3;
-AYT;Matematik;2.Dereceden Denklemler;detail-465;ayt-ikinci-dereceden-denklemler;379;18;7;18;7;1;7;
-AYT;Matematik;Karmaşık Sayılar;detail-466;ayt-karmasik-sayilar;380;16;6;16;6;1;5;
+AYT;Matematik;2.Dereceden Denklemler;detail-465;ayt-ikinci-dereceden-denklemler;379;18;7;18;7;1;7;dokunmadan-donen-kok-radari
+AYT;Matematik;Karmaşık Sayılar;detail-466;ayt-karmasik-sayilar;380;16;6;16;6;1;5;sanal-bilesen-kargo-ayirici
 AYT;Kimya;Elektrokimyasal piller;detail-440;elektrokimyasal-piller;381;17;4;17;4;1;3;
 AYT;Kimya;Pil gerilimine etki eden faktörler ve derişim pilleri;detail-441;pil-gerilimi-derisim-pilleri;382;15;4;15;4;1;5;
 AYT;Kimya;Elektroliz;detail-442;elektroliz;383;15;4;15;4;1;4;
@@ -395,8 +395,8 @@ AYT;Kimya;Basit ve Molekül Formül;detail-446;basit-ve-molekul-formul;393;18;9;
 AYT;Kimya;Hibritleşme;detail-447;hibritlesme;394;18;6;18;6;1;3;
 AYT;Kimya;Molekül geometrisi;detail-448;molekul-geometrisi;395;21;7;21;7;1;3;
 TYT;Felsefe;Çağdaş Felsefe;detail-113;cagdas-felsefe;396;35;8;35;8;1;2;bos-kartin-ilk-karari
-AYT;Matematik;Eşitsizlikler;detail-467;ayt-esitsizlikler;397;16;7;16;7;1;5;
-AYT;Matematik;Parabol;detail-468;ayt-parabol;398;20;9;20;9;1;6;
+AYT;Matematik;Eşitsizlikler;detail-467;ayt-esitsizlikler;397;16;7;16;7;1;5;isaret-rayinda-cift-teker
+AYT;Matematik;Parabol;detail-468;ayt-parabol;398;20;9;20;9;1;6;parabol-koprusu-ortak-nokta
 AYT;Fizik;Su dalgalarında kırınım;detail-391;su-dalgalarinda-kirinim;399;13;4;13;4;1;3;
 AYT;Fizik;Su dalgalarında girişim;detail-392;su-dalgalarinda-girisim;400;15;5;15;5;1;3;
 AYT;Matematik;Trigonometri;detail-469;ayt-trigonometri;401;35;14;35;14;1;7;
