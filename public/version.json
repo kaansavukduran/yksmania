@@ -1,8 +1,8 @@
 {
-  "version": "0.249.0",
+  "version": "0.250.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS’un beş yeni hikâyesi protein katlanmasını, enzim deney grafiğini, vitamin gruplarını, nükleotidi ve salgı yolunu işliyor.",
-    "en": "Five BİYO-KAOS stories cover protein folding, enzyme graphs, vitamins, nucleotides and the secretory pathway."
+    "tr": "BİYO-KAOS’un dört yeni hikâyesi akrabalık ağacını, virüsün temel yapılarını, bakteri ile arke ayrımını ve protistlerde su dengesini işliyor.",
+    "en": "Four BİYO-KAOS stories cover phylogenetic trees, viral structure, bacteria and archaea, and water balance in protists."
   }
 }

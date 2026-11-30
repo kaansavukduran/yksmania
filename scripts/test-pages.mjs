@@ -1324,6 +1324,10 @@ try {
         ["İki Vitamin Çekmecesi", "A ve K"],
         ["Kütüphanenin Üç Parçalı Kartı", "Urasil, riboz, fosfat"],
         ["Golgi’nin Kayıp Kargo Sırası", "ER’deki ribozom → Golgi → salgı vezikülü"],
+        ["Yarasanın Uçuş Dosyasında Kök", "A ve C daha yakın"],
+        ["Hücre Kapısında Kapsit Kartı", "Kapsit"],
+        ["Üç Üst Âlemin Gişe Kartı", "Bakteri ve arke olasılıkları açık"],
+        ["Tatlı Su Otobüsünün Kofulu", "Fazla suyu uzaklaştırmak"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1338,7 +1342,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("182 / 182 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("186 / 186 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

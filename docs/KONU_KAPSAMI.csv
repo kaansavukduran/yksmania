@@ -64,7 +64,7 @@ TYT;Fizik;Isı ve Sıcaklık: Hâl Değişimi;detail-121;hal-degisimi;62;9;7;9;4
 TYT;Matematik;Mutlak Değer;detail-205;mutlak-deger;63;9;7;9;4;1;7;eksi-yutan-ayna
 TYT;Matematik;Üslü Sayılar;detail-206;uslu-sayilar;64;10;6;10;4;1;7;parantez-roketi
 TYT;Biyoloji;Hücre Zarında Madde Alışverişleri;detail-12;hucre-zarinda-madde-alisverisleri;65;11;6;11;4;2;4;kantin-tostu
-TYT;Biyoloji;Canlıların Sınıflandırılması;detail-13;canlilarin-siniflandirilmasi;66;11;6;11;4;1;4;
+TYT;Biyoloji;Canlıların Sınıflandırılması;detail-13;canlilarin-siniflandirilmasi;66;11;6;11;4;1;4;yarasanin-ucus-dosyasinda-kok
 TYT;Fizik;Durgun elektrik;detail-122;durgun-elektrik;67;10;6;10;4;1;3;yuklu-kurelerin-tokalasmasi
 TYT;Fizik;Elektrik akımı;detail-123;elektrik-akimi;68;12;7;16;5;1;4;seri-yolun-lambalari
 TYT;Türkçe;İsimler / isim tamlaması;detail-252;isimler-isim-tamlamasi;69;11;5;11;2;1;4;
@@ -78,9 +78,9 @@ TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri
 TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;16;7;16;2;1;7;kok-ayiran-golem
 TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi
 TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;13;7;13;4;1;7;sira-tutan-parantez
-TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;
-TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;
-TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;
+TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;hucre-kapisinda-kapsit-karti
+TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;uc-ust-alemin-gise-karti
+TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;tatli-su-otobusunun-kofulu
 TYT;Biyoloji;Bitki;detail-17;bitkiler;83;9;6;9;4;1;5;
 TYT;Biyoloji;Mantar;detail-18;mantarlar;84;9;6;9;4;1;4;
 TYT;Biyoloji;Omurgasızlar;detail-19;omurgasizlar;85;11;6;11;4;1;3;
