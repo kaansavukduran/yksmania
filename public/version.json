@@ -1,8 +1,8 @@
 {
-  "version": "0.305.0",
+  "version": "0.306.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi beş AYT Kimya görevinde açık ve kapalı karbon zincirlerini, cis–trans koşulunu, asetilen katılmasını ve benzenin halka davranışını işliyor.",
-    "en": "Five AYT hydrocarbons stories cover chain and ring structures, cis–trans and aromatic bonding."
+    "tr": "Absürd Akademi fonksiyonel grupları bağ komşuluğu, yükseltgenme ve deneyde gözlenebilen farklarla altı yeni hikâyede işliyor. Öğrenci özgün soruları çevrimdışı çözebiliyor.",
+    "en": "Six AYT stories connect functional groups with structural and reaction evidence."
   }
 }

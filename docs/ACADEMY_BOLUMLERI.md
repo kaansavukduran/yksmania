@@ -455,6 +455,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Çift Bağ Kapıcısının İki Listesi | Cis–trans olasılığı için çift bağın iki ucundaki grupları ayrı değerlendir. | `ayt-alkenler` |
 | Asetilenin Yük Asansörü | Üçlü bağdaki iki pi katını takip ederek tam hidrojen katılmasını dengele. | `ayt-alkinler` |
 | Benzenin İki Sahte Fotoğrafı | Benzenin iki Kekulé çizimini tek bir delokalize yapının gösterimleri olarak yorumla. | `ayt-arenler` |
+| Alkol Adresinin Yanlış Kapısı | Bir alkolün derecesini toplam C sayısıyla değil, OH taşıyan karbonun komşularıyla belirle. | `ayt-alkoller` |
+| İkincil Alkolün Kimlik Muayenesi | İkincil alkolün yükseltgenmesini karbon iskeleti korunarak tanı. | `ayt-alkol-eldesi-tepkimeleri` |
+| Eterin İki Kapılı Kulübesi | Aynı molekül formülüne sahip alkol ve eteri bağları üzerinden ayır. | `ayt-eterler` |
+| Karbonil Bekçisinin Uç Kontrolü | Aldehit ve ketonu karbonil C’sinin bağlı olduğu gruplardan ve sınav deneyinden ayır. | `ayt-aldehit-keton` |
+| Karboksil Gişesinin Gaz Fişi | Karboksilik asidin hidrojen karbonatla proton aktarımını ve gaz gözlemini ilişkilendir. | `ayt-karboksilik-asitler` |
+| Ester Arşivinin İki Kök Kartı | Esterin karbonil tarafını ve tek bağlı oksijene bağlı tarafını ayrı tanı. | `ayt-esterler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -557,3 +563,5 @@ TTKB 2026 fiziksel 199–200. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 201–202. sayfalar metin ve görüntü olarak incelendi. 12.2.1–5 içinden karbon yapıları, formül, orbitaller ve VSEPR örnekleri dört göreve bağlandı.
 
 TTKB 2026 fiziksel 202–203. sayfalar metin ve görüntü olarak incelendi. 12.3.1.1–5 ile açık zincir, kapalı iskelet, çift bağ, asetilen ve aromatik halkaya beş özgün görev.
+
+TTKB 2026 fiziksel 203–204. sayfalar metin ve görüntü olarak incelendi. 12.3.2–7 ile grup, alkol, eter, karbonil, karboksilik asit ve ester konu bağları.

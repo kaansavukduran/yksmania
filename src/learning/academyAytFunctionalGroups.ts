@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyAytFunctionalGroups = [
+  {
+    id: "alkol-adresinin-yanlis-kapisi",
+    lessonId: "ayt-alkoller",
+    title: "Alkol Adresinin Yanlış Kapısı",
+    place: "Kimya Atölyesi fonksiyonel grup postanesi",
+    hook: "Bir alkolün derecesini toplam C sayısıyla değil, OH taşıyan karbonun komşularıyla belirle.",
+    scene: [
+      { speaker: "Dağıtıcı", text: "Beş karbonlu her alkole beşinci derece zarfı bastım. Bizde adres önemli." },
+      { speaker: "Aion", text: "Tam adres, OH taşıyan karbonun komşuları. Bütün zinciri aynı haneye yazma." },
+    ],
+    method: "Basit alkollerde –OH doymuş bir C atomuna bağlıdır. OH taşıyan C bir, iki veya üç karbon komşusuna bağlıysa alkol sırasıyla birincil, ikincil veya üçüncüldür. OH sayısı ayrı sınıflamadır. Eterin O atomu iki C grubunun arasındadır.",
+    activity: { figureTitle: "Birinci, ikinci ve üçüncü derece", instructions: "Üç yapıda OH taşıyan C’yi seç ve ona doğrudan bağlı karbonları say." },
+    example: { question: "CH₃CH₂OH birincil mi?", steps: ["–OH'a bağlı C sondaki CH₂.", "Bu C'nin bir karbon komşusu var. Birincil."] },
+    challenge: {
+      title: "Üç Komşunun Adresi",
+      question: "(CH₃)₃C–OH için OH taşıyan C'nin karbon komşu sayısı ve alkol türü nedir?",
+      answers: [
+        { label: "Üç komşu, üçüncül", correct: true, feedback: "OH taşıyan merkez C üç metil grubuna bağlıdır. Üç karbon komşusu sayılır." },
+        { label: "Dört komşu, dördüncül", feedback: "OH grubunun O atomu karbon komşusu değil. Merkez C’yi de kendi komşusu olarak sayma." },
+        { label: "Bir komşu, birincil", feedback: "Bir olan OH sayısı. Merkez C’ye üç ayrı C bağlanıyor." },
+      ],
+    },
+    ending: "Dağıtıcı zincir uzunluğu kaşesini rafa kaldırdı. OH adresini ayrı okuyor.",
+  },
+  {
+    id: "ikincil-alkolun-kimlik-muayenesi",
+    lessonId: "ayt-alkol-eldesi-tepkimeleri",
+    title: "İkincil Alkolün Kimlik Muayenesi",
+    place: "Kimya Atölyesi tepkime gişesi",
+    hook: "İkincil alkolün yükseltgenmesini karbon iskeleti korunarak tanı.",
+    scene: [
+      { speaker: "Tepkime Memuru", text: "Alkol görünce otomatik aldehit fişi kesiyorum. Fişte yer bırakmadım." },
+      { speaker: "Aion", text: "OH’ın hangi karbonda durduğunu çiz. Yeni karbonil uçta mı, iki karbonun arasında mı?" },
+    ],
+    method: "Uygun yükseltgenmede ikincil alkolün OH taşıyan C’si karbonil C’sine dönüşür. Karbonil iki karbon grubuna bağlı kaldığı için ürün ketondur. Birincil alkol uygun koşullarda önce aldehit verebilir. Soruda belirtilen dönüşüm ve başlangıç iskeleti birlikte okunur.",
+    activity: { figureTitle: "Sekonder alkolün yükseltgenmesi", instructions: "OH taşıyan C’yi üründeki karbonille eşleştir. İki karbon komşusunun yerinde kalıp kalmadığını kontrol et." },
+    example: { question: "CH₃–CH(OH)–CH₃ uygun şekilde yükseltgenirse hangi sınıf oluşur?", steps: ["OH ortadaki C’de ve iki karbon komşusu var.", "Karbonil ortada kalır. Propanon bir ketondur."] },
+    challenge: {
+      title: "Dört Karbonlu Yeni Fiş",
+      question: "CH₃–CH(OH)–CH₂–CH₃ karbon iskeleti korunarak yükseltgeniyor. Hangi ürün beklenir?",
+      answers: [
+        { label: "CH₃–CO–CH₂–CH₃, keton", correct: true, feedback: "İkinci karbon üzerindeki OH, aynı konumdaki karbonile dönüşür. İki tarafında karbon grubu var." },
+        { label: "CH₃–CH₂–CH₂–CHO, aldehit", feedback: "Aldehitte karbonil uçtadır. Soruda OH taşıyan ikinci C ortadadır ve iskelet korunuyor." },
+        { label: "CH₃–CH₂–O–CH₂–CH₃, eter", feedback: "Eter merkezde tek bağlı O içerir. Yükseltgenme verilen alkolün C=O grubunu oluşturur." },
+      ],
+    },
+    ending: "Memur yeni fişte karbonilin yerini gösteren bir kutu bıraktı.",
+  },
+  {
+    id: "eterin-iki-kapili-kulubesi",
+    lessonId: "ayt-eterler",
+    title: "Eterin İki Kapılı Kulübesi",
+    place: "Kimya Atölyesi oksijen komşuluğu",
+    hook: "Aynı molekül formülüne sahip alkol ve eteri bağları üzerinden ayır.",
+    scene: [
+      { speaker: "Kulübeci", text: "Bir O gördüm, hidrojen bağı vermesi için üstüne H rozeti yapıştırdım." },
+      { speaker: "Aion", text: "Önce O’nun sağında ve solunda kim bağlı, çizimden kontrol et." },
+    ],
+    method: "Eter R–O–R′ yapısında O iki karbon grubuna bağlıdır. Basit alkol R–OH’ta O üzerinde H vardır. Eter oksijeni bağ alıcısı olabilir, ama saf eter moleküllerinde O–H bağı olmadığından bu tür bir bağı kendi başına veremez.",
+    activity: { figureTitle: "Alıcı ile verici ayrımı", instructions: "O–H olan ve olmayan iki yapıyı aç. Alıcı O ile verici O–H’nin farklı koşullar olduğunu gözle." },
+    example: { question: "Dimetil eter kendi molekülleri arasında O–H üzerinden hidrojen bağı verebilir mi?", steps: ["CH₃–O–CH₃’te O–H yok.", "O alıcı olabilir. O–H olmadığı için o yolla verici olamaz."] },
+    challenge: {
+      title: "C₂H₆O’nun İki Kapısı",
+      question: "CH₃CH₂OH ve CH₃OCH₃ için hangisi doğrudur?",
+      answers: [
+        { label: "Aynı molekül formüllü fonksiyonel grup izomerleridir.", correct: true, feedback: "İkisi C₂H₆O. Birinde O–H, ötekinde C–O–C düzeni vardır." },
+        { label: "Aynı madde, yalnız yazılış sırası farklıdır.", feedback: "O’nun komşuları değişiyor. Bu, atom bağ düzeninin değiştiği anlamına gelir." },
+        { label: "Her ikisinde O–H vardır.", feedback: "CH₃OCH₃’te oksijen iki metil grubuna bağlıdır. O–H yok." },
+      ],
+    },
+    ending: "Kulübeci oksijen rozetlerini bağ komşuluklarıyla eşleştirdi.",
+  },
+  {
+    id: "karbonil-bekcisinin-uc-kontrolu",
+    lessonId: "ayt-aldehit-keton",
+    title: "Karbonil Bekçisinin Uç Kontrolü",
+    place: "Kimya Atölyesi karbonil koridoru",
+    hook: "Aldehit ve ketonu karbonil C’sinin bağlı olduğu gruplardan ve sınav deneyinden ayır.",
+    scene: [
+      { speaker: "Bekçi", text: "C=O gördüm, mührüm hazır. İkisine de aldehit yazacağım." },
+      { speaker: "Aion", text: "Karbonil ortak işaret. Karbonilin C’sine bağlı H var mı?" },
+    ],
+    method: "Aldehitte karbonil C’sine en az bir H bağlıdır. Ketonda karbonil C’si iki karbon grubuna bağlıdır. Basit aldehitler Tollens modelinde yükseltgenirken Ag⁺ indirgenebilir. Basit ketonlar aynı koşulda tipik gümüş aynası vermez.",
+    activity: { figureTitle: "Karışım ve çökelek hesabı", instructions: "Örnekte gümüş oluşumunu hangi sınıfın verdiğini belirle. Karışımdaki toplam miktarı doğrudan tepkime miktarı sayma." },
+    example: { question: "CH₃CHO ve CH₃COCH₃’ten hangisi basit aldehittir?", steps: ["CH₃CHO'nun karbonil C’sine H bağlı.", "CH₃CHO aldehit, CH₃COCH₃ keton."] },
+    challenge: {
+      title: "Aynanın Yeni İkilisi",
+      question: "Propanal CH₃CH₂CHO ve propanon CH₃COCH₃ ayrı tüplerde standart Tollens modeliyle karşılaştırılıyor. Tipik gümüş aynasını hangisi verir?",
+      answers: [
+        { label: "Propanal", correct: true, feedback: "Propanalde karbonil C’sine H bağlıdır. Aldehit yükseltgenirken gümüş iyonları indirgenir." },
+        { label: "Propanon", feedback: "Propanonda karbonil iki karbon grubunun arasında. Basit ketonlar bu tipik testi vermez." },
+        { label: "İkisi de, çünkü ikisinde de C=O var.", feedback: "Karbonil ortak. Deneye karşı davranış karbonilin komşuluğuyla ayrılır." },
+      ],
+    },
+    ending: "Bekçi mührü bırakmadı. Mührün yanına karbonil komşuluğu kontrolü ekledi.",
+  },
+  {
+    id: "karboksil-gisesinin-gaz-fisi",
+    lessonId: "ayt-karboksilik-asitler",
+    title: "Karboksil Gişesinin Gaz Fişi",
+    place: "Kimya Atölyesi asit ve karbonat gişesi",
+    hook: "Karboksilik asidin hidrojen karbonatla proton aktarımını ve gaz gözlemini ilişkilendir.",
+    scene: [
+      { speaker: "Kayıtçı", text: "Gaz çıkınca doğrudan kaynama yazdım. Fişte sıcaklık sorulmuyor." },
+      { speaker: "Aion", text: "Girenleri oku. Proton aktarılırsa karbondioksit kimyasal olarak oluşabilir." },
+    ],
+    method: "Karboksilik asit R–COOH grubundan proton verebilir ve R–COO⁻ oluşturur. Hidrojen karbonat proton aldığında karbonik asit üzerinden CO₂ ve H₂O oluşabilir. Kabarcıklar, bu modelde gaz ürününün çıktığına işaret eder.",
+    activity: { figureTitle: "Karbonat ve hidrojen karbonat", instructions: "İki anyonun kaç asit protonu kullandığını say. Aynı gaz ürününe giderken katsayı farkını karşılaştır." },
+    example: { question: "Bir mol HCO₃⁻ ideal olarak kaç mol CO₂ oluşturabilir?", steps: ["Bir mol H⁺ ile H₂CO₃ oluşur.", "Bir mol H₂CO₃, bir mol CO₂ ve suya dönüşür."] },
+    challenge: {
+      title: "Asetik Asidin Karbonat Fişi",
+      question: "İdeal modelde yeterli asetik asit, 0,30 mol HCO₃⁻ ile tamamen tepkimeye giriyor. Ne kadar CO₂ oluşur?",
+      answers: [
+        { label: "0,30 mol", correct: true, feedback: "HCO₃⁻ başına bir CO₂ molekülü çıkar. Mol oranı 1:1." },
+        { label: "0,15 mol", feedback: "Burada gaz için iki hidrojen karbonat gerekmiyor. Her biri bir karbon içeriyor." },
+        { label: "0,60 mol", feedback: "Bir HCO₃⁻ yalnız bir karbon taşıdığı için iki CO₂ veremez." },
+      ],
+    },
+    ending: "Kayıtçı gazı, denklemin ürün sütununda doğruladı.",
+  },
+  {
+    id: "ester-arsivinin-iki-kok-karti",
+    lessonId: "ayt-esterler",
+    title: "Ester Arşivinin İki Kök Kartı",
+    place: "Kimya Atölyesi ester arşivi",
+    hook: "Esterin karbonil tarafını ve tek bağlı oksijene bağlı tarafını ayrı tanı.",
+    scene: [
+      { speaker: "Arşivci", text: "Yapının sağındaki iki C’yi karboksilik asit klasörüne koydum. İkisi de karbon sonuçta." },
+      { speaker: "Aion", text: "Asit tarafını karbonilden takip et. Diğer grup tek bağlı O’nun öbür yanında." },
+    ],
+    method: "Ester R–COO–R′ biçiminde gösterilir. R–COO bölümü karboksilik asit kökenli, tek bağlı O’ya bağlanan R′ alkol kökenli bölüm olarak izlenir. Esterleşme ile asit ve alkol, ester ve su arasında ilişki kurar.",
+    activity: { figureTitle: "Asit ve alkol parçalarını ayırmak", instructions: "Kesme çizgisine göre karbonil taşıyan bölümü ve tek bağlı oksijene komşu alkil grubunu seç." },
+    example: { question: "CH₃COOCH₃ için asit tarafı hangi asitten gelir?", steps: ["Karbonil tarafında CH₃–CO var.", "Asit karşılığı CH₃COOH, etanoik asit."] },
+    challenge: {
+      title: "Sağda İki Karbon Var",
+      question: "CH₃–COO–CH₂CH₃ esterinde asit ve alkol kökenleri sırasıyla hangisidir?",
+      answers: [
+        { label: "Etanoik asit ve etanol", correct: true, feedback: "Karbonil tarafı CH₃CO–, tek bağlı O’nun yanındaki taraf etil." },
+        { label: "Propanoik asit ve metanol", feedback: "Karbonil tarafında toplam iki C var. O’nun diğer tarafında iki karbonlu etil var." },
+        { label: "Etanoik asit ve metanol", feedback: "Asit tarafı doğru. Alkolden gelen CH₂CH₃, metil değil etil." },
+      ],
+    },
+    ending: "Arşivci iki kartı tek dosyada tuttu. Karbonilin hangi karta gittiğini ayrı işaretledi.",
+  },
+] satisfies AcademyEpisode[];

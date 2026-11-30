@@ -980,6 +980,12 @@ async function runAcademyOffline() {
         ["Çift Bağ Kapıcısının İki Listesi", "Yalnız I"],
         ["Asetilenin Yük Asansörü", "1,00 mol"],
         ["Benzenin İki Sahte Fotoğrafı", "π elektronları halka boyunca delokalizedir."],
+        ["Alkol Adresinin Yanlış Kapısı", "Üç komşu, üçüncül"],
+        ["İkincil Alkolün Kimlik Muayenesi", "CH₃–CO–CH₂–CH₃, keton"],
+        ["Eterin İki Kapılı Kulübesi", "Aynı molekül formüllü fonksiyonel grup izomerleridir."],
+        ["Karbonil Bekçisinin Uç Kontrolü", "Propanal"],
+        ["Karboksil Gişesinin Gaz Fişi", "0,30 mol"],
+        ["Ester Arşivinin İki Kök Kartı", "Etanoik asit ve etanol"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -995,7 +1001,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("451 / 451 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("457 / 457 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

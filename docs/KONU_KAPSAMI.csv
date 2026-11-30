@@ -425,7 +425,7 @@ TYT;Türkçe;Paragrafta röportaj;detail-279;paragrafta-roportaj;423;20;6;20;6;1
 AYT;Biyoloji;Bitkisel Dokular - Örtü Doku;detail-345;bitki-ortu-doku;424;18;6;18;6;1;2;
 AYT;Kimya;Alkinler;detail-452;ayt-alkinler;425;19;5;19;5;2;3;asetilenin-yuk-asansoru
 AYT;Kimya;Aromatik bileşikler /arenler;detail-453;ayt-arenler;426;17;5;17;5;1;3;benzenin-iki-sahte-fotografi
-AYT;Kimya;Fonksiyonel gruplar / alkoller;detail-454;ayt-alkoller;427;25;5;25;5;1;3;
+AYT;Kimya;Fonksiyonel gruplar / alkoller;detail-454;ayt-alkoller;427;25;5;25;5;1;3;alkol-adresinin-yanlis-kapisi
 AYT;Matematik;Logaritma;detail-472;ayt-logaritma;428;18;6;18;6;1;7;logaritma-aynasi-yanlis-adres
 TYT;Din Kültürü;Din ve hayat;detail-83;din-ve-hayat;429;25;4;25;4;1;1;nakkasin-cebinden-cikan-sayfa
 TYT;Din Kültürü;Hz. muhammed ve gençler;detail-84;hz-muhammed-ve-gencler;430;22;6;22;6;1;1;uc-sandalyeli-danisma-odasi
@@ -459,11 +459,11 @@ AYT;Biyoloji;Bitkilerde Üreme Tozlaşma;detail-355;bitki-tozlasma;457;18;6;18;6
 TYT;Din Kültürü;Yahudilik ve hristiyanlık;detail-91;yahudilik-ve-hristiyanlik;458;26;6;26;6;1;2;kitapligin-dort-ince-cekmecesi
 TYT;Din Kültürü;İslam ve bilim;detail-92;islam-ve-bilim;459;25;6;25;6;1;0;mudavim-defterinin-kurum-tabelasi
 TYT;Din Kültürü;Anadoluda islam;detail-93;anadoluda-islam;460;24;6;24;6;1;0;tezgah-ve-dayanisma-defteri
-AYT;Kimya;Alkollerin eldesi ve kimyasal tepkimeleri;detail-455;ayt-alkol-eldesi-tepkimeleri;461;20;5;20;5;1;3;
-AYT;Kimya;Eterler;detail-456;ayt-eterler;462;18;5;18;5;1;3;
-AYT;Kimya;Aldehit ve ketonlar;detail-457;ayt-aldehit-keton;463;22;5;22;5;2;3;
-AYT;Kimya;Karboksilik asitler;detail-458;ayt-karboksilik-asitler;464;22;5;22;5;1;3;
-AYT;Kimya;Esterler;detail-459;ayt-esterler;465;20;5;20;5;1;3;
+AYT;Kimya;Alkollerin eldesi ve kimyasal tepkimeleri;detail-455;ayt-alkol-eldesi-tepkimeleri;461;20;5;20;5;1;3;ikincil-alkolun-kimlik-muayenesi
+AYT;Kimya;Eterler;detail-456;ayt-eterler;462;18;5;18;5;1;3;eterin-iki-kapili-kulubesi
+AYT;Kimya;Aldehit ve ketonlar;detail-457;ayt-aldehit-keton;463;22;5;22;5;2;3;karbonil-bekcisinin-uc-kontrolu
+AYT;Kimya;Karboksilik asitler;detail-458;ayt-karboksilik-asitler;464;22;5;22;5;1;3;karboksil-gisesinin-gaz-fisi
+AYT;Kimya;Esterler;detail-459;ayt-esterler;465;20;5;20;5;1;3;ester-arsivinin-iki-kok-karti
 AYT;Fizik;Compton Saçılması ve De Broglie Dalga Boyu;detail-402;compton-debroglie;466;18;6;18;6;1;4;sacilan-fotonun-uzayan-izi
 AYT;Fizik;Modern fiziğin teknolojideki uygulamaları;detail-403;modern-fizik-teknoloji;467;25;6;25;6;1;4;yanki-postasinin-gidis-donusu
 TYT;Türkçe;Metin, Tablo ve Görsel Yorumlama;detail-282;metin-tablo-gorsel-yorumlama;468;18;6;18;6;1;1;infografigin-kayip-olcegi
