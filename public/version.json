@@ -1,8 +1,8 @@
 {
-  "version": "0.218.0",
+  "version": "0.219.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi Temel İnşa’da üç yeni bölüm açıyor. Parantez İsyanı işlem sırasını, Bodrumun Eksi Katı negatif sayıları, Kesir Terazisi ortak paydayı çalıştırıyor. Her bölüm mevcut ön dersin görselini kullanıyor ve klasik derse geri bağlanıyor.",
-    "en": "Three optional Foundations stories connect operation order, negative numbers and fractions to their classic interactive lessons."
+    "tr": "Temel İnşa’da dört yeni Absürd Akademi bölümü var. Ondalık sayıları yüz kareyle, üs ve karekökü kare alanıyla, denklemi teraziyle, çarpanlara ayırmayı dikdörtgen parçalarıyla çalış. Her hikâye bağımsız bir görevle bitiyor ve ilgili ön derse bağlanıyor.",
+    "en": "Four new Foundations stories cover decimals, powers and roots, linear equations and factoring through interactive classic models."
   }
 }
