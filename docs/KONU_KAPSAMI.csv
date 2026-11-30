@@ -38,7 +38,7 @@ TYT;Türkçe;Ses bilgisi;detail-250;ses-bilgisi;36;11;12;11;2;1;4;
 TYT;Türkçe;Sözcükte yapı;detail-251;sozcukte-yapi;37;12;12;12;2;1;5;
 TYT;Biyoloji;Enzimler;detail-8;enzimler;38;20;6;20;6;2;5;
 TYT;Biyoloji;Vitaminler;detail-9;vitaminler;39;20;6;20;6;1;5;
-TYT;Matematik;Birinci Dereceden Denklemler;detail-203;birinci-dereceden-denklemler;40;7;7;7;4;1;6;
+TYT;Matematik;Birinci Dereceden Denklemler;detail-203;birinci-dereceden-denklemler;40;7;7;7;4;1;6;payda-freni
 TYT;Matematik;Basit Eşitsizlikler;detail-204;basit-esitsizlikler;41;8;7;8;4;1;7;eksi-ayna-gecidi
 TYT;Tarih;Yerleşme ve Devletleşme Sürecinde Selçuklu;detail-232;selcuklu-yerlesme-devletlesme;42;20;6;20;6;1;4;
 TYT;Kimya;Katman elektron dizilimi;detail-147;katman-elektron-dizilimi;43;7;5;7;4;1;2;
@@ -76,8 +76,8 @@ TYT;Tarih;Sultan ve Osmanlı Merkez Teşkilatı;detail-237;sultan-osmanli-merkez
 TYT;Tarih;Klasik Çağda Osmanlı Toplum Düzeni;detail-238;klasik-cag-osmanli-toplum-duzeni;75;11;6;11;4;1;3;
 TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri-osmanli;76;12;6;12;4;1;3;
 TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;16;7;16;2;1;7;kok-ayiran-golem
-TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;
-TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;13;7;13;4;1;7;
+TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi
+TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;13;7;13;4;1;7;sira-tutan-parantez
 TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;
 TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;
 TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;
@@ -85,7 +85,7 @@ TYT;Biyoloji;Bitki;detail-17;bitkiler;83;9;6;9;4;1;5;
 TYT;Biyoloji;Mantar;detail-18;mantarlar;84;9;6;9;4;1;4;
 TYT;Biyoloji;Omurgasızlar;detail-19;omurgasizlar;85;11;6;11;4;1;3;
 TYT;Biyoloji;Omurgalılar;detail-20;omurgalilar;86;11;6;11;4;1;2;
-TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;15;7;15;4;1;7;
+TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;15;7;15;4;1;7;kesir-devi-ikinci-tabak
 TYT;Tarih;Değişim Çağında Avrupa ve Osmanlı;detail-240;degisim-caginda-avrupa-osmanli;88;11;6;11;4;2;4;
 TYT;Tarih;Devrimler Çağında Değişen Devlet Toplum;detail-241;devrimler-caginda-devlet-toplum;89;11;6;11;4;1;4;
 TYT;Tarih;Uluslararası İlişkilerde Denge Stratejisi;detail-242;denge-stratejisi;90;11;6;11;4;2;3;
@@ -484,10 +484,10 @@ TYT;Geometri;Üçgen eşitsizliği ve açı–kenar ilişkisi;topic-tyt-geo-ucge
 TYT;Geometri;Dik üçgen: Pisagor ve Öklid;topic-tyt-geo-dik-ucgen-031;tyt-geo-dik-ucgen-031;483;10;6;7;4;1;6;hipotenus-ekspresi
 TYT;Geometri;Üçgenlerde eşlik ve benzerlik;topic-tyt-geo-eslik-benzerlik-031;tyt-geo-eslik-benzerlik-031;484;12;6;7;5;3;8;kelebek-klonlayici
 TYT;Geometri;Üçgende yardımcı elemanlar ve merkezler;topic-tyt-geo-ucgen-merkezleri-031;tyt-geo-ucgen-merkezleri-031;485;12;6;6;4;3;11;kenarortay-golemi
-TYT;Geometri;Çokgenler: açı, köşegen ve düzgünlük;topic-tyt-geo-cokgenler-032;tyt-geo-cokgenler-032;486;11;6;6;4;1;3;
-TYT;Geometri;Dörtgenlerin özellikleri ve aile ilişkileri;topic-tyt-geo-dortgen-hiyerarsi-032;tyt-geo-dortgen-hiyerarsi-032;487;13;7;6;4;1;3;
-TYT;Geometri;Yamuk ve deltoid;topic-tyt-geo-yamuk-deltoid-032;tyt-geo-yamuk-deltoid-032;488;11;6;6;4;2;6;
-TYT;Geometri;Paralelkenar, dikdörtgen, eşkenar dörtgen ve kare;topic-tyt-geo-paralelkenar-ozel-dortgenler-032;tyt-geo-paralelkenar-ozel-dortgenler-032;489;12;6;7;4;4;13;
+TYT;Geometri;Çokgenler: açı, köşegen ve düzgünlük;topic-tyt-geo-cokgenler-032;tyt-geo-cokgenler-032;486;11;6;6;4;1;3;sekizgen-ari-krali
+TYT;Geometri;Dörtgenlerin özellikleri ve aile ilişkileri;topic-tyt-geo-dortgen-hiyerarsi-032;tyt-geo-dortgen-hiyerarsi-032;487;13;7;6;4;1;3;dortgen-soy-agaci
+TYT;Geometri;Yamuk ve deltoid;topic-tyt-geo-yamuk-deltoid-032;tyt-geo-yamuk-deltoid-032;488;11;6;6;4;2;6;yamuk-iskele
+TYT;Geometri;Paralelkenar, dikdörtgen, eşkenar dörtgen ve kare;topic-tyt-geo-paralelkenar-ozel-dortgenler-032;tyt-geo-paralelkenar-ozel-dortgenler-032;489;12;6;7;4;4;13;kosegen-mimarbasisi
 TYT;Geometri;Dik prizmalar: açınım, alan ve hacim;topic-tyt-geo-dik-prizmalar-032;tyt-geo-dik-prizmalar-032;490;11;6;8;4;7;5;
 TYT;Geometri;Piramitler: yükseklik, yüzey ve kesit;topic-tyt-geo-piramitler-032;tyt-geo-piramitler-032;491;10;6;7;4;2;3;
 TYT;Geometri;Geometrinin dili: kaynakla pekiştirme;topic-tyt-geo-acilar-kaynak-pekitirme-032;tyt-geo-acilar-kaynak-pekitirme-032;492;13;10;7;3;1;7;acinin-adresi

@@ -1,8 +1,8 @@
 {
-  "version": "0.229.0",
+  "version": "0.230.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç yeni hikâye tam kare çarpanla kök sadeleştirmeyi, taban ve yükseklik sabitken üçgen alanını ve iki nokta arasındaki düz uzaklığı çalıştırıyor. Çatı görevinde ortak taban ve dik yükseklik şeklin üzerinde.",
-    "en": "Three new TYT stories teach simplifying radicals, equal triangle areas on the same base and coordinate distances."
+    "tr": "Sekiz TYT hikâyesi ters orantı, denklem, sayı ve kesir problemleri ile çokgen, dörtgen, paralelkenar ve yamuk konularına eklendi. Sekizgen, kiriş ve yamuk görevlerindeki şekiller verilenleri kendi kartında taşıyor.",
+    "en": "Eight stories cover proportion, equations, number and fraction problems, polygons and quadrilaterals."
   }
 }

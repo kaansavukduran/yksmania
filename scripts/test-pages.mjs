@@ -1201,6 +1201,14 @@ try {
         ["Kök Ayıran Golem", "5√3"],
         ["Kayan Çatı, Sabit Alan", "12 cm² ve 12 cm²"],
         ["Koordinat Tapucusu", "10"],
+        ["Ters Orantı Cambazı", "8"],
+        ["Arı Kralının Sekizgeni", "135°"],
+        ["Dörtgen Soy Ağacı Davası", "Kare"],
+        ["Payda Freni", "15"],
+        ["Sıra Tutan Parantez", "10"],
+        ["Kesir Devinin İkinci Tabağı", "1/2"],
+        ["Köşegen Mimarbaşısı", "9 ve 8"],
+        ["Yamuk İskelenin Orta Katı", "11 cm"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1215,7 +1223,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("59 / 59 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("67 / 67 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
