@@ -485,6 +485,9 @@ async function runAcademyOffline() {
     locale: "tr-TR",
     hasTouch: true,
     viewport: { width: 1440, height: 1000 },
+    // This full-catalog run tests persistence and learning with the
+    // application's reduced-motion preference.
+    reducedMotion: "reduce",
   });
   try {
     const page = await academyContext.newPage();
