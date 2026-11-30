@@ -325,9 +325,9 @@ TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;bir-derec
 TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;21;6;21;6;1;3;harita-fotokopisinin-kucuk-daglari
 AYT;Kimya;Dengeye etki eden faktörler/basınç-hacim etkisi;detail-430;ayt-denge-basinc-hacim;325;12;4;12;4;1;2;
 AYT;Kimya;Sulu çözeltilerde denge/asit baz dengesi;detail-431;ayt-sulu-asit-baz-denge;326;12;4;12;4;1;4;
-TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;
-TYT;Felsefe;Felsefe ile Düşünme;detail-98;felsefe-ile-dusunme;328;17;6;17;6;1;3;
-TYT;Felsefe;Varlık Felsefesi;detail-99;varlik-felsefesi;329;20;6;20;6;1;2;
+TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;soru-makinesinin-iki-cekmecesi
+TYT;Felsefe;Felsefe ile Düşünme;detail-98;felsefe-ile-dusunme;328;17;6;17;6;1;3;mantik-koprusu-yanlis-tuglasi
+TYT;Felsefe;Varlık Felsefesi;detail-99;varlik-felsefesi;329;20;6;20;6;1;2;varlik-dolabi-temel-rafi
 AYT;Biyoloji;Üreme Sistemi Embriyonik Gelişim;detail-325;ureme-embriyonik-gelisim;330;16;4;16;4;1;4;
 AYT;Biyoloji;Komünite Ekolojisi;detail-326;ekoloji-komunite;331;19;4;19;4;3;4;
 AYT;Fizik;Manyetik kuvvet;detail-381;manyetik-kuvvet;332;12;4;12;4;1;4;
@@ -342,7 +342,7 @@ AYT;Biyoloji;Popülasyon Ekolojisi;detail-327;ekoloji-populasyon;340;14;4;14;4;2
 AYT;Biyoloji;Nükleik Asitler;detail-328;nukleik-asitler-yapi;341;16;4;16;4;1;5;
 AYT;Biyoloji;Kalıtım Molekülünün Keşfi;detail-329;kalitim-molekulu-kesfi;342;11;4;11;4;1;4;
 AYT;Biyoloji;DNA Replikasyonu;detail-330;dna-eslenmesi;343;17;8;17;8;1;5;
-TYT;Felsefe;Bilgi Felsefesi;detail-100;bilgi-felsefesi;344;22;6;22;6;1;2;
+TYT;Felsefe;Bilgi Felsefesi;detail-100;bilgi-felsefesi;344;22;6;22;6;1;2;bilgi-dedektifinin-uc-damgasi
 TYT;Felsefe;Bilim Felsefesi;detail-101;bilim-felsefesi;345;21;6;21;6;1;2;
 TYT;Felsefe;Ahlak Felsefesi;detail-102;ahlak-felsefesi;346;24;6;24;6;1;2;
 AYT;Kimya;Titrasyon;detail-435;ayt-titrasyon;347;12;4;12;4;1;3;
@@ -370,7 +370,7 @@ AYT;Fizik;Kepler yasaları;detail-389;kepler-yasalari;368;13;4;13;4;1;4;
 AYT;Matematik;Polinomlar;detail-464;ayt-polinomlar;369;15;4;15;4;1;7;kalan-kacakcisi
 AYT;Biyoloji;Fotosentez: Tepkimeler;detail-335;ayt-fotosentez-tepkimeler;370;14;4;14;4;1;4;
 AYT;Biyoloji;Fotosentez: Çevresel ve Genetik Faktörler;detail-336;fotosentez-hiz-faktorleri;371;15;6;15;6;1;2;
-TYT;Felsefe;Felsefi Okuma ve Yazma;detail-106;felsefi-okuma-ve-yazma;372;13;6;13;6;1;2;
+TYT;Felsefe;Felsefi Okuma ve Yazma;detail-106;felsefi-okuma-ve-yazma;372;13;6;13;6;1;2;gizli-onculun-kayip-pulu
 TYT;Felsefe;İlk Çağ Felsefesi;detail-107;ilk-cag-felsefesi;373;22;6;22;6;1;2;
 TYT;Felsefe;Orta Çağ Felsefesi;detail-108;orta-cag-felsefesi;374;22;6;22;6;1;2;
 AYT;Biyoloji;Kemosentez;detail-337;kemosentez-enerji-karbon;375;14;6;14;6;1;4;

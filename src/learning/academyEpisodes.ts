@@ -52,6 +52,7 @@ import { academyTytExternalForces } from "./academyTytExternalForces";
 import { academyTytWaterSoilPlants } from "./academyTytWaterSoilPlants";
 import { academyTytSettlementPopulation } from "./academyTytSettlementPopulation";
 import { academyTytGeographySociety } from "./academyTytGeographySociety";
+import { academyTytPhilosophyReasoning } from "./academyTytPhilosophyReasoning";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -138,6 +139,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytWaterSoilPlants,
   ...academyTytSettlementPopulation,
   ...academyTytGeographySociety,
+  ...academyTytPhilosophyReasoning,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

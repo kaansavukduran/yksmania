@@ -828,6 +828,11 @@ async function runAcademyOffline() {
         ["Aktarma Minibüsünün Kısa Uzun Yolu", "B, 5 dakika daha hızlı."],
         ["Dere Raporunun Alıcı Noktası", "Alıcı ortam"],
         ["Risk Kutusunun İki Tablosu", "Kırılganlık"],
+        ["Soru Makinesinin İki Çekmecesi", "Karara uymayı hangi koşullarda adil sayabiliriz?"],
+        ["Mantık Köprüsünün Yanlış Tuğlası", "Biçim geçerli, ilk öncül yanlıştır."],
+        ["Gizli Öncülün Kayıp Pulu", "Adaleti değerlendirmek için daha çok etkilenenlerin gerekçeleri de önemlidir."],
+        ["Varlık Dolabının Temel Rafı", "Materyalist açıklama"],
+        ["Bilgi Dedektifinin Üç Damgası", "Doğru çıkan tahminin gerekçesi ayrıca aranır."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -843,7 +848,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("302 / 302 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("307 / 307 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
