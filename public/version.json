@@ -1,8 +1,8 @@
 {
-  "version": "0.243.0",
+  "version": "0.244.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı Kimya Atölyesi hikâyesi plazma, gölde oksijen, su debisi, kapalı sistemde kütle, sınırlayıcı reaktan ve katlı oranları işliyor.",
-    "en": "Six chemistry stories cover plasma, water, conservation of mass, limiting reactants and multiple proportions."
+    "tr": "Yedi Kimya Atölyesi hikâyesi molü, tanecik sayımını, normal koşulda gaz hacmini, denkleştirmeyi, çökelmeyi ve katsayı oranıyla miktar geçişini işliyor.",
+    "en": "Seven chemistry stories cover moles, particle counts, gas volumes, balancing and stoichiometric ratios."
   }
 }

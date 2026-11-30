@@ -1290,6 +1290,13 @@ try {
         ["Kapalı Kutunun Artanı", "40 g ve 48 g"],
         ["Kurabiye Modelinin Sınırı", "3 C, 2 A"],
         ["Oran Terazisinin Sabit Kefesi", "4 : 3"],
+        ["Avogadro’nun Sayım Bileti", "3,01 × 10²³"],
+        ["Sayım Gişesinin Atom Listesi", "0,75 mol"],
+        ["Terazinin Mol Etiketi", "NH₃"],
+        ["Normal Koşulun Balon Kapısı", "1,50 mol"],
+        ["Atom Deposunun Mühürleri", "2, 1, 2"],
+        ["Çözeltinin Çöken Dilekçesi", "Na⁺ ve Cl⁻"],
+        ["Katsayı Köprüsünün Geçişi", "68 g"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1304,7 +1311,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("148 / 148 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("155 / 155 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
