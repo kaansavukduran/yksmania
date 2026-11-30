@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyTytTurkishSentences = [
+  {
+    id: "kip-saatinin-bes-kolu",
+    lessonId: "fiiller",
+    title: "Kip Saatinin Beş Kolu",
+    place: "Türkçe İskelesi zaman atölyesi",
+    hook: "Fiilde görünen kip eki ile cümledeki zaman yorumunu sırayla oku.",
+    scene: [
+      { speaker: "Saatçi", text: "Yarın sözcüğünü gördüm. Fiilin sonuna bakmadan gelecek zaman seçtim." },
+      { speaker: "Aion", text: "Bağlam zamanı gösterebilir. Sorulan ekin hangi kip biçimi olduğunu fiilden bul." },
+    ],
+    method: "Kip ekini tabandan ve kişi ekinden ayır. Görülen geçmiş −di, öğrenilen geçmiş −miş, şimdiki zaman −yor, gelecek −ecek ve geniş zaman −r gibi biçimlerle kurulur. Bağlamdaki zaman ile ekin sınıflandırması ayrı sorulabilir.",
+    activity: { figureTitle: "Haber kipleri: beş temel biçim", instructions: "Bir kip biçimini aç. Fiilin tabanı, kip eki ve kişi işaretini ayrıştır." },
+    example: { question: "‘Defteri kapattım.’ fiilindeki kip eki neyi gösterir?", steps: ["Kapat− tabanı ile kişi eki −m arasında −tı var.", "Bu, görülen geçmiş zaman ekinin bir biçimidir."] },
+    challenge: {
+      title: "İkinci Kip Fişi",
+      question: "‘Işığı açacaklar.’ fiilindeki kip eki hangi biçimdedir?",
+      answers: [
+        { label: "Geniş zaman", feedback: "Geniş zamanın −r biçimleri burada yok. Kişi işaretinden önceki eke bak." },
+        { label: "Gelecek zaman", correct: true, feedback: "Aç− tabanına −acak gelir. −lar üçüncü çoğul kişiyi gösterir." },
+        { label: "Öğrenilen geçmiş zaman", feedback: "Öğrenilen geçmiş −miş biçimleriyle kurulur. Burada −acak var." },
+      ],
+    },
+    ending: "Saatçi bağlamı duvara, kip ekini fiilin yanına yazdı.",
+  },
+  {
+    id: "catidaki-gorunmeyen-boyaci",
+    lessonId: "fiilde-cati",
+    title: "Çatıdaki Görünmeyen Boyacı",
+    place: "Türkçe İskelesi çatı katı",
+    hook: "Fiilin çatısını ekle birlikte yapan ve etkilenen ögelerden oku.",
+    scene: [
+      { speaker: "Virgül Ninja", text: "‘Duvar boyandı.’ Yapanı buldum: duvar kendi kendini boyadı!" },
+      { speaker: "Aion", text: "Duvar, işten etkileniyor. Boyayı kimin sürdüğü cümlede belirtilmemiş." },
+    ],
+    method: "Önce yüklemin fiil olduğunu doğrula. Edilgen cümlede işi yapan öge özne olarak açıkça verilmez. Etkilenen öge özne konumunda olabilir. Ek tek başına yetmez, ögelerin anlam görevlerini de incele.",
+    activity: { figureTitle: "Edilgen: etkilenen öğe özne konumuna gelir", instructions: "Etken ve edilgen örneklerini karşılaştır. Yapan ve etkilenen ögelerden hangisi özne?" },
+    example: { question: "‘Görevli kapıyı açtı.’ ve ‘Kapı açıldı.’ örneklerinde özne değişimi nedir?", steps: ["İlkinde işi yapan görevli öznedir. Kapı nesnedir.", "İkincisinde yapan yok, etkilenmiş kapı özne konumuna geçer."] },
+    challenge: {
+      title: "İkinci Çatı Tutanağı",
+      question: "‘Pencere boyandı.’ cümlesinde pencere hangi roldedir?",
+      answers: [
+        { label: "Boyama işini yapan özne", feedback: "Pencere boyayı uygulamaz. İşten etkilenen ögedir." },
+        { label: "Belirtili nesne", feedback: "Boyama işinden etkilenen pencere bu edilgen cümlede özne konumunda." },
+        { label: "İşten etkilenen özne", correct: true, feedback: "Boyanan varlık pencere. Yapan açıkça belirtilmediği için pencere edilgende özne konumundadır." },
+      ],
+    },
+    ending: "Ninja boyacıyı duvara yazmaktan vazgeçti. Cümlede görünen role baktı.",
+  },
+  {
+    id: "ek-fiilin-iki-turnikesi",
+    lessonId: "ek-fiil",
+    title: "Ek Fiilin İki Turnikesi",
+    place: "Türkçe İskelesi yargı turnikesi",
+    hook: "İsim tabanına gelen ek fiil ile çekimli fiile eklenen ikinci katmanı ayır.",
+    scene: [
+      { speaker: "Turnike", text: "‘Sakindi’ fiili zaten hareket bildiriyor, içeri buyursun." },
+      { speaker: "Aion", text: "Sakin bir isim soylu taban. Kendi başına çekimli fiil sayılmadan yargıya dönüşebilir." },
+    ],
+    method: "Ek fiil isim soylu sözcüğün yüklem olmasını sağlar. Çekimli fiile geldiğinde ikinci bir kip katmanı oluşturabilir. Önce tabanın isim soylu mu, önceden çekimlenmiş fiil mi olduğunu belirle.",
+    activity: { figureTitle: "Önce yargıyı ve tabanı bul", instructions: "Yüklemi ayır. Ek fiilden önce gelen tabanın türünü göster." },
+    example: { question: "‘Oda serindi.’ cümlesinde −di hangi işi yapar?", steps: ["Serin, isim soylu tabandır.", "Ek fiilin geçmiş biçimi ‘serin idi’ yargısını kurar."] },
+    challenge: {
+      title: "İkinci Turnike Kartı",
+      question: "‘Yol sakindi.’ cümlesinde ek fiilin görevi nedir?",
+      answers: [
+        { label: "İsim soylu tabanı yüklem yapmak", correct: true, feedback: "Sakin idi, sakin tabanıyla geçmiş zamanlı bir ad yüklemi kurar." },
+        { label: "İkinci kip katmanı eklemek", feedback: "Sakin, önceden çekimli bir fiil değil. Burada isim yüklemi kuruluyor." },
+        { label: "Yeni ve türemiş bir ad oluşturmak", feedback: "Sözcüğün anlamında yeni bir gövde türemiyor. Cümledeki yargı kuruluyor." },
+      ],
+    },
+    ending: "Turnike iki sırayı ayırdı. Önce gelen tabanın kimliğini kontrol etti.",
+  },
+  {
+    id: "fiilimsi-atolyesinin-uc-kalibi",
+    lessonId: "fiilimsiler",
+    title: "Fiilimsi Atölyesinin Üç Kalıbı",
+    place: "Türkçe İskelesi söz atölyesi",
+    hook: "Fiilden gelen biçimin cümlede ad, sıfat veya zarf görevini bul.",
+    scene: [
+      { speaker: "Usta", text: "Her −an görünce yeni çekimli yüklem diye parça ayırıyorum." },
+      { speaker: "Aion", text: "‘Gülen çocuk’ta gülen, çocuk adını niteliyor. Bağlandığı sözcüğü önce bul." },
+    ],
+    method: "Fiilimsiler fiil tabanından çıkar ve cümlede ad, sıfat veya zarf işlevi üstlenebilir. Sıfat-fiil bir adı niteler, zarf-fiil eyleme zaman veya durum gibi anlam katar. İlk adım, hangi sözcüğe bağlandığını bulmaktır.",
+    activity: { figureTitle: "Fiilden doğan üç görev", instructions: "Üç biçimi ayrı aç. Birinde hangi adın nitelendiğini, diğerinde hangi fiilin etkilendiğini söyle." },
+    example: { question: "‘Koşan köpek durdu.’ cümlesinde koşan hangi görevde?", steps: ["Koş− fiil tabanı, −an ekiyle açık adı niteliyor.", "Koşan, köpek adını niteleyen sıfat-fiildir."] },
+    challenge: {
+      title: "İkinci Atölye Kalıbı",
+      question: "‘Gülerek yanımıza geldi.’ cümlesinde gülerek hangi görevde?",
+      answers: [
+        { label: "İsim-fiil", feedback: "Gülme eyleminin adı olarak kullanılmıyor. Nasıl geldiğini bildiriyor." },
+        { label: "Zarf-fiil", correct: true, feedback: "Gülerek, geldi eylemine durum anlamı katan fiilimsidir." },
+        { label: "Sıfat-fiil", feedback: "Bir adı nitelemiyor. Bağlandığı öğe geldi fiilidir." },
+      ],
+    },
+    ending: "Usta kalıpları ekle birlikte cümle içindeki işe göre etiketledi.",
+  },
+  {
+    id: "cumle-vincinin-tam-yuku",
+    lessonId: "cumlenin-ogeleri",
+    title: "Cümle Vincinin Tam Yükü",
+    place: "Türkçe İskelesi cümle limanı",
+    hook: "Ögeleri bulmaya tam yüklemden başla ve tamlamayı parçalama.",
+    scene: [
+      { speaker: "Vinççi", text: "Son kelimeyi kaldırdım. Cümledeki bütün yüklem o olmalı." },
+      { speaker: "Aion", text: "Önce yargıyı bütünüyle bul. Sonra yükleme soru sor." },
+    ],
+    method: "Önce cümledeki yargıyı taşıyan tam yüklemi belirle. Yükleme kim, ne, nereyi, nerede, ne zaman gibi uygun sorular sor. Bir tamlama tek ögeyse içindeki sözcükleri öge diye ayırma.",
+    activity: { figureTitle: "Merkez önce: tam yüklemi bul", instructions: "Yüklemi ve ona sorulan soruyu seç. Yanıtın tam öbeğini vurgula." },
+    example: { question: "‘Sarı defteri eline aldı.’ cümlesinde belirtili nesne ne?", steps: ["Yüklem aldı. ‘Neyi aldı?’ diye sor.", "Sarı defteri bir bütündür ve belirtili nesne görevindedir."] },
+    challenge: {
+      title: "İkinci Yük Fişi",
+      question: "‘Merve dün kalın kitabı masaya bıraktı.’ cümlesinde belirtili nesne hangisi?",
+      answers: [
+        { label: "Merve", feedback: "Merve işi yapandır, özne görevindedir." },
+        { label: "Masaya", feedback: "Masaya, nereye sorusunu yanıtlar. Bırakılan varlığın tamamını bul." },
+        { label: "Kalın kitabı", correct: true, feedback: "Neyi bıraktı? Kalın kitabı. Sıfatı nesne öbeğinin içinde kalır." },
+      ],
+    },
+    ending: "Vinççi kitabı sıfatıyla birlikte tek palete koydu.",
+  },
+  {
+    id: "cumlenin-dort-yonlu-bileti",
+    lessonId: "cumle-turleri",
+    title: "Cümlenin Dört Yönlü Bileti",
+    place: "Türkçe İskelesi cümle gişesi",
+    hook: "Yüklem türünü söz dizimi, anlam ve yapıdan ayrı kaydet.",
+    scene: [
+      { speaker: "Gişeci", text: "Cümle devrik çıktı. Demek ki kesin fiil cümlesi." },
+      { speaker: "Aion", text: "Devriklik yüklemin yeriyle ilgili. Türünü bulmak için yüklemdeki tabana bak." },
+    ],
+    method: "Yüklemin türü isim veya fiil cümlesini, yüklemin yeri kurallı veya devrik oluşu belirler. Anlam ve yapı ayrı ölçütlerdir. Bir ölçütteki sonuç diğerini kendiliğinden belirlemez.",
+    activity: { figureTitle: "Dört soru, tek etiket değil", instructions: "Cümleyi ayrı ölçütlere göre sınıflandır. Her kararı hangi kanıtın desteklediğini söyle." },
+    example: { question: "‘Öğrenciler salondaydı.’ cümlesi yüklemin türüne göre ne?", steps: ["Salondaydı, salon adından ek fiille kurulur.", "Yüklemin türüne göre isim cümlesi. Yüklem sonda olduğu için ayrıca kurallı."] },
+    challenge: {
+      title: "İkinci Cümle Bileti",
+      question: "‘Bahçedeydi çocuklar.’ cümlesinin yüklem türü ve dizilişi nedir?",
+      answers: [
+        { label: "İsim cümlesi ve devrik", correct: true, feedback: "Bahçedeydi ad tabanlı yüklemdir. Sonda olmadığı için cümle devriktir." },
+        { label: "Fiil cümlesi ve devrik", feedback: "Diziliş doğru. Bahçedeydi çekimli bir eylem tabanından gelmiyor." },
+        { label: "İsim cümlesi ve kurallı", feedback: "Yüklem türü doğru. Yüklem cümle sonunda yer almıyor." },
+      ],
+    },
+    ending: "Gişeci bilete dört ayrı kutu bastı. Tek mührün her şeyi anlatmasını beklemedi.",
+  },
+] satisfies AcademyEpisode[];

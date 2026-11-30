@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyTytGeographySociety = [
+  {
+    id: "goc-biletinin-net-hesabi",
+    lessonId: "dunya-turkiye-gocler",
+    title: "Göç Biletinin Net Hesabı",
+    place: "İklim Takımadası göç gişesi",
+    hook: "Bir yerdeki nüfus değişimiyle dışarıdan gelen ve dışarı giden kişi farkını ayır.",
+    scene: [
+      { speaker: "Biletçi", text: "Bu yıl kente gelen herkesi yazdım. Giden kutusunu boş bıraktım." },
+      { speaker: "Aion", text: "Net sayıyı arıyorsan gidenleri çıkar. Doğum ve ölümü ayrı satıra koy." },
+    ],
+    method: "Net göç, belirli dönemde alınan göç ile verilen göç arasındaki farktır. Nüfus değişiminin hesabında doğum ve ölümler de ayrıca değerlendirilir. Sayılan grupların dönemi ve yer sınırı aynı olmalı.",
+    activity: { figureTitle: "Net göç toplam değişim değildir", instructions: "Net göç sürgüsünü değiştir. Doğum ve ölümün farkı +20 iken toplamın hangi göç değerinde sıfır olduğunu bul." },
+    example: { question: "Bir yer üç ayda 350 kişi almış ve 260 kişi vermiş. Üç aylık net göç nedir?", steps: ["Gelen − giden işlemini kur.", "350 − 260 = +90 kişi." ] },
+    challenge: {
+      title: "İkinci Göç Fişi",
+      question: "Bir yılda kente 120 kişi geldi, 160 kişi gitti. Aynı yıl doğum 70, ölüm 40. Net göç kaçtır?",
+      answers: [
+        { label: "−40 kişi", correct: true, feedback: "Net göç 120 − 160 = −40. Doğum ve ölüm başka bir bileşen." },
+        { label: "−10 kişi", feedback: "Bu, doğal fark olan +30 da eklendiğinde bulunan toplam değişimdir." },
+        { label: "+40 kişi", feedback: "Giden daha fazla. Sonuç negatif olmalıdır." },
+      ],
+    },
+    ending: "Biletçi göç defterinden doğum satırını çıkarıp ayrı tabloda korudu.",
+  },
+  {
+    id: "peynir-zincirinin-yanlis-etiketi",
+    lessonId: "ekonomik-faaliyetler",
+    title: "Peynir Zincirinin Yanlış Etiketi",
+    place: "İklim Takımadası üretim zinciri",
+    hook: "Bir işletmenin sektörünü ürünün adına ve tabelasına bakmadan yapılan işten çıkar.",
+    scene: [
+      { speaker: "Tezgâhtar", text: "Süt, peynir, dağıtım. Üç etikette de süt var, hepsi aynı sektör!" },
+      { speaker: "Aion", text: "Hammaddenin elde edilmesi, işlenmesi ve taşınmasını ayrı izle." },
+    ],
+    method: "Birincil faaliyet doğadan hammadde elde edilmesini, ikincil faaliyet hammaddenin işlenmesini, üçüncül faaliyet ise taşıma gibi hizmetleri kapsayabilir. Bir kurum bu işlerin birkaçını birlikte yürütebilir.",
+    activity: { figureTitle: "Kurum adı değil yapılan iş", instructions: "Bir iş zincirinin halkalarını seç. Hangi halkada hammadde alınır, işlenir veya taşınır?" },
+    example: { question: "Odun elde edilmesi ile odunun mobilyaya dönüştürülmesi hangi iki faaliyettir?", steps: ["Hammaddenin elde edilmesi birincil faaliyettir.", "İşlenip yeni ürüne dönüşmesi ikincil faaliyettir."] },
+    challenge: {
+      title: "İkinci Peynir Zinciri",
+      question: "Çiftlikte süt elde ediliyor, mandırada süt peynire çevriliyor, bir nakliye işletmesi peynirleri markete taşıyor. Bu üç iş sırasıyla hangi faaliyet gruplarındadır?",
+      answers: [
+        { label: "İkincil, birincil, üçüncül", feedback: "Hammadde önce elde edilir. İşleme mandırada yapılır." },
+        { label: "Birincil, ikincil, üçüncül", correct: true, feedback: "Üretim zincirinde hammadde, işleme ve taşıma hizmeti bu sırayı izler." },
+        { label: "Üçü de üçüncül", feedback: "Taşımacılık hizmettir. Süt elde etmek ve işlemek ayrı üretim faaliyetleridir." },
+      ],
+    },
+    ending: "Tezgâhtar peynir etiketlerinden üçünü değil, zincirin üç halkasını düzeltti.",
+  },
+  {
+    id: "hastane-haritasinin-yuruyen-siniri",
+    lessonId: "bolge-turleri",
+    title: "Hastane Haritasının Yürüyen Sınırı",
+    place: "İklim Takımadası bölge masası",
+    hook: "İşlevsel bölgenin sınırını merkez ve hizmete erişim bağlantılarıyla tanı.",
+    scene: [
+      { speaker: "Cetvelci", text: "Hastanenin kapsadığı alanı çemberle çizdim. Yolları sildim ki temiz olsun." },
+      { speaker: "Aion", text: "Kimin bu hastaneye gittiğini ve nedenini gör. Aynı uzaklıktaki iki köy farklı merkeze bağlanabilir." },
+    ],
+    method: "İşlevsel bölge bir merkezle kurulan ulaşım, hizmet veya ekonomik bağlantıya göre tanımlanabilir. Birleşik bir fiziksel özellik üzerinden çizilen bölgeden farklı bir ölçüt kullanır. Bağlar değişince işlev alanı da değişebilir.",
+    activity: { figureTitle: "İşlevsel bölgede merkez ve bağlantıyı izle", instructions: "İşlevsel satırını aç. Hastanenin hizmet alanını, bir ortak ürünle tanımlanan şekilsel bölgeyle karşılaştır." },
+    example: { question: "Bir ilçenin sağlık hizmetlerinden yararlanan köyleri gösteren harita hangi ölçütü kullanır?", steps: ["Köyler bir hizmet merkezine bağlanmıştır.", "Harita işlevsel bağlantı sınırını gösterir."] },
+    challenge: {
+      title: "İkinci Hizmet Alanı",
+      question: "Yeni köprü açılınca üç köy, daha önce kullandıkları sağlık merkezi yerine başka bir merkeze gitmeye başlıyor. Köylerin iklim özellikleri aynı kalıyor. Hangi sınırın değişmesi beklenir?",
+      answers: [
+        { label: "İklim bölgesi sınırı", feedback: "Verilen değişiklik erişim ve merkezle ilgili. İklime ilişkin yeni veri yok." },
+        { label: "Köylerin resmî idari sınırı kesinlikle değişir.", feedback: "Hizmet tercihi değişebilir. İdari düzenlemenin değiştiği belirtilmemiş." },
+        { label: "İşlevsel sağlık hizmeti bölgesi sınırı", correct: true, feedback: "Köylerin ilişki kurduğu hizmet merkezi değiştiği için kapsama alanı farklılaşır." },
+      ],
+    },
+    ending: "Cetvelci yolları geri çizdi ve hizmet bağlantısını yeniden ölçtü.",
+  },
+  {
+    id: "aktarma-minibusunun-kisa-uzun-yolu",
+    lessonId: "ulasim-aglari",
+    title: "Aktarma Minibüsünün Kısa Uzun Yolu",
+    place: "İklim Takımadası ulaşım çizelgesi",
+    hook: "Bir seyahat süresine hareket, bekleme ve aktarmanın tamamını ekle.",
+    scene: [
+      { speaker: "Sürücü", text: "Buradan 12 dakikada gidiyoruz. Aktarmada bekleyenler kendi saatini getirsin." },
+      { speaker: "Aion", text: "Yolcu kapıdan kapıya geçen zamanı soruyor. Sürenin her parçasını topla." },
+    ],
+    method: "Bir ağda rota süresi araçtaki zamanın yanında yürüme, bekleme ve aktarma sürelerini içerebilir. Aynı iki nokta için fiziksel uzaklık ve toplam zaman farklı ölçütlerdir.",
+    activity: { figureTitle: "Rota süresini bileşenlerine ayır", instructions: "Kanalda bekleme süresini değiştir. Hareket süreleri sabitken iki rotanın toplamda ne zaman eşitlendiğini bul." },
+    example: { question: "Bir yol 10 dakika sürüş, 8 dakika bekleme ve 12 dakika ikinci sürüşten oluşuyor. Toplam süre nedir?", steps: ["Üç bileşenin hepsini aynı birimde topla.", "10 + 8 + 12 = 30 dakika." ] },
+    challenge: {
+      title: "İkinci Ulaşım Kartı",
+      question: "A rotasında sürüş 18, aktarma beklemesi 12 dakika. B rotasında doğrudan sürüş 25 dakika. Başka süre yoksa hangisi ne kadar hızlıdır?",
+      answers: [
+        { label: "B, 5 dakika daha hızlı.", correct: true, feedback: "A 30 dakika, B 25 dakika. Aradaki fark 5 dakika." },
+        { label: "A, 7 dakika daha hızlı.", feedback: "Bu karşılaştırma 12 dakikalık aktarma beklemesini hesaba katmıyor." },
+        { label: "İki rota aynı süre.", feedback: "Toplamlar 30 ve 25. Süreler eşit değil." },
+      ],
+    },
+    ending: "Sürücü aktarmadaki dakikayı da çizelgeye geri yazdı.",
+  },
+  {
+    id: "dere-raporunun-alici-noktasi",
+    lessonId: "cevre-toplum",
+    title: "Dere Raporunun Alıcı Noktası",
+    place: "İklim Takımadası çevre inceleme masası",
+    hook: "Bir çevresel etkide kaynağı, taşınma yolunu ve etkilenen alıcıyı ayır.",
+    scene: [
+      { speaker: "Raportör", text: "Dere balıklarına bakınca sorunun kaynağı balıklar olmalı!" },
+      { speaker: "Aion", text: "Etkilenen canlıyı işaretle. Sonra akışı izleyerek olası kaynağa doğru git." },
+    ],
+    method: "Kaynak bir etkenin ortaya çıktığı veya ortama girdiği yerdir. Taşınma yolu, kaynağı etkilenene ulaştırır. Alıcı canlı, insan veya başka bir çevre bileşeni olabilir. Nedensellik için fiziksel yol ve zaman ilişkisi birlikte aranır.",
+    activity: { figureTitle: "Kaynak, taşınma yolu ve alıcı", instructions: "İleri ile atığın tesisten dereye ve sucul canlılara ulaştığı yolu aç. Üç müdahale noktasını karşılaştır." },
+    example: { question: "Yamaçtan yıkanan tortu dereden geçip gölde birikiyor. Yol ve alıcı nedir?", steps: ["Tortuyu taşıyan yol deredir.", "Tortunun ulaştığı alıcı göldür."] },
+    challenge: {
+      title: "İkinci Dere İzleme Fişi",
+      question: "Bir çalışma, tarladaki fazla besin maddelerinin yağışla kanala, kanal suyuyla göle ulaştığını gösteriyor. Bu örnekte göl hangi roldedir?",
+      answers: [
+        { label: "İlk kaynak", feedback: "İlk kaynak ek besin maddesinin harekete geçtiği tarladır." },
+        { label: "Taşınma yolu", feedback: "Yağış, akış ve kanal, etkeni göle taşıyan yolu oluşturur." },
+        { label: "Alıcı ortam", correct: true, feedback: "Göl maddelerin ulaştığı ve etkilerinin gözlendiği ortamdır." },
+      ],
+    },
+    ending: "Raportör tutanağa akış yönünü de ekledi.",
+  },
+  {
+    id: "risk-kutusunun-iki-tablosu",
+    lessonId: "afetler-risk",
+    title: "Risk Kutusunun İki Tablosu",
+    place: "İklim Takımadası hazırlık odası",
+    hook: "Aynı taşkın tehlikesinde insanların nerede olduğu ve yapıların dayanıklılığına ayrı bak.",
+    scene: [
+      { speaker: "Hazırlıkçı", text: "İki yerde taşkın haritası aynı renk. İnsanlar ve binalar önemli olamaz." },
+      { speaker: "Aion", text: "Taşkın tehlikesi benzer olabilir. İnsanların ve yapıların gördüğü etki aynı mı?" },
+    ],
+    method: "Tehlike, zarar verebilecek olay veya süreçtir. Maruziyet, insan ve varlıkların tehlike alanında bulunmasıdır. Kırılganlık, maruz kalanların zarar görmeye yatkınlığıdır. Hazırlık, maruziyeti veya kırılganlığı azaltabilir.",
+    activity: { figureTitle: "Maruziyet ve kırılganlık farklıdır", instructions: "Maruziyet ve kırılganlık satırlarını aç. Güvenli alana taşınma ile yapıyı güçlendirmenin hangisini etkilediğini karşılaştır." },
+    example: { question: "Taşkın alanındaki okul güvenli konuma taşınıyor. Hangi bileşende değişiklik var?", steps: ["Taşkın olasılığının değiştiği söylenmiyor.", "Okul tehlike alanından çıkarıldığı için maruziyet azalıyor."] },
+    challenge: {
+      title: "İkinci Hazırlık Kaydı",
+      question: "Bir mahallede aynı konumdaki yapılar taşkın suyu girişine karşı güçlendiriliyor. Taşkın tehlikesi ve mahalledeki yapı sayısı değişmiyor. Hangi bileşen doğrudan azalabilir?",
+      answers: [
+        { label: "Kırılganlık", correct: true, feedback: "Yapılar aynı yerde kalıyor. Koruma, zarar görme yatkınlığını azaltabilir." },
+        { label: "Olayın gerçekleşme tehlikesi", feedback: "Bina koruması tek başına taşkının gerçekleşme olasılığını değiştirmiyor." },
+        { label: "Tehlike alanındaki yapı sayısı", feedback: "Soruda sayı ve konum korunmuş. Değişen yapının dayanıklılığı." },
+      ],
+    },
+    ending: "Hazırlıkçı risk panosuna yapı dayanıklılığı için ayrı bir satır ekledi.",
+  },
+] satisfies AcademyEpisode[];

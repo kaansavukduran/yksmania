@@ -1,10 +1,11 @@
 import academyCover from "../assets/academy-cover.webp";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
 import { lessonTopic } from "../domain/studyPlan";
+import { sourceWords } from "../domain/catalogue";
 import { academyEpisodes } from "../learning/academyEpisodes";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
@@ -33,11 +34,25 @@ function describeCourse(episode: Episode) {
     : episode.lessonId;
   return {
     foundation,
+    track: foundation ? "foundation" : subject?.exam,
+    subjectId: subject?.id,
+    subjectName: subject?.name.tr,
+    trackSubjectName: subjectName,
+    lessonName: foundation?.title ?? lesson?.title.tr,
     href: `${href}?id=${encodeURIComponent(episode.lessonId)}`,
     label: foundation ? `Temel İnşa · ${subjectName}` : subjectName,
     topic: studyId ? lessonTopic[studyId] : undefined,
   };
 }
+
+const academyIndex = academyEpisodes.map((item) => {
+  const course = describeCourse(item);
+  return {
+    item,
+    course,
+    searchable: sourceWords([item.title, item.place, course.lessonName, course.subjectName].join(" ")),
+  };
+});
 
 const stageLabels: Record<Stage, string> = {
   intro: "Olay yeri",
@@ -55,16 +70,25 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     stage === "learn" || stage === "challenge" || stage === "done"
       ? stage
       : "intro";
+  const [line, setLine] = useState(0);
   const [evidence, setEvidence] = useState<number>();
   const [answer, setAnswer] = useState<number>();
   const [checked, setChecked] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const tableCaptionId = useId();
+  const { answers: sourceAnswers, table } = episode.challenge;
+  const episodeHash = Array.from(episode.id).reduce(
+    (hash, letter) => (31 * hash + letter.charCodeAt(0)) >>> 0,
+    0,
+  );
+  const offset = episodeHash % sourceAnswers.length;
+  const answers = [...sourceAnswers.slice(offset), ...sourceAnswers.slice(0, offset)];
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const previousPhase = useRef(phase);
   const selected =
-    answer === undefined ? undefined : episode.challenge.answers[answer];
+    answer === undefined ? undefined : answers[answer];
   const { foundation, href, label, topic } = describeCourse(episode);
 
   useEffect(() => {
@@ -92,6 +116,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           },
         },
       }));
+      setLine(0);
       setEvidence(undefined);
       setAnswer(undefined);
       setChecked(false);
@@ -104,11 +129,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   }
 
   const activity = episode.activity;
-  const figure =
-    foundation && "figureTitle" in activity
-      ? foundation.pages.find((page) => page.title === activity.figureTitle)
-          ?.figure
-      : undefined;
+  const scene = episode.scene;
+  const dialogue = typeof scene === "string" ? undefined : scene[line];
+  const figure = "figureTitle" in activity
+    ? activity.figure ?? foundation?.pages.find((page) => page.title === activity.figureTitle)?.figure
+    : undefined;
   return (
     <>
       <a href="#/academy" className="back-link academy-back">
@@ -121,6 +146,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           </p>
           <h1>{episode.title}</h1>
           <p>{episode.hook}</p>
+          {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
         </div>
         <div className="academy-mascot">
           <Aion size={112} celebrate={phase === "done"} />
@@ -153,7 +179,36 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           <>
             <details open className="academy-example">
               <summary>Hikâye</summary>
-              <p>{episode.scene}</p>
+              {typeof scene === "string" ? (
+                <p>{scene}</p>
+              ) : (
+                <>
+                  <p aria-live="polite" aria-atomic="true">
+                    <strong>{dialogue?.speaker}</strong> {dialogue?.text}
+                  </p>
+                  <div className="academy-actions">
+                    <button
+                      type="button"
+                      className="secondary"
+                      disabled={line === 0}
+                      onClick={() => setLine(line - 1)}
+                    >
+                      Önceki söz
+                    </button>
+                    <span>
+                      {line + 1} / {scene.length}
+                    </span>
+                    <button
+                      type="button"
+                      className="secondary"
+                      disabled={line === scene.length - 1}
+                      onClick={() => setLine(line + 1)}
+                    >
+                      Sonraki söz
+                    </button>
+                  </div>
+                </>
+              )}
             </details>
             <button
               type="button"
@@ -170,13 +225,8 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>{episode.method}</p>
             <p>{activity.instructions}</p>
             {"figureTitle" in activity ? (
-              foundation ? (
-                figure && (
-                  <SectionFigureView
-                    def={figure}
-                    title={activity.figureTitle}
-                  />
-                )
+              figure ? (
+                <SectionFigureView def={figure} title={activity.figureTitle} />
               ) : (
                 <Suspense fallback={<p role="status">Şekil açılıyor…</p>}>
                   <SectionFigure
@@ -233,7 +283,42 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <h3>{episode.challenge.title}</h3>
             <fieldset className="academy-answers">
               <legend>{episode.challenge.question}</legend>
-              {episode.challenge.answers.map((option, index) => (
+              {episode.challenge.figure && (
+                <SectionFigureView
+                  def={episode.challenge.figure}
+                  title={episode.challenge.title}
+                />
+              )}
+              {table && (
+                <div
+                  className="academy-table-scroll"
+                  role="region"
+                  aria-labelledby={tableCaptionId}
+                  tabIndex={0}
+                >
+                  <table className="academy-table">
+                    <caption id={tableCaptionId}>{table.caption}</caption>
+                    <thead>
+                      <tr>
+                        {table.columns.map((column) => (
+                          <th key={column} scope="col">{column}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {table.rows.map(([header, ...cells]) => (
+                        <tr key={header}>
+                          <th scope="row">{header}</th>
+                          {cells.map((cell, index) => (
+                            <td key={table.columns[index + 1]}>{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {answers.map((option, index) => (
                 <label key={option.label}>
                   <input
                     type="radio"
@@ -311,8 +396,26 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
 
 export function Academy({ episodeId }: { episodeId: string | null }) {
   const { state } = useApp();
+  const [track, setTrack] = useState("all");
+  const [subject, setSubject] = useState("all");
+  const [search, setSearch] = useState("");
   const episode = academyEpisodes.find((item) => item.id === episodeId);
-  if (episode) return <AcademyEpisode episode={episode} />;
+  if (episode) return <AcademyEpisode key={episode.id} episode={episode} />;
+  const trackEpisodes = academyIndex.filter(
+    ({ course }) => track === "all" || course.track === track,
+  );
+  const subjects = new Map<string, string>();
+  for (const { course } of trackEpisodes) {
+    if (course.subjectId && course.subjectName) {
+      subjects.set(course.subjectId, track === "all" ? course.trackSubjectName : course.subjectName);
+    }
+  }
+  const query = sourceWords(search);
+  const visibleEpisodes = trackEpisodes.filter(
+    ({ course, searchable }) =>
+      (subject === "all" || course.subjectId === subject) &&
+      (!query || searchable.includes(query)),
+  );
   const completed = academyEpisodes.filter(
     (item) => state.explorations[recordKey(item.id)]?.completed === true,
   ).length;
@@ -342,12 +445,44 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           Bu bölüm bulunamadı. Haritadan bir bölüm seçebilirsin.
         </p>
       )}
+      <div className="academy-filter">
+        <div>
+          <label htmlFor="academy-track">Bölümleri göster</label>
+          <select
+            id="academy-track"
+            value={track}
+            onChange={(event) => {
+              setTrack(event.currentTarget.value);
+              setSubject("all");
+            }}
+          >
+            <option value="all">Tümü</option>
+            <option value="foundation">Temel İnşa</option>
+            <option value="TYT">TYT</option>
+            <option value="AYT">AYT Sayısal</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="academy-subject">Ders</label>
+          <select id="academy-subject" value={subject} onChange={(event) => setSubject(event.currentTarget.value)}>
+            <option value="all">Tüm dersler</option>
+            {Array.from(subjects, ([id, name]) => (
+              <option key={id} value={id}>{name}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="academy-search">Hikâye veya konu ara</label>
+          <input id="academy-search" type="search" value={search} onChange={(event) => setSearch(event.currentTarget.value)} />
+        </div>
+      </div>
+      {visibleEpisodes.length === 0 && <p role="status">Bu aramaya uyan bölüm bulunamadı.</p>}
       <ul className="academy-map" aria-label="Bölüm haritası">
-        {academyEpisodes.map((item) => {
+        {visibleEpisodes.map(({ item, course }) => {
           const progress = state.explorations[recordKey(item.id)];
           return (
             <li className="panel" key={item.id}>
-              <p className="eyebrow">{describeCourse(item).label}</p>
+              <p className="eyebrow">{course.label}</p>
               <h2>
                 <a href={`#/academy?id=${encodeURIComponent(item.id)}`}>
                   {item.title}

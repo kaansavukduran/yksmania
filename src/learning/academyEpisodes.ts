@@ -1,4 +1,111 @@
 import { academyFoundations } from "./academyFoundations";
+import { academyFoundationsGeometry } from "./academyFoundationsGeometry";
+import { academyFoundationsPhysics } from "./academyFoundationsPhysics";
+import { academyFoundationsScience } from "./academyFoundationsScience";
+import { academyFoundationsVerbal } from "./academyFoundationsVerbal";
+import { academyTytMath } from "./academyTytMath";
+import { academyTytDivisibility } from "./academyTytDivisibility";
+import { academyTytRationals } from "./academyTytRationals";
+import { academyTytCentres } from "./academyTytCentres";
+import { academyTytPowers } from "./academyTytPowers";
+import { academyTytRoots } from "./academyTytRoots";
+import { academyTytProblems } from "./academyTytProblems";
+import { academyTytTimeCircles } from "./academyTytTimeCircles";
+import { academyTytMarketsSolids } from "./academyTytMarketsSolids";
+import { academyTytSetsFunctions } from "./academyTytSetsFunctions";
+import { academyTytCountingFinish } from "./academyTytCountingFinish";
+import { academyTytPhysicsStart } from "./academyTytPhysicsStart";
+import { academyTytHeatElectricity } from "./academyTytHeatElectricity";
+import { academyTytWaves } from "./academyTytWaves";
+import { academyTytOptics } from "./academyTytOptics";
+import { academyTytChemistryStart } from "./academyTytChemistryStart";
+import { academyTytPeriodic } from "./academyTytPeriodic";
+import { academyTytBonds } from "./academyTytBonds";
+import { academyTytMatterStates } from "./academyTytMatterStates";
+import { academyTytChemistryMeasures } from "./academyTytChemistryMeasures";
+import { academyTytStoichiometry } from "./academyTytStoichiometry";
+import { academyTytChemistryYield } from "./academyTytChemistryYield";
+import { academyTytSolutionsAcids } from "./academyTytSolutionsAcids";
+import { academyTytEverydayChemistry } from "./academyTytEverydayChemistry";
+import { academyTytLivingSystems } from "./academyTytLivingSystems";
+import { academyTytBiomolecules } from "./academyTytBiomolecules";
+import { academyTytClassification } from "./academyTytClassification";
+import { academyTytLifeGroups } from "./academyTytLifeGroups";
+import { academyTytCellDivision } from "./academyTytCellDivision";
+import { academyTytInheritance } from "./academyTytInheritance";
+import { academyTytEcosystems } from "./academyTytEcosystems";
+import { academyTytTurkishWords } from "./academyTytTurkishWords";
+import { academyTytTurkishSentences } from "./academyTytTurkishSentences";
+import { academyTytTurkishMeaning } from "./academyTytTurkishMeaning";
+import { academyTytParagraphCore } from "./academyTytParagraphCore";
+import { academyTytParagraphConstruction } from "./academyTytParagraphConstruction";
+import { academyTytReadingMedia } from "./academyTytReadingMedia";
+import { academyTytEarlyHistory } from "./academyTytEarlyHistory";
+import { academyTytSeljuksOttoman } from "./academyTytSeljuksOttoman";
+import { academyTytOttomanInstitutions } from "./academyTytOttomanInstitutions";
+import { academyTytModernHistory } from "./academyTytModernHistory";
+import { academyTytHistoryFinale } from "./academyTytHistoryFinale";
+import { academyTytGeographyOrientation } from "./academyTytGeographyOrientation";
+import { academyTytWeatherAndClimate } from "./academyTytWeatherAndClimate";
+import { academyTytTectonics } from "./academyTytTectonics";
+import { academyTytExternalForces } from "./academyTytExternalForces";
+import { academyTytWaterSoilPlants } from "./academyTytWaterSoilPlants";
+import { academyTytSettlementPopulation } from "./academyTytSettlementPopulation";
+import { academyTytGeographySociety } from "./academyTytGeographySociety";
+import { academyTytPhilosophyReasoning } from "./academyTytPhilosophyReasoning";
+import { academyTytPhilosophyFields } from "./academyTytPhilosophyFields";
+import { academyTytPhilosophyHistory } from "./academyTytPhilosophyHistory";
+import { academyTytPhilosophyModern } from "./academyTytPhilosophyModern";
+import { academyTytReligionBelief } from "./academyTytReligionBelief";
+import { academyTytReligionPractice } from "./academyTytReligionPractice";
+import { academyTytReligionEthics } from "./academyTytReligionEthics";
+import { academyTytReligionExamples } from "./academyTytReligionExamples";
+import { academyTytReligionCulture } from "./academyTytReligionCulture";
+import { academyTytReligionTraditions } from "./academyTytReligionTraditions";
+import { academyAytAlgebra } from "./academyAytAlgebra";
+import { academyAytTrigonometry } from "./academyAytTrigonometry";
+import { academyAytSequences } from "./academyAytSequences";
+import { academyAytDifferential } from "./academyAytDifferential";
+import { academyAytIntegral } from "./academyAytIntegral";
+import { academyAytGeometry } from "./academyAytGeometry";
+import { academyAytMotion } from "./academyAytMotion";
+import { academyAytProjectiles } from "./academyAytProjectiles";
+import { academyAytMechanics } from "./academyAytMechanics";
+import { academyAytElectrostatics } from "./academyAytElectrostatics";
+import { academyAytMagnetism } from "./academyAytMagnetism";
+import { academyAytRotation } from "./academyAytRotation";
+import { academyAytWaves } from "./academyAytWaves";
+import { academyAytModernPhysics } from "./academyAytModernPhysics";
+import { academyAytAtomicStructure } from "./academyAytAtomicStructure";
+import { academyAytGases } from "./academyAytGases";
+import { academyAytSolutions } from "./academyAytSolutions";
+import { academyAytReactionEnergy } from "./academyAytReactionEnergy";
+import { academyAytEquilibrium } from "./academyAytEquilibrium";
+import { academyAytAqueousEquilibria } from "./academyAytAqueousEquilibria";
+import { academyAytElectrochemistry } from "./academyAytElectrochemistry";
+import { academyAytCarbonFoundation } from "./academyAytCarbonFoundation";
+import { academyAytHydrocarbons } from "./academyAytHydrocarbons";
+import { academyAytFunctionalGroups } from "./academyAytFunctionalGroups";
+import { academyAytResources } from "./academyAytResources";
+import { academyAytNervousSystem } from "./academyAytNervousSystem";
+import { academyAytEndocrine } from "./academyAytEndocrine";
+import { academyAytSenses } from "./academyAytSenses";
+import { academyAytSupportMotion } from "./academyAytSupportMotion";
+import { academyAytDigestion } from "./academyAytDigestion";
+import { academyAytCirculation } from "./academyAytCirculation";
+import { academyAytRespiratorySystem } from "./academyAytRespiratorySystem";
+import { academyAytUrinarySystem } from "./academyAytUrinarySystem";
+import { academyAytReproduction } from "./academyAytReproduction";
+import { academyAytCommunityEcology } from "./academyAytCommunityEcology";
+import { academyAytDna } from "./academyAytDna";
+import { academyAytGeneExpression } from "./academyAytGeneExpression";
+import { academyAytPhotosynthesis } from "./academyAytPhotosynthesis";
+import { academyAytCellRespiration } from "./academyAytCellRespiration";
+import { academyAytPlantTissues } from "./academyAytPlantTissues";
+import { academyAytPlantTransport } from "./academyAytPlantTransport";
+import { academyAytPlantReproduction } from "./academyAytPlantReproduction";
+import { academyAytVariation } from "./academyAytVariation";
+import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
   label: string;
@@ -13,18 +120,131 @@ export interface AcademyEpisode {
   place: string;
   foundation?: true;
   hook: string;
-  scene: string;
+  scopeNote?: string;
+  scene: string | readonly { speaker: string; text: string }[];
   method: string;
   example: { question: string; steps: string[] };
   activity:
-    | { figureTitle: string; instructions: string }
+    | { figureTitle: string; figure?: FigureDef; instructions: string }
     | { passage: string[]; evidence: number; instructions: string };
-  challenge: { title: string; question: string; answers: Answer[] };
+  challenge: {
+    title: string;
+    question: string;
+    answers: Answer[];
+    figure?: FigureDef;
+    table?: { caption: string; columns: string[]; rows: string[][] };
+  };
   ending: string;
 }
 
 export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyFoundations,
+  ...academyFoundationsGeometry,
+  ...academyFoundationsPhysics,
+  ...academyFoundationsScience,
+  ...academyFoundationsVerbal,
+  ...academyTytMath,
+  ...academyTytDivisibility,
+  ...academyTytRationals,
+  ...academyTytCentres,
+  ...academyTytPowers,
+  ...academyTytRoots,
+  ...academyTytProblems,
+  ...academyTytTimeCircles,
+  ...academyTytMarketsSolids,
+  ...academyTytSetsFunctions,
+  ...academyTytCountingFinish,
+  ...academyTytPhysicsStart,
+  ...academyTytHeatElectricity,
+  ...academyTytWaves,
+  ...academyTytOptics,
+  ...academyTytChemistryStart,
+  ...academyTytPeriodic,
+  ...academyTytBonds,
+  ...academyTytMatterStates,
+  ...academyTytChemistryMeasures,
+  ...academyTytStoichiometry,
+  ...academyTytChemistryYield,
+  ...academyTytSolutionsAcids,
+  ...academyTytEverydayChemistry,
+  ...academyTytLivingSystems,
+  ...academyTytBiomolecules,
+  ...academyTytClassification,
+  ...academyTytLifeGroups,
+  ...academyTytCellDivision,
+  ...academyTytInheritance,
+  ...academyTytEcosystems,
+  ...academyTytTurkishWords,
+  ...academyTytTurkishSentences,
+  ...academyTytTurkishMeaning,
+  ...academyTytParagraphCore,
+  ...academyTytParagraphConstruction,
+  ...academyTytReadingMedia,
+  ...academyTytEarlyHistory,
+  ...academyTytSeljuksOttoman,
+  ...academyTytOttomanInstitutions,
+  ...academyTytModernHistory,
+  ...academyTytHistoryFinale,
+  ...academyTytGeographyOrientation,
+  ...academyTytWeatherAndClimate,
+  ...academyTytTectonics,
+  ...academyTytExternalForces,
+  ...academyTytWaterSoilPlants,
+  ...academyTytSettlementPopulation,
+  ...academyTytGeographySociety,
+  ...academyTytPhilosophyReasoning,
+  ...academyTytPhilosophyFields,
+  ...academyTytPhilosophyHistory,
+  ...academyTytPhilosophyModern,
+  ...academyTytReligionBelief,
+  ...academyTytReligionPractice,
+  ...academyTytReligionEthics,
+  ...academyTytReligionExamples,
+  ...academyTytReligionCulture,
+  ...academyTytReligionTraditions,
+  ...academyAytAlgebra,
+  ...academyAytTrigonometry,
+  ...academyAytSequences,
+  ...academyAytDifferential,
+  ...academyAytIntegral,
+  ...academyAytGeometry,
+  ...academyAytMotion,
+  ...academyAytProjectiles,
+  ...academyAytMechanics,
+  ...academyAytElectrostatics,
+  ...academyAytMagnetism,
+  ...academyAytRotation,
+  ...academyAytWaves,
+  ...academyAytModernPhysics,
+  ...academyAytAtomicStructure,
+  ...academyAytGases,
+  ...academyAytSolutions,
+  ...academyAytReactionEnergy,
+  ...academyAytEquilibrium,
+  ...academyAytAqueousEquilibria,
+  ...academyAytElectrochemistry,
+  ...academyAytCarbonFoundation,
+  ...academyAytHydrocarbons,
+  ...academyAytFunctionalGroups,
+  ...academyAytResources,
+  ...academyAytNervousSystem,
+  ...academyAytEndocrine,
+  ...academyAytSenses,
+  ...academyAytSupportMotion,
+  ...academyAytDigestion,
+  ...academyAytCirculation,
+  ...academyAytRespiratorySystem,
+  ...academyAytUrinarySystem,
+  ...academyAytReproduction,
+  ...academyAytCommunityEcology,
+  ...academyAytDna,
+  ...academyAytGeneExpression,
+  ...academyAytPhotosynthesis,
+  ...academyAytCellRespiration,
+  ...academyAytPlantTissues,
+  ...academyAytPlantTransport,
+  ...academyAytPlantReproduction,
+  ...academyAytVariation,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

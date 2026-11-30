@@ -1,8 +1,8 @@
 {
-  "version": "0.219.0",
+  "version": "0.325.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Temel İnşa’da dört yeni Absürd Akademi bölümü var. Ondalık sayıları yüz kareyle, üs ve karekökü kare alanıyla, denklemi teraziyle, çarpanlara ayırmayı dikdörtgen parçalarıyla çalış. Her hikâye bağımsız bir görevle bitiyor ve ilgili ön derse bağlanıyor.",
-    "en": "Four new Foundations stories cover decimals, powers and roots, linear equations and factoring through interactive classic models."
+    "tr": "Absürd Akademi 25 Temel İnşa, 313 TYT ve 197 AYT Sayısal başlığına hikâye bağlıyor. BİYO-KAOS’un son iki görevi genetik çeşitliliği ve çevreye bağlı seçilimi özgün modellerden çalıştırıyor.",
+    "en": "The story catalog covers the 25 foundation, 313 TYT and 197 AYT topics, with two final variation and selection stories."
   }
 }

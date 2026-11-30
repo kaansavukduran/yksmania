@@ -3602,6 +3602,11 @@ progress::-moz-progress-bar {
 .study-title h1 {
   margin-bottom: 0;
 }
+.academy-lesson-link {
+  display: inline-block;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
 .cheatsheet-toggle {
   justify-self: end;
   display: grid;

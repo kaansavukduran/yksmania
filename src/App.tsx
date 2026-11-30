@@ -504,7 +504,7 @@ export default function App() {
               navigate={navigate}
             />
           ) : path === "/academy" ? (
-            <Academy key={route} episodeId={new URLSearchParams(route.split("?")[1]).get("id")} />
+            <Academy episodeId={new URLSearchParams(route.split("?")[1]).get("id")} />
           ) : path === "/foundations" ? (
             <Foundations key={route} route={route} navigate={navigate} />
           ) : path === "/courses" ? (

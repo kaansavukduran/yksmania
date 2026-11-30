@@ -29,6 +29,8 @@
 | 0.213.0 | 9275e76c1ddae24c8071ef05b7002cf51da7a60f |
 | 0.214.0 | f51526a2d88af5db479e155cba7aa389962fea96 |
 | 0.215.0 | 29542a04af90362de8bdce7881cd0c17a7fc029f |
+| 0.216.0 | 80d7b1e77c949515014abd9341a4e33cfe6fc62a |
+| 0.217.0 | 47ee2079a50ca92254f0bc74ff97fc2805991a4b |
 
 Cloudflare 0.177.0'da kaldı; sahibin kararıyla ertelendi. Android yalnız kişisel imzalı test paketi. İki site arası yedek aktarım testi tamamlanmadı, kabul sayılmaz.
 
@@ -77,8 +79,10 @@ Derinleştirme 0.214.0 (PR 36 CI yeşil, main f51526a2d88af5db479e155cba7aa38996
 
 Derinleştirme 0.215.0 (PR 37 CI 46167629507 yeşil, main 29542a04af90362de8bdce7881cd0c17a7fc029f, main CI 46171491566, Pages 46175409325 build/deploy/verify-published, canlı 118/118): TYT Tarih on ders (`depth228.ts`, `depth232.ts`), Felsefe beş ders (`depth230.ts`), Coğrafya beş ders (`depth231.ts`); `PlaceMap.tsx` yakınlaştırma kenar kesilmesi giderildi.
 
-Derinleştirme 0.216.0 adayı: TYT Tarih son yedi ders (`depth235.ts`), TYT Felsefe son dokuz ders (`depth233.ts`, `depth236.ts`) ve TYT Coğrafya beş ders (`depth234.ts`); `PlaceMap.tsx` gizli nokta çakışması giderildi. TYT Tarih ve TYT Felsefe'de 4 örnekli ders kalmadı.
+Derinleştirme 0.216.0 TYT Tarih son yedi ders (`depth235.ts`), TYT Felsefe son dokuz ders (`depth233.ts`, `depth236.ts`) ve TYT Coğrafya beş ders (`depth234.ts`) ekini yayımladı. `PlaceMap.tsx` gizli nokta çakışması giderildi. TYT Tarih ve TYT Felsefe'de 4 örnekli ders kalmadı. [Main CI](https://github.com/kaansavukduran/yksmania/actions/runs/46351847228) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46360102056)
 
 30 Kasım 2026 · 0.216.0 PR 38'e ilk çevrimdışı kurulumun çok erken başarısız olduğu durum için onarım ve Chromium regresyonu eklendi. Yerel check, 6.179 birim testi, build ve 11 tarayıcı testi geçti. [PR 38](https://github.com/kaansavukduran/yksmania/pull/38)
 
-0.217.0 adayı Absürd Akademi'nin üç pilotunu ve eski hikâye yedeği arşivini getiriyor. Bölüm ve kayıt ayrıntıları [ACADEMY](ACADEMY.md) içinde. Sırada Temel İnşa. Bekleyen klasik derinleştirme kuyruğu TYT Din, TYT Coğrafya ve beş AYT Sayısal dersi kapsar. [PR 39](https://github.com/kaansavukduran/yksmania/pull/39)
+0.217.0 Absürd Akademi’nin üç pilotunu ve eski hikâye yedeği arşivini yayımladı. Bölümler canlı Pages adresinde çevrimdışı tamamlandı ve klasik öğrenme alanları korundu. İlk GitHub denemesi Playwright bağımlılıklarının runner’da kurulamaması yüzünden durdu. Aynı SHA’nın ikinci CI denemesi ve otomatik Pages kabulü geçti. İçerik ve kayıt ayrıntıları [ACADEMY](ACADEMY.md) içinde. [PR 39](https://github.com/kaansavukduran/yksmania/pull/39) · [Main CI](https://github.com/kaansavukduran/yksmania/actions/runs/46361976976) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46370150004)
+
+30 Kasım 2026 · 0.218.0 GitHub Pages canlı. Main `a55ee4a0986fd2f0545a21a5e01fc4f80acfaada`. CI ve Pages başarılı. Üç yeni Temel İnşa görevi canlı adreste çevrimdışı çalıştı, öğrenci kayıtları korundu. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/46372369443) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46377963885)

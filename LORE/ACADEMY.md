@@ -2,32 +2,22 @@
 
 ÖSYM Mania tek öğrenci kaydını kullanır. Hikâye bölümleri Bugün, Konu Anlatımı, Kopya Kağıtları, Sınavlar ve videolarla birlikte açılır. Hikâye, öğrenci için isteğe bağlıdır. Aion hareketi mevcut tercih ve sistemin azaltılmış hareket ayarına uyar.
 
-| Bölüm | Kazanım | Klasik ders |
-| --- | --- | --- |
-| Kantin Tostunun Hücre Krizi | Başlangıçtaki osmoz yönü ve hayvan hücresi hacmi | `hucre-zarinda-madde-alisverisleri` |
-| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `yardimci-dusunce` |
-| Kalan Kaçakçısı | İki farklı kökteki değerlerden polinom kalanını kurma | `ayt-polinomlar` |
-| Parantez İsyanı | İşlem önceliği ve aynı öncelikte soldan sağa işlem | `temel-mat-islem-onceligi` |
-| Bodrumun Eksi Katı | Negatif sayıyı çıkarırken sayı doğrusunda yön | `temel-mat-negatif-sayilar` |
-| Kesir Terazisi | Eşit parça büyüklüğü ve ortak payda | `temel-mat-kesirler` |
-| Kaçan Virgüller | Ondalık, kesir ve yüzde arasındaki eşitlik | `temel-mat-ondalik` |
-| Kuvvet Robotu ve Kök Kapısı | Kuvvetle verilen kare alanından kenarı bulma | `temel-mat-uslu-koklu-giris` |
-| X’i Yalnız Bırak | Denklemde iki tarafa aynı işlemi uygulama | `temel-mat-harfli-ifade-terazi` |
-| Alanı Saklayan Korsan | Toplam ve çarpımı kullanarak çarpan bulma | `temel-mat-carpanlara-ayirma-alan` |
+## Yapı ve kayıt
 
 İlk üç bölüm özgün uyarlama. BİYO-KAOS `fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1` bölüm 05 ve Absürd Akademi `03a3bffe6914eb650af1a8b9c175aa5b3b108f7d` TYT Biyoloji 05, Türkçe 08 ve Temel İnşa 01 yaratıcı referanslardır. Bölüm haritasında aynı depodaki `public/art/hero_cover.webp` yerel olarak paketlenir. Pilotlar bütün kaynak bölümlerini kapsamaz. Osmoz ve polinom grafikleri klasik dersle aynı modelden üretilir. [BİYO-KAOS](https://github.com/kaansavukduran/biyoloji/tree/fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1) · [Absürd Akademi](https://github.com/kaansavukduran/yksmaniaabsurd/tree/03a3bffe6914eb650af1a8b9c175aa5b3b108f7d)
 
 - `academy:<bölüm>` kayıtları IndexedDB içindeki mevcut `explorations` alanındadır. Bölüm geçişi kalıcı yazım onayıyla görünür. Hikâyeyi yeniden oynatma eski tamamlanmayı korur. Soru denemeleri öğretim amaçlıdır. Ustalık için klasik bağımsız alıştırma kullanılır.
 - Eski Absürd Akademi v1 dışa aktarımı önizlenip onaylanır. Tanınan 114 bölüm kimliğinden geçerli tarihler `academy-legacy:<bölüm>` olarak eklenebilir. Eski ve yeni bölüm ilerlemesi ayrı tutulur. Kaydedilmiş arşiv girdileri tekrar içe almada korunur. Klasik notlar, ayarlar, puanlar, sınavlar ve tekrarlar aynı kalır.
-- `tests/e2e/academy.spec.ts` normal rota, iki etkileşimli figür, metin kanıtı, klavye, 320 px/büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca on bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
-- Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototype başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
+- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 535 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
+- Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototip başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
 
-## Sıradaki içerik
+## Konu kapsamı
 
-Prototip `fnd-01` işlem önceliği, negatif sayılar ve kesirler için üç ön derse bağlandı. `fnd-02` ondalık−yüzde, üs−kök, denklem ve çarpanlara ayırma için dört ön derse bağlandı. Sırada `fnd-03` içindeki nokta/doğru/açı, açıölçer/birimler ve üçgen/dörtgen tanıma. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
+Temel İnşa ve TYT konu bağları tamamlandı. AYT Matematik, Geometri, Fizik ve Kimya konu bağları tamamlandı. AYT Biyoloji uyarlamaları BİYO-KAOS EP13–29 ile eşlenir. BİYO-KAOS EP13 altı sinir sistemi görevine uyarlandı. BİYO-KAOS EP14 yedi endokrin görevine uyarlandı. BİYO-KAOS EP14 deri, koku–tat, göz ve kulak için dört duyu görevine uyarlandı. BİYO-KAOS EP15 kemik, eklem ve kas için üç göreve uyarlandı. BİYO-KAOS EP16 sindirim kanalını, yardımcı organları ve emilimi altı göreve bağladı. BİYO-KAOS EP17 kalp, damarlar, kan doku, lenf ve bağışıklığı beş göreve bağladı. BİYO-KAOS EP18 alveol, soluk alışverişi ve gaz taşınmasını üç göreve bağladı. BİYO-KAOS EP19 idrar yolu ve nefron bilançosunu iki göreve bağladı. BİYO-KAOS EP20 üreme organları, gamet oluşumu, döngü ve embriyo için beş göreve uyarlandı. BİYO-KAOS EP21 komünite ilişkileri ve popülasyon bilançosunu iki göreve bağladı. BİYO-KAOS EP22 yapı, bileşim kanıtı ve DNA eşlenmesini üç göreve bağladı. BİYO-KAOS EP23 kodon, protein sentezi ve biyoteknoloji kanıtını üç göreve bağladı. BİYO-KAOS EP24 ATP, fotosentez ve kemosentezi beş göreve bağladı. BİYO-KAOS EP25 oksijenli ve oksijensiz solunum, fermantasyon ve gaz bilançosunu dört göreve bağladı. BİYO-KAOS EP26 yedi yapı görevine uyarlandı. BİYO-KAOS EP26–27 taşınma, ortaklık, hormon ve hareketi beş göreve bağladı. BİYO-KAOS EP28 çiçek, tozlaşma ve çift döllenmeyi üç göreve bağladı. BİYO-KAOS EP29 çeşitlilik ve seçilim görevlerini aldı. Uygulama konu haritası 25 Temel İnşa, 313 TYT ve 197 AYT Sayısal bağına ulaştı. Kapsam ve canlı yayın denetimi sürüyor.
 
-[Çalışma planı ve hikâye bağları](../docs/KONU_KAPSAMI.md) koddan üretilir. `node scripts/export-theory-coverage.mjs` ile güncelle.
+Açılabilir konu bağları için kapsam tablosuna, kaynak ve bölüm geçmişi için bölüm dizinine bak. Üretim sürümünü GitHub Pages ve ilgili kaynak SHA üzerinden doğrula.
 
-## Okunan müfredat dayanağı
+Yeni bölüm için kaynak sürümünü, görsel verisini, bağımsız soruyu, öğrenci akışını ve yayın SHA’sını kaydet.
 
-TTKB 2026 YKS listesi `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`, 581 fiziksel sayfa. Pilot karşılıkları sayfa 12, A.4.12 (bilgilendirici metni kanıtla yorumlama), sayfa 136, 10.3.1.2 (polinom bölme ve kalan) ve sayfa 209, 9.2.1.3 (zar geçişinde derişim farkı). Her pilot ilgili kazanımın bir becerisini çalıştırır. 2027 sınavı için güncel liste teyidi açık. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831&slug=osym-tarafindan-2026-yilinda-gerceklestirilecek-quotyuksekogretim-kurumlari-sinavi-yksquotna-esas-derslere-ait-konu-ve-kazanimlar)
+- [Bölüm dizini ve müfredat dayanakları](../docs/ACADEMY_BOLUMLERI.md)
+- [Konu kapsamı ve hikâye bağları](../docs/KONU_KAPSAMI.md) `node scripts/export-theory-coverage.mjs` ile koddan üretilir.
