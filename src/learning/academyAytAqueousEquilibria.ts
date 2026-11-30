@@ -1,4 +1,18 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { flowFig } from "./sectionFigures/turkishFigures060Kit";
+
+const qualitativeBuffer = flowFig({
+  caption: "Bir zayıf asit ve eşlenik bazı, az miktarda eklenen asit veya bazı karşılayabilir. İleri ile iki ilaveyi ayrı aç.",
+  alt: "İlk kart HA ve A⁻ çiftini gösterir. Asit ilavesinde A⁻, H₃O⁺ ile HA oluşturur. Baz ilavesinde HA, OH⁻ ile A⁻ oluşturur.",
+  nodes: [
+    { head: "Başlangıç", text: "zayıf asit HA ve eşlenik baz A⁻", tone: "c", note: "İki tür de çözeltide bulunur." },
+    { head: "Az asit ekle", text: "A⁻ eklenen H₃O⁺’yu karşılar", tone: "a", note: "A⁻, H₃O⁺’dan proton alır. HA ve su oluşur." },
+    { head: "Az baz ekle", text: "HA eklenen OH⁻’yi karşılar", tone: "b", note: "HA, OH⁻’ye proton verir. A⁻ ve su oluşur." },
+  ],
+  steps: ["Başlangıç", "Asit ilavesi", "Baz ilavesi"],
+  foot: "Asit ve baz ilaveleri aynı başlangıçtan ayrı deneylerdir. Küçük ilavelerde pH değişimi sınırlanır.",
+  reveal: true,
+});
 
 export const academyAytAqueousEquilibria = [
   {
@@ -36,7 +50,7 @@ export const academyAytAqueousEquilibria = [
       { speaker: "Aion", text: "Eklenen tür bir proton veriyor mu, alıyor mu? Ona karşılık gelen tampon üyesini seç." },
     ],
     method: "Bir tamponda zayıf asit ve onun eşlenik bazı birlikte bulunabilir. Az miktarda kuvvetli asit eklenirse eşlenik baz proton alır. Az miktarda baz eklenirse zayıf asit proton verir. Bu tepkimeler pH değişimini sınırlar.",
-    activity: { figureTitle: "Tampon çiftinin asit ve baz ilavesine yanıtı", instructions: "Asit ve baz ilavesini ayrı ayrı aç. Her durumda eklenen türü karşılayan tampon üyesini bul." },
+    activity: { figureTitle: "Tampon çiftinin asit ve baz ilavesine yanıtı", figure: qualitativeBuffer, instructions: "Asit ve baz ilavesini ayrı ayrı aç. Her durumda eklenen türü karşılayan tampon üyesini bul." },
     example: { question: "Bir HA/A⁻ tamponuna az miktarda asit ekleniyor. Hangi üye proton alır?", steps: ["Eklenen tür proton verir.", "Eşlenik baz A⁻ proton alıp HA oluşturur."] },
     challenge: {
       title: "İkinci Tampon Fişi",

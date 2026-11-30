@@ -989,6 +989,12 @@ async function runAcademyOffline() {
         ["Güç İstasyonunun İki Sayacı", "B, A’dan 10 kWh fazla yararlı enerji verir."],
         ["Bardak Hesabının Kayıp Paydası", "Tekrar kullanım 34, tek kullanım 40 birim"],
         ["Nanoküpün Yeni Komşuları", "Yüzey üç katına çıkar, hacim aynı kalır."],
+        ["Nöronun Üç Duraklı Kargosu", "Akson ve miyelin"],
+        ["Sinir-Hackörün İki Eşik Bileti", "B’de impuls sayısı artmış, genlik aynı kalmış."],
+        ["Ön Beyindeki Yanlış Gişe", "Ara beyin"],
+        ["Beyinciğin Sarsılan Kamerası", "Beyincik ve omurilik soğanı"],
+        ["Refleks Otobüsünün Kısa Durağı", "Reseptör → duyu nöronu → omurilik → motor nöron → kas"],
+        ["Sinir Ağının İki Haber Servisi", "Somatik ve otonom"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1006,7 +1012,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("460 / 460 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("466 / 466 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

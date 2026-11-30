@@ -1,4 +1,18 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { flowFig } from "./sectionFigures/turkishFigures060Kit";
+
+const consultation = flowFig({
+  caption: "Âl-i İmrân 159'un ders bağlamında ele aldığı ilişki ve karar süreci. İleri ile davranışları sırayla aç.",
+  alt: "Yumuşak davranma ve bağışlama, görüşlere danışma, karardan sonra güven. Üç kart dikey sırada.",
+  nodes: [
+    { head: "İlişkiyi koru", text: "yumuşak yaklaşım, bağışlama", tone: "c", note: "Kırıcı davranış insanları karardan ve ortak işten uzaklaştırabilir." },
+    { head: "İş hakkında danış", text: "karardan önce görüşleri dinle", tone: "b", note: "İstişare, başkalarının görüş ve gerekçelerini değerlendirme sürecidir." },
+    { head: "Karar ver ve güven", text: "kararın ardından Allah'a güven", tone: "a", note: "Karar vermek, sorumluluk almayı ve uygulamayı gerektirir." },
+  ],
+  steps: ["İlişki", "Danışma", "Karar"],
+  foot: "Bir topluluk örneğinde bu davranışların hangisinin vurgulandığı, ayırıcı fiilden anlaşılır.",
+  reveal: true,
+});
 
 export const academyTytReligionExamples = [
   {
@@ -12,7 +26,7 @@ export const academyTytReligionExamples = [
       { speaker: "Aion", text: "Sandalyeler hazırlanmış. Görüşleri kim, kararın hangi anında dinledi?" },
     ],
     method: "DKAB konusundaki Âl-i İmrân 159 okumasında insanlara yumuşak davranma, bağışlama, iş hakkında danışma ve kararın ardından Allah'a güvenme ilişkilendirilir. İstişare, karar verilirken ilgili kişilerin görüşlerini değerlendirmeyi anlatır.",
-    activity: { figureTitle: "Âl-i İmrân 159: istişare adımları", instructions: "İleri ile üç kartı aç. Görüşlerin dinlendiği adımla kararın uygulandığı adımı ayır." },
+    activity: { figureTitle: "Âl-i İmrân 159: istişare adımları", figure: consultation, instructions: "İleri ile üç kartı aç. Görüşlerin dinlendiği adımla kararın uygulandığı adımı ayır." },
     example: { question: "Öğrenci temsilcisi, toplantı saati belirlenmeden önce grubun gerekçelerini dinliyor. Hangi davranış öne çıkıyor?", steps: ["Eylem karardan önce görüş alma.", "Bu aşama istişare örneğidir."] },
     challenge: {
       title: "İkinci Toplantı Tutanağı",

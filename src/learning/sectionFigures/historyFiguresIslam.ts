@@ -1,4 +1,3 @@
-import { flowFig } from "./turkishFigures060Kit";
 import { battleFigure, compass, mountains, ring, type Battle } from "./historyFiguresSeljuk";
 import { circle, poly, pt, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 
@@ -184,19 +183,6 @@ const timeline: FigureDef = {
   },
 };
 
-const consultation = flowFig({
-  caption: "Âl-i İmrân 159'un ders bağlamında ele aldığı ilişki ve karar süreci. İleri ile davranışları sırayla aç.",
-  alt: "Yumuşak davranma ve bağışlama, görüşlere danışma, karardan sonra güven. Üç kart dikey sırada.",
-  nodes: [
-    { head: "İlişkiyi koru", text: "yumuşak yaklaşım, bağışlama", tone: "c", note: "Kırıcı davranış insanları karardan ve ortak işten uzaklaştırabilir." },
-    { head: "İş hakkında danış", text: "karardan önce görüşleri dinle", tone: "b", note: "İstişare, başkalarının görüş ve gerekçelerini değerlendirme sürecidir." },
-    { head: "Karar ver ve güven", text: "kararın ardından Allah'a güven", tone: "a", note: "Karar vermek, sorumluluk almayı ve uygulamayı gerektirir." },
-  ],
-  steps: ["İlişki", "Danışma", "Karar"],
-  foot: "Bir topluluk örneğinde bu davranışların hangisinin vurgulandığı, ayırıcı fiilden anlaşılır.",
-  reveal: true,
-});
-
 export const historyFiguresIslam: Record<string, Record<string, FigureDef>> = {
   "islam-medeniyetinin-dogusu": {
     "Savaş kadar diplomasiye de bak": timeline,
@@ -212,7 +198,6 @@ export const historyFiguresIslam: Record<string, Record<string, FigureDef>> = {
     ),
   },
   "hz-muhammed-ve-gencler": {
-    "Âl-i İmrân 159: istişare adımları": consultation,
     "Âl-i İmrân 159: ilişki ve karar süreci": battleFigure(
       uhud,
       "Sürgüyü sürükle veya Oynat'a bas: 625 Uhud'da dağın arkaya alınmasını, okçuların tepeyi bırakmasını ve süvarinin arkadan dolanmasını izle. Harfli pullar birliklerdir, adları altta yazar. Kesik ok o aşamadaki hareketi, kısa ok demeti ok atışını gösterir. Konumlar temsilîdir, ölçekli harita değildir.",

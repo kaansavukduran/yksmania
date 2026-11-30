@@ -36,6 +36,20 @@ try {
     if (episode.challenge.answers.filter((answer) => answer.correct === true).length !== 1) {
       throw new Error("Hikâyenin tek doğru cevabı olmalı: " + episode.id);
     }
+    if ("figureTitle" in episode.activity && episode.activity.figure) {
+      const figure = episode.activity.figure;
+      const values = figure.param
+        ? [figure.param.min, figure.param.init, figure.param.max]
+        : [0];
+      const steps = figure.steps?.map((_, index) => index) ?? [0];
+      if (!figure.alt.trim() || !figure.caption.trim() ||
+        values.some((value) => steps.some((step) => {
+          const frame = figure.draw(value, step);
+          return !frame.els.length || /\bNaN\b|Infinity|null/.test(JSON.stringify(frame));
+        }))) {
+        throw new Error("Hikâye inceleme çizimi okunamıyor: " + episode.id);
+      }
+    }
     const { table } = episode.challenge;
     if (table) {
       const columnCount = table.columns.length;
@@ -51,7 +65,7 @@ try {
     if (episode.foundation) {
       const lesson = foundations.foundationById(episode.lessonId);
       if (!lesson) throw new Error("Hikâyenin ön dersi bulunamadı: " + episode.id);
-      if ("figureTitle" in episode.activity &&
+      if ("figureTitle" in episode.activity && !episode.activity.figure &&
         !lesson.pages.some(({ title, figure }) => figure && title === episode.activity.figureTitle)) {
         throw new Error("Hikâyenin ön ders görseli bulunamadı: " + episode.id);
       }

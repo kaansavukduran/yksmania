@@ -1743,7 +1743,6 @@ const unitsA022 = [
       },
       {
         title: "Su elektrolizinin iki yarısını denkleştir",
-        figureTitle: "Su modelinde iki gaz ve iki elektrot",
         paragraphs: [
           "Seyreltik uygun asitle iletkenliği artırılmış su ve inert elektrot örneğinde katot 2 H⁺+2e⁻→H₂, anot 2 H₂O→O₂+4 H⁺+4e⁻ yazılır. Katot yarısını ikiyle çarpıp topladığında H⁺ ve elektronlar sadeleşir; net 2 H₂O→2 H₂+O₂ elde edilir. Asit bu net denklemde tüketilen esas madde değildir.",
           "H₂O⇌H⁺+OH⁻ iyonlaşması ise redoks değildir: H’nin +1 ve O’nun −2 basamakları değişmez. Gaz üretiminde H +1’den 0’a, O −2’den 0’a değişir. Suyun elementlerine ayrılması ile kendi iyonlaşmasını aynı denklem sanma; kimyasal değişimin türünü oksidasyon basamaklarıyla doğrula.",

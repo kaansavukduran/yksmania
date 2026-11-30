@@ -125,11 +125,9 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const activity = episode.activity;
   const scene = episode.scene;
   const dialogue = typeof scene === "string" ? undefined : scene[line];
-  const figure =
-    foundation && "figureTitle" in activity
-      ? foundation.pages.find((page) => page.title === activity.figureTitle)
-          ?.figure
-      : undefined;
+  const figure = "figureTitle" in activity
+    ? activity.figure ?? foundation?.pages.find((page) => page.title === activity.figureTitle)?.figure
+    : undefined;
   return (
     <>
       <a href="#/academy" className="back-link academy-back">
@@ -221,13 +219,8 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>{episode.method}</p>
             <p>{activity.instructions}</p>
             {"figureTitle" in activity ? (
-              foundation ? (
-                figure && (
-                  <SectionFigureView
-                    def={figure}
-                    title={activity.figureTitle}
-                  />
-                )
+              figure ? (
+                <SectionFigureView def={figure} title={activity.figureTitle} />
               ) : (
                 <Suspense fallback={<p role="status">Şekil açılıyor…</p>}>
                   <SectionFigure

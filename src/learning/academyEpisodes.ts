@@ -87,6 +87,7 @@ import { academyAytCarbonFoundation } from "./academyAytCarbonFoundation";
 import { academyAytHydrocarbons } from "./academyAytHydrocarbons";
 import { academyAytFunctionalGroups } from "./academyAytFunctionalGroups";
 import { academyAytResources } from "./academyAytResources";
+import { academyAytNervousSystem } from "./academyAytNervousSystem";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -107,7 +108,7 @@ export interface AcademyEpisode {
   method: string;
   example: { question: string; steps: string[] };
   activity:
-    | { figureTitle: string; instructions: string }
+    | { figureTitle: string; figure?: FigureDef; instructions: string }
     | { passage: string[]; evidence: number; instructions: string };
   challenge: {
     title: string;
@@ -209,6 +210,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytHydrocarbons,
   ...academyAytFunctionalGroups,
   ...academyAytResources,
+  ...academyAytNervousSystem,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

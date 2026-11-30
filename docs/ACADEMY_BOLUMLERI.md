@@ -464,6 +464,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Güç İstasyonunun İki Sayacı | Girdi enerjisiyle yararlı çıktıyı ayır. Enerji seçeneklerini aynı hizmet üzerinden karşılaştır. | `ayt-enerji-kaynaklari-gelismeler` |
 | Bardak Hesabının Kayıp Paydası | Tek kullanım ile tekrar kullanımı aynı hizmet sayısında karşılaştır. | `ayt-surdurulebilirlik-geri-donusum` |
 | Nanoküpün Yeni Komşuları | Aynı maddenin küçük parçalara ayrılmasında hacim korunurken açık yüzeyin artmasını hesapla. | `ayt-nanoteknoloji-gelismeler` |
+| Nöronun Üç Duraklı Kargosu | Dendrit, hücre gövdesi ve aksonun iletimde farklı görevlere sahip olduğunu ayır. | `sinir-sistemi-noron-ve-glialar` |
+| Sinir-Hackörün İki Eşik Bileti | Ölçümde uyarı düzeyi, tek impuls genliği ve impuls sayısının farklı olduğunu gör. | `sinir-sistemi-aksiyon-potansiyeli` |
+| Ön Beyindeki Yanlış Gişe | Uç beyin ve ara beynin görevlerini verilen davranış üzerinden ayırt et. | `sinir-sistemi-on-beyin` |
+| Beyinciğin Sarsılan Kamerası | Yürüyüş ve denge koordinasyonunu yaşamsal otomatik düzenlemeyle karıştırma. | `sinir-sistemi-orta-arka-beyin` |
+| Refleks Otobüsünün Kısa Durağı | Standart refleks yayında duyu ve motor yolun yönlerini doğru sırala. | `sinir-sistemi-omurilik` |
+| Sinir Ağının İki Haber Servisi | Somatik ve otonom motor yolları yerlerine veya hızlarına göre değil, hedeflerine göre ayır. | `sinir-sistemi-css-hastaliklar` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -570,3 +576,7 @@ TTKB 2026 fiziksel 202–203. sayfalar metin ve görüntü olarak incelendi. 12.
 TTKB 2026 fiziksel 203–204. sayfalar metin ve görüntü olarak incelendi. 12.3.2–7 ile grup, alkol, eter, karbonil, karboksilik asit ve ester konu bağları.
 
 TTKB 2026 fiziksel 204–205. sayfalar metin ve görüntü olarak incelendi. 12.4.1–4 ile enerji hizmeti, geri dönüşüm ve nanoteknoloji karşılaştırmaları. AYT Kimya 55/55 klasik konu bağı.
+
+Kimya 12.1.1–6 TTKB 2026 fiziksel 200–201. sayfalar metin ve görüntü olarak incelendi. Moleküler redoks, standart ve derişim pili, elektroliz, Faraday ve kurban anot bağları için yedi hikâye. Su hücresi, Absürd Akademi’de açılan öğretim simülasyonudur.
+
+TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP13 kaynak commit fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1 içindeki Sinir-Hackör ve impuls mekaniği kullanıldı. Prototipteki sinapsın yalnız kimyasal olduğu ve her refleks yayında ara nöron gerektiği genellemeleri taşınmadı. Altı özgün görev, aynı aksonun seçilebilir ölçüm tablosu ve kaynak kimliğini koruyan üç bağımsız hikâye çizimi.
