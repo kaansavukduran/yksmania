@@ -1319,6 +1319,11 @@ try {
         ["Şefin Isıyı Saklayan Suyu", "A"],
         ["Şeker Vagonlarının Gizli Bağlantısı", "6"],
         ["Yağ Limanının İki Yönlü Kapısı", "Her iki sulu ortama"],
+        ["Baronun Kıvrımlı Yemeği", "Katlanmanın bozulması"],
+        ["Enzim Fırınının Sıcaklık Grafiği", "40 °C"],
+        ["İki Vitamin Çekmecesi", "A ve K"],
+        ["Kütüphanenin Üç Parçalı Kartı", "Urasil, riboz, fosfat"],
+        ["Golgi’nin Kayıp Kargo Sırası", "ER’deki ribozom → Golgi → salgı vezikülü"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1333,7 +1338,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("177 / 177 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("182 / 182 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

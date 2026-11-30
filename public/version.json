@@ -1,8 +1,8 @@
 {
-  "version": "0.248.0",
+  "version": "0.249.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS’un altı yeni hikâyesi canlılık kanıtını, deney değişkenlerini, mineralleri, suyun öz ısısını, karbonhidrat bağlarını ve fosfolipit yönünü işliyor.",
-    "en": "Six BİYO-KAOS stories cover homeostasis, experiment variables, minerals, water, carbohydrates and phospholipids."
+    "tr": "BİYO-KAOS’un beş yeni hikâyesi protein katlanmasını, enzim deney grafiğini, vitamin gruplarını, nükleotidi ve salgı yolunu işliyor.",
+    "en": "Five BİYO-KAOS stories cover protein folding, enzyme graphs, vitamins, nucleotides and the secretory pathway."
   }
 }
