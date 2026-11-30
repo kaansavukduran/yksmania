@@ -18,16 +18,6 @@
   margin-block-end: 0.4rem;
 }
 
-.academy-cover {
-  display: block;
-  flex: 1 1 17rem;
-  max-inline-size: min(100%, 26rem);
-  inline-size: 100%;
-  block-size: auto;
-  border: 1px solid var(--border);
-  border-radius: 0.65rem;
-}
-
 .academy-hero {
   display: flex;
   flex-wrap: wrap;
@@ -53,6 +43,13 @@
   margin-block: 0.25rem 0.65rem;
 }
 
+@media (max-width: 500px) {
+  .academy-hero h1 {
+    font-size: 1.8rem;
+    text-wrap: balance;
+  }
+}
+
 .academy-links,
 .academy-actions {
   display: flex;
@@ -66,6 +63,24 @@
   display: inline-flex;
   align-items: center;
   min-block-size: 44px;
+}
+
+.academy-resume p {
+  margin-block: 0.4rem 0;
+}
+
+.academy-next {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  padding: 0.5em 0.8em;
+  border: 1px solid var(--accent);
+  border-radius: 0.55rem;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .academy-map {

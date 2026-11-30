@@ -677,6 +677,22 @@ small,
   color: #26211e;
   margin-top: 0.3rem;
 }
+.hero .primary span {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.hero-story a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: #f8e6de;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.hero-story span {
+  display: block;
+}
 .hero-foot {
   margin: 1rem 0 0 !important;
   font-size: 0.66em !important;
@@ -685,6 +701,7 @@ small,
   position: relative;
   min-width: 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: #dddbe8;
@@ -701,11 +718,10 @@ small,
   z-index: 2;
 }
 .hero-progress-chip {
-  position: absolute;
+  position: relative;
   z-index: 3;
-  top: 0.9rem;
-  left: 0.9rem;
-  right: 0.9rem;
+  align-self: start;
+  margin: 0.9rem 0.9rem 0;
   width: fit-content;
   max-width: calc(100% - 1.8rem);
   padding: 0.3rem 0.65rem;
@@ -2303,7 +2319,7 @@ progress::-moz-progress-bar {
     min-height: 0;
   }
   .hero-art {
-    height: 12.5rem;
+    min-height: 12.5rem;
     border-radius: 0.85rem 0.85rem 0 0;
   }
   .hero-art .aion-sprite {
@@ -2311,6 +2327,7 @@ progress::-moz-progress-bar {
   }
   .hero-content {
     padding: 1.4rem;
+    padding-inline: clamp(12px, 4vw, 1.4rem);
   }
   .hero h2 {
     font-size: 2rem;
@@ -2321,6 +2338,7 @@ progress::-moz-progress-bar {
   }
   .hero .primary {
     width: 100%;
+    padding-inline: 0.35em;
   }
   .art-caption {
     bottom: 0.7rem;

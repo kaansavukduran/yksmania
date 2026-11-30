@@ -1,4 +1,3 @@
-import academyCover from "../assets/academy-cover.webp";
 import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
@@ -6,7 +5,7 @@ import { foundationById } from "../learning/foundations";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
 import { lessonTopic } from "../domain/studyPlan";
 import { sourceWords } from "../domain/catalogue";
-import { academyEpisodes } from "../learning/academyEpisodes";
+import { academyEpisodeHref, academyJourney, academyRecordKey, orderedAcademyEpisodes } from "../learning/academyJourney";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
 import "./academy.css";
@@ -17,10 +16,9 @@ const SectionFigure = lazy(() =>
   })),
 );
 
-type Episode = (typeof academyEpisodes)[number];
+type Episode = (typeof orderedAcademyEpisodes)[number];
 type Stage = "intro" | "learn" | "challenge" | "done";
 
-const recordKey = (id: string) => `academy:${id}`;
 function describeCourse(episode: Episode) {
   const foundation = episode.foundation
     ? foundationById(episode.lessonId)
@@ -45,7 +43,7 @@ function describeCourse(episode: Episode) {
   };
 }
 
-const academyIndex = academyEpisodes.map((item) => {
+const academyIndex = orderedAcademyEpisodes.map((item) => {
   const course = describeCourse(item);
   return {
     item,
@@ -63,7 +61,7 @@ const stageLabels: Record<Stage, string> = {
 
 function AcademyEpisode({ episode }: { episode: Episode }) {
   const { state, commit, t } = useApp();
-  const key = recordKey(episode.id);
+  const key = academyRecordKey(episode.id);
   const stored = state.explorations[key];
   const stage = stored?.stage;
   const phase: Stage =
@@ -90,6 +88,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const selected =
     answer === undefined ? undefined : answers[answer];
   const { foundation, href, label, topic } = describeCourse(episode);
+  const nextStory = phase === "done" ? academyJourney(state.explorations, episode.id) : undefined;
 
   useEffect(() => {
     if (previousPhase.current !== phase) {
@@ -137,13 +136,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   return (
     <>
       <a href="#/academy" className="back-link academy-back">
-        Absürd Akademi
+        Hikâye haritası
       </a>
       <header className="academy-hero panel">
         <div>
-          <p className="eyebrow">
-            {label} · {episode.place}
-          </p>
+          <p className="small muted">{label} · {episode.place}</p>
           <h1>{episode.title}</h1>
           <p>{episode.hook}</p>
           {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
@@ -375,6 +372,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
               Konuyu bağımsız çalışmak için klasik alıştırmaları açabilirsin.
             </p>
             <div className="academy-actions">
+              {nextStory && (
+                <a className="academy-next" href={academyEpisodeHref(nextStory.episode.id)}>
+                  Sıradaki hikâye · {nextStory.episode.title}
+                </a>
+              )}
               <a href="#/academy">Bölüm haritasına dön</a>
               <button
                 type="button"
@@ -399,8 +401,9 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
   const [track, setTrack] = useState("all");
   const [subject, setSubject] = useState("all");
   const [search, setSearch] = useState("");
-  const episode = academyEpisodes.find((item) => item.id === episodeId);
+  const episode = orderedAcademyEpisodes.find((item) => item.id === episodeId);
   if (episode) return <AcademyEpisode key={episode.id} episode={episode} />;
+  const story = academyJourney(state.explorations);
   const trackEpisodes = academyIndex.filter(
     ({ course }) => track === "all" || course.track === track,
   );
@@ -416,29 +419,32 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
       (subject === "all" || course.subjectId === subject) &&
       (!query || searchable.includes(query)),
   );
-  const completed = academyEpisodes.filter(
-    (item) => state.explorations[recordKey(item.id)]?.completed === true,
+  const completed = orderedAcademyEpisodes.filter(
+    (item) => state.explorations[academyRecordKey(item.id)]?.completed === true,
   ).length;
   return (
     <>
       <header className="academy-hero panel">
         <div>
-          <h1>Absürd Akademi</h1>
+          <h1>Hikâyeli çalışma</h1>
           <p>
-            Aion’la bir olayı çöz, ilgili konuyu dene ve dilediğinde klasik
-            çalışmaya dön.
+            Aion’la Temel İnşa’dan başla. TYT ve AYT konuları çalışma planındaki sırayla gelir.
           </p>
           <p>
-            {completed} / {academyEpisodes.length} hikâye bölümü tamamlandı
+            {completed} / {orderedAcademyEpisodes.length} hikâye bölümü tamamlandı
           </p>
+          {story && (
+            <div className="academy-resume">
+              <a className="academy-next" href={academyEpisodeHref(story.episode.id)}>
+                {story.resumed ? "Hikâyeye devam et" : "Hikâyeye başla"}
+              </a>
+              <p>{story.episode.title}</p>
+            </div>
+          )}
         </div>
-        <img
-          className="academy-cover"
-          src={academyCover}
-          width={1280}
-          height={714}
-          alt="Aion ve Akademi ekibi, ders adalarının önünde"
-        />
+        <div className="academy-mascot">
+          <Aion size={152} />
+        </div>
       </header>
       {episodeId && (
         <p role="status">
@@ -479,12 +485,12 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
       {visibleEpisodes.length === 0 && <p role="status">Bu aramaya uyan bölüm bulunamadı.</p>}
       <ul className="academy-map" aria-label="Bölüm haritası">
         {visibleEpisodes.map(({ item, course }) => {
-          const progress = state.explorations[recordKey(item.id)];
+          const progress = state.explorations[academyRecordKey(item.id)];
           return (
             <li className="panel" key={item.id}>
               <p className="eyebrow">{course.label}</p>
               <h2>
-                <a href={`#/academy?id=${encodeURIComponent(item.id)}`}>
+                <a href={academyEpisodeHref(item.id)}>
                   {item.title}
                 </a>
               </h2>

@@ -78,6 +78,13 @@ Idle holds frame 0 for 18 ticks then 1–7, 150ms. One-shot reaction clips use 1
 Click chooses a different action from the previous click. Mouse pointer changes
 gaze only, resets after 1100ms. It does not move the actor's world position.
 
+0.326.0 uses the verified Aion main character reference and T-pose sheet A. The
+header and PWA icons use a head crop from the main reference, including the six
+blue-tipped gills and blue eyes. The story map uses the same Aion atlas as Today.
+Gaze is processed once per animation frame and still points at a stationary
+mouse. Leaving the viewport or losing focus resets the gaze. Reduced motion and
+the saved motion preference keep the still pose.
+
 `src/data/aion-pixel-atlas.json` has per-frame source corrections. Opaque pink foot
 pixels in x13–56%, y73–98% are measured independently from tail and coat. Bottom
 foot baseline is aligned to y94% and the last four rows' foot midpoint to x35%.

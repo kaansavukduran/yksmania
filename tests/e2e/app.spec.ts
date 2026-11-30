@@ -989,6 +989,11 @@ test("pixel atlas keeps all 32 planted-foot anchors; pointer and click change po
     .toBe("idle");
   await page.mouse.move(before!.x - 80, before!.y + before!.height * 0.35);
   await expect(actor).toHaveAttribute("data-frame", "11");
+  // The old idle timeout reset Aion's gaze even while the cursor was on-screen.
+  await page.waitForTimeout(1300);
+  await expect(actor).toHaveAttribute("data-frame", "11");
+  await page.mouse.move(before!.x + before!.width * 0.72, before!.y + before!.height * 0.35);
+  await expect(actor).toHaveAttribute("data-frame", "13");
   expect(await actor.boundingBox()).toEqual(before);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(actor).toHaveAttribute("data-frame", "0");

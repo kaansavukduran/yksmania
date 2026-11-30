@@ -359,6 +359,11 @@ test("new plan, trees and dates stay usable at 320px and 200% UI / 150% text off
   await context.setOffline(true);
   for (const route of ["Bugün", "Dünyam", "Ayarlar"]) {
     await nav(page, route);
+    if (route === "Bugün") {
+      const progress = await page.locator(".hero-progress-chip").boundingBox();
+      const mascot = await page.locator(".hero .aion-sprite").boundingBox();
+      expect(progress!.y + progress!.height).toBeLessThanOrEqual(mascot!.y);
+    }
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth + 1,
