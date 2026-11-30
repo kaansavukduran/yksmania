@@ -144,9 +144,16 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   await prepare(page, true);
   await context.setOffline(true);
   await page.goto("./#/academy");
-  const cover = page.getByRole("img", { name: /Aion ve Akademi ekibi/ });
-  await expect(cover).toBeVisible();
-  await cover.evaluate((image: HTMLImageElement) => image.decode());
+  const mascot = page.locator(".academy-mascot").getByRole("img", { name: "Aion", exact: true });
+  await expect(mascot).toBeVisible();
+  await expect(mascot).toHaveAttribute("data-frame", "0");
+  await mascot.locator(".aion-texture").evaluate(async (texture) => {
+    const src = getComputedStyle(texture).backgroundImage.match(/^url\("(.+)"\)$/)?.[1];
+    if (!src) throw new Error("Aion’s atlas is missing");
+    const image = new Image();
+    image.src = src;
+    await image.decode();
+  });
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
