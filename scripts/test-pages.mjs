@@ -1198,6 +1198,9 @@ try {
         ["Virgül Kargosu", "7,2 × 10⁻⁴"],
         ["Ters Yakıt Musluğu", "−1/8"],
         ["Kelebek Klonlayıcı", "37,5 cm²"],
+        ["Kök Ayıran Golem", "5√3"],
+        ["Kayan Çatı, Sabit Alan", "12 cm² ve 12 cm²"],
+        ["Koordinat Tapucusu", "10"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1212,7 +1215,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("56 / 56 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("59 / 59 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

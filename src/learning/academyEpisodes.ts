@@ -8,6 +8,7 @@ import { academyTytDivisibility } from "./academyTytDivisibility";
 import { academyTytRationals } from "./academyTytRationals";
 import { academyTytCentres } from "./academyTytCentres";
 import { academyTytPowers } from "./academyTytPowers";
+import { academyTytRoots } from "./academyTytRoots";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -49,6 +50,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytRationals,
   ...academyTytCentres,
   ...academyTytPowers,
+  ...academyTytRoots,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

@@ -1,8 +1,8 @@
 {
-  "version": "0.228.0",
+  "version": "0.229.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dört yeni TYT hikâyesi üs ve taban işaretini, bilimsel gösterimi, negatif üssü ve benzer üçgenlerin alan oranını çalıştırıyor. Klonlayıcı görevinde iki benzer üçgen kendi ölçüleriyle çiziliyor.",
-    "en": "Four TYT stories teach exponent signs, scientific notation, negative powers and area scaling with measured triangle diagrams."
+    "tr": "Üç yeni hikâye tam kare çarpanla kök sadeleştirmeyi, taban ve yükseklik sabitken üçgen alanını ve iki nokta arasındaki düz uzaklığı çalıştırıyor. Çatı görevinde ortak taban ve dik yükseklik şeklin üzerinde.",
+    "en": "Three new TYT stories teach simplifying radicals, equal triangle areas on the same base and coordinate distances."
   }
 }
