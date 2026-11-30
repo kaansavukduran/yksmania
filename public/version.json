@@ -1,8 +1,8 @@
 {
-  "version": "0.245.0",
+  "version": "0.246.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı Kimya Atölyesi hikâyesi sınırlayıcı bileşeni, katı kütlesindeki değişimi, yüzde verimi, saflığı, izotop bolluğunu ve tepkimeli karışımı işliyor.",
-    "en": "Six chemistry stories cover limiting reactants, solid mass changes, yield, purity, isotopes and reacting mixtures."
+    "tr": "Yedi Kimya Atölyesi hikâyesi karışımları, kütlece yüzdeyi, damıtmayı, turnusolü, nötrleşmeyi, metal tepkimelerini ve kireç türlerini işliyor.",
+    "en": "Seven chemistry stories cover solutions, distillation, indicators, neutralisation, metals and lime."
   }
 }

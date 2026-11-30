@@ -192,8 +192,8 @@ TYT;Kimya;Safsızlık problemleri;detail-181;safsizlik-problemleri;190;9;6;9;6;1
 AYT;Fizik;Bağıl hareket;detail-359;bagil-hareket;191;9;4;9;4;1;4;
 TYT;Kimya;Atom kütlesi hesaplama problemleri;detail-182;atom-kutlesi-hesaplari;192;9;6;9;6;1;2;izotop-kefelerinin-oylamasi
 TYT;Kimya;Kimyasal hesaplamalar karışım problemleri;detail-183;tepkimeli-karisim;193;9;6;9;6;1;4;iki-gazin-bilet-denetimi
-TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;9;6;9;6;1;5;
-TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;9;6;9;6;1;4;
+TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;9;6;9;6;1;5;korsan-suspansiyonun-lambasi
+TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;9;6;9;6;1;4;tuz-kulesinin-yuzde-defteri
 AYT;Fizik;Nehir problemleri;detail-360;nehir-problemleri;196;8;4;8;4;1;3;
 TYT;Matematik;Veri Analizi (İstatistik);detail-225;veri-analizi;197;15;8;15;8;1;3;ortanca-bilet-kuyrugu
 TYT;Coğrafya;İç kuvvetler;detail-47;ic-kuvvetler;198;9;6;9;6;1;3;
@@ -206,9 +206,9 @@ AYT;Biyoloji;Endokrin Sistem Tiroit;detail-293;endokrin-tiroit;204;10;4;10;4;1;4
 TYT;Coğrafya;Dış kuvvetler Karstik şekiller;detail-51;karstik-sekiller;205;8;4;8;4;1;1;
 TYT;Coğrafya;Rüzgar ve buzul;detail-52;ruzgar-ve-buzul;206;8;4;8;4;1;2;
 TYT;Coğrafya;Dalga ve Akıntılar - Kıyı tipleri;detail-53;dalga-akinti-kiyi-tipleri;207;8;4;8;4;1;2;
-TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;16;6;16;6;1;6;
-TYT;Kimya;Asit baz ve tuzlar genel özellikler;detail-187;asit-baz-tuz-ozellikleri;209;13;6;13;6;1;5;
-TYT;Kimya;Asit baz tepkimeleri;detail-188;asit-baz-tepkimeleri;210;13;6;13;6;1;4;
+TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;16;6;16;6;1;6;damitma-kulesinin-secimi
+TYT;Kimya;Asit baz ve tuzlar genel özellikler;detail-187;asit-baz-tuz-ozellikleri;209;13;6;13;6;1;5;turnusol-kontesinin-uc-kabi
+TYT;Kimya;Asit baz tepkimeleri;detail-188;asit-baz-tepkimeleri;210;13;6;13;6;1;4;notrlesme-masasinin-seyircileri
 AYT;Fizik;Newton hareket yasaları;detail-361;ayt-newton-hareket-yasalari;211;10;4;10;4;2;1;
 AYT;Fizik;Bir boyutta sabit ivmeli hareket;detail-362;bir-boyutta-sabit-ivmeli-hareket;212;9;4;9;4;1;4;
 AYT;Biyoloji;Endokrin Sistem Paratiroit;detail-294;endokrin-paratiroit;213;9;4;9;4;1;4;
@@ -227,8 +227,8 @@ AYT;Fizik;Bir boyutta sabit ivmeli hareket grafikleri;detail-363;sabit-ivmeli-ha
 AYT;Biyoloji;Duyu Organları Kulak;detail-301;duyu-organlari-kulak;226;10;4;10;4;1;3;
 AYT;Biyoloji;Destek Hareket Sistemi Kemik;detail-302;destek-hareket-kemik;227;12;4;12;4;1;3;
 AYT;Biyoloji;Destek Hareket Sistemi Kıkırdak ve Eklem;detail-303;destek-hareket-kikirdak-eklem;228;10;4;10;4;1;3;
-TYT;Kimya;Asit ve bazların metallerle tepkimeleri;detail-189;asit-baz-metaller;229;13;6;13;6;1;3;
-TYT;Kimya;Hayatımızdaki asit ve bazlar;detail-190;hayatimizda-asit-baz;230;14;6;14;6;1;4;
+TYT;Kimya;Asit ve bazların metallerle tepkimeleri;detail-189;asit-baz-metaller;229;13;6;13;6;1;3;metal-kapisinin-elektron-fisi
+TYT;Kimya;Hayatımızdaki asit ve bazlar;detail-190;hayatimizda-asit-baz;230;14;6;14;6;1;4;kirec-arsivinin-uc-kimligi
 TYT;Kimya;Sabun, Deterjan ve Temizlik Maddeleri;detail-191;sabun-deterjan-temizlik;231;14;6;14;6;1;3;
 TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;
 AYT;Fizik;Atış hareketleri serbest düşme ve limit hız;detail-364;serbest-dusme-limit-hiz;233;10;4;10;4;1;2;

@@ -1303,6 +1303,13 @@ try {
         ["Kireç Torbasının Saf Payı", "%75"],
         ["İzotop Kefelerinin Oylaması", "10,8 u"],
         ["İki Gazın Bilet Denetimi", "1 mol"],
+        ["Korsan Süspansiyon’un Lambası", "Süspansiyon"],
+        ["Tuz Kulesinin Yüzde Defteri", "%20"],
+        ["Damıtma Kulesinin Seçimi", "Basit damıtma"],
+        ["Turnusol Kontesi’nin Üç Kabı", "Çözelti asidiktir"],
+        ["Nötrleşme Masasının Seyircileri", "K⁺ ve NO₃⁻"],
+        ["Metal Kapısının Elektron Fişi", "Yalnız Mg"],
+        ["Kireç Arşivinin Üç Kimliği", "Sönmüş kireç"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1317,7 +1324,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("161 / 161 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("168 / 168 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
