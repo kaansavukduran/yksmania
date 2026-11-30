@@ -1194,6 +1194,10 @@ try {
         ["Eksi Yutan Ayna Evi", "−5 ve 3"],
         ["İki Posta Kutusu", "7 ve −2 ≤ x ≤ 5"],
         ["Kenarortay Golemi", "15 cm"],
+        ["Parantez Roketi", "9 ve −9"],
+        ["Virgül Kargosu", "7,2 × 10⁻⁴"],
+        ["Ters Yakıt Musluğu", "−1/8"],
+        ["Kelebek Klonlayıcı", "37,5 cm²"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1208,7 +1212,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("52 / 52 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("56 / 56 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
