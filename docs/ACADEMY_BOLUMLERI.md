@@ -320,6 +320,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Tümelin Sandalyeler Listesi | Tek tek varlıklarla çok sayıda örneğe uygulanan ortak kavramı ayır. | `orta-cag-felsefesi` |
 | Çeviri Masasının Açılan Penceresi | Çeviriyle kaynaklara erişmenin düşünceyi nasıl genişletebildiğini incele. | `ronesans-felsefesi` |
 | Sözleşme Salonunun Haritasız Ülkesi | Bir düşünce deneyinin tarihsel kayıt ile gerekçe modeli arasındaki yerini ayırt et. | `15-17-yuzyil-felsefesi` |
+| Akıl Fenerinin Kendi Prizi | Bir görüşü, sırf söylendiği için kabul etmekle gerekçesini denetlemeyi ayır. | `aydinlanma-felsefesi` |
+| Üç Anahtarın Ayrı Kapısı | Kural koyma, uygulama ve yargılama işlevlerinin farkını bir olayla göster. | `18-19-yuzyil-felsefesi` |
+| Boş Kartın İlk Kararı | Bir insanın kendisini seçimleriyle kurması fikrini hazır bir kimlik fikrinden ayır. | `cagdas-felsefe` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -364,3 +367,5 @@ TTKB 2026 fiziksel 228–231. sayfalarda 10.1.1–3, 10.2.1–4 ve 10.3.1–2 ko
 TTKB 2026 fiziksel 231–233. sayfalar metin ve görüntü olarak incelendi. 10.3.3–7 ilişkili alanları kapsar. Beş özgün görevde sınanabilir iddia, panteizm ve panenteizm, olgudan değere geçiş, yasallık ile meşruiyet ve estetik gerekçe ayrı ele alınır.
 
 TTKB 2026 fiziksel 233–235. sayfalarda 11.1–3 metin ve görüntü olarak incelendi. İlk ilke ve tümellerde kavram ayrımı, Rönesans’ta erişim ile kabulün farkı, Hobbes’ta düşünce deneyi ile tarihsel olayın farkı özgün görevlerle sınanır.
+
+TTKB 2026 fiziksel 236–237. sayfalar, 11.4–5, metin ve görüntü olarak incelendi. Aydınlanma düşüncesi, Montesquieu’nün yetki ayrımı ve Sartre’ın seçim vurgusu için özgün görevlerle TYT Felsefe 17/17 konu bağına ulaştı.

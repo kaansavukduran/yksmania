@@ -8,12 +8,12 @@
 
 - `academy:<bölüm>` kayıtları IndexedDB içindeki mevcut `explorations` alanındadır. Bölüm geçişi kalıcı yazım onayıyla görünür. Hikâyeyi yeniden oynatma eski tamamlanmayı korur. Soru denemeleri öğretim amaçlıdır. Ustalık için klasik bağımsız alıştırma kullanılır.
 - Eski Absürd Akademi v1 dışa aktarımı önizlenip onaylanır. Tanınan 114 bölüm kimliğinden geçerli tarihler `academy-legacy:<bölüm>` olarak eklenebilir. Eski ve yeni bölüm ilerlemesi ayrı tutulur. Kaydedilmiş arşiv girdileri tekrar içe almada korunur. Klasik notlar, ayarlar, puanlar, sınavlar ve tekrarlar aynı kalır.
-- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 316 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
+- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 319 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
 - Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototip başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
 
 ## Sıradaki içerik
 
-Temel İnşa ve TYT Matematik, Geometri, Fizik, Kimya, Biyoloji, Türkçe, Tarih ve Coğrafya konu bağları kapsam tablosunda tamamlandı. FEL01–02 ile felsefi soru, argüman, örtük öncül, varlık ve bilgi beş göreve bağlandı. FEL03–04 ile bilim, din, ahlak, siyaset ve sanat felsefesi için beş görev eklendi. FEL05 ile arkhe, tümeller, Rönesans’ta metin dolaşımı ve Hobbes’un toplum modeli dört göreve bağlandı. Sırada FEL06 ile Aydınlanma ve çağdaş felsefe var. Ardından Din Kültürü ve AYT Sayısal.
+Temel İnşa ve TYT Matematik, Geometri, Fizik, Kimya, Biyoloji, Türkçe, Tarih ve Coğrafya konu bağları kapsam tablosunda tamamlandı. FEL01–02 ile felsefi soru, argüman, örtük öncül, varlık ve bilgi beş göreve bağlandı. FEL03–04 ile bilim, din, ahlak, siyaset ve sanat felsefesi için beş görev eklendi. FEL05 ile arkhe, tümeller, Rönesans’ta metin dolaşımı ve Hobbes’un toplum modeli dört göreve bağlandı. FEL06 ile Aydınlanma, kuvvetler ayrılığı ve Sartre üç göreve bağlandı. TYT Felsefe 17/17 konu bağına ulaştı. Sırada DİN01 ile bilgi, inanç ve İslam kavramları var. Ardından Din Kültürü ve AYT Sayısal.
 
 Yeni bölüm için kaynak sürümünü, görsel verisini, bağımsız soruyu, öğrenci akışını ve yayın SHA’sını kaydet.
 
