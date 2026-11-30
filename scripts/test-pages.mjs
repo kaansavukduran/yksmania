@@ -859,6 +859,10 @@ async function runAcademyOffline() {
         ["Üç Sandalyeli Danışma Odası", "İstişare"],
         ["Fiil Damgasının Dört Gözü", "Tebyin"],
         ["Müdavim Defterinin Kurum Tabelası", "Medrese"],
+        ["Ters Duran Endülüs Kartı", "Endülüs"],
+        ["İki Eksenli Yorum Çekmecesi", "Amelî-fıkhi yorum"],
+        ["Tezgâh ve Dayanışma Defteri", "Ahilik"],
+        ["Dönen Dosyanın İki Etiketi", "Semah"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -874,7 +878,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("333 / 333 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("337 / 337 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

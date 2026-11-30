@@ -337,6 +337,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Üç Sandalyeli Danışma Odası | Karardan önce görüş dinlemeyi karardan sonraki güvenle karıştırma. | `hz-muhammed-ve-gencler` |
 | Fiil Damgasının Dört Gözü | Peygamberlik görevini örnekte bildirilen, açıklanan veya yaşayarak gösterilen fiille tanı. | `kur-ana-gore-hz-muhammed` |
 | Müdavim Defterinin Kurum Tabelası | Tarihî bir kurumu adı ve kuruluş iddiasından önce öğretim faaliyetiyle tanı. | `islam-ve-bilim` |
+| Ters Duran Endülüs Kartı | Tarihî bölgeyi coğrafi konumu ve kurumlarının bağlamıyla tanı. | `gonul-cografyamiz` |
+| İki Eksenli Yorum Çekmecesi | Sorunun inançla mı, uygulamayla mı ilgili olduğunu bularak yorumların eksenini ayır. | `islam-dusuncesinde-mezhepler` |
+| Tezgâh ve Dayanışma Defteri | Ahilik örneğinde meslek öğrenimiyle iş ahlakı ve dayanışmanın bağını gör. | `anadoluda-islam` |
+| Dönen Dosyanın İki Etiketi | Sema ve semahın ait oldukları gelenekleri ad benzerliğine bakmadan ayır. | `islam-dusuncesinde-tasavvufi-yorumlar` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -391,3 +395,5 @@ TTKB 2026 fiziksel 55, 63 ve 65. sayfalar metin ve görüntü olarak incelendi. 
 TTKB 2026 fiziksel 56, 60, 61, 71 ve 72. sayfalar metin ve görüntü olarak incelendi. 9.4.1–3, 10.3.2, 10.4.1–4 ve 12.4.1 konu bağları değere, sanata, adalete ve kıyasa kaynak oldu.
 
 TTKB 2026 fiziksel 59, 64 ve 68. sayfalar metin ve görüntü olarak incelendi. 10.2.5, 11.2.2 ve 12.1.3 konu bağları kullanıldı. Âl-i İmrân 159 için ilişki, danışma ve karar sırasını açan özgün SVG şeması yeni hikâyeden erişiliyor.
+
+TTKB 2026 fiziksel 57, 62, 69, 70 ve 71. sayfalar metin ve görüntü olarak incelendi. 9.5.1–2, 10.5.1–5, 12.2.1–2 ve 12.3.3–4 konu bağları kullanıldı.
