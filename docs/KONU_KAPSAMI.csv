@@ -99,9 +99,9 @@ TYT;Kimya;Zayıf etkileşimler;detail-158;zayif-etkilesimler;97;9;6;9;4;1;3;
 TYT;Kimya;Hidrojen bağı;detail-159;hidrojen-bagi;98;9;6;9;4;1;3;
 TYT;Tarih;20.Yüzyıl Başlarında Osmanlı ve Dünya;detail-244;yirminci-yuzyil-baslarinda-osmanli;99;13;6;13;4;2;4;
 TYT;Fizik;Basınç;detail-125;basinc;100;31;20;35;19;1;4;derine-bakan-su-cetveli
-TYT;Fizik;Sıvılarda kaldırma kuvveti;detail-126;sivilarin-kaldirma-kuvveti;101;12;8;16;5;1;4;
-TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;24;17;24;15;1;3;
-TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;17;14;17;12;1;4;
+TYT;Fizik;Sıvılarda kaldırma kuvveti;detail-126;sivilarin-kaldirma-kuvveti;101;12;8;16;5;1;4;tasirma-kabinin-bileti
+TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;24;17;24;15;1;3;dalga-mikseri
+TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;17;14;17;12;1;4;yay-ucun-tersligi
 TYT;Kimya;Fiziksel ve Kimyasal Değişimler;detail-160;fiziksel-kimyasal-degisimler;104;9;6;9;4;1;2;
 TYT;Kimya;Maddenin halleri;detail-161;maddenin-halleri;105;10;5;10;2;1;3;
 TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;15;6;15;2;1;7;yas-farki-saatcisi
@@ -125,8 +125,8 @@ TYT;Matematik;Hız Problemleri;detail-219;hiz-problemleri;123;15;6;15;6;1;7;iki-
 TYT;Türkçe;Fiiller;detail-257;fiiller;124;10;5;10;5;1;4;
 TYT;Kimya;Doğa ve kimya;detail-166;doga-ve-kimya;125;10;6;10;6;1;3;
 TYT;Türkçe;Fiilde çatı;detail-258;fiilde-cati;126;10;5;10;5;1;3;
-TYT;Fizik;Su dalgaları;detail-129;su-dalgalari;127;19;16;19;16;1;4;
-TYT;Fizik;Ses ve deprem dalgaları;detail-130;ses-deprem-dalgalari;128;11;7;11;7;1;4;
+TYT;Fizik;Su dalgaları;detail-129;su-dalgalari;127;19;16;19;16;1;4;sigin-dalga-araligi
+TYT;Fizik;Ses ve deprem dalgaları;detail-130;ses-deprem-dalgalari;128;11;7;11;7;1;4;yankinin-iki-yolu
 TYT;Fizik;Işık bilgisi;detail-131;isik-bilgisi;129;9;6;9;6;1;3;
 TYT;Fizik;Gölge ve yarı gölge;detail-132;golge-yari-golge;130;9;6;9;6;1;3;
 TYT;Fizik;Düzlem ayna;detail-133;duzlem-ayna;131;9;6;9;6;1;2;

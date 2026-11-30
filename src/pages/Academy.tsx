@@ -5,6 +5,7 @@ import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
 import { lessonTopic } from "../domain/studyPlan";
+import { sourceWords } from "../domain/catalogue";
 import { academyEpisodes } from "../learning/academyEpisodes";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
@@ -34,11 +35,24 @@ function describeCourse(episode: Episode) {
   return {
     foundation,
     track: foundation ? "foundation" : subject?.exam,
+    subjectId: subject?.id,
+    subjectName: subject?.name.tr,
+    trackSubjectName: subjectName,
+    lessonName: foundation?.title ?? lesson?.title.tr,
     href: `${href}?id=${encodeURIComponent(episode.lessonId)}`,
     label: foundation ? `Temel İnşa · ${subjectName}` : subjectName,
     topic: studyId ? lessonTopic[studyId] : undefined,
   };
 }
+
+const academyIndex = academyEpisodes.map((item) => {
+  const course = describeCourse(item);
+  return {
+    item,
+    course,
+    searchable: sourceWords([item.title, item.place, course.lessonName, course.subjectName].join(" ")),
+  };
+});
 
 const stageLabels: Record<Stage, string> = {
   intro: "Olay yeri",
@@ -353,11 +367,25 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
 export function Academy({ episodeId }: { episodeId: string | null }) {
   const { state } = useApp();
   const [track, setTrack] = useState("all");
+  const [subject, setSubject] = useState("all");
+  const [search, setSearch] = useState("");
   const episode = academyEpisodes.find((item) => item.id === episodeId);
-  if (episode) return <AcademyEpisode episode={episode} />;
-  const visibleEpisodes = academyEpisodes
-    .map((item) => ({ item, course: describeCourse(item) }))
-    .filter(({ course }) => track === "all" || course.track === track);
+  if (episode) return <AcademyEpisode key={episode.id} episode={episode} />;
+  const trackEpisodes = academyIndex.filter(
+    ({ course }) => track === "all" || course.track === track,
+  );
+  const subjects = new Map<string, string>();
+  for (const { course } of trackEpisodes) {
+    if (course.subjectId && course.subjectName) {
+      subjects.set(course.subjectId, track === "all" ? course.trackSubjectName : course.subjectName);
+    }
+  }
+  const query = sourceWords(search);
+  const visibleEpisodes = trackEpisodes.filter(
+    ({ course, searchable }) =>
+      (subject === "all" || course.subjectId === subject) &&
+      (!query || searchable.includes(query)),
+  );
   const completed = academyEpisodes.filter(
     (item) => state.explorations[recordKey(item.id)]?.completed === true,
   ).length;
@@ -388,18 +416,37 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
         </p>
       )}
       <div className="academy-filter">
-        <label htmlFor="academy-track">Bölümleri göster</label>
-        <select
-          id="academy-track"
-          value={track}
-          onChange={(event) => setTrack(event.currentTarget.value)}
-        >
-          <option value="all">Tümü</option>
-          <option value="foundation">Temel İnşa</option>
-          <option value="TYT">TYT</option>
-          <option value="AYT">AYT Sayısal</option>
-        </select>
+        <div>
+          <label htmlFor="academy-track">Bölümleri göster</label>
+          <select
+            id="academy-track"
+            value={track}
+            onChange={(event) => {
+              setTrack(event.currentTarget.value);
+              setSubject("all");
+            }}
+          >
+            <option value="all">Tümü</option>
+            <option value="foundation">Temel İnşa</option>
+            <option value="TYT">TYT</option>
+            <option value="AYT">AYT Sayısal</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="academy-subject">Ders</label>
+          <select id="academy-subject" value={subject} onChange={(event) => setSubject(event.currentTarget.value)}>
+            <option value="all">Tüm dersler</option>
+            {Array.from(subjects, ([id, name]) => (
+              <option key={id} value={id}>{name}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="academy-search">Hikâye veya konu ara</label>
+          <input id="academy-search" type="search" value={search} onChange={(event) => setSearch(event.currentTarget.value)} />
+        </div>
       </div>
+      {visibleEpisodes.length === 0 && <p role="status">Bu aramaya uyan bölüm bulunamadı.</p>}
       <ul className="academy-map" aria-label="Bölüm haritası">
         {visibleEpisodes.map(({ item, course }) => {
           const progress = state.explorations[recordKey(item.id)];

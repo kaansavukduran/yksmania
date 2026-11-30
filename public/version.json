@@ -1,8 +1,8 @@
 {
-  "version": "0.236.0",
+  "version": "0.237.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fizik Garajı’na ısı dengesi, genleşme, erime, yük paylaşımı, seri devre, mıknatıs ve sıvı basıncı hikâyeleri eklendi. Öğrenci ısıtma grafiğinde verilenleri ve devredeki gerçek bağlantıları görüyor.",
-    "en": "Seven physics stories cover temperature, expansion, melting, electric charge, series circuits, magnetism and fluid pressure."
+    "tr": "Kaldırma kuvveti, dalga boyu, sabit uçta yansıma, su dalgası ve yankı için beş yeni hikâye var. Öğrenci haritada ders seçip hikâye ya da klasik konu adına göre çevrimdışı arama yapabiliyor.",
+    "en": "Five physics stories teach buoyancy, wave motion and echoes. The chapter map gains offline subject and topic search."
   }
 }

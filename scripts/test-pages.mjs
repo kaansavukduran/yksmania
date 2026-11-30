@@ -1246,6 +1246,11 @@ try {
         ["Tek Yoldaki İki Direnç", "2"],
         ["İkiye Ayrılan Mıknatıs", "3"],
         ["Su Cetvelinin Derinlik Ölçümü", "2"],
+        ["Taşırma Kabının Bileti", "30"],
+        ["Dalga Mikserinin Tepeleri", "4"],
+        ["Sabit Ucun Ters Cevabı", "Sağa giden tepe"],
+        ["Sığ Leğenin Dalga Aralığı", "3"],
+        ["Yankının Dönüş Bileti", "68"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1260,7 +1265,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("104 / 104 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("109 / 109 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
