@@ -1348,6 +1348,13 @@ try {
         ["Su Döngüsünün Bulut Makbuzu", "Buharlaşma → yoğuşma"],
         ["Yeşil Jöle Gölünün Oksijen Alarmı", "Çözünmüş oksijenin belirgin düşmesi"],
         ["Göl Bütçesinin Sızıntı Defteri", "10 birim azalır"],
+        ["Şahap Gümrüğünde Sesin Yeri", "Ekin başında ünsüz benzeşmesi"],
+        ["Ek Fabrikasının İki Mührü", "Yapım ve çekim"],
+        ["Tamlamanın İskele Zinciri", "Defterin kapağı"],
+        ["Kırmızı Fenerin Adresi", "Sessiz"],
+        ["‘O’ Davasının Kayıp Adı", "Bunu"],
+        ["Zarfın Bağlandığı Kapı", "Çocuk hızlı koştu."],
+        ["İle Ajanı İki Görevde", "Araç bildirir"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1362,7 +1369,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("206 / 206 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("213 / 213 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
