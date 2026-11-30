@@ -1,4 +1,5 @@
 import { ball, circle, fmt, poly, pol, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { pad } from "./physicsFigures058Kit";
 
 /*
  * AYT Kimya (2). Copper plating by a constant current with the full unit
@@ -508,11 +509,49 @@ const reuseThreshold: FigureDef = {
   },
 };
 
+const waterElectrolysis: FigureDef = {
+  caption: "Modelde dış kaynağa bağlı iki elektrot var. İleri ile katottaki indirgenmeyi ve anottaki yükseltgenmeyi ayrı gözle.",
+  alt: "Su modeli. Dış kaynağın negatif ucu sol katoda, pozitif ucu sağ anoda bağlı. İlerleyen adımlarda katotta H₂, anotta O₂ gösterilir.",
+  steps: ["Hücre", "Katot", "Anot"],
+  draw: (_value, step) => {
+    const els: El[] = [
+      poly([v(0, 2.9), v(0, 0.2), v(6, 0.2), v(6, 2.9)], { tone: "ink", open: true }),
+      seg(v(0.1, 2.4), v(5.9, 2.4), { tone: "b", thin: true }),
+      seg(v(1.4, 0.6), v(1.4, 3.7), { tone: step === 1 ? "a" : "muted", bold: true }),
+      seg(v(4.6, 0.6), v(4.6, 3.7), { tone: step === 2 ? "c" : "muted", bold: true }),
+      seg(v(1.4, 3.7), v(2.5, 3.7), { tone: "ink" }),
+      seg(v(3.5, 3.7), v(4.6, 3.7), { tone: "ink" }),
+      txt(v(3, 4.35), "Dış kaynak", "c", { tone: "ink", small: true }),
+      txt(v(2.6, 3.7), "−", "c", { tone: "ink", bold: true }),
+      txt(v(3.4, 3.7), "+", "c", { tone: "ink", bold: true }),
+      txt(v(1.4, -0.2), "Katot", "c", { tone: "ink", small: true }),
+      txt(v(4.6, -0.2), "Anot", "c", { tone: "ink", small: true }),
+      ...pad(-0.5, 4.8, 6.5, -0.6),
+    ];
+    if (step >= 1) {
+      els.push(circle(v(1.65, 1.3), 0.12, { tone: "a" }), circle(v(1.9, 1.75), 0.12, { tone: "a" }));
+      els.push(txt(v(2.2, 2.05), "H₂", "c", { tone: "a", bold: true }));
+    }
+    if (step === 2) {
+      els.push(circle(v(4.35, 1.5), 0.12, { tone: "c" }), txt(v(3.85, 2.05), "O₂", "c", { tone: "c", bold: true }));
+    }
+    const readouts = [
+      ["Negatif uç katoda. Pozitif uç anoda."],
+      ["Katotta indirgenme sonucu H₂ oluşur."],
+      ["Anotta yükseltgenme sonucu O₂ oluşur. Toplam tepkime: 2H₂O → 2H₂ + O₂."],
+    ];
+    return { els, readout: readouts[step] ?? readouts[0] };
+  },
+};
+
 export const chemistryFiguresAyt2: Record<string, Record<string, FigureDef>> = {
   "faraday-yasalari": { "Elektron molünden ürün molüne geç": faraday },
   "molekul-geometrisi": { "Dört bölge: düzgün dört yüzlü": tetra },
   "ayt-alkenler": { "Cis–trans için önce iki karbonu incele": cisTrans },
-  elektroliz: { "Eriyik NaCl ile sulu NaCl aynı değildir": meltVsAq },
+  elektroliz: {
+    "Eriyik NaCl ile sulu NaCl aynı değildir": meltVsAq,
+    "Su modelinde iki gaz ve iki elektrot": waterElectrolysis,
+  },
   "ayt-alkol-eldesi-tepkimeleri": { "Sekonder alkolün yükseltgenmesi": alcoholClass },
   "ayt-karboksilik-asitler": { "Karbonat ve hidrojen karbonat": carbonate },
   "ayt-eterler": { "Alıcı ile verici ayrımı": etherHBond },

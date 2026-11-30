@@ -964,6 +964,13 @@ async function runAcademyOffline() {
         ["Titrasyon Fişinin Dik Geçişi", "0,10 M"],
         ["Çözünürlük Çarpımının Çift İyonu", "4s³"],
         ["Sıcak Kristalin İkinci Fişi", "Çözünen tuz miktarı artabilir."],
+        ["Oksit Fırınının Kayıp Elektronları", "3"],
+        ["Metal Kapıcısının Ters Listesi", "Mg, +1,61 V"],
+        ["Pilin İki Ayrı Koridoru", "NO₃⁻"],
+        ["Bakır İkizlerinin Derişim Kavgası", "Sağdan sola"],
+        ["Elektrolizde Yer Değiştiren İşaret", "Negatif uca, katot olarak"],
+        ["Faraday Turnikesinin İki Bileti", "32 g"],
+        ["İskelenin Fedakâr Yaması", "Mg. Elektron vererek öncelikle kendisi yükseltgenir."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -979,7 +986,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("435 / 435 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("442 / 442 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

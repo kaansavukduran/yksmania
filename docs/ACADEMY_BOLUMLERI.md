@@ -439,6 +439,13 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Titrasyon Fişinin Dik Geçişi | Ölçüm tablosunda eşdeğerlikten bilinmeyen asit derişimine geç. | `ayt-titrasyon` |
 | Çözünürlük Çarpımının Çift İyonu | Molar çözünürlükten her iyonun katsayısını ve denge bağıntısındaki üssünü kur. | `ayt-cozunurluk-dengesi` |
 | Sıcak Kristalin İkinci Fişi | Sıcaklık değişimini çözünme entalpisinin işaretine bağla. | `cozunurluk-faktorleri` |
+| Oksit Fırınının Kayıp Elektronları | Yükseltgenme basamağındaki değişimi atom sayısıyla çarpıp elektron denkliğini kur. | `redoks-denklestirme` |
+| Metal Kapıcısının Ters Listesi | İki indirgenme potansiyelinden istemli yönü ve gerilimi çıkar. | `metalik-aktiflik` |
+| Pilin İki Ayrı Koridoru | Galvanik pilde elektronların ve iyonların farklı yollarını izle. | `elektrokimyasal-piller` |
+| Bakır İkizlerinin Derişim Kavgası | Aynı maddeyi kullanan iki yarı hücrede başlangıç gerilimini derişim farkına bağla. | `pil-gerilimi-derisim-pilleri` |
+| Elektrolizde Yer Değiştiren İşaret | Bir elektrodun adını kutup işaretinden önce orada gerçekleşen olayla belirle. | `elektroliz` |
+| Faraday Turnikesinin İki Bileti | Yük, elektron molü ve biriken metal kütlesi arasındaki geçişi adım adım kur. | `faraday-yasalari` |
+| İskelenin Fedakâr Yaması | Katodik korumada tüketilmesi beklenen metalle korunacak yüzeyi ayır. | `korozyon-katodik-koruma` |
 
 ## Kaynak uyarlama geçmişi
 

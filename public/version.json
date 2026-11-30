@@ -1,8 +1,8 @@
 {
-  "version": "0.302.0",
+  "version": "0.303.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi pH ve tampon dengesini, asetat hidrolizini, nötralleşme stoklarını ve çözünürlük ilişkilerini yedi görevde işliyor. Titrasyonda ölçüm tablosu doğrudan soru kartından okunuyor.",
-    "en": "Seven Absurd Academy chemistry stories cover aqueous equilibrium, a titration data table and solubility."
+    "tr": "Absürd Akademi yedi yeni AYT Kimya görevinde elektron alışverişini, pil ve elektroliz yönlerini ve Faraday hesabını görsel modellerle işliyor. Su elektrolizinin sanal çizimi klasik derste de açılıyor.",
+    "en": "Seven Absurd Academy stories cover redox, cells, electrolysis, Faraday's law and corrosion."
   }
 }

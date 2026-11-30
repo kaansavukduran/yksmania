@@ -356,7 +356,7 @@ TYT;Felsefe;Din Felsefesi;detail-103;din-felsefesi;354;19;6;19;6;1;1;iki-cemberi
 TYT;Felsefe;Siyaset Felsefesi;detail-104;siyaset-felsefesi;355;23;6;23;6;1;2;kural-kapisi-uc-muhur
 TYT;Felsefe;Sanat Felsefesi;detail-105;sanat-felsefesi;356;21;6;21;6;1;2;resmin-iki-ayri-gozu
 AYT;Kimya;Çözünürlük dengesine etki eden faktörler/sıcaklık ve ortak iyon etkisi;detail-437;cozunurluk-faktorleri;357;14;4;14;4;1;3;sicak-kristalin-ikinci-fisi
-AYT;Kimya;Elektrokimya redox denkleştirme;detail-438;redoks-denklestirme;358;16;4;16;4;2;4;
+AYT;Kimya;Elektrokimya redox denkleştirme;detail-438;redoks-denklestirme;358;16;4;16;4;2;4;oksit-firininin-kayip-elektronlari
 TYT;Türkçe;Paragrafta sıralama;detail-274;paragrafta-siralama;359;15;6;15;6;1;2;gemi-gunlugunun-karisan-sayfalari
 TYT;Türkçe;Paragrafta cümle ekleme;detail-275;paragrafta-cumle-ekleme;360;15;6;15;6;1;1;metin-koprusunun-eksik-tahtasi
 TYT;Türkçe;Paragrafta boşluk doldurma;detail-276;paragrafta-bosluk-doldurma;361;15;6;15;6;1;2;boslugun-iki-anahtari
@@ -376,20 +376,20 @@ TYT;Felsefe;Orta Çağ Felsefesi;detail-108;orta-cag-felsefesi;374;22;6;22;6;1;2
 AYT;Biyoloji;Kemosentez;detail-337;kemosentez-enerji-karbon;375;14;6;14;6;1;4;
 AYT;Biyoloji;Oksijenli Solunum;detail-338;solunum-oksijenli-bilanco;376;18;6;18;6;1;3;
 AYT;Biyoloji;Oksijensiz Solunum;detail-339;solunum-oksijensiz-alicilar;377;14;6;14;6;1;3;
-AYT;Kimya;Elektrokimya aktiflik;detail-439;metalik-aktiflik;378;16;4;16;4;1;3;
+AYT;Kimya;Elektrokimya aktiflik;detail-439;metalik-aktiflik;378;16;4;16;4;1;3;metal-kapicisinin-ters-listesi
 AYT;Matematik;2.Dereceden Denklemler;detail-465;ayt-ikinci-dereceden-denklemler;379;18;7;18;7;1;7;dokunmadan-donen-kok-radari
 AYT;Matematik;Karmaşık Sayılar;detail-466;ayt-karmasik-sayilar;380;16;6;16;6;1;5;sanal-bilesen-kargo-ayirici
-AYT;Kimya;Elektrokimyasal piller;detail-440;elektrokimyasal-piller;381;17;4;17;4;1;3;
-AYT;Kimya;Pil gerilimine etki eden faktörler ve derişim pilleri;detail-441;pil-gerilimi-derisim-pilleri;382;15;4;15;4;1;5;
-AYT;Kimya;Elektroliz;detail-442;elektroliz;383;15;4;15;4;1;4;
+AYT;Kimya;Elektrokimyasal piller;detail-440;elektrokimyasal-piller;381;17;4;17;4;1;3;pilin-iki-ayri-koridoru
+AYT;Kimya;Pil gerilimine etki eden faktörler ve derişim pilleri;detail-441;pil-gerilimi-derisim-pilleri;382;15;4;15;4;1;5;bakir-ikizlerinin-derisim-kavgasi
+AYT;Kimya;Elektroliz;detail-442;elektroliz;383;15;4;15;4;1;4;elektrolizde-yer-degistiren-isaret
 AYT;Fizik;Basit harmonik hareket;detail-390;basit-harmonik-hareket;384;18;6;18;6;3;4;sarkacin-ortadaki-en-hizli-karti
 TYT;Türkçe;Paragrafta anlatım biçimleri;detail-277;paragrafta-anlatim-bicimleri;385;19;6;19;6;1;4;anlatim-kursusunun-iki-feneri
 TYT;Felsefe;Rönesans Felsefesi;detail-109;ronesans-felsefesi;386;17;6;17;6;1;2;ceviri-masasinin-acilan-penceresi
 TYT;Felsefe;15–17. Yüzyıl Felsefesi: Hümanizm, Bilimsel Yöntem, Kartezyen Düşünce ve Hukuk Felsefesi;detail-110;15-17-yuzyil-felsefesi;387;28;6;28;6;2;1;sozlesme-salonunun-haritasiz-ulkesi
 TYT;Felsefe;Aydınlanma Felsefesi;detail-111;aydinlanma-felsefesi;388;19;6;19;6;1;2;akil-fenerinin-kendi-prizi
 TYT;Felsefe;18–19. Yüzyıl Felsefesi: Akıl-Deney ve Birey-Devlet İlişkisi;detail-112;18-19-yuzyil-felsefesi;389;29;6;29;6;2;1;uc-anahtarin-ayri-kapisi
-AYT;Kimya;Elektroliz faraday yasaları;detail-443;faraday-yasalari;390;15;4;15;4;1;3;
-AYT;Kimya;Korozyon, Katodik Koruma;detail-444;korozyon-katodik-koruma;391;15;4;15;4;1;2;
+AYT;Kimya;Elektroliz faraday yasaları;detail-443;faraday-yasalari;390;15;4;15;4;1;3;faraday-turnikesinin-iki-bileti
+AYT;Kimya;Korozyon, Katodik Koruma;detail-444;korozyon-katodik-koruma;391;15;4;15;4;1;2;iskelenin-fedakar-yamasi
 AYT;Kimya;Karbon kimyasına giriş;detail-445;karbon-kimyasina-giris;392;21;6;21;6;1;3;
 AYT;Kimya;Basit ve Molekül Formül;detail-446;basit-ve-molekul-formul;393;18;9;18;9;1;2;
 AYT;Kimya;Hibritleşme;detail-447;hibritlesme;394;18;6;18;6;1;3;
