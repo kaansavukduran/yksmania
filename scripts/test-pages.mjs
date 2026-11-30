@@ -1038,6 +1038,11 @@ async function runAcademyOffline() {
         ["Üç Harfin Kayıp Sırası", "Silinmeden sonraki okuma çerçevesi kayabilir."],
         ["Ribozomun Kopya Masası", "Translasyon"],
         ["Profillerin Eksik İzin Kartı", "Örneklerin ölçülen üç işareti eşleşiyor."],
+        ["ATP Cebinin Üç Fosfatı", "ADP ve inorganik fosfat"],
+        ["Kloroplastın Karbon Giriş Fişi", "CO₂ ve su"],
+        ["İki Evrenin Gidiş Dönüş Fişi", "Gerekli enerji ve indirgeme taşıyıcıları yenilenmez."],
+        ["Işığın Durmayan Platosu", "Işığı ve sıcaklığı sabit tutup CO₂ düzeyini değiştir."],
+        ["Kemosentezin İki Ayrı Girdisi", "Kemosentez"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1055,7 +1060,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("509 / 509 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("514 / 514 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -513,6 +513,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Üç Harfin Kayıp Sırası | mRNA’nın üçlü kodonlarının başlama konumuna göre nasıl gruplandığını oku. | `ayt-kodon-antikodon` |
 | Ribozomun Kopya Masası | Transkripsiyonun RNA oluşturmasıyla ribozomun amino asitleri birleştirmesini ayır. | `ayt-protein-sentezi` |
 | Profillerin Eksik İzin Kartı | Bir DNA profili karşılaştırmasından hangi çıkarımın yapılabileceğini ve hangi verinin eksik kaldığını ayır. | `ayt-biyoteknoloji` |
+| ATP Cebinin Üç Fosfatı | ATP’nin yapısını, hücredeki kısa süreli enerji aktarımıyla eşleştir. | `atp-metabolizma` |
+| Kloroplastın Karbon Giriş Fişi | Işığın enerji katkısını, karbonun madde kaynağından ayır. | `ayt-fotosentez-genel` |
+| İki Evrenin Gidiş Dönüş Fişi | Işığa bağlı tepkimelerin sağladığı taşıyıcıları karbon bağlama adımıyla ilişkilendir. | `ayt-fotosentez-tepkimeler` |
+| Işığın Durmayan Platosu | Bir grafikte ışık artışı sürerken hızın neden sabit kalabileceğini incele. | `fotosentez-hiz-faktorleri` |
+| Kemosentezin İki Ayrı Girdisi | Kemosentez modelinde enerji veren kimyasal olayla karbon kaynağını ayır. | `kemosentez-enerji-karbon` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -645,3 +650,5 @@ TTKB 2026 fiziksel 220 ve BİYO-KAOS EP21. Komünite işaretleri ve dört akış
 TTKB 2026 fiziksel 221 ve BİYO-KAOS EP22. DNA yapısı, çift zincirli örnekte baz oranı ve yarı korunumlu eşlenme. Gözleme dayalı okul modelleri. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 221 ve BİYO-KAOS EP23. Okuma çerçevesi, ürün bilgisi ve profil verisine dayalı çıkarımın sınırları. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 222–223 ve BİYO-KAOS EP24. ATP, karbon ve oksijen kaynağı, iki evrenin ürün bağı, ışık platosu ve kemosentez. Calvin basamak hesabı kullanılmaz. Müfredat sayfaları metin ve görüntü olarak incelendi.

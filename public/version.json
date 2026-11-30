@@ -1,8 +1,8 @@
 {
-  "version": "0.319.0",
+  "version": "0.320.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Ribozom Montajı üç yeni hikâyede okuma çerçevesini, transkripsiyon ve translasyon farkını ve biyoteknoloji verisine dayalı bir kararın sınırlarını işliyor.",
-    "en": "Three AYT gene expression stories cover the reading frame, RNA and experimental evidence."
+    "tr": "BİYO-KAOS Kloroplast İstasyonu beş görevde ATP’yi, ışık ve karbon yollarını, hız grafiğini ve kemosentezin enerji kaynağını gerçek öğrenci akışına bağlıyor.",
+    "en": "Five AYT energy stories cover ATP, photosynthesis rates and chemosynthesis."
   }
 }

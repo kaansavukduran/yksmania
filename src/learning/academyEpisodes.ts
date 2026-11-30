@@ -99,6 +99,7 @@ import { academyAytReproduction } from "./academyAytReproduction";
 import { academyAytCommunityEcology } from "./academyAytCommunityEcology";
 import { academyAytDna } from "./academyAytDna";
 import { academyAytGeneExpression } from "./academyAytGeneExpression";
+import { academyAytPhotosynthesis } from "./academyAytPhotosynthesis";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -233,6 +234,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytCommunityEcology,
   ...academyAytDna,
   ...academyAytGeneExpression,
+  ...academyAytPhotosynthesis,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
