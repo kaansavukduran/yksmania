@@ -307,10 +307,10 @@ AYT;Biyoloji;Solunum Sistemi Gazların Taşınması;detail-318;solunum-gaz-tasin
 AYT;Biyoloji;Üriner Sistem Organlar;detail-319;uriner-organlar;306;13;4;13;4;1;3;
 AYT;Biyoloji;Üriner Sistem Nefronun İşleyişi;detail-320;nefron-isleyisi;307;15;4;15;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Erkek Üreme Organları;detail-321;erkek-ureme-organlari;308;14;4;14;4;1;4;
-AYT;Kimya;Kimyasal tepkimelerde denge;detail-426;kimyasal-denge;309;20;9;20;9;1;4;
-AYT;Kimya;Denge hesaplamaları;detail-427;ayt-denge-hesaplari;310;11;4;11;4;1;4;
-AYT;Kimya;Dengeye etki eden faktörler/derişim etkisi;detail-428;ayt-denge-derisim;311;10;4;10;4;1;1;
-AYT;Kimya;Dengeye etki eden faktörler/sıcaklık etkisi/denge kesri;detail-429;ayt-denge-sicaklik-kesir;312;11;4;11;4;1;4;
+AYT;Kimya;Kimyasal tepkimelerde denge;detail-426;kimyasal-denge;309;20;9;20;9;1;4;denge-turnikesinin-iki-sayaci
+AYT;Kimya;Denge hesaplamaları;detail-427;ayt-denge-hesaplari;310;11;4;11;4;1;4;denge-sabitinin-kareli-karti
+AYT;Kimya;Dengeye etki eden faktörler/derişim etkisi;detail-428;ayt-denge-derisim;311;10;4;10;4;1;1;denge-bufesinin-eklenen-girdisi
+AYT;Kimya;Dengeye etki eden faktörler/sıcaklık etkisi/denge kesri;detail-429;ayt-denge-sicaklik-kesir;312;11;4;11;4;1;4;denge-kaynar-kutusunun-yeni-sabiti
 AYT;Fizik;Elektriksel potansiyel;detail-377;elektriksel-potansiyel;313;10;4;10;4;1;4;potansiyel-gisesinin-eksik-odeme-belgesi
 AYT;Fizik;Düzgün elektrik alan ve paralel levhalar;detail-378;duzgun-alan-paralel-levhalar;314;12;4;12;4;1;3;levha-asansorunun-degismeyen-gerilimi
 AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;4;12;4;1;3;sigac-rafi-ortusen-sayfalar
@@ -323,7 +323,7 @@ AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;3
 TYT;Coğrafya;Dünya'nın şekli ve hareketleri;detail-74;dunya-sekli-hareket;322;20;6;20;6;1;2;egik-masanin-golgesi
 TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;bir-derecelik-cift-bilet
 TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;21;6;21;6;1;3;harita-fotokopisinin-kucuk-daglari
-AYT;Kimya;Dengeye etki eden faktörler/basınç-hacim etkisi;detail-430;ayt-denge-basinc-hacim;325;12;4;12;4;1;2;
+AYT;Kimya;Dengeye etki eden faktörler/basınç-hacim etkisi;detail-430;ayt-denge-basinc-hacim;325;12;4;12;4;1;2;pistonun-az-mollu-odasi
 AYT;Kimya;Sulu çözeltilerde denge/asit baz dengesi;detail-431;ayt-sulu-asit-baz-denge;326;12;4;12;4;1;4;
 TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;soru-makinesinin-iki-cekmecesi
 TYT;Felsefe;Felsefe ile Düşünme;detail-98;felsefe-ile-dusunme;328;17;6;17;6;1;3;mantik-koprusu-yanlis-tuglasi

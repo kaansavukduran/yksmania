@@ -952,6 +952,11 @@ async function runAcademyOffline() {
         ["Entalpi Asansörünün Alt Katı", "+40 kJ, sistem çevreden ısı alır."],
         ["Hess Haritasının Ters Otobüsü", "+50 kJ"],
         ["Hız Tablosunun Kapalı Sütunu", "2 ve 0"],
+        ["Denge Turnikesinin İki Sayacı", "İleri ve geri hızlar eşittir."],
+        ["Denge Sabitinin Kareli Kartı", "1,8"],
+        ["Denge Büfesinin Eklenen Girdisi", "Ürün yönüne ilerler, K değişmez."],
+        ["Denge Kutusunun Yeni Sabiti", "K büyür, denge ürün yönüne kayar."],
+        ["Pistonun Az Mollü Odası", "Ürün yönü"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -967,7 +972,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("423 / 423 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("428 / 428 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -427,6 +427,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Entalpi Asansörünün Alt Katı | Ürünlerin ve girenlerin entalpilerini doğru sırayla çıkar. | `ayt-tepkimelerde-enerji` |
 | Hess Haritasının Ters Otobüsü | Bir tepkimeyi ters çevirince entalpi işaretini ve denklemin yönünü birlikte değiştir. | `ayt-entalpi-bag-hess` |
 | Hız Tablosunun Kapalı Sütunu | Her karşılaştırmada yalnız bir derişimi değiştirerek deneyden hız derecesini çıkar. | `ayt-tepkime-hizi` |
+| Denge Turnikesinin İki Sayacı | Miktarları sabit tutan eşit hızları, miktarların kendisiyle karıştırma. | `kimyasal-denge` |
+| Denge Sabitinin Kareli Kartı | Denge bağıntısında katsayıların derişim üslerine nasıl taşındığını uygula. | `ayt-denge-hesaplari` |
+| Denge Büfesinin Eklenen Girdisi | Giren bir tür sonradan eklenince ilk değişimle yeniden dengeye gidişi ayır. | `ayt-denge-derisim` |
+| Denge Kutusunun Yeni Sabiti | Sıcaklığın yalnız hızları değil, denge sabitini de değiştirebildiğini gör. | `ayt-denge-sicaklik-kesir` |
+| Pistonun Az Mollü Odası | Sıkıştırmada denklemin iki tarafındaki gaz katsayılarını ayrı say. | `ayt-denge-basinc-hacim` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -521,3 +526,5 @@ TTKB 2026 fiziksel 195–196. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 196–197. sayfalar metin ve görüntü olarak incelendi. 11.3.1–5 ile su-iyon, molarite, iyon derişimi, molalite ve doygunluk konu bağları.
 
 TTKB 2026 fiziksel 197–198. sayfalar metin ve görüntü olarak incelendi. 11.4.1–4 ve 11.5.1–2 ile işaret, Hess rotası ve deneysel hız derecesi. Yeni deney tablosunun başlık ve birimleri seçilebilir metin olarak görev kartında.
+
+TTKB 2026 fiziksel 198–199. sayfalar metin ve görüntü olarak incelendi. 11.6.1–2 ile dinamik denge, K ifadesi ve derişim, sıcaklık, hacim müdahaleleri.

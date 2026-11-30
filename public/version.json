@@ -1,8 +1,8 @@
 {
-  "version": "0.300.0",
+  "version": "0.301.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi entalpi düzeylerini özgün çizimle, Hess yolunu ters rota ile ve deneysel hız derecelerini erişilebilir, yerel veri tablosuyla işliyor.",
-    "en": "Absurd Academy adds 3 AYT stories with source-linked models and independent offline practice."
+    "tr": "Absürd Akademi beş görevde dinamik dengeyi, katsayı ve üs ilişkisini, derişim, sıcaklık ve hacim değişiminin kimyasal dengeye etkilerini karşılaştırıyor.",
+    "en": "Absurd Academy adds 5 AYT stories with source-linked models and independent offline practice."
   }
 }
