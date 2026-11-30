@@ -33,8 +33,16 @@ try {
   for (const episode of academy.academyEpisodes) {
     if (storyIds.has(episode.id)) throw new Error("Yinelenen hikâye kimliği: " + episode.id);
     storyIds.add(episode.id);
+    if (episode.challenge.answers.filter((answer) => answer.correct === true).length !== 1) {
+      throw new Error("Hikâyenin tek doğru cevabı olmalı: " + episode.id);
+    }
     if (episode.foundation) {
-      if (!foundations.foundationById(episode.lessonId)) throw new Error("Hikâyenin ön dersi bulunamadı: " + episode.id);
+      const lesson = foundations.foundationById(episode.lessonId);
+      if (!lesson) throw new Error("Hikâyenin ön dersi bulunamadı: " + episode.id);
+      if ("figureTitle" in episode.activity &&
+        !lesson.pages.some(({ title, figure }) => figure && title === episode.activity.figureTitle)) {
+        throw new Error("Hikâyenin ön ders görseli bulunamadı: " + episode.id);
+      }
       foundationStoryLessons.add(episode.lessonId);
       continue;
     }

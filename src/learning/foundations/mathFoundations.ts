@@ -571,7 +571,7 @@ export const mathFoundations: FoundationLesson[] = [
         title: "Karekök: kareyi geri al",
         paragraphs: [
           "Bir sayının karesi kendisiyle çarpımıdır: 7² = 49. Karekök bunun tersidir: √49, karesi 49 olan pozitif sayıdır, yani 7.",
-          "Karenin alanı kenar²; alanın karekökü kenardır. √ işareti tek başına pozitif kökü gösterir.",
+          "Karenin alanı kenar²; alanın karekökü kenardır. √ işareti negatif olmayan karekökü gösterir. √0 = 0.",
         ],
         figure: roots,
       },
@@ -583,7 +583,7 @@ export const mathFoundations: FoundationLesson[] = [
     checks: [
       { prompt: "2³ · 2² çarpımı hangisine eşittir?", options: ["2⁶", "4⁵", "2⁵", "4⁶", "2¹"], answer: 2, explain: "Aynı tabanda üsler toplanır: 2⁵ = 32.", reasons: ["Üsler çarpılmış.", "Tabanlar çarpılmış, üsler toplanmış.", "Doğru.", "Hem tabanlar hem üsler çarpılmış.", "Üsler çıkarılmış."] },
       { prompt: "5⁰ kaçtır?", options: ["0", "5", "1", "−5", "1/5"], answer: 2, explain: "Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir.", reasons: ["Üs sıfır, sonucu sıfır yapmaz.", "Üs 1 sanılmış.", "Doğru.", "Negatif üs gibi düşünülüp işaret değiştirilmiş.", "5⁻¹ ile karıştırılmış."] },
-      { prompt: "√81 kaçtır?", options: ["40,5", "9", "−9", "8", "27"], answer: 1, explain: "9² = 81 ve √ pozitif kökü verir.", reasons: ["İkiye bölünmüş.", "Doğru.", "√ işareti yalnız pozitif kökü gösterir.", "8² = 64.", "81 ÷ 3 yapılmış; kök bölme değildir."] },
+      { prompt: "√81 kaçtır?", options: ["40,5", "9", "−9", "8", "27"], answer: 1, explain: "9² = 81 ve √ negatif olmayan karekökü verir.", reasons: ["İkiye bölünmüş.", "Doğru.", "√ işareti yalnız pozitif kökü gösterir.", "8² = 64.", "81 ÷ 3 yapılmış; kök bölme değildir."] },
       { prompt: "(−2)³ kaçtır?", options: ["−6", "8", "−8", "6", "−1/8"], answer: 2, explain: "(−2)(−2)(−2): üç negatif, sonuç −8.", reasons: ["Üs çarpma sanılmış.", "İşaret unutulmuş.", "Doğru.", "Üs çarpma sanılmış ve işaret kaybolmuş.", "Negatif üs ile karıştırılmış."] },
     ],
   },

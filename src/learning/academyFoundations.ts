@@ -249,7 +249,7 @@ export const academyFoundations = [
     foundation: true,
     title: "X’i Yalnız Bırak",
     place: "Temel İnşa terazi atölyesi",
-    hook: "Aynı kutulardan birinin ağırlığını bulurken iki kefeyi dengede tut.",
+    hook: "Aynı kutulardan birinin kütlesini bulurken iki kefeyi dengede tut.",
     scene:
       "Atölye terazisinin solunda iki aynı sürpriz kutusu ve 3 kg, sağında 13 kg var. X, kutulardan birinin kütlesinin adı. Aion terazinin iki yanına aynı işlemi yapmanı istiyor.",
     method:
@@ -257,7 +257,7 @@ export const academyFoundations = [
     activity: {
       figureTitle: "Denklem: terazi dengesi",
       instructions:
-        "Terazinin adımlarını aç. Bir kefedeki sabit ağırlık çıkarken öteki kefede ne yapıldığını izle.",
+        "Modeldeki terazinin adımlarını aç. Bir kefeden 3 birim çıkarken öteki kefede ne yapıldığını izle.",
     },
     example: {
       question: "2x + 3 = 13 ise x nedir?",
