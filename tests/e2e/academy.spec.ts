@@ -227,3 +227,22 @@ test("legacy backup preview and retry archive only known episode dates", async (
   ).toBeDisabled();
   await expect(page.getByText("0 / 3 hikâye bölümü tamamlandı")).toBeVisible();
 });
+
+test("the first Academy figure can open from its cached module in a fresh offline session", async ({
+  page,
+  context,
+}) => {
+  await prepare(page);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/academy?id=kalan-kacakcisi");
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.locator(
+      '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"] svg',
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("slider", { name: /Karşılaştırılan x/ }),
+  ).toBeVisible();
+});

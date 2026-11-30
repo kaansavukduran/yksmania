@@ -1,12 +1,17 @@
 import academyCover from "../assets/academy-cover.webp";
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonTopic } from "../domain/studyPlan";
 import { academyEpisodes } from "../learning/academyEpisodes";
-import { SectionFigure } from "../learning/sectionFigures/registry";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
 import "./academy.css";
+
+const SectionFigure = lazy(() =>
+  import("../learning/sectionFigures/registry").then((module) => ({
+    default: module.SectionFigure,
+  })),
+);
 
 type Episode = (typeof academyEpisodes)[number];
 type Stage = "intro" | "learn" | "challenge" | "done";
@@ -142,10 +147,12 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>{episode.method}</p>
             <p>{activity.instructions}</p>
             {"figureTitle" in activity ? (
-              <SectionFigure
-                guideId={episode.lessonId}
-                title={activity.figureTitle}
-              />
+              <Suspense fallback={<p role="status">Şekil açılıyor…</p>}>
+                <SectionFigure
+                  guideId={episode.lessonId}
+                  title={activity.figureTitle}
+                />
+              </Suspense>
             ) : (
               <>
                 <ol className="academy-evidence">
