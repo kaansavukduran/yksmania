@@ -300,6 +300,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Haritanın Kilometrekare Tartısı | Aritmetik nüfus yoğunluğu | `dunya-nufus-dagilisi` |
 | Piramidin Ayna Kutuları | Aynı yaş grubunun iki payını toplama | `nufus-piramitleri` |
 | Ortanca Sırasının Kayıp Bileti | Ortanca yaşın dönemler arasında değişimi | `turkiye-nufusu` |
+| Göç Biletinin Net Hesabı | Net göç hesabında doğal nüfus değişimini ayır. | `dunya-turkiye-gocler` |
+| Peynir Zincirinin Yanlış Etiketi | Hammadde, işleme ve taşımanın farklı sektörlerini belirle. | `ekonomik-faaliyetler` |
+| Hastane Haritasının Yürüyen Sınırı | Merkeze bağlanan yerleşmelere göre değişen bölgeyi bul. | `bolge-turleri` |
+| Aktarma Minibüsünün Kısa Uzun Yolu | Sürüş ve beklemeyi toplayıp iki rotayı karşılaştır. | `ulasim-aglari` |
+| Dere Raporunun Alıcı Noktası | Çevresel etkide kaynak, izlenen yol ve alıcıyı ayır. | `cevre-toplum` |
+| Risk Kutusunun İki Tablosu | Olayı sabit tutarak dayanıklılık ve maruziyeti ayır. | `afetler-risk` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -335,4 +341,6 @@ TTKB 2026 fiziksel 114. sayfada Coğrafya 10.1.6–8 dış kuvvetler ve Türkiye
 
 TTKB 2026 fiziksel 114–115. sayfalarda Coğrafya 10.1.9–17 su, toprak ve bitki örtüsü için metin ve görüntü olarak incelendi. Su bütçesi ve bitki kayıtları özgün alıştırma verileriyle çalışılır. Gerçek türlerin doğal yayılışının örnekleri klasik ders figüründen açılır.
 
-TTKB 2026 fiziksel 113 ve 115. sayfalarda 9.2.1–3 yerleşme ve 10.2.1–7 nüfus için metin ve görüntü olarak incelendi. Aritmetik yoğunluk birimi kişi/km². Piramit öğretim verisi olarak üretilmiştir ve iki tarafın toplam payı %100’dür. Ortanca yaş görevinin dört değeri TÜİK 2025 ADNKS bülteninin resmî yayın metninden teyit edildi. [TÜİK 2025 ADNKS bülteni](https://data.tuik.gov.tr/Bulten/Index?p=Adrese-Dayali-Nufus-Kayit-Sistemi-Sonuclari-2025-53899)
+TTKB 2026 fiziksel 113 ve 115. sayfalarda 9.2.1–3 yerleşme ve 10.2.1–7 nüfus için metin ve görüntü olarak incelendi. Aritmetik yoğunluk birimi kişi/km². Piramit öğretim verisi olarak üretilmiştir ve iki tarafın toplam payı %100’dür. Ortanca yaş görevinin dört değeri TÜİK 2025 ADNKS bülteninin resmî arama dizinindeki metninden teyit edildi. [TÜİK 2025 ADNKS bülteni](https://data.tuik.gov.tr/Bulten/Index?p=Adrese-Dayali-Nufus-Kayit-Sistemi-Sonuclari-2025-53899)
+
+TTKB 2026 fiziksel 113, 115, 116 ve 120. sayfalar metin ve görüntü olarak incelendi. Göç ve ekonomik faaliyet örneklerinde 10.2.8–11, afetlerde 10.4.1–4, işlevsel bölge ve ulaşımda 12.2.4 ve 12.2.7–8 konu bağı kullanıldı. Soru verileri özgün öğretim örnekleridir.
