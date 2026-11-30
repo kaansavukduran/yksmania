@@ -359,6 +359,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İntegral Ailesinin Asma Kilidi | Aynı türeve sahip eğrilerden verilen noktadan geçenini seç. | `ayt-belirsiz-integral` |
 | Geri Giden Vagonun Birikim Fişi | Hız grafiğinin eksen altı parçasını yer değiştirme ve toplam yol için farklı kullan. | `ayt-belirli-integral` |
 | Dikdörtgen İşçisinin Sol Ucu | Riemann toplamında genişlik ile örnek noktadan okunan yüksekliği ayır. | `ayt-alan-riemann` |
+| Eğim Terazisinin Ters Oranı | Eğimde aynı yönde alınan düşey farkı yatay farka böl. | `dogrunun-analitigi` |
+| Dönüp Taşınan Kargo Pulu | Öteleme ve dönmeyi belirtilen sırada uygulayıp ara noktayı koru. | `donusum-oteleme-donme` |
+| Ayna Çizgisinin Değişen Yerleri | Ayna doğrusuna bakıp hangi koordinatların yer değiştireceğini bul. | `donusum-yansima-simetri` |
+| Çemberde Tek Temas Fişi | Merkezden doğruya dik uzaklığı yarıçapla karşılaştır ve tek temas noktasını bul. | `cemberin-analitigi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -427,3 +431,5 @@ TTKB 2026 fiziksel 144 ve 145. sayfalar metin ve görüntü olarak incelendi. 12
 TTKB 2026 fiziksel 146 ve 147. sayfalar metin ve görüntü olarak incelendi. 12.5.1.1–3, 12.5.2.1 ve 12.5.2.4 ile delik, değişim oranı, zincir kuralı ve teğet görevlerinin konu bağı kuruldu.
 
 TTKB 2026 fiziksel 147 ve 148. sayfalar metin ve görüntü olarak incelendi. 12.6.1.1, 12.6.2.1–4 düzeyinde integral ailesi, işaretli birikim ve Riemann hesabı. Hız grafiği, görevdeki t − 1 kuralından üretilir.
+
+TTKB 2026 fiziksel 140, 145, 146 ve 148. sayfalar metin ve görüntü olarak incelendi. 11.2.1, 12.4.1 ve 12.7.1 konu bağı verir. Dört görevde nokta, eksen, ayna veya çember verisi doğrudan karttaki özgün çizimde yer alır.

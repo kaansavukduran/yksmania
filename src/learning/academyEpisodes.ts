@@ -67,6 +67,7 @@ import { academyAytTrigonometry } from "./academyAytTrigonometry";
 import { academyAytSequences } from "./academyAytSequences";
 import { academyAytDifferential } from "./academyAytDifferential";
 import { academyAytIntegral } from "./academyAytIntegral";
+import { academyAytGeometry } from "./academyAytGeometry";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -168,6 +169,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytSequences,
   ...academyAytDifferential,
   ...academyAytIntegral,
+  ...academyAytGeometry,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

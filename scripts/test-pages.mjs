@@ -881,6 +881,10 @@ async function runAcademyOffline() {
         ["İntegral Ailesinin Asma Kilidi", "x³ + 2"],
         ["Geri Giden Vagonun Birikim Fişi", "1,5 m ve 2,5 m"],
         ["Dikdörtgen İşçisinin Sol Ucu", "24"],
+        ["Eğim Terazisinin Ters Oranı", "1/2"],
+        ["Dönüp Taşınan Kargo Pulu", "(1; 1)"],
+        ["Ayna Çizgisinin Değişen Yerleri", "(3; −2)"],
+        ["Çemberde Tek Temas Fişi", "(5; −1)"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -896,7 +900,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("355 / 355 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("359 / 359 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
