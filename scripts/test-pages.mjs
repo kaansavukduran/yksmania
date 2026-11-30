@@ -912,6 +912,12 @@ async function runAcademyOffline() {
         ["Bobinin İnatçı Yankısı", "Sayfanın içine"],
         ["Akım Grafiğinin Ortalama Tostu", "Ortalama akım sıfır, ısıl etki pozitiftir."],
         ["Trafonun Değişmeyen Nöbeti", "Sürekli indüksiyon emk'si oluşmaz."],
+        ["Dönme Saatinin İki Oku", "Hız yukarı, ivme sola."],
+        ["Boyalı Tekerin Yere Sıfır İzi", "Sıfır"],
+        ["Buz Patencisinin Kol Fişi", "Eylemsizlik momenti azalır, açısal hız artar."],
+        ["İki Uydunun Uzaklık Pulu", "Kuvvet azalır, yön gezegene doğrudur."],
+        ["Yörünge Bıçağının Eşit Dilimleri", "Taranan alanlar eşit, yakın bölgede sürat daha büyüktür."],
+        ["Sarkacın Ortadaki En Hızlı Kartı", "Sürat en büyük, ivme sıfır."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -927,7 +933,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("386 / 386 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("392 / 392 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

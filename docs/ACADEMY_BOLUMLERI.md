@@ -390,6 +390,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Bobinin İnatçı Yankısı | İndüksiyon etkisinin var olan alandan önce akının değişimine karşı olduğunu çöz. | `elektromanyetik-induksiyon` |
 | Akım Grafiğinin Ortalama Tostu | Bir tam periyotta işaretli ortalaması sıfır olan akımın yine de ısı üretebildiğini gör. | `alternatif-akim` |
 | Trafonun Değişmeyen Nöbeti | Transformatörün ikincil tarafında emk oluşması için ortak akının değişmesini ara. | `transformatorler` |
+| Dönme Saatinin İki Oku | Sabit süratli çembersel harekette teğet hızı merkeze dönük ivmeden ayır. | `cembersel-hareket` |
+| Boyalı Tekerin Yere Sıfır İzi | Yuvarlanan tekerde dönme hızının en alt noktada ötelemeyi nasıl dengelediğini incele. | `donerek-oteleme-hareketi` |
+| Buz Patencisinin Kol Fişi | Dış tork yokken kütlenin eksene yaklaşmasıyla dönüşün hızlanmasını ilişkilendir. | `acisal-momentum` |
+| İki Uydunun Uzaklık Pulu | Aynı kütleler arasında uzaklık arttığında çekimin nasıl değiştiğini değerlendir. | `newton-genel-cekim-yasasi` |
+| Yörünge Bıçağının Eşit Dilimleri | Eşit sürelerde taranan alanları, eşit yay uzunluğu sanmadan oku. | `kepler-yasalari` |
+| Sarkacın Ortadaki En Hızlı Kartı | Denge noktasında en büyük süratin sıfır geri çağırıcı kuvvetle bağdaşmasını açıkla. | `basit-harmonik-hareket` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -470,3 +476,5 @@ TTKB 2026 fiziksel 170–171. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 171–172. sayfalar metin ve görüntü olarak incelendi. 11.2.1–3 kuvvet, alan, potansiyel, enerji ve sığayı ilişkilendirir. Sığa görevinde nitel karşılaştırma kullanılır.
 
 TTKB 2026 fiziksel 173–174. sayfalar metin ve görüntü olarak incelendi. 11.2.4–6 bağlarıyla tel alanı, yük hareketi, indüksiyon, AC ısı etkisi ve transformatör işlenir. Uygun konularda nitel görev kullanılır.
+
+TTKB 2026 fiziksel 174–176. sayfalar metin ve görüntü olarak incelendi. 12.1.1–5 ve 12.2.1 ile çember, yuvarlanma, açısal momentum, çekim, eş alan ve salınım konu bağları doğrulandı.

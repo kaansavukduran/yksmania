@@ -73,6 +73,7 @@ import { academyAytProjectiles } from "./academyAytProjectiles";
 import { academyAytMechanics } from "./academyAytMechanics";
 import { academyAytElectrostatics } from "./academyAytElectrostatics";
 import { academyAytMagnetism } from "./academyAytMagnetism";
+import { academyAytRotation } from "./academyAytRotation";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -180,6 +181,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytMechanics,
   ...academyAytElectrostatics,
   ...academyAytMagnetism,
+  ...academyAytRotation,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
