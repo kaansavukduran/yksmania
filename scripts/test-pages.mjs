@@ -1223,6 +1223,11 @@ try {
         ["Prizma Kargo Laboratuvarı", "60"],
         ["Firavunun Üç Kabı", "48"],
         ["Konik Roket Kabini", "12π"],
+        ["Venn Labirentindeki İki Kulüp", "17"],
+        ["Sıralı Bilet Tamircisi", "(4, 3)"],
+        ["Mantık Kapısının Şalteri", "Kart okutuldu, kapı kapalı kaldı."],
+        ["Jeton Doğrusunun Başlangıcı", "11"],
+        ["Özdeşlik Kazanının Kapağı", "(3y − 5)(3y + 5)"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1237,7 +1242,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("81 / 81 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("86 / 86 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

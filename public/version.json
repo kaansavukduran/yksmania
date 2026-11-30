@@ -1,8 +1,8 @@
 {
-  "version": "0.232.0",
+  "version": "0.233.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sekiz TYT hikâyesi yüzde, indirim, faiz, karışım, grafik ve üç boyutlu cisimleri çalıştırıyor. Bilet grafiği ve üç hacim görevi, sorular için gerekli sayı ve ölçüleri kendi çiziminde gösteriyor.",
-    "en": "Eight new TYT stories teach percentages, finance, mixtures, bar charts and volumes, with labelled task visuals."
+    "tr": "Beş yeni TYT hikâyesi kümeler, Kartezyen çarpım, mantıksal koşul, doğrusal model ve iki kare farkına eklendi. Kulüp görevindeki Venn şeması, ortak üyeleri kendi bölgesinde gösteriyor.",
+    "en": "Five new TYT stories teach sets, ordered pairs, implication, linear models and difference of squares."
   }
 }
