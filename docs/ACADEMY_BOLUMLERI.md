@@ -379,6 +379,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kapı Kolunun Boş Uzantısı | Tork hesabında dönme noktasıyla kuvvetin etki doğrusu arasındaki dik uzaklığı kullan. | `tork-denge` |
 | Ağır Kutunun Kendi Merkezi | Kütle merkezinde konumları kütlelerle ağırlıklandır. | `kutle-agirlik-merkezi` |
 | Makaranın Yarı Kuvvet Sayacı | Taşıyan ip kollarını sayıp çekilen ip yolunu ve işin korunmasını kontrol et. | `basit-makineler-ayt` |
+| Coulomb Cetvelinin Kare Çiziği | Yükler aynı tutulurken uzaklığın karesini kuvvet oranına bağla. | `elektriksel-kuvvet-ayt` |
+| Eksi Parçacığın Ters Oku | Elektrik alanın yönünü pozitif deneme yükü üzerinden tanımla, negatif yükün kuvvetini ayrı kur. | `elektrik-alan` |
+| Ayrılan Yüklerin Sıfır Tabelası | Çekim yapan iki yükte uzaklık artarken negatif enerjinin sıfıra hangi taraftan yaklaştığını oku. | `elektriksel-potansiyel-enerji` |
+| Potansiyel Gişesinin Eksik Ödeme Belgesi | Potansiyelin skaler toplamını alanın yönlü toplamıyla karıştırma. | `elektriksel-potansiyel` |
+| Levha Asansörünün Değişmeyen Gerilimi | Aynı gerilim farkının daha dar boşlukta daha güçlü alanla ilişkilendiğini gör. | `duzgun-alan-paralel-levhalar` |
+| Sığaç Rafında Örtüşen Sayfalar | Levha boyutu ile gerçekten karşı karşıya gelen alanın farkını gör. | `sigaclar-kondansatorler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -455,3 +461,5 @@ TTKB 2026 fiziksel 168–169. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 169. sayfada 11.1.4.3–6 ve 11.1.5.1–2 metin ve görüntü olarak incelendi. İdeal modellerde hava direnci varsayımı ve ilk-son seviye koşulu açıkça verilir.
 
 TTKB 2026 fiziksel 170–171. sayfalar metin ve görüntü olarak incelendi. 11.1.6–10 enerji, momentum, kesişen kuvvet, tork, kütle merkezi ve makara konu bağlarını verir.
+
+TTKB 2026 fiziksel 171–172. sayfalar metin ve görüntü olarak incelendi. 11.2.1–3 kuvvet, alan, potansiyel, enerji ve sığayı ilişkilendirir. Sığa görevinde nitel karşılaştırma kullanılır.

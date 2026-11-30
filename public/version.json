@@ -1,8 +1,8 @@
 {
-  "version": "0.291.0",
+  "version": "0.292.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi yay enerjisi, geri sekmede itme, simetrik askı, tork, kütle merkezi ve hareketli makara için altı yeni AYT Fizik görevi ekliyor.",
+    "tr": "Absürd Akademi elektriksel kuvvet ve alan yönünü, potansiyel enerji ve potansiyeli, paralel levhayı ve sığayı altı yeni AYT görevinde ayrı ayrı sınatıyor.",
     "en": "Absurd Academy adds 6 AYT physics stories with worked examples and independent offline tasks."
   }
 }

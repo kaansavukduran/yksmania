@@ -901,6 +901,12 @@ async function runAcademyOffline() {
         ["Kapı Kolunun Boş Uzantısı", "3 N·m"],
         ["Ağır Kutunun Kendi Merkezi", "x = 6 m"],
         ["Makaranın Yarı Kuvvet Sayacı", "40 N ve 4 m"],
+        ["Coulomb Cetvelinin Kare Çiziği", "Çekme sürer, büyüklük 1/9 olur."],
+        ["Eksi Parçacığın Ters Oku", "Doğuya 2 µN"],
+        ["Ayrılan Yüklerin Sıfır Tabelası", "−4 J ve +4 J"],
+        ["Potansiyel Gişesinin Eksik Ödeme Belgesi", "Potansiyel sıfır, alan sağa."],
+        ["Levha Asansörünün Değişmeyen Gerilimi", "Güçlenir, yönü korunur."],
+        ["Sığaç Rafında Örtüşen Sayfalar", "B'nin"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -916,7 +922,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("375 / 375 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("381 / 381 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

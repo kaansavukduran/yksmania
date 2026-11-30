@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyAytElectrostatics = [
+  {
+    id: "coulomb-cetvelinin-kare-cizi",
+    lessonId: "elektriksel-kuvvet-ayt",
+    title: "Coulomb Cetvelinin Kare Çiziği",
+    place: "Fizik Atölyesi yüklü küre ekranı",
+    hook: "Yükler aynı tutulurken uzaklığın karesini kuvvet oranına bağla.",
+    scene: [
+      { speaker: "Ölçümcü", text: "Küreler üç kat uzakta. Eski kuvvet fişini üçe böldüm." },
+      { speaker: "Aion", text: "Coulomb cetvelinin altında bir kare var. Uzaklık hangi kuvvetle yazılıyor?" },
+    ],
+    method: "Noktasal iki yük arasındaki elektriksel kuvvet büyüklüğü k|q₁q₂|/r² olur. Aynı işaretler itme, zıt işaretler çekme verir. Uzaklık arttığında kuvvet büyüklüğü azalır ve yük işaretleri sabit kaldıkça etkileşim türü değişmez.",
+    activity: { figureTitle: "Mikro öneki ve uzaklığın karesi", instructions: "Yükleri sabit tutan örnekte mesafeyi değiştir. Kuvvetin uzaklıkla doğrudan mı, ters kareyle mi değiştiğini kontrol et." },
+    example: { question: "Aynı yükler için uzaklık 2 katına çıkarsa kuvvet kaçta kaça iner?", steps: ["Payda r² iken (2r)² dört kat olur.", "Kuvvet ilk değerin 1/4’üne iner."] },
+    challenge: {
+      title: "İkinci Küre Ölçümü",
+      question: "Zıt işaretli iki noktasal yükün uzaklığı üç katına çıkıyor. Yükler ve ortam aynı. Kuvvet nasıl değişir?",
+      answers: [
+        { label: "Çekme sürer, büyüklük 1/9 olur.", correct: true, feedback: "Zıt işaretler korunur ve (3r)² = 9r²." },
+        { label: "Çekme sürer, büyüklük 1/3 olur.", feedback: "Uzaklık formülde kareli paydadır." },
+        { label: "İtmeye döner, büyüklük 1/9 olur.", feedback: "Büyüklük oranı doğru. Yüklerin işaretleri değişmediği için çekme sürer." },
+      ],
+    },
+    ending: "Ölçümcü cetvele ikinci kuvveti gösteren kare işaretini görünür koydu.",
+  },
+  {
+    id: "eksi-parcacigin-ters-oku",
+    lessonId: "elektrik-alan",
+    title: "Eksi Parçacığın Ters Oku",
+    place: "Fizik Atölyesi alan pusulası",
+    hook: "Elektrik alanın yönünü pozitif deneme yükü üzerinden tanımla, negatif yükün kuvvetini ayrı kur.",
+    scene: [
+      { speaker: "Pusulacı", text: "Alan oku doğuya. Bütün yüklere aynı kuvvet okunu verdim." },
+      { speaker: "Aion", text: "Okun alan mı kuvvet mi olduğunu etiketle. Yükün işareti neyi değiştirir?" },
+    ],
+    method: "Elektrik alan, pozitif birim deneme yüküne etki edecek kuvvet yönündedir. F = qE. q pozitifse kuvvet alanla aynı, negatifse ters yöndedir. Alan kaynağı ve ölçülen konum sabitse deneme yükünün işareti alanın yönünü değiştirmez.",
+    activity: { figureTitle: "Alan-kuvvet ivme zincirini negatif yükle tamamla", instructions: "Alan, kuvvet ve ivme oklarını karşılaştır. Negatif yük için hangi okun alana ters olduğunu izle." },
+    example: { question: "Alan kuzeye ise negatif yüklü parçacığın elektriksel kuvveti nereye doğrudur?", steps: ["F = qE ve q negatiftir.", "Kuvvet güneye, alana ters yöndedir."] },
+    challenge: {
+      title: "İkinci Yük Pusulası",
+      question: "Bir noktadaki elektrik alan batıya 20 N/C. q = −0,1 µC olan deneme yükünün modelde elektriksel kuvveti nedir?",
+      answers: [
+        { label: "Batıya 2 µN", feedback: "Büyüklük 2 µN, ancak negatif yük alana ters kuvvet görür." },
+        { label: "Doğuya 2 µN", correct: true, feedback: "0,1·20 = 2 µN. Negatif işaret yönü doğuya çevirir." },
+        { label: "Doğuya 20 µN", feedback: "20 N/C alanın büyüklüğüdür. Yük büyüklüğüyle çarpılmalı." },
+      ],
+    },
+    ending: "Pusulacı alanı kendi rengiyle, yüke ait kuvveti ayrı okla gösterdi.",
+  },
+  {
+    id: "ayrilan-yuklerin-sifir-tabelasi",
+    lessonId: "elektriksel-potansiyel-enerji",
+    title: "Ayrılan Yüklerin Sıfır Tabelası",
+    place: "Fizik Atölyesi enerji depolama odası",
+    hook: "Çekim yapan iki yükte uzaklık artarken negatif enerjinin sıfıra hangi taraftan yaklaştığını oku.",
+    scene: [
+      { speaker: "Depocu", text: "Yükleri birbirinden ayırdım. Uzaklık büyüyünce enerji mutlaka küçülür diye yazdım." },
+      { speaker: "Aion", text: "Payda büyüyor, ama payın işareti ne? Negatif bir sayı sıfıra giderken artar mı azalır mı?" },
+    ],
+    method: "Sıfır enerji sonsuzda seçilirse iki noktasal yük için U = kq₁q₂/r. Zıt işaretler U’yu negatif yapar. r artarken mutlak değer azalır ama U, negatiften sıfıra yaklaştığı için artar.",
+    activity: { figureTitle: "İşaret ve uzaklık birlikte ne anlatır?", instructions: "Aynı ve zıt işaretli yük örneklerini karşılaştır. Uzaklık artarken sıfıra yaklaşmanın iki farklı yönden olabildiğini oku." },
+    example: { question: "U = −12 J’den −6 J’ye değişti. Enerji değişimi nedir?", steps: ["Değişim son eksi ilk.", "−6 − (−12) = +6 J." ] },
+    challenge: {
+      title: "İkinci Enerji Tabelası",
+      question: "İki zıt yüklü noktanın uzaklığı iki katına çıkıyor. İlk elektriksel potansiyel enerji −8 J ise son değer ve değişim nedir?",
+      answers: [
+        { label: "−4 J ve +4 J", correct: true, feedback: "U uzaklığın tersiyle değişir. Son −4 J, son eksi ilk +4 J." },
+        { label: "−4 J ve −4 J", feedback: "Son değer doğru. Değişimde −8 J’yi çıkarmak +8 ekler." },
+        { label: "+4 J ve +12 J", feedback: "Uzaklık işareti değiştirmez. Yüklerin çarpımı negatif kalır." },
+      ],
+    },
+    ending: "Depocu büyüklük ve işaret için ayrı sütun açtı.",
+  },
+  {
+    id: "potansiyel-gisesinin-eksik-odeme-belgesi",
+    lessonId: "elektriksel-potansiyel",
+    title: "Potansiyel Gişesinin Eksik Ödeme Belgesi",
+    place: "Fizik Atölyesi çift yük gişesi",
+    hook: "Potansiyelin skaler toplamını alanın yönlü toplamıyla karıştırma.",
+    scene: [
+      { speaker: "Gişeci", text: "Artı ve eksi kaynaklar için potansiyel sıfır çıktı. Pusula da kesin durdu." },
+      { speaker: "Aion", text: "Potansiyel sayılarla, alan oklarla toplanır. Orta noktadaki iki oku ayrı çiz." },
+    ],
+    method: "Elektriksel potansiyel skaler büyüklüktür. İki kaynağın katkıları işaretli sayılar olarak toplanır. Elektrik alan vektördür. Eşit büyüklükte zıt yüklerin orta noktasında potansiyel sıfır olabilirken alan artıdan eksiye doğru sıfır değildir.",
+    activity: { figureTitle: "Sıfır V ile sıfır E aynı durum değildir", instructions: "Potansiyel değerlerini ve alan oklarını ayrı karşılaştır. Orta noktada hangisinin birbirini götürdüğünü belirle." },
+    example: { question: "Bir noktanın potansiyel katkıları +5 V ve −5 V. Toplam potansiyel nedir?", steps: ["Potansiyel yönlü ok olarak toplanmaz.", "Toplam 0 V. Tek başına bu bilgiden alanın sıfır olduğu çıkmaz."] },
+    challenge: {
+      title: "İkinci Gişe Okuması",
+      question: "Solda +q, sağda −q yükü var ve büyüklükleri eşit. Aralarındaki orta noktanın potansiyeli ve alan yönü nedir?",
+      answers: [
+        { label: "Potansiyel sıfır, alan sağa.", correct: true, feedback: "Potansiyel katkıları zıt. Pozitif kaynaktan uzaklaşan ve negatif kaynağa yaklaşan alan okları ikisi de sağa." },
+        { label: "Potansiyel ve alan sıfır.", feedback: "Potansiyeller birbirini götürür. Alan okları aynı yöne bakar." },
+        { label: "Potansiyel pozitif, alan sola.", feedback: "Orta uzaklıklar eşit, potansiyel katkıları zıt işaretli. Alan artıdan eksiye doğrudur." },
+      ],
+    },
+    ending: "Gişeci bundan sonra skaler ödeme fişini pusula kaydından ayrı tuttu.",
+  },
+  {
+    id: "levha-asansorunun-degismeyen-gerilimi",
+    lessonId: "duzgun-alan-paralel-levhalar",
+    title: "Levha Asansörünün Değişmeyen Gerilimi",
+    place: "Fizik Atölyesi paralel levha kabini",
+    hook: "Aynı gerilim farkının daha dar boşlukta daha güçlü alanla ilişkilendiğini gör.",
+    scene: [
+      { speaker: "Kabinci", text: "Levhaları yaklaştırdım ama gerilim göstergesi aynı. Alanın da aynı kalması gerekiyor." },
+      { speaker: "Aion", text: "Aynı potansiyel farkı bu kez kaç metreye yayılıyor? Birim uzaklıktaki değişime bak." },
+    ],
+    method: "İdeal geniş paralel levhaların arasında kenarlardan uzakta alan yaklaşık düzgündür. Yön, yüksek potansiyelden düşük potansiyele doğrudur. Sabit potansiyel farkı daha kısa uzaklığa yayıldığında alan büyüklüğü artar.",
+    activity: { figureTitle: "Gerilimle uzaklık alanı birlikte belirler", instructions: "Gerilim farkını sabit tutup levhalar arası boşluğu karşılaştır. Aynı farkın daha dar aralığa sıkışmasıyla alan büyüklüğünün nasıl değiştiğini izle." },
+    example: { question: "Gerilim farkı korunurken levhalar birbirinden uzaklaştırılıyor. Merkezdeki alan nasıl değişir?", steps: ["Aynı fark daha uzun mesafeye yayılır.", "Merkezdeki ideal alan zayıflar."] },
+    challenge: {
+      title: "İkinci Levha Kaydı",
+      question: "İdeal levhalar aynı kaynağa bağlı. Bir levha ötekine yaklaştırılıyor. Kaynağın artı ve eksi bağlantıları değişmiyorsa alan nasıl değişir?",
+      answers: [
+        { label: "Güçlenir, yönü korunur.", correct: true, feedback: "Gerilim farkı aynı ve mesafe daha kısa. Artı-eksi yönü değişmedi." },
+        { label: "Zayıflar, yönü korunur.", feedback: "Sabit gerilim farkının daha kısa mesafeye yayılması daha büyük alan demektir." },
+        { label: "Güçlenir ve yön değiştirir.", feedback: "Güçlenme doğru. Bağlantı işaretleri korununca yön de korunur." },
+      ],
+    },
+    ending: "Kabinci gerilim göstergesine levhalar arası cetveli de ekledi.",
+  },
+  {
+    id: "sigac-rafi-ortusen-sayfalar",
+    lessonId: "sigaclar-kondansatorler",
+    title: "Sığaç Rafında Örtüşen Sayfalar",
+    place: "Fizik Atölyesi sığa gözlem masası",
+    hook: "Levha boyutu ile gerçekten karşı karşıya gelen alanın farkını gör.",
+    scene: [
+      { speaker: "Rafçı", text: "Aynı iki levha duruyor. Birbirlerinin üzerinden kayınca sığa değişemez." },
+      { speaker: "Aion", text: "Boyutları aynı. Karşı karşıya gelen alan kaldı mı?" },
+    ],
+    method: "Sığa, bir düzeneğin aynı potansiyel farkında ne kadar yük ayırabildiğini gösterir. Paralel levhada karşı karşıya gelen alan, aralık ve aradaki ortam sığayı etkiler. Aynı aralık ve ortamda örtüşen alan azalırsa ideal sığa azalır.",
+    activity: { figureTitle: "Geometri sığayı nasıl belirler?", instructions: "Örtüşen alanı değiştir. Levhaların boyutu sabitken birbirlerine bakan alanın nasıl değiştiğini izle." },
+    example: { question: "Aralık ve ortam değişmeden levhaların örtüşmesi artıyor. Sığa nasıl değişir?", steps: ["Daha geniş alan karşı karşıya gelir.", "Bu ideal düzende sığa artar."] },
+    challenge: {
+      title: "İkinci Sığaç Rafı",
+      question: "İki düzenekte levha malzemesi, aralık, ortam ve levha boyutu aynı. A'daki levhalar daha az örtüşüyor. Hangi sığa daha büyüktür?",
+      answers: [
+        { label: "A'nın", feedback: "Az örtüşme, aynı koşullarda daha düşük sığa verir." },
+        { label: "B'nin", correct: true, feedback: "B'de daha geniş alan karşı karşıya. Öteki koşullar aynıyken sığa daha büyük." },
+        { label: "İkisi de aynı", feedback: "Levha boyutları eşit olsa da kullanılan örtüşme alanı aynı değil." },
+      ],
+    },
+    ending: "Rafçı sığa fişine yalnız levha boyunu yazmak yerine örtüşen bölgeyi çizdi.",
+  },
+] satisfies AcademyEpisode[];

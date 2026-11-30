@@ -283,7 +283,7 @@ TYT;Coğrafya;Ekonomik faaliyetler;detail-69;ekonomik-faaliyetler;281;12;4;12;4;
 TYT;Geometri;Noktanın Analitiği;detail-138;noktanin-analitigi;282;19;6;19;6;1;4;koordinat-tapucusu
 TYT;Türkçe;Paragrafa Giriş;detail-269;paragrafa-giris;283;17;6;17;6;1;3;paragraf-gemisine-ilk-binilen-yer
 AYT;Fizik;Basit makineler;detail-373;basit-makineler-ayt;284;12;4;12;4;3;4;makaranin-yari-kuvvet-sayaci
-AYT;Fizik;Elektriksel kuvvet;detail-374;elektriksel-kuvvet-ayt;285;12;4;12;4;1;4;
+AYT;Fizik;Elektriksel kuvvet;detail-374;elektriksel-kuvvet-ayt;285;12;4;12;4;1;4;coulomb-cetvelinin-kare-cizi
 AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;11;4;11;4;1;3;
 AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;10;4;10;4;1;5;
 AYT;Biyoloji;Bağışıklık Sistemi;detail-315;bagisiklik-sistemi;288;13;4;13;4;2;5;
@@ -299,8 +299,8 @@ AYT;Kimya;Çözünürlük;detail-422;ayt-cozunurluk;297;10;4;10;4;1;4;
 AYT;Kimya;Kimyasal tepkimelerde enerji;detail-423;ayt-tepkimelerde-enerji;298;10;4;10;4;1;4;
 TYT;Coğrafya;Çevre ve Toplum;detail-72;cevre-toplum;299;21;4;21;4;1;3;dere-raporunun-alici-noktasi
 TYT;Coğrafya;Afetler;detail-73;afetler-risk;300;23;4;23;4;1;2;risk-kutusunun-iki-tablosu
-AYT;Fizik;Elektriksel alan;detail-375;elektrik-alan;301;16;8;16;8;1;4;
-AYT;Fizik;Elektriksel potansiyel enerji;detail-376;elektriksel-potansiyel-enerji;302;10;4;10;4;1;4;
+AYT;Fizik;Elektriksel alan;detail-375;elektrik-alan;301;16;8;16;8;1;4;eksi-parcacigin-ters-oku
+AYT;Fizik;Elektriksel potansiyel enerji;detail-376;elektriksel-potansiyel-enerji;302;10;4;10;4;1;4;ayrilan-yuklerin-sifir-tabelasi
 AYT;Kimya;Entalpi / bağ enerjileri/hess yasası;detail-424;ayt-entalpi-bag-hess;303;11;4;11;4;1;4;
 AYT;Kimya;Kimyasal tepkimelerde hız;detail-425;ayt-tepkime-hizi;304;12;4;12;4;3;4;
 AYT;Biyoloji;Solunum Sistemi Gazların Taşınması;detail-318;solunum-gaz-tasinmasi;305;12;4;12;4;1;4;
@@ -311,9 +311,9 @@ AYT;Kimya;Kimyasal tepkimelerde denge;detail-426;kimyasal-denge;309;20;9;20;9;1;
 AYT;Kimya;Denge hesaplamaları;detail-427;ayt-denge-hesaplari;310;11;4;11;4;1;4;
 AYT;Kimya;Dengeye etki eden faktörler/derişim etkisi;detail-428;ayt-denge-derisim;311;10;4;10;4;1;1;
 AYT;Kimya;Dengeye etki eden faktörler/sıcaklık etkisi/denge kesri;detail-429;ayt-denge-sicaklik-kesir;312;11;4;11;4;1;4;
-AYT;Fizik;Elektriksel potansiyel;detail-377;elektriksel-potansiyel;313;10;4;10;4;1;4;
-AYT;Fizik;Düzgün elektrik alan ve paralel levhalar;detail-378;duzgun-alan-paralel-levhalar;314;12;4;12;4;1;3;
-AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;4;12;4;1;3;
+AYT;Fizik;Elektriksel potansiyel;detail-377;elektriksel-potansiyel;313;10;4;10;4;1;4;potansiyel-gisesinin-eksik-odeme-belgesi
+AYT;Fizik;Düzgün elektrik alan ve paralel levhalar;detail-378;duzgun-alan-paralel-levhalar;314;12;4;12;4;1;3;levha-asansorunun-degismeyen-gerilimi
+AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;4;12;4;1;3;sigac-rafi-ortusen-sayfalar
 TYT;Türkçe;Paragrafta ikiye bölme;detail-272;ikiye-bolme;316;16;6;16;6;1;1;iki-paragrafli-iskele-bolmesi
 TYT;Türkçe;Paragrafta akışı bozan cümleler;detail-273;akisi-bozan-cumle;317;16;6;16;6;1;1;kacak-cumlenin-iki-komsusu
 AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;
