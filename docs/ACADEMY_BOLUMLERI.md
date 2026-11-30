@@ -353,6 +353,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Ayna Bileti ve İki Tur | Aynı sinüsü veren yansımayı ve tam turun tekrarını birlikte kullan. | `ayt-trigonometrik-denklemler` |
 | Logaritma Aynasında Yanlış Adres | Üstel eşitliği ters yönde okuyup logaritmanın girdisini ve çıktısını ayır. | `ayt-logaritma` |
 | Ayna Sırasında Kayıp Paket | Aritmetik dizinin toplamında sıra başı ile sonunun neden eşleştiğini türet. | `ayt-diziler` |
+| Delikli Köprüde Limit Tutanağı | Komşu noktalardaki yaklaşım değerini köprünün eksik tek noktasından ayır. | `ayt-limit-sureklilik` |
+| Zincirli Hız Matkabının İki Kolu | Bir bileşkede dış kuralın türevinden sonra iç kuralın değişimini de hesaba kat. | `ayt-turev-alma-kurallari` |
+| Teğet Ustasının İkinci Çivisi | Teğetin denklemini temas noktası ve türevden gelen eğimle kur. | `turev-teget` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -417,3 +420,5 @@ TTKB 2026 fiziksel 135, 136, 140 ve 141. sayfalar metin ve görüntü olarak inc
 TTKB 2026 fiziksel 139, 140 ve 145. sayfalar metin ve görüntü olarak incelendi. 11.1.2.1, 12.3.1.1 ve 12.3.2.1 konu bağıyla birim çember, açı farkı ve sinüs denklemi için üç özgün görev eklendi.
 
 TTKB 2026 fiziksel 144 ve 145. sayfalar metin ve görüntü olarak incelendi. 12.1.2.1 ve 12.2.1.3 üstel-logaritmik terslik ve aritmetik toplam için konu bağı verir.
+
+TTKB 2026 fiziksel 146 ve 147. sayfalar metin ve görüntü olarak incelendi. 12.5.1.1–3, 12.5.2.1 ve 12.5.2.4 ile delik, değişim oranı, zincir kuralı ve teğet görevlerinin konu bağı kuruldu.
