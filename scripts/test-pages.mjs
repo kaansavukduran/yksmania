@@ -1035,6 +1035,9 @@ async function runAcademyOffline() {
         ["Nükleotidin Eksik Kutusu", "Azotlu baz, deoksiriboz ve fosfat"],
         ["Bileşim Arşivinin Ters Okuması", "%32"],
         ["DNA Fermuarının İki Yeni Kopyası", "İki ürün de birer eski ve birer yeni zincir taşır."],
+        ["Üç Harfin Kayıp Sırası", "Silinmeden sonraki okuma çerçevesi kayabilir."],
+        ["Ribozomun Kopya Masası", "Translasyon"],
+        ["Profillerin Eksik İzin Kartı", "Örneklerin ölçülen üç işareti eşleşiyor."],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1052,7 +1055,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("506 / 506 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("509 / 509 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

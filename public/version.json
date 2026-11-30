@@ -1,8 +1,8 @@
 {
-  "version": "0.318.0",
+  "version": "0.319.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS DNA Arşivi üç yeni okul göreviyle nükleotidin parçalarını, çift sarmalın bileşim verisini ve DNA eşlenmesinde eski zincirlerin paylaşımını ele alıyor.",
-    "en": "Three AYT DNA stories teach nucleotide structure, base composition and semiconservative replication."
+    "tr": "BİYO-KAOS Ribozom Montajı üç yeni hikâyede okuma çerçevesini, transkripsiyon ve translasyon farkını ve biyoteknoloji verisine dayalı bir kararın sınırlarını işliyor.",
+    "en": "Three AYT gene expression stories cover the reading frame, RNA and experimental evidence."
   }
 }

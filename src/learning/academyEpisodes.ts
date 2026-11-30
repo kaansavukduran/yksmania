@@ -98,6 +98,7 @@ import { academyAytUrinarySystem } from "./academyAytUrinarySystem";
 import { academyAytReproduction } from "./academyAytReproduction";
 import { academyAytCommunityEcology } from "./academyAytCommunityEcology";
 import { academyAytDna } from "./academyAytDna";
+import { academyAytGeneExpression } from "./academyAytGeneExpression";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -231,6 +232,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytReproduction,
   ...academyAytCommunityEcology,
   ...academyAytDna,
+  ...academyAytGeneExpression,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

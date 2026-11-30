@@ -510,6 +510,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Nükleotidin Eksik Kutusu | Bir nükleotidin baz, şeker ve fosfat parçalarını ayrı tanı. | `nukleik-asitler-yapi` |
 | Bileşim Arşivinin Ters Okuması | Çift zincirli DNA’da baz oranından eşini hesapla ve dizinin bu veriden okunamadığını gör. | `kalitim-molekulu-kesfi` |
 | DNA Fermuarının İki Yeni Kopyası | Yarı korunumlu eşlenmede her yeni çiftte hangi zincirlerin bulunduğunu izle. | `dna-eslenmesi` |
+| Üç Harfin Kayıp Sırası | mRNA’nın üçlü kodonlarının başlama konumuna göre nasıl gruplandığını oku. | `ayt-kodon-antikodon` |
+| Ribozomun Kopya Masası | Transkripsiyonun RNA oluşturmasıyla ribozomun amino asitleri birleştirmesini ayır. | `ayt-protein-sentezi` |
+| Profillerin Eksik İzin Kartı | Bir DNA profili karşılaştırmasından hangi çıkarımın yapılabileceğini ve hangi verinin eksik kaldığını ayır. | `ayt-biyoteknoloji` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -640,3 +643,5 @@ TTKB 2026 fiziksel 219 ve BİYO-KAOS EP20. Üreme yapıları, mayoz, örnek horm
 TTKB 2026 fiziksel 220 ve BİYO-KAOS EP21. Komünite işaretleri ve dört akışın popülasyon bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 221 ve BİYO-KAOS EP22. DNA yapısı, çift zincirli örnekte baz oranı ve yarı korunumlu eşlenme. Gözleme dayalı okul modelleri. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 221 ve BİYO-KAOS EP23. Okuma çerçevesi, ürün bilgisi ve profil verisine dayalı çıkarımın sınırları. Müfredat sayfaları metin ve görüntü olarak incelendi.
