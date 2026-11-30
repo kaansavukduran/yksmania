@@ -2,7 +2,7 @@
   "version": "0.327.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aion hikâye bölümlerinde sağa dönük duruyor ve fareyi takip ediyor.",
-    "en": "Aion faces right in story chapters and follows the cursor."
+    "tr": "Aion hikâye bölümlerinde sağa dönük duruyor ve fareyi takip ediyor. Hareket azaltma açıkken aynı yönde sabit pozda kalıyor.",
+    "en": "Aion faces right in story chapters and follows the cursor. With reduced motion enabled, Aion holds the same right-facing pose."
   }
 }
