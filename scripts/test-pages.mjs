@@ -918,6 +918,11 @@ async function runAcademyOffline() {
         ["İki Uydunun Uzaklık Pulu", "Kuvvet azalır, yön gezegene doğrudur."],
         ["Yörünge Bıçağının Eşit Dilimleri", "Taranan alanlar eşit, yakın bölgede sürat daha büyüktür."],
         ["Sarkacın Ortadaki En Hızlı Kartı", "Sürat en büyük, ivme sıfır."],
+        ["Kırınım Kapısının Geniş Omuzları", "Dar yarıkta"],
+        ["İki Tepenin Aynı Randevusu", "Sıfır"],
+        ["Saçak Terzisinin Dar Çifti", "Artar"],
+        ["Hareketli Zilin Sıklaşan Halkası", "Daha düşük"],
+        ["Spektrum Taksi Durağının Eşit Hızı", "Hızları eşit, morötesinin dalga boyu daha kısa."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -933,7 +938,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("392 / 392 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("397 / 397 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -396,6 +396,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İki Uydunun Uzaklık Pulu | Aynı kütleler arasında uzaklık arttığında çekimin nasıl değiştiğini değerlendir. | `newton-genel-cekim-yasasi` |
 | Yörünge Bıçağının Eşit Dilimleri | Eşit sürelerde taranan alanları, eşit yay uzunluğu sanmadan oku. | `kepler-yasalari` |
 | Sarkacın Ortadaki En Hızlı Kartı | Denge noktasında en büyük süratin sıfır geri çağırıcı kuvvetle bağdaşmasını açıkla. | `basit-harmonik-hareket` |
+| Kırınım Kapısının Geniş Omuzları | Kırınımın belirginliğini dalga boyu ve açıklığı birlikte karşılaştırarak yorumla. | `su-dalgalarinda-kirinim` |
+| İki Tepenin Aynı Randevusu | Aynı yerde aynı anda buluşan titreşimlerin hangi yönde birleştiğini göster. | `su-dalgalarinda-girisim` |
+| Saçak Terzisinin Dar Çifti | Çift yarık girişiminde iki açıklık arasındaki uzaklığı tek yarığın genişliğiyle karıştırma. | `isik-teorileri` |
+| Hareketli Zilin Sıklaşan Halkası | Kaynak yaklaşırken gözlemcinin daha sık cephe almasını duyulan frekansla ilişkilendir. | `doppler-etkisi` |
+| Spektrum Taksi Durağının Eşit Hızı | Boşlukta eşit yayılma hızını farklı frekans ve dalga boyuyla bağdaştır. | `elektromanyetik-dalgalar` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -478,3 +483,5 @@ TTKB 2026 fiziksel 171–172. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 173–174. sayfalar metin ve görüntü olarak incelendi. 11.2.4–6 bağlarıyla tel alanı, yük hareketi, indüksiyon, AC ısı etkisi ve transformatör işlenir. Uygun konularda nitel görev kullanılır.
 
 TTKB 2026 fiziksel 174–176. sayfalar metin ve görüntü olarak incelendi. 12.1.1–5 ve 12.2.1 ile çember, yuvarlanma, açısal momentum, çekim, eş alan ve salınım konu bağları doğrulandı.
+
+TTKB 2026 fiziksel 177. sayfada 12.3.1–2 metin ve görüntü olarak incelendi. Kırınım, girişim, Doppler ve spektrum görevleri nitel çıkarım ister.
