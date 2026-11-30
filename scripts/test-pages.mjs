@@ -1313,6 +1313,12 @@ try {
         ["Yağlı Tabağın Kaçış Tüneli", "Kuyruklar yağa, başlar suya"],
         ["Polimer Ustasının Tekrar Kalıbı", "−CH₂−CH₂−"],
         ["Kantin Etiketinin Gizli Paydası", "4,8 g"],
+        ["Tostun Canlılık İfadesi", "Homeostazi"],
+        ["Fasulye Dedektifinin İkinci Saksısı", "Fide uzunluğu"],
+        ["Mineral Deposunun Kayıp Anahtarı", "Mg²⁺ bu enzimin etkinliğine katkı sağlayabilir"],
+        ["Şefin Isıyı Saklayan Suyu", "A"],
+        ["Şeker Vagonlarının Gizli Bağlantısı", "6"],
+        ["Yağ Limanının İki Yönlü Kapısı", "Her iki sulu ortama"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1327,7 +1333,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("171 / 171 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("177 / 177 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

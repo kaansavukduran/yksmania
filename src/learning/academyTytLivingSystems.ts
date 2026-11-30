@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyTytLivingSystems = [
+  {
+    id: "tostun-canlilik-ifadesi",
+    lessonId: "canli-ozellikleri",
+    title: "Tostun Canlılık İfadesi",
+    place: "BİYO-KAOS kantin soruşturması",
+    hook: "Bir tepkiden yola çık ama canlılığı başka kanıtlarla da sına.",
+    scene: [
+      { speaker: "Mikro-Bot", text: "Tost makinesi zıpladı. Canlılık formuna bir tik attım!" },
+      { speaker: "Aion", text: "Metal yay da zıplar. Hücresel yapı ve işleyen süreçler için ne gözledin?" },
+    ],
+    method: "Canlılığı değerlendirirken hücresel yapı, metabolizma, düzenleme ve uyarılara tepki gibi özellikleri birlikte kullan. Tek bir hareket yeterli kanıt değildir. Homeostazi, iç koşulların bir aralıkta düzenlenmesidir.",
+    activity: { figureTitle: "Denge, hiç değişmemek değildir", instructions: "İç koşulun değişimini izle. Sistem bozucu etkiye tepki verdiğinde değer hangi yöne ilerliyor?" },
+    example: { question: "Sıcak bir ortamda terleme başlayınca kişi nasıl bir düzenleme yapıyor?", steps: ["Vücudun sıcaklığı yükselme eğilimindedir.", "Terin buharlaşması ısı kaybını artırabilir ve sıcaklığın düzenlenmesine katkı sağlar."] },
+    challenge: {
+      title: "İkinci Canlılık Tutanağı",
+      question: "Bir örnek dış sıcaklık kısa süre değişirken iç sıcaklığı bir aralıkta tutan tepkiler veriyor. En doğrudan gözlenen özellik hangisidir?",
+      answers: [
+        { label: "Üreme", feedback: "Yeni birey oluşumu gözlenmiyor. Soru iç ortamın düzenlenmesiyle ilgili." },
+        { label: "Homeostazi", correct: true, feedback: "Değişen dış koşula karşı iç koşulu düzenlemek homeostaziye örnektir." },
+        { label: "Nesiller boyunca evrim", feedback: "Gözlem tek örnekte kısa sürede gerçekleşiyor. Nesiller arası kalıtsal değişim verisi yok." },
+      ],
+    },
+    ending: "Mikro-Bot tost makinesini şüpheli listesinden çıkardı. Araştırma defterine ölçebildiği süreçleri yazdı.",
+  },
+  {
+    id: "fasulye-dedektifinin-ikinci-saksisi",
+    lessonId: "bilimsel-yontem",
+    title: "Fasulye Dedektifinin İkinci Saksısı",
+    place: "BİYO-KAOS sera dedektifliği",
+    hook: "Bir etkiyi sınamak için değiştirilen, ölçülen ve sabit tutulanı ayır.",
+    scene: [
+      { speaker: "Mikro-Bot", text: "Işıklı saksıya iki bardak daha su verdim. Fark çıkarsa ışığı bulduk!" },
+      { speaker: "Aion", text: "İki şeyi değiştirdin. Büyüme farkını hangisinin yaptığını nasıl ayıracağız?" },
+    ],
+    method: "Sınanabilir hipotez, ölçülebilir bir tahmin üretir. Bağımsız değişken bilinçli değiştirilen, bağımlı değişken ölçülen özelliktir. Etkiyi ayırmak için diğer önemli koşulları aynı tut ve yeterli karşılaştırma kullan.",
+    activity: { figureTitle: "Neyi değiştirdin, neyi ölçtün?", instructions: "Deney rollerini birer birer aç. Ölçtüğün özelliğin değişmesini beklediğin nedeni tahminle birlikte söyle." },
+    example: { question: "Işığın fide boyuna etkisi araştırılıyor. Su, tür ve toprak aynı. Yalnız günlük ışık süresi değişiyor. Neyin ölçülmesi uygun?", steps: ["Bağımsız değişken günlük ışık süresi.", "Bağımlı değişken olarak aynı süre sonunda fide boyu ölçülür."] },
+    challenge: {
+      title: "İkinci Sera Tutanağı",
+      question: "Aynı tür fidelerde toprak, su ve sıcaklık eşit tutuluyor. Günlük ışık süresi 4 ya da 8 saat. Yedinci gün fide uzunluğu ölçülüyor. Bağımlı değişken hangisidir?",
+      answers: [
+        { label: "Günlük ışık süresi", feedback: "Ekibin değiştirdiği büyüklük bu. Bağımlı değişken gözlenen sonuçtur." },
+        { label: "Sıcaklık", feedback: "Sıcaklık aynı tutuluyor. Ekibin karşılaştırdığı ölçüm başka." },
+        { label: "Fide uzunluğu", correct: true, feedback: "Işık süresi değiştiriliyor. Yedinci gün ölçülen fide uzunluğu bağımlı değişken." },
+      ],
+    },
+    ending: "Mikro-Bot sulama hortumuna ‘sabit’ etiketi taktı. Boy ölçer yedinci günü bekledi.",
+  },
+  {
+    id: "mineral-deposunun-kayip-anahtari",
+    lessonId: "mineraller",
+    title: "Mineral Deposunun Kayıp Anahtarı",
+    place: "BİYO-KAOS hücre mutfağı deposu",
+    hook: "Bir enzimin çalışmasında mineral iyonunun rolünü deneyle ayır.",
+    scene: [
+      { speaker: "Şef", text: "Karışım çalışmadı, daha çok şeker ekledim. Eksik olan herhalde enerjidir." },
+      { speaker: "Aion", text: "Bazı enzimlerin belirli iyonlara ihtiyacı var. Aynı koşullarda iyonu çıkarıp geri ekle." },
+    ],
+    method: "Mineraller yapı ve düzenleme işlevlerinde rol oynar. Bazı mineral iyonları enzimlerin çalışmasına yardımcı olabilir. Aynı koşullarda eksiltme ve geri ekleme, ölçülen değişimin o iyona bağlı olup olmadığını sınamaya yardım eder.",
+    activity: { figureTitle: "Enzim deneyinde eksiltme ve geri ekleme", instructions: "Tam karışım, eksik iyon ve geri ekleme sonuçlarını karşılaştır. Sıcaklık ve diğer koşullar sabit kalsın." },
+    example: { question: "Bir iyon çıkarılınca enzim etkinliği azalıyor. İyon geri eklenince eski düzeye dönüyor. Bu hangi fikri destekler?", steps: ["Eksiltme ile yalnız o iyon değiştirildi.", "Geri ekleme etkinliği toparladığı için iyonun bu enzime katkısı olduğu desteklenir."] },
+    challenge: {
+      title: "İkinci Enzim Tüpü",
+      question: "Eşit koşullarda Mg²⁺ çıkarılınca ölçülen enzim etkinliği azalıyor, geri eklenince düzeliyor. En uygun yorum hangisi?",
+      answers: [
+        { label: "Mg²⁺ bütün enzimler için zorunludur", feedback: "Deney tek enzim üzerinde. Sonuç bütün enzimlere genişletilemez." },
+        { label: "Mg²⁺ bu enzimin etkinliğine katkı sağlayabilir", correct: true, feedback: "Eksiltme ve geri ekleme, bu örnekte katkı olasılığını destekliyor." },
+        { label: "Mg²⁺ doğrudan ATP üretir", feedback: "Ölçülen değişken enzim etkinliği. ATP üretimi hakkında veri yok." },
+      ],
+    },
+    ending: "Şef depoda her mineralin anahtarını ayrı kancaya astı.",
+  },
+  {
+    id: "sefin-isiyi-saklayan-suyu",
+    lessonId: "su-asit-baz-tuz",
+    title: "Şefin Isıyı Saklayan Suyu",
+    place: "BİYO-KAOS ısı masası",
+    hook: "Eşit kütleye eşit enerji ver. Sıcaklık artışları neden farklı?",
+    scene: [
+      { speaker: "Şef", text: "İkisine aynı ısıyı verdim. İki termometreye de aynı artışı yapıştırdım." },
+      { speaker: "Aion", text: "Aynı kütle ve enerji yetmez. Maddelerin sıcaklığı değiştirmek için istediği enerji farklı olabilir." },
+    ],
+    method: "Öz ısı, birim kütlenin sıcaklığını bir derece artırmak için gereken enerjidir. Su yüksek öz ısıya sahiptir. Eşit kütleler aynı enerjiyi aldığında öz ısısı daha büyük olanın sıcaklık artışı daha küçük olur.",
+    activity: { figureTitle: "Eşit enerjide iki sıvının sıcaklık artışını karşılaştır", instructions: "İki sıvıya verilen enerjiyi aynı ayarla. Termometre artışlarını ve başlangıç koşullarını karşılaştır." },
+    example: { question: "Eşit kütleli X ve Y’den X’in öz ısısı daha büyük. İkisine eşit enerji veriliyor. Hangisi daha az ısınır?", steps: ["Toplam enerji ve kütle eşit.", "Öz ısısı büyük olan X’te sıcaklık artışı daha küçüktür."] },
+    challenge: {
+      title: "İkinci Termometre",
+      question: "Eşit kütleli iki sıvıya aynı enerji aktarılıyor. A’nın sıcaklığı 3 °C, B’ninki 6 °C artıyor. Hangi sıvının öz ısısı daha büyük?",
+      answers: [
+        { label: "A", correct: true, feedback: "A, eşit enerjiyle daha az ısındı. Bir derecelik artış için birim kütle başına daha çok enerji ister." },
+        { label: "B", feedback: "B daha çok ısındı. Aynı kütle ve enerji altında öz ısısı daha küçük." },
+        { label: "Öz ısıları eşit", feedback: "Öz ısılar eşit olsaydı aynı enerji ve kütlede artışlar eşit olurdu." },
+      ],
+    },
+    ending: "Şef termometrelere aynı etiketi basmayı bıraktı. Su kabının sıcaklığını ayrıca ölçtü.",
+  },
+  {
+    id: "seker-vagonlarinin-gizli-baglantisi",
+    lessonId: "karbohidratlar",
+    title: "Şeker Vagonlarının Gizli Bağlantısı",
+    place: "BİYO-KAOS karbonhidrat mutfağı",
+    hook: "Şekerlerin birimlerini ve zincirdeki bağları ayrı say.",
+    scene: [
+      { speaker: "Mikro-Bot", text: "Beş glikoz vagonu geldi. Beş bağ takıp treni çıkarıyorum!" },
+      { speaker: "Aion", text: "Çizgi biçiminde ilk vagon tek başına. Her yeni vagon yalnız bir bağlantı ekler." },
+    ],
+    method: "Monosakkarit birimleri glikozit bağlarıyla bağlanabilir. Açık, dallanmayan tek zincirde n birim arasında n − 1 bağ vardır. Basit yoğunlaşma modelinde bağ başına bir su çıkar, hidrolizde bağ başına bir su kullanılır.",
+    activity: { figureTitle: "Bağ sayısında zincir sayısını unutma", instructions: "Zincir sayısını ve toplam birimi değiştir. Ayrı zincirlerin birbirine bağlanmadığını çizimde izle." },
+    example: { question: "Beş glikoz birimi tek bir açık zincir oluşturuyor. Kaç bağ kurulur?", steps: ["İlk birim için bağ yok. Son dört birimin her biri bir bağ ekler.", "5 − 1 = 4 bağ."] },
+    challenge: {
+      title: "İkinci Vagon Çizelgesi",
+      question: "Sekiz glikoz birimi iki ayrı, açık ve dallanmayan zincire eşit dağıtılıyor. Toplam kaç glikozit bağı vardır?",
+      answers: [
+        { label: "7", feedback: "Bu sekiz birim tek zincirde olsaydı çıkardı. Burada iki ayrı zincir var." },
+        { label: "6", correct: true, feedback: "Her zincir dört birim ve üç bağ içerir. 3 + 3 = 6." },
+        { label: "8", feedback: "Bu birim sayısı. Açık zincirin iki ucu arasında her birimin bir bağa karşılık gelmesi gerekmez." },
+      ],
+    },
+    ending: "Mikro-Bot iki treni aynı sefere yazdı ama aralarına hayalî bağlantı koymadı.",
+  },
+  {
+    id: "yag-limaninin-iki-yonlu-kapisi",
+    lessonId: "lipitler",
+    title: "Yağ Limanının İki Yönlü Kapısı",
+    place: "BİYO-KAOS hücre sınırı",
+    hook: "Bir fosfolipidin farklı iki ucundan çift katmanın yönünü çıkar.",
+    scene: [
+      { speaker: "Şef", text: "Yağları koya dizer gibi bütün başları bir yana çeviriyorum." },
+      { speaker: "Aion", text: "Zarın iki yanında da su var. İki katın suya bakan uçları ayrı yönlere gider." },
+    ],
+    method: "Fosfolipidin hidrofilik başı suyla, hidrofobik kuyrukları suyu az seven ortamla etkileşir. Sulu iki ortamı ayıran çift tabakada başlar iki yandaki suya, kuyruklar tabakanın iç kısmına yönelir.",
+    activity: { figureTitle: "Fosfolipitte iki farklı uç", instructions: "Baş ve kuyrukları ayrı bul. İki tabaka birleştiğinde iç yüzlerin hangi uçlardan oluştuğunu göster." },
+    example: { question: "Çift tabakanın orta bölgesinde başlar mı, kuyruklar mı karşılaşır?", steps: ["İki dış yüzde de su var, hidrofilik başlar oraya dönük.", "Hidrofobik kuyruklar ortada karşılaşır."] },
+    challenge: {
+      title: "İkinci Zar Kesiti",
+      question: "Hücre zarı modelinde hem hücre dışı hem hücre içi ortam sulu. Fosfolipit başları hangi yöne bakar?",
+      answers: [
+        { label: "Yalnız hücre dışına", feedback: "İç tarafta da su var. İç tabakanın başları içteki suya bakar." },
+        { label: "Zarın tam ortasına", feedback: "Zarın ortasında kuyruklar karşılaşır. Başlar suya yönelir." },
+        { label: "Her iki sulu ortama", correct: true, feedback: "Dış tabakanın başları dış ortama, iç tabakanın başları iç ortama dönüktür." },
+      ],
+    },
+    ending: "Şef kapıları iki yana açtı. Yağ kuyruklarının ortadaki koridorda karşılaşmasına izin verdi.",
+  },
+] satisfies AcademyEpisode[];

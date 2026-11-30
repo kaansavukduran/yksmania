@@ -1,8 +1,8 @@
 {
-  "version": "0.247.0",
+  "version": "0.248.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kimya Atölyesi finalinde sabun, polimer zinciri ve porsiyon hesapları var. Uygulamadaki 55 TYT Kimya başlığının her birine bir hikâye bağlandı.",
-    "en": "The chemistry finale covers surfactants, polymer chains and food portions. All 55 TYT chemistry topics now link to a story."
+    "tr": "BİYO-KAOS’un altı yeni hikâyesi canlılık kanıtını, deney değişkenlerini, mineralleri, suyun öz ısısını, karbonhidrat bağlarını ve fosfolipit yönünü işliyor.",
+    "en": "Six BİYO-KAOS stories cover homeostasis, experiment variables, minerals, water, carbohydrates and phospholipids."
   }
 }
