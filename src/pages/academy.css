@@ -171,3 +171,16 @@
 .academy-import input {
   margin-block-start: 0.5rem;
 }
+
+.academy-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  margin-block: 1rem;
+}
+
+.academy-filter select {
+  max-inline-size: 100%;
+  min-block-size: 44px;
+}

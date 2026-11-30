@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.222.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.223.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -23,7 +23,7 @@ Uygulama sürümü 0.222.0. Her satır çalışma planındaki bir konuyu ve norm
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
 
-Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar. Bir bölüm bütün bir konuyu kapsamayabilir. Temel İnşa'da 19 / 25 ön derse hikâye bağlı. Yayın kanıtı ayrı kaydedilir.
+Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar. Bir bölüm bütün bir konuyu kapsamayabilir. Temel İnşa'da 25 / 25 ön derse hikâye bağlı. Yayın kanıtı ayrı kaydedilir.
 
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)

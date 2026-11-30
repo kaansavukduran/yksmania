@@ -1,15 +1,20 @@
 import academyCover from "../assets/academy-cover.webp";
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
 import { lessonTopic } from "../domain/studyPlan";
 import { academyEpisodes } from "../learning/academyEpisodes";
-import { SectionFigure } from "../learning/sectionFigures/registry";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
 import "./academy.css";
+
+const SectionFigure = lazy(() =>
+  import("../learning/sectionFigures/registry").then((module) => ({
+    default: module.SectionFigure,
+  })),
+);
 
 type Episode = (typeof academyEpisodes)[number];
 type Stage = "intro" | "learn" | "challenge" | "done";
@@ -28,6 +33,7 @@ function describeCourse(episode: Episode) {
     : episode.lessonId;
   return {
     foundation,
+    track: foundation ? "foundation" : subject?.exam,
     href: `${href}?id=${encodeURIComponent(episode.lessonId)}`,
     label: foundation ? `Temel İnşa · ${subjectName}` : subjectName,
     topic: studyId ? lessonTopic[studyId] : undefined,
@@ -206,10 +212,12 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   />
                 )
               ) : (
-                <SectionFigure
-                  guideId={episode.lessonId}
-                  title={activity.figureTitle}
-                />
+                <Suspense fallback={<p role="status">Şekil açılıyor…</p>}>
+                  <SectionFigure
+                    guideId={episode.lessonId}
+                    title={activity.figureTitle}
+                  />
+                </Suspense>
               )
             ) : (
               <>
@@ -343,8 +351,12 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
 
 export function Academy({ episodeId }: { episodeId: string | null }) {
   const { state } = useApp();
+  const [track, setTrack] = useState("all");
   const episode = academyEpisodes.find((item) => item.id === episodeId);
   if (episode) return <AcademyEpisode episode={episode} />;
+  const visibleEpisodes = academyEpisodes
+    .map((item) => ({ item, course: describeCourse(item) }))
+    .filter(({ course }) => track === "all" || course.track === track);
   const completed = academyEpisodes.filter(
     (item) => state.explorations[recordKey(item.id)]?.completed === true,
   ).length;
@@ -374,12 +386,25 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           Bu bölüm bulunamadı. Haritadan bir bölüm seçebilirsin.
         </p>
       )}
+      <div className="academy-filter">
+        <label htmlFor="academy-track">Bölümleri göster</label>
+        <select
+          id="academy-track"
+          value={track}
+          onChange={(event) => setTrack(event.currentTarget.value)}
+        >
+          <option value="all">Tümü</option>
+          <option value="foundation">Temel İnşa</option>
+          <option value="TYT">TYT</option>
+          <option value="AYT">AYT Sayısal</option>
+        </select>
+      </div>
       <ul className="academy-map" aria-label="Bölüm haritası">
-        {academyEpisodes.map((item) => {
+        {visibleEpisodes.map(({ item, course }) => {
           const progress = state.explorations[recordKey(item.id)];
           return (
             <li className="panel" key={item.id}>
-              <p className="eyebrow">{describeCourse(item).label}</p>
+              <p className="eyebrow">{course.label}</p>
               <h2>
                 <a href={`#/academy?id=${encodeURIComponent(item.id)}`}>
                   {item.title}

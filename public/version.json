@@ -1,8 +1,8 @@
 {
-  "version": "0.222.0",
+  "version": "0.223.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kimya ve Biyoloji Temel İnşa’ya beş yeni Absürd Akademi bölümü eklendi. Tanecik sınıfları, erime grafiği, kütle yüzdesi, canlılarda organizasyon ve mikro ölçek, etkileşimli ön ders modelleriyle ve ayrı görevlerle çalışılıyor.",
-    "en": "Five chemistry and biology Foundations stories add particle diagrams, a melting graph, mass percentage, biological organization and microscale practice."
+    "tr": "Temel İnşa’nın 25 ön dersinin her birine bir Absürd Akademi bölümü bağlandı. Altı yeni Türkçe ve sosyal hikâye paragraf, ek, ölçek, yüzyıl, karşı örnek ve ahlak kavramlarını çalıştırıyor. Bölüm haritası Temel İnşa, TYT ve AYT Sayısal filtrelerini sunuyor.",
+    "en": "All 25 Foundations lessons have a playable story. Six new Turkish and social studies chapters join filters for Foundations, TYT and AYT science."
   }
 }

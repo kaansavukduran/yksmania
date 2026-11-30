@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 28 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,7 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -327,7 +327,7 @@ test("four new Foundations experiments lead from the model to a different proble
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -385,7 +385,7 @@ test("geometry stories put the given geometry inside the offline challenge", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("3 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -437,7 +437,7 @@ test("physics dialogue is learner-controlled and the slope problem shows its own
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -496,6 +496,85 @@ test("chemistry and biology stories distinguish related quantities and preserve 
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("5 / 22 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("5 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("all Foundations are findable and the six verbal stories work offline", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  const before = await storage(page);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/academy");
+  const filters = page.getByLabel("Bölümleri göster");
+  await filters.selectOption("AYT");
+  await expect(
+    page.getByRole("link", { name: "Kalan Kaçakçısı", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Ek Bavulu", exact: true }),
+  ).toHaveCount(0);
+  await page
+    .getByRole("link", { name: "Kalan Kaçakçısı", exact: true })
+    .click();
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.locator(
+      '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"] svg',
+    ),
+  ).toBeVisible();
+  await page
+    .getByRole("main")
+    .getByRole("link", { name: "Absürd Akademi", exact: true })
+    .click();
+  await filters.selectOption("foundation");
+  await expect(
+    page.getByRole("list", { name: "Bölüm haritası" }).getByRole("listitem"),
+  ).toHaveCount(25);
+  const chapters = [
+    [
+      "Manşet Canavarı",
+      "Paragraf bir düşüncedir",
+      "Ölçümleri karşılaştırmak için koşulları aynı tutmak gerekir.",
+    ],
+    ["Ek Bavulu", "Kök ve ekler", "Yol"],
+    ["Pusula Arızası", "Ölçek", "1,5 km"],
+    ["Yüzyıl Ayarcısı", "Yılı yüzyıla çevir", "19. ve 20. yüzyıl"],
+    [
+      "Öncül Tamircisi",
+      "Argümanın haritası",
+      "Pati rozetli ama robot olmayan bir öğrenci olabilir.",
+    ],
+    ["Kavram Fişleri", "Kavramlar arası ilişki", "Ahlak"],
+  ];
+  for (const [title, figure, answer] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(
+      page.locator(`[data-section-figure="${figure}"] svg`),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    if (title === "Pusula Arızası") {
+      await expect(
+        page
+          .locator('[data-section-figure="İki İşaret Arası"]')
+          .getByRole("img"),
+      ).toHaveAccessibleName(/3 santimetre, ölçek 1 bölü 50 000/);
+    }
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await expect(page.getByText("6 / 28 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });

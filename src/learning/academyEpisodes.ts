@@ -2,6 +2,7 @@ import { academyFoundations } from "./academyFoundations";
 import { academyFoundationsGeometry } from "./academyFoundationsGeometry";
 import { academyFoundationsPhysics } from "./academyFoundationsPhysics";
 import { academyFoundationsScience } from "./academyFoundationsScience";
+import { academyFoundationsVerbal } from "./academyFoundationsVerbal";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -37,6 +38,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyFoundationsGeometry,
   ...academyFoundationsPhysics,
   ...academyFoundationsScience,
+  ...academyFoundationsVerbal,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
