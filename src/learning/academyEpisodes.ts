@@ -33,6 +33,7 @@ import { academyTytClassification } from "./academyTytClassification";
 import { academyTytLifeGroups } from "./academyTytLifeGroups";
 import { academyTytCellDivision } from "./academyTytCellDivision";
 import { academyTytInheritance } from "./academyTytInheritance";
+import { academyTytEcosystems } from "./academyTytEcosystems";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -100,6 +101,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytLifeGroups,
   ...academyTytCellDivision,
   ...academyTytInheritance,
+  ...academyTytEcosystems,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

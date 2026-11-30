@@ -1342,6 +1342,12 @@ try {
         ["Kan Labının Üç Anahtarı", "%25"],
         ["X ve Y Postasının Ayrı Rotaları", "Sperm"],
         ["Soy Ağacının Boş İşaretleri", "Aa ve Aa"],
+        ["Göl Sayacının Dört Çerçevesi", "Ekosistem"],
+        ["Enerji Merdiveninin Eksik Jetonları", "30"],
+        ["Besin Ağının Ters Levhası", "Yosun → su piresi → balık"],
+        ["Su Döngüsünün Bulut Makbuzu", "Buharlaşma → yoğuşma"],
+        ["Yeşil Jöle Gölünün Oksijen Alarmı", "Çözünmüş oksijenin belirgin düşmesi"],
+        ["Göl Bütçesinin Sızıntı Defteri", "10 birim azalır"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1356,7 +1362,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("200 / 200 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("206 / 206 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });
