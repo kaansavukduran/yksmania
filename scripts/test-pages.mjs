@@ -779,6 +779,11 @@ async function runAcademyOffline() {
         ["Vakıf Değirmeninin Gelir Oku", "Değirmen gelirinin bir toplumsal hizmete bağlanması"],
         ["Antlaşma Masasının Kaymayan Tarihleri", "Karlofça ve Pasarofça"],
         ["Matbaanın Denetimli Haberi", "Dönemde kitap basımı ve bilgi aktarımında bir girişim vardır."],
+        ["Anayasa Dosyasının Kayıp Yılı", "1839, 1856, 1876"],
+        ["Denge Masasının Dönen Desteği", "Denge siyaseti kapsamında ortaklıkların koşullara göre değişebildiğini"],
+        ["Borç Defterinin İkinci Sayfası", "Kısa vadeli kaynak sağlarken geri ödeme yükümlülüğü doğurdu."],
+        ["İki Balkan Belgesinin Kilidi", "Önceki Balkan müttefikleri arasında paylaşım anlaşmazlığı çıkması"],
+        ["Kongre Pusulasının İki Odağı", "Bölgesel toplanış, millî nitelikte kararlar"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -794,7 +799,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("253 / 253 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("258 / 258 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

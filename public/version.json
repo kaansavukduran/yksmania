@@ -1,8 +1,8 @@
 {
-  "version": "0.263.0",
+  "version": "0.264.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tarih Arşivi 1453, Divan, vakıf, Osmanlı diplomasisi ve matbaa için beş belge okuma görevi ekliyor. İki antlaşmayı tarihleri ve sonuçları üzerinden karşılaştırabilirsin.",
-    "en": "The History Archive adds five missions on 1453, the imperial council, foundations, diplomacy and printing."
+    "tr": "Tarih Arşivi reform belgeleri, denge siyaseti, dış borçlanma, Balkan savaşları ve kongre kararları için beş yeni bölüm açıyor.",
+    "en": "The History Archive adds five chapters on reform documents, diplomacy, public debt, the Balkan Wars and the national congresses."
   }
 }

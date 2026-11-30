@@ -43,6 +43,7 @@ import { academyTytReadingMedia } from "./academyTytReadingMedia";
 import { academyTytEarlyHistory } from "./academyTytEarlyHistory";
 import { academyTytSeljuksOttoman } from "./academyTytSeljuksOttoman";
 import { academyTytOttomanInstitutions } from "./academyTytOttomanInstitutions";
+import { academyTytModernHistory } from "./academyTytModernHistory";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -120,6 +121,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytEarlyHistory,
   ...academyTytSeljuksOttoman,
   ...academyTytOttomanInstitutions,
+  ...academyTytModernHistory,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
