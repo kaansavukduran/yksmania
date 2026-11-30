@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 10 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 10 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 10 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,56 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 10 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("four new Foundations experiments lead from the model to a different problem", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  const before = await storage(page);
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const chapters = [
+    ["Kaçan Virgüller", "Virgülden sonra ne var?", "0,36 ve %36"],
+    ["Kuvvet Robotu ve Kök Kapısı", "Karekök: kareyi geri al", "9"],
+    ["X’i Yalnız Bırak", "Denklem: terazi dengesi", "4"],
+    [
+      "Alanı Saklayan Korsan",
+      "Çarpımı ve toplamı tutan çift",
+      "(x + 4)(x + 5)",
+    ],
+  ];
+  for (const [title, figureTitle, answer] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    const figure = page.locator(`[data-section-figure="${figureTitle}"]`);
+    await expect(figure.locator("svg")).toBeVisible();
+    const beforeChange = await figure.locator("svg").innerHTML();
+    const slider = figure.getByRole("slider").first();
+    if (await slider.count()) {
+      await slider.press("ArrowLeft");
+    } else {
+      await figure.getByRole("button").filter({ visible: true }).nth(1).click();
+    }
+    await expect
+      .poll(() => figure.locator("svg").innerHTML())
+      .not.toBe(beforeChange);
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await expect(page.getByText("4 / 10 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 

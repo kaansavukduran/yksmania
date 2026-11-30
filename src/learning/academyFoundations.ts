@@ -148,4 +148,194 @@ export const academyFoundations = [
     ending:
       "Robot fişi düzeltti. Aion kalan bir on ikide biri görünce “Bunu kim yiyecek?” diye sordu.",
   },
+  {
+    id: "kacan-virguller",
+    lessonId: "temel-mat-ondalik",
+    foundation: true,
+    title: "Kaçan Virgüller",
+    place: "Temel İnşa etiket tezgâhı",
+    hook: "Fiyat etiketlerindeki virgüller yer değiştirdi. Yüz parçalı tezgahta doğru büyüklüğü bul.",
+    scene:
+      "Kantin kasası 0,8’i 0,75’ten küçük sandı ve 80 yüz parçayı 75 diye etiketledi. Aion bozuk etiketi ayırmak için aynı büyüklükte yüz karelik bir ızgara çıkardı.",
+    method:
+      "Yüzde bir, bir bütünün yüz eşit parçasından biri. Bir ondalık sayıyı sonuna sıfır ekleyerek aynı paydada yazabiliriz. Karşılaştırırken iki sayının aynı basamağındaki rakamlara bak.",
+    activity: {
+      figureTitle: "Virgülden sonra ne var?",
+      instructions:
+        "Boyalı kareleri sürgüyle değiştir. Yüzde bir adımın hem kesirdeki payı hem ondalık gösterimi nasıl değiştirdiğine bak.",
+    },
+    example: {
+      question: "0,8 mi, 0,75 mi daha büyük?",
+      steps: [
+        "0,8 = 0,80. Sekiz onda bir, seksen yüzde bir eder.",
+        "80 yüzdelik, 75 yüzdelikten büyük. Bu nedenle 0,8 > 0,75.",
+      ],
+    },
+    challenge: {
+      title: "Etiketi Bas",
+      question:
+        "Izgarada 100 karenin 36’sı boyalı. Hangi etiket aynı oranı iki biçimde doğru gösterir?",
+      answers: [
+        {
+          label: "0,36 ve %36",
+          correct: true,
+          feedback: "36/100 hem 0,36 hem de %36 yazılır.",
+        },
+        {
+          label: "0,036 ve %36",
+          feedback:
+            "0,036 binde 36’dır. Izgara bin değil, yüz eşit kareye ayrılmış.",
+        },
+        {
+          label: "0,36 ve %3,6",
+          feedback:
+            "0,36 = 36/100. Yüzde işareti yüzdelik birimleri sayar, sonuç %36.",
+        },
+      ],
+    },
+    ending:
+      "Aion doğru etiketi yapıştırdı. Kasa virgülleri geri getirdi ve yüzde işaretini yerlere saçmamaya söz verdi.",
+  },
+  {
+    id: "kuvvet-robotu",
+    lessonId: "temel-mat-uslu-koklu-giris",
+    foundation: true,
+    title: "Kuvvet Robotu ve Kök Kapısı",
+    place: "Temel İnşa kareler odası",
+    hook: "Robot üsleri çarpan sanıyor. Doğru alanı bulup kare kapının kenarını ölç.",
+    scene:
+      "Robot laboratuvar zeminini kare fayansla kaplıyor. Dosyada ‘Alan 4³’ yazıyor. Robot bunu 4 × 3 okuyup 12 fayans istedi. Aion metreyi açıp önce alanı hesaplamanı bekliyor.",
+    method:
+      "Pozitif tam sayı üs, tabanın kaç eş çarpan olarak yazıldığını söyler. Kare bir yüzeyde alan, kenarın karesidir. Karenin kenarını alanın negatif olmayan karekökü verir.",
+    activity: {
+      figureTitle: "Karekök: kareyi geri al",
+      instructions:
+        "Karenin kenarını değiştir. Her durumda kenarı kendisiyle çarptığında gösterilen alanı elde ettiğini kontrol et.",
+    },
+    example: {
+      question: "Kare zeminin alanı 4³ birimkareyse kenarı kaç birimdir?",
+      steps: [
+        "4³ = 4 × 4 × 4 = 64.",
+        "8 × 8 = 64. Kenar uzunluğu negatif olamayacağı için √64 = 8.",
+      ],
+    },
+    challenge: {
+      title: "Fayans Siparişi",
+      question: "Kare kapının alanı 3⁴ birimkare. Kenarı kaç birim?",
+      answers: [
+        {
+          label: "12",
+          feedback:
+            "3 ve 4’ü doğrudan çarptın. 3⁴, 3’ün dört eş çarpan olarak yazılmasıdır.",
+        },
+        {
+          label: "9",
+          correct: true,
+          feedback: "3⁴ = (3 × 3) × (3 × 3) = 81. 9 × 9 = 81, kenar 9.",
+        },
+        {
+          label: "81",
+          feedback:
+            "81 alanın değeri. Kenar uzunluğu için 81’in karekökünü bul.",
+        },
+      ],
+    },
+    ending:
+      "Kare kapı açıldı. Robot yeni görevine ‘Kök almadan önce alanı oku’ diye not düştü.",
+  },
+  {
+    id: "x-terazisi",
+    lessonId: "temel-mat-harfli-ifade-terazi",
+    foundation: true,
+    title: "X’i Yalnız Bırak",
+    place: "Temel İnşa terazi atölyesi",
+    hook: "Aynı kutulardan birinin kütlesini bulurken iki kefeyi dengede tut.",
+    scene:
+      "Atölye terazisinin solunda iki aynı sürpriz kutusu ve 3 kg, sağında 13 kg var. X, kutulardan birinin kütlesinin adı. Aion terazinin iki yanına aynı işlemi yapmanı istiyor.",
+    method:
+      "Bir eşitliğin iki tarafına aynı miktarı ekler veya iki taraftan aynı miktarı çıkarırsan eşitlik korunur. Sonra her iki tarafı sıfırdan farklı aynı sayıya bölebilirsin. Böylece katsayısı 1 olan bilinmeyeni yalnız bırakırsın.",
+    activity: {
+      figureTitle: "Denklem: terazi dengesi",
+      instructions:
+        "Modeldeki terazinin adımlarını aç. Bir kefeden 3 birim çıkarken öteki kefede ne yapıldığını izle.",
+    },
+    example: {
+      question: "2x + 3 = 13 ise x nedir?",
+      steps: [
+        "İki taraftan 3 çıkar. 2x = 10.",
+        "İki tarafı 2’ye böl. x = 5.",
+        "Kontrol. 2 × 5 + 3 = 13.",
+      ],
+    },
+    challenge: {
+      title: "Atölye Fişi",
+      question: "Yeni denge 4x + 6 = 22. Bir kutu kaç kg?",
+      answers: [
+        {
+          label: "7",
+          feedback:
+            "6’yı sağ tarafta ekleme. Sol kefeden 6 çıkardıysan sağ kefeden de 6 çıkar.",
+        },
+        {
+          label: "16",
+          feedback:
+            "16, dört kutunun toplam kütlesidir. Bir kutu için 4’e böl.",
+        },
+        {
+          label: "4",
+          correct: true,
+          feedback: "22 − 6 = 16. Dört kutu 16 kg ise tek kutu 4 kg.",
+        },
+      ],
+    },
+    ending:
+      "Terazi tekrar dengede. Sürpriz kutunun içinden küçük bir terazi çıktı. Aion onun fişini yarına bıraktı.",
+  },
+  {
+    id: "alan-korsani",
+    lessonId: "temel-mat-carpanlara-ayirma-alan",
+    foundation: true,
+    title: "Alanı Saklayan Korsan",
+    place: "Temel İnşa kâğıt limanı",
+    hook: "Alanı üç terime ayıran korsanın dikdörtgenini yeniden kur.",
+    scene:
+      "Korsan dikdörtgen haritanın kenar etiketlerini götürdü. Masada sadece x², 7x ve 12 yazılı alan parçaları kaldı. Aion, sabit iki kenar payının toplamını ve çarpımını birlikte kontrol ediyor.",
+    method:
+      "(x + a)(x + b) açılınca x² + (a + b)x + ab elde edilir. x’in katsayısı kenarlara eklenen sayıları toplar. Sabit terim bu iki sayıyı çarpar. Alan örneklerinde kenar uzunluklarının uygunluğu ayrıca gözetilir.",
+    activity: {
+      figureTitle: "Çarpımı ve toplamı tutan çift",
+      instructions:
+        "Aynı çarpımı veren çiftleri değiştir. Toplamın hangi x katsayısını oluşturduğunu karşılaştır.",
+    },
+    example: {
+      question: "x² + 7x + 12 hangi iki çarpana ayrılır?",
+      steps: [
+        "Çarpımı 12, toplamı 7 olan çift 3 ve 4.",
+        "Çarpanlar (x + 3) ve (x + 4).",
+        "Açınca x² + 4x + 3x + 12 = x² + 7x + 12.",
+      ],
+    },
+    challenge: {
+      title: "Kalan Harita",
+      question: "x² + 9x + 20 ifadesinin çarpanları hangileri?",
+      answers: [
+        {
+          label: "(x + 4)(x + 5)",
+          correct: true,
+          feedback:
+            "4 + 5 = 9 ve 4 × 5 = 20. Hem orta terim hem sabit terim tutuyor.",
+        },
+        {
+          label: "(x + 2)(x + 10)",
+          feedback: "2 × 10 = 20 doğru ama 2 + 10 = 12. Orta terim 12x olur.",
+        },
+        {
+          label: "(x + 3)(x + 6)",
+          feedback: "3 + 6 = 9 doğru ama 3 × 6 = 18. Sabit terim 20 olmalı.",
+        },
+      ],
+    },
+    ending:
+      "Korsan haritayı geri verdi. Aion kayıp kenarları bulduğunda korsan ‘çarpanlarımı saydın’ diye şikâyet etti.",
+  },
 ] satisfies readonly AcademyEpisode[];
