@@ -327,6 +327,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | İki Çekmeceli İbadet Defteri | İman esaslarıyla İslam'ın şartlarının soruda hangi yönü anlattığını belirle. | `din-ve-islam` |
 | Yankısız Mikrofon | Alîm, Basîr ve Semî isimlerini örnekte vurgulanan anlam üzerinden ayır. | `allah-ve-insan-iliskisi` |
 | Kararsız Pusulanın İki Sorusu | ‘Vardır’ ve ‘bilinebilir’ iddialarının farklı soruları yanıtladığını fark et. | `inanc-ile-ilgili-meseleler` |
+| Niyet Kutusu ve Alkış Sayacı | Bir davranışın görünen biçimiyle hangi amaçla yapıldığını ayır. | `islam-ve-ibadet` |
+| Takva Etiketinin Kayıp Eylemi | Takvanın sorumluluk bilinci ile davranıştaki sakınma bağını kur. | `kur-anda-gecen-bazi-kavramlar` |
+| Toplanma Salonunun Yanlış Adı | Ba’s, haşir ve mahşer terimlerinde olayla yeri ayır. | `dunya-ve-ahiret` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -375,3 +378,5 @@ TTKB 2026 fiziksel 233–235. sayfalarda 11.1–3 metin ve görüntü olarak inc
 TTKB 2026 fiziksel 236–237. sayfalar, 11.4–5, metin ve görüntü olarak incelendi. Aydınlanma düşüncesi, Montesquieu’nün yetki ayrımı ve Sartre’ın seçim vurgusu için özgün görevlerle TYT Felsefe 17/17 konu bağına ulaştı.
 
 TTKB 2026 fiziksel 53, 54, 58 ve 66. sayfalar metin ve görüntü olarak incelendi. 9.1.1, 9.2.3–4, 10.1.3 ve 11.4.1 bilgi, İslam’ın şartları, isimler ve agnostisizm için konu bağı verir. Soru ve diyaloglar özgün öğretim örneğidir.
+
+TTKB 2026 fiziksel 55, 63 ve 65. sayfalar metin ve görüntü olarak incelendi. 9.3.4, 11.1.3 ve 11.3.1–2 ile niyet, olay-yer ayrımı ve takva için konu bağı kuruldu.

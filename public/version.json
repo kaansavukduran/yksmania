@@ -1,8 +1,8 @@
 {
-  "version": "0.277.0",
+  "version": "0.278.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi DKAB için bilgi kaynakları, iman esasları, Allah’ın isimleri ve inanç konusundaki iddiaların ayrımını dört özgün örnek ve görevle uygulamaya ekliyor.",
-    "en": "Four religious culture stories cover knowledge sources, articles of faith, divine names and statements about belief."
+    "tr": "Absürd Akademi ibadet niyetini, takvada sorumluluk ve sakınmayı, haşir ile mahşer arasındaki eylem ve yer ayrımını üç yeni Din Kültürü göreviyle işliyor.",
+    "en": "Absurd Academy adds 3 religious culture stories with topic-linked evidence and offline practice."
   }
 }
