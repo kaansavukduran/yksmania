@@ -1,8 +1,8 @@
 {
-  "version": "0.283.0",
+  "version": "0.284.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi AYT Matematikte parçalı fonksiyon grafiği, ikinci derece denklem, karmaşık çıkarma, çift katlı kök ve parabol-doğru kesişimi için beş görev ekliyor.",
-    "en": "Absurd Academy adds five AYT algebra stories, including a piecewise function graph with marked endpoint inclusion."
+    "tr": "Absürd Akademi AYT trigonometrisini birim çember işaretleri, açı farkı ve iki tam turda sinüs denklemi üzerine üç özgün görevle açıyor.",
+    "en": "Absurd Academy adds 3 AYT trigonometry stories with worked examples and independent offline tasks."
   }
 }
