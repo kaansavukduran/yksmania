@@ -1,8 +1,8 @@
 {
-  "version": "0.315.0",
+  "version": "0.316.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Böbrek İstasyonu kan ile idrar yollarını, süzülme ve geri emilim ile salgılamanın net atılımdaki payını iki ayrı dokunulabilir görevde açıklıyor.",
-    "en": "Two AYT kidney stories teach the urinary route and the nephron mass balance."
+    "tr": "BİYO-KAOS Zaman Atölyesi beş AYT görevinde yapıları, hücre sayısını, hormon grafiğini ve gelişim aşamalarını kaynakla bağlı öğretim modellerinden takip ediyor.",
+    "en": "Five AYT stories cover reproductive anatomy, gametes, a model hormonal cycle and early development."
   }
 }

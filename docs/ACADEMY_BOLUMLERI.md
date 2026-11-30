@@ -500,6 +500,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Karbondioksitin Üç Bavulu | Karbondioksitin kanda farklı biçimlerde taşınabildiğini modelle. | `solunum-gaz-tasinmasi` |
 | İdrar Yolunun İki Benzer Tabelası | Üreter ve üretrayı idrar akışındaki ilk ve son bağlantılarıyla ayır. | `uriner-organlar` |
 | Nefronun Üç İşlemli Faturası | Süzülme, geri emilim ve salgılamanın tüp içindeki net madde miktarını nasıl değiştirdiğini hesapla. | `nefron-isleyisi` |
+| Spermin İki Ayrı Adresi | Sperm hücresinin oluştuğu ve olgunlaşmayı sürdürdüğü yapıları ayır. | `erkek-ureme-organlari` |
+| Yumurtalık ve Rahmin Ayrı İşleri | Yumurtalık, yumurta kanalı ve rahmin görevlerini fiziksel konumla eşleştir. | `ureme-kadin-organlar` |
+| Mayoz Sayacının Bir Bölümü | Mayozun hücre sayısı, kromozom takımı ve oluşan ürün üzerindeki etkilerini ayrı say. | `ureme-gametogenez` |
+| Döngünün Takvim Karşıtı | Bir örnek grafikte hormon tepesinin zamandaki olayla ilişkisini bul. | `ureme-menstrual-dongu` |
+| Embriyo Arşivinin Küçük Odaları | Erken bölünmelerde hücre sayısının artışıyla bütünün hacmini ayrı izle. | `ureme-embriyonik-gelisim` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -624,3 +629,5 @@ TTKB 2026 fiziksel 217–218 ve BİYO-KAOS EP17. Kalp, damar yönü, kan doku, l
 TTKB 2026 fiziksel 218–219 ve BİYO-KAOS EP18. Alveol sınırı, diyafram ve CO₂ taşınması. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 219 ve BİYO-KAOS EP19. İdrar ve kanın farklı yolları, nefron bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 219 ve BİYO-KAOS EP20. Üreme yapıları, mayoz, örnek hormon grafiği ve erken gelişim, kişisel tahmin yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
