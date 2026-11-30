@@ -79,4 +79,6 @@ Derinleştirme 0.215.0 (PR 37 CI 46167629507 yeşil, main 29542a04af90362de8bdce
 
 Derinleştirme 0.216.0 adayı: TYT Tarih son yedi ders (`depth235.ts`), TYT Felsefe son dokuz ders (`depth233.ts`, `depth236.ts`) ve TYT Coğrafya beş ders (`depth234.ts`); `PlaceMap.tsx` gizli nokta çakışması giderildi. TYT Tarih ve TYT Felsefe'de 4 örnekli ders kalmadı.
 
-Sıradaki iş: 0.216.0 yayın kapısı; ardından 0.217.0 (TYT Din 7 + TYT Coğrafya 19: `depth237`–`depth240`), sonra kalan TYT Coğrafya 7 ve beş AYT Sayısal ders (AYT Mat 2, Geo 2, Fizik 32, Kimya 36, Biyoloji 57).
+30 Kasım 2026 · 0.216.0 PR 38'e ilk çevrimdışı kurulumun çok erken başarısız olduğu durum için onarım ve Chromium regresyonu eklendi. Yerel check, 6.179 birim testi, build ve 11 tarayıcı testi geçti. [PR 38](https://github.com/kaansavukduran/yksmania/pull/38)
+
+0.217.0 adayı Absürd Akademi'nin üç pilotunu ve eski hikâye yedeği arşivini getiriyor. Bölüm ve kayıt ayrıntıları [ACADEMY](ACADEMY.md) içinde. Sırada Temel İnşa. Bekleyen klasik derinleştirme kuyruğu TYT Din, TYT Coğrafya ve beş AYT Sayısal dersi kapsar. [PR 39](https://github.com/kaansavukduran/yksmania/pull/39)
