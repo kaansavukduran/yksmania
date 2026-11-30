@@ -311,6 +311,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Gizli Öncülün Kayıp Pulu | Açıkça söylenmeyen varsayımı bularak öncül ve sonuç arasındaki bağı sına. | `felsefi-okuma-ve-yazma` |
 | Varlık Dolabının Temel Rafı | Bir açıklamanın varlık bakımından neyi temel kabul ettiğini bul. | `varlik-felsefesi` |
 | Bilgi Dedektifinin Üç Damgası | İnanmak, doğru çıkmak ve gerekçeye sahip olmak arasındaki farkı gör. | `bilgi-felsefesi` |
+| Siyah Kuğunun Karşı Raporu | Evrensel bir iddiayı hangi gözlemin çürütebileceğini önceden söyle. | `bilim-felsefesi` |
+| İki Çemberin Taşan Kenarı | Tanrı ile evren için özdeşlik, içerme ve aşma iddialarını ayır. | `din-felsefesi` |
+| Gerekçe Mutfağının İki Menüsü | Olanı anlatan bir cümle ile yapılması gerekeni savunan bir cümleyi ayır. | `ahlak-felsefesi` |
+| Kural Kapısının Üç Mührü | Bir kuralın nasıl çıkarıldığı, kabul edilmesi ve haklı bulunması için ayrı kanıt ara. | `siyaset-felsefesi` |
+| Resmin İki Ayrı Gözü | Estetik yargının gerekçesinin izleyiciye mi, eserin niteliğine mi dayandığını bul. | `sanat-felsefesi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -351,3 +356,5 @@ TTKB 2026 fiziksel 113 ve 115. sayfalarda 9.2.1–3 yerleşme ve 10.2.1–7 nüf
 TTKB 2026 fiziksel 113, 115, 116 ve 120. sayfalar metin ve görüntü olarak incelendi. Göç ve ekonomik faaliyet örneklerinde 10.2.8–11, afetlerde 10.4.1–4, işlevsel bölge ve ulaşımda 12.2.4 ve 12.2.7–8 konu bağı kullanıldı. Soru verileri özgün öğretim örnekleridir.
 
 TTKB 2026 fiziksel 228–231. sayfalarda 10.1.1–3, 10.2.1–4 ve 10.3.1–2 konu bağları metin ve görüntü olarak incelendi. Geçerlilik örneği, biçim ile ilk öncülün doğruluğunu ayrı denetliyor. Bilgi örneği, doğru tahminin gerekçe bakımından ayrıca incelenmesini istiyor. Sorular özgün öğretim örneğidir.
+
+TTKB 2026 fiziksel 231–233. sayfalar metin ve görüntü olarak incelendi. 10.3.3–7 ilişkili alanları kapsar. Beş özgün görevde sınanabilir iddia, panteizm ve panenteizm, olgudan değere geçiş, yasallık ile meşruiyet ve estetik gerekçe ayrı ele alınır.

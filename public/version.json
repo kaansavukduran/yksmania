@@ -1,8 +1,8 @@
 {
-  "version": "0.273.0",
+  "version": "0.274.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi'nin ilk beş felsefe görevi felsefi soruları, çıkarım biçimini, örtük öncülü, varlık anlayışlarını ve bilgi gerekçesini ayrı örneklerle inceliyor.",
-    "en": "Five philosophy stories open questions, valid arguments, hidden premises, ontology and justification through independent new examples."
+    "tr": "Absürd Akademi beş yeni görevde sınanabilir iddiaları, varlıkla ilgili din felsefesi görüşlerini, ahlak gerekçelerini, meşruiyeti ve güzellik ölçütlerini karşılaştırıyor.",
+    "en": "Five stories compare testable claims, philosophy of religion, ethical reasoning, legitimacy and aesthetic criteria."
   }
 }

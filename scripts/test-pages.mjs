@@ -833,6 +833,11 @@ async function runAcademyOffline() {
         ["Gizli Öncülün Kayıp Pulu", "Adaleti değerlendirmek için daha çok etkilenenlerin gerekçeleri de önemlidir."],
         ["Varlık Dolabının Temel Rafı", "Materyalist açıklama"],
         ["Bilgi Dedektifinin Üç Damgası", "Doğru çıkan tahminin gerekçesi ayrıca aranır."],
+        ["Siyah Kuğunun Karşı Raporu", "Parkta turuncu ayaklı olmayan bir ördeğin güvenilir biçimde görülmesi"],
+        ["İki Çemberin Taşan Kenarı", "Panenteizm"],
+        ["Gerekçe Mutfağının İki Menüsü", "Sıra kuralı bütün öğrencilere eşit uygulanmalıdır."],
+        ["Kural Kapısının Üç Mührü", "Normatif meşruiyeti"],
+        ["Resmin İki Ayrı Gözü", "Eserin biçimsel özelliğini"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -848,7 +853,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("307 / 307 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("312 / 312 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
