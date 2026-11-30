@@ -77,12 +77,18 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
   const tableCaptionId = useId();
-  const { table } = episode.challenge;
+  const { answers: sourceAnswers, table } = episode.challenge;
+  const episodeHash = Array.from(episode.id).reduce(
+    (hash, letter) => (31 * hash + letter.charCodeAt(0)) >>> 0,
+    0,
+  );
+  const offset = episodeHash % sourceAnswers.length;
+  const answers = [...sourceAnswers.slice(offset), ...sourceAnswers.slice(0, offset)];
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const previousPhase = useRef(phase);
   const selected =
-    answer === undefined ? undefined : episode.challenge.answers[answer];
+    answer === undefined ? undefined : answers[answer];
   const { foundation, href, label, topic } = describeCourse(episode);
 
   useEffect(() => {
@@ -312,7 +318,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   </table>
                 </div>
               )}
-              {episode.challenge.answers.map((option, index) => (
+              {answers.map((option, index) => (
                 <label key={option.label}>
                   <input
                     type="radio"

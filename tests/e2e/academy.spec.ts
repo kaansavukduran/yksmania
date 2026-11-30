@@ -4347,3 +4347,53 @@ test("Academy measurement tables keep words and values intact at 320px with larg
   await lastValue.scrollIntoViewIfNeeded();
   await expect(lastValue).toBeInViewport({ ratio: 1 });
 });
+
+test("the first Academy figure can open from its cached module in a fresh offline session", async ({
+  page,
+  context,
+}) => {
+  await prepare(page);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/academy?id=kalan-kacakcisi");
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.locator(
+      '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"] svg',
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("slider", { name: /Karşılaştırılan x/ }),
+  ).toBeVisible();
+});
+
+test("Academy solution positions vary by story and stay stable after offline reload", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const examples = [
+    ["Sinir-Hackörün İki Eşik Bileti", "B’de impuls sayısı artmış, genlik aynı kalmış."],
+    ["Kalenin Çeşitlilik Kapısı", "Sayı azalmış, sıklık artmış."],
+    ["pH Cetvelinin Tamamlayıcı Parçası", "pH 9, bazik"],
+  ];
+  const positions = new Set<number>();
+  for (const [title, correctLabel] of examples) {
+    await page.getByRole("searchbox", { name: "Hikâye veya konu ara" }).fill(title);
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    const choices = page.locator(".academy-answers label");
+    await expect(choices).toHaveCount(3);
+    const position = (await choices.allTextContents()).map((choice) => choice.trim()).indexOf(correctLabel);
+    expect(position).toBeGreaterThanOrEqual(0);
+    positions.add(position);
+    expect((await page.reload())?.fromServiceWorker()).toBe(true);
+    await expect(choices.nth(position).getByRole("radio", { name: correctLabel, exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "Absürd Akademi", exact: true }).click();
+  }
+  expect(positions.size).toBe(3);
+});
