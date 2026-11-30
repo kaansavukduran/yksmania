@@ -1,8 +1,8 @@
 {
-  "version": "0.269.0",
+  "version": "0.270.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı coğrafya görevi yer şekillerinin nasıl oluştuğunu inceliyor. Mağara birikimlerini ve kıyı şeridini sorunun kendi şemalarından okuyabilirsin.",
-    "en": "Six geography stories explore landforms, with separate cave and coastal diagrams inside the evidence questions."
+    "tr": "İklim Takımadası'na göl bütçesi, akarsu havzası, toprak profili, tortu, yağış takvimi ve doğal yayılış için altı yeni hikâye eklendi.",
+    "en": "Six Climate Archipelago stories cover lake budgets, river basins, soil profiles, sediment, rainfall timing and native plant ranges."
   }
 }

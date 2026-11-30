@@ -288,6 +288,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kıyı Bağının İki Ucu | Kıyıda bağlanan kara parçaları | `dalga-akinti-kiyi-tipleri` |
 | Peri Bacasının Dayanıklı Şapkası | Direnç ve aşınma farkı | `turkiye-dis-kuvvetler` |
 | Platonun Kesik Kenarlı Tabağı | Yüksek yüzey ve vadinin birlikte okunması | `turkiye-yer-sekilleri` |
+| Göllerin Ortak Su Defteri | Su bütçesinde giriş ve çıkış | `dunyada-sular` |
+| Nehir Pasaportunun Açık Kapısı | Açık havza ve siyasi sınır | `turkiye-sulari` |
+| Toprak Dolabının Katmanları | Toprak profili ve madde hareketi | `dunya-topraklari` |
+| Yolcunun İki Tortu Çantası | Çökellerin taşıyıcısı ve birikim alanı | `turkiye-topraklari` |
+| Bitki Takviminin Kuru Boşluğu | Yıllık toplam ve yağışın dağılışı | `dunya-bitkileri` |
+| Tohumcunun Sınır Çizgisi | Doğal yayılış ve endemizm | `turkiye-bitkileri` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -320,3 +326,5 @@ TTKB 2026 fiziksel 112–113. sayfalarda Coğrafya 9.1.9–13 metin ve görünt�
 TTKB 2026 Coğrafya fiziksel 114. sayfadaki 10.1.1 ve 10.1.3–5 satırları levha tektoniği, iç kuvvetler, kayaçlar ve Türkiye’deki faylar için metin ve görüntü olarak incelendi. Deprem kesiti ve fay yolu şeması görevdeki verilenleri gösterir. Her iki şema öğretim için üretilmiştir.
 
 TTKB 2026 fiziksel 114. sayfada Coğrafya 10.1.6–8 dış kuvvetler ve Türkiye’nin ana yer şekilleri için okundu. Yeni mağara ve kıyı şemaları, görevde verilen büyüme yönlerini ve tortu şeridinin iki ucunu gösterir.
+
+TTKB 2026 fiziksel 114–115. sayfalarda Coğrafya 10.1.9–17 su, toprak ve bitki örtüsü için metin ve görüntü olarak incelendi. Su bütçesi ve bitki kayıtları özgün alıştırma verileriyle çalışılır. Gerçek türlerin doğal yayılışının örnekleri klasik ders figüründen açılır.

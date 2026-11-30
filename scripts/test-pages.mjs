@@ -810,6 +810,12 @@ async function runAcademyOffline() {
         ["Kıyı Bağının İki Ucu", "Tombolo"],
         ["Peri Bacasının Dayanıklı Şapkası", "A’daki tüf kısmen korunur, B daha hızlı aşınabilir."],
         ["Platonun Kesik Kenarlı Tabağı", "Plato"],
+        ["Göllerin Ortak Su Defteri", "5 birim azalır."],
+        ["Nehir Pasaportunun Açık Kapısı", "Kapalı havza ve sınır aşan akarsu"],
+        ["Toprak Dolabının Katmanları", "Üstte organik katkı, altta malzeme birikimi görülüyor."],
+        ["Yolcunun İki Tortu Çantası", "Alüvyal ve kolüvyal"],
+        ["Bitki Takviminin Kuru Boşluğu", "A’da yaz su açığı daha belirgin olabilir."],
+        ["Tohumcunun Sınır Çizgisi", "Doğal yayılış verilen verilere göre X ile sınırlı."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -825,7 +831,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("284 / 284 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("290 / 290 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

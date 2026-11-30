@@ -222,7 +222,7 @@ TYT;Türkçe;Yazım kuralları;detail-263;yazim-kurallari;220;20;6;20;6;1;5;de-d
 TYT;Türkçe;Noktalama işaretleri;detail-264;noktalama-isaretleri;221;18;6;18;6;1;5;soru-isaretinin-tek-mektubu
 TYT;Coğrafya;Türkiye'de Dış Kuvvetler;detail-54;turkiye-dis-kuvvetler;222;8;4;8;4;1;3;peri-bacasinin-dayanikli-sapkasi
 TYT;Coğrafya;Türkiye'nin yer şekilleri;detail-55;turkiye-yer-sekilleri;223;8;4;8;4;1;2;platonun-kesik-kenarli-tabagi
-TYT;Coğrafya;Dünya'da sular;detail-56;dunyada-sular;224;8;4;8;4;1;2;
+TYT;Coğrafya;Dünya'da sular;detail-56;dunyada-sular;224;8;4;8;4;1;2;gollerin-ortak-su-defteri
 AYT;Fizik;Bir boyutta sabit ivmeli hareket grafikleri;detail-363;sabit-ivmeli-hareket-grafikleri;225;9;4;9;4;1;1;
 AYT;Biyoloji;Duyu Organları Kulak;detail-301;duyu-organlari-kulak;226;10;4;10;4;1;3;
 AYT;Biyoloji;Destek Hareket Sistemi Kemik;detail-302;destek-hareket-kemik;227;12;4;12;4;1;3;
@@ -233,8 +233,8 @@ TYT;Kimya;Sabun, Deterjan ve Temizlik Maddeleri;detail-191;sabun-deterjan-temizl
 TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;cumle-doktorunun-cift-olcusu
 AYT;Fizik;Atış hareketleri serbest düşme ve limit hız;detail-364;serbest-dusme-limit-hiz;233;10;4;10;4;1;2;
 AYT;Fizik;Düşey atış hareketleri;detail-365;dusey-atis;234;10;4;10;4;1;2;
-TYT;Coğrafya;Türkiye'de sular;detail-57;turkiye-sulari;235;13;4;13;4;1;1;
-TYT;Coğrafya;Dünya'da topraklar;detail-58;dunya-topraklari;236;12;4;12;4;1;3;
+TYT;Coğrafya;Türkiye'de sular;detail-57;turkiye-sulari;235;13;4;13;4;1;1;nehir-pasaportunun-acik-kapisi
+TYT;Coğrafya;Dünya'da topraklar;detail-58;dunya-topraklari;236;12;4;12;4;1;3;toprak-dolabi-katmanlari
 AYT;Fizik;Yatay atış hareketi;detail-366;yatay-atis;237;10;4;10;4;1;3;
 AYT;Fizik;Eğik atış hareketi;detail-367;egik-atis;238;10;4;10;4;1;3;
 TYT;Kimya;Polimerler, Kozmetik Ürünler ve İlaçlar;detail-192;polimer-kozmetik-ilac;239;13;6;13;6;1;3;polimer-ustasinin-tekrar-kalibi
@@ -244,9 +244,9 @@ AYT;Fizik;Enerji ve hareket;detail-368;ayt-enerji-hareket;242;15;4;15;4;2;2;
 AYT;Kimya;Modern atom teorisi / elektron dizilimi;detail-408;ayt-modern-atom-elektron-dizilimi;243;11;4;11;4;2;4;
 AYT;Kimya;Kuantum sayıları;detail-409;ayt-kuantum-sayilari;244;11;4;11;4;1;3;
 AYT;Kimya;Periyodik sisteme giriş ve atom çapı;detail-410;ayt-periyodik-sistem-atom-capi;245;10;4;10;4;1;4;
-TYT;Coğrafya;Türkiye'de topraklar;detail-59;turkiye-topraklari;246;13;4;13;4;1;2;
-TYT;Coğrafya;Dünya'da bitkiler;detail-60;dunya-bitkileri;247;12;4;12;4;1;3;
-TYT;Coğrafya;Türkiye'de bitkiler;detail-61;turkiye-bitkileri;248;13;4;13;4;1;2;
+TYT;Coğrafya;Türkiye'de topraklar;detail-59;turkiye-topraklari;246;13;4;13;4;1;2;yolcunun-iki-tortu-cantasi
+TYT;Coğrafya;Dünya'da bitkiler;detail-60;dunya-bitkileri;247;12;4;12;4;1;3;bitki-takviminin-kuru-boslugu
+TYT;Coğrafya;Türkiye'de bitkiler;detail-61;turkiye-bitkileri;248;13;4;13;4;1;2;tohumcunun-sinir-cizgisi
 TYT;Coğrafya;Dünya'da Yerleşmeler;detail-62;dunya-yerlesmeleri;249;12;4;12;4;1;2;
 TYT;Coğrafya;Türkiye'de Yerleşmeler;detail-63;turkiye-yerlesmeleri;250;13;4;13;4;1;3;
 TYT;Coğrafya;Nüfusun önemi ve özellikleri;detail-64;nufus-onemi-ozellikleri;251;15;4;15;4;1;2;

@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyTytWaterSoilPlants = [
+  {
+    id: "gollerin-ortak-su-defteri",
+    lessonId: "dunyada-sular",
+    title: "Göllerin Ortak Su Defteri",
+    place: "İklim Takımadası göl bütçesi",
+    hook: "Su deposundaki değişimi bütün giriş ve çıkışları aynı birimle sayarak bul.",
+    scene: [
+      { speaker: "Göl Bekçisi", text: "Yağmur yağdı, o hâlde göl büyüdü. Çıkış kanalını deftere almıyorum." },
+      { speaker: "Aion", text: "Yağış, dış akış ve buharlaşmayı birlikte oku. Bir hesabın iki tarafı var." },
+    ],
+    method: "Bir gölün su depolamasındaki değişim, belirli süredeki su girişleri eksi su çıkışlarıdır. Yağış ile akarsular giriş, buharlaşma ve gölden dışarı akan sular çıkış örnekleridir. Aynı bütçede miktarları eş zaman aralığı ve birimle ifade et.",
+    activity: { figureTitle: "Çıkış ile buharlaşmayı bütçede izle", instructions: "Giriş veya çıkışı değiştir. Bir ay sonunda gölde kalan suyu karşılaştır." },
+    example: { question: "Bir ayda giriş 35, çıkış 21 hacim birimi. Gölde tutulan su nasıl değişir?", steps: ["Net değişim giriş − çıkıştır.", "35 − 21 = 14 hacim birimi artış olur."] },
+    challenge: {
+      title: "İkinci Göl Bütçesi",
+      question: "Bir göle ay boyunca akarsudan 27, yağıştan 8 hacim birimi su geliyor. Aynı ay buharlaşma 18, çıkış kanalı 22 birim. Başka akım yoksa depolama nasıl değişir?",
+      answers: [
+        { label: "5 birim azalır.", correct: true, feedback: "Giriş 27 + 8 = 35, çıkış 18 + 22 = 40. Net değişim −5." },
+        { label: "5 birim artar.", feedback: "Farkın büyüklüğü 5. Çıkış daha büyük olduğu için işaret eksi olmalı." },
+        { label: "17 birim artar.", feedback: "35 − 18, yalnız buharlaşmayı çıkarıyor. Kanalı da hesaba kat." },
+      ],
+    },
+    ending: "Bekçi kanalın yanında bir çıkış sayacı açtı.",
+  },
+  {
+    id: "nehir-pasaportunun-acik-kapisi",
+    lessonId: "turkiye-sulari",
+    title: "Nehir Pasaportunun Açık Kapısı",
+    place: "İklim Takımadası havza gümrüğü",
+    hook: "Havzanın denize ulaşıp ulaşmadığını siyasi sınırdan ayrı denetle.",
+    scene: [
+      { speaker: "Gümrükçü", text: "Nehir bir ülke sınırı gördü. Açık havza damgasını hemen vurayım!" },
+      { speaker: "Aion", text: "Sınır geçtiğini ayrı kaydet. Sonra akışın denize nereden ulaştığını izle." },
+    ],
+    method: "Açık havzada suların denize ulaştığı akış yolu bulunur. Kapalı havza denize yüzeyden ulaşmaz ve su iç bölgede birikebilir veya buharlaşabilir. Sınır aşan akarsu tanımı siyasi sınıra bakar.",
+    activity: { figureTitle: "Sınır aşmak ile açık havza aynı karar değildir", instructions: "Akışı denize kadar veya son göle kadar izle. Ülke sınırı çizgisini ayrı işaretle." },
+    example: { question: "Bir akarsu ülke sınırını geçmiyor ve Karadeniz’e ulaşıyor. Havza nasıl sınıflanır?", steps: ["Denize ulaşan yüzey akışı var, havza açıktır.", "Sınır aşma koşulu verilen rotada yoktur."] },
+    challenge: {
+      title: "İkinci Nehir Pasaportu",
+      question: "Bir akarsu iki ülke arasındaki sınırı geçiyor. Akış, denize bağlantısı olmayan iç bölge gölünde sonlanıyor. Hangi iki etiket uygundur?",
+      answers: [
+        { label: "Açık havza ve sınır aşan akarsu", feedback: "Sınır geçiliyor, fakat suyun denize bağlantısı verilmemiş." },
+        { label: "Kapalı havza ve sınır aşan akarsu", correct: true, feedback: "İç gölün denize çıkışı yok. Akarsu ayrıca siyasi sınırı geçiyor." },
+        { label: "Kapalı havza ve sınır aşmayan akarsu", feedback: "Havza kapalı. İki ülke arasındaki geçiş nedeniyle akarsu sınır aşıyor." },
+      ],
+    },
+    ending: "Gümrükçü pasaporta biri havza, biri sınır için iki ayrı damga koydu.",
+  },
+  {
+    id: "toprak-dolabi-katmanlari",
+    lessonId: "dunya-topraklari",
+    title: "Toprak Dolabının Katmanları",
+    place: "İklim Takımadası toprak profili",
+    hook: "Toprak katmanlarının görevini renk yerine içerik ve birikimle eşleştir.",
+    scene: [
+      { speaker: "Dolapçı", text: "En koyu çekmeceyi en alta koydum. Koyu olan her şey ana kaya gibi duruyor." },
+      { speaker: "Aion", text: "Organik madde nereden geliyor? Üst toprağı ve alt katmanı içeriklerine göre oku." },
+    ],
+    method: "Toprak profili, yüzeyden derine uzanan farklılaşmış katmanlar gösterebilir. Organik artıklarla ilişkili üst kısım ve daha derinde yıkanan maddelerin birikebildiği katman farklı süreçleri yansıtır. Profillerin katman sayısı ve özellikleri yerden yere değişebilir.",
+    activity: { figureTitle: "Profili yukarıdan aşağı oku", instructions: "Bir üst katmanla alt katmanı seç. Bileşenlerini ve konumlarını karşılaştır." },
+    example: { question: "Yüzeye yakın bir katmanda kök ve çürümüş yaprak görülüyor. Hangi kaynak bu maddeleri besler?", steps: ["Kök ve yaprak organik malzeme sağlar.", "Yüzeyde bitki artıkları ayrışarak organik maddeyi destekler."] },
+    challenge: {
+      title: "İkinci Toprak Kesiti",
+      question: "Bir kesitte üstte bitki artıklarının çok olduğu, altındaki bir katmanda ise üstten taşınan kilin biriktiği gözleniyor. İki bulgu için hangi yorum doğrudur?",
+      answers: [
+        { label: "Her iki bulgu da yalnız ana kaya rengini gösterir.", feedback: "Bulgu organik artık ve taşınmış kil hakkında. Ana kaya rengi tek başına açıklayıcı olamaz." },
+        { label: "Üstte organik katkı, altta malzeme birikimi görülüyor.", correct: true, feedback: "İki katman farklı malzeme ve birikim süreçlerini kaydediyor." },
+        { label: "Kil yalnız yukarı doğru taşınmıştır.", feedback: "Verilen gözlem kilin üstten alttaki katmana taşındığını söylüyor." },
+      ],
+    },
+    ending: "Dolapçı çekmeceleri içerik etiketlerini okuyarak yeniden dizdi.",
+  },
+  {
+    id: "yolcunun-iki-tortu-cantasi",
+    lessonId: "turkiye-topraklari",
+    title: "Yolcunun İki Tortu Çantası",
+    place: "İklim Takımadası toprak kesiti",
+    hook: "Çökelin adını taşınma yoluna ve bırakıldığı yüzeye bağla.",
+    scene: [
+      { speaker: "Yolcu", text: "Yamaç eteğindeki yığına da nehir getirdi yazdım. İkisi de taş sonuçta." },
+      { speaker: "Aion", text: "Akarsuyun tabanı nerede? Yamaçtan aşağı inen parçaları ayrı izle." },
+    ],
+    method: "Akarsu tarafından taşınıp çökeltilen malzeme alüvyaldir. Yamaç eteğinde yerçekimi ve yamaç süreçleriyle biriken, az taşınmış karışık malzeme kolüvyal olabilir. Tanede ve konumda bulunan ipuçlarını birleştir.",
+    activity: { figureTitle: "Akarsuyun tabanı ve yamacın eteği ayrı taşıyıcılardır", instructions: "Akarsu ovasını ve yamaç eteğini aç. Malzemeyi bırakan süreci seç." },
+    example: { question: "Taşkın ovasında su çekilince ince tortu tabakası kalıyor. Bu birikimin taşıyıcısı nedir?", steps: ["Tortuyu ova üzerine çıkan akarsu taşımıştır.", "Akarsuyun bıraktığı yeni birikim alüvyaldir."] },
+    challenge: {
+      title: "İkinci Tortu Teslimatı",
+      question: "X’te taşkın suyu ovaya kum ve mil bırakmıştır. Y’de iri parçalar kısa mesafede yamaçtan eteğe inip karışık biçimde birikmiştir. X ve Y için hangi eşleme uygundur?",
+      answers: [
+        { label: "Kolüvyal ve alüvyal", feedback: "Taşkın suyunun bıraktığı malzeme X’te. Akarsu birikimi önce gelmeli." },
+        { label: "İkisi de buzul moreni", feedback: "Her iki kesitteki taşıyıcı verilmiş. Buzul yok." },
+        { label: "Alüvyal ve kolüvyal", correct: true, feedback: "X akarsuyun, Y yamaç süreçlerinin birikimidir." },
+      ],
+    },
+    ending: "Yolcu iki çantanın etiketine malzemenin izlediği yolu çizdi.",
+  },
+  {
+    id: "bitki-takviminin-kuru-boslugu",
+    lessonId: "dunya-bitkileri",
+    title: "Bitki Takviminin Kuru Boşluğu",
+    place: "İklim Takımadası bitki takvimi",
+    hook: "Yıllık yağış toplamına ek olarak yağışın büyüme dönemine dağılışını incele.",
+    scene: [
+      { speaker: "Bahçıvan", text: "İki yer yılda aynı yağışı alıyor. Yaprak kutularını bire bir kopyala." },
+      { speaker: "Aion", text: "Yağış aynı aylarda mı geliyor? Sıcak ve kurak aylarda bitkinin su durumunu kontrol et." },
+    ],
+    method: "Bitki topluluklarının dağılışında yıllık yağış, sıcaklık ve yağışın mevsimlere dağılışı birlikte etkili olur. Aynı toplamın sıcak aylarda az veya düzenli olması farklı su kısıtları yaratabilir. Toprak ve yer şekilleri yorumun diğer dayanaklarıdır.",
+    activity: { figureTitle: "Yağışın miktarı kadar zamanı önemlidir", instructions: "Aylık yağış dizilerini karşılaştır. Sıcak dönemde hangisinde daha uzun su açığı görülebileceğini söyle." },
+    example: { question: "Toplam yağış eşit, fakat A’da yaz boyunca yağış belirgin biçimde düşüyor. Hangi bilgi öğrendik?", steps: ["Toplam su miktarı aynı olsa da takvimdeki dağılış farklıdır.", "A’daki bitkiler sıcak kurak dönemin koşullarıyla daha uzun süre karşılaşabilir."] },
+    challenge: {
+      title: "İkinci Bahçe Takvimi",
+      question: "A ve B yıllık aynı yağışı alıyor ve benzer sıcaklıklara sahip. A’da yağış kışa yığılıyor, B’de yıl içine dağılıyor. Sıcak yazda hangi farkı beklemek daha uygun?",
+      answers: [
+        { label: "A’da yaz su açığı daha belirgin olabilir.", correct: true, feedback: "A’nın yağışı sıcak dönemde az. Ortak yıllık toplam yaz koşullarını eşitlemez." },
+        { label: "A ve B’nin yaz koşulları kesinlikle aynıdır.", feedback: "Yağışın takvimdeki yerleri farklı. Sıcak yazdaki yağışı ayrıca karşılaştır." },
+        { label: "Yalnız bu bilgiyle B’nin bütün bitki türleri bilinir.", feedback: "Türü belirlemek için toprak, yükselti ve yerel veriler gibi başka bilgiler de gerekir." },
+      ],
+    },
+    ending: "Bahçıvan yaz aylarını takvime geri ekledi.",
+  },
+  {
+    id: "tohumcunun-sinir-cizgisi",
+    lessonId: "turkiye-bitkileri",
+    title: "Tohumcunun Sınır Çizgisi",
+    place: "İklim Takımadası bitki haritası",
+    hook: "Bir türün doğal yayılış sınırı ile görüldüğü örnek noktaları ayrı değerlendir.",
+    scene: [
+      { speaker: "Tohumcu", text: "Bir örneğini burada buldum. Kutusuna ‘yalnız burada’ yazdım!" },
+      { speaker: "Aion", text: "Tek kayıt doğal yayılışın sınırı değildir. Türün başka yerlerde kendiliğinden bulunup bulunmadığını araştır." },
+    ],
+    method: "Endemik türün doğal yayılışı belirli bir coğrafi alanla sınırlıdır. ‘Bir il için endemik’ ve ‘bir bölge için endemik’ farklı alan iddialarıdır. Bahçeye dikilmiş örnek ile kendiliğinden yetişen doğal popülasyonu ayır.",
+    activity: { figureTitle: "Kasnak meşesi ile sığlanın alan sınırını doğru kur", instructions: "İki bitkinin doğal yayılışına bak. Bir gözlem noktasının alan sınırı olup olmadığını karşılaştır." },
+    example: { question: "Bir bitki A ülkesindeki doğal alanlarda ve B ülkesinde bir botanik bahçesinde bulunuyor. Bahçe kaydı neyi tek başına kanıtlayamaz?", steps: ["Bahçede insan eliyle yetiştirilmiş olabilir.", "Bu kayıt B’de doğal yayılış bulunduğunu tek başına göstermez."] },
+    challenge: {
+      title: "İkinci Yayılış Fişi",
+      question: "Alan araştırmasına göre bir tür doğal olarak yalnız X dağ silsilesinde bulunuyor. Y’deki bireyler bahçeye sonradan dikilmiş. Hangi sonuç verilerle uyumludur?",
+      answers: [
+        { label: "Y’de doğal yayılış kesinlikle vardır.", feedback: "Y’nin tek kanıtı dikilmiş bireyler. Doğal popülasyon belirtilmiyor." },
+        { label: "Doğal yayılış verilen verilere göre X ile sınırlı.", correct: true, feedback: "X doğal kayıt alanı. Y’nin yetiştirilen örnekleri doğal alanı genişletmez." },
+        { label: "X ve Y kayıtları türün her iklimde yaşayabildiğini gösterir.", feedback: "İki kayıt evrensel iklim dayanıklılığı çıkarımı için yeterli değildir." },
+      ],
+    },
+    ending: "Tohumcu doğal yayılış haritasına yalnız doğal kayıtları işaretledi.",
+  },
+] satisfies AcademyEpisode[];
