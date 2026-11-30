@@ -4,6 +4,7 @@ import { academyFoundationsPhysics } from "./academyFoundationsPhysics";
 import { academyFoundationsScience } from "./academyFoundationsScience";
 import { academyFoundationsVerbal } from "./academyFoundationsVerbal";
 import { academyTytMath } from "./academyTytMath";
+import { academyTytDivisibility } from "./academyTytDivisibility";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -41,6 +42,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyFoundationsScience,
   ...academyFoundationsVerbal,
   ...academyTytMath,
+  ...academyTytDivisibility,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

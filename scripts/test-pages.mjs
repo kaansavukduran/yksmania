@@ -1138,7 +1138,8 @@ try {
     const source024Original = await withinDeadline("six original OGM question images", 120_000, () => runSource024OriginalSmoke(page, nav));
     progress("original-source-questions:passed", { questions: source024Original.questionIds.length });
     progress("academy-offline:begin");
-    const academyOffline = await withinDeadline("thirty-six Academy chapters offline", 60_000, async () => {
+    const academyOffline = await runAcademyOffline();
+    async function runAcademyOffline() {
       await nav("Absürd Akademi");
       const chapters = [
         ["Kantin Tostunun Hücre Krizi", "Su hücreye girer ve hücre şişer."],
@@ -1177,8 +1178,16 @@ try {
         ["Rakam Turnikesi", "30"],
         ["Zikzaklı Paralel Korsanı", "116°"],
         ["Açının Adresi", "O"],
+        ["Karekök Kontrol Kulesi", "13 ile bölünmeyi denemek"],
+        ["Sıfır Basma Sırası", "6"],
+        ["Kalan Treni", "14 ve 2"],
+        ["İki Zilin Buluşması", "36 dk"],
+        ["Kare Fayans Zanaatı", "42 cm"],
+        ["Dış Açının Kapısı", "73°"],
+        ["Çubuk Kapanma Krizi", "5 cm"],
       ];
       for (const [title, answer] of chapters) {
+        await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
         await page.getByRole("link", { name: title, exact: true }).click();
         await page.getByRole("button", { name: "İncelemeye geç" }).click();
         await page.getByRole("button", { name: "Göreve geç" }).click();
@@ -1187,11 +1196,12 @@ try {
         await page.getByRole("button", { name: "Bölümü bitir" }).click();
         await expect(page.getByText("Hikâye bölümü tamamlandı.", { exact: true })).toBeVisible();
         await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+        });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("36 / 36 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("43 / 43 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
-    });
+    }
     progress("academy-offline:passed", { chapters: academyOffline.length });
     progress("final-navigation-and-mobile");
     await nav("Kopya Kağıtları");

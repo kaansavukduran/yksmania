@@ -1,8 +1,8 @@
 {
-  "version": "0.224.0",
+  "version": "0.225.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sayılar Karnavalı ve Üçgenler Labirenti’nde sekiz yeni TYT hikâyesi var. Temel kavramlar, tek–çift, ardışık sayılar, asal, faktöriyel ve basamak ile paralel doğrular ve açının köşesi klasik modeller ve özgün görevlerle işleniyor.",
-    "en": "Eight new TYT mathematics and geometry chapters connect number reasoning and angle diagrams to the classic library."
+    "tr": "Yedi yeni TYT hikâyesi, karekök sınırında asallık, faktöriyel sonundaki sıfırlar, bölme kalanı, EBOB–EKOK, üçgen dış açısı ve kenar eşitsizliğini çalıştırıyor. Görsel veriler klasik modeller ve yeni soru çizimleriyle sunuluyor.",
+    "en": "Seven new TYT chapters cover prime trial bounds, trailing zeros, remainders, greatest common divisors, least common multiples and triangle geometry."
   }
 }
