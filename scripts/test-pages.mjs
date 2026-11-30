@@ -1228,6 +1228,12 @@ try {
         ["Mantık Kapısının Şalteri", "Kart okutuldu, kapı kapalı kaldı."],
         ["Jeton Doğrusunun Başlangıcı", "11"],
         ["Özdeşlik Kazanının Kapağı", "(3y − 5)(3y + 5)"],
+        ["Sıralı Sahne Biletleri", "60"],
+        ["Etiketsiz İkiz Maskeler", "10"],
+        ["Kulübün Zorunlu Üyesi", "10"],
+        ["Pascal Çadırının Katsayısı", "10"],
+        ["Olasılık Çarkının Yazıları", "3/8"],
+        ["Ortanca Bilet Kuyruğu", "6"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1242,7 +1248,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("86 / 86 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("92 / 92 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

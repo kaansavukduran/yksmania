@@ -13,6 +13,7 @@ import { academyTytProblems } from "./academyTytProblems";
 import { academyTytTimeCircles } from "./academyTytTimeCircles";
 import { academyTytMarketsSolids } from "./academyTytMarketsSolids";
 import { academyTytSetsFunctions } from "./academyTytSetsFunctions";
+import { academyTytCountingFinish } from "./academyTytCountingFinish";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -60,6 +61,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytTimeCircles,
   ...academyTytMarketsSolids,
   ...academyTytSetsFunctions,
+  ...academyTytCountingFinish,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

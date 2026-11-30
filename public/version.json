@@ -1,8 +1,8 @@
 {
-  "version": "0.233.0",
+  "version": "0.234.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Beş yeni TYT hikâyesi kümeler, Kartezyen çarpım, mantıksal koşul, doğrusal model ve iki kare farkına eklendi. Kulüp görevindeki Venn şeması, ortak üyeleri kendi bölgesinde gösteriyor.",
-    "en": "Five new TYT stories teach sets, ordered pairs, implication, linear models and difference of squares."
+    "tr": "Altı yeni hikâye permütasyon, özdeş öğeler, kombinasyon, binom, olasılık ve ortancayı çalıştırıyor. TYT Matematik ve Geometri çalışma planındaki 64 konunun her birinde artık bir hikâye bağı var.",
+    "en": "Six new chapters complete story links across all 64 classic TYT mathematics and geometry topics."
   }
 }
