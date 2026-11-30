@@ -86,6 +86,23 @@ test("favicon ve kurulum simgeleri uygulama yoluna göre yüklenir", async ({ pa
     const favicon = document.querySelector<HTMLLinkElement>('link[rel="icon"]')!.href;
     const manifestURL = document.querySelector<HTMLLinkElement>('link[rel="manifest"]')!.href;
     const manifest = await (await fetch(manifestURL)).json();
+    const mark = new Image();
+    mark.src = favicon;
+    await mark.decode();
+    const canvas = document.createElement("canvas");
+    canvas.width = 64;
+    canvas.height = 64;
+    const paint = canvas.getContext("2d")!;
+    paint.drawImage(mark, 0, 0, canvas.width, canvas.height);
+    const { data } = paint.getImageData(0, 0, canvas.width, canvas.height);
+    let pink = 0;
+    let blue = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      const [r, g, b, a] = data.subarray(i, i + 4);
+      if (a < 220) continue;
+      if (r > 180 && r > g + 24 && r > b + 15) pink++;
+      if (b > 170 && g > r + 28 && b > r + 60) blue++;
+    }
     const pngIcons = (manifest.icons as { src: string; purpose: string; type: string }[])
       .filter((icon) => icon.type === "image/png");
     const icons = await Promise.all(pngIcons.map(async (icon) => {
@@ -95,7 +112,9 @@ test("favicon ve kurulum simgeleri uygulama yoluna göre yüklenir", async ({ pa
     }));
     return {
       name: manifest.name,
-      favicon: await (await fetch(favicon)).text(),
+      faviconPath: new URL(favicon).pathname,
+      pink,
+      blue,
       scope: new URL(manifest.scope, manifestURL).pathname,
       start: new URL(manifest.start_url, manifestURL).pathname,
       icons,
@@ -103,7 +122,9 @@ test("favicon ve kurulum simgeleri uygulama yoluna göre yüklenir", async ({ pa
   });
   expect(offline.name).toBe("ÖSYM Mania");
   expect(offline.start).toBe(offline.scope);
-  expect(offline.favicon).toContain("#ffabc0");
+  expect(offline.faviconPath).toBe(offline.scope + "icon.svg");
+  expect(offline.pink).toBeGreaterThan(100);
+  expect(offline.blue).toBeGreaterThan(25);
   expect(offline.icons).toEqual(expect.arrayContaining([
     { purpose: "any", width: 192, height: 192, path: offline.scope + "icon-192.png" },
     { purpose: "any", width: 512, height: 512, path: offline.scope + "icon.png" },
