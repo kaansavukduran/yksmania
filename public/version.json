@@ -1,8 +1,8 @@
 {
-  "version": "0.220.0",
+  "version": "0.221.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Geometri Temel İnşa’da üç yeni Absürd Akademi bölümü var. Kesişen doğrular, alan birimi ve üçgenin iç açıları, adım adım modellerle ve sorunun içinde verileri gösteren üç özgün şekille çalışılıyor.",
-    "en": "Three Foundations geometry stories include interactive models and original question diagrams about intersecting lines, units of area and triangle angles."
+    "tr": "Fizik Temel İnşa’da dört yeni Absürd Akademi bölümü var. Öğrenci replikleri kendi hızında açıp birim dönüşümü, bilimsel gösterim, ters orantı ve konum–zaman eğimini modellerle çalışıyor. Grafik Kaçakçısı’nın bağımsız sorusu işaretli bir grafik içeriyor.",
+    "en": "Four Foundations physics chapters add player-paced dialogue and interactive models for units, scientific notation, inverse proportion and graph slope."
   }
 }

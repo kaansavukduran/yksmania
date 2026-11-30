@@ -1,5 +1,6 @@
 import { academyFoundations } from "./academyFoundations";
 import { academyFoundationsGeometry } from "./academyFoundationsGeometry";
+import { academyFoundationsPhysics } from "./academyFoundationsPhysics";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -15,7 +16,7 @@ export interface AcademyEpisode {
   place: string;
   foundation?: true;
   hook: string;
-  scene: string;
+  scene: string | readonly { speaker: string; text: string }[];
   method: string;
   example: { question: string; steps: string[] };
   activity:
@@ -33,6 +34,7 @@ export interface AcademyEpisode {
 export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyFoundations,
   ...academyFoundationsGeometry,
+  ...academyFoundationsPhysics,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

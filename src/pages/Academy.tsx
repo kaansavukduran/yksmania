@@ -50,6 +50,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     stage === "learn" || stage === "challenge" || stage === "done"
       ? stage
       : "intro";
+  const [line, setLine] = useState(0);
   const [evidence, setEvidence] = useState<number>();
   const [answer, setAnswer] = useState<number>();
   const [checked, setChecked] = useState(false);
@@ -87,6 +88,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           },
         },
       }));
+      setLine(0);
       setEvidence(undefined);
       setAnswer(undefined);
       setChecked(false);
@@ -99,6 +101,8 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   }
 
   const activity = episode.activity;
+  const scene = episode.scene;
+  const dialogue = typeof scene === "string" ? undefined : scene[line];
   const figure =
     foundation && "figureTitle" in activity
       ? foundation.pages.find((page) => page.title === activity.figureTitle)
@@ -148,7 +152,36 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           <>
             <details open className="academy-example">
               <summary>Hikâye</summary>
-              <p>{episode.scene}</p>
+              {typeof scene === "string" ? (
+                <p>{scene}</p>
+              ) : (
+                <>
+                  <p aria-live="polite" aria-atomic="true">
+                    <strong>{dialogue?.speaker}</strong> {dialogue?.text}
+                  </p>
+                  <div className="academy-actions">
+                    <button
+                      type="button"
+                      className="secondary"
+                      disabled={line === 0}
+                      onClick={() => setLine(line - 1)}
+                    >
+                      Önceki söz
+                    </button>
+                    <span>
+                      {line + 1} / {scene.length}
+                    </span>
+                    <button
+                      type="button"
+                      className="secondary"
+                      disabled={line === scene.length - 1}
+                      onClick={() => setLine(line + 1)}
+                    >
+                      Sonraki söz
+                    </button>
+                  </div>
+                </>
+              )}
             </details>
             <button
               type="button"

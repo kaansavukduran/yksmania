@@ -17,17 +17,21 @@
 | Açı Dedektifi | Kesişen doğrularda ters ve doğrusal komşu açı | `temel-geo-nokta-dogru-aci` |
 | Fayans Deposunda Birim Krizi | Alan birimlerinde iki uzunluk ölçeği | `temel-geo-aciolcer-birimler` |
 | 181 Derecelik Çatı | Üçgende açı toplamı ve eksik açı | `temel-geo-ucgen-dortgen-tanima` |
+| Uzay Servisi | Hız birimini km/sa’dan m/s’ye çevirme | `temel-fiz-si-donusum` |
+| Tozun Bilimsel Etiketi | Standart katsayı ve eksi üs | `temel-fiz-bilimsel-gosterim` |
+| Musluk Orkestrası | Sabit işi ters orantıyla bölme | `temel-fiz-oranti` |
+| Grafik Kaçakçısı | Konum–zaman grafiğinden yönlü eğim | `temel-fiz-grafik-okuma` |
 
 İlk üç bölüm özgün uyarlama. BİYO-KAOS `fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1` bölüm 05 ve Absürd Akademi `03a3bffe6914eb650af1a8b9c175aa5b3b108f7d` TYT Biyoloji 05, Türkçe 08 ve Temel İnşa 01 yaratıcı referanslardır. Bölüm haritasında aynı depodaki `public/art/hero_cover.webp` yerel olarak paketlenir. Pilotlar bütün kaynak bölümlerini kapsamaz. Osmoz ve polinom grafikleri klasik dersle aynı modelden üretilir. [BİYO-KAOS](https://github.com/kaansavukduran/biyoloji/tree/fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1) · [Absürd Akademi](https://github.com/kaansavukduran/yksmaniaabsurd/tree/03a3bffe6914eb650af1a8b9c175aa5b3b108f7d)
 
 - `academy:<bölüm>` kayıtları IndexedDB içindeki mevcut `explorations` alanındadır. Bölüm geçişi kalıcı yazım onayıyla görünür. Hikâyeyi yeniden oynatma eski tamamlanmayı korur. Soru denemeleri öğretim amaçlıdır. Ustalık için klasik bağımsız alıştırma kullanılır.
 - Eski Absürd Akademi v1 dışa aktarımı önizlenip onaylanır. Tanınan 114 bölüm kimliğinden geçerli tarihler `academy-legacy:<bölüm>` olarak eklenebilir. Eski ve yeni bölüm ilerlemesi ayrı tutulur. Kaydedilmiş arşiv girdileri tekrar içe almada korunur. Klasik notlar, ayarlar, puanlar, sınavlar ve tekrarlar aynı kalır.
-- `tests/e2e/academy.spec.ts` normal rota, iki etkileşimli figür, metin kanıtı, klavye, 320 px/büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca on üç bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
+- `tests/e2e/academy.spec.ts` normal rota, iki etkileşimli figür, metin kanıtı, klavye, 320 px/büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca on yedi bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
 - Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototype başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
 
 ## Sıradaki içerik
 
-Prototip `fnd-01` işlem önceliği, negatif sayılar ve kesirler için üç ön derse bağlandı. `fnd-02` ondalık−yüzde, üs−kök, denklem ve çarpanlara ayırma için dört ön derse bağlandı. `fnd-03` üç Temel İnşa Geometri dersine bağlandı. Sırada `fnd-04` içindeki SI dönüşümü, bilimsel gösterim, orantı ve grafik eğim/alan. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
+Prototip `fnd-01` işlem önceliği, negatif sayılar ve kesirler için üç ön derse bağlandı. `fnd-02` ondalık−yüzde, üs−kök, denklem ve çarpanlara ayırma için dört ön derse bağlandı. `fnd-03` üç Temel İnşa Geometri dersine bağlandı. `fnd-04` dört Temel İnşa Fizik dersine bağlandı. Sırada `fnd-05` içindeki madde sınıfları, hâl değişimi, element sembolleri ve yüzde. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
 
 [Çalışma planı ve hikâye bağları](../docs/KONU_KAPSAMI.md) koddan üretilir. `node scripts/export-theory-coverage.mjs` ile güncelle.
 
