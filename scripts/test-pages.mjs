@@ -1336,6 +1336,12 @@ try {
         ["Tomurcuğun Tek Kişilik Bileti", "Tomurcuklanma"],
         ["Kromozom Dansında İlk Ayrılış", "6 iki kromatitli kromozom"],
         ["Zigot Gişesinin Takım Defteri", "18 ve 18"],
+        ["Lokusun Kütüphane Numarası", "Heterozigot"],
+        ["Bezelyenin Dört Kutulu Daveti", "%25"],
+        ["Çiçeğin Üç Renkli Kuralı", "%50"],
+        ["Kan Labının Üç Anahtarı", "%25"],
+        ["X ve Y Postasının Ayrı Rotaları", "Sperm"],
+        ["Soy Ağacının Boş İşaretleri", "Aa ve Aa"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1350,7 +1356,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("194 / 194 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("200 / 200 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

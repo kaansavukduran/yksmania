@@ -32,6 +32,7 @@ import { academyTytBiomolecules } from "./academyTytBiomolecules";
 import { academyTytClassification } from "./academyTytClassification";
 import { academyTytLifeGroups } from "./academyTytLifeGroups";
 import { academyTytCellDivision } from "./academyTytCellDivision";
+import { academyTytInheritance } from "./academyTytInheritance";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -98,6 +99,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytClassification,
   ...academyTytLifeGroups,
   ...academyTytCellDivision,
+  ...academyTytInheritance,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

@@ -1,8 +1,8 @@
 {
-  "version": "0.252.0",
+  "version": "0.253.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS’un dört yeni hikâyesi mitoz sayımını, tomurcuklanmayı, mayozda homolog ayrılışını ve zigotta kromozom takımını işliyor.",
-    "en": "Four BİYO-KAOS stories cover mitosis, budding, homolog separation in meiosis and chromosome sets in the zygote."
+    "tr": "BİYO-KAOS’un altı yeni hikâyesi lokus ve aleli, Mendel olasılığını, eksik baskınlığı, AB0 modelini, XX–XY akışını ve soyağacı çıkarımını işliyor.",
+    "en": "Six BİYO-KAOS stories cover alleles, Mendelian probability, incomplete dominance, ABO, XX–XY and pedigrees."
   }
 }
