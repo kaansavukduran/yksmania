@@ -1,3 +1,33 @@
+.academy-hero,
+.academy-map li,
+.academy-stage,
+.academy-import {
+  padding: var(--card-pad-y) var(--card-pad-x);
+}
+
+.academy-back,
+.academy-links a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.academy-back {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  margin-block-end: 0.4rem;
+}
+
+.academy-cover {
+  display: block;
+  flex: 1 1 17rem;
+  max-inline-size: min(100%, 26rem);
+  inline-size: 100%;
+  block-size: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+}
+
 .academy-hero {
   display: flex;
   flex-wrap: wrap;

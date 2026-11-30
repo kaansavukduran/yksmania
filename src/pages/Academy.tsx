@@ -1,3 +1,4 @@
+import academyCover from "../assets/academy-cover.webp";
 import { useEffect, useRef, useState } from "react";
 import { Aion } from "../components/Aion";
 import { lessonTopic } from "../domain/studyPlan";
@@ -84,7 +85,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const activity = episode.activity;
   return (
     <>
-      <a href="#/academy" className="back-link">
+      <a href="#/academy" className="back-link academy-back">
         Absürd Akademi
       </a>
       <header className="academy-hero panel">
@@ -289,9 +290,13 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
             {completed} / {academyEpisodes.length} hikâye bölümü tamamlandı
           </p>
         </div>
-        <div className="academy-mascot">
-          <Aion size={112} />
-        </div>
+        <img
+          className="academy-cover"
+          src={academyCover}
+          width={1280}
+          height={714}
+          alt="Aion ve Akademi ekibi, ders adalarının önünde"
+        />
       </header>
       {episodeId && (
         <p role="status">
