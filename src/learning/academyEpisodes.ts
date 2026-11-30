@@ -90,6 +90,7 @@ import { academyAytResources } from "./academyAytResources";
 import { academyAytNervousSystem } from "./academyAytNervousSystem";
 import { academyAytEndocrine } from "./academyAytEndocrine";
 import { academyAytSenses } from "./academyAytSenses";
+import { academyAytSupportMotion } from "./academyAytSupportMotion";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -215,6 +216,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytNervousSystem,
   ...academyAytEndocrine,
   ...academyAytSenses,
+  ...academyAytSupportMotion,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

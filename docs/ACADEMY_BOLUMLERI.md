@@ -481,6 +481,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Aromanın İki Biletli Seferi | Temel tat ile yiyeceğin bütün aromasının farklı bilgiler içerdiğini gör. | `duyu-organlari-dil-burun` |
 | Mercek Projektörünün Erken Odağı | Miyop ve hipermetrop modelinde odağı retina konumuna göre ayırt et. | `duyu-organlari-goz` |
 | Kulağın İki Ayrı Mikseri | Kulakla ilgili bir örnekte sesin aktarımı ile baş hareketi bilgisini ayrı izle. | `duyu-organlari-kulak` |
+| Kemik İskelesinin İki Malzeme Fişi | Kemiğin organik kısmıyla mineral kısmını farklı mekanik özelliklere bağla. | `destek-hareket-kemik` |
+| Eklem Köprüsünün Karışan Uçları | Kıkırdak yüzeyi, ligament ve tendonu bağladıkları yapılarla ayırt et. | `destek-hareket-kikirdak-eklem` |
+| Kas Rafına Sığan Kayan İpler | Kas kısalırken filamentlerin kısalmasıyla birbirine göre kaymasını ayır. | `kas-doku` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -595,3 +598,5 @@ TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS E
 TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 Hormon DJ’i ve geri bildirim mikseri özgün içerikte kullanıldı. Prototipteki keyfî klinik yüzde hedefleri ve kendi tedavisini uygulama kurgusu kullanılmadı.
 
 TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 ile dört duyu dalı. Göz odağı, işitme ve denge modeli, deri uyarı sınıfı ve koku–tat ayrımı.
+
+TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP15 ile kemik bileşenleri, eklem bağlantıları ve kayan kas filamentleri üç göreve bağlandı.

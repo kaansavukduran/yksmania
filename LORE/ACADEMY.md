@@ -8,12 +8,12 @@
 
 - `academy:<bölüm>` kayıtları IndexedDB içindeki mevcut `explorations` alanındadır. Bölüm geçişi kalıcı yazım onayıyla görünür. Hikâyeyi yeniden oynatma eski tamamlanmayı korur. Soru denemeleri öğretim amaçlıdır. Ustalık için klasik bağımsız alıştırma kullanılır.
 - Eski Absürd Akademi v1 dışa aktarımı önizlenip onaylanır. Tanınan 114 bölüm kimliğinden geçerli tarihler `academy-legacy:<bölüm>` olarak eklenebilir. Eski ve yeni bölüm ilerlemesi ayrı tutulur. Kaydedilmiş arşiv girdileri tekrar içe almada korunur. Klasik notlar, ayarlar, puanlar, sınavlar ve tekrarlar aynı kalır.
-- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 477 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
+- `tests/e2e/academy.spec.ts` normal rota, etkileşimli figürler, metin kanıtı, klavye, 320 px ve büyük yazı, çevrimdışı kayıt ve yedek arşivlemeyi kapsar. Pages kabulü ayrıca 480 bölümün üretim yolunda çevrimdışı açılıp bitmesini sınar.
 - Klasik katalogda 313 TYT ve 197 AYT Sayısal başlık var. Temel İnşa 25 ayrı giriş. Hikâye kapsamına yalnız baştan sona oynanıp denetlenen bölümü yaz. Klasik dersin, prototip başlık eşleşmesinin ve bir PDF'nin tam aktarım kanıtının kendi kayıtları vardır.
 
 ## Konu kapsamı
 
-Temel İnşa ve TYT konu bağları tamamlandı. AYT Matematik, Geometri, Fizik ve Kimya konu bağları tamamlandı. AYT Biyoloji uyarlamaları BİYO-KAOS EP13–29 ile eşlenir. BİYO-KAOS EP13 altı sinir sistemi görevine uyarlandı. BİYO-KAOS EP14 yedi endokrin görevine uyarlandı. BİYO-KAOS EP14 deri, koku–tat, göz ve kulak için dört duyu görevine uyarlandı. Sırada BİYO-KAOS AYT destek ve hareket var.
+Temel İnşa ve TYT konu bağları tamamlandı. AYT Matematik, Geometri, Fizik ve Kimya konu bağları tamamlandı. AYT Biyoloji uyarlamaları BİYO-KAOS EP13–29 ile eşlenir. BİYO-KAOS EP13 altı sinir sistemi görevine uyarlandı. BİYO-KAOS EP14 yedi endokrin görevine uyarlandı. BİYO-KAOS EP14 deri, koku–tat, göz ve kulak için dört duyu görevine uyarlandı. BİYO-KAOS EP15 kemik, eklem ve kas için üç göreve uyarlandı. Sırada BİYO-KAOS AYT sindirim var.
 
 Açılabilir konu bağları için kapsam tablosuna, kaynak ve bölüm geçmişi için bölüm dizinine bak. Üretim sürümünü GitHub Pages ve ilgili kaynak SHA üzerinden doğrula.
 

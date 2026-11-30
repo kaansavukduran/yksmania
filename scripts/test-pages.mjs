@@ -1006,6 +1006,9 @@ async function runAcademyOffline() {
         ["Aromanın İki Biletli Seferi", "Koku bilgisi"],
         ["Mercek Projektörünün Erken Odağı", "Iraksak, kalın kenarlı"],
         ["Kulağın İki Ayrı Mikseri", "Salyangoz ve yarım daire kanalları"],
+        ["Kemik İskelesinin İki Malzeme Fişi", "Sertliği korunabilir ama daha kırılgan olabilir."],
+        ["Eklem Köprüsünün Karışan Uçları", "Tendon ve ligament"],
+        ["Kas Rafına Sığan Kayan İpler", "Z çizgileri yaklaşır, filament boyları korunur."],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1023,7 +1026,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("477 / 477 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("480 / 480 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
