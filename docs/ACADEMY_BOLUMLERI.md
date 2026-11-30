@@ -262,6 +262,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Borç Defterinin İkinci Sayfası | İlk nakit girişi ve borç yükümlülüğü | `degisen-sosyoekonomik-hayat` |
 | İki Balkan Belgesinin Kilidi | Savaşlarda değişen taraflar ve nedenler | `yirminci-yuzyil-baslarinda-osmanli` |
 | Kongre Pusulasının İki Odağı | Katılım ile karar kapsamının ayrımı | `milli-mucadele` |
+| İnkılap Atölyesinin Eğitim Panosu | İnkılap ve bağlandığı kurum alanı | `ataturkculuk-inkilap` |
+| Boğaz Defterinin Montrö Mührü | Boğazlar rejimi ve dış politika | `iki-savas-arasi-turkiye-dunya` |
+| Kriz Sayacının İki Göstergesi | Krizde finans ve üretim göstergeleri | `kuresel-savaslar-arasinda-turkiye-dunya` |
+| Barış Arşivinin İkinci Kapısı | Uluslararası kurumun kuruluş amacı | `ikinci-dunya-savasi-sonrasi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -284,3 +288,5 @@ TTKB 2026 fiziksel 76–79. sayfalarda zaman ve takvim (9.1.3), yazı öncesi bu
 TTKB 2026 fiziksel 80–86. sayfalar metin ve görüntü olarak incelendi. 9.5.1–2 Hicret, diplomasi ve toplumsal düzeni, 9.6.2 aşamalı kabulü, 10.1.5 Moğol baskısının etkisini, 10.2.2–4 kuruluş yöntemlerini, 10.3.2 tımarı ve 10.4.2 ilmiye görevlerini dayanaklandırır. Bir olayın tarihini, olayın türünü veya kurumsal sonucunu saptamada destek olarak kullan.
 
 TTKB 2026 fiziksel 87, 92, 94, 96, 98–99 ve 103–105. sayfalardaki ilgili program tabloları metin ve görüntü olarak incelendi. 10.5.2 İstanbul’un fethinin etkisi, 11.4.1 ve 11.4.3 kronoloji ve reform belgeleri, 11.5.1 maliye, İnkılap Tarihi 1.2 Balkan savaşları ve 2.1 kongre kararları için kullanıldı. Soru fişleri özgün öğretim metinleridir.
+
+TTKB 2026 İnkılap Tarihi fiziksel 105–108. sayfalar metin ve görüntü olarak incelendi. 3.4 eğitim inkılapları, 4.2 dış politika ve Montrö, 4.3 iki savaş arasındaki ekonomik gelişmeler ve 5.1 Birleşmiş Milletler’in kuruluş amacı için doğrudan karşılıktır. Ayrıntı tablosu 24 klasik TYT Tarih konu bağını sayar.

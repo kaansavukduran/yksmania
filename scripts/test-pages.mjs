@@ -784,6 +784,10 @@ async function runAcademyOffline() {
         ["Borç Defterinin İkinci Sayfası", "Kısa vadeli kaynak sağlarken geri ödeme yükümlülüğü doğurdu."],
         ["İki Balkan Belgesinin Kilidi", "Önceki Balkan müttefikleri arasında paylaşım anlaşmazlığı çıkması"],
         ["Kongre Pusulasının İki Odağı", "Bölgesel toplanış, millî nitelikte kararlar"],
+        ["İnkılap Atölyesinin Eğitim Panosu", "Eğitim"],
+        ["Boğaz Defterinin Montrö Mührü", "Montrö Boğazlar Sözleşmesi"],
+        ["Kriz Sayacının İki Göstergesi", "Üretim düşüşü ve işsizlik artışı"],
+        ["Barış Arşivinin İkinci Kapısı", "Uluslararası barış ve güvenliğin korunmasına katkı sağlamak"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -799,7 +803,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("258 / 258 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("262 / 262 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
