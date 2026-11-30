@@ -90,3 +90,47 @@ test("a persistently failing install stops after two same-page retries and the a
   await setThemePreference(page, "light");
   expect((await storage(page)).settings.theme).toBe("light");
 });
+
+test("the first install recovers if it fails before registration is reported", async ({ page, context }) => {
+  test.setTimeout(45_000);
+  let failures = 0;
+  await context.route(/\/assets\/index-[^/]+\.css$/, async (route) => {
+    if (route.request().serviceWorker() && failures === 0) {
+      failures++;
+      await route.fulfill({ status: 404, body: "" });
+    } else {
+      await route.continue();
+    }
+  });
+  await page.addInitScript(() => {
+    const state = window as Window & { workerRegistrationAttempts?: number };
+    const workers = navigator.serviceWorker;
+    const register = workers.register.bind(workers);
+    state.workerRegistrationAttempts = 0;
+    workers.register = async (...args) => {
+      const first = ++state.workerRegistrationAttempts! === 1;
+      const registration = await register(...args);
+      const installing = registration.installing;
+      if (first && installing) {
+        await new Promise<void>((resolve) => {
+          const finish = () => {
+            if (installing.state === "redundant" || installing.state === "activated") {
+              installing.removeEventListener("statechange", finish);
+              resolve();
+            }
+          };
+          installing.addEventListener("statechange", finish);
+          finish();
+        });
+      }
+      return registration;
+    };
+  });
+  await page.goto("./#/settings");
+  await expect.poll(() => registrationAttempts(page), { timeout: 20_000 }).toBe(2);
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  expect(failures).toBe(1);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(page.getByRole("heading", { name: "Ayarlar", exact: true })).toBeVisible();
+});

@@ -34,6 +34,10 @@ import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
+import { depth233Supplements } from "./depth233";
+import { depth234Supplements, dogaInsanSupplement234 } from "./depth234";
+import { depth235Supplements } from "./depth235";
+import { depth236Supplements } from "./depth236";
 import { signedBinomial035 } from "./signedBinomialSource035Model";
 import { statisticsSource037Classes } from "./statisticsSource037Revision";
 
@@ -84,6 +88,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth230Supplements,
   ...depth231Supplements,
   ...depth232Supplements,
+  ...depth233Supplements,
+  ...depth234Supplements,
+  ...depth235Supplements,
+  ...depth236Supplements,
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",
     figureTitle: "Tek mayozun ürünleriyle olası türleri ayır",
@@ -197,7 +205,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Aynı akarsuda akım → hidrografya, bitki dağılışı → biyocoğrafya, kıyıdaki tarımsal kullanım → ekonomik coğrafya. Alt dalı ölçülecek ilişki belirler.",
     appendSection: true,
-  }],
+  }, dogaInsanSupplement234],
   "felsefeyi-tanima": [{
     title: "Aynı toplamı iki dağıtım ilkesiyle karşılaştır",
     figureTitle: "Aynı toplamı iki dağıtım ilkesiyle karşılaştır",

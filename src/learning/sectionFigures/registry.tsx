@@ -266,6 +266,10 @@ import { depthFigures228 } from "./depthFigures228";
 import { depthFigures230 } from "./depthFigures230";
 import { depthFigures231 } from "./depthFigures231";
 import { depthFigures232 } from "./depthFigures232";
+import { depthFigures233 } from "./depthFigures233";
+import { depthFigures234 } from "./depthFigures234";
+import { depthFigures235 } from "./depthFigures235";
+import { depthFigures236 } from "./depthFigures236";
 
 /*
  * Figure packs are merged per guide. A plain object spread replaced a whole
@@ -534,6 +538,10 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   depthFigures230,
   depthFigures231,
   depthFigures232,
+  depthFigures233,
+  depthFigures234,
+  depthFigures235,
+  depthFigures236,
 ];
 export const sectionFigures: Record<string, Record<string, FigureDef>> = {};
 for (const pack of figurePacks)
