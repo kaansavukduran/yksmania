@@ -1,8 +1,8 @@
 {
-  "version": "0.258.0",
+  "version": "0.259.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe İskelesi'nde paragrafın girişi, konusu, ana düşüncesi ve akışı beş bağımsız görevle çalışılabiliyor.",
-    "en": "The Turkish Pier adds five independent missions on paragraph openings, subject, main idea and cohesion."
+    "tr": "Türkçe İskelesi'nde cümle sıralama, cümle ekleme ve paragraf boşluğunu tamamlama için üç yeni hikâye var.",
+    "en": "The Turkish Pier adds three stories on ordering sentences, inserting a sentence and completing a paragraph."
   }
 }
