@@ -461,6 +461,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Karbonil Bekçisinin Uç Kontrolü | Aldehit ve ketonu karbonil C’sinin bağlı olduğu gruplardan ve sınav deneyinden ayır. | `ayt-aldehit-keton` |
 | Karboksil Gişesinin Gaz Fişi | Karboksilik asidin hidrojen karbonatla proton aktarımını ve gaz gözlemini ilişkilendir. | `ayt-karboksilik-asitler` |
 | Ester Arşivinin İki Kök Kartı | Esterin karbonil tarafını ve tek bağlı oksijene bağlı tarafını ayrı tanı. | `ayt-esterler` |
+| Güç İstasyonunun İki Sayacı | Girdi enerjisiyle yararlı çıktıyı ayır. Enerji seçeneklerini aynı hizmet üzerinden karşılaştır. | `ayt-enerji-kaynaklari-gelismeler` |
+| Bardak Hesabının Kayıp Paydası | Tek kullanım ile tekrar kullanımı aynı hizmet sayısında karşılaştır. | `ayt-surdurulebilirlik-geri-donusum` |
+| Nanoküpün Yeni Komşuları | Aynı maddenin küçük parçalara ayrılmasında hacim korunurken açık yüzeyin artmasını hesapla. | `ayt-nanoteknoloji-gelismeler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -565,3 +568,5 @@ TTKB 2026 fiziksel 201–202. sayfalar metin ve görüntü olarak incelendi. 12.
 TTKB 2026 fiziksel 202–203. sayfalar metin ve görüntü olarak incelendi. 12.3.1.1–5 ile açık zincir, kapalı iskelet, çift bağ, asetilen ve aromatik halkaya beş özgün görev.
 
 TTKB 2026 fiziksel 203–204. sayfalar metin ve görüntü olarak incelendi. 12.3.2–7 ile grup, alkol, eter, karbonil, karboksilik asit ve ester konu bağları.
+
+TTKB 2026 fiziksel 204–205. sayfalar metin ve görüntü olarak incelendi. 12.4.1–4 ile enerji hizmeti, geri dönüşüm ve nanoteknoloji karşılaştırmaları. AYT Kimya 55/55 klasik konu bağı.

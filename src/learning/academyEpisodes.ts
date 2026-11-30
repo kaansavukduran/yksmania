@@ -86,6 +86,7 @@ import { academyAytElectrochemistry } from "./academyAytElectrochemistry";
 import { academyAytCarbonFoundation } from "./academyAytCarbonFoundation";
 import { academyAytHydrocarbons } from "./academyAytHydrocarbons";
 import { academyAytFunctionalGroups } from "./academyAytFunctionalGroups";
+import { academyAytResources } from "./academyAytResources";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -207,6 +208,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyAytCarbonFoundation,
   ...academyAytHydrocarbons,
   ...academyAytFunctionalGroups,
+  ...academyAytResources,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

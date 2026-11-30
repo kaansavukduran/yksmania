@@ -986,9 +986,14 @@ async function runAcademyOffline() {
         ["Karbonil Bekçisinin Uç Kontrolü", "Propanal"],
         ["Karboksil Gişesinin Gaz Fişi", "0,30 mol"],
         ["Ester Arşivinin İki Kök Kartı", "Etanoik asit ve etanol"],
+        ["Güç İstasyonunun İki Sayacı", "B, A’dan 10 kWh fazla yararlı enerji verir."],
+        ["Bardak Hesabının Kayıp Paydası", "Tekrar kullanım 34, tek kullanım 40 birim"],
+        ["Nanoküpün Yeni Komşuları", "Yüzey üç katına çıkar, hacim aynı kalır."],
       ];
+      const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
+        await search.fill(title);
         await page.getByRole("link", { name: title, exact: true }).click();
         await page.getByRole("button", { name: "İncelemeye geç" }).click();
         await page.getByRole("button", { name: "Göreve geç" }).click();
@@ -1001,7 +1006,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("457 / 457 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("460 / 460 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
