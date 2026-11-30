@@ -470,6 +470,13 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Beyinciğin Sarsılan Kamerası | Yürüyüş ve denge koordinasyonunu yaşamsal otomatik düzenlemeyle karıştırma. | `sinir-sistemi-orta-arka-beyin` |
 | Refleks Otobüsünün Kısa Durağı | Standart refleks yayında duyu ve motor yolun yönlerini doğru sırala. | `sinir-sistemi-omurilik` |
 | Sinir Ağının İki Haber Servisi | Somatik ve otonom motor yolları yerlerine veya hızlarına göre değil, hedeflerine göre ayır. | `sinir-sistemi-css-hastaliklar` |
+| Hormon DJ’inin Yanlış Stüdyo Kaydı | Bir hormonun üretildiği yer ile kana bırakıldığı yeri ayrı göster. | `endokrin-hipotalamus` |
+| Hipofizin Yan Sahne Mikrofonu | Bir hormonun başka bir beze mi, doğrudan başka bir dokuya mı etki ettiğini ayır. | `endokrin-hipofiz` |
+| Tiroit Hoparlörünün Geri Sesi | Tiroit hormonlarının normal geri bildirimini uyarı yolunun tersine takip et. | `endokrin-tiroit` |
+| Paratiroidin Kalsiyum Terazisi | Kandaki kalsiyum değişiminde PTH’nin hangi yönde yanıt verdiğini belirle. | `endokrin-paratiroit` |
+| Böbreküstünün Çatı Konseri | Böbreküstü bezinin kabuk ve öz bölümlerini ürettikleri hormonlara göre ayır. | `endokrin-bobrek-ustu` |
+| Glikoz Mikserinin Karşıt Sürgüleri | İnsülin ve glukagonun kan glikozu üzerindeki etkilerini verilen durumla eşleştir. | `endokrin-pankreas` |
+| Epifizin Gece Anonsu | Çevrenin ışık bilgisinin biyolojik zamanla ve melatoninle ilişkisini kur. | `endokrin-epifiz` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -580,3 +587,5 @@ TTKB 2026 fiziksel 204–205. sayfalar metin ve görüntü olarak incelendi. 12.
 Kimya 12.1.1–6 TTKB 2026 fiziksel 200–201. sayfalar metin ve görüntü olarak incelendi. Moleküler redoks, standart ve derişim pili, elektroliz, Faraday ve kurban anot bağları için yedi hikâye. Su hücresi, Absürd Akademi’de açılan öğretim simülasyonudur.
 
 TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP13 kaynak commit fb3c22f1bf4065ca0d42b9b6ad5c60e766d895d1 içindeki Sinir-Hackör ve impuls mekaniği kullanıldı. Prototipteki sinapsın yalnız kimyasal olduğu ve her refleks yayında ara nöron gerektiği genellemeleri taşınmadı. Altı özgün görev, aynı aksonun seçilebilir ölçüm tablosu ve kaynak kimliğini koruyan üç bağımsız hikâye çizimi.
+
+TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 Hormon DJ’i ve geri bildirim mikseri özgün içerikte kullanıldı. Prototipteki keyfî klinik yüzde hedefleri ve kendi tedavisini uygulama kurgusu kullanılmadı.

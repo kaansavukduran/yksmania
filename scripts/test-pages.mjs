@@ -995,6 +995,13 @@ async function runAcademyOffline() {
         ["Beyinciğin Sarsılan Kamerası", "Beyincik ve omurilik soğanı"],
         ["Refleks Otobüsünün Kısa Durağı", "Reseptör → duyu nöronu → omurilik → motor nöron → kas"],
         ["Sinir Ağının İki Haber Servisi", "Somatik ve otonom"],
+        ["Hormon DJ’inin Yanlış Stüdyo Kaydı", "Hipotalamus, arka hipofiz"],
+        ["Hipofizin Yan Sahne Mikrofonu", "Böbreküstü bezinin kabuğunu"],
+        ["Tiroit Hoparlörünün Geri Sesi", "Azalma eğilimi"],
+        ["Paratiroidin Kalsiyum Terazisi", "PTH salgısını artıran uyarı zayıflar."],
+        ["Böbreküstünün Çatı Konseri", "Böbreküstü kabuğu, böbreküstü özü"],
+        ["Glikoz Mikserinin Karşıt Sürgüleri", "Glukagon"],
+        ["Epifizin Gece Anonsu", "Melatonin"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1012,7 +1019,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("466 / 466 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("473 / 473 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
