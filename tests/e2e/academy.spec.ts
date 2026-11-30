@@ -440,3 +440,22 @@ test("physics dialogue is learner-controlled and the slope problem shows its own
   await expect(page.getByText("4 / 17 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
+
+test("the first Academy figure can open from its cached module in a fresh offline session", async ({
+  page,
+  context,
+}) => {
+  await prepare(page);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/academy?id=kalan-kacakcisi");
+  await page.getByRole("button", { name: "İncelemeye geç" }).click();
+  await expect(
+    page.locator(
+      '[data-section-figure="İkinci derece bölenin iki köküyle kalanı kur"] svg',
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("slider", { name: /Karşılaştırılan x/ }),
+  ).toBeVisible();
+});
