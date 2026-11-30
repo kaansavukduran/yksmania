@@ -13,6 +13,13 @@ test("Today opens, resumes and advances the same story journey offline", async (
   await context.setOffline(true);
   await page.getByRole("link", { name: "Aion’la hikâyeye başla", exact: true }).press("Enter");
   await expect(page.getByRole("heading", { name: "Parantez İsyanı", exact: true })).toBeVisible();
+  const aion = page.locator(".academy-mascot .aion-sprite");
+  await expect(aion).toHaveCSS("scale", "-1 1");
+  const box = (await aion.boundingBox())!;
+  await page.mouse.move(box.x + box.width * 0.95, box.y + box.height * 0.35);
+  await expect(aion).toHaveAttribute("data-frame", "11");
+  await page.mouse.move(box.x - 10, box.y + box.height * 0.35);
+  await expect(aion).toHaveAttribute("data-frame", "13");
   await page.getByRole("button", { name: "İncelemeye geç", exact: true }).click();
   await expect(page.getByRole("heading", { name: "İnceleme", exact: true })).toBeFocused();
   await page.locator(".sidebar").getByRole("button", { name: "Bugün", exact: true }).click();
@@ -162,6 +169,8 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   await page
     .getByRole("link", { name: "Fotokopi Faciası", exact: true })
     .press("Enter");
+  await expect(mascot).toHaveCSS("scale", "-1 1");
+  await expect(mascot).toHaveAttribute("data-frame", "0");
   await page.getByRole("button", { name: "İncelemeye geç" }).press("Enter");
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeFocused();
   await expect(page.locator(".academy-stage")).toHaveCSS(

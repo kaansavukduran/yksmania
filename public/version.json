@@ -1,8 +1,8 @@
 {
-  "version": "0.326.0",
+  "version": "0.327.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aion’un bakışı fareyi izliyor ve imleç durduğunda yönünü koruyor. Paftaya dayalı Aion logosu ve Bugün ekranından açılan sıralı hikâyeli çalışma aynı öğrenme yolunda buluşuyor.",
-    "en": "Aion keeps looking at a stationary cursor. The reference-based icon and sequential story study use the same learning path from Today."
+    "tr": "Aion hikâye bölümlerinde sağa dönük duruyor ve fareyi takip ediyor. Hareket azaltma açıkken aynı yönde sabit pozda kalıyor.",
+    "en": "Aion faces right in story chapters and follows the cursor. With reduced motion enabled, Aion holds the same right-facing pose."
   }
 }
