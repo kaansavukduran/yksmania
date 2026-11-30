@@ -1,8 +1,8 @@
 {
-  "version": "0.311.0",
+  "version": "0.312.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Hareket Atölyesi kemik bileşenlerini, tendon ve ligamentin uçlarını ve kasın kayan filament modelini üç yeni çevrimdışı görevde işliyor.",
-    "en": "Three motion workshop stories cover bone composition, joint attachments and sliding filaments."
+    "tr": "BİYO-KAOS Sindirim Hattı ağızdan emilime kadar altı görev sunuyor. Öğrenci taşıma, enzim, hormon, safra ve pankreasın iki çıkışını görsel modellerle ayırıyor.",
+    "en": "Six BİYO-KAOS stories cover digestion, absorption, bile, hormones and pancreatic outputs."
   }
 }

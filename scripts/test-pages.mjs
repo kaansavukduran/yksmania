@@ -1009,6 +1009,12 @@ async function runAcademyOffline() {
         ["Kemik İskelesinin İki Malzeme Fişi", "Sertliği korunabilir ama daha kırılgan olabilir."],
         ["Eklem Köprüsünün Karışan Uçları", "Tendon ve ligament"],
         ["Kas Rafına Sığan Kayan İpler", "Z çizgileri yaklaşır, filament boyları korunur."],
+        ["Lokmanın Ters Yürüyen Bandı", "Arkası daralır, önü gevşer."],
+        ["Midenin Çift Kilitli Enzim Kutusu", "Pepsinojenin pepsine dönüşmesi"],
+        ["Villus Bankasının İki Kasası", "Kan kılcalı ve lenf kılcalı"],
+        ["Sekretinin Asit Telegramı", "Bikarbonatça zengin olması"],
+        ["Safra Kesesinin Üstlenmediği İş", "Karaciğer ve yağın emülsifiye edilmesi"],
+        ["Pankreasın İki Sevk Etiketi", "Pankreas kanalı ve kan"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1026,7 +1032,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("480 / 480 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("486 / 486 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

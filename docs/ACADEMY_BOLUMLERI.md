@@ -484,6 +484,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Kemik İskelesinin İki Malzeme Fişi | Kemiğin organik kısmıyla mineral kısmını farklı mekanik özelliklere bağla. | `destek-hareket-kemik` |
 | Eklem Köprüsünün Karışan Uçları | Kıkırdak yüzeyi, ligament ve tendonu bağladıkları yapılarla ayırt et. | `destek-hareket-kikirdak-eklem` |
 | Kas Rafına Sığan Kayan İpler | Kas kısalırken filamentlerin kısalmasıyla birbirine göre kaymasını ayır. | `kas-doku` |
+| Lokmanın Ters Yürüyen Bandı | Yemek borusunda lokmayı hareket ettiren kas dalgasının yönünü oku. | `sindirim-agiz-yutak-yemek-borusu` |
+| Midenin Çift Kilitli Enzim Kutusu | Pepsinojenin etkinleşmesini, etkin enzimin proteinleri parçalamasından ayır. | `sindirim-mide` |
+| Villus Bankasının İki Kasası | Bağırsak villusunda kana ve lenfe giden yolları karşılaştır. | `sindirim-bagirsaklar` |
+| Sekretinin Asit Telegramı | Bir hormonun hedef organa sinyal vermesini enzim etkisinden ayır. | `sindirim-enzimler-hormonlar` |
+| Safra Kesesinin Üstlenmediği İş | Safranın üretildiği organı, depolandığı yeri ve bağırsağa verdiği katkıyı ayırt et. | `sindirim-karaciger-safra` |
+| Pankreasın İki Sevk Etiketi | Aynı organın sindirim salgısını ve hormonlarını çıkış yollarıyla ayır. | `sindirim-pankreas` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -600,3 +606,5 @@ TTKB 2026 fiziksel 215. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS E
 TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP14 ile dört duyu dalı. Göz odağı, işitme ve denge modeli, deri uyarı sınıfı ve koku–tat ayrımı.
 
 TTKB 2026 fiziksel 216. sayfa metin ve görüntü olarak incelendi. BİYO-KAOS EP15 ile kemik bileşenleri, eklem bağlantıları ve kayan kas filamentleri üç göreve bağlandı.
+
+TTKB 2026 fiziksel 217 ve BİYO-KAOS EP16. Taşıma, protein sindirimi, emilim, hormon, safra ve iki pankreas çıkışı. Müfredat sayfaları metin ve görüntü olarak incelendi.
