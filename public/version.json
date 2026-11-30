@@ -1,8 +1,8 @@
 {
-  "version": "0.259.0",
+  "version": "0.260.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe İskelesi'nde cümle sıralama, cümle ekleme ve paragraf boşluğunu tamamlama için üç yeni hikâye var.",
-    "en": "The Turkish Pier adds three stories on ordering sentences, inserting a sentence and completing a paragraph."
+    "tr": "Absürd Akademi'de TYT Türkçe'nin 33 başlığına hikâye bağlandı. Son beş görev anlatım, röportaj, paragraf kanıtı ve özgün grafik okumayı kapsıyor.",
+    "en": "Every TYT Turkish topic now has an Academy story. The final five missions cover narration, interviews, reading evidence and an original chart."
   }
 }

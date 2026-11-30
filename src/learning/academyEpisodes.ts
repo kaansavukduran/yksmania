@@ -39,6 +39,7 @@ import { academyTytTurkishSentences } from "./academyTytTurkishSentences";
 import { academyTytTurkishMeaning } from "./academyTytTurkishMeaning";
 import { academyTytParagraphCore } from "./academyTytParagraphCore";
 import { academyTytParagraphConstruction } from "./academyTytParagraphConstruction";
+import { academyTytReadingMedia } from "./academyTytReadingMedia";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -112,6 +113,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytTurkishMeaning,
   ...academyTytParagraphCore,
   ...academyTytParagraphConstruction,
+  ...academyTytReadingMedia,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

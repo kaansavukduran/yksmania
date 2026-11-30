@@ -759,6 +759,11 @@ async function runAcademyOffline() {
         ["Gemi Günlüğünün Karışan Sayfaları", "II, III, I"],
         ["Metin Köprüsünün Eksik Tahtası", "Sonra ölçtükleri konumları bir haritada işaretlediler."],
         ["Boşluğun İki Anahtarı", "Bardağı masada bir süre bekletti."],
+        ["Anlatım Kürsüsünün İki Feneri", "Öyküleme"],
+        ["Cevabın Kilitli Çekmecesi", "Tabelalar hangi malzemeden yapıldı?"],
+        ["Röportaj Mikrofonunun İkinci Sorusu", "Sesin hangi mesafede kaybolduğunu nasıl belirlediniz?"],
+        ["Tek Metnin İki İşaretçisi", "Gece güvenliğini artırmak ve reflektör dağıtmak"],
+        ["İnfografiğin Kayıp Ölçeği", "12"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -774,7 +779,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("233 / 233 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("238 / 238 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
