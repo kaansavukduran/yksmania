@@ -1,9 +1,9 @@
 ﻿Sınav;Ders;Konu;Konu kimliği;Ders kimliği;Sıra;Anlatım bölümü;Çözümlü örnek;Kopya kağıdı bölümü;Kopya kağıdı örneği;Önerilen video;Alternatif video;Uygulamaya bağlı hikâye kimlikleri
-TYT;Kimya;Simyadan kimyaya;detail-139;simyadan-kimyaya;1;10;6;10;4;1;3;
-TYT;Kimya;Kimya disiplinleri;detail-140;kimya-disiplinleri;2;8;5;8;4;1;3;
-TYT;Kimya;Kimyanın sembolik dili;detail-141;sembolik-dil;3;9;6;9;4;1;3;
-TYT;Kimya;Kimyada iş sağlığı ve güvenliği;detail-142;kimya-guvenlik;4;8;5;8;4;1;3;
-TYT;Kimya;Atom modelleri;detail-143;atom-modelleri;5;9;5;9;4;1;3;
+TYT;Kimya;Simyadan kimyaya;detail-139;simyadan-kimyaya;1;10;6;10;4;1;3;simyacinin-kapali-terazisi
+TYT;Kimya;Kimya disiplinleri;detail-140;kimya-disiplinleri;2;8;5;8;4;1;3;bilesim-dedektifi
+TYT;Kimya;Kimyanın sembolik dili;detail-141;sembolik-dil;3;9;6;9;4;1;3;harf-etiketi-kapisi
+TYT;Kimya;Kimyada iş sağlığı ve güvenliği;detail-142;kimya-guvenlik;4;8;5;8;4;1;3;etiket-bekcisinin-isi
+TYT;Kimya;Atom modelleri;detail-143;atom-modelleri;5;9;5;9;4;1;3;folyodaki-az-sapanlar
 TYT;Matematik;Temel Kavramlar;detail-194;temel-kavramlar;6;9;7;9;5;1;5;sifir-bolen-gise
 TYT;Matematik;Tek Çift Pozitif Negatif Sayılar;detail-195;tek-cift-isaret;7;7;6;7;4;1;5;tek-turnike
 TYT;Matematik;Ardışık Sayılar;detail-196;ardisik-sayilar;8;8;7;8;4;1;5;merdiven-numaracisi
@@ -26,8 +26,8 @@ TYT;Biyoloji;Lipitler - Yağlar;detail-6;lipitler;24;18;6;18;6;1;5;
 TYT;Tarih;İslam Medeniyetinin Doğuşu;detail-230;islam-medeniyetinin-dogusu;25;20;6;20;6;2;2;
 TYT;Tarih;Türklerin İslamiyeti Kabulü;detail-231;turklerin-islamiyeti-kabulu;26;20;6;20;6;2;3;
 TYT;Biyoloji;Proteinler;detail-7;proteinler;27;20;6;20;6;1;5;
-TYT;Kimya;Atomun temel tanecikleri;detail-144;atomun-temel-tanecikleri;28;20;6;20;6;1;3;
-TYT;Kimya;Atom türleri izotop izoton izobar izoelektronik;detail-145;izotop-izoton-izobar;29;20;6;20;6;1;3;
+TYT;Kimya;Atomun temel tanecikleri;detail-144;atomun-temel-tanecikleri;28;20;6;20;6;1;3;atom-kartindaki-uc-kose
+TYT;Kimya;Atom türleri izotop izoton izobar izoelektronik;detail-145;izotop-izoton-izobar;29;20;6;20;6;1;3;izotop-ikizlerinin-kimligi
 TYT;Kimya;Periyodik cetvel genel özellikler;detail-146;periyodik-sistem;30;8;6;8;4;1;3;
 TYT;Fizik;Newton hareket yasaları;detail-117;newton;31;13;6;13;4;1;3;iki-ekibin-arabasi
 TYT;Fizik;Enerji ve hareket;detail-118;enerji-ve-hareket;32;32;15;32;15;1;4;havada-tutulan-canta

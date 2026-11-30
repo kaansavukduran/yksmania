@@ -1258,6 +1258,13 @@ try {
         ["Cam Kapısında Yön Değişimi", "Açı küçülür, frekans korunur."],
         ["Gözlükçünün İki Odağı", "Sanal, düz ve büyük"],
         ["Filtrenin Renk Defteri", "Işık geçmez"],
+        ["Simyacının Kapalı Terazisi", "64"],
+        ["Bileşim Dedektifinin İki Sorusu", "Nicel analiz"],
+        ["Harf Etiketinin Kapısı", "Cl"],
+        ["Etiket Bekçisinin Tehlike İşareti", "Tehlike aynı, maruziyet riski azalabilir."],
+        ["Folyodaki Az Sapan Yolcular", "Pozitif yük küçük bir çekirdekte yoğunlaşır."],
+        ["Atom Kartındaki Üç Köşe", "13, 14 ve 10"],
+        ["İzotop İkizlerinin Kimliği", "İzotop"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1272,7 +1279,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("116 / 116 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("123 / 123 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

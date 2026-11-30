@@ -1,8 +1,8 @@
 {
-  "version": "0.238.0",
+  "version": "0.239.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yedi optik hikâyesi ışık, gölge, düzlem ve küresel ayna, kırılma, mercek ve renk filtrelerini çalıştırıyor. TYT Fizik çalışma planındaki 24 konunun her birine hikâye bağlandı.",
-    "en": "Seven optics episodes complete story links for all 24 classic TYT physics topics."
+    "tr": "Kimya Atölyesi yedi TYT hikâyesiyle açılıyor. Kapalı sistem, analitik ölçüm, sembol okuma, güvenlik, atom modeli, iyon gösterimi ve izotop ilişkisi kendi etkileşimi ve göreviyle çalışılıyor.",
+    "en": "Seven TYT chemistry stories cover measurements, safety, chemical symbols, atom models, ions and isotopes."
   }
 }
