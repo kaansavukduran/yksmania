@@ -80,6 +80,7 @@ export const academyTytInheritance = [
     title: "Çiçeğin Üç Renkli Kuralı",
     place: "BİYO-KAOS çiçek boyacısı",
     hook: "Heterozigotun hangi fenotipi verdiğini modelden oku.",
+    scopeNote: "Ek pratik. TTKB 2026 YKS listesinin 10.2.1.1 maddesi eksik baskınlığı kapsam dışında bırakır.",
     scene: [
       { speaker: "Boyacı", text: "R varsa her çiçek kırmızı. Ara rengi veritabanından siliyorum." },
       { speaker: "Aion", text: "Bu modelde heterozigotun fenotipi pembe. Gametlerdeki alelleri yine ayrı izle." },

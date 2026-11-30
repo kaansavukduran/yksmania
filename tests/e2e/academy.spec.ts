@@ -1808,6 +1808,9 @@ test("BİYO-KAOS inheritance stories use the classic models offline without lear
   ];
   for (const [title, figure, answer] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();
+    if (title === "Çiçeğin Üç Renkli Kuralı") {
+      await expect(page.getByText("Ek pratik. TTKB 2026 YKS listesinin 10.2.1.1 maddesi eksik baskınlığı kapsam dışında bırakır.", { exact: true })).toBeVisible();
+    }
     await page.getByRole("button", { name: "İncelemeye geç" }).click();
     await expect(page.locator(`[data-section-figure="${figure}"] svg`)).toBeVisible();
     await page.getByRole("button", { name: "Göreve geç" }).click();
