@@ -26,8 +26,8 @@ const antalyaClimate: FigureDef = {
       seg(v(0, 0), v(12, 0)),
       seg(v(0, 0), v(0, 3.1), { tone: "warn" }),
       seg(v(12, 0), v(12, 3.1), { tone: "b" }),
-      txt(v(0, 3.9), "Sıcaklık (°C)", "e", { tone: "warn" }),
-      txt(v(12, 3.9), "Yağış (mm)", "w", { tone: "b" }),
+      txt(v(0, 4.7), "Sıcaklık (°C)", "e", { tone: "warn" }),
+      txt(v(12, 4.7), "Yağış (mm)", "w", { tone: "b" }),
       ...[0, 1, 2, 3].flatMap((height) => [
         seg(v(0, height), v(12, height), { tone: "muted", thin: true }),
         txt(v(0, height), String(height * 10), "w", { small: true }),

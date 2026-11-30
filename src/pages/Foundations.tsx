@@ -190,7 +190,10 @@ function FoundationReader({ lesson, navigate }: { lesson: FoundationLesson; navi
         <p className="muted">{lesson.goal}</p>
         <Prepares lesson={lesson} />
         {academyEpisode && (
-          <a href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}>
+          <a
+            className="academy-lesson-link"
+            href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}
+          >
             Hikâyeyle çalış · {academyEpisode.title}
           </a>
         )}

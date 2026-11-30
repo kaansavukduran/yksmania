@@ -72,7 +72,10 @@ export function Theory({
           </span>
           <h1>{l(lesson.title)}</h1>
           {academyEpisode && (
-            <a href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}>
+            <a
+              className="academy-lesson-link"
+              href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}
+            >
               Hikâyeyle çalış · {academyEpisode.title}
             </a>
           )}
