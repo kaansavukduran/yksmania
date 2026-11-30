@@ -1,8 +1,8 @@
 {
-  "version": "0.321.0",
+  "version": "0.322.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Hücresel Enerji Katı dört görevde mitokondri bölmelerini, son elektron alıcılarını, fermantasyonun rolünü ve fotosentezle solunumun net gaz sonucunu inceliyor.",
-    "en": "Four AYT cell-energy stories cover respiration, fermentation and net exchange."
+    "tr": "BİYO-KAOS Botanik Atölyesi yedi yeni görevde meristem, temel doku, iletim ve örtü doku ile kök, gövde ve yaprağın kesitlerini öğrenciye açıyor.",
+    "en": "Seven AYT plant-structure stories connect tissues with root, stem and leaf diagrams."
   }
 }

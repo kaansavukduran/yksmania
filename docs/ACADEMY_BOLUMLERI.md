@@ -522,6 +522,13 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Elektron Zincirinin Son Durak Etiketi | Solunum zincirinde oksijen yokken başka bir son alıcının mümkün olmasını açıkla. | `solunum-oksijensiz-alicilar` |
 | Fermantasyonun Geri Dönen Kuponu | Fermantasyonun NAD⁺ yenilenmesiyle glikolizin sürmesine nasıl yardım ettiğini açıkla. | `ayt-fermantasyon` |
 | Yapraktaki İki Sayacın Sıfırı | Net gaz farkı sıfır çıktığında iki sürecin eşit hızlarda yürüyor olabileceğini gör. | `ayt-fotosentez-solunum` |
+| Meristemin Uzayan ve Kalınlaşan Cetveli | Uzama ve kalınlaşmanın farklı bölgelerdeki bölünmelerle ilişkisini kur. | `ayt-meristem-doku` |
+| Yaprak Desteğinin Esnek Direği | Canlı, esnek destek dokusunu sert destek ve depolama dokusundan ayır. | `ayt-temel-doku` |
+| İletim İstasyonunun İki Borusu | Ksilem ve floemi taşıdıkları maddeler ve kaynak-hedef ilişkisiyle ayır. | `ayt-iletim-doku` |
+| Stoma Kapısının İki Bekçisi | Stoma açıklığını ve açıklığı düzenleyen iki bekçi hücresini çizimde tanı. | `bitki-ortu-doku` |
+| Kök Ucunun Ön Tamponu | Kök ucunun koruyucu bölümü ile büyüme ve emilim alanlarını ayır. | `bitki-kok-anatomisi` |
+| Gövde Haritasının Dağılan Demeti | Tipik otsu gövde kesitinde damar demetlerinin dağılışına bakarak modeli karşılaştır. | `ayt-govde-yapisi` |
+| Yaprağın Üç Katlı İş Yeri | Yaprakta koruma, fotosentez ve taşıma görevlerinin yerlerini farklı dokulara bağla. | `ayt-yaprak-yapisi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -658,3 +665,5 @@ TTKB 2026 fiziksel 221 ve BİYO-KAOS EP23. Okuma çerçevesi, ürün bilgisi ve 
 TTKB 2026 fiziksel 222–223 ve BİYO-KAOS EP24. ATP, karbon ve oksijen kaynağı, iki evrenin ürün bağı, ışık platosu ve kemosentez. Calvin basamak hesabı kullanılmaz. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 223–224 ve BİYO-KAOS EP25. Bölmeler, son alıcı, fermantasyon, net gaz değişimi. ATP için sayısal verim hesabı verilmez. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 224 ve BİYO-KAOS EP26. Meristem, temel doku, iletim, örtü, kök, gövde ve yaprak kesitleri. Müfredat sayfaları metin ve görüntü olarak incelendi.

@@ -1047,6 +1047,13 @@ async function runAcademyOffline() {
         ["Elektron Zincirinin Son Durak Etiketi", "Oksijensiz solunum"],
         ["Fermantasyonun Geri Dönen Kuponu", "Bir aşamasında gereken NAD⁺ giderek eksilir."],
         ["Yapraktaki İki Sayacın Sıfırı", "Fotosentezle üretilen oksijen, solunumla tüketilene yakın."],
+        ["Meristemin Uzayan ve Kalınlaşan Cetveli", "Gövdenin çapının artması"],
+        ["Yaprak Desteğinin Esnek Direği", "Kollenkima"],
+        ["İletim İstasyonunun İki Borusu", "Ksilem ve floem"],
+        ["Stoma Kapısının İki Bekçisi", "CO₂ girişi ve su buharı çıkışı azalabilir."],
+        ["Kök Ucunun Ön Tamponu", "Kaliptra ve kök tüyü"],
+        ["Gövde Haritasının Dağılan Demeti", "Y"],
+        ["Yaprağın Üç Katlı İş Yeri", "Mezofil ve fotosentez"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1064,7 +1071,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("518 / 518 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("525 / 525 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

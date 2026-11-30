@@ -403,9 +403,9 @@ AYT;Matematik;Trigonometri;detail-469;ayt-trigonometri;401;35;14;35;14;1;7;birim
 AYT;Kimya;Alkanlar;detail-449;alkanlar;402;28;10;28;10;2;3;hidrojen-sayacinin-dalli-yolu
 AYT;Biyoloji;Fermentasyon;detail-340;ayt-fermantasyon;403;12;4;12;4;2;4;fermantasyonun-geri-donen-kuponu
 AYT;Biyoloji;Fotosentez - solunum ilişkisi;detail-341;ayt-fotosentez-solunum;404;13;4;13;4;1;3;yapraktaki-iki-sayacin-sifiri
-AYT;Biyoloji;Bitkisel Dokular - Meristem Doku;detail-342;ayt-meristem-doku;405;13;4;13;4;1;2;
-AYT;Biyoloji;Bitkisel Dokular - Temel Doku;detail-343;ayt-temel-doku;406;13;4;13;4;1;2;
-AYT;Biyoloji;Bitkisel Dokular - İletim Doku;detail-344;ayt-iletim-doku;407;13;4;13;4;1;2;
+AYT;Biyoloji;Bitkisel Dokular - Meristem Doku;detail-342;ayt-meristem-doku;405;13;4;13;4;1;2;meristemin-uzayan-ve-kalinlasan-cetveli
+AYT;Biyoloji;Bitkisel Dokular - Temel Doku;detail-343;ayt-temel-doku;406;13;4;13;4;1;2;yaprak-desteginin-esnek-diregi
+AYT;Biyoloji;Bitkisel Dokular - İletim Doku;detail-344;ayt-iletim-doku;407;13;4;13;4;1;2;iletim-istasyonunun-iki-borusu
 TYT;Din Kültürü;Bilgi ve inanç;detail-77;bilgi-ve-inanc;408;22;4;22;4;1;3;uc-damgali-haber
 TYT;Din Kültürü;Din ve islam;detail-78;din-ve-islam;409;20;4;20;4;1;2;iki-cekmeceli-ibadet-defteri
 TYT;Din Kültürü;İslam ve ibadet;detail-79;islam-ve-ibadet;410;22;4;22;4;1;3;niyet-kutusu-ve-alkis-sayaci
@@ -422,7 +422,7 @@ AYT;Fizik;Atom modelleri;detail-396;atom-modelleri-fizik;420;22;6;22;6;3;3;altin
 AYT;Matematik;Trigonometrik Denklemler;detail-471;ayt-trigonometrik-denklemler;421;16;6;16;6;1;3;ayna-bileti-iki-tur
 TYT;Türkçe;Paragrafta soru cevap;detail-278;paragrafta-soru-cevap;422;18;6;18;6;1;2;cevabin-kilitli-cekmecesi
 TYT;Türkçe;Paragrafta röportaj;detail-279;paragrafta-roportaj;423;20;6;20;6;1;2;roportaj-mikrofonunun-ikinci-sorusu
-AYT;Biyoloji;Bitkisel Dokular - Örtü Doku;detail-345;bitki-ortu-doku;424;18;6;18;6;1;2;
+AYT;Biyoloji;Bitkisel Dokular - Örtü Doku;detail-345;bitki-ortu-doku;424;18;6;18;6;1;2;stoma-kapisinin-iki-bekcisi
 AYT;Kimya;Alkinler;detail-452;ayt-alkinler;425;19;5;19;5;2;3;asetilenin-yuk-asansoru
 AYT;Kimya;Aromatik bileşikler /arenler;detail-453;ayt-arenler;426;17;5;17;5;1;3;benzenin-iki-sahte-fotografi
 AYT;Kimya;Fonksiyonel gruplar / alkoller;detail-454;ayt-alkoller;427;25;5;25;5;1;3;alkol-adresinin-yanlis-kapisi
@@ -432,7 +432,7 @@ TYT;Din Kültürü;Hz. muhammed ve gençler;detail-84;hz-muhammed-ve-gencler;430
 TYT;Din Kültürü;Allah ve insan ilişkisi;detail-85;allah-ve-insan-iliskisi;431;23;6;23;6;1;1;yankisiz-mikrofon
 TYT;Din Kültürü;İslam düşüncesinde mezhepler;detail-86;islam-dusuncesinde-mezhepler;432;23;6;23;6;1;2;iki-eksenli-yorum-cekmececi
 TYT;Din Kültürü;Kur'ana göre hz.muhammed;detail-87;kur-ana-gore-hz-muhammed;433;20;6;20;6;1;2;fiil-damgasinin-dort-gozu
-AYT;Biyoloji;Bitkisel Organlar - Kök;detail-346;bitki-kok-anatomisi;434;20;6;20;6;1;3;
+AYT;Biyoloji;Bitkisel Organlar - Kök;detail-346;bitki-kok-anatomisi;434;20;6;20;6;1;3;kok-ucunun-on-tamponu
 AYT;Matematik;Diziler;detail-473;ayt-diziler;435;16;6;16;6;1;7;ayna-sirasinda-kayip-paket
 AYT;Matematik;Limit ve süreklilik;detail-474;ayt-limit-sureklilik;436;18;6;18;6;1;5;delikli-koprude-limit-tutanagi
 TYT;Din Kültürü;Kur'anda geçen bazı kavramlar;detail-88;kur-anda-gecen-bazi-kavramlar;437;24;6;24;6;1;2;takva-etiketinin-kayip-eylemi
@@ -440,8 +440,8 @@ TYT;Din Kültürü;İnanç ile ilgili meseleler;detail-89;inanc-ile-ilgili-mesel
 TYT;Din Kültürü;Dünya ve ahiret;detail-90;dunya-ve-ahiret;439;20;6;20;6;1;1;toplanma-salonunun-yanlis-adi
 TYT;Türkçe;Paragrafta çoklu sorular;detail-280;paragrafta-coklu-sorular;440;18;6;18;6;1;3;tek-metnin-iki-isaretcisi
 TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;konu-defterinin-daralan-cercevesi
-AYT;Biyoloji;Bitkisel Organlar - Gövde;detail-347;ayt-govde-yapisi;442;18;6;18;6;1;3;
-AYT;Biyoloji;Bitkisel Organlar - Yaprak;detail-348;ayt-yaprak-yapisi;443;19;6;19;6;1;3;
+AYT;Biyoloji;Bitkisel Organlar - Gövde;detail-347;ayt-govde-yapisi;442;18;6;18;6;1;3;govde-haritasinin-dagilan-demeti
+AYT;Biyoloji;Bitkisel Organlar - Yaprak;detail-348;ayt-yaprak-yapisi;443;19;6;19;6;1;3;yapragin-uc-katli-isyeri
 AYT;Biyoloji;Bitkilerde Madde Taşınması;detail-349;bitki-madde-tasinmasi;444;22;6;22;6;1;7;
 AYT;Biyoloji;Bitkilerde Stoma, Nodül ve Mikoriza;detail-350;stoma-nodul-mikoriza;445;18;6;18;6;1;3;
 AYT;Fizik;Bigbang teorisi ve atomaltı parçacıklar;detail-397;buyuk-patlama-atomalti;446;20;6;20;6;1;2;kirmizi-kayan-cizginin-eski-kaydi
