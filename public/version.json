@@ -1,8 +1,8 @@
 {
-  "version": "0.216.0",
+  "version": "0.217.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih ve TYT Felsefe derinleştirmesi tamamlandı; TYT Coğrafya'da beş ders daha eklendi (toplam yirmi bir ders). Tarih'te sosyoekonomik dönüşümden II. Dünya Savaşı sonrasına son yedi ders, Felsefe'de ahlak, din, siyaset, sanat, okuma-yazma ile İlk Çağ'dan Aydınlanma'ya son dokuz ders, Coğrafya'da doğa-insan, büyük iklim tipleri, Türkiye iklimi, tektonik oluşum ve iç kuvvetler tablo, ikişer çözümlü örnek, Kopya Kağıdı özeti ve bölüm figürü aldı. Harita yakınlaştırmasında gizli nokta çakışmaları giderildi.",
-    "en": "Twenty-one TYT Social lessons gain tables, two worked examples, cheat-sheet summaries and section figures, completing TYT History and TYT Philosophy alongside five Geography lessons."
+    "tr": "Absürd Akademi açıldı. TYT Biyoloji osmoz, TYT Türkçe paragraftan çıkarım ve AYT Matematik polinom kalanı için üç hikâye, etkileşim ve soru var. Bölümler çevrimdışı yeniden açılır. Eski Absürd Akademi yedeğindeki tamamlanan bölümler isteğe bağlı olarak arşivlenebilir.",
+    "en": "Three optional story chapters cover osmosis, reading inference and polynomial remainders. Chapters resume offline, with optional archival import from legacy Absurd Academy backups."
   }
 }

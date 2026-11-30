@@ -1,3 +1,4 @@
+import { academyEpisodeForLesson } from "../learning/academyEpisodes";
 import { lazy, Suspense } from "react";
 import { narrativeById } from "../learning/narratives";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -51,6 +52,7 @@ export function Theory({
   const noteKey = "lesson:" + lesson.id;
   const guide = studyGuide(lesson.id);
   const relatedTopic = lessonTopic[lesson.id];
+  const academyEpisode = academyEpisodeForLesson(lesson.id);
   const questionSetCount = relatedTopic
     ? topicLessons(relatedTopic).filter((l) => l.questions.length > 0).length
     : 0;
@@ -69,6 +71,11 @@ export function Theory({
             {subject.exam} · {l(subject.name)} · {t("courses")}
           </span>
           <h1>{l(lesson.title)}</h1>
+          {academyEpisode && (
+            <a href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}>
+              Hikâyeyle çalış · {academyEpisode.title}
+            </a>
+          )}
         </div>
         <StudyTimer />
       </header>

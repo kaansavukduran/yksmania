@@ -17,3 +17,4 @@ export { Settings } from "./Settings";
 export { Theory } from "./Theory";
 export { Study, Result } from "./Study";
 export { Topic } from "./Topic";
+export { Academy } from "./Academy";

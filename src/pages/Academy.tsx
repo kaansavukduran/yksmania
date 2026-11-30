@@ -1,0 +1,327 @@
+import { useEffect, useRef, useState } from "react";
+import { Aion } from "../components/Aion";
+import { lessonTopic } from "../domain/studyPlan";
+import { academyEpisodes } from "../learning/academyEpisodes";
+import { SectionFigure } from "../learning/sectionFigures/registry";
+import { useApp } from "../store";
+import { AcademyLegacyImport } from "./AcademyLegacyImport";
+import "./academy.css";
+
+type Episode = (typeof academyEpisodes)[number];
+type Stage = "intro" | "learn" | "challenge" | "done";
+
+const recordKey = (id: string) => `academy:${id}`;
+const worldLabels = {
+  bio: "TYT Biyoloji",
+  words: "TYT Türkçe",
+  math: "AYT Matematik",
+} as const;
+const stageLabels: Record<Stage, string> = {
+  intro: "Olay yeri",
+  learn: "İnceleme",
+  challenge: "Görev",
+  done: "Sonuç",
+};
+
+function AcademyEpisode({ episode }: { episode: Episode }) {
+  const { state, commit, t } = useApp();
+  const key = recordKey(episode.id);
+  const stored = state.explorations[key];
+  const stage = stored?.stage;
+  const phase: Stage =
+    stage === "learn" || stage === "challenge" || stage === "done"
+      ? stage
+      : "intro";
+  const [evidence, setEvidence] = useState<number>();
+  const [answer, setAnswer] = useState<number>();
+  const [checked, setChecked] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState(false);
+  const lock = useRef(false);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const previousPhase = useRef(phase);
+  const selected =
+    answer === undefined ? undefined : episode.challenge.answers[answer];
+  const topic = lessonTopic[episode.lessonId];
+  const lessonLink = `#/lesson?id=${encodeURIComponent(episode.lessonId)}`;
+
+  useEffect(() => {
+    if (previousPhase.current !== phase) {
+      previousPhase.current = phase;
+      heading.current?.focus();
+    }
+  }, [phase]);
+
+  async function advance(next: Stage) {
+    if (lock.current) return;
+    lock.current = true;
+    setSaving(true);
+    setSaveError(false);
+    try {
+      await commit((current) => ({
+        ...current,
+        explorations: {
+          ...current.explorations,
+          [key]: {
+            ...current.explorations[key],
+            stage: next,
+            completed:
+              next === "done" || current.explorations[key]?.completed === true,
+          },
+        },
+      }));
+      setEvidence(undefined);
+      setAnswer(undefined);
+      setChecked(false);
+    } catch {
+      setSaveError(true);
+    } finally {
+      lock.current = false;
+      setSaving(false);
+    }
+  }
+
+  const activity = episode.activity;
+  return (
+    <>
+      <a href="#/academy" className="back-link">
+        Absürd Akademi
+      </a>
+      <header className="academy-hero panel">
+        <div>
+          <p className="eyebrow">
+            {worldLabels[episode.world]} · {episode.place}
+          </p>
+          <h1>{episode.title}</h1>
+          <p>{episode.hook}</p>
+        </div>
+        <div className="academy-mascot">
+          <Aion size={112} celebrate={phase === "done"} />
+        </div>
+      </header>
+      <nav aria-label="Klasik çalışma" className="academy-links">
+        <a href={lessonLink}>Konu anlatımı ve videolar</a>
+        {topic && (
+          <a href={`#/cheatsheets?topic=${encodeURIComponent(topic)}`}>
+            Kopya Kağıtları
+          </a>
+        )}
+        {topic && (
+          <a href={`#/topic?id=${encodeURIComponent(topic)}&mode=questions`}>
+            Alıştırma çöz
+          </a>
+        )}
+      </nav>
+      <section
+        className="panel academy-stage"
+        key={phase}
+        aria-labelledby="academy-stage"
+      >
+        <h2 id="academy-stage" ref={heading} tabIndex={-1}>
+          {stageLabels[phase]}
+        </h2>
+        {phase === "intro" && (
+          <>
+            <details open className="academy-example">
+              <summary>Hikâye</summary>
+              <p>{episode.scene}</p>
+            </details>
+            <button
+              type="button"
+              className="primary"
+              disabled={saving}
+              onClick={() => void advance("learn")}
+            >
+              İncelemeye geç
+            </button>
+          </>
+        )}
+        {phase === "learn" && (
+          <>
+            <p>{episode.method}</p>
+            <p>{activity.instructions}</p>
+            {"figureTitle" in activity ? (
+              <SectionFigure
+                guideId={episode.lessonId}
+                title={activity.figureTitle}
+              />
+            ) : (
+              <>
+                <ol className="academy-evidence">
+                  {activity.passage.map((sentence, index) => (
+                    <li key={sentence}>
+                      <button
+                        type="button"
+                        aria-pressed={evidence === index}
+                        onClick={() => setEvidence(index)}
+                      >
+                        {sentence}
+                      </button>
+                    </li>
+                  ))}
+                </ol>
+                <p role="status">
+                  {evidence === undefined
+                    ? ""
+                    : evidence === activity.evidence
+                      ? "Bu cümle aslın nerede olduğunu ve fotokopi odasına neyin gittiğini birlikte söylüyor."
+                      : "Bu cümle, sayfanın aslının nerede olduğunu söylemiyor. Diğer cümleleri incele."}
+                </p>
+              </>
+            )}
+            <details className="academy-example">
+              <summary>Çözümlü örnek</summary>
+              <p>{episode.example.question}</p>
+              <ol>
+                {episode.example.steps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </details>
+            <button
+              type="button"
+              className="primary"
+              disabled={saving}
+              onClick={() => void advance("challenge")}
+            >
+              Göreve geç
+            </button>
+          </>
+        )}
+        {phase === "challenge" && (
+          <>
+            <h3>{episode.challenge.title}</h3>
+            <fieldset className="academy-answers">
+              <legend>{episode.challenge.question}</legend>
+              {episode.challenge.answers.map((option, index) => (
+                <label key={option.label}>
+                  <input
+                    type="radio"
+                    name="academy-answer"
+                    checked={answer === index}
+                    disabled={saving || (checked && selected?.correct === true)}
+                    onChange={() => {
+                      setAnswer(index);
+                      setChecked(false);
+                    }}
+                  />
+                  {option.label}
+                </label>
+              ))}
+            </fieldset>
+            <p role="status">
+              {checked && selected && (
+                <>
+                  <strong>
+                    {selected.correct ? "Doğru. " : "Bir daha dene. "}
+                  </strong>
+                  {selected.feedback}
+                </>
+              )}
+            </p>
+            {checked && selected?.correct ? (
+              <button
+                type="button"
+                className="primary"
+                disabled={saving}
+                onClick={() => void advance("done")}
+              >
+                Bölümü bitir
+              </button>
+            ) : (
+              <button
+                type="button"
+                className="primary"
+                disabled={!selected || checked}
+                onClick={() => setChecked(true)}
+              >
+                Cevabı kontrol et
+              </button>
+            )}
+          </>
+        )}
+        {phase === "done" && (
+          <>
+            <p>
+              <strong>Hikâye bölümü tamamlandı.</strong>
+            </p>
+            <p>{episode.ending}</p>
+            <p>
+              Konuyu bağımsız çalışmak için klasik alıştırmaları açabilirsin.
+            </p>
+            <div className="academy-actions">
+              <a href="#/academy">Bölüm haritasına dön</a>
+              <button
+                type="button"
+                className="text-button"
+                disabled={saving}
+                onClick={() => void advance("intro")}
+              >
+                Baştan izle
+              </button>
+            </div>
+          </>
+        )}
+        {saving && <p role="status">{t("saving")}</p>}
+        {saveError && <p role="alert">{t("saveError")}</p>}
+      </section>
+    </>
+  );
+}
+
+export function Academy({ episodeId }: { episodeId: string | null }) {
+  const { state } = useApp();
+  const episode = academyEpisodes.find((item) => item.id === episodeId);
+  if (episode) return <AcademyEpisode episode={episode} />;
+  const completed = academyEpisodes.filter(
+    (item) => state.explorations[recordKey(item.id)]?.completed === true,
+  ).length;
+  return (
+    <>
+      <header className="academy-hero panel">
+        <div>
+          <h1>Absürd Akademi</h1>
+          <p>
+            Aion’la bir olayı çöz, ilgili konuyu dene ve dilediğinde klasik
+            çalışmaya dön.
+          </p>
+          <p>
+            {completed} / {academyEpisodes.length} hikâye bölümü tamamlandı
+          </p>
+        </div>
+        <div className="academy-mascot">
+          <Aion size={112} />
+        </div>
+      </header>
+      {episodeId && (
+        <p role="status">
+          Bu bölüm bulunamadı. Haritadan bir bölüm seçebilirsin.
+        </p>
+      )}
+      <ul className="academy-map" aria-label="Bölüm haritası">
+        {academyEpisodes.map((item) => {
+          const progress = state.explorations[recordKey(item.id)];
+          return (
+            <li className="panel" key={item.id}>
+              <p className="eyebrow">{worldLabels[item.world]}</p>
+              <h2>
+                <a href={`#/academy?id=${encodeURIComponent(item.id)}`}>
+                  {item.title}
+                </a>
+              </h2>
+              <p>{item.hook}</p>
+              <p className="small muted">
+                {progress?.completed === true
+                  ? "Tamamlandı"
+                  : progress
+                    ? "Devam ediyor"
+                    : "Başlanmadı"}
+              </p>
+            </li>
+          );
+        })}
+      </ul>
+      <AcademyLegacyImport />
+    </>
+  );
+}

@@ -1137,6 +1137,29 @@ try {
     progress("original-source-questions:begin");
     const source024Original = await withinDeadline("six original OGM question images", 120_000, () => runSource024OriginalSmoke(page, nav));
     progress("original-source-questions:passed", { questions: source024Original.questionIds.length });
+    progress("academy-offline:begin");
+    const academyOffline = await withinDeadline("three Academy chapters offline", 60_000, async () => {
+      await nav("Absürd Akademi");
+      const chapters = [
+        ["Kantin Tostunun Hücre Krizi", "Su hücreye girer ve hücre şişer."],
+        ["Fotokopi Faciası", "Ziyaretçiler giremezken görevliler içeride çalıştı."],
+        ["Kalan Kaçakçısı", "4x − 2"],
+      ];
+      for (const [title, answer] of chapters) {
+        await page.getByRole("link", { name: title, exact: true }).click();
+        await page.getByRole("button", { name: "İncelemeye geç" }).click();
+        await page.getByRole("button", { name: "Göreve geç" }).click();
+        await page.getByRole("radio", { name: answer, exact: true }).check();
+        await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+        await page.getByRole("button", { name: "Bölümü bitir" }).click();
+        await expect(page.getByText("Hikâye bölümü tamamlandı.", { exact: true })).toBeVisible();
+        await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+      }
+      expect((await page.reload())?.fromServiceWorker()).toBe(true);
+      await expect(page.getByText("3 / 3 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      return chapters.map(([title]) => title);
+    });
+    progress("academy-offline:passed", { chapters: academyOffline.length });
     progress("final-navigation-and-mobile");
     await nav("Kopya Kağıtları");
     await expect(page.locator("main h1")).toBeVisible();
@@ -1183,6 +1206,7 @@ try {
       throw new Error("Late completion after acceptance deadline");
     result = {
       status: "PASS",
+      academyOffline,
       source024OriginalQuestionsOffline: source024Original,
       forge038039FamiliesOfflineHtmlStateAndReload: forge038039Snapshots.map((item) => item.id),
       counting040FamiliesOfflineHtmlStateAndReload: counting040Snapshots.map(({ id }) => id),
