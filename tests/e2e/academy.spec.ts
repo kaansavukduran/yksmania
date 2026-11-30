@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 6 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 6 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,61 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 3 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+});
+
+test("the first three Foundations stories reuse the exact classic lesson models", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(60_000);
+  await prepare(page);
+  const before = await storage(page);
+  await page.goto("./#/foundations?id=temel-mat-islem-onceligi");
+  await page
+    .getByRole("link", { name: "Hikâyeyle çalış · Parantez İsyanı" })
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "Parantez İsyanı" }),
+  ).toBeVisible();
+  await context.setOffline(true);
+  const chapters = [
+    ["Parantez İsyanı", "Uzun işlemde sıra", "7", "temel-mat-islem-onceligi"],
+    [
+      "Bodrumun Eksi Katı",
+      "Sayı doğrusu ve yön",
+      "2",
+      "temel-mat-negatif-sayilar",
+    ],
+    ["Kesir Terazisi", "Kesir ne anlatır?", "11/12", "temel-mat-kesirler"],
+  ];
+  for (const [title, figure, answer, lesson] of chapters) {
+    if (title !== "Parantez İsyanı")
+      await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(
+      page.locator(`[data-section-figure="${figure}"] svg`),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: "Klasik ön ders" }),
+    ).toHaveAttribute("href", `#/foundations?id=${lesson}`);
+    await expect(
+      page.getByRole("link", { name: "Kopya Kağıtları", exact: true }),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(page.getByText("3 / 6 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
 });
 
 test("the first Academy figure can open from its cached module in a fresh offline session", async ({

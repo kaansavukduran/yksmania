@@ -1,3 +1,4 @@
+import { academyEpisodeForLesson } from "../learning/academyEpisodes";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, X } from "lucide-react";
 import { useApp } from "../store";
@@ -144,6 +145,7 @@ function FoundationReader({ lesson, navigate }: { lesson: FoundationLesson; navi
   const top = useRef<HTMLDivElement>(null);
   const article = useRef<HTMLElement>(null);
   const total = blocks.length;
+  const academyEpisode = academyEpisodeForLesson(lesson.id);
 
   useEffect(() => {
     if (mode !== "all") return;
@@ -187,6 +189,11 @@ function FoundationReader({ lesson, navigate }: { lesson: FoundationLesson; navi
         <h1>{lesson.title}</h1>
         <p className="muted">{lesson.goal}</p>
         <Prepares lesson={lesson} />
+        {academyEpisode && (
+          <a href={`#/academy?id=${encodeURIComponent(academyEpisode.id)}`}>
+            Hikâyeyle çalış · {academyEpisode.title}
+          </a>
+        )}
       </div>
       <div className="foundation-sticky">
         <div className="foundation-modes" role="group" aria-label="Okuma biçimi">

@@ -1,15 +1,17 @@
+import { academyFoundations } from "./academyFoundations";
+
 interface Answer {
   label: string;
   feedback: string;
   correct?: true;
 }
 
-interface AcademyEpisode {
+export interface AcademyEpisode {
   id: string;
   lessonId: string;
   title: string;
   place: string;
-  world: "bio" | "words" | "math";
+  foundation?: true;
   hook: string;
   scene: string;
   method: string;
@@ -22,12 +24,12 @@ interface AcademyEpisode {
 }
 
 export const academyEpisodes: readonly AcademyEpisode[] = [
+  ...academyFoundations,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
     title: "Kantin Tostunun Hücre Krizi",
     place: "Kantin laboratuvarı",
-    world: "bio",
     hook: "Neon sosu durdurmak için suyun hangi yöne gideceğini bul.",
     scene:
       "Kantindeki tost, “Beni sulamayın, ben zaten sosluyum!” diye bağırdı. Gümrükçü Fosfolipit vanadan kimlerin geçeceğine karar veriyor. Aion sızıntıyı durdurmak için zarın iki tarafını ölçmeni istiyor. Ölçüm kabındaki zar suyu geçiriyor, çözünen maddeyi geçirmiyor.",
@@ -77,7 +79,6 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
     lessonId: "yardimci-dusunce",
     title: "Fotokopi Faciası",
     place: "Kayıp evrak arşivi",
-    world: "words",
     hook: "Fotokopi makinesi kendi savunmasını yazdı. Metindeki kanıtı bul.",
     scene:
       "Okulun fotokopi makinesi, arşivdeki son sayfayı kaybetmekle suçlanıyor. Aion, makinenin ifadesini banttan çözdü. Soruşturma yalnızca metindeki ayrıntılara dayanıyor.",
@@ -131,7 +132,6 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
     lessonId: "ayt-polinomlar",
     title: "Kalan Kaçakçısı",
     place: "Polinom gümrüğü",
-    world: "math",
     hook: "İki sensördeki ortak yüksekliklerden kalan doğrusunu kur.",
     scene:
       "Gümrük memuru bir polinomu bavul tartısına koydu. Tartı sadece “bölüm çok ağır” diyor. Aion iki sensör buldu. Bölenin sıfır olduğu yerlerde sensör, polinomla kalanı aynı yükseklikte görüyor.",

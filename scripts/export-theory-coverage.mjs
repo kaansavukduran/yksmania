@@ -15,16 +15,35 @@ const server = await createServer({
   appType: "custom",
 });
 try {
-  const [plan, content, guides, sheets, videos] = await Promise.all([
+  const [plan, content, guides, sheets, videos, academy, foundations] = await Promise.all([
     "/src/domain/studyPlan.ts",
     "/src/domain/content.ts",
     "/src/learning/guides/index.ts",
     "/src/learning/cheatsheetContent.ts",
     "/src/learning/videoCatalog031.ts",
+    "/src/learning/academyEpisodes.ts",
+    "/src/learning/foundations/index.ts",
   ].map((path) => server.ssrLoadModule(path)));
   const { rows: sourceProgress } = JSON.parse(await readFile(join(root, "docs/ILERLEME.json"), "utf8"));
   const { version } = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
   const subjects = new Map(content.subjects.map((subject) => [subject.id, subject]));
+  const storyIdsByTopic = new Map();
+  const foundationStoryLessons = new Set();
+  const storyIds = new Set();
+  for (const episode of academy.academyEpisodes) {
+    if (storyIds.has(episode.id)) throw new Error("Yinelenen hikâye kimliği: " + episode.id);
+    storyIds.add(episode.id);
+    if (episode.foundation) {
+      if (!foundations.foundationById(episode.lessonId)) throw new Error("Hikâyenin ön dersi bulunamadı: " + episode.id);
+      foundationStoryLessons.add(episode.lessonId);
+      continue;
+    }
+    const topicId = plan.lessonTopic[episode.lessonId];
+    if (!content.lessonById(episode.lessonId) || !topicId || !plan.studyTopicById(topicId)) {
+      throw new Error("Hikâyenin çalışma planı karşılığı bulunamadı: " + episode.id);
+    }
+    storyIdsByTopic.set(topicId, [...(storyIdsByTopic.get(topicId) ?? []), episode.id]);
+  }
   const rows = plan.studyTopics
     .filter((topic) => /^(tyt|ayt)-/.test(topic.subjectId))
     .map((topic) => {
@@ -41,6 +60,7 @@ try {
         sheetExamples: sheet?.examples.length ?? 0,
         recommended: video?.recommended.length ?? 0,
         alternatives: video?.alternatives.length ?? 0,
+        storyIds: storyIdsByTopic.get(topic.id) ?? [],
       };
     });
   if (new Set(rows.map(({ topic }) => topic.id)).size !== rows.length) {
@@ -52,11 +72,11 @@ try {
     return /[;"\r\n]/u.test(safe) ? '"' + safe.replaceAll('"', '""') + '"' : safe;
   };
   const cells = [
-    ["Sınav", "Ders", "Konu", "Konu kimliği", "Ders kimliği", "Sıra", "Anlatım bölümü", "Çözümlü örnek", "Kopya kağıdı bölümü", "Kopya kağıdı örneği", "Önerilen video", "Alternatif video"],
+    ["Sınav", "Ders", "Konu", "Konu kimliği", "Ders kimliği", "Sıra", "Anlatım bölümü", "Çözümlü örnek", "Kopya kağıdı bölümü", "Kopya kağıdı örneği", "Önerilen video", "Alternatif video", "Uygulamaya bağlı hikâye kimlikleri"],
     ...rows.map((row) => {
       const subject = subjects.get(row.topic.subjectId);
       return [subject.exam, subject.name.tr, row.topic.title, row.topic.id, row.lessonId, row.topic.order,
-        row.sections, row.examples, row.sheetSections, row.sheetExamples, row.recommended, row.alternatives];
+        row.sections, row.examples, row.sheetSections, row.sheetExamples, row.recommended, row.alternatives, row.storyIds.join(", ")];
     }),
   ];
   await writeFile(join(root, "docs/KONU_KAPSAMI.csv"), "\ufeff" + cells.map((row) => row.map(csvCell).join(";")).join("\n") + "\n");
@@ -66,25 +86,28 @@ try {
     "",
     "Uygulama sürümü " + version + ". Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.",
     "",
-    "| Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Kısmi kaynak kağıdı aktarımı |",
-    "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    "| Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
   ];
   const count = (topicRows, key) => topicRows.filter((row) => row[key] > 0).length;
   const hasVideo = (row) => row.recommended + row.alternatives > 0;
+  const hasStory = (row) => row.storyIds.length > 0;
   for (const entry of sourceProgress) {
     const subjectRows = rows.filter(({ topic }) => topic.subjectId === entry.id);
     table.push("| " + entry.name + " | " + [
       subjectRows.length, count(subjectRows, "sections"), count(subjectRows, "examples"),
-      count(subjectRows, "sheetSections"), subjectRows.filter(hasVideo).length,
+      count(subjectRows, "sheetSections"), subjectRows.filter(hasVideo).length, subjectRows.filter(hasStory).length,
       entry.sheetsDone + " / " + entry.sheets,
     ].join(" | ") + " |");
   }
   table.push("| **Toplam** | " + [
     rows.length, count(rows, "sections"), count(rows, "examples"), count(rows, "sheetSections"),
-    rows.filter(hasVideo).length,
+    rows.filter(hasVideo).length, rows.filter(hasStory).length,
     sourceProgress.reduce((n, row) => n + row.sheetsDone, 0) + " / " + sourceProgress.reduce((n, row) => n + row.sheets, 0),
   ].join(" | ") + " |", "",
   "Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.",
+  "",
+  "Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar. Bir bölüm bütün bir konuyu kapsamayabilir. Temel İnşa'da " + foundationStoryLessons.size + " / " + foundations.foundationLessons.length + " ön derse hikâye bağlı. Yayın kanıtı ayrı kaydedilir.",
   "");
   const unmatchedTopics = rows.filter((row) => !row.sections || !row.examples || !row.sheetSections || !hasVideo(row));
   if (unmatchedTopics.length) table.push("## Eşlemesi açık konular", "");
@@ -97,7 +120,7 @@ try {
   }
   table.push("", "[Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)", "");
   await writeFile(join(root, "docs/KONU_KAPSAMI.md"), table.join("\n"));
-  console.log(JSON.stringify({ version, topics: rows.length, withVideos: rows.filter(hasVideo).length }));
+  console.log(JSON.stringify({ version, topics: rows.length, withVideos: rows.filter(hasVideo).length, withStories: rows.filter(hasStory).length, foundationsWithStories: foundationStoryLessons.size }));
 } finally {
   await server.close();
   await rm(cacheDir, { recursive: true, force: true });
