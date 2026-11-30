@@ -4,7 +4,7 @@ import {
   BookOpen,
   Blocks,
   Files,
-  Gamepad2,
+  Route,
   ClipboardCheck,
   ListChecks,
   CalendarDays,
@@ -51,10 +51,10 @@ const routes = [
   { route: "/cheatsheets", key: "cheatsheets", Icon: Files },
   { route: "/questions", key: "questions", Icon: ListChecks },
   { route: "/exams", key: "exams", Icon: ClipboardCheck },
+  { route: "/academy", key: "academy", Icon: Route },
   { route: "/calendar", key: "calendar", Icon: CalendarDays },
   { route: "/mistakes", key: "mistakes", Icon: Sprout },
   { route: "/world", key: "world", Icon: Compass },
-  { route: "/academy", key: "academy", Icon: Gamepad2 },
   { route: "/settings", key: "settings", Icon: Settings2 },
 ];
 const workerRegistrationRetryDelays = [400, 1200];

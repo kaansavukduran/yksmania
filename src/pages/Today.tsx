@@ -23,6 +23,7 @@ import {
 } from "../components/LearningReviews";
 import { DailyStudyPlans } from "../components/StudyPlanning";
 import { studyPlan, completionDates, studyTopics } from "../domain/studyPlan";
+import { academyEpisodeHref, academyJourney } from "../learning/academyJourney";
 export function Today({
   start,
   navigate,
@@ -43,6 +44,7 @@ export function Today({
     ) ?? lessons[0];
   const first = due[0];
   const nextTopic = studyPlan(state, "theory", today).items[0]?.topic;
+  const story = academyJourney(state.explorations);
   const recommended = first ? (lessonById(first.lessonId ?? "") ?? next) : next;
   const correct = state.sessions.reduce((n, s) => n + independentCorrect(s), 0);
   const dates = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6));
@@ -94,11 +96,21 @@ export function Today({
                       : navigate("/courses")
             }
           >
-            {first && !closed && !state.draft
-              ? "Tekrara başla"
-              : t(closed ? "freeStudy" : state.draft ? "continue" : "learn")}
+            <span>
+              {first && !closed && !state.draft
+                ? "Tekrara başla"
+                : t(closed ? "freeStudy" : state.draft ? "continue" : "learn")}
+            </span>
             <ArrowRight size={18} />
           </button>
+          {story && (
+            <p className="hero-story">
+              <a href={academyEpisodeHref(story.episode.id)}>
+                {story.resumed ? "Aion’la hikâyeye devam et" : "Aion’la hikâyeye başla"}
+              </a>
+              <span>{story.episode.title}</span>
+            </p>
+          )}
           <p className="hero-foot small">
             {contentCounts.readyLessons} {t("readyLessonCount")} · {contentCounts.originalQuestions} {t("originalQuestions")} · {t("available")}
           </p>
@@ -111,11 +123,11 @@ export function Today({
               filter: `grayscale(${1 - theoryDone / studyTopics.length})`,
             }}
           />
-          <Aion size={240} />
           {/* The landscape gains colour only from topics you marked as studied. */}
-          <span className="hero-progress-chip">
-            {theoryDone.toLocaleString(state.settings.locale)} / {studyTopics.length.toLocaleString(state.settings.locale)} konu çalışıldı · manzara bununla renklenir
+          <span className="hero-progress-chip" title="Çalıştığın konular manzarayı renklendirir.">
+            {theoryDone.toLocaleString(state.settings.locale)} / {studyTopics.length.toLocaleString(state.settings.locale)} konu çalışıldı
           </span>
+          <Aion size={240} />
           <span className="art-caption">AIONIA</span>
         </div>
       </section>

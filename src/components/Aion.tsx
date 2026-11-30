@@ -16,6 +16,8 @@ const labels: Record<Action, string> = {
   happy: "Aion seviniyor.",
   stretch: "Aion esniyor.",
 };
+const gazeBySector = [11, 8, 9, 10, 13, 15, 14, 14, 11];
+
 export function Aion({
   celebrate = false,
   size = 192,
@@ -100,36 +102,39 @@ export function Aion({
       setGaze(null);
       return;
     }
-    let timer: ReturnType<typeof setTimeout> | undefined;
-    const move = (e: PointerEvent) => {
-      if (e.pointerType !== "mouse") return;
-      const b = root.current?.getBoundingClientRect();
-      if (!b) return;
-      const dx = e.clientX - (b.x + b.width * 0.35),
-        dy = e.clientY - (b.y + b.height * 0.35);
+    let pendingFrame: number | undefined;
+    let mouse: PointerEvent | undefined;
+    const look = () => {
+      pendingFrame = undefined;
+      const box = root.current?.getBoundingClientRect();
+      if (!box || !mouse) return;
+      const dx = mouse.clientX - (box.x + box.width * 0.35);
+      const dy = mouse.clientY - (box.y + box.height * 0.35);
       const sector = Math.round(Math.atan2(dy, dx) / (Math.PI / 4));
-      const direction: Record<number, number> = {
-        "-4": 11,
-        "-3": 8,
-        "-2": 9,
-        "-1": 10,
-        "0": 13,
-        "1": 15,
-        "2": 14,
-        "3": 14,
-        "4": 11,
-      };
-      setGaze(Math.abs(dx) + Math.abs(dy) < 25 ? 12 : direction[sector]);
-      clearTimeout(timer);
-      timer = setTimeout(() => setGaze(null), 1100);
+      setGaze(Math.abs(dx) + Math.abs(dy) < 25 ? 12 : gazeBySector[sector + 4]);
     };
-    const leave = () => setGaze(null);
+    const move = (event: PointerEvent) => {
+      if (event.pointerType !== "mouse") return;
+      mouse = event;
+      pendingFrame ??= requestAnimationFrame(look);
+    };
+    const reset = () => {
+      mouse = undefined;
+      if (pendingFrame !== undefined) cancelAnimationFrame(pendingFrame);
+      pendingFrame = undefined;
+      setGaze(null);
+    };
+    const leave = (event: PointerEvent) => {
+      if (event.pointerType === "mouse" && event.relatedTarget === null) reset();
+    };
     window.addEventListener("pointermove", move, { passive: true });
-    window.addEventListener("blur", leave);
+    window.addEventListener("pointerout", leave);
+    window.addEventListener("blur", reset);
     return () => {
       window.removeEventListener("pointermove", move);
-      window.removeEventListener("blur", leave);
-      clearTimeout(timer);
+      window.removeEventListener("pointerout", leave);
+      window.removeEventListener("blur", reset);
+      if (pendingFrame !== undefined) cancelAnimationFrame(pendingFrame);
     };
   }, [allowed, visible, pageActive]);
   const shown = allowed ? (reaction ? frame : (gaze ?? frame)) : 0;

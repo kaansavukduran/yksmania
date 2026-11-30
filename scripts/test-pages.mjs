@@ -507,7 +507,7 @@ async function runAcademyOffline() {
       .getByRole("button", { name: "Matrix", exact: true }).click();
     await expect(page.locator(".save-status")).toContainText("Bu cihazda kaydedildi");
     await expect(page.locator("html")).toHaveAttribute("data-theme", "matrix");
-    await sidebar.getByRole("button", { name: "Absürd Akademi", exact: true }).click();
+    await sidebar.getByRole("button", { name: "Hikâyeli çalışma", exact: true }).click();
     const readLearning = () => page.evaluate(() => new Promise((resolve, reject) => {
       const request = indexedDB.open("yksmania", 2);
       request.onupgradeneeded = () => request.transaction.abort();

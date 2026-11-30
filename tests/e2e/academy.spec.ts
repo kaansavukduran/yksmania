@@ -1,6 +1,35 @@
 import { expect, test } from "@playwright/test";
 import { learning, prepare, storage } from "./helpers/revisedCourse";
 
+test("Today opens, resumes and advances the same story journey offline", async ({ page, context }) => {
+  test.setTimeout(90_000);
+  await prepare(page);
+  await page.goto("/#/today");
+  const before = learning(await storage(page));
+  const logo = page.locator(".brand-symbol");
+  await expect(logo).toBeVisible();
+  await expect.poll(() => logo.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+
+  await context.setOffline(true);
+  await page.getByRole("link", { name: "Aion’la hikâyeye başla", exact: true }).press("Enter");
+  await expect(page.getByRole("heading", { name: "Parantez İsyanı", exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "İncelemeye geç", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "İnceleme", exact: true })).toBeFocused();
+  await page.locator(".sidebar").getByRole("button", { name: "Bugün", exact: true }).click();
+  await page.reload();
+  await page.getByRole("link", { name: "Aion’la hikâyeye devam et", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "İnceleme", exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "Göreve geç", exact: true }).click();
+  await page.getByRole("radio", { name: "7", exact: true }).check();
+  await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  await page.getByRole("button", { name: "Bölümü bitir", exact: true }).click();
+  await page.getByRole("link", { name: "Sıradaki hikâye · Bodrumun Eksi Katı", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Bodrumun Eksi Katı", exact: true })).toBeVisible();
+  const after = await storage(page);
+  expect(after.explorations["academy:parantez-isyani"]).toMatchObject({ completed: true });
+  expect(learning(after)).toEqual(before);
+});
+
 test("Academy chapters share the classic save and finish offline without learning credit", async ({
   page,
   context,
@@ -10,7 +39,7 @@ test("Academy chapters share the classic save and finish offline without learnin
   const before = await storage(page);
   await page
     .locator(".sidebar")
-    .getByRole("button", { name: "Absürd Akademi", exact: true })
+    .getByRole("button", { name: "Hikâyeli çalışma", exact: true })
     .click();
   await expect(page.getByText("0 / 535 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
@@ -115,9 +144,16 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   await prepare(page, true);
   await context.setOffline(true);
   await page.goto("./#/academy");
-  const cover = page.getByRole("img", { name: /Aion ve Akademi ekibi/ });
-  await expect(cover).toBeVisible();
-  await cover.evaluate((image: HTMLImageElement) => image.decode());
+  const mascot = page.locator(".academy-mascot").getByRole("img", { name: "Aion", exact: true });
+  await expect(mascot).toBeVisible();
+  await expect(mascot).toHaveAttribute("data-frame", "0");
+  await mascot.locator(".aion-texture").evaluate(async (texture) => {
+    const src = getComputedStyle(texture).backgroundImage.match(/^url\("(.+)"\)$/)?.[1];
+    if (!src) throw new Error("Aion’s atlas is missing");
+    const image = new Image();
+    image.src = src;
+    await image.decode();
+  });
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
@@ -529,7 +565,7 @@ test("all Foundations are findable and the six verbal stories work offline", asy
   ).toBeVisible();
   await page
     .getByRole("main")
-    .getByRole("link", { name: "Absürd Akademi", exact: true })
+    .getByRole("link", { name: "Hikâye haritası", exact: true })
     .click();
   await filters.selectOption("foundation");
   await expect(
@@ -1208,7 +1244,7 @@ test("physics search finds a classic topic and lets the student return to the sa
   await expect(page.getByRole("list", { name: "Bölüm haritası" }).getByRole("listitem")).toHaveCount(1);
   await page.getByRole("link", { name: "Yankının Dönüş Bileti", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Yankının Dönüş Bileti" })).toBeVisible();
-  await page.getByRole("link", { name: "Absürd Akademi", exact: true }).click();
+  await page.getByRole("link", { name: "Hikâye haritası", exact: true }).click();
   await expect(page.getByLabel("Ders", { exact: true })).toHaveValue(/fizik/);
   await expect(search).toHaveValue("yankinin donus");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(321);
@@ -4393,7 +4429,7 @@ test("Academy solution positions vary by story and stay stable after offline rel
     positions.add(position);
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
     await expect(choices.nth(position).getByRole("radio", { name: correctLabel, exact: true })).toBeVisible();
-    await page.getByRole("link", { name: "Absürd Akademi", exact: true }).click();
+    await page.getByRole("link", { name: "Hikâye haritası", exact: true }).click();
   }
   expect(positions.size).toBe(3);
 });
