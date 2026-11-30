@@ -46,7 +46,7 @@ export const academyTytSettlementPopulation = [
       { speaker: "Aion", text: "Evler yan yana mı, ayrı yamaçlarda mı? Sayıya ek olarak konumlarını oku." },
     ],
     method: "Toplu dokuda evler göreli olarak birbirine yakın kümelenir. Dağınık dokuda evler geniş bir alana yayılabilir. Su kaynağı, topografya, tarım alanı ve kullanım alışkanlıkları dokuya birlikte etki edebilir.",
-    activity: { figureTitle: "Toplu ve dağınık doku", instructions: "Aynı sayıda yapının yerleşimini değiştir. İki uçtaki ev arasındaki uzaklıkla merkezdeki kümelenmeyi karşılaştır." },
+    activity: { figureTitle: "Toplu ve dağınık doku", instructions: "Aynı sayıda yapının yerleşimini değiştir. İki görünümde aynı sekiz yapının ne kadar geniş alana yayıldığını karşılaştır." },
     example: { question: "Evler tek pınarın çevresine yakın kurulmuş. Bu hangi dokuya örnektir?", steps: ["Yapılar ortak noktada kümelenmiş.", "Kümelenme toplu yerleşme dokusunu destekler."] },
     challenge: {
       title: "İkinci Köy Rota Fişi",
@@ -70,7 +70,7 @@ export const academyTytSettlementPopulation = [
       { speaker: "Aion", text: "Takvimde kış aylarına da bak. Yaz kaydı kış için yeterli olmaz." },
     ],
     method: "Sürekli yerleşme yıl boyu barınma ve günlük faaliyetleri sürdürür. Bazı yaylalar otlatma veya konaklama için yılın belirli dönemlerinde kullanılır. Bir yerin yükseltisi, tek başına, bütün yılın kullanım biçimini açıklamaz.",
-    activity: { figureTitle: "Yayla ve başka mevsimlik kullanımlarda takvim", instructions: "Takvimde yer değiştirme aylarını aç. Otlatma ile kış barınmasını ayır." },
+    activity: { figureTitle: "Yayla ve başka mevsimlik kullanımlarda takvim", instructions: "İki çubuğun uzunluğunu karşılaştır. Beş ve on iki ayın örnekte hangi kullanım türlerini temsil ettiğini söyle." },
     example: { question: "Bir aile yaz boyunca sürüyle yüksekte kalıp kışın köye dönüyor. İki yerde kullanım aynı mı?", steps: ["Yüksek alan yazın kullanılıyor.", "Yıl boyu yaşanan köy ile yaz otlağı kullanım süreleriyle ayrılır."] },
     challenge: {
       title: "İkinci Yayla Ziyaret Defteri",
@@ -118,7 +118,7 @@ export const academyTytSettlementPopulation = [
       { speaker: "Aion", text: "Harita toplamı mı yoğunluğu mu veriyor? Yolun başında lejantı kontrol et." },
     ],
     method: "Aritmetik nüfus yoğunluğu toplam nüfusun yüzölçümüne oranıdır. Birim kişi/km²’dir. Ortalamanın aynı olması, insanların alanın her bölümünde eşit dağıldığını göstermez.",
-    activity: { figureTitle: "Yoğunluğun pay ve paydasını kur", instructions: "Nüfusu veya yüzölçümünü değiştir. Toplam ile kilometrekare başına sayının farklı hareketlerini izle." },
+    activity: { figureTitle: "Yoğunluğun pay ve paydasını kur", instructions: "Nüfusu yüzölçümüne böl ve bir kilometrekareyi temsil eden karedeki noktaları hesapla karşılaştır." },
     example: { question: "Bir bölge 300 kişi ve 12 km². Aritmetik yoğunluk nedir?", steps: ["300 kişiyi 12 km²’ye böl.", "Sonuç 25 kişi/km²." ] },
     challenge: {
       title: "İkinci Harita Lejantı",
@@ -167,7 +167,7 @@ export const academyTytSettlementPopulation = [
       { speaker: "Aion", text: "Bileti yaş sırasının ortasına yerleştir. Bu bir topluluk özeti." },
     ],
     method: "Ortanca yaş, nüfusu yaşa göre sıraladığında ortadaki konumu temsil eder. Nüfusun yaş dağılımına ilişkin bir göstergedir. Aynı tarihte ve aynı kapsamda verilen bir grubu başka yılla karşılaştırırken birimi yıl olarak koru.",
-    activity: { figureTitle: "Yaş yapısı ve ortanca yaş", instructions: "Ortanca konumun grafiğin neresinde olduğunu bul. Ortancayı ortalama ve tekil yaşla karıştırmadan yorumla." },
+    activity: { figureTitle: "Yaş yapısı ve ortanca yaş", instructions: "İleri ile ikinci yılı aç. Yaş grubu paylarının çubuklarda, ortanca yaşların ise açıklamada verildiğine dikkat et." },
     example: { question: "Bir grubun 2024 ortanca yaşı 31,7, 2025 değeri 32,1. Ne değişmiştir?", steps: ["32,1 − 31,7 = 0,4 yıl.", "Değişen, bu grubun yaş sırasındaki orta konumun özet değeridir."] },
     challenge: {
       title: "İkinci Ortanca Yaş Fişi",
