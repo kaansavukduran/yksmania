@@ -1,8 +1,8 @@
 {
-  "version": "0.278.0",
+  "version": "0.279.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi ibadet niyetini, takvada sorumluluk ve sakınmayı, haşir ile mahşer arasındaki eylem ve yer ayrımını üç yeni Din Kültürü göreviyle işliyor.",
-    "en": "Absurd Academy adds 3 religious culture stories with topic-linked evidence and offline practice."
+    "tr": "Absürd Akademi adil erişim, geleneğin sonuçlarını okuma, kitap sanatları ve kıyasta hükme bağlı ortak neden için dört yeni Din Kültürü görevi ekliyor.",
+    "en": "Absurd Academy adds 4 religious culture stories with topic-linked evidence and offline practice."
   }
 }

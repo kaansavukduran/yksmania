@@ -330,6 +330,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Niyet Kutusu ve Alkış Sayacı | Bir davranışın görünen biçimiyle hangi amaçla yapıldığını ayır. | `islam-ve-ibadet` |
 | Takva Etiketinin Kayıp Eylemi | Takvanın sorumluluk bilinci ile davranıştaki sakınma bağını kur. | `kur-anda-gecen-bazi-kavramlar` |
 | Toplanma Salonunun Yanlış Adı | Ba’s, haşir ve mahşer terimlerinde olayla yeri ayır. | `dunya-ve-ahiret` |
+| İki Cetvelli Adalet Masası | Bir hakkın herkese aynı ölçüde uygulanmasıyla bir engelin giderilmesini birlikte değerlendir. | `ahlaki-tutum-ve-davranislar` |
+| Gelenek Sandığının Üçüncü Anahtarı | Bir geleneği yalnız yaşına bakarak değerlendirme, davranışın haklara etkisini de incele. | `genclik-ve-degerler` |
+| Nakkaşın Cebinden Çıkan Sayfa | Bir sanat örneğini kullanılan malzeme, yapılan iş ve amaç üzerinden tanı. | `din-ve-hayat` |
+| Kıyas Köprüsünün Benzeyen Korkuluğu | Kıyas örneğinde ortak görünen bir özelliği, hükümle ilişkili ortak nedenden ayır. | `guncel-dini-meseleler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -380,3 +384,5 @@ TTKB 2026 fiziksel 236–237. sayfalar, 11.4–5, metin ve görüntü olarak inc
 TTKB 2026 fiziksel 53, 54, 58 ve 66. sayfalar metin ve görüntü olarak incelendi. 9.1.1, 9.2.3–4, 10.1.3 ve 11.4.1 bilgi, İslam’ın şartları, isimler ve agnostisizm için konu bağı verir. Soru ve diyaloglar özgün öğretim örneğidir.
 
 TTKB 2026 fiziksel 55, 63 ve 65. sayfalar metin ve görüntü olarak incelendi. 9.3.4, 11.1.3 ve 11.3.1–2 ile niyet, olay-yer ayrımı ve takva için konu bağı kuruldu.
+
+TTKB 2026 fiziksel 56, 60, 61, 71 ve 72. sayfalar metin ve görüntü olarak incelendi. 9.4.1–3, 10.3.2, 10.4.1–4 ve 12.4.1 konu bağları değere, sanata, adalete ve kıyasa kaynak oldu.

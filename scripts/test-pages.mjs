@@ -852,6 +852,10 @@ async function runAcademyOffline() {
         ["Niyet Kutusu ve Alkış Sayacı", "İhlas"],
         ["Takva Etiketinin Kayıp Eylemi", "Takva"],
         ["Toplanma Salonunun Yanlış Adı", "Haşir"],
+        ["İki Cetvelli Adalet Masası", "Bilgiyi büyük yazılı bir kopyayla da yayımlamak"],
+        ["Gelenek Sandığının Üçüncü Anahtarı", "Uygulamanın eşit katılım hakkını nasıl etkilediğini incelemek"],
+        ["Nakkaşın Cebinden Çıkan Sayfa", "Minyatür"],
+        ["Kıyas Köprüsünün Benzeyen Korkuluğu", "Hükümle ilgili ortak nedenin ayrıca aranması gerektiğini"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -867,7 +871,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("326 / 326 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("330 / 330 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
