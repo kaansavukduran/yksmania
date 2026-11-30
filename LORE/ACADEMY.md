@@ -227,3 +227,5 @@ Matematik ve geometri hikâyeleri için fiziksel 127–128 (denklem, uzaklık, �
 2026 TTKB belgesinin fiziksel 189–193. sayfaları metin ve görüntü olarak incelendi. 10.1.2–10.1.4 mol, tepkime ve miktar geçişlerini, 10.2 derişim ve ayırmayı, 10.3 asit–bazı, 10.4 temizlik, polimer ve gıda okuryazarlığını karşılaştırmak için kullanıldı. Ppm ve koligatif özelliklerde kapsamın dışında kalan hesaplar bu hikâye grubunun görevlerine eklenmedi. Bir konu bağı, o konuya ait her alt kazanımın hikâyede işlendiği anlamına gelmez.
 
 Fiziksel 208–209. sayfalar metin ve görüntü olarak BİYO-KAOS uyarlaması için incelendi. 9.1.1.1 canlılığın ortak özelliklerini, 9.1.2.1 temel bileşenleri, 9.2.1.3 kontrollü deney ve zar geçişini dayanaklandırır. Canlılık ve temel bileşen hikâyelerinin yaratıcı karşılıkları BİYO-KAOS EP01/02 ve Absürd Akademi BİY01/02'dir.
+
+TTKB 2026 fiziksel 210–214. sayfalar da metin ve görüntü olarak incelendi. 9.3 canlıların sınıflandırılması, 10.1 bölünme ve üreme, 10.2 kalıtım, 10.3 ekosistem ve çevre için kullanıldı. 10.2.1.1 eksik baskınlığı kapsam dışında tuttuğundan Çiçeğin Üç Renkli Kuralı ek pratik olarak etiketlenir.
