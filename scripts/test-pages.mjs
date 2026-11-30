@@ -885,6 +885,12 @@ async function runAcademyOffline() {
         ["Dönüp Taşınan Kargo Pulu", "(1; 1)"],
         ["Ayna Çizgisinin Değişen Yerleri", "(3; −2)"],
         ["Çemberde Tek Temas Fişi", "(5; −1)"],
+        ["Vektör Postasının İki İzi", "(−2; 2)"],
+        ["Hareketli Peronun Sıfır Kamerası", "Batıya 4 m/s"],
+        ["Nehir Biletinin İki Rotası", "6 s ve doğuya 12 m"],
+        ["Makara Bekçisinin Tek Denklemi", "8 N"],
+        ["Yön Defterinin Kare Mührü", "−6 m/s"],
+        ["Hız Grafiğinin Geri Bileti", "−6 m"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -900,7 +906,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("359 / 359 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("365 / 365 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

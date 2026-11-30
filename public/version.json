@@ -1,8 +1,8 @@
 {
-  "version": "0.288.0",
+  "version": "0.289.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi dört AYT Geometri görevine koordinat şekilleri ekliyor. Eğim, dönüşüm sırası, yansıma ve çemberde teğetlik doğrudan görev kartındaki verilerle çözülüyor.",
-    "en": "Absurd Academy adds 4 AYT geometry stories with worked examples and independent offline tasks."
+    "tr": "Absürd Akademi vektör, bağıl hız, akıntı, ideal makara ve doğrusal hareket için altı yeni AYT Fizik görevi açıyor. Üç soruda veriler özgün çizimde yer alıyor.",
+    "en": "Absurd Academy adds 6 AYT physics stories with worked examples and independent offline tasks."
   }
 }

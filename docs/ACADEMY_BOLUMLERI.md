@@ -363,6 +363,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Dönüp Taşınan Kargo Pulu | Öteleme ve dönmeyi belirtilen sırada uygulayıp ara noktayı koru. | `donusum-oteleme-donme` |
 | Ayna Çizgisinin Değişen Yerleri | Ayna doğrusuna bakıp hangi koordinatların yer değiştireceğini bul. | `donusum-yansima-simetri` |
 | Çemberde Tek Temas Fişi | Merkezden doğruya dik uzaklığı yarıçapla karşılaştır ve tek temas noktasını bul. | `cemberin-analitigi` |
+| Vektör Postasının İki İzi | Vektörlerin yatay ve düşey katkılarını işaretleriyle ayrı topla. | `vektorler` |
+| Hareketli Peronun Sıfır Kamerası | Ölçülen hızı, hangi gözlemcinin ölçtüğüne göre hesapla. | `bagil-hareket` |
+| Nehir Biletinin İki Rotası | Karşı kıyıya varma süresini kıyıya dik hız bileşeninden bul. | `nehir-problemleri` |
+| Makara Bekçisinin Tek Denklemi | Bağlı cisimler aynı büyüklükte ivmelenirken her cisme etki eden kuvvetleri ayrı yaz. | `ayt-newton-hareket-yasalari` |
+| Yön Defterinin Kare Mührü | Bir büyüklük karesinden yönü okumak için zaman veya hareket koşulunu da denetle. | `bir-boyutta-sabit-ivmeli-hareket` |
+| Hız Grafiğinin Geri Bileti | İşaretli alanı okuyup toplam yol ile yer değiştirmeyi ayır. | `sabit-ivmeli-hareket-grafikleri` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -433,3 +439,5 @@ TTKB 2026 fiziksel 146 ve 147. sayfalar metin ve görüntü olarak incelendi. 12
 TTKB 2026 fiziksel 147 ve 148. sayfalar metin ve görüntü olarak incelendi. 12.6.1.1, 12.6.2.1–4 düzeyinde integral ailesi, işaretli birikim ve Riemann hesabı. Hız grafiği, görevdeki t − 1 kuralından üretilir.
 
 TTKB 2026 fiziksel 140, 145, 146 ve 148. sayfalar metin ve görüntü olarak incelendi. 11.2.1, 12.4.1 ve 12.7.1 konu bağı verir. Dört görevde nokta, eksen, ayna veya çember verisi doğrudan karttaki özgün çizimde yer alır.
+
+TTKB 2026 fiziksel 168–169. sayfalar metin ve görüntü olarak incelendi. 11.1.1–4 kazanım ailesinde altı konu bağı. Vektör, ideal makara ve hız grafiği özgün görev görselleridir.
