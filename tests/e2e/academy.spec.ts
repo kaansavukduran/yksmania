@@ -147,6 +147,11 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   expect(
     (await storage(page)).explorations["academy:fotokopi-arsivi"],
   ).toMatchObject({ stage: "intro", completed: true });
+  await page.getByRole("link", { name: "Konu anlatımı ve videolar" }).click();
+  await expect(page).toHaveURL(/#\/lesson\?id=yardimci-dusunce$/);
+  await expect(
+    page.getByRole("link", { name: "Hikâyeyle çalış · Fotokopi Faciası" }),
+  ).toBeVisible();
 });
 
 test("legacy backup preview and retry archive only known episode dates", async ({

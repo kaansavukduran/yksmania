@@ -5,7 +5,7 @@
 | Bölüm | Kazanım | Klasik ders |
 | --- | --- | --- |
 | Kantin Tostunun Hücre Krizi | Başlangıçtaki osmoz yönü ve hayvan hücresi hacmi | `hucre-zarinda-madde-alisverisleri` |
-| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `paragraf` |
+| Fotokopi Faciası | Metindeki kanıtı seçerek çıkarım yapma | `yardimci-dusunce` |
 | Kalan Kaçakçısı | İki farklı kökteki değerlerden polinom kalanını kurma | `ayt-polinomlar` |
 | Parantez İsyanı | İşlem önceliği ve aynı öncelikte soldan sağa işlem | `temel-mat-islem-onceligi` |
 | Bodrumun Eksi Katı | Negatif sayıyı çıkarırken sayı doğrusunda yön | `temel-mat-negatif-sayilar` |
@@ -23,3 +23,7 @@
 Prototip `fnd-01` işlem önceliği, negatif sayılar ve kesirler için üç ön derse bağlandı. Önce `fnd-02` içindeki ondalık−yüzde ve üs−kök ilişkilerine geç. Ardından TYT Matematik/Geometri, Fen, Türkçe/Sosyal ve AYT Sayısal paketlerini izle. Bir konuya yeni bölüm eklerken kaynak sürümünü, gerçek öğrenci rotasını, görsel veriyi, bağımsız cevabı ve yayını birlikte kaydet.
 
 [Çalışma planı ve hikâye bağları](../docs/KONU_KAPSAMI.md) koddan üretilir. `node scripts/export-theory-coverage.mjs` ile güncelle.
+
+## Okunan müfredat dayanağı
+
+TTKB 2026 YKS listesi `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`, 581 fiziksel sayfa. Pilot karşılıkları sayfa 12, A.4.12 (bilgilendirici metni kanıtla yorumlama), sayfa 136, 10.3.1.2 (polinom bölme ve kalan) ve sayfa 209, 9.2.1.3 (zar geçişinde derişim farkı). Her pilot ilgili kazanımın bir becerisini çalıştırır. 2027 sınavı için güncel liste teyidi açık. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831&slug=osym-tarafindan-2026-yilinda-gerceklestirilecek-quotyuksekogretim-kurumlari-sinavi-yksquotna-esas-derslere-ait-konu-ve-kazanimlar)

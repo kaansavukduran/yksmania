@@ -76,7 +76,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   },
   {
     id: "fotokopi-arsivi",
-    lessonId: "paragraf",
+    lessonId: "yardimci-dusunce",
     title: "Fotokopi Faciası",
     place: "Kayıp evrak arşivi",
     hook: "Fotokopi makinesi kendi savunmasını yazdı. Metindeki kanıtı bul.",
