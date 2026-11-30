@@ -944,6 +944,11 @@ async function runAcademyOffline() {
         ["Gaz Terazisinin Aynı Hacmi", "8"],
         ["Islak Gaz Fişinin Su Payı", "730 mmHg"],
         ["Faz Haritasının Biten Yolu", "Ayrı bir sıvı-gaz denge sınırından geçilmez."],
+        ["Su Oklarının İyon Yönü", "Kısmi pozitif hidrojen uçları"],
+        ["Mol Gişesinin Son Hacmi", "0,40 mol/L"],
+        ["İyon Rafına İki Anahtar", "0,60 M"],
+        ["Molalite Terazisinin Kilogramı", "0,40 mol/kg"],
+        ["Doymuş Kabın Taban Fişi", "7 g"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -959,7 +964,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("415 / 415 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("420 / 420 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

@@ -1,8 +1,8 @@
 {
-  "version": "0.298.0",
+  "version": "0.299.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi Kelvin sıcaklığı, Boyle ilişkisi, gaz yoğunluğu, su üstünde kısmi basınç ve kritik nokta için beş yeni AYT Kimya bölümü sunuyor.",
+    "tr": "Absürd Akademi çözeltilerde hidrasyon yönünü, molarite ve molalite paydalarını, iyon katsayılarını ve doygunluk sınırını beş görevde çalıştırıyor.",
     "en": "Absurd Academy adds 5 AYT stories with source-linked models and independent offline practice."
   }
 }

@@ -419,6 +419,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Gaz Terazisinin Aynı Hacmi | Aynı basınç ve sıcaklıkta birim hacimdeki gaz kütlesini mol kütlesine bağla. | `ayt-kinetik-yogunluk` |
 | Islak Gaz Fişinin Su Payı | Islak gaz karışımının toplam basıncından su buharının katkısını ayır. | `ayt-kismi-basinci-suustu` |
 | Faz Haritasının Biten Yolu | Kritik sıcaklığın üzerinde basınç artışının ayrı bir sıvı-gaz geçişi oluşturmadığını yorumla. | `ayt-gercek-gaz-faz` |
+| Su Oklarının İyon Yönü | Kutuplu su molekülünün hangi ucunun hangi iyona yöneldiğini belirle. | `ayt-cozucu-cozunen` |
+| Mol Gişesinin Son Hacmi | Molarite hesabında çözücü hacmiyle toplam çözelti hacmini ayır. | `ayt-molarite` |
+| İyon Rafına İki Anahtar | Formül katsayılarını kullanarak her iyonun molaritesini ayrı hesapla. | `ayt-iyon-derisimi` |
+| Molalite Terazisinin Kilogramı | Molalite paydasında çözücünün kilogramını kullan. | `ayt-molalite-koligatif` |
+| Doymuş Kabın Taban Fişi | Sabit sıcaklıkta çözeltinin taşıyabildiği çözünen miktarı hesapla ve fazla katıyı ayır. | `ayt-cozunurluk` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -509,3 +514,5 @@ TTKB 2026 fiziksel 177–181. sayfalar metin ve görüntü olarak incelendi. 12.
 TTKB 2026 fiziksel 194–195. sayfalar metin ve görüntü olarak incelendi. 11.1.1–5 için orbital katman, periyodik özellik ve yükseltgenme sayısı konu bağları kuruldu.
 
 TTKB 2026 fiziksel 195–196. sayfalar metin ve görüntü olarak incelendi. 11.2.1–5 gaz ölçümü, yasa, yoğunluk, karışım ve gerçek gaz konu bağları kullanıldı.
+
+TTKB 2026 fiziksel 196–197. sayfalar metin ve görüntü olarak incelendi. 11.3.1–5 ile su-iyon, molarite, iyon derişimi, molalite ve doygunluk konu bağları.
