@@ -4878,7 +4878,7 @@ progress::-moz-progress-bar {
   word-break: normal;
   hyphens: manual;
   user-select: none;
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  transition: border-color 0.15s ease, transform 0.1s ease;
 }
 .choice-chip:hover { border-color: var(--accent); }
 .choice-chip:active { transform: scale(0.97); }
