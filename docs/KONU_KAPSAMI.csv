@@ -281,13 +281,13 @@ AYT;Kimya;Molarite / iyon derişimi;detail-420;ayt-iyon-derisimi;279;12;4;12;4;1
 TYT;Coğrafya;Dünya ve Türkiye'de göçler;detail-68;dunya-turkiye-gocler;280;15;4;15;4;1;3;
 TYT;Coğrafya;Ekonomik faaliyetler;detail-69;ekonomik-faaliyetler;281;12;4;12;4;1;2;
 TYT;Geometri;Noktanın Analitiği;detail-138;noktanin-analitigi;282;19;6;19;6;1;4;koordinat-tapucusu
-TYT;Türkçe;Paragrafa Giriş;detail-269;paragrafa-giris;283;17;6;17;6;1;3;
+TYT;Türkçe;Paragrafa Giriş;detail-269;paragrafa-giris;283;17;6;17;6;1;3;paragraf-gemisine-ilk-binilen-yer
 AYT;Fizik;Basit makineler;detail-373;basit-makineler-ayt;284;12;4;12;4;3;4;
 AYT;Fizik;Elektriksel kuvvet;detail-374;elektriksel-kuvvet-ayt;285;12;4;12;4;1;4;
 AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;11;4;11;4;1;3;
 AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;10;4;10;4;1;5;
 AYT;Biyoloji;Bağışıklık Sistemi;detail-315;bagisiklik-sistemi;288;13;4;13;4;2;5;
-TYT;Türkçe;Paragrafta ana düşünce;detail-270;paragraf;289;17;8;17;8;1;3;
+TYT;Türkçe;Paragrafta ana düşünce;detail-270;paragraf;289;17;8;17;8;1;3;ana-dusuncenin-kayip-kargosu
 TYT;Türkçe;Paragrafta yardımcı düşünce;detail-271;yardimci-dusunce;290;16;6;16;6;1;3;fotokopi-arsivi
 AYT;Geometri;Doğrunun Analitiği;detail-404;dogrunun-analitigi;291;21;8;21;8;1;4;
 AYT;Biyoloji;Solunum Sistemi Organlar;detail-316;solunum-organlar;292;13;4;13;4;1;4;
@@ -314,8 +314,8 @@ AYT;Kimya;Dengeye etki eden faktörler/sıcaklık etkisi/denge kesri;detail-429;
 AYT;Fizik;Elektriksel potansiyel;detail-377;elektriksel-potansiyel;313;10;4;10;4;1;4;
 AYT;Fizik;Düzgün elektrik alan ve paralel levhalar;detail-378;duzgun-alan-paralel-levhalar;314;12;4;12;4;1;3;
 AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;4;12;4;1;3;
-TYT;Türkçe;Paragrafta ikiye bölme;detail-272;ikiye-bolme;316;16;6;16;6;1;1;
-TYT;Türkçe;Paragrafta akışı bozan cümleler;detail-273;akisi-bozan-cumle;317;16;6;16;6;1;1;
+TYT;Türkçe;Paragrafta ikiye bölme;detail-272;ikiye-bolme;316;16;6;16;6;1;1;iki-paragrafli-iskele-bolmesi
+TYT;Türkçe;Paragrafta akışı bozan cümleler;detail-273;akisi-bozan-cumle;317;16;6;16;6;1;1;kacak-cumlenin-iki-komsusu
 AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Kadın Üreme Organları;detail-322;ureme-kadin-organlar;319;11;4;11;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;12;4;12;4;1;2;
@@ -439,7 +439,7 @@ TYT;Din Kültürü;Kur'anda geçen bazı kavramlar;detail-88;kur-anda-gecen-bazi
 TYT;Din Kültürü;İnanç ile ilgili meseleler;detail-89;inanc-ile-ilgili-meseleler;438;25;6;25;6;1;1;
 TYT;Din Kültürü;Dünya ve ahiret;detail-90;dunya-ve-ahiret;439;20;6;20;6;1;1;
 TYT;Türkçe;Paragrafta çoklu sorular;detail-280;paragrafta-coklu-sorular;440;18;6;18;6;1;3;
-TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;
+TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;konu-defterinin-daralan-cercevesi
 AYT;Biyoloji;Bitkisel Organlar - Gövde;detail-347;ayt-govde-yapisi;442;18;6;18;6;1;3;
 AYT;Biyoloji;Bitkisel Organlar - Yaprak;detail-348;ayt-yaprak-yapisi;443;19;6;19;6;1;3;
 AYT;Biyoloji;Bitkilerde Madde Taşınması;detail-349;bitki-madde-tasinmasi;444;22;6;22;6;1;7;

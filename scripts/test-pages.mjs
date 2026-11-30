@@ -751,6 +751,11 @@ async function runAcademyOffline() {
         ["Ağır Sözün Terazi Kaydı", "Eleştirisinde ağır sözler kullandı."],
         ["Atasözü ve Deyimin İskele Kaydı", "Damlaya damlaya göl olur."],
         ["Amaç İşaretinin Basılmayan Mührü", "Kursa kaydolma amacı sınavı kazanmaktı."],
+        ["Paragraf Gemisine İlk Binilen Yer", "Bu yüzden toplantı erkene alındı."],
+        ["Konu Defterinin Daralan Çerçevesi", "Mahalle kütüphanesinin hafta sonu hizmeti"],
+        ["Ana Düşüncenin Kayıp Kargosu", "Basit düzenlemeler, kitaba erişimi kolaylaştırabilir."],
+        ["İki Paragraflı İskele Bölmesi", "III. cümle"],
+        ["Kaçak Cümlenin İki Komşusu", "III. cümle"],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -766,7 +771,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("225 / 225 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("230 / 230 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

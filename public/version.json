@@ -1,8 +1,8 @@
 {
-  "version": "0.257.0",
+  "version": "0.258.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe İskelesi’nde altı yeni hikâye ayrı yazılan de ve da’yı, soru işaretini, gereksiz tekrarı, bağlamda anlamı, atasözünü ve amaç ilişkisini işliyor.",
-    "en": "Six Turkish stories teach spelling, punctuation, redundancy, meaning in context, proverbs and purpose."
+    "tr": "Türkçe İskelesi'nde paragrafın girişi, konusu, ana düşüncesi ve akışı beş bağımsız görevle çalışılabiliyor.",
+    "en": "The Turkish Pier adds five independent missions on paragraph openings, subject, main idea and cohesion."
   }
 }
