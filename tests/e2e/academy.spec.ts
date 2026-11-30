@@ -12,7 +12,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     .locator(".sidebar")
     .getByRole("button", { name: "Absürd Akademi", exact: true })
     .click();
-  await expect(page.getByText("0 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kantin Tostunun Hücre Krizi" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(
@@ -73,7 +73,7 @@ test("Academy chapters share the classic save and finish offline without learnin
     page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
   ).toBeVisible();
   await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
-  await expect(page.getByText("1 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("1 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   await page.getByRole("link", { name: "Kalan Kaçakçısı" }).click();
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect(page.getByRole("heading", { name: "İnceleme" })).toBeVisible();
@@ -225,7 +225,7 @@ test("legacy backup preview and retry archive only known episode dates", async (
   await expect(
     page.getByRole("button", { name: "Arşive ekle" }),
   ).toBeDisabled();
-  await expect(page.getByText("0 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("0 / 36 hikâye bölümü tamamlandı")).toBeVisible();
 });
 
 test("the first three Foundations stories reuse the exact classic lesson models", async ({
@@ -278,7 +278,7 @@ test("the first three Foundations stories reuse the exact classic lesson models"
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
-  await expect(page.getByText("3 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -327,7 +327,7 @@ test("four new Foundations experiments lead from the model to a different proble
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -385,7 +385,7 @@ test("geometry stories put the given geometry inside the offline challenge", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("3 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("3 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -437,7 +437,7 @@ test("physics dialogue is learner-controlled and the slope problem shows its own
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("4 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("4 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -496,7 +496,7 @@ test("chemistry and biology stories distinguish related quantities and preserve 
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("5 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("5 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });
 
@@ -575,6 +575,81 @@ test("all Foundations are findable and the six verbal stories work offline", asy
     ).toBeVisible();
     await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
   }
-  await expect(page.getByText("6 / 28 hikâye bölümü tamamlandı")).toBeVisible();
+  await expect(page.getByText("6 / 36 hikâye bölümü tamamlandı")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(learning(before));
+});
+
+test("the first eight TYT mathematics and geometry chapters use their classic topic models", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(120_000);
+  await prepare(page);
+  const before = await storage(page);
+  await page.goto("./#/academy");
+  await context.setOffline(true);
+  const chapters = [
+    [
+      "Sıfıra Bölen Gişe",
+      "Tanım koşulunu sadeleştirerek silemezsin",
+      "0 ve tanımsız",
+    ],
+    [
+      "Tek Turnike",
+      "Çarpımda bir çift yeter; işarette sıfır önce gelir",
+      "n(n + 1)",
+    ],
+    ["Merdiven Numaracısı", "Uçlar dahilken kaç terim var?", "9"],
+    [
+      "Sahte Asallar Çadırı",
+      "Bölen denemesi neden karekökte biter?",
+      "Bileşik. Çünkü 7 × 17 = 119.",
+    ],
+    [
+      "Boş Raf Bekçisi",
+      "Büyük sayıları hesaplamadan ortak çarpımı sadeleştir",
+      "36",
+    ],
+    ["Rakam Turnikesi", "Rakam yer değiştirirse değer de değişebilir", "30"],
+    ["Zikzaklı Paralel Korsanı", "Paralellik açıları birbirine bağlar", "116°"],
+    ["Açının Adresi", "Açı adından köşeye ve kollara git", "O"],
+  ];
+  const filters = page.getByLabel("Bölümleri göster");
+  await filters.selectOption("TYT");
+  await expect(
+    page.getByRole("list", { name: "Bölüm haritası" }).getByRole("listitem"),
+  ).toHaveCount(10);
+  for (const [title, figure, answer] of chapters) {
+    await page.getByRole("link", { name: title, exact: true }).click();
+    await page.getByRole("button", { name: "İncelemeye geç" }).click();
+    await expect(
+      page.locator(`[data-section-figure="${figure}"] svg`),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Göreve geç" }).click();
+    if (title === "Zikzaklı Paralel Korsanı") {
+      await expect(
+        page
+          .locator('[data-section-figure="Korsanın Çizdiği Paraleller"]')
+          .getByRole("img"),
+      ).toHaveAccessibleName(
+        /üst kesişimde.*116 derece.*alt kesişimde.*x var/i,
+      );
+    }
+    if (title === "Açının Adresi") {
+      await expect(
+        page.locator('[data-section-figure="Postacının Yeni Adresi"] svg'),
+      ).toBeVisible();
+    }
+    await page.getByRole("radio", { name: answer, exact: true }).check();
+    await page
+      .getByRole("button", { name: "Cevabı kontrol et", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Bölümü bitir" }).click();
+    await expect(
+      page.getByText("Hikâye bölümü tamamlandı.", { exact: true }),
+    ).toBeVisible();
+    await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
+  }
+  await expect(page.getByText("8 / 36 hikâye bölümü tamamlandı")).toBeVisible();
   expect(learning(await storage(page))).toEqual(learning(before));
 });

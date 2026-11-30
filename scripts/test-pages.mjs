@@ -1138,7 +1138,7 @@ try {
     const source024Original = await withinDeadline("six original OGM question images", 120_000, () => runSource024OriginalSmoke(page, nav));
     progress("original-source-questions:passed", { questions: source024Original.questionIds.length });
     progress("academy-offline:begin");
-    const academyOffline = await withinDeadline("twenty-eight Academy chapters offline", 60_000, async () => {
+    const academyOffline = await withinDeadline("thirty-six Academy chapters offline", 60_000, async () => {
       await nav("Absürd Akademi");
       const chapters = [
         ["Kantin Tostunun Hücre Krizi", "Su hücreye girer ve hücre şişer."],
@@ -1169,6 +1169,14 @@ try {
         ["Yüzyıl Ayarcısı", "19. ve 20. yüzyıl"],
         ["Öncül Tamircisi", "Pati rozetli ama robot olmayan bir öğrenci olabilir."],
         ["Kavram Fişleri", "Ahlak"],
+        ["Sıfıra Bölen Gişe", "0 ve tanımsız"],
+        ["Tek Turnike", "n(n + 1)"],
+        ["Merdiven Numaracısı", "9"],
+        ["Sahte Asallar Çadırı", "Bileşik. Çünkü 7 × 17 = 119."],
+        ["Boş Raf Bekçisi", "36"],
+        ["Rakam Turnikesi", "30"],
+        ["Zikzaklı Paralel Korsanı", "116°"],
+        ["Açının Adresi", "O"],
       ];
       for (const [title, answer] of chapters) {
         await page.getByRole("link", { name: title, exact: true }).click();
@@ -1181,7 +1189,7 @@ try {
         await page.getByRole("link", { name: "Bölüm haritasına dön" }).click();
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("28 / 28 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("36 / 36 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     });
     progress("academy-offline:passed", { chapters: academyOffline.length });

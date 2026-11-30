@@ -1,8 +1,8 @@
 {
-  "version": "0.223.0",
+  "version": "0.224.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Temel İnşa’nın 25 ön dersinin her birine bir Absürd Akademi bölümü bağlandı. Altı yeni Türkçe ve sosyal hikâye paragraf, ek, ölçek, yüzyıl, karşı örnek ve ahlak kavramlarını çalıştırıyor. Bölüm haritası Temel İnşa, TYT ve AYT Sayısal filtrelerini sunuyor.",
-    "en": "All 25 Foundations lessons have a playable story. Six new Turkish and social studies chapters join filters for Foundations, TYT and AYT science."
+    "tr": "Sayılar Karnavalı ve Üçgenler Labirenti’nde sekiz yeni TYT hikâyesi var. Temel kavramlar, tek–çift, ardışık sayılar, asal, faktöriyel ve basamak ile paralel doğrular ve açının köşesi klasik modeller ve özgün görevlerle işleniyor.",
+    "en": "Eight new TYT mathematics and geometry chapters connect number reasoning and angle diagrams to the classic library."
   }
 }

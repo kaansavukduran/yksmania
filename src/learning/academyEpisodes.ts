@@ -3,6 +3,7 @@ import { academyFoundationsGeometry } from "./academyFoundationsGeometry";
 import { academyFoundationsPhysics } from "./academyFoundationsPhysics";
 import { academyFoundationsScience } from "./academyFoundationsScience";
 import { academyFoundationsVerbal } from "./academyFoundationsVerbal";
+import { academyTytMath } from "./academyTytMath";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -39,6 +40,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyFoundationsPhysics,
   ...academyFoundationsScience,
   ...academyFoundationsVerbal,
+  ...academyTytMath,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",
