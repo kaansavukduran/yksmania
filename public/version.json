@@ -1,8 +1,8 @@
 {
-  "version": "0.317.0",
+  "version": "0.318.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Ekoloji Arşivi iki yeni görevde birlikte yaşamanın etkisini kontrol grubu verilerinden, popülasyon değişimini doğum, ölüm ve göçten çıkarıyor.",
-    "en": "Two AYT ecology stories cover ecological interactions and population accounting."
+    "tr": "BİYO-KAOS DNA Arşivi üç yeni okul göreviyle nükleotidin parçalarını, çift sarmalın bileşim verisini ve DNA eşlenmesinde eski zincirlerin paylaşımını ele alıyor.",
+    "en": "Three AYT DNA stories teach nucleotide structure, base composition and semiconservative replication."
   }
 }

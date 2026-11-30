@@ -507,6 +507,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Embriyo Arşivinin Küçük Odaları | Erken bölünmelerde hücre sayısının artışıyla bütünün hacmini ayrı izle. | `ureme-embriyonik-gelisim` |
 | Komünitenin İki Ölçüm Defteri | İki türün birlikte yaşadığında nasıl etkilendiğini ayrı karşılaştır. | `ekoloji-komunite` |
 | Popülasyon Gişesinin Dört Kapısı | Doğum ve ölümü göçlerle birlikte kullanarak popülasyon değişimini hesapla. | `ekoloji-populasyon` |
+| Nükleotidin Eksik Kutusu | Bir nükleotidin baz, şeker ve fosfat parçalarını ayrı tanı. | `nukleik-asitler-yapi` |
+| Bileşim Arşivinin Ters Okuması | Çift zincirli DNA’da baz oranından eşini hesapla ve dizinin bu veriden okunamadığını gör. | `kalitim-molekulu-kesfi` |
+| DNA Fermuarının İki Yeni Kopyası | Yarı korunumlu eşlenmede her yeni çiftte hangi zincirlerin bulunduğunu izle. | `dna-eslenmesi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -635,3 +638,5 @@ TTKB 2026 fiziksel 219 ve BİYO-KAOS EP19. İdrar ve kanın farklı yolları, ne
 TTKB 2026 fiziksel 219 ve BİYO-KAOS EP20. Üreme yapıları, mayoz, örnek hormon grafiği ve erken gelişim, kişisel tahmin yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 220 ve BİYO-KAOS EP21. Komünite işaretleri ve dört akışın popülasyon bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 221 ve BİYO-KAOS EP22. DNA yapısı, çift zincirli örnekte baz oranı ve yarı korunumlu eşlenme. Gözleme dayalı okul modelleri. Müfredat sayfaları metin ve görüntü olarak incelendi.

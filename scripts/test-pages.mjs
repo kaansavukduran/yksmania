@@ -1032,6 +1032,9 @@ async function runAcademyOffline() {
         ["Embriyo Arşivinin Küçük Odaları", "Yarıya düşer."],
         ["Komünitenin İki Ölçüm Defteri", "Mutualizm"],
         ["Popülasyon Gişesinin Dört Kapısı", "127"],
+        ["Nükleotidin Eksik Kutusu", "Azotlu baz, deoksiriboz ve fosfat"],
+        ["Bileşim Arşivinin Ters Okuması", "%32"],
+        ["DNA Fermuarının İki Yeni Kopyası", "İki ürün de birer eski ve birer yeni zincir taşır."],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1049,7 +1052,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("503 / 503 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("506 / 506 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
