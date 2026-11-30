@@ -1,8 +1,8 @@
 {
-  "version": "0.279.0",
+  "version": "0.280.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi adil erişim, geleneğin sonuçlarını okuma, kitap sanatları ve kıyasta hükme bağlı ortak neden için dört yeni Din Kültürü görevi ekliyor.",
-    "en": "Absurd Academy adds 4 religious culture stories with topic-linked evidence and offline practice."
+    "tr": "Absürd Akademi istişare, bildirme ve açıklama arasındaki ayrım ile tarihî eğitim kurumlarının işlevlerini üç görevle işliyor. İstişare görseli ayetin karar sürecini açıyor.",
+    "en": "Absurd Academy adds 3 religious culture stories with topic-linked evidence and offline practice."
   }
 }

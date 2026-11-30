@@ -334,6 +334,9 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Gelenek Sandığının Üçüncü Anahtarı | Bir geleneği yalnız yaşına bakarak değerlendirme, davranışın haklara etkisini de incele. | `genclik-ve-degerler` |
 | Nakkaşın Cebinden Çıkan Sayfa | Bir sanat örneğini kullanılan malzeme, yapılan iş ve amaç üzerinden tanı. | `din-ve-hayat` |
 | Kıyas Köprüsünün Benzeyen Korkuluğu | Kıyas örneğinde ortak görünen bir özelliği, hükümle ilişkili ortak nedenden ayır. | `guncel-dini-meseleler` |
+| Üç Sandalyeli Danışma Odası | Karardan önce görüş dinlemeyi karardan sonraki güvenle karıştırma. | `hz-muhammed-ve-gencler` |
+| Fiil Damgasının Dört Gözü | Peygamberlik görevini örnekte bildirilen, açıklanan veya yaşayarak gösterilen fiille tanı. | `kur-ana-gore-hz-muhammed` |
+| Müdavim Defterinin Kurum Tabelası | Tarihî bir kurumu adı ve kuruluş iddiasından önce öğretim faaliyetiyle tanı. | `islam-ve-bilim` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -386,3 +389,5 @@ TTKB 2026 fiziksel 53, 54, 58 ve 66. sayfalar metin ve görüntü olarak incelen
 TTKB 2026 fiziksel 55, 63 ve 65. sayfalar metin ve görüntü olarak incelendi. 9.3.4, 11.1.3 ve 11.3.1–2 ile niyet, olay-yer ayrımı ve takva için konu bağı kuruldu.
 
 TTKB 2026 fiziksel 56, 60, 61, 71 ve 72. sayfalar metin ve görüntü olarak incelendi. 9.4.1–3, 10.3.2, 10.4.1–4 ve 12.4.1 konu bağları değere, sanata, adalete ve kıyasa kaynak oldu.
+
+TTKB 2026 fiziksel 59, 64 ve 68. sayfalar metin ve görüntü olarak incelendi. 10.2.5, 11.2.2 ve 12.1.3 konu bağları kullanıldı. Âl-i İmrân 159 için ilişki, danışma ve karar sırasını açan özgün SVG şeması yeni hikâyeden erişiliyor.
