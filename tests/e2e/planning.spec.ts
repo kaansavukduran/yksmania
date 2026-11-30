@@ -363,6 +363,13 @@ test("new plan, trees and dates stay usable at 320px and 200% UI / 150% text off
       const progress = await page.locator(".hero-progress-chip").boundingBox();
       const mascot = await page.locator(".hero .aion-sprite").boundingBox();
       expect(progress!.y + progress!.height).toBeLessThanOrEqual(mascot!.y);
+      const firstWordLines = await page.locator(".hero .primary span").evaluate((label) => {
+        const range = document.createRange();
+        range.setStart(label.firstChild!, 0);
+        range.setEnd(label.firstChild!, label.textContent!.split(/\s+/)[0].length);
+        return range.getClientRects().length;
+      });
+      expect(firstWordLines).toBe(1);
     }
     expect(
       await page.evaluate(

@@ -2530,6 +2530,12 @@ progress::-moz-progress-bar {
     font-size: 0.7em;
   }
 }
+
+@media (max-width: 360px) {
+  .hero .primary svg {
+    display: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *:before,
