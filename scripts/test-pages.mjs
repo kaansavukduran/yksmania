@@ -1284,6 +1284,12 @@ try {
         ["Bal Yarışının Kronometresi", "Y daha viskoz"],
         ["Buhar Kabında İki Yön", "Buharlaşma ve yoğuşma aynı hızda sürer."],
         ["Zirvenin Kaynama Derecesi", "B"],
+        ["Plazma Sahnesinin Yük Sayacı", "Serbest elektronlar ve iyonlar"],
+        ["Gölün Oksijen Nöbeti", "Ölü alg parçalarının oksijen tüketen ayrışması"],
+        ["Musluğun Su Bütçesi", "6"],
+        ["Kapalı Kutunun Artanı", "40 g ve 48 g"],
+        ["Kurabiye Modelinin Sınırı", "3 C, 2 A"],
+        ["Oran Terazisinin Sabit Kefesi", "4 : 3"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1298,7 +1304,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("142 / 142 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("148 / 148 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

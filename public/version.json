@@ -1,8 +1,8 @@
 {
-  "version": "0.242.0",
+  "version": "0.243.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yedi Kimya Atölyesi hikâyesinde London ve hidrojen bağı, kimlik değişimleri, kırağılaşma, viskozite, dinamik buhar dengesi ve basınca göre kaynama çalışılıyor.",
-    "en": "Seven chemistry stories teach intermolecular forces, state changes, viscosity and vapour equilibrium."
+    "tr": "Altı Kimya Atölyesi hikâyesi plazma, gölde oksijen, su debisi, kapalı sistemde kütle, sınırlayıcı reaktan ve katlı oranları işliyor.",
+    "en": "Six chemistry stories cover plasma, water, conservation of mass, limiting reactants and multiple proportions."
   }
 }
