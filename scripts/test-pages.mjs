@@ -1271,6 +1271,12 @@ try {
         ["Atom Balonunun Yeni Katmanı", "Cl > F"],
         ["İyonlaşma Merdiveninin Büyük Basamağı", "2"],
         ["Bağ Elektronunun Halat Oyunu", "Elektronegatiflik"],
+        ["Lewis Çiftlerinin Gişesi", "1"],
+        ["Zıt Yüklerin Çekim Salonunda", "İyonlar arasındaki elektrostatik çekim"],
+        ["Tuz Etiketinin Nötr Hesabı", "Al₂O₃"],
+        ["Paylaşılan Elektronların Halesi", "Apolar, polar"],
+        ["Molekül Oklarının Yarışı", "Sıfır olur"],
+        ["Ön Ek Yazıcısının Oyunu", "Kükürt dioksit"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1285,7 +1291,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("129 / 129 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("135 / 135 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

@@ -20,6 +20,7 @@ import { academyTytWaves } from "./academyTytWaves";
 import { academyTytOptics } from "./academyTytOptics";
 import { academyTytChemistryStart } from "./academyTytChemistryStart";
 import { academyTytPeriodic } from "./academyTytPeriodic";
+import { academyTytBonds } from "./academyTytBonds";
 import type { FigureDef } from "./sectionFigures/figureKit";
 
 interface Answer {
@@ -74,6 +75,7 @@ export const academyEpisodes: readonly AcademyEpisode[] = [
   ...academyTytOptics,
   ...academyTytChemistryStart,
   ...academyTytPeriodic,
+  ...academyTytBonds,
   {
     id: "kantin-tostu",
     lessonId: "hucre-zarinda-madde-alisverisleri",

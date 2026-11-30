@@ -1,8 +1,8 @@
 {
-  "version": "0.240.0",
+  "version": "0.241.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı Kimya Atölyesi hikâyesi katman, grup, atom yarıçapı, iyonlaşma enerjisi ve elektronegatifliği çalıştırıyor. Öğrenci iyonlaşma sıçramasını ölçüleri yazılı sütun grafiğinden çıkarıyor.",
-    "en": "Six chemistry stories teach periodic trends, shells, element classes, ionization energy and electronegativity."
+    "tr": "Altı kimya hikâyesi Lewis çiftleri, iyonik çekim, nötr formül, kovalent bağ ve adlandırma ile molekül geometrisini çalıştırıyor. Karbondioksitin eş ve zıt bağ okları görev kartında.",
+    "en": "Six chemistry stories teach Lewis structures, ionic formulas, covalent bonding, dipoles and naming."
   }
 }

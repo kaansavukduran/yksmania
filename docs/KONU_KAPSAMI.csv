@@ -50,15 +50,15 @@ TYT;Kimya;İyonlaşma enerjisi;detail-150;iyonlasma-enerjisi;48;7;5;7;4;1;3;iyon
 TYT;Kimya;Elektron ilgisi / elektronegatiflik / metalik ametalik özellik;detail-151;elektron-ilgisi-elektronegatiflik;49;7;5;7;4;1;3;bag-elektronunun-halat-oyunu
 TYT;Tarih;Beylikten Devlete Osmanlı Medeniyeti;detail-235;osmanli-medeniyeti;50;17;6;17;6;1;3;
 TYT;Tarih;Dünya Gücü Osmanlı;detail-236;dunya-gucu-osmanli;51;13;5;13;2;2;5;
-TYT;Kimya;Kimyasal türler / lewis yapısı;detail-152;kimyasal-turler-lewis;52;12;6;12;2;1;3;
+TYT;Kimya;Kimyasal türler / lewis yapısı;detail-152;kimyasal-turler-lewis;52;12;6;12;2;1;3;lewis-ciftleri-gisesi
 TYT;Fizik;Isı ve sıcaklık;detail-119;isi-ve-sicaklik;53;15;10;15;6;1;4;cay-bardaklarinin-dengesi
 TYT;Biyoloji;Nükleik Asitler DNA ve RNA;detail-10;nukleik-asitler;54;11;6;11;2;1;3;
 AYT;Biyoloji;ATP ve Metabolizma;detail-283;atp-metabolizma;55;8;4;8;2;1;3;
 TYT;Biyoloji;Hücre Organelleri;detail-11;hucre-organelleri;56;9;6;9;4;2;7;
-TYT;Kimya;Güçlü etkileşimler / iyonik bağ;detail-153;iyonik-bag-ve-guclu-etkilesimler;57;9;6;9;4;1;3;
-TYT;Kimya;İyonik bileşiklerin sistematik adlandırılması;detail-154;iyonik-bilesik-adlandirma;58;9;6;9;4;1;4;
-TYT;Kimya;Kovalent bağ / polar apolar bağ;detail-155;kovalent-bag-polar-apolar;59;10;5;10;2;1;3;
-TYT;Kimya;Moleküllerde polarlık apolarlık;detail-156;molekullerde-polarlik-apolarlik;60;10;5;10;2;1;4;
+TYT;Kimya;Güçlü etkileşimler / iyonik bağ;detail-153;iyonik-bag-ve-guclu-etkilesimler;57;9;6;9;4;1;3;iyonlarin-zit-cekimi
+TYT;Kimya;İyonik bileşiklerin sistematik adlandırılması;detail-154;iyonik-bilesik-adlandirma;58;9;6;9;4;1;4;tuzun-notr-etiketi
+TYT;Kimya;Kovalent bağ / polar apolar bağ;detail-155;kovalent-bag-polar-apolar;59;10;5;10;2;1;3;paylasan-elektronlarin-halesi
+TYT;Kimya;Moleküllerde polarlık apolarlık;detail-156;molekullerde-polarlik-apolarlik;60;10;5;10;2;1;4;oklarin-geometri-yarisi
 TYT;Fizik;Genleşme;detail-120;genlesme;61;9;6;9;4;1;4;rayin-bir-milimetresi
 TYT;Fizik;Isı ve Sıcaklık: Hâl Değişimi;detail-121;hal-degisimi;62;9;7;9;4;1;3;buzun-sabit-satiri
 TYT;Matematik;Mutlak Değer;detail-205;mutlak-deger;63;9;7;9;4;1;7;eksi-yutan-ayna
@@ -90,7 +90,7 @@ TYT;Tarih;Değişim Çağında Avrupa ve Osmanlı;detail-240;degisim-caginda-avr
 TYT;Tarih;Devrimler Çağında Değişen Devlet Toplum;detail-241;devrimler-caginda-devlet-toplum;89;11;6;11;4;1;4;
 TYT;Tarih;Uluslararası İlişkilerde Denge Stratejisi;detail-242;denge-stratejisi;90;11;6;11;4;2;3;
 TYT;Tarih;XIX ve XX. Yüzyılda Değişen Sosyoekonomik Hayat;detail-243;degisen-sosyoekonomik-hayat;91;11;6;11;4;1;3;
-TYT;Kimya;Kovalent bileşiklerde isimlendirme / metalik bağ;detail-157;kovalent-adlandirma-metalik-bag;92;9;6;9;4;1;3;
+TYT;Kimya;Kovalent bileşiklerde isimlendirme / metalik bağ;detail-157;kovalent-adlandirma-metalik-bag;92;9;6;9;4;1;3;on-ek-yazicisinin-oyunu
 TYT;Türkçe;Zarflar;detail-255;zarflar;93;10;5;10;2;1;3;
 TYT;Biyoloji;Hücre Bölünmeleri - Mitoz;detail-21;mitoz;94;11;6;11;4;1;5;
 TYT;Biyoloji;Eşeysiz Üreme;detail-22;eseysiz-ureme;95;11;6;11;4;1;5;
