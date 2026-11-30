@@ -272,6 +272,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Bir Derecelik Çift Bilet | Doğu–batı yay uzunluğu | `cografi-konum` |
 | Meridyen Vapurunun Kaçırdığı Gece | Yerel saat ve tarih aktarımı | `yerel-saat` |
 | Harita Fotokopisinin Küçük Dağları | Harita boyutu ve uzunluk ölçeği | `harita-bilgisi` |
+| Gökyüzü Asansörünün Kırık Termometresi | Katman ile sıcaklık profili | `atmosfer-katmanlari` |
+| Eğik Fenerin Yayılan Işığı | Yayılma alanı ve birim enerji | `cografya-sicaklik` |
+| Barometre Lordu’nun Kısa Koridoru | Mesafe başına basınç farkı | `basinc-ruzgarlar` |
+| Bulut Çaycısının Doygunluk Fişi | Doygunluk ile bağıl nem | `nem-yagis` |
+| İklim Jürisinin İki Ekseni | Antalya ölçümlerinde eksen ve fark | `buyuk-iklim-tipleri` |
+| Dağın Yağmur Şemsiyesi | Yağış gölgesi ve yamaç farkı | `turkiye-iklimi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -298,3 +304,5 @@ TTKB 2026 fiziksel 87, 92, 94, 96, 98–99 ve 103–105. sayfalardaki ilgili pro
 TTKB 2026 İnkılap Tarihi fiziksel 105–108. sayfalar metin ve görüntü olarak incelendi. 3.4 eğitim inkılapları, 4.2 dış politika ve Montrö, 4.3 iki savaş arasındaki ekonomik gelişmeler ve 5.1 Birleşmiş Milletler’in kuruluş amacı için doğrudan karşılıktır. Ayrıntı tablosu 24 klasik TYT Tarih konu bağını sayar.
 
 TTKB 2026 Coğrafya fiziksel 112. sayfa metin ve görüntü olarak incelendi. 9.1.1–3 doğa–insan, bölümleme ve coğrafya tarihi, 9.1.4 Dünya’nın hareketleri, 9.1.5 koordinat, 9.1.6 ölçekte uzunluk ilişkisi için dayanak oldu. Güneş yönü şeması sorunun verileriyle oluşturulur ve ölçülecek açı soru işaretiyle gösterilir.
+
+TTKB 2026 fiziksel 112–113. sayfalarda Coğrafya 9.1.9–13 metin ve görüntü olarak incelendi. Antalya görevi için MGM Köppen İklim Sınıflandırması belgesinin 9. fiziksel sayfasındaki Tablo 5 metin ve görüntüyle karşılaştırıldı. 1991–2020 ortalamalarından iki ayrı eksen çizildi. Soru, ağustos ve aralık yağışını aynı birimde karşılaştırır. [MGM kaynak belgesi](https://www.mgm.gov.tr/FILES/iklim/iklim_siniflandirmalari/koppen.pdf)

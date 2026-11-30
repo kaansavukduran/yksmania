@@ -1,8 +1,8 @@
 {
-  "version": "0.266.0",
+  "version": "0.267.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İklim Takımadası altı hikâyeyle açılıyor. Havza, coğrafya tarihi, Güneş yüksekliği, koordinatlar, yerel saat ve harita ölçeği görevleri var.",
-    "en": "The Climate Archipelago adds six missions on basins, geography history, solar elevation, coordinates, solar time and map scale."
+    "tr": "Altı yeni coğrafya hikâyesi atmosfer, ışın açısı, basınç, nem ve iklimi kapsıyor. Antalya görevinde MGM’nin ölçüm verilerinden çizilen grafik yer alıyor.",
+    "en": "Six new geography stories cover the atmosphere, incoming energy, pressure, humidity and climate, with an Antalya graph based on official data."
   }
 }

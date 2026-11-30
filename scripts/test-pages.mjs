@@ -794,6 +794,12 @@ async function runAcademyOffline() {
         ["Bir Derecelik Çift Bilet", "A yaklaşık 111 km, B yaklaşık 55,5 km’dir."],
         ["Meridyen Vapurunun Kaçırdığı Gece", "Önceki gün 23.36"],
         ["Harita Fotokopisinin Küçük Dağları", "4,8 km"],
+        ["Gökyüzü Asansörünün Kırık Termometresi", "Yükselti arttıkça genel olarak artar."],
+        ["Eğik Fenerin Yayılan Işığı", "A’da 2 kat"],
+        ["Barometre Lordu’nun Kısa Koridoru", "X daha güçlüdür çünkü 0,12 > 0,10 hPa/km."],
+        ["Bulut Çaycısının Doygunluk Fişi", "%75"],
+        ["İklim Jürisinin İki Ekseni", "258,9 mm"],
+        ["Dağın Yağmur Şemsiyesi", "A yamacında yükselme ve soğuma yağışı destekler."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -809,7 +815,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("268 / 268 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("274 / 274 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
