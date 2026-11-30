@@ -1,8 +1,8 @@
 {
-  "version": "0.297.0",
+  "version": "0.298.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi AYT Kimya’yı elektron kutuları, kuantum sayıları, izoelektronik yarıçaplar, iyonlaşma sıçraması ve formel yükseltgenme basamaklarıyla açıyor.",
+    "tr": "Absürd Akademi Kelvin sıcaklığı, Boyle ilişkisi, gaz yoğunluğu, su üstünde kısmi basınç ve kritik nokta için beş yeni AYT Kimya bölümü sunuyor.",
     "en": "Absurd Academy adds 5 AYT stories with source-linked models and independent offline practice."
   }
 }

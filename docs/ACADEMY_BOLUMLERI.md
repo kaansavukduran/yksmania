@@ -414,6 +414,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | On Elektronlu Çekmecenin Yarıçapı | Elektron sayıları aynı türleri çekirdekteki proton sayılarına göre karşılaştır. | `ayt-periyodik-sistem-atom-capi` |
 | Enerji Merdiveninin Üçüncü Basamağı | Bir sonraki elektrona geçerken görülen büyük enerji sıçramasını katmanla ilişkilendir. | `ayt-iyonlasma-elektron-ilgisi-en` |
 | Sülfat Defterinin Dört Eksisi | Çok atomlu iyonun toplam yüküne ulaşana kadar yükseltgenme basamaklarını say. | `ayt-elementler-yukseltgenme` |
+| Kelvin Termometresinin Ters Makası | Gaz hesabındaki sıcaklık oranını mutlak sıcaklık üzerinden kur. | `ayt-gaz-ozellikleri` |
+| Pistonun Sıkışan Basıncı | Hacim iki katına çıkarken sabit miktar ve sıcaklıkta basıncın hangi oranda değiştiğini bul. | `ayt-gaz-yasalari` |
+| Gaz Terazisinin Aynı Hacmi | Aynı basınç ve sıcaklıkta birim hacimdeki gaz kütlesini mol kütlesine bağla. | `ayt-kinetik-yogunluk` |
+| Islak Gaz Fişinin Su Payı | Islak gaz karışımının toplam basıncından su buharının katkısını ayır. | `ayt-kismi-basinci-suustu` |
+| Faz Haritasının Biten Yolu | Kritik sıcaklığın üzerinde basınç artışının ayrı bir sıvı-gaz geçişi oluşturmadığını yorumla. | `ayt-gercek-gaz-faz` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -502,3 +507,5 @@ TTKB 2026 fiziksel 177. sayfada 12.3.1–2 metin ve görüntü olarak incelendi.
 TTKB 2026 fiziksel 177–181. sayfalar metin ve görüntü olarak incelendi. 12.4, 12.5 ve 12.6 bağlarıyla sekiz özgün görev. Radyoaktivitede yarı ömür nitel tamamlayıcı örnek. AYT Fizik 46/46 konu bağı.
 
 TTKB 2026 fiziksel 194–195. sayfalar metin ve görüntü olarak incelendi. 11.1.1–5 için orbital katman, periyodik özellik ve yükseltgenme sayısı konu bağları kuruldu.
+
+TTKB 2026 fiziksel 195–196. sayfalar metin ve görüntü olarak incelendi. 11.2.1–5 gaz ölçümü, yasa, yoğunluk, karışım ve gerçek gaz konu bağları kullanıldı.

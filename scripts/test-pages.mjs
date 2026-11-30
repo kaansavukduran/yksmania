@@ -939,6 +939,11 @@ async function runAcademyOffline() {
         ["On Elektronlu Çekmecenin Yarıçapı", "O²⁻"],
         ["Enerji Merdiveninin Üçüncü Basamağı", "2"],
         ["Sülfat Defterinin Dört Eksisi", "+5"],
+        ["Kelvin Termometresinin Ters Makası", "4/3"],
+        ["Pistonun Sıkışan Basıncı", "0,6 atm"],
+        ["Gaz Terazisinin Aynı Hacmi", "8"],
+        ["Islak Gaz Fişinin Su Payı", "730 mmHg"],
+        ["Faz Haritasının Biten Yolu", "Ayrı bir sıvı-gaz denge sınırından geçilmez."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -954,7 +959,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("410 / 410 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("415 / 415 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
