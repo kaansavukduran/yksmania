@@ -1,8 +1,8 @@
 {
-  "version": "0.316.0",
+  "version": "0.317.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BİYO-KAOS Zaman Atölyesi beş AYT görevinde yapıları, hücre sayısını, hormon grafiğini ve gelişim aşamalarını kaynakla bağlı öğretim modellerinden takip ediyor.",
-    "en": "Five AYT stories cover reproductive anatomy, gametes, a model hormonal cycle and early development."
+    "tr": "BİYO-KAOS Ekoloji Arşivi iki yeni görevde birlikte yaşamanın etkisini kontrol grubu verilerinden, popülasyon değişimini doğum, ölüm ve göçten çıkarıyor.",
+    "en": "Two AYT ecology stories cover ecological interactions and population accounting."
   }
 }

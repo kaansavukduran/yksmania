@@ -1030,6 +1030,8 @@ async function runAcademyOffline() {
         ["Mayoz Sayacının Bir Bölümü", "8 haploit spermatit"],
         ["Döngünün Takvim Karşıtı", "Ovulasyon"],
         ["Embriyo Arşivinin Küçük Odaları", "Yarıya düşer."],
+        ["Komünitenin İki Ölçüm Defteri", "Mutualizm"],
+        ["Popülasyon Gişesinin Dört Kapısı", "127"],
       ];
       const search = page.getByRole("searchbox", { name: "Hikâye veya konu ara", exact: true });
       for (const [title, answer] of chapters) {
@@ -1047,7 +1049,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("501 / 501 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("503 / 503 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {

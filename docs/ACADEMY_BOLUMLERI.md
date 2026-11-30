@@ -505,6 +505,8 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Mayoz Sayacının Bir Bölümü | Mayozun hücre sayısı, kromozom takımı ve oluşan ürün üzerindeki etkilerini ayrı say. | `ureme-gametogenez` |
 | Döngünün Takvim Karşıtı | Bir örnek grafikte hormon tepesinin zamandaki olayla ilişkisini bul. | `ureme-menstrual-dongu` |
 | Embriyo Arşivinin Küçük Odaları | Erken bölünmelerde hücre sayısının artışıyla bütünün hacmini ayrı izle. | `ureme-embriyonik-gelisim` |
+| Komünitenin İki Ölçüm Defteri | İki türün birlikte yaşadığında nasıl etkilendiğini ayrı karşılaştır. | `ekoloji-komunite` |
+| Popülasyon Gişesinin Dört Kapısı | Doğum ve ölümü göçlerle birlikte kullanarak popülasyon değişimini hesapla. | `ekoloji-populasyon` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -631,3 +633,5 @@ TTKB 2026 fiziksel 218–219 ve BİYO-KAOS EP18. Alveol sınırı, diyafram ve C
 TTKB 2026 fiziksel 219 ve BİYO-KAOS EP19. İdrar ve kanın farklı yolları, nefron bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.
 
 TTKB 2026 fiziksel 219 ve BİYO-KAOS EP20. Üreme yapıları, mayoz, örnek hormon grafiği ve erken gelişim, kişisel tahmin yok. Müfredat sayfaları metin ve görüntü olarak incelendi.
+
+TTKB 2026 fiziksel 220 ve BİYO-KAOS EP21. Komünite işaretleri ve dört akışın popülasyon bilançosu. Müfredat sayfaları metin ve görüntü olarak incelendi.
