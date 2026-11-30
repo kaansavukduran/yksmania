@@ -1,8 +1,8 @@
 {
-  "version": "0.235.0",
+  "version": "0.236.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fizik Garajı beş TYT hikâyesiyle açılıyor. Cetvel, özkütle, hız grafiği, Newton’un ikinci yasası ve fiziksel iş çalışılıyor. Kuvvet şeması ve hız grafiği, görevlerin yönlerini, birimlerini ve sayılarını içeriyor.",
-    "en": "Five TYT physics stories cover measurements, density, velocity graphs, force and physical work."
+    "tr": "Fizik Garajı’na ısı dengesi, genleşme, erime, yük paylaşımı, seri devre, mıknatıs ve sıvı basıncı hikâyeleri eklendi. Öğrenci ısıtma grafiğinde verilenleri ve devredeki gerçek bağlantıları görüyor.",
+    "en": "Seven physics stories cover temperature, expansion, melting, electric charge, series circuits, magnetism and fluid pressure."
   }
 }

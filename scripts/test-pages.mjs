@@ -1239,6 +1239,13 @@ try {
         ["Koridor Sörfünün Hız Kaydı", "3"],
         ["İki Ekibin Çekiş Arabası", "Sağa 4 m/s²"],
         ["Çanta Taşıyan Kaykaycı", "0"],
+        ["Çay Bardaklarının Ateşkesi", "Küçükten büyüğe"],
+        ["Rayın Bir Milimetresi", "1,5"],
+        ["Buzun Sabit Sıcaklık Satırı", "Buz erir"],
+        ["Yüklü Kürelerin Tokalaşması", "+3q"],
+        ["Tek Yoldaki İki Direnç", "2"],
+        ["İkiye Ayrılan Mıknatıs", "3"],
+        ["Su Cetvelinin Derinlik Ölçümü", "2"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1253,7 +1260,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("97 / 97 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("104 / 104 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

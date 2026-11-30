@@ -51,7 +51,7 @@ TYT;Kimya;Elektron ilgisi / elektronegatiflik / metalik ametalik özellik;detail
 TYT;Tarih;Beylikten Devlete Osmanlı Medeniyeti;detail-235;osmanli-medeniyeti;50;17;6;17;6;1;3;
 TYT;Tarih;Dünya Gücü Osmanlı;detail-236;dunya-gucu-osmanli;51;13;5;13;2;2;5;
 TYT;Kimya;Kimyasal türler / lewis yapısı;detail-152;kimyasal-turler-lewis;52;12;6;12;2;1;3;
-TYT;Fizik;Isı ve sıcaklık;detail-119;isi-ve-sicaklik;53;15;10;15;6;1;4;
+TYT;Fizik;Isı ve sıcaklık;detail-119;isi-ve-sicaklik;53;15;10;15;6;1;4;cay-bardaklarinin-dengesi
 TYT;Biyoloji;Nükleik Asitler DNA ve RNA;detail-10;nukleik-asitler;54;11;6;11;2;1;3;
 AYT;Biyoloji;ATP ve Metabolizma;detail-283;atp-metabolizma;55;8;4;8;2;1;3;
 TYT;Biyoloji;Hücre Organelleri;detail-11;hucre-organelleri;56;9;6;9;4;2;7;
@@ -59,19 +59,19 @@ TYT;Kimya;Güçlü etkileşimler / iyonik bağ;detail-153;iyonik-bag-ve-guclu-et
 TYT;Kimya;İyonik bileşiklerin sistematik adlandırılması;detail-154;iyonik-bilesik-adlandirma;58;9;6;9;4;1;4;
 TYT;Kimya;Kovalent bağ / polar apolar bağ;detail-155;kovalent-bag-polar-apolar;59;10;5;10;2;1;3;
 TYT;Kimya;Moleküllerde polarlık apolarlık;detail-156;molekullerde-polarlik-apolarlik;60;10;5;10;2;1;4;
-TYT;Fizik;Genleşme;detail-120;genlesme;61;9;6;9;4;1;4;
-TYT;Fizik;Isı ve Sıcaklık: Hâl Değişimi;detail-121;hal-degisimi;62;9;7;9;4;1;3;
+TYT;Fizik;Genleşme;detail-120;genlesme;61;9;6;9;4;1;4;rayin-bir-milimetresi
+TYT;Fizik;Isı ve Sıcaklık: Hâl Değişimi;detail-121;hal-degisimi;62;9;7;9;4;1;3;buzun-sabit-satiri
 TYT;Matematik;Mutlak Değer;detail-205;mutlak-deger;63;9;7;9;4;1;7;eksi-yutan-ayna
 TYT;Matematik;Üslü Sayılar;detail-206;uslu-sayilar;64;10;6;10;4;1;7;parantez-roketi
 TYT;Biyoloji;Hücre Zarında Madde Alışverişleri;detail-12;hucre-zarinda-madde-alisverisleri;65;11;6;11;4;2;4;kantin-tostu
 TYT;Biyoloji;Canlıların Sınıflandırılması;detail-13;canlilarin-siniflandirilmasi;66;11;6;11;4;1;4;
-TYT;Fizik;Durgun elektrik;detail-122;durgun-elektrik;67;10;6;10;4;1;3;
-TYT;Fizik;Elektrik akımı;detail-123;elektrik-akimi;68;12;7;16;5;1;4;
+TYT;Fizik;Durgun elektrik;detail-122;durgun-elektrik;67;10;6;10;4;1;3;yuklu-kurelerin-tokalasmasi
+TYT;Fizik;Elektrik akımı;detail-123;elektrik-akimi;68;12;7;16;5;1;4;seri-yolun-lambalari
 TYT;Türkçe;İsimler / isim tamlaması;detail-252;isimler-isim-tamlamasi;69;11;5;11;2;1;4;
 TYT;Türkçe;Sıfatlar;detail-253;sifatlar;70;11;5;11;2;1;4;
 TYT;Türkçe;Zamirler;detail-254;zamirler;71;10;5;10;2;1;4;
 TYT;Matematik;Bilimsel Gösterim ve Katsayı;detail-207;bilimsel-gosterim-katsayi;72;11;8;11;2;1;2;virgul-kargo
-TYT;Fizik;Mıknatıslar ve manyetik alan;detail-124;miknatislar-ve-manyetik-alan;73;9;6;9;4;1;3;
+TYT;Fizik;Mıknatıslar ve manyetik alan;detail-124;miknatislar-ve-manyetik-alan;73;9;6;9;4;1;3;bolunen-miknatis
 TYT;Tarih;Sultan ve Osmanlı Merkez Teşkilatı;detail-237;sultan-osmanli-merkez-teskilati;74;11;6;11;4;1;3;
 TYT;Tarih;Klasik Çağda Osmanlı Toplum Düzeni;detail-238;klasik-cag-osmanli-toplum-duzeni;75;11;6;11;4;1;3;
 TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri-osmanli;76;12;6;12;4;1;3;
@@ -98,7 +98,7 @@ TYT;Biyoloji;Hücre Bölünmeleri - Mayoz;detail-23;mayoz;96;11;6;11;4;1;6;
 TYT;Kimya;Zayıf etkileşimler;detail-158;zayif-etkilesimler;97;9;6;9;4;1;3;
 TYT;Kimya;Hidrojen bağı;detail-159;hidrojen-bagi;98;9;6;9;4;1;3;
 TYT;Tarih;20.Yüzyıl Başlarında Osmanlı ve Dünya;detail-244;yirminci-yuzyil-baslarinda-osmanli;99;13;6;13;4;2;4;
-TYT;Fizik;Basınç;detail-125;basinc;100;31;20;35;19;1;4;
+TYT;Fizik;Basınç;detail-125;basinc;100;31;20;35;19;1;4;derine-bakan-su-cetveli
 TYT;Fizik;Sıvılarda kaldırma kuvveti;detail-126;sivilarin-kaldirma-kuvveti;101;12;8;16;5;1;4;
 TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;24;17;24;15;1;3;
 TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;17;14;17;12;1;4;
