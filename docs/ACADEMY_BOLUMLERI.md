@@ -446,6 +446,10 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Elektrolizde Yer Değiştiren İşaret | Bir elektrodun adını kutup işaretinden önce orada gerçekleşen olayla belirle. | `elektroliz` |
 | Faraday Turnikesinin İki Bileti | Yük, elektron molü ve biriken metal kütlesi arasındaki geçişi adım adım kur. | `faraday-yasalari` |
 | İskelenin Fedakâr Yaması | Katodik korumada tüketilmesi beklenen metalle korunacak yüzeyi ayır. | `korozyon-katodik-koruma` |
+| Karbonun Şehir Planları | Aynı elementin farklı bağ ağlarıyla farklı özellik göstermesini açıkla. | `karbon-kimyasina-giris` |
+| Basit Formülün Küçük Fişi | En küçük atom oranından moleküldeki gerçek atom sayısına ortak katla geç. | `basit-ve-molekul-formul` |
+| p Orbitalinin Yan Koltuğu | Bir çift bağı sigma ve pi olarak ayırıp hangi orbitalin hibritleşmeden kaldığını gör. | `hibritlesme` |
+| Amonyak Fotoğrafına Girmeyen Çift | Elektron bölgelerinin düzeni ile atomların oluşturduğu molekül şeklini ayrı çiz. | `molekul-geometrisi` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -544,3 +548,5 @@ TTKB 2026 fiziksel 197–198. sayfalar metin ve görüntü olarak incelendi. 11.
 TTKB 2026 fiziksel 198–199. sayfalar metin ve görüntü olarak incelendi. 11.6.1–2 ile dinamik denge, K ifadesi ve derişim, sıcaklık, hacim müdahaleleri.
 
 TTKB 2026 fiziksel 199–200. sayfalar metin ve görüntü olarak incelendi. 11.6.3–6 ile suyun dengesi, nitel tampon, hidroliz, nötralleşme, titrasyon ve çözünürlük yedi göreve bağlandı. Titrasyonun erişilebilir ölçüm tablosu özgün hesaplarla kuruldu.
+
+TTKB 2026 fiziksel 201–202. sayfalar metin ve görüntü olarak incelendi. 12.2.1–5 içinden karbon yapıları, formül, orbitaller ve VSEPR örnekleri dört göreve bağlandı.

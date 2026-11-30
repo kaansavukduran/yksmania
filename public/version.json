@@ -1,8 +1,8 @@
 {
-  "version": "0.303.0",
+  "version": "0.304.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi yedi yeni AYT Kimya görevinde elektron alışverişini, pil ve elektroliz yönlerini ve Faraday hesabını görsel modellerle işliyor. Su elektrolizinin sanal çizimi klasik derste de açılıyor.",
-    "en": "Seven Absurd Academy stories cover redox, cells, electrolysis, Faraday's law and corrosion."
+    "tr": "Absürd Akademi karbon allotroplarını, basit ve molekül formülü arasındaki oranı, sigma ve pi bağını ve VSEPR geometrisini dört etkileşimli hikâyede işliyor.",
+    "en": "Four Absurd Academy AYT stories teach carbon structures, molecular formula, hybridization and geometry."
   }
 }
