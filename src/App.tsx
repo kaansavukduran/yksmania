@@ -72,11 +72,21 @@ function WorkerRegistration({
     // fails, the worker turns redundant without a register error, so report
     // it and let WebUpdates retry on the same page.
     onRegisteredSW: (_url, registration) => {
-      const worker = registration?.installing;
-      if (!worker || registration.active) return;
-      worker.addEventListener("statechange", () => {
-        if (worker.state === "redundant" && !registration.active) onError();
-      });
+      if (!registration || registration.active || registration.waiting) return;
+      const worker = registration.installing;
+      if (!worker) {
+        // The failed install may have already cleared its registration slot.
+        onError();
+        return;
+      }
+      const onStateChange = () => {
+        if (worker.state === "redundant" || worker.state === "activated") {
+          worker.removeEventListener("statechange", onStateChange);
+          if (worker.state === "redundant" && !registration.active && !registration.waiting) onError();
+        }
+      };
+      worker.addEventListener("statechange", onStateChange);
+      onStateChange();
     },
   });
   // The development PWA hook can return a fresh updater each render. Keep
