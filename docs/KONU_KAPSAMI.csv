@@ -316,7 +316,7 @@ AYT;Fizik;Düzgün elektrik alan ve paralel levhalar;detail-378;duzgun-alan-para
 AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;4;12;4;1;3;sigac-rafi-ortusen-sayfalar
 TYT;Türkçe;Paragrafta ikiye bölme;detail-272;ikiye-bolme;316;16;6;16;6;1;1;iki-paragrafli-iskele-bolmesi
 TYT;Türkçe;Paragrafta akışı bozan cümleler;detail-273;akisi-bozan-cumle;317;16;6;16;6;1;1;kacak-cumlenin-iki-komsusu
-AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;
+AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;tel-cevresinin-ters-saati
 AYT;Biyoloji;Üreme Sistemi Kadın Üreme Organları;detail-322;ureme-kadin-organlar;319;11;4;11;4;1;3;
 AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;12;4;12;4;1;2;
 AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;321;12;4;12;4;1;2;
@@ -330,10 +330,10 @@ TYT;Felsefe;Felsefe ile Düşünme;detail-98;felsefe-ile-dusunme;328;17;6;17;6;1
 TYT;Felsefe;Varlık Felsefesi;detail-99;varlik-felsefesi;329;20;6;20;6;1;2;varlik-dolabi-temel-rafi
 AYT;Biyoloji;Üreme Sistemi Embriyonik Gelişim;detail-325;ureme-embriyonik-gelisim;330;16;4;16;4;1;4;
 AYT;Biyoloji;Komünite Ekolojisi;detail-326;ekoloji-komunite;331;19;4;19;4;3;4;
-AYT;Fizik;Manyetik kuvvet;detail-381;manyetik-kuvvet;332;12;4;12;4;1;4;
-AYT;Fizik;Elektromanyetik indüksiyon;detail-382;elektromanyetik-induksiyon;333;14;4;14;4;1;3;
-AYT;Fizik;Alternatif akım;detail-383;alternatif-akim;334;14;4;14;4;1;4;
-AYT;Fizik;Transformatör;detail-384;transformatorler;335;12;4;12;4;1;2;
+AYT;Fizik;Manyetik kuvvet;detail-381;manyetik-kuvvet;332;12;4;12;4;1;4;kavis-alan-topun-surat-fisi
+AYT;Fizik;Elektromanyetik indüksiyon;detail-382;elektromanyetik-induksiyon;333;14;4;14;4;1;3;bobinin-inatci-yankisi
+AYT;Fizik;Alternatif akım;detail-383;alternatif-akim;334;14;4;14;4;1;4;akim-grafiginin-ortalama-tostu
+AYT;Fizik;Transformatör;detail-384;transformatorler;335;12;4;12;4;1;2;trafonun-degismeyen-nobeti
 AYT;Fizik;Çembersel hareket;detail-385;cembersel-hareket;336;16;4;16;4;3;4;
 AYT;Kimya;Zayıf asit bazlarda denge tampon çözeltiler tuzlarda asitlik bazlık;detail-432;ayt-zayif-asit-baz-tampon;337;12;4;12;4;1;4;
 AYT;Kimya;Hidroliz;detail-433;ayt-hidroliz;338;12;4;12;4;1;3;

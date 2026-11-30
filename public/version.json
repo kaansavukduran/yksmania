@@ -1,8 +1,8 @@
 {
-  "version": "0.292.0",
+  "version": "0.293.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Absürd Akademi elektriksel kuvvet ve alan yönünü, potansiyel enerji ve potansiyeli, paralel levhayı ve sığayı altı yeni AYT görevinde ayrı ayrı sınatıyor.",
-    "en": "Absurd Academy adds 6 AYT physics stories with worked examples and independent offline tasks."
+    "tr": "Absürd Akademi beş AYT Fizik göreviyle tel çevresindeki alanı, yön değiştiren yüklü parçacığı, Lenz etkisini, direnç ısınmasını ve transformatörü işliyor.",
+    "en": "Absurd Academy adds 5 AYT physics stories with worked examples and independent offline tasks."
   }
 }

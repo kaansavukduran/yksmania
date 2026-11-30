@@ -385,6 +385,11 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Potansiyel Gişesinin Eksik Ödeme Belgesi | Potansiyelin skaler toplamını alanın yönlü toplamıyla karıştırma. | `elektriksel-potansiyel` |
 | Levha Asansörünün Değişmeyen Gerilimi | Aynı gerilim farkının daha dar boşlukta daha güçlü alanla ilişkilendiğini gör. | `duzgun-alan-paralel-levhalar` |
 | Sığaç Rafında Örtüşen Sayfalar | Levha boyutu ile gerçekten karşı karşıya gelen alanın farkını gör. | `sigaclar-kondansatorler` |
+| Tel Çevresinin Ters Saati | Akımın yönü değiştiğinde düz tel çevresindeki manyetik alanın dolanım yönünü izle. | `manyetik-alan-ayt` |
+| Kavis Alan Topun Sürat Fişi | Manyetik kuvvetin hıza dik kalabildiği durumda yönle sürat değişimini ayır. | `manyetik-kuvvet` |
+| Bobinin İnatçı Yankısı | İndüksiyon etkisinin var olan alandan önce akının değişimine karşı olduğunu çöz. | `elektromanyetik-induksiyon` |
+| Akım Grafiğinin Ortalama Tostu | Bir tam periyotta işaretli ortalaması sıfır olan akımın yine de ısı üretebildiğini gör. | `alternatif-akim` |
+| Trafonun Değişmeyen Nöbeti | Transformatörün ikincil tarafında emk oluşması için ortak akının değişmesini ara. | `transformatorler` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -463,3 +468,5 @@ TTKB 2026 fiziksel 169. sayfada 11.1.4.3–6 ve 11.1.5.1–2 metin ve görüntü
 TTKB 2026 fiziksel 170–171. sayfalar metin ve görüntü olarak incelendi. 11.1.6–10 enerji, momentum, kesişen kuvvet, tork, kütle merkezi ve makara konu bağlarını verir.
 
 TTKB 2026 fiziksel 171–172. sayfalar metin ve görüntü olarak incelendi. 11.2.1–3 kuvvet, alan, potansiyel, enerji ve sığayı ilişkilendirir. Sığa görevinde nitel karşılaştırma kullanılır.
+
+TTKB 2026 fiziksel 173–174. sayfalar metin ve görüntü olarak incelendi. 11.2.4–6 bağlarıyla tel alanı, yük hareketi, indüksiyon, AC ısı etkisi ve transformatör işlenir. Uygun konularda nitel görev kullanılır.
