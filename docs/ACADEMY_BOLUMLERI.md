@@ -294,6 +294,12 @@ Bölümler klasik ders kimliğiyle eşleştirilir. Adayların canlı yayın duru
 | Yolcunun İki Tortu Çantası | Çökellerin taşıyıcısı ve birikim alanı | `turkiye-topraklari` |
 | Bitki Takviminin Kuru Boşluğu | Yıllık toplam ve yağışın dağılışı | `dunya-bitkileri` |
 | Tohumcunun Sınır Çizgisi | Doğal yayılış ve endemizm | `turkiye-bitkileri` |
+| Posta Kutularının İki Köyü | Yerleşme dokusu ve kümelenme | `dunya-yerlesmeleri` |
+| Yayla Anahtarının İki Mevsimi | Kullanım zamanı ve mevsimlik yerleşme | `turkiye-yerlesmeleri` |
+| Kalabalık Sayacının Yanlış Paydası | Grup payı ve gerçek kişi sayısı | `nufus-onemi-ozellikleri` |
+| Haritanın Kilometrekare Tartısı | Aritmetik nüfus yoğunluğu | `dunya-nufus-dagilisi` |
+| Piramidin Ayna Kutuları | Aynı yaş grubunun iki payını toplama | `nufus-piramitleri` |
+| Ortanca Sırasının Kayıp Bileti | Ortanca yaşın dönemler arasında değişimi | `turkiye-nufusu` |
 
 ## Kaynak uyarlama geçmişi
 
@@ -328,3 +334,5 @@ TTKB 2026 Coğrafya fiziksel 114. sayfadaki 10.1.1 ve 10.1.3–5 satırları lev
 TTKB 2026 fiziksel 114. sayfada Coğrafya 10.1.6–8 dış kuvvetler ve Türkiye’nin ana yer şekilleri için okundu. Yeni mağara ve kıyı şemaları, görevde verilen büyüme yönlerini ve tortu şeridinin iki ucunu gösterir.
 
 TTKB 2026 fiziksel 114–115. sayfalarda Coğrafya 10.1.9–17 su, toprak ve bitki örtüsü için metin ve görüntü olarak incelendi. Su bütçesi ve bitki kayıtları özgün alıştırma verileriyle çalışılır. Gerçek türlerin doğal yayılışının örnekleri klasik ders figüründen açılır.
+
+TTKB 2026 fiziksel 113 ve 115. sayfalarda 9.2.1–3 yerleşme ve 10.2.1–7 nüfus için metin ve görüntü olarak incelendi. Aritmetik yoğunluk birimi kişi/km². Piramit öğretim verisi olarak üretilmiştir ve iki tarafın toplam payı %100’dür. Ortanca yaş görevinin dört değeri TÜİK 2025 ADNKS bülteninin resmî yayın metninden teyit edildi. [TÜİK 2025 ADNKS bülteni](https://data.tuik.gov.tr/Bulten/Index?p=Adrese-Dayali-Nufus-Kayit-Sistemi-Sonuclari-2025-53899)

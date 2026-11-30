@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.270.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.271.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Uygulama sürümü 0.270.0. Her satır çalışma planındaki bir konuyu ve norm
 | TYT Kimya | 55 | 55 | 55 | 55 | 55 | 55 | 38 / 56 |
 | TYT Biyoloji | 36 | 36 | 36 | 36 | 36 | 36 | 11 / 36 |
 | TYT Tarih | 24 | 24 | 24 | 24 | 24 | 24 | 8 / 24 |
-| TYT Coğrafya | 40 | 40 | 40 | 40 | 40 | 28 | 9 / 40 |
+| TYT Coğrafya | 40 | 40 | 40 | 40 | 40 | 34 | 9 / 40 |
 | TYT Felsefe | 17 | 17 | 17 | 17 | 17 | 0 | 5 / 17 |
 | TYT Din | 20 | 20 | 20 | 20 | 20 | 0 | 5 / 20 |
 | AYT Matematik | 17 | 17 | 17 | 17 | 17 | 1 | 2 / 17 |
@@ -19,7 +19,7 @@ Uygulama sürümü 0.270.0. Her satır çalışma planındaki bir konuyu ve norm
 | AYT Fizik | 46 | 46 | 46 | 46 | 46 | 0 | 7 / 46 |
 | AYT Kimya | 55 | 55 | 55 | 55 | 55 | 0 | 11 / 55 |
 | AYT Biyoloji | 75 | 75 | 75 | 75 | 75 | 0 | 11 / 75 |
-| **Toplam** | 510 | 510 | 510 | 510 | 510 | 265 | 137 / 517 |
+| **Toplam** | 510 | 510 | 510 | 510 | 510 | 271 | 137 / 517 |
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
 

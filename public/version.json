@@ -1,8 +1,8 @@
 {
-  "version": "0.270.0",
+  "version": "0.271.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İklim Takımadası'na göl bütçesi, akarsu havzası, toprak profili, tortu, yağış takvimi ve doğal yayılış için altı yeni hikâye eklendi.",
-    "en": "Six Climate Archipelago stories cover lake budgets, river basins, soil profiles, sediment, rainfall timing and native plant ranges."
+    "tr": "Yerleşme ve nüfus için altı hikâye eklendi. Kendi sorusunda bir nüfus piramidi var. TÜİK 2025 verisiyle iki ortanca yaş değişimini karşılaştırabilirsin.",
+    "en": "Six stories add settlement, population density, a self-contained population pyramid, and a comparison of official median-age data."
   }
 }

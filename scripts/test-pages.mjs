@@ -816,6 +816,12 @@ async function runAcademyOffline() {
         ["Yolcunun İki Tortu Çantası", "Alüvyal ve kolüvyal"],
         ["Bitki Takviminin Kuru Boşluğu", "A’da yaz su açığı daha belirgin olabilir."],
         ["Tohumcunun Sınır Çizgisi", "Doğal yayılış verilen verilere göre X ile sınırlı."],
+        ["Posta Kutularının İki Köyü", "Toplu ve dağınık"],
+        ["Yayla Anahtarının İki Mevsimi", "Mevsimlik kullanılan yayla yerleşmesi"],
+        ["Kalabalık Sayacının Yanlış Paydası", "L, çünkü 10.000 kişi 6.000 kişiden büyük."],
+        ["Haritanın Kilometrekare Tartısı", "B, 300 kişi/km²"],
+        ["Piramidin Ayna Kutuları", "%12"],
+        ["Ortanca Sırasının Kayıp Bileti", "Her iki grubun ortanca yaşı da 0,5 yıl arttı."],
       ];
       for (const [title, answer] of chapters) {
       await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -831,7 +837,7 @@ async function runAcademyOffline() {
       });
     }
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    await expect(page.getByText("290 / 290 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+    await expect(page.getByText("296 / 296 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
     expect(await readLearning()).toEqual(before);
     return chapters.map(([title]) => title);
   } finally {
