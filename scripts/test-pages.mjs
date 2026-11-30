@@ -1234,6 +1234,11 @@ try {
         ["Pascal Çadırının Katsayısı", "10"],
         ["Olasılık Çarkının Yazıları", "3/8"],
         ["Ortanca Bilet Kuyruğu", "6"],
+        ["Sıfırı Kayıp Cetvel", "8,5"],
+        ["Dev Karıncanın Özkütle Krizi", "A"],
+        ["Koridor Sörfünün Hız Kaydı", "3"],
+        ["İki Ekibin Çekiş Arabası", "Sağa 4 m/s²"],
+        ["Çanta Taşıyan Kaykaycı", "0"],
       ];
       for (const [title, answer] of chapters) {
         await withinDeadline(`Academy chapter ${title}`, 15_000, async () => {
@@ -1248,7 +1253,7 @@ try {
         });
       }
       expect((await page.reload())?.fromServiceWorker()).toBe(true);
-      await expect(page.getByText("92 / 92 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
+      await expect(page.getByText("97 / 97 hikâye bölümü tamamlandı", { exact: true })).toBeVisible();
       return chapters.map(([title]) => title);
     }
     progress("academy-offline:passed", { chapters: academyOffline.length });

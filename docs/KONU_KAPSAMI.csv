@@ -15,9 +15,9 @@ TYT;Biyoloji;Mineraller;detail-3;mineraller;13;23;6;23;6;1;3;
 TYT;Matematik;Sayı Basamakları;detail-199;sayi-basamaklari;14;18;6;18;6;1;6;rakam-turnikesi
 TYT;Tarih;Tarih ve Zaman;detail-226;tarih-zaman;15;17;6;17;6;1;4;
 TYT;Tarih;İnsanlığın İlk Dönemleri;detail-227;insanligin-ilk-donemleri;16;20;6;20;6;1;3;
-TYT;Fizik;Fizik Bilimine Giriş;detail-114;fizik-bilimine-giris;17;23;8;23;8;1;5;
-TYT;Fizik;Madde bilgisi;detail-115;madde-ozkutle;18;25;8;25;8;1;4;
-TYT;Fizik;Doğrusal hareket;detail-116;dogrusal-hareket;19;25;8;25;8;1;4;
+TYT;Fizik;Fizik Bilimine Giriş;detail-114;fizik-bilimine-giris;17;23;8;23;8;1;5;fizik-kayar-cetvel
+TYT;Fizik;Madde bilgisi;detail-115;madde-ozkutle;18;25;8;25;8;1;4;dev-karincanin-ozkutlesi
+TYT;Fizik;Doğrusal hareket;detail-116;dogrusal-hareket;19;25;8;25;8;1;4;koridor-sorfunun-hizi
 TYT;Tarih;Orta Çağda Dünya;detail-228;ortacag-dunya;20;22;6;22;6;1;3;
 TYT;Tarih;İlk ve Orta Çağlarda Türk Dünyası;detail-229;ilk-turk-dunyasi;21;20;6;20;6;2;3;
 TYT;Biyoloji;Su, Asit-Baz ve Tuz;detail-4;su-asit-baz-tuz;22;23;6;23;6;1;3;
@@ -29,8 +29,8 @@ TYT;Biyoloji;Proteinler;detail-7;proteinler;27;20;6;20;6;1;5;
 TYT;Kimya;Atomun temel tanecikleri;detail-144;atomun-temel-tanecikleri;28;20;6;20;6;1;3;
 TYT;Kimya;Atom türleri izotop izoton izobar izoelektronik;detail-145;izotop-izoton-izobar;29;20;6;20;6;1;3;
 TYT;Kimya;Periyodik cetvel genel özellikler;detail-146;periyodik-sistem;30;8;6;8;4;1;3;
-TYT;Fizik;Newton hareket yasaları;detail-117;newton;31;13;6;13;4;1;3;
-TYT;Fizik;Enerji ve hareket;detail-118;enerji-ve-hareket;32;32;15;32;15;1;4;
+TYT;Fizik;Newton hareket yasaları;detail-117;newton;31;13;6;13;4;1;3;iki-ekibin-arabasi
+TYT;Fizik;Enerji ve hareket;detail-118;enerji-ve-hareket;32;32;15;32;15;1;4;havada-tutulan-canta
 TYT;Matematik;Bölme Bölünebilme Kuralları;detail-200;bolme-bolunebilme;33;18;6;18;6;1;6;kalan-treni
 TYT;Matematik;Ebob Ekok;detail-201;ebob-ekok;34;18;6;18;6;1;6;iki-zilin-bulusmasi
 TYT;Matematik;Rasyonel Sayılar;detail-202;rasyonel-sayilar;35;11;8;11;4;1;6;pasta-kesim-tezgahi

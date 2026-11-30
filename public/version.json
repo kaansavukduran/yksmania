@@ -1,8 +1,8 @@
 {
-  "version": "0.234.0",
+  "version": "0.235.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı yeni hikâye permütasyon, özdeş öğeler, kombinasyon, binom, olasılık ve ortancayı çalıştırıyor. TYT Matematik ve Geometri çalışma planındaki 64 konunun her birinde artık bir hikâye bağı var.",
-    "en": "Six new chapters complete story links across all 64 classic TYT mathematics and geometry topics."
+    "tr": "Fizik Garajı beş TYT hikâyesiyle açılıyor. Cetvel, özkütle, hız grafiği, Newton’un ikinci yasası ve fiziksel iş çalışılıyor. Kuvvet şeması ve hız grafiği, görevlerin yönlerini, birimlerini ve sayılarını içeriyor.",
+    "en": "Five TYT physics stories cover measurements, density, velocity graphs, force and physical work."
   }
 }
