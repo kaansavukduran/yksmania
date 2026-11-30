@@ -218,8 +218,8 @@ AYT;Biyoloji;Endokrin Sistem Epifiz;detail-297;endokrin-epifiz;216;9;4;9;4;1;2;
 AYT;Biyoloji;Duyu Organları Deri;detail-298;duyu-organlari-deri;217;10;4;10;4;1;3;
 AYT;Biyoloji;Duyu Organları Dil Burun;detail-299;duyu-organlari-dil-burun;218;9;4;9;4;1;3;
 AYT;Biyoloji;Duyu Organları Göz;detail-300;duyu-organlari-goz;219;12;4;12;4;2;4;
-TYT;Türkçe;Yazım kuralları;detail-263;yazim-kurallari;220;20;6;20;6;1;5;
-TYT;Türkçe;Noktalama işaretleri;detail-264;noktalama-isaretleri;221;18;6;18;6;1;5;
+TYT;Türkçe;Yazım kuralları;detail-263;yazim-kurallari;220;20;6;20;6;1;5;de-da-isyancilarinin-kapi-kontrolu
+TYT;Türkçe;Noktalama işaretleri;detail-264;noktalama-isaretleri;221;18;6;18;6;1;5;soru-isaretinin-tek-mektubu
 TYT;Coğrafya;Türkiye'de Dış Kuvvetler;detail-54;turkiye-dis-kuvvetler;222;8;4;8;4;1;3;
 TYT;Coğrafya;Türkiye'nin yer şekilleri;detail-55;turkiye-yer-sekilleri;223;8;4;8;4;1;2;
 TYT;Coğrafya;Dünya'da sular;detail-56;dunyada-sular;224;8;4;8;4;1;2;
@@ -230,7 +230,7 @@ AYT;Biyoloji;Destek Hareket Sistemi Kıkırdak ve Eklem;detail-303;destek-hareke
 TYT;Kimya;Asit ve bazların metallerle tepkimeleri;detail-189;asit-baz-metaller;229;13;6;13;6;1;3;metal-kapisinin-elektron-fisi
 TYT;Kimya;Hayatımızdaki asit ve bazlar;detail-190;hayatimizda-asit-baz;230;14;6;14;6;1;4;kirec-arsivinin-uc-kimligi
 TYT;Kimya;Sabun, Deterjan ve Temizlik Maddeleri;detail-191;sabun-deterjan-temizlik;231;14;6;14;6;1;3;yagli-tabagin-kacis-tuneli
-TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;
+TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;cumle-doktorunun-cift-olcusu
 AYT;Fizik;Atış hareketleri serbest düşme ve limit hız;detail-364;serbest-dusme-limit-hiz;233;10;4;10;4;1;2;
 AYT;Fizik;Düşey atış hareketleri;detail-365;dusey-atis;234;10;4;10;4;1;2;
 TYT;Coğrafya;Türkiye'de sular;detail-57;turkiye-sulari;235;13;4;13;4;1;1;
@@ -256,12 +256,12 @@ AYT;Kimya;Gazların özellikleri ve gaz yasaları;detail-413;ayt-gaz-ozellikleri
 AYT;Kimya;Gaz yasaları;detail-414;ayt-gaz-yasalari;255;12;4;12;4;2;4;
 AYT;Biyoloji;Sindirim Sistemi Ağız Yutak Yemek Borusu;detail-305;sindirim-agiz-yutak-yemek-borusu;256;12;4;12;4;1;4;
 AYT;Biyoloji;Sindirim Sistemi Mide;detail-306;sindirim-mide;257;12;4;12;4;1;3;
-TYT;Türkçe;Sözcükte anlam;detail-266;sozcukte-anlam;258;21;6;21;6;1;4;
+TYT;Türkçe;Sözcükte anlam;detail-266;sozcukte-anlam;258;21;6;21;6;1;4;agir-sozun-terazi-kaydi
 AYT;Biyoloji;Sindirim Sistemi Bağırsaklar;detail-307;sindirim-bagirsaklar;259;10;4;10;4;1;3;
 AYT;Biyoloji;Sindirim Sistemi Enzimler ve Hormonal Düzenleme;detail-308;sindirim-enzimler-hormonlar;260;10;4;10;4;1;3;
 AYT;Biyoloji;Sindirim Sistemi Karaciğer ve Safra Kesesi;detail-309;sindirim-karaciger-safra;261;11;4;11;4;1;3;
-TYT;Türkçe;Deyimler ve Atasözleri;detail-267;deyimler-ve-atasozleri;262;13;6;13;6;1;1;
-TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;22;6;22;6;1;4;
+TYT;Türkçe;Deyimler ve Atasözleri;detail-267;deyimler-ve-atasozleri;262;13;6;13;6;1;1;atasozu-ve-deyimin-iskele-kaydi
+TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;22;6;22;6;1;4;amac-isaretinin-basilmayan-muhru
 AYT;Fizik;İtme ve momentum;detail-369;itme-momentum;264;10;4;10;4;3;4;
 AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;10;4;10;4;2;3;
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;

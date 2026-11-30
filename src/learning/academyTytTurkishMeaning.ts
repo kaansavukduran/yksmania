@@ -1,0 +1,148 @@
+import type { AcademyEpisode } from "./academyEpisodes";
+
+export const academyTytTurkishMeaning = [
+  {
+    id: "de-da-isyancilarinin-kapi-kontrolu",
+    lessonId: "yazim-kurallari",
+    title: "De ve Da İsyancılarının Kapı Kontrolü",
+    place: "Türkçe İskelesi yazım kapısı",
+    hook: "Yer bildiren ekle ekleme bildiren bağlacı görevinden tanı.",
+    scene: [
+      { speaker: "Virgül Ninja", text: "Bütün de ve da’ları bitişik yazdım. Tek kapı daha kolay!" },
+      { speaker: "Aion", text: "‘Evde’ bir yer söyleyebilir. ‘Ben de’ ise bir kişiyi daha ekliyor." },
+    ],
+    method: "Bulunma durumu eki −de/−da sözcüğe bitişir ve ses uyumuna göre −te/−ta olabilir. Ekleme bağlacı de/da ayrı yazılır. ‘Nerede?’ yanıtıyla ‘ayrıca’ anlamını karşılaştır.",
+    activity: { figureTitle: "Da/de: yer eki mi, ekleme bağlacı mı?", instructions: "İki kullanımı aç. Hangisi yer, hangisi ekleme bildiriyor?" },
+    example: { question: "‘Parkta kediler de var.’ İki parçanın görevleri nedir?", steps: ["Parkta, nerede sorusuna yanıt verir ve ek bitişiktir.", "Kediler de, kedileri sayılanlara ekler. Bağlaç ayrı yazılır."] },
+    challenge: {
+      title: "İkinci Yazım Geçişi",
+      question: "Hangisinde yer eki ve ekleme bağlacı doğru yazılmıştır?",
+      answers: [
+        { label: "Ev de kedilerde bekledi.", feedback: "Yer bildiren ek ev sözcüğüne bitişmeli. Kedileri ekleyen de ayrı durmalı." },
+        { label: "Evde kediler de bekledi.", correct: true, feedback: "Evde yer bildirir. Kediler de ifadesinde da/de ekleme bağlacıdır." },
+        { label: "Evde kediler te bekledi.", feedback: "Ekleme bağlacı te veya ta biçimine dönüşmez. Burada de gerekir." },
+      ],
+    },
+    ending: "Ninja iki kapıyı ayrı bıraktı. Sözcükleri yazımdan önce görevlerine göre yönlendirdi.",
+  },
+  {
+    id: "soru-isaretinin-tek-mektubu",
+    lessonId: "noktalama-isaretleri",
+    title: "Soru İşaretinin Tek Mektubu",
+    place: "Türkçe İskelesi mektup masası",
+    hook: "Cümlenin bütünü soru mu soruyor, yoksa bir soruyu mu aktarıyor?",
+    scene: [
+      { speaker: "Postacı", text: "‘Ne zaman döndüğünü anlattı.’ içinde ne zaman var. Sonuna soru işareti!" },
+      { speaker: "Aion", text: "Bütün cümle ne yapıyor? Bir soru sormakla bir konuyu anlatmak farklı." },
+    ],
+    method: "Doğrudan soru cümlesi soru işaretiyle biter. Soru sözcüğü dolaylı aktarılan bir içeriğin parçasıysa ana cümle bildirim olabilir. Noktalama için tüm cümlenin amacını oku.",
+    activity: { figureTitle: "Doğrudan soru, dolaylı soru ve mı’nın diğer işi", instructions: "Bir doğrudan, bir dolaylı örnek seç. Cümlenin tümünün ne istediğini söyle." },
+    example: { question: "‘Ne zaman dönüyor?’ doğrudan soru mu?", steps: ["Konuşan bir zaman yanıtı istiyor.", "Bu doğrudan sorudur ve soru işareti kullanılır."] },
+    challenge: {
+      title: "İkinci Mektup Sonu",
+      question: "‘Yarın nerede buluşacağımızı yazdı’ cümlesinin sonuna hangi işaret gelir?",
+      answers: [
+        { label: "Soru işareti", feedback: "Nerede sözcüğü içerideki bilgiyi gösteriyor. Ana yargı yazma işini bildiriyor." },
+        { label: "Ünlem işareti", feedback: "Cümle bir olay bildiriyor. Ünlem gerektirecek bir duygu veya sesleniş verilmemiş." },
+        { label: "Nokta", correct: true, feedback: "Ana yüklem yazdı. Tüm cümle doğrudan soru sormadığı için noktayla biter." },
+      ],
+    },
+    ending: "Postacı soru işaretini her soru sözcüğüne yapıştırmayı bıraktı.",
+  },
+  {
+    id: "cumle-doktorunun-cift-olcusu",
+    lessonId: "anlatim-bozukluklari",
+    title: "Cümle Doktorunun Çift Ölçüsü",
+    place: "Türkçe İskelesi metin bakım odası",
+    hook: "Aynı anlama katkı veren iki parçayı ayır ve bağlamı kontrol et.",
+    scene: [
+      { speaker: "Bakımcı", text: "‘Yaklaşık yirmi kadar’ dedim. Ne kadar yaklaşık olduğunu iki kez güvenceye aldım!" },
+      { speaker: "Aion", text: "İki parça aynı belirsizliği söylüyor. Birini çıkarıp bilginin değişip değişmediğine bak." },
+    ],
+    method: "Anlamca gereksiz sözcük, bağlama yeni bilgi veya işlev katmaz. Bir sözcüğü çıkarınca temel anlam aynıysa tekrar gereksiz olabilir. Bilinçli vurgu, anlatıcının niyeti ve bağlamla ayrıca değerlendirilir.",
+    activity: { figureTitle: "Gereksiz bilgi ile bilinçli vurguyu ayır", instructions: "Bir sözcüğü çıkar. Bilginin, tutumun veya vurgunun gerçekten değişip değişmediğini kontrol et." },
+    example: { question: "‘Yaklaşık beş kadar bilet kalmış.’ düz ve kısa bildirimde ne çıkarılabilir?", steps: ["Yaklaşık ve kadar burada aynı tahmin anlamını taşır.", "‘Yaklaşık beş bilet kalmış.’ aynı bilgiyi aktarır."] },
+    challenge: {
+      title: "İkinci Bakım Fişi",
+      question: "‘Etkinliğe aşağı yukarı kırk kadar kişi geldi.’ cümlesinde bilgi korunarak hangisi çıkarılabilir?",
+      answers: [
+        { label: "Kırk", feedback: "Yaklaşık katılımcı sayısı asıl bilgi. Sayıyı koru." },
+        { label: "Kadar", correct: true, feedback: "Aşağı yukarı zaten tahmin bildirir. Kırk sayısı ve yaklaşık anlam korunur." },
+        { label: "Etkinliğe", feedback: "Bu sözcük kişilerin nereye geldiğini bildiriyor. Tahmini iki kez veren parçayı ara." },
+      ],
+    },
+    ending: "Bakımcı aynı ölçüyü iki alete yazmak yerine cümlenin taşıdığı bilgiyi kontrol etti.",
+  },
+  {
+    id: "agir-sozun-terazi-kaydi",
+    lessonId: "sozcukte-anlam",
+    title: "Ağır Sözün Terazi Kaydı",
+    place: "Türkçe İskelesi anlam terazisi",
+    hook: "Sözcüğün hangi özelliği bildirdiğini yanında duran bağlamdan bul.",
+    scene: [
+      { speaker: "Terazici", text: "‘Ağır söz’ü tarttım. Gram çıkmadı, terazi bozulmuş." },
+      { speaker: "Aion", text: "Sözlerin fiziksel kütlesi burada ölçülmüyor. Sözcüğün cümlede hangi anlamı taşıdığına bak." },
+    ],
+    method: "Sözcüğün bağlamdaki anlamı çevresindeki ifadelerden anlaşılır. Aynı sözcük gerçek anlamıyla fiziksel bir niteliği, başka bağlamda mecaz anlamıyla soyut bir niteliği belirtebilir. Yerine yakın anlamlı bir söz koyarak denetle.",
+    activity: { figureTitle: "Nitel ve nicel: ölçülen ne?", instructions: "Bir ifadenin neyi nitelediğini veya nicel olarak neyi bildirdiğini cümlede arayıp açıkla." },
+    example: { question: "‘Ağır kutuyu merdivenden indirdi.’ ifadesinde ağır nasıl kullanılmış?", steps: ["Kutunun fiziksel özelliğinden söz ediliyor.", "Ağır, gerçek anlamıyla ağırlığı belirtiyor."] },
+    challenge: {
+      title: "İkinci Terazi Cümlesi",
+      question: "Hangisinde ‘ağır’ sözcüğü fiziksel ağırlığı anlatmaz?",
+      answers: [
+        { label: "Ağır çantayı yere koydu.", feedback: "Çantanın ağırlığından söz ediliyor." },
+        { label: "Ağır koliyi iki kişi taşıdı.", feedback: "Kolinin ağırlığı taşımayı etkiliyor. Sözcük fiziksel anlamda." },
+        { label: "Eleştirisinde ağır sözler kullandı.", correct: true, feedback: "Ağır, sözlerin kırıcı ve sert niteliğini anlatıyor. Fiziksel tartım yok." },
+      ],
+    },
+    ending: "Terazici sözü tartıdan aldı. Bağlama göre anlam dosyasına taşıdı.",
+  },
+  {
+    id: "atasozu-ve-deyimin-iskele-kaydi",
+    lessonId: "deyimler-ve-atasozleri",
+    title: "Atasözü ve Deyimin İskele Kaydı",
+    place: "Türkçe İskelesi kalıp söz arşivi",
+    hook: "Kalıp sözün belirli bir durumu mu anlattığını, genellenebilir yargı mı verdiğini bul.",
+    scene: [
+      { speaker: "Arşivci", text: "Cümle gibi duruyorsa kesin atasözü." },
+      { speaker: "Aion", text: "Deyim de cümle biçimine girebilir. Önce sözün yaptığı işi incele." },
+    ],
+    method: "Deyim, kalıplaşmış biçimde bir durumu veya düşünceyi anlatır. Atasözü genel bir gözlem, yargı veya öğüt verir. Yalnız sözcük sayısı ya da cümle biçimi ayrım için yeterli değildir.",
+    activity: { figureTitle: "Tam cümle olmak atasözü ölçütü değildir", instructions: "Bir deyim ve bir atasözü aç. Her birinin belirli durum mu, genel yargı mı anlattığını söyle." },
+    example: { question: "‘Pireyi deve yapmak’ ne anlatır?", steps: ["Bir olayın büyütülmesini kalıplaşmış biçimde anlatır.", "Belirli davranışı anlatan bir deyimdir."] },
+    challenge: {
+      title: "İkinci Arşiv Kutusu",
+      question: "Hangisi genellenebilir yargı bildiren atasözüdür?",
+      answers: [
+        { label: "Damlaya damlaya göl olur.", correct: true, feedback: "Küçük birikimlerin büyümesine ilişkin genel bir gözlem ve öğüt verir." },
+        { label: "Gözü boyanmak", feedback: "Kandırılma durumunu anlatan bir kalıptır. Genel öğüt vermez." },
+        { label: "Etekleri zil çalmak", feedback: "Çok sevinme durumunu anlatan deyimdir." },
+      ],
+    },
+    ending: "Arşivci dosya üstüne yargının işlevini yazdı. Cümle boyunu ölçmeyi bıraktı.",
+  },
+  {
+    id: "amac-isaretinin-basilmayan-muhru",
+    lessonId: "cumlede-anlam",
+    title: "Amaç İşaretinin Basılmayan Mührü",
+    place: "Türkçe İskelesi niyet masası",
+    hook: "Bir eylemin niçin yapıldığından, hedefe ulaşıldığı sonucunu çıkarma.",
+    scene: [
+      { speaker: "Raporcu", text: "‘Suyu bulmak için yürüdüler.’ Suyu teslim edildi diye işaretledim!" },
+      { speaker: "Aion", text: "Cümle niyetlerini veriyor. Suyun bulunduğunu söyleyen ayrı bir kanıt var mı?" },
+    ],
+    method: "Amaç, bir eylemle ulaşılmak istenen sonuçtur. Gerçekleşme ayrıca belirtilmedikçe amaç cümlesi hedefe ulaşıldığını garanti etmez. Nedende ise bir durumun gerçekleşmesine yol açan gerekçe anlatılır.",
+    activity: { figureTitle: "Amaç niyettir, başarı haberi değildir", instructions: "Verilen cümlelerde eylemi ve hedefi ayrı bul. Hedefe ulaşılıp ulaşılmadığının yazılıp yazılmadığını kontrol et." },
+    example: { question: "‘Yarışa hazırlanmak için her gün yürüdü.’ ifadesinde amaç nedir?", steps: ["Yapılan eylem her gün yürümek.", "Yarışa hazırlanmak amaçtır. Yarış sonucunu bilmiyoruz."] },
+    challenge: {
+      title: "İkinci Niyet Raporu",
+      question: "‘Sınavı kazanmak için kursa kaydoldu.’ cümlesinden kesin olarak hangisi çıkar?",
+      answers: [
+        { label: "Sınavı kazandı.", feedback: "Cümle kazanmayı amaç olarak bildiriyor. Sınav sonucu verilmemiş." },
+        { label: "Kursa kaydolma amacı sınavı kazanmaktı.", correct: true, feedback: "Cümledeki ‘için’ kaydolma eyleminin hedefini gösteriyor." },
+        { label: "Sınava hiç girmedi.", feedback: "Cümle sınava girip girmediğini söylemiyor." },
+      ],
+    },
+    ending: "Raporcu amaç mührünü doğru yere bastı. Sonuç hanesini kanıt gelene kadar boş bıraktı.",
+  },
+] satisfies AcademyEpisode[];

@@ -1,10 +1,10 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.256.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.257.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TYT Türkçe | 33 | 33 | 33 | 33 | 33 | 14 | 8 / 33 |
+| TYT Türkçe | 33 | 33 | 33 | 33 | 33 | 20 | 8 / 33 |
 | TYT Matematik | 45 | 45 | 45 | 45 | 45 | 45 | 9 / 38 |
 | TYT Geometri | 19 | 19 | 19 | 19 | 19 | 19 | 5 / 32 |
 | TYT Fizik | 24 | 24 | 24 | 24 | 24 | 24 | 7 / 24 |
@@ -19,7 +19,7 @@ Uygulama sürümü 0.256.0. Her satır çalışma planındaki bir konuyu ve norm
 | AYT Fizik | 46 | 46 | 46 | 46 | 46 | 0 | 7 / 46 |
 | AYT Kimya | 55 | 55 | 55 | 55 | 55 | 0 | 11 / 55 |
 | AYT Biyoloji | 75 | 75 | 75 | 75 | 75 | 0 | 11 / 75 |
-| **Toplam** | 510 | 510 | 510 | 510 | 510 | 194 | 137 / 517 |
+| **Toplam** | 510 | 510 | 510 | 510 | 510 | 200 | 137 / 517 |
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
 

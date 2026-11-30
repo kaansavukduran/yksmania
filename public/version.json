@@ -1,8 +1,8 @@
 {
-  "version": "0.256.0",
+  "version": "0.257.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe İskelesi’nin altı yeni hikâyesi kipleri, edilgen çatıyı, ek fiili, fiilimsileri, cümle ögelerini ve cümle türlerini işliyor.",
-    "en": "Six Turkish stories cover verb moods, voice, the copula, verbals, sentence components and sentence types."
+    "tr": "Türkçe İskelesi’nde altı yeni hikâye ayrı yazılan de ve da’yı, soru işaretini, gereksiz tekrarı, bağlamda anlamı, atasözünü ve amaç ilişkisini işliyor.",
+    "en": "Six Turkish stories teach spelling, punctuation, redundancy, meaning in context, proverbs and purpose."
   }
 }
