@@ -1,8 +1,8 @@
 {
-  "version": "0.391.0",
+  "version": "0.392.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basit makinelerde rampayı iki makarayla karşılaştır. Aynı işi yapan seçenekleri kuvvet ve ip sınırıyla seç ve Kopya Kağıdı’nda incele.",
-    "en": "Compare a ramp with a fixed pulley or a moving pulley. Choose the arrangement that meets the force and rope-travel limits."
+    "tr": "Güneş panelinin aldığı ışığı değiştir ve iki LED’den birini seç. Hangi seçeneğin çalıştığını ve yarım saatteki enerji tüketimini karşılaştır.",
+    "en": "Change the sunlight and choose between two LEDs. Compare which lamp works and how much energy it uses in half an hour."
   }
 }

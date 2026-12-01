@@ -71,6 +71,7 @@ import { solubilityCoolingExample, solubilityCoolingTable, solubilityCoolingTitl
 import { formationEnergyTable, formationEnergyTitle, formationExampleTitle } from "./formationEnergy";
 import { hydrogenChlorideBondTable, hydrogenChlorideBondTitle, hydrogenChlorideExampleTitle } from "./bondEnergyTeaching";
 import { rampPulleyExample, rampPulleyTable, rampPulleyTitle } from "./rampPulleyDesign";
+import { solarLampExample, solarLampTable, solarLampTitle } from "./solarLampDesign";
 
 interface TheorySupplement {
   title: string;
@@ -89,6 +90,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "modern-fizik-teknoloji": [{
+    title: solarLampTitle,
+    figureTitle: solarLampTitle,
+    appendSection: true,
+    paragraphs: [
+      "Etiketi aydınlatan bir sistem için paneli, güç düzenleyiciyi ve LED’i sırala. Panelin bir anda verebildiği güç LED’in istediği güçten azsa bu modelde ışık yanmaz.",
+      "Aynı görevi gören iki LED de çalışıyorsa, 30 dakikada 1 W LED 0,5 Wh ve 3 W LED 1,5 Wh kullanır. Daha düşük tüketim, aynı işi daha az elektrikle yapmayı sağlar. Gerçek maliyet ve çevresel etkiyi karşılaştırırken malzeme ve kullanım ömrünü de hesaba kat.",
+    ],
+    summary: "Yarım ışıkta panel 2 W verir. 1 W LED çalışır, 3 W LED kapalı kalır. Güç yeterliyse enerji = güç × süre.",
+    table: solarLampTable,
+    examples: [solarLampExample],
+  }],
   "basit-makineler-ayt": [{
     title: rampPulleyTitle,
     figureTitle: rampPulleyTitle,

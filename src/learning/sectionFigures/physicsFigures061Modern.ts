@@ -1,6 +1,8 @@
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, C, L, PL, R, T, mk, table, tableFig } from "./biologyFigures060Kit";
 import { bars, graph, tr } from "./biologyFigures061Kit";
+import { solarLampTitle } from "../solarLampDesign";
+import { solarLampFigure } from "./solarLampFigure";
 
 /*
  * AYT Fizik · Enerji ve hareket, Büyük Patlama ve atomaltı parçacıklar,
@@ -317,6 +319,7 @@ export const physicsFigures061Modern: Record<string, Record<string, FigureDef>> 
     "Zayıf etkileşim ve kütleçekimi": forces,
   },
   "modern-fizik-teknoloji": {
+    [solarLampTitle]: solarLampFigure,
     "Beer-Lambert ile yol toplamı": beer,
     "Ultrason: sesin yankısı": echo,
     "PN eklemi ve diyot": pn,

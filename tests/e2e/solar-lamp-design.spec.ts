@@ -1,0 +1,51 @@
+import { expect, test } from "@playwright/test";
+import { solarLampExampleTitle, solarLampTitle } from "../../src/learning/solarLampDesign";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("Güneş paneli ve LED seçimi güç ile enerjiyi ayırarak çevrimdışı çalışır", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${solarLampTitle}"]`;
+  await page.goto("./#/lesson?id=modern-fizik-teknoloji");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: solarLampTitle, exact: true }).click();
+  const figure = page.locator(selector).first();
+  await expect(figure).toContainText("Panel 2 W verebilir. LED 1 W ister.");
+  await expect(figure).toContainText("30 dakikada 0,5 Wh");
+  await figure.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(figure).toContainText("Güç yetmediği için LED kapalı");
+  const light = figure.getByRole("slider", { name: "Göreli ışık", exact: true });
+  await light.press("ArrowRight");
+  await expect(figure).toContainText("Panel 3 W verebilir. LED 3 W ister.");
+  await expect(figure).toContainText("30 dakikada 1,5 Wh");
+  await light.press("Home");
+  await expect(figure).toContainText("Panel 0 W verebilir.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await light.press("End");
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("panel-led-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-403");
+  const table = page.getByRole("table").filter({ has: page.getByRole("columnheader", { name: "1 W LED", exact: true }) });
+  const halfLight = table.getByRole("row").filter({ has: page.getByRole("cell", { name: "50", exact: true }) });
+  await expect(halfLight.getByRole("cell", { name: "Çalışır", exact: true })).toBeVisible();
+  await expect(halfLight.getByRole("cell", { name: "Kapalı", exact: true })).toBeVisible();
+  const example = page.locator(".worked-example").filter({ hasText: solarLampExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+
+  await page.goto("./#/academy?id=yanki-postasinin-gidis-donusu");
+  await page.getByRole("button", { name: "İncelemeye geç", exact: true }).click();
+  const related = page.locator(".academy-example").filter({ hasText: solarLampTitle });
+  await related.locator("summary").press("Enter");
+  await expect(related.locator(selector).getByRole("img")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

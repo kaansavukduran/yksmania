@@ -76,3 +76,7 @@ Sıradaki dar paket **11.1.10.3 Basit Makineler**. İlk normal ders ve Kağıt g
 ## Rampaya uygun makarayı seç
 
 0.391.0 adayında TTKB fiziksel 171, basılı 177, 11.1.10.2–3 için iki makineyi birleştiren özgün maket örneği eklendi. 40 N’luk yük 0,25 m yükselirken ideal iş 10 J. Sabit makara ve rampa 10 N, 1 m ip yolu ister. Hareketli makara ve rampa 5 N, 2 m ip yolu ister. 7 N ve 2,2 m ile ikinci düzen geçer. Öğrenci kuvvet sınırını değiştirir, durdurucu ihtiyacını tartışır ve aynı düzenin açıklamasını Kopya Kağıdı’nda okur. [Tarayıcı senaryosu](../tests/e2e/ramp-pulley-design.spec.ts) · [TTKB fiziksel sayfa 171](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=171)
+
+## Güneş paneliyle etiket aydınlatması
+
+0.392.0 adayında TTKB fiziksel 181, 12.6.2.5 için panel, güç düzenleyici ve LED içeren bir gündüz aydınlatması örneği eklendi. Yarım ışıkta model panel 2 W verir. 1 W LED çalışır ve yarım saatte 0,5 Wh tüketir. 3 W LED için modelde en az %75 ışık gerekir. Şema, tablo ve çözüm aynı değerleri kullanır. Aydınlatmanın aynı görevi karşılaması koşuluyla enerji tüketimi karşılaştırılır. [Tarayıcı senaryosu](../tests/e2e/solar-lamp-design.spec.ts) · [TTKB fiziksel sayfa 181](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=181)

@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { solarLampTitle } from "./solarLampDesign";
 
 export const academyAytModernPhysics = [
   {
@@ -182,6 +183,7 @@ export const academyAytModernPhysics = [
     ],
     method: "Ultrason görüntülemede gönderilen yüksek frekanslı ses darbesinin bir bölümü ortam sınırlarında yansır. Alıcı yankının dönüş zamanını ölçer. Aynı ortam varsayımında ölçülen süre, hedefe gidiş ve geri dönüşün toplamıdır. Ses dalgası boşlukta yayılmaz.",
     activity: { figureTitle: "Ultrason: sesin yankısı", instructions: "Gönderilen darbe ve geri dönen yankıyı ayrı çizgilerde izle. Ölçülen sürenin hangi iki parçayı içerdiğini göster." },
+    relatedActivity: { figureTitle: solarLampTitle, instructions: "Atölyenin kapı etiketini yarım ışıkta aydınlat. İki LED’i sırayla dene ve panel ile yük gücünü karşılaştır." },
     example: { question: "Aynı ortamda daha derin bir sınırın yankısı ne zaman döner?", steps: ["Sesin gidiş ve dönüş mesafesi daha uzun olur.", "Aynı yayılma hızında yankı daha geç ulaşır."] },
     challenge: {
       title: "İkinci Yankı Kaydı",

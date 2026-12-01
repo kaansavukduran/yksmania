@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.392.0 · Yarım ışıkta hangi LED çalışır?
+
+Bir etiket için güneş paneli ve LED seç. Işığı değiştirince kullanılabilir gücü ve yarım saatlik tüketimi ayrı oku. Kopya Kağıdı aynı devreyi ve karşılaştırma tablosunu açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#güneş-paneliyle-etiket-aydınlatması)
+
 # ÖSYM Mania 0.391.0 · Rampayla iki makara seçeneğini karşılaştır
 
 Sabit ve hareketli makaralı iki rampa düzeninin çekiş kuvvetini ve ip yolunu karşılaştır. Kopya Kağıdı iki düzeni aynı tablo ve çözümlü örnekle açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#rampaya-uygun-makarayı-seç)
