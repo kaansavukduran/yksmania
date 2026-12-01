@@ -1,6 +1,7 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { at, atom, beaker, hbars, sci } from "./chemistryFigures060Kit";
+import { hydrationCases, hydrationTitle } from "../hydrationTeaching";
 
 /*
  * Forge060 AYT Kimya: çözeltiler ve denge hesapları. Sayılar bölüm metninden:
@@ -235,23 +236,26 @@ function water(els: El[], c: V, facing: number, oIn: boolean) {
 const hydration: FigureDef = {
   caption:
     "Suyun O tarafı kısmi negatif (δ−), H tarafları kısmi pozitiftir (δ+). Na⁺ çevresinde su moleküllerinin O ucu, Cl⁻ çevresinde H uçları iyona dönük yönelir. Hidratasyon kabuğu dinamiktir; çizimdeki dört su ölçülmüş koordinasyon sayısı değildir.",
-  alt: "Solda Na⁺ iyonu, çevresinde O ucu içe bakan dört su molekülü. Sağda Cl⁻ iyonu, çevresinde H uçları içe bakan dört su molekülü.",
-  draw: () => {
+  alt: "İlk adımda Na⁺ çevresinde O uçları içe bakan su molekülleri. İkinci adımda Cl⁻ çevresinde H uçları içe bakıyor. Son adımda iki iyonun gösterimi yan yana.",
+  steps: [...hydrationCases.map(({ ion }) => `${ion} çevresi`), "Yan yana"],
+  draw: (_value, step) => {
     const els: El[] = [];
-    const ions: [V, string, Tone, boolean][] = [
-      [v(0, 0), "Na⁺", "a", true],
-      [v(5.2, 0), "Cl⁻", "b", false],
-    ];
-    for (const [c, s, tone, oIn] of ions) {
+    const compare = step === 2;
+    const cases = compare ? hydrationCases : [hydrationCases[step === 1 ? 1 : 0]];
+    const readout: string[] = [];
+    cases.forEach(({ ion, toward, charge, towardCount, type }, index) => {
+      const c = v(index * 5.2, 0);
+      const oIn = towardCount === 1;
       for (const d of [45, 135, 225, 315]) {
         const w = at(c, d, oIn ? 1.45 : 1.75);
         water(els, w, d + 180, oIn);
       }
-      atom(els, c, s, tone, 0.42);
-      els.push(txt(v(c[0], -2.2), oIn ? "O (δ−) içe" : "H (δ+) içe", "s", { tone: "ink", small: true, bold: true }));
-    }
-    els.push(...pad(-2.2, 2.3, 7.4, -2.7));
-    return { els, readout: ["Katyon: suyun O (δ−) ucu yönelir · Anyon: H (δ+) uçları yönelir.", "δ işaretleri kısmi yüktür, tam iyon yükü değil."] };
+      atom(els, c, ion, oIn ? "a" : "b", 0.42);
+      els.push(txt(v(c[0], -2.2), `${toward} (${charge}) içe`, "s", { tone: "ink", small: true, bold: true }));
+      readout.push(`${type} ${ion}: suyun ${toward} (${charge}) ${oIn ? "ucu" : "uçları"} iyona yönelir.`);
+    });
+    els.push(...pad(-2.2, 2.3, compare ? 7.4 : 2.2, -2.7));
+    return { els, readout: [...readout, "δ, su içindeki kısmi yükü gösterir."] };
   },
 };
 
@@ -587,7 +591,7 @@ export const chemistryFigures060Solution: Record<string, Record<string, FigureDe
   },
   "ayt-cozucu-cozunen": {
     "Kutupluluğu yalnız tek bağdan çıkarma": dipoles,
-    "İyon çevresinde su nasıl yönelir?": hydration,
+    [hydrationTitle]: hydration,
     "Üç enerji adımını işaretleriyle topla": enthalpySteps,
   },
   "ayt-molarite": {

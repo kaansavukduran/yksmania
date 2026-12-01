@@ -1,8 +1,8 @@
 {
-  "version": "0.385.0",
+  "version": "0.386.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Grafitte bir karbonun üç komşusunu çizimde say. Alt tabakayı kaydırarak tabaka içindeki bağların nasıl korunduğunu incele.",
-    "en": "Count a carbon atom’s three neighbors in graphite and slide the lower layer to see that the bonds within a layer remain intact."
+    "tr": "Na⁺ ve Cl⁻ çevresindeki su moleküllerini sırayla incele. Hangi atomun iyona yaklaştığını iki çizimde ve çözüm tablosunda karşılaştır.",
+    "en": "Explore water around Na⁺ and Cl⁻ separately, then compare which end faces each ion in the diagrams and worked table."
   }
 }

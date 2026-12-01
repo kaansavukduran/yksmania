@@ -12,7 +12,7 @@ export const academyAytSolutions = [
       { speaker: "Aion", text: "Suyun oksijen ve hidrojen uçlarında hangi kısmi yükler var? İyonun işaretini oku." },
     ],
     method: "Su kutuplu bir moleküldür. Oksijen ucu kısmi negatif, hidrojen uçları kısmi pozitiftir. Bir katyon çevresinde oksijen uçları, bir anyon çevresinde hidrojen uçları yönelir. Bu iyon–dipol etkileşimi suyla çevrelenmeye katkı sağlar.",
-    activity: { figureTitle: "İyon çevresinde su nasıl yönelir?", instructions: "Pozitif ve negatif iyon çevrelerini aç. Suyun hangi ucunun içe baktığını karşılaştır." },
+    activity: { figureTitle: "İyon çevresinde su nasıl yönelir?", instructions: "Na⁺ çevresinde merkeze dönük atomu bul. İleri ile Cl⁻ çevresine, sonra iki iyonu yan yana gösteren adıma geç." },
     example: { question: "Pozitif Na⁺ çevresinde suyun hangi ucu daha yakındır?", steps: ["Na⁺ pozitiftir.", "Kısmi negatif oksijen ucu pozitif iyona yönelir."] },
     challenge: {
       title: "İkinci Su Çemberi",

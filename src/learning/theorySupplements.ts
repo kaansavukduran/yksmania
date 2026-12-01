@@ -66,6 +66,7 @@ import { statisticsSource037Classes } from "./statisticsSource037Revision";
 import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
 import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } from "./faradayCopper";
 import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
+import { hydrationExample, hydrationTable, hydrationTitle } from "./hydrationTeaching";
 
 interface TheorySupplement {
   title: string;
@@ -84,6 +85,14 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-cozucu-cozunen": [{
+    title: hydrationTitle,
+    figureTitle: hydrationTitle,
+    paragraphs: [],
+    summary: "Na⁺ suyun O (δ−) ucunu, Cl⁻ suyun H (δ+) uçlarını çeker. Suyun çevredeki yönelimi hareketlidir.",
+    table: hydrationTable,
+    examples: [hydrationExample],
+  }],
   "karbon-kimyasina-giris": [{
     title: graphiteLayersTitle,
     figureTitle: graphiteLayersTitle,

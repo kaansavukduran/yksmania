@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.386.0 · Suyun hangi ucu iyona dönük?
+
+Na⁺ ve Cl⁻ çevresindeki su moleküllerini önce ayrı, sonra yan yana incele. Ders, Kopya Kağıdı ve Aion hikâyesi aynı çizimi açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#suyun-iyon-çevresindeki-yönü)
+
 # ÖSYM Mania 0.385.0 · Grafitteki üç komşuyu say
 
 Öğrenci işaretli karbonun üç bağını sayar ve alt tabakayı kaydırır. Klasik anlatım, Kopya Kağıdı ve Aion hikâyesinde aynı modeli açabilir. [AYT Kimya](TTKB2026_AYT_KIMYA.md#grafitte-komşuluk-ve-tabaka-kayması)

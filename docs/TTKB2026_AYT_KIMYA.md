@@ -95,3 +95,7 @@ Sonraki ayrı inceleme fiziksel sayfa 202’deki 12.2.3.1. Grafitte üç bağlı
 0.385.0 adayındaki şema, TTKB fiziksel sayfa 202’deki 12.2.3.1(b) ile karşılaştırıldı. Ortak kenarlar bir kez çizilir. Üst tabakada seçilen karbonun üç gerçek bağı vurgulanır. Sürgüyle alt tabaka yer değiştirirken üstteki komşular sabit kalır. Ders, Kopya Kağıdı ve mevcut hikâye aynı şemayı açar. [Tarayıcı senaryosu](../tests/e2e/graphite-layers.spec.ts) · [TTKB fiziksel sayfa 202](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=202)
 
 Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresindeki su moleküllerinin olumlu ve olumsuz uç yönlerini ayrı adımlarda incelet.
+
+## Suyun iyon çevresindeki yönü
+
+0.386.0 adayında TTKB fiziksel 196, 11.3.1.1’deki iyon-dipol etkileşimi üç adımlı bir çizimle ilişkilendirildi. İlk adım Na⁺ çevresinde O (δ−), ikinci adım Cl⁻ çevresinde H (δ+) uçlarını gösterir. Son adım iki yönelimi yan yana açar. Tablo ve çözümlü örnek aynı ayrımı izler. Çizimdeki dört su molekülü gösterim içindir. [Tarayıcı senaryosu](../tests/e2e/hydration-teaching.spec.ts) · [TTKB fiziksel sayfa 196](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=196)
