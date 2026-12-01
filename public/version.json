@@ -1,8 +1,8 @@
 {
-  "version": "0.327.0",
+  "version": "0.328.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aion hikâye bölümlerinde sağa dönük duruyor ve fareyi takip ediyor. Hareket azaltma açıkken aynı yönde sabit pozda kalıyor.",
-    "en": "Aion faces right in story chapters and follows the cursor. With reduced motion enabled, Aion holds the same right-facing pose."
+    "tr": "Aion, Hikâyeli çalışma haritası, hikâye bölümleri ve Bugün dahil tüm ekranlarda varsayılan olarak sağa dönük. Fare takibi ve hareket azaltma tercihi de aynı yönde çalışıyor.",
+    "en": "Aion faces right by default wherever the companion appears, including the story map, chapters, and Today. Pointer tracking and reduced motion follow the same orientation."
   }
 }

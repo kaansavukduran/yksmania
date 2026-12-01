@@ -4076,8 +4076,6 @@ progress::-moz-progress-bar {
   width: 100%;
   overflow: hidden;
   image-rendering: pixelated;
-}
-.aion-sprite[data-facing="right"] {
   scale: -1 1;
 }
 .aion-texture {

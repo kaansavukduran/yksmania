@@ -146,7 +146,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
         </div>
         <div className="academy-mascot">
-          <Aion size={112} facing="right" celebrate={phase === "done"} />
+          <Aion size={112} celebrate={phase === "done"} />
         </div>
       </header>
       <nav aria-label="Klasik çalışma" className="academy-links">

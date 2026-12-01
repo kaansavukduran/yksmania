@@ -153,6 +153,7 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   await page.goto("./#/academy");
   const mascot = page.locator(".academy-mascot").getByRole("img", { name: "Aion", exact: true });
   await expect(mascot).toBeVisible();
+  await expect(mascot).toHaveCSS("scale", "-1 1");
   await expect(mascot).toHaveAttribute("data-frame", "0");
   await mascot.locator(".aion-texture").evaluate(async (texture) => {
     const src = getComputedStyle(texture).backgroundImage.match(/^url\("(.+)"\)$/)?.[1];
