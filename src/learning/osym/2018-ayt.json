@@ -736,6 +736,8 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "physicalPage": 36,
+  "sharedTytTopics": ["topic-tyt-geo-dik-prizmalar-032"],
   "topicNote": "birim küplerde köşe uzaklığı",
   "pattern": "Birim küplerin yapıştırılmasıyla oluşabilecek cisimlerde iki köşe arası olamayacak uzaklığı seçme.",
   "skill": "Uzaklık karesini tam sayı üçlülerinin karelerinin toplamı olarak yazıp olası dizilişleri inceler.",

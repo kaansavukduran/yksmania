@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.401.0 · Üç küpte köşe uzaklığı
+
+Düz sıra ve L biçimindeki küp düzenlerini karşılaştır. Aynı hesap, iki köşeyi çizimde birleştirir ve üç dik farkı gösterir. Kopya Kağıdı tabloyu ve yeni çözümü açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-birim-küpler)
+
 # ÖSYM Mania 0.400.0 · Üçgende pusula ve dönüş yönü
 
 Gidiş yönünü değiştirip üçgenin B açısını ve C’den dönüşü aynı çizimde karşılaştır. Kopya Kağıdı yön tablosunu ve özgün çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-pusula-ve-üçgen)

@@ -85,6 +85,8 @@ import { squareFrameExample, squareFrameTable, squareFrameTitle } from "./parall
 
 import { triangleBearingExample, triangleBearingTable, triangleBearingTitle } from "./triangleBearing";
 
+import { cubeCornerExample, cubeCornerTable, cubeCornerTitle } from "./cubeCornerDistances";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -1026,7 +1028,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "6 cm’den 2 cm’ye. Hacim 216 cm³ kalır. 27 küçük küpün yüzeyleri toplamı 648 cm².",
     appendSection: true,
-  }, prismSupplement206],
+  }, prismSupplement206, {
+    title: cubeCornerTitle,
+    figureTitle: cubeCornerTitle,
+    paragraphs: [
+      "Bir küpün iki köşesi arasında yatay, düşey ve derinlik farkları olabilir. Önce tabandaki iki dik farkı birleştir. Sonra tabandaki uzaklıkla düşey farkı ikinci dik üçgende birleştir.",
+      "Küpleri başka sırada birleştirince dış köşelerin konumu değişebilir. Tablo ve çizim seçili iki köşe arasındaki doğru uzaklığı karşılaştırır. Çizilen doğru bir boşluktan da geçebilir.",
+    ],
+    summary: "Yatay, düşey ve derinlik farklarının karelerini topla ve karekök al. İki uç arasındaki doğrunun uzunluğunu bulursun.",
+    appendSection: true,
+    table: cubeCornerTable,
+    examples: [cubeCornerExample],
+  }],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     figureTitle: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
