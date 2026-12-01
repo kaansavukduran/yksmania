@@ -1,8 +1,8 @@
 {
-  "version": "0.341.0",
+  "version": "0.342.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgen alıştırmasının on sorusunda şekilleri oku. Kenar üçlülerini ölçeksiz şıklardan karşılaştır. Mol sorusundaki kütle tablosunu ve gramların sadeleştiği çözümü incele.",
-    "en": "Read diagrams on all ten right-triangle exercises. Compare side lengths in schematic options. Read the mass table and follow the unit cancellation in the mole exercise."
+    "tr": "Arap–İsrail savaşları ve İran–Irak Savaşı için iki tarih şeridinde savaş, BM kararı ve antlaşmayı ayır. Örnekler ile karşılaştırma tabloları ayrı Kopya Kağıdı’nda da açılır.",
+    "en": "Use two timelines to make sense of wars, UN decisions, and treaties. Open the same figures, worked examples, and comparison tables in the cheat sheet."
   }
 }

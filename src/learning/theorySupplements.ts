@@ -1,3 +1,4 @@
+import { regionalConflictSupplements } from "./regionalConflicts342";
 import { particleCoordinatesSource006 } from "./particleCoordinatesSource006";
 import { glucoseSource005 } from "./glucoseSource005";
 import { germinationSource002, germinationTotal } from "./germinationSource002";
@@ -138,6 +139,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     electionProceduresSupplement,
     postwarAlignmentSupplement,
     postwarEconomySupplement,
+    ...regionalConflictSupplements,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",

@@ -1,3 +1,6 @@
+import {
+  arabIsraeliTimelineTitle, arabIsraeliTimelineFigure, iranIraqTimelineTitle, iranIraqTimelineFigure,
+} from "../regionalConflicts342";
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef } from "./figureKit";
 import { pad } from "./physicsFigures058Kit";
 import { electionProceduresFigure, electionProceduresTitle } from "../electionProcedures338";
@@ -524,5 +527,7 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
     [electionProceduresTitle]: electionProceduresFigure,
     [postwarAlignmentTitle]: postwarAlignmentFigure,
     [postwarEconomyTitle]: postwarEconomyFigure,
+    [arabIsraeliTimelineTitle]: arabIsraeliTimelineFigure,
+    [iranIraqTimelineTitle]: iranIraqTimelineFigure,
   },
 };

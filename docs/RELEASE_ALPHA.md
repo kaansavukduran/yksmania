@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.342.0 · Savaştan karara ve ateşkese
+
+Arap–İsrail savaşları ile İran–Irak Savaşı için iki zaman şeridinde karar, uygulama ve antlaşma tarihlerini karşılaştır. İki tablo ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#1960-sonrası-bölgesel-savaşlar)
+
 # ÖSYM Mania 0.341.0 · Dik üçgen ve mol sorularının çizimleri
 
 Dik Üçgen dersindeki on alıştırmada verilenleri şekilden oku. Kenar üçlüleri sorusunda her şık aynı ölçeksiz çizimle ve kendi etiketleriyle gösterilir. Mol sorusunda kütleleri tablodan oku, adım adım çözümde gramların nasıl sadeleştiğini incele. [Soru görsel denetimi](SORU_GORSEL_DENETIMI.md)

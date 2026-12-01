@@ -1,0 +1,46 @@
+import { expect, test } from "@playwright/test";
+import { arabIsraeliTimelineTitle, iranIraqTimelineTitle } from "../../src/learning/regionalConflicts342";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("savaş, BM kararı ve ateşkes çevrimdışı anlatımda ve Kopya Kağıdı’nda ayrı okunur", async ({ page, context }) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ikinci-dunya-savasi-sonrasi");
+  const contents = page.locator(".guide-contents details");
+  if ((await contents.getAttribute("open")) === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: arabIsraeliTimelineTitle, exact: true }).click();
+  const timeline = page.locator(`figure[data-section-figure="${arabIsraeliTimelineTitle}"]`);
+  await expect(timeline.getByRole("img")).toHaveAccessibleName(/1948–1979 aralığı/);
+  await expect(timeline).toContainText("1948 · İlk savaş");
+  const next = timeline.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await next.press("Enter");
+  await expect(timeline).toContainText("242 sayılı kararı");
+  await next.press("Enter");
+  await expect(timeline).toContainText("338 sayılı kararla");
+  await next.press("Enter");
+  await expect(timeline).toContainText("17 Eylül 1978");
+  await next.press("Enter");
+  await expect(timeline).toContainText("26 Mart 1979");
+  expect((await page.evaluate(svgLayoutAudit, { scope: `figure[data-section-figure="${arabIsraeliTimelineTitle}"]` })).issues).toEqual([]);
+
+  await page.goto("./#/cheatsheets?topic=detail-249");
+  const sheet = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: iranIraqTimelineTitle, exact: true }) });
+  await expect(sheet.getByRole("table").getByRole("row")).toHaveCount(4);
+  await expect(sheet.locator("figure")).toContainText("22 Eylül 1980");
+  const sheetNext = sheet.getByRole("button", { name: "İleri", exact: true });
+  await sheetNext.press("Enter");
+  await expect(sheet.locator("figure")).toContainText("20 Temmuz 1987");
+  await expect(sheet.locator("figure")).not.toContainText("20 Ağustos");
+  await sheetNext.press("Enter");
+  await expect(sheet.locator("figure")).toContainText("20 Ağustos’ta yürürlüğe girdi");
+  expect((await page.evaluate(svgLayoutAudit, { scope: `figure[data-section-figure="${iranIraqTimelineTitle}"]` })).issues).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await storage(page))).toEqual(before);
+});
