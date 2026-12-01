@@ -1,0 +1,48 @@
+import { expect, test } from "@playwright/test";
+import { dopplerExampleTitle, dopplerExtraScope, dopplerObservationTitle, dopplerSectionTitle } from "../../src/learning/dopplerObservation";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("Doppler’de yaklaşan kaynak ile gözlemci farklı cepheleri aynı derste gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${dopplerObservationTitle}"]`;
+  await page.goto("./#/lesson?id=doppler-etkisi");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: dopplerSectionTitle, exact: true }).click();
+  const figure = page.locator(selector).first();
+  await expect(figure).toContainText("Gözlemci tarafında cepheler sıklaşır.");
+  await expect(figure).toContainText("Ses tizleşir.");
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(figure).toContainText("Ses kalınlaşır.");
+  await next.press("Enter");
+  await expect(figure).toContainText("Cephe aralığı aynı.");
+  await expect(figure).toContainText("Ses tizleşir.");
+  const speed = figure.getByRole("slider", { name: "Hareket düzeyi", exact: true });
+  await speed.press("Home");
+  await expect(figure).toContainText("Duyulan sesin perdesi aynı.");
+  await speed.press("End");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("doppler-gozlemci-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-394");
+  const example = page.locator(".worked-example").first();
+  await expect(example.locator(":scope > summary")).toHaveText(dopplerExampleTitle);
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  const extension = page.locator(".worked-example").filter({ hasText: "Kaynak hareketiyle tepe aralığı" });
+  await extension.locator(":scope > summary").press("Enter");
+  await expect(extension.getByText(dopplerExtraScope, { exact: true })).toBeVisible();
+  const spectrum = page.locator('[data-section-figure="Bir spektrum çizgisini karşılaştır"]');
+  await expect(spectrum.getByRole("img")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

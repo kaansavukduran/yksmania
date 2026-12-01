@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.394.0 · Doppler’de kimin hareket ettiğini seç
+
+Kaynak veya gözlemci yaklaşınca duyulan sesin nasıl değiştiğini izle. Ders ve Kopya Kağıdı, havadaki dalga aralığıyla gözlemcinin karşılaşma sıklığını aynı örnekte ayırır. [AYT Fizik](TTKB2026_AYT_FIZIK.md#dopplerde-kaynak-ve-gözlemci)
+
 # ÖSYM Mania 0.393.0 · Tek yarık ve çift yarıkta perdeyi gözle
 
 Çift yarığın merkez aralığı ile tek yarığın açıklık genişliğini ayrı değiştir. Klasik ders ve Kopya Kağıdı önce gözlem örneğini, ardından kapsam notuyla sayısal alıştırmayı açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#tek-ve-çift-yarıkta-gözlem)

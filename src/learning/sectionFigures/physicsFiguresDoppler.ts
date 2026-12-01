@@ -1,4 +1,6 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { dopplerObservationTitle } from "../dopplerObservation";
+import { dopplerObservationFigure } from "./dopplerObservationFigure";
 
 /*
  * AYT Fizik · Doppler etkisi. Ses: durgun hava, tek doğrultu, ses altı hızlar.
@@ -25,9 +27,10 @@ const fronts: FigureDef = {
       const cx = -k * age * R;
       els.push(circle(v(cx, 0), age * R, { tone: i % 2 ? "b" : "c", thin: true }));
     }
-    els.push(ball(v(0, 0), 0.13, "warn"), vec(v(0.2, 0), v(0.9, 0), { tone: "warn", bold: k > 0 }));
+    els.push(ball(v(0, 0), 0.13, "warn"));
+    if (k > 0) els.push(vec(v(0.2, 0), v(0.9, 0), { tone: "warn", bold: true }));
     const v0 = 340, fs = 600, lf = (v0 * (1 - k)) / fs, lb = (v0 * (1 + k)) / fs;
-    els.push(txt(v(N * R * (1 - k) + 0.3, 0.4), "ön: sık", "e", { small: true, tone: "a" }), txt(v(-N * R * (1 + k) - 0.3, 0.4), "arka: seyrek", "w", { small: true, tone: "muted" }));
+    els.push(txt(v(N * R * (1 - k) + 0.3, 0.4), k ? "ön: sık" : "ön: eşit", "e", { small: true, tone: "a" }), txt(v(-N * R * (1 + k) - 0.3, 0.4), k ? "arka: seyrek" : "arka: eşit", "w", { small: true, tone: "muted" }));
     els.push(txt(v(-N * R * 1.8 - 1.8, 3.6), " ", "c"), txt(v(N * R + 1.8, -3.6), " ", "c"));
     return {
       els,
@@ -118,6 +121,7 @@ const spectrum: FigureDef = {
 
 export const physicsFiguresDoppler: Record<string, Record<string, FigureDef>> = {
   "doppler-etkisi": {
+    [dopplerObservationTitle]: dopplerObservationFigure,
     "Hareket eden kaynağın izini çiz": fronts,
     "Bir boyutlu formülü işaretlerden kur": signed,
     "Aynı kapanma hızı her zaman aynı sonucu vermez": sameClosing,

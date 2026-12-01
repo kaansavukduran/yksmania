@@ -84,3 +84,7 @@ Sıradaki dar paket **11.1.10.3 Basit Makineler**. İlk normal ders ve Kağıt g
 ## Tek ve çift yarıkta gözlem
 
 0.393.0 adayında TTKB fiziksel 177, 12.3.1.3–5 için ilk örnek formül kullanmadan okunur. Renk ve ekran uzaklığı sabitken iki açıklığı yaklaştırınca komşu saçaklar uzaklaşır. Tek açıklığı daraltınca merkezdeki aydınlık bölüm genişler. Çizim uygulamadaki mevcut optik modelden üretilir. Eski sayısal örnek kapsam notuyla erişilebilir ve ders sayfalarının sırası korunur. [Tarayıcı senaryosu](../tests/e2e/slit-observation.spec.ts) · [TTKB fiziksel sayfa 177](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=177)
+
+## Doppler’de kaynak ve gözlemci
+
+0.394.0 adayında TTKB fiziksel 177, 12.3.1.6 için ilk örnekte hareket eden taraf ve yön seçilir. Durgun havada yaklaşan kaynak gözlemci tarafındaki cepheleri sıklaştırır. Gözlemci yaklaşırsa cephe aralığı aynı kalır ve karşılaşma sıklığı artar. İki durumda da ses tizleşir. Durgun kaynak çiziminde iki cephe aralığı eşit gösterilir. Işığın tayf çizgisi ayrı Kopya Kağıdı bölümünde açılır. Beş sayısal örnek ek pratik olarak işaretlendi. [Tarayıcı senaryosu](../tests/e2e/doppler-observation.spec.ts) · [TTKB fiziksel sayfa 177](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=177)

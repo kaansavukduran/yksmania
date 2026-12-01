@@ -1,8 +1,15 @@
 import type { CurriculumGuideEdit } from "./curriculumGuideView";
 import { slitExtraScope, slitNumericalExampleTitle, slitObservationExample } from "./slitObservation";
+import { dopplerExtraScope, dopplerNumericalExamples, dopplerObservationExample } from "./dopplerObservation";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  "doppler-etkisi": {
+    examples: {
+      additions: [{ index: 0, item: dopplerObservationExample }],
+      updates: Object.fromEntries(dopplerNumericalExamples.map((title) => [title, { scopeNote: dopplerExtraScope }])),
+    },
+  },
   "isik-teorileri": {
     examples: {
       additions: [{ index: 0, item: slitObservationExample }],

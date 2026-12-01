@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { slitObservationTitle } from "./slitObservation";
+import { dopplerObservationTitle } from "./dopplerObservation";
 
 export const academyAytWaves = [
   {
@@ -87,6 +88,7 @@ export const academyAytWaves = [
     ],
     method: "Doppler etkisinde kaynak ile gözlemcinin hareketi algılanan frekansı değiştirebilir. Durgun ortam ve gözlemcide yaklaşan kaynak, ön tarafta daha sık dalga cepheleri bırakır. Uzaklaşan kaynakta gözlemciye daha seyrek cephe gelir.",
     activity: { figureTitle: "Hareket eden kaynağın izini çiz", instructions: "Kaynağın önündeki ve arkasındaki dalga cephelerinin aralığını karşılaştır. Durgun gözlemcinin hangi tarafta daha sık cephe aldığını bul." },
+    relatedActivity: { figureTitle: dopplerObservationTitle, instructions: "Önce kaynak, sonra gözlemci yaklaşsın. Havadaki cephe aralığı ile duyulan sesin perdesini ayrı karşılaştır." },
     example: { question: "Kaynak durgun gözlemciye doğru geliyor. Sabit kaynak frekansına göre duyulan frekans nasıl değişir?", steps: ["Gözlemciye daha sık cephe ulaşır.", "Duyulan frekans daha yüksek olur."] },
     challenge: {
       title: "İkinci Zil Geçişi",

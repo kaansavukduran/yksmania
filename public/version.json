@@ -1,8 +1,8 @@
 {
-  "version": "0.393.0",
+  "version": "0.394.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tek ve çift yarıkta ölçüyü değiştirip perdedeki farklı sonuçları gözle. Önce nitel örneği çöz, sayısal alıştırmayı ayrı aç.",
-    "en": "Change the aperture in single- and double-slit models. Compare the patterns first, with the calculation kept as optional practice."
+    "tr": "Doppler çiziminde kaynağı veya gözlemciyi hareket ettir. Havadaki dalga aralığı ile duyulan sesin perdesini ayrı karşılaştır.",
+    "en": "Move the source or observer in the Doppler diagram. Compare wave spacing in the air and the pitch heard by the observer."
   }
 }

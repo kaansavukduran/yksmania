@@ -73,6 +73,7 @@ import { hydrogenChlorideBondTable, hydrogenChlorideBondTitle, hydrogenChlorideE
 import { rampPulleyExample, rampPulleyTable, rampPulleyTitle } from "./rampPulleyDesign";
 import { solarLampExample, solarLampTable, solarLampTitle } from "./solarLampDesign";
 import { slitObservationNotes, slitObservationSectionTitle, slitObservationTitle } from "./slitObservation";
+import { dopplerObservationTable, dopplerObservationTitle, dopplerSectionTitle } from "./dopplerObservation";
 
 interface TheorySupplement {
   title: string;
@@ -91,6 +92,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "doppler-etkisi": [{
+    title: dopplerSectionTitle,
+    figureTitle: dopplerObservationTitle,
+    paragraphs: [],
+    summary: "Yaklaşan kaynak cepheleri sıklaştırır. Yaklaşan gözlemci, aynı aralıklı cephelerle daha sık karşılaşır. İki durumda da duyulan ses tizleşir.",
+    table: dopplerObservationTable,
+  }, {
+    title: "Bir spektrum çizgisini karşılaştır",
+    figureTitle: "Bir spektrum çizgisini karşılaştır",
+    paragraphs: [],
+    summary: "Aynı çizginin referansını kullan. Doğrultu boyunca uzaklaşan ışık kaynağında çizgi daha uzun dalga boyuna, yaklaşanda daha kısa dalga boyuna kayar.",
+  }],
   "isik-teorileri": [{
     title: slitObservationSectionTitle,
     figureTitle: slitObservationTitle,
