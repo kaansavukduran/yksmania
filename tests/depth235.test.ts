@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { electionProceduresSupplement } from "../src/learning/electionProcedures338";
+import { postwarAlignmentSupplement, postwarEconomySupplement } from "../src/learning/postwarPolicy339";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -147,7 +148,9 @@ describe("TYT Tarih depth 0.235 (final 7 Tarih lessons)", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const additions = id === "ikinci-dunya-savasi-sonrasi" ? [added, electionProceduresSupplement] : [added];
+      const additions = id === "ikinci-dunya-savasi-sonrasi"
+        ? [added, electionProceduresSupplement, postwarAlignmentSupplement, postwarEconomySupplement]
+        : [added];
       expect(theorySupplements[id]).toEqual(additions);
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(additions.map(({ title }) => title));
       const last = shown.sections[raw.sections.length];
@@ -160,7 +163,8 @@ describe("TYT Tarih depth 0.235 (final 7 Tarih lessons)", () => {
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      const addedExamples = id === "ikinci-dunya-savasi-sonrasi" ? [...examples, ...electionProceduresSupplement.examples] : examples;
+      const addedExamples = additions.flatMap(({ examples: items }) => items);
+      expect(addedExamples.slice(0, examples.length)).toEqual(examples);
       expect(shown.examples.slice(raw.examples.length)).toEqual(addedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const sheet = studyCheatSheet(lessonTopic[id])!;

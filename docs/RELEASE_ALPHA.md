@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.339.0 · Savaş sonrası dış politika ve ekonomi
+
+Truman Doktrini’nden Varşova Paktı’na uzanan zaman şeridinde yardım, kurum, ittifak ve BM katılımını takip et. Tarımda makineleşme ile göçü, karayolu yatırımı ile pazar erişimini karşılaştır. Modeller ve çözümlü örnekler Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md)
+
 # ÖSYM Mania 0.338.0 · 1946 ve 1950 seçim usulleri
 
 Oy verme ve sayımın iki tarihte nasıl değiştiğini çizelgede karşılaştır. Tarih, kanun ve sonuç tablosu ile çözümlü örnek Kopya Kağıdı’nda da yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#1946-ve-1950-seçimleri)

@@ -1,3 +1,7 @@
+# Drive görev listesindeki video bağlantıları
+
+1 Aralık 2026. Görev listesindeki 2.162 benzersiz YouTube adresinin tamamı canlı 0.329.0 kaynak kataloğunda bire bir kayıtlıydı. 0.147.0 ile eklenen 79 benzersiz adres, 14 kaynak konu etiketinden 10 dersin toplam 82 video kaydına bağlanıyor. Canlı 320 px tarayıcıda 10 dersin her birini açarak 82 adres ve konu etiketi eşleşmesi doğrulandı. YouTube oynatma durumu ayrı kontroldür.
+
 # Kaynak 031 — görsel geometri ve konuya bağlı videolar
 
 17 Kasım 2026. Üç özel arşiv PDF’sinin seçili 31 fiziksel sayfasında metin, bunların 22’sinde şekiller incelendi. MEBİ TYT Matematik özetinin üçgen bölümü, geometri formül özeti ve OGM Geometrinin Dili/Doğruda Açılar materyali karşılaştırıldı. Basılı alt bilgiyle fiziksel PDF sayfası ayrı kaydedilir. 31+22 toplanarak farklı sayfa sayısı üretilmez. Ham kitaplar, özel belge adresleri ve arşiv kimlikleri yayımlanmaz.

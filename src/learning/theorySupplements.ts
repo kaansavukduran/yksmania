@@ -11,6 +11,7 @@ import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import { mgmClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import { electionProceduresSupplement } from "./electionProcedures338";
+import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
   circleAngleSupplement206, geometryDepth206Supplements, prismSupplement206, pyramidSupplement206, solidSupplement206,
 } from "./geometryDepth206";
@@ -135,6 +136,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "ikinci-dunya-savasi-sonrasi": [
     ...depth235Supplements["ikinci-dunya-savasi-sonrasi"],
     electionProceduresSupplement,
+    postwarAlignmentSupplement,
+    postwarEconomySupplement,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",

@@ -2,6 +2,9 @@ import { circle, poly, seg, txt, v, vec, type El, type FigureDef } from "./figur
 import { pad } from "./physicsFigures058Kit";
 import { electionProceduresFigure, electionProceduresTitle } from "../electionProcedures338";
 import {
+  postwarAlignmentFigure, postwarAlignmentTitle, postwarEconomyFigure, postwarEconomyTitle,
+} from "../postwarPolicy339";
+import {
   DEBT_TRANSITIONS235,
   FOREIGN_LANES235,
   FRONT_KINDS235,
@@ -519,5 +522,7 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
   "ikinci-dunya-savasi-sonrasi": {
     [ww2Section235.title]: ww2Figure,
     [electionProceduresTitle]: electionProceduresFigure,
+    [postwarAlignmentTitle]: postwarAlignmentFigure,
+    [postwarEconomyTitle]: postwarEconomyFigure,
   },
 };
