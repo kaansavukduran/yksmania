@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.388.0 · Su fazı değişince ΔH’yi karşılaştır
+
+Metanın yanması örneğinde sıvı su ile su buharı için ürün entalpisini karşılaştır. Ölçekli fark oku, hesap tablosu ve örneğin son adımı ders ile Kopya Kağıdı’nda açılır. [AYT Kimya](TTKB2026_AYT_KIMYA.md#oluşum-entalpisi-ve-suyun-fazı)
+
 # ÖSYM Mania 0.387.0 · Soğuyunca kaç gram kristal kalır?
 
 İki örnek tuzun çözünürlüğünü aynı grafikten oku. Sıcaklığı değiştirip doygunluk sınırını bul. Ders, Kopya Kağıdı ve Aion incelemesi çözünmüş kütleyle kristal kütlesini ayrı gösterir. [AYT Kimya](TTKB2026_AYT_KIMYA.md#çözünürlük-eğrisi-ve-kristallenme)

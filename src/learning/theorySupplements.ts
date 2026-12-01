@@ -68,6 +68,7 @@ import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } fro
 import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
 import { hydrationExample, hydrationTable, hydrationTitle } from "./hydrationTeaching";
 import { solubilityCoolingExample, solubilityCoolingTable, solubilityCoolingTitle } from "./solubilityCooling";
+import { formationEnergyTable, formationEnergyTitle, formationExampleTitle } from "./formationEnergy";
 
 interface TheorySupplement {
   title: string;
@@ -86,6 +87,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-entalpi-bag-hess": [{
+    title: formationEnergyTitle,
+    figureTitle: formationEnergyTitle,
+    appendSection: true,
+    paragraphs: [
+      "Ürünlerin oluşum entalpisi toplamından girenlerin toplamını çıkar. Suyun sıvı ve gaz değerleri farklı olduğundan aynı denklem katsayılarında bile bu fark değişir.",
+      "Şekilde yalnız ilk ve son entalpi düzeyleri hesaplanmıştır. Arada tepkimenin nasıl gerçekleştiğini ya da ne kadar sürdüğünü bu değerlerden çıkaramayız.",
+    ],
+    summary: "Sıvı ve gaz su aynı madde formülüne sahip. Entalpi hesabında fazı, katsayıyı ve ürünler eksi girenler sırasını birlikte koru.",
+    table: formationEnergyTable,
+    workedStep: { title: formationExampleTitle, index: 2 },
+  }],
   "ayt-cozunurluk": [{
     title: solubilityCoolingTitle,
     figureTitle: solubilityCoolingTitle,

@@ -103,3 +103,7 @@ Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresin
 ## Çözünürlük eğrisi ve kristallenme
 
 0.387.0 adayında TTKB fiziksel 197, 11.3.5.1(a–b) için iki öğretim eğrisi, semantik tablo ve kütle dengesi örneği eklendi. Sabit 100 g suda 60 g X, 60 °C’de tamamen çözünür. 50 °C’de doygunluğa henüz katı oluşmadan ulaşır. 20 °C’de 20 g çözünmüş kalır ve 40 g kristal oluşur. Y eğrisi eğim karşılaştırması içindir. Her iki tuzun değerleri örnek amaçlıdır. [Tarayıcı senaryosu](../tests/e2e/solubility-cooling.spec.ts) · [TTKB fiziksel sayfa 197](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=197)
+
+## Oluşum entalpisi ve suyun fazı
+
+0.388.0 adayında TTKB fiziksel 197, 11.4.2.1(a–b) için mevcut metan örneğinin iki uç entalpi düzeyi çizildi. Derste verilen yuvarlatılmış değerlerle 1 mol metan başına sıvı su oluşurken ΔH −891 kJ, su buharı oluşurken −803 kJ. Grafikte girenlerin düzeyi sabit ve ürünlerin düzeyi değişir. Ok yalnız hesaplanan entalpi farkını gösterir. [Tarayıcı senaryosu](../tests/e2e/formation-energy.spec.ts) · [TTKB fiziksel sayfa 197](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=197)

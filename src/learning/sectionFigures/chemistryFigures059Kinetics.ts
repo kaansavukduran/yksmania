@@ -1,5 +1,7 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
+import { formationEnergyTitle } from "../formationEnergy";
+import { formationEnergyFigure } from "./formationEnergyFigure";
 
 /*
  * Forge059 AYT Kimya: hız ve enerji. Derişim–zaman eğrisinde sekant ile teğet,
@@ -386,6 +388,7 @@ export const chemistryFigures059Kinetics: Record<string, Record<string, FigureDe
     "Kalorimetre kabı da enerji alabilir": calorimeter,
   },
   "ayt-entalpi-bag-hess": {
+    [formationEnergyTitle]: formationEnergyFigure,
     "Bağı koparmak alır, oluşturmak verir": bondPath,
     "Hess: farklı yol, aynı başlangıç ve son": hessCycle,
     "Ters çevirirken işareti değiştir": reverse,

@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { formationEnergyTitle } from "./formationEnergy";
 
 import { seg, txt, vec, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -65,6 +66,7 @@ export const academyAytReactionEnergy = [
     ],
     method: "Hess yasasında tepkime entalpisi başlangıç ve son hâllere bağlıdır. Basamakları toplayarak hedef denklemi elde edebilirsin. Bir denklemi ters çevirirsen ΔH işaret değiştirir. Katsayılar ölçeklendiğinde ΔH aynı oranda ölçeklenir.",
     activity: { figureTitle: "Hess: farklı yol, aynı başlangıç ve son", instructions: "Doğrudan yol ve basamaklı yolu karşılaştır. Başlangıç ve bitiş aynı olduğunda toplamın ne olduğunu oku." },
+    relatedActivity: { figureTitle: formationEnergyTitle, instructions: "Su sıvıyken ve gazken ürün düzeyini karşılaştır. Okun uzunluğunun neden değiştiğini söyle." },
     example: { question: "A → B için +10 kJ ve B → C için −7 kJ veriliyor. A → C nedir?", steps: ["B ara hâli iki denklemde sadeleşir.", "ΔH = +10 − 7 = +3 kJ." ] },
     challenge: {
       title: "İkinci Ters Rota Fişi",

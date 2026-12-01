@@ -1,8 +1,8 @@
 {
-  "version": "0.387.0",
+  "version": "0.388.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çözünürlük eğrisinde sıcaklığı değiştir. Doygunluk sınırını ve oluşan kristal kütlesini çizimde, tabloda ve örnekte karşılaştır.",
-    "en": "Change the temperature on the solubility graph. Compare saturation and crystal mass in the graph, table, and worked example."
+    "tr": "Oluşum entalpisi örneğinde ürün suyunun fazını değiştir. Giren, ürün ve fark değerlerini grafikte ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Change the phase of product water in the formation-enthalpy example. Compare endpoints and enthalpy change in the graph and cheat sheet."
   }
 }
