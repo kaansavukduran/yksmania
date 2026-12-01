@@ -97,12 +97,13 @@ export const academyTytPhysicsStart = [
     title: "Koridor Sörfünün Hız Kaydı",
     place: "Fizik Garajı duruş pisti",
     hook: "Hızın zamanla ne kadar değiştiğini grafikten çıkar.",
+    scopeNote: "Ek pratik. Bu hikâyedeki sayısal ivme hesabı, 2026 TTKB’nin 9.3.1.5 maddesindeki grafik yorumunu tamamlar.",
     scene: [
       { speaker: "Sörfçü", text: "Çizgi sağa doğru gidiyor. Grafiğin yüksekliği ivme herhâlde." },
       { speaker: "Aion", text: "Düşey eksen hızı veriyor. İvme için iki hız arasındaki farkı geçen süreye böl." },
     ],
     method: "Hız–zaman grafiğinde yükselme Δv, yatay aralık Δt’dir. Ortalama ivme Δv/Δt. Grafik doğruysa bu eğim her aralıkta aynıdır. (m/s) ÷ s = m/s².",
-    activity: { figureTitle: "Grafik okurken önce eksenlere bak", instructions: "Konum–zaman ve hız–zaman eksenlerini ayır. Her eğimin hangi fiziksel büyüklük olduğunu belirle." },
+    activity: { figureTitle: "Grafik okurken önce eksenlere bak", instructions: "Zamanı değiştir. İlk iki adımda konum ve hızı, son iki adımda hız ve ivmeyi oku. Düşey eksenin birimini kontrol et." },
     example: { question: "Hız 3 saniyede 5 m/s’den 11 m/s’ye çıkıyor. Ortalama ivme?", steps: ["Hız değişimi 11 − 5 = 6 m/s.", "İvme 6 ÷ 3 = 2 m/s²."] },
     challenge: {
       title: "Dört Saniyelik Deneme",

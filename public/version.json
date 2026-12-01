@@ -1,8 +1,8 @@
 {
-  "version": "0.350.0",
+  "version": "0.351.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Temel Kavramlar’da sayı doğrusundan koordinat düzlemine geç. İki koordinatın sırasını değiştir ve noktaların ne zaman çakıştığını gör.",
-    "en": "Move from the number line to the coordinate plane. Swap the coordinates and see when the two points coincide."
+    "tr": "Doğrusal Hareket’te zamanı değiştir. Düzgün hareketin konum ve hızını, sabit ivmeli hareketin hız ve ivmesini ayrı grafiklerde oku.",
+    "en": "Change the time in the linear motion activity. Read position and velocity for steady motion, and velocity and acceleration for uniformly accelerated motion."
   }
 }

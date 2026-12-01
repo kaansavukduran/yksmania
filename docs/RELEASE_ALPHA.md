@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.351.0 · Doğrusal hareketin grafikleri
+
+Zamanı değiştir. Düzgün harekette konumun eğimini ve sabit hızı, sabit ivmeli harekette hız değişimini ve ivmeyi karşılaştır. Dört görünüm ders, Kopya Kağıdı ve Koridor Sörfünün Hız Kaydı hikâyesinde açılır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
+
 # ÖSYM Mania 0.350.0 · Sayı doğrusundan koordinat düzlemine
 
 Bir gerçek sayının doğruda nerede durduğunu bul. İkinci koordinatı ekle, sırayı değiştir, noktaların çakıştığı durumu dene. Temel Kavramlar anlatımı ve Kopya Kağıdı çevrimdışı açılır. [2026 TTKB karşılığı](TTKB2026_TYT_MATEMATIK.md#kazanımdan-uygulamaya-açık-takip)

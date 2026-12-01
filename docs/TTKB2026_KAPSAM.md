@@ -7,7 +7,7 @@
 | [TYT Türkçe](TTKB2026_TYT_TURKCE.md) | 33 | Metnin amacını ve hedef kitlesini görsel öğeleriyle birlikte yorumlama |
 | [TYT Matematik](TTKB2026_TYT_MATEMATIK.md) | 45 | Ulaşımda hareket, bekleme, aktarma ve toplam bedeli aynı tabloda karşılaştırma |
 | [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Eşlik ve benzerlik koşullarının çizimde gerekçelendirilmesi |
-| [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Konum ve hız grafiklerini eksen, birim ve eğim üzerinden ayırma |
+| [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Seri devre direnci, batan hacim ve dalgada ardışık tepe seçimi |
 | [TYT Kimya](TTKB2026_TYT_KIMYA.md) | 55 | Açık kalan bağ, çözünme ve tanecik çizimlerini ilgili Kağıt maddelerine bağlama |
 | [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | Ebeveyn seçimiyle kurulan Punnett karesi |
 | [TYT Tarih](TTKB2026_TYT_TARIH.md) | 24 | 1960 sonrası konu başlıkları ve tarihî haritalar |

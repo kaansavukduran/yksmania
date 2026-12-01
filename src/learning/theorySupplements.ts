@@ -1,3 +1,4 @@
+import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
@@ -419,12 +420,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     title: "Hız sıfırı geçince alanı ayrı hesapla",
     figureTitle: "Hız sıfırı geçince alanı ayrı hesapla",
     paragraphs: [
-      "Hız 0–2 s boyunca +4 m/s. Sonraki 3 saniyede hız −2 m/s’ye iniyor. Bu bölümün ivmesi (−2−4)/(5−2)=−2 m/s². Hızın +4’ten sıfıra düşmesi 2 saniye sürer ve yön değişimi t=4 s anındadır.",
+      "Ek pratik. Hız 0–2 s boyunca +4 m/s. Sonraki 3 saniyede hız −2 m/s’ye iniyor. Bu bölümün ivmesi (−2−4)/(5−2)=−2 m/s². Hızın +4’ten sıfıra düşmesi 2 saniye sürer ve yön değişimi t=4 s anındadır.",
       "Yer değiştirmede 0–2, 2–4, 4–5 ve 5–7 saniye alanları sırayla +8, +4, −1 ve −4 m. Toplam +7 m. Yol için alanların büyüklüklerini topla: 17 m. Süre 7 s. Ortalama hız +1 m/s, ortalama sürat yaklaşık 2,43 m/s.",
     ],
-    summary: "Dönüş t=4 s. Yer değiştirme +8+4−1−4=+7 m. Yol 8+4+1+4=17 m. Ortalama için ikisini ayrı ayrı 7 saniyeye böl.",
+    summary: "Ek pratik. Dönüş t=4 s. Yer değiştirme +8+4−1−4=+7 m. Yol 8+4+1+4=17 m. Ortalama için ikisini ayrı ayrı 7 saniyeye böl.",
     appendSection: true,
-  }],
+  }, linearMotionGraphSupplement],
   "sembolik-dil": [{
     title: "Alt indis, parantez ve katsayının görevi",
     figureTitle: "Alt indis, parantez ve katsayının görevi",

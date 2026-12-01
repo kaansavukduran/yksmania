@@ -1,3 +1,4 @@
+import { linearMotionGraphTitle, linearMotionReading } from "../linearMotionGraphs";
 import {
   add,
   fmt,
@@ -39,6 +40,43 @@ const block = (x: number, y: number, w: number, h: number, label?: string): El[]
   poly([v(x, y), v(x + w, y), v(x + w, y + h), v(x, y + h)], { fill: "muted", tone: "ink" }),
   ...(label ? [txt(v(x + w / 2, y + h / 2), label, "c", { small: true, bold: true })] : []),
 ];
+
+const motionGraphViews = [
+  { label: "Düzgün hareket · Konum", axis: "x (m)", unit: "m", quantity: "Konum", key: "position", description: "Konum eşit zamanlarda eşit miktarda artıyor. Çizginin eğimi sabit hızı gösteriyor." },
+  { label: "Düzgün hareket · Hız", axis: "v (m/s)", unit: "m/s", quantity: "Hız", key: "steadySpeed", description: "Yatay çizgi hızın sabit kaldığını gösteriyor. Yükseklik, konum grafiğindeki eğime eşit." },
+  { label: "Sabit ivmeli hareket · Hız", axis: "v (m/s)", unit: "m/s", quantity: "Hız", key: "withAcceleration", description: "Hız eşit zamanlarda eşit miktarda artıyor. Düşey eksen hız, doğrunun eğimi ivme." },
+  { label: "Sabit ivmeli hareket · İvme", axis: "a (m/s²)", unit: "m/s²", quantity: "İvme", key: "acceleration", description: "Yatay çizgi ivmenin sabit kaldığını gösteriyor." },
+] as const;
+
+const motionGraphDuration = 4;
+const linearMotionGraphs: FigureDef = {
+  alt: "Dört ayrı görünümde yatay eksen saniye cinsinden zamandır. İlk iki görünüm düzgün doğrusal hareketin konum ve hızını, son iki görünüm sabit ivmeli hareketin hız ve ivmesini gösterir. Seçilen andaki değer çizimin altında okunabilir.",
+  caption: "Aynı zamanı seçerek düzgün hareketin konum ve hızını incele. Son iki görünümde ayrı bir sabit ivmeli hareketin hız ve ivme eksenlerini karşılaştır.",
+  param: { label: "Zaman (s)", min: 0, max: motionGraphDuration, step: 0.5, init: 1, once: true },
+  steps: motionGraphViews.map(({ label }) => label),
+  draw: (time, step) => {
+    const { axis, unit, quantity, key, description } = motionGraphViews[step];
+    const initial = linearMotionReading(0)[key];
+    const end = linearMotionReading(motionGraphDuration)[key];
+    const value = linearMotionReading(time)[key];
+    const point = (t: number, y: number) => v(t, (2.6 * y) / end);
+    const current = point(time, value);
+    return {
+      els: [
+        ...plotAxes(v(0, 0), motionGraphDuration + 0.15, 2.75, 0, "t (s)", axis),
+        txt(v(0, 0), "0", "sw", { small: true }),
+        txt(v(motionGraphDuration, 0), String(motionGraphDuration), "s", { small: true }),
+        txt(point(0, end), fmt(end), "w", { small: true }),
+        ...(initial === end ? [] : [txt(point(0, initial), fmt(initial), "w", { small: true })]),
+        seg(point(0, initial), point(motionGraphDuration, end), { tone: "a", bold: true }),
+        seg(v(time, 0), current, { tone: "muted", thin: true, dash: true }),
+        ...(time > 0 && initial !== end ? [seg(point(0, value), current, { tone: "muted", thin: true, dash: true })] : []),
+        pt(current, undefined, "n", "a"),
+      ],
+      readout: [`Zaman ${fmt(time)} s · ${quantity} ${fmt(value, 2)} ${unit}.`, description],
+    };
+  },
+};
 
 const timeMeasures = [
   { key: "force", title: "Kuvvet–zaman", axis: "F (N)", unit: "N", rising: false },
@@ -108,7 +146,7 @@ const newtonTimeFigure: FigureDef = {
 };
 
 const velocityAreaSource003: FigureDef = {
-  caption: "Hız sıfırı geçtiğinde alanı böl. Yer değiştirmede eksen altındaki parçalar negatif, alınan yolda bütün alanlar pozitif sayılır.",
+  caption: "Ek pratik. Hız sıfırı geçtiğinde alanı böl. Yer değiştirmede eksen altındaki parçalar negatif, alınan yolda bütün alanlar pozitif sayılır.",
   alt: "Hız zaman grafiğinde 0–2 saniye +4 m/s. 2–5 saniyede doğrusal biçimde +4’ten −2’ye iner ve 4. saniyede sıfırı geçer. 5–7 saniye −2 m/s.",
   steps: ["Yön değişimini bul", "Alanları işaretle", "Yol ve yer değiştirmeyi karşılaştır"],
   draw: (_, step) => {
@@ -185,22 +223,7 @@ const dogrusalHareket: Record<string, FigureDef> = {
       return { els: [...els, txt(v(5, 6), "x = 1 + t", "e", { small: true, tone: "b" })], readout: ["Her 1 s'de Δx = 1 m: hız sabit 1 m/s, ivme 0"] };
     },
   },
-  "Grafik okurken önce eksenlere bak": {
-    caption:
-      "Aynı sabit ivmeli hareketin üç grafiği: x–t'nin eğimi hızdır, v–t'nin eğimi ivmedir, v–t'nin altındaki alan yer değiştirmedir.",
-    alt: "Üst üste üç grafik: eğrilen konum–zaman, eğik doğru hız–zaman ve yatay ivme–zaman; hız grafiğinin altı boyalı.",
-    draw: () => {
-      const els: El[] = [];
-      const xo = v(0, 7);
-      const vo = v(0, 3.4);
-      const ao = v(0, 0);
-      els.push(...plotAxes(xo, 4, 2.6, 0, "t", "x"), curve(Array.from({ length: 21 }, (_, i) => { const t = (4 * i) / 20; return add(xo, v(t, (t * t) / 8 + 0.2 * t)); })));
-      els.push(...plotAxes(vo, 4, 2.4, 0, "t", "v"), poly([vo, add(vo, v(0, 0.2)), add(vo, v(4, 2.2)), add(vo, v(4, 0))], { fill: "b", tone: "b", thin: true }), curve([add(vo, v(0, 0.2)), add(vo, v(4, 2.2))]));
-      els.push(...plotAxes(ao, 4, 1.2, 0, "t", "a"), curve([add(ao, v(0, 0.8)), add(ao, v(4, 0.8))], "a"));
-      els.push(txt(add(xo, v(4.6, 1.5)), "eğim = v", "e", { small: true }), txt(add(vo, v(4.6, 1.5)), "eğim = a, alan = Δx", "e", { small: true }), txt(add(ao, v(4.6, 0.8)), "alan = Δv", "e", { small: true }));
-      return { els };
-    },
-  },
+  [linearMotionGraphTitle]: linearMotionGraphs,
   "Hız ve ivmenin işaret tablosu": {
     caption:
       "İki işareti birlikte oku: hız ve ivme aynı yöndeyse sürat artar, zıt yöndeyse azalır. Negatif ivme tek başına “yavaşlıyor” demek değildir.",
@@ -228,7 +251,7 @@ const dogrusalHareket: Record<string, FigureDef> = {
   },
   "Sabit ivme denklemlerinin kökeni": {
     caption:
-      "Hız–zaman doğrusu altındaki alan iki parçadır: v₀τ dikdörtgeni ve ½aτ² üçgeni. Süreyi değiştir; toplam Δx = v₀τ + ½aτ² (v₀ = 2, a = 1).",
+      "Ek pratik. Hız–zaman doğrusu altındaki alan iki parçadır: v₀τ dikdörtgeni ve ½aτ² üçgeni. Süreyi değiştir; toplam Δx = v₀τ + ½aτ² (v₀ = 2, a = 1).",
     alt: "Hız–zaman grafiğinde v = 2 + t doğrusu; altındaki alan bir dikdörtgen ve bir üçgene bölünmüş.",
     param: { label: "τ (s)", min: 1, max: 5, step: 0.5, init: 3 },
     draw: (tau) => {
