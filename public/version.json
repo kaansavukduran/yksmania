@@ -1,8 +1,8 @@
 {
-  "version": "0.344.0",
+  "version": "0.345.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Şattülarap’ın iki yakasını ve İran–Irak Savaşı’nın farklı dönemlerini etkileşimli şemada oku. Harita okuma örneği ve aynı çizelge Kopya Kağıdı’nda da açılır.",
-    "en": "Explore both sides of the Shatt al-Arab and different stages of the Iran–Iraq War. The worked map-reading example and table also open in the cheat sheet."
+    "tr": "Kıbrıs konusunda 1960 antlaşması, 1974 harekâtı ve ateşkes, ardından gelen ilanları zaman şeridinde karşılaştır. Aynı tablo ve örneği Kopya Kağıdı’nda aç.",
+    "en": "Compare the 1960 treaty, the 1974 military operation and ceasefire, and the later declarations. Open the same table and example in the cheat sheet."
   }
 }

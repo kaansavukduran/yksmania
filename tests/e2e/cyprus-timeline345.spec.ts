@@ -1,0 +1,36 @@
+import { expect, test } from "@playwright/test";
+import { cyprusTimelineTitle } from "../../src/learning/cyprusTimeline345";
+import { prepare, storage, learning } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("Kıbrıs zaman şeridinde antlaşma, harekât, ateşkes ve ilan ayrı açılır", async ({ page, context }, info) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ikinci-dunya-savasi-sonrasi");
+  const contents = page.locator(".guide-contents details");
+  if ((await contents.getAttribute("open")) === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: cyprusTimelineTitle, exact: true }).click();
+  const selector = `figure[data-section-figure="${cyprusTimelineTitle}"]`;
+  const timeline = page.locator(selector);
+  await expect(timeline.getByRole("img")).toHaveAccessibleName(/1955–1983 arasında Kıbrıs/);
+  const picks = timeline.getByRole("group", { name: "Ayrıntısını açmak için bir öğe seç" });
+  await picks.getByRole("button", { name: "1960 Kıbrıs Cumhuriyeti", exact: true }).press("Enter");
+  await expect(timeline.locator(".sf-pick-card")).toContainText("Türkiye, Yunanistan ve Birleşik Krallık");
+  await picks.getByRole("button", { name: "1974 Darbe ve harekât", exact: true }).press("Enter");
+  await expect(timeline.locator(".sf-pick-card")).toContainText(/15 Temmuz.*20 Temmuz.*14 Ağustos.*16 Ağustos/);
+  await picks.getByRole("button", { name: "1983 KKTC ve BM kararı", exact: true }).press("Enter");
+  await expect(timeline.locator(".sf-pick-card")).toContainText(/15 Kasım.*18 Kasım.*541 sayılı/);
+  const audit = await page.evaluate(svgLayoutAudit, { scope: selector, explore: true });
+  expect(audit.issues).toEqual([]);
+  await timeline.getByRole("img").screenshot({ path: info.outputPath("kibris-zaman-seridi-320.png") });
+  await page.goto("./#/cheatsheets?topic=detail-249");
+  const sheet = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: cyprusTimelineTitle, exact: true }) });
+  await expect(sheet.getByRole("table").getByRole("row")).toHaveCount(8);
+  await expect(sheet.locator(selector)).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await storage(page))).toEqual(before);
+});

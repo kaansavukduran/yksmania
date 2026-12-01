@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.345.0 · Kıbrıs zaman şeridi
+
+EOKA, 1960 Garanti Antlaşması, 1974 askerî harekâtları ve ateşkes ile sonraki ilanlar farklı tarihlerde açılır. Aynı çizelge ve çözümlü örnek Kopya Kağıdı’nda yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#kıbrıs-zaman-şeridi)
+
 # ÖSYM Mania 0.344.0 · Şattülarap ve savaşın ayrı dönemleri
 
 Şattülarap’ın iki yakasını, 1980 ve 1985’teki hareket yönlerini ve 1988 ateşkesini dört adımda oku. Aynı şema, tablo ve harita okuma örneği Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#şattülarap-ve-savaş-haritası)
