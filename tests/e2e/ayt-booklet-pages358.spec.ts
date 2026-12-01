@@ -6,6 +6,8 @@ test("AYT konu ekranları doğru yılın ve testin fiziksel ÖSYM sayfasına ba�
   const linkName = "ÖSYM’de soru sayfasını aç (internet)";
 
   for (const { topic, year, question, url } of [
+    { topic: "detail-363", year: 2023, question: 3, url: "https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=38" },
+    { topic: "detail-404", year: 2024, question: 35, url: "https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=35" },
     { topic: "detail-404", year: 2025, question: 31, url: "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=34" },
     { topic: "detail-368", year: 2026, question: 3, url: "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=39" },
   ]) {

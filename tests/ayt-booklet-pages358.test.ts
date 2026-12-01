@@ -5,16 +5,20 @@ import { osymRows } from "../src/learning/osym";
 
 // Each entry gives the last question on successive physical pages of the named test.
 const sources = [
-  { year: 2025, test: "Matematik", first: 26, lastQuestions: [4, 7, 10, 14, 18, 22, 26, 30, 33, 37, 40], key: "CEECADBDDDCBCEABCECBBCAADBBDEAEDBBCABDED" },
-  { year: 2025, test: "Fen Bilimleri", first: 37, lastQuestions: [3, 5, 7, 9, 13, 16, 20, 25, 29, 33, 35, 40], key: "EAEABDADBBAEEBBEEAACEAADBECCEDDECDCBDCBD" },
-  { year: 2026, test: "Matematik", first: 28, lastQuestions: [4, 8, 12, 16, 20, 24, 28, 32, 35, 39, 40], key: "DAEBCAADADDCCEBEEECDBACECBCBDDABDBBAAEDC" },
-  { year: 2026, test: "Fen Bilimleri", first: 39, lastQuestions: [3, 5, 9, 14, 19, 23, 27, 32, 37, 40], key: "ACDACCBAAEBCBECCBEDEDBDCBCDBCEDDAEACDEDA" },
+  { year: 2023, test: "Matematik", first: 25, keyPage: 50, lastQuestions: [4, 8, 12, 15, 19, 21, 26, 30, 33, 36, 39, 40], key: "EBAADEDCAEDABBDAEDDCCADBBDBCDBCAECBEAEBC" },
+  { year: 2023, test: "Fen Bilimleri", first: 37, keyPage: 50, lastQuestions: [2, 5, 8, 12, 15, 19, 23, 27, 31, 34, 38, 40], key: "DCADCDEBDCCBDCCBDDBABEAABBAEDAEECCAACDDE" },
+  { year: 2024, test: "Matematik", first: 26, keyPage: 49, lastQuestions: [4, 8, 12, 16, 20, 23, 26, 30, 33, 37, 40], key: "DCEDCBDABEDADCBEDCECDBAABEBACDBBDCEECABA" },
+  { year: 2024, test: "Fen Bilimleri", first: 37, keyPage: 49, lastQuestions: [3, 7, 9, 12, 15, 20, 24, 28, 33, 37, 40], key: "DEBBEBAACBCABCCDABCBADEDCBBEEBCDDEDABECA" },
+  { year: 2025, test: "Matematik", first: 26, keyPage: 50, lastQuestions: [4, 7, 10, 14, 18, 22, 26, 30, 33, 37, 40], key: "CEECADBDDDCBCEABCECBBCAADBBDEAEDBBCABDED" },
+  { year: 2025, test: "Fen Bilimleri", first: 37, keyPage: 50, lastQuestions: [3, 5, 7, 9, 13, 16, 20, 25, 29, 33, 35, 40], key: "EAEABDADBBAEEBBEEAACEAADBECCEDDECDCBDCBD" },
+  { year: 2026, test: "Matematik", first: 28, keyPage: 50, lastQuestions: [4, 8, 12, 16, 20, 24, 28, 32, 35, 39, 40], key: "DAEBCAADADDCCEBEEECDBACECBCBDDABDBBAAEDC" },
+  { year: 2026, test: "Fen Bilimleri", first: 39, keyPage: 50, lastQuestions: [3, 5, 9, 14, 19, 23, 27, 32, 37, 40], key: "ACDACCBAAEBCBECCBEDEDBDCBCDBCEDDAEACDEDA" },
 ];
 
-it.each(sources)("matches $year AYT $test question pages and the printed key on physical page 50", ({ year, test, first, lastQuestions, key }) => {
+it.each(sources)("matches $year AYT $test question pages and the printed key on physical page $keyPage", ({ year, test, first, keyPage, lastQuestions, key }) => {
   const booklets = officialBooklets.filter((booklet) => booklet.year === year && booklet.exam === "AYT");
   expect(booklets).toHaveLength(1);
-  expect(booklets[0].pages).toBe(50);
+  expect(booklets[0].pages).toBe(keyPage);
   expect(new URL(booklets[0].url).hostname).toBe("dokuman.osym.gov.tr");
 
   const rows = osymRows.filter((row) => row.y === year && row.e === "AYT" && row.test === test);

@@ -1,8 +1,8 @@
 {
-  "version": "0.363.0",
+  "version": "0.364.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türevin Geometrik Yorumu’nda hareketli teğetle artma ve azalmayı oku. İç tepeyi kapalı aralığın mutlak maksimumundan ayır. Grafik ve aday tablosu Kopya Kağıdı’nda da açılır.",
-    "en": "Read increasing and decreasing behavior from a moving tangent. Compare a local peak with the maximum on a closed interval in both the lesson and cheat sheet."
+    "tr": "2023 ve 2024 AYT Matematik ve Fen Bilimleri kayıtlarına 160 doğrulanmış soru sayfası eklendi. Dört yılın sayısal soru ve cevapları kendi kitapçıklarında açılır.",
+    "en": "The 2023 and 2024 AYT mathematics and science entries now link to 160 verified question pages. Four years of entries link directly to the official booklets."
   }
 }

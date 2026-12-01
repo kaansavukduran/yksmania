@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.364.0 · 2023 ve 2024 AYT kaynak sayfaları
+
+İki eski AYT kitapçığında 160 Matematik ve Fen sorusunun fiziksel sayfasına doğrudan ulaş. Matematik ve Fen cevapları kendi anahtar sütunlarından doğrulandı. [Dört yılın kitapçık doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+
 # ÖSYM Mania 0.363.0 · Türev işareti ve ekstremum
 
 Hareketli teğetle artan ve azalan aralıkları oku. İç tepeyi uçtaki mutlak maksimumla karşılaştır. İkinci grafik sıfır türevin her zaman tepe veya çukur vermediğini gösterir. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
