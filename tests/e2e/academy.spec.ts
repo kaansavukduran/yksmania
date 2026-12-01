@@ -1706,7 +1706,7 @@ test("BİYO-KAOS biomolecule stories use the classic models offline without lear
   await context.setOffline(true);
   const chapters = [
     ["Baronun Kıvrımlı Yemeği", "Denatürasyon, tüm bağların kesilmesi değildir", "Katlanmanın bozulması"],
-    ["Enzim Fırınının Sıcaklık Grafiği", "pH grafiğinde optimumu ve ölçüm aralığını ayır", "40 °C"],
+    ["Enzim Fırınının Sıcaklık Grafiği", "Sıcaklık grafiğinde ölçümü tahminden ayır", "40 °C"],
     ["İki Vitamin Çekmecesi", "İki çözünürlük grubunu ayrı tut", "A ve K"],
     ["Kütüphanenin Üç Parçalı Kartı", "Üç parçayı birleştir: baz, şeker, fosfat", "Urasil, riboz, fosfat"],
     ["Golgi’nin Kayıp Kargo Sırası", "Salgı yolu: ribozom, granüllü ER, Golgi, vezikül", "ER’deki ribozom → Golgi → salgı vezikülü"],
@@ -1714,7 +1714,13 @@ test("BİYO-KAOS biomolecule stories use the classic models offline without lear
   for (const [title, figure, answer] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();
     await page.getByRole("button", { name: "İncelemeye geç" }).click();
-    await expect(page.locator(`[data-section-figure="${figure}"] svg`)).toBeVisible();
+    const model = page.locator(`figure[data-section-figure="${figure}"]`);
+    await expect(model.getByRole("img")).toBeVisible();
+    if (title === "Enzim Fırınının Sıcaklık Grafiği") {
+      await expect(model).toContainText("20 °C’de göreli hız 4 birim.");
+      await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+      await expect(model).toContainText("30 °C’de göreli hız 7 birim.");
+    }
     await page.getByRole("button", { name: "Göreve geç" }).click();
     if (title === "Enzim Fırınının Sıcaklık Grafiği") {
       const graph = page.locator('[data-section-figure="İkinci Hız Grafiği"]').getByRole("img");

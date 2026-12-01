@@ -1071,6 +1071,13 @@ async function runAcademyOffline() {
         await search.fill(title);
         await page.getByRole("link", { name: title, exact: true }).click();
         await page.getByRole("button", { name: "İncelemeye geç" }).click();
+        if (title === "Enzim Fırınının Sıcaklık Grafiği") {
+          const model = page.locator('figure[data-section-figure="Sıcaklık grafiğinde ölçümü tahminden ayır"]');
+          await expect(model.getByRole("img")).toBeVisible();
+          await expect(model).toContainText("20 °C’de göreli hız 4 birim.");
+          await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+          await expect(model).toContainText("30 °C’de göreli hız 7 birim.");
+        }
         await page.getByRole("button", { name: "Göreve geç" }).click();
         await page.getByRole("radio", { name: answer, exact: true }).check();
         await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
