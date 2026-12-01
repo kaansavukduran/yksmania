@@ -45,7 +45,7 @@ const cards = lessons.flatMap((lesson) =>
       guidance: q.guidance as HelpQuestion["guidance"],
     };
     const view = clarifiedQuestionView(card);
-    const presentation = sourceQuestionPresentation(view);
+    const presentation = sourceQuestionPresentation({ ...view, guidance: resolvedGuidance(view) });
     const hasFigure = Boolean((raw as { figure?: unknown }).figure || presentation?.figure);
     const visualRoles = {
       stem: hasFigure,

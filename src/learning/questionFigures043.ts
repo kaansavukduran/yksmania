@@ -1,6 +1,7 @@
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
@@ -386,6 +387,14 @@ function ogmTranslationBinding(
 }
 
 const bindings = new Map<string, FigureBinding>([
+  [solarNoonQuestionId, {
+    stemRevision: "1aa616daeb1dc3",
+    helpRevision: "00c6c617eeb12b",
+    title: "TTKB 2026 YKS Coğrafya kazanımları",
+    pageLabel: "Fiziksel 112. sayfa · 9.1.4",
+    itemLabel: "Yerel öğlede Güneş yüksekliği, özgün uygulama sorusu",
+    figures: solarNoonFigures,
+  }],
   ogmTranslationBinding(inverseTranslationQuestion, 12, "Görüntünün grafiğinden başlangıç noktası", inverseTranslationFigures),
   ogmTranslationBinding(triangleTranslationQuestion, 13, "ABC üçgeninin üç köşesinin ötelenmesi", triangleTranslationFigures),
   ...ogmGridTranslationExamples.map(({ question, page, name, figures }) => ogmTranslationBinding(question, page, name, figures)),

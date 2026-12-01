@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.340.0 · Yerel öğlede Güneş yüksekliği
+
+Özgün Coğrafya sorusunda verilen iki açıyı meridyen üzerinde oku. İşaretlerin ne anlattığını ipucunda incele. Çözüm, önce iki yarıçap arasındaki açıyı, sonra Güneş’in ufka göre yüksekliğini iki çizimle açıklar. [TYT Coğrafya kaynakları](TTKB2026_TYT_COGRAFYA.md#yerel-öğlede-güneş-yüksekliği)
+
 # ÖSYM Mania 0.339.0 · Savaş sonrası dış politika ve ekonomi
 
 Truman Doktrini’nden Varşova Paktı’na uzanan zaman şeridinde yardım, kurum, ittifak ve BM katılımını takip et. Tarımda makineleşme ile göçü, karayolu yatırımı ile pazar erişimini karşılaştır. Modeller ve çözümlü örnekler Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md)

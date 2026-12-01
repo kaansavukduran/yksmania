@@ -152,3 +152,52 @@ it("retains force–acceleration values, units and revision across question and 
   expect(oldHelp?.hintFigure).toBeUndefined();
   expect(oldHelp?.stepFigures).toBeUndefined();
 });
+
+it("draws both signed inputs and reveals the altitude only with the matching solution", () => {
+  const q = lessonById("dunya-sekli-hareket")!.questions[0];
+  const input = {
+    id: q.id,
+    prompt: q.prompt.tr,
+    options: q.options.map((option) => option.tr),
+    answer: q.answer,
+    hint: q.hint.tr,
+    explanation: q.explanation.tr,
+  };
+  expect(q.id).toBe("f020-geo-dunya-sekli-hareket-1");
+  expect(input.options[input.answer]).toBe("31,5°");
+  const resolved = { ...input, guidance: resolvedGuidance(input) };
+  const view = sourceQuestionPresentation(resolved)!;
+  const { figure, hintFigure, stepFigures } = view;
+  if (figure?.kind !== "geometry" || hintFigure?.kind !== "geometry") {
+    throw new Error("Expected an equator and the meridian radii");
+  }
+  expect(figure.labels?.map(({ text }) => text)).toEqual([
+    "0°", "+35°", "−23,5°",
+  ]);
+  const [, observer, subsolar] = figure.segments!;
+  const angle = ({ from, to }: typeof observer) =>
+    Math.atan2(from[1] - to[1], to[0] - from[0]) * 180 / Math.PI;
+  expect(angle(observer)).toBeCloseTo(35, 10);
+  expect(angle(subsolar)).toBeCloseTo(-23.5, 10);
+  expect(hintFigure.arcs?.map(({ start, degrees }) => [start, degrees])).toEqual([
+    [0, 35], [-23.5, 23.5],
+  ]);
+  expect(JSON.stringify([figure.alt, hintFigure.alt, figure.labels, hintFigure.labels])).not.toMatch(/58,5|31,5/);
+
+  const [signedAngles, difference, horizon] = stepFigures!;
+  expect(signedAngles.alt).not.toMatch(/58,5|31,5/);
+  expect(difference.alt).toContain("58,5°");
+  expect(difference.alt).not.toContain("31,5°");
+  expect(horizon.alt).toContain("ufuktan yüksekliği 31,5°");
+  if (horizon.kind !== "geometry") throw new Error("Expected the local horizon diagram");
+  const [up, horizontal, sun] = horizon.segments!;
+  expect(angle(up)).toBeCloseTo(90, 10);
+  expect(angle(horizontal)).toBeCloseTo(0, 10);
+  expect(angle(sun)).toBeCloseTo(31.5, 10);
+  expect(view.source.shortLabel).toBe("Özgün öğretim soruları");
+  expect(sourceQuestionPresentation({ ...resolved, prompt: resolved.prompt.replace("+35°", "+36°") })).toBeUndefined();
+  const olderHelp = sourceQuestionPresentation({ ...resolved, explanation: "Arşivdeki açıklama" });
+  expect(olderHelp?.figure).toBe(figure);
+  expect(olderHelp?.hintFigure).toBeUndefined();
+  expect(olderHelp?.stepFigures).toBeUndefined();
+});

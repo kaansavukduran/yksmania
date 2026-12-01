@@ -71,3 +71,7 @@ detail-44/buyuk-iklim-tipleri ve detail-45/turkiye-iklimi aynı belgelenmiş gö
 ## 0.334 gerçek iklim verisi
 
 Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağıdı’nda MGM’nin 1991–2020 Ankara ve Rize il normalleri kullanılabilir. Aylık ortalama sıcaklıklar ile aylık toplam yağış ortalamaları aynı ay seçimiyle ayrı ölçeklerde okunur. Ekimde Rize 307,3 mm ve Ankara 33,4 mm, fark 273,9 mm. İstatistik dönemi bağlantıda `k=H` ile seçilidir. [Ankara](https://www.mgm.gov.tr/veridegerlendirme/Il-ve-Ilceler-Istatistik.aspx?k=H&m=ANKARA) · [Rize](https://www.mgm.gov.tr/VERIDEGERLENDIRME/il-ve-ilceler-istatistik.aspx?k=H&m=RIZE)
+
+## Yerel öğlede Güneş yüksekliği
+
+0.340.0’da Dünya’nın şekli ve hareketleri dersindeki özgün soruda meridyen kesiti, +35° gözlemci enlemini ve −23,5° Güneş deklinasyonunu gösterir. İpucu iki işaretli yayı ayrı gösterir. Çözümde merkez açısı ve ufka göre yükseklik ayrı adımlarda belirir. Şekil, ipucu ve çözüm mevcut soru revizyonuna bağlıdır. Bu eşleme 9.1.4 kazanımına dayanır. [TTKB fiziksel s.112](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=112) · [Öğrenci dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=dunya-sekli-hareket)

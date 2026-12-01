@@ -1,8 +1,8 @@
 {
-  "version": "0.339.0",
+  "version": "0.340.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Truman Doktrini, Kore, NATO ve Avrupa Konseyi’ni etkileşimli zaman şeridinde karşılaştır. Tarımda makineleşme, göç ve yol yatırımlarını ayrı örneklerle incele. İki çizim Kopya Kağıdı’nda da açılır.",
-    "en": "Compare the Truman Doctrine, Korea, NATO and the Council of Europe on an interactive timeline. Explore agricultural mechanisation, migration and road investment. Both models open in the cheat sheet."
+    "tr": "Yerel öğle sorusunda enlem ve deklinasyonu meridyen üzerinde oku. İpucu açıların işaretlerini gösterir. Adım adım çözümde meridyen açısını bul ve Güneş’in yüksekliğini ufka göre ölç.",
+    "en": "Read latitude and solar declination on a meridian in the local-noon exercise. The hint shows the signed angles. Find their difference and measure the Sun’s altitude from the horizon in the worked steps."
   }
 }
