@@ -1,8 +1,8 @@
 {
-  "version": "0.376.0",
+  "version": "0.377.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çağdaş Felsefe’de gerçek öğrenim ve çalışma yerlerini Türkiye ve dünya haritalarında karşılaştır. Aynı kentteki farklı dönemleri tablodan oku.",
-    "en": "Compare documented study and work locations in Contemporary Philosophy on maps of Türkiye and the world, with the dates available in an accessible table."
+    "tr": "Felsefi Okuma ve Yazma’da soru, sav, gerekçe, karşı görüş ve sonucu mevcut ders notuna taslak olarak ekleyebilirsin.",
+    "en": "Add an essay outline with a question, claim, reasons, counterargument, and conclusion to your existing lesson notes."
   }
 }

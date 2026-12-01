@@ -141,9 +141,11 @@ function PageTurn({ next, title, onTurn }: { next: number; title: string; onTurn
 export function GuidedReading({
   guide,
   recallSupplement,
+  sectionActivity,
 }: {
   guide: LessonGuide;
   recallSupplement?: ReactNode;
+  sectionActivity?: { title: string; content: ReactNode };
 }) {
   const prefix = useId();
   const [journey, persistJourney] = useExploration(`guide:${guide.id}`, {
@@ -394,6 +396,7 @@ export function GuidedReading({
                 </Suspense>
               )}
               <SectionPlaces text={[section.title, ...section.paragraphs].join(" ")} />
+              {sectionActivity?.title === section.title && sectionActivity.content}
               {i === visualSection && !labBeforeSectionFigure && visualLab}
               {checks
                 .filter((check) => check.after === i)

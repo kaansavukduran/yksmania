@@ -1,10 +1,11 @@
+import { buildEssayNote, essayLessonId, essaySectionTitle, lessonNoteLimit } from "../learning/essayNote";
 import { academyEpisodeForLesson } from "../learning/academyEpisodes";
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useRef } from "react";
 import { narrativeById } from "../learning/narratives";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
 import { lessonById, subjectById } from "../domain/content";
-import type { Lesson, ReviewStage } from "../domain/model";
+import type { AppState, Lesson, ReviewStage } from "../domain/model";
 import { VisualLab } from "../learning/VisualLab";
 import { Aion } from "../components/Aion";
 import { StudyTimer } from "../components/StudyTimer";
@@ -36,7 +37,8 @@ export function Theory({
   navigate: (r: string) => void;
   reviewStage?: ReviewStage;
 }) {
-  const { state, t, l, update } = useApp();
+  const { state, t, l, update, commit } = useApp();
+  const noteInput = useRef<HTMLTextAreaElement>(null);
   const lesson = lessonById(id);
   if (!lesson)
     return (
@@ -50,6 +52,28 @@ export function Theory({
     );
   const subject = subjectById(lesson.subjectId)!;
   const noteKey = "lesson:" + lesson.id;
+  const readNote = (data: AppState) => data.notes[noteKey] ??
+    (data.draft?.lessonId === lesson.id ? data.draft.note : "");
+  const note = readNote(state);
+  const essay = lesson.id === essayLessonId ? buildEssayNote(note) : null;
+
+  async function openEssayNote() {
+    const input = noteInput.current;
+    if (!essay?.existing) {
+      try {
+        await commit((saved) => {
+          const next = buildEssayNote(readNote(saved));
+          return next.existing || !next.fits ? saved : {
+            ...saved, notes: { ...saved.notes, [noteKey]: next.text },
+          };
+        });
+      } catch {
+        return;
+      }
+    }
+    if (input === noteInput.current) input?.focus();
+  }
+
   const guide = studyGuide(lesson.id);
   const relatedTopic = lessonTopic[lesson.id];
   const academyEpisode = academyEpisodeForLesson(lesson.id);
@@ -93,6 +117,23 @@ export function Theory({
           {guide ? (
             <GuidedReading
               guide={guide}
+              sectionActivity={essay ? {
+                title: essaySectionTitle,
+                content: (
+                  <div>
+                    <p>Kendi sorunu seç veya “Okul kütüphanesi daha geç kapanmalı mı?” sorusuyla başla. Savına bir gerekçe ve bir karşı görüş ekle.</p>
+                    <button
+                      className="secondary"
+                      type="button"
+                      disabled={!essay.fits}
+                      onClick={() => void openEssayNote()}
+                    >
+                      {essay.existing ? "Deneme taslağına git" : "Yazma şablonunu ders notuna ekle"}
+                    </button>
+                    {!essay.fits && <p className="small muted">Ders notunda şablon için yer yok. Notu kısalttıktan sonra tekrar dene.</p>}
+                  </div>
+                ),
+              } : undefined}
               recallSupplement={
                 narrativeById.has(lesson.id) ? (
                   <Suspense fallback={<p>Hatırlama alanı açılıyor…</p>}>
@@ -170,13 +211,12 @@ export function Theory({
         <aside className="panel study-notes" aria-label={t("studyNotes")}>
           <h2>{t("note")}</h2>
           <textarea
-            value={
-              state.notes[noteKey] ??
-              (state.draft?.lessonId === lesson.id ? state.draft.note : "")
-            }
+            key={noteKey}
+            ref={noteInput}
+            value={note}
             aria-label={t("note")}
             placeholder={t("notePlaceholder")}
-            maxLength={20000}
+            maxLength={lessonNoteLimit}
             onChange={(e) => {
               void update((s) => ({
                 ...s,

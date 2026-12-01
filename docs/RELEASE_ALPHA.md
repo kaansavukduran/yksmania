@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.377.0 · Görüşünü gerekçeleriyle yaz
+
+Felsefi Okuma ve Yazma’da mevcut ders notuna bir deneme şablonu ekle. Soru, sav, gerekçe, karşı görüş ve sonucu düzenle. Metin aynı cihazda çevrimdışı yeniden açılır. [TTKB karşılığı](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)
+
 # ÖSYM Mania 0.376.0 · Felsefecilerin çalışma yerlerini keşfet
 
 Türkiye ve dünya haritasında belgelenmiş öğrenim ve çalışma duraklarını incele. Aynı şehirde farklı dönemlere ait iki kayıt ile bir düşünürün iki farklı şehirdeki çalışmalarını karşılaştır. [Kaynaklar ve kapsam](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)
