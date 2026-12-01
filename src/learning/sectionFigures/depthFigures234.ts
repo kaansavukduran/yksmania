@@ -1,4 +1,5 @@
 import { poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { mgmClimateFigure, mgmClimateTitle } from "../mgmClimateNormals334";
 import { rect } from "./mathFigures060TytKit";
 import { pad } from "./physicsFigures058Kit";
 import {
@@ -438,7 +439,7 @@ const internalFigure: FigureDef = {
 export const depthFigures234: Record<string, Record<string, FigureDef>> = {
   "doga-insan-cografya": { [dogaInsanSection234.title]: dogaInsanFigure },
   "buyuk-iklim-tipleri": { [climateSection234.title]: climateFigure },
-  "turkiye-iklimi": { [turkeyClimateSection234.title]: turkeyClimateFigure },
+  "turkiye-iklimi": { [turkeyClimateSection234.title]: turkeyClimateFigure, [mgmClimateTitle]: mgmClimateFigure },
   "dunyanin-tektonik-olusumu": { [tectonicSection234.title]: tectonicFigure },
   "ic-kuvvetler": { [internalSection234.title]: internalFigure },
 };

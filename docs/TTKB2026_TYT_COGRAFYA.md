@@ -68,3 +68,6 @@ src/learning/osym/2023-tyt.json Q6’yı detail-45 + detail-43, Q7’yi detail-5
 ## Sıradaki paket
 
 detail-44/buyuk-iklim-tipleri ve detail-45/turkiye-iklimi aynı belgelenmiş gözlem verisinden tablo ve grafiği açar. Resmî kaynağı, istasyonu, dönemi ve bağımsız 12 ay sayımını sabitle. İki eksenin birimleri, toplam, sıcaklık farkı ve eksik ay hesabı birim testinde karşılaştırılsın. Normal /lesson ve /cheatsheets girişinden seçim ve tablo-grafik eşleşmesi, dar ekran, klavye, metinsel eşdeğer, çevrimdışı yeniden açılma ve öğrenme kanıtı yazılmaması doğrulansın.
+## 0.334 gerçek iklim verisi
+
+Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağıdı’nda MGM’nin 1991–2020 Ankara ve Rize il normalleri kullanılabilir. Aylık ortalama sıcaklıklar ile aylık toplam yağış ortalamaları aynı ay seçimiyle ayrı ölçeklerde okunur. Ekimde Rize 307,3 mm ve Ankara 33,4 mm, fark 273,9 mm. İstatistik dönemi bağlantıda `k=H` ile seçilidir. [Ankara](https://www.mgm.gov.tr/veridegerlendirme/Il-ve-Ilceler-Istatistik.aspx?k=H&m=ANKARA) · [Rize](https://www.mgm.gov.tr/VERIDEGERLENDIRME/il-ve-ilceler-istatistik.aspx?k=H&m=RIZE)

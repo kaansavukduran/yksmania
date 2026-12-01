@@ -1,5 +1,11 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.334.0 gerçek iklim verisi ve Sosyal Bilimler
+
+- Türkiye İklimi’nde Ankara ve Rize’nin doğrulanmış 1991–2020 MGM normalleri aynı ay seçimiyle karşılaştırılabiliyor. Anlatım, tablo, çözümlü örnek ve ayrı Kopya Kağıdı aynı sayılardan üretilir. [TYT Coğrafya](../docs/TTKB2026_TYT_COGRAFYA.md)
+- 2023 TYT Sosyal 13, fiziki kitapçık `s. 19` ve resmî B anahtarıyla Ahlak Felsefesi’ne bağlandı. Felsefe deneme planının sesli karşılığı görünür beş adımı izliyor. [TYT Felsefe](../docs/TTKB2026_TYT_FELSEFE.md) · [TYT Din Kültürü](../docs/TTKB2026_TYT_DIN_KULTURU.md)
+- 313 TYT ve 21 AYT Matematik/Geometri başlığı 2026 kaynağıyla karşılaştırılmış durumda. İklim veri döngüsünün sonraki maddeleri gerçek nüfus piramidi ve sorgulanabilir CBS katmanları. 2027 kapsamı için güncel resmî liste gereklidir.
+
 ## 1 Aralık 2026 · 0.333.0 ölçüm grafiği ve Fizik kaynakları
 
 - Enzim Fırını’nın incelemesi, çözümlü örnekteki üç sıcaklık ölçümünü gösteriyor. Anlatım, Kopya Kağıdı ve örnek aynı veri tablosuna dayanıyor. Bağımsız hikâye sorusu kendi grafiğini ve cevaplarını koruyor. TTKB 2026 fiziksel 208, `9.1.2.1`. [TYT Biyoloji](../docs/TTKB2026_TYT_BIYOLOJI.md)

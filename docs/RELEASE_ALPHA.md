@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.334.0 · Ankara ve Rize iklimi, Felsefe kaynak bağı
+
+Türkiye İklimi dersinde aynı ayı iki şehirde karşılaştır. Sıcaklık çizgisi, yağış sütunları ve Kopya Kağıdı MGM’nin 1991–2020 iklim normallerine dayanıyor. 2023 TYT Sosyal 13’ün Felsefe sınıflaması ve Felsefe deneme planının sesli açıklaması düzeltildi.
+
 # ÖSYM Mania 0.333.0 · Enzim grafiği ve resmî Fizik sayfaları
 
 Enzim Fırını’nda sıcaklık noktalarını sırayla seçip ölçülen hızları karşılaştır. Anlatım, çözümlü örnek ve Kopya Kağıdı aynı üç ölçümü açar. TYT Fizik kataloğundaki 63 soru kendi resmî kitapçık sayfasından açılabilir.

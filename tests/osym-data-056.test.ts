@@ -13,6 +13,20 @@ const TYT = ["tyt-turkce", "tyt-tarih", "tyt-cografya", "tyt-felsefe", "tyt-din"
 const AYT = ["ayt-matematik", "ayt-geometri", "ayt-fizik", "ayt-kimya", "ayt-biyoloji"];
 
 describe("processed ÖSYM booklets", () => {
+  it("uses official TYT Social Sciences positions for philosophy and religious culture", () => {
+    const social = osymRows.filter(({ e, test }) => e === "TYT" && test === "Sosyal Bilimler");
+    for (const { y, q, subject, alt } of social) {
+      if (q >= 11 && q <= 15) {
+        expect(subject, `${y} TYT Sosyal ${q}`).toBe("tyt-felsefe");
+        expect(alt, `${y} TYT Sosyal ${q}`).not.toBe(true);
+      } else if (q >= 16 && q <= 20) {
+        expect(subject, `${y} TYT Sosyal ${q}`).toBe("tyt-din");
+      }
+    }
+    expect(social.find(({ y, q }) => y === 2023 && q === 13)).toMatchObject({
+      subject: "tyt-felsefe", c: "TYT-FEL-06", topic: "detail-102", physicalPage: 19, a: "B",
+    });
+  });
   it("every row names a real heading of its own subject and stays in scope", () => {
     for (const r of osymRows) {
       const where = `${r.y} ${r.e} ${r.test} ${r.q}`;

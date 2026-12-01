@@ -128,7 +128,7 @@ const checks = flowFig({
 const plan = flowFig({
   caption:
     "Yazma planı problemden çıkar. İleri ile adımları aç. Bu düzen düşünmeyi kolaylaştıran bir plandır, değişmez cümle kalıbı değildir.",
-  alt: "Beş kart oklarla alt alta: soru, sınırlı ve açık; sav, tek cümle; gerekçeler, savı destekleyenler; gelişme, gerekçe, örnek ve karşı görüş; sonuç, tartışmadan çıkan cevap.",
+  alt: "Beş adım oklarla sıralı. Soru sınırlı ve açık yazılır. Sav tek cümleyle kurulur. Giriş problemi ve yaklaşımı tanıtır. Gelişme gerekçe, örnek ve karşı görüşü içerir. Sonuç tartışmadan çıkan cevabı açıklaştırır.",
   nodes: [
     { head: "Soru", text: "cevaplanacak soruyu sınırlı ve açık yaz", tone: "c", note: "Konuyla ilgili bütün bilgileri sıralamak plan değildir." },
     { head: "Sav", text: "savını bir cümleyle kur", tone: "a", note: "Her paragrafın savla nasıl ilişki kuracağı belirlenir." },
