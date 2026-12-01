@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.344.0 · Şattülarap ve savaşın ayrı dönemleri
+
+Şattülarap’ın iki yakasını, 1980 ve 1985’teki hareket yönlerini ve 1988 ateşkesini dört adımda oku. Aynı şema, tablo ve harita okuma örneği Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#şattülarap-ve-savaş-haritası)
+
 # ÖSYM Mania 0.343.0 · Planı ve ateşkes hattını ayrı oku
 
 1947 BM önerisini, 1949 ateşkes sonrasını ve 1967’deki değişimi aynı yerler üzerinden karşılaştır. Konum şeması, belge türü tablosu ve çözümlü örnek Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#tarihsel-konum-şeması)

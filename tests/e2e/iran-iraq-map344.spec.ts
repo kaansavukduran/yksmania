@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+import { iranIraqMapTitle } from "../../src/learning/iranIraqMap344";
+import { prepare, storage, learning } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("su yolu ve tarihsel yönler dar ekranda aynı şemada çevrimdışı okunur", async ({ page, context }, info) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ikinci-dunya-savasi-sonrasi");
+  const contents = page.locator(".guide-contents details");
+  if ((await contents.getAttribute("open")) === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: iranIraqMapTitle, exact: true }).click();
+  const selector = `figure[data-section-figure="${iranIraqMapTitle}"]`;
+  const map = page.locator(selector);
+  await expect(map.getByRole("img")).toHaveAccessibleName(/Irak batıda, İran doğuda/);
+  await expect(map).toContainText("Hürremşehr İran tarafındadır");
+  const next = map.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(map).toContainText("Irak 1980’de sınırı geçerek İran’a saldırdı");
+  await next.press("Enter");
+  await expect(map).toContainText("1985’teki ilerlemeyi gösterir");
+  await next.press("Enter");
+  await expect(map).toContainText("16 Mart 1988");
+  await expect(map).toContainText("20 Ağustos 1988");
+  const audit = await page.evaluate(svgLayoutAudit, { scope: selector, explore: true });
+  expect(audit.issues).toEqual([]);
+  await map.getByRole("img").screenshot({ path: info.outputPath("sattularap-320.png") });
+  await page.goto("./#/cheatsheets?topic=detail-249");
+  const sheet = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: iranIraqMapTitle, exact: true }) });
+  await expect(sheet.getByRole("table").getByRole("row")).toHaveCount(5);
+  await expect(sheet.locator(selector)).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await storage(page))).toEqual(before);
+});

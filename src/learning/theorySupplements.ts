@@ -1,3 +1,4 @@
+import { iranIraqMapSupplement } from "./iranIraqMap344";
 import { regionalMapSupplement } from "./regionalMap343";
 import { regionalConflictSupplements } from "./regionalConflicts342";
 import { particleCoordinatesSource006 } from "./particleCoordinatesSource006";
@@ -142,6 +143,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     postwarEconomySupplement,
     ...regionalConflictSupplements,
     regionalMapSupplement,
+    iranIraqMapSupplement,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",

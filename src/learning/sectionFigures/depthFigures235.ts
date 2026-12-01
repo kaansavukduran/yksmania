@@ -1,3 +1,4 @@
+import { iranIraqMapTitle, iranIraqMapFigure } from "../iranIraqMap344";
 import { regionalMapTitle, regionalMapFigure } from "../regionalMap343";
 import {
   arabIsraeliTimelineTitle, arabIsraeliTimelineFigure, iranIraqTimelineTitle, iranIraqTimelineFigure,
@@ -531,5 +532,6 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
     [arabIsraeliTimelineTitle]: arabIsraeliTimelineFigure,
     [iranIraqTimelineTitle]: iranIraqTimelineFigure,
     [regionalMapTitle]: regionalMapFigure,
+    [iranIraqMapTitle]: iranIraqMapFigure,
   },
 };
