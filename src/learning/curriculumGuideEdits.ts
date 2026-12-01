@@ -902,5 +902,82 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "ayt-titrasyon": {
+    "sections": {
+      "updates": {
+        "Eğrinin eksenlerini oku": {
+          "figureTitle": "Eğrinin eksenlerini oku",
+          "paragraphs": [
+            "Asit üzerine baz eklenen eğride yatay eksen eklenen baz hacmi, düşey eksen pH'tır. Her noktada farklı bir toplam hacim ve farklı tür dağılımı vardır. Eğri zamana karşı çizilmediyse yataydaki aralığı tepkime hızı olarak okuyamayız.",
+            "Bu bölümün çiziminde 25 mL 0,10 M HCl üzerine 0,10 M NaOH eklenir. Eşdeğerlik 25 mL’de. Laboratuvardaki ayrı karşılaştırma 100 mL 0,100 M asitle başlar. Orada HCl ile Ka=10⁻⁵ olan zayıf HA seçilebilir ve eşdeğerlik hacmi 100 mL’dir. Büret örneğindeki 20 mL eşdeğerlik eğrisi ilgili çözüm adımında açılır."
+          ]
+        }
+      },
+      "additions": [
+        {
+          "index": 12,
+          "item": {
+            "title": "Büret örneğinde hesaplanan pH değerleri",
+            "figureTitle": "Büret verisini 20 mL eşdeğerlik eğrisiyle oku",
+            "paragraphs": [
+              "İlk ölçüm 1,20 mL, son ölçüm 21,20 mL. Büretten eklenen bazın hacmi fark olan 20,00 mL’dir. Bu hacimde eklenen baz, 25,0 mL HCl örneğindeki asitle aynı moldedir.",
+              "Tablo, bu çözümlü örneğin 25 °C için hesaplanan dört noktasını gösterir. Sürgüyle 20 mL’nin iki yanını karşılaştır. Asit veya baz fazlası ve toplam hacim değişir."
+            ],
+            "table": {
+              "headers": [
+                "Eklenen NaOH (mL)",
+                "Eklenen OH⁻ (mmol)",
+                "Hesaplanan pH"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "0",
+                  "1,10"
+                ],
+                [
+                  "19",
+                  "1,9",
+                  "2,64"
+                ],
+                [
+                  "20",
+                  "2",
+                  "7,00"
+                ],
+                [
+                  "21",
+                  "2,1",
+                  "11,34"
+                ]
+              ],
+              "layout": "table"
+            }
+          }
+        }
+      ]
+    },
+    "examples": {
+      "updates": {
+        "Büretten bilinmeyen derişime": {
+          "steps": [
+            {
+              "label": "Adım 1",
+              "explanation": "VB=21,20−1,20=20,00 mL=0,02000 L."
+            },
+            {
+              "label": "Adım 2",
+              "explanation": "nNaOH=0,100×0,02000=0,002000 mol; HCl aynı mol eşdeğer içerir."
+            },
+            {
+              "label": "Adım 3",
+              "explanation": "cHCl=0,002000/0,0250=0,0800 M.",
+              "figureTitle": "Büret verisini 20 mL eşdeğerlik eğrisiyle oku"
+            }
+          ]
+        }
+      }
+    }
   }
 };

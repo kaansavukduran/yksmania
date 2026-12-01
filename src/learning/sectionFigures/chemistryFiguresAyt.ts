@@ -1,3 +1,5 @@
+import { buretTitrationTitle } from "../buretTitration";
+import { buretTitrationFigure } from "./buretTitrationFigure";
 import { ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 /*
@@ -246,7 +248,10 @@ const exception: FigureDef = {
 export const chemistryFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-gaz-yasalari": { "Boyle: sabit n ve T": boyle },
   "kimyasal-denge": { "Derişim grafiğinde önce etki anını bul": disturb },
-  "ayt-titrasyon": { "Eğrinin eksenlerini oku": titration },
+  "ayt-titrasyon": {
+    "Eğrinin eksenlerini oku": titration,
+    [buretTitrationTitle]: buretTitrationFigure,
+  },
   "elektrokimyasal-piller": { "Galvanik pilde kutuplar ve dış devre": daniell },
   "ayt-modern-atom-elektron-dizilimi": {
     "Cr ve Cu: doğrulanmış iki istisna": exception,

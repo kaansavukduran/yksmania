@@ -77,3 +77,9 @@
 4. **Kağıt ve çözümlü örneklerin mevcut figürlere bağı.** Rehberde 150 figür bulunmasına rağmen Kağıdın okuma yüzeyi açık `section.figureTitle` bağı arıyor. 53 başlığın hiçbir bölüm figürü, 55 başlığın hiçbir Kağıt örneği adım figürü taşımıyor. İlk somut bağlar `ayt-titrasyon`daki doğru kuvvetli asit–kuvvetli baz pH/eşdeğerlik eğrisi (s.199, 11.6.3.8), Düzeltilmiş Daniell yolları (s.200, 12.1.2.1) ve `faraday-yasalari`nda akım, süre, yük ve elektron molü (s.201, 12.1.5.1) olabilir. Bölüm özetinin ve örnek adımının aynı sorudaki aynı niceliklere bağlı olması gerekir. Mevcut titrasyon grafiği sabit örnek için doğru, 25 mL ve pH 7 özel durumunu yöntem geneli olarak sunmadan korunabilir. Dayanak `GuidedReading.tsx`, `CheatReader.tsx`, `cheatsheetContent.ts`.
 
 Sıradaki kabul akışı, bir normal ders ve bir Kopya Kağıdı rotasında ilgili görseli ve sayısal/nitel sonucu gerçek tarayıcıda açar. Dar ekran, klavye, azaltılmış hareket ve çevrimdışı yeniden açılışta aynı içerikle ilerleme kaydını kontrol eder. Bu rapor hiçbir kaynak PDF’yi tamamlandı işaretlemez.
+
+## Büret okumaları ve pH eğrisi
+
+0.383.0 adayındaki özgün örnek, TTKB fiziksel sayfa 199’daki 11.6.3.8 kazanımına bağlı. Büretteki 1,20 ve 21,20 mL okumalarının farkı 20,00 mL. 0,100 mol/L NaOH ile 25,0 mL HCl nötrleşirse asidin derişimi 0,080 mol/L. 25 °C’deki ideal kuvvetli asit ve baz modeli, 19, 20 ve 21 mL’de sırayla pH 2,64, 7,00 ve 11,34 verir. Ders tablosu, Kopya Kağıdı ve çözümlü örneğin son adımı aynı modelden beslenir. [Tarayıcı senaryosu](../tests/e2e/buret-titration.spec.ts)
+
+Sıradaki AYT Kimya eksiği fiziksel sayfa 201’de 12.1.5.1. Faraday örneğinde akımı veya süreyi değiştirince elektrik yükünün, elektron molünün ve ürün miktarının nasıl değiştiğini aynı çözüm üzerinde göster.

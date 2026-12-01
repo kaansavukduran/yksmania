@@ -1,8 +1,8 @@
 {
-  "version": "0.382.0",
+  "version": "0.383.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç aylık kulüp bütçesinde geliri, gideri ve biriken bakiyeyi karşılaştır. Tek seferlik bir giderin hangi ayları etkilediğini gör.",
-    "en": "Compare a club’s income, expenses, and running balance over three months, and see how a one-time expense carries forward."
+    "tr": "Titrasyon çözümünde büret okumalarından bulunan 20 mL eşdeğerlik hacmini aynı pH eğrisinde ve tabloda incele.",
+    "en": "Explore the example’s 20 mL equivalence volume on a matching pH curve and table calculated from the burette readings."
   }
 }

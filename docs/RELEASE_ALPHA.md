@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.383.0 · Büretten titrasyon eğrisine
+
+Öğrenci büret okumalarının farkından 20 mL’yi bulur. Aynı örneğin pH eğrisinde 19, 20 ve 21 mL’de hangi iyonun arttığını inceler. Kopya Kağıdı hesap tablosunu ve son çözüm adımında aynı eğriyi açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#büret-okumaları-ve-ph-eğrisi)
+
 # ÖSYM Mania 0.382.0 · Üç ayın gelir ve giderini karşılaştır
 
 Okul kulübünün bütçesinde tek seferlik kitap giderini değiştir. O aya ait farkı ve sonraki aya devreden bakiyeyi aynı modelde izle. [TYT Matematik kapsamı](TTKB2026_TYT_MATEMATIK.md)
