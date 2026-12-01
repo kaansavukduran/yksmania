@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { mgmClimateSupplement } from "../src/learning/mgmClimateNormals334";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -44,10 +45,15 @@ describe("TYT Coğrafya 2 depth 0.234", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.slice(0, raw.sections.length).map(({ paragraphs }) => paragraphs)).toEqual(raw.sections.map(({ paragraphs }) => paragraphs));
-      const appended = (theorySupplements[id] ?? []).filter((s) => s.appendSection).length;
-      expect(shown.sections).toHaveLength(raw.sections.length + appended);
+      const additions = theorySupplements[id]!;
+      const supplementIndex = additions.findIndex((entry) => entry === added);
+      expect(supplementIndex).toBeGreaterThanOrEqual(0);
+      const earlier = additions.slice(0, supplementIndex);
+      const sectionOffset = earlier.filter((entry) => entry.appendSection).length;
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(additions.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const last = shown.sections[raw.sections.length + sectionOffset];
+      expect(last.table).toBe(added.table);
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -58,21 +64,23 @@ describe("TYT Coğrafya 2 depth 0.234", () => {
       expect(last.table!.headers.length).toBeGreaterThanOrEqual(3);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      const addedExamples = additions.flatMap(({ examples }) => examples ?? []);
+      const exampleOffset = earlier.reduce((sum, entry) => sum + (entry.examples?.length ?? 0), 0);
+      expect(addedExamples.slice(exampleOffset, exampleOffset + examples.length)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples).toHaveLength(raw.examples.length + (theorySupplements[id] ?? []).reduce((n, s) => n + (s.examples?.length ?? 0), 0));
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(shown.examples.slice(raw.examples.length)).toEqual(addedExamples);
 
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      expect(sheet.sections.slice(-additions.length).map(({ title }) => title)).toEqual(additions.map(({ title }) => title));
+      const sheetSection = sheet.sections[sheet.sections.length - additions.length + sectionOffset];
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(JSON.stringify(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-addedExamples.length).map(({ title }) => title)).toEqual(addedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-addedExamples.length)).toEqual(addedExamples.map(({ pitfall }) => pitfall));
 
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
@@ -111,7 +119,7 @@ describe("TYT Coğrafya 2 depth 0.234", () => {
       dogaInsanSupplement234.title,
     ]);
     expect(theorySupplements["buyuk-iklim-tipleri"]).toEqual([climateSupplement234]);
-    expect(theorySupplements["turkiye-iklimi"]).toEqual([turkeyClimateSupplement234]);
+    expect(theorySupplements["turkiye-iklimi"]).toEqual([turkeyClimateSupplement234, mgmClimateSupplement]);
     expect(theorySupplements["dunyanin-tektonik-olusumu"]).toEqual([tectonicSupplement234]);
     expect(theorySupplements["ic-kuvvetler"]).toEqual([internalSupplement234]);
   });

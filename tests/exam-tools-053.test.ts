@@ -194,7 +194,9 @@ describe("ÖSYM dağılımı", () => {
     expect(tyt.altLatest).toBe(5);
     expect(tyt.totalLatest).toBe(120);
     const felsefe = tyt.rows.find((r) => r.subjectId === "tyt-felsefe")!;
-    expect([felsefe.min, felsefe.max]).toEqual([4, 5]);
+    expect([felsefe.min, felsefe.max, felsefe.latest]).toEqual([5, 5, 5]);
+    const religion = tyt.rows.find((r) => r.subjectId === "tyt-din")!;
+    expect([religion.min, religion.max, religion.latest]).toEqual([5, 5, 5]);
     expect(tyt.totalMock).toBe(120);
     for (const row of tyt.rows) expect(row.differs).toBe(row.mock! < row.min || row.mock! > row.max);
     const ayt = osymDistribution(osymRows, "AYT", names, curriculum)!;
