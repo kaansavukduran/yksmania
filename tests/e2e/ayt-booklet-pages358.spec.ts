@@ -18,3 +18,31 @@ test("AYT konu ekranları doğru yılın ve testin fiziksel ÖSYM sayfasına ba�
     await expect(sameQuestion.getByRole("link", { name: linkName, exact: true })).toHaveAttribute("href", url);
   }
 });
+
+test("AYT sıklık haritası ortak çember konusuna götürür ve sınavların sayımını ayrı tutar", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 780 });
+  await page.goto("./#/courses");
+  await page.getByRole("button", { name: "AYT", exact: true }).click();
+  const geometry = page.locator(".subject-panel").filter({ has: page.getByRole("heading", { name: /Geometri/ }) });
+  await geometry.locator(".subject-header").click();
+  await geometry.getByText("ÖSYM sıklık haritası", { exact: true }).click();
+  const heatmap = geometry.getByRole("region", { name: "ÖSYM sıklık haritası" });
+  await heatmap.getByRole("button", { name: "Çemberin elemanları ve açılar", exact: true }).click();
+  const record = heatmap.locator(".osym-pattern").filter({ hasText: "2026 AYT · Matematik · 34. soru" });
+  const bridge = record.getByRole("link", { name: /Ortak konuyu çalış · Çember/ });
+  await expect(bridge).toHaveAttribute("href", "#/topic?id=topic-tyt-geo-cember-aci-040");
+  await bridge.focus();
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/#\/topic\?id=topic-tyt-geo-cember-aci-040/);
+  await expect(page.getByRole("heading", { name: "Çemberde açı, kiriş ve teğet", exact: true, level: 1 })).toBeVisible();
+
+  const tyt = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  const ayt = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  await expect(tyt.locator(".osym-place").first()).toContainText("TYT");
+  await expect(tyt.locator(".osym-place").filter({ hasText: " AYT " })).toHaveCount(0);
+  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+  await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).first()).toHaveAttribute("href", /2026.*#page=36$/);
+  await expect(ayt.getByRole("link", { name: /Ortak konuyu çalış · Çember/ })).toHaveCount(0);
+  await page.goto("./#/topic?id=topic-tyt-geo-cember-aci-040&mode=questions");
+  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+});

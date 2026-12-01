@@ -33,6 +33,13 @@ describe("processed ÖSYM booklets", () => {
       expect(r.e === "TYT" ? TYT : AYT, where).toContain(r.subject);
       for (const c of [r.c, r.c2]) if (c !== null) expect(headings.get(c), `${where} ${c}`).toBe(r.subject);
       for (const t of [r.topic, r.topic2]) if (t !== null) expect(details.get(t), `${where} ${t}`).toBe(r.subject);
+      if (r.sharedTytTopics) {
+        expect(r.subject, where).toBe("ayt-geometri");
+        expect(r.physicalPage, where).toBeDefined();
+        expect(r.sharedTytTopics.length, where).toBeGreaterThan(0);
+        expect(new Set(r.sharedTytTopics).size, where).toBe(r.sharedTytTopics.length);
+        for (const t of r.sharedTytTopics) expect(details.get(t), `${where} ${t}`).toBe("tyt-geometri");
+      }
       if (r.c === null) expect(r.c2, where).toBeNull();
       expect(["A", "B", "C", "D", "E", "iptal"], where).toContain(r.a);
       expect(FORMS, where).toContain(r.form);

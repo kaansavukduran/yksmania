@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { topicPatternSummary } from "../src/domain/osymPatterns";
 import { officialBooklets } from "../src/domain/pastExams";
 import { osymRows } from "../src/learning/osym";
 
@@ -21,5 +22,31 @@ it.each(sources)("matches $year AYT $test question pages and the printed key on 
   for (const row of rows) {
     expect(row.physicalPage).toBe(first + lastQuestions.findIndex((last) => row.q <= last));
     expect(row.a).toBe(key[row.q - 1]);
+  }
+});
+
+it("keeps the nine verified AYT connections visible without changing TYT question counts", () => {
+  const circle = "topic-tyt-geo-cember-aci-040";
+  const disc = "topic-tyt-geo-daire-040";
+  const solids = "topic-tyt-geo-silindir-koni-kure-040";
+  const area = "lesson:alan-donusumleri";
+  const sharedRows = osymRows.filter((row) => row.sharedTytTopics);
+  expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
+    [2025, 32], [2025, 33], [2025, 34], [2025, 40],
+    [2026, 29], [2026, 32], [2026, 33], [2026, 34], [2026, 40],
+  ]);
+  for (const [topicId, pairs] of [
+    [circle, [[2026, 34], [2025, 33], [2025, 34]]],
+    [disc, [[2026, 33], [2026, 34], [2025, 34]]],
+    [solids, [[2026, 40], [2025, 40]]],
+    [area, [[2026, 32], [2025, 32]]],
+  ] as const) {
+    const ayt = topicPatternSummary(osymRows, topicId, "AYT");
+    expect(ayt?.matches.map(({ y, q }) => [y, q])).toEqual(pairs);
+    const tyt = topicPatternSummary(osymRows, topicId, "TYT");
+    const expectedTyt = osymRows.filter(({ e, topic, topic2 }) =>
+      e === "TYT" && (topic === topicId || topic2 === topicId));
+    expect(tyt?.matches ?? []).toHaveLength(expectedTyt.length);
+    expect(tyt?.matches.every((row) => row.e === "TYT") ?? true).toBe(true);
   }
 });

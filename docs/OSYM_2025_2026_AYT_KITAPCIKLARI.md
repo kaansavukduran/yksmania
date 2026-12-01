@@ -8,3 +8,19 @@
 | [2026 AYT](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf) | 28–38 | 39–48 | 50 | 80/80 fiziksel adres ve cevap |
 
 Kitapçıkların SHA-256 özeti ve 50 fiziksel sayfalık uzunluğu kaynak dizininde kayıtlı. Konu ekranı bağlantıyı mevcut soru kaydından çıkarır. Kitapçıkları açmak internet bağlantısı gerektirir. Bu denetimin kapsamı sayısal testlerin fiziksel soru adresleri ve cevap anahtarıdır. Konu sınıfları, çözümler, görsel aktarımı ve edebiyat/sosyal testleri için ayrı kanıt gerekir. [Kaynak dizini](../src/data/official-booklets.json) · [2025 soru dizini](../src/learning/osym/2025-ayt.json) · [2026 soru dizini](../src/learning/osym/2026-ayt.json)
+
+## Ortak geometri dersleri
+
+Dokuz soru, şekil ve verilenlerin okunabildiği boyutta ayrıca incelendi. AYT kayıtları mevcut derslere geçiş sunar. Ortak derslerde AYT örüntüleri ve TYT sayımı ayrı görünür. ÖSYM şekil ve metinleri asıl sayfa bağlantısından açılır. Aşağıdaki bağlar ortak beceriyi öğretir. Bu soruların uygulama içi çözümlü çizimleri ayrıca ele alınacak.
+
+| Yıl · soru · fiziksel sayfa | Ortak dersin konusu |
+| --- | --- |
+| 2025 · 32 · 34 | Kesişen eşkenar üçgenlerde benzerlik ve alan oranı |
+| 2025 · 33 · 34 | Kirişin ortası, merkezden dik uzaklık |
+| 2025 · 34 · 35 | Yarım dairede alan parçalama ve çevre açı |
+| 2025 · 40 · 36 | Yarım silindir ve yarım kürede hacim ve açık yüzey hesabı |
+| 2026 · 29 · 35 | Kosinüs teoremi ve özel dik üçgenler |
+| 2026 · 32 · 35 | İkizkenar üçgende ortak kenar ve alan |
+| 2026 · 33 · 36 | Çevre, dönülen kesirli tur ve yay |
+| 2026 · 34 · 36 | Eşit kirişler, çevre açı ve yay uzunluğu |
+| 2026 · 40 · 38 | Aynı hacimde taban yarıçapı ve yükseklik |

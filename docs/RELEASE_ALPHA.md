@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.359.0 · Ortak geometri derslerine AYT bağlantıları
+
+2025 ve 2026 AYT Geometri’den dokuz kayıt, üçgen, çember, daire ve katı cisimlerin mevcut derslerine bağlanır. Her dersin AYT ve TYT soru sayımları ayrı görünür. [Ortak derslerin kaynakları](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+
 # ÖSYM Mania 0.358.0 · 2025 ve 2026 AYT soru sayfaları
 
 AYT Matematik ve Fen Bilimleri’nin 160 kaydından ÖSYM kitapçığındaki fiziksel soru sayfasını aç. Cevaplar iki testin ayrı anahtar sütunlarıyla karşılaştırıldı. [Kitapçık doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)

@@ -37,6 +37,8 @@ export interface OsymRow {
   /** Detailed study heading, when one matches. */
   topic: string | null;
   topic2: string | null;
+  /** Existing TYT lessons that teach a shared skill measured by this AYT question. */
+  sharedTytTopics?: readonly string[];
   /** Sub-topic in a few words; every row has one. */
   topicNote: string;
   pattern: string;
@@ -77,7 +79,10 @@ export interface YearCount {
 
 /** One cell per processed year, including years with no matching question. */
 export function topicPatternSummary(rows: readonly OsymRow[], topicId: string, exam: OsymExam) {
-  const matches = rowsForTopic(rows, topicId);
+  const matches = rows
+    .filter((row) => row.e === exam &&
+      (row.topic === topicId || row.topic2 === topicId || row.sharedTytTopics?.includes(topicId)))
+    .sort(byBookletOrder);
   if (!matches.length) return null;
   const years = processedYears(rows, exam);
   const counts = new Map<number, number>();

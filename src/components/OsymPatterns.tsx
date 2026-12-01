@@ -1,6 +1,7 @@
 import { useState, type CSSProperties } from "react";
 import { osymRows } from "../learning/osym";
 import { officialBooklets } from "../domain/pastExams";
+import { studyTopicById } from "../domain/studyPlan";
 import {
   bookletPlace,
   contextPercent,
@@ -11,6 +12,7 @@ import {
   subjectHeatmap,
   topicPatternSummary,
   unplacedGroups,
+  type OsymExam,
   type OsymRow,
 } from "../domain/osymPatterns";
 import "./osymPatterns.css";
@@ -19,7 +21,7 @@ const FIRST = 4;
 const span = (years: number[]) => (years.length > 1 ? `${years[0]}–${years[years.length - 1]}` : `${years[0]}`);
 const DIFFICULTY = ["", "tek adım", "iki adım ya da yorum", "çok adımlı, ayırt edici"];
 
-function PatternItem({ row }: { row: OsymRow }) {
+function PatternItem({ row, activeTopic }: { row: OsymRow; activeTopic?: string }) {
   const booklet = officialBooklets.find(({ year, exam }) => year === row.y && exam === row.e);
   const reference = row.physicalPage ? `#page=${row.physicalPage}` : "";
   return (
@@ -40,6 +42,15 @@ function PatternItem({ row }: { row: OsymRow }) {
           {row.physicalPage ? "ÖSYM’de soru sayfasını aç (internet)" : "ÖSYM kitapçığını aç (internet)"}
         </a>
       )}
+      {row.sharedTytTopics?.map((id) => {
+        if (id === activeTopic) return null;
+        const topic = studyTopicById(id);
+        return topic && (
+          <a key={id} className="text-button" href={`#/topic?id=${encodeURIComponent(id)}`}>
+            Ortak konuyu çalış · {topic.title}
+          </a>
+        );
+      })}
     </li>
   );
 }
@@ -59,17 +70,33 @@ export function OsymTopicPanel({
   /** Inside another card: no frame of its own. */
   embedded?: boolean;
 }) {
+  return (
+    <>
+      <TopicExamPatterns topicId={topicId} exam={examOfSubject(subjectId)} embedded={embedded} />
+      {subjectId === "tyt-geometri" && (
+        <TopicExamPatterns topicId={topicId} exam="AYT" embedded={embedded} shared />
+      )}
+    </>
+  );
+}
+
+function TopicExamPatterns({ topicId, exam, embedded, shared = false }: {
+  topicId: string;
+  exam: OsymExam;
+  embedded: boolean;
+  shared?: boolean;
+}) {
   const [all, setAll] = useState(false);
-  const exam = examOfSubject(subjectId);
   // Not every question could be tied to a detailed heading, so an empty list
   // proves nothing: say nothing rather than "never asked".
   const summary = topicPatternSummary(osymRows, topicId, exam);
   if (!summary) return null;
   const { matches: mine, years, cells } = summary;
   const shown = all ? mine : mine.slice(0, FIRST);
+  const headingId = `osym-${exam}-${topicId}`;
   return (
-    <section className={embedded ? "osym-panel osym-embedded" : "panel osym-panel"} aria-labelledby={`osym-${topicId}`}>
-      <h2 id={`osym-${topicId}`}>ÖSYM bu konuyu nasıl sordu?</h2>
+    <section className={embedded ? "osym-panel osym-embedded" : "panel osym-panel"} aria-labelledby={headingId}>
+      <h2 id={headingId}>{shared ? "AYT’de bu ortak konu nasıl soruldu?" : "ÖSYM bu konuyu nasıl sordu?"}</h2>
       <p className="muted small">
         İşlenen {years.length} {exam} kitapçığında ({span(years)}) bu başlıkla eşleşen {mine.length} soru var.
       </p>
@@ -83,7 +110,7 @@ export function OsymTopicPanel({
       </ol>
       <ul className="osym-patterns">
         {shown.map((r) => (
-          <PatternItem key={`${r.y}-${r.e}-${r.test}-${r.q}`} row={r} />
+          <PatternItem key={`${r.y}-${r.e}-${r.test}-${r.q}`} row={r} activeTopic={topicId} />
         ))}
       </ul>
       {mine.length > FIRST && (

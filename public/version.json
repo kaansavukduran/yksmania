@@ -1,8 +1,8 @@
 {
-  "version": "0.358.0",
+  "version": "0.359.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2025 ve 2026 AYT Matematik ve Fen Bilimleri kayıtları ÖSYM kitapçığındaki gerçek soru sayfasına bağlandı. 160 cevap, ilgili testin resmî anahtar sütunuyla karşılaştırıldı.",
-    "en": "The 2025 and 2026 AYT mathematics and science entries link to their exact official booklet pages. All 160 answers were checked against their test’s official answer key."
+    "tr": "Üçgen, çember, daire ve katı cisimlerin ortak dersleri 2025 ve 2026 AYT’den dokuz resmî soru kaydına bağlandı. Konu ekranları AYT ve TYT sayılarını ayrı gösterir.",
+    "en": "Nine official 2025 and 2026 AYT records now lead to shared triangle, circle, disk and solid geometry lessons. Topic screens keep AYT and TYT question counts separate."
   }
 }
