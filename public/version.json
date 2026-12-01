@@ -1,8 +1,8 @@
 {
-  "version": "0.355.0",
+  "version": "0.356.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Seri devrede ikinci direnci değiştir. Ortak akımı, iki gerilim düşümünü ve yönü ders, Kopya Kağıdı ve hikâyede izle.",
-    "en": "Change the second resistor in a series circuit. Follow the shared current, both voltage drops, and the direction in the lesson, cheat sheet, and story."
+    "tr": "Cismi suya veya yağa daha çok batır. Taşan sıvıyı ve yukarı yönlü kaldırma okunu aynı modelde karşılaştır.",
+    "en": "Submerge the object further in water or oil. Compare the displaced liquid and the upward buoyancy arrow in the same model."
   }
 }

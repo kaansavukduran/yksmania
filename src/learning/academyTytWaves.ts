@@ -29,6 +29,7 @@ export const academyTytWaves = [
     title: "Taşırma Kabının Bileti",
     place: "Fizik Garajı denizaltı iskelesi",
     hook: "Cismin suya giren kısmıyla taşan suyu eşleştir.",
+    scopeNote: "Ek pratik. Bu hikâyenin sayısal kuvvet hesabı, 2026 TTKB’nin nitel kaldırma kuvveti çalışmasını tamamlar.",
     scene: [
       { speaker: "Kaptan", text: "Teknenin tamamının hacmini kaldırma kuvvetine yazdım. Güverte su dışında ama sayı daha kolay." },
       { speaker: "Aion", text: "Su yalnız batan kısmın yerini boşaltıyor. O kadar suyun ağırlığını hesapla." },

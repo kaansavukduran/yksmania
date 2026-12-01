@@ -181,30 +181,53 @@ const basinc: Record<string, FigureDef> = {
   },
 };
 
+const displacementMedia = [
+  { name: "Su", relativeDensity: 1, tone: "b" },
+  { name: "Yağ", relativeDensity: 0.8, tone: "c" },
+] as const;
+const displacementVolume = 2;
+
 const kaldirma: Record<string, FigureDef> = {
   ...mebiArchimedesPressureFigures,
   ...mebiArchimedesOverflowFigures,
   ...mebiBuoyancyEquilibriumFigures,
   ...mebiAirBuoyancyFigures,
   "Arşimet: yer değiştiren sıvının ağırlığı": {
-    caption:
-      "Aynı 2 L hacimli cisim tamamen batık: suda Fk = 1000·10·0,002 = 20 N, yağda (800 kg/m³) 16 N. Formüldeki yoğunluk cismin değil sıvınındır.",
-    alt: "İki kap: solda suda, sağda yağda tamamen batık aynı boyutta blok; kaldırma okları 20 N ve 16 N.",
-    draw: () => ({
-      els: [
-        ...water(0, 0, 3.5, 4),
-        tank(0, 0, 3.5, 4),
-        rect(1, 1, 1.5, 1.5, "ink"),
-        ...force(v(1.75, 2.5), v(0, 1.25), "20 N", "a", "e"),
-        txt(v(1.75, -0.5), "su", "c", { small: true }),
-        poly([v(5, 0), v(8.5, 0), v(8.5, 4), v(5, 4)], { fill: "c", tone: "c", thin: true }),
-        tank(5, 0, 3.5, 4),
-        rect(6, 1, 1.5, 1.5, "ink"),
-        ...force(v(6.75, 2.5), v(0, 1), "16 N", "a", "e"),
-        txt(v(6.75, -0.5), "yağ", "c", { small: true }),
-      ],
-      readout: ["Fk = ρ_sıvı · g · V_b"],
-    }),
+    caption: "Her ayar, çıkış ağzına kadar dolu kapla başlayan ayrı bir denemedir. Cismi seçilen konumda tut ve ölçü kabındaki sıvıyı oku. Aynı hacimde su ve yağdaki kaldırma oklarını karşılaştır.",
+    alt: "Çıkış ağzına kadar dolu taşırma kabında yüksekliği değişen bir cisim. Sağdaki ölçü kabı, taşan sıvıyı gösterir. Batan kısım boyalıdır. Yukarı ok, kaldırma kuvvetinin yönünü ve göreli büyüklüğünü gösterir.",
+    param: { label: "Batan hacim", min: 0, max: 100, step: 25, init: 50, unit: " %" },
+    steps: displacementMedia.map(({ name }) => name),
+    draw: (percent, step) => {
+      const { name, relativeDensity, tone } = displacementMedia[step];
+      const fraction = percent / 100;
+      const surface = 2.5;
+      const blockHeight = 1.5;
+      const submergedHeight = blockHeight * fraction;
+      const bottom = surface - submergedHeight;
+      const overflow = displacementVolume * fraction;
+      const forceLength = 1.35 * relativeDensity * fraction;
+      return {
+        els: [
+          rect(0, 0, 3.4, surface, tone),
+          tank(0, 0, 3.4, surface),
+          seg(v(3.4, surface), v(4.16, surface - 0.16)),
+          tank(4.2, 0, 1.7, 1.6),
+          ...(fraction > 0 ? [rect(4.2, 0, 1.7, 1.6 * fraction, tone)] : []),
+          rect(0.8, bottom, 1.3, blockHeight, "ink"),
+          ...(fraction > 0 ? [
+            rect(0.8, bottom, 1.3, submergedHeight, "a"),
+            ...force(v(2.45, surface - submergedHeight / 2), v(0, forceLength), "Fₖ", "c", "e"),
+          ] : []),
+          seg(v(0, surface), v(3.4, surface), { tone, thin: true }),
+          txt(v(5.05, -0.48), "Taşan sıvı", "s", { small: true }),
+        ],
+        readout: [
+          `${name}. Batan hacim ${fmt(overflow)} L, taşan hacim ${fmt(overflow)} L.`,
+          fraction > 0 ? "Kaldırma kuvveti yukarı yönlü. Ok uzunluğu, sıvı yoğunluğuna ve batan hacme bağlı." : "Cisim sıvıya girmedi. Sıvının uyguladığı kaldırma kuvveti sıfır.",
+          "Aynı batan hacim sıfırdan büyükse suyun kaldırma oku daha uzundur.",
+        ],
+      };
+    },
   },
   "Serbest yüzmede önce Fk=G yaz": {
     caption:

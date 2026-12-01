@@ -125,6 +125,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],
     summary: "Seri devrede akım ortaktır. R₁ + R₂ artarsa akım azalır. İki gerilim düşümünün toplamı, ideal kaynağın gerilimidir.",
   }],
+  "sivilarin-kaldirma-kuvveti": [{
+    title: "Arşimet: yer değiştiren sıvının ağırlığı",
+    figureTitle: "Arşimet: yer değiştiren sıvının ağırlığı",
+    paragraphs: [
+      "Taşırma kabı başlangıçta çıkış ağzına kadar doludur. Cisim içeri girince dış kaba biriken sıvı, cismin suya veya yağa giren hacmine eşittir.",
+      "Aynı batan hacimde su daha yoğunsa, yer değiştiren suyun ağırlığı ve kaldırma kuvveti daha büyüktür. Ok yukarı yönü ve göreli büyüklüğü gösterir.",
+      "Ek pratik. Tam batık 2 L cisim için g = 10 m/s² alınırsa suda 20 N, özkütlesi 800 kg/m³ olan yağda 16 N bulunur.",
+    ],
+    summary: "Fk, yer değiştiren sıvının ağırlığıdır. Batan hacim arttıkça kuvvet büyür. Aynı hacimde daha yoğun sıvı daha büyük kuvvet uygular.",
+  }],
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",

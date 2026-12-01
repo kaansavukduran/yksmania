@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.356.0 · Batan hacim ve taşan sıvı
+
+Cismin suya veya yağa giren kısmını değiştir. Taşan hacmi ölçü kabında oku. Aynı hacimde sıvının yoğunluğu değişince kaldırma okunu karşılaştır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
+
 # ÖSYM Mania 0.355.0 · Seri devrede iki gerilim düşümü
 
 İkinci direnci değiştir. Ortak akımı ve pilin geriliminin iki dirençte nasıl paylaşıldığını aynı şekilden oku. Hikâyedeki keşif ayrı bir devreyle çalışır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
