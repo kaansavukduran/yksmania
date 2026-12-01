@@ -2,6 +2,8 @@ import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
+import { molarMassQuestionFigures } from "./molarMassQuestion341";
+import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTriangleQuestionFigures";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
@@ -121,7 +123,7 @@ const rightTriangle: Geometry = {
   title: "ABC dik üçgeni",
   alt: `Dik açı A köşesinde. AB ${legAB} cm, AC ${legAC} cm. BC uzunluğu soruluyor.`,
   caption: null,
-  viewBox: [0, 0, 368, 230],
+  viewBox: [-12, 0, 380, 230],
   segments: [
     ...triangleSegments,
     { from: [triangleA[0], angleMarkCorner[1]], to: angleMarkCorner },
@@ -130,7 +132,7 @@ const rightTriangle: Geometry = {
   labels: [
     { at: [100, 175], text: "A", anchor: "middle" },
     { at: [120, 65], text: "B", anchor: "middle" },
-    { at: [290, 154], text: "C", anchor: "middle" },
+    { at: [305, 154], text: "C", anchor: "middle" },
     { at: [108, 121], text: `${legAB} cm`, anchor: "end" },
     { at: [216, 193], text: `${legAC} cm`, anchor: "middle" },
   ],
@@ -386,7 +388,38 @@ function ogmTranslationBinding(
   }];
 }
 
+const rightTriangleRevisions = [
+  ["06efa4b382ea05", "1bae31cdf409af"],
+  ["1d5ad7a00eec5b", "13b2d40ccc4eec"],
+  ["0e72fed7bbe1df", "028e078b9b857b"],
+  ["037f5e4a7b412a", "18d869919a1b33"],
+  ["1c0b81e78fd691", "084094651f691b"],
+  ["0402e3a651e102", "1475ff94be98b1"],
+  ["1098d69d515113", "1c52e6bdfe2a28"],
+  ["0765b759139021", "1c2e0db946430f"],
+  ["0c14bc43393f89", "000d3418ead420"],
+] as const;
+
+const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
+
 const bindings = new Map<string, FigureBinding>([
+  ...rightTriangleRevisions.map(([stemRevision, helpRevision], index): [string, FigureBinding] => [
+    `f031-tyt-geo-dik-ucgen-031-${index + 2}`,
+    {
+      stemRevision, helpRevision, title: "MEBİ TYT Matematik Konu Özetleri",
+      pageLabel: index === 7 ? "Fiziksel 130, basılı 128" : "Fiziksel 134–135, basılı 132–133",
+      itemLabel: "Dik üçgen, özgün öğretim sorusu",
+      figures: { ...rightTriangleQuestionFigures[index], optionFigures: index === 1 ? rightTriangleOptionFigures : undefined },
+    },
+  ]),
+  ["m1", {
+    stemRevision: "0b80eb34e861ae",
+    helpRevision: "1973d6e85e4c49",
+    title: "MEBİ TYT Kimya Konu Özetleri",
+    pageLabel: "Fiziksel 63 ve 65. sayfalar, basılı 61 ve 63",
+    itemLabel: "Mol kütlesi tablosu ve mol hesabının özgün uygulaması",
+    figures: molarMassQuestionFigures,
+  }],
   [solarNoonQuestionId, {
     stemRevision: "1aa616daeb1dc3",
     helpRevision: "00c6c617eeb12b",

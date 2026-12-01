@@ -1,8 +1,8 @@
 {
-  "version": "0.340.0",
+  "version": "0.341.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yerel öğle sorusunda enlem ve deklinasyonu meridyen üzerinde oku. İpucu açıların işaretlerini gösterir. Adım adım çözümde meridyen açısını bul ve Güneş’in yüksekliğini ufka göre ölç.",
-    "en": "Read latitude and solar declination on a meridian in the local-noon exercise. The hint shows the signed angles. Find their difference and measure the Sun’s altitude from the horizon in the worked steps."
+    "tr": "Dik üçgen alıştırmasının on sorusunda şekilleri oku. Kenar üçlülerini ölçeksiz şıklardan karşılaştır. Mol sorusundaki kütle tablosunu ve gramların sadeleştiği çözümü incele.",
+    "en": "Read diagrams on all ten right-triangle exercises. Compare side lengths in schematic options. Read the mass table and follow the unit cancellation in the mole exercise."
   }
 }

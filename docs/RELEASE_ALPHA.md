@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.341.0 · Dik üçgen ve mol sorularının çizimleri
+
+Dik Üçgen dersindeki on alıştırmada verilenleri şekilden oku. Kenar üçlüleri sorusunda her şık aynı ölçeksiz çizimle ve kendi etiketleriyle gösterilir. Mol sorusunda kütleleri tablodan oku, adım adım çözümde gramların nasıl sadeleştiğini incele. [Soru görsel denetimi](SORU_GORSEL_DENETIMI.md)
+
 # ÖSYM Mania 0.340.0 · Yerel öğlede Güneş yüksekliği
 
 Özgün Coğrafya sorusunda verilen iki açıyı meridyen üzerinde oku. İşaretlerin ne anlattığını ipucunda incele. Çözüm, önce iki yarıçap arasındaki açıyı, sonra Güneş’in ufka göre yüksekliğini iki çizimle açıklar. [TYT Coğrafya kaynakları](TTKB2026_TYT_COGRAFYA.md#yerel-öğlede-güneş-yüksekliği)

@@ -3,7 +3,7 @@ import "./sourceQuestionFigure.css";
 
 export type SourceMathNode =
   | { kind: "text"; text: string }
-  | { kind: "row"; items: readonly SourceMathNode[] }
+  | { kind: "row"; items: readonly SourceMathNode[]; wrap?: true }
   | { kind: "fraction"; numerator: SourceMathNode; denominator: SourceMathNode }
   | { kind: "power"; base: SourceMathNode; exponent: SourceMathNode }
   | { kind: "subscript"; base: SourceMathNode; subscript: SourceMathNode }
@@ -59,7 +59,7 @@ function MathExpression({ node }: { node: SourceMathNode }): ReactNode {
       return <span>{node.text}</span>;
     case "row":
       return (
-        <span className="source-math-row">
+        <span className={node.wrap ? "source-math-row is-wrapping" : "source-math-row"}>
           {node.items.map((item, i) => (
             <MathExpression key={i} node={item} />
           ))}
