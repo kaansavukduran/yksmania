@@ -1,3 +1,5 @@
+import { fertilizationTitle } from "../fertilizationTeaching";
+import { fertilizationFigure } from "./fertilizationFigure";
 import { scientificAboNotation } from "../aboNotation";
 import { mendelCrossFigure } from "./mendelCrossFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
@@ -490,6 +492,7 @@ export const biologyFigures059TytGenetics: Record<string, Record<string, FigureD
     "İki sistemi birlikte hesaplarken": twoSystems,
   },
   "eseyin-belirlenmesi": {
+    [fertilizationTitle]: fertilizationFigure,
     "Yumurta ile sperm kromozomları": gametes,
     "X ve Y bütünüyle homolog değildir": xy,
     "X’in anne-baba yolu": xRoute,

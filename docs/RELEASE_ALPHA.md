@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.378.0 · Zigottaki kromozomları birleştir
+
+X ve Y taşıyan sperm seçeneklerini aynı çizimde karşılaştır. Döllenmede her gametin katkısını ve 46 kromozom toplamını ders ve Kopya Kağıdı’nda incele. [TYT Biyoloji kapsamı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)
+
 # ÖSYM Mania 0.377.0 · Görüşünü gerekçeleriyle yaz
 
 Felsefi Okuma ve Yazma’da mevcut ders notuna bir deneme şablonu ekle. Soru, sav, gerekçe, karşı görüş ve sonucu düzenle. Metin aynı cihazda çevrimdışı yeniden açılır. [TTKB karşılığı](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)

@@ -446,6 +446,45 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
       ]
     }
   },
+  "eseyin-belirlenmesi": {
+    "sections": {
+      "updates": {
+        "Yumurta ile sperm kromozomları": {
+          "paragraphs": [
+            "Okul modelinde yumurta 22 otozom ve bir X kromozomu taşır. Sperm de 22 otozom taşır ve X ya da Y getirir. Yumurta ile sperm birleşince zigot oluşur.",
+            "Şekilde iki sperm seçeneğini sırayla aç. Sonuçta 44 otozom vardır. İki sonuç için eş olasılıklı gamet ve rastgele birleşme kabul edildiğinde XX ve XY olasılıkları 1/2’dir. Bu oran küçük bir ailede eşit sayı garantisi vermez."
+          ],
+          "figureTitle": "X ve Y taşıyan spermleri karşılaştır"
+        }
+      }
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "İki gametten 46 kromozomlu zigota",
+            "prompt": "Olağan okul modelinde X taşıyan yumurta, Y taşıyan spermle birleşiyor. Zigot kaç otozom taşır, eşey kromozomları nelerdir?",
+            "strategy": "Önce iki gametin katkılarını ayrı yaz. Otozomları topla ve eşey kromozomlarını yan yana getir.",
+            "steps": [
+              {
+                "label": "Yumurtanın katkısını yaz",
+                "explanation": "Yumurta 22 otozom ile X taşır."
+              },
+              {
+                "label": "Spermi seç ve birleştir",
+                "explanation": "Y taşıyan sperm 22 otozom ile Y getirir. Şekilde Y taşıyan sperm adımına geç ve birleşmeyi izle.",
+                "figureTitle": "X ve Y taşıyan spermleri karşılaştır"
+              }
+            ],
+            "answer": "44 otozom ile X ve Y vardır. Toplam 46 kromozom bulunur.",
+            "check": "Şekilde X taşıyan sperme dön. Otozom sayısı aynı kalırken eşey kromozomları XX olur.",
+            "pitfall": "Gametteki 23 kromozomun hepsini otozom olarak sayma."
+          }
+        }
+      ]
+    }
+  },
   "sanat-felsefesi": {
     "sections": {
       "updates": {

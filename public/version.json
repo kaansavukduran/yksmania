@@ -1,8 +1,8 @@
 {
-  "version": "0.377.0",
+  "version": "0.378.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Felsefi Okuma ve Yazma’da soru, sav, gerekçe, karşı görüş ve sonucu mevcut ders notuna taslak olarak ekleyebilirsin.",
-    "en": "Add an essay outline with a question, claim, reasons, counterargument, and conclusion to your existing lesson notes."
+    "tr": "Eşeyin Belirlenmesi’nde X veya Y taşıyan spermi seç. İki gametin kromozom katkısını, toplamı ve sonucu aynı şekilden oku.",
+    "en": "Choose an X- or Y-bearing sperm cell and read both gametes’ chromosome contributions and the resulting total in the same diagram."
   }
 }

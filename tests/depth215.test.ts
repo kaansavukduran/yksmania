@@ -25,6 +25,7 @@ const added = [
 const revisedExamples: Record<string, { title: string; index: number } | undefined> = {
   "mendelden-sapmalar": { title: "AB kan grubunda iki antijeni bul", index: 0 },
   "kan-gruplari": { title: "Iᴬi ve IᴬIᴮ hangi kan gruplarını gösterir?", index: 1 },
+  "eseyin-belirlenmesi": { title: "İki gametten 46 kromozomlu zigota", index: 0 },
 };
 
 /* ---------- Bağımsız kaba kuvvet: gamet ve kutu sayımı ---------- */
