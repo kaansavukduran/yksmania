@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.371.0 · Türkiye ve dünya nüfus serileri
+
+1990–2024 yıl ortası nüfus tahminlerini ayrı kişi ölçeklerinde ve ortak başlangıç endeksinde karşılaştır. Grafik ve örnek ders, Kopya Kağıdı ve Popülasyon Gişesi’nde açılır. [Kaynak ve kapsam](TTKB2026_AYT_BIYOLOJI.md#denetim-tabanında-bulunan-dört-açık)
+
 # ÖSYM Mania 0.370.0 · Dört Biyoloji Kopya Kağıdı’nda şekilli çözüm
 
 Protein, Enzim, Vitamin ve Nükleik Asit özetlerinde şekilleri ilgili bölüm ve örnek adımında aç. İki enzim yolunun tepe değerlerini aynı enerji grafiğinde karşılaştır. [TYT Biyoloji denetimi](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)

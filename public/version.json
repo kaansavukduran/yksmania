@@ -1,8 +1,8 @@
 {
-  "version": "0.370.0",
+  "version": "0.371.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Protein, Enzim, Vitamin ve Nükleik Asit Kopya Kağıtlarında ilgili anlatımın ve çözümlü örneğin şekli açılır. Enzim örneğinde iki yol ortak başlangıç ve ürün düzeyleriyle çizilir.",
-    "en": "Protein, enzyme, vitamin and nucleic acid cheat sheets now show diagrams in the relevant sections and worked examples."
+    "tr": "Popülasyon Ekolojisi’nde 1990–2024 Türkiye ve dünya nüfusunu karşılaştır. Yıl ortası tahminlerini ayrı kişi eksenlerinde ve ortak 1990 endeksinde oku.",
+    "en": "Compare Türkiye and world population estimates from 1990 to 2024 using separate count scales and a shared 1990 index."
   }
 }

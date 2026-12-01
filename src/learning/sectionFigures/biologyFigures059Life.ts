@@ -1,5 +1,7 @@
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, pad, rect, vmark } from "./biologyFigures059Kit";
+import { populationSeriesTitle } from "../populationSeries";
+import { populationSeriesFigure } from "./populationSeriesFigure";
 
 /*
  * AYT Biyoloji · Popülasyon ve komünite ekolojisi, embriyonik gelişim ve
@@ -445,6 +447,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Hayatta kalma eğrisi bir doğum grubunu izler": survival,
     "Üstel büyümede kişi başına hız ile toplam hız farklıdır": jVsS,
     "Lojistik modelde S eğrisi ve en hızlı mutlak artış": logistic,
+    [populationSeriesTitle]: populationSeriesFigure,
   },
   "ekoloji-komunite": {
     "Rekabet dışlanması koşullarıyla geçerlidir": niche,

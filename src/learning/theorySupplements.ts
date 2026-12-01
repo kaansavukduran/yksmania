@@ -3,6 +3,7 @@ import { functionTransformationSupplement } from "./functionTransformationTeachi
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
 import { gardenAreaSupplement } from "./gardenAreaTeaching";
+import { populationSeriesSupplement } from "./populationSeriesTeaching";
 import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
@@ -297,6 +298,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }, functionTransformationSupplement],
   "turev-teget": [derivativeSignSupplement, gardenAreaSupplement],
+  "ekoloji-populasyon": [populationSeriesSupplement],
   "doga-insan-cografya": [{
     title: "Aynı akarsuyu üç farklı soruyla incele",
     figureTitle: "Aynı akarsuyu üç farklı soruyla incele",

@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { populationSeriesTitle } from "./populationSeries";
 
 export const academyAytCommunityEcology = [
   {
@@ -70,6 +71,10 @@ export const academyAytCommunityEcology = [
     activity: {
       figureTitle: "Birey bilançosunu dört akışla kur",
       instructions: "Modelde dört akışı sırayla aç. Girişlerle çıkışları kendi oklarına göre oku."
+    },
+    relatedActivity: {
+      figureTitle: populationSeriesTitle,
+      instructions: "Arşiv defterinde 1990 ile 2024’e git. Önce kişi sayısını, sonra her serinin kendi başlangıcına göre artışını karşılaştır."
     },
     example: {
       question: "20 doğum, 5 ölüm, 2 içe ve 3 dışa göç var. Net artış?",
