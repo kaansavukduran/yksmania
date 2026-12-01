@@ -1,3 +1,4 @@
+import { enzymeEnergyExample, enzymeEnergyFigureTitle } from "../enzymeEnergyExample";
 import { circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { enzymeTemperatureFigure, enzymeTemperatureTitle } from "../enzymeTemperature333";
 import { axes, curve, pad, rect, vmark } from "./biologyFigures059Kit";
@@ -183,6 +184,37 @@ const energy: FigureDef = {
   },
 };
 
+const energyExampleFigure: FigureDef = {
+  caption: "Örnekteki iki yolu karşılaştır. Yatay eksen tepkimenin ilerleyişidir. Eğrinin ara biçimi şematiktir. Düzeyler örnekteki kJ/mol hesaplarını gösterir.",
+  alt: "Başlangıç 20 kJ/mol, ürün 45 kJ/mol. Enzimsiz yolun tepesi 100 kJ/mol. İleri adımda 55 kJ/mol tepeye çıkan enzimli yol da görünür.",
+  steps: ["Enzimsiz tepe", "Enzimli yolu ekle"],
+  draw: (_value, step) => {
+    const e = enzymeEnergyExample;
+    const height = (energy: number) => energy / 20;
+    const path = (peak: number) => (distance: number) => height(distance <= 3.5
+      ? e.initial + (peak - e.initial) * smooth(distance / 3.5)
+      : peak + (e.final - peak) * smooth((distance - 3.5) / 3.5));
+    const levels = step ? [e.initial, e.final, e.peakCatalyzed, e.peakUnassisted] : [e.initial, e.final, e.peakUnassisted];
+    return {
+      els: [
+        ...axes(7.3, 5.7, "İlerleyiş", "kJ/mol"),
+        ...levels.flatMap((level) => [
+          txt(v(-0.18, height(level)), fmt(level), "w", { small: true }),
+          seg(v(0, height(level)), v(7, height(level)), { tone: "muted", dash: true, thin: true }),
+        ]),
+        curve(path(e.peakUnassisted), 0, 7, 70, { tone: "warn", bold: true }),
+        ...(step ? [curve(path(e.peakCatalyzed), 0, 7, 70, { tone: "c", bold: true })] : []),
+        ...pad(v(-0.7, 6.2), v(8.7, -0.7)),
+      ],
+      readout: [
+        `Başlangıç ${e.initial}, ürün ${e.final} kJ/mol. Net değişim +${e.netChange} kJ/mol.`,
+        step ? `Enzimli yol: tepe ${e.peakCatalyzed}, ileri engel ${e.forwardCatalyzed}, geri engel ${e.reverseCatalyzed} kJ/mol.`
+          : `Enzimsiz yol: tepe ${e.peakUnassisted}, ileri engel ${e.forwardUnassisted}, geri engel ${e.reverseUnassisted} kJ/mol.`,
+      ],
+    };
+  },
+};
+
 const cycle: FigureDef = {
   caption:
     "Enzim çevrimi (şematik): substrat aktif bölgeye bağlanır, enzim–substrat ilişkisi tepkimeyi kolaylaştırır, ürünler ayrılır ve enzim uygun koşullarda yeni çevrime katılır. Bir çevrimde tüketilmemek hiç bozulmamak demek değildir.",
@@ -351,6 +383,7 @@ export const biologyFigures059TytCell: Record<string, Record<string, FigureDef>>
   },
   enzimler: {
     "Enerji grafiğinde başlangıç, tepe ve ürünü ayrı oku": energy,
+    [enzymeEnergyFigureTitle]: energyExampleFigure,
     "Özgüllük ve çevrim": cycle,
     "Rekabetçi engellemeyi belirtilen modelle yorumla": competitive,
     "pH grafiğinde optimumu ve ölçüm aralığını ayır": ph,

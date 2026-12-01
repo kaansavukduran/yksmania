@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.370.0 · Dört Biyoloji Kopya Kağıdı’nda şekilli çözüm
+
+Protein, Enzim, Vitamin ve Nükleik Asit özetlerinde şekilleri ilgili bölüm ve örnek adımında aç. İki enzim yolunun tepe değerlerini aynı enerji grafiğinde karşılaştır. [TYT Biyoloji denetimi](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)
+
 # ÖSYM Mania 0.369.0 · Eski AYT Fen sorularından derse geç
 
 Çökelme hesabı, amino asit, enzim ve hormon soruları ilgili TYT veya AYT dersine bağlandı. Dört kayda fiziksel sayfa eklendi. [ÖSYM kaynak eşleşmeleri](OSYM_SAYACI.md#eski-ayt-fen-bağlantıları)

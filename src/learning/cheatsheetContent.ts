@@ -1,3 +1,4 @@
+import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { theorySupplements } from "./theorySupplements";
 import { probabilitySheet036 } from "./probabilitySource036";
 import { statisticsSource037QuickText } from "./statisticsSource037Revision";
@@ -479,7 +480,7 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
   const lessonId = storedSheet?.lessonId;
   if (!lessonId) return storedSheet;
 
-  const guide = ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari"].includes(lessonId)
+  const guide = curriculumGuideEdits[lessonId] || ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari"].includes(lessonId)
     ? studyGuideWithSourceRevisions(lessonId)
     : undefined;
   const sheet = guide ? lessonSheet(lessonId, guide) : storedSheet;

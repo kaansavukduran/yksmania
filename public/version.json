@@ -1,8 +1,8 @@
 {
-  "version": "0.369.0",
+  "version": "0.370.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eski AYT Fen sorularından dört yeni ders bağlantısı eklendi. Çökelme hesabı, amino asit, enzim ve hormon sorularının doğrulanan kitapçık sayfaları ilgili derslerden açılır.",
-    "en": "Four older AYT science records link to the relevant lessons and verified official booklet pages, including precipitation, amino acids, enzymes and hormones."
+    "tr": "Protein, Enzim, Vitamin ve Nükleik Asit Kopya Kağıtlarında ilgili anlatımın ve çözümlü örneğin şekli açılır. Enzim örneğinde iki yol ortak başlangıç ve ürün düzeyleriyle çizilir.",
+    "en": "Protein, enzyme, vitamin and nucleic acid cheat sheets now show diagrams in the relevant sections and worked examples."
   }
 }

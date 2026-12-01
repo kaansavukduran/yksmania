@@ -73,6 +73,7 @@ import { bicycleEnergyExample, bicycleEnergySection } from "../bicycleEnergy058"
 import { cylinderPotentialExample, cylinderPotentialSection } from "../cylinderPotentialEnergy";
 import { averageWorkPowerExample, averageWorkPowerSection } from "../averageWorkPower";
 import { clarifiedGuideView } from "../guidePresentation028";
+import { curriculumGuideView } from "../curriculumGuideView";
 import { probabilityGuide036 } from "../probabilitySource036";
 import { countingGuides034035 } from "../countingSources034035";
 import { permutationGuides032033 } from "../permutationSources032033";
@@ -387,7 +388,7 @@ for (const extension of forge020BiologyGuideExtensions) {
 
 
 export function studyGuideWithSourceRevisions(lessonId: string) {
-  const guide = clarifiedGuideView(lessonGuides.get(lessonId));
+  const guide = curriculumGuideView(clarifiedGuideView(lessonGuides.get(lessonId)));
   if (guide?.id === "donusum-oteleme-donme") {
     const components = "Öteleme vektörünün iki bileşenini oku";
     const triangle = "Şekli köşe köşe taşı, bağıntıyı geri denetle";
