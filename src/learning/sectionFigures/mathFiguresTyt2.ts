@@ -1,3 +1,4 @@
+import { travelComparisonFigure, travelComparisonTitle } from "../travelComparison";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -343,6 +344,7 @@ const weightedMixture: FigureDef = {
 
 export const mathFiguresTyt2: Record<string, Record<string, FigureDef>> = {
   "hiz-problemleri": {
+    [travelComparisonTitle]: travelComparisonFigure,
     "Birbirine gelenler aralığı birlikte kapatır": meeting,
     "Aynı yönde yetişme için arkadaki hızlı olmalı": chase,
     "Tren tamamen geçiyorsa iki uzunluğu say": train,

@@ -1,3 +1,4 @@
+import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
@@ -795,7 +796,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "A, 20 km’den +40 km/sa ile, B, 140 km’den −20 km/sa işaretli hızla ilerliyor. 20+40t=140−20t olduğunda 60t=120 ve t=2 saat. Her iki denklem 100 km verir. Grafikte eğim yönü, kesişim aynı konumu ve zamanı gösterir.",
     ],
     summary: "20+40t=140−20t, t=2 saat ve konum 100 km. Bir konumun azalması negatif yönü gösterir.",
-  }],
+  }, travelComparisonSupplement],
   "tyt-geo-dik-prizmalar-032": [{
     title: "Altıgen tabandan prizmanın en uzun köşegenine",
     figureTitle: "Altıgen tabandan prizmanın en uzun köşegenine",

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.352.0 · Ulaşım süresi ve bilet bedeli
+
+Otobüsü ve aktarmalı yolu aynı başlangıç saatinden karşılaştır. Son varış saatini değiştir, bekleme ve bilet bedelini birlikte oku. Çizelge, çözümlü örnek ve Kopya Kağıdı çevrimdışı açılır. [2026 TTKB karşılığı](TTKB2026_TYT_MATEMATIK.md#kazanımdan-uygulamaya-açık-takip)
+
 # ÖSYM Mania 0.351.0 · Doğrusal hareketin grafikleri
 
 Zamanı değiştir. Düzgün harekette konumun eğimini ve sabit hızı, sabit ivmeli harekette hız değişimini ve ivmeyi karşılaştır. Dört görünüm ders, Kopya Kağıdı ve Koridor Sörfünün Hız Kaydı hikâyesinde açılır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
