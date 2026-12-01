@@ -604,5 +604,73 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "metin-tablo-gorsel-yorumlama": {
+    "sections": {
+      "updates": {
+        "Afiş ve koşulları birlikte oku": {
+          "figureTitle": "Afişte bilgi ve koşulları ayır",
+          "table": {
+            "headers": [
+              "Afiş alanı",
+              "Harita Atölyesi"
+            ],
+            "rows": [
+              [
+                "Zaman",
+                "12 Şubat · 14.00"
+              ],
+              [
+                "Yaş",
+                "16 yaş ve üzeri"
+              ],
+              [
+                "Kayıt",
+                "Ön kayıt zorunlu"
+              ],
+              [
+                "Ücret",
+                "Giriş ücretsiz"
+              ],
+              [
+                "Kontenjan",
+                "20 kişi"
+              ]
+            ],
+            "layout": "table"
+          }
+        }
+      }
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Ücretsiz giriş için ön kayıt gerekir mi?",
+            "prompt": "Deniz 17 yaşında ve ön kayıt yaptırmadı. Afişte girişin ücretsiz olduğunu görünce doğrudan katılabileceğini düşünüyor. Afişe göre bu yorumu değerlendir.",
+            "strategy": "Ücret alanından sonra yaş, kayıt ve kontenjan koşullarını da oku.",
+            "steps": [
+              {
+                "label": "Amacı ve hedef kitleyi bul",
+                "explanation": "“Harita Atölyesi” başlığı bir etkinliği duyurur. “16 yaş ve üzeri” satırı hedef kitlenin yaş koşulunu belirtir.",
+                "figureTitle": "Afişte bilgi ve koşulları ayır"
+              },
+              {
+                "label": "Koşulları birlikte uygula",
+                "explanation": "Deniz yaş koşulunu sağlıyor. “Ön kayıt zorunlu” satırı ayrıca kayıt istiyor. “Giriş ücretsiz” satırı ücret hakkındadır."
+              },
+              {
+                "label": "Afişin neyi söylemediğini kontrol et",
+                "explanation": "“20 kişi” etkinliğin kapasitesidir. Kaç yer kaldığını ve bir kaydın kabul edilip edilmediğini afişten çıkaramayız."
+              }
+            ],
+            "answer": "Deniz yaş koşulunu sağlıyor. Ön kayıt yaptırmadığı için afişteki kayıt koşulunu sağlamıyor.",
+            "check": "Zamanı “12 Şubat · 14.00” satırında bul. Saat bilgisi katılım koşulunu değiştirmez.",
+            "pitfall": "Ücretsiz girişi kayıtsız girişle karıştırma."
+          }
+        }
+      ]
+    }
   }
 };

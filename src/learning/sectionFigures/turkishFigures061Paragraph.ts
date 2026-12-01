@@ -1,3 +1,5 @@
+import { posterReadingTitle } from "../posterReading";
+import { posterReadingFigure } from "./posterReadingFigure";
 import { fmt, type FigureDef } from "./figureKit";
 import { flowFig, ladderFig, rowsFig, tableFig, treeFig } from "./turkishFigures060Kit";
 import { barsFig, pieFig } from "./turkishFigures061Kit";
@@ -444,6 +446,7 @@ export const turkishFigures061Paragraph: Record<string, Record<string, FigureDef
     "Kapsamı değiştiren küçük sözler": smallWords,
   },
   "metin-tablo-gorsel-yorumlama": {
+    [posterReadingTitle]: posterReadingFigure,
     "Fark ve oran": diffRatio,
     "Yüzde, pay ve bütün": share,
     "Yüzde puanı ve yüzde değişim": points,

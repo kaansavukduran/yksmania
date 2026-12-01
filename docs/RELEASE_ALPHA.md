@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.379.0 · Bir afişi satır satır oku
+
+Harita Atölyesi afişinde etkinliği, hedef kitleyi ve katılım koşullarını ayrı aç. “Ücretsiz” ile “kayıtsız” arasındaki farkı ders, Kopya Kağıdı ve Aion’un hikâyesinde aynı örnekle incele. [TYT Türkçe kapsamı](TTKB2026_TYT_TURKCE.md)
+
 # ÖSYM Mania 0.378.0 · Zigottaki kromozomları birleştir
 
 X ve Y taşıyan sperm seçeneklerini aynı çizimde karşılaştır. Döllenmede her gametin katkısını ve 46 kromozom toplamını ders ve Kopya Kağıdı’nda incele. [TYT Biyoloji kapsamı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)

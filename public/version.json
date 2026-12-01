@@ -1,8 +1,8 @@
 {
-  "version": "0.378.0",
+  "version": "0.379.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eşeyin Belirlenmesi’nde X veya Y taşıyan spermi seç. İki gametin kromozom katkısını, toplamı ve sonucu aynı şekilden oku.",
-    "en": "Choose an X- or Y-bearing sperm cell and read both gametes’ chromosome contributions and the resulting total in the same diagram."
+    "tr": "Metin ve Görsel Yorumlama’da afişin amacını, yaş sınırını ve ön kayıt koşulunu etkileşimli örnekle birlikte oku.",
+    "en": "Read a workshop poster’s purpose, intended audience and registration conditions with the interactive example."
   }
 }

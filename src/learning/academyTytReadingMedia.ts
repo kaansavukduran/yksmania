@@ -1,3 +1,4 @@
+import { posterReadingTitle } from "./posterReading";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -148,6 +149,7 @@ export const academyTytReadingMedia = [
     ],
     method: "Eksenin birimini ve başlangıcını denetle. Fark için iki sayıyı çıkar, kat karşılaştırması için böl. Görünüşten kesin sayısal sonuç yazmadan önce etiketleri oku.",
     activity: { figureTitle: "Eksen başlangıcı ve görsel uzunluk", instructions: "Başlangıç noktasını değiştir. Görsel fark ile gerçek sayı farkının nasıl ayrıldığını açıkla." },
+    relatedActivity: { figureTitle: posterReadingTitle, instructions: "Afişi okurken duyurunun amacını, yaş sınırını ve ön kayıt koşulunu ayrı bul." },
     example: { question: "Bir grafikte iki değer 15 ve 25. ‘25 olan 10 fazladır.’ nasıl denetlenir?", steps: ["Aynı birimdeki 25 ve 15’i al.", "25 − 15 = 10. Bu farktır, kat değildir."] },
     challenge: {
       title: "İkinci Katılım Grafiği",
