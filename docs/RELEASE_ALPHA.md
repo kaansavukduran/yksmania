@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.380.0 · Koşula göre oku ve doğru oku izle
+
+Bir başvuru formunda eksik alan varsa düzeltme ve yeniden kontrol yolunu izle. Alanlar tam olduğunda gönderme adımı açılır. İki yol, ders ve ayrı Kopya Kağıdı’nda metin ve çizimle okunur. [TYT Türkçe kapsamı](TTKB2026_TYT_TURKCE.md)
+
 # ÖSYM Mania 0.379.0 · Bir afişi satır satır oku
 
 Harita Atölyesi afişinde etkinliği, hedef kitleyi ve katılım koşullarını ayrı aç. “Ücretsiz” ile “kayıtsız” arasındaki farkı ders, Kopya Kağıdı ve Aion’un hikâyesinde aynı örnekle incele. [TYT Türkçe kapsamı](TTKB2026_TYT_TURKCE.md)

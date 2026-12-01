@@ -1,8 +1,8 @@
 {
-  "version": "0.379.0",
+  "version": "0.380.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Metin ve Görsel Yorumlama’da afişin amacını, yaş sınırını ve ön kayıt koşulunu etkileşimli örnekle birlikte oku.",
-    "en": "Read a workshop poster’s purpose, intended audience and registration conditions with the interactive example."
+    "tr": "Bir başvuru şemasında eksik alanın hangi yola döndüğünü ve form tamamlanınca hangi okun izlendiğini değiştirerek oku.",
+    "en": "Follow the two branches of an application diagram and trace the return path when a required field is missing."
   }
 }

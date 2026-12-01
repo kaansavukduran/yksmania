@@ -639,6 +639,26 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
             ],
             "layout": "table"
           }
+        },
+        "Şema, ok ve süreç": {
+          "figureTitle": "Başvuru şemasındaki iki yolu izle",
+          "table": {
+            "headers": [
+              "Koşul",
+              "İzlenen yol"
+            ],
+            "rows": [
+              [
+                "Alan eksik",
+                "Alanları kontrol et → Formu düzelt → Formu doldur → Alanları kontrol et"
+              ],
+              [
+                "Alanlar tam",
+                "Alanları kontrol et → Başvuruyu gönder"
+              ]
+            ],
+            "layout": "table"
+          }
         }
       }
     },
@@ -668,6 +688,28 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
             "answer": "Deniz yaş koşulunu sağlıyor. Ön kayıt yaptırmadığı için afişteki kayıt koşulunu sağlamıyor.",
             "check": "Zamanı “12 Şubat · 14.00” satırında bul. Saat bilgisi katılım koşulunu değiştirmez.",
             "pitfall": "Ücretsiz girişi kayıtsız girişle karıştırma."
+          }
+        },
+        {
+          "index": 1,
+          "item": {
+            "title": "Eksik form neden hemen gönderilmez?",
+            "prompt": "Bir başvuruda e-posta alanı boş kalmış. Şemaya göre hangi adımlar izlenir? E-posta eklenince gönderme kendiliğinden gerçekleşir mi?",
+            "strategy": "Kontrol düğümünden hangi koşulun sağlandığını bul ve okun yönünü izle.",
+            "steps": [
+              {
+                "label": "Giden oku seç",
+                "explanation": "Gerekli alan boşsa “Eksik varsa” okunu izle. Bu ok form düzeltmeye gider.",
+                "figureTitle": "Başvuru şemasındaki iki yolu izle"
+              },
+              {
+                "label": "Dönüş yolunu takip et",
+                "explanation": "Formu düzelttikten sonra yeniden kontrol et. Sonraki kontrolde bütün alanlar tam olduğunda gönderme adımına geç."
+              }
+            ],
+            "answer": "Eksik form düzeltilir ve yeniden kontrol edilir. Gönderme adımı, kontrolde gerekli alanlar tam olarak görüldüğünde gelir.",
+            "check": "“Alan eksik” ve “Alanlar tam” adımlarını sırayla aç. Aynı kontrol kutusundan çıkan iki okun hangi kutulara gittiğini karşılaştır.",
+            "pitfall": "Okun yönünü ters çevirme veya koşulu atlayıp her formu gönderilmiş sayma."
           }
         }
       ]

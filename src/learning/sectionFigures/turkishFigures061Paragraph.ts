@@ -1,3 +1,5 @@
+import { flowDiagramTitle } from "../flowDiagramTeaching";
+import { flowDiagramFigure } from "./flowDiagramFigure";
 import { posterReadingTitle } from "../posterReading";
 import { posterReadingFigure } from "./posterReadingFigure";
 import { fmt, type FigureDef } from "./figureKit";
@@ -446,6 +448,7 @@ export const turkishFigures061Paragraph: Record<string, Record<string, FigureDef
     "Kapsamı değiştiren küçük sözler": smallWords,
   },
   "metin-tablo-gorsel-yorumlama": {
+    [flowDiagramTitle]: flowDiagramFigure,
     [posterReadingTitle]: posterReadingFigure,
     "Fark ve oran": diffRatio,
     "Yüzde, pay ve bütün": share,
