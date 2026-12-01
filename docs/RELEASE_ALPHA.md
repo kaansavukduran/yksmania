@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.0 · TYT Katı Cisimler soru kaynakları
+
+2018–2026 kitapçıklarındaki 18 katı cisim sorusunun doğrulanan sayfalarına Dik Prizmalar ve Silindir, Koni ve Küre konularından ulaş. Fiziksel kitapçık sayfası ve resmî cevap anahtarı ayrı kaydedildi. [Katı cisimler soru tablosu](OSYM_TYT_KATI_CISIMLER.md)
+
 # ÖSYM Mania 0.346.0 · Kıbrıs’ta şehirler ve tampon bölge
 
 Girne, Lefkoşa, Gazimağusa ve Larnaka’yı aynı şemada bul. 1974 ateşkes hatlarını ayrı adımla aç. Harita okuma örneği ve işaret tablosu Kopya Kağıdı’nda da yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#kıbrıs-konum-şeması)

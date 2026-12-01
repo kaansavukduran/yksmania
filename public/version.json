@@ -1,8 +1,8 @@
 {
-  "version": "0.346.0",
+  "version": "0.347.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kıbrıs şemasında şehirleri, 1974 ateşkes hatlarını ve tampon bölgeyi adım adım incele. Şema ve harita okuma örneği Kopya Kağıdı’nda da açılır.",
-    "en": "Explore towns, the 1974 ceasefire lines, and the buffer zone in a schematic map. The same map and a worked example also open in the cheat sheet."
+    "tr": "2018–2026 TYT Katı Cisimler için 18 doğrulanmış soru bağı eklendi. Dik Prizmalar ile Silindir, Koni ve Küre’den doğrudan resmî kitapçık sayfasına git.",
+    "en": "Find 18 source-checked solid geometry questions from the 2018–2026 TYT booklets. Open the exact official pages from the prism and cylinder topics."
   }
 }
