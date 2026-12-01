@@ -1,8 +1,8 @@
 {
-  "version": "0.362.0",
+  "version": "0.363.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Olasılık dersinde iki örnek para atışı serisini adım adım incele. Tura sayısı, deneysel oran ve teorik yüzde elli aynı grafik ve Kopya Kağıdı’nda ayrı gösterilir. Dalga çizimine düşey eksen eklendi.",
-    "en": "Compare two coin-toss sample runs against the theoretical one-half probability in the lesson and cheat sheet. The wave diagram now has an explicit vertical axis."
+    "tr": "Türevin Geometrik Yorumu’nda hareketli teğetle artma ve azalmayı oku. İç tepeyi kapalı aralığın mutlak maksimumundan ayır. Grafik ve aday tablosu Kopya Kağıdı’nda da açılır.",
+    "en": "Read increasing and decreasing behavior from a moving tangent. Compare a local peak with the maximum on a closed interval in both the lesson and cheat sheet."
   }
 }

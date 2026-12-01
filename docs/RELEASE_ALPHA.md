@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.363.0 · Türev işareti ve ekstremum
+
+Hareketli teğetle artan ve azalan aralıkları oku. İç tepeyi uçtaki mutlak maksimumla karşılaştır. İkinci grafik sıfır türevin her zaman tepe veya çukur vermediğini gösterir. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
+
 # ÖSYM Mania 0.362.0 · Deneysel ve teorik olasılık
 
 İki örnek seride atış sayısını değiştir. Gözlenen tura oranını teorik yüzde elliyle aynı grafikte karşılaştır. Ders ve Kopya Kağıdı aynı sayım tablosunu kullanır. Dalga çiziminde de düşey eksen ve santimetre ölçeği görünür. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)

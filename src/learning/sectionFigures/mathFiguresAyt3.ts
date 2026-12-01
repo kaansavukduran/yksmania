@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { derivativeSignTitle } from "../derivativeSign";
+import { derivativeSignFigure } from "./derivativeSignFigure";
 
 /*
  * AYT Matematik (3): antiderivative families and the initial condition, area
@@ -200,5 +202,6 @@ export const mathFiguresAyt3: Record<string, Record<string, FigureDef>> = {
   "turev-teget": {
     "Eğrinin dışındaki noktadan teğet çiz": outside,
     "Yerel doğrusal tahmin ile kesin değeri karşılaştır": linear,
+    [derivativeSignTitle]: derivativeSignFigure,
   },
 };

@@ -1,6 +1,7 @@
 import { photoelectricReview } from "./photoelectricReview";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
+import { derivativeSignSupplement } from "./derivativeSignTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
@@ -293,6 +294,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
   }, functionTransformationSupplement],
+  "turev-teget": [derivativeSignSupplement],
   "doga-insan-cografya": [{
     title: "Aynı akarsuyu üç farklı soruyla incele",
     figureTitle: "Aynı akarsuyu üç farklı soruyla incele",
