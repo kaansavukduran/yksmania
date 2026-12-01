@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.400.0 · Üçgende pusula ve dönüş yönü
+
+Gidiş yönünü değiştirip üçgenin B açısını ve C’den dönüşü aynı çizimde karşılaştır. Kopya Kağıdı yön tablosunu ve özgün çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-pusula-ve-üçgen)
+
 # ÖSYM Mania 0.399.0 · Kareden eşkenar dörtgene
 
 Çerçevenin sağ kenarı inerken dik açıklığı ve alan kaybını izle. Kopya Kağıdı aynı modeli ve çözümlü örneği açar. Mevcut paralelkenar sorusu kendi şekli, ipucu çizimi ve adım adım çözümüyle gösterilir. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-kare-ve-eşkenar-dörtgen)

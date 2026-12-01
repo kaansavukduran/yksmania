@@ -83,6 +83,8 @@ import { resonanceObservationSection, resonanceObservationTable, resonanceObserv
 
 import { squareFrameExample, squareFrameTable, squareFrameTitle } from "./parallelogramAreas";
 
+import { triangleBearingExample, triangleBearingTable, triangleBearingTitle } from "./triangleBearing";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -874,6 +876,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "480 g için 240 TL, 400 g için 280 TL ödendiğinde gram fiyatları 0,50 ve 0,70 TL olur. Artış 0,20 TL/g’yi eski 0,50 TL/g’ye bölünce %40 çıkar. 280/240 oranı sadece paket ücretini karşılaştırır. Aynı sonucu kilogram fiyatlarında 500 TL’den 700 TL’ye çıkışla denetle.",
     ],
     summary: "240/480=0,50 ve 280/400=0,70 TL/g. Ölçü birimini eşitle. Birim fiyat artışı %40.",
+  }],
+  "tyt-geo-ucgende-acilar-031": [{
+    title: triangleBearingTitle,
+    figureTitle: triangleBearingTitle,
+    paragraphs: [
+      "Kuzeyden saat yönünde ölçülen yön açısında doğu 90°, güney 180°, batı 270° olur. Aynı yolun ters yönünü bulmak için 180° ekle ve gerekirse 360° çıkar.",
+      "B köşesindeki iç açıyı bulurken iki ışın da B’den başlamalı. A’ya bakan ters yönü ve C’ye giden yönü karşılaştır. A ve C açıları, AB ile BC eşit olduğu için birbirine eşittir.",
+    ],
+    summary: "Önce aynı köşeden çıkan iki yönü karşılaştır. Sonra eş kenarların karşısındaki eş açıları bul.",
+    appendSection: true,
+    table: triangleBearingTable,
+    examples: [triangleBearingExample],
   }],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",

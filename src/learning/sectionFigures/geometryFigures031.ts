@@ -1,3 +1,5 @@
+import { triangleBearingTitle } from "../triangleBearing";
+import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import {
@@ -1664,7 +1666,7 @@ const ucgenMerkezleri: Record<string, FigureDef> = {
 
 export const geometryFigures031: Record<string, Record<string, FigureDef>> = {
   "tyt-geo-temel-acilar-031": temelAcilar,
-  "tyt-geo-ucgende-acilar-031": ucgendeAcilar,
+  "tyt-geo-ucgende-acilar-031": { ...ucgendeAcilar, [triangleBearingTitle]: triangleBearingFigure },
   "tyt-geo-ucgen-esitsizligi-031": ucgenEsitsizligi,
   "tyt-geo-dik-ucgen-031": dikUcgen,
   "tyt-geo-eslik-benzerlik-031": eslikBenzerlik,

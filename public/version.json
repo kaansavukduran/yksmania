@@ -1,8 +1,8 @@
 {
-  "version": "0.399.0",
+  "version": "0.400.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kare çerçevenin dik açıklığını ve alan kaybını çizimde izle. Paralelkenar sorusunun şekli, ipucu ve çözümü kendi kartında açılır.",
-    "en": "Explore how a square frame loses area as it tilts. See the parallelogram diagram, hint, and solution on the practice card."
+    "tr": "İkizkenar rotasında kuzeye göre yönü değiştir. Ters yönü, üçgenin iç açılarını ve dönüş açısını ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Change the heading along an isosceles route. Compare the reverse bearing, interior angles, and return direction in the lesson and sheet."
   }
 }

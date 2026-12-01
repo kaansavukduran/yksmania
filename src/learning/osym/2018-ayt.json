@@ -561,6 +561,8 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "physicalPage": 33,
+  "sharedTytTopics": ["topic-tyt-geo-ucgende-acilar-031"],
   "topicNote": "pusula ve yön açısı",
   "pattern": "İkizkenar üçgen rotasında iki kolun pusula açılarından üçüncü kol için pusula ayarını seçme.",
   "skill": "Kuzeye göre yön açılarını üçgen iç açılarına çevirir ve ikizkenar üçgende taban açılarını kullanır.",
