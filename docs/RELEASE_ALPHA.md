@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.385.0 · Grafitteki üç komşuyu say
+
+Öğrenci işaretli karbonun üç bağını sayar ve alt tabakayı kaydırır. Klasik anlatım, Kopya Kağıdı ve Aion hikâyesinde aynı modeli açabilir. [AYT Kimya](TTKB2026_AYT_KIMYA.md#grafitte-komşuluk-ve-tabaka-kayması)
+
 # ÖSYM Mania 0.384.0 · Aynı yükle aynı bakır kütlesini bul
 
 Faraday çiziminde akım ve süre ayrı değişir. Öğrenci aynı yükü veren iki ayarı seçer, sonuç tablosunu okur ve bakır kütlesine giden adımları Kopya Kağıdı’nda açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#faraday-bağıntısında-akım-ve-süre)

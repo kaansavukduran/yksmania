@@ -65,6 +65,7 @@ import { signedBinomial035 } from "./signedBinomialSource035Model";
 import { statisticsSource037Classes } from "./statisticsSource037Revision";
 import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
 import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } from "./faradayCopper";
+import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
 
 interface TheorySupplement {
   title: string;
@@ -83,6 +84,13 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "karbon-kimyasina-giris": [{
+    title: graphiteLayersTitle,
+    figureTitle: graphiteLayersTitle,
+    paragraphs: [],
+    summary: "İşaretli iç karbonun tabaka içinde üç komşusu vardır. Alt tabakayı hareket ettirince üstteki üç kovalent bağ kalır.",
+    examples: [graphiteLayersExample],
+  }],
   "faraday-yasalari": [{
     title: faradayCopperTitle,
     figureTitle: faradayCopperTitle,

@@ -12,7 +12,7 @@ export const academyAytCarbonFoundation = [
       { speaker: "Aion", text: "Etiketteki elementi okudun. Şimdi komşuların nasıl bağlandığını çizimde say." },
     ],
     method: "Aynı element atomları farklı bağ düzenlerinde allotroplar oluşturabilir. Elmasta her karbon dört komşuya bağlanır ve üç boyutlu ağ oluşur. Grafitte her karbon tabaka içinde üç komşuya bağlıdır. Tabakalar kolayca kayabilir; tabaka içinde hareket edebilen elektronlar iletime katkı verir.",
-    activity: { figureTitle: "Grafitte bağlar ve tabakalar farklı roller taşır", instructions: "Tabaka içindeki komşu bağlantılarını, tabakalar arasındaki zayıf etkileşimden ayır. Kaymanın nerede gerçekleştiğini göster." },
+    activity: { figureTitle: "Grafitte bağlar ve tabakalar farklı roller taşır", instructions: "İşaretli karbonun bağlarını say. Sürgüyle alt tabakayı kaydır ve üstteki bağları tekrar say." },
     example: { question: "Grafit kâğıda iz bırakırken hangi yapı özelliği işe yarar?", steps: ["Tabakaların içinde güçlü bağlar var.", "Tabakalar birbirine göre kayabilir ve küçük parçalar kâğıda kalabilir."] },
     challenge: {
       title: "Gizli Karbon Maketi",

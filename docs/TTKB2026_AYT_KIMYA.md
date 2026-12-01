@@ -89,3 +89,9 @@ Sıradaki AYT Kimya eksiği fiziksel sayfa 201’de 12.1.5.1. Faraday örneğind
 0.384.0 adayındaki bakır kaplama örneği, TTKB fiziksel sayfa 201’deki 12.1.5.1(a–ç) ile karşılaştırıldı. Öğrenci 2 ve 4 A arasında geçer, süreyi 5–60 dakika arasında değiştirir. 2 A ile 30 dakika ve 4 A ile 15 dakika aynı 3.600 C yükü ve yaklaşık 1,18 g bakırı verir. 4 A ile 30 dakika yükü iki katına çıkarır. Tablo, ders çizimi, çözümlü örnek ve mevcut Aion etkinliği aynı hesabı kullanır. Pil simgesinde uzun çizgi artı uca bağlandı. Bu ekran fiziksel kaplama deneyinin yerine geçmez. [Tarayıcı senaryosu](../tests/e2e/faraday-copper.spec.ts) · [TTKB fiziksel sayfa 201](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=201)
 
 Sonraki ayrı inceleme fiziksel sayfa 202’deki 12.2.3.1. Grafitte üç bağlı komşuyu ve tabaka kaymasını çizimde ayrı göster.
+
+## Grafitte komşuluk ve tabaka kayması
+
+0.385.0 adayındaki şema, TTKB fiziksel sayfa 202’deki 12.2.3.1(b) ile karşılaştırıldı. Ortak kenarlar bir kez çizilir. Üst tabakada seçilen karbonun üç gerçek bağı vurgulanır. Sürgüyle alt tabaka yer değiştirirken üstteki komşular sabit kalır. Ders, Kopya Kağıdı ve mevcut hikâye aynı şemayı açar. [Tarayıcı senaryosu](../tests/e2e/graphite-layers.spec.ts) · [TTKB fiziksel sayfa 202](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=202)
+
+Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresindeki su moleküllerinin olumlu ve olumsuz uç yönlerini ayrı adımlarda incelet.

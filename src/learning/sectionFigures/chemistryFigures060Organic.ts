@@ -1,6 +1,8 @@
 import { centroid, circle, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { pad } from "./physicsFigures058Kit";
 import { at, atom, bond, hexAt, ring, sb, vstack } from "./chemistryFigures060Kit";
+import { graphiteLayersTitle } from "../graphiteLayers";
+import { graphiteLayersFigure } from "./graphiteLayersFigure";
 
 /*
  * Forge060 AYT Kimya: organik kimya (sikloalkanlar, alkinler, arenler, karbon
@@ -425,32 +427,6 @@ const diamond: FigureDef = {
   },
 };
 
-const graphite: FigureDef = {
-  caption:
-    "Grafitte her iç karbon tabaka içinde üç komşu karbonla bağlanır ve altıgen ağlar oluşur. Tabakalar arasında aynı güçlü kovalent ağ sürmez; daha zayıf etkileşimler (kesikli) vardır. Bu, tabakaların kaymasını ve yumuşak davranışı açıklar; tabaka içindeki delokalize elektronlar iletime katkı verir. Eğik bakış, ölçekli değil.",
-  alt: "Üst üste iki eğik altıgen ağ tabakası; tabakalar arası kesikli dikey çizgiler. Bir karbon ve üç komşusu vurgulu.",
-  draw: () => {
-    const els: El[] = [];
-    const layer = (y0: number, dx: number, tone: Tone) => {
-      const pts: V[] = [];
-      for (let k = 0; k < 3; k++) {
-        const hx = hexAt(v(k * 0.92 * Math.sqrt(3) + dx, y0), 0.92).map((p) => v(p[0], y0 + (p[1] - y0) * 0.4));
-        for (let i = 0; i < 6; i++) els.push(seg(hx[i], hx[(i + 1) % 6], { tone, bold: tone === "ink" }));
-        pts.push(...hx);
-      }
-      return pts;
-    };
-    const top = layer(1.6, 0, "ink");
-    layer(0, 0.8, "muted");
-    for (const x of [0.45, 2.05, 3.65]) els.push(seg(v(x, 1.45), v(x, 0.25), { tone: "c", dash: true, thin: true }));
-    const c = top[0];
-    atom(els, c, "C", "warn", 0.2);
-    els.push(txt(v(4.8, 1.6), "tabaka: 3 komşu", "e", { tone: "ink", small: true, bold: true }), txt(v(5.6, 0), "zayıf etkileşim", "e", { tone: "c", small: true }));
-    els.push(...pad(-1.2, 2.4, 9.2, -0.6));
-    return { els, readout: ["Tabaka içi: her C 3 komşu C, altıgen kovalent ağ.", "Tabakalar arası zayıf: kayma, yumuşaklık; iletim yöne bağlı olabilir."] };
-  },
-};
-
 /** Ortak köşe V'den ilk kenar yönü a1 (derece) ile başlayan, iç açısı alfa olan düzgün çokgen. */
 function polyAt(V0: V, a1: number, n: number, s: number): V[] {
   const ext = 360 / n;
@@ -516,7 +492,7 @@ export const chemistryFigures060Organic: Record<string, Record<string, FigureDef
   "karbon-kimyasina-giris": {
     "Dört bağ, her zaman dört komşu demek değil": neighbors,
     "Elmasta dört komşulu üç boyutlu ağ": diamond,
-    "Grafitte bağlar ve tabakalar farklı roller taşır": graphite,
+    [graphiteLayersTitle]: graphiteLayersFigure,
     "C₆₀ kafesini komşulukla incele": c60,
   },
 };
