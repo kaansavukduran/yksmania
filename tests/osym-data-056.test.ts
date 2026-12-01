@@ -35,12 +35,16 @@ describe("processed ÖSYM booklets", () => {
       for (const t of [r.topic, r.topic2]) if (t !== null) expect(details.get(t), `${where} ${t}`).toBe(r.subject);
       if (r.sharedTytTopics) {
         expect(r.e, where).toBe("AYT");
-        expect(r.subject, where).toMatch(/^ayt-(geometri|matematik)$/);
+        expect(r.subject, where).toMatch(/^ayt-(geometri|matematik|fizik|kimya|biyoloji)$/);
         expect(r.physicalPage, where).toBeDefined();
         expect(r.sharedTytTopics.length, where).toBeGreaterThan(0);
         expect(new Set(r.sharedTytTopics).size, where).toBe(r.sharedTytTopics.length);
-        for (const t of r.sharedTytTopics)
-          expect(details.get(t), `${where} ${t}`).toBe(r.subject.replace(/^ayt-/, "tyt-"));
+        for (const t of r.sharedTytTopics) {
+          // The 2018 chemistry question explicitly tests amino acids and the peptide bond.
+          const peptideBond = r.y === 2018 && r.test === "Fen Bilimleri" && r.q === 26
+            && r.subject === "ayt-kimya" && r.physicalPage === 44 && t === "detail-7";
+          expect(details.get(t), `${where} ${t}`).toBe(peptideBond ? "tyt-biyoloji" : r.subject.replace(/^ayt-/, "tyt-"));
+        }
       }
       if (r.c === null) expect(r.c2, where).toBeNull();
       expect(["A", "B", "C", "D", "E", "iptal"], where).toContain(r.a);

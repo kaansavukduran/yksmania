@@ -1,5 +1,20 @@
 import { expect, test } from "@playwright/test";
 
+test("Eski AYT Fen kaynakları doğru ders ve sınav başlığı altında fiziksel sayfayı açar", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.goto("./#/lesson?id=denklemli-miktar-gecisi");
+  const shared = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  const first = "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=42";
+  await expect(shared.locator(`a[href="${first}"]`)).toBeVisible();
+  await expect(page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" }).locator(`a[href="${first}"]`)).toHaveCount(0);
+  await page.goto("./#/lesson?id=endokrin-hipotalamus");
+  const direct = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  const url = "https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=45";
+  const all = direct.getByRole("button", { name: /Tümünü göster/ });
+  if (await all.isVisible()) await all.click();
+  await expect(direct.locator(`a[href="${url}"]`)).toBeVisible();
+});
+
 test("AYT konu ekranları doğru yılın ve testin fiziksel ÖSYM sayfasına bağlanır", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 820 });
   const patterns = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });

@@ -118,7 +118,7 @@ TYT;Kimya;Gazlar , hal değişim grafiği , plazma;detail-165;gazlar-hal-degisim
 TYT;Türkçe;Edat / bağlaç / ünlem;detail-256;edat-baglac-unlem;117;10;5;10;5;1;4;ile-ajani-iki-gorevde
 TYT;Biyoloji;Eşeyli Üreme;detail-24;eseyli-ureme;118;9;6;9;6;1;5;zigot-gisesinin-takim-defteri
 TYT;Biyoloji;Kalıtıma Giriş;detail-25;kalitima-giris;119;9;6;9;6;1;5;lokus-kutuphane-numarasi
-TYT;Biyoloji;Mendel Genetiği;detail-26;mendel-genetigi;120;8;4;8;4;1;5;bezelyenin-dort-kutulu-daveti
+TYT;Biyoloji;Mendel Genetiği;detail-26;mendel-genetigi;120;9;6;9;6;1;5;bezelyenin-dort-kutulu-daveti
 TYT;Matematik;İşçi Problemleri;detail-217;isci-problemleri;121;16;6;16;6;1;7;usta-hiz-takimi
 TYT;Matematik;İşçi - Havuz Problemleri;detail-218;havuz-problemleri;122;15;6;15;6;1;7;kacakli-havuz
 TYT;Matematik;Hız Problemleri;detail-219;hiz-problemleri;123;16;7;16;7;1;7;iki-trenin-randevusu
@@ -148,7 +148,7 @@ TYT;Coğrafya;Coğrafyanın Tarihi Gelişimi;detail-38;cografyanin-tarihi-gelisi
 TYT;Coğrafya;Yerel saat ve hesaplama;detail-39;yerel-saat;147;8;6;8;6;1;1;meridyen-vapurunun-kacirdigi-gece
 TYT;Matematik;Grafik Problemleri;detail-220;grafik-problemleri;148;15;6;15;6;1;6;bilet-sutunlari
 TYT;Matematik;Çarpanlara Ayırma;detail-221;carpanlara-ayirma;149;18;12;18;12;1;5;ozdeslik-kazani
-TYT;Matematik;Kümeler;detail-222;kumeler;150;13;6;13;6;1;7;calisan-kulupler
+TYT;Matematik;Kümeler;detail-222;kumeler;150;14;7;14;7;1;7;calisan-kulupler
 TYT;Kimya;Mol kütle ilişkisi;detail-173;mol-kutle-iliskisi;151;10;6;10;6;1;3;terazinin-mol-etiketi
 TYT;Biyoloji;Ekoloji Giriş;detail-31;ekoloji-giris;152;9;6;9;6;1;4;gol-sayacinin-dort-cercevesi
 TYT;Biyoloji;Besin Piramidi;detail-32;besin-piramidi;153;9;6;9;6;1;3;enerji-merdiveninin-eksik-jetonlari
@@ -351,7 +351,7 @@ AYT;Fizik;Dönerek öteleme hareketi;detail-386;donerek-oteleme-hareketi;349;13;
 AYT;Geometri;Dönüşümler: Öteleme ve Dönme;detail-405;donusum-oteleme-donme;350;16;7;16;7;1;3;donup-tasinan-kargo-pulu
 AYT;Geometri;Dönüşümler: Yansıma ve Simetri;detail-406;donusum-yansima-simetri;351;12;4;12;4;1;3;ayna-cizgisinin-degisen-yerleri
 AYT;Geometri;Çemberin analitiği;detail-407;cemberin-analitigi;352;14;4;14;4;2;5;cemberde-tek-temas-fisi
-AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;21;4;21;4;1;7;cift-kapi-sensoru
+AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;21;5;21;5;1;7;cift-kapi-sensoru
 TYT;Felsefe;Din Felsefesi;detail-103;din-felsefesi;354;19;6;19;6;1;1;iki-cemberin-tasan-kenari
 TYT;Felsefe;Siyaset Felsefesi;detail-104;siyaset-felsefesi;355;23;6;23;6;1;2;kural-kapisi-uc-muhur
 TYT;Felsefe;Sanat Felsefesi;detail-105;sanat-felsefesi;356;21;6;21;6;1;2;resmin-iki-ayri-gozu
@@ -447,7 +447,7 @@ AYT;Biyoloji;Bitkilerde Stoma, Nodül ve Mikoriza;detail-350;stoma-nodul-mikoriz
 AYT;Fizik;Bigbang teorisi ve atomaltı parçacıklar;detail-397;buyuk-patlama-atomalti;446;20;6;20;6;1;2;kirmizi-kayan-cizginin-eski-kaydi
 AYT;Fizik;Radyoaktivite;detail-398;radyoaktivite;447;18;6;18;6;1;4;yarilan-sayacin-kalan-muhru
 AYT;Matematik;Türev Alma Kuralları;detail-475;ayt-turev-alma-kurallari;448;18;10;18;10;1;5;zincirli-hiz-matkabinin-iki-kolu
-AYT;Matematik;Türevin Geometrik Yorumu;detail-476;turev-teget;449;19;12;19;12;1;5;teget-ustasinin-ikinci-civisi
+AYT;Matematik;Türevin Geometrik Yorumu;detail-476;turev-teget;449;21;14;21;14;1;5;teget-ustasinin-ikinci-civisi
 AYT;Fizik;Modern fizik izafiyet teorisi;detail-399;ozel-gorelilik;450;18;6;18;6;1;2;isik-saatinin-uzun-cizgisi
 AYT;Fizik;Siyah cisim ışıması ve foton;detail-400;siyah-cisim-foton;451;16;6;16;6;1;2;isinan-tayfin-sol-tepesi
 AYT;Fizik;Fotoelektrik olay;detail-401;fotoelektrik-olay;452;18;7;18;7;1;4;foton-kapisinin-esik-sonrasi
@@ -499,7 +499,7 @@ TYT;Matematik;Birinci dereceden denklemler: eşitliği koru, modeli kur;topic-ty
 TYT;Matematik;Basit eşitsizlikler: sırayı koru, bütün çözümü gör;topic-tyt-mat-basit-esitsizlikler-kaynak-037;tyt-mat-basit-esitsizlikler-kaynak-037;498;40;44;17;5;1;7;iki-kapili-dogrultu
 TYT;Matematik;Mutlak değer: uzaklık, koşul ve grafiğin mantığı;topic-tyt-mat-mutlak-deger-kaynak-038;tyt-mat-mutlak-deger-kaynak-038;499;34;38;14;3;1;7;iki-posta-kutusu
 TYT;Matematik;Üslü sayılar: çarpan, koşul ve ölçeğin mantığı;topic-tyt-mat-uslu-sayilar-kaynak-039;tyt-mat-uslu-sayilar-kaynak-039;500;40;53;16;3;1;7;ters-yakit
-TYT;Geometri;Çemberde açı, kiriş ve teğet;topic-tyt-geo-cember-aci-040;tyt-geo-cember-aci-040;501;14;5;7;5;2;6;capin-kalkani
+TYT;Geometri;Çemberde açı, kiriş ve teğet;topic-tyt-geo-cember-aci-040;tyt-geo-cember-aci-040;501;15;6;8;6;2;6;capin-kalkani
 TYT;Geometri;Daire, daire dilimi, çevre ve alan;topic-tyt-geo-daire-040;tyt-geo-daire-040;502;11;5;5;5;1;4;pizza-dilimci
 TYT;Geometri;Silindir, koni ve küre;topic-tyt-geo-silindir-koni-kure-040;tyt-geo-silindir-koni-kure-040;503;14;5;8;5;6;8;konik-roket-kabini
 TYT;Geometri;Dik üçgende trigonometrik oranlar;topic-tyt-geo-trigonometrik-oranlar-040;tyt-geo-trigonometrik-oranlar-040;504;11;6;6;6;1;0;sinus-bakim-kati
@@ -508,4 +508,4 @@ TYT;Matematik;Permütasyon;topic-tyt-mat-permutasyon-kaynak-032;tyt-mat-permutas
 TYT;Matematik;Tekrarlı permütasyon;topic-tyt-mat-tekrarli-permutasyon-kaynak-033;tyt-mat-tekrarli-permutasyon-kaynak-033;507;7;5;6;5;1;4;etiketsiz-ikiz-maskeler
 TYT;Matematik;Kombinasyon;topic-tyt-mat-kombinasyon-kaynak-034;tyt-mat-kombinasyon-kaynak-034;508;7;5;6;5;2;6;kulup-yedek-secimi
 TYT;Matematik;Binom açılımı;topic-tyt-mat-binom-kaynak-035;tyt-mat-binom-kaynak-035;509;7;5;6;5;1;7;pascal-cadirinin-katsayisi
-TYT;Matematik;Olasılık;topic-tyt-mat-olasilik-kaynak-036;tyt-mat-olasilik-kaynak-036;510;7;5;6;5;4;7;olasilik-yazi-carki
+TYT;Matematik;Olasılık;topic-tyt-mat-olasilik-kaynak-036;tyt-mat-olasilik-kaynak-036;510;8;6;7;6;4;7;olasilik-yazi-carki

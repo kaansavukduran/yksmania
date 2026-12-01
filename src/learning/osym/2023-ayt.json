@@ -1391,10 +1391,14 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "sharedTytTopics": [
+   "detail-7",
+   "detail-8"
+  ],
   "topicNote": "hormon ve enzim ortaklığı",
   "pattern": "Hormon ve enzimlerin yapı, etki yeri ve salgılanma bakımından ortak özelliklerini öncüllerle seçme.",
-  "skill": "Hormonların hedef organa kanla taşındığını, enzimlerin ise her yerde iş görebildiğini ayırt eder.",
-  "trap": "Enzimlerin de iç salgı bezlerinden kana verildiğini sanmak.",
+  "skill": "Enzimlerin ve bazı hormonların protein yapılı olabildiğini bilir. Kataliz görevini, hormonun hedef hücredeki düzenleyici etkisinden ayırır.",
+  "trap": "Protein yapılı olabilmeyi yalnız enzimlere özgü saymak veya hormon gibi bütün enzimlerin endokrin bezlerden kana salgılandığını varsaymak.",
   "form": "öncül",
   "difficulty": 2,
   "context": false

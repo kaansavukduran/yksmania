@@ -22,6 +22,28 @@
     "checkedAt": "2026-11-14"
   },
   {
+    "id": "2018-ayt",
+    "title": "2018 AYT",
+    "exam": "AYT",
+    "year": 2018,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf",
+    "pages": 50,
+    "coverage": "tam",
+    "sha256": "67d52ea48b59ab3bc7bc26f448e6aa6ff6fc234a0f431206810557101f3bead7",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "2021-ayt",
+    "title": "2021 AYT",
+    "exam": "AYT",
+    "year": 2021,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf",
+    "pages": 49,
+    "coverage": "tam",
+    "sha256": "9d8cb3953aa3274e05bbd46fdb85f9060ae63f3ef76143765593764f5ccc0ede",
+    "checkedAt": "2026-12-01"
+  },
+  {
     "id": "2026-ales2",
     "title": "2026 ALES/2",
     "exam": "ALES",

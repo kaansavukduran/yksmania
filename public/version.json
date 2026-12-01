@@ -1,8 +1,8 @@
 {
-  "version": "0.368.0",
+  "version": "0.369.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türevin Geometrik Yorumu dersinde 24 metre çitle en büyük alanı bul. Bahçe planı ve alan grafiği ders, Kopya Kağıdı ve Teğet Ustası hikâyesinde aynı ölçüleri kullanır.",
-    "en": "Maximize a garden area with 24 meters of fence. The lesson, cheat sheet, and story share the same interactive plan and graph."
+    "tr": "Eski AYT Fen sorularından dört yeni ders bağlantısı eklendi. Çökelme hesabı, amino asit, enzim ve hormon sorularının doğrulanan kitapçık sayfaları ilgili derslerden açılır.",
+    "en": "Four older AYT science records link to the relevant lessons and verified official booklet pages, including precipitation, amino acids, enzymes and hormones."
   }
 }

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.369.0 · Eski AYT Fen sorularından derse geç
+
+Çökelme hesabı, amino asit, enzim ve hormon soruları ilgili TYT veya AYT dersine bağlandı. Dört kayda fiziksel sayfa eklendi. [ÖSYM kaynak eşleşmeleri](OSYM_SAYACI.md#eski-ayt-fen-bağlantıları)
+
 # ÖSYM Mania 0.368.0 · Üç çit kenarıyla alanı büyüt
 
 24 metre çitin ne kadarını iki yana ayıracağını seç. Bahçe planı ve alan grafiği aynı ölçülerle değişir. Çözümlü örnek, Kopya Kağıdı ve Teğet Ustası’nın İnceleme bölümü aynı modeli kullanır. [TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
