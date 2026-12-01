@@ -1,5 +1,11 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.335.0 AYT Fen kaynak kontrolü
+
+- AYT Fizik 46, Kimya 55 ve Biyoloji 75 başlıkla eklendi. 2026 TTKB tablosu çalışma planındaki 510 benzersiz kimliği kapsıyor ve ders başına açık işleri gösteriyor. [Ders kapsamı](../docs/KONU_KAPSAMI.md#2026-ttkb-kaynak-kontrolü)
+- Nefron çiziminde pozitif geri emilim her miktarda tübülden kana okla gösteriliyor. Fotosentez grafiği iki eğrinin yatay sınıra yaklaşmasını açıklıyor. Her iki çizim kendi Kopya Kağıdı’na bağlandı. [AYT Biyoloji kayıtları](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- Sıradaki somut Fen işi AYT Kimya, TTKB fiziksel 200, `12.1.2.1(ç–d)`. Daniell pilinde anyon ve katyon yollarını ayrı çiz ve aynı modeli Kopya Kağıdı’nda doğrula. [AYT Kimya açıkları](../docs/TTKB2026_AYT_KIMYA.md#düzeltmeye-hazır-dört-bulgu)
+
 ## 1 Aralık 2026 · 0.334.0 gerçek iklim verisi ve Sosyal Bilimler
 
 - Türkiye İklimi’nde Ankara ve Rize’nin doğrulanmış 1991–2020 MGM normalleri aynı ay seçimiyle karşılaştırılabiliyor. Anlatım, tablo, çözümlü örnek ve ayrı Kopya Kağıdı aynı sayılardan üretilir. [TYT Coğrafya](../docs/TTKB2026_TYT_COGRAFYA.md)

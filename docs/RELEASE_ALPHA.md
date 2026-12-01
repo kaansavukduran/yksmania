@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.335.0 · Nefron, fotosentez ve kapsam tablosu
+
+Nefron çiziminde kana geri dönen miktarı değiştir ve atılan miktarı kontrol et. Fotosentez grafiğinde ışık arttıkça hızdaki artışın nasıl yavaşladığını karşılaştır. İki çizim kendi Kopya Kağıdı’nda da açılır. [Ders kapsamı](KONU_KAPSAMI.md#2026-ttkb-kaynak-kontrolü)
+
 # ÖSYM Mania 0.334.0 · Ankara ve Rize iklimi, Felsefe kaynak bağı
 
 Türkiye İklimi dersinde aynı ayı iki şehirde karşılaştır. Sıcaklık çizgisi, yağış sütunları ve Kopya Kağıdı MGM’nin 1991–2020 iklim normallerine dayanıyor. 2023 TYT Sosyal 13’ün Felsefe sınıflaması ve Felsefe deneme planının sesli açıklaması düzeltildi.

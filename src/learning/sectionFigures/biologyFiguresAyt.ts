@@ -11,7 +11,7 @@ import { ball, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, 
 /* ---------- 1. Fotosentez ve ışık ---------- */
 const light: FigureDef = {
   caption:
-    "Sürgüyle ışık şiddetini artır. Düşük ışıkta hızı ışık sınırlar: ışık artınca hız artar. Bir noktadan sonra eğri düzleşir (doygunluk); artık sınırlayan başka bir etmendir. Aynı ışıkta CO₂ artırılınca plato yükselir, yani düzlükte sınırlayan CO₂'dir. Sıcaklık ve enzim miktarı da sınırlayabilir.",
+    "Sürgüyle ışık şiddetini artır. Düşük ışıkta hız daha hızlı artar. Işık yükseldikçe iki eğri de yatay sınıra yaklaşır, artış yavaşlar. Aynı ışıkta iki CO₂ düzeyindeki hızları karşılaştır. Bu temsilî modelde diğer koşullar sabit tutulur.",
   alt: "Fotosentez hızı–ışık şiddeti grafiği: iki eğri, düşük CO₂ eğrisi daha alçak platoya, yüksek CO₂ eğrisi daha yüksek platoya ulaşır; sürgüyle iki eğri üzerinde noktalar hareket eder.",
   param: { label: "Işık şiddeti", min: 0, max: 10, step: 0.5, init: 2, unit: "" },
   draw: (L) => {
@@ -28,13 +28,11 @@ const light: FigureDef = {
     els.push(txt(v(-1.2, Y(8.2)), " ", "c"), txt(v(X(10.8) + 2.4, -0.9), " ", "c"));
     const lo = rate(L, 3);
     const hi = rate(L, 6);
-    const slopeLo = (rate(L + 0.25, 3) - lo) / 0.25;
-    const limiting = slopeLo > 0.25 ? "ışık" : "CO₂ (ışık artık sınırlamıyor)";
     return {
       els,
       readout: [
-        `Işık ${fmt(L, 1)}: düşük CO₂'de hız ${fmt(lo, 1)}, yüksek CO₂'de ${fmt(hi, 1)} (göreli birim).`,
-        `Düşük CO₂ eğrisinde sınırlayan etmen: ${limiting}. Grafik okurken “hangi etmen artınca hız artıyor?” diye sor.`,
+        `Işık ${fmt(L, 1)}: düşük CO₂'de hız ${fmt(lo, 2)}, yüksek CO₂'de ${fmt(hi, 2)} (göreli birim).`,
+        "Aynı CO₂ düzeyinde iki ışık değeri seçerek artışın nasıl yavaşladığını incele. Aynı ışıkta farklı CO₂ düzeylerini karşılaştırmak için iki noktayı oku.",
       ],
     };
   },
@@ -189,8 +187,8 @@ const nephronBalance: FigureDef = {
     // Filtration: blood → capsule at the start.
     els.push(vec(v(0.4, 0.7), v(1.1, T - 0.1), { tone: "ink", bold: true }));
     els.push(txt(v(0.4, 0), `süzülme ${filtered}`, "s", { tone: "ink", small: true, bold: true }));
-    // Reabsorption: tubule → blood, one arrow per 25 units.
-    const n = Math.round(re / 25);
+    // Keep the direction visible whenever reabsorption is positive.
+    const n = re === 0 ? 0 : Math.max(1, Math.round(re / 25));
     for (let i = 0; i < n; i++) els.push(vec(v(2.8 + i * 1.1, T - 0.1), v(2.8 + i * 1.1, 0.7), { tone: "c", bold: true }));
     els.push(txt(v(4.4, T + 0.6), `geri emilim ${re} (tübül → kan)`, "n", { tone: "c", small: true, bold: true }));
     // Secretion: blood → tubule.
@@ -202,9 +200,7 @@ const nephronBalance: FigureDef = {
       els,
       readout: [
         `Atılan = süzülen − geri emilen + salgılanan = ${filtered} − ${re} + ${secreted} = ${excreted} birim.`,
-        re >= 95
-          ? "Neredeyse tamamı geri emiliyor (glikoz gibi); taşıma maksimumu aşılırsa fazlası idrara geçer."
-          : "Ürenin bir kısmı geri emilebilir; süzülen ürenin tamamı toplama kanalına gitmez (2025 AYT Fen 30). ADH toplama kanalında su geri emilimini artırır, idrar hacmi azalır.",
+        `Süzülen miktarın ${re} birimi kana döner. Bu örnekte kandan tübüle ${secreted} birim daha eklenir.`,
       ],
     };
   },

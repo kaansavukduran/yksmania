@@ -1295,6 +1295,13 @@ small,
   margin-bottom: 1rem;
   color: var(--muted);
 }
+.text-button.back-link {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+.text-button.back-link svg {
+  flex-shrink: 0;
+}
 .study-heading {
   margin-bottom: 2rem;
 }

@@ -99,6 +99,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth236Supplements,
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement],
   "enzimler": [enzymeTemperatureSupplement],
+  "fotosentez-hiz-faktorleri": [{
+    title: "Işık artışı ve doygunluk platosu",
+    figureTitle: "Işık artışı ve doygunluk platosu",
+    paragraphs: [],
+    summary: "Önce aynı CO₂ eğrisinde iki ışık değerini karşılaştır. Ardından aynı ışıkta iki CO₂ düzeyine bak. Temsilî eğride hız artışı yavaşlayarak sürer.",
+  }],
+  "nefron-isleyisi": [{
+    title: "Atılan miktar için üç işlem bilançosu",
+    figureTitle: "Atılan miktar için üç işlem bilançosu",
+    paragraphs: [],
+    summary: "Süzülme ve salgılama tübüle ekler, geri emilim kana döndürür. Çizimde süzülme 100 ve salgılama 10 birim sabittir. Süzülen 100 birimin tamamı geri emilirse, salgılanan 10 birim atılır.",
+  }],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,
