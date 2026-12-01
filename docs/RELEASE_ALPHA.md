@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.367.0 · Mutlak değer alıştırmalarında sayı doğrusu
+
+İki alıştırmada verilen noktaları sayı doğrusunda gör. İpucunda hangi aralığa veya yöne bakacağını, çözümde ölçülen uzaklığı ve iki sonucu adım adım oku. [Kaynak eşleşmesi](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)
+
 # ÖSYM Mania 0.366.0 · Bir sayının küme üyeliğini izle
 
 Sayıyı değiştir. Çift ve asal bölgelerinin nerede kesiştiğini, sonu 4 olanların nereye sığdığını, basamak sayısının ayrı bir koşul olduğunu gör. Aynı şema, tablo ve çözümlü örnek Kopya Kağıdı’nda da açılır. [Kaynak eşleşmesi](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)

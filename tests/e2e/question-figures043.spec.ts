@@ -198,6 +198,63 @@ async function advanceSavedHelp(page: Page, step: number) {
   await next.press("Enter");
 }
 
+test("Mutlak değer soruları verilenleri, ipucunu ve iki çözüm noktasını çevrimdışı ayırır", async ({ page, context }, info) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await openCourse(page, { lesson: "tyt-mat-mutlak-deger-kaynak-038", search: "Mutlak değer: uzaklık" });
+  await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
+  const nextQuestion = page.getByRole("button", { name: "Sonraki soru", exact: true });
+  const check = page.getByRole("button", { name: "Cevabı kontrol et", exact: true });
+  for (let index = 0; index < 6; index++) {
+    await page.locator(".answer-options .answer").first().click();
+    await check.click();
+    await nextQuestion.click();
+  }
+  const distance = page.getByRole("figure", { name: "Sayı doğrusunda 2 ve 7", exact: true });
+  await expect(distance.locator("svg text")).toHaveText(["2", "7"]);
+  await checkFigureBounds(distance);
+  await page.locator(".answer-options .answer").getByText("5", { exact: true }).click();
+  await check.click();
+  await nextQuestion.click();
+
+  const stem = page.getByRole("figure", { name: "Sayı doğrusunda merkez 2", exact: true });
+  const hint = page.getByRole("figure", { name: "Merkezin iki yönünü düşün", exact: true });
+  const steps = page.getByRole("figure", { name: "Merkeze eşit uzaklıktaki iki çözüm", exact: true });
+  await expect(stem.locator("svg text")).toHaveText(["2"]);
+  await expect(hint).toHaveCount(0);
+  const before = await storage(page);
+  await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
+  await expect(hint.locator("svg text")).toHaveText(["?", "2", "?", "4", "4"]);
+  await checkFigureBounds(hint);
+  await expect(hint.getByRole("img")).toHaveAccessibleDescription(/Uçlardaki sayıları bul/);
+  await expect(steps).toHaveCount(0);
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
+  await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
+  await advanceSavedHelp(page, 2);
+  const difference = page.getByRole("figure", { name: "İşaretli farkı iki yönde yaz" });
+  await checkFigureBounds(difference);
+  expect(await difference.locator("svg").evaluate((svg) => {
+    const [left, right] = [...svg.querySelectorAll("text")].slice(-2).map((label) => label.getBBox());
+    return right.x - (left.x + left.width);
+  })).toBeGreaterThan(4);
+  await advanceSavedHelp(page, 3);
+  await expect(steps.locator("svg text")).toHaveText(["−2", "2", "6", "4", "4"]);
+  await checkFigureBounds(steps);
+  await steps.screenshot({ path: info.outputPath("mutlak-deger-cozum-320.png") });
+  const revealed = await storage(page);
+  expect(revealed.sessions).toEqual(before.sessions);
+  expect(revealed.reviews).toEqual(before.reviews);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(stem).toBeVisible();
+  expect((await storage(page)).draft).toEqual(revealed.draft);
+  await page.locator(".answer-options .answer").getByText("{−2, 6}", { exact: true }).click();
+  await check.click();
+  await expect.poll(async () => (await storage(page)).draft?.responses[7]).toMatchObject({ correct: true, assisted: true });
+});
+
 test("kuvvet kartı yönleri, işaretli ipucunu ve iki çözüm çizimini çevrimdışı gösterir", async ({ page, context }, info) => {
   await prepare(page, true);
   await context.setOffline(true);

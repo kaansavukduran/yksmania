@@ -1,8 +1,8 @@
 {
-  "version": "0.366.0",
+  "version": "0.367.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kümeler dersinde bir sayıyı seç. Çiftler, asallar ve sonu 4 olanlar arasındaki ilişkiyi gör. Basamak grubu, kesişim ve alt küme işlemi Kopya Kağıdı’nda da çalışır.",
-    "en": "Choose a number and explore even numbers, primes, and numbers ending in four. Compare digit groups, intersections, and subsets in the lesson and cheat sheet."
+    "tr": "Mutlak Değer dersindeki iki alıştırmada verilen noktalar, uzaklık şeması ve çözüm noktaları ayrı çizimlerde görünür. İpucu çözüm değerlerini açmaz.",
+    "en": "Two absolute value exercises now show the given points, distance hints and answer diagrams in separate stages."
   }
 }

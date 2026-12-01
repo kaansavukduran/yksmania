@@ -4,6 +4,7 @@ import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionF
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { molarMassQuestionFigures } from "./molarMassQuestion341";
 import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTriangleQuestionFigures";
+import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absoluteValueQuestionFigures";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
@@ -403,6 +404,22 @@ const rightTriangleRevisions = [
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
 const bindings = new Map<string, FigureBinding>([
+  ["f038-tyt-mat-mutlak-deger-kaynak-038-7", {
+    stemRevision: "1d0bd64c4296fd",
+    helpRevision: "05679149e16c7d",
+    title: "TTKB 2026 YKS Matematik kazanımları",
+    pageLabel: "Fiziksel 127. sayfa · 9.3.3.3",
+    itemLabel: "Sayı doğrusunda iki konumun uzaklığı, özgün soru",
+    figures: twoPositionDistanceFigures,
+  }],
+  ["f038-tyt-mat-mutlak-deger-kaynak-038-8", {
+    stemRevision: "10aca4a992faf4",
+    helpRevision: "073480b143b9aa",
+    title: "TTKB 2026 YKS Matematik kazanımları",
+    pageLabel: "Fiziksel 127. sayfa · 9.3.3.3",
+    itemLabel: "Merkeze eşit uzaklıktaki iki nokta, özgün soru",
+    figures: symmetricDistanceFigures,
+  }],
   ...rightTriangleRevisions.map(([stemRevision, helpRevision], index): [string, FigureBinding] => [
     `f031-tyt-geo-dik-ucgen-031-${index + 2}`,
     {
