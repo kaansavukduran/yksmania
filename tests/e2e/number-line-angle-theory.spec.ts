@@ -708,6 +708,38 @@ test("The squared radical equation includes a candidate from the negative branch
   expect(learning(await storage(page))).toEqual(before);
 });
 
+test("The TYT unit circle shows both undefined ratios at the correct angles offline", async ({ page, context }) => {
+  test.setTimeout(75_000);
+  await prepare(page, true);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  const lesson = "tyt-geo-trigonometrik-oranlar-040";
+  const title = "Birim çemberde 0° ile 180° arasını oku";
+  await page.goto(`/#/lesson?id=${lesson}`);
+  await page.locator(".guide-contents summary").click();
+  await page.getByRole("button", { name: title, exact: true }).click();
+  const model = figure(page, title);
+  const angle = model.getByRole("slider", { name: "Açı θ" });
+  await expect(model).toContainText("150°");
+  await expect(model).toContainText("sinθ = 0,5");
+  await angle.press("Home");
+  await expect(model).toContainText("cotθ tanımsız (sinθ = 0)");
+  for (let n = 0; n < 6; n++) await angle.press("ArrowRight");
+  await expect(model).toContainText("tanθ tanımsız (cosθ = 0)");
+  await expect(model).toContainText("cotθ = 0");
+  await checkFrame(page, model);
+  await angle.press("End");
+  await expect(model).toContainText("180°");
+  await expect(model).toContainText("tanθ = 0 · cotθ tanımsız");
+
+  await page.goto(`/#/cheatsheets?topic=topic-${lesson}`);
+  const sheet = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: title, exact: true }) });
+  await expect(sheet.getByRole("table").getByRole("row")).toHaveCount(4);
+  await figure(sheet, title).getByRole("slider", { name: "Açı θ" }).press("Home");
+  await expect(figure(sheet, title)).toContainText("cotθ tanımsız (sinθ = 0)");
+  expect(learning(await storage(page))).toEqual(before);
+});
+
 test("An equilateral triangle keeps three perpendicular distances constant in sum offline", async ({ page, context }) => {
   test.setTimeout(75_000);
   await prepare(page, true);

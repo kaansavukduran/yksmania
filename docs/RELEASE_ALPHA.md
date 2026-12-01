@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.331.0 · Birim çember, alan ve benzerlik
+
+TYT Trigonometri’de açı değiştikçe P’nin koordinatlarını, izdüşümlerini ve oranlarını birlikte oku. 0°, 90° ve 180° için tanımsız olan oran, Kopya Kağıdı’nın tablosunda da görünür. Üçgende Alan, Eşlik ve Benzerlik ve Üçgen Eşitsizliği dersleri 14 yeni resmî kitapçık bağlantısı aldı.
+
 # ÖSYM Mania 0.330.0 · Eşkenar üçgen ve elektronik tablo
 
 Üçgende Merkezler dersinde P noktasını taşı ve üç dik uzaklığın aynı yükseklikte toplandığını gör. EBOB/EKOK’ta Türkçe Excel formüllerinin aynı giriş aralığını iki sayı çiftiyle nasıl hesapladığını incele. İki çalışma ayrı Kopya Kağıdı’nda da açılır. Üçgende Açılar ve Merkezler’e 11 doğrulanmış ÖSYM soru bağlantısı eklendi.

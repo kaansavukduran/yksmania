@@ -1,8 +1,8 @@
 {
-  "version": "0.330.0",
+  "version": "0.331.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eşkenar üçgende üç dik uzaklığın toplamını noktayı taşıyarak incele. EBOB ve EKOK hücreleri iki sayı çiftiyle yeniden hesaplanıyor. Üçgende Açılar ve Merkezler derslerine 11 resmî soru bağlantısı eklendi.",
-    "en": "Move a point inside an equilateral triangle and compare the three perpendicular distances. Recalculate GCD and LCM for two spreadsheet inputs. Eleven official questions are linked in Triangle Angles and Centers."
+    "tr": "Birim çemberde 0° ile 180° arasındaki izdüşümleri ve tanjant ile kotanjantın tanımsız olduğu açıları incele. Üçgende Alan, Eşlik ve Benzerlik ile Üçgen Eşitsizliği derslerine 14 resmî soru bağlantısı eklendi.",
+    "en": "Explore the projections and undefined ratios on the unit circle from 0° to 180°. Fourteen official questions are linked in triangle area, similarity, and inequality lessons."
   }
 }

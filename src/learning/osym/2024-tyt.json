@@ -1876,7 +1876,7 @@
   "a": "A",
   "c": "TYT-GEO-10",
   "c2": null,
-  "topic": null,
+  "topic": "lesson:alan-donusumleri",
   "topic2": null,
   "topicNote": "sinüslü alan formülü",
   "pattern": "Tanımlanan özelliği taşıyan üçgenleri seçme.",
@@ -1884,7 +1884,8 @@
   "trap": "Otuz derecelik açıyı her durumda iki kenar arasında sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2024,
@@ -1895,7 +1896,7 @@
   "a": "D",
   "c": "TYT-GEO-07",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
   "topic2": null,
   "topicNote": "açı eşliğinden benzerlik",
   "pattern": "Halatlar arasındaki eşit açılardan benzer üçgen kurup uzaklık bulma.",
@@ -1903,7 +1904,8 @@
   "trap": "Dik açı işaretlerini yanlış yere koyup Pisagor uygulamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2024,

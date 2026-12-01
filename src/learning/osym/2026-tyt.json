@@ -1838,7 +1838,7 @@
   "a": "D",
   "c": "TYT-GEO-04",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgen-esitsizligi-031",
   "topic2": null,
   "topicNote": "üçgen eşitsizliği ve yer değiştirme",
   "pattern": "Ortak kenarlı iki üçgenin kenarlarından ikisi yer değiştirmişken doğru konumu bularak toplamı bulma.",
@@ -1846,7 +1846,8 @@
   "trap": "Toplamı üçüncü kenara eşit olan kenarları geçerli üçgen saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2026,
@@ -1897,15 +1898,16 @@
   "a": "A",
   "c": "TYT-GEO-07",
   "c2": "TYT-GEO-10",
-  "topic": null,
-  "topic2": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
+  "topic2": "lesson:alan-donusumleri",
   "topicNote": "katlamada benzer üçgen",
   "pattern": "Dik üçgen kâğıdın iki farklı katlanmasından bilgiler verilip üçgenin alanını bulma.",
   "skill": "Katlama ile oluşan benzer üçgenlerin oranlarını kullanıp kenarları bulur.",
   "trap": "Katlanan parçanın taşan kısmının uzunluğunu yanlış oranlamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2026,

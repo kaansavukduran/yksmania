@@ -1819,7 +1819,7 @@
   "a": "C",
   "c": "TYT-GEO-07",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
   "topic2": null,
   "topicNote": "gölge ve benzerlik",
   "pattern": "İki lamba direği arasındaki çubuğun iki yana eşit gölge oluşturduğu durumda gölge boyunu bulma.",
@@ -1827,7 +1827,8 @@
   "trap": "Gölgeleri direklere olan uzaklığın yarısı sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2018,
@@ -1859,14 +1860,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-10",
   "topic": null,
-  "topic2": null,
+  "topic2": "lesson:alan-donusumleri",
   "topicNote": "karenin görünen alanı",
   "pattern": "Ekrana yarısı görünen kare dantel aşağı kaydırılınca artan alandan dantelin alanını bulma.",
   "skill": "Görünmeyen ikizkenar dik üçgenin alanındaki azalmayı kenar uzunluğuyla ifade eder.",
   "trap": "Kaydırma miktarını köşegen yerine kenar boyunca almak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2018,

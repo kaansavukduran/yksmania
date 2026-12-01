@@ -1858,7 +1858,7 @@
   "a": "C",
   "c": "TYT-GEO-07",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
   "topic2": null,
   "topicNote": "tahterevallide benzerlik",
   "pattern": "Destek yüksekliğini iki uç yükseklikten benzer üçgenlerle bulma.",
@@ -1866,7 +1866,8 @@
   "trap": "Desteği tahtanın ortasında sanıp ortalamayı almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2021,
@@ -1955,15 +1956,16 @@
   "a": "B",
   "c": "TYT-GEO-10",
   "c2": "TYT-GEO-07",
-  "topic": null,
-  "topic2": null,
+  "topic": "lesson:alan-donusumleri",
+  "topic2": "topic-tyt-geo-eslik-benzerlik-031",
   "topicNote": "katlamada alan",
   "pattern": "Deltoid katlanarak elde edilen şeklin görünen alanını bulma.",
   "skill": "Katlama adımlarını uzunluk ilişkisine çevirip benzer üçgenlerle alan oranını hesaplar.",
   "trap": "Katlanınca örtüşen parçaları iki kez saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2021,

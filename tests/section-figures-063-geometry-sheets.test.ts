@@ -9,6 +9,7 @@ import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { centerSupplement205 } from "../src/learning/geometryDepth205";
 import { equilateralDistancesTitle } from "../src/learning/equilateralDistances330";
+import { halfTurnTrigonometryTitle } from "../src/learning/halfTurnTrigonometry331";
 import { questionTactics, tacticsFor } from "../src/learning/questionTactics";
 import { lessons } from "../src/domain/content";
 
@@ -39,6 +40,30 @@ it("keeps the three perpendicular distances equal in sum to the height throughou
     expect(distances).toHaveLength(3);
     expect(distances.every((length) => length > 0)).toBe(true);
     expect(distances.reduce((sum, length) => sum + length, 0)).toBeCloseTo(6 * Math.sqrt(3), 12);
+  }
+});
+
+it("uses unit-circle coordinates and separates undefined tangent and cotangent on the three axes", () => {
+  const lessonId = "tyt-geo-trigonometrik-oranlar-040";
+  const def = fig(lessonId, halfTurnTrigonometryTitle);
+  expect(def.param).toMatchObject({ min: 0, max: 180, step: 15 });
+  const table = studyGuide(lessonId)?.sections.find(({ title }) => title === halfTurnTrigonometryTitle)?.table;
+  expect(table?.rows).toEqual([
+    ["0°", "1", "0", "0", "Tanımsız"],
+    ["90°", "0", "1", "Tanımsız", "0"],
+    ["180°", "−1", "0", "0", "Tanımsız"],
+  ]);
+  expect(studyCheatSheet(`topic-${lessonId}`)?.sections.find(({ title }) => title === halfTurnTrigonometryTitle)?.table).toEqual(table);
+  expect(def.draw(0, 0).readout?.[2]).toBe("tanθ = 0 · cotθ tanımsız (sinθ = 0)");
+  expect(def.draw(90, 0).readout?.[2]).toBe("tanθ tanımsız (cosθ = 0) · cotθ = 0");
+  expect(def.draw(180, 0).readout?.[2]).toBe("tanθ = 0 · cotθ tanımsız (sinθ = 0)");
+  for (let angle = 0; angle <= 180; angle += 15) {
+    const frame = def.draw(angle, 0);
+    const point = frame.els.find(({ k }) => k === "pt");
+    if (point?.k !== "pt") throw new Error("Expected point on the unit circle");
+    expect(point.p[0] / 2.4).toBeCloseTo(Math.cos(angle * Math.PI / 180), 12);
+    expect(point.p[1] / 2.4).toBeCloseTo(Math.sin(angle * Math.PI / 180), 12);
+    expect(JSON.stringify(frame)).not.toMatch(/NaN|Infinity/);
   }
 });
 const frames = (def: FigureDef) => {

@@ -1898,15 +1898,16 @@
   "a": "C",
   "c": "TYT-GEO-07",
   "c2": "TYT-GEO-10",
-  "topic": null,
-  "topic2": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
+  "topic2": "lesson:alan-donusumleri",
   "topicNote": "benzer üçgen alan farkı",
   "pattern": "Dik üçgen biçimli ses göstergesinde alan artışından üçgenin yüksekliğini bulma.",
   "skill": "Benzer üçgenlerde yüksekliğin tabanla orantılı değiştiğini kullanıp alan farkını yazar.",
   "trap": "Verilen alanı yeni üçgenin toplam alanı sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2023,
@@ -1937,14 +1938,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-07",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-eslik-benzerlik-031",
   "topicNote": "yamuktan kesilen parça",
   "pattern": "Yüksekliği azaltacak biçimde kesilen yamukta yeni alanı bulma.",
   "skill": "Yamukta kenarın yükseklikle doğrusal değiştiğini kullanarak bilinmeyen tabanı bulur.",
   "trap": "Kesilen kısmı alt yerine üst kısımdan almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2023,

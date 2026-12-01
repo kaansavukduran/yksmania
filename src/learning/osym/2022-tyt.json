@@ -1837,7 +1837,7 @@
   "a": "A",
   "c": "TYT-GEO-07",
   "c2": "TYT-GEO-16",
-  "topic": null,
+  "topic": "topic-tyt-geo-eslik-benzerlik-031",
   "topic2": null,
   "topicNote": "bariyer eğimi ve benzerlik",
   "pattern": "Aynı konumdaki bariyerin altından geçen iki aracın verilerinden birinin yüksekliğini bulma.",
@@ -1845,7 +1845,8 @@
   "trap": "Araç genişliğini köşe konumuna çevirmeden doğrudan oran kurmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2022,
@@ -1876,15 +1877,16 @@
   "a": "B",
   "c": "TYT-GEO-10",
   "c2": "TYT-GEO-07",
-  "topic": null,
-  "topic2": null,
+  "topic": "lesson:alan-donusumleri",
+  "topic2": "topic-tyt-geo-eslik-benzerlik-031",
   "topicNote": "örtüşen üçgenlerde alan",
   "pattern": "Kaydırılan iki dik üçgen bayrağın kapladığı alandan yeni kaydırmadaki alanı bulma.",
   "skill": "Örtüşen bölgenin benzer bir üçgen olduğunu görüp alanın kaydırmanın karesiyle değiştiğini kullanır.",
   "trap": "Örtüşen alanın kaydırma miktarıyla doğru orantılı arttığını sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2022,

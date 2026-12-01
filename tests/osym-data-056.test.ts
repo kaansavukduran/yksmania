@@ -99,6 +99,50 @@ describe("processed ÖSYM booklets", () => {
     }));
   });
 
+  it("serves verified triangle area, similarity and inequality links once per topic", () => {
+    const similarity = "topic-tyt-geo-eslik-benzerlik-031";
+    const area = "lesson:alan-donusumleri";
+    const inequality = "topic-tyt-geo-ucgen-esitsizligi-031";
+    const rowsByTopic = {
+      [similarity]: rowsForTopic(osymRows, similarity),
+      [area]: rowsForTopic(osymRows, area),
+      [inequality]: rowsForTopic(osymRows, inequality),
+    };
+    const verified = [
+      [2018, 31, 30, "C", similarity, null],
+      [2018, 33, 31, "C", null, area],
+      [2021, 33, 35, "C", similarity, null],
+      [2021, 38, 37, "B", area, similarity],
+      [2022, 32, 33, "A", similarity, null],
+      [2022, 34, 34, "B", area, similarity],
+      [2023, 35, 33, "C", similarity, area],
+      [2023, 37, 33, "C", null, similarity],
+      [2024, 34, 35, "A", area, null],
+      [2024, 35, 35, "D", similarity, null],
+      [2025, 32, 33, "D", inequality, null],
+      [2025, 35, 33, "A", area, similarity],
+      [2026, 32, 34, "D", inequality, null],
+      [2026, 35, 35, "A", similarity, area],
+    ] as const;
+
+    for (const [y, q, physicalPage, a, topic, topic2] of verified) {
+      for (const id of [topic, topic2]) {
+        if (id === null) continue;
+        const matches = rowsByTopic[id].filter((row) => row.y === y && row.q === q);
+        expect(matches).toEqual([expect.objectContaining({
+          y, e: "TYT", test: "Temel Matematik", q, physicalPage, a, subject: "tyt-geometri", topic, topic2,
+        })]);
+      }
+    }
+
+    expect(rowsByTopic[inequality]).not.toContainEqual(expect.objectContaining({
+      y: 2021, e: "TYT", test: "Temel Matematik", q: 32,
+    }));
+    expect(pastExamReferencesForTopic(inequality)).toContainEqual(expect.objectContaining({
+      bookletId: "2021-tyt", test: "Temel Matematik", question: 32, page: 35, answerPage: 45, answer: "B",
+    }));
+  });
+
   it("describes questions in our own short sentences, never as a transcript", () => {
     for (const r of osymRows) {
       const where = `${r.y} ${r.e} ${r.test} ${r.q}`;

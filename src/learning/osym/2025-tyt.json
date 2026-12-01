@@ -1837,7 +1837,7 @@
   "a": "D",
   "c": "TYT-GEO-04",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgen-esitsizligi-031",
   "topic2": null,
   "topicNote": "üçgen eşitsizliği en küçük çevre",
   "pattern": "Kenarları farklı tam sayı olan üçgenin en küçük çevresini bulma.",
@@ -1845,7 +1845,8 @@
   "trap": "1, 2, 3 gibi üçgen oluşturmayan üçlüyü kabul etmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2025,
@@ -1896,15 +1897,16 @@
   "a": "A",
   "c": "TYT-GEO-10",
   "c2": "TYT-GEO-07",
-  "topic": null,
-  "topic2": null,
+  "topic": "lesson:alan-donusumleri",
+  "topic2": "topic-tyt-geo-eslik-benzerlik-031",
   "topicNote": "aydınlatılan üçgen alanları",
   "pattern": "Panoda lambaların aydınlattığı üçgenlerden aydınlanmayan alanların oranını bulma.",
   "skill": "Kesişen üçgenlerin ortak bölgesini benzerlikle bulup alanları karşılaştırır.",
   "trap": "Ortak aydınlanan bölgeyi iki kez sayıp birleşim alanını yanlış bulmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2025,

@@ -1,5 +1,12 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.331.0 birim çember ve ders denetimi
+
+- TYT Trigonometri’de 0°–180° birim çemberi, eksen izdüşümlerini ve tanımsız oranları gösteren sürgü eklendi. Aynı çizim, 30°–150° örneği ve eksen tablosu Kopya Kağıdı’nda da açılır. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)
+- Üçgende Alan, Eşlik ve Benzerlik, Üçgen Eşitsizliği derslerine 14 benzersiz ÖSYM sorusu bağlandı. TYT Geometri’de 45/91, toplam katalogda 1.614/1.845 kaydın ayrıntılı konu bağı var. [Kitapçık ve sayfa tablosu](../docs/OSYM_TYT_UCGEN_ALAN_BENZERLIK_ESITSIZLIK.md)
+- Kayıtlı 510 başlığın 197’si 2026 TTKB ile ders düzeyinde karşılaştırıldı. Her denetim dosyası ilk açılan anlatımı ve açık öğretim maddelerini gösterir. [TYT Matematik](../docs/TTKB2026_TYT_MATEMATIK.md) · [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md) · [TYT Fizik](../docs/TTKB2026_TYT_FIZIK.md) · [TYT Kimya](../docs/TTKB2026_TYT_KIMYA.md) · [TYT Türkçe](../docs/TTKB2026_TYT_TURKCE.md) · [AYT Matematik ve Geometri](../docs/TTKB2026_AYT_MATEMATIK_GEOMETRI.md)
+- Fen çalışmasında sırada, Isı ve Sıcaklık bölümündeki yönü değişmeyen şema ile Kimya’daki bağıl nem ve kapalı kap denge çiziminin varsayımları var. İlgili TTKB maddeleri Fizik fiziksel 159–160 ve Kimya fiziksel 187–188. [Fizik denetimi](../docs/TTKB2026_TYT_FIZIK.md) · [Kimya denetimi](../docs/TTKB2026_TYT_KIMYA.md)
+
 ## 1 Aralık 2026 · 0.330.0 Matematik ve Geometri
 
 - 19 TYT Geometri başlığı 2026 TTKB kazanımlarıyla karşılaştırıldı. Eşkenar üçgende üç dik uzaklık, küçük alanlarla ispatlanıyor. Hareketli çizim, çözümlü örnek ve Kopya Kağıdı aynı modeli kullanıyor. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)

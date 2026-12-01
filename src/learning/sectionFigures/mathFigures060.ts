@@ -1,3 +1,4 @@
+import { halfTurnTrigonometryTitle } from "../halfTurnTrigonometry331";
 import { ang, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { box, curve, nf, pad } from "./physicsFigures058Kit";
 
@@ -51,23 +52,47 @@ function signRow(y: number, k: number, x0: number, x1: number, crit: { x: number
 
 /* ===================== Trigonometri ===================== */
 
+function drawUnitCircle(th: number, showRatios = false): ReturnType<FigureDef["draw"]> {
+  const snap = (x: number) => (Math.abs(x) < 1e-9 ? 0 : x);
+  const k = 2.4;
+  const c = snap(Math.cos(R(th)));
+  const s = snap(Math.sin(R(th)));
+  const P = v(c * k, s * k);
+  const els: El[] = [...grid(1, -3.5, 3.5, -3.0, 3.0), circle(v(0, 0), k, { tone: "muted" })];
+  els.push(seg(v(0, 0), P, { tone: "ink" }), seg(P, v(P[0], 0), { tone: "muted", dash: true, thin: true }), seg(P, v(0, P[1]), { tone: "muted", dash: true, thin: true }));
+  if (Math.abs(c) > 0.01) els.push(seg(v(0, 0), v(P[0], 0), { tone: "b", bold: true }), txt(v(P[0] / 2, s >= 0 ? -0.12 : 0.12), "cosθ", s >= 0 ? "s" : "n", { tone: "b", small: true, bold: true }));
+  if (Math.abs(s) > 0.01) els.push(seg(v(0, 0), v(0, P[1]), { tone: "a", bold: true }), txt(v(c >= 0 ? -0.12 : 0.12, P[1] / 2), "sinθ", c >= 0 ? "w" : "e", { tone: "a", small: true, bold: true }));
+  if (th > 0 && th < 360) els.push(ang(v(0, 0), v(1, 0), P, undefined, { tone: "muted", r: 22, reflex: th > 180 }));
+  els.push(pt(P, `P(${nf(c, 2)}; ${nf(s, 2)})`, th % 180 === 0 ? (c > 0 ? "nw" : "ne") : s >= 0 ? (c >= 0 ? "ne" : "nw") : c >= 0 ? "se" : "sw", "ink"));
+  els.push(...pad(-3.8, 3.3, 3.8, -3.3));
+  const q = th % 90 === 0 ? "eksen üzerinde" : `${Math.floor(th / 90) + 1}. bölge`;
+  const readout = [`θ = ${th}° (${q}): cosθ = ${nf(c, 3)}, sinθ = ${nf(s, 3)}.`, `cos²θ + sin²θ = ${nf(c * c, 3)} + ${nf(s * s, 3)} = 1.`];
+  if (showRatios) {
+    const ratio = (name: string, numerator: number, denominator: number, divisor: string) => {
+      if (denominator === 0) return `${name} tanımsız (${divisor} = 0)`;
+      if (numerator === 0) return `${name} = 0`;
+      return `${name} ≈ ${nf(numerator / denominator, 3)}`;
+    };
+    const tangent = ratio("tanθ", s, c, "cosθ");
+    const cotangent = ratio("cotθ", c, s, "sinθ");
+    readout.push(`${tangent} · ${cotangent}`);
+  }
+  return { els, readout };
+}
+
 const unitCircle: FigureDef = {
   caption:
     "Birim çember x² + y² = 1. Açıyı değiştir: P = (cosθ, sinθ); yatay izdüşüm kosinüs, düşey izdüşüm sinüstür. Bölge işaretleri P’nin x ve y koordinatlarından okunur; cos²θ + sin²θ = 1 her açıda sağlanır.",
   alt: "Merkezi orijinde birim çember; pozitif x ekseninden θ açılı ışın, çember üzerindeki P noktası, P’den eksenlere inen kesikli izdüşümler ve iki eksen üzerindeki kosinüs ve sinüs parçaları.",
   param: { label: "θ", min: 0, max: 360, step: 15, init: 150, unit: "°", plain: true },
-  draw: (th) => {
-    const snap = (x: number) => (Math.abs(x) < 1e-9 ? 0 : x), k = 2.4, c = snap(Math.cos(R(th))), s = snap(Math.sin(R(th))), P = v(c * k, s * k);
-    const els: El[] = [...grid(1, -3.5, 3.5, -3.0, 3.0), circle(v(0, 0), k, { tone: "muted" })];
-    els.push(seg(v(0, 0), P, { tone: "ink" }), seg(P, v(P[0], 0), { tone: "muted", dash: true, thin: true }), seg(P, v(0, P[1]), { tone: "muted", dash: true, thin: true }));
-    if (Math.abs(c) > 0.01) els.push(seg(v(0, 0), v(P[0], 0), { tone: "b", bold: true }), txt(v(P[0] / 2, s >= 0 ? -0.12 : 0.12), "cosθ", s >= 0 ? "s" : "n", { tone: "b", small: true, bold: true }));
-    if (Math.abs(s) > 0.01) els.push(seg(v(0, 0), v(0, P[1]), { tone: "a", bold: true }), txt(v(c >= 0 ? -0.12 : 0.12, P[1] / 2), "sinθ", c >= 0 ? "w" : "e", { tone: "a", small: true, bold: true }));
-    if (th > 0 && th < 360) els.push(ang(v(0, 0), v(1, 0), P, undefined, { tone: "muted", r: 22, reflex: th > 180 }));
-    els.push(pt(P, `P(${nf(c, 2)}; ${nf(s, 2)})`, th % 180 === 0 ? (c > 0 ? "nw" : "ne") : s >= 0 ? (c >= 0 ? "ne" : "nw") : c >= 0 ? "se" : "sw", "ink"));
-    els.push(...pad(-3.8, 3.3, 3.8, -3.3));
-    const q = th % 90 === 0 ? "eksen üzerinde" : `${Math.floor(th / 90) + 1}. bölge`;
-    return { els, readout: [`θ = ${th}° (${q}): cosθ = ${nf(c, 3)}, sinθ = ${nf(s, 3)}.`, `cos²θ + sin²θ = ${nf(c * c, 3)} + ${nf(s * s, 3)} = 1.`] };
-  },
+  draw: (th) => drawUnitCircle(th),
+};
+
+const halfTurn: FigureDef = {
+  ...unitCircle,
+  caption: "Açıyı değiştir. P’nin yatay ve düşey izdüşümlerini doğrula. Eksen açılarında tanjant ve kotanjantın paydalarını ayrı kontrol et. Çizimdeki ondalıklar yuvarlanmış değerlerdir.",
+  param: { label: "Açı θ", min: 0, max: 180, step: 15, init: 150, unit: "°", plain: true },
+  draw: (th) => drawUnitCircle(th, true),
 };
 
 const WAVE_STEPS = ["sin x", "2 sin x", "2 sin 3x", "2 sin(3x − π)", "2 sin(3x − π) + 1"];
@@ -485,6 +510,7 @@ const absDistance: FigureDef = {
 };
 
 export const mathFigures060: Record<string, Record<string, FigureDef>> = {
+  "tyt-geo-trigonometrik-oranlar-040": { [halfTurnTrigonometryTitle]: halfTurn },
   "ayt-trigonometri": {
     "Birim çember koordinatları sinüs ve kosinüstür": unitCircle,
     "Dalga grafiğinde dört parametreyi ayır": waveParams,
