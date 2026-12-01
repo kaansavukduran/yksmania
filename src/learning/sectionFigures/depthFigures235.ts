@@ -1,3 +1,4 @@
+import { cyprusMapTitle, cyprusMapFigure } from "../cyprusMap346";
 import { cyprusTimelineTitle, cyprusTimelineFigure } from "../cyprusTimeline345";
 import { iranIraqMapTitle, iranIraqMapFigure } from "../iranIraqMap344";
 import { regionalMapTitle, regionalMapFigure } from "../regionalMap343";
@@ -535,5 +536,6 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
     [regionalMapTitle]: regionalMapFigure,
     [iranIraqMapTitle]: iranIraqMapFigure,
     [cyprusTimelineTitle]: cyprusTimelineFigure,
+    [cyprusMapTitle]: cyprusMapFigure,
   },
 };

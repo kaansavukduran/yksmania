@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.346.0 · Kıbrıs’ta şehirler ve tampon bölge
+
+Girne, Lefkoşa, Gazimağusa ve Larnaka’yı aynı şemada bul. 1974 ateşkes hatlarını ayrı adımla aç. Harita okuma örneği ve işaret tablosu Kopya Kağıdı’nda da yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#kıbrıs-konum-şeması)
+
 # ÖSYM Mania 0.345.0 · Kıbrıs zaman şeridi
 
 EOKA, 1960 Garanti Antlaşması, 1974 askerî harekâtları ve ateşkes ile sonraki ilanlar farklı tarihlerde açılır. Aynı çizelge ve çözümlü örnek Kopya Kağıdı’nda yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#kıbrıs-zaman-şeridi)

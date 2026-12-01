@@ -1,3 +1,4 @@
+import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
 import { iranIraqMapSupplement } from "./iranIraqMap344";
 import { regionalMapSupplement } from "./regionalMap343";
@@ -146,6 +147,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     regionalMapSupplement,
     iranIraqMapSupplement,
     cyprusTimelineSupplement,
+    cyprusMapSupplement,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",
