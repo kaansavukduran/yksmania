@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.389.0 · Bağ enerjisini örnekle aynı değerlerden oku
+
+Bağ enerjisi çizimi, çözümlü örnekte verilen Cl–Cl değerini kullanır. Bağ koparma, bağ oluşumu ve net fark aynı çizim ve tabloda okunur. [AYT Kimya](TTKB2026_AYT_KIMYA.md#bağ-enerjisi-çizimi-ve-verilen-değer)
+
 # ÖSYM Mania 0.388.0 · Su fazı değişince ΔH’yi karşılaştır
 
 Metanın yanması örneğinde sıvı su ile su buharı için ürün entalpisini karşılaştır. Ölçekli fark oku, hesap tablosu ve örneğin son adımı ders ile Kopya Kağıdı’nda açılır. [AYT Kimya](TTKB2026_AYT_KIMYA.md#oluşum-entalpisi-ve-suyun-fazı)

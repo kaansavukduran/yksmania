@@ -2,6 +2,7 @@ import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type V } from ".
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { formationEnergyTitle } from "../formationEnergy";
 import { formationEnergyFigure } from "./formationEnergyFigure";
+import { chlorineBond, hydrogenBond, hydrogenChlorideBond, hydrogenChlorideBondCost, hydrogenChlorideBondRelease, hydrogenChlorideBondTitle, hydrogenChlorideEnergy } from "../bondEnergyTeaching";
 
 /*
  * Forge059 AYT Kimya: hız ve enerji. Derişim–zaman eğrisinde sekant ile teğet,
@@ -291,33 +292,36 @@ const calorimeter: FigureDef = {
 
 const bondPath: FigureDef = {
   caption:
-    "İleri ile H₂ + Cl₂ → 2HCl için bağ enerjisi yolunu kur. Önce kopan bağların maliyeti eklenir (H–H 436, Cl–Cl 243 kJ/mol), sonra oluşan iki H–Cl bağının verdiği enerji çıkarılır (2 · 431). ΔH ≈ ΣD(kopan) − ΣD(oluşan) = 679 − 862 = −183 kJ. Bu bir hesap yoludur, mekanizma değildir. Ortalama tablo değerleri; düzeyler ölçekli.",
+    `İleri ile H₂ + Cl₂ → 2HCl için bağ enerjisi yolunu kur. Örnekte H–H ${hydrogenBond}, Cl–Cl ${chlorineBond} ve H–Cl ${hydrogenChlorideBond} kJ/mol. Önce iki bağı koparmanın enerji maliyetini, sonra iki yeni bağı kurarken açığa çıkan enerjiyi oku. Çizim bir hesap yolunu ölçekli gösterir.`,
   alt: "Dikey enerji ekseninde üç düzey: altta H₂ + Cl₂, en üstte 2H + 2Cl atomları, en altta 2HCl. Yukarı ok bağ koparmayı, aşağı ok bağ oluşumunu, sağdaki kısa ok net ΔH'yi gösteriyor.",
   steps: ["Bağları kopar", "Yeni bağları oluştur", "Net ΔH"],
   draw: (_v, step) => {
     const S = 0.0042;
     const y0 = 1.2;
-    const yAtoms = y0 + 679 * S;
-    const yP = yAtoms - 862 * S;
+    const yAtoms = y0 + hydrogenChlorideBondCost * S;
+    const yP = yAtoms - hydrogenChlorideBondRelease * S;
+    const cost = `+${hydrogenChlorideBondCost}`;
+    const release = `−${hydrogenChlorideBondRelease}`;
+    const net = `−${Math.abs(hydrogenChlorideEnergy)}`;
     const els: El[] = [vec(v(0, yP - 0.4), v(0, yAtoms + 0.6), { tone: "ink", thin: true }), txt(v(0, yAtoms + 0.6), "H", "n", { tone: "ink", small: true })];
     els.push(seg(v(0.5, y0), v(2.5, y0), { tone: "ink", bold: true }), txt(v(1.5, y0), "H₂ + Cl₂", "s", { tone: "ink", small: true, bold: true }));
     if (step >= 0) {
       els.push(seg(v(2.0, yAtoms), v(5.6, yAtoms), { tone: "ink", bold: true }), txt(v(3.8, yAtoms), "2H + 2Cl (gaz atomları)", "n", { tone: "ink", small: true }));
-      els.push(vec(v(2.2, y0), v(2.2, yAtoms), { tone: "a", bold: true }), txt(v(2.3, (y0 + yAtoms) / 2), "+679", "e", { tone: "a", small: true, bold: true }));
+      els.push(vec(v(2.2, y0), v(2.2, yAtoms), { tone: "a", bold: true }), txt(v(2.3, (y0 + yAtoms) / 2), cost, "e", { tone: "a", small: true, bold: true }));
     }
     if (step >= 1) {
       els.push(seg(v(4.8, yP), v(6.8, yP), { tone: "ink", bold: true }), txt(v(5.8, yP), "2HCl", "s", { tone: "ink", small: true, bold: true }));
-      els.push(vec(v(5.3, yAtoms), v(5.3, yP), { tone: "b", bold: true }), txt(v(5.4, (yAtoms + yP) / 2 + 0.6), "−862", "e", { tone: "b", small: true, bold: true }));
+      els.push(vec(v(5.3, yAtoms), v(5.3, yP), { tone: "b", bold: true }), txt(v(5.4, (yAtoms + yP) / 2 + 0.6), release, "e", { tone: "b", small: true, bold: true }));
     }
     if (step >= 2) {
       els.push(seg(v(2.5, y0), v(7.6, y0), { tone: "muted", dash: true, thin: true }));
-      els.push(vec(v(7.3, y0), v(7.3, yP), { tone: "warn", bold: true }), txt(v(7.4, (y0 + yP) / 2), "−183", "e", { tone: "warn", small: true, bold: true }));
+      els.push(vec(v(7.3, y0), v(7.3, yP), { tone: "warn", bold: true }), txt(v(7.4, (y0 + yP) / 2), net, "e", { tone: "warn", small: true, bold: true }));
     }
     els.push(...pad(-0.5, yAtoms + 1.0, 9.6, yP - 0.8));
     const rows: [string, string][] = [
-      ["1 mol H–H ve 1 mol Cl–Cl bağı koparılır: +436 + 243 = +679 kJ (enerji alınır).", "Bağ enerjisi gaz molekülündeki bağın gaz atomlarına ayrılmasıyla tanımlıdır."],
-      ["2 mol H–Cl bağı oluşur: −2 · 431 = −862 kJ (enerji verilir).", "Katsayıyı unutma: denklemde 2HCl var, iki bağ oluşur."],
-      ["ΔH ≈ 679 − 862 = −183 kJ: ekzotermik.", "Ortalama bağ enerjileri yaklaşık sonuç verir; oluşum entalpisi yöntemiyle denetlenebilir."],
+      [`1 mol H–H ve 1 mol Cl–Cl bağı koparılır. ${hydrogenBond} + ${chlorineBond} = ${cost} kJ.`, "Bağ koparma enerji gerektirir."],
+      [`2 mol H–Cl bağı oluşur. −2 · ${hydrogenChlorideBond} = ${release} kJ.`, "Denklemdeki 2HCl, iki mol yeni H–Cl bağı demektir."],
+      [`ΔH ≈ ${hydrogenChlorideBondCost} − ${hydrogenChlorideBondRelease} = ${net} kJ. Tepkime ekzotermiktir.`, "Ortalama bağ enerjileri yaklaşık sonuç verir. Grafikteki gaz atomları hesap için ara bir düzeydir."],
     ];
     return { els, readout: rows[step] };
   },
@@ -389,7 +393,7 @@ export const chemistryFigures059Kinetics: Record<string, Record<string, FigureDe
   },
   "ayt-entalpi-bag-hess": {
     [formationEnergyTitle]: formationEnergyFigure,
-    "Bağı koparmak alır, oluşturmak verir": bondPath,
+    [hydrogenChlorideBondTitle]: bondPath,
     "Hess: farklı yol, aynı başlangıç ve son": hessCycle,
     "Ters çevirirken işareti değiştir": reverse,
   },

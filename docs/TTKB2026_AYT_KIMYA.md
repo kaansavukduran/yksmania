@@ -107,3 +107,7 @@ Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresin
 ## Oluşum entalpisi ve suyun fazı
 
 0.388.0 adayında TTKB fiziksel 197, 11.4.2.1(a–b) için mevcut metan örneğinin iki uç entalpi düzeyi çizildi. Derste verilen yuvarlatılmış değerlerle 1 mol metan başına sıvı su oluşurken ΔH −891 kJ, su buharı oluşurken −803 kJ. Grafikte girenlerin düzeyi sabit ve ürünlerin düzeyi değişir. Ok yalnız hesaplanan entalpi farkını gösterir. [Tarayıcı senaryosu](../tests/e2e/formation-energy.spec.ts) · [TTKB fiziksel sayfa 197](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=197)
+
+## Bağ enerjisi çizimi ve verilen değer
+
+0.389.0 adayında TTKB fiziksel 197, 11.4.3.1 ile ilgili bağ enerjisi çizimi ders örneğiyle eşitlendi. Örnekte Cl–Cl için 242 kJ/mol veriliyor. Çizimdeki +678 kJ koparma ve −862 kJ oluşum okları yaklaşık −184 kJ net fark verir. Aynı değerler Kopya Kağıdı tablosunda ve son çözüm adımında görülür. [Tarayıcı senaryosu](../tests/e2e/bond-energy-teaching.spec.ts)

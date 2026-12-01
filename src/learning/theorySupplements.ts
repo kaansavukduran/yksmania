@@ -69,6 +69,7 @@ import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
 import { hydrationExample, hydrationTable, hydrationTitle } from "./hydrationTeaching";
 import { solubilityCoolingExample, solubilityCoolingTable, solubilityCoolingTitle } from "./solubilityCooling";
 import { formationEnergyTable, formationEnergyTitle, formationExampleTitle } from "./formationEnergy";
+import { hydrogenChlorideBondTable, hydrogenChlorideBondTitle, hydrogenChlorideExampleTitle } from "./bondEnergyTeaching";
 
 interface TheorySupplement {
   title: string;
@@ -98,6 +99,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Sıvı ve gaz su aynı madde formülüne sahip. Entalpi hesabında fazı, katsayıyı ve ürünler eksi girenler sırasını birlikte koru.",
     table: formationEnergyTable,
     workedStep: { title: formationExampleTitle, index: 2 },
+  }, {
+    title: hydrogenChlorideBondTitle,
+    figureTitle: hydrogenChlorideBondTitle,
+    paragraphs: [],
+    summary: "Bu örnekte bir H–H ve bir Cl–Cl bağını koparmak 678 kJ alır. İki H–Cl oluşurken 862 kJ açığa çıkar. Net fark yaklaşık −184 kJ.",
+    table: hydrogenChlorideBondTable,
+    workedStep: { title: hydrogenChlorideExampleTitle, index: 2 },
   }],
   "ayt-cozunurluk": [{
     title: solubilityCoolingTitle,

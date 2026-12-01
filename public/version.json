@@ -1,8 +1,8 @@
 {
-  "version": "0.388.0",
+  "version": "0.389.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Oluşum entalpisi örneğinde ürün suyunun fazını değiştir. Giren, ürün ve fark değerlerini grafikte ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Change the phase of product water in the formation-enthalpy example. Compare endpoints and enthalpy change in the graph and cheat sheet."
+    "tr": "Bağ enerjisi çizimi ve Kopya Kağıdı aynı örnek değerlerini kullanıyor. Bağ koparma maliyeti ile oluşumda verilen enerjiyi karşılaştır.",
+    "en": "The bond-energy diagram and cheat sheet now use the same example values. Compare energy absorbed when bonds break and released when they form."
   }
 }
