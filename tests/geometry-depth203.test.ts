@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
+import { theorySupplements } from "../src/learning/theorySupplements";
 import {
   parallelAngleRows203, parallelExamples203, radicalValue203, sectorExamples203, sectorRows203,
   specialAngleRows203, trigExamples203, parallelSupplement203, trigSupplement203, sectorSupplement203,
@@ -26,15 +27,28 @@ describe("geometry depth 0.203.0", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections.filter(({ table }) => table === added203[id].table)).toHaveLength(1);
-      expect(shown.sections.at(-1)!.title).toBe(added203[id].title);
-      expect(shown.sections.at(-1)!.table?.layout).toBe("table");
-      expect(shown.examples.slice(-2)).toEqual(added);
+      const supplements = theorySupplements[id]!;
+      const target = added203[id];
+      const supplementIndex = supplements.findIndex((entry) => entry === target);
+      expect(supplementIndex).toBeGreaterThanOrEqual(0);
+      const earlier = supplements.slice(0, supplementIndex);
+      const section = shown.sections[raw.sections.length + earlier.filter((entry) => entry.appendSection).length];
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(supplements.filter((entry) => entry.appendSection).map(({ title }) => title));
+      expect(shown.sections.filter(({ table }) => table === target.table)).toHaveLength(1);
+      expect(section.title).toBe(target.title);
+      expect(section.table).toBe(target.table);
+      expect(section.table?.layout).toBe("table");
+      const allExamples = supplements.flatMap(({ examples }) => examples ?? []);
+      const exampleOffset = earlier.reduce((sum, entry) => sum + (entry.examples?.length ?? 0), 0);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      expect(shown.examples.slice(raw.examples.length)).toEqual(allExamples);
+      expect(allExamples.slice(exampleOffset, exampleOffset + added.length)).toEqual(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
-      expect(sheet.sections.at(-1)!.table).toBe(shown.sections.at(-1)!.table);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(added.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(added.map(({ pitfall }) => pitfall));
+      const sheetSections = sheet.sections.filter(({ title }) => title === target.title);
+      expect(sheetSections).toHaveLength(1);
+      expect(sheetSections[0].table).toBe(section.table);
+      expect(sheet.examples.slice(-allExamples.length).map(({ title }) => title)).toEqual(allExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-allExamples.length)).toEqual(allExamples.map(({ pitfall }) => pitfall));
     }
   });
 
