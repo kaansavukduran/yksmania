@@ -19,7 +19,7 @@ test("Askı çizimi, Pisagor adımı ve Kopya Kağıdı dar ekranda çevrimdış
   const selector = `figure[data-section-figure="${title}"]`;
   const figure = page.locator(selector).first();
   const drawing = figure.getByRole("img");
-  await expect(drawing).toHaveAccessibleName(/iki askıyla ve ortadan tek askıyla/);
+  await expect(drawing).toHaveAccessibleName(/iki askıyla ve en üst çevre noktasından tek iple/);
   await expect(figure).toContainText("Tek ipte plağın en alt noktası 8 cm daha aşağıda.");
   await expect(figure).not.toContainText("Yarıçap r =");
   await drawing.screenshot({ path: info.outputPath("aski-320.png") });

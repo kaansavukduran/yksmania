@@ -8,7 +8,7 @@ export function hangingChord(drop: number) {
 
 export const hangingChordFigure: FigureDef = {
   caption: "Her ayarda farklı bir yuvarlak plak seçilir. O plak, eşit uzunlukta düşey iplerle önce iki yerinden, sonra en üst noktasından asılır. İki taban arasındaki düşey farkı karşılaştır.",
-  alt: "İlk görünümde aynı yuvarlak plak iki askıyla ve ortadan tek askıyla gösterilir. İkinci görünümde yatay kirişin yarısı, merkez dikmesi ve yarıçap bir dik üçgen oluşturur. Ölçüler şeklin altında da okunur.",
+  alt: "İlk görünümde aynı yuvarlak plak iki askıyla ve en üst çevre noktasından tek iple gösterilir. İkinci görünümde yatay kirişin yarısı, merkez dikmesi ve yarıçap bir dik üçgen oluşturur. Ölçüler şeklin altında da okunur.",
   steps: ["İki askıyı karşılaştır", "Dik üçgeni ve hesabı aç"],
   param: { label: "Plağın düşey inişi", min: 4, max: 12, step: 2, init: 8, unit: " cm" },
   draw: (drop, step) => {
