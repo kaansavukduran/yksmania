@@ -43,3 +43,25 @@ test("Enerji dönüşümünün temel örneği ve ek pratik ayrımı ders ve dör
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("Dört klasik enerji dersi çevrimdışı açılıp ilk çözümünde ilgili şekli gösterir", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+
+  for (const [lesson, title, figureTitle] of [
+    ["ayt-fotosentez-genel", "Fotosentezde açığa çıkan oksijenin kaynağını bul", "İki evre birbiriyle bağlantılıdır"],
+    ["ayt-fotosentez-tepkimeler", "Fotosentezin iki evresini ürünlerinden tanı", "İki evre birbiriyle bağlantılıdır"],
+    ["solunum-oksijenli-bilanco", "Glikozdan oksijene giden yolu bölmelerde izle", "Hangi evre hangi bölmede?"],
+    ["ayt-fermantasyon", "Ekmek kabarırken yoğurt neden ekşir?", "Ekmek ve yoğurtta ürünleri izle"],
+  ]) {
+    await page.goto(`./#/lesson?id=${lesson}`);
+    const example = page.locator(".worked-example").first();
+    const heading = example.locator(":scope > summary");
+    await expect(heading).toHaveText(title);
+    await heading.press("Enter");
+    await example.getByRole("button", { name: "İlk adımı göster" }).press("Enter");
+    await expect(example.locator(`[data-section-figure="${figureTitle}"]`).getByRole("img")).toBeVisible();
+  }
+});

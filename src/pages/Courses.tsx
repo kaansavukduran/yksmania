@@ -1,3 +1,4 @@
+import { normalizeSearchText } from "../domain/searchText";
 import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "../learning/geometryCircle040";
 import { lessonGuides } from "../learning/guides";
@@ -28,22 +29,22 @@ export function Courses({
   const [exam, setExam] = useState("TYT");
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
-  const query = search.toLocaleLowerCase("tr-TR");
+  const query = normalizeSearchText(search);
   const filtered = useMemo(
     () =>
       subjects.filter(
         (s) =>
           s.exam === exam &&
-          (l(s.name).toLocaleLowerCase("tr-TR").includes(query) ||
+          (normalizeSearchText(l(s.name)).includes(query) ||
             lessons.some(
               (lesson) =>
                 lesson.subjectId === s.id &&
                 (mode === "theory"
                   ? !lesson.tags.includes("soru-seti")
                   : lesson.questions.length > 0) &&
-                l(lesson.title).toLocaleLowerCase("tr-TR").includes(query),
+                normalizeSearchText(l(lesson.title)).includes(query),
             ) ||
-            s.topics.some((v) => v.toLocaleLowerCase("tr-TR").includes(query))),
+            s.topics.some((v) => normalizeSearchText(v).includes(query))),
       ),
     [exam, query, l, mode],
   );
@@ -99,8 +100,8 @@ export function Courses({
                   ? !v.tags.includes("soru-seti")
                   : v.questions.length > 0) &&
                 (!query ||
-                  l(subject.name).toLocaleLowerCase("tr-TR").includes(query) ||
-                  l(v.title).toLocaleLowerCase("tr-TR").includes(query)),
+                  normalizeSearchText(l(subject.name)).includes(query) ||
+                  normalizeSearchText(l(v.title)).includes(query)),
             )
             .sort((a, b) => {
               const ids: readonly string[] = [
@@ -118,7 +119,7 @@ export function Courses({
           const topics = curriculum.filter(
             (v) =>
               v.subjectId === subject.id &&
-              (!query || v.title.toLocaleLowerCase("tr-TR").includes(query)),
+              (!query || normalizeSearchText(v.title).includes(query)),
           );
           return (
             <section className="panel subject-panel" key={subject.id}>

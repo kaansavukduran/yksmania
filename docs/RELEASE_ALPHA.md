@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.373.0 · Eş baskınlığı kan gruplarında incele
+
+Mendel’den Sapmalar’da önce AB0 çaprazlamasını ve alyuvar yüzeyindeki iki antijeni incele. İki şekil Kopya Kağıdı’nın çözümünde de açılır. Konu ve Kopya Kağıdı araması düz ve kıvrık kesme işaretiyle aynı sonucu verir. [TTKB karşılığı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)
+
 # ÖSYM Mania 0.372.0 · Enerji dönüşümünün dört görselli örneği
 
 Işığa bağlı tepkimeleri, Calvin döngüsünü, glikolizi ve fermantasyonu klasik anlatım ve Kopya Kağıtları’nda adım adım incele. Ayrıntılı hesap alıştırmaları “Ek pratik” etiketiyle açılıyor. [TTKB karşılığı](TTKB2026_AYT_BIYOLOJI.md#denetim-tabanında-bulunan-dört-açık)

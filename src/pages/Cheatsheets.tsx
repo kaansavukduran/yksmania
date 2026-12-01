@@ -1,3 +1,4 @@
+import { normalizeSearchText } from "../domain/searchText";
 import { useState } from "react";
 import { Search, ChevronDown, ArrowLeft, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
@@ -24,7 +25,7 @@ export function Cheatsheets({
   );
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
-  const query = search.trim().toLocaleLowerCase("tr-TR");
+  const query = normalizeSearchText(search);
   const readyTopics = [
     ...studyTopics.filter((topic) => builtInCheatSheets.has(topic.id)),
     ...[...builtInCheatSheets.values()]
@@ -121,8 +122,8 @@ export function Cheatsheets({
             const matching = topics.filter(
               (topic) =>
                 !query ||
-                l(subject.name).toLocaleLowerCase("tr-TR").includes(query) ||
-                topic.title.toLocaleLowerCase("tr-TR").includes(query),
+                normalizeSearchText(l(subject.name)).includes(query) ||
+                normalizeSearchText(topic.title).includes(query),
             );
             if (!matching.length) return null;
             const expanded = open === subject.id || !!query;
@@ -172,11 +173,8 @@ export function Cheatsheets({
         (topic) =>
           topic.subjectId.startsWith(exam.toLowerCase() + "-") &&
           (!query ||
-            topic.title.toLocaleLowerCase("tr-TR").includes(query) ||
-            subjects
-              .find((s) => s.id === topic.subjectId)!
-              .name.tr.toLocaleLowerCase("tr-TR")
-              .includes(query)),
+            normalizeSearchText(topic.title).includes(query) ||
+            normalizeSearchText(l(subjects.find((s) => s.id === topic.subjectId)!.name)).includes(query)),
       ) && <Empty text="Bu aramada hazır kopya kağıdı bulunamadı." />}
       <TacticLibrary />
       <p className="scope-note">

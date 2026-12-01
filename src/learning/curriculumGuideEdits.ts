@@ -305,5 +305,66 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "mendelden-sapmalar": {
+    "objectives": [
+      "AB kan grubunda A ve B antijenlerinin birlikte görülmesini açıkla.",
+      "Çok alellilik ile bir bireyin alel sayısını karıştırma.",
+      "Eş baskınlık ve çok alelliliği bir AB0 çaprazlamasında ayırt et."
+    ],
+    "sections": {
+      "updates": {
+        "Hangi varsayım değişti?": {
+          "paragraphs": [
+            "AB grubundaki bir alyuvarın yüzeyinde A ve B antijenleri birlikte görülür. Bu, eş baskınlıktır. AB0 sisteminde popülasyonda üç alel çeşidi bulunması ise çok alelliliktir. Kan grubu örneğini “Çözümlü örnekler” bölümünde adım adım inceleyebilirsin.",
+            "Alel, bir genin farklı biçimidir. Gametler bu lokustan birer alel taşır. Döllenmede iki alel birleşir. Şemada heterozigotun görünümünü, popülasyondaki alel sayısını ve iki lokusun birlikte taşınmasını ayrı ayrı incele."
+          ]
+        },
+        "Eksik baskınlıkta ara fenotip": {
+          "paragraphs": [
+            "Ek pratik. Eksik baskınlık 2026 TTKB sınav kapsamının dışındadır. Çiçek modelimizde RR kırmızı, rr beyaz, Rr pembedir. Rr×Rr için genotip 1 RR:2 Rr:1 rr, fenotip 1 kırmızı:2 pembe:1 beyazdır.",
+            "Ara görünüm alellerin kalıcı olarak karışıp yeni bir alele dönüştüğünü göstermez. Pembe birey R ve r gameti verir; yalnız pembe adlı gamet üretmez. Rr×rr’de yarı pembe yarı beyaz beklenir."
+          ]
+        },
+        "Birden çok gen, birden çok etki": {
+          "paragraphs": [
+            "Ek pratik. Bir genin birden fazla özelliği etkilemesine pleiotropi denir. Bu ayrıntı 2026 TTKB sınav kapsamının dışındadır. Boy gibi bazı özellikler ise birden fazla genin ve çevrenin katkısıyla oluşur.",
+            "Epistaz gibi genler arası etkileşimler de basit dihibrit fenotip sınıflarını değiştirebilir. Belirli bir oranı görüp mekanizmayı koşulsuz kesinleştirme; sorunun tanımladığı ürün, baskınlık ve lokus ilişkisini kullan."
+          ]
+        }
+      }
+    },
+    "examples": {
+      "updates": {
+        "Pembe çiçek": {
+          "scopeNote": "Ek pratik. Eksik baskınlık 2026 TTKB sınav kapsamının dışındadır."
+        }
+      },
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "AB kan grubunda iki antijeni bul",
+            "prompt": "Bir ebeveyn AO, diğeri BO genotipinde. Çocuğun kan grubu AB olabilir mi? Olabiliyorsa alyuvarında hangi antijenler görülür?",
+            "strategy": "Önce kutularda birleşen alelleri bul, sonra AB alyuvarının yüzeyine bak.",
+            "steps": [
+              {
+                "label": "Ebeveynlerden gelen alelleri ayır",
+                "explanation": "AO birey A veya O, BO birey B veya O alelini aktarabilir. Şemadaki her kutu bu gametlerin bir birleşme yolunu gösterir.",
+                "figureTitle": "Çaprazlamada antikoru gamete koyma"
+              },
+              {
+                "label": "AB alyuvarındaki işaretleri karşılaştır",
+                "explanation": "A ile B birleştiğinde AB genotipi oluşur. Şemadaki AB alyuvarında A antijenini üçgenle, B antijenini kareyle bul. İki antijenin birlikte görülmesi eş baskınlıktır.",
+                "figureTitle": "Antijen alyuvar, antikor plazmada"
+              }
+            ],
+            "answer": "Evet. AB için dört eş olasılıklı birleşmeden biri vardır. AB alyuvarının yüzeyinde A ve B antijenleri birlikte bulunur.",
+            "check": "A ve B antijenlerini ayrı ayrı göster. Popülasyondaki üçüncü alel O, bu AB genotipinde yer almaz.",
+            "pitfall": "AB grubundaki iki antijeni tek bir ara antijen sanma."
+          }
+        }
+      ]
+    }
   }
 };

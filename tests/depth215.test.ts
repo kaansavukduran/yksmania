@@ -22,6 +22,10 @@ const added = [
   ["eseyin-belirlenmesi", xSupplement215, xExamples215],
 ] as const;
 
+const revisedExamples: Record<string, { title: string; index: number } | undefined> = {
+  "mendelden-sapmalar": { title: "AB kan grubunda iki antijeni bul", index: 0 },
+};
+
 /* ---------- Bağımsız kaba kuvvet: gamet ve kutu sayımı ---------- */
 
 type F = [number, number];
@@ -81,7 +85,18 @@ describe("depth 0.215.0 TYT Biyoloji kalıtım", () => {
       expect(section.table!.headers.length).toBeLessThanOrEqual(5);
       for (const row of section.table!.rows) expect(row).toHaveLength(section.table!.headers.length);
       expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      const previous = shown.examples.slice(0, -2);
+      const revision = revisedExamples[id];
+      if (revision) {
+        expect(raw.examples.some(({ title }) => title === revision.title), id).toBe(false);
+        expect(previous.splice(revision.index, 1)[0]?.title, id).toBe(revision.title);
+      }
+      const expected = raw.examples.map((example) => {
+        if (id !== "mendelden-sapmalar" || example.title !== "Pembe çiçek") return example;
+        expect(example.scopeNote).toBeUndefined();
+        return { ...example, scopeNote: "Ek pratik. Eksik baskınlık 2026 TTKB sınav kapsamının dışındadır." };
+      });
+      expect(previous, id).toEqual(expected);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);

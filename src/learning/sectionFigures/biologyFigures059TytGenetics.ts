@@ -287,10 +287,10 @@ const tri = (x: number, y: number, s: number): El => poly([v(x - s, y - s * 0.8)
 const sq = (x: number, y: number, s: number): El => rect(x - s * 0.85, y - s * 0.85, x + s * 0.85, y + s * 0.85, { tone: "b", fill: "b", thin: true });
 const antigen: FigureDef = {
   caption:
-    "Antijen alyuvar yüzeyinde, antikor plazmadadır. A grubunun alyuvarında A antijeni (üçgen), plazmasında anti-B; B grubunda B antijeni (kare) ve anti-A; AB'de iki antijen, antikor yok; O'da A/B antijeni yok, plazmada anti-A ve anti-B. Standart yetişkin tablosu, şematik çizim.",
-  alt: "Dört alyuvar dairesi yan yana: A grubunun çevresinde üçgenler, B grubunun karelerle, AB grubunun hem üçgen hem karelerle çevrili, O grubu işaretsiz. Her dairenin altında plazmadaki antikor yazılı.",
+    "Antijen alyuvar yüzeyinde, antikor plazmadadır. A grubunun alyuvarında A antijeni (üçgen), plazmasında anti-B; B grubunda B antijeni (kare) ve anti-A; AB’de A ve B antijenleri görülür, plazmada anti-A ve anti-B bulunmaz; O'da A/B antijeni yok, plazmada anti-A ve anti-B. Standart yetişkin tablosu, şematik çizim.",
+  alt: "Dört alyuvar dairesi yan yana: A grubunun çevresinde üçgenler, B grubunun karelerle, AB grubunun hem üçgen hem karelerle çevrili, O grubu işaretsiz. Her dairenin altında plazmadaki anti-A ve anti-B durumu yazılı.",
   draw: () => {
-    const rows: [string, boolean, boolean, string][] = [["A", true, false, "anti-B"], ["B", false, true, "anti-A"], ["AB", true, true, "antikor yok"], ["O", false, false, "anti-A, anti-B"]];
+    const rows: [string, boolean, boolean, string][] = [["A", true, false, "anti-B"], ["B", false, true, "anti-A"], ["AB", true, true, "anti-A ve, anti-B yok"], ["O", false, false, "anti-A, anti-B"]];
     const els: El[] = [];
     rows.forEach(([g, a, b, ab], i) => {
       const x = i * 3.0 + 1.3;
@@ -306,7 +306,7 @@ const antigen: FigureDef = {
       els.push(txt(v(x, 1.55), "plazma:", "c", { small: true, tone: "muted" }), ...ab.split(", ").map((s, k) => txt(v(x, 0.9 - k * 0.6), s, "c", { small: true, bold: true })));
     });
     els.push(...pad(v(-0.2, 4.7), v(11.0, -0.2)));
-    return { els, legend: [{ code: "A", label: "A antijeni: üçgen", tone: "c" }, { code: "B", label: "B antijeni: kare", tone: "b" }], readout: ["Antijen hücrede, antikor plazmada: yerlerini değiştirirsen mantık tersine döner.", "0 alyuvarında hiçbir molekül yok denmez; yalnız A/B antijeni yoktur."] };
+    return { els, legend: [{ code: "A", label: "A antijeni: üçgen", tone: "c" }, { code: "B", label: "B antijeni: kare", tone: "b" }], readout: ["Antijen hücrede, antikor plazmada: yerlerini değiştirirsen mantık tersine döner.", "O grubunun alyuvarında A ve B antijenleri bulunmaz."] };
   },
 };
 
@@ -463,6 +463,8 @@ export const biologyFigures059TytGenetics: Record<string, Record<string, FigureD
     "En az biri, tam biri ve beklenti": atLeast,
   },
   "mendelden-sapmalar": {
+    "Çaprazlamada antikoru gamete koyma": aboCrossFig,
+    "Antijen alyuvar, antikor plazmada": antigen,
     "Eksik baskınlıkta ara fenotip": incomplete,
     "Çok alel popülasyona, iki alel bireye aittir": multiAllele,
     "Bağlılıkta kromozom düzenini yaz": linkage,

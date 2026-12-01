@@ -1,8 +1,8 @@
 {
-  "version": "0.372.0",
+  "version": "0.373.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fotosentez, oksijenli solunum ve fermantasyonda şemalı temel örnekler öne çıktı. Ayrıntılı hesaplar 2026 sınav kapsamına göre ek pratik olarak işaretlendi.",
-    "en": "Illustrated core examples now come first in four photosynthesis, respiration and fermentation lessons, with detailed calculations marked as extension practice."
+    "tr": "Mendel’den Sapmalar dersinde AB0 çaprazlaması ve eş baskınlık iki çözüm şekliyle anlatılıyor. Eksik baskınlık örneği ek pratik olarak işaretlendi.",
+    "en": "The Mendelian inheritance lesson now opens with an illustrated ABO cross and codominance example. Incomplete dominance is marked as extension practice."
   }
 }
