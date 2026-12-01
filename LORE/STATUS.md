@@ -1,5 +1,11 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.332.0 Isı ve Kimya
+
+- Isı ve Sıcaklık görseli iki başlangıç sırasını ve eşit sıcaklığı karşılaştırıyor. Ok sıcak örnekten soğuğa, dengenin de gösterildiği eğrilere dayanıyor. Başlangıçta sıcaklıklar eşitse net aktarım yok. TTKB 2026 fiziksel 159–160, `9.5.1.4–5` ve `9.5.3.1`. [TYT Fizik](../docs/TTKB2026_TYT_FIZIK.md)
+- Kapalı kapta yoğuşma hızı sıfırdan başlar ve yalnız dinamik dengede buharlaşma hızıyla aynı olur. Bağıl nem çizimi sabit toplam basınç ve karışım koşulunu gösterir. Yüzde hesabı ek pratik olarak işaretli. [TYT Kimya](../docs/TTKB2026_TYT_KIMYA.md)
+- 36 TYT Biyoloji ve 40 TYT Coğrafya başlığı kaynakla karşılaştırıldı. 2026 TTKB denetimi toplam 273 uygulama başlığını kapsıyor. Enzim hikâyesinde sıcaklık verisine uygun grafik ve Coğrafya’da gerçek aylık meteoroloji verisi güncel açıklar. [Biyoloji](../docs/TTKB2026_TYT_BIYOLOJI.md) · [Coğrafya](../docs/TTKB2026_TYT_COGRAFYA.md)
+
 ## 1 Aralık 2026 · 0.331.0 birim çember ve ders denetimi
 
 - TYT Trigonometri’de 0°–180° birim çemberi, eksen izdüşümlerini ve tanımsız oranları gösteren sürgü eklendi. Aynı çizim, 30°–150° örneği ve eksen tablosu Kopya Kağıdı’nda da açılır. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)

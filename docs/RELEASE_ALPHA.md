@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.332.0 · Isının yönü ve buhar dengesi
+
+Çay Bardaklarının Ateşkesi’nde başlangıç sıcaklıklarının sırasını değiştir ve ısının yönünü denetle. Kapalı kap grafiği başlangıç, buhar birikimi ve dinamik dengeyi ayrı gösterir. Bağıl nemde su buharının kısmi basıncını sabit tutan koşullar çizimin yanında açıklanır.
+
 # ÖSYM Mania 0.331.0 · Birim çember, alan ve benzerlik
 
 TYT Trigonometri’de açı değiştikçe P’nin koordinatlarını, izdüşümlerini ve oranlarını birlikte oku. 0°, 90° ve 180° için tanımsız olan oran, Kopya Kağıdı’nın tablosunda da görünür. Üçgende Alan, Eşlik ve Benzerlik ve Üçgen Eşitsizliği dersleri 14 yeni resmî kitapçık bağlantısı aldı.

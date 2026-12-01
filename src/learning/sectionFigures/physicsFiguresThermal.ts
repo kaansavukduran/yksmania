@@ -63,6 +63,7 @@ function stack(x: number, parts: [number, string, Tone][], scale: number, title:
 
 const C_SU = 4.2;
 const LF = 334;
+const heatContactCases = [[80, 20], [20, 80], [50, 50]] as const;
 
 const heatCapacityFromSlope: FigureDef = {
   caption: "İki su örneğinde öz ısı eşit. Kütlesi büyük örnek aynı sıcaklık artışı için daha fazla enerji alır. Q–ΔT doğrusunun eğimi ısı sığasıdır.",
@@ -117,23 +118,37 @@ const isi: Record<string, FigureDef> = {
   },
   "Isı nereye akar, denge ne zaman oluşur?": {
     caption:
-      "Eşit ısı sığalı 80 °C ve 20 °C örnekler temas ediyor (yalıtılmış). Net enerji sıcaktan soğuğa akar; fark azaldıkça aktarım yavaşlar ve iki eğri 50 °C'de buluşur. Dengede sıcaklıklar eşittir, iç enerjiler eşit olmak zorunda değildir. Eğrinin biçimi nitel çizilmiştir.",
-    alt: "Sıcaklık–zaman grafiği: 80'den inen ve 20'den çıkan iki eğri 50 derecede yatay olarak birleşiyor; arada sıcaktan soğuğa ok.",
-    draw: () => {
+      "Isıl temastaki iki örneğin ısı sığaları eşit ve sabit. Çevreyle enerji alışverişi yok. Başlangıç sıcaklıklarını değiştir. Net aktarım sıcaktan soğuğa gider ve sıcaklıklar yaklaştıkça yavaşlar. Eğriler zamanın nitel modelidir.",
+    alt: "A ve B’nin sıcaklıkları aynı grafikte gösterilir. Ok sıcak eğriden soğuk eğriye doğrudur. İki örnek eşit sıcaklıkta başlarsa tek yatay çizgi ve sıfır net aktarım gösterilir.",
+    steps: ["A daha sıcak", "B daha sıcak", "A ve B eşit"],
+    draw: (_value, step) => {
+      const [ta, tb] = heatContactCases[step] ?? heatContactCases[0];
+      const equilibrium = (ta + tb) / 2;
+      const transfer = ta > tb ? "A’dan B’ye" : "B’den A’ya";
       const sy = 0.06;
-      const hot = Array.from({ length: 41 }, (_, i) => { const t = i / 5; return v(t, (50 + 30 * Math.exp(-t / 1.6)) * sy); });
-      const cold = Array.from({ length: 41 }, (_, i) => { const t = i / 5; return v(t, (50 - 30 * Math.exp(-t / 1.6)) * sy); });
+      const pointAt = (initial: number, t: number): V => v(t, (equilibrium + (initial - equilibrium) * Math.exp(-t / 1.6)) * sy);
+      const samples = (initial: number) => Array.from({ length: 41 }, (_, i) => pointAt(initial, i / 5));
       return {
         els: [
-          ...axes(v(0, 0), 8, 5, "t", "T (°C)"),
-          curve(hot, "warn"),
-          curve(cold, "b"),
-          seg(v(0, 50 * sy), v(8, 50 * sy), { dash: true, thin: true, tone: "muted" }),
+          ...axes(v(0, 0), 8, 5, "Zaman", "T (°C)"),
           txt(v(0, 80 * sy), "80", "w", { small: true }),
           txt(v(0, 20 * sy), "20", "w", { small: true }),
-          txt(v(8, 50 * sy), "denge 50 °C", "e", { small: true, tone: "c" }),
-          vec(v(1, 3.9), v(1, 1.9), { tone: "a", bold: true }),
-          txt(v(1, 3.4), "Q", "e", { small: true, tone: "a", bold: true }),
+          txt(v(8, equilibrium * sy), `${equilibrium} °C`, "e", { small: true, tone: "c" }),
+          ...(ta === tb ? [
+            curve(samples(ta), "a"),
+            txt(v(1.9, ta * sy), "A ve B", "n", { small: true, tone: "a", bold: true }),
+          ] : [
+            curve(samples(ta), "a"),
+            curve(samples(tb), "b"),
+            seg(v(0, equilibrium * sy), v(8, equilibrium * sy), { dash: true, thin: true, tone: "muted" }),
+            txt(pointAt(ta, 0.3), "A", ta > tb ? "n" : "s", { small: true, tone: "a", bold: true }),
+            txt(pointAt(tb, 0.3), "B", tb > ta ? "n" : "s", { small: true, tone: "b", bold: true }),
+            vec(pointAt(Math.max(ta, tb), 1), pointAt(Math.min(ta, tb), 1), { tone: "c", bold: true }),
+          ]),
+        ],
+        readout: [
+          `Başlangıçta A ${ta} °C, B ${tb} °C.`,
+          ta === tb ? "İki sıcaklık eşit. Net ısı aktarımı yok." : `Net ısı aktarımı ${transfer}. İki sıcaklık ${equilibrium} °C’ye yaklaşır.`,
         ],
       };
     },

@@ -48,19 +48,42 @@ const vpTable: FigureDef = {
   },
 };
 
+const vaporRate = 2.4;
+const equilibriumStart = 4.6;
+const ratePlotEnd = 6.6;
+const vaporStages = [
+  { name: "Başlangıç", time: 0, readout: "Başlangıçta sıvı buharlaşır. Kapta henüz buhar olmadığı için yoğuşma hızı sıfırdır." },
+  { name: "Buhar birikiyor", time: 2.5, readout: "Buhar biriktikçe yoğuşma hızlanır. Buharlaşma daha hızlı olduğu için buhar miktarı hâlâ artar." },
+  { name: "Dinamik denge", time: 5.5, readout: "Buharlaşma ve yoğuşma hızları eşit ve sıfırdan büyüktür. Buhar basıncı sabit kalır, iki geçiş de sürer." },
+];
+
+function condensationRate(time: number): number {
+  const progress = Math.min(time / equilibriumStart, 1);
+  return vaporRate * progress * (2 - progress);
+}
+
 const closedRates: FigureDef = {
   caption:
-    "Havası alınmış kapalı kapta sabit sıcaklıkta buharlaşma hızı sabit kalırken gazda biriken buharla yoğuşma hızı artar ve buharlaşma hızına eşitlenir. Dengede iki hız eşittir, ikisi de sıfır değildir. Eğriler şematiktir, ölçekli değil.",
-  alt: "Yatay eksen zaman, dikey eksen hız. Yatay düz buharlaşma çizgisi ve sıfırdan yükselip ona yaklaşan yoğuşma eğrisi; sağda 'denge' bölgesi.",
-  draw: () => {
-    const R = 2.4;
+    "Başlangıçta havası alınmış, sabit sıcaklıktaki kapalı kabı üç adımda izle. Kapta sıvı kalır ve sıvının yüzey alanı sabittir. Eğriler hızların ilişkisini gösteren nitel bir şemadır.",
+  alt: "Yatay eksen zaman, dikey eksen hız. Buharlaşma hızı yatay çizgidir. Yoğuşma sıfırdan başlar ve artar. Denge bölgesinde iki çizgi aynı yüksekliktedir. Daireler seçili adımdaki hızları gösterir.",
+  steps: vaporStages.map(({ name }) => name),
+  draw: (_value, step) => {
+    const { time, readout } = vaporStages[step];
+    const condensation = condensationRate(time);
     const els: El[] = [...axes(v(0, 0), 7.2, 3.4, "zaman", "hız")];
-    els.push(seg(v(0, R), v(6.6, R), { tone: "a", bold: true }), txt(v(6.6, R), "buharlaşma", "e", { tone: "a", small: true, bold: true }));
-    els.push(poly(curve((t) => R * (1 - Math.exp(-t * 0.9)), 0, 6.6, 60, (t) => t, (y) => y - 0.06), { tone: "c", open: true, bold: true, smooth: true }));
-    els.push(txt(v(2.0, R * (1 - Math.exp(-1.8)) - 0.1), "yoğuşma", "se", { tone: "c", small: true, bold: true }));
-    els.push(seg(v(4.6, 0), v(4.6, 3.0), { tone: "muted", dash: true, thin: true }), txt(v(5.6, 3.0), "denge: hızlar eşit", "n", { tone: "ink", small: true, bold: true }));
+    els.push(
+      seg(v(0, vaporRate), v(ratePlotEnd, vaporRate), { tone: "a", bold: true }),
+      txt(v(2.2, vaporRate + 0.3), "buharlaşma", "n", { tone: "a", small: true, bold: true }),
+      poly(curve(condensationRate, 0, equilibriumStart, 60, (x) => x, (y) => y), { tone: "c", open: true, bold: true }),
+      seg(v(equilibriumStart, vaporRate), v(ratePlotEnd, vaporRate), { tone: "c", dash: true, thin: true }),
+      txt(v(1.6, condensationRate(1.6) - 0.3), "yoğuşma", "se", { tone: "c", small: true, bold: true }),
+      txt(v(5.6, vaporRate + 0.3), "eşit hızlar", "n", { tone: "ink", small: true, bold: true }),
+      seg(v(time, 0), v(time, vaporRate), { tone: "muted", dash: true, thin: true }),
+      circle(v(time, vaporRate), 0.1, { tone: "a", fill: "a", bold: true }),
+      circle(v(time, condensation), 0.17, { tone: "c", fill: condensation === vaporRate ? undefined : "c", bold: true }),
+    );
     els.push(...pad(-0.6, 3.9, 9.4, -0.7));
-    return { els, readout: ["Başta yoğuşma ≈ 0; buhar biriktikçe artar.", "Dengede iki geçiş sürer: gaz basıncı sabit görünür, moleküller yer değiştirir."] };
+    return { els, readout: [readout] };
   },
 };
 
@@ -105,21 +128,25 @@ const boilP: FigureDef = {
 
 const rh: FigureDef = {
   caption:
-    "İleri ile havayı ısıt; su buharının kısmi basıncı p = 11,9 mmHg sabit (su alışverişi yok). Bağıl nem = 100 · p ÷ P*. 25 °C'de P* = 23,8 → %50; ısınınca P* büyür ve bağıl nem azalır, su molekülü sayısı değişmez. P* değerleri MEBİ tablosundan.",
-  alt: "İki yatay çubuk: sabit p ve sıcaklıkla büyüyen P*; okumada bağıl nem yüzdesi.",
+    "Hareketli pistonlu, sızdırmaz kaptaki havayı ısıt. Hacim değişirken toplam basınç sabit kalır. Karışımın su buharı mol kesri de değişmez. Doygunluk basınçları MEBİ tablosundandır. Yüzde hesabı ek pratiktir.",
+  alt: "Üstte su buharının 11,9 mmHg olan sabit kısmi basıncı. Altta sıcaklık artarken uzayan doygunluk basıncı çubuğu. Altındaki okuma satırında bağıl nem yüzdesi azalır.",
   steps: ["25 °C", "50 °C", "70 °C"],
   draw: (_v, step) => {
     const [t, P] = VP[step];
-    const r = (100 * 11.9) / P;
+    const vaporPressure = 11.9;
+    const r = (100 * vaporPressure) / P;
     const els = hbars(
       [
-        { label: "p (buhar)", value: 11.9, tone: "c", text: "11,9 mmHg" },
+        { label: "p (buhar)", value: vaporPressure, tone: "c", text: `${nf(vaporPressure, 1)} mmHg` },
         { label: `P* (${t} °C)`, value: P, tone: "muted", text: `${nf(P, 1)} mmHg`, hollow: true },
       ],
       { w: 5.0, max: 233.7, gap: 0.9 },
     );
     els.push(...pad(-2.8, 0.8, 8.4, -1.6));
-    return { els, readout: [`Bağıl nem = 100 · 11,9 ÷ ${nf(P, 1)} = %${nf(r, 1)}`, "Pay toplam atmosfer basıncı değil, su buharının kısmi basıncıdır."] };
+    return { els, readout: [
+      `Bağıl nem = 100 · ${nf(vaporPressure, 1)} ÷ ${nf(P, 1)} = %${nf(r, 1)}`,
+      "Kısmi basınç, toplam basınç ile su buharının mol kesrinin çarpımıdır. İkisi de sabitken doygunluk basıncı sıcaklıkla artar.",
+    ] };
   },
 };
 
