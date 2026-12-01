@@ -2,6 +2,7 @@ import { photoelectricReview } from "./photoelectricReview";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
+import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
@@ -926,7 +927,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }],
+  }, digitSetsSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",

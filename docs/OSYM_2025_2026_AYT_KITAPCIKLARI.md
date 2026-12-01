@@ -41,3 +41,5 @@ Dokuz soru, şekil ve verilenlerin okunabildiği boyutta ayrıca incelendi. AYT 
 | 2026 · 28 | 1, 2, 3, 4 | Sayı basamakları, köklü ifadeler, mutlak değer, bölünebilme |
 | 2026 · 29 | 5 | Asal sayılar ve eşitsizlik |
 | 2026 · 30 | 9, 10 | Kümeler, mantık ve köklü sayıların sayı kümeleriyle ilişkisi |
+
+2026 Matematik 9’da kümelerin içerilmesini şekilden okumak gerekiyor. Kümeler dersine 1–49 aralığındaki sayılarla özgün bir şema eklendi. Öğrenci aynı sayının çift, asal, sonu 4 olan ve iki basamaklı gruplarındaki durumunu değiştirebilir. Şema ilişkileri, tablo koşulları, çözümlü örnek ise alt küme ve kesişimin nasıl ayırt edildiğini gösterir. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=kumeler) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-222) · [ÖSYM fiziksel 30](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30) · [TTKB fiziksel 126](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=126)

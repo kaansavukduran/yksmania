@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.366.0 · Bir sayının küme üyeliğini izle
+
+Sayıyı değiştir. Çift ve asal bölgelerinin nerede kesiştiğini, sonu 4 olanların nereye sığdığını, basamak sayısının ayrı bir koşul olduğunu gör. Aynı şema, tablo ve çözümlü örnek Kopya Kağıdı’nda da açılır. [Kaynak eşleşmesi](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)
+
 # ÖSYM Mania 0.365.0 · AYT Matematik ortak temelleri
 
 On dört AYT Matematik kaydından mevcut basamak, köklü ve üslü sayılar, eşitsizlik, mutlak değer, bölünebilme, kümeler ve mantık derslerine geç. Ortak ders ekranında AYT ve TYT kayıtları ayrı görünür. [Kaynak eşleşmeleri](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)

@@ -1,5 +1,7 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { threeSetCount029, threeSetCount029Example } from "../threeSetCountSource029Model";
+import { digitSetsTitle } from "../digitSets";
+import { digitSetsFigure } from "./digitSetsFigure";
 
 /*
  * TYT Matematik: absolute value as distance on the number line, a two-set
@@ -248,6 +250,7 @@ export const mathFiguresTyt: Record<string, Record<string, FigureDef>> = {
   kumeler: {
     "Sözel problemde önce dört ayrık bölgeyi doldur": venn,
     "Üç kümenin ayrık bölgelerini içten dışa doldur": threeSetRegions,
+    [digitSetsTitle]: digitSetsFigure,
   },
   "oran-oranti": {
     "Ters orantı: sabit işte çarpım": proportion,

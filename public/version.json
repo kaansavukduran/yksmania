@@ -1,8 +1,8 @@
 {
-  "version": "0.365.0",
+  "version": "0.366.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2025 ve 2026 AYT Matematikten 14 soru, basamak, köklü sayı, mutlak değer, bölünebilme, küme ve mantık gibi mevcut ortak derslere bağlandı.",
-    "en": "Fourteen 2025 and 2026 AYT Mathematics questions now lead to shared foundational lessons such as place value, radicals, divisibility, sets and logic."
+    "tr": "Kümeler dersinde bir sayıyı seç. Çiftler, asallar ve sonu 4 olanlar arasındaki ilişkiyi gör. Basamak grubu, kesişim ve alt küme işlemi Kopya Kağıdı’nda da çalışır.",
+    "en": "Choose a number and explore even numbers, primes, and numbers ending in four. Compare digit groups, intersections, and subsets in the lesson and cheat sheet."
   }
 }
