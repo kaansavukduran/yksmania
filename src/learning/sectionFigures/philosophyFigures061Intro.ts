@@ -1,3 +1,5 @@
+import { facadeFigureTitle } from "../facadeTeaching";
+import { facadeFigure } from "./facadeFigure";
 import { poly, seg, txt, v, type El, type FigureDef } from "./figureKit";
 import { argFig, flowFig, rowsFig, tableFig } from "./turkishFigures060Kit";
 
@@ -236,6 +238,7 @@ const twoDistributionRules: FigureDef = {
 
 export const philosophyFigures061Intro: Record<string, Record<string, FigureDef>> = {
   "sanat-felsefesi": {
+    [facadeFigureTitle]: facadeFigure,
     "Sanatçı, eser ve izleyici": artTriad,
     "Taklit yaklaşımının temel sorusu": approaches,
     "Güzelliğin düşünürlere göre açıklanması": beauty,

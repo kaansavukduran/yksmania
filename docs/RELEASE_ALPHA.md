@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.374.0 · Bir cepheyi gözlemle, yorumunu gerekçelendir
+
+İki okuma salonunun pencere düzenini karşılaştır. Çizimde görülenlerle estetik yorumu ayrı oku. Aynı model Sanat Felsefesi dersinde, Kopya Kağıdı’nda ve Aion’un mevcut hikâyesinde açılır. [TTKB karşılığı](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)
+
 # ÖSYM Mania 0.373.0 · Eş baskınlığı kan gruplarında incele
 
 Mendel’den Sapmalar’da önce AB0 çaprazlamasını ve alyuvar yüzeyindeki iki antijeni incele. İki şekil Kopya Kağıdı’nın çözümünde de açılır. Konu ve Kopya Kağıdı araması düz ve kıvrık kesme işaretiyle aynı sonucu verir. [TTKB karşılığı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)

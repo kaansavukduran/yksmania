@@ -366,5 +366,41 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "sanat-felsefesi": {
+    "sections": {
+      "updates": {
+        "Kent, mimari ve duyarlılık": {
+          "figureTitle": "İki okuma salonunun cephesini karşılaştır"
+        }
+      }
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 1,
+          "item": {
+            "title": "Cepheden yargıya hangi ayrıntıyla geçtin?",
+            "prompt": "Bir öğrenci A cephesini düzenli buluyor. Bir başkası B cephesindeki büyük pencereyi etkileyici buluyor. Şemada hangi ayrıntı hangi yargıya dayanak verir?",
+            "strategy": "Önce çizimde kontrol edebileceğin özelliği söyle. Ardından onu hangi ölçütle değerlendirdiğini yaz.",
+            "steps": [
+              {
+                "label": "Tekrarı gözle",
+                "explanation": "Dört pencere eş genişlikte. Ortadaki kapının iki yanında ikişer pencere var. Pencerelerin kapı çevresinde tekrarlanması, düzen ve ritim yorumunu destekler.",
+                "figureTitle": "İki okuma salonunun cephesini karşılaştır"
+              },
+              {
+                "label": "Vurguyu gerekçelendir",
+                "explanation": "Kapı solda. Geniş pencere ortaya yakın, dar pencere sağda. Bu farkı odak ölçütü olarak kullanabilirsin. Gerçek iç mekân aydınlığını öğrenmek için yön, gölge ve cam özellikleri de gerekir.",
+                "figureTitle": "İki okuma salonunun cephesini karşılaştır"
+              }
+            ],
+            "answer": "A için eş boyut ve tekrar, B için geniş pencerenin diğer açıklıklardan ayrılması gözlenebilir. Düzen ve vurgu bu gözlemlere dayanarak seçilen estetik ölçütlerdir.",
+            "check": "Kendi çevrenden bildiğin bir yapıyı düşün. Bir gözlem ve o gözleme dayanan bir estetik yorum yaz.",
+            "pitfall": "Kişisel yorumu çizimde ölçülmüş bir olgu gibi sunma."
+          }
+        }
+      ]
+    }
   }
 };

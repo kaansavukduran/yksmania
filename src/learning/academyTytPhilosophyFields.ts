@@ -1,3 +1,4 @@
+import { facadeFigureTitle } from "./facadeTeaching";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytPhilosophyFields = [
@@ -109,6 +110,7 @@ export const academyTytPhilosophyFields = [
     ],
     method: "Öznel bir estetik gerekçe izleyicinin duygu ve deneyimine dayanabilir. Eser merkezli gerekçeler oran, kompozisyon veya teknik özellikleri öne çıkarabilir. Burada öncelik, hangi ölçütün kullanıldığını saptamaktır.",
     activity: { figureTitle: "Öznel ve nesnel güzellik ölçütleri", instructions: "Bir yorum seç. Gerekçeyi izleyici deneyimi ve eserin biçimsel özelliği olarak ayır." },
+    relatedActivity: { figureTitle: facadeFigureTitle, instructions: "İki cephenin açıklıklarını karşılaştır. Pencerelerin düzenini ve bu düzenden çıkardığın estetik yorumu ayrı ayrı söyle." },
     example: { question: "‘Bu resim çocukluğumu hatırlattığı için beni etkiliyor.’ yargısı neye dayanır?", steps: ["Gerekçe izleyicinin kişisel anısıdır.", "Bu nedenle yorum öznel deneyimi öne çıkarır."] },
     challenge: {
       title: "İkinci Sergi Kartı",

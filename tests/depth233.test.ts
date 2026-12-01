@@ -53,8 +53,15 @@ describe("TYT Felsefe 2 depth 0.233", () => {
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
       expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples).toHaveLength(raw.examples.length + (theorySupplements[id] ?? []).reduce((n, s) => n + (s.examples?.length ?? 0), 0));
+      const previous = shown.examples.slice(0, -2);
+      const hasFacadeExample = id === "sanat-felsefesi";
+      if (hasFacadeExample) {
+        const title = "Cepheden yargıya hangi ayrıntıyla geçtin?";
+        expect(raw.examples.some((example) => example.title === title)).toBe(false);
+        expect(previous.splice(1, 1)[0]?.title).toBe(title);
+      }
+      expect(previous, id).toEqual(raw.examples);
+      expect(shown.examples).toHaveLength(raw.examples.length + examples.length + Number(hasFacadeExample));
       expect(theorySupplements[id]).toEqual([added]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);

@@ -1,8 +1,8 @@
 {
-  "version": "0.373.0",
+  "version": "0.374.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mendel’den Sapmalar dersinde AB0 çaprazlaması ve eş baskınlık iki çözüm şekliyle anlatılıyor. Eksik baskınlık örneği ek pratik olarak işaretlendi.",
-    "en": "The Mendelian inheritance lesson now opens with an illustrated ABO cross and codominance example. Incomplete dominance is marked as extension practice."
+    "tr": "Sanat Felsefesi’nde iki okuma salonu cephesini karşılaştır. Görülebilen ayrıntıyı estetik yorumdan ayıran çizim derste, Kopya Kağıdı’nda ve Aion’un hikâyesinde açılıyor.",
+    "en": "Compare two reading room façades in Philosophy of Art. An interactive drawing separates visible details from aesthetic judgments in the lesson, handout, and Aion story."
   }
 }
