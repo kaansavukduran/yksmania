@@ -48,28 +48,38 @@ const iv: FigureDef = {
 const KMAX = 1;
 const retard: FigureDef = {
   caption:
-    "Katotta en hızlı elektronun kinetik enerjisi Kmax = 1 eV. V = V(anot) − V(katot). Anotta K = Kmax + eV. Pozitif V hızlandırır; V = −1 V'ta en hızlı elektron da anoda ulaşamaz ve akım kesilir. Yine de ışık katottan elektron koparmaya devam eder (2026 AYT Fen 13 mantığı).",
+    "Katotta en hızlı elektronun kinetik enerjisi Kmax = 1 eV. V = V(anot) − V(katot). Anotta K = Kmax + eV. Pozitif V hızlandırır; V = −1 V’ta en hızlı elektronun sınır enerjisi sıfırdır. Bu ideal modelde akım kesilir ve katottan elektron kopması sürer.",
   alt: "Solda katot, sağda anot; aralarında elektronun enerji çubuğu: katotta 1 eV, anotta 1 + V eV; gerilim sürgüsüyle anottaki çubuk uzar, kısalır ya da kesme durumunda kırmızı uyarıya döner.",
   param: { label: "V (anot − katot)", min: -1.6, max: 1, step: 0.2, init: -0.6, unit: " V" },
   draw: (V) => {
     const els: El[] = [];
-    const ka = KMAX + V;
+    const ka = Number((KMAX + V).toFixed(12));
     els.push(poly([v(0, -0.2), v(0.3, -0.2), v(0.3, 3.2), v(0, 3.2)], { tone: "c", fill: "c", thin: true }), txt(v(0.15, 3.2), "katot", "n", { small: true, tone: "c" }));
     els.push(poly([v(6, -0.2), v(6.3, -0.2), v(6.3, 3.2), v(6, 3.2)], { tone: "b", fill: "b", thin: true }), txt(v(6.15, 3.2), "anot", "n", { small: true, tone: "b" }));
     const S = 1.6;
     els.push(poly([v(0.8, 0), v(1.6, 0), v(1.6, KMAX * S), v(0.8, KMAX * S)], { tone: "a", fill: "a", thin: true }), txt(v(1.2, KMAX * S), `${fmt(KMAX, 1)} eV`, "n", { small: true, tone: "a" }));
-    if (ka >= 0) {
+    if (ka > 0) {
       els.push(poly([v(4.7, 0), v(5.5, 0), v(5.5, ka * S), v(4.7, ka * S)], { tone: "c", fill: "c", thin: true }), txt(v(5.1, ka * S), `${fmt(ka, 1)} eV`, "n", { small: true, tone: "c" }));
       els.push(vec(v(1.8, 0.4), v(4.5, 0.4), { tone: V >= 0 ? "c" : "warn" }));
+    } else if (ka === 0) {
+      els.push(
+        vec(v(1.8, 0.4), v(4.5, 0.4), { tone: "warn", dash: true }),
+        seg(v(4.7, 0), v(5.5, 0), { tone: "warn", bold: true }),
+        txt(v(5.1, 0), "0 eV", "n", { small: true, tone: "warn" }),
+      );
     } else {
       els.push(vec(v(1.8, 0.4), v(3.3, 0.4), { tone: "warn" }), vec(v(3.3, 0.7), v(1.8, 0.7), { tone: "warn" }));
       els.push(txt(v(4.9, 0.5), "ulaşamaz", "c", { small: true, bold: true, tone: "warn" }));
     }
     els.push(ball(v(1.9, 0.4), 0.08, "b"));
     els.push(txt(v(-0.6, 4.0), " ", "c"), txt(v(6.9, -0.6), " ", "c"));
+    const energy = `Anotta K = 1 + (${fmt(V, 1)}) = ${fmt(ka, 1)} eV.`;
+    const result = ka > 0 ? `${energy} Akım var.`
+      : ka === 0 ? `${energy} Akım kesilir. Katottan elektron kopması sürer.`
+      : `1 + (${fmt(V, 1)}) < 0. En hızlı elektron da anoda ulaşamaz. Akım yok.`;
     return {
       els,
-      readout: [ka >= 0 ? `Anotta K = 1 + (${fmt(V, 1)}) = ${fmt(ka, 1)} eV → akım var` : `1 + (${fmt(V, 1)}) < 0 → en hızlı elektron da geri döner, akım yok`, "Durdurma gerilimi büyüklüğü Vs = Kmax/e = 1 V; işaretli kesme noktası V = −1 V."],
+      readout: [result, "Durdurma geriliminin büyüklüğü Vs = Kmax/e = 1 V. İşaretli kesme noktası V = −1 V."],
     };
   },
 };

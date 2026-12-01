@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.354.0 · Fotoelektrikte eşik, akım ve kesme
+
+İki metalin eşiklerini ve üç fotoelektrik grafiğini Kopya Kağıdı’ndan aç. Kesme noktasında katottan elektron kopması sürerken akımın neden durduğunu gör. [2026 TTKB karşılığı](TTKB2026_AYT_FIZIK.md#öncelikli-uygulama-açıkları)
+
 # ÖSYM Mania 0.353.0 · Ebeveyn ve gamet seçimi
 
 Punnett karesinde ebeveyn çiftini ve kutuyu seç. Kutuyu oluşturan iki aleli ve genotip ile fenotip paylarını oku. Ders, Kopya Kağıdı ve Bezelyenin Dört Kutulu Daveti çevrimdışı çalışır. [2026 TTKB karşılığı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)

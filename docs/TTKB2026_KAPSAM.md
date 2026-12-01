@@ -16,6 +16,6 @@
 | [TYT Din](TTKB2026_TYT_DIN_KULTURU.md) | 20 | Dinlerin doğuş ve yayılım haritaları |
 | [AYT Matematik](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#ayt-matematik--17-başlık) | 17 | Fonksiyon grafiğinde yatay ve düşey dönüşümlerin karşılaştırılması |
 | [AYT Geometri](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#ayt-geometri--4-başlık) | 4 | Doğru, çember ve konik örneklerinin ayrı Kopya Kağıdı çizimleri |
-| [AYT Fizik](TTKB2026_AYT_FIZIK.md) | 46 | Fotoelektrik olayın deney grafiği ve Kopya Kağıdı |
+| [AYT Fizik](TTKB2026_AYT_FIZIK.md) | 46 | Basit makine ve güneş pilli düzeneklerin güvenli tasarımını karşılaştırma |
 | [AYT Kimya](TTKB2026_AYT_KIMYA.md) | 55 | Daniell pilinde tuz köprüsünün iki iyon yönü |
 | [AYT Biyoloji](TTKB2026_AYT_BIYOLOJI.md) | 75 | Fotosentez ve solunum evrelerinde girdi ve ürünlerin aynı çizimde izlenmesi |

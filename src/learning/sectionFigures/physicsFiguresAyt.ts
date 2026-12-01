@@ -138,9 +138,12 @@ const photo: FigureDef = {
       const f1 = 12.5;
       els.push(seg(v(X(f0), 0), v(X(f1), Y(H_EV * f1 * 1e14 - m.W)), { tone: m.tone, bold: true }), ball(v(X(f0), 0), 0.09, m.tone));
       els.push(txt(v(X(f1), Y(H_EV * f1 * 1e14 - m.W)), m.name, "e", { tone: m.tone, small: true, bold: true }));
-      const K = H_EV * f - m.W;
+      const K = Number((H_EV * f - m.W).toFixed(12));
       if (K > 0) els.push(ball(v(X(f14), Y(K)), 0.11, m.tone));
-      rows.push(K > 0 ? `${m.name}: Kmax = ${fmt(H_EV * f, 2)} − ${fmt(m.W, 1)} = ${fmt(K, 2)} eV` : `${m.name}: eşik altında (f₀ ≈ ${fmt(f0, 2)}), elektron yok`);
+      rows.push(K > 0
+        ? `${m.name}: Kmax = ${fmt(H_EV * f, 2)} − ${fmt(m.W, 1)} = ${fmt(K, 2)} eV`
+        : K === 0 ? `${m.name}: eşikte, Kmax = 0 eV`
+        : `${m.name}: eşik altında (f₀ ≈ ${fmt(f0, 2)}), elektron yok`);
     }
     els.push(seg(v(X(f14), 0), v(X(f14), Y(3.2)), { tone: "muted", dash: true, thin: true }));
     els.push(txt(v(-1.2, Y(3.6)), " ", "c"), txt(v(X(13) + 2.6, -0.9), " ", "c"));

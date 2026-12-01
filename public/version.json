@@ -1,8 +1,8 @@
 {
-  "version": "0.353.0",
+  "version": "0.354.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Punnett karesinde ebeveyn çiftini ve kutuyu değiştir. İki gametin birleşmesini ve genotip ile görünüş oranlarını ders, Kopya Kağıdı ve hikâyede oku.",
-    "en": "Change the parent pair and select a Punnett square cell. Follow the two gametes and read the genotype and phenotype ratios in the lesson, cheat sheet, and story."
+    "tr": "Fotoelektrik Kopya Kağıdı’nda iki metalin eşiklerini, akım-gerilim grafiğini ve kesme anını karşılaştır. Kesme sınırı artık 0 eV ve sıfır akım gösteriyor.",
+    "en": "Compare two metal thresholds, the current–voltage curves, and the stopping point in the photoelectric cheat sheet. The stopping boundary now shows zero arrival energy and zero current."
   }
 }

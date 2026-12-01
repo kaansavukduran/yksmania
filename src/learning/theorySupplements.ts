@@ -1,3 +1,4 @@
+import { photoelectricReview } from "./photoelectricReview";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
@@ -117,6 +118,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Ebeveyn çiftini değiştir, ardından seçili kutuya gelen iki aleli oku. AA ebeveyn yalnız A gameti verir. Kenarda A’nın iki kez yazılması, eş paylı dört kutuyu korur."],
     summary: "Bir gamet her ebeveynden gelir. Aynı genotipi veren kutuları say. Tam baskınlıkta AA ve Aa görünüşlerini birlikte say.",
   }, ...depth215Supplements["mendel-genetigi"]],
+  "fotoelektrik-olay": photoelectricReview,
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",
