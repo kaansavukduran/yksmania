@@ -99,3 +99,7 @@ Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresin
 ## Suyun iyon çevresindeki yönü
 
 0.386.0 adayında TTKB fiziksel 196, 11.3.1.1’deki iyon-dipol etkileşimi üç adımlı bir çizimle ilişkilendirildi. İlk adım Na⁺ çevresinde O (δ−), ikinci adım Cl⁻ çevresinde H (δ+) uçlarını gösterir. Son adım iki yönelimi yan yana açar. Tablo ve çözümlü örnek aynı ayrımı izler. Çizimdeki dört su molekülü gösterim içindir. [Tarayıcı senaryosu](../tests/e2e/hydration-teaching.spec.ts) · [TTKB fiziksel sayfa 196](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=196)
+
+## Çözünürlük eğrisi ve kristallenme
+
+0.387.0 adayında TTKB fiziksel 197, 11.3.5.1(a–b) için iki öğretim eğrisi, semantik tablo ve kütle dengesi örneği eklendi. Sabit 100 g suda 60 g X, 60 °C’de tamamen çözünür. 50 °C’de doygunluğa henüz katı oluşmadan ulaşır. 20 °C’de 20 g çözünmüş kalır ve 40 g kristal oluşur. Y eğrisi eğim karşılaştırması içindir. Her iki tuzun değerleri örnek amaçlıdır. [Tarayıcı senaryosu](../tests/e2e/solubility-cooling.spec.ts) · [TTKB fiziksel sayfa 197](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=197)

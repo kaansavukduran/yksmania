@@ -2,6 +2,8 @@ import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Ton
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { at, atom, beaker, hbars, sci } from "./chemistryFigures060Kit";
 import { hydrationCases, hydrationTitle } from "../hydrationTeaching";
+import { solubilityCoolingTitle } from "../solubilityCooling";
+import { solubilityCoolingFigure } from "./solubilityCoolingFigure";
 
 /*
  * Forge060 AYT Kimya: çözeltiler ve denge hesapları. Sayılar bölüm metninden:
@@ -585,6 +587,7 @@ export const chemistryFigures060Solution: Record<string, Record<string, FigureDe
     "Kaynamaya başlama sıcaklığı neden yükselir?": boilRise,
   },
   "ayt-cozunurluk": {
+    [solubilityCoolingTitle]: solubilityCoolingFigure,
     "Doymamış ve doymuş sıvıyı tanı": saturation,
     "Buharlaştırma ile su ekleme aynı işlem değil": evaporate,
     "Gazda kısmi basıncı izle": henry,

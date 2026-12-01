@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.387.0 · Soğuyunca kaç gram kristal kalır?
+
+İki örnek tuzun çözünürlüğünü aynı grafikten oku. Sıcaklığı değiştirip doygunluk sınırını bul. Ders, Kopya Kağıdı ve Aion incelemesi çözünmüş kütleyle kristal kütlesini ayrı gösterir. [AYT Kimya](TTKB2026_AYT_KIMYA.md#çözünürlük-eğrisi-ve-kristallenme)
+
 # ÖSYM Mania 0.386.0 · Suyun hangi ucu iyona dönük?
 
 Na⁺ ve Cl⁻ çevresindeki su moleküllerini önce ayrı, sonra yan yana incele. Ders, Kopya Kağıdı ve Aion hikâyesi aynı çizimi açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#suyun-iyon-çevresindeki-yönü)

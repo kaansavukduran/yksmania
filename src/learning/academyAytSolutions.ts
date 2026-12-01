@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { solubilityCoolingTitle } from "./solubilityCooling";
 
 export const academyAytSolutions = [
   {
@@ -109,6 +110,7 @@ export const academyAytSolutions = [
     ],
     method: "Çözünürlük, belirli sıcaklıkta belirli miktar çözücünün denge halinde çözebildiği azami madde miktarıdır. Verilen değer 100 g su başınaysa su kütlesine göre ölçeklenir. Daha fazla madde eklenirse fazla miktar katı halde kalabilir.",
     activity: { figureTitle: "Doymamış ve doymuş sıvıyı tanı", instructions: "Sıvının taşıdığı miktar ile tabandaki katıyı ayrı izle. Doygunluk sınırına gelince ikisinin nasıl değiştiğini göster." },
+    relatedActivity: { figureTitle: solubilityCoolingTitle, instructions: "Sıcaklığı 60 °C’den 20 °C’ye indir. Çözünmüş tuz ile oluşan kristalin kütlesini ayrı oku." },
     example: { question: "100 g suda en çok 20 g çözünen çözülüyor. 50 g suda sınır kaç gramdır?", steps: ["Su kütlesi yarıya indi.", "Sınır 10 g olur."] },
     challenge: {
       title: "İkinci Doygunluk Fişi",

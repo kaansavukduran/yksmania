@@ -1,8 +1,8 @@
 {
-  "version": "0.386.0",
+  "version": "0.387.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Na⁺ ve Cl⁻ çevresindeki su moleküllerini sırayla incele. Hangi atomun iyona yaklaştığını iki çizimde ve çözüm tablosunda karşılaştır.",
-    "en": "Explore water around Na⁺ and Cl⁻ separately, then compare which end faces each ion in the diagrams and worked table."
+    "tr": "Çözünürlük eğrisinde sıcaklığı değiştir. Doygunluk sınırını ve oluşan kristal kütlesini çizimde, tabloda ve örnekte karşılaştır.",
+    "en": "Change the temperature on the solubility graph. Compare saturation and crystal mass in the graph, table, and worked example."
   }
 }

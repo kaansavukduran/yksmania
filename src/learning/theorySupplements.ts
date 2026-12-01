@@ -67,6 +67,7 @@ import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
 import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } from "./faradayCopper";
 import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
 import { hydrationExample, hydrationTable, hydrationTitle } from "./hydrationTeaching";
+import { solubilityCoolingExample, solubilityCoolingTable, solubilityCoolingTitle } from "./solubilityCooling";
 
 interface TheorySupplement {
   title: string;
@@ -85,6 +86,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-cozunurluk": [{
+    title: solubilityCoolingTitle,
+    figureTitle: solubilityCoolingTitle,
+    appendSection: true,
+    paragraphs: [
+      "Çözünürlük eğrisinde sıcaklıktan yukarı çık. Eğriye vardığında dikey eksenden 100 g su için denge sınırını oku.",
+      "Kapta toplam 60 g X var. Denge sınırı toplamın altına inince fark kristal olur. Tablo, çizimdeki aynı sıcaklıkları kullanıyor. X ve Y verileri örnek amaçlıdır.",
+    ],
+    summary: "Önce son sıcaklıktaki çözünürlük sınırını oku. Su kütlesi aynıysa toplam X’ten çözünmüş kalan X’i çıkararak kristal kütlesini bul.",
+    table: solubilityCoolingTable,
+    examples: [solubilityCoolingExample],
+  }],
   "ayt-cozucu-cozunen": [{
     title: hydrationTitle,
     figureTitle: hydrationTitle,
