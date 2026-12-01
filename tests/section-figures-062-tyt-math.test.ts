@@ -4,7 +4,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
-import { lessonGuides } from "../src/learning/guides";
+import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
+import { lessonGuides, studyGuide } from "../src/learning/guides";
 
 // Forge062 TYT Matematik kaynak dersleri: rehberi olup figürü olmayan son 12
 // ders. Her figür gerçek bir bölüm başlığına bağlanır; okunan sonuçlar
@@ -45,9 +46,12 @@ describe("Forge062 TYT Matematik kaynak dersleri bölüm figürleri", () => {
     for (const g of ALL) {
       expect(sectionFigureGuideIds.has(g), g).toBe(true);
       const titles = Object.keys(sectionFigures[g] ?? {});
-      expect(titles.length, g).toBe(COUNTS[g]);
       const sections = new Set(lessonGuides.get(g)?.sections.map((s) => s.title));
-      for (const t of titles) expect(sections.has(t), `${g} / ${t}`).toBe(true);
+      expect(titles.filter((title) => sections.has(title)), g).toHaveLength(COUNTS[g]);
+      const added = titles.filter((title) => !sections.has(title));
+      expect(added, g).toEqual(g === "tyt-mat-ebob-ekok-kaynak-034" ? [ebobSpreadsheetTitle] : []);
+      const guideTitles = new Set(studyGuide(g)?.sections.map((section) => section.figureTitle ?? section.title));
+      for (const title of titles) expect(guideTitles.has(title), `${g} / ${title}`).toBe(true);
     }
   });
 
