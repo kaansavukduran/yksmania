@@ -80,3 +80,7 @@ Sıradaki dar paket **11.1.10.3 Basit Makineler**. İlk normal ders ve Kağıt g
 ## Güneş paneliyle etiket aydınlatması
 
 0.392.0 adayında TTKB fiziksel 181, 12.6.2.5 için panel, güç düzenleyici ve LED içeren bir gündüz aydınlatması örneği eklendi. Yarım ışıkta model panel 2 W verir. 1 W LED çalışır ve yarım saatte 0,5 Wh tüketir. 3 W LED için modelde en az %75 ışık gerekir. Şema, tablo ve çözüm aynı değerleri kullanır. Aydınlatmanın aynı görevi karşılaması koşuluyla enerji tüketimi karşılaştırılır. [Tarayıcı senaryosu](../tests/e2e/solar-lamp-design.spec.ts) · [TTKB fiziksel sayfa 181](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=181)
+
+## Tek ve çift yarıkta gözlem
+
+0.393.0 adayında TTKB fiziksel 177, 12.3.1.3–5 için ilk örnek formül kullanmadan okunur. Renk ve ekran uzaklığı sabitken iki açıklığı yaklaştırınca komşu saçaklar uzaklaşır. Tek açıklığı daraltınca merkezdeki aydınlık bölüm genişler. Çizim uygulamadaki mevcut optik modelden üretilir. Eski sayısal örnek kapsam notuyla erişilebilir ve ders sayfalarının sırası korunur. [Tarayıcı senaryosu](../tests/e2e/slit-observation.spec.ts) · [TTKB fiziksel sayfa 177](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=177)

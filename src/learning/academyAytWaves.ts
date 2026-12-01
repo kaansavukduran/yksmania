@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { slitObservationTitle } from "./slitObservation";
 
 export const academyAytWaves = [
   {
@@ -61,6 +62,7 @@ export const academyAytWaves = [
     ],
     method: "Aynı renk ve perde uzaklığında, küçük açılı çift yarık modelinde yarıklar birbirine yaklaşırsa komşu girişim saçakları daha geniş aralıkla görülür. İki yarık arasındaki uzaklık ve bir yarığın genişliği farklı değişkenlerdir.",
     activity: { figureTitle: "Saçak aralığını geometriyle üret", instructions: "Perde uzaklığı ve dalga boyunu sabit tutarak çift yarık arasındaki uzaklığı karşılaştır. Komşu parlak saçakların aralığını izle." },
+    relatedActivity: { figureTitle: slitObservationTitle, instructions: "Çift yarıkta komşu saçakların aralığını, tek yarıkta aydınlık merkezin genişliğini karşılaştır." },
     example: { question: "Öteki koşullar sabitken çift yarık arasındaki uzaklık artırılıyor. Komşu saçaklar ne yapar?", steps: ["Yalnız yarıklar arası uzaklık değişir.", "Küçük açılı modelde saçaklar birbirine yaklaşır."] },
     challenge: {
       title: "İkinci Perde Ayarı",

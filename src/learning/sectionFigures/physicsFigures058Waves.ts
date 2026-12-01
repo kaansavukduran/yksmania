@@ -1,5 +1,7 @@
 import { ball, poly, pt, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick } from "./physicsFigures058Kit";
+import { slitObservationTitle } from "../slitObservation";
+import { slitObservationFigure } from "./slitObservationFigure";
 
 /*
  * AYT Fizik (Forge058) · Su dalgalarında girişim, ışık teorileri (Young ve
@@ -349,6 +351,7 @@ export const physicsFigures058Waves: Record<string, Record<string, FigureDef>> =
     "Toplam genliği cebirle hesapla": amplitude,
   },
   "isik-teorileri": {
+    [slitObservationTitle]: slitObservationFigure,
     "Saçak aralığını geometriyle üret": young,
     "Saçak sırası ile aralık sayısını ayır": orders,
     "Optik yol ve saydam levha": plate,

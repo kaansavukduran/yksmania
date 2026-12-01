@@ -72,6 +72,7 @@ import { formationEnergyTable, formationEnergyTitle, formationExampleTitle } fro
 import { hydrogenChlorideBondTable, hydrogenChlorideBondTitle, hydrogenChlorideExampleTitle } from "./bondEnergyTeaching";
 import { rampPulleyExample, rampPulleyTable, rampPulleyTitle } from "./rampPulleyDesign";
 import { solarLampExample, solarLampTable, solarLampTitle } from "./solarLampDesign";
+import { slitObservationNotes, slitObservationSectionTitle, slitObservationTitle } from "./slitObservation";
 
 interface TheorySupplement {
   title: string;
@@ -90,6 +91,12 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "isik-teorileri": [{
+    title: slitObservationSectionTitle,
+    figureTitle: slitObservationTitle,
+    summary: "Çift yarıkta aralık azalınca aydınlık çizgiler uzaklaşır. Tek yarıkta genişlik azalınca merkezdeki aydınlık bölüm yayılır.",
+    ...slitObservationNotes,
+  }],
   "modern-fizik-teknoloji": [{
     title: solarLampTitle,
     figureTitle: solarLampTitle,

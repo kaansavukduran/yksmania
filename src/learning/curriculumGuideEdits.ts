@@ -1,7 +1,14 @@
 import type { CurriculumGuideEdit } from "./curriculumGuideView";
+import { slitExtraScope, slitNumericalExampleTitle, slitObservationExample } from "./slitObservation";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  "isik-teorileri": {
+    examples: {
+      additions: [{ index: 0, item: slitObservationExample }],
+      updates: { [slitNumericalExampleTitle]: { scopeNote: slitExtraScope } },
+    },
+  },
   "proteinler": {
     "sections": {
       "updates": {

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.393.0 · Tek yarık ve çift yarıkta perdeyi gözle
+
+Çift yarığın merkez aralığı ile tek yarığın açıklık genişliğini ayrı değiştir. Klasik ders ve Kopya Kağıdı önce gözlem örneğini, ardından kapsam notuyla sayısal alıştırmayı açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#tek-ve-çift-yarıkta-gözlem)
+
 # ÖSYM Mania 0.392.0 · Yarım ışıkta hangi LED çalışır?
 
 Bir etiket için güneş paneli ve LED seç. Işığı değiştirince kullanılabilir gücü ve yarım saatlik tüketimi ayrı oku. Kopya Kağıdı aynı devreyi ve karşılaştırma tablosunu açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#güneş-paneliyle-etiket-aydınlatması)
