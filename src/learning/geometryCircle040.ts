@@ -2,6 +2,7 @@ import { txt, type Lesson, type Question } from "../domain/model";
 import type { QuestionGuidance } from "../domain/questionHelpModel";
 import type { LessonGuide, GuideSection, WorkedExample } from "./guides/types";
 import type { CheatSheet } from "./cheatsheetContent";
+import { hangingChordExample, hangingChordSection, hangingChordTitle } from "./hangingChordTeaching";
 
 /*
  * Forge040: TYT geometri konuları, resmî konu listesinde olup uygulamada dersi
@@ -95,6 +96,7 @@ const packs040: Pack040[] = [
           "Eşit kirişler merkezden eşit uzaklıktadır ve eşit yaylar görür; merkeze yakın kiriş daha uzundur. Kiriş merkezden geçerse d = 0 ve kiriş çapa eşit olur.",
         ],
       },
+      hangingChordSection,
       {
         title: "Kuvvet bağıntıları: çarpımlar eşittir",
         paragraphs: [
@@ -144,6 +146,7 @@ const packs040: Pack040[] = [
         check: "6–8–10 bir Pisagor üçlüsüdür.",
         pitfall: "OP'yi teğet uzunluğu sanma; OP hipotenüstür.",
       },
+      hangingChordExample,
       {
         title: "Kesişen kirişler",
         prompt:
@@ -360,12 +363,16 @@ const packs040: Pack040[] = [
       },
     ],
     source:
-      "Resmî konu listesi TYT-GEO-13 (çemberde açı, kiriş ve teğet) ve MEB ortaöğretim geometri kazanımlarından kavramlar. Anlatım, örnekler ve sorular özgündür; resmî ÖSYM sorusu değildir.",
+      "2026 TTKB fiziksel 142, 11.5.1.2. Askı modelinde 2025 AYT Matematik 33’ün fiziksel 34. sayfasındaki kiriş ilişkisi özgün ölçülerle çalışılır. Resmî soru sayfası AYT bağlantılarında açılır.",
     sheet: {
       sections: [
         { title: "Açının köşesi nerede?", text: ["Merkezde: açı = yay. Çember üzerinde (çevre açı, teğet–kiriş): açı = yay/2. İçeride: (yay₁ + yay₂)/2. Dışarıda: (büyük − küçük)/2."] },
         { title: "Dik açı veren durumlar", text: ["Çapı gören çevre açı 90°. Teğet ⟂ teğet noktasındaki yarıçap. Merkezden kirişe dikme kirişi ortalar."] },
         { title: "Uzunluk bağıntıları", text: ["Teğet: t² + r² = d². Kiriş: r² = d² + (c/2)². Dıştan iki teğet eşit: PA = PB.", "Kesişen kirişler: PA·PB = PC·PD. Teğet–kesen: PT² = PA·PB (dış parça · bütün kesen)."] },
+        { title: "Askı yüksekliğinden yarıçap", figureTitle: hangingChordTitle, text: [
+          "Yarım kiriş c/2, merkez dikmesi d, yarıçap r. Aynı düzeyden alt noktalara ölç: iki ipte d + r, tek ipte 2r.",
+          "İniş Δ = r − d. r² = (c/2)² + (r − Δ)² denkleminde r² sadeleşir. r = ((c/2)² + Δ²)/(2Δ).",
+        ] },
         { title: "Dörtgen ve teğetler", text: ["Kirişler dörtgeni: karşı açılar toplamı 180°. İki teğet arası açı = 180° − küçük yay."] },
       ],
       cautions: ["Çevre açı merkez açının yarısıdır, eşiti değil.", "İç açıda yaylar toplanır, dış açıda çıkarılır.", "Teğet–kesende iç parça değil bütün kesen çarpılır."],

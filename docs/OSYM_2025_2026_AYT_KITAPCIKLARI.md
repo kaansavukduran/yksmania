@@ -24,3 +24,5 @@ Dokuz soru, şekil ve verilenlerin okunabildiği boyutta ayrıca incelendi. AYT 
 | 2026 · 33 · 36 | Çevre, dönülen kesirli tur ve yay |
 | 2026 · 34 · 36 | Eşit kirişler, çevre açı ve yay uzunluğu |
 | 2026 · 40 · 38 | Aynı hacimde taban yarıçapı ve yükseklik |
+
+2025 Matematik 33’ün ölçtüğü kiriş ilişkisi ders ve Kopya Kağıdı’nda özgün verilerle çalışılır. Öğrenci iki askı durumunun düşey farkını gösteren çizimden, yarım kiriş ve Pisagor adımına geçebilir. Modelin beş ayarında denklem, şekildeki iki alt nokta ve yarıçap ayrı hesapla karşılaştırıldı. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-cember-aci-040) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-cember-aci-040) · [2025 AYT kaynak sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=34)

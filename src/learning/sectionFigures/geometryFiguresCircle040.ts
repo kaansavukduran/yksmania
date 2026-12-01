@@ -16,6 +16,8 @@ import {
   type FigureDef,
   type V,
 } from "./figureKit";
+import { hangingChordTitle } from "../hangingChordTeaching";
+import { hangingChordFigure } from "./hangingChord";
 
 /*
  * Çemberde açı, kiriş ve teğet. All points are placed on the circle by angle,
@@ -28,6 +30,7 @@ const P = (deg: number, r = R): V => pol(r, deg, O);
 const base = (): El[] => [circle(O, R, { tone: "ink" }), pt(O, "O", "sw")];
 
 const cember: Record<string, FigureDef> = {
+  [hangingChordTitle]: hangingChordFigure,
   "Çemberin elemanlarını adlandır": {
     caption:
       "Aynı çemberde yarıçap (OA), çap (BC), kiriş (DE), teğet (T noktasında değen doğru) ve kesen (çemberi iki noktada kesen doğru). Çap en uzun kiriştir.",

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.360.0 · Kirişten yarıçapa
+
+Aynı plağın iki farklı askı düzenini karşılaştır. Düşey farkı seç, yarım kiriş ile merkez dikmesini çiz ve Pisagor hesabını aç. Model ders, çözümlü örnek ve Kopya Kağıdı’nda çalışır. [2025 AYT ile öğretim bağı](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-geometri-dersleri)
+
 # ÖSYM Mania 0.359.0 · Ortak geometri derslerine AYT bağlantıları
 
 2025 ve 2026 AYT Geometri’den dokuz kayıt, üçgen, çember, daire ve katı cisimlerin mevcut derslerine bağlanır. Her dersin AYT ve TYT soru sayımları ayrı görünür. [Ortak derslerin kaynakları](OSYM_2025_2026_AYT_KITAPCIKLARI.md)

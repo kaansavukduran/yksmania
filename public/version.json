@@ -1,8 +1,8 @@
 {
-  "version": "0.359.0",
+  "version": "0.360.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgen, çember, daire ve katı cisimlerin ortak dersleri 2025 ve 2026 AYT’den dokuz resmî soru kaydına bağlandı. Konu ekranları AYT ve TYT sayılarını ayrı gösterir.",
-    "en": "Nine official 2025 and 2026 AYT records now lead to shared triangle, circle, disk and solid geometry lessons. Topic screens keep AYT and TYT question counts separate."
+    "tr": "Çember dersinde iki askı düzenini değiştirerek düşey inişten yarıçapı bul. Aynı çizim, dik üçgeni ve Pisagor işlemini adım adım açar. Model Kopya Kağıdı’nda da çalışır.",
+    "en": "Compare two ways of hanging a circular plate and recover its radius from the drop. The same diagram reveals the right triangle and Pythagorean calculation in the lesson and cheat sheet."
   }
 }
