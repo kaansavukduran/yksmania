@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 
@@ -40,7 +41,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       expect(sectionFigureGuideIds.has(g), g).toBe(true);
       const expectedCounts: Record<string, number> = {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
-        "temel-kavramlar": 7,
+        "temel-kavramlar": 8, // Includes the 0.350 coordinate-plane figure.
         "kesir-problemleri": 5,
         "sayi-problemleri": 5,
         "bilimsel-gosterim-katsayi": 5,
@@ -55,6 +56,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       };
       expect(Object.keys(sectionFigures[g] ?? {}).length, g).toBe(expectedCounts[g] ?? 4);
     }
+    expect(sectionFigures["temel-kavramlar"][realCoordinateTitle]).toBeDefined();
     expect(Object.keys(sectionFigures["veri-analizi"]).sort()).toEqual([
       "Ortancayı yazılış sırası belirlemez",
       "Ortalamayı toplama geri döndür",

@@ -7,6 +7,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import {
   arithmeticExamples208, arithmeticRows208, arithmeticSupplement208, chainExamples208, chainMinTotal208, chainRows208,
@@ -42,29 +43,34 @@ describe("depth 0.208.0 TYT Matematik", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const later = id === "temel-kavramlar" ? [realCoordinateSupplement] : [];
+      const expectedSections = [supplement, ...later];
+      const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
-      const section = shown.sections.at(-1)!;
+      expect(shown.sections.slice(-expectedSections.length).map(({ title }) => title))
+        .toEqual(expectedSections.map(({ title }) => title));
+      const section = shown.sections.at(-expectedSections.length)!;
       expect(section.title).toBe(supplement.title);
       expect(section.figureTitle).toBe(supplement.title);
       expect(section.table?.layout).toBe("table");
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
       }
-      // Mevcut ekler korunur, yeni ek dizinin sonundadır.
-      expect(theorySupplements[id]!.at(-1)).toBe(supplement);
+      expect(theorySupplements[id]!.slice(-expectedSections.length)).toEqual(expectedSections);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
       expect(sheetSection.text).toEqual([supplement.summary]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title))
+        .toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
     }
   });
 
@@ -72,7 +78,8 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["temel-kavramlar"]![0].title).toBe("Sayı kümelerinde önce değeri hesapla");
     expect(theorySupplements["sayi-problemleri"]![0].title).toBe("Kapasite eşitliği birimlerin oranını buldurur");
     expect(theorySupplements["kesir-problemleri"]![0].title).toBe("Kalanın kesri yeni bir taban kullanır");
-    for (const id of ["temel-kavramlar", "sayi-problemleri", "kesir-problemleri"]) expect(theorySupplements[id]).toHaveLength(2);
+    expect(theorySupplements["temel-kavramlar"]!.slice(1)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
+    for (const id of ["sayi-problemleri", "kesir-problemleri"]) expect(theorySupplements[id]).toHaveLength(2);
   });
 
   it("registers one drawable figure per new section", () => {

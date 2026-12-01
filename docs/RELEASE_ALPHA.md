@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.350.0 · Sayı doğrusundan koordinat düzlemine
+
+Bir gerçek sayının doğruda nerede durduğunu bul. İkinci koordinatı ekle, sırayı değiştir, noktaların çakıştığı durumu dene. Temel Kavramlar anlatımı ve Kopya Kağıdı çevrimdışı açılır. [2026 TTKB karşılığı](TTKB2026_TYT_MATEMATIK.md#kazanımdan-uygulamaya-açık-takip)
+
 # ÖSYM Mania 0.349.0 · Kareli planda görüş çizgisi
 
 Temel Açılar dersinde hedefi hareket ettir. İki görüş çizgisinin engelle kesişimini ve ortak kör alanı karşılaştır. Model, çözümlü örnek ve tablo Kopya Kağıdı’nda da açılır. 2022 TYT 40. soru bu beceriye bağlandı. [Kaynak ve yöntem](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md#kareli-planda-görüş-çizgisi)

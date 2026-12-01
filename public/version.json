@@ -1,8 +1,8 @@
 {
-  "version": "0.349.0",
+  "version": "0.350.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kareli planda hedefi hareket ettir, iki gözlemcinin kör bölgelerini karşılaştır. Çözümlü örnek ve Kopya Kağıdı çevrimdışı çalışır.",
-    "en": "Move a target on a grid and compare two observers’ blind regions. The worked example and cheat sheet can be used offline."
+    "tr": "Temel Kavramlar’da sayı doğrusundan koordinat düzlemine geç. İki koordinatın sırasını değiştir ve noktaların ne zaman çakıştığını gör.",
+    "en": "Move from the number line to the coordinate plane. Swap the coordinates and see when the two points coincide."
   }
 }

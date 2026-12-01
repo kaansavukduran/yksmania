@@ -1,3 +1,4 @@
+import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
 import { poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, interval, nf, numberLine, pad, rect, sup, token, zs } from "./mathFigures060TytKit";
 
@@ -649,6 +650,7 @@ const modTable: FigureDef = {
 
 export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>> = {
   "temel-kavramlar": {
+    [realCoordinateTitle]: realCoordinateFigure,
     "Rakam yazım aracıdır, sayı bir değerdir": placeValue,
     "Sayı kümelerinde önce değeri hesapla": numberSets,
     "Sayı doğrusunda sırayı ve uzaklığı ayır": compareOnNumberLine,
