@@ -141,5 +141,38 @@
     "coverage": "seçili sorular doğrulandı",
     "sha256": "f14164d59354dc92098b3c1722e44380b1465e6ebbef7bcaed1c0cbd8e15a1b9",
     "checkedAt": "2026-11-23"
+  },
+  {
+    "id": "2019-tyt",
+    "title": "2019 TYT",
+    "exam": "TYT",
+    "year": 2019,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf",
+    "pages": 43,
+    "coverage": "seçili sorular doğrulandı",
+    "sha256": "e6c3e63b42aa50a2eb1358f6a3dad83db289e5670a83d0dad9c1a38cdfce98e5",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "2020-tyt",
+    "title": "2020 TYT",
+    "exam": "TYT",
+    "year": 2020,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf",
+    "pages": 44,
+    "coverage": "seçili sorular doğrulandı",
+    "sha256": "cb221da0c0e474d1958426635c1a607349a4b76a27e27f0b0ea69528c857883d",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "2022-tyt",
+    "title": "2022 TYT",
+    "exam": "TYT",
+    "year": 2022,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf",
+    "pages": 45,
+    "coverage": "seçili sorular doğrulandı",
+    "sha256": "52dcd45bdcc11b9ce170f473b1a9a73a7fbe3c025cba74cbd5a3ccb99a1384cf",
+    "checkedAt": "2026-12-01"
   }
 ]

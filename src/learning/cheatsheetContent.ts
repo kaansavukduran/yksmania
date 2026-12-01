@@ -127,7 +127,7 @@ import { railEnergyTitle } from "./railEnergy060";
 import { bounceEnergyTitle } from "./bounceEnergy059";
 import { bicycleEnergyTitle } from "./bicycleEnergy058";
 import { averageWorkPowerTitle } from "./averageWorkPower";
-import type { GuideSection, LessonGuide } from "./guides/types";
+import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
 
 export interface CheatSection {
   title: string;
@@ -329,6 +329,18 @@ const completeSourceSheets = new Set([
   ...Object.keys(forge012HistoryTopics),
 ]);
 
+function cheatExample(example: WorkedExample): CheatExample {
+  return {
+    title: example.title,
+    prompt: example.prompt,
+    steps: example.steps.map((step) => [step.label, step.expression, step.explanation].filter(Boolean).join(" · ")),
+    ...(example.steps.some((step) => step.figureTitle) ? {
+      stepFigures: example.steps.map((step) => step.figureTitle),
+    } : {}),
+    answer: example.answer + " " + example.check,
+  };
+}
+
 // These are original application teaching texts, never unreviewed extracted book
 // pages. A sheet is created only for an actually authored lesson or reviewed pack.
 // New reviewed lessons join automatically; an outline row alone creates no content.
@@ -361,21 +373,7 @@ function lessonSheet(id: string, guideOverride?: LessonGuide): CheatSheet | unde
   const examples: CheatExample[] = guide
     ? guide.examples.filter((example, index) =>
         complete || index < 2 || example.steps.some((step) => step.figureTitle),
-      ).map(
-        (example) => ({
-          title: example.title,
-          prompt: example.prompt,
-          steps: example.steps.map((step) =>
-            [step.label, step.expression, step.explanation]
-              .filter(Boolean)
-              .join(" · "),
-          ),
-          ...(example.steps.some((step) => step.figureTitle) ? {
-            stepFigures: example.steps.map((step) => step.figureTitle),
-          } : {}),
-          answer: example.answer + " " + example.check,
-        }),
-      )
+      ).map(cheatExample)
     : narrative
       ? narrative.cases.slice(0, 1).map((example) => ({
           title: example.name,
@@ -492,12 +490,7 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
     let cautions = sheet.cautions;
     for (const { title, figureTitle, summary, appendSection, sheetTitle = title, workedStep, tableLayout, table, examples: extra } of supplements) {
       if (extra) {
-        examples = [...examples, ...extra.map((example) => ({
-          title: example.title,
-          prompt: example.prompt,
-          steps: example.steps.map((step) => [step.label, step.expression, step.explanation].filter(Boolean).join(" · ")),
-          answer: example.answer + " " + example.check,
-        }))];
+        examples = [...examples, ...extra.map(cheatExample)];
         cautions = [...cautions, ...extra.map(({ pitfall }) => pitfall)];
       }
       sections = appendSection

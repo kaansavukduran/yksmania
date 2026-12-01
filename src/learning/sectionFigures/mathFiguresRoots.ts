@@ -13,6 +13,7 @@ import {
   type V,
 } from "./figureKit";
 import { axes } from "./geometryFiguresArea";
+import { numberLine } from "./mathFigures060TytKit";
 import { radicalsSource015SquareFigure } from "./radicalsSource015SquareFigure";
 
 const graph = (f: (x: number) => number, x0: number, x1: number, tone: "a" | "b" | "c" = "b", dash = false): El =>
@@ -25,6 +26,17 @@ const graph = (f: (x: number) => number, x0: number, x1: number, tone: "a" | "b"
   );
 const rect = (x: number, y: number, w: number, h: number, tone: "a" | "b" | "c" | "muted", thin = true): El =>
   poly([v(x, y), v(x + w, y), v(x + w, y + h), v(x, y + h)], { fill: tone, tone, thin });
+
+const rootPoints = [2, 3, 5].map((radicand) => {
+  const coordinate = Math.sqrt(radicand);
+  return {
+    radicand,
+    coordinate,
+    label: `√${radicand}`,
+    lower: Math.floor(coordinate),
+    upper: Math.ceil(coordinate),
+  };
+});
 
 const kokluSayilar: Record<string, FigureDef> = {
   "Sıralama, eşlenik, denklem ve alan": radicalsSource015SquareFigure,
@@ -220,6 +232,34 @@ const kokluSayilar: Record<string, FigureDef> = {
           txt(v(9, 0), "kök", "w", { small: true, tone: "muted" }),
         ],
         readout: [`5 < √30 ≈ ${fmt(Math.sqrt(30), 2)} < 6`, "3√2 = √18 < √20 = 2√5"],
+      };
+    },
+  },
+  "√2, √3 ve √5 sayı doğrusunda": {
+    caption: "Karekökü seç ve hangi iki tam karenin kökün yerini belirlediğini incele.",
+    alt: "Eş aralıklı 0, 1, 2 ve 3 işaretleri olan sayı doğrusu. √2 ve √3 sırasıyla 1 ile 2 arasında, √5 ise 2 ile 3 arasında.",
+    picks: rootPoints.map(({ label, radicand, coordinate, lower, upper }) => ({
+      label,
+      title: `${label} hangi aralıkta?`,
+      detail: [
+        `${lower}² = ${lower ** 2} ve ${upper}² = ${upper ** 2}.`,
+        `${lower ** 2} < ${radicand} < ${upper ** 2} olduğundan ${lower} < ${label} < ${upper}.`,
+        `${label} ≈ ${fmt(coordinate, 3)}`,
+      ],
+    })),
+    draw: (_value, _step, pick = -1) => {
+      const scale = 3;
+      const selected = rootPoints[pick];
+      return {
+        els: [
+          ...numberLine(0, 3, scale, 0, [0, 1, 2, 3]),
+          ...rootPoints.flatMap(({ label, coordinate }, index) => {
+            const x = scale * coordinate;
+            const tone = pick === index ? "a" : "ink";
+            return [pt(v(x, 0), undefined, "n", tone), txt(v(x, 0.35), label, "n", { tone, bold: pick === index, pick: index })];
+          }),
+          ...(selected ? [seg(v(scale * selected.lower, -0.72), v(scale * selected.upper, -0.72), { tone: "a", bold: true })] : []),
+        ],
       };
     },
   },

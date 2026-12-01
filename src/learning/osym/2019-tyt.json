@@ -1837,7 +1837,7 @@
   "a": "A",
   "c": "TYT-GEO-05",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "askıda Pisagor",
   "pattern": "Farklı biçimde asılan iki eş çantanın yükseklik farkından askı uzunluğunu bulma.",
@@ -1845,7 +1845,8 @@
   "trap": "İki asılışta askı uzunluğunun aynı kaldığını kullanmamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2019,
@@ -1875,7 +1876,7 @@
   "a": "B",
   "c": "TYT-GEO-05",
   "c2": "TYT-GEO-12",
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "dikdörtgende katlama",
   "pattern": "Köşeden geçen doğru boyunca katlanan dikdörtgende oluşan üçgenin alan oranını bulma.",
@@ -1883,7 +1884,8 @@
   "trap": "Katlanan üçgenin alanını dik kenarları yanlış seçerek hesaplamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2019,

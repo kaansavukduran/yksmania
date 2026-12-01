@@ -1875,7 +1875,7 @@
   "a": "C",
   "c": "TYT-GEO-05",
   "c2": "TYT-GEO-07",
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "merdiven ve duvar kalınlığı",
   "pattern": "İki merdiven konumundaki uzunluk farkından bahçe duvarının kalınlığını bulma.",
@@ -1883,7 +1883,8 @@
   "trap": "Duvarın iç ve dış yüzü arasındaki farkı ihmal etmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2023,

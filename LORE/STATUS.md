@@ -1,5 +1,14 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.329.0 kapsam denetimi
+
+- Çalışma planında kayıtlı 510 TYT ve AYT Sayısal konusunun anlatım, çözümlü örnek, Kopya Kağıdı ve video girişleri var. TYT Matematikte 45 başlık TTKB’nin 2026 kazanımlarıyla tek tek eşleştirildi. Kalan kazanım açıkları ve sınav düzeyi belirsizlikleri tabloda. 2027’nin kazanım listesi bu turda doğrulanamadı. [Konu kapsamı](../docs/KONU_KAPSAMI.md) · [TYT Matematik](../docs/TTKB2026_TYT_MATEMATIK.md)
+- Dik Üçgen’de özgün 7–24 sorusu ölçekli şekil, bağımsız ipucu ve üç işlem görseliyle açılıyor. 2018–2026 resmî TYT kitapçıklarından 17 soru, fiziksel PDF sayfası ve anahtar doğrulanarak bu derse bağlandı. Bu ekle katalogda 1.845 kaydın 1.589’unda ayrıntılı konu bağı var ve 256 kayıt eşleştirme bekliyor. Resmî soru kaynağı kitapçık bağlantısından açılıyor. [Kaynak tablosu](../docs/OSYM_TYT_DIK_UCGEN.md)
+- Köklü Sayılar’da √2, √3 ve √5 aynı sayı doğrusunda incelebiliyor. Yansıma ve Simetri’de iki köşegen ayna, Kovalent Bağ’da polarite, Mide’de protein sindirimi, Fotosentez’de basamakların ürünleri ve Yaprak’ta doku görevleri kontrolle değişiyor. Keşif ilerleme kaydı üretmez.
+- Drive’ın Kopya Kâğıtları klasörü 1 Aralık’ta dosya düzeyinde yeniden sayıldı. 15 ders alt klasöründe 517 farklı PDF var. AYT üst klasöründeki durum ve tarihçe başlıklı 7 kayıtla klasör ağacında 524 PDF var. Ders aktarım paydası 517, depodaki belgeli kısmi aktarımlar 137. Dosya sayımı kaynak sayfalarının kabulü veya güncel revizyon aktarımı anlamına gelmez. [Aktarım ilerlemesi](../docs/ILERLEME.md)
+- ÖSYM konu paneli aynı eşleşmeleri iki kez aramak yerine bir kez hazırlıyor. 510 konu ve 1.845 katalog kaydıyla yerel ölçümde 7.650 çağrının medyanı 761 ms’den 409 ms’ye indi. Eski ve yeni panel verileri bütün konularda karşılaştırıldı.
+- Sırada TYT Geometri’nin 19 başlığını fiziksel kaynak sayfalarına bağlamak ve Matematikteki bir sonraki somut kazanım açığını kapatmak var. Her sürümde kaynak dosyası kapsamı, öğrenci akışı ve yayın ayrı doğrulanır.
+
 25 Kasım 2026 · GitHub Pages yayınları sırayla doğrulandı. Her biri main CI, Pages build, deploy ve verify-published ile geçti; canlı öğrenci akışı 118/118 PASS. [GitHub Pages](https://kaansavukduran.github.io/yksmania/)
 
 | Sürüm | Main |

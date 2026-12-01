@@ -26,6 +26,8 @@ export interface OsymRow {
   e: OsymExam;
   test: string;
   q: number;
+  /** Physical PDF page, when checked against the official booklet. */
+  physicalPage?: number;
   subject: string;
   /** Official key letter, or "iptal" for a cancelled question. */
   a: string;
@@ -73,10 +75,15 @@ export interface YearCount {
   count: number;
 }
 
-/** One cell per processed year, zero included: "not asked" is information. */
-export function topicYearCounts(rows: readonly OsymRow[], topicId: string, exam: OsymExam): YearCount[] {
-  const mine = rowsForTopic(rows, topicId);
-  return processedYears(rows, exam).map((year) => ({ year, count: mine.filter((r) => r.y === year).length }));
+/** One cell per processed year, including years with no matching question. */
+export function topicPatternSummary(rows: readonly OsymRow[], topicId: string, exam: OsymExam) {
+  const matches = rowsForTopic(rows, topicId);
+  if (!matches.length) return null;
+  const years = processedYears(rows, exam);
+  const counts = new Map<number, number>();
+  for (const { y } of matches) counts.set(y, (counts.get(y) ?? 0) + 1);
+  const cells: YearCount[] = years.map((year) => ({ year, count: counts.get(year) ?? 0 }));
+  return { matches, years, cells };
 }
 
 export interface HeatmapRow {

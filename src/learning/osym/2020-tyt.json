@@ -1837,7 +1837,7 @@
   "a": "C",
   "c": "TYT-GEO-05",
   "c2": "TYT-GEO-06",
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "döndürme sonrası Pisagor",
   "pattern": "Dizilen ikizkenar dik üçgenlerden biri döndürülünce iki nokta arası uzaklığı bulma.",
@@ -1845,7 +1845,8 @@
   "trap": "Döndürülen üçgenin hipotenüsünü dik kenar sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2020,
@@ -1857,14 +1858,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "tahterevalli, dik yamuk çevresi",
   "pattern": "Ucu yere değen tahterevallinin oluşturduğu dik yamuğun çevresini bulma.",
   "skill": "Benzerlik ve Pisagor ile yükseklik ve taban uzunluklarını bulup çevreyi toplar.",
   "trap": "Uç yüksekliğini destek yüksekliğine eşit almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2020,
@@ -1933,14 +1935,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "karede katlama",
   "pattern": "Kare kâğıt iki doğru boyunca katlanınca oluşan şekilden karenin çevresini bulma.",
   "skill": "Katlamada korunan uzunlukları birleştirip dik üçgende Pisagor uygular.",
   "trap": "Katlanan iki parçanın üst üste geldiği noktayı gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2020,

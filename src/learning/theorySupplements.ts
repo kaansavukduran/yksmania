@@ -570,6 +570,28 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "İkinci çizimde √(x+12)=x için önce x≥0 yaz. Kare alınca x²−x−12=(x−4)(x+3)=0 olur. 4 için √16=4 sağlanır. −3 için √9=3 çıkar ve 3, −3’e eşit değildir.",
     ],
     summary: "√(x+12)=x için x≥0 gerekir. Adaylardan 4 eşitliği sağlar. −3 için √9=3, sağ taraf −3’tür.",
+  }, {
+    title: "√2, √3 ve √5 sayı doğrusunda",
+    figureTitle: "√2, √3 ve √5 sayı doğrusunda",
+    paragraphs: [
+      "Kök içindeki sayıyı ardışık tam karelerle sınırla. 1² < 2 < 3 < 2² olduğu için 1 < √2 < √3 < 2. Benzer biçimde 2² < 5 < 3² olduğundan 2 < √5 < 3. Karekök, negatif olmayan sayılarda sırayı korur. Sayı doğrusunda birimler eşit aralıklıdır.",
+      "Bir kökün daha dar aralığını bulmak için ondalıklı deneme değerlerinin karelerini karşılaştır. Örneğin 1,4² = 1,96 ve 1,5² = 2,25. Bu yüzden √2, 1,4 ile 1,5 arasındadır. Noktayı √2 ile etiketle. Ondalık değer yalnız yaklaşık konumu okumaya yarar.",
+    ],
+    appendSection: true,
+    summary: "1 < √2 < √3 < 2 ve 2 < √5 < 3. Kökü komşu tam karelerle sınırla. Daha dar aralık için ondalık uçların karesini karşılaştır.",
+    examples: [{
+      title: "√5’in yerini iki kez daralt",
+      prompt: "√5 sayı doğrusunda hangi ardışık iki tam sayı ve hangi ardışık iki yüzde bir arasında kalır?",
+      strategy: "Önce tam kareleri, sonra iki ondalık denemenin karesini 5 ile karşılaştır.",
+      steps: [
+        { label: "Tam sayıları bul", explanation: "2² = 4 ve 3² = 9 olduğu için 5 bu iki karenin arasındadır.", expression: "2 < √5 < 3", figureTitle: "√2, √3 ve √5 sayı doğrusunda" },
+        { label: "Alt adayın karesini al", explanation: "2,23² = 4,9729. Bu değer 5’in altında kaldığı için 2,23, √5’in solundadır." },
+        { label: "Üst adayın karesini al", explanation: "2,24² = 5,0176. Bu değer 5’in üstünde kaldığı için 2,24, √5’in sağındadır." },
+      ],
+      answer: "2 < √5 < 3 ve 2,23 < √5 < 2,24.",
+      check: "Şekilde √5’i seç. Yaklaşık 2,236 değeri bulduğun dar aralığın içinde kalır.",
+      pitfall: "Yaklaşık ondalık değeri karekökün tam değeri gibi eşitlikle yazmak.",
+    }],
   }],
   "oran-oranti": [{
     title: "Pompa sayısını değiştir, sabit işi koru",

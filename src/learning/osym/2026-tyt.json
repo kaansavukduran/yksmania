@@ -1857,14 +1857,15 @@
   "c": "TYT-GEO-10",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "tam sayı kenar ve alanlı ikizkenar",
   "pattern": "Çevresi verilen tam sayı kenarlı ve alanlı ikizkenar üçgenin olası kenarlarını öncüllerle sorma.",
   "skill": "Tabana inen yükseklikle Pisagor uygular ve alanın tam sayı olmasını denetler.",
   "trap": "Verilen uzunluğun yalnız eş kenar ya da yalnız taban olabileceğini düşünmek.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2026,
@@ -1875,7 +1876,7 @@
   "a": "C",
   "c": "TYT-GEO-05",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "merdiven korkuluğu Pisagor",
   "pattern": "Basamak ölçüleri verilen merdivenin üzerindeki eğik korkuluğun uzunluğunu bulma.",
@@ -1883,7 +1884,8 @@
   "trap": "Yatay ya da dikey toplamda basamak sayısını bir eksik veya fazla almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2026,
@@ -1914,14 +1916,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "deltoit ve merkez açı",
   "pattern": "Üç deltoit bir noktada birleşerek oluşan biçimde bir deltoidin uzun köşegenini bulma.",
   "skill": "Birleşme noktasındaki açının 120 derece olduğunu görüp dik üçgenlerle köşegeni hesaplar.",
   "trap": "Birleşme açısını 90 derece alıp köşegeni yanlış parçalamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2026,

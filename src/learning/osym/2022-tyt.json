@@ -1857,14 +1857,15 @@
   "c": "TYT-GEO-06",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "açılı makasta 30-60-90",
   "pattern": "Kapalı ve açık iki makasın uç yükseklikleri ilişkisinden gri kısmın uzunluğunu bulma.",
   "skill": "Açık makasta kolların düşeyle yaptığı açıdan dik üçgen bağıntılarıyla yükseklik yazar.",
   "trap": "Bağlantı noktasının iki makasta aynı yükseklikte olduğunu varsaymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2022,
@@ -1914,14 +1915,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "eşkenar dörtgende köşegen",
   "pattern": "Kenarları eş iki eşkenar dörtgenden birinin alanını ötekinin verileriyle bulma.",
   "skill": "Köşegenlerin dik kesişmesinden Pisagor ile ortak kenarı ve yeni köşegeni bulur.",
   "trap": "Kenar yerine köşegenleri eşit almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2022,

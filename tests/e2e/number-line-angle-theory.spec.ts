@@ -708,6 +708,40 @@ test("The squared radical equation includes a candidate from the negative branch
   expect(learning(await storage(page))).toEqual(before);
 });
 
+test("Three irrational roots share a number line in the lesson and cheat sheet", async ({ page, context }) => {
+  test.setTimeout(75_000);
+  await prepare(page, true);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  const title = "√2, √3 ve √5 sayı doğrusunda";
+  await page.goto("/#/lesson?id=koklu-sayilar");
+  const diagram = figure(page, title);
+  const image = diagram.getByRole("img");
+  for (const label of ["0", "1", "2", "3", "√2", "√3", "√5"])
+    await expect(image.getByText(label, { exact: true })).toBeVisible();
+  const original = await image.innerHTML();
+  const root2 = diagram.getByRole("button", { name: "√2", exact: true });
+  await root2.press("Enter");
+  await expect(root2).toHaveAttribute("aria-pressed", "true");
+  await expect(diagram).toContainText("1 < √2 < 2");
+  expect(await image.innerHTML()).not.toBe(original);
+  await checkFrame(page, diagram);
+
+  const example = page.locator(".worked-example").filter({ hasText: "√5’in yerini iki kez daralt" });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByRole("button", { name: "Çözümün tamamını göster" }).press("Enter");
+  await expect(figure(example, title)).toBeVisible();
+  await expect(example).toContainText("2,23 < √5 < 2,24");
+
+  await page.goto("/#/cheatsheets?topic=detail-208");
+  const sheetDiagram = figure(page.locator(".cheat-section"), title);
+  await sheetDiagram.getByRole("button", { name: "√5", exact: true }).press("Space");
+  await expect(sheetDiagram).toContainText("2 < √5 < 3");
+  await expect(sheetDiagram).toContainText("√5 ≈ 2,236");
+  await checkFrame(page, sheetDiagram);
+  expect(learning(await storage(page))).toEqual(before);
+});
+
 test("Perpendicular diagonals keep the midpoint rectangle dimensions as the diagonal moves", async ({ page, context }) => {
   test.setTimeout(75_000);
   await prepare(page, true);

@@ -1,13 +1,14 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import curriculum from "../src/data/curriculum.json";
-import detailTopics from "../src/data/detail-topics.json";
+import { officialBooklets } from "../src/domain/pastExams";
+import { studyTopics } from "../src/domain/studyPlan";
 import { osymBooklets, osymRows } from "../src/learning/osym";
-import { processedBooklets } from "../src/domain/osymPatterns";
+import { processedBooklets, rowsForTopic } from "../src/domain/osymPatterns";
 
 const FORMS = ["düz", "öncül", "grafik", "tablo", "şekil", "paragraf", "deney", "eşleştirme", "sıralama", "hesap", "harita"];
 const headings = new Map(curriculum.map((c) => [c.id, c.subjectId]));
-const details = new Map(detailTopics.map((t) => [t.id, t.subjectId]));
+const details = new Map(studyTopics.map((t) => [t.id, t.subjectId]));
 const TYT = ["tyt-turkce", "tyt-tarih", "tyt-cografya", "tyt-felsefe", "tyt-din", "tyt-matematik", "tyt-geometri", "tyt-fizik", "tyt-kimya", "tyt-biyoloji"];
 const AYT = ["ayt-matematik", "ayt-geometri", "ayt-fizik", "ayt-kimya", "ayt-biyoloji"];
 
@@ -24,6 +25,44 @@ describe("processed ÖSYM booklets", () => {
       expect([1, 2, 3], where).toContain(r.difficulty);
       expect(typeof r.context, where).toBe("boolean");
       expect(r.topicNote.trim().length, where).toBeGreaterThanOrEqual(4);
+      if (r.physicalPage !== undefined) {
+        const matches = officialBooklets.filter((booklet) => booklet.year === r.y && booklet.exam === r.e);
+        expect(matches, where).toHaveLength(1);
+        expect(new URL(matches[0].url), where).toMatchObject({ protocol: "https:", hostname: "dokuman.osym.gov.tr" });
+        expect(Number.isInteger(r.physicalPage), where).toBe(true);
+        expect(r.physicalPage, where).toBeGreaterThan(0);
+        expect(r.physicalPage, where).toBeLessThanOrEqual(matches[0].pages);
+      }
+    }
+  });
+
+  it("serves verified right-triangle topics with the physical question page from each booklet", () => {
+    const topic = "topic-tyt-geo-dik-ucgen-031";
+    const rows = rowsForTopic(osymRows, topic);
+    const verified = [
+      [2018, 32, 31, "C", "topic"],
+      [2019, 32, 32, "A", "topic"],
+      [2019, 34, 32, "B", "topic"],
+      [2020, 32, 33, "C", "topic"],
+      [2020, 33, 33, "A", "topic2"],
+      [2020, 37, 34, "C", "topic2"],
+      [2021, 32, 35, "B", "topic2"],
+      [2021, 35, 36, "B", "topic2"],
+      [2022, 33, 34, "B", "topic2"],
+      [2022, 36, 35, "E", "topic2"],
+      [2023, 34, 32, "C", "topic"],
+      [2024, 33, 34, "C", "topic"],
+      [2025, 34, 33, "D", "topic"],
+      [2025, 36, 34, "E", "topic2"],
+      [2026, 33, 34, "E", "topic2"],
+      [2026, 34, 34, "C", "topic"],
+      [2026, 36, 35, "B", "topic2"],
+    ] as const;
+
+    for (const [y, q, physicalPage, a, slot] of verified) {
+      expect(rows).toContainEqual(expect.objectContaining({
+        y, e: "TYT", test: "Temel Matematik", q, physicalPage, a, subject: "tyt-geometri", [slot]: topic,
+      }));
     }
   });
 

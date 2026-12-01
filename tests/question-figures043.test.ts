@@ -3,6 +3,7 @@ import { lineAnglesPractice042 } from "../src/learning/geometryConditions042Prac
 import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
 import { lessonById } from "../src/domain/content";
 import { resolvedGuidance } from "../src/learning/questionHelp";
+import { geometryFiguresAyt } from "../src/learning/sectionFigures/geometryFiguresAyt";
 
 const q = lineAnglesPractice042[2];
 const question = {
@@ -14,6 +15,54 @@ const question = {
   explanation: q.explanation.tr,
   guidance: q.guidance!,
 };
+
+it("draws the two right legs to scale and leaves the result to the matching last step", () => {
+  const q = lessonById("tyt-geo-dik-ucgen-031")!.questions[0];
+  const input = {
+    id: q.id,
+    prompt: q.prompt.tr,
+    options: q.options.map((option) => option.tr),
+    answer: q.answer,
+    hint: q.hint.tr,
+    explanation: q.explanation.tr,
+    guidance: q.guidance,
+  };
+  expect(input.options[input.answer]).toBe(String(Math.hypot(7, 24)));
+  const view = sourceQuestionPresentation(input);
+  const figure = view?.figure;
+  if (figure?.kind !== "geometry") throw new Error("Expected a right triangle");
+  const [ab, ac, bc] = figure.segments!;
+  expect(Math.hypot(ab.from[0] - ab.to[0], ab.from[1] - ab.to[1])).toBe(7 * 6);
+  expect(Math.hypot(ac.from[0] - ac.to[0], ac.from[1] - ac.to[1])).toBe(24 * 6);
+  expect(Math.hypot(bc.from[0] - bc.to[0], bc.from[1] - bc.to[1])).toBe(25 * 6);
+  expect([figure.alt, view?.hintFigure?.alt].join(" ")).not.toMatch(/25|625/);
+  expect(view?.stepFigures?.map((step) => step.kind)).toEqual(["math", "math", "math"]);
+  expect(view?.stepFigures?.[2].alt).toContain("Sonuç 25 santimetre");
+  expect(sourceQuestionPresentation({ ...input, prompt: input.prompt.replace("7 cm", "8 cm") })).toBeUndefined();
+  const oldHelp = sourceQuestionPresentation({ ...input, explanation: "Eski çözüm" });
+  expect(oldHelp?.figure).toBe(figure);
+  expect(oldHelp?.hintFigure).toBeUndefined();
+  expect(oldHelp?.stepFigures).toBeUndefined();
+});
+
+it("reflects all eleven positions in each diagonal and handles the two fixed points", () => {
+  const model = geometryFiguresAyt["donusum-yansima-simetri"]["y=x ve y=−x aynalarını koordinatla denetle"];
+  expect(model.steps).toEqual(["Ayna y = x", "Ayna y = −x"]);
+  const format = (value: number) => String(value).replace(".", ",");
+  for (const step of [0, 1]) {
+    const sign = step === 0 ? 1 : -1;
+    for (let x = -5; x <= 5; x++) {
+      const qx = 5 * sign;
+      const qy = x * sign;
+      const hx = (qx + x) / 2;
+      const hy = (qy + 5) / 2;
+      const frame = model.draw(x, step);
+      expect(frame.readout?.[0]).toBe(`P(${format(x)}; 5) → P′(${format(qx)}; ${format(qy)}) · H(${format(hx)}; ${format(hy)})`);
+      expect(frame.readout?.[1]?.includes("Görüntü aynı nokta")).toBe(x === qx);
+      expect(JSON.stringify(frame)).not.toMatch(/\bNaN\b|Infinity/);
+    }
+  }
+});
 
 it("keeps the figure on the exact stem, options and key revision", () => {
   const figure = sourceQuestionPresentation(question)?.figure;

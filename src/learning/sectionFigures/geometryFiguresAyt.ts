@@ -28,6 +28,7 @@ import {
   type V,
 } from "./figureKit";
 import { axes } from "./geometryFiguresArea";
+import { reflectLine021 } from "../forge021Geometry";
 import { centerQuarterTurn, reverseTransformation, reverseTransformationTitle, rotationCenter, rotationFromCenterTitle, rotationStart } from "../translationMethods072";
 
 const xy = (p: V, d = 2) => `(${fmt(p[0], d)}; ${fmt(p[1], d)})`;
@@ -490,24 +491,37 @@ const yansimaSimetri: Record<string, FigureDef> = {
   },
   "y=x ve y=−x aynalarını koordinatla denetle": {
     caption:
-      "P(−2; 5)'in y = x'e göre görüntüsü (5; −2). Orta nokta (3/2; 3/2) ayna üzerindedir ve PP′ yönü (7; −7), aynanın (1; 1) yönüne diktir.",
-    alt: "y = x doğrusu, P(−2; 5) ve P′(5; −2); PP′ doğruyu (1,5; 1,5) noktasında dik kesiyor.",
-    draw: () => {
-      const P = v(-2, 5);
-      const Q = v(5, -2);
-      const M = v(1.5, 1.5);
+      "P’nin yatay koordinatını değiştir. İki aynada da H orta noktadır. P aynanın üzerindeyse yerinde kalır.",
+    alt: "Koordinat düzleminde seçilen köşegen ayna, P noktası ve ayna görüntüsü P′. H, P ile P′ arasındaki dik parçanın orta noktasıdır. Noktalar çakışırsa tek nokta gösterilir.",
+    param: { label: "P’nin yatay koordinatı", min: -5, max: 5, step: 1, init: -2 },
+    steps: ["Ayna y = x", "Ayna y = −x"],
+    draw: (x, step) => {
+      const slope = step === 1 ? -1 : 1;
+      const end = v(6, 6 * slope);
+      const P = v(x, 5);
+      const { foot: midpoint, image } = reflectLine021({ x, y: P[1] }, { a: slope, b: -1, c: 0 });
+      const Q = v(image!.x, image!.y);
+      const H = v(midpoint!.x, midpoint!.y);
+      const fixed = P[1] === slope * x;
       return {
         els: [
-          ...axes(-3, 6, -3, 6, 2),
-          line(v(-2.5, -2.5), v(6, 6), { tone: "b", ext: 0.1 }),
-          txt(v(6, 6), "y = x", "se", { small: true, tone: "b" }),
-          seg(P, Q, { tone: "a" }),
-          right(M, Q, v(6, 6), "a"),
-          ticks(P, M, 1, "a"),
-          ticks(M, Q, 1, "a"),
-          pt(P, "P(−2; 5)", "ne"),
-          pt(Q, "P′(5; −2)", "ne", "a"),
-          pt(M, "(1,5; 1,5)", "w"),
+          ...axes(-6, 6, -6, 6, 3),
+          line(mul(end, -1), end, { tone: "b" }),
+          ...(fixed
+            ? [pt(P, "P = H = P′", "s", "a")]
+            : [
+                seg(P, Q, { tone: "a" }),
+                ...(Math.abs(slope * x - P[1]) > 2
+                  ? [right(H, Q, end, "a"), ticks(P, H, 1, "a"), ticks(H, Q, 1, "a")]
+                  : []),
+                pt(P, "P", "n"),
+                pt(Q, "P′", "s", "a"),
+                pt(H, "H", slope === 1 ? "w" : "e"),
+              ]),
+        ],
+        readout: [
+          `P${xy(P)} → P′${xy(Q)} · H${xy(H)}`,
+          fixed ? "P ayna üzerinde. Görüntü aynı nokta." : "PP′ aynaya dik. H aynanın üzerinde ve PH = HP′.",
         ],
       };
     },

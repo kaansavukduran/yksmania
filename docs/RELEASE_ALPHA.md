@@ -1,3 +1,9 @@
+# ÖSYM Mania 0.329.0 · Dik üçgen, sayı doğrusu ve etkileşimli anlatım
+
+Dik Üçgen’in 7–24 alıştırması orantılı şekil, ayrı görsel ipucu ve üç işlem çizimiyle açılır. Derste 2018–2026 TYT kitapçıklarından 17 resmî soru doğrudan doğrulanmış sayfasına bağlanır. Köklü Sayılar’da √2, √3 ve √5 aynı sayı doğrusunda incelenebilir. AYT Geometri, TYT Kimya ve AYT Biyolojide beş mevcut görsel, öğrenci seçiminin şekli ve açıklamayı birlikte değiştirdiği denetimlere kavuştu.
+
+[Kaynaklar ve kapsam](../LORE/STATUS.md)
+
 # ÖSYM Mania 0.147.0 · Matematik ve geometri videoları
 
 25 Kasım 2026. 14 başlıkta 79 ayrı YouTube bağlantısı eklendi. Önerilen ve alternatif videolar ilgili konu anlatımından açılır.

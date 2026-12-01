@@ -1,6 +1,6 @@
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
-import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
@@ -100,6 +100,75 @@ const crossingFigures = {
 
 type Geometry = Extract<SourceQuestionFigureSpec, { kind: "geometry" }>;
 type Segment = NonNullable<Geometry["segments"]>[number];
+
+const legAB = 7;
+const legAC = 24;
+const triangleScale = 6;
+const triangleA = [120, 133] as const;
+const triangleB = [triangleA[0], triangleA[1] - legAB * triangleScale] as const;
+const triangleC = [triangleA[0] + legAC * triangleScale, triangleA[1]] as const;
+const angleMarkSize = 11;
+const angleMarkCorner = [triangleA[0] + angleMarkSize, triangleA[1] - angleMarkSize] as const;
+const triangleSegments = [
+  { from: triangleA, to: triangleB },
+  { from: triangleA, to: triangleC },
+  { from: triangleB, to: triangleC },
+] as const;
+
+const rightTriangle: Geometry = {
+  kind: "geometry",
+  title: "ABC dik üçgeni",
+  alt: `Dik açı A köşesinde. AB ${legAB} cm, AC ${legAC} cm. BC uzunluğu soruluyor.`,
+  caption: null,
+  viewBox: [0, 0, 368, 230],
+  segments: [
+    ...triangleSegments,
+    { from: [triangleA[0], angleMarkCorner[1]], to: angleMarkCorner },
+    { from: angleMarkCorner, to: [angleMarkCorner[0], triangleA[1]] },
+  ],
+  labels: [
+    { at: [100, 175], text: "A", anchor: "middle" },
+    { at: [120, 65], text: "B", anchor: "middle" },
+    { at: [290, 154], text: "C", anchor: "middle" },
+    { at: [108, 121], text: `${legAB} cm`, anchor: "end" },
+    { at: [216, 193], text: `${legAC} cm`, anchor: "middle" },
+  ],
+};
+
+const triangleText = (text: string): SourceMathNode => ({ kind: "text", text });
+const square = (value: string): SourceMathNode => ({ kind: "power", base: triangleText(value), exponent: triangleText("2") });
+const abSquared = legAB ** 2;
+const acSquared = legAC ** 2;
+const hypotenuseSquared = abSquared + acSquared;
+const rightTriangleFigures = {
+  figure: rightTriangle,
+  hintFigure: {
+    ...rightTriangle,
+    title: "Dik açının karşısındaki kenarı bul",
+    alt: "A köşesindeki dik açıya değmeyen BC kenarı vurgulanıyor.",
+    segments: rightTriangle.segments?.map((side, index) => ({ ...side, emphasis: index === 2 })),
+  },
+  stepFigures: [
+    {
+      kind: "math",
+      title: "Dik kenarların karelerini topla",
+      alt: `Santimetre cinsinden BC’nin karesi, ${legAB}’nin karesi ile ${legAC}’ün karesinin toplamıdır.`,
+      expression: { kind: "row", items: [square("BC"), triangleText(" = "), square(String(legAB)), triangleText(" + "), square(String(legAC))] },
+    },
+    {
+      kind: "math",
+      title: "Karelerin toplamını hesapla",
+      alt: `${abSquared} ile ${acSquared} toplamı ${hypotenuseSquared} santimetrekaredir.`,
+      expression: triangleText(`${abSquared} + ${acSquared} = ${hypotenuseSquared} cm²`),
+    },
+    {
+      kind: "math",
+      title: "Pozitif karekökü al",
+      alt: `BC, ${hypotenuseSquared}’in pozitif kareköküdür. Sonuç ${Math.sqrt(hypotenuseSquared)} santimetre.`,
+      expression: { kind: "row", items: [triangleText("BC = "), { kind: "root", value: triangleText(String(hypotenuseSquared)) }, triangleText(` = ${Math.sqrt(hypotenuseSquared)} cm`)] },
+    },
+  ],
+} satisfies { figure: Geometry; hintFigure: Geometry; stepFigures: SourceQuestionFigureSpec[] };
 
 function horizontalArrow(start: number, end: number, y: number, emphasis = false): Segment[] {
   const head = end - Math.sign(end - start) * 7;
@@ -503,6 +572,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "İçerik 5.1 · fiziksel 2 ve 4. sayfalar",
     itemLabel: "Ters ve komşu açı ilişkilerinin özgün uygulaması",
     figures: crossingFigures,
+  }],
+  ["f031-tyt-geo-dik-ucgen-031-1", {
+    stemRevision: "1dc9e8c30b641d",
+    helpRevision: "1fc542320eb0e2",
+    title: "TTKB 2026 YKS Matematik kazanımları",
+    pageLabel: "Fiziksel 131. sayfa · 9.4.4.1",
+    itemLabel: "Dik üçgende Pisagor, özgün veriler",
+    figures: rightTriangleFigures,
   }],
   ["n1", {
     stemRevision: "1091ad1048de51",

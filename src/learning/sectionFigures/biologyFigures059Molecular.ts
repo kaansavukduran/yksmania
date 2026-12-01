@@ -154,31 +154,43 @@ const polysome: FigureDef = {
 
 const twoStages: FigureDef = {
   caption:
-    "İki evre birbirinin girdisini üretir (özgün şema, ölçekli değil): tilakoit zarındaki ışığa bağlı tepkimeler ATP ve NADPH verir, sudan O₂ çıkar; stromadaki Calvin döngüsü bu taşıyıcılarla CO₂'yi organik karbona bağlar ve ADP, Pi, NADP⁺'yı geri gönderir.",
-  alt: "Solda ışığa bağlı tepkimeler (tilakoit), sağda Calvin döngüsü (stroma). Soldan sağa ATP ve NADPH okları, sağdan sola ADP, Pi ve NADP⁺ okları. Sol kutuya ışık ve su giriyor, O₂ çıkıyor; sağ kutuya CO₂ giriyor, şeker çıkıyor.",
-  draw: () => {
+    "Okları sırayla izle (özgün şema, ölçekli değil). İki evreyi girdileri, ürünleri ve ortak kullandıkları taşıyıcılar üzerinden karşılaştır.",
+  alt: "Solda ışığa bağlı tepkimeler (tilakoit), sağda Calvin döngüsü (stroma). İlk adımda ışık ve suyun girdiği, oksijenin çıktığı sol kutu vurgulanır. İkinci adımda ATP ve NADPH'nin sağ kutuya gittiği ve karbondioksitin organik ürüne katıldığı görülür. Son adımda ADP, Pi ve NADP⁺'nın sola dönüşü vurgulanır.",
+  steps: ["Işık ve su", "Karbondioksitin bağlanması", "Taşıyıcıların dönüşü"],
+  draw: (_value, step) => {
+    const light = step === 0;
+    const carbon = step === 1;
+    const recycle = step === 2;
+    const lightTone: Tone = light ? "warn" : "muted";
+    const carbonTone: Tone = carbon ? "b" : "muted";
+    const recycleTone: Tone = recycle ? "a" : "muted";
     const els: El[] = [
-      rect(-1.6, -0.8, 1.6, 0.8, { tone: "c", fill: "c", thin: true }),
+      rect(-1.6, -0.8, 1.6, 0.8, { tone: light ? "c" : "muted", fill: light ? "c" : undefined, thin: !light }),
       txt(v(0, 0.3), "Işığa bağlı", "c", { small: true, bold: true }),
       txt(v(0, -0.3), "tilakoit", "c", { small: true, tone: "muted" }),
-      rect(4.8, -0.8, 8.0, 0.8, { tone: "b", fill: "b", thin: true }),
+      rect(4.8, -0.8, 8.0, 0.8, { tone: carbonTone, fill: carbon ? "b" : undefined, thin: !carbon }),
       txt(v(6.4, 0.3), "Calvin döngüsü", "c", { small: true, bold: true }),
       txt(v(6.4, -0.3), "stroma", "c", { small: true, tone: "muted" }),
-      arrow(v(1.7, 0.45), v(4.7, 0.45), "a", { bold: true }),
-      txt(v(3.2, 0.7), "ATP, NADPH", "n", { small: true, bold: true, tone: "a" }),
-      arrow(v(4.7, -0.45), v(1.7, -0.45), "muted"),
-      txt(v(3.2, -0.7), "ADP, Pi, NADP⁺", "s", { small: true, tone: "muted" }),
-      arrow(v(-0.6, 2.2), v(-0.6, 0.85), "warn"),
-      txt(v(-0.6, 2.3), "ışık, H₂O", "n", { small: true, tone: "warn" }),
-      arrow(v(0.6, 0.85), v(0.6, 2.2), "c"),
-      txt(v(0.7, 2.3), "O₂", "ne", { small: true, bold: true, tone: "c" }),
-      arrow(v(5.8, 2.2), v(5.8, 0.85), "ink"),
-      txt(v(5.8, 2.3), "CO₂", "n", { small: true, bold: true }),
-      arrow(v(7.0, 0.85), v(7.0, 2.2), "b"),
-      txt(v(7.1, 2.3), "şeker", "ne", { small: true, bold: true, tone: "b" }),
-      ...pad(v(-2.0, 3.0), v(8.4, -1.4)),
+      arrow(v(1.7, 0.45), v(4.7, 0.45), recycle ? "muted" : "a", { bold: !recycle }),
+      txt(v(3.2, 0.7), "ATP, NADPH", "n", { small: true, bold: !recycle, tone: recycle ? "muted" : "a" }),
+      arrow(v(4.7, -0.45), v(1.7, -0.45), recycleTone, { bold: recycle }),
+      txt(v(3.2, -0.7), "ADP, Pi, NADP⁺", "s", { small: true, bold: recycle, tone: recycleTone }),
+      arrow(v(-0.6, 2.2), v(-0.6, 0.85), lightTone, { bold: light }),
+      txt(v(-0.6, 2.3), "ışık, H₂O", "n", { small: true, bold: light, tone: lightTone }),
+      arrow(v(0.6, 0.85), v(0.6, 2.2), light ? "c" : "muted", { bold: light }),
+      txt(v(0.7, 2.3), "O₂", "ne", { small: true, bold: light, tone: light ? "c" : "muted" }),
+      arrow(v(5.5, 2.2), v(5.5, 0.85), carbonTone, { bold: carbon }),
+      txt(v(5.5, 2.3), "CO₂", "n", { small: true, bold: carbon, tone: carbonTone }),
+      arrow(v(7.2, 0.85), v(7.2, 2.2), carbonTone, { bold: carbon }),
+      txt(v(7.2, 2.3), "trioz fosfat", "n", { small: true, bold: carbon, tone: carbonTone }),
+      ...pad(v(-2.0, 3.0), v(8.6, -1.4)),
     ];
-    return { els, readout: ["ATP enerji, NADPH indirgeme gücü taşır; birbirinin yerine aynı mol sayısıyla kullanılmaz.", "Bir evrenin ürünü diğerinin girdisidir."] };
+    const readout = [
+      ["Tilakoit zarındaki tepkimeler ışık enerjisiyle ATP ve NADPH üretir. Su parçalandığında O₂ açığa çıkar."],
+      ["Stromada CO₂, trioz fosfat gibi organik ürünlere katılır. ATP enerji, NADPH indirgeme gücü sağlar."],
+      ["Calvin döngüsünden çıkan ADP, inorganik fosfat (Pi) ve NADP⁺, ışığa bağlı tepkimelerde yeniden kullanılabilir."],
+    ];
+    return { els, readout: readout[step] };
   },
 };
 

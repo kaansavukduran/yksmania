@@ -1875,7 +1875,7 @@
   "a": "D",
   "c": "TYT-GEO-05",
   "c2": "TYT-GEO-10",
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "alanları orantılı dik üçgenler",
   "pattern": "Alanları orantılı ve kenar paylaşan üç dik üçgenden üçüncünün hipotenüsünü bulma.",
@@ -1883,7 +1883,8 @@
   "trap": "Alan oranını kenar oranı gibi doğrudan kullanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2025,
@@ -1914,14 +1915,15 @@
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "kareden kopan dik üçgen",
   "pattern": "Kareden dik üçgen kopunca kalan dik yamuğun çevresini bulma.",
   "skill": "Alanlardan kare kenarını ve dik üçgen kenarlarını bulup Pisagor ile hipotenüsü hesaplar.",
   "trap": "Kopan kenarı çevreye katmayıp hipotenüsü unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2025,

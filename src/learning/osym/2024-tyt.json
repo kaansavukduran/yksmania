@@ -1856,7 +1856,7 @@
   "a": "C",
   "c": "TYT-GEO-05",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "Pisagor ile uzunluk farkı",
   "pattern": "İki konumda dik üçgen kurup direğin uzama miktarını bulma.",
@@ -1864,7 +1864,8 @@
   "trap": "İp uzunluğunu dik üçgenin hipotenüsü sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2024,

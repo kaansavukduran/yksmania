@@ -1,5 +1,6 @@
 import { beforeScientificGuide, beforeScientificQuestions } from "./helpers/before-scientific-revision";
 import { describe, expect, it } from "vitest";
+import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import {
   absoluteMembership,
   forge093MathGuides,
@@ -10,6 +11,8 @@ import {
   proportionValue,
   simplifySquareRoot,
 } from "../src/learning/forge093Math";
+import { studyGuide } from "../src/learning/guides";
+import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
 it("maps every native math lesson to its detailed topic in the shared studyPlan direction", () => {
   expect(forge093MathTopics).toEqual({
@@ -153,6 +156,46 @@ describe("scientific normalization and conserved value", () => {
 });
 
 describe("principal square roots and admissible domain", () => {
+  it("keeps the three exact radical positions and bounds on the same interactive scale", () => {
+    const title = "√2, √3 ve √5 sayı doğrusunda";
+    const id = "koklu-sayilar";
+    const guide = studyGuide(id)!;
+    const sheet = studyCheatSheet("detail-208")!;
+    expect(guide.sections.find((section) => section.title === title)?.figureTitle).toBe(title);
+    expect(sheet.sections.find((section) => section.title === title)?.figureTitle).toBe(title);
+    expect(guide.examples.some((example) => example.steps.some((step) => step.figureTitle === title))).toBe(true);
+    expect(sheet.examples.some((example) => example.stepFigures?.includes(title))).toBe(true);
+
+    const figure = sectionFigures[id][title];
+    expect(figure.picks?.map(({ label }) => label)).toEqual(["√2", "√3", "√5"]);
+    const initial = figure.draw(0, 0);
+    const ticks = initial.els.filter((element) => element.k === "text" && ["0", "1", "2", "3"].includes(element.s));
+    expect(ticks.map((element) => element.k === "text" && element.s)).toEqual(["0", "1", "2", "3"]);
+    const tickPositions = ticks.map((element) => element.k === "text" ? element.p[0] : Number.NaN);
+    const scale = tickPositions[1] - tickPositions[0];
+    expect(scale).toBeGreaterThan(0);
+    expect(tickPositions[2] - tickPositions[1]).toBeCloseTo(scale);
+    expect(tickPositions[3] - tickPositions[2]).toBeCloseTo(scale);
+
+    const expected = [[2, 1, 2, "1,414"], [3, 1, 2, "1,732"], [5, 2, 3, "2,236"]] as const;
+    const roots = initial.els.filter((element) => element.k === "pt");
+    expect(roots).toHaveLength(expected.length);
+    expected.forEach(([radicand, lower, upper, approximate], index) => {
+      const marker = roots[index];
+      if (marker.k !== "pt") throw new Error("Kök noktası bekleniyordu.");
+      const coordinate = (marker.p[0] - tickPositions[0]) / scale;
+      expect(coordinate).toBeGreaterThan(lower);
+      expect(coordinate).toBeLessThan(upper);
+      expect(coordinate ** 2).toBeCloseTo(radicand, 12);
+      const selected = figure.draw(0, 0, index);
+      expect(selected.els.filter((element) => element.k === "pt" && element.tone === "a")).toEqual([
+        { ...marker, tone: "a" },
+      ]);
+      expect(figure.picks?.[index].detail.join(" ")).toContain(`${lower} < √${radicand} < ${upper}`);
+      expect(figure.picks?.[index].detail.join(" ")).toContain(`√${radicand} ≈ ${approximate}`);
+    });
+  });
+
   it("factors squares without losing the nonnegative principal value", () => {
     expect(simplifySquareRoot(72)).toEqual({
       outside: 6,

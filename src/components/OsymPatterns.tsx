@@ -1,5 +1,6 @@
 import { useState, type CSSProperties } from "react";
 import { osymRows } from "../learning/osym";
+import { officialBooklets } from "../domain/pastExams";
 import {
   bookletPlace,
   contextPercent,
@@ -7,9 +8,8 @@ import {
   formShares,
   processedYears,
   rowsForHeading,
-  rowsForTopic,
   subjectHeatmap,
-  topicYearCounts,
+  topicPatternSummary,
   unplacedGroups,
   type OsymRow,
 } from "../domain/osymPatterns";
@@ -20,6 +20,8 @@ const span = (years: number[]) => (years.length > 1 ? `${years[0]}–${years[yea
 const DIFFICULTY = ["", "tek adım", "iki adım ya da yorum", "çok adımlı, ayırt edici"];
 
 function PatternItem({ row }: { row: OsymRow }) {
+  const booklet = officialBooklets.find(({ year, exam }) => year === row.y && exam === row.e);
+  const reference = row.physicalPage ? `#page=${row.physicalPage}` : "";
   return (
     <li className="osym-pattern">
       <p className="osym-place small muted">
@@ -33,6 +35,11 @@ function PatternItem({ row }: { row: OsymRow }) {
       <p>
         <strong>Tuzak:</strong> {row.trap}
       </p>
+      {booklet && (
+        <a className="text-button" href={`${booklet.url}${reference}`} target="_blank" rel="noopener noreferrer">
+          {row.physicalPage ? "ÖSYM’de soru sayfasını aç (internet)" : "ÖSYM kitapçığını aç (internet)"}
+        </a>
+      )}
     </li>
   );
 }
@@ -54,12 +61,11 @@ export function OsymTopicPanel({
 }) {
   const [all, setAll] = useState(false);
   const exam = examOfSubject(subjectId);
-  const mine = rowsForTopic(osymRows, topicId);
   // Not every question could be tied to a detailed heading, so an empty list
   // proves nothing: say nothing rather than "never asked".
-  if (!mine.length) return null;
-  const years = processedYears(osymRows, exam);
-  const cells = topicYearCounts(osymRows, topicId, exam).filter((c) => c.count > 0);
+  const summary = topicPatternSummary(osymRows, topicId, exam);
+  if (!summary) return null;
+  const { matches: mine, years, cells } = summary;
   const shown = all ? mine : mine.slice(0, FIRST);
   return (
     <section className={embedded ? "osym-panel osym-embedded" : "panel osym-panel"} aria-labelledby={`osym-${topicId}`}>
@@ -68,7 +74,7 @@ export function OsymTopicPanel({
         İşlenen {years.length} {exam} kitapçığında ({span(years)}) bu başlıkla eşleşen {mine.length} soru var.
       </p>
       <ol className="osym-years" aria-label="Eşleşen soruların yılları">
-        {cells.map((c) => (
+        {cells.filter((c) => c.count > 0).map((c) => (
           <li key={c.year} className="has">
             <span className="osym-year">{c.year}</span>
             <span className="osym-count">{c.count} soru</span>

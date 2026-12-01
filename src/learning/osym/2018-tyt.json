@@ -1837,7 +1837,7 @@
   "a": "C",
   "c": "TYT-GEO-05",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-dik-ucgen-031",
   "topic2": null,
   "topicNote": "kırılan direk ve Pisagor",
   "pattern": "Ortadan kırılan direğin ucunun duvara değdiği durumda duvar yüksekliğini bulma.",
@@ -1845,7 +1845,8 @@
   "trap": "Kırık parçayı direğin tam boyu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2018,

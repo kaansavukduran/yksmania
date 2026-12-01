@@ -290,6 +290,12 @@ const lewis: FigureDef = {
   },
 };
 
+const DIPOLE_ATOMS = {
+  H: { en: 2.2, tone: "b" },
+  Cl: { en: 3.16, tone: "c" },
+  F: { en: 3.98, tone: "warn" },
+} as const satisfies Record<string, { en: number; tone: Tone }>;
+
 const enScale: FigureDef = {
   caption:
     "Pauling elektronegatifliği bağıl ve birimsizdir: H 2,20, Cl 3,16, F 3,98 (bölümdeki yaklaşık değerler). Farklar H–Cl için 0,96, H–F için 1,78; fark büyüdükçe ortak elektronlar daha eşitsiz paylaşılır. Aynı elementli bağda fark sıfırdır (H–H, Cl–Cl): apolar.",
@@ -298,12 +304,7 @@ const enScale: FigureDef = {
     const X = (e: number) => (e - 2) * 3.2;
     const els: El[] = [seg(v(X(2), 0), v(X(4.1), 0), { tone: "ink" })];
     for (const e of [2, 2.5, 3, 3.5, 4]) els.push(seg(v(X(e), -0.08), v(X(e), 0.08), { tone: "muted" }), txt(v(X(e), -0.12), nf(e, 1), "s", { tone: "muted", small: true, soft: true }));
-    const pts: [string, number, Tone][] = [
-      ["H", 2.2, "b"],
-      ["Cl", 3.16, "c"],
-      ["F", 3.98, "warn"],
-    ];
-    for (const [s, e, tone] of pts) els.push(circle(v(X(e), 0), 0.12, { tone, fill: tone }), txt(v(X(e), 0.2), `${s} ${e.toFixed(2).replace(".", ",")}`, "n", { tone, small: true, bold: true }));
+    for (const [s, { en, tone }] of Object.entries(DIPOLE_ATOMS)) els.push(circle(v(X(en), 0), 0.12, { tone, fill: tone }), txt(v(X(en), 0.2), `${s} ${en.toFixed(2).replace(".", ",")}`, "n", { tone, small: true, bold: true }));
     const span = (a: number, b: number, y: number, s: string, tone: Tone) => {
       els.push(seg(v(X(a), y), v(X(b), y), { tone, bold: true }), seg(v(X(a), y - 0.12), v(X(a), y + 0.12), { tone }), seg(v(X(b), y - 0.12), v(X(b), y + 0.12), { tone }));
       els.push(txt(v((X(a) + X(b)) / 2, y + 0.1), s, "n", { tone, small: true, bold: true }));
@@ -315,31 +316,38 @@ const enScale: FigureDef = {
   },
 };
 
+const DIPOLE_PAIRS = [["Cl", "Cl"], ["H", "Cl"], ["H", "F"]] as const;
+
 const dipoleArrows: FigureDef = {
   caption:
-    "Bu ünitedeki dipol okunun ucu elektron yoğunluğu fazla olan kısmi negatif uca bakar: H–Cl'de H'den Cl'ye, H–F'de H'den F'ye. Uçlar δ+ ve δ− ile işaretlenir; bunlar kısmi yüktür, iyon yükü değil. Cl–Cl'de iki eş uç vardır: kalıcı dipol yok.",
-  alt: "Üç satır: H–Cl ve H–F bağlarının üstünde H'den halojene dipol oku ve uçlarda δ+, δ−; Cl–Cl'de ok yok, 'apolar' yazıyor.",
-  draw: () => {
+    "Üç bağı sırayla karşılaştır (nitel şema). Kimyada dipol okunun ucu, ortak elektronları daha güçlü çeken kısmi negatif uca bakar. δ+ ve δ− kısmi yüklerdir. Ok uzunluğu dipol momenti ölçüsü değildir.",
+  alt: "Seçilen iki atom çizgiyle bağlı. Cl–Cl'nin üstünde ok yok. H–Cl ve H–F'nin üstünde hidrojenin kısmi pozitif ucundan halojenin kısmi negatif ucuna yönelen bir ok var.",
+  steps: DIPOLE_PAIRS.map((pair) => pair.join("–")),
+  draw: (_value, step) => {
+    const [left, right] = DIPOLE_PAIRS[step];
+    const a = DIPOLE_ATOMS[left];
+    const b = DIPOLE_ATOMS[right];
+    const diff = Math.abs(a.en - b.en);
+    const start = v(0, 0);
+    const end = v(2.5, 0);
     const els: El[] = [];
-    const rows: [string, string, Tone, Tone, boolean][] = [
-      ["H", "Cl", "b", "c", true],
-      ["H", "F", "b", "warn", true],
-      ["Cl", "Cl", "c", "c", false],
+    bond(els, start, end, 1);
+    atom(els, start, left, a.tone, 0.34);
+    atom(els, end, right, b.tone, 0.36);
+    if (diff > 0) {
+      els.push(vec(v(0.1, 0.68), v(2.4, 0.68), { tone: "warn", bold: true }), seg(v(0.3, 0.55), v(0.3, 0.81), { tone: "warn" }));
+      els.push(txt(v(0, -0.46), "δ+", "s", { small: true }), txt(v(2.5, -0.46), "δ−", "s", { small: true }));
+    } else {
+      els.push(txt(v(1.25, 0.68), "Apolar bağ", "c", { small: true, bold: true }));
+    }
+    els.push(...pad(-0.85, 1.15, 3.35, -1.05));
+    const readout = [
+      `Elektronegatiflik farkı: ${nf(b.en, 2)} − ${nf(a.en, 2)} = ${nf(diff, 2)}.`,
+      diff === 0
+        ? "İki Cl atomu ortak elektronları eşit çeker. Kalıcı bağ dipolü yoktur."
+        : `Bağ polardır. Ortak elektronların yoğunluğu ${right} ucunda daha fazladır. Dipol oku ${left} → ${right} yönündedir.`,
     ];
-    rows.forEach(([s1, s2, t1, t2, polar], i) => {
-      const y = -i * 1.6;
-      const a = v(0, y);
-      const b = v(1.8, y);
-      bond(els, a, b, 1);
-      atom(els, a, s1, t1, 0.32);
-      atom(els, b, s2, t2, 0.36);
-      if (polar) {
-        els.push(vec(v(0.1, y + 0.6), v(1.7, y + 0.6), { tone: "warn", bold: true }), seg(v(0.35, y + 0.48), v(0.35, y + 0.72), { tone: "warn" }));
-        els.push(txt(v(0, y - 0.35), "δ+", "s", { tone: "ink", small: true }), txt(v(1.8, y - 0.38), "δ−", "s", { tone: "ink", small: true }));
-      } else els.push(txt(v(2.4, y), "apolar", "e", { tone: "muted", small: true, bold: true }));
-    });
-    els.push(...pad(-1.0, 1.2, 4.6, -4.2));
-    return { els, readout: ["H–Cl ve H–F: ok kısmi negatif halojene bakar; H–F daha kutuplu.", "Molekülü kâğıtta çevirmek kutupluluğu değiştirmez; yalnız okun yönü döner."] };
+    return { els, readout };
   },
 };
 

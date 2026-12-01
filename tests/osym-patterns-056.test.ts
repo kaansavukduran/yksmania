@@ -8,7 +8,7 @@ import {
   rowsForHeading,
   rowsForTopic,
   subjectHeatmap,
-  topicYearCounts,
+  topicPatternSummary,
   unplacedGroups,
   type OsymRow,
 } from "../src/domain/osymPatterns";
@@ -55,11 +55,16 @@ describe("ÖSYM pattern rows", () => {
   });
 
   it("keeps zero years so 'not asked' is visible", () => {
-    expect(topicYearCounts(rows, "t1", "TYT")).toEqual([
+    const summary = topicPatternSummary(rows, "t1", "TYT");
+    if (!summary) throw new Error("Expected topic t1 to have a summary");
+    expect(summary.matches).toEqual(rowsForTopic(rows, "t1"));
+    expect(summary.years).toEqual([2023, 2024, 2025]);
+    expect(summary.cells).toEqual([
       { year: 2023, count: 1 },
       { year: 2024, count: 0 },
       { year: 2025, count: 2 },
     ]);
+    expect(topicPatternSummary(rows, "unknown-topic", "TYT")).toBeNull();
   });
 
   it("builds the subject heatmap by official heading in the given order", () => {

@@ -25,33 +25,47 @@ const squeeze = (els: El[], k: number, x0 = 20): El[] => {
 /* ---------------- Yaprak enine kesiti ---------------- */
 
 type LeafMode = "systems" | "stoma" | "vein" | "co2" | "water";
+const LEAF_SYSTEMS = [
+  { name: "Örtü doku", readout: "Epidermis yaprağın yüzeyini örter. Üzerindeki kütikula su kaybını sınırlar." },
+  { name: "Temel doku", readout: "Palizat ve sünger mezofil fotosentez yapar. Sünger mezofilin geniş hava boşlukları gazların yayılmasına yardımcı olur." },
+  { name: "İletim doku", readout: "Yaprak damarındaki ksilem su ve mineralleri getirir. Floem fotosentez ürünlerinin taşınmasına katılır." },
+];
 const SPONGY: [number, number][] = [
   [36, 166], [66, 220], [170, 164], [200, 214], [232, 168], [230, 206], [312, 166], [330, 214], [176, 230], [296, 196], [44, 206],
 ];
-const leaf = (mode: LeafMode): El[] => {
-  const els: El[] = [L(20, 36, 350, 36, { tone: "warn", bold: true }), L(20, 266, 350, 266, { tone: "warn", bold: true })];
-  for (let x = 20; x < 350; x += 22) els.push(R(x, 40, x + 22, 62, { tone: "muted" }));
-  for (let x = 20; x < 350; x += 22) if (x + 22 <= 250 || x >= 294) els.push(R(x, 238, x + 22, 260, { tone: "muted" }));
-  for (let x = 22; x < 348; x += 20.5) els.push(R(x, 66, x + 17, 146, { tone: "c", fill: mode === "systems" ? "c" : undefined }));
-  for (const [x, y] of SPONGY) els.push(C(x, y, 14, { tone: "c", fill: mode === "systems" ? "c" : undefined, thin: true }));
-  const vh = mode === "vein" || mode === "water";
+const leaf = (mode: LeafMode, system = 0): El[] => {
+  const cover = mode === "systems" && system === 0;
+  const mesophyll = mode === "systems" && system === 1;
+  const vascular = mode === "systems" && system === 2;
+  const outer = { tone: mode !== "systems" || cover ? "warn" : "muted", bold: mode !== "systems" || cover } as const;
+  const epidermis = { tone: cover ? "warn" : "muted", fill: cover ? "warn" : undefined } as const;
+  const mesophyllCells = { tone: mode === "systems" && !mesophyll ? "muted" : "c", fill: mesophyll ? "c" : undefined, bold: mesophyll } as const;
+  const els: El[] = [L(20, 36, 350, 36, outer), L(20, 266, 270, 266, outer), L(274, 266, 350, 266, outer)];
+  for (let x = 20; x < 350; x += 22) els.push(R(x, 40, x + 22, 62, epidermis));
+  for (let x = 20; x < 350; x += 22) if (x + 22 <= 250 || x >= 294) els.push(R(x, 238, x + 22, 260, epidermis));
+  for (let x = 22; x < 348; x += 20.5) els.push(R(x, 66, x + 17, 146, mesophyllCells));
+  for (const [x, y] of SPONGY) els.push(C(x, y, 14, mesophyllCells));
+  const vh = mode === "vein" || mode === "water" || vascular;
   els.push(C(116, 192, 34, { tone: vh ? "ink" : "muted", bold: vh }));
-  for (const dx of [-12, 0, 12]) els.push(C(116 + dx, 180, 6, { tone: "a", fill: "a", bold: true }));
-  for (const dx of [-8, 8]) els.push(C(116 + dx, 206, 4, { tone: "b", fill: "b" }));
-  const sh = mode === "stoma" || mode === "co2" || mode === "water";
-  els.push(S([[252, 242], [262, 238], [270, 249], [262, 260], [252, 256]], { tone: "c", fill: "c", bold: sh }), S([[292, 242], [282, 238], [274, 249], [282, 260], [292, 256]], { tone: "c", fill: "c", bold: sh }));
+  const xylem = mode === "systems" && !vascular ? "muted" : "a";
+  const phloem = mode === "systems" && !vascular ? "muted" : "b";
+  for (const dx of [-12, 0, 12]) els.push(C(116 + dx, 180, 6, { tone: xylem, fill: xylem, bold: mode !== "systems" || vascular }));
+  for (const dx of [-8, 8]) els.push(C(116 + dx, 206, 4, { tone: phloem, fill: phloem }));
+  const sh = mode === "stoma" || mode === "co2" || mode === "water" || cover;
+  const guard = { tone: mode === "systems" && !cover ? "muted" : "c", fill: mode !== "systems" || cover ? "c" : undefined, bold: sh } as const;
+  els.push(S([[252, 242], [262, 238], [270, 249], [262, 260], [252, 256]], guard), S([[292, 242], [282, 238], [274, 249], [282, 260], [292, 256]], guard));
   const g = squeeze(els, 0.8);
   const lab: El[] = [];
   const X = (x: number) => 20 + (x - 20) * 0.8;
   const ld = (x: number, y: number, ly: number, t: string, tone: Tone, b = false) => lab.push(...lead(X(x), y, 300, ly, t, tone, b));
   const tx = (y: number, t: string, tone: Tone) => lab.push(T(300, y, t, "e", { tone }));
   if (mode === "systems") {
-    ld(330, 51, 51, "epidermis", "ink", true);
-    ld(330, 110, 110, "palizat mezofil", "c");
-    ld(330, 214, 176, "sünger mezofil", "c");
-    ld(150, 192, 214, "damar: iletim", "a", true);
-    ld(240, 36, 16, "kütikula", "warn");
-    ld(330, 249, 250, "alt epidermis", "ink");
+    ld(330, 51, 51, "epidermis", cover ? "warn" : "muted", cover);
+    ld(330, 110, 110, "palizat mezofil", mesophyll ? "c" : "muted", mesophyll);
+    ld(330, 214, 176, "sünger mezofil", mesophyll ? "c" : "muted", mesophyll);
+    ld(150, 192, 214, "damar: iletim", vascular ? "a" : "muted", vascular);
+    ld(240, 36, 16, "kütikula", cover ? "warn" : "muted", cover);
+    ld(330, 249, 250, "alt epidermis", cover ? "warn" : "muted", cover);
   } else if (mode === "stoma") {
     ld(286, 249, 250, "bekçi hücreleri", "c", true);
     ld(272, 249, 290, "gözenek", "ink");
@@ -80,10 +94,11 @@ const leaf = (mode: LeafMode): El[] => {
 };
 const leafSystems = mk({
   caption:
-    "Enine kesitte üç doku sistemi (tipik yaprak modeli, tabaka kalınlıkları ölçekli değil): yüzeyi örten epidermis ve kütikula, aradaki temel doku mezofil (üstte palizat, altta sünger) ve damarları oluşturan iletim dokusu. Üst ve alt, yaprağın tanımlanmış yüzleridir.",
-  alt: "Yaprak enine kesiti: üstte kütikula ve tek sıra epidermis, altında sık dizili uzun palizat hücreleri, onun altında aralıklı yuvarlak sünger hücreleri ve içlerinde damar, en altta alt epidermis ve bir stoma. Sağda doku adları.",
+    "Aynı yaprak kesitinde örtü, temel ve iletim dokularını sırayla incele. Tipik kesit modelinde tabakaların konumu gösterilir, kalınlıklar ölçekli değildir.",
+  alt: "Yaprak enine kesitinde önce üst ve alt epidermis ile kütikula vurgulanır. İkinci adımda içteki uzun palizat hücreleri ve aralıklı sünger hücreleri, son adımda bu hücrelerin arasındaki damar vurgulanır.",
   h: 310,
-  draw: () => ({ els: leaf("systems"), readout: ["Bütün yapraklar aynı kalınlıkta ya da aynı hücre dizilişinde değildir.", "Çizim doku bağlantısını gösteren bir öğretim düzenidir."] }),
+  steps: LEAF_SYSTEMS.map(({ name }) => name),
+  draw: (_value, step) => ({ els: leaf("systems", step), readout: [LEAF_SYSTEMS[step].readout] }),
 });
 const leafStoma = mk({
   caption:

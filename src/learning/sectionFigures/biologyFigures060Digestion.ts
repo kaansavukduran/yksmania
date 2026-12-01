@@ -187,26 +187,36 @@ const gland = tableFig({
 
 const zymogen = mk({
   caption:
-    "İki ayrı ok (nitel şema): pepsinojen asidik koşulda aktif pepsine dönüşür; aktif pepsin daha fazla pepsinojenin etkinleşmesine katkı verebilir. Ayrı bir okta pepsin protein zincirindeki bazı peptit bağlarını hidroliz ederek daha küçük peptitler oluşturur. Bütün aminoasitler midede serbest kalmaz.",
-  alt: "Üst sırada pepsinojen kutusundan pepsin kutusuna ok, okun üstünde asidik koşul yazılı; pepsinden pepsinojene dönen kesik geri besleme oku. Alt sırada protein kutusundan daha küçük peptitler kutusuna ok; pepsinden bu oka inen kesik katalizör çizgisi.",
+    "İki ayrı oku sırayla izle (nitel şema). Önce asidik ortamda pepsinojen etkinleşir. Sonra oluşan pepsin protein zincirinin bazı bağlarını parçalar.",
+  alt: "İlk adımda pepsinojenden pepsine giden üst ok vurgulanır; geri dönen kesik ok etkinleşmenin sürmesine katkıyı gösterir. İkinci adımda proteinden daha küçük peptitlere giden alt ok ve pepsinin bu oka bağlantısı vurgulanır.",
   h: 300,
-  draw: () => {
+  steps: ["Pepsinin etkinleşmesi", "Proteinin parçalanması"],
+  draw: (_value, step) => {
+    const activation = step === 0;
+    const form: Tone = activation ? "a" : "muted";
+    const cut: Tone = activation ? "muted" : "c";
     const els: El[] = [
-      ...B(110, 70, "Pepsinojen\n(öncül)", { tone: "muted", fill: "muted" }),
+      ...B(110, 70, "Pepsinojen\n(öncül)", { tone: form, fill: activation ? "a" : undefined, bold: activation }),
       ...B(420, 70, "Pepsin\n(aktif)", { tone: "a", fill: "a", bold: true }),
-      A(178, 70, 360, 70, "a", { bold: true }),
-      T(266, 46, "asidik koşul, HCl", "c", { tone: "a" }),
-      S([[400, 108], [330, 128], [210, 128], [140, 108]], { open: true, dash: true, tone: "a" }),
-      A(150, 112, 136, 106, "a"),
-      T(270, 150, "daha fazla etkinleşme", "c", { tone: "a" }),
-      ...B(110, 250, "Protein", { tone: "c" }),
-      ...B(420, 250, "Daha küçük\npeptitler", { tone: "c", fill: "c" }),
-      A(160, 250, 360, 250, "c", { bold: true }),
-      L(420, 108, 420, 180, { dash: true, tone: "a" }),
-      L(420, 180, 266, 236, { dash: true, tone: "a" }),
-      T(424, 144, "katalizör", "e", { tone: "a" }),
+      A(178, 70, 360, 70, form, { bold: activation }),
+      T(266, 43, "HCl", "c", { tone: form, bold: activation }),
+      S([[400, 108], [330, 128], [210, 128], [140, 108]], { open: true, dash: true, tone: form }),
+      A(150, 112, 136, 106, form),
+      T(270, 153, "daha fazla etkinleşme", "c", { tone: form }),
+      ...B(110, 250, "Protein", { tone: cut, bold: !activation }),
+      ...B(420, 250, "Daha küçük\npeptitler", { tone: cut, fill: activation ? undefined : "c", bold: !activation }),
+      A(160, 250, 342, 250, cut, { bold: !activation }),
+      L(420, 108, 420, 183, { dash: true, tone: cut }),
+      L(420, 183, 266, 236, { dash: true, tone: cut }),
+      T(424, 163, "katalizör", "e", { tone: cut, bold: !activation }),
     ];
-    return { els, readout: ["Öncül → enzim oku ve protein → peptit oku ayrıdır; biri katalizörü, öteki besini anlatır.", "Sonraki bağırsak ve pankreas enzimleri sindirimi sürdürür."] };
+    return { els, readout: activation ? [
+      "HCl asidik ortamı sağlar. Bu ortamda pepsinojen, etkin enzim olan pepsine dönüşür.",
+      "Kesik geri dönüş oku, etkin pepsinin daha fazla pepsinojeni etkinleştirmeye katkısını gösterir.",
+    ] : [
+      "Pepsin proteindeki bazı peptit bağlarının suyla parçalanmasını hızlandırır. Daha küçük peptitler oluşur.",
+      "Sindirimin kalan basamakları ince bağırsakta sürer.",
+    ] };
   },
 });
 

@@ -1838,14 +1838,15 @@
   "c": "TYT-GEO-04",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "tanımlı özel üçgen",
   "pattern": "Kenarları aritmetik dizi olan üçgen tanımını verilen üç üçgene uygulama.",
   "skill": "Üçgen eşitsizliği, ikizkenar özelliği ve Pisagor bağıntısıyla tanımın sağlanıp sağlanmadığını sınar.",
   "trap": "İkizkenar üçgende de bir kenarın ortalama olabileceğini düşünmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2021,
@@ -1895,14 +1896,15 @@
   "c": "TYT-GEO-06",
   "c2": "TYT-GEO-05",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "açıya göre yükseklik",
   "pattern": "Tepe açısı değişen ikizkenar üçgenlerde yükseklik artışlarını sıralama.",
   "skill": "30-60-90 ve 45-45-90 üçgenlerinde kenar oranlarıyla yükseklikleri hesaplar.",
   "trap": "Açı farkları eşit diye yükseklik artışlarını eşit sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2021,
