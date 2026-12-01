@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.390.0 · Dersin görsel kapsamını karşılaştır
+
+Konu kapsamı raporunda anlatım, çözümlü örnek ve Kopya Kağıdı figürleri derslere göre görülebilir. Soru bankasında soru kökü, şık, ipucu ve çözüm rolleri ayrı sayılır. [Konu ve görsel kapsamı](KONU_KAPSAMI.md)
+
 # ÖSYM Mania 0.389.0 · Bağ enerjisini örnekle aynı değerlerden oku
 
 Bağ enerjisi çizimi, çözümlü örnekte verilen Cl–Cl değerini kullanır. Bağ koparma, bağ oluşumu ve net fark aynı çizim ve tabloda okunur. [AYT Kimya](TTKB2026_AYT_KIMYA.md#bağ-enerjisi-çizimi-ve-verilen-değer)

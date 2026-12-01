@@ -573,6 +573,10 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
+export function sectionFigureDefinition(guideId: string, title: string) {
+  return publishedSectionFigures[guideId]?.[title] ?? sectionFigures[guideId]?.[title];
+}
+
 export function SectionFigure({
   guideId,
   title,
@@ -583,7 +587,7 @@ export function SectionFigure({
   /** Optional lead-in shown only when the section really has a figure. */
   label?: string;
 }) {
-  const def = publishedSectionFigures[guideId]?.[title] ?? sectionFigures[guideId]?.[title];
+  const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
   if (!def && !photo) return null;
   return (

@@ -1,8 +1,8 @@
 {
-  "version": "0.389.0",
+  "version": "0.390.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bağ enerjisi çizimi ve Kopya Kağıdı aynı örnek değerlerini kullanıyor. Bağ koparma maliyeti ile oluşumda verilen enerjiyi karşılaştır.",
-    "en": "The bond-energy diagram and cheat sheet now use the same example values. Compare energy absorbed when bonds break and released when they form."
+    "tr": "Ders kapsamı raporu, konu anlatımı ve Kopya Kağıdı figürlerini, soru şekillerini, görselli ipuçlarını ve çözüm çizimlerini derslere göre gösteriyor.",
+    "en": "The curriculum report now lists lecture, cheat sheet, question, hint, and solution visuals by subject."
   }
 }

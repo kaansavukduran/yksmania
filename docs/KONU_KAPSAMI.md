@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.389.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.390.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,6 +25,54 @@ Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içer
 
 Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar. Bir bölüm bütün bir konuyu kapsamayabilir. Temel İnşa'da 25 / 25 ön derse hikâye bağlı. Yayın kanıtı ayrı kaydedilir.
 
+
+## Anlatım ve Kopya Kağıdı görselleri
+
+Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Etkileşimli figürde değiştirilebilir değer, adım veya seçim bulunur. CSV dosyasında her konu için figür ve tablo adedi vardır.
+
+| Ders | Konu | Anlatım figürü | Etkileşimli anlatım | Örnek adımında figür | Kağıt bölümünde figür | Kağıt çözümünde figür |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TYT Türkçe | 33 | 33 | 33 | 1 | 16 | 1 |
+| TYT Matematik | 45 | 45 | 45 | 10 | 39 | 9 |
+| TYT Geometri | 19 | 19 | 19 | 8 | 19 | 5 |
+| TYT Fizik | 24 | 24 | 24 | 13 | 24 | 13 |
+| TYT Kimya | 55 | 55 | 55 | 0 | 49 | 0 |
+| TYT Biyoloji | 36 | 36 | 36 | 7 | 36 | 7 |
+| TYT Tarih | 24 | 24 | 24 | 1 | 17 | 1 |
+| TYT Coğrafya | 40 | 40 | 40 | 2 | 11 | 2 |
+| TYT Felsefe | 17 | 17 | 17 | 2 | 15 | 2 |
+| TYT Din | 20 | 20 | 20 | 0 | 1 | 0 |
+| AYT Matematik | 17 | 17 | 17 | 2 | 3 | 2 |
+| AYT Geometri | 4 | 4 | 4 | 1 | 2 | 1 |
+| AYT Fizik | 46 | 46 | 46 | 1 | 3 | 1 |
+| AYT Kimya | 55 | 55 | 55 | 7 | 9 | 7 |
+| AYT Biyoloji | 75 | 75 | 75 | 5 | 5 | 5 |
+| **Toplam** | 510 | 510 | 510 | 60 | 249 | 56 |
+
+## Soru ekranındaki görseller
+
+Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne açılan ipucu ve soruya özel ipucu ayrı sütunlardadır. Bir kart birden fazla görsel rolünde sayılabilir.
+
+| Ders | Kart | Soru şekli | Şık şekli | Sorunun ipucu şekli | İpucunda konu figürü | Çözüm şekli |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TYT Türkçe | 380 | 0 | 0 | 0 | 77 | 0 |
+| TYT Matematik | 912 | 8 | 0 | 8 | 149 | 8 |
+| TYT Geometri | 231 | 11 | 1 | 11 | 100 | 11 |
+| TYT Fizik | 319 | 23 | 1 | 24 | 101 | 24 |
+| TYT Kimya | 535 | 1 | 0 | 1 | 137 | 1 |
+| TYT Biyoloji | 515 | 0 | 0 | 0 | 133 | 0 |
+| TYT Tarih | 390 | 0 | 0 | 0 | 65 | 0 |
+| TYT Coğrafya | 400 | 1 | 0 | 1 | 124 | 1 |
+| TYT Felsefe | 190 | 0 | 0 | 0 | 26 | 0 |
+| TYT Din | 371 | 0 | 0 | 0 | 54 | 0 |
+| AYT Matematik | 253 | 0 | 0 | 0 | 11 | 0 |
+| AYT Geometri | 45 | 6 | 0 | 6 | 19 | 6 |
+| AYT Fizik | 541 | 0 | 0 | 0 | 115 | 0 |
+| AYT Kimya | 680 | 0 | 0 | 0 | 86 | 0 |
+| AYT Biyoloji | 907 | 0 | 0 | 0 | 226 | 0 |
+| **Toplam** | 6669 | 50 | 2 | 51 | 1423 | 51 |
+
+Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 

@@ -11,11 +11,12 @@ const server = await createServer({
   configFile: false,
   cacheDir,
   optimizeDeps: { noDiscovery: true },
-  server: { middlewareMode: true, hmr: false, watch: null },
+  server: { middlewareMode: true, hmr: false, ws: false, watch: null },
   appType: "custom",
 });
 try {
-  const [plan, content, guides, sheets, videos, academy, foundations] = await Promise.all([
+  const [plan, content, guides, sheets, videos, academy, foundations, figures, figureIds,
+    questionView, practice, help, sources, conceptHelp] = await Promise.all([
     "/src/domain/studyPlan.ts",
     "/src/domain/content.ts",
     "/src/learning/guides/index.ts",
@@ -23,10 +24,58 @@ try {
     "/src/learning/videoCatalog031.ts",
     "/src/learning/academyEpisodes.ts",
     "/src/learning/foundations/index.ts",
+    "/src/learning/sectionFigures/registry.tsx",
+    "/src/learning/sectionFigures/figureGuideIds.ts",
+    "/src/domain/questionPresentation.ts",
+    "/src/learning/practiceQuestionView.ts",
+    "/src/learning/questionHelp.ts",
+    "/src/learning/sourceExercises024.ts",
+    "/src/learning/sectionFigures/hintFigure.ts",
   ].map((path) => server.ssrLoadModule(path)));
   const { rows: sourceProgress } = JSON.parse(await readFile(join(root, "docs/ILERLEME.json"), "utf8"));
   const { version } = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
   const subjects = new Map(content.subjects.map((subject) => [subject.id, subject]));
+  const figureFor = (id, title) => {
+    if (!id || !title) return undefined;
+    const image = figures.sectionImageFigures.get(id)?.get(title);
+    if (image) return { interactive: false };
+    const def = figures.sectionFigureDefinition(id, title);
+    if (!def) return undefined;
+    return { interactive: Boolean(def.param || def.steps?.length > 1 || def.picks?.length > 0) };
+  };
+  const countDrawings = (id, titles) => titles.filter((title) => figureFor(id, title)).length;
+  const emptyVisuals = () => ({ cards: 0, stem: 0, options: 0, sourceHint: 0, referenceHint: 0, solution: 0 });
+  const visualCardsBySubject = new Map();
+  for (const lesson of content.lessons) {
+    if (!subjects.has(lesson.subjectId)) continue;
+    const tally = visualCardsBySubject.get(lesson.subjectId) ?? emptyVisuals();
+    for (const raw of lesson.questions) {
+      const shown = questionView.localizedQuestionView(raw);
+      const question = practice.practiceQuestionView({
+        id: shown.id,
+        passage: shown.passage?.tr,
+        prompt: shown.prompt.tr,
+        options: shown.options.map(({ tr }) => tr),
+        answer: shown.answer,
+        hint: shown.hint.tr,
+        explanation: shown.explanation.tr,
+        guidance: shown.guidance,
+      });
+      const resolved = { ...question, guidance: help.resolvedGuidance(question) };
+      const source = sources.sourceQuestionPresentation(resolved);
+      tally.cards++;
+      if (source?.figure) tally.stem++;
+      if (source?.optionFigures?.some(Boolean)) tally.options++;
+      if (source?.hintFigure) {
+        tally.sourceHint++;
+      } else {
+        const reference = conceptHelp.hintFigureFor(resolved);
+        if (reference && figureFor(reference.guideId, reference.title)) tally.referenceHint++;
+      }
+      if (source?.explanationFigure || source?.stepFigures?.some(Boolean)) tally.solution++;
+    }
+    visualCardsBySubject.set(lesson.subjectId, tally);
+  }
   const storyIdsByTopic = new Map();
   const foundationStoryLessons = new Set();
   const storyIds = new Set();
@@ -85,6 +134,11 @@ try {
       const guide = lesson && guides.studyGuide(lesson.id);
       const sheet = sheets.studyCheatSheet(topic.id);
       const video = lesson && videos.getLessonVideos031(lesson.id);
+      const sectionVisuals = guide && figureIds.sectionFigureGuideIds.has(guide.id)
+        ? guide.sections.map((section) => figureFor(guide.id, section.figureTitle ?? section.title)).filter(Boolean)
+        : [];
+      const guideSteps = guide?.examples.flatMap((example) => example.steps.map((step) => step.figureTitle)) ?? [];
+      const sheetSteps = sheet?.examples.flatMap((example) => example.stepFigures ?? []) ?? [];
       return {
         topic,
         lessonId: lesson?.id ?? "",
@@ -92,6 +146,13 @@ try {
         examples: guide?.examples.length ?? 0,
         sheetSections: sheet?.sections.length ?? 0,
         sheetExamples: sheet?.examples.length ?? 0,
+        sectionDrawings: sectionVisuals.length,
+        sectionInteractive: sectionVisuals.filter((entry) => entry.interactive).length,
+        guideStepDrawings: countDrawings(guide?.id, guideSteps),
+        sheetDrawings: countDrawings(sheet?.lessonId, sheet?.sections.map((section) => section.figureTitle) ?? []),
+        sheetStepDrawings: countDrawings(sheet?.lessonId, sheetSteps),
+        guideTables: guide?.sections.filter((section) => section.table).length ?? 0,
+        sheetTables: sheet?.sections.filter((section) => section.table).length ?? 0,
         recommended: video?.recommended.length ?? 0,
         alternatives: video?.alternatives.length ?? 0,
         storyIds: storyIdsByTopic.get(topic.id) ?? [],
@@ -100,17 +161,27 @@ try {
   if (new Set(rows.map(({ topic }) => topic.id)).size !== rows.length) {
     throw new Error("Konu kapsamı tablosunda yinelenen konu kimliği var.");
   }
+  const visualColumns = [
+    ["sectionDrawings", "Anlatım figürü"],
+    ["sectionInteractive", "Etkileşimli anlatım figürü"],
+    ["guideStepDrawings", "Çözümlü örnek adımı figürü"],
+    ["sheetDrawings", "Kopya Kağıdı bölüm figürü"],
+    ["sheetStepDrawings", "Kopya Kağıdı örnek adımı figürü"],
+    ["guideTables", "Anlatım tablosu"],
+    ["sheetTables", "Kopya Kağıdı tablo verisi"],
+  ];
   const csvCell = (value) => {
     const text = String(value);
     const safe = /^[=+@-]/u.test(text) ? "'" + text : text;
     return /[;"\r\n]/u.test(safe) ? '"' + safe.replaceAll('"', '""') + '"' : safe;
   };
   const cells = [
-    ["Sınav", "Ders", "Konu", "Konu kimliği", "Ders kimliği", "Sıra", "Anlatım bölümü", "Çözümlü örnek", "Kopya kağıdı bölümü", "Kopya kağıdı örneği", "Önerilen video", "Alternatif video", "Uygulamaya bağlı hikâye kimlikleri"],
+    ["Sınav", "Ders", "Konu", "Konu kimliği", "Ders kimliği", "Sıra", "Anlatım bölümü", "Çözümlü örnek", "Kopya kağıdı bölümü", "Kopya kağıdı örneği", "Önerilen video", "Alternatif video", "Uygulamaya bağlı hikâye kimlikleri", ...visualColumns.map(([, label]) => label)],
     ...rows.map((row) => {
       const subject = subjects.get(row.topic.subjectId);
       return [subject.exam, subject.name.tr, row.topic.title, row.topic.id, row.lessonId, row.topic.order,
-        row.sections, row.examples, row.sheetSections, row.sheetExamples, row.recommended, row.alternatives, row.storyIds.join(", ")];
+        row.sections, row.examples, row.sheetSections, row.sheetExamples, row.recommended, row.alternatives, row.storyIds.join(", "),
+        ...visualColumns.map(([key]) => row[key])];
     }),
   ];
   await writeFile(join(root, "docs/KONU_KAPSAMI.csv"), "\ufeff" + cells.map((row) => row.map(csvCell).join(";")).join("\n") + "\n");
@@ -152,6 +223,32 @@ try {
     ].filter(Boolean);
     table.push("- " + subjects.get(row.topic.subjectId).name.tr + " · " + row.topic.title + " · " + gaps.join(", "));
   }
+  const subjectRows = (id) => rows.filter(({ topic }) => topic.subjectId === id);
+  const visualCounts = (entries) => [
+    entries.length, ...visualColumns.slice(0, 5).map(([key]) => count(entries, key)),
+  ];
+  const rowText = (name, numbers) => "| " + name + " | " + numbers.join(" | ") + " |";
+  table.push("", "## Anlatım ve Kopya Kağıdı görselleri", "",
+    "Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Etkileşimli figürde değiştirilebilir değer, adım veya seçim bulunur. CSV dosyasında her konu için figür ve tablo adedi vardır.",
+    "",
+    "| Ders | Konu | Anlatım figürü | Etkileşimli anlatım | Örnek adımında figür | Kağıt bölümünde figür | Kağıt çözümünde figür |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ...sourceProgress.map((entry) => rowText(entry.name, visualCounts(subjectRows(entry.id)))),
+    rowText("**Toplam**", visualCounts(rows)),
+    "", "## Soru ekranındaki görseller", "",
+    "Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne açılan ipucu ve soruya özel ipucu ayrı sütunlardadır. Bir kart birden fazla görsel rolünde sayılabilir.",
+    "",
+    "| Ders | Kart | Soru şekli | Şık şekli | Sorunun ipucu şekli | İpucunda konu figürü | Çözüm şekli |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+  );
+  const cardKeys = Object.keys(emptyVisuals());
+  const cardCounts = (tally) => cardKeys.map((key) => tally?.[key] ?? 0);
+  const subjectTallies = sourceProgress.map((entry) => cardCounts(visualCardsBySubject.get(entry.id)));
+  table.push(
+    ...sourceProgress.map((entry, i) => rowText(entry.name, subjectTallies[i])),
+    rowText("**Toplam**", cardKeys.map((_, i) => subjectTallies.reduce((sum, values) => sum + values[i], 0))),
+    "", "Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.",
+  );
   table.push("", "[Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)", "",
     "[Derslere göre 2026 TTKB kapsam kontrolü ve açık maddeler](TTKB2026_KAPSAM.md)", "");
   await writeFile(join(root, "docs/KONU_KAPSAMI.md"), table.join("\n"));
