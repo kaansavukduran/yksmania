@@ -1,5 +1,9 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.338.0 TYT Tarih
+
+- 1946 ve 1950 seçimlerinde oy verme ve sayım bağımsız iki eksende karşılaştırılıyor. Çizelge, tablo ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılıyor. Sırada fiziksel 107, `İnk. 6.2–3`, savaş sonrası dış politika ve ekonomi. [Kaynaklar](../docs/TTKB2026_TYT_TARIH.md#1946-ve-1950-seçimleri)
+
 ## 1 Aralık 2026 · 0.337.0 Dik Üçgenler kaynak görselleri
 
 - Hipotenüse inen dikmenin ayağı aynı ölçekli koordinat ızgarasında okunuyor. Dört eş dik üçgenden kalan kare, Pisagor bağıntısının alan gerekçesini gösteriyor. İki görsel de Kopya Kağıdı’na bağlı. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)

@@ -1,8 +1,8 @@
 {
-  "version": "0.337.0",
+  "version": "0.338.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik Üçgenler’de hipotenüse inen dikmenin ayağını koordinat düzleminde bul. Dört eş üçgenden kalan karenin alanını karşılaştırıp Pisagor bağıntısını kur. İki çizim de Kopya Kağıdı’nda açılır.",
-    "en": "Find the altitude foot on a coordinate grid and use four congruent right triangles to derive the Pythagorean relation. Both interactive figures open in the cheat sheet."
+    "tr": "1946 ve 1950 seçimlerinde oy verme ile sayımın nasıl değiştiğini çizelgede karşılaştır. Kaynaklı tarih tablosu ve çözümlü örnek Kopya Kağıdı’nda da var.",
+    "en": "Compare voting and counting procedures in the 1946 and 1950 Turkish parliamentary elections. The evidence table and worked example also open in the cheat sheet."
   }
 }

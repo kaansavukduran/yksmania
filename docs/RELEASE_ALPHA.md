@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.338.0 · 1946 ve 1950 seçim usulleri
+
+Oy verme ve sayımın iki tarihte nasıl değiştiğini çizelgede karşılaştır. Tarih, kanun ve sonuç tablosu ile çözümlü örnek Kopya Kağıdı’nda da yer alır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#1946-ve-1950-seçimleri)
+
 # ÖSYM Mania 0.337.0 · Dikme ayağı ve Pisagor’un alan gerekçesi
 
 Dik kenarı değiştirerek hipotenüse inen dikmenin ayağını eş ölçekli eksenlerde izle. Dış kareye dört eş dik üçgen yerleştirip iç karenin alanını hesapla. Her iki model ayrı Kopya Kağıdı’nda açılır. [Dik Üçgenler](TTKB2026_TYT_GEOMETRI.md)

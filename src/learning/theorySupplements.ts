@@ -10,6 +10,7 @@ import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import { mgmClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
+import { electionProceduresSupplement } from "./electionProcedures338";
 import {
   circleAngleSupplement206, geometryDepth206Supplements, prismSupplement206, pyramidSupplement206, solidSupplement206,
 } from "./geometryDepth206";
@@ -130,6 +131,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
+  ],
+  "ikinci-dunya-savasi-sonrasi": [
+    ...depth235Supplements["ikinci-dunya-savasi-sonrasi"],
+    electionProceduresSupplement,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",

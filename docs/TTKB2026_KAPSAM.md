@@ -10,7 +10,7 @@
 | [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Konum ve hız grafiklerini eksen, birim ve eğim üzerinden ayırma |
 | [TYT Kimya](TTKB2026_TYT_KIMYA.md) | 55 | Açık kalan bağ, çözünme ve tanecik çizimlerini ilgili Kağıt maddelerine bağlama |
 | [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | Ebeveyn seçimiyle kurulan Punnett karesi |
-| [TYT Tarih](TTKB2026_TYT_TARIH.md) | 24 | 1946 sonrasındaki kazanımlar ve tarihî haritalar |
+| [TYT Tarih](TTKB2026_TYT_TARIH.md) | 24 | Savaş sonrası dış politika, toplumsal değişim ve tarihî haritalar |
 | [TYT Coğrafya](TTKB2026_TYT_COGRAFYA.md) | 40 | Gerçek nüfus piramidi ve sorgulanabilir harita katmanları |
 | [TYT Felsefe](TTKB2026_TYT_FELSEFE.md) | 17 | Mimari örnekte gözlemden estetik yargıya geçiş |
 | [TYT Din](TTKB2026_TYT_DIN_KULTURU.md) | 20 | Dinlerin doğuş ve yayılım haritaları |

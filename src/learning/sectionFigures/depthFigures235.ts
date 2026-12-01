@@ -1,5 +1,6 @@
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef } from "./figureKit";
 import { pad } from "./physicsFigures058Kit";
+import { electionProceduresFigure, electionProceduresTitle } from "../electionProcedures338";
 import {
   DEBT_TRANSITIONS235,
   FOREIGN_LANES235,
@@ -515,5 +516,8 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
   "ataturkculuk-inkilap": { [inkilapSection235.title]: inkilapFigure },
   "iki-savas-arasi-turkiye-dunya": { [foreignSection235.title]: foreignFigure },
   "kuresel-savaslar-arasinda-turkiye-dunya": { [interwarSection235.title]: interwarFigure },
-  "ikinci-dunya-savasi-sonrasi": { [ww2Section235.title]: ww2Figure },
+  "ikinci-dunya-savasi-sonrasi": {
+    [ww2Section235.title]: ww2Figure,
+    [electionProceduresTitle]: electionProceduresFigure,
+  },
 };
