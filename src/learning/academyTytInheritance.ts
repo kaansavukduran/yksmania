@@ -115,7 +115,7 @@ export const academyTytInheritance = [
       { speaker: "Aion", text: "Toplumda üç yaygın alel var. Bu okul modelinde her kişi iki alel alır." },
     ],
     method: "AB0 okul modelinde Iᴬ, Iᴮ ve i üç yaygın aleldir. Iᴬ ile Iᴮ birlikteyse AB görülür. İkisi de i’ye baskındır. i/i genotipi 0 kan grubu fenotipini verir.",
-    activity: { figureTitle: "AB0 bir lokus, üç yaygın alel", instructions: "Genotip seçip fenotipi oku. Özellikle A ve B’nin birlikte bulunduğu seçeneği karşılaştır." },
+    activity: { figureTitle: "AB0 bir lokus, üç yaygın alel", instructions: "İki gösterimde genotiplerin yazılışını karşılaştır. Yazım değiştiğinde kan grubunun aynı kaldığını gözle." },
     example: { question: "Iᴬi ile ii çaprazlanırsa hangi fenotipler mümkün?", steps: ["İlk ebeveyn Iᴬ veya i, ikinci yalnız i gameti verir.", "Iᴬi → A, ii → 0."] },
     challenge: {
       title: "İkinci AB0 Dosyası",

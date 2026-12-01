@@ -1,3 +1,4 @@
+import { scientificAboNotation } from "../aboNotation";
 import { mendelCrossFigure } from "./mendelCrossFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 import { pad, rect } from "./biologyFigures059Kit";
@@ -263,23 +264,34 @@ const aboGenotype = (p: string, q: string) => {
 const aboTable: FigureDef = {
   caption:
     "Okul modelinde AB0 tek lokus ve üç alel: A ile B eş baskın, ikisi de O'ya baskın. Altı genotip dört fenotip verir: AA ve AO → A; BB ve BO → B; AB → AB; OO → O. Bir birey bu lokusta yalnız iki alel taşır.",
-  alt: "Dört sütun: A, B, AB ve O grubu başlıkları; altlarında genotip kutuları: A altında AA ve AO, B altında BB ve BO, AB altında AB, O altında OO.",
-  draw: () => {
+  alt: "Dört sütun A, B, AB ve O gruplarını gösterir. Okul ve bilimsel gösterim adımlarında aynı fenotiplerin altındaki genotip etiketleri değişir.",
+  steps: ["Okul gösterimi", "Bilimsel gösterim"],
+  draw: (_values, step) => {
     const groups = ["A", "B", "AB", "O"];
+    const spell = step === 1 ? scientificAboNotation : (genotype: string) => genotype;
+    const labels: string[] = [];
     const els: El[] = [];
     groups.forEach((gname, i) => {
       const x = i * 2.9 + 1.2;
       const tone = ABO_TONE[gname];
       els.push(rect(x - 1.1, 3.6, x + 1.1, 4.6, { tone, fill: tone, thin: true }), txt(v(x, 4.1), `${gname} grubu`, "c", { small: true, bold: true }));
-      Object.entries(ABO_PHENO)
-        .filter(([, p]) => p === gname)
-        .forEach(([geno], k) => {
-          const y = 2.6 - k * 1.25;
-          els.push(seg(v(x, k ? y + 0.8 : 3.6), v(x, y + 0.45), { thin: true, tone: "muted" }), rect(x - 0.75, y - 0.45, x + 0.75, y + 0.45, { tone: "ink", thin: true }), txt(v(x, y), geno, "c", { small: true, bold: true }));
-        });
+      const genotypes = Object.keys(ABO_PHENO).filter((genotype) => ABO_PHENO[genotype] === gname);
+      labels.push(`${gname}: ${genotypes.map(spell).join(" veya ")}.`);
+      genotypes.forEach((genotype, k) => {
+        const y = 2.6 - k * 1.25;
+        els.push(seg(v(x, k ? y + 0.8 : 3.6), v(x, y + 0.45), { thin: true, tone: "muted" }), rect(x - 0.75, y - 0.45, x + 0.75, y + 0.45, { tone: "ink", thin: true }), txt(v(x, y), spell(genotype), "c", { small: true, bold: true }));
+      });
     });
     els.push(...pad(v(-0.1, 4.8), v(11.0, 0.8)));
-    return { els, readout: ["6 genotip → 4 fenotip: A ve B fenotipinde iki genotip olasıdır.", "O çocuk iki ebeveynden de O aleli almıştır."] };
+    return {
+      els,
+      readout: [
+        labels.join(" "),
+        step === 1
+          ? "Genotiplerin yazımı değişti. Grupların antijenleri ve olasılıkları aynı kaldı."
+          : "O grubundaki kişi iki ebeveynden de O aleli almıştır.",
+      ],
+    };
   },
 };
 

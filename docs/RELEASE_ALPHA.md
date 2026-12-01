@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.375.0 · Kan grubunu iki gösterimle oku
+
+AA, AO, BB, BO, AB ve OO’nun bilimsel yazımını aynı çizimde ve erişilebilir tabloda karşılaştır. Gösterim değiştiğinde kan grubu sabit kalır. İlgili çözümlü örnek ve Aion’un mevcut hikâyesi aynı modeli açar. [TYT Biyoloji kapsamı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)
+
 # ÖSYM Mania 0.374.0 · Bir cepheyi gözlemle, yorumunu gerekçelendir
 
 İki okuma salonunun pencere düzenini karşılaştır. Çizimde görülenlerle estetik yorumu ayrı oku. Aynı model Sanat Felsefesi dersinde, Kopya Kağıdı’nda ve Aion’un mevcut hikâyesinde açılır. [TTKB karşılığı](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)

@@ -367,6 +367,85 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
       ]
     }
   },
+  "kan-gruplari": {
+    "sections": {
+      "updates": {
+        "AB0 bir lokus, üç yaygın alel": {
+          "figureTitle": "AB0 bir lokus, üç yaygın alel",
+          "paragraphs": [
+            "Okul gösteriminde A, B ve O kullanılır. Bilimsel gösterimde aynı aleller sırasıyla Iᴬ, Iᴮ ve i ile yazılır. A ve B eş baskındır. İkisi de O aleline baskındır. Örneğin AO ve Iᴬi aynı genotipi gösterir.",
+            "AB0 lokusu otozomaldir. Olağan diploit birey bu lokusta iki alel taşır. Toplumda üç alelin bulunması, bir kişinin üçünü birden taşıdığı anlamına gelmez. Nadir alt gruplar bu okul modelinin dışında kalır."
+          ],
+          "table": {
+            "headers": [
+              "Okul gösterimi",
+              "Bilimsel gösterim",
+              "Kan grubu"
+            ],
+            "rows": [
+              [
+                "AA",
+                "IᴬIᴬ",
+                "A"
+              ],
+              [
+                "AO",
+                "Iᴬi",
+                "A"
+              ],
+              [
+                "BB",
+                "IᴮIᴮ",
+                "B"
+              ],
+              [
+                "BO",
+                "Iᴮi",
+                "B"
+              ],
+              [
+                "AB",
+                "IᴬIᴮ",
+                "AB"
+              ],
+              [
+                "OO",
+                "ii",
+                "O"
+              ]
+            ],
+            "layout": "table"
+          }
+        }
+      }
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 1,
+          "item": {
+            "title": "Iᴬi ve IᴬIᴮ hangi kan gruplarını gösterir?",
+            "prompt": "Bir kartta Iᴬi, bir diğerinde IᴬIᴮ yazıyor. Okul gösterimindeki genotipleri ve kan gruplarını bul.",
+            "strategy": "Önce her alelin kısa yazımını bul. Daha sonra baskınlık ilişkisini uygula.",
+            "steps": [
+              {
+                "label": "Alel yazımını çevir",
+                "explanation": "Iᴬ yerine A, Iᴮ yerine B, i yerine O yazılır. Böylece Iᴬi → AO ve IᴬIᴮ → AB olur.",
+                "figureTitle": "AB0 bir lokus, üç yaygın alel"
+              },
+              {
+                "label": "Alyuvar yüzeyindeki antijenleri belirle",
+                "explanation": "AO’da A fenotipi görülür. AB’de A ve B antijenleri birlikte görülür."
+              }
+            ],
+            "answer": "Iᴬi, AO olarak yazılır ve A grubudur. IᴬIᴮ, AB olarak yazılır ve AB grubudur.",
+            "check": "Şekilde iki gösterime de geç. A ve AB grup başlıkları aynı kalır.",
+            "pitfall": "i harfini başka bir kan grubu veya üçüncü bir alel taşıyan birey gibi yorumlama."
+          }
+        }
+      ]
+    }
+  },
   "sanat-felsefesi": {
     "sections": {
       "updates": {
