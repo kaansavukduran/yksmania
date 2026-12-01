@@ -28,3 +28,16 @@ Dokuz soru, şekil ve verilenlerin okunabildiği boyutta ayrıca incelendi. AYT 
 | 2026 · 40 · 38 | Aynı hacimde taban yarıçapı ve yükseklik |
 
 2025 Matematik 33’ün ölçtüğü kiriş ilişkisi ders ve Kopya Kağıdı’nda özgün verilerle çalışılır. Öğrenci iki askı durumunun düşey farkını gösteren çizimden, yarım kiriş ve Pisagor adımına geçebilir. Modelin beş ayarında denklem, şekildeki iki alt nokta ve yarıçap ayrı hesapla karşılaştırıldı. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-cember-aci-040) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-cember-aci-040) · [2025 AYT kaynak sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=34)
+
+## Ortak matematik dersleri
+
+2025 ve 2026 AYT Matematik’te doğrudan ayrıntılı konu alanı boş olan 14 kayıt, sorunun fiziksel sayfası okunarak aşağıdaki mevcut TYT öğretimine bağlandı. Sınavın kendi başlığı ve sınav sayımı korunur. Sayı doğrusu ve Venn şekli kitapçık bağlantısında açılır. Bu kaynakların uygulama içinde ayrı soru şekli ve çözüm adımları için çalışma sürüyor.
+
+| Yıl · fiziksel sayfa | Soru | İlgili ders |
+| --- | --- | --- |
+| 2025 · 26 | 2, 3, 4 | Basit eşitsizlik, mutlak değer ve sayı doğrusu, EBOB/EKOK |
+| 2025 · 27 | 5, 6 | Asal sayılar ve basamaklar, üslü sayıların sırası |
+| 2025 · 28 | 9, 10 | Mantık ve kümeler, Kartezyen çarpım |
+| 2026 · 28 | 1, 2, 3, 4 | Sayı basamakları, köklü ifadeler, mutlak değer, bölünebilme |
+| 2026 · 29 | 5 | Asal sayılar ve eşitsizlik |
+| 2026 · 30 | 9, 10 | Kümeler, mantık ve köklü sayıların sayı kümeleriyle ilişkisi |

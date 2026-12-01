@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.365.0 · AYT Matematik ortak temelleri
+
+On dört AYT Matematik kaydından mevcut basamak, köklü ve üslü sayılar, eşitsizlik, mutlak değer, bölünebilme, kümeler ve mantık derslerine geç. Ortak ders ekranında AYT ve TYT kayıtları ayrı görünür. [Kaynak eşleşmeleri](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)
+
 # ÖSYM Mania 0.364.0 · 2023 ve 2024 AYT kaynak sayfaları
 
 İki eski AYT kitapçığında 160 Matematik ve Fen sorusunun fiziksel sayfasına doğrudan ulaş. Matematik ve Fen cevapları kendi anahtar sütunlarından doğrulandı. [Dört yılın kitapçık doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)

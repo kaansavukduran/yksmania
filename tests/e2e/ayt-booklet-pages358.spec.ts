@@ -48,3 +48,17 @@ test("AYT sıklık haritası ortak çember konusuna götürür ve sınavların s
   await page.goto("./#/topic?id=topic-tyt-geo-cember-aci-040&mode=questions");
   await expect(ayt.locator(".osym-place")).toHaveCount(3);
 });
+
+test("AYT temel matematik kayıtları Kümeler dersinde kendi sayfalarıyla açılır", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 780 });
+  await page.goto("./#/topic?id=detail-222");
+  await expect(page.getByRole("heading", { name: "Kümeler: elemandan Venn hesabına", exact: true, level: 1 })).toBeVisible();
+  const ayt = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  await expect(ayt.locator(".osym-place")).toHaveCount(2);
+  await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).first())
+    .toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30");
+  await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).last())
+    .toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=28");
+  const tyt = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  await expect(tyt.locator(".osym-place").first()).toContainText("TYT");
+});

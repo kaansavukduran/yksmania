@@ -1,8 +1,8 @@
 {
-  "version": "0.364.0",
+  "version": "0.365.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2023 ve 2024 AYT Matematik ve Fen Bilimleri kayıtlarına 160 doğrulanmış soru sayfası eklendi. Dört yılın sayısal soru ve cevapları kendi kitapçıklarında açılır.",
-    "en": "The 2023 and 2024 AYT mathematics and science entries now link to 160 verified question pages. Four years of entries link directly to the official booklets."
+    "tr": "2025 ve 2026 AYT Matematikten 14 soru, basamak, köklü sayı, mutlak değer, bölünebilme, küme ve mantık gibi mevcut ortak derslere bağlandı.",
+    "en": "Fourteen 2025 and 2026 AYT Mathematics questions now lead to shared foundational lessons such as place value, radicals, divisibility, sets and logic."
   }
 }

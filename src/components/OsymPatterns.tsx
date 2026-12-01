@@ -18,6 +18,7 @@ import {
 import "./osymPatterns.css";
 
 const FIRST = 4;
+const sharedTytTopics = new Set(osymRows.flatMap((row) => row.sharedTytTopics ?? []));
 const span = (years: number[]) => (years.length > 1 ? `${years[0]}–${years[years.length - 1]}` : `${years[0]}`);
 const DIFFICULTY = ["", "tek adım", "iki adım ya da yorum", "çok adımlı, ayırt edici"];
 
@@ -73,7 +74,7 @@ export function OsymTopicPanel({
   return (
     <>
       <TopicExamPatterns topicId={topicId} exam={examOfSubject(subjectId)} embedded={embedded} />
-      {subjectId === "tyt-geometri" && (
+      {sharedTytTopics.has(topicId) && (
         <TopicExamPatterns topicId={topicId} exam="AYT" embedded={embedded} shared />
       )}
     </>

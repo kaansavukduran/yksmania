@@ -34,7 +34,7 @@ it("keeps the nine verified AYT connections visible without changing TYT questio
   const disc = "topic-tyt-geo-daire-040";
   const solids = "topic-tyt-geo-silindir-koni-kure-040";
   const area = "lesson:alan-donusumleri";
-  const sharedRows = osymRows.filter((row) => row.sharedTytTopics);
+  const sharedRows = osymRows.filter((row) => row.subject === "ayt-geometri" && row.sharedTytTopics);
   expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
     [2025, 32], [2025, 33], [2025, 34], [2025, 40],
     [2026, 29], [2026, 32], [2026, 33], [2026, 34], [2026, 40],
@@ -52,5 +52,22 @@ it("keeps the nine verified AYT connections visible without changing TYT questio
       e === "TYT" && (topic === topicId || topic2 === topicId));
     expect(tyt?.matches ?? []).toHaveLength(expectedTyt.length);
     expect(tyt?.matches.every((row) => row.e === "TYT") ?? true).toBe(true);
+  }
+});
+
+it("keeps the fourteen verified AYT Mathematics connections in the relevant TYT lessons", () => {
+  const sharedRows = osymRows.filter((row) => row.subject === "ayt-matematik" && row.sharedTytTopics);
+  expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
+    [2025, 2], [2025, 3], [2025, 4], [2025, 5], [2025, 6], [2025, 9], [2025, 10],
+    [2026, 1], [2026, 2], [2026, 3], [2026, 4], [2026, 5], [2026, 9], [2026, 10],
+  ]);
+  for (const [topic, pairs] of [
+    ["detail-205", [[2026, 3], [2025, 3]]],
+    ["detail-208", [[2026, 2], [2026, 10]]],
+    ["detail-222", [[2026, 9], [2025, 9]]],
+    ["detail-224", [[2026, 10], [2025, 9]]],
+  ] as const) {
+    expect(topicPatternSummary(osymRows, topic, "AYT")?.matches.map(({ y, q }) => [y, q])).toEqual(pairs);
+    expect(topicPatternSummary(osymRows, topic, "TYT")?.matches.every((row) => row.e === "TYT")).toBe(true);
   }
 });
