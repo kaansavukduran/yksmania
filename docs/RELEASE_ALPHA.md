@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.391.0 · Rampayla iki makara seçeneğini karşılaştır
+
+Sabit ve hareketli makaralı iki rampa düzeninin çekiş kuvvetini ve ip yolunu karşılaştır. Kopya Kağıdı iki düzeni aynı tablo ve çözümlü örnekle açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#rampaya-uygun-makarayı-seç)
+
 # ÖSYM Mania 0.390.0 · Dersin görsel kapsamını karşılaştır
 
 Konu kapsamı raporunda anlatım, çözümlü örnek ve Kopya Kağıdı figürleri derslere göre görülebilir. Soru bankasında soru kökü, şık, ipucu ve çözüm rolleri ayrı sayılır. [Konu ve görsel kapsamı](KONU_KAPSAMI.md)

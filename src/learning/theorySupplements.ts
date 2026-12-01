@@ -70,6 +70,7 @@ import { hydrationExample, hydrationTable, hydrationTitle } from "./hydrationTea
 import { solubilityCoolingExample, solubilityCoolingTable, solubilityCoolingTitle } from "./solubilityCooling";
 import { formationEnergyTable, formationEnergyTitle, formationExampleTitle } from "./formationEnergy";
 import { hydrogenChlorideBondTable, hydrogenChlorideBondTitle, hydrogenChlorideExampleTitle } from "./bondEnergyTeaching";
+import { rampPulleyExample, rampPulleyTable, rampPulleyTitle } from "./rampPulleyDesign";
 
 interface TheorySupplement {
   title: string;
@@ -88,6 +89,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "basit-makineler-ayt": [{
+    title: rampPulleyTitle,
+    figureTitle: rampPulleyTitle,
+    appendSection: true,
+    paragraphs: [
+      "Önce iki düzenekte de aynı yükü aynı yüksekliğe çıkarmak için gereken işi düşün. Sonra kuvvet sınırıyla çekilecek ip uzunluğunu birlikte karşılaştır.",
+      "Sabit makara elin çekiş yönünü değiştirir. Hareketli makarayı yükle birlikte iki paralel ip kolu çektiğinde ip yolu uzar ve gereken kuvvet azalır. Durdururken yükün geriye kaymasını önleyecek bir maket desteği ekle.",
+    ],
+    summary: "40 N’luk yük 0,25 m yükselirken ideal iş 10 J. Sabit makaralı rampa 10 N ve 1 m, hareketli makaralı rampa 5 N ve 2 m ister.",
+    table: rampPulleyTable,
+    examples: [rampPulleyExample],
+  }],
   "ayt-entalpi-bag-hess": [{
     title: formationEnergyTitle,
     figureTitle: formationEnergyTitle,

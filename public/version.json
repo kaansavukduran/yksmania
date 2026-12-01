@@ -1,8 +1,8 @@
 {
-  "version": "0.390.0",
+  "version": "0.391.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ders kapsamı raporu, konu anlatımı ve Kopya Kağıdı figürlerini, soru şekillerini, görselli ipuçlarını ve çözüm çizimlerini derslere göre gösteriyor.",
-    "en": "The curriculum report now lists lecture, cheat sheet, question, hint, and solution visuals by subject."
+    "tr": "Basit makinelerde rampayı iki makarayla karşılaştır. Aynı işi yapan seçenekleri kuvvet ve ip sınırıyla seç ve Kopya Kağıdı’nda incele.",
+    "en": "Compare a ramp with a fixed pulley or a moving pulley. Choose the arrangement that meets the force and rope-travel limits."
   }
 }

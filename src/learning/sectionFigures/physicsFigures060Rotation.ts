@@ -1,5 +1,7 @@
 import { ang, ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
+import { rampPulleyTitle } from "../rampPulleyDesign";
+import { rampPulleyFigure } from "./rampPulleyFigure";
 
 /*
  * AYT Fizik (Forge060) · Açısal momentum, dönerek öteleme, kütle ve ağırlık
@@ -372,6 +374,7 @@ export const physicsFigures060Rotation: Record<string, Record<string, FigureDef>
     "Destek alanı ve devrilme eşiği": tipping,
   },
   "basit-makineler-ayt": {
+    [rampPulleyTitle]: rampPulleyFigure,
     "Kaldıraçta iki dik kol": lever,
     "Tek hareketli makarada gerçek taşıyıcı kollar": movablePulley,
     "Sürtünmeli rampanın enerji hesabı": rampEnergy,

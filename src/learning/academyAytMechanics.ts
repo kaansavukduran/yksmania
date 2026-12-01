@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { rampPulleyTitle } from "./rampPulleyDesign";
 
 export const academyAytMechanics = [
   {
@@ -133,6 +134,7 @@ export const academyAytMechanics = [
     ],
     method: "İdeal, tek hareketli bir makarada yükü taşıyan iki düşey ip kolu varsa her koldaki gerilme eşittir. Denge için 2T = G. Yük h yükseldiğinde iki kol h kadar kısalır, serbest uçtan 2h ip çekilir. Kuvvet kazancı iş kazancı değildir.",
     activity: { figureTitle: "Tek hareketli makarada gerçek taşıyıcı kollar", instructions: "Makarayla birlikte hareket eden yükü taşıyan kolları say. Serbest uçtaki yolun yükten neden uzun olduğunu incele." },
+    relatedActivity: { figureTitle: rampPulleyTitle, instructions: "Rampada iki makarayı sırayla seç. 7 N kuvvet ve 2,2 m ip sınırına uyan düzeni bul." },
     example: { question: "İdeal modelde 60 N yük 0,5 m yükseliyor. Uygulanan kuvvet ve çekilen ip yolu nedir?", steps: ["İki taşıyan kol olduğu için 30 N.", "İki kol toplam 1 m kısalır. Serbest uçtan 1 m çekilir."] },
     challenge: {
       title: "İkinci Asansör Sayacı",
