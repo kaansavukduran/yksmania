@@ -1,8 +1,8 @@
 {
-  "version": "0.381.0",
+  "version": "0.382.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eurostat’ın 1 Ocak 2025 Türkiye yaş tablosundan nüfus piramidini adım adım kur. Kişi sayıları ders ve Kopya Kağıdı’nda aynı veriden gelir.",
-    "en": "Build Türkiye’s population pyramid from the Eurostat age data for 1 January 2025, with matching counts in the lesson and handout."
+    "tr": "Üç aylık kulüp bütçesinde geliri, gideri ve biriken bakiyeyi karşılaştır. Tek seferlik bir giderin hangi ayları etkilediğini gör.",
+    "en": "Compare a club’s income, expenses, and running balance over three months, and see how a one-time expense carries forward."
   }
 }

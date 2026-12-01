@@ -822,5 +822,85 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "kar-zarar-problemleri": {
+    "sections": {
+      "additions": [
+        {
+          "index": 15,
+          "item": {
+            "title": "Üç ayın bütçesini aynı tabloda izle",
+            "paragraphs": [
+              "Bir bütçede dönem gelirini ve aynı dönemin giderini ayrı yaz. Farkı önceki dönemin bakiyesine ekle. Bir seferlik gider yalnız gerçekleştiği ayın giderine girer.",
+              "Aşağıdaki örnek tablo 600 TL ekim kitap gideriyle hazırlanmıştır. Çizimde gideri değiştir ve ekim ile kasım bakiyelerinin nasıl değiştiğini karşılaştır."
+            ],
+            "figureTitle": "Üç ayın bütçesini aynı tabloda izle",
+            "table": {
+              "headers": [
+                "Ay",
+                "Gelir (TL)",
+                "Gider (TL)",
+                "Aylık fark (TL)",
+                "Ay sonu bakiye (TL)"
+              ],
+              "rows": [
+                [
+                  "Eylül",
+                  "1.850",
+                  "1.100",
+                  "750",
+                  "750"
+                ],
+                [
+                  "Ekim",
+                  "1.250",
+                  "1.700",
+                  "-450",
+                  "300"
+                ],
+                [
+                  "Kasım",
+                  "1.500",
+                  "1.100",
+                  "400",
+                  "700"
+                ]
+              ],
+              "layout": "table"
+            }
+          }
+        }
+      ]
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Aylık fark ile birikmiş bakiyeyi ayır",
+            "prompt": "Okul kulübü eylüle 0 TL ile başlıyor. Eylülde 1.850 TL, ekimde 1.250 TL, kasımda 1.500 TL gelir var. Her ay 1.100 TL düzenli gider ve ekimde ayrıca 600 TL kitap gideri var. Ekimde aylık fark nedir? Kasım sonunda kaç TL kalır?",
+            "strategy": "Her ay için gelirden gideri çıkar. Elde kalan bakiyeyi sonraki aya taşı.",
+            "steps": [
+              {
+                "label": "Eylül bakiyesini bul",
+                "explanation": "1.850 − 1.100 = 750 TL. Eylülden ekime 750 TL kalır.",
+                "figureTitle": "Üç ayın bütçesini aynı tabloda izle"
+              },
+              {
+                "label": "Ekimde tek seferlik gideri ekle",
+                "explanation": "1.250 − (1.100 + 600) = −450 TL aylık farktır. Eylülden kalan 750 TL ile ekim sonu bakiye 300 TL olur."
+              },
+              {
+                "label": "Kasım farkını bakiyeye ekle",
+                "explanation": "Kasımın farkı 1.500 − 1.100 = 400 TL. 300 + 400 = 700 TL kalır."
+              }
+            ],
+            "answer": "Ekimde o aya ait fark −450 TL. Kasım sonunda toplam bakiye 700 TL.",
+            "check": "Çizimde ekim ayını açıp kitap giderini 0 TL’ye indir. Yalnız ekim giderinin değiştiğini, sonraki bakiyelerin 600 TL arttığını gör.",
+            "pitfall": "Bir ayın gideri gelirini aşınca önceki aylardan kalan parayı sıfır sayma."
+          }
+        }
+      ]
+    }
   }
 };

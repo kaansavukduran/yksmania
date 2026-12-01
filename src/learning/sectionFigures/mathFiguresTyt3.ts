@@ -1,3 +1,5 @@
+import { clubBudgetTitle } from "../clubBudget";
+import { clubBudgetFigure } from "./clubBudgetFigure";
 import { ball, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -336,6 +338,7 @@ export const mathFiguresTyt3: Record<string, Record<string, FigureDef>> = {
     "Alan ve toplam maliyette çarpanları birlikte taşı": area,
   },
   "kar-zarar-problemleri": {
+    [clubBudgetTitle]: clubBudgetFigure,
     "İndirim etiket üzerinde yapılır": markup,
     "Sabit gider ve birim katkı başabaşı belirler": breakEven,
   },

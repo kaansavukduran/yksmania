@@ -1,3 +1,4 @@
+import { clubBudgetTitle } from "./clubBudget";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { dim, pol, poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 import { prism, proj, pyramid } from "./sectionFigures/solidKit";
@@ -121,6 +122,7 @@ export const academyTytMarketsSolids = [
     ],
     method: "Önce etiket fiyatına indirim uygula. Son satış fiyatı − maliyet kârı verir. Kâr yüzdesi, kârın maliyete oranının 100 katıdır. Negatif fark zarar gösterir.",
     activity: { figureTitle: "İndirim etiket üzerinde yapılır", instructions: "Maliyeti, etiketi ve satış fiyatını ayrı değerler olarak izle." },
+    relatedActivity: { figureTitle: clubBudgetTitle, instructions: "Tek seferlik kitap giderini değiştir. Harcamanın hangi ayın giderini ve hangi bakiyeleri etkilediğini oku." },
     example: { question: "Maliyet 80, etiket 120 TL. %25 indirimle net kâr ve yüzde kâr?", steps: ["Satış 120 × 0,75 = 90 TL. Kâr 10 TL.", "% kâr = 100 × 10/80 = %12,5."] },
     challenge: {
       title: "İkinci Fatura",

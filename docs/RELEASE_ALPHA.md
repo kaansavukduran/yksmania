@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.382.0 · Üç ayın gelir ve giderini karşılaştır
+
+Okul kulübünün bütçesinde tek seferlik kitap giderini değiştir. O aya ait farkı ve sonraki aya devreden bakiyeyi aynı modelde izle. [TYT Matematik kapsamı](TTKB2026_TYT_MATEMATIK.md)
+
 # ÖSYM Mania 0.381.0 · Türkiye nüfus piramidini tablodan kur
 
 Eurostat’ın 1 Ocak 2025 yaş satırlarını iki yana aynı kişi ölçeğiyle ekle. İlk iki yaş grubunu örnekte karşılaştır. On bir satır Kopya Kağıdı’nda ve Aion’un mevcut hikâyesinde de açılır. [TYT Coğrafya kaynakları](TTKB2026_TYT_COGRAFYA.md)
