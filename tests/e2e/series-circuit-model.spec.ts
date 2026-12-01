@@ -1,0 +1,43 @@
+import { expect, test } from "@playwright/test";
+import { seriesCircuitTitle } from "../../src/learning/sectionFigures/seriesCircuitModel";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("Seri devrede ikinci direnç ve gerilimler ders, kağıt ve hikâyede değişir", async ({ page, context }, info) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `figure[data-section-figure="${seriesCircuitTitle}"]`;
+  await page.goto("./#/lesson?id=elektrik-akimi");
+  const contents = page.locator(".guide-contents details");
+  if ((await contents.getAttribute("open")) === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: seriesCircuitTitle, exact: true }).click();
+  const lesson = page.locator(selector);
+  await expect(lesson).toContainText("İki elemanda da akım 2 A");
+  const resistor = lesson.getByRole("slider", { name: /İkinci direnç/ });
+  await resistor.press("End");
+  await expect(lesson).toContainText("İki elemanda da akım 1,2 A");
+  await expect(lesson).toContainText("R₁’de 2,4 V ve R₂’de 9,6 V. Toplam 12 V.");
+  const drawing = lesson.getByRole("img");
+  await expect(drawing).toHaveAccessibleName(/alt koldaki akım oku sola/);
+  await drawing.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await drawing.screenshot({ path: info.outputPath("seri-devre-320.png") });
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+
+  await page.goto("./#/cheatsheets?topic=detail-123");
+  await expect(page.locator(".cheat-section").locator(selector).getByRole("slider")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto("./#/academy?id=seri-yolun-lambalari");
+  await page.getByRole("button", { name: "İncelemeye geç", exact: true }).click();
+  const story = page.locator(selector);
+  await expect(story.getByRole("img")).toHaveAccessibleName(/9 volt pil/);
+  await story.getByRole("slider").press("End");
+  await expect(story).toContainText("İki elemanda da akım 0,9 A");
+  await page.getByRole("button", { name: "Göreve geç", exact: true }).click();
+  await expect(page.locator('[data-section-figure="Dönüş Akımı"]').getByRole("img")).toBeVisible();
+  await expect(story).toHaveCount(0);
+  expect(learning(await storage(page))).toEqual(before);
+});

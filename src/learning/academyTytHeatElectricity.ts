@@ -1,3 +1,4 @@
+import { seriesCircuitStoryFigure, seriesCircuitTitle } from "./sectionFigures/seriesCircuitModel";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { poly, seg, txt, v, vec, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -147,7 +148,11 @@ export const academyTytHeatElectricity = [
       { speaker: "Aion", text: "Bunlar aynı yol üzerinde. Akımları aynı, gerilim düşümleri paylaşılır." },
     ],
     method: "İdeal kaynağa bağlı seri dirençlerde aynı akım her elemandan geçer. Eşdeğer direnç R₁ + R₂. Toplam akım kaynak gerilimi bölü eşdeğer dirençtir.",
-    activity: { figureTitle: "Seri bağda aynı akım, paylaşılan gerilim", instructions: "Bir direnci artır. Toplam akımı ve iki eleman üzerindeki gerilimleri ayrı izle." },
+    activity: {
+      figureTitle: seriesCircuitTitle,
+      figure: seriesCircuitStoryFigure,
+      instructions: "İkinci direnci artır. İki elemandan geçen ortak akımı ve gerilim düşümlerini ayrı izle.",
+    },
     example: { question: "9 V kaynak, 1 Ω ve 2 Ω seri dirençler. Akım kaç amper?", steps: ["Toplam direnç 3 Ω.", "I = 9/3 = 3 A." ] },
     challenge: {
       title: "Dönüş Akımı",

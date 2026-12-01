@@ -119,6 +119,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bir gamet her ebeveynden gelir. Aynı genotipi veren kutuları say. Tam baskınlıkta AA ve Aa görünüşlerini birlikte say.",
   }, ...depth215Supplements["mendel-genetigi"]],
   "fotoelektrik-olay": photoelectricReview,
+  "elektrik-akimi": [{
+    title: "Seri bağda aynı akım, paylaşılan gerilim",
+    figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",
+    paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],
+    summary: "Seri devrede akım ortaktır. R₁ + R₂ artarsa akım azalır. İki gerilim düşümünün toplamı, ideal kaynağın gerilimidir.",
+  }],
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",

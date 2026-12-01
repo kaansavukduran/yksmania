@@ -1,15 +1,14 @@
+import { battery, resistor } from "./circuitElements";
+import { seriesCircuitFigure, seriesCircuitTitle } from "./seriesCircuitModel";
 import {
   span,
   add,
   circle,
   fmt,
-  mul,
   poly,
   pt,
   seg,
-  sub,
   txt,
-  unit,
   v,
   vec,
   type El,
@@ -55,35 +54,6 @@ const water = (x: number, y: number, w: number, h: number): El[] => [
 const tank = (x: number, y: number, w: number, h: number): El =>
   poly([v(x, y + h + 0.6), v(x, y), v(x + w, y), v(x + w, y + h + 0.6)], { open: true, bold: true });
 
-/** Zigzag resistor between a and b with a label. */
-function resistor(a: V, b: V, label: string, tone: "ink" | "a" | "b" | "c" = "ink"): El[] {
-  const d = sub(b, a);
-  const L = Math.hypot(d[0], d[1]);
-  const u = unit(d);
-  const n: V = [-u[1], u[0]];
-  const lead = (L - 1.2) / 2;
-  const pts: V[] = [a, add(a, mul(u, lead))];
-  for (let i = 0; i < 6; i++) pts.push(add(add(a, mul(u, lead + 0.1 + i * 0.2)), mul(n, i % 2 ? -0.18 : 0.18)));
-  pts.push(add(a, mul(u, lead + 1.2)), b);
-  return [poly(pts, { open: true, tone }), txt(add(add(a, mul(u, L / 2)), mul(n, 0.45)), label, "c", { small: true, tone })];
-}
-/** Battery between a and b (long plate = +, on b's side). */
-function battery(a: V, b: V, label: string): El[] {
-  const d = sub(b, a);
-  const L = Math.hypot(d[0], d[1]);
-  const u = unit(d);
-  const n: V = [-u[1], u[0]];
-  const m1 = add(a, mul(u, L / 2 - 0.12));
-  const m2 = add(a, mul(u, L / 2 + 0.12));
-  return [
-    seg(a, m1),
-    seg(m2, b),
-    seg(add(m1, mul(n, 0.22)), sub(m1, mul(n, 0.22)), { bold: true }),
-    seg(add(m2, mul(n, 0.45)), sub(m2, mul(n, 0.45))),
-    txt(add(m2, mul(n, 0.6)), "+", "c", { small: true }),
-    txt(sub(add(a, mul(u, L / 2)), mul(n, 0.75)), label, "c", { small: true }),
-  ];
-}
 const meter = (c: V, letter: string, tone: "a" | "c"): El[] => [circle(c, 0.32, { tone, fill: "muted" }), txt(c, letter, "c", { small: true, bold: true, tone })];
 
 const basinc: Record<string, FigureDef> = {
@@ -380,24 +350,7 @@ const elektrik: Record<string, FigureDef> = {
     },
   },
   ...wireResistanceFigures,
-  "Seri bağda aynı akım, paylaşılan gerilim": {
-    caption:
-      "12 V kaynağa seri 2 Ω ve 4 Ω: eşdeğer 6 Ω, akım 2 A her ikisinden de geçer. Gerilim dirençle orantılı paylaşılır: 4 V ve 8 V.",
-    alt: "Pil, 2 ohm ve 4 ohm dirençlerinin seri bağlı olduğu tek halkalı devre; dirençlerin üzerinde 4 V ve 8 V yazıyor.",
-    draw: () => ({
-      els: [
-        ...battery(v(0, 0), v(0, 3), "12 V"),
-        seg(v(0, 3), v(1, 3)),
-        ...resistor(v(1, 3), v(3.5, 3), "2 Ω · 4 V", "a"),
-        ...resistor(v(3.5, 3), v(6, 3), "4 Ω · 8 V", "b"),
-        seg(v(6, 3), v(6, 0)),
-        seg(v(6, 0), v(0, 0)),
-        vec(v(2.5, -0.4), v(3.5, -0.4), { tone: "c", bold: true }),
-        txt(v(3, -0.6), "I = 2 A", "s", { small: true, tone: "c" }),
-      ],
-      readout: ["I = 12 / (2 + 4) = 2 A", "V₁ = 2·2 = 4 V, V₂ = 2·4 = 8 V"],
-    }),
-  },
+  [seriesCircuitTitle]: seriesCircuitFigure,
   "Paralel bağda aynı iki düğüm, farklı kol akımları": {
     caption:
       "12 V kaynağa paralel 3 Ω ve 6 Ω: iki kolun gerilimi de 12 V. Kol akımları 4 A ve 2 A, ana akım 6 A, eşdeğer direnç 2 Ω (en küçük koldan da küçük).",

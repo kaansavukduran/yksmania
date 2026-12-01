@@ -1,8 +1,8 @@
 {
-  "version": "0.354.0",
+  "version": "0.355.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fotoelektrik Kopya Kağıdı’nda iki metalin eşiklerini, akım-gerilim grafiğini ve kesme anını karşılaştır. Kesme sınırı artık 0 eV ve sıfır akım gösteriyor.",
-    "en": "Compare two metal thresholds, the current–voltage curves, and the stopping point in the photoelectric cheat sheet. The stopping boundary now shows zero arrival energy and zero current."
+    "tr": "Seri devrede ikinci direnci değiştir. Ortak akımı, iki gerilim düşümünü ve yönü ders, Kopya Kağıdı ve hikâyede izle.",
+    "en": "Change the second resistor in a series circuit. Follow the shared current, both voltage drops, and the direction in the lesson, cheat sheet, and story."
   }
 }

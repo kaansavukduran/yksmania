@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.355.0 · Seri devrede iki gerilim düşümü
+
+İkinci direnci değiştir. Ortak akımı ve pilin geriliminin iki dirençte nasıl paylaşıldığını aynı şekilden oku. Hikâyedeki keşif ayrı bir devreyle çalışır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
+
 # ÖSYM Mania 0.354.0 · Fotoelektrikte eşik, akım ve kesme
 
 İki metalin eşiklerini ve üç fotoelektrik grafiğini Kopya Kağıdı’ndan aç. Kesme noktasında katottan elektron kopması sürerken akımın neden durduğunu gör. [2026 TTKB karşılığı](TTKB2026_AYT_FIZIK.md#öncelikli-uygulama-açıkları)
