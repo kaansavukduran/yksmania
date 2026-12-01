@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.381.0 · Türkiye nüfus piramidini tablodan kur
+
+Eurostat’ın 1 Ocak 2025 yaş satırlarını iki yana aynı kişi ölçeğiyle ekle. İlk iki yaş grubunu örnekte karşılaştır. On bir satır Kopya Kağıdı’nda ve Aion’un mevcut hikâyesinde de açılır. [TYT Coğrafya kaynakları](TTKB2026_TYT_COGRAFYA.md)
+
 # ÖSYM Mania 0.380.0 · Koşula göre oku ve doğru oku izle
 
 Bir başvuru formunda eksik alan varsa düzeltme ve yeniden kontrol yolunu izle. Alanlar tam olduğunda gönderme adımı açılır. İki yol, ders ve ayrı Kopya Kağıdı’nda metin ve çizimle okunur. [TYT Türkçe kapsamı](TTKB2026_TYT_TURKCE.md)

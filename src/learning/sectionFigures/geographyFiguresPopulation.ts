@@ -1,3 +1,5 @@
+import { turkeyAgePyramidTitle } from "../turkeyAgePyramid";
+import { turkeyAgePyramidFigure } from "./turkeyAgePyramidFigure";
 import { fmt, poly, seg, txt, v, type El, type FigureDef } from "./figureKit";
 
 /*
@@ -73,5 +75,8 @@ const pyramid: FigureDef = {
 };
 
 export const geographyFiguresPopulation: Record<string, Record<string, FigureDef>> = {
-  "nufus-piramitleri": { "İçe çökük ve düzgün üçgen tipleri": pyramid },
+  "nufus-piramitleri": {
+    "İçe çökük ve düzgün üçgen tipleri": pyramid,
+    [turkeyAgePyramidTitle]: turkeyAgePyramidFigure,
+  },
 };

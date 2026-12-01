@@ -1,3 +1,4 @@
+import { turkeyAgePyramidTitle } from "./turkeyAgePyramid";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -143,6 +144,7 @@ export const academyTytSettlementPopulation = [
     ],
     method: "Nüfus piramidi yaş gruplarını dikeyde gösterir. Sol ve sağ sütunlar ayrı grupları temsil eder. İki tarafın değerleri aynı toplam nüfus üzerinden yüzdeyse bir yaş grubunun toplam payı için toplanır.",
     activity: { figureTitle: "İçe çökük ve düzgün üçgen tipleri", instructions: "Aynı yaş satırını iki yanda bul. Grafiğin taban ve tepe bölümleri arasındaki farkı gözle." },
+    relatedActivity: { figureTitle: turkeyAgePyramidTitle, instructions: "1 Ocak 2025 Türkiye tablosunun yaş satırlarını sırayla ekle. Sağ ve sol eksenin aynı milyon kişi ölçeğinde kaldığını kontrol et." },
     example: { question: "Bir yaş satırında toplam nüfusa göre sol %8 ve sağ %9. Bu satırın payı kaçtır?", steps: ["İki değer aynı yaş grubu ve aynı payda ile verilmiştir.", "%8 + %9 = %17." ] },
     challenge: {
       title: "İkinci Yaş Grafiği",

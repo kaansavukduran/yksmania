@@ -1,8 +1,8 @@
 {
-  "version": "0.380.0",
+  "version": "0.381.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir başvuru şemasında eksik alanın hangi yola döndüğünü ve form tamamlanınca hangi okun izlendiğini değiştirerek oku.",
-    "en": "Follow the two branches of an application diagram and trace the return path when a required field is missing."
+    "tr": "Eurostat’ın 1 Ocak 2025 Türkiye yaş tablosundan nüfus piramidini adım adım kur. Kişi sayıları ders ve Kopya Kağıdı’nda aynı veriden gelir.",
+    "en": "Build Türkiye’s population pyramid from the Eurostat age data for 1 January 2025, with matching counts in the lesson and handout."
   }
 }

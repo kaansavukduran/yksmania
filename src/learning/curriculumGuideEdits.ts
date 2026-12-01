@@ -714,5 +714,113 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "nufus-piramitleri": {
+    "sections": {
+      "additions": [
+        {
+          "index": 10,
+          "item": {
+            "title": "Türkiye’nin nüfus piramidini tablodan kur",
+            "figureTitle": "Türkiye’nin nüfus piramidini tablodan kur",
+            "paragraphs": [
+              "Eurostat’ın 1 Ocak 2025 Türkiye tablosundan iki sütun kullanılır. En genç satırı en alta koy. Erkek sayısını sola, kadın sayısını sağa çiz. İki taraf için aynı milyon kişi ölçeğini kullan.",
+              "Her yeni yaş satırını aynı ölçekle ekle. İlk on satır onar yıl, son satır 100 yaş ve üzerini kapsar. Bir tarihin yaş dağılımını, sonraki yılların büyüme hızı veya göçün kesin nedeni diye okuma."
+            ],
+            "table": {
+              "headers": [
+                "Yaş grubu",
+                "Erkek (kişi)",
+                "Kadın (kişi)"
+              ],
+              "rows": [
+                [
+                  "0–9",
+                  "5.881.123",
+                  "5.586.348"
+                ],
+                [
+                  "10–19",
+                  "6.613.633",
+                  "6.273.991"
+                ],
+                [
+                  "20–29",
+                  "6.571.678",
+                  "6.317.568"
+                ],
+                [
+                  "30–39",
+                  "6.357.190",
+                  "6.231.978"
+                ],
+                [
+                  "40–49",
+                  "6.261.551",
+                  "6.179.556"
+                ],
+                [
+                  "50–59",
+                  "5.028.052",
+                  "5.016.894"
+                ],
+                [
+                  "60–69",
+                  "3.680.928",
+                  "3.886.119"
+                ],
+                [
+                  "70–79",
+                  "1.841.353",
+                  "2.280.733"
+                ],
+                [
+                  "80–89",
+                  "542.054",
+                  "869.358"
+                ],
+                [
+                  "90–99",
+                  "74.441",
+                  "162.764"
+                ],
+                [
+                  "100+",
+                  "1.107",
+                  "6.525"
+                ]
+              ],
+              "layout": "table"
+            }
+          }
+        }
+      ]
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "0–9 ve 10–19 yaş satırlarını karşılaştır",
+            "prompt": "Türkiye’de 1 Ocak 2025 verilerinde 0–9 veya 10–19 yaş satırından hangisinde toplam kişi sayısı daha fazla?",
+            "strategy": "İki satırın erkek ve kadın değerlerini aynı birimde ayrı ayrı topla.",
+            "steps": [
+              {
+                "label": "İlk satırı çiz",
+                "explanation": "0–9 yaşta solda 5.881.123, sağda 5.586.348 kişi var. Toplam 11.467.471 kişi.",
+                "figureTitle": "Türkiye’nin nüfus piramidini tablodan kur"
+              },
+              {
+                "label": "İkinci satırı ekle",
+                "explanation": "10–19 yaşta solda 6.613.633, sağda 6.273.991 kişi var. Toplam 12.887.624 kişi."
+              }
+            ],
+            "answer": "10–19 yaş satırında 1.420.153 kişi daha fazla var.",
+            "check": "İkinci yaş satırını ekle ve iki taraftaki çubukların da ilk satırdan uzun olduğunu gör.",
+            "pitfall": "Erkek çubuğunun sola çizilmesini eksi kişi sayısı olarak okuma."
+          }
+        }
+      ]
+    }
   }
 };
