@@ -1,5 +1,7 @@
 import { separatedPermutations032 } from "../separatedPermutationsSource032Model";
 import { waypointPaths033 } from "../waypointPathsSource033Model";
+import { experimentalProbabilityTitle } from "../experimentalProbability";
+import { trialFigure } from "./experimentalProbabilityFigure";
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, choose, fact, frac, pad, rect, sup, table, tn } from "./mathFigures062TytKit";
 
@@ -736,6 +738,7 @@ export const mathFigures062TytCounting: Record<string, Record<string, FigureDef>
     "Toplam, sabit terim ve tek-çift toplamlarını ayır": paritySums,
   },
   "tyt-mat-olasilik-kaynak-036": {
+    [experimentalProbabilityTitle]: trialFigure,
     "Örnek uzay hangi sonuçların sayıldığını belirler": diceGrid,
     "En az biri ve tam biri ayır": coinTree,
     "Ortak sonuçları birleşimde bir kez say": venn,

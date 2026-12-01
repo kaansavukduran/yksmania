@@ -1,5 +1,6 @@
 import { photoelectricReview } from "./photoelectricReview";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
+import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
@@ -647,7 +648,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     sheetTitle: "Koşul",
     paragraphs: [],
     summary: "Toplam en az 9 ise 10 eş olasılıklı çift kalır. Bunların dördünde ilk zar 6’dır. Koşullu olasılık 4/10=2/5. Birlikte gerçekleşme 4/36.",
-  }],
+  }, experimentalProbabilitySupplement],
   "veri-analizi": [{
     title: "Ham ölçümleri eş genişlikli sınıflara ayır",
     figureTitle: "Ham ölçümleri eş genişlikli sınıflara ayır",

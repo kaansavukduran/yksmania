@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.362.0 · Deneysel ve teorik olasılık
+
+İki örnek seride atış sayısını değiştir. Gözlenen tura oranını teorik yüzde elliyle aynı grafikte karşılaştır. Ders ve Kopya Kağıdı aynı sayım tablosunu kullanır. Dalga çiziminde de düşey eksen ve santimetre ölçeği görünür. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
+
 # ÖSYM Mania 0.361.0 · Altı fonksiyon grafiği dönüşümü
 
 Bir nokta seç ve aynı eksenlerde iki öteleme, iki ölçekleme ve iki yansımayı karşılaştır. Açık ve kapalı uçların yerini ve tanım kümesini ders ve Kopya Kağıdı’nda oku. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)

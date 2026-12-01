@@ -232,6 +232,14 @@ const giris: Record<string, FigureDef> = {
       const second = first + wavelength;
       const els: El[] = [
         base(0, 11),
+        vec(v(0, -1.8), v(0, 2.3), { tone: "muted", thin: true }),
+        ...[-3, 0, 3].flatMap((value) => {
+          const y = value * plotHeight / amplitude;
+          return [
+            seg(v(-0.12, y), v(0.12, y), { tone: "muted", thin: true }),
+            txt(v(-0.22, y), value === -3 ? "−3" : String(value), "w", { small: true, tone: "muted" }),
+          ];
+        }),
         wave(sine(0, 11, plotHeight, wavelength, 1 - wavelength / 4)),
         txt(v(11, -1.85), "x (m)", "s", { small: true }),
         txt(v(-0.35, 2.45), "y (cm)", "w", { small: true }),

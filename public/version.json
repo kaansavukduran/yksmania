@@ -1,8 +1,8 @@
 {
-  "version": "0.361.0",
+  "version": "0.362.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Fonksiyonlar dersinde altı grafik dönüşümünü aynı eksende karşılaştır. Bir noktayı ve açık ya da kapalı uçları izle. Kopya Kağıdı’nda aynı çizim ve çözümlü örnek var.",
-    "en": "Compare six graph transformations in AYT Functions on the same axes. Follow a chosen point and its open or closed endpoints in both the lesson and cheat sheet."
+    "tr": "Olasılık dersinde iki örnek para atışı serisini adım adım incele. Tura sayısı, deneysel oran ve teorik yüzde elli aynı grafik ve Kopya Kağıdı’nda ayrı gösterilir. Dalga çizimine düşey eksen eklendi.",
+    "en": "Compare two coin-toss sample runs against the theoretical one-half probability in the lesson and cheat sheet. The wave diagram now has an explicit vertical axis."
   }
 }

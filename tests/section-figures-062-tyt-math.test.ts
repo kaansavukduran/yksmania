@@ -5,6 +5,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
+import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
 // Forge062 TYT Matematik kaynak dersleri: rehberi olup figürü olmayan son 12
@@ -27,6 +28,10 @@ const COUNTS: Record<string, number> = {
   "tyt-mat-olasilik-kaynak-036": 6,
 };
 const ALL = Object.keys(COUNTS);
+const SUPPLEMENTS: Record<string, readonly string[]> = {
+  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
+  "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle],
+};
 const fig = (guide: string, title: string) => {
   const def = sectionFigures[guide]?.[title];
   if (!def) throw Error(`eksik figür: ${guide} / ${title}`);
@@ -49,7 +54,7 @@ describe("Forge062 TYT Matematik kaynak dersleri bölüm figürleri", () => {
       const sections = new Set(lessonGuides.get(g)?.sections.map((s) => s.title));
       expect(titles.filter((title) => sections.has(title)), g).toHaveLength(COUNTS[g]);
       const added = titles.filter((title) => !sections.has(title));
-      expect(added, g).toEqual(g === "tyt-mat-ebob-ekok-kaynak-034" ? [ebobSpreadsheetTitle] : []);
+      expect(added, g).toEqual(SUPPLEMENTS[g] ?? []);
       const guideTitles = new Set(studyGuide(g)?.sections.map((section) => section.figureTitle ?? section.title));
       for (const title of titles) expect(guideTitles.has(title), `${g} / ${title}`).toBe(true);
     }
