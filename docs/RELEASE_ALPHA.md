@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.357.0 · Genlik ve ardışık tepeler
+
+Genliği ve tepe–çukur farkını düşey ölç. Ardışık tepe çiftini seçip dalga boyunu yatay ölç. Aynı model ders, Kopya Kağıdı ve Dalga Mikserinin Tepeleri hikâyesinde açılır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)
+
 # ÖSYM Mania 0.356.0 · Batan hacim ve taşan sıvı
 
 Cismin suya veya yağa giren kısmını değiştir. Taşan hacmi ölçü kabında oku. Aynı hacimde sıvının yoğunluğu değişince kaldırma okunu karşılaştır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)

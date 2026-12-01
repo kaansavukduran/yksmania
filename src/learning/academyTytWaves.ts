@@ -59,7 +59,7 @@ export const academyTytWaves = [
       { speaker: "Aion", text: "Yükseklik genliği anlatır. Bir tepeden sonraki tepeye yatay git." },
     ],
     method: "Dalga boyu, aynı fazda olan ardışık iki noktanın uzaklığıdır. Bir tepeyle sonraki tepe arasında bir tam dalga boyu vardır. Genlik ise denge konumundan en büyük uzanımdır.",
-    activity: { figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır", instructions: "Düşey ölçülerle yatay dalga boyunu ayrı izle. Ardışık tepeleri kendin seç." },
+    activity: { figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır", instructions: "Genlik ve tepe-çukur farkını düşey oku. Son adımda ilk tepeyi seç ve sonraki tepeye yatay ölç." },
     example: { question: "Tepeler 1 m ve 4 m konumlarında. Dalga boyu nedir?", steps: ["İşaretler aynı fazda, ikisi de tepe.", "Yatay konum farkı 4 − 1 = 3 m." ] },
     challenge: {
       title: "İki Tepe Arası",

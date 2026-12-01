@@ -194,7 +194,7 @@ const kaldirma: Record<string, FigureDef> = {
   ...mebiAirBuoyancyFigures,
   "Arşimet: yer değiştiren sıvının ağırlığı": {
     caption: "Her ayar, çıkış ağzına kadar dolu kapla başlayan ayrı bir denemedir. Cismi seçilen konumda tut ve ölçü kabındaki sıvıyı oku. Aynı hacimde su ve yağdaki kaldırma oklarını karşılaştır.",
-    alt: "Çıkış ağzına kadar dolu taşırma kabında yüksekliği değişen bir cisim. Sağdaki ölçü kabı, taşan sıvıyı gösterir. Batan kısım boyalıdır. Yukarı ok, kaldırma kuvvetinin yönünü ve göreli büyüklüğünü gösterir.",
+    alt: "Çıkış ağzına kadar dolu taşırma kabında batma miktarı değişen bir cisim. Sağdaki ölçü kabı, taşan sıvıyı gösterir. Batan kısım boyalıdır. Yukarı ok, kaldırma kuvvetinin yönünü ve göreli büyüklüğünü gösterir.",
     param: { label: "Batan hacim", min: 0, max: 100, step: 25, init: 50, unit: " %" },
     steps: displacementMedia.map(({ name }) => name),
     draw: (percent, step) => {

@@ -220,20 +220,54 @@ const giris: Record<string, FigureDef> = {
     }),
   },
   "Genlik ile tepeden çukura uzaklık farklıdır": {
-    caption:
-      "Genlik denge çizgisinden tepeye uzaklıktır: A = 3 cm. Tepe ile çukur arası 6 cm = 2A'dır; bunu genlik sanmak yaygın hatadır.",
-    alt: "Sinüs dalgası, kesikli denge çizgisi, dengeden tepeye 3 santimetre ölçüsü ve tepeden çukura 6 santimetre ölçüsü.",
-    draw: () => ({
-      els: [
-        base(0, 10.2),
-        wave(sine(0, 8, 3, 8, 0)),
-        txt(v(0, 0), "denge", "w", { small: true, tone: "muted" }),
-        seg(v(2, 3), v(10.2, 3), { dash: true, thin: true, tone: "muted" }),
-        seg(v(6, -3), v(10.2, -3), { dash: true, thin: true, tone: "muted" }),
-        ...span(v(8.8, 0), v(8.8, 3), "A = 3 cm", v(0, 1.5), "a"),
-        ...span(v(10, -3), v(10, 3), "6 cm = 2A", v(0, 0), "warn"),
-      ],
-    }),
+    caption: "Yatay konum metre, düşey uzanım santimetredir. İlk iki adımda düşey uzaklığı, son adımda iki tepe arasındaki yatay uzaklığı ölç.",
+    alt: "Yatay konum ekseni metre, düşey uzanım ekseni santimetre. Dalga 3 santimetre genlikli. Düşey genlik ile tepe ve çukur farkı ayrı adımlarda, ardışık iki tepe arasındaki yatay uzaklık son adımda işaretlenir.",
+    param: { label: "Çiftin ilk tepesi", min: 1, max: 3, step: 1, init: 1, plain: true },
+    steps: ["Genliği ölç", "Tepe ve çukur farkını oku", "Ardışık tepeleri seç"],
+    draw: (selected, step) => {
+      const wavelength = 3;
+      const amplitude = 3;
+      const plotHeight = 1.45;
+      const first = 1 + (selected - 1) * wavelength;
+      const second = first + wavelength;
+      const els: El[] = [
+        base(0, 11),
+        wave(sine(0, 11, plotHeight, wavelength, 1 - wavelength / 4)),
+        txt(v(11, -1.85), "x (m)", "s", { small: true }),
+        txt(v(-0.35, 2.45), "y (cm)", "w", { small: true }),
+      ];
+      if (step === 2) {
+        for (const crest of [first, second]) {
+          els.push(
+            seg(v(crest, 0), v(crest, 2.05), { thin: true, dash: true, tone: "muted" }),
+            pt(v(crest, plotHeight), undefined, "n", "a"),
+            txt(v(crest, 0), String(crest), "s", { small: true, tone: "a" }),
+          );
+        }
+        els.push(...span(v(first, 2.1), v(second, 2.1), "λ", v(0, 0.35), "a"));
+        return {
+          els,
+          readout: [
+            `Ardışık tepeler ${first} m ve ${second} m. Dalga boyu ${second} − ${first} = ${wavelength} m.`,
+            "Aynı fazdaki komşu noktaları yatay karşılaştır.",
+          ],
+        };
+      }
+      const low = step === 0 ? 0 : -plotHeight;
+      const label = step === 0 ? "A" : "2A";
+      const right = 11.75;
+      els.push(
+        seg(v(first, plotHeight), v(right, plotHeight), { dash: true, thin: true, tone: "muted" }),
+        ...(step === 0 ? [] : [
+          seg(v(first + wavelength / 2, low), v(right, low), { dash: true, thin: true, tone: "muted" }),
+        ]),
+        ...span(v(right, low), v(right, plotHeight), label, v(0.5, 0), step === 0 ? "a" : "warn"),
+      );
+      return {
+        els,
+        readout: [step === 0 ? `Genlik, dengeden tepeye ${amplitude} cm.` : `Tepe ile çukurun düşey farkı ${2 * amplitude} cm. Bu, genliğin iki katıdır.`],
+      };
+    },
   },
   [waveAmplitudeTitle]: {
     caption: "Grafik, telin aynı noktasını bir periyot boyunca izliyor. Genlik, sıfır çizgisinden tepeye ya da çukura ölçülen uzaklık.",

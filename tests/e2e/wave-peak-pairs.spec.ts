@@ -1,0 +1,52 @@
+import { expect, test } from "@playwright/test";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+const title = "Genlik ile tepeden çukura uzaklık farklıdır";
+
+test("Genlik ve komşu tepeler dar ekranda çevrimdışı ayrı ölçülür", async ({ page, context }, info) => {
+  test.setTimeout(75_000);
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=dalgalara-giris");
+  const contents = page.locator(".guide-contents details");
+  if ((await contents.getAttribute("open")) === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: title, exact: true }).click();
+  const selector = `figure[data-section-figure="${title}"]`;
+  const figure = page.locator(selector);
+  const drawing = figure.getByRole("img");
+  await expect(drawing).toHaveAccessibleName(/düşey uzanım ekseni santimetre/);
+  await expect(figure).toContainText("dengeden tepeye 3 cm");
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(figure).toContainText("Tepe ile çukur");
+  await expect(figure).toContainText("düşey farkı 6 cm");
+  await next.press("Enter");
+  await expect(figure).toContainText("1 m ve 4 m. Dalga boyu 4 − 1 = 3 m.");
+  const crest = figure.getByRole("slider", { name: /Çiftin ilk tepesi/ });
+  await crest.press("End");
+  await expect(figure).toContainText("7 m ve 10 m. Dalga boyu 10 − 7 = 3 m.");
+  await crest.press("ArrowLeft");
+  await expect(figure).toContainText("4 m ve 7 m. Dalga boyu 7 − 4 = 3 m.");
+  await drawing.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await drawing.screenshot({ path: info.outputPath("ardisik-tepe-320.png") });
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+
+  await page.goto("./#/cheatsheets?topic=detail-127");
+  await expect(page.locator(".cheat-section").locator(selector).getByRole("slider")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto("./#/academy?id=dalga-mikseri");
+  await page.getByRole("button", { name: "İncelemeye geç", exact: true }).click();
+  const story = page.locator(selector);
+  await expect(story.getByRole("img")).toBeVisible();
+  await story.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await story.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(story).toContainText("Dalga boyu 4 − 1 = 3 m.");
+  await page.getByRole("button", { name: "Göreve geç", exact: true }).click();
+  await expect(page.locator('[data-section-figure="İki Tepe Arası"]').getByRole("img")).toBeVisible();
+  await expect(story).toHaveCount(0);
+  expect(learning(await storage(page))).toEqual(before);
+});

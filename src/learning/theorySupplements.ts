@@ -135,6 +135,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Fk, yer değiştiren sıvının ağırlığıdır. Batan hacim arttıkça kuvvet büyür. Aynı hacimde daha yoğun sıvı daha büyük kuvvet uygular.",
   }],
+  "dalgalara-giris": [{
+    title: "Genlik ile tepeden çukura uzaklık farklıdır",
+    figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır",
+    paragraphs: [
+      "Çizimin düşey ekseni santimetre, yatay ekseni metredir. Genlik denge çizgisinden tepeye çıkar. Tepe ile çukur arasındaki düşey uzaklık iki genliktir.",
+      "İki komşu tepenin yatay konumunu çıkararak bir dalga boyu bulabilirsin. Aynı periyodik çizimde tepe çiftini değiştirince yatay fark aynı kalır.",
+    ],
+    summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
+  }],
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",
