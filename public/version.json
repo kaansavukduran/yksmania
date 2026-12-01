@@ -1,8 +1,8 @@
 {
-  "version": "0.357.0",
+  "version": "0.358.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dalgalara Giriş’te önce genliği düşey oku. Sonra ardışık tepe çiftini seç ve dalga boyunu yatay ölç. Model ders, Kopya Kağıdı ve hikâyede çevrimdışı açılır.",
-    "en": "Read amplitude vertically, then choose consecutive crests and measure wavelength horizontally. Use the model offline in the lesson, cheat sheet, and story."
+    "tr": "2025 ve 2026 AYT Matematik ve Fen Bilimleri kayıtları ÖSYM kitapçığındaki gerçek soru sayfasına bağlandı. 160 cevap, ilgili testin resmî anahtar sütunuyla karşılaştırıldı.",
+    "en": "The 2025 and 2026 AYT mathematics and science entries link to their exact official booklet pages. All 160 answers were checked against their test’s official answer key."
   }
 }

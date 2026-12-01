@@ -36,5 +36,6 @@ it("includes YKS and other exam families without treating partial booklets as a 
     "2026-dgs": "%10",
     "2026-kpss": "%10",
     "2026-tyt": "seçili sorular doğrulandı",
+    "2026-ayt": "sayısal testlerin soru sayfaları ve anahtarı doğrulandı",
   });
 });

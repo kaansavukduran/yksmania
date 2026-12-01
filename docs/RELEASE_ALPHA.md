@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.358.0 · 2025 ve 2026 AYT soru sayfaları
+
+AYT Matematik ve Fen Bilimleri’nin 160 kaydından ÖSYM kitapçığındaki fiziksel soru sayfasını aç. Cevaplar iki testin ayrı anahtar sütunlarıyla karşılaştırıldı. [Kitapçık doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+
 # ÖSYM Mania 0.357.0 · Genlik ve ardışık tepeler
 
 Genliği ve tepe–çukur farkını düşey ölç. Ardışık tepe çiftini seçip dalga boyunu yatay ölç. Aynı model ders, Kopya Kağıdı ve Dalga Mikserinin Tepeleri hikâyesinde açılır. [2026 TTKB karşılığı](TTKB2026_TYT_FIZIK.md#öncelikli-somut-açıklar)

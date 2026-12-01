@@ -174,5 +174,27 @@
     "coverage": "seçili sorular doğrulandı",
     "sha256": "52dcd45bdcc11b9ce170f473b1a9a73a7fbe3c025cba74cbd5a3ccb99a1384cf",
     "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "2025-ayt",
+    "title": "2025 AYT",
+    "exam": "AYT",
+    "year": 2025,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf",
+    "pages": 50,
+    "coverage": "sayısal testlerin soru sayfaları ve anahtarı doğrulandı",
+    "sha256": "2534d350a418fc62327cb8f08b2a2f9a50bc2fcc790a1e80e2c5eb96ef48df37",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "2026-ayt",
+    "title": "2026 AYT",
+    "exam": "AYT",
+    "year": 2026,
+    "url": "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf",
+    "pages": 50,
+    "coverage": "sayısal testlerin soru sayfaları ve anahtarı doğrulandı",
+    "sha256": "3e85eed4978afc62dd5f38ffa079e06aa90cf951af05d0f1183f6acbbab9a026",
+    "checkedAt": "2026-12-01"
   }
 ]
