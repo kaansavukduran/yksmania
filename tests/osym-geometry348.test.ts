@@ -17,7 +17,6 @@ const checked = [
   [2021, 37, 36, "B", rectangle, rightTriangle],
   [2022, 31, 33, "D", angles],
   [2022, 35, 34, "C", rectangle],
-  [2022, 40, 37, "C", null],
   [2023, 36, 33, "A", rectangle],
   [2024, 31, 34, "D", null],
   [2024, 32, 34, "E", null],

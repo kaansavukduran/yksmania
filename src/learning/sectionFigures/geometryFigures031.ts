@@ -1,3 +1,4 @@
+import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import {
   add,
@@ -94,6 +95,7 @@ export const linearPairBisectors031 = {
 } satisfies FigureDef;
 
 const temelAcilar: Record<string, FigureDef> = {
+  [gridSightLinesTitle]: gridSightLinesFigure,
   "Şekli okumaya isimlerden başla": {
     caption:
       "Üç satır aynı A ve B noktalarını kullanır; uçtaki ok sonsuz devamı, dolu nokta sınırı gösterir. Sağda ∠ABC'nin köşesi ortadaki harf B'dir.",

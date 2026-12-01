@@ -1,3 +1,4 @@
+import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
 import { iranIraqMapSupplement } from "./iranIraqMap344";
@@ -105,6 +106,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement],
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
