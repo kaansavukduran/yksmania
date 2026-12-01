@@ -66,6 +66,7 @@ function Example({ example, guideId }: { example: WorkedExample; guideId: string
   return (
     <details className="worked-example">
       <summary>{typeset(example.title)}</summary>
+      {example.scopeNote && <p className="muted small">{example.scopeNote}</p>}
       <p className="example-prompt">{typeset(example.prompt)}</p>
       <p>
         <strong>Nasıl başlayalım?</strong> {example.strategy}

@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { studyGuide } from "../src/learning/guides";
+import { academyTytInheritance } from "../src/learning/academyTytInheritance";
+import { sectionFigureReferences } from "./helpers/section-figure-references";
 
 // Forge059 TYT Biyoloji ve TYT Tarih figürleri: her figür rehberdeki bir
 // bölüm başlığına bağlanır, her durumda sonlu koordinat üretir ve okuma
@@ -48,10 +50,12 @@ describe("Forge059 TYT Biyoloji ve Tarih bölüm figürleri", () => {
     }
   });
 
-  it("her figür başlığı rehberdeki bir bölüm başlığıyla birebir eşleşir", () => {
+  it("her figür bir ders bölümüne, örnek adımına veya mevcut kalıtım hikâyesine bağlıdır", () => {
     for (const g of [...BIO, ...HIST]) {
-      // Gösterilen rehber: 0.211.0 tablo bölümleri görüntüleme katmanında eklenir.
-      const titles = new Set((studyGuide(g)?.sections ?? []).map((s) => s.title));
+      const titles = sectionFigureReferences(studyGuide(g)!);
+      for (const episode of academyTytInheritance) {
+        if (episode.lessonId === g && episode.activity?.figureTitle) titles.add(episode.activity.figureTitle);
+      }
       for (const t of Object.keys(sectionFigures[g])) expect(titles.has(t), `${g} / ${t}`).toBe(true);
     }
   });

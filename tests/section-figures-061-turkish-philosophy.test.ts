@@ -5,6 +5,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { sectionFigureReferences } from "./helpers/section-figure-references";
 import { lessons } from "../src/domain/content";
 
 // Forge061 TYT Türkçe ve Felsefe figürleri: önceki turdan sonra figürsüz kalan
@@ -54,13 +55,13 @@ const frames = (guide: string) =>
   });
 
 describe("Forge061 Türkçe ve Felsefe bölüm figürleri", () => {
-  it("18 Türkçe + 7 Felsefe dersinin her birine en az üç figür, gerçek bölüm başlıklarıyla", () => {
+  it("18 Türkçe ve 7 Felsefe dersinde bölüme veya örneğe bağlı en az üç figür bulunur", () => {
     expect(ALL.length).toBe(25);
     for (const g of ALL) {
       expect(sectionFigureGuideIds.has(g), g).toBe(true);
       const titles = Object.keys(sectionFigures[g] ?? {});
       expect(titles.length, g).toBeGreaterThanOrEqual(3);
-      const sections = new Set(studyGuide(g)?.sections.map((s) => s.title));
+      const sections = sectionFigureReferences(studyGuide(g)!);
       for (const t of titles) expect(sections.has(t), `${g} / ${t}`).toBe(true);
     }
   });

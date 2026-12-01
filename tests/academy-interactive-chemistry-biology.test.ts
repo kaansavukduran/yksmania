@@ -47,7 +47,7 @@ describe("Hikâyeli çalışmada kimya ve biyoloji şekilleri", () => {
     expect(labels).toHaveLength(3);
     expect(emphasized(light)).toEqual(expect.arrayContaining(["O₂", "ışık, H₂O"]));
     expect(emphasized(carbon)).toEqual(expect.arrayContaining(["CO₂", "trioz fosfat"]));
-    expect(arrows(recycle)).toMatchObject([{ a: [4.7, -0.45], b: [1.7, -0.45] }]);
+    expect(arrows(recycle)).toMatchObject([{ a: [347, -132], b: [173, -132] }]);
     expect(readout(light)).toContain("Su parçalandığında O₂ açığa çıkar");
     expect(readout(recycle)).toContain("NADP⁺, ışığa bağlı tepkimelerde yeniden kullanılabilir");
   });

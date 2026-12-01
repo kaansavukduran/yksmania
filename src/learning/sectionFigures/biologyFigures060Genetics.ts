@@ -1,5 +1,6 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, mk, table, tableFig } from "./biologyFigures060Kit";
+import { fermentationProductsTitle } from "../energyCurriculumTeaching";
 
 /*
  * AYT Biyoloji · Genetik çeşitlilik, biyoteknoloji, kalıtım molekülünün
@@ -454,6 +455,27 @@ const compare = tableFig({
   readout: ["Her satıra tek ölçüt yazmak ürün çeşidi ile enerji kazancını karıştırmayı önler.", "Farklı mikroplar başka fermantasyon ürünleri oluşturabilir."],
 });
 
+const foodProducts = [
+  { label: "Ekmek hamuru", first: "Mayada fermantasyon", product: "Etanol ve karbondioksit", effect: "Karbondioksit kabarcıkları hamuru kabartır." },
+  { label: "Yoğurt", first: "Laktik asit fermantasyonu", product: "Laktik asit", effect: "Laktik asit oluşur, ortamın asitliği artar." },
+] as const;
+
+const foodFermentation = mk({
+  caption: "Şemada ekmek veya yoğurdu seç. Süreçten çıkan ürünü gözlenen değişime bağla.",
+  alt: "Üç kutulu şema. Ekmek hamurunda maya etanol ve karbondioksit oluşturur. Yoğurtta laktik asit fermantasyonu ortamı asitleştirir.",
+  h: 232,
+  steps: foodProducts.map(({ label }) => label),
+  draw: (_value, step) => {
+    const food = foodProducts[step];
+    const flow = chain([
+      { label: food.label, tone: "ink", bold: true },
+      { label: food.first, tone: "b", fill: "b" },
+      { label: food.product, tone: "c", fill: "c" },
+    ], { cx: 266, w: 300, gap: 32 });
+    return { els: flow.els, readout: [food.effect] };
+  },
+});
+
 const budget = mk({
   caption:
     "Karbon bütçesi (bölümdeki etanol yolu katsayıları; kapalı karbon modeli): işlenen her mol glikoz 2 mol etanol ve 2 mol CO₂ verir. Karbon denetimi 6n = 4n + 2n. İşlenmeyen glikoz ürün sayılmaz; mol molekül ile mol karbon atomu ayrı yazılır.",
@@ -494,6 +516,7 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     "Chargaff bileşimi ölçer, diziyi doğrudan çözmez": chargaff,
   },
   "ayt-fermantasyon": {
+    [fermentationProductsTitle]: foodFermentation,
     "Glikoliz: iki üç karbonlu ürün": glycolysis,
     "NAD⁺ neden yeniden kazanılır?": nad,
     "Etanol yolunda karbonun ayrılması": ethanolPath,

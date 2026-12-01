@@ -363,18 +363,18 @@ TYT;Türkçe;Paragrafta boşluk doldurma;detail-276;paragrafta-bosluk-doldurma;3
 AYT;Biyoloji;Kodon Antikodon İlişkisi;detail-331;ayt-kodon-antikodon;362;12;4;12;4;1;1;uc-harfin-kayip-sirasi
 AYT;Biyoloji;Protein Sentezi;detail-332;ayt-protein-sentezi;363;12;4;12;4;1;6;ribozomun-kopya-masasi
 AYT;Biyoloji;Biyoteknoloji;detail-333;ayt-biyoteknoloji;364;18;4;18;4;2;6;profillerin-eksik-izin-karti
-AYT;Biyoloji;Fotosentez: Genel Kurallar;detail-334;ayt-fotosentez-genel;365;12;4;12;4;1;5;kloroplastin-karbon-giris-fisi
+AYT;Biyoloji;Fotosentez: Genel Kurallar;detail-334;ayt-fotosentez-genel;365;12;5;12;5;1;5;kloroplastin-karbon-giris-fisi
 AYT;Fizik;Açısal momentum;detail-387;acisal-momentum;366;12;4;12;4;1;4;buz-patencisinin-kol-fisi
 AYT;Fizik;Newton genel çekim yasası;detail-388;newton-genel-cekim-yasasi;367;14;4;14;4;1;2;iki-uydunun-uzaklik-pulu
 AYT;Fizik;Kepler yasaları;detail-389;kepler-yasalari;368;13;4;13;4;1;4;yorunge-bicaginin-esit-dilimleri
 AYT;Matematik;Polinomlar;detail-464;ayt-polinomlar;369;15;4;15;4;1;7;kalan-kacakcisi
-AYT;Biyoloji;Fotosentez: Tepkimeler;detail-335;ayt-fotosentez-tepkimeler;370;14;4;14;4;1;4;iki-evrenin-gidis-donus-fisi
+AYT;Biyoloji;Fotosentez: Tepkimeler;detail-335;ayt-fotosentez-tepkimeler;370;14;5;14;5;1;4;iki-evrenin-gidis-donus-fisi
 AYT;Biyoloji;Fotosentez: Çevresel ve Genetik Faktörler;detail-336;fotosentez-hiz-faktorleri;371;15;6;15;6;1;2;isigin-durmayan-platosu
 TYT;Felsefe;Felsefi Okuma ve Yazma;detail-106;felsefi-okuma-ve-yazma;372;13;6;13;6;1;2;gizli-onculun-kayip-pulu
 TYT;Felsefe;İlk Çağ Felsefesi;detail-107;ilk-cag-felsefesi;373;22;6;22;6;1;2;arkhe-torbasi-ilk-madde
 TYT;Felsefe;Orta Çağ Felsefesi;detail-108;orta-cag-felsefesi;374;22;6;22;6;1;2;tumelin-sandalyeler-listesi
 AYT;Biyoloji;Kemosentez;detail-337;kemosentez-enerji-karbon;375;14;6;14;6;1;4;kemosentezin-iki-ayri-girdisi
-AYT;Biyoloji;Oksijenli Solunum;detail-338;solunum-oksijenli-bilanco;376;18;6;18;6;1;3;mitokondrinin-kayip-giris-kati
+AYT;Biyoloji;Oksijenli Solunum;detail-338;solunum-oksijenli-bilanco;376;18;7;18;7;1;3;mitokondrinin-kayip-giris-kati
 AYT;Biyoloji;Oksijensiz Solunum;detail-339;solunum-oksijensiz-alicilar;377;14;6;14;6;1;3;elektron-zincirinin-son-durak-etiketi
 AYT;Kimya;Elektrokimya aktiflik;detail-439;metalik-aktiflik;378;16;4;16;4;1;3;metal-kapicisinin-ters-listesi
 AYT;Matematik;2.Dereceden Denklemler;detail-465;ayt-ikinci-dereceden-denklemler;379;18;7;18;7;1;7;dokunmadan-donen-kok-radari
@@ -401,7 +401,7 @@ AYT;Fizik;Su dalgalarında kırınım;detail-391;su-dalgalarinda-kirinim;399;13;
 AYT;Fizik;Su dalgalarında girişim;detail-392;su-dalgalarinda-girisim;400;15;5;15;5;1;3;iki-tepenin-ayni-randevusu
 AYT;Matematik;Trigonometri;detail-469;ayt-trigonometri;401;35;14;35;14;1;7;birim-cemberde-yanlis-isaret
 AYT;Kimya;Alkanlar;detail-449;alkanlar;402;28;10;28;10;2;3;hidrojen-sayacinin-dalli-yolu
-AYT;Biyoloji;Fermentasyon;detail-340;ayt-fermantasyon;403;12;4;12;4;2;4;fermantasyonun-geri-donen-kuponu
+AYT;Biyoloji;Fermentasyon;detail-340;ayt-fermantasyon;403;12;5;12;5;2;4;fermantasyonun-geri-donen-kuponu
 AYT;Biyoloji;Fotosentez - solunum ilişkisi;detail-341;ayt-fotosentez-solunum;404;13;4;13;4;1;3;yapraktaki-iki-sayacin-sifiri
 AYT;Biyoloji;Bitkisel Dokular - Meristem Doku;detail-342;ayt-meristem-doku;405;13;4;13;4;1;2;meristemin-uzayan-ve-kalinlasan-cetveli
 AYT;Biyoloji;Bitkisel Dokular - Temel Doku;detail-343;ayt-temel-doku;406;13;4;13;4;1;2;yaprak-desteginin-esnek-diregi

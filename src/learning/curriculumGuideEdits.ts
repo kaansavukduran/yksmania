@@ -137,5 +137,173 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       }
     }
+  },
+  "ayt-fotosentez-genel": {
+    "examples": {
+      "updates": {
+        "İki heksoz eşdeğerini ölçekle": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        },
+        "Foton enerjisi kıyası": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        },
+        "Brüt ile net O₂": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        }
+      },
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Fotosentezde açığa çıkan oksijenin kaynağını bul",
+            "prompt": "Bitki ışıkta oksijen çıkarırken hem sudan hem karbondioksitten yararlanır. Açığa çıkan oksijen gazının kaynağı hangisidir?",
+            "strategy": "Şemada su okunu ve hangi bölümden oksijen oku çıktığını izle.",
+            "steps": [
+              {
+                "label": "Suyun yerini bul",
+                "explanation": "Su, ışığa bağlı tepkimelerin gerçekleştiği tilakoitte parçalanır. Bu aşamada oksijen gazı açığa çıkar.",
+                "figureTitle": "İki evre birbiriyle bağlantılıdır"
+              },
+              {
+                "label": "Karbondioksiti izle",
+                "explanation": "Karbondioksitin karbonu, stromadaki tepkimelerde organik ürünlere katılır."
+              }
+            ],
+            "answer": "Oksijen gazının kaynağı sudur.",
+            "check": "Şemadaki oksijen oku tilakoitteki suyun parçalanmasıyla aynı aşamada başlar.",
+            "pitfall": "CO₂ molekülündeki oksijen harfini görünce çıkan gazın kaynağını CO₂ sanma."
+          }
+        }
+      ]
+    }
+  },
+  "ayt-fotosentez-tepkimeler": {
+    "examples": {
+      "updates": {
+        "Bir net triozun bütçesi": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        },
+        "Sonlu stokta sınırlayıcı": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        },
+        "Altı trioz neden bir net ürün?": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        },
+        "Kısa karanlık stok modeli": {
+          "scopeNote": "Ek pratik. 2026 TTKB fotosentezde evrelerin ürünlerini karşılaştırır. Ayrıntılı tepkime ve miktar hesapları sınav kapsamının dışındadır."
+        }
+      },
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Fotosentezin iki evresini ürünlerinden tanı",
+            "prompt": "Bir evrede oksijen açığa çıkıyor ve ATP ile NADPH kullanıma hazır hâle geliyor. Öteki evre CO₂’nin karbonunu organik ürüne katıyor. Hangi ürün hangi evreyle ilişkilidir?",
+            "strategy": "Ürün oklarını tilakoit ve stroma şemalarında ayrı takip et.",
+            "steps": [
+              {
+                "label": "Işığa bağlı evreyi tanı",
+                "explanation": "Işık ve su kullanılır. Oksijen açığa çıkar. ATP ve NADPH oluşur.",
+                "figureTitle": "İki evre birbiriyle bağlantılıdır"
+              },
+              {
+                "label": "Stromadaki evreyi tanı",
+                "explanation": "ATP ve NADPH kullanılarak CO₂’nin karbonu organik ürüne katılır. Taşıyıcılar yeniden kullanılacak biçimlerine döner."
+              }
+            ],
+            "answer": "Oksijen, ATP ve NADPH ışığa bağlı evreyle ilişkilidir. CO₂’nin karbonunu organik ürüne katan evre stromada çalışır.",
+            "check": "ATP ve NADPH’nin hazırlandığı yerle kullanıldığı yeri iki ayrı okla göster.",
+            "pitfall": "Işıktan doğrudan yararlanmayan evrenin karanlıkta süresiz çalışacağını varsayma."
+          }
+        }
+      ]
+    }
+  },
+  "solunum-oksijenli-bilanco": {
+    "examples": {
+      "updates": {
+        "Üç glikozun glikoliz defteri": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "İki glikoz, dört Krebs turu": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "İki karbon bağlantıda ayrılır": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "32 ATP hesabının açık varsayımı": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "Mekik değişince yalnız ilgili pay değişir": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        }
+      },
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Glikozdan oksijene giden yolu bölmelerde izle",
+            "prompt": "Ökaryot hücrede glikoz işlenirken oksijen hangi evrede kullanılır? O evre hücrenin hangi bölümünde gerçekleşir?",
+            "strategy": "Glikoliz, Krebs ve elektron taşıma sistemini şemada sırayla bul.",
+            "steps": [
+              {
+                "label": "Evrelerin yerini işaretle",
+                "explanation": "Glikoliz sitozolde başlar. Krebs döngüsü mitokondri matriksinde, elektron taşıma sistemi iç zarında gerçekleşir.",
+                "figureTitle": "Hangi evre hangi bölmede?"
+              },
+              {
+                "label": "Oksijenin işini söyle",
+                "explanation": "Oksijen elektron taşıma sisteminin son alıcısıdır. Elektron ve protonlarla suya dönüşür."
+              }
+            ],
+            "answer": "Oksijen mitokondrinin iç zarındaki elektron taşıma sisteminin sonunda kullanılır.",
+            "check": "Oksijen alan basamağı, CO₂ çıkan basamaklardan ayrı göster.",
+            "pitfall": "Glikolizin doğrudan oksijen kullandığını düşünme."
+          }
+        }
+      ]
+    }
+  },
+  "ayt-fermantasyon": {
+    "examples": {
+      "updates": {
+        "Brüt ile net ATP": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "Gazdan glikoza": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "İşlenmeyen stok": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        },
+        "Taşıyıcı yeniden kullanılır": {
+          "scopeNote": "Ek pratik. 2026 TTKB hücresel solunumda temel evreleri ve göreli verimi ele alır. Ayrıntılı ara basamaklar ile ATP ve taşıyıcı hesapları sınav kapsamının dışındadır."
+        }
+      },
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Ekmek kabarırken yoğurt neden ekşir?",
+            "prompt": "Ekmek hamurunda kabarcıklar, yoğurtta asitlik artışı görülüyor. Bu iki gözlem hangi fermantasyon ürünleriyle ilişkilidir?",
+            "strategy": "Her yolun baskın ürününü, günlük hayatta görülen etkisiyle eşleştir.",
+            "steps": [
+              {
+                "label": "Hamurdaki gazı tanı",
+                "explanation": "Mayada etanol oluşan yolda CO₂ de çıkar. Gaz kabarcıkları hamurun kabarmasına katkı verir.",
+                "figureTitle": "Ekmek ve yoğurtta ürünleri izle"
+              },
+              {
+                "label": "Yoğurttaki değişimi tanı",
+                "explanation": "Laktik asit bakterilerinin oluşturduğu laktik asit ortamın asitliğini artırır."
+              }
+            ],
+            "answer": "Hamurdaki kabarcıklar CO₂, yoğurttaki asitlik artışı laktik asitle ilişkilidir.",
+            "check": "İki gözlemi ürün adlarıyla ayrı eşleştir.",
+            "pitfall": "Bütün fermantasyon yollarının aynı ürünleri verdiğini sanma."
+          }
+        }
+      ]
+    }
   }
 };

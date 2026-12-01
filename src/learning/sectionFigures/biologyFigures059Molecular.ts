@@ -1,5 +1,6 @@
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, box, hi, pad, rect } from "./biologyFigures059Kit";
+import { A, B, T, mk } from "./biologyFigures060Kit";
 
 /*
  * AYT Biyoloji · Protein sentezi, fotosentez tepkimeleri ve oksijenli solunum
@@ -152,11 +153,12 @@ const polysome: FigureDef = {
 
 /* ---------------- Fotosentez tepkimeleri ---------------- */
 
-const twoStages: FigureDef = {
+const twoStages = mk({
   caption:
     "Okları sırayla izle (özgün şema, ölçekli değil). İki evreyi girdileri, ürünleri ve ortak kullandıkları taşıyıcılar üzerinden karşılaştır.",
   alt: "Solda ışığa bağlı tepkimeler (tilakoit), sağda Calvin döngüsü (stroma). İlk adımda ışık ve suyun girdiği, oksijenin çıktığı sol kutu vurgulanır. İkinci adımda ATP ve NADPH'nin sağ kutuya gittiği ve karbondioksitin organik ürüne katıldığı görülür. Son adımda ADP, Pi ve NADP⁺'nın sola dönüşü vurgulanır.",
   steps: ["Işık ve su", "Karbondioksitin bağlanması", "Taşıyıcıların dönüşü"],
+  h: 176,
   draw: (_value, step) => {
     const light = step === 0;
     const carbon = step === 1;
@@ -165,25 +167,20 @@ const twoStages: FigureDef = {
     const carbonTone: Tone = carbon ? "b" : "muted";
     const recycleTone: Tone = recycle ? "a" : "muted";
     const els: El[] = [
-      rect(-1.6, -0.8, 1.6, 0.8, { tone: light ? "c" : "muted", fill: light ? "c" : undefined, thin: !light }),
-      txt(v(0, 0.3), "Işığa bağlı", "c", { small: true, bold: true }),
-      txt(v(0, -0.3), "tilakoit", "c", { small: true, tone: "muted" }),
-      rect(4.8, -0.8, 8.0, 0.8, { tone: carbonTone, fill: carbon ? "b" : undefined, thin: !carbon }),
-      txt(v(6.4, 0.3), "Calvin döngüsü", "c", { small: true, bold: true }),
-      txt(v(6.4, -0.3), "stroma", "c", { small: true, tone: "muted" }),
-      arrow(v(1.7, 0.45), v(4.7, 0.45), recycle ? "muted" : "a", { bold: !recycle }),
-      txt(v(3.2, 0.7), "ATP, NADPH", "n", { small: true, bold: !recycle, tone: recycle ? "muted" : "a" }),
-      arrow(v(4.7, -0.45), v(1.7, -0.45), recycleTone, { bold: recycle }),
-      txt(v(3.2, -0.7), "ADP, Pi, NADP⁺", "s", { small: true, bold: recycle, tone: recycleTone }),
-      arrow(v(-0.6, 2.2), v(-0.6, 0.85), lightTone, { bold: light }),
-      txt(v(-0.6, 2.3), "ışık, H₂O", "n", { small: true, bold: light, tone: lightTone }),
-      arrow(v(0.6, 0.85), v(0.6, 2.2), light ? "c" : "muted", { bold: light }),
-      txt(v(0.7, 2.3), "O₂", "ne", { small: true, bold: light, tone: light ? "c" : "muted" }),
-      arrow(v(5.5, 2.2), v(5.5, 0.85), carbonTone, { bold: carbon }),
-      txt(v(5.5, 2.3), "CO₂", "n", { small: true, bold: carbon, tone: carbonTone }),
-      arrow(v(7.2, 0.85), v(7.2, 2.2), carbonTone, { bold: carbon }),
-      txt(v(7.2, 2.3), "trioz fosfat", "n", { small: true, bold: carbon, tone: carbonTone }),
-      ...pad(v(-2.0, 3.0), v(8.6, -1.4)),
+      ...B(92, 113, "Işığa bağlı\ntilakoit", { w: 146, bold: true, tone: light ? "c" : "muted", fill: light ? "c" : undefined }),
+      ...B(437, 113, "Calvin döngüsü\nstroma", { w: 162, bold: true, tone: carbonTone, fill: carbon ? "b" : undefined }),
+      A(173, 102, 347, 102, recycle ? "muted" : "a", { bold: !recycle }),
+      T(260, 85, "ATP, NADPH", "c", { bold: !recycle, tone: recycle ? "muted" : "a" }),
+      A(347, 132, 173, 132, recycleTone, { bold: recycle }),
+      T(260, 151, "ADP, Pi, NADP⁺", "c", { bold: recycle, tone: recycleTone }),
+      A(58, 47, 58, 70, lightTone, { bold: light }),
+      T(58, 28, "ışık, H₂O", "c", { bold: light, tone: lightTone }),
+      A(132, 70, 132, 47, light ? "c" : "muted", { bold: light }),
+      T(132, 28, "O₂", "c", { bold: light, tone: light ? "c" : "muted" }),
+      A(390, 47, 390, 70, carbonTone, { bold: carbon }),
+      T(390, 28, "CO₂", "c", { bold: carbon, tone: carbonTone }),
+      A(465, 70, 465, 47, carbonTone, { bold: carbon }),
+      T(465, 28, "trioz fosfat", "c", { bold: carbon, tone: carbonTone }),
     ];
     const readout = [
       ["Tilakoit zarındaki tepkimeler ışık enerjisiyle ATP ve NADPH üretir. Su parçalandığında O₂ açığa çıkar."],
@@ -192,7 +189,7 @@ const twoStages: FigureDef = {
     ];
     return { els, readout: readout[step] };
   },
-};
+});
 
 /** Zar şeması: üstte proton biriken bölme, altta ATP'nin oluştuğu bölme. */
 const membrane = (top: string, bottom: string, pumpLabel: string, caption2: string): El[] => {
@@ -385,6 +382,9 @@ const atpModels: FigureDef = {
 };
 
 export const biologyFigures059Molecular: Record<string, Record<string, FigureDef>> = {
+  "ayt-fotosentez-genel": {
+    "İki evre birbiriyle bağlantılıdır": twoStages,
+  },
   "ayt-protein-sentezi": {
     "RNA polimerazın yönlü çalışması": transcription,
     "Öncül RNA ile olgun mRNA": splicing,

@@ -175,6 +175,7 @@ export function CheatReader({
           {sheet.examples.map((example, i) => (
             <details className="worked-example" key={i}>
               <summary>{typeset(example.title)}</summary>
+              {example.scopeNote && <p className="muted small">{example.scopeNote}</p>}
               {example.passage && (
                 <blockquote className="question-passage">
                   {typeset(example.passage)}

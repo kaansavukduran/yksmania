@@ -1,8 +1,8 @@
 {
-  "version": "0.371.0",
+  "version": "0.372.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Popülasyon Ekolojisi’nde 1990–2024 Türkiye ve dünya nüfusunu karşılaştır. Yıl ortası tahminlerini ayrı kişi eksenlerinde ve ortak 1990 endeksinde oku.",
-    "en": "Compare Türkiye and world population estimates from 1990 to 2024 using separate count scales and a shared 1990 index."
+    "tr": "Fotosentez, oksijenli solunum ve fermantasyonda şemalı temel örnekler öne çıktı. Ayrıntılı hesaplar 2026 sınav kapsamına göre ek pratik olarak işaretlendi.",
+    "en": "Illustrated core examples now come first in four photosynthesis, respiration and fermentation lessons, with detailed calculations marked as extension practice."
   }
 }

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.372.0 · Enerji dönüşümünün dört görselli örneği
+
+Işığa bağlı tepkimeleri, Calvin döngüsünü, glikolizi ve fermantasyonu klasik anlatım ve Kopya Kağıtları’nda adım adım incele. Ayrıntılı hesap alıştırmaları “Ek pratik” etiketiyle açılıyor. [TTKB karşılığı](TTKB2026_AYT_BIYOLOJI.md#denetim-tabanında-bulunan-dört-açık)
+
 # ÖSYM Mania 0.371.0 · Türkiye ve dünya nüfus serileri
 
 1990–2024 yıl ortası nüfus tahminlerini ayrı kişi ölçeklerinde ve ortak başlangıç endeksinde karşılaştır. Grafik ve örnek ders, Kopya Kağıdı ve Popülasyon Gişesi’nde açılır. [Kaynak ve kapsam](TTKB2026_AYT_BIYOLOJI.md#denetim-tabanında-bulunan-dört-açık)

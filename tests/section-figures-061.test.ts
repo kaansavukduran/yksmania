@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
-import { lessonGuides } from "../src/learning/guides";
+import { studyGuide } from "../src/learning/guides";
+import { sectionFigureReferences } from "./helpers/section-figure-references";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { LABEL_FS, SMALL_FS, textWidth } from "../src/learning/sectionFigures/labelPlacement";
 import { PW } from "../src/learning/sectionFigures/biologyFigures060Kit";
@@ -159,9 +160,9 @@ describe("Forge061 AYT Biyoloji ve Fizik bölüm figürleri", () => {
     expect(ro("endokrin-epifiz", "Sinyal alanını ancak hız varsayımı verilince hesapla", 0, 1)).toContain("× 12 saat = 24 sinyal");
   });
 
-  it("figür başlıkları rehber bölüm başlıklarıyla birebir eşleşir", () => {
+  it("her figür rehberdeki bir bölüme veya örnek adımına bağlıdır", () => {
     for (const g of GUIDES) {
-      const titles = new Set((lessonGuides.get(g)?.sections ?? []).map((s) => s.title));
+      const titles = sectionFigureReferences(studyGuide(g)!);
       for (const t of Object.keys(sectionFigures[g])) expect(titles.has(t), `${g} / ${t}`).toBe(true);
     }
   });

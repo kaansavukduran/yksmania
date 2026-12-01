@@ -6,6 +6,7 @@ export interface GuideSection {
 }
 export interface WorkedExample {
   title: string;
+  scopeNote?: string;
   prompt: string;
   strategy: string;
   steps: { label: string; explanation: string; expression?: string; figureTitle?: string }[];

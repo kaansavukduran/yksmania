@@ -1,8 +1,8 @@
 # Güncel durum
 
-- Çalışma dalı `forge/ttkb-population-series-371`, 0.371.0. İki nüfus serisi 35 yıl, ayrı kişi ölçekleri ve ortak endeksle ders, Kopya Kağıdı ve hikâyede sınandı. [AYT Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md)
-- 0.333.0 GitHub Pages canlı. Tam CI ve dağıtım geçti. Cloudflare 1 Aralık geri okumasında 0.177.0. [0.333 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46706183209) · [0.333 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46715890156)
-- Ana dal 0.334.0 tam CI geçti. GitHub Pages dağıtımı sürüyor. [0.334 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46720258471) · [0.334 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46728668279)
+- Hazır çalışma dalı `forge/ttkb-energy-scope-372-final`, 0.372.0. Dört AYT Biyoloji dersi ve Kopya Kağıdı görselli temel örnekle açılıyor. Önceki 16 örnek ek pratik olarak etiketlendi. [AYT Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- 0.334.0 GitHub Pages canlı. Tam CI, dağıtım, çevrimdışı çalışma ve eski kayıtların yükseltilmesi doğrulandı. 1 Aralık geri okumasında Cloudflare 0.177.0. [0.334 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46720258471) · [0.334 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46728668279)
+- Ana dal 0.335.0 ilerleme belgesi düzeltmesinden sonra yeniden denetimde. [0.335 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46733972899)
 - Mevcut 510 konu kimliği 2026 TTKB ile karşılaştırıldı. Konu ve PDF açıkları tablolarda. [2026 kazanım açıkları](../docs/TTKB2026_KAPSAM.md) · [Konu envanteri](../docs/KONU_KAPSAMI.md)
-- ÖSYM dizininde 1.845 kaydın 1.685’i doğrudan veya ortak derse bağlı. Sıradaki öğretim işi TTKB fiziksel 222–223’e göre fotosentez ve solunumun ortak anlatımını görselleştirip ayrıntılı molekül hesaplarını ek pratik olarak işaretlemek. [Derslere göre soru yerleşimi](../docs/OSYM_SAYACI.md) · [AYT Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- ÖSYM dizininde 1.845 kaydın 1.685’i doğrudan veya ortak derse bağlı. Sıradaki öğretim işi TYT Biyoloji Mendel’den Sapmalar’da eş baskınlık ve AB0 örneğini öne almak, kapsam dışı örnekleri klasik derste ve Kopya Kağıdı’nda işaretlemek. [Derslere göre soru yerleşimi](../docs/OSYM_SAYACI.md) · [TYT Biyoloji](../docs/TTKB2026_TYT_BIYOLOJI.md)
 - Önceki sürümlerin değişiklikleri ve yayınları [durum geçmişinde](HISTORY.md). [Yayın kuralları](OPS.md) · [İlerleme tablosu](../docs/ILERLEME.md)

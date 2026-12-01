@@ -138,6 +138,7 @@ export interface CheatSection {
 }
 export interface CheatExample {
   title: string;
+  scopeNote?: string;
   prompt: string;
   passage?: string;
   steps: string[];
@@ -333,6 +334,7 @@ const completeSourceSheets = new Set([
 function cheatExample(example: WorkedExample): CheatExample {
   return {
     title: example.title,
+    ...(example.scopeNote ? { scopeNote: example.scopeNote } : {}),
     prompt: example.prompt,
     steps: example.steps.map((step) => [step.label, step.expression, step.explanation].filter(Boolean).join(" · ")),
     ...(example.steps.some((step) => step.figureTitle) ? {
