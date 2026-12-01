@@ -481,5 +481,89 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
         }
       ]
     }
+  },
+  "cagdas-felsefe": {
+    "sections": {
+      "additions": [
+        {
+          "index": 35,
+          "item": {
+            "title": "Felsefecilerin çalışma yerlerini haritada izle",
+            "figureTitle": "Felsefecilerin çalışma yerlerini haritada izle",
+            "paragraphs": [
+              "Bir düşünürün nerede eğitim gördüğünü veya çalıştığını öğrenmek, görüşünün tarihsel bağlamını anlamana yardım eder. Haritada bir kayıt seç, sonra yanında yazan tarih ve çalışmayı oku.",
+              "Bir kent kaydı bütün yaşam öyküsünü kapsamaz. Tablodaki iki Paris kaydının zaman ve çalışma farkını, iki Ülken kaydının kent farkını bul."
+            ],
+            "table": {
+              "headers": [
+                "Düşünür",
+                "Kent",
+                "Tarih",
+                "Çalışma"
+              ],
+              "rows": [
+                [
+                  "Hilmi Ziya Ülken",
+                  "İstanbul",
+                  "1933",
+                  "İstanbul Üniversitesi’nde Türk medeniyeti alanında doçentliğe atandı."
+                ],
+                [
+                  "Hilmi Ziya Ülken",
+                  "Ankara",
+                  "1949",
+                  "Ankara Üniversitesi İlâhiyat Fakültesi’nde mantık ve sistematik felsefe dersleri verdi."
+                ],
+                [
+                  "Nurettin Topçu",
+                  "Paris",
+                  "1934",
+                  "Ahlak felsefesi üzerine hazırladığı doktora tezini Sorbonne’da savundu."
+                ],
+                [
+                  "Henri Bergson",
+                  "Paris",
+                  "1904–1921",
+                  "Collège de France’ta Modern Felsefe kürsüsünü üstlendi."
+                ],
+                [
+                  "Seyla Benhabib",
+                  "New Haven",
+                  "2002–2008",
+                  "Yale Üniversitesi’nde Etik, Siyaset ve Ekonomi programını yönetti."
+                ]
+              ],
+              "layout": "table"
+            }
+          }
+        }
+      ]
+    },
+    "examples": {
+      "additions": [
+        {
+          "index": 0,
+          "item": {
+            "title": "Aynı şehirde farklı çalışma dönemleri",
+            "prompt": "Nurettin Topçu ve Henri Bergson için haritada aynı kent işaretleniyor. Tarih ve çalışma sütunlarını okuyunca hangi farkı görürsün?",
+            "strategy": "İki kaydın şehir, tarih ve çalışma bilgilerini ayrı karşılaştır.",
+            "steps": [
+              {
+                "label": "Şehri bul",
+                "explanation": "Dünya haritasında iki kayıt da Paris’i gösterir.",
+                "figureTitle": "Felsefecilerin çalışma yerlerini haritada izle"
+              },
+              {
+                "label": "Tarih ve çalışmayı karşılaştır",
+                "explanation": "Topçu 1934’te bir doktora tezi savundu. Bergson 1904–1921’de bir felsefe kürsüsünde ders verdi."
+              }
+            ],
+            "answer": "Şehir ortak. Bir kayıt tez savunmasını, öteki daha erken bir öğretim dönemini gösterir.",
+            "check": "Ülken’in iki Türkiye kaydına bak. Bu kez düşünür aynı kalırken kent ve çalışma değişiyor.",
+            "pitfall": "Bir kentin ortak olmasından aynı kurumda birlikte çalıştıkları sonucunu çıkarma."
+          }
+        }
+      ]
+    }
   }
 };

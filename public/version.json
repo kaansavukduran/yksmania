@@ -1,8 +1,8 @@
 {
-  "version": "0.375.0",
+  "version": "0.376.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kan Grupları’nda altı AB0 genotipinin okul ve bilimsel gösterimini aynı çizimde ve tabloda karşılaştır.",
-    "en": "Compare the school and scientific notation of all six ABO genotypes in the same figure and table."
+    "tr": "Çağdaş Felsefe’de gerçek öğrenim ve çalışma yerlerini Türkiye ve dünya haritalarında karşılaştır. Aynı kentteki farklı dönemleri tablodan oku.",
+    "en": "Compare documented study and work locations in Contemporary Philosophy on maps of Türkiye and the world, with the dates available in an accessible table."
   }
 }

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.376.0 · Felsefecilerin çalışma yerlerini keşfet
+
+Türkiye ve dünya haritasında belgelenmiş öğrenim ve çalışma duraklarını incele. Aynı şehirde farklı dönemlere ait iki kayıt ile bir düşünürün iki farklı şehirdeki çalışmalarını karşılaştır. [Kaynaklar ve kapsam](TTKB2026_TYT_FELSEFE.md#sıradaki-dar-paket)
+
 # ÖSYM Mania 0.375.0 · Kan grubunu iki gösterimle oku
 
 AA, AO, BB, BO, AB ve OO’nun bilimsel yazımını aynı çizimde ve erişilebilir tabloda karşılaştır. Gösterim değiştiğinde kan grubu sabit kalır. İlgili çözümlü örnek ve Aion’un mevcut hikâyesi aynı modeli açar. [TYT Biyoloji kapsamı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)

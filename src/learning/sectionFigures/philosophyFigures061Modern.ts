@@ -1,3 +1,5 @@
+import { philosopherMapTitle } from "../philosopherPlaces";
+import { philosopherMap } from "./philosopherMap";
 import type { FigureDef } from "./figureKit";
 import { flowFig, rowsFig, tableFig, timelineFig } from "./turkishFigures060Kit";
 
@@ -273,6 +275,7 @@ export const philosophyFigures061Modern: Record<string, Record<string, FigureDef
     "Romantizm ve realizmle ilişki": movements,
   },
   "cagdas-felsefe": {
+    [philosopherMapTitle]: philosopherMap,
     "Çağdaş felsefe tek bir görüş değildir": methods,
     "Aykırılık, bunalım ve devrim": kuhn,
     "Reelin dört katmanı": layers,

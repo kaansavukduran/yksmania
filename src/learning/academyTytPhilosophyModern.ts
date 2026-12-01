@@ -1,3 +1,4 @@
+import { philosopherMapTitle } from "./philosopherPlaces";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytPhilosophyModern = [
@@ -61,6 +62,7 @@ export const academyTytPhilosophyModern = [
     ],
     method: "Sartre’ın varoluşçuluğu, insanın hazır ve değişmez bir özle belirlenmesi fikrine karşı seçim ve sorumluluğu öne çıkarır. Seçimler kişinin kendisini kurmasına katkı verir. Toplumsal koşulların varlığı seçimlerin sonuçlarına ilişkin sorumluluk tartışmasını ortadan kaldırmaz.",
     activity: { figureTitle: "Çağdaş felsefe tek bir görüş değildir", instructions: "Varoluşçuluk satırını aç. Sartre’ın seçim vurgusuyla insanın fiziksel koşullarını ayır." },
+    relatedActivity: { figureTitle: philosopherMapTitle, instructions: "Bir düşünürün çalışma kaydını seç. Şehir, kurum ve tarihi ayrı ayrı oku." },
     example: { question: "Bir karakter ‘Kim olacağımı davranışlarım belirleyecek.’ diyor. Hangi fikir öne çıkıyor?", steps: ["Karakter hazır kimliği başlangıç olarak kullanmıyor.", "Seçim ve davranışların kişiyi biçimlendirdiğini savunuyor."] },
     challenge: {
       title: "İkinci Kimlik Kartı",
