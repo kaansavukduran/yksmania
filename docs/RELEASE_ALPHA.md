@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.343.0 · Planı ve ateşkes hattını ayrı oku
+
+1947 BM önerisini, 1949 ateşkes sonrasını ve 1967’deki değişimi aynı yerler üzerinden karşılaştır. Konum şeması, belge türü tablosu ve çözümlü örnek Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#tarihsel-konum-şeması)
+
 # ÖSYM Mania 0.342.0 · Savaştan karara ve ateşkese
 
 Arap–İsrail savaşları ile İran–Irak Savaşı için iki zaman şeridinde karar, uygulama ve antlaşma tarihlerini karşılaştır. İki tablo ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılır. [TYT Tarih kaynakları](TTKB2026_TYT_TARIH.md#1960-sonrası-bölgesel-savaşlar)

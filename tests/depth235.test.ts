@@ -1,3 +1,4 @@
+import { regionalMapSupplement } from "../src/learning/regionalMap343";
 import { describe, expect, it } from "vitest";
 import { electionProceduresSupplement } from "../src/learning/electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "../src/learning/postwarPolicy339";
@@ -150,7 +151,7 @@ describe("TYT Tarih depth 0.235 (final 7 Tarih lessons)", () => {
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const additions = id === "ikinci-dunya-savasi-sonrasi"
-        ? [added, electionProceduresSupplement, postwarAlignmentSupplement, postwarEconomySupplement, ...regionalConflictSupplements]
+        ? [added, electionProceduresSupplement, postwarAlignmentSupplement, postwarEconomySupplement, ...regionalConflictSupplements, regionalMapSupplement]
         : [added];
       expect(theorySupplements[id]).toEqual(additions);
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(additions.map(({ title }) => title));

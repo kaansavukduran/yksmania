@@ -1,3 +1,4 @@
+import { regionalMapTitle, regionalMapFigure } from "../regionalMap343";
 import {
   arabIsraeliTimelineTitle, arabIsraeliTimelineFigure, iranIraqTimelineTitle, iranIraqTimelineFigure,
 } from "../regionalConflicts342";
@@ -529,5 +530,6 @@ export const depthFigures235: Record<string, Record<string, FigureDef>> = {
     [postwarEconomyTitle]: postwarEconomyFigure,
     [arabIsraeliTimelineTitle]: arabIsraeliTimelineFigure,
     [iranIraqTimelineTitle]: iranIraqTimelineFigure,
+    [regionalMapTitle]: regionalMapFigure,
   },
 };
