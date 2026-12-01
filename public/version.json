@@ -1,8 +1,8 @@
 {
-  "version": "0.396.0",
+  "version": "0.397.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Transformatörün girişini ve çıkış sarımlarını değiştir. Ortak akı değiştiğinde çıkışta nasıl gerilim oluştuğunu ve kayıpların etkisini gör.",
-    "en": "Change the transformer input and output turns. See how changing magnetic flux induces an output voltage and where power is lost."
+    "tr": "Direnç, bobin ve sığacı aynı kaynakla karşılaştır. Kararlı doğru akımı ve iki alternatif akım frekansını seçip akım büyüklüğünü izle.",
+    "en": "Compare a resistor, coil, and capacitor with the same source. Select steady direct current or two alternating current frequencies."
   }
 }

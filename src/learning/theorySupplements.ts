@@ -78,6 +78,8 @@ import { currentDirectionsSection, currentDirectionsTable, currentDirectionsTitl
 
 import { transformerObservationSection, transformerObservationTable, transformerObservationTitle, transformerUseTable } from "./transformerObservation";
 
+import { circuitElementsSection, circuitElementsTable, circuitElementsTitle } from "./circuitElements";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -113,6 +115,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: [],
     summary: "Pil örneğinde akımın yönü sabittir. Alternatif akım yön değiştirir. Etkin değer, aynı dirençte ve sürede eşit ısıyı üreten sabit doğru akım büyüklüğüdür.",
     table: currentDirectionsTable,
+  }, {
+    title: circuitElementsSection,
+    figureTitle: circuitElementsTitle,
+    paragraphs: [],
+    summary: "Aynı etkin gerilimde frekans yükselince bobinli kolda akım azalır, sığaçlı kolda artar. Yalnız ideal dirençte değişmez. Kararlı doğru akımda dolmuş sığaç dış devre akımını durdurur.",
+    table: circuitElementsTable,
   }],
   "doppler-etkisi": [{
     title: dopplerSectionTitle,

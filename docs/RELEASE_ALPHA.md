@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.397.0 · Direnç, bobin ve sığaçta akım
+
+Bir eleman seçip kararlı doğru akımı ve iki farklı alternatif akım frekansını dene. Akımı aynı dirençle karşılaştıran çubuk, bobin ile sığacın neden farklı davrandığını gösterir. [AYT Fizik](TTKB2026_AYT_FIZIK.md#direnç-bobin-ve-sığaçta-akım)
+
 # ÖSYM Mania 0.396.0 · Transformatörde akı ve kayıplar
 
 Doğru akımın açıldığı anla kararlı durumu karşılaştır. Alternatif akımda çıkış sarımlarını değiştirip gerilimi, bağlı yükü ve güç kaybını izle. Kopya Kağıdı aynı şekli, çözümü ve iletim tablosunu açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#transformatörde-değişen-akı-ve-kayıplar)

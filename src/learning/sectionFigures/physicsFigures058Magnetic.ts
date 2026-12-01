@@ -4,6 +4,9 @@ import { axes, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { currentDirectionsTitle } from "../currentDirections";
 import { currentDirectionsFigure } from "./currentDirectionsFigure";
 
+import { circuitElementsTitle } from "../circuitElements";
+import { circuitElementsFigure } from "./circuitElementsFigure";
+
 /*
  * AYT Fizik (Forge058) · Akımın manyetik alanı ve alternatif akım.
  * μ₀ = 4π×10⁻⁷ T·m/A (K = 10⁻⁷). Alan okları, dalga eğrileri ve fazör
@@ -254,6 +257,7 @@ export const physicsFigures058Magnetic: Record<string, Record<string, FigureDef>
   },
   "alternatif-akim": {
     [currentDirectionsTitle]: currentDirectionsFigure,
+    [circuitElementsTitle]: circuitElementsFigure,
     "Periyot, frekans ve açısal frekans": period,
     "Etkin değer aynı ısıl etkiyi karşılaştırır": rms,
     "Bobin akımın değişimine karşı gerilim ister": phase,

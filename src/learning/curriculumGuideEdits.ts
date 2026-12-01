@@ -5,6 +5,8 @@ import { currentDirectionsExample, currentExtraScope, currentNumericalExamples }
 
 import { transformerExtraScope, transformerNumericalExamples, transformerObservationExample } from "./transformerObservation";
 
+import { circuitElementsExample } from "./circuitElements";
+
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
   transformatorler: {
@@ -15,7 +17,7 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
   },
   "alternatif-akim": {
     examples: {
-      additions: [{ index: 0, item: currentDirectionsExample }],
+      additions: [{ index: 0, item: currentDirectionsExample }, { index: 1, item: circuitElementsExample }],
       updates: Object.fromEntries(currentNumericalExamples.map((title) => [title, { scopeNote: currentExtraScope }])),
     },
   },

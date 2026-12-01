@@ -1,0 +1,55 @@
+import { expect, test } from "@playwright/test";
+import { circuitElementsExampleTitle, circuitElementsSection, circuitElementsTitle } from "../../src/learning/circuitElements";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("frekans yükselince bobin ve sığaç ayrı yönlerde değişir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${circuitElementsTitle}"]`;
+  await page.goto("./#/lesson?id=alternatif-akim");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: circuitElementsSection, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const frequency = figure.getByRole("slider", { name: "Kaynak durumu", exact: true });
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  const bar = figure.locator("svg polygon.sf-fill-b");
+  const barWidth = () => bar.evaluate((element) => element.getBoundingClientRect().width);
+  const reference = await barWidth();
+  await frequency.press("End");
+  expect(await barWidth()).toBeCloseTo(reference, 0);
+  await next.press("Enter");
+  await frequency.press("ArrowLeft");
+  const coilLow = await barWidth();
+  await frequency.press("End");
+  const coilHigh = await barWidth();
+  expect(coilHigh).toBeLessThan(coilLow);
+  await expect(figure).toContainText("Frekans yükselince bobinli kolda akım azalır.");
+
+  await next.press("Enter");
+  await frequency.press("ArrowLeft");
+  const capacitorLow = await barWidth();
+  await frequency.press("End");
+  expect(await barWidth()).toBeGreaterThan(capacitorLow);
+  await frequency.press("Home");
+  await expect(bar).toHaveCount(0);
+  await expect(figure).toContainText("Sığaç dolduktan sonra dış devrede akım durur.");
+  await frequency.press("End");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("sigac-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-383");
+  const example = page.locator(".worked-example").filter({ hasText: circuitElementsExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  await expect(page.getByRole("row").filter({ hasText: "Direnç ve sığaç" })).toContainText("Akım artar.");
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
