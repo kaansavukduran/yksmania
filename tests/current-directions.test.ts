@@ -3,6 +3,7 @@ import { circuitElementsExample } from "../src/learning/circuitElements";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { currentDirectionsExampleTitle, currentDirectionsSection, currentDirectionsTable, currentDirectionsTitle, currentExtraScope, currentNumericalExamples, currentSnapshot } from "../src/learning/currentDirections";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { resonanceObservationExample } from "../src/learning/resonanceObservation";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
 it("keeps battery current rightward and compares both alternating peaks with the zero crossing", () => {
@@ -25,7 +26,8 @@ it("puts the observation first in the existing lesson and sheet with the numeric
   expect(guide.sections[0]).toMatchObject({ title: currentDirectionsSection, figureTitle: currentDirectionsTitle });
   expect(guide.examples[0].title).toBe(currentDirectionsExampleTitle);
   expect(guide.examples[1]).toEqual(circuitElementsExample);
-  expect(guide.examples.slice(2)).toEqual(raw.examples.map((example) =>
+  expect(guide.examples[2]).toEqual(resonanceObservationExample);
+  expect(guide.examples.slice(3)).toEqual(raw.examples.map((example) =>
     currentNumericalExamples.includes(example.title) ? { ...example, scopeNote: currentExtraScope } : example));
   expect(guide.examples.filter(({ scopeNote }) => scopeNote === currentExtraScope).map(({ title }) => title))
     .toEqual(currentNumericalExamples);

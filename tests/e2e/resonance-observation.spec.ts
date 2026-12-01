@@ -1,0 +1,50 @@
+import { expect, test } from "@playwright/test";
+import { resonanceObservationExampleTitle, resonanceObservationSection, resonanceObservationTitle } from "../../src/learning/resonanceObservation";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("rezonans ve ek ohmik direnç bütün akımı birlikte değiştirir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${resonanceObservationTitle}"]`;
+  await page.goto("./#/lesson?id=alternatif-akim");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: resonanceObservationSection, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const frequency = figure.getByRole("slider", { name: "Frekans ayarı", exact: true });
+  const width = (tone: "a" | "b" | "c") => figure.locator(`svg polygon.sf-fill-${tone}`)
+    .evaluate((element) => element.getBoundingClientRect().width);
+  await expect(figure).toContainText("Sığacın etkisi ağır basar.");
+  expect(await width("b")).toBeGreaterThan(await width("a"));
+  const low = await width("c");
+  await frequency.press("ArrowRight");
+  await expect(figure).toContainText("Bobin ve sığaç etkileri dengelenir.");
+  expect(await width("b")).toBeCloseTo(await width("a"), 0);
+  const peak = await width("c");
+  expect(peak).toBeGreaterThan(low);
+  await frequency.press("End");
+  await expect(figure).toContainText("Bobinin etkisi ağır basar.");
+  expect(peak).toBeGreaterThan(await width("c"));
+  await frequency.press("ArrowLeft");
+  await figure.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(figure).toContainText("Aynı frekansta ek ohmik direnç akımı küçültür.");
+  expect(await width("c")).toBeLessThan(peak);
+  expect(await width("a")).toBeCloseTo(await width("b"), 0);
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("rezonans-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-383");
+  const example = page.locator(".worked-example").filter({ hasText: resonanceObservationExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  await expect(page.getByRole("row").filter({ hasText: "Empedans" })).toContainText("toplam etkisidir");
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

@@ -6,6 +6,8 @@ import { currentDirectionsFigure } from "./currentDirectionsFigure";
 
 import { circuitElementsTitle } from "../circuitElements";
 import { circuitElementsFigure } from "./circuitElementsFigure";
+import { resonanceObservationTitle } from "../resonanceObservation";
+import { resonanceObservationFigure } from "./resonanceObservationFigure";
 
 /*
  * AYT Fizik (Forge058) · Akımın manyetik alanı ve alternatif akım.
@@ -258,6 +260,7 @@ export const physicsFigures058Magnetic: Record<string, Record<string, FigureDef>
   "alternatif-akim": {
     [currentDirectionsTitle]: currentDirectionsFigure,
     [circuitElementsTitle]: circuitElementsFigure,
+    [resonanceObservationTitle]: resonanceObservationFigure,
     "Periyot, frekans ve açısal frekans": period,
     "Etkin değer aynı ısıl etkiyi karşılaştırır": rms,
     "Bobin akımın değişimine karşı gerilim ister": phase,

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.398.0 · Seri devrede rezonans
+
+Düşük frekansı, rezonansı ve yüksek frekansı seç. Bobin ve sığaç etkileri dengelenirken akımın nasıl değiştiğini izle. Sonra ek ohmik direnci dene. [AYT Fizik](TTKB2026_AYT_FIZIK.md#seri-devrede-rezonans)
+
 # ÖSYM Mania 0.397.0 · Direnç, bobin ve sığaçta akım
 
 Bir eleman seçip kararlı doğru akımı ve iki farklı alternatif akım frekansını dene. Akımı aynı dirençle karşılaştıran çubuk, bobin ile sığacın neden farklı davrandığını gösterir. [AYT Fizik](TTKB2026_AYT_FIZIK.md#direnç-bobin-ve-sığaçta-akım)

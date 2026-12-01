@@ -1,8 +1,8 @@
 {
-  "version": "0.397.0",
+  "version": "0.398.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Direnç, bobin ve sığacı aynı kaynakla karşılaştır. Kararlı doğru akımı ve iki alternatif akım frekansını seçip akım büyüklüğünü izle.",
-    "en": "Compare a resistor, coil, and capacitor with the same source. Select steady direct current or two alternating current frequencies."
+    "tr": "Seri devrede frekansı ve ohmik kaybı değiştir. Bobin ve sığacın karşıt etkilerini ve akımın rezonanstaki davranışını çizimde izle.",
+    "en": "Change the frequency and resistance of a series circuit. Compare coil and capacitor effects and observe what happens to current at resonance."
   }
 }

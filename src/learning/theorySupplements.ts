@@ -79,6 +79,7 @@ import { currentDirectionsSection, currentDirectionsTable, currentDirectionsTitl
 import { transformerObservationSection, transformerObservationTable, transformerObservationTitle, transformerUseTable } from "./transformerObservation";
 
 import { circuitElementsSection, circuitElementsTable, circuitElementsTitle } from "./circuitElements";
+import { resonanceObservationSection, resonanceObservationTable, resonanceObservationTitle } from "./resonanceObservation";
 
 interface TheorySupplement {
   title: string;
@@ -121,6 +122,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: [],
     summary: "Aynı etkin gerilimde frekans yükselince bobinli kolda akım azalır, sığaçlı kolda artar. Yalnız ideal dirençte değişmez. Kararlı doğru akımda dolmuş sığaç dış devre akımını durdurur.",
     table: circuitElementsTable,
+  }, {
+    title: resonanceObservationSection,
+    figureTitle: resonanceObservationTitle,
+    paragraphs: [],
+    summary: "Aynı seri devrede bobin ve sığacın karşıt etkileri rezonans frekansında dengelenir. Ohmik direnç kalır. Aynı gerilimde toplam empedans en küçük, akım en büyüktür.",
+    table: resonanceObservationTable,
   }],
   "doppler-etkisi": [{
     title: dopplerSectionTitle,
