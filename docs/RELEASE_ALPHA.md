@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.348.0 · TYT Geometri kitapçık sayfaları
+
+Açılar, dikdörtgen ve kare alanı, yamuk ve üçgen konularında 14 yeni resmî soru bağı eklendi. Şekil, cevap anahtarı ve fiziksel sayfa 17 soru için karşılaştırıldı. [Açı ve dörtgen soru tablosu](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+
 # ÖSYM Mania 0.347.0 · TYT Katı Cisimler soru kaynakları
 
 2018–2026 kitapçıklarındaki 18 katı cisim sorusunun doğrulanan sayfalarına Dik Prizmalar ve Silindir, Koni ve Küre konularından ulaş. Fiziksel kitapçık sayfası ve resmî cevap anahtarı ayrı kaydedildi. [Katı cisimler soru tablosu](OSYM_TYT_KATI_CISIMLER.md)
