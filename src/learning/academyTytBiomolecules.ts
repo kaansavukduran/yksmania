@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { enzymeTemperatureAcademyExample, enzymeTemperatureTitle } from "./enzymeTemperature333";
 import { ball, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const rateReadings = [
@@ -68,11 +69,11 @@ export const academyTytBiomolecules = [
     hook: "En yüksek ölçümü, bütün sıcaklıklar için bir iddiaya çevirmeden oku.",
     scene: [
       { speaker: "Baron Denatüratör", text: "On dereceden kırka çıktıkça hız arttı. Elli derece kesin kazanır!" },
-      { speaker: "Aion", text: "Varsayımı bir kenara yaz. Elli derecenin ölçümüne gerçekten bak." },
+      { speaker: "Aion", text: "Önce üç ölçümle prova yap. Sonraki grafikte 50 °C’nin değerine bak." },
     ],
     method: "Enzim tepkime hızını artırır. Sıcaklık ve pH, ölçülen etkinliği değiştirebilir. Bir deneyde yalnız incelenen koşulu değiştir. En yüksek ölçümü raporla. Ölçülmeyen aralıklar için kesin optimum çıkarma.",
-    activity: { figureTitle: "pH grafiğinde optimumu ve ölçüm aralığını ayır", instructions: "Modelde pH değerlerini karşılaştır. Gözlenen en yüksek değeri yalnız sınanan aralık için ifade et." },
-    example: { question: "20, 30 ve 40 °C’de hızlar sırasıyla 4, 7 ve 5 birim. Ölçümler arasında en yüksek hız hangisinde?", steps: ["En büyük ölçülen hız 7 birim.", "7 birim 30 °C’de ölçüldü. Ölçülmeyen sıcaklıklar hakkında kesin hüküm yok."] },
+    activity: { figureTitle: enzymeTemperatureTitle, instructions: "Sıcaklık noktalarını sırayla seç. Göreli hızları düşey eksenden karşılaştır." },
+    example: enzymeTemperatureAcademyExample,
     challenge: {
       title: "İkinci Hız Grafiği",
       question: "Grafikte görülen sıcaklıklar arasında en yüksek göreli tepkime hızı hangi sıcaklıkta ölçülmüştür?",

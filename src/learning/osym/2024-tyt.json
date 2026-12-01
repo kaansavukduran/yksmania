@@ -2019,7 +2019,8 @@
   "trap": "Karışımın özkütlesinin iki sıvının arasında kalabileceğini gözden kaçırmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2024,
@@ -2038,7 +2039,8 @@
   "trap": "Katsayı ve kütleden en büyük sürtünmeyi hesaplayıp uygulanan kuvveti unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2024,
@@ -2057,7 +2059,8 @@
   "trap": "Yüzen topun daha fazla su taşırdığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2024,
@@ -2076,7 +2079,8 @@
   "trap": "Buzdolabı kapalı olduğu için içinin soğumaya devam ettiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2024,
@@ -2095,7 +2099,8 @@
   "trap": "Grafikteki büyük eğimi büyük güçle eşleştirmek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2024,
@@ -2114,7 +2119,8 @@
   "trap": "Noktanın konumuna bakıp tepe üstündekini yukarı, çukurdakini aşağı hareket ediyor sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2024,
@@ -2133,7 +2139,8 @@
   "trap": "Mavi ışığın daha az kırıldığını sanıp odağı uzağa taşımak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2024,

@@ -2022,7 +2022,8 @@
   "trap": "Karışımın özkütlesinin bileşenlerin arasında kaldığını unutup karışımı en hafif gaz gibi saymak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2023,
@@ -2041,7 +2042,8 @@
   "trap": "Bu eşitliğin sabit hızı da zorunlu kıldığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2023,
@@ -2060,7 +2062,8 @@
   "trap": "Aynı aydınlanma sağlandığı için harcanan enerjileri eşit sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2023,
@@ -2079,7 +2082,8 @@
   "trap": "Atmosferdeki hava hareketleri nedeniyle konveksiyonu da örnek saymak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2023,
@@ -2098,7 +2102,8 @@
   "trap": "Ana koldaki akım değişmediği için kollardaki ampullerin de aynı kaldığını sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2023,
@@ -2117,7 +2122,8 @@
   "trap": "Küçük abajurun yüzeyden geçen akıyı artırdığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2023,
@@ -2136,7 +2142,8 @@
   "trap": "Çukur ve tümsek aynada merkez ile odak noktasının etkisini karıştırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2023,

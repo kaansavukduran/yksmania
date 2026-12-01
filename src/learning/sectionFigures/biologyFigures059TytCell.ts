@@ -1,4 +1,5 @@
 import { circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { enzymeTemperatureFigure, enzymeTemperatureTitle } from "../enzymeTemperature333";
 import { axes, curve, pad, rect, vmark } from "./biologyFigures059Kit";
 import { chain, table } from "./biologyFigures059TytKit";
 
@@ -353,6 +354,7 @@ export const biologyFigures059TytCell: Record<string, Record<string, FigureDef>>
     "Özgüllük ve çevrim": cycle,
     "Rekabetçi engellemeyi belirtilen modelle yorumla": competitive,
     "pH grafiğinde optimumu ve ölçüm aralığını ayır": ph,
+    [enzymeTemperatureTitle]: enzymeTemperatureFigure,
     "Enzimin ürün değil yol üzerindeki görevini izle": pathway,
   },
   virusler: {

@@ -2019,7 +2019,8 @@
   "trap": "Bilye sayısı arttıkça özkütlenin de arttığını sanıp eğimli grafik seçmek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -2038,7 +2039,8 @@
   "trap": "Ortalama hızı ortalama süratle aynı sayıp hız karşılaştırması yapmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -2057,7 +2059,8 @@
   "trap": "Yapılan iş ya da kazanılan potansiyel enerjiyi belirleyici sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2019,
@@ -2076,7 +2079,8 @@
   "trap": "Tellerin sarkmasını yerçekimine bağlayıp genleşme örneği saymamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2019,
@@ -2095,7 +2099,8 @@
   "trap": "Uçları aynı potansiyelde kalan ampulü de ışık veriyor saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2019,
@@ -2114,7 +2119,8 @@
   "trap": "Uzaklık değişmediği için akının değişmeyeceğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2019,
@@ -2133,7 +2139,8 @@
   "trap": "Işık ve boya renk karışımlarını karıştırıp mavi yerine sarıyı seçmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2019,

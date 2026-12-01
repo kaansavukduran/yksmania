@@ -143,6 +143,32 @@ describe("processed ÖSYM booklets", () => {
     }));
   });
 
+  it("stores the verified physical page for each of the 63 TYT physics questions", () => {
+    const verified = [
+      [2018, [34, 34, 35, 35, 35, 35, 36], "ECADDBE", 42],
+      [2019, [35, 35, 36, 36, 36, 37, 37], "CBDEEDA", 43],
+      [2020, [36, 36, 37, 37, 37, 38, 38], "BEAADDC", 44],
+      [2021, [38, 38, 38, 39, 39, 39, 40], "EDDCBAD", 45],
+      [2022, [38, 38, 38, 39, 39, 40, 40], "BEEAEDA", 45],
+      [2023, [35, 35, 35, 36, 36, 36, 37], "ADBBACC", 42],
+      [2024, [37, 37, 37, 37, 38, 38, 39], "EADBEAD", 43],
+      [2025, [36, 36, 36, 37, 37, 37, 38], "BADDAAE", 43],
+      [2026, [37, 37, 38, 38, 38, 39, 39], "DBEACDC", 45],
+    ] as const;
+
+    for (const [year, pages, answers, keyPage] of verified) {
+      const where = `${year} TYT Fen Bilimleri`;
+      const rows = osymRows.filter((row) =>
+        row.y === year && row.e === "TYT" && row.subject === "tyt-fizik",
+      );
+      expect(rows.map((row) => [row.test, row.q, row.physicalPage, row.a]), where).toEqual(
+        pages.map((page, index) => ["Fen Bilimleri", index + 1, page, answers[index]]),
+      );
+      expect(rows.every((row) => row.topic || row.topic2), where).toBe(true);
+      expect(officialBooklets.find((booklet) => booklet.id === `${year}-tyt`)?.pages, where).toBe(keyPage);
+    }
+  });
+
   it("describes questions in our own short sentences, never as a transcript", () => {
     for (const r of osymRows) {
       const where = `${r.y} ${r.e} ${r.test} ${r.q}`;

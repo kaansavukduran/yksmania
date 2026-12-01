@@ -2022,7 +2022,8 @@
   "trap": "Damla şekli farkını yalnız adezyona bağlayıp yüzey gerilimini dışlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2021,
@@ -2041,7 +2042,8 @@
   "trap": "Hızı büyük olan araca daha büyük net kuvvet etkidiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2021,
@@ -2060,7 +2062,8 @@
   "trap": "Römorkları ayrı taşımanın her birinde basıncı azalttığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2021,
@@ -2079,7 +2082,8 @@
   "trap": "Çeliğin dokunulduğunda soğuk hissettirmesini yalıtım avantajı sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2021,
@@ -2098,7 +2102,8 @@
   "trap": "Yalnız güç değerine bakıp en güçlü cihazın en çok enerji harcadığını sanmak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2021,
@@ -2117,7 +2122,8 @@
   "trap": "Ucu hızlı oynatmanın dalga hızını artırdığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2021,
@@ -2136,7 +2142,8 @@
   "trap": "İlk ters görüntünün ikinci mercekte yeniden ters dönmesini hesaba katmamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2021,

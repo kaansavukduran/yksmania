@@ -7,6 +7,7 @@ import { depth211Supplements } from "./depth211";
 import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDepth203";
 import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
+import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import {
   circleAngleSupplement206, geometryDepth206Supplements, prismSupplement206, pyramidSupplement206, solidSupplement206,
 } from "./geometryDepth206";
@@ -95,6 +96,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "enzimler": [enzymeTemperatureSupplement],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,

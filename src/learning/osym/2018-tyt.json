@@ -2021,7 +2021,8 @@
   "trap": "Akıl yürütmeyi bilim dışı sayıp yalnız deneye dayalı seçeneği işaretlemek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2018,
@@ -2040,7 +2041,8 @@
   "trap": "Artan yol değerlerini artan sürat sanıp eğimli grafiği seçmek.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2018,
@@ -2059,7 +2061,8 @@
   "trap": "Cisimlerin battığını varsayıp hacimlerinin de kesin eşit olduğunu sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2018,
@@ -2078,7 +2081,8 @@
   "trap": "Aynı madde olduğu için ısı sığasını da eşit saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2018,
@@ -2097,7 +2101,8 @@
   "trap": "İtme ile çekmeyi karıştırıp yük işaretlerini ters eşleştirmek.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2018,
@@ -2116,7 +2121,8 @@
   "trap": "Toplam ışık akısının da uzaklıkla azaldığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2018,
@@ -2135,7 +2141,8 @@
   "trap": "Tam yansıma ve sınır açısında yüzeyi yalayarak geçme olasılığını dışlamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2018,

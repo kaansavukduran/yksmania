@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.333.0 · Enzim grafiği ve resmî Fizik sayfaları
+
+Enzim Fırını’nda sıcaklık noktalarını sırayla seçip ölçülen hızları karşılaştır. Anlatım, çözümlü örnek ve Kopya Kağıdı aynı üç ölçümü açar. TYT Fizik kataloğundaki 63 soru kendi resmî kitapçık sayfasından açılabilir.
+
 # ÖSYM Mania 0.332.0 · Isının yönü ve buhar dengesi
 
 Çay Bardaklarının Ateşkesi’nde başlangıç sıcaklıklarının sırasını değiştir ve ısının yönünü denetle. Kapalı kap grafiği başlangıç, buhar birikimi ve dinamik dengeyi ayrı gösterir. Bağıl nemde su buharının kısmi basıncını sabit tutan koşullar çizimin yanında açıklanır.

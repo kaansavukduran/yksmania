@@ -2020,7 +2020,8 @@
   "trap": "Yaygın kullanılan santigrat dereceyi ya da kilometreyi SI birimi sanmak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2020,
@@ -2039,7 +2040,8 @@
   "trap": "Büyük kütleli cismin daha büyük kuvvet uyguladığını düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2020,
@@ -2058,7 +2060,8 @@
   "trap": "Sıvı yoğunlaşınca kaldırma kuvvetinin de arttığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -2077,7 +2080,8 @@
   "trap": "Soğumanın balonu ilk hâline döndüreceğini düşünmek.",
   "form": "deney",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -2096,7 +2100,8 @@
   "trap": "Bozuk ampulün yalnız kendisinin söndüğünü varsaymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -2115,7 +2120,8 @@
   "trap": "Frekans arttığı için dalga hızının da arttığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2020,
@@ -2134,7 +2140,8 @@
   "trap": "Su içinde kırılma etkisini aynadaki yansımaya uygulamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2020,

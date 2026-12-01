@@ -2020,7 +2020,8 @@
   "trap": "Daha büyük ya da daha ağır eşyanın her durumda daha yoğun malzemeden yapıldığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -2039,7 +2040,8 @@
   "trap": "Yerkürenin masaya uyguladığı kuvveti kitabın ağırlığına eşit sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -2058,7 +2060,8 @@
   "trap": "Hızlı akan yerde suyun daha yükseğe fışkıracağını düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -2077,7 +2080,8 @@
   "trap": "Daha soğuk hissedilen plakanın sıcaklığının daha düşük olduğunu sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2022,
@@ -2096,7 +2100,8 @@
   "trap": "Yakın yarıya etki eden çekme kuvvetinin yönünü aşağı sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2022,
@@ -2115,7 +2120,8 @@
   "trap": "Dalga cepheleri sıklaştığı için frekansın da değiştiğini düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2022,
@@ -2134,7 +2140,8 @@
   "trap": "Kendini görmek için normal dışında bir doğrultuya bakılması gerektiğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2022,

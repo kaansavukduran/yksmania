@@ -1,5 +1,11 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.333.0 ölçüm grafiği ve Fizik kaynakları
+
+- Enzim Fırını’nın incelemesi, çözümlü örnekteki üç sıcaklık ölçümünü gösteriyor. Anlatım, Kopya Kağıdı ve örnek aynı veri tablosuna dayanıyor. Bağımsız hikâye sorusu kendi grafiğini ve cevaplarını koruyor. TTKB 2026 fiziksel 208, `9.1.2.1`. [TYT Biyoloji](../docs/TTKB2026_TYT_BIYOLOJI.md)
+- Katalogdaki 63 TYT Fizik sorusunun konu bağları korunurken 63 resmî fiziksel sayfa bağlantısı eklendi. Kaynakta 39 soruda şekil, grafik ya da tablo var. [Fizik soru sayfaları](../docs/OSYM_TYT_FIZIK_SORU_SAYFALARI.md)
+- TYT Tarih’in 24 başlığı karşılaştırıldı. 2026 TTKB denetimi toplam 297 uygulama başlığını kapsıyor. Tarih için sonraki açıklar savaş öncesi eğitim rotası, Sevr ve Haçlı güzergâh haritaları ile 1946 sonrası kapsam. [TYT Tarih](../docs/TTKB2026_TYT_TARIH.md)
+
 ## 1 Aralık 2026 · 0.332.0 Isı ve Kimya
 
 - Isı ve Sıcaklık görseli iki başlangıç sırasını ve eşit sıcaklığı karşılaştırıyor. Ok sıcak örnekten soğuğa, dengenin de gösterildiği eğrilere dayanıyor. Başlangıçta sıcaklıklar eşitse net aktarım yok. TTKB 2026 fiziksel 159–160, `9.5.1.4–5` ve `9.5.3.1`. [TYT Fizik](../docs/TTKB2026_TYT_FIZIK.md)

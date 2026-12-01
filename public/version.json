@@ -1,8 +1,8 @@
 {
-  "version": "0.332.0",
+  "version": "0.333.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Isı alışverişinin yönünü başlangıç sıcaklıklarını değiştirerek incele. Kapalı kapta buharlaşma ve yoğuşma hızları üç adımda gösteriliyor. Bağıl nem hesabında sabit basınç ve bileşim koşulları açıklanıyor.",
-    "en": "Swap the starting temperatures to inspect heat transfer. Explore evaporation and condensation rates in three stages, and see when vapor pressure stays fixed in the relative humidity model."
+    "tr": "Enzim Fırını’nda sıcaklığı ve ölçülen tepkime hızını aynı grafikte oku. Çözümlü örnek ve Kopya Kağıdı üç ölçümü paylaşır. TYT Fizik’in 63 resmî sorusu doğrulanmış fiziksel kitapçık sayfasına bağlandı.",
+    "en": "Explore measured reaction rates on the Enzyme Oven’s temperature graph. The lesson example and cheat sheet share the same three readings. All 63 TYT Physics questions link to their verified booklet pages."
   }
 }

@@ -2022,7 +2022,8 @@
   "trap": "Kütleyi yalnız hacme ya da yalnız konuma göre sıralamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2026,
@@ -2041,7 +2042,8 @@
   "trap": "Uzun yoldan koşanın yer değiştirmesini daha büyük sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2026,
@@ -2060,7 +2062,8 @@
   "trap": "Bilinmeyen iki sıvının özkütle sıralamasını kesin bilinir saymak.",
   "form": "deney",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2026,
@@ -2079,7 +2082,8 @@
   "trap": "Temas olduğu için ısıl dengenin hemen kurulduğunu düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2026,
@@ -2098,7 +2102,8 @@
   "trap": "Yaprakların açılmasından pozitif ya da negatif yükü ayırt edilebilir sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2026,
@@ -2117,7 +2122,8 @@
   "trap": "Hız arttığı için frekansın da arttığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2026,
@@ -2136,7 +2142,8 @@
   "trap": "Düzlem aynada görüntüyü uzaklığa göre büyüyor sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2026,
