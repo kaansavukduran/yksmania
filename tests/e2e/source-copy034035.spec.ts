@@ -526,12 +526,17 @@ test("corrected guidance and summary render through normal assisted study; past-
     .filter({ has: page.getByText(topicTitle, { exact: true }) })
     .click();
   const sheet = page.locator(".cheat-reader");
-  await expect(sheet.locator(".cheat-section")).toHaveCount(12);
-  const summary = sheet.locator(".cheat-section").last();
+  const sections = sheet.locator(".cheat-section");
+  await expect(sections).toHaveCount(13);
+  const summary = sections.nth(11);
+  await expect(summary.getByRole("heading", { name: "Rakam, cebir ve kanıt sınırı", exact: true })).toBeVisible();
   await expect(summary).toContainText(
     "Kaynağın 2021 TYT 15 seçili çözümünde A=2, B=5",
   );
   await expect(summary).not.toContainText("çözümündeA=2");
+  const spreadsheet = sections.nth(12);
+  await expect(spreadsheet.getByRole("heading", { name: "Elektronik tabloda EBOB ve EKOK", exact: true })).toBeVisible();
+  await expect(spreadsheet.getByRole("img")).toBeVisible();
   expect(await stored(page)).toEqual(beforeReading);
   await summary.screenshot({
     path: info.outputPath("corrected-separate-summary.png"),
