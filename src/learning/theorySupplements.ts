@@ -76,6 +76,8 @@ import { slitObservationNotes, slitObservationSectionTitle, slitObservationTitle
 import { dopplerObservationTable, dopplerObservationTitle, dopplerSectionTitle } from "./dopplerObservation";
 import { currentDirectionsSection, currentDirectionsTable, currentDirectionsTitle } from "./currentDirections";
 
+import { transformerObservationSection, transformerObservationTable, transformerObservationTitle, transformerUseTable } from "./transformerObservation";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -93,6 +95,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  transformatorler: [{
+    title: transformerObservationSection,
+    figureTitle: transformerObservationTitle,
+    paragraphs: [],
+    summary: "İki ayrı sargı aynı manyetik akıyı paylaşır. Akı değişirken çıkışta gerilim oluşur. Kararlı doğru akımda akı sabittir ve sürekli indüksiyon gerilimi oluşmaz.",
+    table: transformerObservationTable,
+  }, {
+    title: "İletimde yüksek gerilim kaybı neden azaltır?",
+    paragraphs: [],
+    summary: "Aynı güç daha yüksek gerilimle taşındığında hat akımı ve ısıl kayıp azalır. Trafo santral çıkışında gerilimi yükseltebilir, yerel dağıtımda düşürebilir.",
+    table: transformerUseTable,
+  }],
   "alternatif-akim": [{
     title: currentDirectionsSection,
     figureTitle: currentDirectionsTitle,

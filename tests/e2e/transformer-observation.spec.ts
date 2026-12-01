@@ -1,0 +1,47 @@
+import { expect, test } from "@playwright/test";
+import { transformerExtraScope, transformerObservationExampleTitle, transformerObservationSection, transformerObservationTitle } from "../../src/learning/transformerObservation";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("transformatörde ilk geçiş, ideal gerilim ve kayıp ayrı gösterilir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${transformerObservationTitle}"]`;
+  await page.goto("./#/lesson?id=transformatorler");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: transformerObservationSection, exact: true }).click();
+  const figure = page.locator(selector).first();
+  await expect(figure).toContainText("İkincilde kısa süreli gerilim oluşur.");
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  const turns = figure.getByRole("slider", { name: "Çıkış sarımı", exact: true });
+  await next.press("Enter");
+  await turns.press("End");
+  await expect(figure).toContainText("İkincilde indüksiyon gerilimi yok.");
+  await next.press("Enter");
+  await expect(figure).toContainText("İdeal modelde çıkış gerilimi giriş gerilimine göre daha büyük.");
+  await turns.press("Home");
+  await expect(figure).toContainText("İdeal modelde çıkış gerilimi giriş gerilimine göre daha küçük.");
+  await next.press("Enter");
+  await expect(figure).toContainText("Kayıplı modelde çıkış gücü giriş gücünden küçüktür.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("transformator-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-384");
+  const example = page.locator(".worked-example").first();
+  await expect(example.locator(":scope > summary")).toHaveText(transformerObservationExampleTitle);
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  await expect(page.getByRole("row").filter({ hasText: "Yerel dağıtım" })).toContainText("Düşer");
+  const extension = page.locator(".worked-example").filter({ hasText: "Alçaltıcı ve direnç yükü" });
+  await extension.locator(":scope > summary").press("Enter");
+  await expect(extension.getByText(transformerExtraScope, { exact: true })).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

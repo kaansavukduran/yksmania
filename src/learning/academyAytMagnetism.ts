@@ -1,6 +1,8 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { currentDirectionsTitle } from "./currentDirections";
 
+import { transformerObservationTitle } from "./transformerObservation";
+
 export const academyAytMagnetism = [
   {
     id: "tel-cevresinin-ters-saati",
@@ -111,6 +113,7 @@ export const academyAytMagnetism = [
       { speaker: "Aion", text: "Anahtarlama anını sürekli durumdan ayır. Ortak akı hâlâ değişiyor mu?" },
     ],
     method: "Transformatörde birincil sargıdaki değişen akım ortak manyetik akıyı değiştirir. Akı değişimi ikincil sargıda emk oluşturur. Doğru akım yeni açılırken veya kapanırken kısa bir geçiş yaşanabilir. Sabit duruma ulaşıldığında ideal modelde ikincilde sürekli indüksiyon emk'si yoktur.",
+    relatedActivity: { figureTitle: transformerObservationTitle, instructions: "Doğru akımın açıldığı an ile sabit durumu karşılaştır. Alternatif akımı seçip ideal ve kayıplı güç aktarımını incele." },
     activity: { figureTitle: "Aynı akı değişimi, sarım başına aynı emk", instructions: "Modelde birincil ile ikincili bağlayan ortak akıyı izle. Sürekli gerilim için değişimin neden gerekli olduğunu düşün." },
     example: { question: "Birincil akım değişiyorsa ve ortak akı ikincil sargıyı kesiyorsa ne olur?", steps: ["İkincil sargıdan geçen akı değişir.", "İndüksiyon emk'si oluşabilir."] },
     challenge: {

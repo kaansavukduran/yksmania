@@ -1,8 +1,8 @@
 {
-  "version": "0.395.0",
+  "version": "0.396.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pil ve alternatif kaynağın akım yönünü üç anda karşılaştır. Aynı dirençte tepe değerinin ve etkin değerin neyi anlattığını gör.",
-    "en": "Compare current direction for a battery and an alternating source at three instants. See what peak and effective current mean for the same resistor."
+    "tr": "Transformatörün girişini ve çıkış sarımlarını değiştir. Ortak akı değiştiğinde çıkışta nasıl gerilim oluştuğunu ve kayıpların etkisini gör.",
+    "en": "Change the transformer input and output turns. See how changing magnetic flux induces an output voltage and where power is lost."
   }
 }

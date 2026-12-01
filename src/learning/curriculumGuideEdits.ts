@@ -3,8 +3,16 @@ import { slitExtraScope, slitNumericalExampleTitle, slitObservationExample } fro
 import { dopplerExtraScope, dopplerNumericalExamples, dopplerObservationExample } from "./dopplerObservation";
 import { currentDirectionsExample, currentExtraScope, currentNumericalExamples } from "./currentDirections";
 
+import { transformerExtraScope, transformerNumericalExamples, transformerObservationExample } from "./transformerObservation";
+
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  transformatorler: {
+    examples: {
+      additions: [{ index: 0, item: transformerObservationExample }],
+      updates: Object.fromEntries(transformerNumericalExamples.map((title) => [title, { scopeNote: transformerExtraScope }])),
+    },
+  },
   "alternatif-akim": {
     examples: {
       additions: [{ index: 0, item: currentDirectionsExample }],

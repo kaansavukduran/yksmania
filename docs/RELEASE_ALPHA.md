@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.396.0 · Transformatörde akı ve kayıplar
+
+Doğru akımın açıldığı anla kararlı durumu karşılaştır. Alternatif akımda çıkış sarımlarını değiştirip gerilimi, bağlı yükü ve güç kaybını izle. Kopya Kağıdı aynı şekli, çözümü ve iletim tablosunu açar. [AYT Fizik](TTKB2026_AYT_FIZIK.md#transformatörde-değişen-akı-ve-kayıplar)
+
 # ÖSYM Mania 0.395.0 · Pil ve alternatif kaynakta akım yönü
 
 Aynı direnci besleyen pili ve alternatif kaynağı üç örnek anda karşılaştır. Çizim, akım tersine döndüğünde neden ısı üretiminin sürdüğünü gösterir. Çözümlü örnek ve tablo Kopya Kağıdı’nda da açılır. [AYT Fizik](TTKB2026_AYT_FIZIK.md#pil-ve-alternatif-kaynakta-akım-yönü)

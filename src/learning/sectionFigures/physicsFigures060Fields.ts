@@ -1,6 +1,9 @@
 import { ang, ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 
+import { transformerObservationTitle } from "../transformerObservation";
+import { transformerObservationFigure } from "./transformerObservationFigure";
+
 /*
  * AYT Fizik (Forge060) · Newton genel çekim, transformatörler, elektriksel
  * kuvvet ve su dalgalarında kırınım. Eğriler rehberdeki bağıntılardan
@@ -372,6 +375,7 @@ export const physicsFigures060Fields: Record<string, Record<string, FigureDef>> 
     "Kurtulma süratinde başlangıç durumu önemlidir": escape,
   },
   transformatorler: {
+    [transformerObservationTitle]: transformerObservationFigure,
     "Aynı akı değişimi, sarım başına aynı emk": emfRatio,
     "Yük direncinden bütün akımlara git": loadChain,
     "İletimde yüksek gerilim kaybı neden azaltır?": transmission,
