@@ -111,6 +111,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: [],
     summary: "Süzülme ve salgılama tübüle ekler, geri emilim kana döndürür. Çizimde süzülme 100 ve salgılama 10 birim sabittir. Süzülen 100 birimin tamamı geri emilirse, salgılanan 10 birim atılır.",
   }],
+  "elektrokimyasal-piller": [{
+    title: "Galvanik pilde kutuplar ve dış devre",
+    figureTitle: "Galvanik pilde kutuplar ve dış devre",
+    paragraphs: [],
+    summary: "Tel üzerindeki elektron yönünü, köprüde hareket eden iyonlardan ayrı izle. KNO₃ köprüsünde NO₃⁻ Zn anot kabına, K⁺ Cu katot kabına gider.",
+    workedStep: { title: "Köprüdeki iyon ihtiyacını say", index: 2 },
+  }],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,

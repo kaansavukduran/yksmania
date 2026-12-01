@@ -1,8 +1,8 @@
 {
-  "version": "0.335.0",
+  "version": "0.336.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefronda ne kadar maddenin kana döndüğünü, fotosentezde ise ışık ve CO₂’nin hızı nasıl etkilediğini Kopya Kağıtları’ndaki etkileşimli çizimlerle incele. Çalışma planındaki 510 başlık 2026 TTKB kaynağıyla karşılaştırıldı.",
-    "en": "Use the interactive cheat-sheet diagrams to examine reabsorption in the nephron and the effects of light and CO₂ on photosynthesis. All 510 study-plan topics were compared with the 2026 TTKB source."
+    "tr": "Daniell pilinde elektronları telde, nitrat ve potasyum iyonlarını tuz köprüsünde izle. Çizim Kopya Kağıdı ve çözümlü örnekte de açılır. TYT Geometri’ye Çokgenler, Daire ve Çember için 11 doğrulanmış ÖSYM soru bağlantısı eklendi.",
+    "en": "Follow electrons along the wire and nitrate and potassium ions through the Daniell cell’s salt bridge. The same diagram opens in the cheat sheet and worked example. Eleven verified TYT geometry booklet links were added."
   }
 }

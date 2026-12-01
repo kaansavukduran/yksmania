@@ -133,7 +133,7 @@ const titration: FigureDef = {
 const daniell: FigureDef = {
   caption:
     "İleri ile Daniell pilini kur. Çinko, bakıra göre elektron vermeye daha yatkındır: Zn anot (yükseltgenme), Cu katot (indirgenme). Elektronlar dış devrede Zn'den Cu'ya akar; tuz köprüsündeki iyonlar iki kaptaki yük dengesini korur. E°pil = E°katot − E°anot = 0,34 − (−0,76) = 1,10 V.",
-  alt: "İki beher: solda Zn elektrot ve Zn²⁺ çözeltisi, sağda Cu elektrot ve Cu²⁺ çözeltisi; üstte voltmetreli tel, iki kap arasında ters U biçimli tuz köprüsü. Adımlara göre elektron okları, iyon okları ve yarı tepkimeler görünür.",
+  alt: "Solda Zn elektrot ve Zn²⁺ çözeltisi, sağda Cu elektrot ve Cu²⁺ çözeltisi var. İkinci adım elektron yolunu üstteki telde, son adım NO₃⁻ ve K⁺ yollarını ters U biçimli tuz köprüsünde gösteriyor. Seçili adımın yolları metinde de açıklanıyor.",
   steps: ["Düzenek", "Elektron yolu", "İyon yolu ve gerilim"],
   draw: (_v, step) => {
     const els: El[] = [];
@@ -155,14 +155,21 @@ const daniell: FigureDef = {
       els.push(txt(v(-0.1, 2.6), "anot (−)", "w", { tone: "ink", small: true }), txt(v(6.3, 2.6), "katot (+)", "e", { tone: "ink", small: true }));
     }
     if (step === 2) {
-      els.push(vec(v(3.8, 2.35), v(2.4, 2.35), { tone: "b", thin: true }), txt(v(3.1, 2.4), "anyon", "n", { tone: "b", small: true }));
+      els.push(
+        seg(v(3.0, 2.35), v(1.95, 2.35), { tone: "b" }),
+        vec(v(1.95, 2.35), v(1.95, 0.96), { tone: "b" }),
+        txt(v(2.02, 2.55), "NO₃⁻", "n", { tone: "b", small: true, bold: true }),
+        seg(v(3.2, 2.35), v(4.25, 2.35), { tone: "c" }),
+        vec(v(4.25, 2.35), v(4.25, 0.96), { tone: "c" }),
+        txt(v(4.18, 2.55), "K⁺", "n", { tone: "c", small: true, bold: true }),
+      );
       els.push(txt(v(3.1, 1.1), "1,10 V", "c", { tone: "ink", small: true, bold: true }));
     }
     els.push(txt(v(-2.2, 4.6), " ", "c"), txt(v(8.2, -0.9), " ", "c"));
     const rows: [string, string][] = [
       ["Sol yarı hücre: Zn metal Zn²⁺ çözeltisinde; sağ: Cu metal Cu²⁺ çözeltisinde. Tel ve tuz köprüsü devreyi tamamlar.", "Şema: Zn(k) | Zn²⁺(suda) || Cu²⁺(suda) | Cu(k). Tek çizgi faz sınırı, çift çizgi tuz köprüsü."],
       ["Anot: Zn → Zn²⁺ + 2e⁻ (kütle azalır). Katot: Cu²⁺ + 2e⁻ → Cu (kütle artar). Elektron dış devrede anottan katoda.", "Galvanik pilde anot (−), katot (+) kutuptur; elektrolizde işaretler değişir, tanım (yükseltgenme anotta) değişmez."],
-      ["Tuz köprüsünde anyonlar anoda, katyonlar katoda göç eder; çözeltiler yüksüz kalır. E° = 0,34 − (−0,76) = 1,10 V.", "Katsayıyla çarpmak E°'yi çarpmaz: V = J/C, mol başına değil yük başına enerjidir."],
+      ["KNO₃ köprüsünde NO₃⁻ soldaki Zn anot kabına, K⁺ sağdaki Cu katot kabına gider. Zn²⁺ oluşumuyla artan pozitif yükü nitrat dengeler. Cu²⁺ tüketimiyle azalan pozitif yükü potasyum tamamlar.", "Standart pil gerilimi E° = 0,34 − (−0,76) = 1,10 V. Volt (J/C) yük başına enerjidir. Tepkime katsayılarını çarpmak gerilimi değiştirmez."],
     ];
     return { els, readout: rows[step] };
   },

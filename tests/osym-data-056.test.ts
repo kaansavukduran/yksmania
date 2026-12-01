@@ -4,7 +4,7 @@ import curriculum from "../src/data/curriculum.json";
 import { officialBooklets, pastExamReferencesForTopic } from "../src/domain/pastExams";
 import { studyTopics } from "../src/domain/studyPlan";
 import { osymBooklets, osymRows } from "../src/learning/osym";
-import { processedBooklets, rowsForTopic } from "../src/domain/osymPatterns";
+import { processedBooklets, rowsForTopic, topicPatternSummary } from "../src/domain/osymPatterns";
 
 const FORMS = ["düz", "öncül", "grafik", "tablo", "şekil", "paragraf", "deney", "eşleştirme", "sıralama", "hesap", "harita"];
 const headings = new Map(curriculum.map((c) => [c.id, c.subjectId]));
@@ -154,6 +154,35 @@ describe("processed ÖSYM booklets", () => {
     }));
     expect(pastExamReferencesForTopic(inequality)).toContainEqual(expect.objectContaining({
       bookletId: "2021-tyt", test: "Temel Matematik", question: 32, page: 35, answerPage: 45, answer: "B",
+    }));
+  });
+
+  it("links 11 verified TYT polygon and disk questions to their physical pages and answer keys", () => {
+    const polygon = "topic-tyt-geo-cokgenler-032";
+    const disk = "topic-tyt-geo-daire-040";
+    const circle = "topic-tyt-geo-cember-aci-040";
+    const verified = [
+      [2018, 36, 32, 42, "A", disk],
+      [2019, 36, 33, 43, "E", disk],
+      [2019, 37, 33, 43, "D", polygon],
+      [2020, 38, 34, 44, "B", polygon],
+      [2021, 36, 36, 45, "C", polygon],
+      [2022, 37, 35, 45, "B", polygon],
+      [2023, 38, 33, 42, "B", polygon],
+      [2024, 38, 36, 43, "E", polygon],
+      [2025, 38, 35, 43, "C", polygon],
+      [2026, 14, 28, 45, "B", polygon],
+      [2026, 38, 36, 45, "C", polygon],
+    ] as const;
+    for (const [year, question, page, answerPage, answer, topic] of verified) {
+      const booklet = officialBooklets.find(({ id }) => id === `${year}-tyt`);
+      expect(booklet).toMatchObject({ pages: answerPage, url: expect.stringMatching(/^https:\/\/dokuman\.osym\.gov\.tr\//) });
+      const matches = topicPatternSummary(osymRows, topic, "TYT")?.matches.filter(({ y, test, q }) =>
+        y === year && test === "Temel Matematik" && q === question);
+      expect(matches).toEqual([expect.objectContaining({ subject: "tyt-geometri", topic, physicalPage: page, a: answer })]);
+    }
+    expect(topicPatternSummary(osymRows, circle, "TYT")?.matches).toContainEqual(expect.objectContaining({
+      y: 2021, test: "Temel Matematik", q: 36, physicalPage: 36, a: "C", topic: polygon, topic2: circle,
     }));
   });
 

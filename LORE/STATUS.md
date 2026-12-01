@@ -1,5 +1,10 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.336.0 Daniell pili ve resmî TYT Geometri
+
+- Daniell pili çizimi, elektronların teldeki yerini ve KNO₃ köprüsündeki iki iyonun ayrı hedefini gösteriyor. Model anlatımda, hikâyede, Kopya Kağıdı’nda ve ilgili çözüm adımında açılır. [AYT Kimya](../docs/TTKB2026_AYT_KIMYA.md)
+- Çokgenler ve Daire ile 11 yeni resmî soru eşleştirildi. Bir soru ayrıca Çemberde Açı ve Kiriş altında bulunur. TYT Geometri’de 56/91, tüm katalogda 1.625/1.845 kaydın ayrıntılı konu bağı bulunuyor. [ÖSYM fiziksel sayfaları](../docs/OSYM_TYT_COKGEN_CEMBER_DAIRE.md)
+
 ## 1 Aralık 2026 · 0.335.0 AYT Fen kaynak kontrolü
 
 - AYT Fizik 46, Kimya 55 ve Biyoloji 75 başlıkla eklendi. 2026 TTKB tablosu çalışma planındaki 510 benzersiz kimliği kapsıyor ve ders başına açık işleri gösteriyor. [Ders kapsamı](../docs/KONU_KAPSAMI.md#2026-ttkb-kaynak-kontrolü)
