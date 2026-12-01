@@ -152,7 +152,8 @@ try {
     ].filter(Boolean);
     table.push("- " + subjects.get(row.topic.subjectId).name.tr + " · " + row.topic.title + " · " + gaps.join(", "));
   }
-  table.push("", "[Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)", "");
+  table.push("", "[Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)", "",
+    "[Derslere göre 2026 TTKB kapsam kontrolü ve açık maddeler](TTKB2026_KAPSAM.md)", "");
   await writeFile(join(root, "docs/KONU_KAPSAMI.md"), table.join("\n"));
   console.log(JSON.stringify({ version, topics: rows.length, withVideos: rows.filter(hasVideo).length, withStories: rows.filter(hasStory).length, foundationsWithStories: foundationStoryLessons.size }));
 } finally {

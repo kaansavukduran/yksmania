@@ -37,6 +37,10 @@ TTKB 2026 ortak TYT/AYT/YDT PDF’sinin 581 fiziksel sayfalı `f52502743b6372e5d
 3. **Alt içerikleri kapsamına uygun işaretle.** `9.4.3.1(b)` ve `9.4.3.2(ç)`, s. 130, açıortay ve genel kenarortay uzunluklarının formülle hesaplatılmamasını istiyor. Mevcut ders bu formülleri ve birer sayısal örneğini içeriyor. Bunlar matematiksel olarak geçerli, genişletme olarak ayrıştırılabilir. Dik üçgende hipotenüs medyanının yarı uzunluğu aynı kazanımın açık istisnası olarak çekirdekte kalır. `10.5.1.1(c)`, s. 137, çokgen köşegenlerinin özellikleri ve alan problemlerini çekirdek dışı bırakıyor. Uygulamadaki düzenli çokgen alanı ve ilgili köşegen hesabı ayrıca işaretlenebilir.
 4. **Kaynaktaki gerçek bağlamlar ve çizim etkinliği.** `9.4.1.1(a)`, s. 129, Atatürk’ün geometri çalışması ve tarihsel katkıları anıyor. `10.5.3.1(c–ç)`, s. 137, origami, tangram ve mimari motif işlenmesini istiyor. `TD.12.3.1.1(a–b)`, s. 153, büyütülüp küçültülmüş çizimle ölçme ve ölçekli kâğıt kullanmayı içeriyor. Öğrencinin her üçünü öğrendiği kanıtlanmadı. Tarihsel örnek ve parça/ölçek modeli planlanabilir.
 
+## Dik Üçgenler · koordinat çizimi ve alan ispatı
+
+0.337.0, Dik Üçgenler Kopya Kağıdı 5.2’nin fiziksel 2. sayfasındaki koordinat çizimini ve metinle verilen alan ispatını işler. Birinci modelde A(0; 0), B(6; 0), C(0; 8) ve H(3,84; 2,88) eş aralıklı eksenlerde görünür. İkinci model aynı dört dik üçgenle iç karenin alanını görsel olarak türetir. Okunabilir değerler, çözüm ve çizimler aynı ölçüleri kullanır. 2026 TTKB fiziksel 131’de `9.4.4.1–2`. Belgenin diğer sayfa ve maddeleri özel kaynak kaydında açık. [Resmî kazanımlar](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=131) · [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
 ## Yerleşimi doğrulanacak başlıklar
 
 - `11.2.1.3–4`, s. 140, doğrunun eğimi/denklemi ve noktanın doğruya uzaklığı, AYT Geometri `detail-404`/`dogrunun-analitigi` altında bulundu.

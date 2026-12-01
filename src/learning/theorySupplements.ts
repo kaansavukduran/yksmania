@@ -9,6 +9,7 @@ import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import { mgmClimateSupplement } from "./mgmClimateNormals334";
+import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import {
   circleAngleSupplement206, geometryDepth206Supplements, prismSupplement206, pyramidSupplement206, solidSupplement206,
 } from "./geometryDepth206";
@@ -125,6 +126,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
+  ],
+  "tyt-geo-dik-ucgen-031": [
+    ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
+    ...rightTriangleProofSupplements,
   ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",

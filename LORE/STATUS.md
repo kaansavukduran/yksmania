@@ -1,5 +1,10 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.337.0 Dik Üçgenler kaynak görselleri
+
+- Hipotenüse inen dikmenin ayağı aynı ölçekli koordinat ızgarasında okunuyor. Dört eş dik üçgenden kalan kare, Pisagor bağıntısının alan gerekçesini gösteriyor. İki görsel de Kopya Kağıdı’na bağlı. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)
+- Derslere göre 2026 kaynak kontrolü ayrı sayfada. Otomatik konu kapsamı tablosu her üretimde bu sayfaya bağlantı veriyor. [Kaynak kontrolü](../docs/TTKB2026_KAPSAM.md)
+
 ## 1 Aralık 2026 · 0.336.0 Daniell pili ve resmî TYT Geometri
 
 - Daniell pili çizimi, elektronların teldeki yerini ve KNO₃ köprüsündeki iki iyonun ayrı hedefini gösteriyor. Model anlatımda, hikâyede, Kopya Kağıdı’nda ve ilgili çözüm adımında açılır. [AYT Kimya](../docs/TTKB2026_AYT_KIMYA.md)
@@ -7,7 +12,7 @@
 
 ## 1 Aralık 2026 · 0.335.0 AYT Fen kaynak kontrolü
 
-- AYT Fizik 46, Kimya 55 ve Biyoloji 75 başlıkla eklendi. 2026 TTKB tablosu çalışma planındaki 510 benzersiz kimliği kapsıyor ve ders başına açık işleri gösteriyor. [Ders kapsamı](../docs/KONU_KAPSAMI.md#2026-ttkb-kaynak-kontrolü)
+- AYT Fizik 46, Kimya 55 ve Biyoloji 75 başlıkla eklendi. 2026 TTKB tablosu çalışma planındaki 510 benzersiz kimliği kapsıyor ve ders başına açık işleri gösteriyor. [Ders kapsamı](../docs/TTKB2026_KAPSAM.md)
 - Nefron çiziminde pozitif geri emilim her miktarda tübülden kana okla gösteriliyor. Fotosentez grafiği iki eğrinin yatay sınıra yaklaşmasını açıklıyor. Her iki çizim kendi Kopya Kağıdı’na bağlandı. [AYT Biyoloji kayıtları](../docs/TTKB2026_AYT_BIYOLOJI.md)
 - Sıradaki somut Fen işi AYT Kimya, TTKB fiziksel 200, `12.1.2.1(ç–d)`. Daniell pilinde anyon ve katyon yollarını ayrı çiz ve aynı modeli Kopya Kağıdı’nda doğrula. [AYT Kimya açıkları](../docs/TTKB2026_AYT_KIMYA.md#düzeltmeye-hazır-dört-bulgu)
 

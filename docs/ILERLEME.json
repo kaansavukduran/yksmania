@@ -45,7 +45,7 @@
    "questionSets": 0,
    "readyLessons": 19,
    "figureLessons": 19,
-   "figures": 211,
+   "figures": 213,
    "questions": 231,
    "stepped": 231,
    "sheetsDone": 5,
@@ -288,7 +288,7 @@
   "questionSets": 36,
   "readyLessons": 510,
   "figureLessons": 510,
-  "figures": 2580,
+  "figures": 2582,
   "questions": 6669,
   "stepped": 6669,
   "sheetsDone": 137,
@@ -303,6 +303,6 @@
   "recallChecks": 3052,
   "displayFixCards": 1132,
   "displayFixParagraphs": 1634,
-  "osymCitedQuestions": 102
+  "osymCitedQuestions": 103
  }
 }

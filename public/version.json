@@ -1,8 +1,8 @@
 {
-  "version": "0.336.0",
+  "version": "0.337.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Daniell pilinde elektronları telde, nitrat ve potasyum iyonlarını tuz köprüsünde izle. Çizim Kopya Kağıdı ve çözümlü örnekte de açılır. TYT Geometri’ye Çokgenler, Daire ve Çember için 11 doğrulanmış ÖSYM soru bağlantısı eklendi.",
-    "en": "Follow electrons along the wire and nitrate and potassium ions through the Daniell cell’s salt bridge. The same diagram opens in the cheat sheet and worked example. Eleven verified TYT geometry booklet links were added."
+    "tr": "Dik Üçgenler’de hipotenüse inen dikmenin ayağını koordinat düzleminde bul. Dört eş üçgenden kalan karenin alanını karşılaştırıp Pisagor bağıntısını kur. İki çizim de Kopya Kağıdı’nda açılır.",
+    "en": "Find the altitude foot on a coordinate grid and use four congruent right triangles to derive the Pythagorean relation. Both interactive figures open in the cheat sheet."
   }
 }

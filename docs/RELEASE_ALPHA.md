@@ -1,10 +1,14 @@
+# ÖSYM Mania 0.337.0 · Dikme ayağı ve Pisagor’un alan gerekçesi
+
+Dik kenarı değiştirerek hipotenüse inen dikmenin ayağını eş ölçekli eksenlerde izle. Dış kareye dört eş dik üçgen yerleştirip iç karenin alanını hesapla. Her iki model ayrı Kopya Kağıdı’nda açılır. [Dik Üçgenler](TTKB2026_TYT_GEOMETRI.md)
+
 # ÖSYM Mania 0.336.0 · Daniell pili ve yeni ÖSYM bağlantıları
 
 Elektronları pilin telinde, nitrat ve potasyum iyonlarını tuz köprüsünde izle. Aynı çizim klasik açıklamada, Kopya Kağıdı’nda ve örneğin ilgili çözüm adımında açılır. TYT Geometri’de Çokgenler, Daire ve Çember için 11 resmî kitapçık bağlantısı eklendi. [Kitapçık sayfaları](OSYM_TYT_COKGEN_CEMBER_DAIRE.md)
 
 # ÖSYM Mania 0.335.0 · Nefron, fotosentez ve kapsam tablosu
 
-Nefron çiziminde kana geri dönen miktarı değiştir ve atılan miktarı kontrol et. Fotosentez grafiğinde ışık arttıkça hızdaki artışın nasıl yavaşladığını karşılaştır. İki çizim kendi Kopya Kağıdı’nda da açılır. [Ders kapsamı](KONU_KAPSAMI.md#2026-ttkb-kaynak-kontrolü)
+Nefron çiziminde kana geri dönen miktarı değiştir ve atılan miktarı kontrol et. Fotosentez grafiğinde ışık arttıkça hızdaki artışın nasıl yavaşladığını karşılaştır. İki çizim kendi Kopya Kağıdı’nda da açılır. [Ders kapsamı](TTKB2026_KAPSAM.md)
 
 # ÖSYM Mania 0.334.0 · Ankara ve Rize iklimi, Felsefe kaynak bağı
 

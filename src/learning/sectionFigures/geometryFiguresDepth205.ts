@@ -23,6 +23,9 @@ import {
   type V,
 } from "./figureKit";
 import {
+  projectionFigure, projectionFigureTitle, rearrangementFigure, rearrangementFigureTitle,
+} from "../rightTriangleProof337";
+import {
   centerRows205,
   centerSection205,
   centerVertices205,
@@ -306,7 +309,11 @@ const trapezoidFigure: FigureDef = {
 export const geometryFiguresDepth205: Record<string, Record<string, FigureDef>> = {
   "tyt-geo-ucgen-merkezleri-031": { [centerSection205.title]: centerFigure },
   "tyt-geo-eslik-benzerlik-031": { [similaritySection205.title]: similarityFigure },
-  "tyt-geo-dik-ucgen-031": { [euclidSection205.title]: euclidFigure },
+  "tyt-geo-dik-ucgen-031": {
+    [euclidSection205.title]: euclidFigure,
+    [projectionFigureTitle]: projectionFigure,
+    [rearrangementFigureTitle]: rearrangementFigure,
+  },
   "tyt-geo-paralelkenar-ozel-dortgenler-032": { [quadSection205.title]: quadFigure },
   "tyt-geo-yamuk-deltoid-032": { [trapezoidSection205.title]: trapezoidFigure },
 };
