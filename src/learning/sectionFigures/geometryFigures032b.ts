@@ -1,3 +1,5 @@
+import { squareFrameTitle } from "../parallelogramAreas";
+import { squareFrameFigure } from "./squareFrameFigure";
 import {
   add,
   ang,
@@ -50,6 +52,7 @@ const area = (ps: V[]) =>
   ) / 2;
 
 const paralelkenar: Record<string, FigureDef> = {
+  [squareFrameTitle]: squareFrameFigure,
   "Paralelkenarı iki çift paralellikle tanı": {
     caption:
       "İki çift karşı kenar paraleldir. AC köşegeni iki eş üçgen kurar; bu yüzden karşı kenarlar ve karşı açılar eşittir, komşu açılar 180° tamamlar.",

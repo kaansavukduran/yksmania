@@ -81,6 +81,8 @@ import { transformerObservationSection, transformerObservationTable, transformer
 import { circuitElementsSection, circuitElementsTable, circuitElementsTitle } from "./circuitElements";
 import { resonanceObservationSection, resonanceObservationTable, resonanceObservationTitle } from "./resonanceObservation";
 
+import { squareFrameExample, squareFrameTable, squareFrameTitle } from "./parallelogramAreas";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -882,7 +884,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Dış kenar a ise iç kenar (a/2)√2, iç alan a²/2. Dıştaki dört eş üçgenin toplam alanı da a²/2.",
     appendSection: true,
-  }, quadSupplement205],
+  }, quadSupplement205, {
+    title: squareFrameTitle,
+    figureTitle: squareFrameTitle,
+    paragraphs: [
+      "Dört çubuğun boyu sabitken sağ düşey kenar aşağı inebilir. Eğik çubukla düşey kayma, yatay açıklığı veren dik üçgeni kurar. İki düşey kenar paralel kaldığından dik açıklık yatay ölçülür.",
+      "Alan, düşey kenarla bu yatay açıklığın çarpımıdır. Çubuk boyu ve çevre değişmeden alan küçülebilir.",
+    ],
+    summary: "Düşey kenar sabit. Kayma arttıkça iki düşey kenar arasındaki yatay açıklık ve alan azalır.",
+    appendSection: true,
+    table: squareFrameTable,
+    examples: [squareFrameExample],
+  }],
   "kar-zarar-problemleri": [{
     title: "Sabit gider ve birim katkı başabaşı belirler",
     figureTitle: "Sabit gider ve birim katkı başabaşı belirler",

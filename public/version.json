@@ -1,8 +1,8 @@
 {
-  "version": "0.398.0",
+  "version": "0.399.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Seri devrede frekansı ve ohmik kaybı değiştir. Bobin ve sığacın karşıt etkilerini ve akımın rezonanstaki davranışını çizimde izle.",
-    "en": "Change the frequency and resistance of a series circuit. Compare coil and capacitor effects and observe what happens to current at resonance."
+    "tr": "Kare çerçevenin dik açıklığını ve alan kaybını çizimde izle. Paralelkenar sorusunun şekli, ipucu ve çözümü kendi kartında açılır.",
+    "en": "Explore how a square frame loses area as it tilts. See the parallelogram diagram, hint, and solution on the practice card."
   }
 }

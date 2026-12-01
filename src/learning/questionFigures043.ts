@@ -1,6 +1,7 @@
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import { parallelogramAreaCardFigures, parallelogramAreaCardId } from "./parallelogramAreas";
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { molarMassQuestionFigures } from "./molarMassQuestion341";
 import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTriangleQuestionFigures";
@@ -404,6 +405,14 @@ const rightTriangleRevisions = [
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
 const bindings = new Map<string, FigureBinding>([
+  [parallelogramAreaCardId, {
+    stemRevision: "00d8358327cbf9",
+    helpRevision: "0e7d9629f18c66",
+    title: "TTKB 2026 YKS Matematik kazanımları",
+    pageLabel: "Fiziksel 137. sayfa · 10.5.3.1",
+    itemLabel: "Paralelkenarda taban ve yükseklik, özgün öğretim sorusu",
+    figures: parallelogramAreaCardFigures,
+  }],
   ["f038-tyt-mat-mutlak-deger-kaynak-038-7", {
     stemRevision: "1d0bd64c4296fd",
     helpRevision: "05679149e16c7d",

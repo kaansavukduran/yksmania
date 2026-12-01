@@ -599,6 +599,8 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "physicalPage": 33,
+  "sharedTytTopics": ["topic-tyt-geo-paralelkenar-ozel-dortgenler-032"],
   "topicNote": "kareden eşkenar dörtgene",
   "pattern": "Kenar uzunlukları korunarak eğilen kare çerçevenin alanındaki azalmayı bulma.",
   "skill": "Kenar sabit kalırken yatay genişliğin Pisagor ile kısaldığını görür ve paralelkenar alanını hesaplar.",

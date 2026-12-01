@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.399.0 · Kareden eşkenar dörtgene
+
+Çerçevenin sağ kenarı inerken dik açıklığı ve alan kaybını izle. Kopya Kağıdı aynı modeli ve çözümlü örneği açar. Mevcut paralelkenar sorusu kendi şekli, ipucu çizimi ve adım adım çözümüyle gösterilir. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-kare-ve-eşkenar-dörtgen)
+
 # ÖSYM Mania 0.398.0 · Seri devrede rezonans
 
 Düşük frekansı, rezonansı ve yüksek frekansı seç. Bobin ve sığaç etkileri dengelenirken akımın nasıl değiştiğini izle. Sonra ek ohmik direnci dene. [AYT Fizik](TTKB2026_AYT_FIZIK.md#seri-devrede-rezonans)
