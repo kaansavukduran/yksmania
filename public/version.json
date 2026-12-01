@@ -1,8 +1,8 @@
 {
-  "version": "0.383.0",
+  "version": "0.384.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Titrasyon çözümünde büret okumalarından bulunan 20 mL eşdeğerlik hacmini aynı pH eğrisinde ve tabloda incele.",
-    "en": "Explore the example’s 20 mL equivalence volume on a matching pH curve and table calculated from the burette readings."
+    "tr": "Faraday örneğinde akımı ve süreyi değiştir. Aynı yükle aynı bakır kütlesinin biriktiğini çizim, tablo ve çözümde incele.",
+    "en": "Change the current and duration in the Faraday example. Compare equal charge and copper mass in the diagram, table, and solution."
   }
 }

@@ -83,3 +83,9 @@ Sıradaki kabul akışı, bir normal ders ve bir Kopya Kağıdı rotasında ilgi
 0.383.0 adayındaki özgün örnek, TTKB fiziksel sayfa 199’daki 11.6.3.8 kazanımına bağlı. Büretteki 1,20 ve 21,20 mL okumalarının farkı 20,00 mL. 0,100 mol/L NaOH ile 25,0 mL HCl nötrleşirse asidin derişimi 0,080 mol/L. 25 °C’deki ideal kuvvetli asit ve baz modeli, 19, 20 ve 21 mL’de sırayla pH 2,64, 7,00 ve 11,34 verir. Ders tablosu, Kopya Kağıdı ve çözümlü örneğin son adımı aynı modelden beslenir. [Tarayıcı senaryosu](../tests/e2e/buret-titration.spec.ts)
 
 Sıradaki AYT Kimya eksiği fiziksel sayfa 201’de 12.1.5.1. Faraday örneğinde akımı veya süreyi değiştirince elektrik yükünün, elektron molünün ve ürün miktarının nasıl değiştiğini aynı çözüm üzerinde göster.
+
+## Faraday bağıntısında akım ve süre
+
+0.384.0 adayındaki bakır kaplama örneği, TTKB fiziksel sayfa 201’deki 12.1.5.1(a–ç) ile karşılaştırıldı. Öğrenci 2 ve 4 A arasında geçer, süreyi 5–60 dakika arasında değiştirir. 2 A ile 30 dakika ve 4 A ile 15 dakika aynı 3.600 C yükü ve yaklaşık 1,18 g bakırı verir. 4 A ile 30 dakika yükü iki katına çıkarır. Tablo, ders çizimi, çözümlü örnek ve mevcut Aion etkinliği aynı hesabı kullanır. Pil simgesinde uzun çizgi artı uca bağlandı. Bu ekran fiziksel kaplama deneyinin yerine geçmez. [Tarayıcı senaryosu](../tests/e2e/faraday-copper.spec.ts) · [TTKB fiziksel sayfa 201](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=201)
+
+Sonraki ayrı inceleme fiziksel sayfa 202’deki 12.2.3.1. Grafitte üç bağlı komşuyu ve tabaka kaymasını çizimde ayrı göster.

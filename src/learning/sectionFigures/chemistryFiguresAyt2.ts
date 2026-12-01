@@ -1,4 +1,5 @@
 import { ball, circle, fmt, poly, pol, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { copperMolarMass, faradayConstant, faradayCopper, faradayCopperCurrents, faradayCopperTitle } from "../faradayCopper";
 
 /*
  * AYT Kimya (2). Copper plating by a constant current with the full unit
@@ -11,28 +12,25 @@ import { ball, circle, fmt, poly, pol, seg, txt, v, vec, type El, type FigureDef
 /* ---------- 1. Faraday ---------- */
 const faraday: FigureDef = {
   caption:
-    "Sürgüyle süreyi değiştir: CuSO₄ çözeltisinden 2,0 A sabit akım geçiyor. Katotta Cu²⁺ + 2e⁻ → Cu olur; her bakır atomu için iki elektron gerekir. Yük (Q = I·t), elektron molü (Q ÷ F), bakır molü (n(e⁻) ÷ 2) ve kütle (n · M) sırayla hesaplanır; katottaki bakır tabakası kütleyle kalınlaşır.",
-  alt: "Beher içinde iki elektrot ve üstte pil; sol elektrot katot, üzerinde süreyle kalınlaşan bakır tabakası; sağ elektrot anot. Okumada yük, elektron molü, bakır molü ve kütle birimleriyle yazılır.",
+    "Önce akımı seç, sonra süreyi değiştir. Cu²⁺ + 2e⁻ → Cu tepkimesinde her bakır iyonu iki elektron alır. Bu ideal modelde stok yeterli ve akım verimi %100. Bakır tabakası hesaplanan kütleyle kalınlaşır.",
+  alt: "CuSO₄ çözeltisinde sol elektrot pilin eksi ucuna bağlı katot, sağ elektrot artı uca bağlı anot. Bakır tabakası solda birikir. Yük, elektron molü, bakır molü ve kütle çizimin altında yazılıdır.",
+  steps: faradayCopperCurrents.map((current) => `${current} A`),
   param: { label: "Süre", min: 5, max: 60, step: 5, init: 30, unit: " dk" },
-  draw: (minutes) => {
-    const I = 2;
-    const t = minutes * 60;
-    const Q = I * t;
-    const ne = Q / 96500;
-    const nCu = ne / 2;
-    const m = nCu * 63.5;
+  draw: (minutes, step) => {
+    const current = faradayCopperCurrents[step] ?? faradayCopperCurrents[0];
+    const { seconds, charge, electronMoles, copperMoles, massGrams } = faradayCopper(current, minutes);
     const els: El[] = [];
     els.push(poly([v(0, 3), v(0, 0), v(5, 0), v(5, 3)], { tone: "ink", open: true }));
     els.push(poly([v(0.05, 2.3), v(4.95, 2.3), v(4.95, 0.05), v(0.05, 0.05)], { tone: "b", fill: "b", bare: true }));
-    // Electrodes; the cathode deposit thickens with mass (max ≈ 2,4 g).
-    const thick = 0.06 + (m / 2.4) * 0.34;
+    // The thickest deposit represents 4 A for 60 minutes, about 4.74 g.
+    const thick = 0.06 + (massGrams / faradayCopper(4, 60).massGrams) * 0.34;
     els.push(poly([v(1.0, 0.4), v(1.4, 0.4), v(1.4, 3.6), v(1.0, 3.6)], { tone: "muted", fill: "muted" }));
     els.push(poly([v(1.4, 0.4), v(1.4 + thick, 0.4), v(1.4 + thick, 2.25), v(1.4, 2.25)], { tone: "warn", fill: "warn" }));
     els.push(poly([v(3.6, 0.4), v(4.0, 0.4), v(4.0, 3.6), v(3.6, 3.6)], { tone: "muted", fill: "muted" }));
     // Battery and wires.
     els.push(seg(v(1.2, 3.6), v(1.2, 4.4), { tone: "ink" }), seg(v(1.2, 4.4), v(2.2, 4.4), { tone: "ink" }), seg(v(2.8, 4.4), v(3.8, 4.4), { tone: "ink" }), seg(v(3.8, 4.4), v(3.8, 3.6), { tone: "ink" }));
-    els.push(seg(v(2.2, 4.05), v(2.2, 4.75), { tone: "ink", bold: true }), seg(v(2.8, 4.2), v(2.8, 4.6), { tone: "ink", bold: true }));
-    els.push(txt(v(2.5, 4.75), "2,0 A", "n", { tone: "ink", small: true, bold: true }));
+    els.push(seg(v(2.2, 4.2), v(2.2, 4.6), { tone: "ink", bold: true }), seg(v(2.8, 4.05), v(2.8, 4.75), { tone: "ink", bold: true }));
+    els.push(txt(v(2.5, 4.75), `${current} A`, "n", { tone: "ink", small: true, bold: true }));
     els.push(txt(v(1.2, 0), "katot (−)", "s", { tone: "ink", small: true }), txt(v(3.8, 0), "anot (+)", "s", { tone: "ink", small: true }));
     els.push(txt(v(2.5, 1.2), "Cu²⁺", "c", { tone: "ink", small: true }));
     els.push(vec(v(2.15, 1.2), v(1.75, 1.2), { tone: "warn", thin: true }));
@@ -40,8 +38,10 @@ const faraday: FigureDef = {
     return {
       els,
       readout: [
-        `Q = 2,0 A · ${t} s = ${fmt(Q, 0)} C   (A·s = C)`,
-        `n(e⁻) = ${fmt(Q, 0)} C ÷ 96 500 C/mol = ${fmt(ne, 4)} mol → n(Cu) = ${fmt(nCu, 4)} mol → m = ${fmt(nCu, 4)} mol · 63,5 g/mol = ${fmt(m, 2)} g`,
+        `Q = ${current} A · ${seconds} s = ${fmt(charge, 0)} C`,
+        `n(e⁻) = ${fmt(charge, 0)} C ÷ ${fmt(faradayConstant, 0)} C/mol ≈ ${fmt(electronMoles, 4)} mol`,
+        `n(Cu) = n(e⁻) ÷ 2 = ${fmt(copperMoles, 4)} mol`,
+        `m(Cu) = n(Cu) · ${fmt(copperMolarMass, 1)} g/mol ≈ ${fmt(massGrams, 2)} g`,
       ],
     };
   },
@@ -509,7 +509,7 @@ const reuseThreshold: FigureDef = {
 };
 
 export const chemistryFiguresAyt2: Record<string, Record<string, FigureDef>> = {
-  "faraday-yasalari": { "Elektron molünden ürün molüne geç": faraday },
+  "faraday-yasalari": { [faradayCopperTitle]: faraday },
   "molekul-geometrisi": { "Dört bölge: düzgün dört yüzlü": tetra },
   "ayt-alkenler": { "Cis–trans için önce iki karbonu incele": cisTrans },
   elektroliz: { "Eriyik NaCl ile sulu NaCl aynı değildir": meltVsAq },

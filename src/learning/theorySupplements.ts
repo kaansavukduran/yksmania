@@ -64,6 +64,7 @@ import { depth236Supplements } from "./depth236";
 import { signedBinomial035 } from "./signedBinomialSource035Model";
 import { statisticsSource037Classes } from "./statisticsSource037Revision";
 import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
+import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } from "./faradayCopper";
 
 interface TheorySupplement {
   title: string;
@@ -82,6 +83,14 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "faraday-yasalari": [{
+    title: faradayCopperTitle,
+    figureTitle: faradayCopperTitle,
+    paragraphs: ["Tabloda önce aynı süreli satırları, sonra aynı yüke sahip satırları karşılaştır. Şemadaki değerleri değiştirerek bakır kütlesini denetle."],
+    summary: "2 A · 1800 s ile 4 A · 900 s aynı yükü verir. Stok ve verim koşulları aynıysa biriken bakır kütlesi de eşittir.",
+    table: faradayCopperComparison,
+    examples: [faradayCopperExample],
+  }],
   ...numberDepth202Supplements,
   ...geometryDepth203Supplements,
   ...geometryDepth206Supplements,

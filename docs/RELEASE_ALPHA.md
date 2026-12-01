@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.384.0 · Aynı yükle aynı bakır kütlesini bul
+
+Faraday çiziminde akım ve süre ayrı değişir. Öğrenci aynı yükü veren iki ayarı seçer, sonuç tablosunu okur ve bakır kütlesine giden adımları Kopya Kağıdı’nda açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#faraday-bağıntısında-akım-ve-süre)
+
 # ÖSYM Mania 0.383.0 · Büretten titrasyon eğrisine
 
 Öğrenci büret okumalarının farkından 20 mL’yi bulur. Aynı örneğin pH eğrisinde 19, 20 ve 21 mL’de hangi iyonun arttığını inceler. Kopya Kağıdı hesap tablosunu ve son çözüm adımında aynı eğriyi açar. [AYT Kimya](TTKB2026_AYT_KIMYA.md#büret-okumaları-ve-ph-eğrisi)

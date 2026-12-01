@@ -169,7 +169,7 @@ export const academyAytElectrochemistry = [
       { speaker: "Aion", text: "Her iyonun kaç elektron aldığını kontrol et. Turnike bazen iki bilet ister." },
     ],
     method: "Sabit akımda yük Q = I·t ve elektron molü n(e⁻) = Q/F. F yaklaşık 96 485 C/mol’dür. Bir metal iyonu z elektron alıyorsa ideal metal molü n(e⁻)/z. Kütle için bunu molar kütleyle çarp.",
-    activity: { figureTitle: "Elektron molünden ürün molüne geç", instructions: "Akım ve süre değerleriyle yükü oku. Bir iyonun istediği elektron sayısı değiştiğinde metal molünü takip et." },
+    activity: { figureTitle: "Elektron molünden ürün molüne geç", instructions: "Önce 2 A ve 30 dk seç. Sonra 4 A ve 15 dk ile yükü, elektron molünü ve bakır kütlesini karşılaştır." },
     example: { question: "Tam verimli modelde 1 mol elektron, Ag⁺ iyonlarından kaç mol Ag biriktirir?", steps: ["Ag⁺ + e⁻ → Ag, iyon başına bir elektron.", "1 mol elektron 1 mol Ag verir."] },
     challenge: {
       title: "Bakırın İki Bilet Hesabı",
