@@ -127,6 +127,7 @@ export interface AcademyEpisode {
   activity:
     | { figureTitle: string; figure?: FigureDef; instructions: string }
     | { passage: string[]; evidence: number; instructions: string };
+  relatedActivity?: { figureTitle: string; instructions: string };
   challenge: {
     title: string;
     question: string;

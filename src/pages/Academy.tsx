@@ -256,6 +256,15 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 </p>
               </>
             )}
+            {episode.relatedActivity && (
+              <details className="academy-example">
+                <summary>{episode.relatedActivity.figureTitle}</summary>
+                <p>{episode.relatedActivity.instructions}</p>
+                <Suspense fallback={<p role="status">Şekil açılıyor…</p>}>
+                  <SectionFigure guideId={episode.lessonId} title={episode.relatedActivity.figureTitle} />
+                </Suspense>
+              </details>
+            )}
             <details className="academy-example">
               <summary>Çözümlü örnek</summary>
               <p>{episode.example.question}</p>

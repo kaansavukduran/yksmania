@@ -1,8 +1,8 @@
 {
-  "version": "0.367.0",
+  "version": "0.368.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mutlak Değer dersindeki iki alıştırmada verilen noktalar, uzaklık şeması ve çözüm noktaları ayrı çizimlerde görünür. İpucu çözüm değerlerini açmaz.",
-    "en": "Two absolute value exercises now show the given points, distance hints and answer diagrams in separate stages."
+    "tr": "Türevin Geometrik Yorumu dersinde 24 metre çitle en büyük alanı bul. Bahçe planı ve alan grafiği ders, Kopya Kağıdı ve Teğet Ustası hikâyesinde aynı ölçüleri kullanır.",
+    "en": "Maximize a garden area with 24 meters of fence. The lesson, cheat sheet, and story share the same interactive plan and graph."
   }
 }

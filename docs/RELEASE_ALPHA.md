@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.368.0 · Üç çit kenarıyla alanı büyüt
+
+24 metre çitin ne kadarını iki yana ayıracağını seç. Bahçe planı ve alan grafiği aynı ölçülerle değişir. Çözümlü örnek, Kopya Kağıdı ve Teğet Ustası’nın İnceleme bölümü aynı modeli kullanır. [TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
+
 # ÖSYM Mania 0.367.0 · Mutlak değer alıştırmalarında sayı doğrusu
 
 İki alıştırmada verilen noktaları sayı doğrusunda gör. İpucunda hangi aralığa veya yöne bakacağını, çözümde ölçülen uzaklığı ve iki sonucu adım adım oku. [Kaynak eşleşmesi](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-matematik-dersleri)

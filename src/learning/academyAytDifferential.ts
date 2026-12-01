@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { gardenAreaTitle } from "./gardenArea";
 
 export const academyAytDifferential = [
   {
@@ -61,6 +62,7 @@ export const academyAytDifferential = [
     ],
     method: "Türevlenebilir y = f(x) eğrisine x = a noktasında çizilen teğet, (a, f(a)) noktasından geçer ve eğimi f′(a)’dır. Denklem y − f(a) = f′(a)(x − a). a değerini, eğimi ve teğetin y kesişimini birbirine karıştırma.",
     activity: { figureTitle: "Yerel doğrusal tahmin ile kesin değeri karşılaştır", instructions: "Girdiyi temas noktasına yaklaştır veya uzaklaştır. Eğri değeri ile teğet üzerindeki tahminin farkını oku." },
+    relatedActivity: { figureTitle: gardenAreaTitle, instructions: "Usta bu kez 24 metrelik çiti üç kenara paylaştırıyor. Aion’la bahçe derinliğini değiştir ve alanın hangi noktadan sonra küçüldüğünü grafikten oku." },
     example: { question: "f(x) = x² eğrisine x = 1’deki teğet nedir?", steps: ["Nokta (1, 1), eğim f′(1) = 2.", "y − 1 = 2(x − 1), yani y = 2x − 1." ] },
     challenge: {
       title: "İkinci Teğet Notu",
