@@ -8,6 +8,10 @@ import { rect } from "./biologyFigures059Kit";
  * yazılmaz. Çizim birimi: genişlik yaklaşık 12, yükseklik en çok 7,5.
  */
 
+/** Show the dominant allele first when writing a genotype. */
+export const joinAlleles = (first: string, second: string) =>
+  first <= second ? first + second : second + first;
+
 export type Cell = { s: string; tone: Tone; off?: boolean; on?: boolean };
 
 /** En büyük ortak bölen (kesir sadeleştirme). */

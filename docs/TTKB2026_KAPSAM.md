@@ -9,7 +9,7 @@
 | [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Eşlik ve benzerlik koşullarının çizimde gerekçelendirilmesi |
 | [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Seri devre direnci, batan hacim ve dalgada ardışık tepe seçimi |
 | [TYT Kimya](TTKB2026_TYT_KIMYA.md) | 55 | Açık kalan bağ, çözünme ve tanecik çizimlerini ilgili Kağıt maddelerine bağlama |
-| [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | Ebeveyn seçimiyle kurulan Punnett karesi |
+| [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | AB0 gösterimlerinin eşleştirilmesi ve eşey kromozomlarının gamet seçimi |
 | [TYT Tarih](TTKB2026_TYT_TARIH.md) | 24 | 1960 sonrası konu başlıkları ve tarihî haritalar |
 | [TYT Coğrafya](TTKB2026_TYT_COGRAFYA.md) | 40 | Gerçek nüfus piramidi ve sorgulanabilir harita katmanları |
 | [TYT Felsefe](TTKB2026_TYT_FELSEFE.md) | 17 | Mimari örnekte gözlemden estetik yargıya geçiş |

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.353.0 · Ebeveyn ve gamet seçimi
+
+Punnett karesinde ebeveyn çiftini ve kutuyu seç. Kutuyu oluşturan iki aleli ve genotip ile fenotip paylarını oku. Ders, Kopya Kağıdı ve Bezelyenin Dört Kutulu Daveti çevrimdışı çalışır. [2026 TTKB karşılığı](TTKB2026_TYT_BIYOLOJI.md#dört-somut-iyileştirme-alanı)
+
 # ÖSYM Mania 0.352.0 · Ulaşım süresi ve bilet bedeli
 
 Otobüsü ve aktarmalı yolu aynı başlangıç saatinden karşılaştır. Son varış saatini değiştir, bekleme ve bilet bedelini birlikte oku. Çizelge, çözümlü örnek ve Kopya Kağıdı çevrimdışı açılır. [2026 TTKB karşılığı](TTKB2026_TYT_MATEMATIK.md#kazanımdan-uygulamaya-açık-takip)

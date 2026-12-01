@@ -1,8 +1,8 @@
 {
-  "version": "0.352.0",
+  "version": "0.353.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Hız Problemleri’nde otobüs ve aktarmalı yolu zaman çizelgesinde karşılaştır. En geç varış saatini değiştir ve bekleme, yol ve bilet bedelini birlikte oku.",
-    "en": "Compare a direct bus and a route with a transfer. Change the arrival deadline and read waiting time, travel time, and fare together."
+    "tr": "Punnett karesinde ebeveyn çiftini ve kutuyu değiştir. İki gametin birleşmesini ve genotip ile görünüş oranlarını ders, Kopya Kağıdı ve hikâyede oku.",
+    "en": "Change the parent pair and select a Punnett square cell. Follow the two gametes and read the genotype and phenotype ratios in the lesson, cheat sheet, and story."
   }
 }

@@ -1,7 +1,7 @@
 # Güncel durum
 
-- Çalışma dalı `forge/ttkb-travel-comparison-352`, 0.352.0. Hız Problemleri’nde ulaşım zamanı ve bilet bedeli. [2026 kaynak denetimi](../docs/TTKB2026_TYT_MATEMATIK.md)
-- GitHub Pages 0.330.0 canlı. 0.331.0 ana dalda aynı SHA ile Chromium kurulum denemesi 2. Cloudflare 1 Aralık tarihli geri okumada 0.177.0. [Pages durumu](https://kaansavukduran.github.io/yksmania/version.json) · [0.331 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46665132061)
+- Çalışma dalı `forge/ttkb-punnett-selection-353`, 0.353.0. Seçilebilir Punnett karesi ve ayrı hikâye örnekleri. [2026 Biyoloji denetimi](../docs/TTKB2026_TYT_BIYOLOJI.md)
+- GitHub Pages 0.331.0 canlı. 0.332.0 ana dal CI’da. Cloudflare 1 Aralık geri okumasında 0.177.0. [0.331 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46679273190) · [0.332 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46684512966)
 - Mevcut 510 konu kimliği 2026 TTKB ile karşılaştırıldı. Konu ve PDF açıkları tablolarda. [2026 kazanım açıkları](../docs/TTKB2026_KAPSAM.md) · [Konu envanteri](../docs/KONU_KAPSAMI.md)
-- Sıradaki kaynak işi, TTKB s. 212’ye göre Mendel Genetiği’nde ebeveyn çiftini ve seçili Punnett kutusunu değiştirerek olasılıkları okumak.
+- Sıradaki kaynak işi, TTKB s. 180’e göre AYT Fotoelektrik’te kesme gerilimi sınırı ve Kopya Kağıdı’nda üç grafik.
 - Önceki sürümlerin değişiklikleri ve yayınları [durum geçmişinde](HISTORY.md). [Yayın kuralları](OPS.md) · [İlerleme tablosu](../docs/ILERLEME.md)

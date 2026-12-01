@@ -1,3 +1,4 @@
+import { academyCrossFigure } from "./sectionFigures/mendelCrossFigure";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { circle, poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -61,7 +62,11 @@ export const academyTytInheritance = [
       { speaker: "Aion", text: "Her gamet bu lokus için bir alel taşır. İki ebeveynin gametlerini ayrı kenarlara yaz." },
     ],
     method: "Aa ebeveyni okul modelinde eşit olasılıkla A veya a gameti verir. Punnett karesi iki ebeveynden gelen alelleri birleştirir. Bir özellik tam baskınlıkla kalıtılıyorsa genotip ve görünüş oranları farklı olabilir.",
-    activity: { figureTitle: "Punnett karesini ebeveynlerden kur", instructions: "Gamet başlıklarından bir kutu üret. İki ebeveynin katkısını ve birleşen genotipi söyle." },
+    activity: {
+      figureTitle: "Punnett karesini ebeveynlerden kur",
+      figure: academyCrossFigure,
+      instructions: "Ebeveyn çiftini değiştir. Kutu sürgüsünü ilerletip her ebeveynden gelen birer aleli izle.",
+    },
     example: { question: "AA ile aa çaprazlanıyor. Yavruların genotipi ne olur?", steps: ["İlk ebeveyn yalnız A, ikinci yalnız a gameti verir.", "Bu modelde her kutu Aa olur."] },
     challenge: {
       title: "İkinci Bezelye Çekilişi",

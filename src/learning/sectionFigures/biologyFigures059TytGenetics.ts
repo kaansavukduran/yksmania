@@ -1,6 +1,7 @@
+import { mendelCrossFigure } from "./mendelCrossFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 import { pad, rect } from "./biologyFigures059Kit";
-import { bars, frac, punnett, tally } from "./biologyFigures059TytKit";
+import { bars, frac, joinAlleles as join, punnett, tally } from "./biologyFigures059TytKit";
 
 /*
  * TYT Biyoloji · Mendel genetiği, Mendel'den sapmalar, kan grupları ve eşey
@@ -11,8 +12,6 @@ import { bars, frac, punnett, tally } from "./biologyFigures059TytKit";
  * olasılıklı birleşme yollarıdır, gerçek çocuk sayısı değildir.
  */
 
-/** İki alel → genotip (büyük harf önce): "a" + "A" → "Aa". */
-const join = (p: string, q: string) => (p <= q ? p + q : q + p);
 /** İki lokuslu gametlerden genotip: "Ab" + "aB" → "AaBb". */
 const join2 = (p: string, q: string) => join(p[0], q[0]) + join(p[1], q[1]);
 const dom = (g: string, k: string) => g.includes(k);
@@ -52,16 +51,6 @@ const firstCross: FigureDef = {
         "Dört kutu dört gerçek çocuk değil, eş olasılıklı birleşme yollarıdır.",
       ],
     };
-  },
-};
-
-const backcross: FigureDef = {
-  caption:
-    "Aa × aa karesi: satıra Aa'nın gametleri (A, a), sütuna aa'nın gametleri (a, a). İki kutu Aa, iki kutu aa; her biri 1/2. 3:1 kalıbı bu eşleşmeye ait değildir.",
-  alt: "2 × 2 Punnett karesi: üst satırda iki Aa, alt satırda iki aa kutusu; sağda genotip çubukları 1/2 ve 1/2, fenotip çubukları baskın 1/2, çekinik 1/2.",
-  draw: () => {
-    const f = monoFigure(["A", "a"], ["a", "a"]);
-    return { els: f.els, readout: [`Aa × aa → Aa ${frac(f.domN, 4)}, aa ${frac(4 - f.domN, 4)}.`, "Yinelenen gamet kutularının her biri olasılık ağırlığını korur."] };
   },
 };
 
@@ -467,7 +456,7 @@ const xCond: FigureDef = {
 export const biologyFigures059TytGenetics: Record<string, Record<string, FigureDef>> = {
   "mendel-genetigi": {
     "İlk çaprazlama ile kendileştirme farklıdır": firstCross,
-    "Punnett karesini ebeveynlerden kur": backcross,
+    "Punnett karesini ebeveynlerden kur": mendelCrossFigure,
     "Bağımsız iki karakteri ayrı çöz": dihybrid,
     "Test çaprazlamasında kanıtın yönü": testCross,
     "Koşullu olasılık örnek uzayı değiştirir": conditional,

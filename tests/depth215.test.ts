@@ -87,7 +87,12 @@ describe("depth 0.215.0 TYT Biyoloji kalıtım", () => {
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
       }
-      expect(theorySupplements[id]).toEqual([supplement]);
+      expect(theorySupplements[id]).toEqual(id === "mendel-genetigi"
+        ? [expect.objectContaining({
+            title: "Punnett karesini ebeveynlerden kur",
+            figureTitle: "Punnett karesini ebeveynlerden kur",
+          }), supplement]
+        : [supplement]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;

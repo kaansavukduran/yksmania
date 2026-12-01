@@ -111,6 +111,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth236Supplements,
   [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement],
+  "mendel-genetigi": [{
+    title: "Punnett karesini ebeveynlerden kur",
+    figureTitle: "Punnett karesini ebeveynlerden kur",
+    paragraphs: ["Ebeveyn çiftini değiştir, ardından seçili kutuya gelen iki aleli oku. AA ebeveyn yalnız A gameti verir. Kenarda A’nın iki kez yazılması, eş paylı dört kutuyu korur."],
+    summary: "Bir gamet her ebeveynden gelir. Aynı genotipi veren kutuları say. Tam baskınlıkta AA ve Aa görünüşlerini birlikte say.",
+  }, ...depth215Supplements["mendel-genetigi"]],
   "enzimler": [enzymeTemperatureSupplement],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",
