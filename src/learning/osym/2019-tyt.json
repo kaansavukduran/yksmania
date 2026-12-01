@@ -1819,14 +1819,15 @@
   "c": "TYT-GEO-04",
   "c2": "TYT-GEO-03",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-ucgende-acilar-031",
   "topicNote": "katlamada kenar karşılaştırma",
   "pattern": "Açıları verilen üçgen kâğıdın köşesi diğer köşeye katlanınca oluşan uzunlukları sıralama.",
   "skill": "Katlama izinin kenar orta dikmesi olduğunu ve açı-kenar bağıntısını kullanır.",
   "trap": "Katlanan parçanın uzunluğunu açı büyüklüğünden bağımsız varsaymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 31
  },
  {
   "y": 2019,

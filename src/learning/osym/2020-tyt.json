@@ -1818,7 +1818,7 @@
   "a": "D",
   "c": "TYT-GEO-03",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgende-acilar-031",
   "topic2": null,
   "topicNote": "tam açı ve iç açılar",
   "pattern": "Aynı köşede birleşen özdeş üçgenlerin sayısından başka bir köşe için sayı bulma.",
@@ -1826,7 +1826,8 @@
   "trap": "Tam açıyı 180 derece alıp köşe açılarını yanlış hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2020,

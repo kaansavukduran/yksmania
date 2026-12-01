@@ -1799,7 +1799,7 @@
   "a": "D",
   "c": "TYT-GEO-03",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgende-acilar-031",
   "topic2": null,
   "topicNote": "ikizkenar üçgenlerle açı",
   "pattern": "Dört eş ikizkenar üçgenden oluşan desende taban açısını bulma.",
@@ -1807,7 +1807,8 @@
   "trap": "Desendeki açıların bir doğru üzerinde değil tam açıda birleştiğini gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2018,
@@ -1934,14 +1935,15 @@
   "c": "TYT-GEO-11",
   "c2": "TYT-GEO-03",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-ucgende-acilar-031",
   "topicNote": "düzgün çokgen açıları",
   "pattern": "Kenarı ortak düzgün dokuzgen ve beşgende iki köşeyi birleştiren doğruyla oluşan açıyı bulma.",
   "skill": "İç açılar farkından ikizkenar üçgen kurup taban açısını hesaplar.",
   "trap": "Dokuzgenin iç açısını yanlış hesaplamak ya da ikizkenarlığı görmemek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2018,

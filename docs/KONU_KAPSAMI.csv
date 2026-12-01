@@ -32,7 +32,7 @@ TYT;Kimya;Periyodik cetvel genel özellikler;detail-146;periyodik-sistem;30;8;6;
 TYT;Fizik;Newton hareket yasaları;detail-117;newton;31;13;6;13;4;1;3;iki-ekibin-arabasi
 TYT;Fizik;Enerji ve hareket;detail-118;enerji-ve-hareket;32;32;15;32;15;1;4;havada-tutulan-canta
 TYT;Matematik;Bölme Bölünebilme Kuralları;detail-200;bolme-bolunebilme;33;18;6;18;6;1;6;kalan-treni
-TYT;Matematik;Ebob Ekok;detail-201;ebob-ekok;34;18;6;18;6;1;6;iki-zilin-bulusmasi
+TYT;Matematik;Ebob Ekok;detail-201;ebob-ekok;34;19;7;19;7;1;6;iki-zilin-bulusmasi
 TYT;Matematik;Rasyonel Sayılar;detail-202;rasyonel-sayilar;35;11;8;11;4;1;6;pasta-kesim-tezgahi
 TYT;Türkçe;Ses bilgisi;detail-250;ses-bilgisi;36;11;12;11;2;1;4;sahap-gumrugunde-sesin-yeri
 TYT;Türkçe;Sözcükte yapı;detail-251;sozcukte-yapi;37;12;12;12;2;1;5;ek-fabrikasinin-iki-muhru
@@ -483,7 +483,7 @@ TYT;Geometri;Üçgende açılar;topic-tyt-geo-ucgende-acilar-031;tyt-geo-ucgende
 TYT;Geometri;Üçgen eşitsizliği ve açı–kenar ilişkisi;topic-tyt-geo-ucgen-esitsizligi-031;tyt-geo-ucgen-esitsizligi-031;482;12;7;8;6;1;4;cubuk-kapanma-krizi
 TYT;Geometri;Dik üçgen: Pisagor ve Öklid;topic-tyt-geo-dik-ucgen-031;tyt-geo-dik-ucgen-031;483;10;6;7;4;1;6;hipotenus-ekspresi
 TYT;Geometri;Üçgenlerde eşlik ve benzerlik;topic-tyt-geo-eslik-benzerlik-031;tyt-geo-eslik-benzerlik-031;484;12;6;7;5;3;8;kelebek-klonlayici
-TYT;Geometri;Üçgende yardımcı elemanlar ve merkezler;topic-tyt-geo-ucgen-merkezleri-031;tyt-geo-ucgen-merkezleri-031;485;12;6;6;4;3;11;kenarortay-golemi
+TYT;Geometri;Üçgende yardımcı elemanlar ve merkezler;topic-tyt-geo-ucgen-merkezleri-031;tyt-geo-ucgen-merkezleri-031;485;13;7;7;5;3;11;kenarortay-golemi
 TYT;Geometri;Çokgenler: açı, köşegen ve düzgünlük;topic-tyt-geo-cokgenler-032;tyt-geo-cokgenler-032;486;11;6;6;4;1;3;sekizgen-ari-krali
 TYT;Geometri;Dörtgenlerin özellikleri ve aile ilişkileri;topic-tyt-geo-dortgen-hiyerarsi-032;tyt-geo-dortgen-hiyerarsi-032;487;13;7;6;4;1;3;dortgen-soy-agaci
 TYT;Geometri;Yamuk ve deltoid;topic-tyt-geo-yamuk-deltoid-032;tyt-geo-yamuk-deltoid-032;488;11;6;6;4;2;6;yamuk-iskele
@@ -493,7 +493,7 @@ TYT;Geometri;Piramitler: yükseklik, yüzey ve kesit;topic-tyt-geo-piramitler-03
 TYT;Geometri;Geometrinin dili: kaynakla pekiştirme;topic-tyt-geo-acilar-kaynak-pekitirme-032;tyt-geo-acilar-kaynak-pekitirme-032;492;13;10;7;3;1;7;acinin-adresi
 TYT;Matematik;Asal sayılar: elekten kaynak sorularına;topic-tyt-mat-asal-kaynak-032;tyt-mat-asal-kaynak-032;493;20;12;6;3;1;6;karekok-kontrol-kulesi
 TYT;Matematik;Faktöriyel: çarpımdan kaynak problemlerine;topic-tyt-mat-faktoriyel-kaynak-033;tyt-mat-faktoriyel-kaynak-033;494;20;16;8;2;1;7;sifir-basima-sirasi
-TYT;Matematik;EBOB ve EKOK: ortak birimden kaynak problemlerine;topic-tyt-mat-ebob-ekok-kaynak-034;tyt-mat-ebob-ekok-kaynak-034;495;29;24;12;3;1;6;kare-fayans-zanaati
+TYT;Matematik;EBOB ve EKOK: ortak birimden kaynak problemlerine;topic-tyt-mat-ebob-ekok-kaynak-034;tyt-mat-ebob-ekok-kaynak-034;495;30;25;13;4;1;6;kare-fayans-zanaati
 TYT;Matematik;Rasyonel sayılar: bütün, işlem ve kaynak problemleri;topic-tyt-mat-rasyonel-kaynak-035;tyt-mat-rasyonel-kaynak-035;496;26;20;12;3;1;6;devreden-etiket
 TYT;Matematik;Birinci dereceden denklemler: eşitliği koru, modeli kur;topic-tyt-mat-dogrusal-denklemler-kaynak-036;tyt-mat-dogrusal-denklemler-kaynak-036;497;40;37;15;4;1;6;jeton-dogrusu
 TYT;Matematik;Basit eşitsizlikler: sırayı koru, bütün çözümü gör;topic-tyt-mat-basit-esitsizlikler-kaynak-037;tyt-mat-basit-esitsizlikler-kaynak-037;498;40;44;17;5;1;7;iki-kapili-dogrultu

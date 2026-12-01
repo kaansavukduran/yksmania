@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import curriculum from "../src/data/curriculum.json";
-import { officialBooklets } from "../src/domain/pastExams";
+import { officialBooklets, pastExamReferencesForTopic } from "../src/domain/pastExams";
 import { studyTopics } from "../src/domain/studyPlan";
 import { osymBooklets, osymRows } from "../src/learning/osym";
 import { processedBooklets, rowsForTopic } from "../src/domain/osymPatterns";
@@ -64,6 +64,39 @@ describe("processed ÖSYM booklets", () => {
         y, e: "TYT", test: "Temel Matematik", q, physicalPage, a, subject: "tyt-geometri", [slot]: topic,
       }));
     }
+  });
+
+  it("places verified triangle-angle and auxiliary-line questions on their detailed topics", () => {
+    const angles = "topic-tyt-geo-ucgende-acilar-031";
+    const centers = "topic-tyt-geo-ucgen-merkezleri-031";
+    const angleRows = rowsForTopic(osymRows, angles);
+    const centerRows = rowsForTopic(osymRows, centers);
+    const rowsByTopic = { [angles]: angleRows, [centers]: centerRows };
+    const verified = [
+      [2018, 30, 30, "D", "topic", angles],
+      [2018, 37, 32, "B", "topic2", angles],
+      [2019, 31, 31, "D", "topic2", angles],
+      [2020, 31, 32, "D", "topic", angles],
+      [2021, 31, 35, "D", "topic", angles],
+      [2021, 34, 36, "E", "topic", centers],
+      [2023, 31, 31, "E", "topic2", angles],
+      [2023, 32, 32, "B", "topic", angles],
+      [2023, 33, 32, "D", "topic", angles],
+      [2025, 33, 33, "E", "topic2", angles],
+      [2026, 31, 34, "E", "topic2", angles],
+    ] as const;
+
+    for (const [y, q, physicalPage, a, slot, topic] of verified) {
+      expect(rowsByTopic[topic]).toContainEqual(expect.objectContaining({
+        y, e: "TYT", test: "Temel Matematik", q, physicalPage, a, subject: "tyt-geometri", [slot]: topic,
+      }));
+    }
+
+    const existing = { y: 2024, e: "TYT", test: "Temel Matematik", q: 32 };
+    expect(angleRows).not.toContainEqual(expect.objectContaining(existing));
+    expect(pastExamReferencesForTopic(angles)).toContainEqual(expect.objectContaining({
+      bookletId: "2024-tyt", test: existing.test, question: existing.q, page: 34, answerPage: 43, answer: "E",
+    }));
   });
 
   it("describes questions in our own short sentences, never as a transcript", () => {

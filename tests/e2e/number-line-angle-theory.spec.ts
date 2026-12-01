@@ -708,6 +708,34 @@ test("The squared radical equation includes a candidate from the negative branch
   expect(learning(await storage(page))).toEqual(before);
 });
 
+test("An equilateral triangle keeps three perpendicular distances constant in sum offline", async ({ page, context }) => {
+  test.setTimeout(75_000);
+  await prepare(page, true);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  const lesson = "tyt-geo-ucgen-merkezleri-031";
+  const title = "İç noktadan kenarlara üç dik uzaklığı topla";
+  await page.goto(`/#/lesson?id=${lesson}`);
+  await page.locator(".guide-contents summary").click();
+  await page.getByRole("button", { name: title, exact: true }).click();
+  const model = figure(page, title);
+  const position = model.getByRole("slider", { name: /P’nin yatay konumu/ });
+  await expect(model).toContainText("AB ≈ 3,46 cm · BC ≈ 1,73 cm · CA ≈ 5,2 cm");
+  await expect(model).toContainText("Uzaklıkların toplamı ≈ 10,39 cm");
+  await position.press("Home");
+  await expect(model).not.toContainText("BC ≈ 1,73 cm");
+  await expect(model).toContainText("Uzaklıkların toplamı ≈ 10,39 cm");
+  await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(model).toContainText("AB ≈ 5,2 cm");
+  await checkFrame(page, model);
+
+  await page.goto(`/#/cheatsheets?topic=topic-${lesson}`);
+  const sheetModel = figure(page.locator(".cheat-section"), title);
+  await sheetModel.getByRole("slider", { name: /P’nin yatay konumu/ }).press("End");
+  await expect(sheetModel).toContainText("Uzaklıkların toplamı ≈ 10,39 cm");
+  expect(learning(await storage(page))).toEqual(before);
+});
+
 test("Three irrational roots share a number line in the lesson and cheat sheet", async ({ page, context }) => {
   test.setTimeout(75_000);
   await prepare(page, true);

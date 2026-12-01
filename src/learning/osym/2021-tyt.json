@@ -1818,7 +1818,7 @@
   "a": "D",
   "c": "TYT-GEO-03",
   "c2": "TYT-GEO-01",
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgende-acilar-031",
   "topic2": null,
   "topicNote": "yön değiştirme ve ikizkenar",
   "pattern": "Yön ve dönüş açılarıyla verilen yürüyüşte aynı noktaya ulaşmak için gereken dönüşü bulma.",
@@ -1826,7 +1826,8 @@
   "trap": "Dönüş açısını üçgenin iç açısı sanmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2021,
@@ -1876,7 +1877,7 @@
   "a": "E",
   "c": "TYT-GEO-08",
   "c2": "TYT-GEO-10",
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgen-merkezleri-031",
   "topic2": null,
   "topicNote": "ikisi doğru ikisi yanlış",
   "pattern": "Dik, kenarortay, açıortay ve alan eşitliği ifadelerinden hangi ikisinin birlikte doğru olabileceğini bulma.",
@@ -1884,7 +1885,8 @@
   "trap": "Kenarortay ile alan eşitliğinin birbirine denk olduğunu görmemek.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2021,

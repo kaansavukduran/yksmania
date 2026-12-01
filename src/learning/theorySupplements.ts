@@ -5,6 +5,7 @@ import type { GuideSection, WorkedExample } from "./guides/types";
 import { numberDepth202Supplements } from "./numberDepth202";
 import { depth211Supplements } from "./depth211";
 import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDepth203";
+import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import {
   circleAngleSupplement206, geometryDepth206Supplements, prismSupplement206, pyramidSupplement206, solidSupplement206,
 } from "./geometryDepth206";
@@ -40,6 +41,7 @@ import { depth235Supplements } from "./depth235";
 import { depth236Supplements } from "./depth236";
 import { signedBinomial035 } from "./signedBinomialSource035Model";
 import { statisticsSource037Classes } from "./statisticsSource037Revision";
+import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
 
 interface TheorySupplement {
   title: string;
@@ -92,6 +94,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "tyt-geo-ucgen-merkezleri-031": [
+    ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
+    equilateralDistancesSupplement,
+  ],
   "genetik-cesitlilik": [{
     title: "Tek mayozun ürünleriyle olası türleri ayır",
     figureTitle: "Tek mayozun ürünleriyle olası türleri ayır",
@@ -763,6 +769,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "İlk eğim +6, ikinci −2 L/saat. 4. saatte 28 L. Bütün aralık 6/5=1,2 L/saat.",
   }],
+  "ebob-ekok": [ebobSpreadsheetSupplement],
+  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement],
   "carpanlara-ayirma": [{
     title: "x² yerine u yazarak dört kökü bul",
     figureTitle: "x² yerine u yazarak dört kökü bul",

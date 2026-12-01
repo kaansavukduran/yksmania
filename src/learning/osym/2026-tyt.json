@@ -1819,14 +1819,15 @@
   "c": "TYT-GEO-06",
   "c2": "TYT-GEO-03",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-ucgende-acilar-031",
   "topicNote": "karede dar açılı çeşitkenar",
   "pattern": "Kare içinde açıları verilen beş üçgenden dar açılı çeşitkenar olanını bulma.",
   "skill": "Kare ve eşkenar üçgen açılarını kullanarak her üçgenin açılarını belirler.",
   "trap": "Eşkenar üçgeni ya da kenarları eşit görüneni çeşitkenar saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2026,

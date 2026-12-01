@@ -1,3 +1,4 @@
+import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import {
   add,
   ang,
@@ -1392,6 +1393,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];
 
 const ucgenMerkezleri: Record<string, FigureDef> = {
+  [equilateralDistancesTitle]: equilateralDistancesFigure,
   "Dört çizginin dört ayrı görevi": {
     caption:
       "Aynı genel üçgende dört çizgiyi tek tek aç. Her biri farklı bir işaretle tanınır: eş parça, eş açı, 90° köşeden, 90° orta noktadan.",

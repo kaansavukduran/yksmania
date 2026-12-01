@@ -3,9 +3,12 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
-import { SectionFigureView, type FigureDef } from "../src/learning/sectionFigures/figureKit";
+import { SectionFigureView, dist, type FigureDef } from "../src/learning/sectionFigures/figureKit";
 import { geometryFigures063Sheets } from "../src/learning/sectionFigures/geometryFigures063Sheets";
-import { lessonGuides } from "../src/learning/guides";
+import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { studyCheatSheet } from "../src/learning/cheatsheetContent";
+import { centerSupplement205 } from "../src/learning/geometryDepth205";
+import { equilateralDistancesTitle } from "../src/learning/equilateralDistances330";
 import { questionTactics, tacticsFor } from "../src/learning/questionTactics";
 import { lessons } from "../src/domain/content";
 
@@ -18,6 +21,26 @@ const fig = (guide: string, title: string): FigureDef => {
   if (!def) throw Error(`eksik figür: ${guide} / ${title}`);
   return def;
 };
+
+it("keeps the three perpendicular distances equal in sum to the height throughout the triangle", () => {
+  const lessonId = "tyt-geo-ucgen-merkezleri-031";
+  const topicId = `topic-${lessonId}`;
+  const def = fig(lessonId, equilateralDistancesTitle);
+  const guide = studyGuide(lessonId);
+  const sheet = studyCheatSheet(topicId);
+  expect(guide?.sections.find(({ title }) => title === equilateralDistancesTitle)?.figureTitle).toBe(equilateralDistancesTitle);
+  expect(guide?.sections.some(({ title }) => title === centerSupplement205.title)).toBe(true);
+  expect(sheet?.sections.find(({ title }) => title === equilateralDistancesTitle)?.figureTitle).toBe(equilateralDistancesTitle);
+  expect(sheet?.examples.find(({ title }) => title === "İki uzaklıktan üçüncüyü bul")?.stepFigures?.[1]).toBe(equilateralDistancesTitle);
+  expect(def.draw(50, 0).readout?.[0]).toBe("AB ≈ 3,46 cm · BC ≈ 1,73 cm · CA ≈ 5,2 cm");
+
+  for (const frame of frames(def)) {
+    const distances = frame.els.flatMap((element) => element.k === "seg" && element.bold ? [dist(element.a, element.b)] : []);
+    expect(distances).toHaveLength(3);
+    expect(distances.every((length) => length > 0)).toBe(true);
+    expect(distances.reduce((sum, length) => sum + length, 0)).toBeCloseTo(6 * Math.sqrt(3), 12);
+  }
+});
 const frames = (def: FigureDef) => {
   const steps = def.steps ? def.steps.map((_, i) => i) : [0];
   const picks = [-1, ...(def.picks ?? []).map((_, i) => i)];

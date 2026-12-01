@@ -1857,14 +1857,15 @@
   "c": "TYT-GEO-01",
   "c2": "TYT-GEO-03",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-ucgende-acilar-031",
   "topicNote": "yelpaze parçalarının tepe açısı",
   "pattern": "Açık ve kapalı yelpaze görünümündeki açı farklarından bir parçanın tepe açısını bulma.",
   "skill": "İki konumdaki açı ilişkilerinden denklem kurup tepe açılarını bulur.",
   "trap": "Kapalı görünümdeki açı farklarını hangi kenarlar arasında ölçüldüğünü karıştırarak eşleştirmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2025,

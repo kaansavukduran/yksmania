@@ -1,5 +1,12 @@
 # Güncel durum
 
+## 1 Aralık 2026 · 0.330.0 Matematik ve Geometri
+
+- 19 TYT Geometri başlığı 2026 TTKB kazanımlarıyla karşılaştırıldı. Eşkenar üçgende üç dik uzaklık, küçük alanlarla ispatlanıyor. Hareketli çizim, çözümlü örnek ve Kopya Kağıdı aynı modeli kullanıyor. [TYT Geometri](../docs/TTKB2026_TYT_GEOMETRI.md)
+- EBOB/EKOK’un iki ders yolunda, A2:B2 girişleri değişince `OBEB` ve `OKEK` sonuçları birlikte güncelleniyor. Aynı girdiler Kopya Kağıdı’nın tablosunda ve örneğinde okunuyor. [TYT Matematik](../docs/TTKB2026_TYT_MATEMATIK.md)
+- Üçgende Açılar ve Merkezler’e fiziksel kitapçık sayfası ve cevap anahtarı doğrulanmış 11 soru bağlandı. Katalogda 1.845 sorudan 1.600’ü, TYT Geometri’de 91 sorudan 31’i ayrıntılı konulara bağlı. [Kaynak tablosu](../docs/OSYM_TYT_UCGEN_VE_MERKEZLER.md)
+- Sonraki kaynak açığı TYT Geometri’de TTKB 9.4.4.4, fiziksel 131. sayfa. Birim çemberi 0°–180° arasında okurken düşey ve yatay izdüşümleri, geniş açı işaretlerini ve oranların tanımsız olduğu açılarla birlikte çalış.
+
 ## 1 Aralık 2026 · 0.329.0 kapsam denetimi
 
 - Çalışma planında kayıtlı 510 TYT ve AYT Sayısal konusunun anlatım, çözümlü örnek, Kopya Kağıdı ve video girişleri var. TYT Matematikte 45 başlık TTKB’nin 2026 kazanımlarıyla tek tek eşleştirildi. Kalan kazanım açıkları ve sınav düzeyi belirsizlikleri tabloda. 2027’nin kazanım listesi bu turda doğrulanamadı. [Konu kapsamı](../docs/KONU_KAPSAMI.md) · [TYT Matematik](../docs/TTKB2026_TYT_MATEMATIK.md)

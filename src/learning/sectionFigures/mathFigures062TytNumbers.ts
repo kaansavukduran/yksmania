@@ -1,4 +1,5 @@
 import { ebob034Timeline } from "../ebobEkokSource034Model";
+import { ebobSpreadsheetCases, ebobSpreadsheetFormulas, ebobSpreadsheetTitle } from "../ebobSpreadsheet";
 import { dim, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, factor, fact, gcd, isPrime, lcm, numberLine, pad, rect, sup, table, tn, token, vp } from "./mathFigures062TytKit";
 
@@ -12,6 +13,26 @@ import { cell, factor, fact, gcd, isPrime, lcm, numberLine, pad, rect, sup, tabl
  */
 
 const PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37];
+
+const spreadsheet: FigureDef = {
+  caption: "Sayı çiftini değiştir. C2 ve D2 formülleri aynı giriş aralığını kullanarak yeniden hesaplanır.",
+  alt: "A2 ve B2 giriş hücreleri, C2 EBOB sonucu ve D2 EKOK sonucu. Şeklin altında kullanılan formüller ve hesaplanan değerler yazılıdır.",
+  steps: ebobSpreadsheetCases.map(({ a, b }) => `${a} ve ${b}`),
+  draw: (_, step) => {
+    const { a, b, gcd, lcm, quotients } = ebobSpreadsheetCases[step];
+    return {
+      els: table(0, 0, [2, 2, 2, 2], 0.85, [
+        [{ s: "A2" }, { s: "B2" }, { s: "C2" }, { s: "D2" }],
+        [{ s: String(a), tone: "b" }, { s: String(b), tone: "b" }, { s: String(gcd), tone: "a" }, { s: String(lcm), tone: "c" }],
+      ]),
+      readout: [
+        `C2 · ${ebobSpreadsheetFormulas.gcd} → ${gcd}`,
+        `D2 · ${ebobSpreadsheetFormulas.lcm} → ${lcm}`,
+        `Bölme kontrolü · ${a} ÷ ${gcd} = ${quotients[0]} ve ${b} ÷ ${gcd} = ${quotients[1]}. ${lcm} ÷ ${a} = ${quotients[2]} ve ${lcm} ÷ ${b} = ${quotients[3]}.`,
+      ],
+    };
+  },
+};
 
 /* ===================== Asal sayılar ===================== */
 
@@ -597,7 +618,9 @@ export const mathFigures062TytNumbers: Record<string, Record<string, FigureDef>>
     "Bileşik böleni iki bütçeyle kur": budgets,
     "Bölme 2’leri tüketirse 5 saymak yetmez": zerosAfter,
   },
+  "ebob-ekok": { [ebobSpreadsheetTitle]: spreadsheet },
   "tyt-mat-ebob-ekok-kaynak-034": {
+    [ebobSpreadsheetTitle]: spreadsheet,
     "Asal kopyaları üslerle say": exponentBars,
     "Öklid: büyük sayıyı aynı ortak bölenlerle küçült": euclid,
     "Kareyle kaplama: kenarın bölen olması gerekir": tiling,

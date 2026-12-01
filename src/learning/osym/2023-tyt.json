@@ -1819,14 +1819,15 @@
   "c": "TYT-GEO-02",
   "c2": "TYT-GEO-03",
   "topic": null,
-  "topic2": null,
+  "topic2": "topic-tyt-geo-ucgende-acilar-031",
   "topicNote": "katlamada açı",
   "pattern": "Sayfa köşesi katlanınca satır çizgisiyle oluşan açıdan katlama açısını bulma.",
   "skill": "Katlamada eş açıları ve paralel doğrulardaki iç ters açıları birlikte kullanır.",
   "trap": "Katlanan açıyı yarıya bölmeyi unutmak ya da yanlış paralel açıyı almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2023,
@@ -1837,7 +1838,7 @@
   "a": "B",
   "c": "TYT-GEO-03",
   "c2": "TYT-GEO-02",
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgende-acilar-031",
   "topic2": null,
   "topicNote": "art arda dik üçgen açıları",
   "pattern": "Hipotenüsleri aynı doğruda dizili dik üçgenlerde dış açılardan son açıyı bulma.",
@@ -1845,7 +1846,8 @@
   "trap": "Renkli açının iç açı mı dış açı mı olduğunu karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2023,
@@ -1856,7 +1858,7 @@
   "a": "D",
   "c": "TYT-GEO-03",
   "c2": "TYT-GEO-06",
-  "topic": null,
+  "topic": "topic-tyt-geo-ucgende-acilar-031",
   "topic2": null,
   "topicNote": "60 derece açılı üçgen",
   "pattern": "Bir açısı diğer ikisinin ortalaması olan üçgende iki kenardan üçüncü kenarı bulma.",
@@ -1864,7 +1866,8 @@
   "trap": "60 derecelik açının hangi kenarların arasında kaldığını yanlış yerleştirmek.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2023,

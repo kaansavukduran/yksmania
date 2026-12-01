@@ -1,8 +1,8 @@
 {
-  "version": "0.329.0",
+  "version": "0.330.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik Üçgen sorusuna ölçekli çizim, görselli ipucu ve adım adım çözüm eklendi. Derste 17 resmî ÖSYM soru bağlantısı var. Köklü Sayılar’da kökleri sayı doğrusunda, Yansıma ve Simetri’de iki aynanın sonucunu inceleyebilirsin.",
-    "en": "The right triangle exercise has a scale drawing, a visual hint, and step-by-step worked math. Its lesson links to 17 official questions. Explore roots on a number line and compare two mirror lines in Reflection and Symmetry."
+    "tr": "Eşkenar üçgende üç dik uzaklığın toplamını noktayı taşıyarak incele. EBOB ve EKOK hücreleri iki sayı çiftiyle yeniden hesaplanıyor. Üçgende Açılar ve Merkezler derslerine 11 resmî soru bağlantısı eklendi.",
+    "en": "Move a point inside an equilateral triangle and compare the three perpendicular distances. Recalculate GCD and LCM for two spreadsheet inputs. Eleven official questions are linked in Triangle Angles and Centers."
   }
 }

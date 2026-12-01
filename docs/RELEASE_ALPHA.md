@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.330.0 · Eşkenar üçgen ve elektronik tablo
+
+Üçgende Merkezler dersinde P noktasını taşı ve üç dik uzaklığın aynı yükseklikte toplandığını gör. EBOB/EKOK’ta Türkçe Excel formüllerinin aynı giriş aralığını iki sayı çiftiyle nasıl hesapladığını incele. İki çalışma ayrı Kopya Kağıdı’nda da açılır. Üçgende Açılar ve Merkezler’e 11 doğrulanmış ÖSYM soru bağlantısı eklendi.
+
 # ÖSYM Mania 0.329.0 · Dik üçgen, sayı doğrusu ve etkileşimli anlatım
 
 Dik Üçgen’in 7–24 alıştırması orantılı şekil, ayrı görsel ipucu ve üç işlem çizimiyle açılır. Derste 2018–2026 TYT kitapçıklarından 17 resmî soru doğrudan doğrulanmış sayfasına bağlanır. Köklü Sayılar’da √2, √3 ve √5 aynı sayı doğrusunda incelenebilir. AYT Geometri, TYT Kimya ve AYT Biyolojide beş mevcut görsel, öğrenci seçiminin şekli ve açıklamayı birlikte değiştirdiği denetimlere kavuştu.
