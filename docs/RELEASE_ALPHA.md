@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.361.0 · Altı fonksiyon grafiği dönüşümü
+
+Bir nokta seç ve aynı eksenlerde iki öteleme, iki ölçekleme ve iki yansımayı karşılaştır. Açık ve kapalı uçların yerini ve tanım kümesini ders ve Kopya Kağıdı’nda oku. [2026 TTKB karşılığı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#dört-uygulanabilir-öğretim-ve-görsel-açığı)
+
 # ÖSYM Mania 0.360.0 · Kirişten yarıçapa
 
 Aynı plağın iki farklı askı düzenini karşılaştır. Düşey farkı seç, yarım kiriş ile merkez dikmesini çiz ve Pisagor hesabını aç. Model ders, çözümlü örnek ve Kopya Kağıdı’nda çalışır. [2025 AYT ile öğretim bağı](OSYM_2025_2026_AYT_KITAPCIKLARI.md#ortak-geometri-dersleri)

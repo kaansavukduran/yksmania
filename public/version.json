@@ -1,8 +1,8 @@
 {
-  "version": "0.360.0",
+  "version": "0.361.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çember dersinde iki askı düzenini değiştirerek düşey inişten yarıçapı bul. Aynı çizim, dik üçgeni ve Pisagor işlemini adım adım açar. Model Kopya Kağıdı’nda da çalışır.",
-    "en": "Compare two ways of hanging a circular plate and recover its radius from the drop. The same diagram reveals the right triangle and Pythagorean calculation in the lesson and cheat sheet."
+    "tr": "AYT Fonksiyonlar dersinde altı grafik dönüşümünü aynı eksende karşılaştır. Bir noktayı ve açık ya da kapalı uçları izle. Kopya Kağıdı’nda aynı çizim ve çözümlü örnek var.",
+    "en": "Compare six graph transformations in AYT Functions on the same axes. Follow a chosen point and its open or closed endpoints in both the lesson and cheat sheet."
   }
 }

@@ -1,4 +1,6 @@
 import { ang, ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { functionTransformationTitle } from "../functionTransformationTeaching";
+import { functionTransformationFigure } from "./functionTransformations";
 
 /*
  * AYT Matematik (2): trigonometric equation families on the unit circle and
@@ -247,6 +249,7 @@ export const mathFiguresAyt2: Record<string, Record<string, FigureDef>> = {
   "ayt-fonksiyonlar": {
     "Grafik noktaları ve iki doğru testi": lineTest,
     "Parçalı fonksiyonda açık ve dolu ucu ayır": piecewiseDomain,
+    [functionTransformationTitle]: functionTransformationFigure,
   },
   "ayt-diziler": { "Aritmetik toplamı eşleştirerek türet": gauss },
   "ayt-polinomlar": {
