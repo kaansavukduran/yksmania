@@ -1,8 +1,8 @@
 {
-  "version": "0.394.0",
+  "version": "0.395.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doppler çiziminde kaynağı veya gözlemciyi hareket ettir. Havadaki dalga aralığı ile duyulan sesin perdesini ayrı karşılaştır.",
-    "en": "Move the source or observer in the Doppler diagram. Compare wave spacing in the air and the pitch heard by the observer."
+    "tr": "Pil ve alternatif kaynağın akım yönünü üç anda karşılaştır. Aynı dirençte tepe değerinin ve etkin değerin neyi anlattığını gör.",
+    "en": "Compare current direction for a battery and an alternating source at three instants. See what peak and effective current mean for the same resistor."
   }
 }

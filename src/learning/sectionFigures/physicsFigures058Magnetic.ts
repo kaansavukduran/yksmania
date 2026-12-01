@@ -1,6 +1,9 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 
+import { currentDirectionsTitle } from "../currentDirections";
+import { currentDirectionsFigure } from "./currentDirectionsFigure";
+
 /*
  * AYT Fizik (Forge058) · Akımın manyetik alanı ve alternatif akım.
  * μ₀ = 4π×10⁻⁷ T·m/A (K = 10⁻⁷). Alan okları, dalga eğrileri ve fazör
@@ -250,6 +253,7 @@ export const physicsFigures058Magnetic: Record<string, Record<string, FigureDef>
     "Bobinde sarım yoğunluğu alanı güçlendirir": solenoid,
   },
   "alternatif-akim": {
+    [currentDirectionsTitle]: currentDirectionsFigure,
     "Periyot, frekans ve açısal frekans": period,
     "Etkin değer aynı ısıl etkiyi karşılaştırır": rms,
     "Bobin akımın değişimine karşı gerilim ister": phase,

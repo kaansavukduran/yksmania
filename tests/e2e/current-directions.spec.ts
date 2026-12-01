@@ -1,0 +1,46 @@
+import { expect, test } from "@playwright/test";
+import { currentDirectionsExampleTitle, currentDirectionsSection, currentDirectionsTitle, currentExtraScope } from "../../src/learning/currentDirections";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("öğrenci pil ve alternatif kaynağı aynı dirençte çevrimdışı karşılaştırır", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${currentDirectionsTitle}"]`;
+  await page.goto("./#/lesson?id=alternatif-akim");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: currentDirectionsSection, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const time = figure.getByRole("slider", { name: "Örnek an", exact: true });
+  await time.press("End");
+  await expect(figure).toContainText("Akım dirençte sağa doğru.");
+  await figure.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(figure).toContainText("Ters tepe. Akım dirençte sola doğru.");
+  await expect(figure).toContainText("Dirençte ısı açığa çıkar.");
+  await time.press("ArrowLeft");
+  await expect(figure).toContainText("Akım sıfır.");
+  await expect(figure).toContainText("O anda akım dirençte ısı üretmez.");
+  await time.press("Home");
+  await expect(figure).toContainText("İlk tepe. Akım dirençte sağa doğru.");
+  await expect(figure).toContainText("Dirençte ısı açığa çıkar.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("alternatif-akim-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-383");
+  const example = page.locator(".worked-example").first();
+  await expect(example.locator(":scope > summary")).toHaveText(currentDirectionsExampleTitle);
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  const extension = page.locator(".worked-example").filter({ hasText: "Tepe geriliminden ısıl güce" });
+  await extension.locator(":scope > summary").press("Enter");
+  await expect(extension.getByText(currentExtraScope, { exact: true })).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

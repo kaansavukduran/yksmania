@@ -74,6 +74,7 @@ import { rampPulleyExample, rampPulleyTable, rampPulleyTitle } from "./rampPulle
 import { solarLampExample, solarLampTable, solarLampTitle } from "./solarLampDesign";
 import { slitObservationNotes, slitObservationSectionTitle, slitObservationTitle } from "./slitObservation";
 import { dopplerObservationTable, dopplerObservationTitle, dopplerSectionTitle } from "./dopplerObservation";
+import { currentDirectionsSection, currentDirectionsTable, currentDirectionsTitle } from "./currentDirections";
 
 interface TheorySupplement {
   title: string;
@@ -92,6 +93,13 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "alternatif-akim": [{
+    title: currentDirectionsSection,
+    figureTitle: currentDirectionsTitle,
+    paragraphs: [],
+    summary: "Pil örneğinde akımın yönü sabittir. Alternatif akım yön değiştirir. Etkin değer, aynı dirençte ve sürede eşit ısıyı üreten sabit doğru akım büyüklüğüdür.",
+    table: currentDirectionsTable,
+  }],
   "doppler-etkisi": [{
     title: dopplerSectionTitle,
     figureTitle: dopplerObservationTitle,

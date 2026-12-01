@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { currentDirectionsTitle } from "./currentDirections";
 
 export const academyAytMagnetism = [
   {
@@ -85,6 +86,7 @@ export const academyAytMagnetism = [
       { speaker: "Aion", text: "Akım yönü ters olsa bile direnç ısınabilir. Etkin değerin hangi etkiyi karşılaştırdığına bak." },
     ],
     method: "Simetrik sinüzoidal alternatif akımın bir tam periyottaki işaretli ortalaması sıfırdır. Bir dirençte ısıl güç akımın karesine bağlı olduğu için iki yön de enerji aktarır. Etkin değer, aynı dirençte eş ısıl etkiyi üreten doğru akım değeriyle karşılaştırılır.",
+    relatedActivity: { figureTitle: currentDirectionsTitle, instructions: "Pili ve alternatif kaynağı aynı dirençte karşılaştır. İki tepede ok hangi yöne bakıyor?" },
     activity: { figureTitle: "Etkin değer aynı ısıl etkiyi karşılaştırır", instructions: "Akım ve ısıl etkiyi karşılaştır. Negatif yarı döngünün ısıl katkısının da pozitif olduğuna dikkat et." },
     example: { question: "Bir dirençten sırasıyla aynı büyüklükte ters yönlü iki akım geçiyor. Isınma etkileri birbirini siler mi?", steps: ["Isıl güçte akımın karesi kullanılır.", "Yön değişimi ısıl katkının işaretini eksi yapmaz."] },
     challenge: {

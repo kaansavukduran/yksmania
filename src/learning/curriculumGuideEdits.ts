@@ -1,9 +1,16 @@
 import type { CurriculumGuideEdit } from "./curriculumGuideView";
 import { slitExtraScope, slitNumericalExampleTitle, slitObservationExample } from "./slitObservation";
 import { dopplerExtraScope, dopplerNumericalExamples, dopplerObservationExample } from "./dopplerObservation";
+import { currentDirectionsExample, currentExtraScope, currentNumericalExamples } from "./currentDirections";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  "alternatif-akim": {
+    examples: {
+      additions: [{ index: 0, item: currentDirectionsExample }],
+      updates: Object.fromEntries(currentNumericalExamples.map((title) => [title, { scopeNote: currentExtraScope }])),
+    },
+  },
   "doppler-etkisi": {
     examples: {
       additions: [{ index: 0, item: dopplerObservationExample }],

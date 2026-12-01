@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.395.0 · Pil ve alternatif kaynakta akım yönü
+
+Aynı direnci besleyen pili ve alternatif kaynağı üç örnek anda karşılaştır. Çizim, akım tersine döndüğünde neden ısı üretiminin sürdüğünü gösterir. Çözümlü örnek ve tablo Kopya Kağıdı’nda da açılır. [AYT Fizik](TTKB2026_AYT_FIZIK.md#pil-ve-alternatif-kaynakta-akım-yönü)
+
 # ÖSYM Mania 0.394.0 · Doppler’de kimin hareket ettiğini seç
 
 Kaynak veya gözlemci yaklaşınca duyulan sesin nasıl değiştiğini izle. Ders ve Kopya Kağıdı, havadaki dalga aralığıyla gözlemcinin karşılaşma sıklığını aynı örnekte ayırır. [AYT Fizik](TTKB2026_AYT_FIZIK.md#dopplerde-kaynak-ve-gözlemci)
