@@ -1,8 +1,8 @@
 {
-  "version": "0.494.0",
+  "version": "0.495.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yağ ve suyun taban basıncına katkısını ayrı hesapla. U borusunda yağ kalınlığını değiştir ve bağlı suyun iki tarafta hangi düzeye geldiğini çizimde izle.",
-    "en": "Compare the pressure contributions from oil and water and see their shared level in an open U-tube."
+    "tr": "Sabit makarada yükle öğrencinin zemin kuvvetini ayrı takip et. Kum deneyinde tek değişken seç. Su Cetveli hikâyesinde aynı derinliği üç kapta karşılaştır.",
+    "en": "Trace the ground forces around a fixed pulley, hold one variable constant in a pressure experiment, and compare three water vessels in the story."
   }
 }

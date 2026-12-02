@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.495.0 adayı · Makara ve üç kap
+
+İpi çek ve yük ile öğrencinin zemine uyguladığı kuvveti ayrı karşılaştır. Kum deneyinde tek değişkeni sabit tut. Su Cetveli hikâyesinde üç kabı aynı derinlikte ölç. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#sabit-makara-ve-kumdaki-izler)
 # ÖSYM Mania 0.494.0 adayı · Yağ ve su aynı kapta
 
 Katman kalınlığını değiştir ve basınç katkılarını ayrı oku. Açık U borusunda yağ-su sınırıyla suyun kendi yüzeyini karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#yağ-ve-suyun-ayrı-katkısı)

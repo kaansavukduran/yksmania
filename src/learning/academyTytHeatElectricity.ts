@@ -201,7 +201,7 @@ export const academyTytHeatElectricity = [
       { speaker: "Aion", text: "Aynı sıvıda önce yüzeyden aşağıya olan uzaklığı ölç. Kabın genişliği formülde yok." },
     ],
     method: "Durgun, sabit özkütleli sıvıda serbest yüzeye göre basınç farkı ΔP = ρgh. h düşey derinliktir. Aynı sıvıda derinlik ikiye katlanınca sıvının eklediği basınç farkı da ikiye katlanır.",
-    activity: { figureTitle: "Durgun sıvıda düşey derinliği ölç", instructions: "Aynı derinlikte iki konumu karşılaştır. Sonra yalnız derinliği değiştir." },
+    activity: { figureTitle: "Aynı derinlikte kapları karşılaştır", instructions: "Üç farklı kapta işaretli noktaların su basıncını oku. Derinliği değiştirince üç noktanın birlikte nasıl değiştiğine bak." },
     example: { question: "ρ = 1000 kg/m³, g = 10 m/s². 2 m altta yüzeye göre basınç farkı kaç Pa?", steps: ["ΔP = 1000 × 10 × 2.", "Sonuç 20 000 Pa. Yüzey basıncının üstüne eklenir." ] },
     challenge: {
       title: "İkinci Sensör",

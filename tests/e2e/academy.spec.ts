@@ -1208,7 +1208,7 @@ test("thermal and electrical chapters use a real circuit and graph offline", asy
     ["Yüklü Kürelerin Tokalaşması", "Dokunmada eşitlik için geometrik koşul gerekir", "+3q"],
     ["Tek Yoldaki İki Direnç", "Seri bağda aynı akım, paylaşılan gerilim", "2"],
     ["İkiye Ayrılan Mıknatıs", "Kutupları ayırmak, kutbu tek başına üretmek değildir", "3"],
-    ["Su Cetvelinin Derinlik Ölçümü", "Durgun sıvıda düşey derinliği ölç", "2"],
+    ["Su Cetvelinin Derinlik Ölçümü", "Aynı derinlikte kapları karşılaştır", "2"],
   ];
   for (const [title, figure, answer] of chapters) {
     await page.getByRole("link", { name: title, exact: true }).click();

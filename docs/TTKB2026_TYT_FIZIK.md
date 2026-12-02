@@ -93,3 +93,7 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 3. sayfadaki derinlik–basınç grafiği
 ## Yağ ve suyun ayrı katkısı
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 8. sayfa Ö5 ve açık U borusu, iki çizim ve iki çözüm adımıyla ders ve Kopya Kağıdı’na bağlandı. 0,30 m yağ ve 0,40 m su için tabandaki sıvı katkısı 2400 + 4000 = 6400 Pa. Aynı hava basıncına açık U borusunda 0,25 m yağ, aynı düzeyin üstünde 0,20 m suya karşılık gelir. Sabit su hacminde eş kesitli iki koldaki yükselme ve alçalma eşittir. Ö2’nin mevcut çözümüne 30 N'luk ip çizimi eklendi, aynı sayılarla ikinci bir örnek açılmıyor.
+
+## Sabit makara ve kumdaki izler
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 13. sayfa M4 ve M6, MEBİ TYT Fizik Tarama Testi 7 fiziksel 52, basılı 50. sayfa ve 87. sayfadaki anahtarla karşılaştırıldı. Sabit makaralı sorunun görsel kökü ve E anahtarı iki ayrı zemin etkileşimine, kum deneyinin ölçüm ve seçenek tabloları ile B anahtarı kontrollü karşılaştırmaya dayanır. Özgün ders örneğinde 60 N gerilme, yükün basıncını 2000 Pa’ya ve öğrencinin zemine uyguladığı kuvveti 360 N’a indirir. Kum örneğinde tek değişkeni ayıran iki çift aynı eksende karşılaştırılır. Su Cetveli hikâyesi, fiziksel 3. sayfadaki üç kap karşılaştırmasını aynı derinlikte ve aynı su basıncıyla açar.
