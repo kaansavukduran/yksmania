@@ -27,9 +27,18 @@ test("keeps original figures, hints and step solutions in their roles offline", 
     },
   ];
   for (const entry of cases) {
+    await page.setViewportSize({ width: 320, height: 860 });
     const source = page.locator(".past-exam-reference").filter({ has: page.getByRole("heading", { name: entry.name, exact: true }) });
     const figure = (name: string) => source.getByRole("figure", { name, exact: true });
     for (const title of entry.root) await expect(figure(title)).toBeVisible();
+    if (entry.file === "yks_2022_tyt.pdf") {
+      const column = figure("Sürat ve yükselme adayları").getByRole("columnheader", { name: "No", exact: true });
+      expect(await column.evaluate((element) => {
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        return range.getClientRects().length;
+      })).toBe(1);
+    }
     await expect(figure(entry.hint)).toBeHidden();
     await expect(figure(entry.steps[0])).toHaveCount(0);
     await expect(source.getByText(entry.result, { exact: false })).toHaveCount(0);
