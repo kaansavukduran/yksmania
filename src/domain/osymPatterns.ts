@@ -39,6 +39,8 @@ export interface OsymRow {
   topic2: string | null;
   /** Existing TYT lessons that teach a shared skill measured by this AYT question. */
   sharedTytTopics?: readonly string[];
+  /** AYT lessons that explain the method used in a historical TYT question. */
+  relatedAytTopics?: readonly string[];
   /** Sub-topic in a few words; every row has one. */
   topicNote: string;
   /** Verified difference between the historic method and the current curriculum. */
@@ -83,7 +85,8 @@ export interface YearCount {
 export function topicPatternSummary(rows: readonly OsymRow[], topicId: string, exam: OsymExam) {
   const matches = rows
     .filter((row) => row.e === exam &&
-      (row.topic === topicId || row.topic2 === topicId || row.sharedTytTopics?.includes(topicId)))
+      (row.topic === topicId || row.topic2 === topicId || row.sharedTytTopics?.includes(topicId) ||
+        row.relatedAytTopics?.includes(topicId)))
     .sort(byBookletOrder);
   if (!matches.length) return null;
   const years = processedYears(rows, exam);

@@ -1,8 +1,8 @@
 {
-  "version": "0.444.0",
+  "version": "0.445.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sayı Problemleri’nde kutunun dışında kalan boncukları say. Tekrar sayısını değiştir, içerideki farkı bul ve sonucu Kopya Kağıdı’ndaki örnekle denetle.",
-    "en": "Count the visible beads and adjust the number of repeating groups to compare what stays inside the box."
+    "tr": "AYT Fonksiyonlar’da iki bileşkenin değerlerini aynı grafikten oku. 2019 TYT’nin ilgili kitapçık soruları ayrı başlık altında açılır.",
+    "en": "Read two function compositions from the same graph and open the related historical 2019 TYT records."
   }
 }

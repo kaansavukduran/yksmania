@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.445.0 · Grafikten bileşke
+
+İlk fonksiyonun çıktısını ikinci grafiğin girdisi olarak kullan. Aynı girişte iki sıranın sonucunu karşılaştır. 2019 TYT’nin iki ilgili sorusu AYT Fonksiyonlar’da ayrı arşiv başlığıyla açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.444.0 · Kutudaki boncuklar
 
 Dışarıdaki iki ucu say, tek tekrarın farka katkısını hesapla. Tekrar sayısını değiştirerek kutudaki farkı denetle. Aynı çizim ve çözümlü örnek Sayı Problemleri Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)

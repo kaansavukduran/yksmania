@@ -20,6 +20,7 @@ import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
 import { beadRepeatSupplement } from "./beadRepeat";
+import { compositionFromGraphSupplement } from "./compositionFromGraph";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -696,7 +697,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
-  }, functionTransformationSupplement],
+  }, functionTransformationSupplement, compositionFromGraphSupplement],
   "turev-teget": [derivativeSignSupplement, gardenAreaSupplement, {
     title: derivativeZeroTitle,
     figureTitle: derivativeZeroTitle,

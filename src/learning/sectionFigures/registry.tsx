@@ -203,6 +203,7 @@ import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap"
 import { geographyBranchesFigure, geographyBranchesTitle } from "../geographyBranches";
 import { roadDistancesFigure, roadDistancesTitle } from "../perpendicularRoadDistances";
 import { beadRepeatFigure, beadRepeatTitle } from "../beadRepeat";
+import { compositionFromGraphFigure, compositionFromGraphTitle } from "../compositionFromGraph";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -534,6 +535,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
   { "sayi-problemleri": { [beadRepeatTitle]: beadRepeatFigure } },
+  { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

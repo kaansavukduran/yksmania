@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.444.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.445.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -197,6 +197,8 @@ Fiziksel 31’deki 29. soru Kombinasyon’a bağlandı. Sabah için 70 ekip seç
 Fiziksel 25’teki 6. soru Mutlak Değer’e bağlandı. Ana caddeye dik uzaklıklar ağaçları tanımlar. Ara sokağa dik uzaklıklar armut, elma, ceviz sırasını verir, anahtar B. Özgün bahçe modelinde koordinatlar verilidir. C yatay hareket ederken ana yola uzaklığı değişir ve ara yola uzaklığı sabit kalır. [6. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=25) · [TTKB 9.3.3.3](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=127)
 
 Fiziksel 30’daki 25. soru Sayı Problemleri’ne bağlandı. Kaynakta dıştaki sarı ve mavi sayılarının farkı 9 − 4 = 5. İç fark 2 eklenince yedi tekrar ve 42 boncuk çıkar, anahtar C. Özgün model iki ucu, bir tekrarı ve iç farkı ayrı adımda gösterir. [25. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=30)
+
+Fiziksel 27’deki 14 ve 15. soruların ikisi de A anahtarıyla doğrulandı. 14’te verilen iki eşitlik g(1) = 0 ve f(2) = 0 verir. 15’te önce iç fonksiyon okunur, çıktı öbür grafiğin girdisi olur. 2019 TYT kayıtları AYT Fonksiyonlar’da ayrı geçmiş TYT başlığıyla açılır. Özgün çizim ve örnek iki hesap sırasını farklı doğrularla gösterir. 2027 için TYT kapsam yerleşimi açık. [14–15. sorular](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=27) · [TTKB 10.2.2](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=135)
 
 ### 2019 TYT Fen sayfaları
 
