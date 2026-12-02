@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.6 · Dik üçgende çevre ve iki konum
+
+30°’lik dik üçgende çevreyi ortak çarpana ayır. 2024 TYT Matematik 33’ün iki konumunda ip uzunluğu ile eğik uzaklığı özgün çizimde karşılaştır. [2024 kaynak kaydı](OSYM_TYT_DIK_UCGEN.md#2024-tyt-matematik-33)
+
 # ÖSYM Mania 0.347.5 · Dik prizmayı ölçekli kâğıda çiz
 
 Altı yüzü kareli kâğıda aktar. Ölçeği değiştirip ayrıtları, açınım alanını ve küçük maketin hacmini karşılaştır. [Kazanım](TTKB2026_TYT_GEOMETRI.md#ölçekli-prizma-açınımı)

@@ -1,4 +1,5 @@
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
+import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle } from "../rightTriangleWorksheet";
 import {
   add,
   ang,
@@ -831,6 +832,8 @@ const ucgenEsitsizligi: Record<string, FigureDef> = {
 };
 
 const dikUcgen: Record<string, FigureDef> = {
+  [perimeterTriangleTitle]: perimeterTriangleFigure,
+  [fixedReachTitle]: fixedReachFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",

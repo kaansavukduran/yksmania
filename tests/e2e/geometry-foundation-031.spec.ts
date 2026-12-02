@@ -58,6 +58,32 @@ async function open(page: Page, id: string) {
 const triangleChapterFigure =
   '[data-section-figure="Üç köşe bir üçgeni nasıl oluşturur?"] svg';
 
+test("right triangle worksheet models explain the perimeter and fixed reach offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const perimeter = page.locator('.guide-section figure[data-section-figure="30°’lik dik üçgende çevreden kenara"]');
+  await expect(perimeter).toContainText("kısa kenarı a ile göster");
+  const next = perimeter.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(perimeter).toContainText("a(3 + √3)");
+  await next.press("Enter");
+  await expect(perimeter).toContainText("hipotenüs 12, alan 18√3");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const reach = page.locator('.cheat-section figure[data-section-figure="İp aynı uzunlukta kalırken direk uzar"]');
+  await expect(reach).toContainText("Yatay açıklık √(50² − 14²) = 48 cm");
+  await reach.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(reach).toContainText("Yeni direk 64 + 46 = 110 cm. Artış 110 − 60 = 50 cm");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

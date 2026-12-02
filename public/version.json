@@ -1,8 +1,8 @@
 {
-  "version": "0.347.5",
+  "version": "0.347.6",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik prizma açınımını kareli kâğıtta farklı ölçeklerle çiz. Ders ve Kopya Kağıdı’nda uzunluk, yüzey alanı ve hacmin nasıl değiştiğini karşılaştır.",
-    "en": "Draw a prism net on graph paper at different scales and compare lengths, surface area and volume."
+    "tr": "30°’lik dik üçgende çevreden kenarı bul. 2024 TYT’deki ipin ve direğin iki konumunu adımlı çizimlerle karşılaştır.",
+    "en": "Find a side from the perimeter of a 30-degree right triangle and compare the two positions in a 2024 TYT problem."
   }
 }

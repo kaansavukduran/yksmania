@@ -18,6 +18,7 @@ import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
 import { tileMotifSupplement } from "./tileMotif";
 import { prismScalePaperSupplement } from "./prismScalePaper";
+import { fixedReachSupplement, perimeterTriangleSupplement } from "./rightTriangleWorksheet";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -192,6 +193,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
+    perimeterTriangleSupplement,
+    fixedReachSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],

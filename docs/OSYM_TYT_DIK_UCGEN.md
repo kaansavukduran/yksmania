@@ -25,3 +25,7 @@ Kayıtların sekizi Dik Üçgen konusuna birincil, dokuzu yardımcı konu olarak
 | 2026 | 36 | 35 | 45 | B | Yardımcı, deltoidin simetri ekseninde 30°–60°–90° ve Pisagor’u birleştirme | [Kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35) |
 
 PDF’lerin sayfa sayısı ve SHA-256 özeti [resmî kitapçık dizininde](../src/data/official-booklets.json) yer alır. Denetimin kapsamı mevcut kataloğun Dik Üçgen ana veya yardımcı başlığına ayırdığı 17 sorudur. Diğer ayrıntılı adaylar ders ders aynı kaynak kontrolüyle ilerler.
+
+## 2024 TYT Matematik 33
+
+Kitapçığın fiziksel 34. sayfasındaki (basılı 32) iki çizim ve fiziksel 43. sayfadaki C anahtarı yeniden okundu. 46 cm düşey ipin boyudur. 50 ve 80 cm, ipin alt ucu ile direğin alt ucu arasındaki eğik uzaklıklardır. İlk 14 cm’lik düşey fark, iki konumda da kullanılan 48 cm yatay açıklığı verir. İkinci düşey fark 64 cm. Direk 110 cm, artış 50 cm. Açıklama ve yeniden çizilen iki durum Dik Üçgen dersinde ve Kopya Kağıdı’nda açılır. [Kitapçık s. 34](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=34) · [Anahtar s. 43](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=43)
