@@ -2,6 +2,12 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 2 Aralık 2026 · 0.344–0.346 yayın denetimi
+
+- 0.344.0 Pages ve Windows/Linux yayımlandı. 535 hikâye, önceki notlar, ayarlar, yarım hikâye ve 3/7/21 tekrar tarihleri çevrimdışı denendi. İndirilen AppImage çevrimdışı yeniden açıldı. [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46835983780) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.344.0-alpha.1)
+- 0.345.0 Kıbrıs kronolojisi, eski kayıtlar ve indirilen AppImage çevrimdışı doğrulandı. Aion hikâye merkezi, bölüm ve Bugün ekranında sağa dönük. Masaüstünde imleç yönüne tepki doğrulandı. Eski Vercel yapılandırması kaldırıldı. [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46846222616) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.345.0-alpha.1)
+- 0.346.0 aynı kaynakla yedi tarayıcı paketi ve Windows/Linux paket testlerinden geçti. Release’in altı varlığı indirilip bayt boyutları ve SHA-256 özetleri doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/46850919288) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.346.0-alpha.1)
+
 ## 1 Aralık 2026 · 0.338.0 TYT Tarih
 
 - 1946 ve 1950 seçimlerinde oy verme ve sayım bağımsız iki eksende karşılaştırılıyor. Çizelge, tablo ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılıyor. Sırada fiziksel 107, `İnk. 6.2–3`, savaş sonrası dış politika ve ekonomi. [Kaynaklar](../docs/TTKB2026_TYT_TARIH.md#1946-ve-1950-seçimleri)

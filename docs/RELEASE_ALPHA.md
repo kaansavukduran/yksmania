@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.462.0 · Demir ve platin yarı hücreleri
+
+İki elektrodun görevini ayır. Elektron okunu ve tuz köprüsündeki iki iyon yönünü ayrı aç. Aynı örnek Kopya Kağıdı’nda da çalışır. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-23)
+
 # ÖSYM Mania 0.461.0 · Soru kartında enerji grafiği
 
 Girenin, tepenin ve ürünün düzeyini karttaki grafikten oku. İpucu hangi düzeyleri karşılaştıracağını söyler. İki engel ve ΔH çözümde ayrı açılır. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)

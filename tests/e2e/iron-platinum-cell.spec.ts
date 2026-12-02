@@ -1,0 +1,33 @@
+import { expect, test } from "@playwright/test";
+import { ironPlatinumCellExampleTitle, ironPlatinumCellTitle } from "../../src/learning/ironPlatinumCell";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("demir ve platin hücresinde tel ve tuz köprüsü yönlerini ayrı açar", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=elektrokimyasal-piller");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: ironPlatinumCellTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${ironPlatinumCellTitle}"]`;
+  const model = page.locator(selector).first();
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await expect(model).toContainText("Fe³⁺, Fe²⁺’ye indirgenir.");
+  await forward.press("Enter");
+  await expect(model).toContainText("Elektronlar dış telde demirden platine gider.");
+  await expect(model).toContainText("1,211 V");
+  await forward.press("Enter");
+  await expect(model).toContainText("NO₃⁻ anoda, K⁺ katoda gider.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("demir-platin-iyonlari.png"));
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-440");
+  const example = page.locator(".worked-example").filter({ hasText: ironPlatinumCellExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+});

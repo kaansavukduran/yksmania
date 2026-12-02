@@ -1,6 +1,7 @@
 import { photoelectricReview } from "./photoelectricReview";
 import { photoelectricArrivalSupplement } from "./photoelectricArrival";
 import { reactionStageBarriersSupplement } from "./reactionStageBarriers";
+import { ironPlatinumCellSupplement } from "./ironPlatinumCell";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
@@ -573,7 +574,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: [],
     summary: "Tel üzerindeki elektron yönünü, köprüde hareket eden iyonlardan ayrı izle. KNO₃ köprüsünde NO₃⁻ Zn anot kabına, K⁺ Cu katot kabına gider.",
     workedStep: { title: "Köprüdeki iyon ihtiyacını say", index: 2 },
-  }],
+  }, ironPlatinumCellSupplement],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,

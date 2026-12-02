@@ -202,6 +202,7 @@ import { autosomalPedigreeFigure, autosomalPedigreeTitle } from "../autosomalPed
 import { pendulumSpeedFigure, pendulumSpeedTitle } from "../simplePendulumSpeed";
 import { photoelectricArrivalFigure, photoelectricArrivalTitle } from "../photoelectricArrival";
 import { reactionStageBarriersFigure, reactionStageBarriersTitle } from "../reactionStageBarriers";
+import { ironPlatinumCellFigure, ironPlatinumCellTitle } from "../ironPlatinumCell";
 import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler";
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
@@ -544,6 +545,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "basit-harmonik-hareket": { [pendulumSpeedTitle]: pendulumSpeedFigure } },
   { "fotoelektrik-olay": { [photoelectricArrivalTitle]: photoelectricArrivalFigure } },
   { "ayt-tepkime-hizi": { [reactionStageBarriersTitle]: reactionStageBarriersFigure } },
+  { "elektrokimyasal-piller": { [ironPlatinumCellTitle]: ironPlatinumCellFigure } },
   { "doppler-etkisi": { [parallelDopplerTitle]: parallelDopplerFigure } },
   { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
