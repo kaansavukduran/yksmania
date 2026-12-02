@@ -1,3 +1,4 @@
+import { solidPressureContactFigures } from "../solidPressureContact";
 import { battery, resistor } from "./circuitElements";
 import { seriesCircuitFigure, seriesCircuitTitle } from "./seriesCircuitModel";
 import {
@@ -61,6 +62,7 @@ const tank = (x: number, y: number, w: number, h: number): El =>
 const meter = (c: V, letter: string, tone: "a" | "c"): El[] => [circle(c, 0.32, { tone, fill: "muted" }), txt(c, letter, "c", { small: true, bold: true, tone })];
 
 const basinc: Record<string, FigureDef> = {
+  ...solidPressureContactFigures,
   ...mebiAtomizerFigures,
   ...mebiDoorSuctionFigures,
   ...mebiAirFlowManometerFigures,

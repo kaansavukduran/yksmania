@@ -75,3 +75,7 @@ Fiziksel 4. sayfadaki 2020 TYT Fen 3 atfının resmî soru şekli fiziksel 37. v
 ## Kaldırma kuvvetinde yöntem ve hata onarımı
 
 0.489.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 2. sayfa E1, 3. sayfa E2 ve 5. sayfa iki hesap yolunu çözümlü örnekler olarak açar. 2 L kapalı kutuda 20 N, 0,6 kg serbest blokta 6 N ve 0,6 L, 0,75 kg serbest blokta 0,75 L hesaplanır. Fiziksel 5. sayfanın beş koşulu tabloda, 5–6. sayfaların P1–P10 ve R1/R2 alıştırmaları 10+4 puansız karta yerleştirildi. Sıvı türü, ip yönü, verilen hacim veya derinlik gerektiği yerde kartın içinde yazılıdır.
+
+## Katı basıncında temas alanı ve zemin tepkisi
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 2. sayfadaki iki konum, 60 N ağırlığı koruyan döndürülebilir blokla yeniden çizildi. 0,020 ve 0,010 m² yüzeyler için 3000 ve 6000 Pa. Aynı sayfadaki alan, basınç ve özkütle dönüşümleri seçilebilir tabloda açılır. Fiziksel 7. sayfa Ö1 ve Ö2 ders ve Kopya Kağıdı’nda ayrı çözülür. 6 kg ve 150 cm² için 4000 Pa. 8 kg blokta 30 N yukarı çekişte tepki 50 N ve basınç 2500 Pa, aşağı itişte 110 N ve 5500 Pa. Sürgü 80 N sınırını geçince model blok ile zemin arasındaki boşluğu açar ve tepkiyi sıfırlar. [Basınç dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=basinc) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-125)

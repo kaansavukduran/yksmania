@@ -1,8 +1,8 @@
 {
-  "version": "0.489.0",
+  "version": "0.490.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kaldırma kuvvetinde önce doğru koşulu belirle. Beş yöntem, üç çözümlü örnek ve 14 puansız alıştırma ders ve Kopya Kağıdı’nda açılır.",
-    "en": "Choose the right buoyancy method, work through three examples and open 14 unscored review prompts."
+    "tr": "Basınç dersinde aynı bloğu iki yüzü üzerinde karşılaştır, ipin zemindeki yükü nasıl değiştirdiğini çizimde izle ve iki çözümlü örneği Kopya Kağıdı’nda aç.",
+    "en": "Turn the block onto two faces, explore the effect of a vertical force on contact pressure and work through two examples."
   }
 }

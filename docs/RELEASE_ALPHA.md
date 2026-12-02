@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.490.0 adayı · Zeminin taşıdığı yük
+
+Bloğu döndür ve temas alanını karşılaştır. Yatay zemindeki 8 kg’lık bloğa yukarı çekiş veya aşağı itiş uygula. İki çözümlü örnekte birim dönüşümünü ve kuvvet dengesini uygula. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#katı-basıncında-temas-alanı-ve-zemin-tepkisi)
 # ÖSYM Mania 0.489.0 adayı · Kaldırma provası
 
 Verilen duruma göre ilk işlemi seç. Çözümlü örneklerde şekli aç. On alıştırma ve dört hata onarımının yanıtını kendi çözümünden sonra gör. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#kaldırma-kuvvetinde-yöntem-ve-hata-onarımı)
