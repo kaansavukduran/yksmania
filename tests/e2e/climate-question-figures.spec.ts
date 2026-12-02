@@ -1,0 +1,65 @@
+import { expect, test, type Page } from "@playwright/test";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+async function answer(page: Page, choice: string) {
+  await page.locator(".answer-options .answer").getByText(choice, { exact: true }).click();
+  await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
+}
+
+test("gives independent visual evidence for two existing climate questions", async ({ page, context }, info) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({ width: 320, height: 880 });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=turkiye-iklimi");
+  await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
+  await answer(page, "Denizellik ve yükselti farkı birlikte etkili olabilir.");
+  const rain = page.getByRole("figure", { name: "Üç yaz ayının yağış sütunları", exact: true });
+  const hint = page.getByRole("figure", { name: "Toplamla ortalamayı ayır", exact: true });
+  const sum = page.getByRole("figure", { name: "Üç ayı topla", exact: true });
+  await expect(rain.locator("svg text")).toHaveText(["Yağış (mm)", "0", "Haz.", "20", "Tem.", "10", "Ağu.", "15"]);
+  await expect(hint).toHaveCount(0);
+  await expect(sum).toHaveCount(0);
+  expect((await page.evaluate(svgLayoutAudit, { scope: 'figure[aria-label="Üç yaz ayının yağış sütunları"]' })).issues).toEqual([]);
+  await rain.screenshot({ path: info.outputPath("rain-question.png") });
+  const before = await storage(page);
+  await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
+  await expect(hint).toBeVisible();
+  await expect(hint).not.toContainText("45");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
+  await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
+  const nextStep = page.getByRole("button", { name: "Sonraki adım", exact: true });
+  await expect(sum).toHaveCount(0);
+  await nextStep.press("Enter");
+  await expect(page.getByRole("figure", { name: "Üç ayın değerini yaz", exact: true })).toBeVisible();
+  await expect(sum).toHaveCount(0);
+  await nextStep.press("Enter");
+  await expect(sum.getByRole("math")).toHaveAccessibleName(/45 milimetre/);
+  expect(learning({ ...(await storage(page)), draft: before.draft })).toEqual(learning(before));
+  await page.reload();
+  await expect(sum).toBeVisible();
+  await answer(page, "45");
+  await answer(page, "Ocakta hiç kar yağmamıştır.");
+  const slope = page.getByRole("figure", { name: "Kuzeyden gelen nemli hava ve dağ", exact: true });
+  const revealed = page.getByRole("figure", { name: "Havanın ilk yamaçta yükselişini izle", exact: true });
+  await expect(slope.getByRole("img")).toHaveAccessibleDescription(/Kuzey solda/);
+  await expect(revealed).toHaveCount(0);
+  expect((await page.evaluate(svgLayoutAudit, { scope: 'figure[aria-label="Kuzeyden gelen nemli hava ve dağ"]' })).issues).toEqual([]);
+  await slope.screenshot({ path: info.outputPath("slope-question.png") });
+  await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
+  await expect(page.getByRole("figure", { name: "Havanın geldiği tarafı izle", exact: true })).not.toContainText("Kuzey yamacı");
+  await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
+  await expect(revealed).toHaveCount(0);
+  await nextStep.press("Enter");
+  await expect(page.getByRole("figure", { name: "Deniz ve rüzgârın yönünü eşleştir", exact: true })).toBeVisible();
+  await expect(revealed).toHaveCount(0);
+  await nextStep.press("Enter");
+  await expect(revealed.getByRole("img")).toHaveAccessibleDescription(/kuzey yamacında.*yükselir/);
+  expect((await page.evaluate(svgLayoutAudit, { scope: 'figure[aria-label="Havanın ilk yamaçta yükselişini izle"]' })).issues).toEqual([]);
+  await revealed.screenshot({ path: info.outputPath("slope-solution.png") });
+  await nextStep.press("Enter");
+  await expect(page.getByRole("figure", { name: "Yükselme, soğuma ve yağış", exact: true }).getByRole("table")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

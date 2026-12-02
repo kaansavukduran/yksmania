@@ -4,6 +4,7 @@ import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionF
 import { parallelogramAreaCardFigures, parallelogramAreaCardId } from "./parallelogramAreas";
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { molarMassQuestionFigures } from "./molarMassQuestion341";
+import { northSlopeFigures, northSlopeQuestionId, summerRainFigures, summerRainQuestionId } from "./climateQuestionFigures";
 import { cornerDerivativeFigures, cornerDerivativeQuestionId } from "./cornerDerivativeQuestion";
 import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTriangleQuestionFigures";
 import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absoluteValueQuestionFigures";
@@ -406,6 +407,22 @@ const rightTriangleRevisions = [
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
 const bindings = new Map<string, FigureBinding>([
+  [summerRainQuestionId, {
+    stemRevision: "1df72f68c7784e",
+    helpRevision: "05fabf041ff4ef",
+    title: "2018 TYT Sosyal Bilimler · iklim grafiği",
+    pageLabel: "Fiziksel 17. sayfa, 8. soru",
+    itemLabel: "Yağış sütunlarından mevsim toplamı, özgün veriler",
+    figures: summerRainFigures,
+  }],
+  [northSlopeQuestionId, {
+    stemRevision: "0b30a3e0ed18e1",
+    helpRevision: "06c924b608d461",
+    title: "TTKB 2026 · Türkiye’de iklim",
+    pageLabel: "Fiziksel 113. sayfa, 9.1.13",
+    itemLabel: "Rüzgâr önü ve yükselme, özgün öğretim sorusu",
+    figures: northSlopeFigures,
+  }],
   [parallelogramAreaCardId, {
     stemRevision: "00d8358327cbf9",
     helpRevision: "0e7d9629f18c66",

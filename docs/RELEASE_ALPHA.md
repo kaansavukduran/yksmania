@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.429.0 · İki coğrafya sorusunda ayrı görsel adımlar
+
+Türkiye İklimi alıştırmasında üç yaz ayının yağışını sütunlardan oku. Kuzeyden gelen havanın dağla karşılaştığı kesiti incele. Sonuçlar çözümde, ilgili işlem veya çıkarım adımında açılır. [Ders ve kaynak karşılaştırması](TTKB2026_TYT_COGRAFYA.md#iki-iklim-sorusunda-görsel-yardım)
+
 # ÖSYM Mania 0.428.0 · 2018 TYT kitapçığı ve Kayseri iklimi
 
 2018 TYT kitapçığındaki 125 soru kaydından fiziksel sayfasına ulaş. Türkiye İklimi dersinde MGM’nin 1991–2020 Kayseri sıcaklık ve yağış değerlerini aynı ayda ayrı eksenlerden oku. Grafik ve çözüm Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-kitapçığının-125-soru-kaydı)

@@ -1,8 +1,8 @@
 {
-  "version": "0.428.0",
+  "version": "0.429.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2018 TYT kitapçığındaki 125 soru adresini aç. Kayseri’nin aylık sıcaklık ve yağışını aynı ayda ayrı eksenlerden oku.",
-    "en": "Open source pages for the 125 TYT booklet entries and read the monthly temperature and rainfall in Kayseri on their own scales."
+    "tr": "Türkiye İklimi’ndeki iki soruda yağış sütunlarını ve rüzgârın geldiği yamacı gör. İpucu ve çözüm çizimleri ayrı adımlarda açılır.",
+    "en": "Read rainfall bars and a windward slope in two climate exercises with separately revealed hints and solutions."
   }
 }

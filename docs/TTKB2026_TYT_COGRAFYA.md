@@ -79,3 +79,7 @@ Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağı
 ## Kayseri’nin aylık sıcaklık ve yağışı
 
 0.428.0 adayı MGM’nin 1991–2020 Kayseri normallerini 12 aylık tabloya ve iki ayrı eksene bağlar. Ocak −1,0 °C, temmuz 22,7 °C, fark 23,7 °C. En yağışlı ay mayıs 57,9 mm. 2018 TYT Sosyal Bilimler 8’in kendi grafiğinde değerler farklıdır. İki okuma aynı ayda sıcaklık ve yağış birlikteliğini incelemek için karşılaştırılır. [MGM Kayseri](https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=H&m=KAYSERI) · [2018 soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=17)
+
+## İki iklim sorusunda görsel yardım
+
+0.429.0 adayında Türkiye İklimi’nin iki özgün alıştırması verilenleri kendi kartında gösterir. Yağış sorusunda üç ayın sütunları, ipucunda hangi değerlerin okunacağı ve çözümde toplam işlemi yer alır. Yamaç sorusunda dağ kesiti ve rüzgâr yönü, çözüm adımlarında ilk karşılaşan yamaç ve havanın yükselmesi ayrı ayrı gösterilir. Şekiller soru ve yardım revizyonuna bağlanır. Dar ekranda büyük yazıyla ve çevrimdışı açılışta iki kart da doğrulandı. [TTKB s.113](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=113) · [2018 TYT’de grafik okuma](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=17)
