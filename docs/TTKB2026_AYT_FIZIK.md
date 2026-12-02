@@ -104,3 +104,7 @@ Yukarıdaki dört bulgu ilk denetimi kaydeder. Sonraki adayların ders ve Kopya 
 ## Seri devrede rezonans
 
 0.398.0 adayında TTKB fiziksel 174, 11.2.5.4 için bobin ve sığaç etkileri çubuklarla karşılaştırılır. Aynı gerilim ve aynı seri devrede rezonansa gelince toplam empedans küçülür ve akım en büyük değerini alır. Ek ohmik direnç, dengeyi bozmadan akımı azaltır. Kavram tablosu ve çözümlü örnek ders ve Kopya Kağıdı’nda açılır. Kaynaktaki nitel kazanım için yeni çizimde vektör, zaman grafiği veya hesap adımı kullanılmaz. Önceki sayısal alıştırmalar kendi kapsam notlarıyla erişilebilir. [Tarayıcı senaryosu](../tests/e2e/resonance-observation.spec.ts) · [TTKB fiziksel sayfa 174](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=174)
+
+## Yayda konuma bağlı sürat
+
+12.2.1.3 kazanımı, konuma göre hız ve ivme hesabı ister. Özgün yay sorusunda eksen, −10 ile +10 cm arasındaki hareketi ve +6 cm konumunu gösterir. İpucu dengeye göre uzanımı ve genliği tanımlar. Çözüm cm² cinsinden kare farkını, cm cinsinden karekökü ve cm/s cinsinden sürati ayrı gösterir. Dönüş yönü hızın işaretini değiştirir. Aynı konumda iki yönde de sürat 32 cm/s’dir. [TTKB fiziksel 176](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=176)

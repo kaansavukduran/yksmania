@@ -1,8 +1,8 @@
 {
-  "version": "0.456.0",
+  "version": "0.457.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sarkaçta başlangıç açısını değiştir. Dört konumun yüksekliğini ve süratini ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Adjust the starting angle of a pendulum and compare height and speed at four positions in the lesson and review sheet."
+    "tr": "Yay sorusunda dönüş noktalarını, dengeyi ve verilen konumu aynı eksende oku. Sürat hesabını çözüm adımlarında aç.",
+    "en": "Read the turning points, equilibrium and given spring position on one axis, then open the speed calculation in the solution."
   }
 }

@@ -14,6 +14,7 @@ import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
 import { carrierQuestionFigures, carrierQuestionId } from "./carrierQuestionFigures";
+import { springSpeedQuestionFigures, springSpeedQuestionId } from "./springSpeedQuestionFigures";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -486,6 +487,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 40. sayfa, 15. soru",
     itemLabel: "Ortak beceri: taşıyıcı proteini tanıma. Glikoz derişimleri özgün örneğe ait.",
     figures: carrierQuestionFigures,
+  }],
+  [springSpeedQuestionId, {
+    stemRevision: "0256a02372d631",
+    helpRevision: "1853d0a3996ad7",
+    title: "TTKB 2026 AYT Fizik · basit harmonik hareket",
+    pageLabel: "Fiziksel 176. sayfa, 12.2.1.3",
+    itemLabel: "İdeal yayda konuma bağlı sürat. Özgün öğretim sorusu.",
+    figures: springSpeedQuestionFigures,
   }],
   [freezingQuestionId, {
     stemRevision: "19a260d2369db5",

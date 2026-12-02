@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.457.0 · Yay sorusunda işaretli konum
+
+Mevcut özgün AYT Fizik kartında dönüşler, denge ve verilen konum aynı eksende. Genlik ve uzanım ipucunda, sürat hesabı ve iki geçiş yönü çözümde açılır. [Konu ve kazanım](docs/TTKB2026_AYT_FIZIK.md#yayda-konuma-bağlı-sürat)
+
 ## 0.456.0 · Sarkaçta yükseklik ve sürat
 
 2026 AYT Fen 10 ile aynı beceriyi çalışan özgün örnekte açısal genlik değiştirilebilir. Dört konumun yüksekliği, çizimi ve sürati aynı açıdan hesaplanır. Kopya Kağıdı aynı modeli açar. [Kitapçık karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-10)

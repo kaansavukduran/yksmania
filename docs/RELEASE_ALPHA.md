@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.457.0 · Yay sorusunda konum ve sürat
+
+Yayın iki dönüş noktasını, dengeyi ve +6 cm konumunu soru kartında oku. İpucu iki uzunluğu ayırır. Sürat hesabı ve iki yön, çözüm adımlarında açılır. [Kazanım](TTKB2026_AYT_FIZIK.md#yayda-konuma-bağlı-sürat)
+
 # ÖSYM Mania 0.456.0 · Sarkaçta dört konum
 
 İpin başlangıç açısını seç. İki dönüş noktası, ara konum ve dengedeki yükseklik ile sürati karşılaştır. Aynı çizimi Kopya Kağıdı’nda aç. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-10)
