@@ -1,8 +1,8 @@
 {
-  "version": "0.492.2",
+  "version": "0.493.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç konusuna 2021 ve 2022 TYT kaynak bağlantıları eklendi. Özgün çalışmalarda römork yükü ile su jetinin yükselmesini çizim, ipucu ve çözümle incele.",
-    "en": "Study wheel contact pressure and pipe jets with original diagrams, hints, and solutions linked to verified past exam pages."
+    "tr": "Derinliği değiştirip aynı noktada suyun basınç katkısını ve atmosferle birlikte toplam basıncı ayrı grafik ölçeklerinde incele. Çözüm Kopya Kağıdı’nda da açılır.",
+    "en": "Move the depth marker and compare the water pressure contribution and the total pressure at the same point."
   }
 }

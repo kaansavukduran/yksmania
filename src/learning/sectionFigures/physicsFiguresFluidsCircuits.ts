@@ -1,3 +1,4 @@
+import { depthPressureFigure, depthPressureTitle } from "../hydrostaticPressureReference";
 import { prismRearrangementFigure, prismRearrangementTitle } from "../prismPressureRearrangement";
 import { solidPressureContactFigures } from "../solidPressureContact";
 import { battery, resistor } from "./circuitElements";
@@ -64,6 +65,7 @@ const meter = (c: V, letter: string, tone: "a" | "c"): El[] => [circle(c, 0.32, 
 
 const basinc: Record<string, FigureDef> = {
   ...solidPressureContactFigures,
+  [depthPressureTitle]: depthPressureFigure,
   [prismRearrangementTitle]: prismRearrangementFigure,
   ...mebiAtomizerFigures,
   ...mebiDoorSuctionFigures,

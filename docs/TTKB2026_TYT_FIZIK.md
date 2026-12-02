@@ -85,3 +85,7 @@ Fiziksel 7. sayfa Ö3’te düşeyden kesilen prizma iki eş parçadır. Tek par
 ## Basınçta 2021 ve 2022 TYT Fen 3
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 12. sayfadaki iki sınav bağı, özgün kitapçıkların fiziksel 38. ve anahtarın 45. sayfalarıyla karşılaştırıldı. 2021 sorusunda başlangıç ve üç öneri için römork çizimleri var, anahtar D. 2022 sorusunda iki boru çizimi ve iki niceliği eşleştiren seçenek düzeni var, anahtar E. Basınç konusundaki özgün uygulamalar bu görsel rolleri kendi değerleriyle korur. 2021 uygulamasında üç değişiklik 40 kPa başlangıç basıncıyla karşılaştırılır. 2022 uygulamasında iki kesitte 2 ve 4 m/s, 6000 Pa ve 0,6 m fark bulunur. İpucu çözüm değerlerini göstermez. [2021 soru](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=38) · [2021 anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=45) · [2022 soru](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=38) · [2022 anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=45)
+
+## Derinlik grafiğinde su ve atmosfer
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 3. sayfadaki derinlik–basınç grafiği, 0, 0,5 ve 1 m yatay işaretleri ve 0, 5, 10 kPa değerleriyle çizilir. Toplam görünümde yüzey 100 kPa ve diğer işaretler 105, 110 kPa. İki eğim de 10 kPa/m. Fiziksel 8. sayfa Ö4’te aynı 0,8 m noktasının su katkısı 8 kPa, toplam basıncı 108 kPa. Ders ve Kopya Kağıdı sürgüyü ve hesap adımını paylaşır.

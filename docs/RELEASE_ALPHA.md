@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.493.0 adayı · Derindeki basınç
+
+Derinliği sürgüyle seç. Suyun katkısı ve toplam basınç arasında geçerken grafiğin yüzey değerini oku. Çözümlü örnek ders ve Kopya Kağıdı’nda açılır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#derinlik-grafiğinde-su-ve-atmosfer)
 # ÖSYM Mania 0.492.2 adayı · Tekerleğin yükü, suyun yükselişi
 
 İki özgün uygulama 2021 ve 2022 TYT Fen 3 kaynak sayfalarına bağlanır. Aracın temasını ve boru kesitini çizimden oku. İpucu ve çözüm adımlarını ayrı aç. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#basınçta-2021-ve-2022-tyt-fen-3)
