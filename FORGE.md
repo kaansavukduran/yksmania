@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.460.0 · AYT Kimya’da iki basamağın enerji engeli
+
+2026 AYT Fen 20’nin grafiği ve E anahtarı doğrulandı. Özgün iki basamaklı grafikte ikinci tepe daha yüksek, ilk engel daha büyük. Aynı düşey ölçek üzerinden iki engel ve toplam ΔH ders ve Kopya Kağıdı’nda ayrı ölçülür. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
+
 ## 0.459.0 · Fotoelektrikte kopma ve varış
 
 2026 AYT Fen 13, akımın sıfır olmasının birden fazla nedeni olabileceğini ölçüyor. Özgün düzende aynı model kopma eşiğini, elektronun dönme konumunu ve anoda ulaşmayı gösterir. [Kitapçık karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-13)
@@ -1072,10 +1076,10 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Matematik | 17 / 17 | 17 · 56 | 253 / 253 · %100,00 | 2 / 17 · %11,76 | 273 soru · 9 kitapçık | 0 |
 | AYT Geometri | 4 / 4 | 4 · 57 | 45 / 45 · %100,00 | 1 / 4 · %25,00 | 87 soru · 9 kitapçık | 0 |
 | AYT Fizik | 46 / 46 | 46 · 188 | 541 / 541 · %100,00 | 7 / 46 · %15,22 | 126 soru · 9 kitapçık | 0 |
-| AYT Kimya | 55 / 55 | 55 · 153 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
+| AYT Kimya | 55 / 55 | 55 · 154 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 330 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 2690** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 2691** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |

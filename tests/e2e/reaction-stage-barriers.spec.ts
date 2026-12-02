@@ -1,0 +1,33 @@
+import { expect, test } from "@playwright/test";
+import { reactionStageBarriersExampleTitle, reactionStageBarriersTitle } from "../../src/learning/reactionStageBarriers";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("iki tepenin yerel engellerini ve toplam entalpiyi ayrı ölçer", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ayt-tepkime-hizi");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: reactionStageBarriersTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${reactionStageBarriersTitle}"]`;
+  const model = page.locator(selector).first();
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await expect(model).toContainText("68 − 20 = 48 kJ/mol.");
+  await forward.press("Enter");
+  await expect(model).toContainText("82 − 40 = 42 kJ/mol.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("ikinci-engel.png"));
+  await forward.press("Enter");
+  await expect(model).toContainText("30 − 20 = +10 kJ/mol.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-425");
+  const example = page.locator(".worked-example").filter({ hasText: reactionStageBarriersExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

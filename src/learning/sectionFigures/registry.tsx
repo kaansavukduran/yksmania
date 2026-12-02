@@ -201,6 +201,7 @@ import { xLinkedFigure, xLinkedTitle } from "../xLinkedPedigree";
 import { autosomalPedigreeFigure, autosomalPedigreeTitle } from "../autosomalPedigree";
 import { pendulumSpeedFigure, pendulumSpeedTitle } from "../simplePendulumSpeed";
 import { photoelectricArrivalFigure, photoelectricArrivalTitle } from "../photoelectricArrival";
+import { reactionStageBarriersFigure, reactionStageBarriersTitle } from "../reactionStageBarriers";
 import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler";
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
@@ -542,6 +543,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "soy-agaclari": { [xLinkedTitle]: xLinkedFigure, [autosomalPedigreeTitle]: autosomalPedigreeFigure } },
   { "basit-harmonik-hareket": { [pendulumSpeedTitle]: pendulumSpeedFigure } },
   { "fotoelektrik-olay": { [photoelectricArrivalTitle]: photoelectricArrivalFigure } },
+  { "ayt-tepkime-hizi": { [reactionStageBarriersTitle]: reactionStageBarriersFigure } },
   { "doppler-etkisi": { [parallelDopplerTitle]: parallelDopplerFigure } },
   { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },

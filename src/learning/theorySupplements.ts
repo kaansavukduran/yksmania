@@ -1,5 +1,6 @@
 import { photoelectricReview } from "./photoelectricReview";
 import { photoelectricArrivalSupplement } from "./photoelectricArrival";
+import { reactionStageBarriersSupplement } from "./reactionStageBarriers";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
@@ -527,6 +528,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bir gamet her ebeveynden gelir. Aynı genotipi veren kutuları say. Tam baskınlıkta AA ve Aa görünüşlerini birlikte say.",
   }, ...depth215Supplements["mendel-genetigi"]],
   "fotoelektrik-olay": [...photoelectricReview, photoelectricArrivalSupplement],
+  "ayt-tepkime-hizi": [reactionStageBarriersSupplement],
   "elektrik-akimi": [{
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",

@@ -1,8 +1,8 @@
 {
-  "version": "0.459.0",
+  "version": "0.460.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fotoelektrikte kopma ve anoda ulaşma koşullarını üç görsel adımda karşılaştır. Aynı örneği Kopya Kağıdı’nda aç.",
-    "en": "Compare electron emission and anode arrival in three visual steps, then open the same worked example in the review sheet."
+    "tr": "Tepkime grafiğinde her tepeyi önceki düzeyden ölç. İki engeli ve toplam entalpi farkını Kopya Kağıdı’nda da karşılaştır.",
+    "en": "Measure each reaction peak from the preceding level. Compare both barriers and the total enthalpy change in the review sheet as well."
   }
 }

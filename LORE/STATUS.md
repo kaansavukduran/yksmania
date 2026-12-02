@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.460.0 adayı AYT Kimya’da iki tepenin yerel engellerini ve toplam ΔH’yi aynı grafikten çalıştırır. [2026 AYT Fen 20](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
 - 0.459.0 adayı fotoelektrikte elektronun kopması ve anoda ulaşması için gereken iki koşulu aynı şekil ve Kopya Kağıdı çözümüyle gösterir. [2026 AYT Fen 13](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-13)
 - 0.458.0 adayı Doppler dersinde aynı yönde giden servis ve sürücüyü beş konum ve hız örneğiyle karşılaştırır. [2026 AYT Fen 11](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-11)
 - 0.457.0 adayı mevcut AYT yay kartına işaretli konum ekseni, ipucu ve üç çözüm tablosu bağlar. [Kazanım](../docs/TTKB2026_AYT_FIZIK.md#yayda-konuma-bağlı-sürat)

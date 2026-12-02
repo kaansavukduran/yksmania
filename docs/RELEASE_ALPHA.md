@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.460.0 · Her tepeyi kendi başlangıcından ölç
+
+Tepkime grafiğinde iki etkinleşme engelini seç. İlk ve son düzeyden toplam entalpi farkını ayrıca bul. Ders ve Kopya Kağıdı aynı grafiği açar. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
+
 # ÖSYM Mania 0.459.0 · Fotoelektrikte kopma ve varış
 
 Elektronun çıkmadığı, çıkıp döndüğü ve anoda ulaştığı üç durumu seç. Fotoelektrik dersinde ve Kopya Kağıdı’nda aynı enerji ve gerilim değerleriyle karşılaştır. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-13)
