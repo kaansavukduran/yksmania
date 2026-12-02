@@ -13,6 +13,7 @@ import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "./solidMeasurements";
 import { chargeChainSupplement } from "./chargeSignChain";
 import { threeMediaSupplement } from "./threeMediaRefraction";
+import { lightGridSupplement } from "./lightPassingGrid";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1555,7 +1556,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, digitSetsSupplement],
+  }, digitSetsSupplement, lightGridSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",

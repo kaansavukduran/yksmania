@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.436.0 · 2019 TYT Matematik ve iki katmanlı ızgara
+
+2019 TYT Matematik testindeki 40 sorunun fiziksel sayfasına ulaş. Kümeler’de camın iki yüzünü ayrı ayrı aç, eş küçük karelerde kesişimi ölç. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.435.0 · Üç ortam ve sınır açısı
 
 Normale yaklaşan ve uzaklaşan iki ışından ortamları sırala. Son adımda L’nin kırıcılığını değiştirip kırılmayı, ara yüzey boyunca ilerlemeyi ve tam yansımayı gör. Aynı örnek Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-ortamda-kırılma-ve-tam-yansıma)

@@ -1,8 +1,8 @@
 {
-  "version": "0.435.0",
+  "version": "0.436.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işığın K, L ve M ortamlarından geçişini izle. Kırılmayı, sınır açısını ve tam yansımayı Kopya Kağıdı’nda da karşılaştır.",
-    "en": "Compare refraction, the critical angle, and total internal reflection at three optical interfaces."
+    "tr": "2019 TYT Matematik’te 40 soru sayfasını aç. Kümeler’de iki katmanı üst üste getirerek ortak açık alanı ölç.",
+    "en": "Open the source pages for all 40 mathematics records in 2019 TYT and measure the overlap of two grids."
   }
 }

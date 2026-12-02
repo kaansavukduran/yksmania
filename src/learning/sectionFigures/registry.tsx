@@ -196,6 +196,7 @@ import { polygonFigure, polygonTitle, sweepFigure, sweepTitle } from "../sweepAn
 import { faceFigure, faceTitle, tankFigure, tankTitle } from "../solidMeasurements";
 import { chargeChainFigure, chargeChainTitle } from "../chargeSignChain";
 import { threeMediaFigure, threeMediaTitle } from "../threeMediaRefraction";
+import { lightGridFigure, lightGridTitle } from "../lightPassingGrid";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -520,6 +521,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-dik-prizmalar-032": { [faceTitle]: faceFigure }, "tyt-geo-silindir-koni-kure-040": { [tankTitle]: tankFigure } },
   { "durgun-elektrik": { [chargeChainTitle]: chargeChainFigure } },
   { "isigin-kirilmasi": { [threeMediaTitle]: threeMediaFigure } },
+  { kumeler: { [lightGridTitle]: lightGridFigure } },
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

@@ -1256,7 +1256,8 @@
   "trap": "Kalan suyu içilen su sanmak ya da bölme değerini 1/5 litre almak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1275,7 +1276,8 @@
   "trap": "Eleneni kalan sanıp 1/5 oranını kuvvete almak ya da tur sayısını eksik saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1294,7 +1296,8 @@
   "trap": "Karekökü yalnız paya uygulayıp paydayı değiştirmeden bırakmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1313,7 +1316,8 @@
   "trap": "Bölme için ilk akla gelen çifti seçip çarpma eşitliğini kilitlemek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1332,7 +1336,8 @@
   "trap": "Tam kısım yerine tam bölmeyi şart koşup aralıktaki diğer değerleri atlamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1351,7 +1356,8 @@
   "trap": "Ana caddeye uzaklık sıralamasını ara sokağa uzaklık sıralamasıyla karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1370,7 +1376,8 @@
   "trap": "Verilen koşulların pozitif tam sayılarla sağlanıp sağlanmadığını denetlememek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1389,7 +1396,8 @@
   "trap": "Yalnız pozitif taraftaki noktayı alıp negatif taraftaki durumu unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1408,7 +1416,8 @@
   "trap": "Bir bardağı bir fincana eşit sanıp doğrudan toplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1427,7 +1436,8 @@
   "trap": "Kesikli yayları saymayıp noktaları tam birimlik çemberlerde sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1446,7 +1456,8 @@
   "trap": "56'dan küçük değerleri de deneyip ileri sayma koşulunu ihmal etmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1465,7 +1476,8 @@
   "trap": "Sıfır içeren durumda başa sıfır gelen dizilişleri de saymak.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1484,7 +1496,8 @@
   "trap": "12 ile bölünen sayıyı kesişimde olduğu için boyalı bölgeye dahil etmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1503,7 +1516,8 @@
   "trap": "Eşitliği açmadan katsayıları yerine koyup iki bilinmeyeni karıştırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1522,7 +1536,8 @@
   "trap": "Bileşkede içteki ve dıştaki fonksiyonun sırasını karıştırmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1541,7 +1556,8 @@
   "trap": "Tepe değerini tek bir puan sanıp iki eş sütunu ayrı değerlendirmemek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1560,7 +1576,8 @@
   "trap": "İndirimin son alınan ürüne de uygulandığını varsaymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1579,7 +1596,8 @@
   "trap": "Boş yer azalmasını çıkan araç sayısı sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1598,7 +1616,8 @@
   "trap": "Hediye alınan kişiyi de paylaşanlar arasında saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1617,7 +1636,8 @@
   "trap": "Yüzdeyi karışımın tamamına göre alıp bütünü yanlış hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1636,7 +1656,8 @@
   "trap": "İki yüzdeyi doğrudan oranlayıp kasa sayılarını hesaba katmamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1655,7 +1676,8 @@
   "trap": "Yüzdeyi satış yerine toplam üretime ya da açıya uygulamak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1674,7 +1696,8 @@
   "trap": "En hafif dörtlü yerine rastgele bir dörtlüyü sınır almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1693,7 +1716,8 @@
   "trap": "Denge için toplamların da eşit olması gerektiğini atlamak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1712,7 +1736,8 @@
   "trap": "Kutunun iki yanında görünen taşlardan birini saymamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1731,7 +1756,8 @@
   "trap": "Hızların ortalamasını almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1750,7 +1776,8 @@
   "trap": "Kartonun kısa kenarını ayracın uzun kenarıyla ilişkilendirmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1769,7 +1796,8 @@
   "trap": "Üç kat ilişkisini ters kurup harf içermeyen kelimeyi çok sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1788,7 +1816,8 @@
   "trap": "Sabah ve akşam ekiplerini ayırt etmeyip sonucu ikiye bölmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1807,7 +1836,8 @@
   "trap": "Tekrarlanan toplamı fark etmeyip tüm toplamları eşit olası saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1856,9 +1886,9 @@
   "q": 33,
   "subject": "tyt-matematik",
   "a": "E",
-  "c": null,
+  "c": "TYT-MAT-22",
   "c2": null,
-  "topic": null,
+  "topic": "detail-222",
   "topic2": null,
   "topicNote": "katmanlı ızgarada alan",
   "pattern": "Ön ve arka yüzü farklı ızgaralara bölünmüş camda ışık geçiren alanı bulma.",
@@ -1866,7 +1896,8 @@
   "trap": "Arka yüz görünümünü ayna simetrisiyle çevirmeden eşlemek ya da tek yüzü saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2019,
@@ -1965,7 +1996,8 @@
   "trap": "Üçüncü noktanın y ekseninde olması için x yerine y koordinatını sıfırlamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2019,
