@@ -5,6 +5,7 @@ import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFun
 import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, revenueNumber, subscriptionRevenue } from "../discreteRevenue";
 import { rolleCases, rolleConditionsTitle, rolleEndpoints, rolleLeft, rolleRight } from "../rolleConditions";
 import { quotientTangent, quotientTangentTitle } from "../quotientTangent";
+import { integralBounds, integralBoundsTitle, integralRegions, integralRegionsTitle } from "../integralRegions";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -408,6 +409,71 @@ const quotientTangentFigure: FigureDef = {
   },
 };
 
+const integralBoundsFigure: FigureDef = {
+  caption: "Ara noktaları kaydır. Sol ve sağ sütunların alanı sabit kalırken çizginin altındaki alan değişir.",
+  alt: "Aynı üç sabit noktadan geçen artan bir çizgi ve iki dikdörtgen. Seçilen adım sol uç, sağ uç veya gerçek alanı gösterir.",
+  param: { label: "Ara yüksekliğin payı", min: 0.25, max: 0.75, step: 0.25, init: 0.5 },
+  steps: ["Alt toplam", "Üst toplam", "Çizginin alanı"],
+  draw: (fraction, step) => {
+    const { points, area, lower, upper } = integralBounds(fraction);
+    const sx = (x: number) => 2 * x;
+    const sy = (y: number) => 0.75 * y;
+    const scaled = points.map(([x, y]) => v(sx(x), sy(y)));
+    const els = axes(-0.3, 4.7, -0.32, 4.4);
+    for (const tick of [1, 2]) {
+      els.push(seg(v(sx(tick), -0.09), v(sx(tick), 0.09), { tone: "ink" }), txt(v(sx(tick), -0.18), String(tick), "s", { small: true }));
+    }
+    for (const tick of [1, 3, 5]) {
+      els.push(seg(v(-0.09, sy(tick)), v(0.09, sy(tick)), { tone: "ink" }), txt(v(-0.2, sy(tick)), String(tick), "w", { small: true }));
+    }
+    if (step === 2) {
+      els.push(poly([v(0, 0), ...scaled, v(4, 0)], { tone: "c", fill: "c", thin: true }));
+    } else {
+      const heights = step === 0 ? [1, 3] : [3, 5];
+      heights.forEach((height, index) => {
+        const left = sx(index);
+        const right = sx(index + 1);
+        const top = sy(height);
+        els.push(poly([v(left, 0), v(right, 0), v(right, top), v(left, top)], { tone: "c", fill: "c", thin: true }));
+      });
+    }
+    els.push(poly(scaled, { tone: "b", open: true, bold: true }), ...[0, 2, 4].map((index) => pt(scaled[index], undefined, "ne", "b")));
+    return { els, readout: [
+      `Alt toplam ${lower}, üst toplam ${upper} birim². Çizginin alanı ${fmt(area)} birim².`,
+      "İki dikdörtgenin birer birim genişliğini ve sol ya da sağ uçtaki yükseklikleri birlikte kullan.",
+    ] };
+  },
+};
+
+const integralRegionsFigure: FigureDef = {
+  caption: "f’nin yüksekliğini değiştir. A₂ aynı fiziksel bölge olarak iki işaretli integralde de yer alır.",
+  alt: "Yatay h tabanı üzerinde g ve f, iki kesişen üçgen çatısı çizer. Solda A₁, ortak kısımda A₂ ve sağda A₃ gösterilir.",
+  param: { label: "f üçgeninin yüksekliği", min: 2, max: 5, step: 1, init: 4 },
+  steps: ["h − g", "f − h", "İşaretli toplam"],
+  draw: (height, step) => {
+    const model = integralRegions(height);
+    const scaled = ([x, y]: [number, number]) => v(x, 0.8 * y);
+    const els = axes(-0.38, 6.6, -0.37, 5.3, [2, 4, 6]);
+    const tones: Tone[] = step === 0 ? ["a", "a", "muted"] : step === 1 ? ["muted", "b", "b"] : ["a", "muted", "b"];
+    model.regions.forEach((region, index) => els.push(poly(region.map(scaled), { tone: tones[index], fill: tones[index], thin: true })));
+    els.push(
+      seg(scaled([0, 1]), scaled([6.3, 1]), { tone: "ink", thin: true }),
+      poly(model.g.map(scaled), { tone: "a", open: true, bold: true }),
+      poly(model.f.map(scaled), { tone: "b", open: true, bold: true }),
+      txt(scaled([1.4, 1.74]), "A₁", "c", { small: true }),
+      txt(scaled([3, 1.25]), "A₂", "c", { small: true }),
+      txt(scaled([4.4, 1.65]), "A₃", "c", { small: true }),
+      txt(scaled([2, 3.18]), "g", "n", { small: true }),
+      txt(scaled([4, 1.18 + height]), "f", "n", { small: true }),
+      txt(scaled([6.3, 1]), "h", "e", { small: true }),
+    );
+    return { els, readout: [
+      `A₁ ≈ ${fmt(model.areas[0])}, A₂ ≈ ${fmt(model.areas[1])}, A₃ ≈ ${fmt(model.areas[2])} birim².`,
+      `İlk integral ${model.firstIntegral}, ikinci integral ${model.secondIntegral}. İşaretli toplam ${model.sum} birim².`,
+    ] };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -428,6 +494,10 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-belirli-integral": {
     "Belirli integral bir aralıktaki net birikimdir": riemann,
     "Hızdan yer değiştirme ile yolu ayır": motion,
+    [integralBoundsTitle]: integralBoundsFigure,
+  },
+  "ayt-alan-riemann": {
+    [integralRegionsTitle]: integralRegionsFigure,
   },
   "ayt-logaritma": {
     "Grafik tersliğin koordinat değişimidir": mirror,

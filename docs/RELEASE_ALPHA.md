@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.416.0 · İntegral sınırları ve işaretli alan
+
+Üç sabit yükseklikten geçen grafiği kaydır ve alanın sınırlarını koruduğunu gör. İki integralin ortak bölgesini adım adım izle. Her iki model çözümlü örneğiyle Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-integral-sınırları-ve-ortak-alan)
+
 # ÖSYM Mania 0.415.0 · Eğri ve teğetin eksen kesişimleri
 
 Parametreyi değiştir. Rasyonel eğri ve kesikli teğetin ortak noktasını ve y eksenini kestikleri iki yüksekliği karşılaştır. Bölüm kuralıyla yapılan çözüm Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-rasyonel-eğriye-teğet)

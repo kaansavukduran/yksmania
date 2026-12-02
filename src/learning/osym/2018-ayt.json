@@ -453,7 +453,8 @@
   "trap": "Sınırlarda eşitliği de mümkün sayıp uç değeri seçmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 31
  },
  {
   "y": 2018,
@@ -466,13 +467,14 @@
   "c2": null,
   "topic": "detail-477",
   "topic2": null,
-  "topicNote": "kısmi integrasyon",
+  "topicNote": "kısmi integrasyon · tarihsel soru",
   "pattern": "Kısmi integrasyon kuralının uygulanmış hâlinden fonksiyonu bulup verilen noktadaki değerini hesaplama.",
   "skill": "Kuralın parçalarını eşleştirip türevi elde eder ve başlangıç koşuluyla sabiti belirler.",
   "trap": "u ile v rollerini karıştırıp yanlış fonksiyonun türevini almak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 31
  },
  {
   "y": 2018,
@@ -491,7 +493,8 @@
   "trap": "İntegralde alttaki eğri üstteymiş gibi alanları hep pozitif toplamak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 31
  },
  {
   "y": 2018,

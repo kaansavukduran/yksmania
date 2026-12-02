@@ -1,8 +1,8 @@
 {
-  "version": "0.415.0",
+  "version": "0.416.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bölüm kuralıyla teğetin eğimini bul. Eğrinin ve teğetin eksen kesişimlerini ders ve Kopya Kağıdı’nda aynı grafikte karşılaştır.",
-    "en": "Use the quotient rule to find the tangent slope, then compare the curve and tangent intercepts in the lesson and sheet."
+    "tr": "Artan bir grafiğin alanını iki toplamla sınırla. İki integralin ortak alanını işaretleriyle ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Use two sums to bound an increasing graph, then compare signs in two integrals with a shared region."
   }
 }

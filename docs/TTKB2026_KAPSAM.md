@@ -1,6 +1,6 @@
 # 2026 TTKB kaynak kontrolü
 
-Çalışma planındaki benzersiz 510 konu kimliğinin 510’u aşağıdaki kaynak tablolarında eşleşiyor. Denetim, mevcut dersleri resmî 2026 kazanımlarıyla karşılaştırır ve anlatımda, çizimlerde, örneklerde veya Kopya Kağıtları’nda açık kalan maddeleri kaydeder. 2027 kapsamı ayrıca doğrulanacaktır. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831) · [2026 resmî PDF](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+Çalışma planındaki benzersiz 510 konu kimliğinin 510’u aşağıdaki kaynak tablolarında yer alıyor. Denetim, mevcut dersleri resmî 2026 kazanımlarıyla karşılaştırır ve anlatımda, çizimlerde, örneklerde veya Kopya Kağıtları’nda açık kalan maddeleri kaydeder. 2 Aralık 2026 kontrolünde ÖSYM’nin 19–20 Haziran 2027 sınav tarihleri doğrulandı. 2027’ye özel konu ve kazanım belgesi henüz doğrulanmadı. [TTKB duyurusu](https://ttkb.meb.gov.tr/www/icerik_goruntule.php?DIL=tr&KNO=831) · [2026 resmî PDF](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf) · [ÖSYM 2027 tarih duyurusu](https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak)
 
 | Ders | Denetlenen başlık | Denetimin başında belirlenen öncelik |
 | --- | ---: | --- |
@@ -22,4 +22,4 @@
 
 ## Son adayda doğrulanan örnekler
 
-0.381.0 çalışma ağacından 510 konu satırı yeniden üretildi. TYT Biyoloji’de AB0 gösterimi ve gamet modeli, TYT Türkçe’de afiş ve akış şeması, TYT Felsefe’de mimari, harita ve deneme taslağı, TYT Coğrafya’da Türkiye nüfus piramidi çevrimdışı sınandı. AYT Biyoloji enerji dönüşümü ve AYT Matematik türev örnekleri ders ve Kopya Kağıdı’na bağlandı. Bu adayın kapsam tablosu yayımlanmış sürümden ayrı okunur. [Konu tablosu](KONU_KAPSAMI.md) · [Sürüm notları](RELEASE_ALPHA.md)
+0.416.0 çalışma ağacından 510 konu satırı yeniden üretildi. AYT Matematik’te Rolle koşulları, teğetin eksen kesişimi, integralin sınırları ve ortak alanın işareti ders ve Kopya Kağıdı’nda çevrimdışı sınandı. Önceki aşamalarda TYT Biyoloji’de AB0 ve gamet modeli, TYT Türkçe’de afiş ve akış şeması, TYT Felsefe’de mimari, harita ve deneme taslağı, TYT Coğrafya’da Türkiye nüfus piramidi ve AYT Biyoloji’de enerji dönüşümü sınandı. [Konu tablosu](KONU_KAPSAMI.md) · [Sürüm notları](RELEASE_ALPHA.md)

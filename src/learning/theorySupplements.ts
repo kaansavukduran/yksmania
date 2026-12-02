@@ -102,6 +102,7 @@ import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./lim
 import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from "./derivativeZeroGraph";
 import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } from "./discreteRevenue";
 import { quotientTangentExample, quotientTangentTitle } from "./quotientTangent";
+import { integralBoundsExample, integralBoundsTitle, integralRegionsExample, integralRegionsTitle } from "./integralRegions";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -121,6 +122,28 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-belirli-integral": [{
+    title: integralBoundsTitle,
+    figureTitle: integralBoundsTitle,
+    paragraphs: [
+      "Artan bir grafikte, bir alt aralığın sol uç yüksekliği en küçük, sağ uç yüksekliği en büyüktür. Genişlikle çarpınca bir alt ve bir üst dikdörtgen alanı elde edilir.",
+      "Bu sınırları her parçada ayrı hesapla ve topla. Grafiğin ara noktaları değişebileceğinden yalnız örnek yükseklikler kesin alanı belirlemez.",
+    ],
+    summary: "Artan grafikte sol uçlardan alt toplam, sağ uçlardan üst toplam çıkar. Sıkı artan bir grafikte gerçek integral iki toplamın arasındadır.",
+    appendSection: true,
+    examples: [integralBoundsExample],
+  }],
+  "ayt-alan-riemann": [{
+    title: integralRegionsTitle,
+    figureTitle: integralRegionsTitle,
+    paragraphs: [
+      "İki grafik arasında geometrik alan üstteki eksi alttaki ile bulunur. Sorudaki fark ters sıradaysa integral aynı alanın negatifidir.",
+      "Bir bölge iki integrale de giriyorsa katsayısına bak. Aynı A₂ birinde eksi, diğerinde artı olduğunda toplamda sıfırlanır. A₁ ve A₃ kendi işaretleriyle kalır.",
+    ],
+    summary: "Önce aralığı ve grafikleri, sonra işareti işaretle. Ortak alan karşıt katsayılarla yer alıyorsa toplamdan elenir.",
+    appendSection: true,
+    examples: [integralRegionsExample],
+  }],
   "ayt-turev-alma-kurallari": [{
     title: rolleConditionsTitle,
     figureTitle: rolleConditionsTitle,
