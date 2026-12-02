@@ -24,7 +24,6 @@ export interface ExamTeachingCase {
 // Original teaching variants. The source references are verified separately;
 // these bodies are not advertised as verbatim official examination questions.
 export const examTeachingCases: Record<string, ExamTeachingCase> = {
-  [buoyancy2020Reference.id]: buoyancy2020TeachingCase,
   "2021-TYT-MAT-1": {
     prompt:
       "Boş bir kap 280 g, suyla tamamen doluyken 400 g geliyor. Aynı kap kısmen suyla doluyken 355 g geldiğine göre kapasitesinin kaçta kaçı suyla doludur? Kap her ölçümde aynıdır; suyun yoğunluğu değişmiyor.",
@@ -362,4 +361,5 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   "2021-TYT-MAT-32": triangleSidesTeachingCase042,
   "2025-TYT-MAT-29": permutationTeachingCase032,
   "2018-TYT-MAT-28": repeatedPermutationTeachingCase033,
+  [buoyancy2020Reference.id]: buoyancy2020TeachingCase,
 };

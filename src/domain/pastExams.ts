@@ -32,7 +32,6 @@ export interface PastExamReference {
 // Question bodies/images stay in their official PDFs or the user's local copy.
 // Every association below was checked on the question page and answer source.
 export const pastExamReferences: PastExamReference[] = [
-  buoyancy2020Reference,
   {
     id: "2021-TYT-MAT-1",
     bookletId: "2021-tyt",
@@ -549,6 +548,7 @@ export const pastExamReferences: PastExamReference[] = [
   lineAnglesReference042,
   triangleAnglesReference042,
   triangleSidesReference042,
+  buoyancy2020Reference,
 ];
 // Selected companion links leave all earlier source records and their topic lists intact.
 const sourceCompanionReferences: Record<string, readonly string[]> = {

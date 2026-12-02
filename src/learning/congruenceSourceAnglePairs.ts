@@ -1,4 +1,4 @@
-import { ang, dim, poly, pt, seg, v, type El, type FigureDef, type V } from "./sectionFigures/figureKit";
+import { ang, dim, poly, pt, seg, txt, v, type El, type FigureDef, type V } from "./sectionFigures/figureKit";
 
 export const anglePairSourceTitle = "Verilen kenarın iki ucuna bak";
 
@@ -51,6 +51,9 @@ export const anglePairSourceFigure: FigureDef = {
       els: [
         ...triangle([v(0, 0), v(base, 0), v(peakX, height)], leftNames, "a"),
         ...triangle([v(width, 0), v(width - base, 0), v(width - peakX, height)], rightNames, "b"),
+        ...cases.map(({ side: [start, end] }, index) =>
+          txt(v(width * (0.2 + index * 0.3), height + 2.5), `${leftNames[start]}${leftNames[end]}`, "c", { pick: index }),
+        ),
       ],
       readout: [statements[step]],
     };

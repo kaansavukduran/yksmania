@@ -191,6 +191,8 @@ test("compares two methods for four source examples with both offline readers", 
     await page.goto(path);
     const scope = `${section} figure[data-section-figure="Aynı sonucu iki yöntemle bul"]`;
     const model = page.locator(scope);
+    await model.getByRole("img").getByText("0,00042", { exact: true }).click();
+    await expect(model.getByRole("img").getByText("42 ÷ 100.000", { exact: true })).toBeVisible();
     for (const [label, usual, compact] of methods) {
       const chart = model.getByRole("img");
       await model.getByRole("button", { name: label, exact: true }).press("Enter");

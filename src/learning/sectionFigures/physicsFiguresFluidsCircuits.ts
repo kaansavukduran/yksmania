@@ -43,6 +43,7 @@ import { mebiAirBuoyancyFigures } from "./mebiAirBuoyancyFigures";
 import { mebiAtomizerFigures } from "./mebiAtomizerFigures";
 import { buoyancyConditions, buoyancySourceConditionsTitle, sourceBuoyancyState } from "../buoyancySourceConditions";
 import { liquidLayersFigure, liquidLayersTitle, liquidSlopeFigure, liquidSlopeTitle } from "../buoyancyImmiscibleLayers";
+import { boatCargoFigure, boatCargoTitle } from "../buoyancyBoatCargo";
 
 const rect = (x: number, y: number, w: number, h: number, tone: "a" | "b" | "c" | "muted" | "ink", fill = true): El =>
   poly([v(x, y), v(x + w, y), v(x + w, y + h), v(x, y + h)], { fill: fill ? (tone === "ink" ? "muted" : tone) : undefined, tone, thin: !fill });
@@ -196,6 +197,7 @@ const kaldirma: Record<string, FigureDef> = {
   ...mebiAirBuoyancyFigures,
   [liquidSlopeTitle]: liquidSlopeFigure,
   [liquidLayersTitle]: liquidLayersFigure,
+  [boatCargoTitle]: boatCargoFigure,
   [buoyancySourceConditionsTitle]: {
     caption: "Yoğunluğu değiştir. Önce batan hacmi, sonra yukarı ve aşağı kuvvetleri karşılaştır.",
     alt: "Su çizgisi ölçekli kapta aynı blok serbest yüzebilir, sıvıda tam batık konumda bırakılabilir veya alttan iple tutulabilir. Kaldırma oku yukarı, ağırlık ve varsa alt ipin gerilmesi aşağı yönlüdür.",
@@ -218,6 +220,9 @@ const kaldirma: Record<string, FigureDef> = {
         els: [
           ...water(0, 0, 5.6, surface),
           tank(0, 0, 5.6, surface + 0.82),
+          ...["Yüzer", "Tam batık", "İpli"].map((label, index) =>
+            txt(v(0.84 + index * 1.96, surface + 2.1), label, "c", { pick: index }),
+          ),
           seg(v(0, surface), v(5.6, surface), { tone: "b", thin: true }),
           rect(2.03, bottom, 1.54, blockHeight, "ink"),
           rect(2.03, bottom, 1.54, blockHeight * displacedLitres, "a"),

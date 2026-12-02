@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.487.0 adayı · Tekne ve metal yük
+
+Yük teknedeyken ve dibe battığında teknenin kaldırmasını ve toplam su yer değiştirmesini ayrı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#tekne-yükü-su-seviyesini-nasıl-değiştirir)
+
 # ÖSYM Mania 0.486.0 adayı · İki sıvı katmanı
 
 Yoğunluk sırasını kütle–hacim grafiğinden oku. Üst sıvının kalınlığını değiştir ve serbest yüzen bloğu hangi sıvının ne kadar taşıdığını gör. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#karışmayan-sıvıları-eğim-ve-hacimle-oku)

@@ -50,6 +50,9 @@ export const powersMethodRoutes: FigureDef = {
     const [operation, result] = stage === 0 ? method.direct : method.short;
     return {
       els: [
+        ...methodCases.map(({ prompt }, index) =>
+          txt(v(1.15 + index * 2.55, 5.6), prompt, "c", { pick: index }),
+        ),
         txt(v(5, 4.25), method.prompt, "c", { tone: "a", bold: true }),
         vec(v(5, 3.6), v(5, 2.9), { tone: "muted" }),
         txt(v(5, 2.25), operation, "c"),
