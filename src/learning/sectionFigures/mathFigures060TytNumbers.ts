@@ -1,3 +1,5 @@
+import { circleRemainderTitle } from "../circularRemainders";
+import { circularRemainderFigure } from "./circularRemainderFigure";
 import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
 import { poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, interval, nf, numberLine, pad, rect, sup, token, zs } from "./mathFigures060TytKit";
@@ -684,6 +686,7 @@ export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>>
     "Basamak aralığı ve 10’un kuvvetleri": digitRange,
   },
   "bolme-bolunebilme": {
+    [circleRemainderTitle]: circularRemainderFigure,
     "Eşitlik tek başına bölme işlemi değildir": groups7,
     "Negatif sayıda kalan ve program işareti": negRemainder,
     "11 için işaretli ağırlık tablosu": elevenTest,

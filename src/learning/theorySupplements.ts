@@ -89,6 +89,8 @@ import { cubeCornerExample, cubeCornerTable, cubeCornerTitle } from "./cubeCorne
 
 import { counterexampleTable, divisorCounterexample, implicationFigureTitle, implicationSignsExample, implicationSignsTable } from "./logicSourceExamples";
 
+import { circleRemainderExample, circleRemainderTable, circleRemainderTitle } from "./circularRemainders";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -1096,6 +1098,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "A={1,2}, B={1,2,3} için altı ikili vardır. C={2}, D={2,3} için yalnız (2;2) ve (2;3) çıkar. (2;1) kalır, çünkü ikinci bileşen 1, D’de bulunmaz. Bir ikiliyi çıkarmak için iki üyelik birlikte sağlanmalıdır.",
     ],
     summary: "Altı A×B ikilisinden (2;2) ve (2;3) çıkar. Dört ikili kalır. (2;1) kalır.",
+  }],
+  "bolme-bolunebilme": [{
+    title: circleRemainderTitle,
+    figureTitle: circleRemainderTitle,
+    paragraphs: [
+      "Sıralı istasyonlar bir çemberdeyse en sondan sonra ilkine dönülür. Altı konum ilerlemek tam bir turdur. Başlangıç A, konum sayımında sıfırdır.",
+      "Toplam ilerlemeyi istasyon sayısına böl. Her tam tur paketi aynı yerden geçirir. Kalan, son turda gerçekten kaç konum ilerlediğini gösterir.",
+    ],
+    summary: "Toplam ilerleme = geçiş sayısı × bir geçişteki konum sayısı. Tam turları ayır. Kalanı başlangıçtan itibaren say.",
+    appendSection: true,
+    table: circleRemainderTable,
+    examples: [circleRemainderExample],
   }],
   "mantik-onerme": [{
     title: implicationFigureTitle,

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.403.0 · Dairesel sırada kalan
+
+Altı istasyon üzerinde paketin geçiş sayısını ve bir geçişteki ilerlemesini seç. Tam turları ve son istasyonu aynı modelde oku. Kopya Kağıdı, kalan tablosunu ve çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-çemberde-kalan)
+
 # ÖSYM Mania 0.402.0 · Yanlış koşul ve karşı örnek
 
 Doğruluk tablosunda öncül ve sonuç satırlarını seç. Yanlış koşuldan sayı işaretlerini çıkar ve bir bölünebilme iddiasını karşı örnekle sına. İki örnek ayrı Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-mantık-ve-karşı-örnek)

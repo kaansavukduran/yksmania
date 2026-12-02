@@ -1,8 +1,8 @@
 {
-  "version": "0.402.0",
+  "version": "0.403.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doğruluk tablosunda koşulun yanlış olduğu satırı seç. İşaretleri bulma ve bölünebilmede karşı örnek, ders ve Kopya Kağıdı’nda çözülür.",
-    "en": "Select the false case in an implication truth table. Work through sign reasoning and a divisibility counterexample in the lesson and sheet."
+    "tr": "Paketin kaç geçiş yaptığını ve her seferinde kaç konum ilerlediğini seç. Tam turu ve kalanla ulaşılan istasyonu aynı çizimde gör.",
+    "en": "Choose how often the parcel moves and how many stations it advances. See the full laps and the station given by the remainder."
   }
 }

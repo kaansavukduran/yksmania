@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { circleRemainderTitle } from "../src/learning/circularRemainders";
 import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
@@ -50,6 +51,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         "asal-sayilar": 6,
         faktoriyel: 5,
         "sayi-basamaklari": 5,
+        "bolme-bolunebilme": 5,
         "havuz-problemleri": 5,
         "carpanlara-ayirma": 5,
         "veri-analizi": 5,
@@ -57,6 +59,13 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       expect(Object.keys(sectionFigures[g] ?? {}).length, g).toBe(expectedCounts[g] ?? 4);
     }
     expect(sectionFigures["temel-kavramlar"][realCoordinateTitle]).toBeDefined();
+    expect(Object.keys(sectionFigures["bolme-bolunebilme"]).sort()).toEqual([
+      "Eşitlik tek başına bölme işlemi değildir",
+      "Negatif sayıda kalan ve program işareti",
+      "11 için işaretli ağırlık tablosu",
+      "Kalan eşitliğini ne zaman bölebilirsin?",
+      circleRemainderTitle,
+    ].sort());
     expect(Object.keys(sectionFigures["veri-analizi"]).sort()).toEqual([
       "Ortancayı yazılış sırası belirlemez",
       "Ortalamayı toplama geri döndür",

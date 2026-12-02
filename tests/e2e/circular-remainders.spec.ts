@@ -1,0 +1,48 @@
+import { expect, test } from "@playwright/test";
+import { circleRemainderExampleTitle, circleRemainderTitle } from "../../src/learning/circularRemainders";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("paketin durduğu istasyon ve tam tur seçime göre çevrimdışı güncellenir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${circleRemainderTitle}"]`;
+  await page.goto("./#/lesson?id=bolme-bolunebilme");
+  const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  const more = source.getByRole("button", { name: /Tümünü göster/ });
+  if (await more.isVisible()) await more.click();
+  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=26"]')).toBeVisible();
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: circleRemainderTitle, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const passes = figure.getByRole("slider", { name: "Geçiş sayısı", exact: true });
+  await expect(figure).toContainText("22 = 3 × 6 + 4. Tam tur 3, kalan 4.");
+  await expect(figure).toContainText("Paket E istasyonunda.");
+  await passes.press("Home");
+  await expect(figure).toContainText("Paket A istasyonunda.");
+  await passes.press("End");
+  await expect(figure).toContainText("24 = 4 × 6 + 0.");
+  await passes.press("ArrowLeft");
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(figure).toContainText("Paket F istasyonunda.");
+  await next.press("Enter");
+  await expect(figure).toContainText("Paket D istasyonunda.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("dairesel-kalan-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-200");
+  const example = page.locator(".worked-example").filter({ hasText: circleRemainderExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  await expect(page.getByRole("row").filter({ hasText: "22" }).filter({ hasText: "11" })).toContainText("E");
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
