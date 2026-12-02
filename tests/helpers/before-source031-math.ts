@@ -153,6 +153,7 @@ additions.add("yay-dalgalari-esit-kutle-yogunluk-cizimi");
 additions.add("yay-dalgalari-tepe-cukur-karsilasma-sekli");
 additions.add("su-dalgalari-duz-engel-cephe-acisi");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
+additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
 
 export function beforeSource031Questions<T extends { id: string }>(questions: readonly T[]) {
   return questions.filter(({ id }) => !additions.has(id));

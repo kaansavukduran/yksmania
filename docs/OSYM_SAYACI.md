@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.440.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.443.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 233 | 0 | 36 | 60 |
+| TYT Matematik | 269 | 236 | 0 | 33 | 60 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 14 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.663** | **36** | **146** | **735** |
+| **Toplam** | **1.845** | **1.666** | **36** | **143** | **735** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -182,13 +182,19 @@ Sosyal 8’de fiziksel 17’deki 12 aylık yağış/sıcaklık grafiğinin yanı
 
 ### 2019 TYT Sosyal Bilimler sayfaları
 
-Sosyal Bilimler’in 25 kaydı fiziksel 17–23, basılı 15–21 ve fiziksel 43’teki cevap anahtarıyla karşılaştırıldı. Fiziksel 18’deki 7. soruda Kaliforniya ve güneybatı Avustralya I ve IV, anahtar B. Özgün ders haritasında dört kıyı ayrı seçilir. Kaliforniya ve güneybatı Avustralya’da yaz kuraklığının takvimi farklıdır, bitki yapısı benzerdir. 6. sorunun beşerî coğrafya sınıflandırma şeması açık. 125 kitapçık adresi doğrulandı. Görsel rolleri ve uygulama karşılıkları için denetim sürüyor. [İlk sosyal sayfa](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=17) · [7. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=18) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+Sosyal Bilimler’in 25 kaydı fiziksel 17–23, basılı 15–21 ve fiziksel 43’teki cevap anahtarıyla karşılaştırıldı. Fiziksel 18’deki 7. soruda Kaliforniya ve güneybatı Avustralya I ve IV, anahtar B. Özgün ders haritasında dört kıyı ayrı seçilir. Kaliforniya ve güneybatı Avustralya’da yaz kuraklığının takvimi farklıdır, bitki yapısı benzerdir. 125 kitapçık adresi doğrulandı. Görsel rolleri ve uygulama karşılıkları için denetim sürüyor. [İlk sosyal sayfa](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=17) · [7. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=18) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+Fiziksel 18’deki 6. sorunun boş iki kutusu nüfus ve siyasi coğrafyadır, anahtar A. Özgün şema, fiziki ve beşerî dalları aynı havzadaki altı araştırma sorusuyla karşılaştırır. Bir kutu seçildiğinde ilgili araştırma açılır. Aynı şema Kopya Kağıdı’nda ve çözümlü örnekte de bulunur. [6. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=18) · [TTKB 9.1.1–9.1.2](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=112)
 
 Fiziksel 19’daki 9. sorunun lejantında Umman 75–79 yıl sınıfında, anahtar C. Altı ülkenin renk sınıfı temel alınarak ülke sınırı ve aralık okuma örneği hazırlandı. Bu, 2019 kitapçığındaki 2020–2025 tarihli erkeklerde doğuşta beklenen yaşam süresi tahminidir. Aynı sınıfta iki ülkenin kesin değerini karşılaştırmak için ek veri gerekir. Ülke sınırları Natural Earth v5.1.2 kamu malı verisinden alınmıştır. [9. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=19) · [Natural Earth veri sürümü](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson)
 
 ### 2019 TYT Matematik sayfaları
 
 43 sayfalık 2019 TYT kitapçığı SHA-256 e6c3e63b42aa50a2eb1358f6a3dad83db289e5670a83d0dad9c1a38cdfce98e5. Temel Matematik’in 40 kaydı fiziksel 24–34, basılı 22–32 ve fiziksel 43’teki cevap anahtarıyla karşılaştırıldı. 32 yeni fiziksel adres eklendi. 7. soru kaynak anahtarındaki iptal durumunu korur. 33. soru Kümeler’e bağlandı. Ön yüzün 4 açık büyük karesinin her birinde arka dama deseninden 2 açık küçük kare vardır. 28 kapalı karenin 35 birim²’lik alanı verildiğinde 8 açık karenin alanı 10 birim² olur, anahtar E. Öğretim örneğinde arka desen ters çevrilince açık karelerin yeri değişir ve toplamları korunur. [İlk matematik sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=24) · [33. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=32) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+Fiziksel 31’deki 29. soru Kombinasyon’a bağlandı. Sabah için 70 ekip seçimi arasından en deneyimli üçünün birlikte olduğu 10 durum çıkarılır. Sonuç 60, anahtar D. 30. soru Olasılık’a bağlandı. Dört sayı kartı altı eş olası çift verir. Kaynaktaki iki çiftin toplamı 18, anahtar C. Özgün alıştırma farklı dört değer kullanır. Kartlar kökte, ilk eşleşmeler ipucunda ve tüm çiftler çözümde açılır. [29. ve 30. sorular](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=31) · [TTKB 10.1.1–10.1.2](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=133)
+
+Fiziksel 25’teki 6. soru Mutlak Değer’e bağlandı. Ana caddeye dik uzaklıklar ağaçları tanımlar. Ara sokağa dik uzaklıklar armut, elma, ceviz sırasını verir, anahtar B. Özgün bahçe modelinde koordinatlar verilidir. C yatay hareket ederken ana yola uzaklığı değişir ve ara yola uzaklığı sabit kalır. [6. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=25) · [TTKB 9.3.3.3](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=127)
 
 ### 2019 TYT Fen sayfaları
 

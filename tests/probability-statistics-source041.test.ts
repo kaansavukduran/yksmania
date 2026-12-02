@@ -83,6 +83,7 @@ it("registers checked source questions and preserves legacy Veri Analizi reading
     "4/7",
     "Bağımsız ve ayrık değil.",
     "Gözlenen oran 7/20’dir.",
+    "13",
   ]);
   const stats = lessonById("veri-analizi")!;
   expect(stats.questions.slice(10).map((q) => q.options[q.answer].tr)).toEqual([

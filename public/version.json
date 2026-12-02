@@ -1,8 +1,8 @@
 {
-  "version": "0.440.0",
+  "version": "0.443.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nüfus haritasında ülke sınırını takip et, rengi lejanttaki yıl aralığına bağla ve tahminin dönemini kontrol et.",
-    "en": "Compare the historical life expectancy forecast by country and read each interval from the map legend."
+    "tr": "Mutlak Değer’de iki dik yola olan uzaklıkları çizimde karşılaştır. Bir noktayı hareket ettir ve en yakın noktaların ne zaman eşit uzaklıkta olduğunu gör.",
+    "en": "Compare perpendicular distances to two roads. Move one point to see when distances are tied."
   }
 }

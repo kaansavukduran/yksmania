@@ -17,6 +17,8 @@ import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
+import { geographyBranchesSupplement } from "./geographyBranches";
+import { roadDistancesSupplement } from "./perpendicularRoadDistances";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -391,6 +393,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...geometryDepth206Supplements,
   ...geometryDepth205Supplements,
   ...depth207Supplements,
+  "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement],
   ...depth208Supplements,
   ...depth209Supplements,
   ...depth210Supplements,
@@ -736,7 +739,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Aynı akarsuda akım → hidrografya, bitki dağılışı → biyocoğrafya, kıyıdaki tarımsal kullanım → ekonomik coğrafya. Alt dalı ölçülecek ilişki belirler.",
     appendSection: true,
-  }, dogaInsanSupplement234],
+  }, dogaInsanSupplement234, geographyBranchesSupplement],
   "felsefeyi-tanima": [{
     title: "Aynı toplamı iki dağıtım ilkesiyle karşılaştır",
     figureTitle: "Aynı toplamı iki dağıtım ilkesiyle karşılaştır",

@@ -10,6 +10,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { transferBalanceExample, transferBalanceTitle } from "../src/learning/rulerAndBalance";
 import { branchingOrderExample, branchingOrderTitle } from "../src/learning/branchingPaths";
+import { roadDistancesSupplement, roadDistancesTitle } from "../src/learning/perpendicularRoadDistances";
 import {
   absExamples207, absRows207, absSpecs207, absSupplement207,
   equationExamples207, equationStart207, equationSteps207, equationSupplement207,
@@ -28,6 +29,7 @@ const added207 = {
 } as const;
 
 const laterSupplements = {
+  "mutlak-deger": { title: roadDistancesTitle, example: roadDistancesSupplement.examples[0] },
   "birinci-dereceden-denklemler": { title: transferBalanceTitle, example: transferBalanceExample },
   "basit-esitsizlikler": { title: branchingOrderTitle, example: branchingOrderExample },
 };

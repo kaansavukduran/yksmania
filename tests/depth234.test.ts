@@ -113,10 +113,11 @@ describe("TYT Coğrafya 2 depth 0.234", () => {
     }
   });
 
-  it("keeps the earlier doga-insan-cografya supplement in front and adds the others fresh", () => {
+  it("keeps the earlier doga-insan-cografya supplements before the new classification tree", () => {
     expect(theorySupplements["doga-insan-cografya"]!.map(({ title }) => title)).toEqual([
       "Aynı akarsuyu üç farklı soruyla incele",
       dogaInsanSupplement234.title,
+      "Araştırma sorusundan coğrafya dalına",
     ]);
     expect(theorySupplements["buyuk-iklim-tipleri"]).toEqual([climateSupplement234]);
     expect(theorySupplements["turkiye-iklimi"]).toEqual([turkeyClimateSupplement234, mgmClimateSupplement, kayseriClimateSupplement]);
