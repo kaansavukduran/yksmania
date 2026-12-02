@@ -109,6 +109,8 @@ export const fmt = (x: number, digits = 1) => {
   });
 };
 
+const decimalPlaces = (x: number) => String(x).split(".")[1]?.length ?? 0;
+
 type Dir = "n" | "ne" | "e" | "se" | "s" | "sw" | "w" | "nw" | "c";
 interface Style {
   tone?: Tone;
@@ -1321,11 +1323,16 @@ export function SectionFigureView({
   const frame = def.draw(value, step, pick);
   const togglePick = (i: number) => setPick((cur) => (cur === i ? -1 : i));
   const p = def.param;
+  const fractionDigits = p ? Math.max(decimalPlaces(p.min), decimalPlaces(p.step)) : 0;
   useEffect(() => {
     if (!playing || !p) return;
     const start = performance.now();
     const span = p.max - p.min;
     const dur = p.playMs ?? 6000;
+    const snap = (raw: number) => {
+      const offset = Math.round((raw - p.min) / p.step) * p.step;
+      return Number((p.min + offset).toFixed(fractionDigits));
+    };
     if (p.once) {
       // Story playback: run forward to the end, restarting if already there.
       const from = value >= p.max ? p.min : value;
@@ -1333,7 +1340,7 @@ export function SectionFigureView({
       const tick = (now: number) => {
         const k = Math.min(1, (now - start) / Math.max(total, 1));
         const raw = from + k * (p.max - from);
-        setValue(Math.round(raw / p.step) * p.step);
+        setValue(snap(raw));
         if (k < 1) raf.current = requestAnimationFrame(tick);
         else setPlaying(false);
       };
@@ -1350,7 +1357,7 @@ export function SectionFigureView({
       const x = (phase + t * 2) % 2;
       const pos = x <= 1 ? x : 2 - x;
       const raw = p.min + pos * span;
-      setValue(Math.round(raw / p.step) * p.step);
+      setValue(snap(raw));
       if (now - start < dur) raf.current = requestAnimationFrame(tick);
       else setPlaying(false);
     };
@@ -1360,7 +1367,7 @@ export function SectionFigureView({
     };
     // value intentionally read once when play starts
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playing, p]);
+  }, [playing, p, fractionDigits]);
   return (
     <figure className="section-figure" data-section-figure={title}>
       <Render
@@ -1422,7 +1429,7 @@ export function SectionFigureView({
                 <output htmlFor={`${id}-range`}>
                   {p.plain
                     ? String(Math.round(value))
-                    : fmt(value, p.step < 1 ? 1 : 0)}
+                    : fmt(value, fractionDigits)}
                   {p.unit ?? ""}
                 </output>
               </span>

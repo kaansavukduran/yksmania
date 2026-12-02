@@ -1,8 +1,8 @@
 {
-  "version": "0.465.2",
+  "version": "0.465.3",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgende yüksekliği önce 1 ve 8 birimlik izdüşümlerden, sonra 8 ve 15 birimlik dik kenarlardan bul. Aynı çizimi Kopya Kağıdı’nda çevrimdışı da aç.",
-    "en": "Find the altitude of a right triangle from projection lengths 1 and 8, then from legs 8 and 15. Open the same diagram offline in the cheat sheet."
+    "tr": "Çizimlerde sürgünün gösterdiği sayı ve hesap aynı değeri kullanır. Çember örneği doğru açı adımlarıyla oynar, karışımda 8,9 grama ulaşılır.",
+    "en": "The slider and calculation use the same value. Circle playback follows the correct angle steps, and the mixture reaches 8.9 grams."
   }
 }

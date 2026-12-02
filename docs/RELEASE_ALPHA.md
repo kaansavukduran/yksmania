@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.3 adayı · Çizimdeki sürgü ve hesap aynı değerde
+
+Trigonometrik oranlarda 37° açılır ve klavyeyle 38° olur. Çemberde animasyon 70° üzerinden sayılan 20° adımlarla ilerler. DNA eşlenmesinde 0,35 ve 0,36 ayrı gösterilir. Karışım çizimi saf çinkoyu gösteren 8,9 g ucuna ulaşır.
+
 # ÖSYM Mania 0.465.2 adayı · Dik üçgende yüksekliği iki yolla bul
 
 İzdüşümler verildiğinde çarpımlarını, dik kenarlar verildiğinde alanı kullan. Ders ve Kopya Kağıdı’nda aynı çizimi iki veriyle aç. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--izdüşüm-ve-yükseklik)

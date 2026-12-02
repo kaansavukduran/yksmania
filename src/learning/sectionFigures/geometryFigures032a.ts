@@ -750,7 +750,7 @@ const yamukDeltoid: Record<string, FigureDef> = {
     caption:
       "Üst tabanı kaydır: A açısı değişir, D açısı hep 180° − A kalır. Yükseklik değişmez; dikmenin ayağı taban parçasının dışına düşse bile tabanlar arası uzaklık aynıdır.",
     alt: "Alt tabanı sabit yamuk; üst taban yatay kaydırılıyor. D'den alt taban doğrusuna inen kesikli yükseklik ve A ile D açıları.",
-    param: { label: "Üst tabanı kaydır", min: -2.5, max: 4.5, step: 0.25, init: 1.1 },
+    param: { label: "Üst tabanı kaydır", min: -2.5, max: 4.5, step: 0.1, init: 1.1 },
     draw: (dx) => {
       const [A, B, C, D] = trap(7, 4, 3, dx);
       const H = v(dx, 0);

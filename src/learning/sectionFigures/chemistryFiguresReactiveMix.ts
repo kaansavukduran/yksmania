@@ -65,7 +65,7 @@ const range: FigureDef = {
   caption:
     "8,9 g Mg–Zn karışımı, yeterli HCl. Zn kütlesini kaydır: H₂ = Zn/65 + Mg/24. Tamamı Zn ise ≈ 0,137 mol, tamamı Mg ise ≈ 0,371 mol; ölçülen her değer bu aralıkta olmalı. Ölçülen 0,20 mol (kesikli) 6,5 g Zn’de sağlanır. 0,5 mol verisi bu modelle uyumsuz olurdu.",
   alt: "Yatay eksende Zn kütlesi 0–8,9 g, düşey eksende H₂ molü: azalan doğru, kesikli 0,20 çizgisi ve seçili nokta.",
-  param: { label: "Zn kütlesi", min: 0, max: 8.9, step: 0.5, init: 6.5, unit: " g" },
+  param: { label: "Zn kütlesi", min: 0, max: 8.9, step: 0.1, init: 6.5, unit: " g" },
   draw: (z) => {
     const H = (zz: number) => zz / 65 + (8.9 - zz) / 24, sx = 0.6, sy = 12;
     const els: El[] = [vec(v(0, 0), v(9.6 * sx, 0), { thin: true }), vec(v(0, 0), v(0, 0.42 * sy), { thin: true }), txt(v(9.6 * sx, -0.75), "Zn (g)", "c", { small: true }), txt(v(0.15, 0.42 * sy), "H₂ (mol)", "e", { small: true })];

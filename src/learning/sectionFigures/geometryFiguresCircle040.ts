@@ -995,7 +995,7 @@ const trig: Record<string, FigureDef> = {
   "sin, cos, tan ve cot birer orandır": {
     caption: "Hipotenüs 5 birim. x açısını değiştir: karşı ve komşu kenarlar değişir, oranlar anlık hesaplanır.",
     alt: "Hipotenüsü sabit, açısı sürgüyle değişen dik üçgen; karşı ve komşu kenar uzunlukları.",
-    param: { label: "x", min: 10, max: 80, step: 5, init: 37, unit: "°" },
+    param: { label: "x", min: 10, max: 80, step: 1, init: 37, unit: "°" },
     draw: (x) => {
       const r = 5;
       const t = (x * Math.PI) / 180;

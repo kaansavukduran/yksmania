@@ -236,7 +236,7 @@ const fork: FigureDef = {
 const origins: FigureDef = {
   caption: "Oynat ile üç orijinden açılan kabarcıkları büyüt: her kabarcığın iki ucunda bir çatal ilerler; kabarcıklar birleşince tek uzun DNA'nın kopyalanması tamamlanır.",
   alt: "Doğrusal DNA üzerinde üç orijin; zaman ilerledikçe her orijinden iki yöne genişleyen kabarcıklar ve uçlarında çatal işaretleri; sonunda kabarcıklar birleşir.",
-  param: { label: "Zaman", min: 0, max: 1, step: 0.02, init: 0.35, once: true, playMs: 6000 },
+  param: { label: "Zaman", min: 0, max: 1, step: 0.01, init: 0.35, once: true, playMs: 6000 },
   draw: (t) => {
     const ori = [3, 8, 13];
     const half = 2.5 * t;
