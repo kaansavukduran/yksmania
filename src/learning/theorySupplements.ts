@@ -8,6 +8,7 @@ import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
+import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -404,6 +405,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "birinci-dereceden-denklemler": [...depth207Supplements["birinci-dereceden-denklemler"], {
+    title: transferBalanceTitle,
+    figureTitle: transferBalanceTitle,
+    paragraphs: [
+      "Başlangıçta kefeler eşit. Sağ tarafa yeni ağırlığı eklediğinde denge değişir. Sağdan sola taşıdığın parça, solu artırırken sağı aynı miktarda azaltır.",
+      "Solun artışı ile sağın net artışını eşitle. Örneğin 12 g taşınırsa sağa eklediğin ağırlığın 12 g’ı gidenin yerini doldurur, 12 g’ı da soldaki artışı karşılar.",
+    ],
+    summary: "Başlangıç kefeleri eşitse, sağdan sola m gram taşındıktan sonra dengeyi kurmak için sağa 2m gram eklenmiş olmalıdır.",
+    appendSection: true,
+    examples: [transferBalanceExample],
+  }],
   "rasyonel-sayilar": [...depth208Supplements["rasyonel-sayilar"], {
     title: fractionOfPieceTitle,
     figureTitle: fractionOfPieceTitle,
@@ -940,7 +952,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
-  }, placeValueSupplement208, realCoordinateSupplement],
+  }, placeValueSupplement208, realCoordinateSupplement, {
+    title: rulerMarginsTitle,
+    figureTitle: rulerMarginsTitle,
+    paragraphs: [
+      "Cetvelin gövdesi, ilk ve son ölçü çizgilerinden daha uzun olabilir. Uç uca konan iki cetvelde ikinci cetvelin sıfırını bulmak için ilk gövde uzunluğuna ikinci cetvelin sol boşluğunu ekle.",
+      "Üst cetvelin sağ kenarından düşey bir çizgi indir. Bu kenarın ortak başlangıca uzaklığından ikinci cetvelin sıfır konumunu çıkararak ölçek değerini bul.",
+    ],
+    summary: "İkinci cetveldeki okuma, hizalanan kenarın konumundan ikinci cetvelin sıfır konumu çıkarılarak bulunur.",
+    appendSection: true,
+    examples: [rulerMarginsExample],
+  }],
   "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     figureTitle: "Karşı kenarı ve ona ait yüksekliği eşleştir",

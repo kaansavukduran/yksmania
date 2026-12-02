@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.422.0 · Cetvel kenarı ve terazi dengesi
+
+Cetvelde kenar boşluğunu değiştir ve ikinci ölçeğin sıfırından oku. Aynı ağırlığı bir kefeden öbürüne taşıyıp iki toplamı karşılaştır. Her iki modelin çözümlü örneği Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-cetvel-ve-terazi)
+
 # ÖSYM Mania 0.421.0 · Dilim payı ve köklü yükseklik
 
 Bir dilimin kaç eş paya ayrıldığını değiştir. Köklü yüksekliği dolabın iki sınırıyla aynı ölçekte karşılaştır. İki çözümlü örnek Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-dilimin-payı-ve-köklü-yükseklik)

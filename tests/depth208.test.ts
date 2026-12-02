@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
+import { rulerMarginsExample, rulerMarginsTitle } from "../src/learning/rulerAndBalance";
 import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import {
@@ -45,7 +46,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       const later = id === "temel-kavramlar"
-        ? [realCoordinateSupplement]
+        ? [realCoordinateSupplement, { title: rulerMarginsTitle, examples: [rulerMarginsExample] }]
         : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }] : [];
       const expectedSections = [supplement, ...later];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
@@ -84,7 +85,9 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["temel-kavramlar"]![0].title).toBe("Sayı kümelerinde önce değeri hesapla");
     expect(theorySupplements["sayi-problemleri"]![0].title).toBe("Kapasite eşitliği birimlerin oranını buldurur");
     expect(theorySupplements["kesir-problemleri"]![0].title).toBe("Kalanın kesri yeni bir taban kullanır");
-    expect(theorySupplements["temel-kavramlar"]!.slice(1)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
+    expect(theorySupplements["temel-kavramlar"]!.slice(1, 3)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
+    expect(theorySupplements["temel-kavramlar"]!.slice(3).map(({ title, examples }) => ({ title, examples })))
+      .toEqual([{ title: rulerMarginsTitle, examples: [rulerMarginsExample] }]);
     for (const id of ["sayi-problemleri", "kesir-problemleri"]) expect(theorySupplements[id]).toHaveLength(2);
   });
 

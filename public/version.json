@@ -1,8 +1,8 @@
 {
-  "version": "0.421.0",
+  "version": "0.422.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir dilimi yeniden böl ve bütün içindeki payı gör. Köklü yüksekliği iki sınırla ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Split one portion and read its share of the whole, then compare a radical height with two bounds."
+    "tr": "Cetvelde kenar boşluğunu değiştir ve ikinci sıfırdan oku. Terazide ağırlığı taşıyarak iki kefenin dengesini izle.",
+    "en": "Change ruler margins and read from the second zero. Move a weight and compare the two balance pans."
   }
 }

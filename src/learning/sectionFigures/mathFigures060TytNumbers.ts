@@ -5,8 +5,9 @@ import { divisibilityFifteenFigure } from "./divisibilityFifteenFigure";
 import { circleRemainderTitle } from "../circularRemainders";
 import { circularRemainderFigure } from "./circularRemainderFigure";
 import { fractionOfPiece, fractionOfPieceTitle, lowerShelf, radicalHeight, rootHeightTitle, upperShelf, wholePieces } from "../fractionAndRootComparison";
+import { balanceAfterTransfer, lowerRulerLength, lowerRulerMargin, lowerRulerScale, rulerAlignment, rulerMarginsTitle, transferableWeights, transferBalanceTitle, upperRulerScale } from "../rulerAndBalance";
 import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
-import { poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { pol, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, interval, nf, numberLine, pad, rect, sup, token, zs } from "./mathFigures060TytKit";
 
 /*
@@ -706,7 +707,70 @@ const rootHeightFigure: FigureDef = {
   },
 };
 
+const rulerMarginsFigure: FigureDef = {
+  caption: "Üst cetvelin kenar boşluğunu değiştir. Sağ kenar ile ikinci alt cetvelin çizgisini aynı düşey kılavuzda oku.",
+  alt: "Üstte kenar boşlukları olan bir cetvel, altta uç uca iki cetvel. Kesikli kılavuz üst cetvelin fiziksel ucundan ikinci alt cetvelin ölçeğine iner.",
+  param: { label: "Üst cetvelin kenar boşluğu (cm)", min: 0.6, max: 1.3, step: 0.1, init: 1 },
+  draw: (margin) => {
+    const { upperLength, secondZero, aligned } = rulerAlignment(margin);
+    const els: El[] = [rect(0, 1.1, upperLength, 0.48, "b")];
+    for (let tick = 0; tick <= upperRulerScale; tick += 1) {
+      const x = margin + tick;
+      els.push(seg(v(x, 1.1), v(x, 1.39), { tone: "b" }));
+      if (tick % 2 === 0) els.push(txt(v(x, 1.6), String(tick), "n", { small: true }));
+    }
+    for (const start of [0, lowerRulerLength]) {
+      els.push(rect(start, 0, lowerRulerLength, 0.48, "muted"));
+      for (let tick = 0; tick <= lowerRulerScale; tick += 1) {
+        const x = start + lowerRulerMargin + tick;
+        els.push(seg(v(x, 0.48), v(x, 0.17), { tone: "ink" }));
+        if (tick % 2 === 0 || tick === lowerRulerScale) els.push(txt(v(x, -0.02), String(tick), "s", { small: true }));
+      }
+    }
+    els.push(seg(v(upperLength, 0.05), v(upperLength, 1.64), { tone: "a", dash: true, bold: true }));
+    return { els, readout: [
+      `Üst kenar ${nf(upperLength, 2)} cm. İkinci sıfır ${nf(secondZero, 2)} cm.`,
+      `İkinci cetvelde okunan değer ${nf(aligned, 2)} cm.`,
+    ] };
+  },
+};
+
+const transferBalanceFigure: FigureDef = {
+  caption: "Sağa bir ağırlık ekle. Eski iki ağırlıktan birini sola taşı ve iki kefenin toplamını karşılaştır.",
+  alt: "Eş kollu terazi. Sol ve sağ kefelerin konumu, iki kütle arasındaki farka göre değişir. Kefeler kendi toplamlarıyla etiketli.",
+  param: { label: "Sağa eklenen ağırlık (g)", min: 12, max: 42, step: 6, init: 24 },
+  steps: transferableWeights.map((weight) => `${weight} g’ı sola taşı`),
+  draw: (added, step) => {
+    const moved = transferableWeights[step] ?? transferableWeights[0];
+    const { left, right, difference, required } = balanceAfterTransfer(added, moved);
+    const center = v(0, 1.65);
+    const angle = difference * 0.38;
+    const leftHook = pol(2.15, 180 + angle, center);
+    const rightHook = pol(2.15, angle, center);
+    const els: El[] = [
+      poly([v(-0.52, 0), v(0.52, 0), center], { tone: "muted", fill: "muted", thin: true }),
+      seg(leftHook, rightHook, { tone: "ink", bold: true }),
+      pt(center, undefined, "n", "ink"),
+    ];
+    for (const [index, [x, y]] of [leftHook, rightHook].entries()) {
+      const tone = index === 0 ? "a" : "b";
+      const mass = index === 0 ? left : right;
+      els.push(
+        poly([v(x, y), v(x - 0.72, y - 0.85), v(x + 0.72, y - 0.85)], { tone, thin: true }),
+        txt(v(x, y - 0.91), `${mass} g`, "s", { tone, bold: true, small: true }),
+      );
+    }
+    return { els, readout: [
+      `Sol ${left} g · Sağ ${right} g. ${difference === 0 ? "Terazi dengede." : difference > 0 ? "Sol ağır." : "Sağ ağır."}`,
+      `${moved} g taşındığında denge için sağa ${required} g eklenir.`,
+    ] };
+  },
+};
+
 export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>> = {
+  "birinci-dereceden-denklemler": {
+    [transferBalanceTitle]: transferBalanceFigure,
+  },
   "rasyonel-sayilar": {
     [fractionOfPieceTitle]: fractionOfPieceFigure,
   },
@@ -714,6 +778,7 @@ export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>>
     [rootHeightTitle]: rootHeightFigure,
   },
   "temel-kavramlar": {
+    [rulerMarginsTitle]: rulerMarginsFigure,
     [realCoordinateTitle]: realCoordinateFigure,
     "Rakam yazım aracıdır, sayı bir değerdir": placeValue,
     "Sayı kümelerinde önce değeri hesapla": numberSets,

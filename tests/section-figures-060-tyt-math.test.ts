@@ -45,7 +45,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       expect(sectionFigureGuideIds.has(g), g).toBe(true);
       const expectedCounts: Record<string, number> = {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
-        "temel-kavramlar": 8, // Includes the 0.350 coordinate-plane figure.
+        "temel-kavramlar": 9, // Includes the coordinate-plane and ruler figures.
         "kesir-problemleri": 5,
         "sayi-problemleri": 5,
         "bilimsel-gosterim-katsayi": 5,

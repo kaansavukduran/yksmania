@@ -8,6 +8,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { transferBalanceExample, transferBalanceTitle } from "../src/learning/rulerAndBalance";
 import {
   absExamples207, absRows207, absSpecs207, absSupplement207,
   equationExamples207, equationStart207, equationSteps207, equationSupplement207,
@@ -46,21 +47,25 @@ describe("depth 0.207.0", () => {
     for (const [id, [supplement, examples]] of Object.entries(added207)) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const later = id === "birinci-dereceden-denklemler";
+      const position = later ? -2 : -1;
+      const expectedExamples = later ? [...examples, transferBalanceExample] : examples;
+      if (later) expect(shown.sections.at(-1)?.title).toBe(transferBalanceTitle);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections).toHaveLength(raw.sections.length + theorySupplements[id]!.filter((x) => x.appendSection).length);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
-      expect(shown.sections.at(-1)!.title).toBe(supplement.title);
-      expect(shown.sections.at(-1)!.figureTitle).toBe(supplement.title);
-      expect(shown.sections.at(-1)!.table?.layout).toBe("table");
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(theorySupplements[id]!.at(-1)).toBe(supplement);
+      expect(shown.sections.at(position)!.title).toBe(supplement.title);
+      expect(shown.sections.at(position)!.figureTitle).toBe(supplement.title);
+      expect(shown.sections.at(position)!.table?.layout).toBe("table");
+      expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
+      expect(theorySupplements[id]!.at(position)).toBe(supplement);
       const sheet = studyCheatSheet(lessonTopic[id])!;
-      expect(sheet.sections.at(-1)!.table).toBe(shown.sections.at(-1)!.table);
-      expect(sheet.sections.at(-1)!.text).toEqual([supplement.summary]);
-      expect(sheet.sections.at(-1)!.figureTitle).toBe(supplement.title);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.sections.at(position)!.table).toBe(shown.sections.at(position)!.table);
+      expect(sheet.sections.at(position)!.text).toEqual([supplement.summary]);
+      expect(sheet.sections.at(position)!.figureTitle).toBe(supplement.title);
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
       for (const row of supplement.table.rows) expect(row).toHaveLength(supplement.table.headers.length);
       expect(sectionFigureGuideIds.has(id)).toBe(true);
       const figure = sectionFigures[id]?.[supplement.title];
