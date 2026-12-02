@@ -9,6 +9,7 @@ import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { coordinateMapSupplements } from "./coordinateMaps";
+import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1352,7 +1353,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "r=6 ve α=60° için dilim 6π, üçgen 9√3, küçük parça 6π−9√3 birim².",
     sheetTitle: "Halka ve parça",
-  }, sectorSupplement203],
+  }, sectorSupplement203, sweepSupplement],
+  "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement],
   "havuz-problemleri": [{
     title: "Gecikmiş açılış yeni evre başlatır",
     figureTitle: "Gecikmiş açılış yeni evre başlatır",

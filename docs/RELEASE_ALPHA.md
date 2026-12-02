@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.431.0 · Silecek alanı ve ortak çokgen kenarı
+
+Sileceği döndürüp iki yay arasında taranan alanı ölç. Bir kenarı ortak iki düzgün çokgende, eş kenarların kurduğu üçgeni ve kalan açıyı gör. İki çözüm Kopya Kağıdı’nda da açılır. [Kitapçık ve öğretim örnekleri](TTKB2026_TYT_GEOMETRI.md#silecek-alanı-ve-ortak-çokgen-kenarı)
+
 # ÖSYM Mania 0.430.0 · Haritada menzil ve ölçek
 
 Çemberin dışındaki noktaları ayır ve menzildeki en uzak noktayı bul. Bilinen bir uzaklıktan harita ölçeğini çıkarıp ikinci yolu kilometreye çevir. İki etkileşimli örnek ders ve Kopya Kağıdı’nda açılır. [Kaynaklar ve öğretim karşılıkları](TTKB2026_TYT_GEOMETRI.md#haritada-menzil-ve-ölçek)

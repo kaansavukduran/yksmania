@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { rangeExampleTitle, rangeTitle, scaleExampleTitle, scaleTitle } from "../../src/learning/coordinateMaps";
-import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
 test("Noktanın Analitiği menzili ve harita ölçeğini çevrimdışı değiştirebilir", async ({ page, context }, info) => {
@@ -26,17 +26,7 @@ test("Noktanın Analitiği menzili ve harita ölçeğini çevrimdışı değişt
       await expect(model).toContainText("13 × 0,9 = 11,7 km.");
     }
     expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
-    const diagram = model.getByRole("img");
-    await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
-    await expect.poll(() => diagram.evaluate((element) => {
-      const box = element.getBoundingClientRect();
-      return [box.top + 10, box.bottom - 10].every((y) =>
-        document.elementsFromPoint(box.x + box.width / 2, y)[0]?.closest("svg") === element,
-      );
-    })).toBe(true);
-    const box = await diagram.boundingBox();
-    if (!box) throw new Error("The teaching diagram must remain in view");
-    await page.screenshot({ clip: box, path: info.outputPath(title === rangeTitle ? "range.png" : "map-scale.png") });
+    await captureStudyDiagram(page, model.getByRole("img"), info.outputPath(title === rangeTitle ? "range.png" : "map-scale.png"));
   }
   await page.goto("./#/cheatsheets?topic=detail-138");
   for (const [exampleTitle, figure] of [[rangeExampleTitle, rangeTitle], [scaleExampleTitle, scaleTitle]]) {

@@ -6,6 +6,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { radicalValue203 } from "../src/learning/geometryDepth203";
 import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDistances";
+import { polygonSupplement } from "../src/learning/sweepAndPolygons";
 import {
   circleAngleRows206, circleAngleSupplement206, circleExamples206, fracValue206,
   polygonExamples206, polygonRows206, polygonSupplement206, powerExamples206, powerRows206, powerSignSupplement206,
@@ -45,6 +46,10 @@ const lessons206 = {
   "tyt-geo-dik-prizmalar-032": [prismSupplement206, prismExamples206],
   "tyt-geo-piramitler-032": [pyramidSupplement206, pyramidExamples206],
 } as const;
+const laterByLesson = new Map([
+  ["tyt-geo-dik-prizmalar-032", { sections: [cubeCornerTitle], examples: [cubeCornerExample] }],
+  ["tyt-geo-cokgenler-032", { sections: [polygonSupplement.title], examples: polygonSupplement.examples }],
+]);
 
 describe("geometry and powers depth 0.206.0", () => {
   it("appends a table section, a figure and two examples without touching the accepted guide", () => {
@@ -54,8 +59,7 @@ describe("geometry and powers depth 0.206.0", () => {
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const followingSections = id === "tyt-geo-dik-prizmalar-032" ? [cubeCornerTitle] : [];
-      const followingExamples = id === "tyt-geo-dik-prizmalar-032" ? [cubeCornerExample] : [];
+      const { sections: followingSections, examples: followingExamples } = laterByLesson.get(id) ?? { sections: [], examples: [] };
       expect(shown.sections.slice(-1 - followingSections.length).map(({ title }) => title))
         .toEqual([added.title, ...followingSections]);
       const section = shown.sections.at(-1 - followingSections.length)!;
