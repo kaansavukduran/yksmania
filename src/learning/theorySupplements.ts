@@ -21,6 +21,7 @@ import { geographyBranchesSupplement } from "./geographyBranches";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
 import { beadRepeatSupplement } from "./beadRepeat";
 import { compositionFromGraphSupplement } from "./compositionFromGraph";
+import { triangleCornerFoldSupplement } from "./triangleCornerFold";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1257,7 +1258,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: triangleBearingTable,
     examples: [triangleBearingExample],
-  }],
+  }, triangleCornerFoldSupplement],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",

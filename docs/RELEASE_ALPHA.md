@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.446.0 · Üçgenin kat izi
+
+Açık ve katlı üçgen arasında geç. B açısını değiştirip orta dikmenin yerini ve üç uzunluğun sırasını oku. Aynı çizim Kopya Kağıdı’nın çözümünde de açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.445.0 · Grafikten bileşke
 
 İlk fonksiyonun çıktısını ikinci grafiğin girdisi olarak kullan. Aynı girişte iki sıranın sonucunu karşılaştır. 2019 TYT’nin iki ilgili sorusu AYT Fonksiyonlar’da ayrı arşiv başlığıyla açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
