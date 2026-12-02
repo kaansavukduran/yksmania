@@ -9,6 +9,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle } from "../src/learning/rulerAndBalance";
+import { stackExample, stackTitle } from "../src/learning/priceAndStack";
 import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import {
@@ -47,7 +48,8 @@ describe("depth 0.208.0 TYT Matematik", () => {
       const shown = studyGuide(id)!;
       const later = id === "temel-kavramlar"
         ? [realCoordinateSupplement, { title: rulerMarginsTitle, examples: [rulerMarginsExample] }]
-        : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }] : [];
+        : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }]
+        : id === "sayi-problemleri" ? [{ title: stackTitle, examples: [stackExample] }] : [];
       const expectedSections = [supplement, ...later];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
@@ -88,7 +90,9 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["temel-kavramlar"]!.slice(1, 3)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
     expect(theorySupplements["temel-kavramlar"]!.slice(3).map(({ title, examples }) => ({ title, examples })))
       .toEqual([{ title: rulerMarginsTitle, examples: [rulerMarginsExample] }]);
-    for (const id of ["sayi-problemleri", "kesir-problemleri"]) expect(theorySupplements[id]).toHaveLength(2);
+    expect(theorySupplements["sayi-problemleri"]!.slice(1).map(({ title, examples }) => ({ title, examples })))
+      .toEqual([wordSupplement208, { title: stackTitle, examples: [stackExample] }].map(({ title, examples }) => ({ title, examples })));
+    expect(theorySupplements["kesir-problemleri"]).toHaveLength(2);
   });
 
   it("registers one drawable figure per new section", () => {

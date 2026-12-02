@@ -9,6 +9,7 @@ import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
+import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -1118,7 +1119,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "Son çizimde 10a+4b=4a+7b olur. İki toplamdan da ortak 4a ve 4b çıkarınca 6a=3b kalır. Bir büyük kutu iki küçük kutu kadar yer kaplar. İki düzeni de denetle. 10+4·2=18 ve 4+7·2=18 küçük kutu yeri.",
     ],
     summary: "10a+4b=4a+7b eşitliğinde ortak terimleri çıkar. 6a=3b ve b=2a. İki düzenin kapasitesi 18 küçük kutu yeridir.",
-  }, wordSupplement208],
+  }, wordSupplement208, {
+    title: stackTitle,
+    figureTitle: stackTitle,
+    paragraphs: [
+      "Bir kule ilk bardağın tam yüksekliğiyle başlar. Her ek bardak aynı miktarda yükseltir. İlk bardak h cm ve artış d cm ise n bardak h + (n − 1)d cm olur.",
+      "İki kule ayrı ayrı başladığından toplamlarında ilk bardak payı iki kez vardır. Toplam yüksekliği tek kuleye çevirmek için bu toplamı h + (n − 1)d ile eşitle.",
+    ],
+    summary: "n bardak için h + (n − 1)d yaz. İki kulenin toplamından bir kez h çıkar, d’ye böl ve ilk bardak için 1 ekle.",
+    appendSection: true,
+    examples: [stackExample],
+  }],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",
@@ -1175,6 +1186,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "Sabit gider 700 TL, birim maliyet 25 TL ve satış 45 TL ise her ürün 20 TL katkı sağlar. 35 adette başabaş, 36 adette 20 TL kâr olur. En az 100 TL kâr için 20n−700≥100 yaz. İlk uygun tam sayı 40’tır.",
     ],
     summary: "20n−700 için 35 başabaş, 36 ilk kâr. 20n−700≥100 için en az 40 adet.",
+  }, {
+    title: tradeTitle,
+    figureTitle: tradeTitle,
+    paragraphs: [
+      "Her işlem için tablodan doğru ürünü, birimi ve fiyat sütununu seç. Tutarı birim alış fiyatına bölünce alanı bulursun. Alanı birim satış fiyatıyla çarptığında satış geliri çıkar.",
+      "Konutun satış parası arsanın alışına gidiyor. Arsa kârı için arsanın satış gelirinden alış tutarını çıkar. Konutun ödendiği ilk tutar yalnız ilk alanı bulmada kullanılır.",
+    ],
+    summary: "Konut satış geliri arsa alış tutarıdır. Arsa kârı, arsa satış geliri eksi arsa alış tutarıdır.",
+    table: tradeTable,
+    appendSection: true,
+    examples: [tradeExample],
   }],
   "tyt-geo-yamuk-deltoid-032": [{
     title: "Deltoidde alanı dört dik üçgenle tamamla",

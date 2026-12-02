@@ -1,8 +1,8 @@
 {
-  "version": "0.422.0",
+  "version": "0.423.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Cetvelde kenar boşluğunu değiştir ve ikinci sıfırdan oku. Terazide ağırlığı taşıyarak iki kefenin dengesini izle.",
-    "en": "Change ruler margins and read from the second zero. Move a weight and compare the two balance pans."
+    "tr": "Birim fiyat tablosuyla iki satışı sırayla hesapla ve iç içe bardakların yüksekliğini karşılaştır. 2018 TYT Matematik’in 40 soru sayfasını aç.",
+    "en": "Read unit prices across two sales, compare cup stacks, and open the official pages for all 40 TYT mathematics questions from 2018."
   }
 }

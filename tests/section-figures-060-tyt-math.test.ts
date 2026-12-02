@@ -47,7 +47,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
         "temel-kavramlar": 9, // Includes the coordinate-plane and ruler figures.
         "kesir-problemleri": 5,
-        "sayi-problemleri": 5,
+        "sayi-problemleri": 6,
         "bilimsel-gosterim-katsayi": 5,
         // Derinleştirme (0.202) tablo bölümlerine birer figür ekledi.
         "tek-cift-isaret": 5,

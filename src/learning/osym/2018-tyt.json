@@ -1557,7 +1557,8 @@
   "trap": "Yalnız bir değişkenin artışını hesaba katıp diğerini unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2018,
@@ -1576,7 +1577,8 @@
   "trap": "Sıralama ve yalnız iki değer eşit koşulunu kontrol etmeden çözüm kabul etmek.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2018,
@@ -1595,7 +1597,8 @@
   "trap": "İlk satışın kârını da istenen arsa kârına eklemek.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2018,
@@ -1614,7 +1617,8 @@
   "trap": "Geçen süreyi çocukların yaşlarına da eklemek ya da kişi sayısını yanlış almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2018,
@@ -1693,7 +1697,8 @@
   "trap": "Sonucun kendisini çevirmeye çalışıp toplananları çevirmemek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -1712,7 +1717,8 @@
   "trap": "Yüzde azalmaları toplayıp tek seferde uygulamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -1731,7 +1737,8 @@
   "trap": "Yüksekliği bardak sayısıyla doğru orantılı sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -1750,7 +1757,8 @@
   "trap": "Alınmayan bardak sayılarını alınan sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2018,
@@ -1761,15 +1769,16 @@
   "a": "E",
   "c": null,
   "c2": null,
-  "topic": null,
+  "topic": "detail-204",
   "topic2": null,
   "topicNote": "oklarla büyüklük sıralaması",
   "pattern": "Kalemlerin yönüne göre büyüklük ilişkisi verilen dokuz topa rakam yerleştirip üç topun toplamını bulma.",
-  "skill": "Yönlü ilişkilerden tam bir sıralama zinciri çıkarır.",
-  "trap": "Doğrudan bağlı olmayan iki topun yerini keyfî belirlemek.",
+  "skill": "Okların zorunlu kıldığı sırayı kurar. Yer değiştirebilen iki sayının toplamının sabit kaldığını görür.",
+  "trap": "A ile E’nin sırasını belirlenmiş sanmak veya sırası belirsiz diye toplamlarının da belirsiz olduğunu düşünmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2018,
@@ -1788,7 +1797,8 @@
   "trap": "Ortak yüzü olan küplerle ortak ayrıtı olanları karıştırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2018,
@@ -1799,7 +1809,7 @@
   "a": "D",
   "c": "TYT-MAT-28",
   "c2": null,
-  "topic": null,
+  "topic": "topic-tyt-mat-olasilik-kaynak-036",
   "topic2": null,
   "topicNote": "hatalı tartı olasılığı",
   "pattern": "Hatalı tartıda iki kişinin ölçümlerinin eşit çıkma olasılığını bulma.",
@@ -1807,7 +1817,8 @@
   "trap": "Her iki tartımın doğru çıkmasını da eşitlik sayılan durumlara katmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2018,
@@ -1926,7 +1937,8 @@
   "trap": "Sınırı aşan en uzak köyü seçmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2018,
@@ -1985,7 +1997,8 @@
   "trap": "Koordinat farklarını doğrudan kilometre sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2018,

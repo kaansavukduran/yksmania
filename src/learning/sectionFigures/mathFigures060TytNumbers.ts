@@ -6,6 +6,7 @@ import { circleRemainderTitle } from "../circularRemainders";
 import { circularRemainderFigure } from "./circularRemainderFigure";
 import { fractionOfPiece, fractionOfPieceTitle, lowerShelf, radicalHeight, rootHeightTitle, upperShelf, wholePieces } from "../fractionAndRootComparison";
 import { balanceAfterTransfer, lowerRulerLength, lowerRulerMargin, lowerRulerScale, rulerAlignment, rulerMarginsTitle, transferableWeights, transferBalanceTitle, upperRulerScale } from "../rulerAndBalance";
+import { cupGap, matchingStackCount, stackHeight, stackTitle, tradeFromArea, tradeTitle } from "../priceAndStack";
 import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
 import { pol, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, interval, nf, numberLine, pad, rect, sup, token, zs } from "./mathFigures060TytKit";
@@ -767,7 +768,68 @@ const transferBalanceFigure: FigureDef = {
   },
 };
 
+const tradeFigure: FigureDef = {
+  caption: "Konutun alanını değiştir. Konutun satış bedelinin tamamı arsa alışına geçer. Son iki çubuğun farkı arsa kârıdır.",
+  alt: "Sıfırdan başlayan üç yatay çubuk sırasıyla konut alışını, ortak satış ve alış tutarını, arsa satışını gösterir.",
+  param: { label: "Konut alanı (m²)", min: 20, max: 80, step: 4, init: 48 },
+  draw: (area) => {
+    const { flatCost, landCost, landArea, landRevenue, landProfit } = tradeFromArea(area);
+    const rows = [
+      { name: "Konut alış", amount: flatCost, tone: "muted" },
+      { name: "Konut satış / Arsa alış", amount: landCost, tone: "a" },
+      { name: "Arsa satış", amount: landRevenue, tone: "b" },
+    ] as const;
+    const els = rows.flatMap(({ name, amount, tone }, index) => {
+      const y = 3 - index * 1.4;
+      const right = amount / 50000;
+      return [
+        txt(v(0, y + 0.43), name, "e", { bold: true, small: true }),
+        rect(0, y - 0.28, right, 0.53, tone),
+        txt(v(right + 0.15, y - 0.02), `${nf(amount, 0)} TL`, "e", { tone, small: true }),
+      ];
+    });
+    return { els, readout: [
+      `${nf(landCost, 0)} TL ile ${nf(landArea, 0)} dönüm arsa alınır.`,
+      `Arsanın satış kârı ${nf(landRevenue, 0)} − ${nf(landCost, 0)} = ${nf(landProfit, 0)} TL.`,
+    ] };
+  },
+};
+
+const stackFigure: FigureDef = {
+  caption: "Ortadaki kuleye bardak ekle. Sağdaki kule ilk iki kulenin toplam yüksekliğine ulaşır. Üç kule de aynı ölçekte.",
+  alt: "Yan yana üç iç içe bardak kulesi. Kenar çizgileri eş aralıklı ve her kulenin altında bardak sayısı yazılı.",
+  param: { label: "İkinci kulede bardak sayısı", min: 5, max: 9, step: 1, init: 8 },
+  draw: (cups) => {
+    const firstStack = 7;
+    const lastStack = matchingStackCount(firstStack, cups);
+    const stacks = [firstStack, cups, lastStack];
+    const scale = 0.085;
+    const els: El[] = [seg(v(-1, 0), v(7, 0), { tone: "muted", thin: true })];
+    stacks.forEach((count, index) => {
+      const x = index * 3;
+      const h = stackHeight(count) * scale;
+      const tone = index === 2 ? "b" : "a";
+      els.push(
+        poly([v(x - 0.52, 0.04), v(x + 0.52, 0.04), v(x + 0.76, h), v(x - 0.76, h)], { tone, fill: tone }),
+        txt(v(x, -0.16), `${count} bardak`, "s", { bold: true, small: true }),
+        txt(v(x, h + 0.22), `${stackHeight(count)} cm`, "n", { tone, small: true }),
+      );
+      for (let level = 0; level < count; level += 1) {
+        const y = h - level * cupGap * scale;
+        els.push(seg(v(x - 0.77, y), v(x + 0.77, y), { tone, thin: true }));
+      }
+    });
+    return { els, readout: [`${stackHeight(firstStack)} cm + ${stackHeight(cups)} cm = ${stackHeight(lastStack)} cm. Sağdaki kule ${lastStack} bardak.`] };
+  },
+};
+
 export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>> = {
+  "kar-zarar-problemleri": {
+    [tradeTitle]: tradeFigure,
+  },
+  "sayi-problemleri": {
+    [stackTitle]: stackFigure,
+  },
   "birinci-dereceden-denklemler": {
     [transferBalanceTitle]: transferBalanceFigure,
   },
