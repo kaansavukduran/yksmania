@@ -91,6 +91,8 @@ import { counterexampleTable, divisorCounterexample, implicationFigureTitle, imp
 
 import { circleRemainderExample, circleRemainderTable, circleRemainderTitle } from "./circularRemainders";
 
+import { divisibilityFifteenExample, divisibilityFifteenTable, divisibilityFifteenTitle } from "./divisibilityFifteen";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -1110,6 +1112,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: circleRemainderTable,
     examples: [circleRemainderExample],
+  }, {
+    title: divisibilityFifteenTitle,
+    figureTitle: divisibilityFifteenTitle,
+    paragraphs: [
+      "Bir sayı 15’e bölünüyorsa 3’e ve 5’e ayrı ayrı bölünür. 3 ile 5 aralarında asal olduğundan iki koşul birlikte sağlanırsa sayı 15’e de bölünür.",
+      "3 için rakam toplamını denetle. 5 için son basamağın 0 veya 5 olmasına bak. 243 yalnız ilk koşulu, 245 yalnız ikincisini sağlar. 240 ikisini birlikte sağlar.",
+    ],
+    summary: "15’e bölünme için rakam toplamı 3’ün katı ve son basamak 0 ya da 5 olmalı.",
+    appendSection: true,
+    table: divisibilityFifteenTable,
+    examples: [divisibilityFifteenExample],
   }],
   "mantik-onerme": [{
     title: implicationFigureTitle,

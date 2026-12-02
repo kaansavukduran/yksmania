@@ -1,3 +1,5 @@
+import { divisibilityFifteenTitle } from "../divisibilityFifteen";
+import { divisibilityFifteenFigure } from "./divisibilityFifteenFigure";
 import { circleRemainderTitle } from "../circularRemainders";
 import { circularRemainderFigure } from "./circularRemainderFigure";
 import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
@@ -687,6 +689,7 @@ export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>>
   },
   "bolme-bolunebilme": {
     [circleRemainderTitle]: circularRemainderFigure,
+    [divisibilityFifteenTitle]: divisibilityFifteenFigure,
     "Eşitlik tek başına bölme işlemi değildir": groups7,
     "Negatif sayıda kalan ve program işareti": negRemainder,
     "11 için işaretli ağırlık tablosu": elevenTest,

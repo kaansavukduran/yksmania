@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { divisibilityFifteenTitle } from "../src/learning/divisibilityFifteen";
 import { circleRemainderTitle } from "../src/learning/circularRemainders";
 import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
@@ -51,7 +52,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         "asal-sayilar": 6,
         faktoriyel: 5,
         "sayi-basamaklari": 5,
-        "bolme-bolunebilme": 5,
+        "bolme-bolunebilme": 6,
         "havuz-problemleri": 5,
         "carpanlara-ayirma": 5,
         "veri-analizi": 5,
@@ -65,6 +66,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       "11 için işaretli ağırlık tablosu",
       "Kalan eşitliğini ne zaman bölebilirsin?",
       circleRemainderTitle,
+      divisibilityFifteenTitle,
     ].sort());
     expect(Object.keys(sectionFigures["veri-analizi"]).sort()).toEqual([
       "Ortancayı yazılış sırası belirlemez",

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.404.0 · 15’e bölünebilme
+
+Son basamağı değiştir. Rakam toplamının 3’e bölünmesini ve son basamağın 5 koşulunu ayrı oku. Ders ve Kopya Kağıdı iki koşulu aynı örnek ve tabloda gösterir. [TYT Matematik](TTKB2026_TYT_MATEMATIK.md)
+
 # ÖSYM Mania 0.403.0 · Dairesel sırada kalan
 
 Altı istasyon üzerinde paketin geçiş sayısını ve bir geçişteki ilerlemesini seç. Tam turları ve son istasyonu aynı modelde oku. Kopya Kağıdı, kalan tablosunu ve çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-çemberde-kalan)

@@ -1,8 +1,8 @@
 {
-  "version": "0.403.0",
+  "version": "0.404.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Paketin kaç geçiş yaptığını ve her seferinde kaç konum ilerlediğini seç. Tam turu ve kalanla ulaşılan istasyonu aynı çizimde gör.",
-    "en": "Choose how often the parcel moves and how many stations it advances. See the full laps and the station given by the remainder."
+    "tr": "Son basamağı değiştir ve 15’e bölünebilme için 3 ile 5 koşullarını ayrı ayrı denetle. Örnek ve tablo Kopya Kağıdı’nda açılır.",
+    "en": "Change the last digit and check the rules for 3 and 5 separately. Use both to test divisibility by 15 in the lesson and sheet."
   }
 }
