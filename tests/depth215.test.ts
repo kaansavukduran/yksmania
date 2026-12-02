@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { xLinkedSupplement } from "../src/learning/xLinkedPedigree";
 import {
   bloodExamples215, bloodSupplement215, deviationExamples215, deviationSupplement215, gameteExamples215, gameteSupplement215,
   mendelExamples215, mendelSupplement215, pedigreeExamples215, trioSupplement215, xExamples215, xSupplement215,
@@ -77,17 +78,19 @@ describe("depth 0.215.0 TYT Biyoloji kalıtım", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const later = id === "soy-agaclari" ? [xLinkedSupplement] : [];
+      const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
-      const section = shown.sections.at(-1)!;
+      const section = shown.sections.at(-1 - later.length)!;
       expect(section.title).toBe(supplement.title);
       expect(section.figureTitle).toBe(supplement.title);
       expect(section.table?.layout).toBe("table");
       expect(section.table!.rows.length).toBeLessThanOrEqual(8);
       expect(section.table!.headers.length).toBeLessThanOrEqual(5);
       for (const row of section.table!.rows) expect(row).toHaveLength(section.table!.headers.length);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      const previous = shown.examples.slice(0, -2);
+      expect(shown.examples.slice(-appendedExamples.length)).toEqual(appendedExamples);
+      const previous = shown.examples.slice(0, -appendedExamples.length);
       const revision = revisedExamples[id];
       if (revision) {
         expect(raw.examples.some(({ title }) => title === revision.title), id).toBe(false);
@@ -109,15 +112,15 @@ describe("depth 0.215.0 TYT Biyoloji kalıtım", () => {
             title: "Punnett karesini ebeveynlerden kur",
             figureTitle: "Punnett karesini ebeveynlerden kur",
           }), supplement]
-        : [supplement]);
+        : [supplement, ...later]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
       expect(sheetSection.text).toEqual([supplement.summary]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-appendedExamples.length).map(({ title }) => title)).toEqual(appendedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-appendedExamples.length)).toEqual(appendedExamples.map(({ pitfall }) => pitfall));
     }
   });
 

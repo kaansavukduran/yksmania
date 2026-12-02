@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { threeMediaSupplement } from "../src/learning/threeMediaRefraction";
 import {
   illuminanceRows213, intensity213, lightExamples213, lightSupplement213, mirrorExamples213, mirrorRows213, mirrorSupplement213,
   obstacle213, refractionExamples213, refractionRows213, refractionSupplement213, refractiveIndex213, shadowCases213,
@@ -34,10 +35,12 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const later = id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
+      const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples)];
       expect(raw.sections.map(({ title }) => title)).not.toContain(supplement.title);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
-      const section = shown.sections.at(-1)!;
+      expect(shown.sections).toHaveLength(raw.sections.length + 1 + later.length);
+      const section = shown.sections[raw.sections.length]!;
       expect(section.title).toBe(supplement.title);
       expect(section.figureTitle).toBe(supplement.title);
       expect(section.table).toBe(supplement.table);
@@ -49,22 +52,22 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
         for (const c of row) expect(c).not.toMatch(/NaN|Infinity|undefined|-\d/);
       }
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(-appendedExamples.length)).toEqual(appendedExamples);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
         expect(JSON.stringify(example)).not.toMatch(/NaN|Infinity|undefined/);
       }
-      expect(theorySupplements[id]).toEqual([supplement]);
+      expect(theorySupplements[id]).toEqual([supplement, ...later]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
       expect(sheetSection.text).toEqual([supplement.summary]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-appendedExamples.length).map(({ title }) => title)).toEqual(appendedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-appendedExamples.length)).toEqual(appendedExamples.map(({ pitfall }) => pitfall));
     }
   });
 

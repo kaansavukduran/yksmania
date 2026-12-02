@@ -56,3 +56,7 @@
 
 - 36/36 yerleşik uygulama kağıdı, depoda raporlanan 11/36 kısmi kaynak kağıdı aktarımından ayrı. PDF revizyonu, fiziksel sayfa, öğretim maddesi, görsel kabul ve yayın kanıtı bu turda kapatılmadı. [Kapsam çizelgesi](KONU_KAPSAMI.md#L12) · [Kısmi kaynak sayacı](ISLEME_SAYACI.md#L50)
 - Depo ilerleme tablosunun 54 soru ve 9 kitapçık değeri 2026 TTKB kazanım eşleşmesinden ayrı. ÖSYM kitapçığı, cevap anahtarı ve soru görseli bu denetimde yeniden açılmadı. Tarayıcı, çevrimdışı kayıt ve yayın üzerine kabul verilmedi. [İlerleme tablosu](ILERLEME.md#L13)
+
+## Soy ağacında iki koşullu olasılık
+
+2019 TYT Fen Bilimleri 19’daki sağ ailede etkilenmiş oğul, annesinin çekinik X’i taşıdığını gösterir. Sağlıklı kız kardeşin taşıyıcı olma olasılığı 1/2’dir. 0.437.0 adayının ders ve Kopya Kağıdı örneği iki olası genotipi ayrı çizer. Etkilenen babayla taşıyıcı annenin çocuk olasılığı 1/2, taşıyıcı olmayan anneninki 0. Birleşik olasılık 1/4, resmî anahtar D. [Soru, fiziksel s.41](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=41) · [Anahtar, fiziksel s.43](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)

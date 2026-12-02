@@ -1,8 +1,8 @@
 {
-  "version": "0.433.0",
+  "version": "0.440.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doğrusal Hareket’te yol tablosunu oku, beş sürat grafiğini karşılaştır ve her zaman aralığını adım adım denetle.",
-    "en": "Read a distance table, compare five speed graphs, and check each time interval step by step."
+    "tr": "Nüfus haritasında ülke sınırını takip et, rengi lejanttaki yıl aralığına bağla ve tahminin dönemini kontrol et.",
+    "en": "Compare the historical life expectancy forecast by country and read each interval from the map legend."
   }
 }

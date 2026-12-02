@@ -1,3 +1,33 @@
+# ÖSYM Mania 0.440.0 · Haritada yaşam süresi
+
+Ülkenin sınırını izle ve rengini lejanttaki yıl aralığına bağla. 2019 kitapçığındaki tarihsel tahminden altı ülkeyi aynı haritada karşılaştır. Tablo ve çözümlü örnek Kopya Kağıdı’nda da açılır. [Kaynak ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
+
+Kırılma, yük işaretleri, soy ağacı ve cam ızgarası her durumu ayrı bir adımda gösterir. Çizim ve açıklama birlikte ilerler.
+
+# ÖSYM Mania 0.439.0 · 2019 TYT Sosyal Bilimler ve iklim haritası
+
+2019 TYT Sosyal Bilimler’deki 25 sorunun kitapçık sayfasına ulaş. Dünya’da Bitkiler dersinde dört kıyıyı haritadan seç ve yaz kuraklığını karşılaştır. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
+
+# ÖSYM Mania 0.438.0 · 2019 TYT Türkçe sayfaları
+
+2019 TYT Türkçe’deki 40 sorunun doğrudan kitapçık sayfasını kendi konusundan aç. Paragrafta akışı bozan cümle dersinde bir cümleyi çıkarıp kalan gönderme bağlarını incele. [Soru sayfaları ve cevap anahtarı](OSYM_SAYACI.md#2019-tyt-türkçe-sayfaları)
+
+# ÖSYM Mania 0.437.0 · 2019 TYT Fen ve soy ağacı
+
+2019 TYT Fen’in 20 fiziksel soru sayfasına ulaş. Soy ağacından taşıyıcılık olasılığını bul ve iki genotipin çocuk tablolarını karşılaştır. Kopya Kağıdı’nda çözümle birlikte açılır. [Kaynak sayfaları](OSYM_SAYACI.md#2019-tyt-fen-sayfaları)
+
+# ÖSYM Mania 0.436.0 · 2019 TYT Matematik ve iki katmanlı ızgara
+
+2019 TYT Matematik testindeki 40 sorunun fiziksel sayfasına ulaş. Kümeler’de camın iki yüzünü ayrı ayrı aç, eş küçük karelerde kesişimi ölç. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
+# ÖSYM Mania 0.435.0 · Üç ortam ve sınır açısı
+
+Normale yaklaşan ve uzaklaşan iki ışından ortamları sırala. Son adımda L’nin kırıcılığını değiştirip kırılmayı, ara yüzey boyunca ilerlemeyi ve tam yansımayı gör. Aynı örnek Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-ortamda-kırılma-ve-tam-yansıma)
+
+# ÖSYM Mania 0.434.0 · İtme ve çekmede yük işareti
+
+Önce iten çifti, sonra çeken çifti çizimde izle. İlk kürenin işaretini değiştirip aynı yönleri koruyan ikinci dizilimi bul. İki satırı çözüm ve Kopya Kağıdı’nda karşılaştır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-kürede-iki-uygun-işaret-dizilimi)
+
 # ÖSYM Mania 0.433.0 · Tabloya uygun sürat grafiği
 
 Alınan yolun ölçümlerinden beş sürat–zaman grafiğini karşılaştır. İlk aralığı ipucunda, her aralığın artışını çözümde aç. Uygun grafiği seçmek için son ölçümün yanında ara ölçümleri de denetle. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#birikimli-yol-tablosundan-sürat-grafiğine)

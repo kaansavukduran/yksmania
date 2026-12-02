@@ -10,6 +10,7 @@
   "c2": "TYT-TUR-02",
   "topic": "detail-266",
   "topic2": "detail-267",
+  "physicalPage": 3,
   "topicNote": "sözcük ve deyim açıklaması",
   "pattern": "Numaralı sözcük ve deyimlerden ayraç içindeki açıklamayla anlamca örtüşmeyeni bulma.",
   "skill": "Sözcük ve deyimlerin bağlamdaki anlamını verilen eş anlamlı açıklamayla karşılaştırır.",
@@ -29,6 +30,7 @@
   "c2": "TYT-TUR-01",
   "topic": "detail-268",
   "topic2": "detail-266",
+  "physicalPage": 3,
   "topicNote": "mecazlı sözün açıklanması",
   "pattern": "Bir yazar hakkındaki parçada altı çizili mecazlı sözle asıl anlatılanı seçme.",
   "skill": "Mecazlı bir söz öbeğinin metin bütünlüğü içindeki anlamını yorumlar.",
@@ -48,6 +50,7 @@
   "c2": null,
   "topic": "detail-266",
   "topic2": null,
+  "physicalPage": 3,
   "topicNote": "sözcüğün anlamca karşılığı",
   "pattern": "Parçadaki altı çizili sözcüğün anlamını karşılayan söz öbeğinin geçtiği cümleyi bulma.",
   "skill": "Bir sözcüğün anlamını, aynı anlamı taşıyan deyimleşmiş bir söyleyişle eşleştirir.",
@@ -67,6 +70,7 @@
   "c2": null,
   "topic": "detail-268",
   "topic2": null,
+  "physicalPage": 4,
   "topicNote": "iki cümle arası anlam ilişkisi",
   "pattern": "Bilimsel iki cümleden ikincisinin birinciyle ilişkisini niteleyen yargıyı seçme.",
   "skill": "İki cümle arasındaki sebep-sonuç ilişkisini ve olumsuz sonucu belirler.",
@@ -86,6 +90,7 @@
   "c2": null,
   "topic": "detail-268",
   "topic2": null,
+  "physicalPage": 4,
   "topicNote": "cümlede asıl anlatılmak istenen",
   "pattern": "Çocukların merakını anlatan uzun cümlede vurgulanan asıl düşünceyi seçme.",
   "skill": "Cümlede süreç ile sonuç arasındaki karşılaştırmadan ana yargıyı çıkarır.",
@@ -105,6 +110,7 @@
   "c2": null,
   "topic": "detail-268",
   "topic2": null,
+  "physicalPage": 4,
   "topicNote": "iki cümleyi anlamca birleştirme",
   "pattern": "Lif kaynaklarıyla ilgili iki cümlenin anlamını bozmadan birleştirilmiş hâlini seçme.",
   "skill": "İki yargıyı karşıtlık bağıyla birleştirirken anlam kaybı ya da ekleme yapılmamasına dikkat eder.",
@@ -124,6 +130,7 @@
   "c2": null,
   "topic": "detail-250",
   "topic2": null,
+  "physicalPage": 4,
   "topicNote": "parçada bulunmayan ses olayı",
   "pattern": "Bilimsel bir parçadaki sözcüklerde örneği olmayan ses olayını bulma.",
   "skill": "Ünsüz yumuşaması, benzeşme, ünlü ve ünsüz düşmesi ile ünlü daralmasını sözcüklerde tanır.",
@@ -143,6 +150,7 @@
   "c2": "TYT-TUR-15",
   "topic": "detail-251",
   "topic2": "detail-252",
+  "physicalPage": 5,
   "topicNote": "çoğul üçüncü kişi iyeliği",
   "pattern": "Numaralı sözcüklerden iyelik ekini çoğul üçüncü kişide alanı belirleme.",
   "skill": "Çoğul eki ile üçüncü tekil iyelik dizisini, sıfat-fiile gelen çoğul iyelikten ayırır.",
@@ -162,6 +170,7 @@
   "c2": "TYT-TUR-11",
   "topic": "detail-251",
   "topic2": "detail-252",
+  "physicalPage": 5,
   "topicNote": "belirtme durumu eki",
   "pattern": "Numaralı sözcüklerden belirtme durumu eki alanı bulma.",
   "skill": "Aynı biçimli iyelik eki ile belirtme durumu ekini cümledeki görevine göre ayırır.",
@@ -181,6 +190,7 @@
   "c2": "TYT-TUR-15",
   "topic": "detail-261",
   "topic2": "detail-260",
+  "physicalPage": 5,
   "topicNote": "dolaylı tümleçte sözcük türü",
   "pattern": "Cümlenin dolaylı tümlecinde bulunmayan sözcük türünü seçme.",
   "skill": "Öğeyi sınırlar, içindeki fiilimsi, bağlaç ve edatları tanır.",
@@ -200,6 +210,7 @@
   "c2": null,
   "topic": "detail-261",
   "topic2": null,
+  "physicalPage": 5,
   "topicNote": "ögelerin sıralanışı",
   "pattern": "Uzun bir cümlenin öge dizilişini doğru veren seçeneği bulma.",
   "skill": "Uzun özne öbeğini, dolaylı tümleci ve belirtili nesneyi sınırlarıyla ayırır.",
@@ -219,6 +230,7 @@
   "c2": "TYT-TUR-11",
   "topic": "detail-254",
   "topic2": "detail-253",
+  "physicalPage": 6,
   "topicNote": "zamir olmayan sözcük",
   "pattern": "Numaralı sözcüklerden zamir olmayanı ayırt etme.",
   "skill": "Belgisiz zamir ile belgisiz sıfatı, ismin yerini tutup tutmamasına göre ayırır.",
@@ -238,6 +250,7 @@
   "c2": "TYT-TUR-13",
   "topic": "detail-253",
   "topic2": "detail-256",
+  "physicalPage": 6,
   "topicNote": "sözcük türlerini sıralama",
   "pattern": "Numaralı dört sözcüğün türünü sırasıyla doğru veren seçeneği bulma.",
   "skill": "Sıfat, edat, isim ve zarf görevlerini cümledeki işleve göre belirler.",
@@ -257,6 +270,7 @@
   "c2": "TYT-TUR-15",
   "topic": "detail-256",
   "topic2": "detail-260",
+  "physicalPage": 6,
   "topicNote": "cümlelerde tür yargıları",
   "pattern": "Numaralı cümlelerdeki sözcük türleriyle ilgili yargılardan yanlış olanı bulma.",
   "skill": "Fiilimsi türleri, edat ve bağlaçları cümle içinde tanır.",
@@ -276,6 +290,7 @@
   "c2": null,
   "topic": "detail-263",
   "topic2": null,
+  "physicalPage": 6,
   "topicNote": "birleşik fiil yazımı",
   "pattern": "Cümlelerdeki birleşik fiillerden yazımı yanlış olanı bulma.",
   "skill": "Ses olayına uğramayan birleşik fiillerin ayrı yazıldığını bilir.",
@@ -295,6 +310,7 @@
   "c2": null,
   "topic": "detail-263",
   "topic2": null,
+  "physicalPage": 7,
   "topicNote": "kısaltmalara ek getirme",
   "pattern": "Kısaltmalara getirilen eklerden okunuşa uymayanı bulma.",
   "skill": "Harflerle okunan kısaltmalara son harfin okunuşuna göre ek getirir.",
@@ -314,6 +330,7 @@
   "c2": null,
   "topic": "detail-264",
   "topic2": null,
+  "physicalPage": 7,
   "topicNote": "diyalogda noktalama dizisi",
   "pattern": "Kısa bir anlatı ve diyalogdaki boşluklara gelecek noktalama işaretlerini sırasıyla seçme.",
   "skill": "Virgül, noktalı virgül, ünlem ve ünlemli üç noktanın kullanım yerlerini ayırt eder.",
@@ -333,6 +350,7 @@
   "c2": null,
   "topic": "detail-264",
   "topic2": null,
+  "physicalPage": 7,
   "topicNote": "noktalı virgülün işlevi",
   "pattern": "Örnek cümledeki noktalı virgülle aynı işlevi taşıyan kullanımı bulma.",
   "skill": "İçinde virgül bulunan sıralı cümleleri ayırma işlevini, takımları ayırma işlevinden ayırt eder.",
@@ -352,6 +370,7 @@
   "c2": null,
   "topic": "detail-277",
   "topic2": null,
+  "physicalPage": 7,
   "topicNote": "anlatım tekniği bulunmayanı",
   "pattern": "Hayal dünyasını anlatan parçada kullanılmayan anlatım tekniğini bulma.",
   "skill": "Kişileştirme, benzetme, karşılaştırma ve örneklemeyi metinde tanır.",
@@ -371,6 +390,7 @@
   "c2": null,
   "topic": "detail-272",
   "topic2": null,
+  "physicalPage": 8,
   "topicNote": "paragrafı ikiye bölme",
   "pattern": "Numaralı cümlelerden ikinci paragrafın başlayacağı cümleyi bulma.",
   "skill": "Konunun bir alandan başka bir alana geçtiği kırılma noktasını belirler.",
@@ -390,6 +410,7 @@
   "c2": null,
   "topic": "detail-273",
   "topic2": null,
+  "physicalPage": 8,
   "topicNote": "akışı bozan cümle",
   "pattern": "Numaralı cümlelerden düşüncenin akışını bozanı bulma.",
   "skill": "Parçanın odağı dışında kalan başka bir olguya geçen cümleyi ayırır.",
@@ -409,6 +430,7 @@
   "c2": "TYT-TUR-05",
   "topic": "detail-276",
   "topic2": null,
+  "physicalPage": 8,
   "topicNote": "paragrafın başına cümle",
   "pattern": "Edebî etkileşimi anlatan parçanın başındaki boşluğa uygun cümleyi seçme.",
   "skill": "Örneklerle desteklenen genel yargıyı belirleyip giriş cümlesi olarak seçer.",
@@ -428,6 +450,7 @@
   "c2": null,
   "topic": "detail-270",
   "topic2": null,
+  "physicalPage": 9,
   "topicNote": "paragrafın ana düşüncesi",
   "pattern": "Başarı ve emek üzerine parçada asıl anlatılmak isteneni seçme.",
   "skill": "Örnekler ve karşıtlıklar üzerinden paragrafın ana düşüncesine ulaşır.",
@@ -447,6 +470,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 9,
   "topicNote": "eleştirinin gerekçesi",
   "pattern": "Bir film tanıtımında senaryonun neden eleştirildiğini parçadan bulma.",
   "skill": "Parçada açıkça belirtilen gerekçeyi farklı sözcüklerle yeniden tanır.",
@@ -466,6 +490,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 10,
   "topicNote": "parçaya göre yazarın sorunu",
   "pattern": "Yazı üzerine düşünce parçasına göre yazarın çaresizliğini açıklayan seçeneği bulma.",
   "skill": "Mecazlı anlatımı yorumlayıp yazarın yaşadığı sınırlılığı belirler.",
@@ -485,6 +510,7 @@
   "c2": null,
   "topic": "detail-270",
   "topic2": null,
+  "physicalPage": 10,
   "topicNote": "paragrafın ana düşüncesi",
   "pattern": "Sömürgecilik ve edebiyat ilişkisini anlatan parçada asıl anlatılmak isteneni seçme.",
   "skill": "Paragrafın vardığı sonuç yargısını ayrıntılardan ayırarak ana düşünceyi bulur.",
@@ -504,6 +530,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 10,
   "topicNote": "parçadan çıkarılabilecek yargı",
   "pattern": "Plastik atık sorununa yeni çözümü anlatan parçadan söylenebilecek yargıyı seçme.",
   "skill": "Önerilen fikrin henüz düşünce aşamasında olduğunu parçadan çıkarır.",
@@ -523,6 +550,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 11,
   "topicNote": "iki parçanın karşılaştırılması",
   "pattern": "Aynı olguyu ele alan iki parçanın ilişkisini doğru niteleyen yargıyı seçme.",
   "skill": "İki metnin aynı olayı farklı nedenlerle açıkladığını ayırt eder.",
@@ -542,6 +570,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 11,
   "topicNote": "yazardan beklenmeyecek görüş",
   "pattern": "Aşk kavramını sorgulayan parçanın yazarının savunmayacağı görüşü bulma.",
   "skill": "Yazarın tutumunu belirleyip bu tutuma aykırı yargıyı ayırır.",
@@ -561,6 +590,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 12,
   "topicNote": "yazar hakkında söylenemeyen",
   "pattern": "Bir bilim kurgu yazarını tanıtan parçaya göre söylenemeyecek yargıyı bulma.",
   "skill": "Parçadaki bilgileri seçeneklerle tek tek karşılaştırıp dayanaksız olanı bulur.",
@@ -580,6 +610,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 12,
   "topicNote": "parçadan ulaşılamayan yargı",
   "pattern": "Bellek ve anılarla ilgili bilimsel parçadan ulaşılamayacak yargıyı bulma.",
   "skill": "Parçada yer almayan neden bilgisini içeren seçeneği ayırt eder.",
@@ -599,6 +630,7 @@
   "c2": null,
   "topic": "detail-271",
   "topic2": null,
+  "physicalPage": 13,
   "topicNote": "parçadan ulaşılamayan yargı",
   "pattern": "Veri saklamada yeni bir yöntemi anlatan parçadan ulaşılamayacak yargıyı bulma.",
   "skill": "Parçada desteklenmeyen tercih gerekçesini içeren seçeneği belirler.",
@@ -618,6 +650,7 @@
   "c2": "TYT-TUR-04",
   "topic": "detail-271",
   "topic2": "detail-268",
+  "physicalPage": 13,
   "topicNote": "düşünceyi desteklemeyen örnek",
   "pattern": "Öznellik üzerine görüşü desteklemeyen örnek cümleyi seçme.",
   "skill": "Kişinin ancak kendi bağ kurduğu şeyi sahiplenebileceği görüşünü örneklere uygular.",
@@ -637,6 +670,7 @@
   "c2": null,
   "topic": "detail-279",
   "topic2": null,
+  "physicalPage": 14,
   "topicNote": "röportajda soru tamamlama",
   "pattern": "Bir söyleşide yanıtlara uygun düşen iki soruyu sırasıyla seçme.",
   "skill": "Yanıtın içeriğinden geriye doğru sorulan soruyu çıkarır.",
@@ -656,6 +690,7 @@
   "c2": null,
   "topic": "detail-280",
   "topic2": "detail-271",
+  "physicalPage": 14,
   "topicNote": "eser hakkında söylenemeyen",
   "pattern": "Ortak parçaya göre bir şiir için söylenemeyecek yargıyı bulma.",
   "skill": "Parçadaki zaman bilgisinin hangi esere ait olduğunu doğru eşleştirir.",
@@ -675,6 +710,7 @@
   "c2": null,
   "topic": "detail-280",
   "topic2": "detail-271",
+  "physicalPage": 14,
   "topicNote": "eser hakkında söylenebilen",
   "pattern": "Ortak parçaya göre ikinci şiir için söylenebilecek yargıyı seçme.",
   "skill": "Karşıtlık üzerinden anlatılan ikinci eserin niteliğini yorumlar.",
@@ -694,6 +730,7 @@
   "c2": "TYT-TUR-05",
   "topic": "detail-280",
   "topic2": "detail-270",
+  "physicalPage": 15,
   "topicNote": "parçadan ulaşılabilen yargı",
   "pattern": "Gündelik bir alışkanlık üzerinden yaşama bakışı anlatan parçadan çıkarılabilecek yargıyı seçme.",
   "skill": "Benzetmeden yola çıkarak parçanın ulaştığı genel yargıyı belirler.",
@@ -713,6 +750,7 @@
   "c2": null,
   "topic": "detail-280",
   "topic2": "detail-271",
+  "physicalPage": 15,
   "topicNote": "değinilmeyen özellik",
   "pattern": "Ortak parçada bir içme biçimiyle ilgili değinilmeyen yönü bulma.",
   "skill": "Parçada anılan özellikleri tek tek tarayıp eksik olanı bulur.",
@@ -732,6 +770,7 @@
   "c2": null,
   "topic": "detail-280",
   "topic2": "detail-268",
+  "physicalPage": 16,
   "topicNote": "altı çizili sözün anlamı",
   "pattern": "Ortak parçadaki altı çizili sözle bir kavram için anlatılmak isteneni seçme.",
   "skill": "Mecazlı ifadeden kavramın aşırı kullanımla anlamını yitirdiği sonucunu çıkarır.",
@@ -751,6 +790,7 @@
   "c2": null,
   "topic": "detail-280",
   "topic2": "detail-271",
+  "physicalPage": 16,
   "topicNote": "parçaya göre söylenemeyen",
   "pattern": "Ortak parçaya göre bir kavramın tarihsel gelişimiyle ilgili söylenemeyecek yargıyı bulma.",
   "skill": "Parçadaki dönem ve kavram bilgisini seçeneklerdeki yeniden ifadelerle karşılaştırır.",
@@ -770,6 +810,7 @@
   "c2": "TYT-TAR-03",
   "topic": "detail-228",
   "topic2": "detail-229",
+  "physicalPage": 17,
   "topicNote": "Kavimler Göçü'nün sonuçları",
   "pattern": "Bir göç hareketini anlatan parçaya göre bu olayın sonucu sayılamayacak gelişmeyi bulma.",
   "skill": "Kavimler Göçü'nün Avrupa'nın etnik ve siyasi yapısı ile Roma üzerindeki etkilerini bilir.",
@@ -789,6 +830,7 @@
   "c2": null,
   "topic": "detail-231",
   "topic2": null,
+  "physicalPage": 17,
   "topicNote": "Gazneli Mahmut ve halifelik",
   "pattern": "Bir hükümdarın halifeyle ilişkisini aktaran kısa bilgiden ulaşılabilecek yargıyı seçme.",
   "skill": "Halifeyi koruyup unvan almanın İslam dünyasındaki siyasi gücü gösterdiğini çıkarır.",
@@ -808,6 +850,7 @@
   "c2": null,
   "topic": "detail-237",
   "topic2": null,
+  "physicalPage": 17,
   "topicNote": "Divanıhümayun görevleri",
   "pattern": "Bir öğrencinin listelediği kurum görevlerinden yanlış olanı belirleme.",
   "skill": "Divanıhümayunun yargı, dış ilişki ve savaş-barış görevlerini bilir.",
@@ -827,6 +870,7 @@
   "c2": null,
   "topic": "detail-245",
   "topic2": null,
+  "physicalPage": 17,
   "topicNote": "Birinci TBMM'nin özellikleri",
   "pattern": "Birinci TBMM'yi tanıtan parçaya göre varılamayacak yargıyı bulma.",
   "skill": "Meclisin olağanüstü koşulları, güçler birliğini ve farklı zümreleri temsilini çıkarır.",
@@ -846,6 +890,7 @@
   "c2": null,
   "topic": "detail-246",
   "topic2": null,
+  "physicalPage": 18,
   "topicNote": "Atatürk milliyetçiliğinin niteliği",
   "pattern": "Atatürk'ün bir sözüne göre milliyetçiliğin içerdiği öncülleri seçme.",
   "skill": "Atatürk milliyetçiliğinin barışçı ve insan onurunu gözeten yapısını sözden çıkarır.",
@@ -865,6 +910,7 @@
   "c2": null,
   "topic": "detail-37",
   "topic2": null,
+  "physicalPage": 18,
   "topicNote": "beşerî coğrafya alt dalları",
   "pattern": "Şemada beşerî coğrafya alt dallarının boş bırakılan iki kutusunu doldurma.",
   "skill": "Coğrafyanın fiziki ve beşerî alt dallarını ayırt eder.",
@@ -884,6 +930,7 @@
   "c2": "TYT-COG-09",
   "topic": "detail-60",
   "topic2": "detail-44",
+  "physicalPage": 18,
   "topicNote": "Akdeniz iklimi bitki örtüsü",
   "pattern": "Dünya haritasında numaralı alanlardan iklim nedeniyle benzer bitki örtüsüne sahip olanları seçme.",
   "skill": "Kıtaların batı kıyısında orta enlemlerdeki Akdeniz iklimi alanlarını haritada tanır.",
@@ -903,6 +950,7 @@
   "c2": null,
   "topic": "detail-64",
   "topic2": null,
+  "physicalPage": 18,
   "topicNote": "genç nüfusun göstergesi",
   "pattern": "Ortalama yaşı düşük olan ülkenin nüfusuyla ilgili söylenebilecek yargıyı seçme.",
   "skill": "Düşük ortanca yaşın yüksek doğum oranını işaret ettiğini çıkarır.",
@@ -922,6 +970,7 @@
   "c2": "TYT-COG-03",
   "topic": "detail-65",
   "topic2": "detail-75",
+  "physicalPage": 19,
   "topicNote": "haritada yaşam süresi okuma",
   "pattern": "Renklendirilmiş bölge haritasından belirli aralıkta yaşam süresi olan ülkeyi bulma.",
   "skill": "Lejantı haritayla eşleyip ülkelerin konumunu tanır.",
@@ -941,6 +990,7 @@
   "c2": "TYT-COG-12",
   "topic": "detail-73",
   "topic2": null,
+  "physicalPage": 19,
   "topicNote": "depremin tetiklediği afetler",
   "pattern": "Doğal afetlerden oluşumunda depremin tetikleyici etkisi bulunmayanı seçme.",
   "skill": "Ani kütle hareketleri ile uzun süreli dış kuvvet süreçlerini ayırır.",
@@ -960,6 +1010,7 @@
   "c2": null,
   "topic": "detail-97",
   "topic2": null,
+  "physicalPage": 19,
   "topicNote": "felsefenin yaşamla ilişkisi",
   "pattern": "Felsefeye yönelik önyargıları ele alan parçadan ulaşılamayacak yargıyı bulma.",
   "skill": "Felsefenin yaşamla iç içe, sorgulayıcı ve özü arayan niteliğini çıkarır.",
@@ -979,6 +1030,7 @@
   "c2": "TYT-FEL-11",
   "topic": "detail-100",
   "topic2": "detail-107",
+  "physicalPage": 20,
   "topicNote": "mağara alegorisi",
   "pattern": "Bir felsefi metafor betimlemesinden ulaşılabilecek yargıyı seçme.",
   "skill": "Mağara benzetmesinden duyusal bilginin yanıltıcı olabileceği sonucunu çıkarır.",
@@ -998,6 +1050,7 @@
   "c2": "TYT-FEL-15",
   "topic": "detail-102",
   "topic2": "detail-113",
+  "physicalPage": 20,
   "topicNote": "Levinas'ta başkası etiği",
   "pattern": "Bir filozofun ahlak anlayışına göre vurgulanan kavramı seçme.",
   "skill": "Ahlakı başkasına yönelmiş sorumluluk üzerinden açıklayan görüşü tanır.",
@@ -1017,6 +1070,7 @@
   "c2": null,
   "topic": "detail-104",
   "topic2": null,
+  "physicalPage": 20,
   "topicNote": "devletin sınırlı müdahalesi",
   "pattern": "Bireysel sorumluluk ve devlet ilişkisini anlatan parçadan ulaşılabilecek yargıyı seçme.",
   "skill": "Devletin yalnız başkalarından gelen hak ihlalinde müdahale etmesi görüşünü çıkarır.",
@@ -1036,6 +1090,7 @@
   "c2": null,
   "topic": "detail-101",
   "topic2": null,
+  "physicalPage": 20,
   "topicNote": "bilimin tekelci olmaması",
   "pattern": "Bilimin tek yol olmadığını savunan parçayla çelişen yargıyı bulma.",
   "skill": "Bilimin bilgi türleri arasında ayrıcalıklı olmadığı görüşüne aykırı ifadeyi belirler.",
@@ -1055,6 +1110,7 @@
   "c2": "TYT-DIN-01",
   "topic": "detail-85",
   "topic2": "detail-77",
+  "physicalPage": 21,
   "topicNote": "ayette Allah'ın sıfatları",
   "pattern": "Bir ayet mealinde değinilmeyen ilahi sıfatı bulma.",
   "skill": "Zati ve subuti sıfatları meal içindeki ifadelerle eşleştirir.",
@@ -1074,6 +1130,7 @@
   "c2": "TYT-DIN-07",
   "topic": "detail-87",
   "topic2": "detail-84",
+  "physicalPage": 21,
   "topicNote": "peygamberlerin özellikleri",
   "pattern": "Peygamberlerin görevini anlatan parçadan ulaşılamayacak yargıyı bulma.",
   "skill": "Parçada geçen tebliğ, örneklik ve seçilmişlik bilgilerini seçeneklerle karşılaştırır.",
@@ -1093,6 +1150,7 @@
   "c2": null,
   "topic": "detail-79",
   "topic2": null,
+  "physicalPage": 21,
   "topicNote": "zekâtın verilebileceği yerler",
   "pattern": "Bir kişinin yardımlarından hangilerinin zekât sayılacağını öncüllerden seçme.",
   "skill": "Zekâtın usul-füruya verilmeyeceğini ve hayrat yapımının zekât yerine geçmediğini bilir.",
@@ -1112,6 +1170,7 @@
   "c2": "TYT-DIN-05",
   "topic": "detail-80",
   "topic2": "detail-82",
+  "physicalPage": 21,
   "topicNote": "zimem defteri uygulaması",
   "pattern": "Tarihî bir yardımlaşma geleneğinin öncelikle engellediği olumsuz davranışı seçme.",
   "skill": "Gizli yardımın gösteriş ve minnet duygusunu önlediğini çıkarır.",
@@ -1131,6 +1190,7 @@
   "c2": "TYT-DIN-09",
   "topic": "detail-84",
   "topic2": "detail-80",
+  "physicalPage": 22,
   "topicNote": "Hz. Muhammed'in tevazusu",
   "pattern": "Hz. Muhammed'in bir davranışının örneklediği ahlaki kavramı seçme.",
   "skill": "Kendini sıradan biri gibi tanıtmanın tevazu örneği olduğunu ayırt eder.",
@@ -1150,6 +1210,7 @@
   "c2": "TYT-FEL-13",
   "topic": "detail-100",
   "topic2": "detail-110",
+  "physicalPage": 22,
   "topicNote": "Descartes ve kesin bilgi",
   "pattern": "Bir filozofun kuşkudan kesinliğe ulaştığı parçada yanıtlanan bilgi felsefesi sorusunu seçme.",
   "skill": "Kuşku yöntemiyle kesin bilginin olanağını araştıran görüşü tanır.",
@@ -1170,6 +1231,7 @@
   "c2": "TYT-FEL-14",
   "topic": "detail-99",
   "topic2": "detail-111",
+  "physicalPage": 22,
   "topicNote": "La Mettrie materyalizmi",
   "pattern": "Bir filozofun insanı makineye benzeten görüşünden ulaşılabilecek yargıyı seçme.",
   "skill": "Ruhu maddeye indirgeyen materyalist görüşü düalist görüşlerden ayırır.",
@@ -1190,6 +1252,7 @@
   "c2": "TYT-FEL-15",
   "topic": "detail-102",
   "topic2": "detail-113",
+  "physicalPage": 23,
   "topicNote": "MacIntyre ve ahlak dili",
   "pattern": "Bir düşünürün modern ahlak diline yönelttiği eleştiriyi seçme.",
   "skill": "Ahlaki kavramların bütünlüklü bağlamından koparıldığı eleştirisini çıkarır.",
@@ -1210,6 +1273,7 @@
   "c2": "TYT-FEL-14",
   "topic": "detail-105",
   "topic2": "detail-112",
+  "physicalPage": 23,
   "topicNote": "beğeni yargısının nesnelliği",
   "pattern": "Beğeni yargısını tanımlayan parçadan ulaşılamayacak yargıyı bulma.",
   "skill": "Beğeni yargısının çıkarsız, genelgeçer ve nesnel olduğu görüşünü çıkarır.",
@@ -1230,6 +1294,7 @@
   "c2": "TYT-FEL-12",
   "topic": "detail-103",
   "topic2": "detail-108",
+  "physicalPage": 23,
   "topicNote": "Gazali'de yaratıcı Tanrı",
   "pattern": "Bir düşünürün benzetmesine göre yanıtlanmayan din felsefesi problemini bulma.",
   "skill": "Benzetmeden Tanrı'nın varlığı, yaratıcılığı ve evrenle ilişkisine dair yanıtları ayırır.",
@@ -1256,7 +1321,8 @@
   "trap": "Kalan suyu içilen su sanmak ya da bölme değerini 1/5 litre almak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1275,7 +1341,8 @@
   "trap": "Eleneni kalan sanıp 1/5 oranını kuvvete almak ya da tur sayısını eksik saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1294,7 +1361,8 @@
   "trap": "Karekökü yalnız paya uygulayıp paydayı değiştirmeden bırakmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1313,7 +1381,8 @@
   "trap": "Bölme için ilk akla gelen çifti seçip çarpma eşitliğini kilitlemek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2019,
@@ -1332,7 +1401,8 @@
   "trap": "Tam kısım yerine tam bölmeyi şart koşup aralıktaki diğer değerleri atlamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1351,7 +1421,8 @@
   "trap": "Ana caddeye uzaklık sıralamasını ara sokağa uzaklık sıralamasıyla karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1370,7 +1441,8 @@
   "trap": "Verilen koşulların pozitif tam sayılarla sağlanıp sağlanmadığını denetlememek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1389,7 +1461,8 @@
   "trap": "Yalnız pozitif taraftaki noktayı alıp negatif taraftaki durumu unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2019,
@@ -1408,7 +1481,8 @@
   "trap": "Bir bardağı bir fincana eşit sanıp doğrudan toplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1427,7 +1501,8 @@
   "trap": "Kesikli yayları saymayıp noktaları tam birimlik çemberlerde sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1446,7 +1521,8 @@
   "trap": "56'dan küçük değerleri de deneyip ileri sayma koşulunu ihmal etmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2019,
@@ -1465,7 +1541,8 @@
   "trap": "Sıfır içeren durumda başa sıfır gelen dizilişleri de saymak.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1484,7 +1561,8 @@
   "trap": "12 ile bölünen sayıyı kesişimde olduğu için boyalı bölgeye dahil etmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1503,7 +1581,8 @@
   "trap": "Eşitliği açmadan katsayıları yerine koyup iki bilinmeyeni karıştırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1522,7 +1601,8 @@
   "trap": "Bileşkede içteki ve dıştaki fonksiyonun sırasını karıştırmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2019,
@@ -1541,7 +1621,8 @@
   "trap": "Tepe değerini tek bir puan sanıp iki eş sütunu ayrı değerlendirmemek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1560,7 +1641,8 @@
   "trap": "İndirimin son alınan ürüne de uygulandığını varsaymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1579,7 +1661,8 @@
   "trap": "Boş yer azalmasını çıkan araç sayısı sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1598,7 +1681,8 @@
   "trap": "Hediye alınan kişiyi de paylaşanlar arasında saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2019,
@@ -1617,7 +1701,8 @@
   "trap": "Yüzdeyi karışımın tamamına göre alıp bütünü yanlış hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1636,7 +1721,8 @@
   "trap": "İki yüzdeyi doğrudan oranlayıp kasa sayılarını hesaba katmamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1655,7 +1741,8 @@
   "trap": "Yüzdeyi satış yerine toplam üretime ya da açıya uygulamak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1674,7 +1761,8 @@
   "trap": "En hafif dörtlü yerine rastgele bir dörtlüyü sınır almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2019,
@@ -1693,7 +1781,8 @@
   "trap": "Denge için toplamların da eşit olması gerektiğini atlamak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1712,7 +1801,8 @@
   "trap": "Kutunun iki yanında görünen taşlardan birini saymamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1731,7 +1821,8 @@
   "trap": "Hızların ortalamasını almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1750,7 +1841,8 @@
   "trap": "Kartonun kısa kenarını ayracın uzun kenarıyla ilişkilendirmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2019,
@@ -1769,7 +1861,8 @@
   "trap": "Üç kat ilişkisini ters kurup harf içermeyen kelimeyi çok sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1788,7 +1881,8 @@
   "trap": "Sabah ve akşam ekiplerini ayırt etmeyip sonucu ikiye bölmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1807,7 +1901,8 @@
   "trap": "Tekrarlanan toplamı fark etmeyip tüm toplamları eşit olası saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2019,
@@ -1856,9 +1951,9 @@
   "q": 33,
   "subject": "tyt-matematik",
   "a": "E",
-  "c": null,
+  "c": "TYT-MAT-22",
   "c2": null,
-  "topic": null,
+  "topic": "detail-222",
   "topic2": null,
   "topicNote": "katmanlı ızgarada alan",
   "pattern": "Ön ve arka yüzü farklı ızgaralara bölünmüş camda ışık geçiren alanı bulma.",
@@ -1866,7 +1961,8 @@
   "trap": "Arka yüz görünümünü ayna simetrisiyle çevirmeden eşlemek ya da tek yüzü saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2019,
@@ -1965,7 +2061,8 @@
   "trap": "Üçüncü noktanın y ekseninde olması için x yerine y koordinatını sıfırlamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2019,
@@ -2164,7 +2261,8 @@
   "trap": "Mn'yi magnezyum, Pb'yi çinko sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2183,7 +2281,8 @@
   "trap": "Kütle numarasını nötron sayısı sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2202,7 +2301,8 @@
   "trap": "Kovalent bağı elektron alışverişi sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2221,7 +2321,8 @@
   "trap": "Soy gazın elektron alma eğiliminin yüksek olduğunu sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2240,7 +2341,8 @@
   "trap": "Tepkime yok sonucunu yüksek aktiflik sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2259,7 +2361,8 @@
   "trap": "Payda olarak çözelti yerine yalnız su kütlesini kullanmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2278,7 +2381,8 @@
   "trap": "PET ya da PVC'yi kaplama malzemesi sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2297,7 +2401,8 @@
   "trap": "Baz eşitliğinin RNA için de geçerli olduğunu sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2316,7 +2421,8 @@
   "trap": "Hücre duvarı, ribozom ya da kamçıyı yalnız ökaryotlara özgü sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2335,7 +2441,8 @@
   "trap": "Bakterilerin yaptığı yoğurt fermantasyonunu mantarlara yüklemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2354,7 +2461,8 @@
   "trap": "Haploit erkekte sperm üretiminin mayozla olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2373,7 +2481,8 @@
   "trap": "Annenin kesin taşıyıcı olduğunu varsayıp sonucu 1/2 bulmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2019,
@@ -2392,6 +2501,7 @@
   "trap": "En çok bireye sahip üretici basamağı en çok etkilenen sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  }
 ]

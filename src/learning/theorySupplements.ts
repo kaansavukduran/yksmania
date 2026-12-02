@@ -11,6 +11,12 @@ import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { coordinateMapSupplements } from "./coordinateMaps";
 import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "./solidMeasurements";
+import { chargeChainSupplement } from "./chargeSignChain";
+import { threeMediaSupplement } from "./threeMediaRefraction";
+import { lightGridSupplement } from "./lightPassingGrid";
+import { xLinkedSupplement } from "./xLinkedPedigree";
+import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
+import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -136,6 +142,7 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,
@@ -390,8 +397,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
   ...depth215Supplements,
+  "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement],
+  "dunya-bitkileri": [mediterraneanCoastsSupplement],
+  "dunya-nufus-dagilisi": [lifeExpectancySupplement],
   ...depth216Supplements,
   ...depth217Supplements,
   ...depth218Supplements,
@@ -1551,7 +1562,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, digitSetsSupplement],
+  }, digitSetsSupplement, lightGridSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
