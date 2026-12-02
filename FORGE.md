@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.452.0 · Zar kesitinde beş yapı
+
+2025 TYT Fen 15’in zar görseli ve E anahtarı kontrol edildi. Özgün kesitte kanal geçidi, taşıyıcı cebi ve glikoprotein zinciri ayrı açılır. Ders ve Kopya Kağıdı aynı çizimi kullanır. [Kaynak karşılaştırması](docs/OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
+
 ## 0.451.0 · 2025 TYT Fen adresleri ve donma sorusu
 
 13 yeni fiziksel adres, 2025 TYT Fen’in 20 soru adresini tamamladı. Donma alçalmasının mevcut özgün kartı, verilenler tablosunu ve ayrı yardım çizimlerini soru revizyonuna bağlı açar. [Kaynak karşılaştırması](docs/OSYM_SAYACI.md)
@@ -1032,7 +1036,7 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | TYT Geometri | 19 / 19 | 19 · 227 | 231 / 231 · %100,00 | 5 / 32 · %15,63 | 91 soru · 9 kitapçık | 0 |
 | TYT Fizik | 24 / 24 | 24 · 300 | 320 / 320 · %100,00 | 7 / 24 · %29,17 | 63 soru · 9 kitapçık | 0 |
 | TYT Kimya | 55 / 55 | 55 · 275 | 535 / 535 · %100,00 | 38 / 56 · %67,86 | 63 soru · 9 kitapçık | 0 |
-| TYT Biyoloji | 36 / 36 | 36 · 193 | 515 / 515 · %100,00 | 11 / 36 · %30,56 | 54 soru · 9 kitapçık | 0 |
+| TYT Biyoloji | 36 / 36 | 36 · 194 | 515 / 515 · %100,00 | 11 / 36 · %30,56 | 54 soru · 9 kitapçık | 0 |
 | TYT Tarih | 24 / 24 | 24 · 119 | 390 / 390 · %100,00 | 8 / 24 · %33,33 | 45 soru · 9 kitapçık | 0 |
 | TYT Coğrafya | 40 / 40 | 40 · 192 | 400 / 400 · %100,00 | 9 / 40 · %22,50 | 45 soru · 9 kitapçık | 0 |
 | TYT Felsefe | 17 / 17 | 17 · 86 | 190 / 190 · %100,00 | 5 / 17 · %29,41 | 90 soru · 9 kitapçık | 0 |
@@ -1043,7 +1047,7 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Kimya | 55 / 55 | 55 · 153 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 330 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 2685** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 2686** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |

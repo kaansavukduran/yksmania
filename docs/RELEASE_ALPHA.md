@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.452.0 · Hücre zarının beş yapısı
+
+Zar kesitinde fosfolipidi, kolesterolü ve üç protein yapısını tek tek seç. Çözümlü örnek ve aynı çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
+
 # ÖSYM Mania 0.451.0 · Donma sorusunda tablo
 
 Mevcut özgün soruda çözüneni, i değerini ve su kütlesini kendi kartında gör. İpucu işlemi başlatır, oran ayrı çözüm adımında açılır. 2025 TYT’nin 20 Fen sorusunun sayfası doğrulandı. [Kitapçık karşılaştırması](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)

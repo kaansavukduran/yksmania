@@ -209,6 +209,7 @@ import { parkingOrderFigure, parkingOrderTitle } from "../parkingOrder";
 import { balancedPlantChoicesFigure, balancedPlantChoicesTitle } from "../balancedPlantChoices";
 import { corridorRoomSumsFigure, corridorRoomSumsTitle } from "../corridorRoomSums";
 import { serpentineCabinetFigure, serpentineCabinetTitle } from "../serpentineCabinet";
+import { membraneCrossSectionFigure, membraneCrossSectionTitle } from "../membraneCrossSection";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -548,6 +549,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },
   { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure } },
   { "tyt-mat-kombinasyon-kaynak-034": { [balancedPlantChoicesTitle]: balancedPlantChoicesFigure } },
+  { "hucre-zarinda-madde-alisverisleri": { [membraneCrossSectionTitle]: membraneCrossSectionFigure } },
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

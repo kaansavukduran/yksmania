@@ -1,8 +1,8 @@
 {
-  "version": "0.451.0",
+  "version": "0.452.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki çözeltinin verilenlerini soru kartındaki tabloda karşılaştır. Tanecik hesabı ipucunda, donma alçalması oranı çözümde açılır. 2025 TYT Fen’in yirmi soru sayfası doğrulandı.",
-    "en": "Compare two solutions in the question table, then open the particle calculation and freezing comparison separately. All 20 science question page links for 2025 TYT are verified."
+    "tr": "Hücre zarının kesitinde beş yapıyı ayrı seç. Kanalı, taşıyıcıyı ve dışa uzanan karbonhidrat zincirini çizimde ve Kopya Kağıdı örneğinde ayırt et.",
+    "en": "Select five membrane structures and distinguish channels, carriers and outside carbohydrate chains in the diagram and worked cheat sheet."
   }
 }

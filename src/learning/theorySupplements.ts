@@ -26,6 +26,7 @@ import { parkingOrderSupplement } from "./parkingOrder";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
+import { membraneCrossSectionSupplement } from "./membraneCrossSection";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -456,7 +457,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Okun biçimine bakıp karar verme. Başlangıç ve varış derişimlerini karşılaştır. Kolaylaştırılmış difüzyon ve aktif pompa ortak olarak zar proteini kullanabilir.",
     appendSection: true,
     examples: [comparableTransportExample],
-  }],
+  }, membraneCrossSectionSupplement],
   "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,

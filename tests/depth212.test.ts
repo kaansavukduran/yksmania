@@ -6,6 +6,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { comparableTransportExample, comparableTransportTitle } from "../src/learning/bondsAndMembrane";
+import { membraneCrossSectionExample, membraneCrossSectionTitle } from "../src/learning/membraneCrossSection";
 import {
   asexual212, asexualExamples212, asexualSupplement212, matchOrganelles212, meiosisExamples212, meiosisRows212,
   meiosisSupplement212, mitosisExamples212, mitosisRows212, mitosisSupplement212, offspring212, organelleExamples212,
@@ -49,9 +50,10 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       const hasNewTransport = id === "hucre-zarinda-madde-alisverisleri";
-      const addedSectionCount = hasNewTransport ? 2 : 1;
-      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample] : examples;
-      if (hasNewTransport) expect(shown.sections.at(-1)?.title).toBe(comparableTransportTitle);
+      const expectedSections = hasNewTransport ? [added.title, comparableTransportTitle, membraneCrossSectionTitle] : [added.title];
+      const addedSectionCount = expectedSections.length;
+      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample, membraneCrossSectionExample] : examples;
+      expect(shown.sections.slice(-addedSectionCount).map(({ title }) => title)).toEqual(expectedSections);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       // Published revisions stay as they were; the supplement only appends.
@@ -70,7 +72,7 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
       expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, -expectedExamples.length)).toEqual(revised.examples);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(theorySupplements[id]!.map(({ title }) => title)).toEqual(hasNewTransport ? [added.title, comparableTransportTitle] : [added.title]);
+      expect(theorySupplements[id]!.map(({ title }) => title)).toEqual(expectedSections);
       expect(theorySupplements[id]![0]).toEqual(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
