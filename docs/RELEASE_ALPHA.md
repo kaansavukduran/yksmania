@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.411.0 · Türev grafiğinden sıralama
+
+Türev grafiğini yukarı ve aşağı kaydır. Bir noktada sıfıra değen türevle bir aralık boyunca negatif olan türevin etkisini aynı fonksiyonda karşılaştır. Grafik ve çözümlü örnek ayrı Kopya Kağıdı’nda açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-türev-grafiğinden-sıralama)
+
 # ÖSYM Mania 0.410.0 · AYT Matematik’te ortak konular
 
 Konu Anlatımı’nda AYT Matematik’i aç. Permütasyon, tekrarlı permütasyon, kombinasyon, binom ve olasılık aynı yerden açılır. Ders araması ortak konuları da bulur. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md)

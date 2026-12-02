@@ -99,6 +99,7 @@ import { mirrorLetterExample, mirrorLetterTable, mirrorLetterTitle } from "./mir
 import { tetraMeetingExample, tetraMeetingTable, tetraMeetingTitle } from "./tetrahedronMeeting";
 import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, quotientLimitExample, quotientLimitTable, quotientLimitTitle, rationalizationScope } from "./limitConditions";
 import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./limitHistory";
+import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from "./derivativeZeroGraph";
 
 interface TheorySupplement {
   title: string;
@@ -498,7 +499,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
   }, functionTransformationSupplement],
-  "turev-teget": [derivativeSignSupplement, gardenAreaSupplement],
+  "turev-teget": [derivativeSignSupplement, gardenAreaSupplement, {
+    title: derivativeZeroTitle,
+    figureTitle: derivativeZeroTitle,
+    paragraphs: [
+      "Düşey eksende f′ yazıyorsa grafiğin yüksekliği f’nin eğimidir. Çizgi aşağılara inse de x ekseninin üstünde kalıyorsa f hâlâ artar.",
+      "İlk durumda türev x = 2’de sıfıra değer. İki yanındaki pozitif işaret f’nin artmaya devam ettiğini gösterir. Şekli aşağı kaydırınca bu kez türev bir aralık boyunca negatif olur. f’nin gerçek azalışı ikinci adımda görülür.",
+    ],
+    summary: "f′ grafiğinin yüksekliği f’nin eğimini verir. Bir noktadaki f′ = 0, iki yanda işaret aynıysa dönüş oluşturmaz.",
+    appendSection: true,
+    table: derivativeZeroTable,
+    examples: [derivativeZeroExample],
+  }],
   "ekoloji-populasyon": [populationSeriesSupplement],
   "doga-insan-cografya": [{
     title: "Aynı akarsuyu üç farklı soruyla incele",

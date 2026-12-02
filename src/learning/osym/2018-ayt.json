@@ -374,7 +374,8 @@
   "trap": "Türevin sıfıra indiği noktayı fonksiyonun en küçük değeri sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2018,

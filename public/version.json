@@ -1,8 +1,8 @@
 {
-  "version": "0.410.0",
+  "version": "0.411.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Matematik’ten TYT ile ortak sayma ve olasılık derslerine geç. Arama, hazır dersleri doğrudan açar.",
-    "en": "Open shared TYT and AYT counting and probability topics directly from AYT Mathematics."
+    "tr": "Tek noktada sıfır olan türevi ve eksenin altına inen türevi karşılaştır. Fonksiyonun sırasını ders ve Kopya Kağıdı’nda çizimden oku.",
+    "en": "Compare a derivative with an isolated zero to one that becomes negative. Read the corresponding function values in the lesson and sheet."
   }
 }

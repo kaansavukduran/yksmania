@@ -1,6 +1,7 @@
 import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
 import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
+import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../derivativeZeroGraph";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -270,6 +271,43 @@ const limitHistory: FigureDef = {
   },
 };
 
+const derivativeZero: FigureDef = {
+  caption: "Önce türevin eksene göre yerini oku. Sonra aynı girdilerde f grafiğine geç. Sürgü, türev grafiğini düşeyde kaydırır.",
+  alt: "Türev grafiği x = 2’de birleşen, biri inen ve biri yükselen iki doğru parçası. İkinci adım, aynı türevi taşıyan f fonksiyonunu gösterir.",
+  steps: ["Türev grafiği f′", "Fonksiyon grafiği f"],
+  param: { label: "Türevin düşey kayması", min: -2, max: 1, step: 1, init: 0 },
+  draw: (shift, step) => {
+    const x0 = 0;
+    const x1 = derivativeZeroPivot;
+    const x2 = 4;
+    const isDerivative = step === 0;
+    const sample = isDerivative ? shiftedDerivative : shiftedFunction;
+    const [first, middle, last] = [x0, x1, x2].map((x) => sample(x, shift));
+    const els = isDerivative
+      ? axes(-0.35, 4.45, -2.4, 4.45, [2, 4], [-2, -1, 1, 2, 3, 4], "x", "f′")
+      : axes(-0.35, 4.45, -3.5, 9.65, [2, 4], [-3, 3, 6, 9], "x", "f");
+    if (isDerivative) {
+      els.push(
+        seg(v(x0, first), v(x1, middle), { tone: "b", bold: true }),
+        seg(v(x1, middle), v(x2, last), { tone: "b", bold: true }),
+      );
+    } else {
+      els.push(plot((x) => shiftedFunction(x, shift), x0, x2, "c"));
+    }
+    els.push(pt(v(x0, first), undefined, "ne", "ink"), pt(v(x1, middle), undefined, "ne", "ink"), pt(v(x2, last), undefined, "ne", "ink"));
+    const notation = isDerivative ? "f′" : "f";
+    return {
+      els,
+      readout: [
+        `${notation}(0) = ${fmt(first)}, ${notation}(2) = ${fmt(middle)}, ${notation}(4) = ${fmt(last)}.`,
+        shift === 0 ? "Türev yalnız x = 2’de sıfır. f, iki aralıkta da artar."
+          : shift > 0 ? "Türev her yerde pozitif. f, iki aralıkta da artar."
+            : "Türev eksenin altına iniyor. f o bölümde azalır.",
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -280,6 +318,9 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "ayt-turev-alma-kurallari": {
     "Türev küçük aralıktaki değişimi ölçer": secant,
+  },
+  "turev-teget": {
+    [derivativeZeroTitle]: derivativeZero,
   },
   "ayt-belirli-integral": {
     "Belirli integral bir aralıktaki net birikimdir": riemann,
