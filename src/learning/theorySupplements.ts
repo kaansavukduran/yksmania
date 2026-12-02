@@ -68,6 +68,7 @@ import { projectionHeightsSupplement } from "./rightTriangleHeights";
 import { rightTriangleMethodsSupplement } from "./rightTriangleMethods";
 import { rightTrianglePracticeSupplement } from "./rightTrianglePractice";
 import { rightTriangleTransferSupplements } from "./rightTriangleTransfer";
+import { similarityWorksheetSupplements } from "./similarityWorksheet";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -524,6 +525,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
         },
       ],
     },
+    ...similarityWorksheetSupplements,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

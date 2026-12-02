@@ -1,8 +1,8 @@
 {
-  "version": "0.466.0",
+  "version": "0.467.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgeni koordinatlara taşı. Karşısındaki açı değişince kenarı yeniden bul. Dikme ile açıortayın ayaklarını karşılaştır.",
-    "en": "Use a right triangle to find coordinate distance. Change the angle, then compare where the altitude and bisector meet the base."
+    "tr": "Üçgeni aynı köşeden küçült ve alanı karşılaştır. İki kat yerinde kâğıdın hangi bölümünün dışarı taştığını izle.",
+    "en": "Scale a triangle about its vertex, then compare the area. Move between two folds and see which part of the paper extends past the edge."
   }
 }

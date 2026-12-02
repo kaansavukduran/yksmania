@@ -346,6 +346,40 @@ test("right triangle conditions transfer to coordinates, angles and a bisector o
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("similarity scales an exact coordinate triangle and unfolds the two source cuts offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const scale = page.locator('.guide-section figure[data-section-figure="Aynı köşeden küçülen üçgen"]');
+  await expect(scale.getByRole("img")).toHaveAccessibleName(/B\(6; 0\) ve C\(0; 8\)/);
+  await expect(scale).toContainText("D(3; 0) ve E(0; 4)");
+  await scale.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(scale).toContainText("Çevre: 24 · 0,5 = 12 birim");
+  await expect(scale).toContainText("Alan: 24 · 0,5² = 6 birim²");
+  await scale.getByRole("slider", { name: "Küçük / büyük uzunluk oranı (%)" }).press("End");
+  await expect(scale).toContainText("Alan: 24 · 0,75² = 13,5 birim²");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const fold = page.locator('.cheat-section figure[data-section-figure="Kat yerinden tabanı ve alanı bul"]');
+  await expect(fold).toContainText("C, katlanınca B’nin üstüne gelir");
+  const next = fold.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(fold).toContainText("AB = 2 · 6 = 12 birim");
+  await fold.getByRole("slider", { name: "Kat çizgisi uzunluğu" }).press("End");
+  await expect(fold.getByRole("img")).toContainText("C′");
+  await expect(fold).toContainText("Vurgulu üçgenin yüksekliği 8 birimdir");
+  await next.press("Enter");
+  await expect(fold).toContainText("18 · 12 / 2 = 108 birim²");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

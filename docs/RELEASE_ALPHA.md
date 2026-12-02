@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.467.0 adayı · Benzerlik ve kâğıt katlama
+
+A köşesinden ölçeği değiştir. İki farklı katlama çizgisinde yansıyan köşeyi ve taşan alanı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--ölçek-ve-katlama)
+
 # ÖSYM Mania 0.466.0 adayı · Dik üçgeni yeni durumlara taşı
 
 Koordinat farklarından uzaklığı bul. Aynı karşı kenarla iki açıyı dene. Dikme ve açıortayın farklı izdüşümlerini karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--koşul-değişince)
