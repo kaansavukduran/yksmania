@@ -327,6 +327,8 @@ export interface FigureDef {
    * draw() receives the selected index (−1 when none).
    */
   picks?: { label: string; title: string; detail: string[] }[];
+  /** Start another practice prompt before showing its hint or answer. */
+  resetStepsOnPick?: boolean;
   draw: (value: number, step: number, pick?: number) => FigureFrame;
   /**
    * Taller cap for the drawing (default 480 units) when many stacked rows
@@ -1321,7 +1323,10 @@ export function SectionFigureView({
     else if (target === "next") nextRef.current?.focus();
   }, [step]);
   const frame = def.draw(value, step, pick);
-  const togglePick = (i: number) => setPick((cur) => (cur === i ? -1 : i));
+  const togglePick = (i: number) => {
+    if (def.resetStepsOnPick) setStep(0);
+    setPick((cur) => (cur === i ? -1 : i));
+  };
   const p = def.param;
   const fractionDigits = p ? Math.max(decimalPlaces(p.min), decimalPlaces(p.step)) : 0;
   useEffect(() => {

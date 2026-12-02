@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.7 adayı · Dik üçgende karışık prova
+
+Kenar, alan, yükseklik ve hata onarımı alıştırmalarını önce kendin çöz. Aynı çizim anlatım ve Kopya Kağıdı’nda açılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--karışık-prova)
+
 # ÖSYM Mania 0.465.6 adayı · Dik üçgende yöntem seç
 
 İki dik kenar, hipotenüs ve bir dik kenar, özel açı ya da yükseklik durumunu seç. Çizim hangi ilk işlemin işe yaradığını gösterir ve sonucu denetler. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--yöntem-seçimi)

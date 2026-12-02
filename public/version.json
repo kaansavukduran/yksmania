@@ -1,8 +1,8 @@
 {
-  "version": "0.465.6",
+  "version": "0.465.7",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgende dört farklı veriyle ilk işlemi seç. Kenarı, özel açı oranını veya yüksekliği bul ve sonucu şekil üzerinde denetle.",
-    "en": "Choose the first operation for four sets of right-triangle givens. Find a side, apply a special-angle ratio, or check the altitude in the diagram."
+    "tr": "Dik üçgendeki altı kısa provada önce kendin çöz. İpucunu ve cevabı ayrı aç. Yeni alıştırmada çözüm başlangıçta kapalıdır.",
+    "en": "Try six short right-triangle exercises on your own. Open the hint and answer separately. Each new exercise starts with the solution hidden."
   }
 }

@@ -6,6 +6,7 @@ import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTr
 import { componentFigure, componentTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
 import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangleHeights";
 import { rightTriangleMethodsFigure, rightTriangleMethodsTitle } from "../rightTriangleMethods";
+import { rightTrianglePracticeFigure, rightTrianglePracticeTitle } from "../rightTrianglePractice";
 import {
   add,
   ang,
@@ -846,6 +847,7 @@ const dikUcgen: Record<string, FigureDef> = {
   [projectionHeightsTitle]: projectionHeightsFigure,
   [triangleAreaCasesTitle]: triangleAreaCasesFigure,
   [rightTriangleMethodsTitle]: rightTriangleMethodsFigure,
+  [rightTrianglePracticeTitle]: rightTrianglePracticeFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",

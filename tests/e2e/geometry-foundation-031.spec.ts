@@ -234,6 +234,52 @@ test("the right triangle method follows each given case and the source decision 
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("right triangle practice reveals tips and answers in order and resets on a new question", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const selector = 'figure[data-section-figure="Dik üçgende karışık prova"]';
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const lesson = page.locator(`.guide-section ${selector}`);
+  const next = lesson.getByRole("button", { name: "İleri", exact: true });
+  const steps = [
+    ["3 ve 4 birim", "c = √(9 + 16) = 5 birim"],
+    ["13 ve 12 birim", "x = √(169 − 144) = 5 birim"],
+    ["8 ve 8 birim", "c = √(64 + 64) = 8√2 birim"],
+    ["7 ve 10 birim", "Alan = 7 · 10 / 2 = 35 birim²"],
+    ["4 ve 9 birimlik izdüşümler", "h = √(4 · 9) = 6 birim"],
+  ];
+  for (const [label, answer] of steps) {
+    await lesson.getByRole("button", { name: label, exact: true }).press("Enter");
+    await expect(lesson).toContainText("1/3");
+    await expect(lesson).not.toContainText(answer);
+    await next.press("Enter");
+    await expect(lesson).toContainText("İpucunu oku");
+    await expect(lesson).not.toContainText(answer);
+    await next.press("Enter");
+    await expect(lesson).toContainText(answer);
+  }
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("img").getByText("Hata", { exact: true }).click();
+  await expect(sheet).toContainText("6 + 8 = 14");
+  const sheetNext = sheet.getByRole("button", { name: "İleri", exact: true });
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("hangi büyüklükler toplanıyor");
+  await expect(sheet).not.toContainText("10 birim çıkar");
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("Karekök alınca hipotenüs 10 birim çıkar");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");
