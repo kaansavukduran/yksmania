@@ -867,8 +867,8 @@ const dikUcgen: Record<string, FigureDef> = {
         ],
         readout: [
           `Eğim: tan α = ${rise}/${run}.`,
-          `Sinüs: sin α = ${rise}/${Number.isInteger(length) ? length : `√(${run ** 2 + rise ** 2})`}.`,
           `Eğik yol: √(${run}² + ${rise}²) ${Number.isInteger(length) ? "=" : "≈"} ${fmt(length, 2)} m.`,
+          `Sinüs: sin α = ${rise}/${Number.isInteger(length) ? length : `√(${run ** 2 + rise ** 2})`}.`,
         ],
       };
     },
