@@ -170,6 +170,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
     },
   ],
+  "tyt-geo-ucgende-acilar-031": [
+    {
+      title: "Geometriyi anlatmak için ortak sözcükler",
+      figureTitle: "Geometriyi anlatmak için ortak sözcükler",
+      appendSection: true,
+      paragraphs: [
+        "Ali Kuşçu’nun er-Risâletü’l-Muhammediyye adlı matematik kitabında geometrik şekillerin tanımları, alanlar ve bazı hesapların ispatları yer alır. Eser Osmanlı medreselerinde ders kitabı olarak kullanıldı. Tanımın çizimden önce verilmesi, hangi şekli ve hangi büyüklüğü incelediğimizi açıklar.",
+        "Mustafa Kemal Atatürk’ün Geometri kitabı 1937’de yayımlandı. Kitap, geometriyi Türkçe terimlerle öğretmeye katkı sağladı. Eski metindeki zaviye terimi bugün açı, müselles ise üçgen olarak kullanılır. Çizimde ∠ABC yazarken ortadaki B harfi açının köşesidir. ABC üçgeni ise üç kenarın oluşturduğu bütün şekildir.",
+      ],
+      summary: "Eski metinlerde zaviye açı, müselles üçgendir. ∠ABC’nin köşesi B’dir. Ali Kuşçu’nun kitabı alanları ve ispatları işler. Atatürk’ün 1937’de yayımlanan Geometri kitabı Türkçe terimlerle öğretime katkı sağladı.",
+    },
+  ],
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,

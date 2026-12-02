@@ -316,6 +316,17 @@ const temelAcilar: Record<string, FigureDef> = {
 };
 
 const ucgendeAcilar: Record<string, FigureDef> = {
+  "Geometriyi anlatmak için ortak sözcükler": {
+    caption: "∠ABC’de yay, B’deki açıyı gösterir. ABC üçgenini üç kenarı birlikte oluşturur.",
+    alt: "ABC üçgeninde B köşesindeki iç açı bir yay ile işaretli. Yay tek açıyı, kapalı üç kenar üçgeni gösterir.",
+    draw: () => {
+      const A = v(1.3, 3), B = v(0, 0), C = v(5, 0);
+      return {
+        els: [tri(A, B, C, "b"), ang(B, C, A, "∠ABC", { tone: "a", r: 27 }), pt(A, "A", "n"), pt(B, "B", "sw"), pt(C, "C", "se")],
+        readout: ["Zaviye → açı", "Müselles → üçgen"],
+      };
+    },
+  },
   "İki dik uzaklığın toplamı": {
     caption: "P’yi taban boyunca kaydır. ABP ile APC alanları değişir. Eş yan kenarlara inen iki dik uzaklığın toplamı yan yüksekliğe eşit kalır.",
     alt: "AB ve AC beşer birim, BC altı birim olan ikizkenar üçgen. Taban üzerindeki P noktası A ile birleşiyor. P’den AB ve AC’ye iki dik parça çizilmiş.",

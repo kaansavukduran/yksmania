@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.3 · Üçgende açılar ve geometri terimleri
+
+Ali Kuşçu’nun matematik eseri ve Atatürk’ün Geometri kitabı Üçgende Açılar dersine eklendi. Çizim, tek açının adını bütün üçgenden ayırır ve Kopya Kağıdı’nda da görünür. [Kaynaklar](TTKB2026_TYT_GEOMETRI.md#geometri-terimleri)
+
 # ÖSYM Mania 0.347.2 · Benzer üçgenlerde yardımcı elemanlar
 
 Ölçeği değiştirip iki üçgenin yükseklik, kenarortay ve açıortaylarını karşılaştır. Çizim ve örnek, konu anlatımında ve ayrı Kopya Kağıdı’nda açılır. [Kazanım denetimi](TTKB2026_TYT_GEOMETRI.md#yardımcı-elemanların-ölçeği)

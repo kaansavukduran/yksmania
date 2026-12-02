@@ -58,6 +58,25 @@ async function open(page: Page, id: string) {
 const triangleChapterFigure =
   '[data-section-figure="Üç köşe bir üçgeni nasıl oluşturur?"] svg';
 
+test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const figureSelector = 'figure[data-section-figure="Geometriyi anlatmak için ortak sözcükler"]';
+  await page.goto("./#/lesson?id=tyt-geo-ucgende-acilar-031");
+  const guide = page.locator(".guide-section").filter({ has: page.locator(figureSelector) });
+  await expect(guide).toContainText("Ali Kuşçu’nun er-Risâletü’l-Muhammediyye");
+  await expect(guide).toContainText("Geometri kitabı 1937’de yayımlandı");
+  await expect(guide.getByRole("img")).toHaveAccessibleName(/B köşesindeki iç açı/);
+  await expect(guide.locator(figureSelector)).toContainText("Zaviye → açı");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-ucgende-acilar-031");
+  await expect(page.locator(`.cheat-section ${figureSelector}`)).toContainText("Müselles → üçgen");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
+
 test("corresponding triangle lines remain measurable in the lesson and sheet offline", async ({ page, context }, info) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.emulateMedia({ reducedMotion: "reduce" });

@@ -1,8 +1,8 @@
 {
-  "version": "0.347.2",
+  "version": "0.347.3",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgenlerde Eşlik ve Benzerlik dersinde üçgenin ölçeğini değiştirerek yüksekliği, kenarortayı ve açıortayı karşılaştır. Çizim Kopya Kağıdı’nda da açılır.",
-    "en": "Compare corresponding altitudes, medians and angle bisectors as you scale a triangle in the lesson and cheat sheet."
+    "tr": "Üçgende Açılar dersinde Ali Kuşçu ve Atatürk’ün geometri öğretimine katkılarını oku. Şekil üzerinde bir açının adı ile bütün üçgenin adını ayır.",
+    "en": "Read about Ali Qushji and Atatürk, and use a labeled drawing to distinguish an angle from the whole triangle."
   }
 }
