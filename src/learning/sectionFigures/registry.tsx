@@ -208,6 +208,7 @@ import { triangleCornerFoldFigure, triangleCornerFoldTitle } from "../triangleCo
 import { parkingOrderFigure, parkingOrderTitle } from "../parkingOrder";
 import { balancedPlantChoicesFigure, balancedPlantChoicesTitle } from "../balancedPlantChoices";
 import { corridorRoomSumsFigure, corridorRoomSumsTitle } from "../corridorRoomSums";
+import { serpentineCabinetFigure, serpentineCabinetTitle } from "../serpentineCabinet";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -538,7 +539,11 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
-  { "sayi-problemleri": { [beadRepeatTitle]: beadRepeatFigure, [corridorRoomSumsTitle]: corridorRoomSumsFigure } },
+  { "sayi-problemleri": {
+    [beadRepeatTitle]: beadRepeatFigure,
+    [corridorRoomSumsTitle]: corridorRoomSumsFigure,
+    [serpentineCabinetTitle]: serpentineCabinetFigure,
+  } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },
   { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure } },

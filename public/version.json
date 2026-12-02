@@ -1,8 +1,8 @@
 {
-  "version": "0.449.0",
+  "version": "0.450.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sayı Problemleri’nde altı oda arasında geçiş yap. Her oda için hangi numaraların toplandığını koridor çiziminde ve Kopya Kağıdı örneğinde gör.",
-    "en": "Explore six rooms, see which room numbers count along each exit route, and open the same worked corridor example in the cheat sheet."
+    "tr": "Sayı Problemleri’nde dolabın sütununu seç. Ters numaralanan iki satırda hangi toplamın sabit kaldığını çizim ve Kopya Kağıdı örneğinde gör.",
+    "en": "Choose a cabinet column and compare adjacent rows whose numbering runs in opposite directions. Check the invariant sum in the worked sheet."
   }
 }

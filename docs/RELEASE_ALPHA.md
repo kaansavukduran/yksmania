@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.450.0 · Ters sıralı dolap
+
+Sayı Problemleri’nde sütun değiştir ve üst ile alt komşu toplamlarını ayrı izle. Aynı çizim Kopya Kağıdı’ndaki çözümlü örnekte açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2025-ve-2026-tyt-matematik--fonksiyon-kombinasyon-ve-olasılık)
+
 # ÖSYM Mania 0.449.0 · İki çıkışlı koridor
 
 Sayı Problemleri’nde çıkılan oda ile yolda sayılan odaları aynı çizimde ayır. Altı durumu sırayla incele ve Kopya Kağıdı’nda iki yol toplamından oda numaralarını bul. [Resmî soru ve özgün örnek](OSYM_SAYACI.md#2025-ve-2026-tyt-matematik--fonksiyon-kombinasyon-ve-olasılık)

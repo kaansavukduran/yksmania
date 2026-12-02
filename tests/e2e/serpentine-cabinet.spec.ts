@@ -1,0 +1,33 @@
+import { expect, test } from "@playwright/test";
+import { serpentineCabinetExampleTitle, serpentineCabinetTitle } from "../../src/learning/serpentineCabinet";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("dolap sütunlarını klavyeyle seçer ve sabit komşu toplamlarını çevrimdışı okur", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=sayi-problemleri");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: serpentineCabinetTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${serpentineCabinetTitle}"]`;
+  const model = page.locator(selector).first();
+  await expect(model).toContainText("Üstte 22, ortada 15, altta 10.");
+  const column = model.getByRole("slider", { name: "Sütun", exact: true });
+  await column.press("Home");
+  await expect(model).toContainText("13 + 24 = 37. Orta ve alt: 13 + 12 = 25.");
+  await column.press("End");
+  await expect(model).toContainText("18 + 19 = 37. Orta ve alt: 18 + 7 = 25.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("dolap.png"));
+  await page.goto("./#/cheatsheets?topic=detail-210");
+  const example = page.locator(".worked-example").filter({ hasText: serpentineCabinetExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

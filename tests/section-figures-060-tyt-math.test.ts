@@ -6,6 +6,7 @@ import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
 import { dualPieTitle } from "../src/learning/tytChartComparisons";
 import { beadRepeatTitle } from "../src/learning/beadRepeat";
 import { corridorRoomSumsTitle } from "../src/learning/corridorRoomSums";
+import { serpentineCabinetTitle } from "../src/learning/serpentineCabinet";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 
@@ -49,7 +50,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
         "temel-kavramlar": 9, // Includes the coordinate-plane and ruler figures.
         "kesir-problemleri": 5,
-        "sayi-problemleri": 8,
+        "sayi-problemleri": 9,
         "bilimsel-gosterim-katsayi": 5,
         // Derinleştirme (0.202) tablo bölümlerine birer figür ekledi.
         "tek-cift-isaret": 5,
@@ -68,6 +69,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
     expect(sectionFigures["asal-sayilar"][primePairTitle]).toBeDefined();
     expect(sectionFigures["sayi-problemleri"][beadRepeatTitle]).toBeDefined();
     expect(sectionFigures["sayi-problemleri"][corridorRoomSumsTitle]).toBeDefined();
+    expect(sectionFigures["sayi-problemleri"][serpentineCabinetTitle]).toBeDefined();
     expect(Object.keys(sectionFigures["bolme-bolunebilme"]).sort()).toEqual([
       "Eşitlik tek başına bölme işlemi değildir",
       "Negatif sayıda kalan ve program işareti",

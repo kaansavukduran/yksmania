@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.449.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.450.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 241 | 0 | 28 | 66 |
+| TYT Matematik | 269 | 242 | 0 | 27 | 67 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 14 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.671** | **42** | **132** | **741** |
+| **Toplam** | **1.845** | **1.672** | **42** | **131** | **742** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -211,6 +211,7 @@ Fen Bilimleri’nin 20 kaydı fiziksel 35–41, basılı 33–39 ve fiziksel 43�
 | Kitapçık | Soru | Fiziksel sayfa | Anahtar | Uygulamadaki bağlantı |
 | --- | ---: | ---: | --- | --- |
 | 2025 TYT | 13 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=27) | C | AYT Fonksiyonlar, geçmiş TYT soruları |
+| 2025 TYT | 27 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=31) | B | Sayı Problemleri |
 | 2025 TYT | 30 | [32](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=32) | B | Olasılık |
 | 2026 TYT | 12 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=28) | B | AYT Fonksiyonlar, geçmiş TYT soruları |
 | 2026 TYT | 28 | [33](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=33) | B | Sayı Problemleri |
@@ -220,3 +221,5 @@ Fen Bilimleri’nin 20 kaydı fiziksel 35–41, basılı 33–39 ve fiziksel 43�
 2026 TYT 29’da tabloda dört ve üç seçenek var. Birer, ikişer, üçer seçim için yasak çift çıkarılınca 11 + 12 + 1 = 24. Özgün Kombinasyon örneği iki üçlü liste kullanır. Grafik ve seçilebilir tablo, ders ile ayrı Kopya Kağıdı’nda gösterilir. 2025 TYT 30’da 15 ikilinin 6’sı iki hedef kişiyi de dışarıda bırakır. 2026 TYT 30’da 300 ikilinin 3’ü iki kusurlu örnek içerir. Kusurlu üç örnek kalınca 22 kusursuz örnekten 231 ikili ve %77 çıkar. [2025 cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=43) · [2026 cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
 
 2026 TYT 28’in koridorunda her çıkışın önünde dört oda var. Yolda toplam 20 ancak üç farklı numarayla, 5 + 7 + 8 ile oluşur. Oda numaraları 1–8 arasında birer kez kullanılarak iki yol toplamı denetlendi. Seçeneklerdeki 5, 7, 8 ve 9 mümkün, 6 mümkün değil. Özgün derste her kanatta üç oda bulunur. Seçilen oda, geçilen odalar ve ayrı çıkış yönleri aynı çizimden okunur. [Koridor şekli](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=33)
+
+2025 TYT 27’de 61 ile üst komşusu 70 toplam 131 verir. İki satır arasındaki numaralar 65 ve 66’dır. Sütun sayısı 65’in böleni olmalı. En az iki sütun ve altta bir satır bulunması 1 ile 65’i, 60 ve 61’in aynı satırda olması 5’i eler. 13 sütunda önceki sınır 52, alt satırla ortak toplam 105 ve aranan 44’tür. Özgün altı sütunlu model farklı satır çiftlerinin toplamını aynı çizimde karşılaştırır. [Dolap şekli](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=31)
