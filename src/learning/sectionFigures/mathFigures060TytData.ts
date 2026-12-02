@@ -1,6 +1,7 @@
 import { statisticsSource037Classes, statisticsSource037Measurements } from "../statisticsSource037Revision";
-import { pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, nf, numberLine, pad, rect, sector, token } from "./mathFigures060TytKit";
+import { ballDistributions, chartComparison, chartFunctions, chartOrderLabels, chartOrderTitle, dualPieTitle, groupLabels } from "../tytChartComparisons";
 
 /*
  * TYT Matematik (Forge060) · veri analizi ve grafik problemleri. Veriler
@@ -257,6 +258,76 @@ const freqStats: FigureDef = {
   },
 };
 
+const chartOrder: FigureDef = {
+  caption: "Düşey kılavuzu kaydır. Aynı x’te F, G ve H’nin yüksekliklerini karşılaştır.",
+  alt: "Koordinat düzleminde üç farklı eğri ve kılavuzla seçilen tek x değeri. Üç kesişim aynı düşey doğru üzerinde.",
+  param: { label: "Ortak x değeri", min: 0.5, max: 4, step: 0.5, init: 1 },
+  draw: (selected) => {
+    const x = (value: number) => value * 1.25;
+    const y = (value: number) => value * 0.6;
+    const els: El[] = [
+      vec(v(-0.22, 0), v(x(4.48), 0), { tone: "ink" }),
+      vec(v(0, -0.2), v(0, y(8.7)), { tone: "ink" }),
+      txt(v(x(4.48), 0), "x", "se", { small: true }),
+      txt(v(0, y(8.7)), "y", "ne", { small: true }),
+      seg(v(x(selected), 0), v(x(selected), y(8.2)), { tone: "muted", dash: true, thin: true }),
+    ];
+    for (const tick of [1, 2, 3, 4]) {
+      els.push(seg(v(x(tick), -0.08), v(x(tick), 0.08), { tone: "ink" }), txt(v(x(tick), -0.17), String(tick), "s", { small: true }));
+    }
+    for (const tick of [2, 4, 6, 8]) {
+      els.push(seg(v(-0.08, y(tick)), v(0.08, y(tick)), { tone: "ink" }), txt(v(-0.18, y(tick)), String(tick), "w", { small: true }));
+    }
+    const tones: Tone[] = ["a", "b", "c"];
+    const { heights, order } = chartComparison(selected);
+    chartFunctions.forEach((f, index) => {
+      const points = Array.from({ length: 81 }, (_, i) => {
+        const value = i / 20;
+        return v(x(value), y(f(value)));
+      });
+      els.push(
+        poly(points, { tone: tones[index], open: true, bold: true }),
+        txt(v(x(4.12), y(f(4))), chartOrderLabels[index], "e", { tone: tones[index], small: true }),
+        pt(v(x(selected), y(heights[index])), undefined, "e", tones[index]),
+      );
+    });
+    return { els, readout: [
+      `x = ${nf(selected, 1)}. ${chartOrderLabels.map((label, index) => `${label}(${nf(selected, 1)}) ≈ ${nf(heights[index], 2)}`).join(" · ")}.`,
+      `Yükseklik sırası ${order}.`,
+    ] };
+  },
+};
+
+const dualPie: FigureDef = {
+  caption: "A grubunun bir topunu ağırlaştır. Soldaki adet payları aynı kalır, sağdaki kütle payları değişir.",
+  alt: "Sol daire A, B ve C gruplarının adet paylarını, sağ daire toplam kütle paylarını gösterir. İki dairede de dilimler aynı harflerle etiketli.",
+  param: { label: "Bir A topunun kütlesi (g)", min: 1, max: 4, step: 1, init: 3 },
+  draw: (firstMass) => {
+    const { countAngles, massAngles, order } = ballDistributions(firstMass);
+    const els: El[] = [];
+    const radius = 1.65;
+    const tones: Tone[] = ["a", "b", "c"];
+    [countAngles, massAngles].forEach((angles, index) => {
+      const cx = 4.1 * index;
+      let start = 90;
+      angles.forEach((amount, group) => {
+        const end = start - amount;
+        const middle = Math.PI * (start + end) / 360;
+        els.push(
+          sector(v(cx, 0), radius, end, start, tones[group]),
+          txt(v(cx + 0.95 * Math.cos(middle), 0.95 * Math.sin(middle)), groupLabels[group], "c", { bold: true }),
+        );
+        start = end;
+      });
+      els.push(txt(v(cx, 2), index === 0 ? "Adet" : "Kütle", "n", { small: true }));
+    });
+    return { els, readout: [
+      ...groupLabels.map((label, index) => `${label} dilimi adet ${nf(countAngles[index], 1)}°, kütle ${nf(massAngles[index], 1)}°.`),
+      `Top başına kütle sırası ${order}.`,
+    ] };
+  },
+};
+
 export const mathFigures060TytData: Record<string, Record<string, FigureDef>> = {
   "veri-analizi": {
     "Ortancayı yazılış sırası belirlemez": median,
@@ -264,11 +335,13 @@ export const mathFigures060TytData: Record<string, Record<string, FigureDef>> = 
     "Uç değerin etkisini ölç, ezberleme": outlier,
     "Histogramda genişlik de bilgi taşır": histogram,
     "Ham ölçümleri eş genişlikli sınıflara ayır": sourceHistogram,
+    [dualPieTitle]: dualPie,
   },
   "grafik-problemleri": {
     "Sütunlar kategorileri aynı ölçekle karşılaştırır": truncatedAxis,
     "Dairede payın paydası bütünün toplamıdır": pie,
     "Çizgi grafiğinde değişim ile değişim hızı ayrıdır": crossing,
     "Ortalama, ortanca ve tepe değerini ayrı hesapla": freqStats,
+    [chartOrderTitle]: chartOrder,
   },
 };

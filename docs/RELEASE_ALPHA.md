@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.420.0 · Üç çizgi ve iki daire grafiği
+
+Düşey kılavuzla üç çizgiyi aynı x’te karşılaştır. Adet ve kütle dairelerinden top başına kütleyi bul. İki çizim ve çözümlü örnekleri ayrı Kopya Kağıdı’nda açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-düşey-okuma-ve-iki-daire-grafiği)
+
 # ÖSYM Mania 0.419.0 · 2018 kitapçık sayfaları ve logaritmik cetvel
 
 2018 AYT Matematik’in 40 sorusunun resmî sayfasına ulaş. Ders bağı açık geometri sorularını sıklık haritasından aç. Logaritma dersindeki iki cetveli kaydır ve aynı oranı çözümlü Kopya Kağıdı örneğinde gör. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-matematik-kitapçığının-40-sorusu)

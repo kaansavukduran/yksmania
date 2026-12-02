@@ -106,6 +106,7 @@ import { integralBoundsExample, integralBoundsTitle, integralRegionsExample, int
 import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjectionTitle } from "./areaRatioTrigonometry";
 import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
 import { logarithmicRulersExample, logarithmicRulersTitle } from "./logarithmicRulers";
+import { chartOrderExample, chartOrderTitle, dualPieExample, dualPieTitle } from "./tytChartComparisons";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -1015,6 +1016,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
         [`[${lower}, ${upper})`, values.join(", "), String(values.length)]),
       layout: "table",
     },
+  }, {
+    title: dualPieTitle,
+    figureTitle: dualPieTitle,
+    paragraphs: [
+      "İlk dairede açı grup adedinin toplam adede oranını, ikinci dairede ise grup kütlesinin toplam kütleye oranını verir. Her iki daire 360°.",
+      "Bir grubun birim kütlesi grup kütlesi / grup adedi. Bu oran gruplar arasında sıralanacaksa her grup için kütle açısı / adet açısı yeterli olur. Tüm gruplar için ortak çarpan toplam kütle / toplam adettir.",
+    ],
+    summary: "Aynı grubu iki dairede bul. Kütle açısını adet açısına böl. Her grubun sırasını ortak çarpan değiştirmez.",
+    appendSection: true,
+    examples: [dualPieExample],
   }],
   "koklu-sayilar": [{
     title: "Köklü denklemde önce koşul, sonra kare",
@@ -1249,6 +1260,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "Bütün aralığı başlangıç ve son noktadan ölç. (26−20)/5=1,2 L/saat. Aynı değeri eğimleri kendi süreleriyle ağırlıklandırarak (2·6+3·(−2))/5 ile denetle.",
     ],
     summary: "İlk eğim +6, ikinci −2 L/saat. 4. saatte 28 L. Bütün aralık 6/5=1,2 L/saat.",
+  }, {
+    title: chartOrderTitle,
+    figureTitle: chartOrderTitle,
+    paragraphs: [
+      "Aynı yatay değere karşılık gelen çizgi yüksekliklerini karşılaştır. Düşey kılavuzun üç grafiği kestiği noktaları bul.",
+      "Grafikler kesiştiğinde değerler eşit olabilir. Yandaki x değerine geçince yükseklik sırası değişebilir. Kesişimin iki yanında ayrı örnek oku.",
+    ],
+    summary: "Kılavuzu aynı x’e yerleştir. Noktaların y değerlerini oku. Kesişimin iki yanında sırayı ayrı denetle.",
+    appendSection: true,
+    examples: [chartOrderExample],
   }],
   "ebob-ekok": [ebobSpreadsheetSupplement],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement],

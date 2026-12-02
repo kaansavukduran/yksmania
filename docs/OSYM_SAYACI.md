@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.419.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.420.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 0 |
-| TYT Matematik | 269 | 229 | 0 | 40 | 0 |
+| TYT Matematik | 269 | 229 | 0 | 40 | 6 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 88 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 0 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.659** | **36** | **150** | **516** |
+| **Toplam** | **1.845** | **1.659** | **36** | **150** | **522** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -135,3 +135,7 @@ Matematik 31 fiziksel 33 (basılı 31), 33–35 fiziksel 34 (basılı 32). Fizik
 2018 AYT Matematik testinin fiziksel 25–36 (basılı 23–34) sayfalarındaki 40 sorusu fiziksel 50’deki Matematik cevap sütunuyla doğrulandı. Her kayıt kendi soru sayfasını açar. 14 yeni fiziksel bağlantı eklendi. Kapsam notları 20 ve 24’teki tarihsel türev ve integral yöntemleri ile 36–38 ve 40’taki elips, iç çarpım ve izdüşüm için görünür. 36–38 ve 40’ın ders bağı açık. AYT Geometri sıklık haritasındaki “Derse bağlanmamış soru kaydı” bölümü bu dört kayda erişir. [Matematik testinin başı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=25) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)
 
 Fiziksel 27’deki 10. soruda üst ve alt cetveldeki çakışmalar 42/28 = 33/x oranını verir. Özgün ders örneği 36 ve 24 hizasını 27 ve 18 ile karşılaştırır. Cetveldeki tüm işaretler aynı logaritmik ölçekle çizilir. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=27) · [TTKB logaritma](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=144)
+
+### 2018 TYT düşey okuma ve iki daire grafiği
+
+Temel Matematik 13–15 fiziksel 25 (basılı 23), 20–22 fiziksel 27 (basılı 25). Fiziksel 42’deki Temel Matematik anahtarı **C, A, B** ve **E, E, A**. 14’te üç çizginin sırası aynı yatay konumda ölçülür. 21’de grup başına toplam kütle payı adet payına bölünür. Özgün uygulama, düşey kılavuzu ve iki dairedeki aynı harfli dilimleri ders ve ayrı Kopya Kağıdı’nda etkileşimli gösterir. 15’in tarihsel TYT soru yeri korunur ve bileşke öğretimi için uygulamadaki AYT dersi belirtilir. [Üç çizginin sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=25) · [İki dairenin sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=27) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42) · [TTKB fiziksel 132](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=132)

@@ -1484,7 +1484,8 @@
   "trap": "İki kümenin kesişimindeki elemanları da boyalı bölgeye katmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2018,
@@ -1503,7 +1504,8 @@
   "trap": "Kesişim noktasını işaretli değerde sanıp aralığın tamamında tek sıralama varsaymak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2018,
@@ -1522,7 +1524,9 @@
   "trap": "İç polinomun köklerini bileşkenin kökü sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25,
+  "scopeNote": "2018 TYT sorusu. Uygulamada bileşke AYT Fonksiyonlar dersinde açıklanır."
  },
  {
   "y": 2018,
@@ -1617,7 +1621,8 @@
   "trap": "Ödenen tutarın tam fiyat olduğunu sanıp para üstünü hesaba katmamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2018,
@@ -1636,7 +1641,8 @@
   "trap": "Yalnız ağırlık grafiğindeki dilim büyüklüğüne bakarak sıralamak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2018,
@@ -1655,7 +1661,8 @@
   "trap": "Doğru orantı varsayıp başlangıç değerlerinin farkını yok saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2018,

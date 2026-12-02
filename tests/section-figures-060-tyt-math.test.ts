@@ -3,6 +3,7 @@ import { divisionChoiceTitle, primePairTitle } from "../src/learning/numberCondi
 import { divisibilityFifteenTitle } from "../src/learning/divisibilityFifteen";
 import { circleRemainderTitle } from "../src/learning/circularRemainders";
 import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
+import { dualPieTitle } from "../src/learning/tytChartComparisons";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 
@@ -56,7 +57,8 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         "bolme-bolunebilme": 7,
         "havuz-problemleri": 5,
         "carpanlara-ayirma": 5,
-        "veri-analizi": 5,
+        "veri-analizi": 6,
+        "grafik-problemleri": 5,
       };
       expect(Object.keys(sectionFigures[g] ?? {}).length, g).toBe(expectedCounts[g] ?? 4);
     }
@@ -77,6 +79,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       "Uç değerin etkisini ölç, ezberleme",
       "Histogramda genişlik de bilgi taşır",
       "Ham ölçümleri eş genişlikli sınıflara ayır",
+      dualPieTitle,
     ].sort());
     expect(Object.keys(sectionFigures["havuz-problemleri"]).sort()).toEqual([
       "Giriş ekler, çıkış azaltır",

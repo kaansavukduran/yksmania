@@ -1,8 +1,8 @@
 {
-  "version": "0.419.0",
+  "version": "0.420.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2018 AYT Matematikte 40 soru resmî sayfasına bağlandı. Logaritmik cetveli kaydır ve tarihsel soruları sıklık haritasından aç.",
-    "en": "Open the verified booklet pages for all 40 questions in 2018 AYT Mathematics and compare a pair of sliding logarithmic rulers."
+    "tr": "Üç grafiği aynı x değerinde oku. İki daire grafiğinden top başına kütleyi ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Compare three curves at the same x value, then read per-item mass from two pie charts in the lesson and sheet."
   }
 }

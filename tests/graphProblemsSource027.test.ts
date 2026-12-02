@@ -11,9 +11,10 @@ import { questionContentIssues } from "../src/domain/questionContent";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { draftQuestionCount } from "../src/domain/studyDraft";
 import { lessonTopic } from "../src/domain/studyPlan";
-import { builtInCheatSheets } from "../src/learning/cheatsheetContent";
+import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
-import { lessonGuides } from "../src/learning/guides";
+import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { chartOrderExampleTitle, chartOrderTitle } from "../src/learning/tytChartComparisons";
 import { resolveGuideStep } from "../src/learning/guides/position";
 import { examTeachingCases } from "../src/learning/pastExamCases";
 import {
@@ -48,17 +49,22 @@ it("adds a distinct quick sheet after the original guide and preserves question 
   expect(guide.examples).toHaveLength(6);
   expect(guide.recall).toHaveLength(7);
   expect(guide.source).toContain("içerik 5.1");
-  expect(Object.keys(sectionFigures[id])).toEqual([
+  const originalFigures = [
     "Sütunlar kategorileri aynı ölçekle karşılaştırır",
     "Dairede payın paydası bütünün toplamıdır",
     "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     "Ortalama, ortanca ve tepe değerini ayrı hesapla",
-  ]);
-  for (const caption of Object.keys(sectionFigures[id])) {
+  ];
+  expect(Object.keys(sectionFigures[id])).toEqual([...originalFigures, chartOrderTitle]);
+  for (const caption of originalFigures) {
     expect(
       guide.sections.slice(0, 8).some(({ title }) => title === caption),
     ).toBe(true);
   }
+  expect(studyGuide(id)?.sections.at(-1)).toMatchObject({ title: chartOrderTitle, figureTitle: chartOrderTitle });
+  expect(studyCheatSheet(topic)?.examples.at(-1)).toMatchObject({
+    title: chartOrderExampleTitle, stepFigures: [chartOrderTitle, undefined, undefined],
+  });
   expect(sheet.sections).toHaveLength(15);
   expect(
     sheet.sections.flatMap(({ table }) => (table ? [table.rows.length] : [])),
