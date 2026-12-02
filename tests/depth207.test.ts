@@ -11,6 +11,8 @@ import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { transferBalanceExample, transferBalanceTitle } from "../src/learning/rulerAndBalance";
 import { branchingOrderExample, branchingOrderTitle } from "../src/learning/branchingPaths";
 import { roadDistancesSupplement, roadDistancesTitle } from "../src/learning/perpendicularRoadDistances";
+import { quadrilateralReassemblySupplement } from "../src/learning/quadrilateralReassembly";
+import { tileMotifSupplement } from "../src/learning/tileMotif";
 import {
   absExamples207, absRows207, absSpecs207, absSupplement207,
   equationExamples207, equationStart207, equationSteps207, equationSupplement207,
@@ -28,10 +30,15 @@ const added207 = {
   "mutlak-deger": [absSupplement207, absExamples207],
 } as const;
 
-const laterSupplements = {
-  "mutlak-deger": { title: roadDistancesTitle, example: roadDistancesSupplement.examples[0] },
-  "birinci-dereceden-denklemler": { title: transferBalanceTitle, example: transferBalanceExample },
-  "basit-esitsizlikler": { title: branchingOrderTitle, example: branchingOrderExample },
+type AddedExample = (typeof absExamples207)[number];
+const laterSupplements: Record<string, { titles: readonly string[]; examples: readonly AddedExample[] }> = {
+  "mutlak-deger": { titles: [roadDistancesTitle], examples: roadDistancesSupplement.examples },
+  "birinci-dereceden-denklemler": { titles: [transferBalanceTitle], examples: [transferBalanceExample] },
+  "basit-esitsizlikler": { titles: [branchingOrderTitle], examples: [branchingOrderExample] },
+  "tyt-geo-dortgen-hiyerarsi-032": {
+    titles: [quadrilateralReassemblySupplement.title, tileMotifSupplement.title],
+    examples: quadrilateralReassemblySupplement.examples,
+  },
 };
 
 type Pt = [number, number];
@@ -55,10 +62,11 @@ describe("depth 0.207.0", () => {
     for (const [id, [supplement, examples]] of Object.entries(added207)) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = laterSupplements[id as keyof typeof laterSupplements];
-      const position = later ? -2 : -1;
-      const expectedExamples = later ? [...examples, later.example] : examples;
-      if (later) expect(shown.sections.at(-1)?.title).toBe(later.title);
+      const { titles: followingTitles, examples: followingExamples } = laterSupplements[id] ?? { titles: [], examples: [] };
+      const position = -1 - followingTitles.length;
+      const expectedTitles = [supplement.title, ...followingTitles];
+      const expectedExamples = [...examples, ...followingExamples];
+      expect(shown.sections.slice(position).map(({ title }) => title)).toEqual(expectedTitles);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections).toHaveLength(raw.sections.length + theorySupplements[id]!.filter((x) => x.appendSection).length);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
@@ -69,6 +77,7 @@ describe("depth 0.207.0", () => {
       expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
       expect(theorySupplements[id]!.at(position)).toBe(supplement);
       const sheet = studyCheatSheet(lessonTopic[id])!;
+      expect(sheet.sections.slice(position).map(({ title }) => title)).toEqual(expectedTitles);
       expect(sheet.sections.at(position)!.table).toBe(shown.sections.at(position)!.table);
       expect(sheet.sections.at(position)!.text).toEqual([supplement.summary]);
       expect(sheet.sections.at(position)!.figureTitle).toBe(supplement.title);

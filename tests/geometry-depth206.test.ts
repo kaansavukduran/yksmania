@@ -8,6 +8,7 @@ import { radicalValue203 } from "../src/learning/geometryDepth203";
 import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDistances";
 import { polygonSupplement } from "../src/learning/sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "../src/learning/solidMeasurements";
+import { prismScalePaperSupplement } from "../src/learning/prismScalePaper";
 import {
   circleAngleRows206, circleAngleSupplement206, circleExamples206, fracValue206,
   polygonExamples206, polygonRows206, polygonSupplement206, powerExamples206, powerRows206, powerSignSupplement206,
@@ -48,7 +49,10 @@ const lessons206 = {
   "tyt-geo-piramitler-032": [pyramidSupplement206, pyramidExamples206],
 } as const;
 const laterByLesson = new Map([
-  ["tyt-geo-dik-prizmalar-032", { sections: [cubeCornerTitle, faceSupplement.title], examples: [cubeCornerExample, ...faceSupplement.examples] }],
+  ["tyt-geo-dik-prizmalar-032", {
+    sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title],
+    examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples],
+  }],
   ["tyt-geo-cokgenler-032", { sections: [polygonSupplement.title], examples: polygonSupplement.examples }],
   ["tyt-geo-silindir-koni-kure-040", { sections: [tankSupplement.title], examples: tankSupplement.examples }],
 ]);
