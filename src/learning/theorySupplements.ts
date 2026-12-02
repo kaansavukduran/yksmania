@@ -100,6 +100,7 @@ import { tetraMeetingExample, tetraMeetingTable, tetraMeetingTitle } from "./tet
 import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, quotientLimitExample, quotientLimitTable, quotientLimitTitle, rationalizationScope } from "./limitConditions";
 import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./limitHistory";
 import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from "./derivativeZeroGraph";
+import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } from "./discreteRevenue";
 
 interface TheorySupplement {
   title: string;
@@ -510,6 +511,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: derivativeZeroTable,
     examples: [derivativeZeroExample],
+  }, {
+    title: discreteRevenueTitle,
+    figureTitle: discreteRevenueTitle,
+    paragraphs: [
+      "Toplam gelir ücretle abone sayısının çarpımıdır. Aynı biçimde artan ücret ve azalan abone sayısı iki ayrı kuralı, tek k değişkeniyle birleştirir. Gider bilgisi verilmediği için burada gelir hesaplanır.",
+      "Parabolün tepesine türevle ulaş. k, fiyat artışlarının adedi olduğundan yalnız tam sayılar uygulanabilir. Tepe tam sayı değilse iki komşu kararı gelir formülünde ayrı ayrı dene.",
+    ],
+    summary: "Gelir = fiyat × abone adedi. Sürekli tepenin iki tam sayı komşusunu, uygulanabilir aralık içinde gelir formülüyle karşılaştır.",
+    appendSection: true,
+    table: discreteRevenueTable,
+    examples: [discreteRevenueExample],
   }],
   "ekoloji-populasyon": [populationSeriesSupplement],
   "doga-insan-cografya": [{

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.413.0 · Fiyat adımları ve gelir
+
+Abone fiyatını artır. Grafikteki sürekli tepeyi geçerli iki fiyatla karşılaştır. Ders ve Kopya Kağıdı tabloyu ve çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-fiyat-adımlarında-gelir)
+
 # ÖSYM Mania 0.412.0 · Mutlak değer köşesinde görsel çözüm
 
 Mevcut mutlak değer sorusunu grafikten oku. İpucu iki yaklaşımı işaretler. Çözüm, eğimleri ve ortak nokta değerini ayrı gösterir. [TTKB 12.5.2.2](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#mutlak-değer-köşesi)

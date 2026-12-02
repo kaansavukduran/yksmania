@@ -13,7 +13,8 @@ test("türev grafiğindeki tek sıfır ve negatif aralık çevrimdışı ayırt 
   const source = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
   const more = source.getByRole("button", { name: /Tümünü göster/ });
   if (await more.isVisible()) await more.click();
-  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30"]')).toHaveCount(1);
+  const verifiedQuestion = source.getByRole("listitem").filter({ hasText: "2018 AYT · Matematik · 19. soru" });
+  await expect(verifiedQuestion.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30"]')).toBeVisible();
   const contents = page.locator(".guide-contents details");
   if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
   await contents.getByRole("button", { name: derivativeZeroTitle, exact: true }).click();

@@ -1,8 +1,8 @@
 {
-  "version": "0.412.0",
+  "version": "0.413.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mutlak değer sorusunda grafiği ve iki yönlü ipucunu aç. Üç çözüm görselinde köşedeki süreklilikle iki ayrı eğimi karşılaştır.",
-    "en": "Read the absolute-value question with a graph, a visual hint, and three distinct solution figures."
+    "tr": "Abonelik ücretini tam sayılı adımlarla artır. Gelir grafiğindeki sürekli tepeyi ve gerçek fiyat kararlarını ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Raise a subscription price in fixed steps. Compare the continuous revenue peak to the available prices in the lesson and sheet."
   }
 }

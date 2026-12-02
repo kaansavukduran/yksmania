@@ -432,7 +432,8 @@
   "trap": "Artış sayısını bulup fiyatın kendisine çevirmeyi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2018,

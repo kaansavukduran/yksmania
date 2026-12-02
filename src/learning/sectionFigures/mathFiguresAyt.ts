@@ -2,6 +2,7 @@ import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
 import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
 import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../derivativeZeroGraph";
+import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, revenueNumber, subscriptionRevenue } from "../discreteRevenue";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -308,6 +309,38 @@ const derivativeZero: FigureDef = {
   },
 };
 
+const discreteRevenue: FigureDef = {
+  caption: "Fiyatı dört liralık adımlarla artır. Grafikte k, artış sayısıdır. Kesikli çizgi sürekli tepeyi, nokta seçtiğin tam sayılı kararı gösterir.",
+  alt: "Yatay eksen fiyat artışı adedi. Düşey eksen bin TL cinsinden gelir. Aşağı açılan eğrinin tepesindeki kesikli kılavuzla seçilen tam sayı noktası karşılaştırılır.",
+  param: { label: "Fiyat artışı adedi k", min: 0, max: maxPriceSteps, step: 1, init: 3 },
+  draw: (steps) => {
+    const x = (k: number) => k / 2;
+    const y = (tl: number) => tl / 4000;
+    const { price, customers, revenue } = subscriptionRevenue(steps);
+    const bestRevenue = subscriptionRevenue(continuousRevenueBest).revenue;
+    const els = axes(-0.34, x(maxPriceSteps) + 0.5, -0.42, y(22_500), [], [], "k", "bin TL");
+    for (const k of [0, 4, 8, 12, 15]) {
+      els.push(seg(v(x(k), -0.08), v(x(k), 0.08), { tone: "ink" }), txt(v(x(k), -0.18), String(k), "s", { small: true }));
+    }
+    for (const thousands of [5, 10, 15, 20]) {
+      const height = y(thousands * 1000);
+      els.push(seg(v(-0.08, height), v(0.08, height), { tone: "ink" }), txt(v(-0.16, height), String(thousands), "w", { small: true }));
+    }
+    els.push(
+      plot((u) => y(subscriptionRevenue(2 * u).revenue), 0, x(maxPriceSteps), "b"),
+      seg(v(x(continuousRevenueBest), 0), v(x(continuousRevenueBest), y(bestRevenue)), { tone: "muted", dash: true, thin: true }),
+      pt(v(x(steps), y(revenue)), undefined, "ne", "c"),
+    );
+    return {
+      els,
+      readout: [
+        `${steps} artış: ${revenueNumber(price)} TL, ${revenueNumber(customers)} abone, toplam ${revenueNumber(revenue)} TL.`,
+        `Sürekli tepe k = ${revenueNumber(continuousRevenueBest)}, gelir ${revenueNumber(bestRevenue)} TL. Uygulanabilir artış sayısı tam sayı olmalı.`,
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -321,6 +354,7 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "turev-teget": {
     [derivativeZeroTitle]: derivativeZero,
+    [discreteRevenueTitle]: discreteRevenue,
   },
   "ayt-belirli-integral": {
     "Belirli integral bir aralıktaki net birikimdir": riemann,

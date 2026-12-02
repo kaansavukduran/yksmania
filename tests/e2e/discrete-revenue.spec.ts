@@ -1,0 +1,43 @@
+import { expect, test } from "@playwright/test";
+import { discreteRevenueExampleTitle, discreteRevenueTitle } from "../../src/learning/discreteRevenue";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("ayrık fiyat artışı ile sürekli tepe çevrimdışı karşılaştırılır", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=turev-teget");
+  const source = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  const more = source.getByRole("button", { name: /Tümünü göster/ });
+  if (await more.isVisible()) await more.click();
+  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30"]')).toHaveCount(2);
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: discreteRevenueTitle, exact: true }).click();
+  const selector = `[data-section-figure="${discreteRevenueTitle}"]`;
+  const figure = page.locator(selector).first();
+  const slider = figure.getByRole("slider", { name: "Fiyat artışı adedi k", exact: true });
+  await expect(figure).toContainText("3 artış: 42 TL, 480 abone, toplam 20.160 TL.");
+  await expect(figure).toContainText("Sürekli tepe k = 3,75, gelir 20.250 TL.");
+  await slider.press("ArrowRight");
+  await expect(figure).toContainText("4 artış: 46 TL, 440 abone, toplam 20.240 TL.");
+  await slider.press("ArrowRight");
+  await expect(figure).toContainText("5 artış: 50 TL, 400 abone, toplam 20.000 TL.");
+  await slider.press("End");
+  await expect(figure).toContainText("15 artış: 90 TL, 0 abone, toplam 0 TL.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("gelir-grafigi-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-476");
+  const example = page.locator(".worked-example").filter({ hasText: discreteRevenueExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
