@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.456.0 adayı AYT Fizik’te dört sarkaç konumunu aynı hareket geometrisi ve enerji hesabından çizer. Çözümlü örneği Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-10)
 - 0.455.0 adayı glikoz kartının kökünü, ipucunu ve çözüm çizimlerini soru revizyonuna bağlar. 0.454.0 kapsam raporu, görsel biçimlerin fiziksel adreslerini ayrı sayar. [Konu kapsamı](../docs/KONU_KAPSAMI.md)
 - 0.344.0 sürümünün GitHub Pages ve Windows/Linux doğrulaması geçmişte yer alır. Cloudflare 0.177.0. Pages’te 535 çevrimdışı hikâye ve eski notlar, ayarlar, yarım hikâye ile 3/7/21 tekrar tarihleri doğrulandı. İndirilen AppImage çevrimdışı yeniden açıldı. [0.344 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46835983780) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.344.0-alpha.1)
 - GitHub Pages ve Windows/Linux 0.345.0. Kıbrıs kronolojisi, eski kayıtlar ve indirilen AppImage çevrimdışı doğrulandı. Ana dal 0.346.0 yayın denetiminde. Eski Vercel dosyası kaldırıldı. [0.345 Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46846222616) · [Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.345.0-alpha.1) · [0.346 CI](https://github.com/kaansavukduran/yksmania/actions/runs/46850919288)

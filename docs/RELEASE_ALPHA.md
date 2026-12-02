@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.456.0 · Sarkaçta dört konum
+
+İpin başlangıç açısını seç. İki dönüş noktası, ara konum ve dengedeki yükseklik ile sürati karşılaştır. Aynı çizimi Kopya Kağıdı’nda aç. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-10)
+
 # ÖSYM Mania 0.455.0 · Glikoz taşıyıcısı sorusu
 
 Mevcut özgün soruda hücrenin iki yanı şekille okunur. Net yön oku ve enerji çıkarımı kaydedilen çözüm adımlarında açılır. [Kaynak ve öğretim karşılığı](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)

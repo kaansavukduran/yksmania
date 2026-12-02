@@ -16,6 +16,7 @@ import { threeMediaSupplement } from "./threeMediaRefraction";
 import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
 import { autosomalPedigreeSupplement } from "./autosomalPedigree";
+import { pendulumSpeedSupplement } from "./simplePendulumSpeed";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
@@ -413,6 +414,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth214Supplements,
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],
+  "basit-harmonik-hareket": [pendulumSpeedSupplement],
   "dunya-bitkileri": [mediterraneanCoastsSupplement],
   "dunya-nufus-dagilisi": [lifeExpectancySupplement],
   ...depth216Supplements,
