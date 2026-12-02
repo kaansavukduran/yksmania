@@ -1,8 +1,8 @@
 {
-  "version": "0.416.0",
+  "version": "0.417.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Artan bir grafiğin alanını iki toplamla sınırla. İki integralin ortak alanını işaretleriyle ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Use two sums to bound an increasing graph, then compare signs in two integrals with a shared region."
+    "tr": "Parabol altında iki alanın oranını değiştir. Aynı ışındaki iki dik üçgeni ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Compare two areas under a parabola and two similar right triangles on a shared ray in the lesson and sheet."
   }
 }

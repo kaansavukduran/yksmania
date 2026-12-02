@@ -33,7 +33,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.416.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.417.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -47,12 +47,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 1 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 0 |
-| AYT Matematik | 273 | 183 | 21 | 69 | 135 |
+| AYT Matematik | 273 | 183 | 21 | 69 | 139 |
 | AYT Geometri | 87 | 37 | 12 | 38 | 43 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.659** | **36** | **150** | **494** |
+| **Toplam** | **1.845** | **1.659** | **36** | **150** | **498** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -119,3 +119,7 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 ### 2018 AYT integral sınırları ve ortak alan
 
 2018 AYT Matematik 23–25, fiziksel 31 (basılı 29). Fiziksel 50’deki Matematik anahtarı sırasıyla **C, B, B**. 23. soruda iki aralığın uç yükseklikleri integrali 5 ile 7 arasına sınırlar. 25. sorudaki boyalı A₂ ilk farkta eksi, ikincisinde artı yer alır. A₃ − A₁ = 8 kalır. İki özgün model aynı akıl yürütmeyi farklı verilerle ders ve Kopya Kağıdı’nda uygular. 24. sorudaki kısmi integrasyon tarihsel soru olarak işaretlendi. 2026 TTKB belirsiz integral maddeleri temel kurallar ve değişken değiştirmeyi listeler. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=31) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB fiziksel 147](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=147) · [TTKB fiziksel 148](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=148)
+
+### 2018 AYT parabol bölgesi ve trigonometri
+
+2018 AYT Matematik 26–29, fiziksel 32 (basılı 30). Fiziksel 50’deki Matematik anahtarı sırasıyla **C, D, B, E**. 26. soruda alttaki üçgen b, üstteki alan b + 8a/3, oran 3 olduğundan a/b = 3/4. 27. soruda tümler ve iki kat açıyla 4 cos 34°, 28. soruda tanım koşulu denetlendikten sonra 3π/8 ve 7π/8 bulunur. 29. soruda yarım çemberdeki iki benzer üçgen hem dik hem eğik uzunluklar için 1/cos x katsayısını verir. Alan oranı ve üçgenler dersler ile Kopya Kağıtları’nda farklı verilerle yeniden çizildi. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=32) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB trigonometri](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=139) · [TTKB alan](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=148)

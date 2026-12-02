@@ -1,4 +1,4 @@
-import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { ang, ball, circle, poly, pt, right as rightAngle, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
 import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
 import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../derivativeZeroGraph";
@@ -6,6 +6,7 @@ import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, revenueNumb
 import { rolleCases, rolleConditionsTitle, rolleEndpoints, rolleLeft, rolleRight } from "../rolleConditions";
 import { quotientTangent, quotientTangentTitle } from "../quotientTangent";
 import { integralBounds, integralBoundsTitle, integralRegions, integralRegionsTitle } from "../integralRegions";
+import { areaRatioModel, areaRatioTitle, ratioHeight, ratioWidth, triangleRadius, trigProjectionModel, trigProjectionTitle } from "../areaRatioTrigonometry";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -474,6 +475,76 @@ const integralRegionsFigure: FigureDef = {
   },
 };
 
+const areaRatioFigure: FigureDef = {
+  caption: "Parabolün a katsayısını değiştir. Doğru ve alttaki üçgen aynı kalırken üst bölge genişler.",
+  alt: "Yukarı açılan parabol, azalan doğru ve yatay eksen. Doğru, 0 ile 3 arasındaki alanı alt üçgene ve üst bölgeye ayırır.",
+  param: { label: "Parabol katsayısı a", min: 0.5, max: 2, step: 0.5, init: 1 },
+  draw: (a) => {
+    const data = areaRatioModel(a);
+    const { curve: f, line } = data;
+    const x = (actual: number) => 1.6 * actual;
+    const y = (actual: number) => actual / 5;
+    const corner = v(x(ratioWidth), 0);
+    const origin = v(0, 0);
+    const intercept = v(0, y(ratioHeight));
+    const curvePoints = curve((u) => y(f(u / 1.6)), 0, x(ratioWidth));
+    const els = axes(-0.32, 5.42, -0.36, 5.08);
+    els.push(
+      poly([origin, intercept, corner], { tone: "c", fill: "c", thin: true }),
+      poly([...curvePoints, corner], { tone: "b", fill: "b", thin: true }),
+      seg(intercept, corner, { tone: "c", bold: true }),
+      seg(corner, v(corner[0], y(f(ratioWidth))), { tone: "muted", dash: true }),
+      poly(curvePoints, { tone: "b", bold: true, open: true }),
+      txt(v(corner[0], -0.14), "3", "s", { small: true }),
+      txt(v(-0.17, intercept[1]), "4", "w", { small: true }),
+      txt(v(x(0.92), y(line(0.92) / 2)), "Alt", "c", { small: true }),
+      txt(v(x(2.37), y((f(2.37) + line(2.37)) / 2)), "Üst", "c", { small: true }),
+    );
+    return { els, readout: [
+      `a = ${fmt(a)}. Alt alan ${fmt(data.lowerArea)}, üst alan ${fmt(data.upperArea)} birim². Üst / alt = ${fmt(data.ratio)}.`,
+    ] };
+  },
+};
+
+const trigProjectionFigure: FigureDef = {
+  caption: "Açıyı değiştir. A’daki dikme ile C’nin dik izdüşümü, iki benzer üçgen kurar.",
+  alt: "Yarım çemberde O merkez, A yatay yarıçapın ucu. O’dan çıkan eğik ışın çemberde C, A’nın dikmesinde B ile buluşur. C’nin dik izdüşümü D.",
+  param: { label: "Açı θ (derece)", min: 40, max: 60, step: 5, init: 45 },
+  draw: (degrees) => {
+    const model = trigProjectionModel(degrees);
+    const o = v(0, 0);
+    const a = v(triangleRadius, 0);
+    const d = v(model.x, 0);
+    const c = v(model.x, model.y);
+    const b = v(triangleRadius, model.tangentHeight);
+    const arc = Array.from({ length: 81 }, (_, index) => {
+      const radians = Math.PI * index / 80;
+      return v(triangleRadius * Math.cos(radians), triangleRadius * Math.sin(radians));
+    });
+    const els = [
+      poly(arc, { tone: "muted", open: true, thin: true }),
+      seg(v(-triangleRadius, 0), a, { tone: "ink" }),
+      seg(o, c, { tone: "ink", bold: true }),
+      seg(c, b, { tone: "a", bold: true }),
+      seg(a, b, { tone: "a", bold: true }),
+      seg(d, c, { tone: "b", bold: true }),
+      seg(d, a, { tone: "b", bold: true }),
+      rightAngle(d, o, c, "b"),
+      rightAngle(a, o, b, "a"),
+      ang(o, a, c, "θ", { tone: "c", r: 0.58 }),
+      pt(o, "O", "sw", "ink"),
+      pt(a, "A", "se", "ink"),
+      pt(d, "D", "sw", "ink"),
+      pt(c, "C", "nw", "b"),
+      pt(b, "B", "ne", "a"),
+    ];
+    return { els, readout: [
+      `θ = ${degrees}°. AB ≈ ${fmt(model.tangentHeight)}, BC ≈ ${fmt(model.rayDifference)}.`,
+      `CD ≈ ${fmt(model.y)}, DA ≈ ${fmt(model.horizontalDifference)}. Toplamların oranı ≈ ${fmt(model.ratio)}.`,
+    ] };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -498,6 +569,10 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "ayt-alan-riemann": {
     [integralRegionsTitle]: integralRegionsFigure,
+    [areaRatioTitle]: areaRatioFigure,
+  },
+  "ayt-trigonometri": {
+    [trigProjectionTitle]: trigProjectionFigure,
   },
   "ayt-logaritma": {
     "Grafik tersliğin koordinat değişimidir": mirror,

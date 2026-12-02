@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.417.0 · İki alan ve iki üçgen
+
+Parabolün katsayısıyla üst ve alt alanların oranını değiştir. Yarım çemberde iki dik üçgen aynı açıyla büyürken uzunlukları karşılaştır. Ders ve Kopya Kağıdı iki çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-parabol-bölgesi-ve-trigonometri)
+
 # ÖSYM Mania 0.416.0 · İntegral sınırları ve işaretli alan
 
 Üç sabit yükseklikten geçen grafiği kaydır ve alanın sınırlarını koruduğunu gör. İki integralin ortak bölgesini adım adım izle. Her iki model çözümlü örneğiyle Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-integral-sınırları-ve-ortak-alan)

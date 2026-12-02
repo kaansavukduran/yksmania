@@ -513,7 +513,8 @@
   "trap": "Oranı hangi parçanın büyük olduğunu düşünmeden ters kurmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2018,
@@ -532,7 +533,8 @@
   "trap": "Tümler açılarda sinüs ile kosinüsün yer değiştirdiğini gözden kaçırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2018,
@@ -551,7 +553,8 @@
   "trap": "2x için çözüm aralığını iki katına genişletmeyip kök kaçırmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2018,
@@ -570,7 +573,8 @@
   "trap": "Dış üçgenin hipotenüsünü 1 sanıp sekantı gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 32
  },
  {
   "y": 2018,

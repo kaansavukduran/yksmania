@@ -103,6 +103,7 @@ import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from 
 import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } from "./discreteRevenue";
 import { quotientTangentExample, quotientTangentTitle } from "./quotientTangent";
 import { integralBoundsExample, integralBoundsTitle, integralRegionsExample, integralRegionsTitle } from "./integralRegions";
+import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjectionTitle } from "./areaRatioTrigonometry";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -143,6 +144,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce aralığı ve grafikleri, sonra işareti işaretle. Ortak alan karşıt katsayılarla yer alıyorsa toplamdan elenir.",
     appendSection: true,
     examples: [integralRegionsExample],
+  }, {
+    title: areaRatioTitle,
+    figureTitle: areaRatioTitle,
+    paragraphs: [
+      "Bir doğru, parabolün altındaki bölgeyi iki parçaya ayırabilir. Doğru eksenlerle bir üçgen kuruyorsa o parçayı taban × yükseklik / 2 ile bul.",
+      "Parabolün altındaki tüm alanı integralle hesapla. Üçgeni bu toplamdan çıkarınca üst parça kalır. Üst / alt oranını iki ayrı alanla yaz.",
+    ],
+    summary: "Alt üçgeni bul. Üst alan için üçgeni toplamdan çıkar. Parabolün katsayısı üst alanı değiştirir.",
+    appendSection: true,
+    examples: [areaRatioExample],
+  }],
+  "ayt-trigonometri": [{
+    title: trigProjectionTitle,
+    figureTitle: trigProjectionTitle,
+    paragraphs: [
+      "Yarıçap OA ile ışın aynı O açısını kurar. OAB ve ODC üçgenlerinin dik açıları ayrı noktalardadır. İki açı aynı olduğundan üçgenler benzerdir.",
+      "OD = OA · cos θ olduğundan büyütme katsayısı OA / OD = 1/cos θ. Bu katsayıyla CD, AB’ye dönüşür. O’dan başlayan eğik uzunlukları çıkarınca BC = DA/cos θ kalır.",
+    ],
+    summary: "Benzerlik katsayısı 1/cos θ. AB ve BC, CD ve DA’nın aynı katsayıyla çarpılmış karşılıklarıdır.",
+    appendSection: true,
+    examples: [trigProjectionExample],
   }],
   "ayt-turev-alma-kurallari": [{
     title: rolleConditionsTitle,
