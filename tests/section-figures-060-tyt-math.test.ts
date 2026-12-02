@@ -257,7 +257,9 @@ it("computes ramp slope and hypotenuse from its displayed side lengths", () => {
   expect(def.draw(5, 0).readout).toEqual([
     "Eğim: tan α = 5/12.",
     "Eğik yol: √(12² + 5²) = 13 m.",
+    "Sinüs: sin α = 5/13.",
   ]);
   expect(def.draw(9, 0).readout?.[1]).toContain("= 15 m");
   expect(def.draw(6, 0).readout?.[1]).toContain("≈ 13,42 m");
+  expect(def.draw(6, 0).readout?.[2]).toBe("Sinüs: sin α = 6/√(180).");
 });
