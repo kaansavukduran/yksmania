@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.486.0 adayı · İki sıvı katmanı
+
+Yoğunluk sırasını kütle–hacim grafiğinden oku. Üst sıvının kalınlığını değiştir ve serbest yüzen bloğu hangi sıvının ne kadar taşıdığını gör. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#karışmayan-sıvıları-eğim-ve-hacimle-oku)
+
 # ÖSYM Mania 0.485.0 adayı · Kaldırma kuvveti
 
 Bir bloğun serbest yüzme, tam batık bırakılma ve alttan iple tutulma durumlarını karşılaştır. 2020 TYT Fen 3 bağlantısı özgün şekilli örnek ve adım adım çözüm içerir. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#üç-batma-koşulu-ve-2020-tyt-fen-3)

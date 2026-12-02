@@ -42,6 +42,7 @@ import { mebiBuoyancyEquilibriumFigures } from "./mebiBuoyancyEquilibriumFigures
 import { mebiAirBuoyancyFigures } from "./mebiAirBuoyancyFigures";
 import { mebiAtomizerFigures } from "./mebiAtomizerFigures";
 import { buoyancyConditions, buoyancySourceConditionsTitle, sourceBuoyancyState } from "../buoyancySourceConditions";
+import { liquidLayersFigure, liquidLayersTitle, liquidSlopeFigure, liquidSlopeTitle } from "../buoyancyImmiscibleLayers";
 
 const rect = (x: number, y: number, w: number, h: number, tone: "a" | "b" | "c" | "muted" | "ink", fill = true): El =>
   poly([v(x, y), v(x + w, y), v(x + w, y + h), v(x, y + h)], { fill: fill ? (tone === "ink" ? "muted" : tone) : undefined, tone, thin: !fill });
@@ -193,6 +194,8 @@ const kaldirma: Record<string, FigureDef> = {
   ...mebiArchimedesOverflowFigures,
   ...mebiBuoyancyEquilibriumFigures,
   ...mebiAirBuoyancyFigures,
+  [liquidSlopeTitle]: liquidSlopeFigure,
+  [liquidLayersTitle]: liquidLayersFigure,
   [buoyancySourceConditionsTitle]: {
     caption: "Yoğunluğu değiştir. Önce batan hacmi, sonra yukarı ve aşağı kuvvetleri karşılaştır.",
     alt: "Su çizgisi ölçekli kapta aynı blok serbest yüzebilir, sıvıda tam batık konumda bırakılabilir veya alttan iple tutulabilir. Kaldırma oku yukarı, ağırlık ve varsa alt ipin gerilmesi aşağı yönlüdür.",

@@ -59,3 +59,7 @@ Bu denetim yerel kaynak ve çalışma ağacını salt okunur kullandı. ÖSYM ki
 0.485.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 1. sayfadaki serbest yüzme, tam batık bırakılma ve alttan iple denge çizimlerini özgün vektörlerle karşılaştırır. Oklar ortak kuvvet ölçeğindedir ve yoğunluğu değiştirince batan hacimle birlikte güncellenir. Tam batık bırakılmada aynı anda hareketin başlangıcı, iple tutulmada kuvvet dengesi gösterilir. Sayısal ilişki ek pratiktir.
 
 Fiziksel 4. sayfadaki 2020 TYT Fen 3 atfının resmî soru şekli fiziksel 37. ve basılı 35. sayfada, A anahtarı fiziksel 44. sayfada doğrulandı. Özgün öğretim kartında kökte sıvı çizgisi ve serbest blok bulunur. Çözüm açıldıkça iki denklem ve son durum şekli görünür. 0,55 L ve 0,50 L değerleri öğretim hesabına aittir. [Resmî soru](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=37) · [Resmî anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=44)
+
+## Karışmayan sıvıları eğim ve hacimle oku
+
+0.486.0 adayı MEBİ TYT Fizik Tarama Testi 7, soru 27’nin fiziksel 58. ve basılı 56. sayfadaki grafik ve kap ilişkisini iki özgün çizimle işler. Kaynağın fiziksel 87. sayfasında anahtar C. Modelde 1 L K 1 kg, L 0,8 kg ve blok 0,6 kg’dır. Bu sayılar öğretim için seçilmiştir. %25 üst katmanda K 0,4 L, L 0,25 L yer değiştirir. Toplam 6 N kalır. Sayısal örnek Ek pratik altında ders ve Kopya Kağıdı’nda açılır.

@@ -1,8 +1,8 @@
 {
-  "version": "0.485.0",
+  "version": "0.486.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı cismin serbest yüzme, tam batma ve iple tutulma durumlarını karşılaştır. 2020 TYT’nin ilgili soru bağlantısını ve görselli çözümü aç.",
-    "en": "Compare floating, fully immersed and tethered states, and open an illustrated example linked to 2020 TYT."
+    "tr": "Kütle–hacim grafiğinden yoğunluk sırasını çıkar. Karışmayan üst sıvıyı ekle ve bloğu taşıyan iki kaldırma kuvvetini ölç.",
+    "en": "Read the density graph and add an immiscible upper layer to compare both buoyancy forces."
   }
 }
