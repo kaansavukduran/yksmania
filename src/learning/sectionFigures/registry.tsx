@@ -189,6 +189,7 @@ import { biologyFigures060Digestion } from "./biologyFigures060Digestion";
 import { mathFigures060TytNumbers } from "./mathFigures060TytNumbers";
 import { branchingPathsFigures } from "./branchingPathsFigures";
 import { keypadAndMeasurementsFigures } from "./keypadAndMeasurementsFigures";
+import { shadowsAndFoldsFigures } from "./shadowsAndFoldsFigures";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -506,6 +507,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   mathFigures062TytAlgebra,
   mathFigures062TytCounting,
   keypadAndMeasurementsFigures,
+  shadowsAndFoldsFigures,
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

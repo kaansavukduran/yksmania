@@ -14,6 +14,7 @@ import {
   similaritySupplement205, trapezoidExamples205, trapezoidSets205, trapezoidSupplement205,
 } from "../src/learning/geometryDepth205";
 import { squareFrameTitle } from "../src/learning/parallelogramAreas";
+import { layeredFoldTitle } from "../src/learning/shadowsAndFolds";
 
 type Pt = [number, number];
 const added205 = {
@@ -119,10 +120,11 @@ describe("geometry depth 0.205.0", () => {
       }
     }
     // Daha önceki ekler korunur.
-    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.slice(-3).map(({ title }) => title)).toEqual([
+    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.slice(-4).map(({ title }) => title)).toEqual([
       "Orta noktalarla iç kareyi kur",
       quadSupplement205.title,
       squareFrameTitle,
+      layeredFoldTitle,
     ]);
     expect(theorySupplements["tyt-geo-yamuk-deltoid-032"]).toHaveLength(2);
   });

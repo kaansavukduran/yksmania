@@ -12,6 +12,7 @@ import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transfe
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
 import { keypadExample, keypadTitle, scalesExample, scalesTable, scalesTitle } from "./keypadAndMeasurements";
+import { equalShadowsExample, equalShadowsTitle, layeredFoldExample, layeredFoldTitle } from "./shadowsAndFolds";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -408,6 +409,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
+    title: equalShadowsTitle,
+    figureTitle: equalShadowsTitle,
+    paragraphs: [
+      "Tek lambayı düşün. Lamba ile çubuğun tepesi arasındaki düşey fark ve yatay uzaklık, ilk dik üçgenin iki kenarıdır. Çubukla gölgesi ikinci dik üçgeni oluşturur.",
+      "İki üçgenin ışın açısı eşit. Gölge, lambaya yatay uzaklıkla çubuk boyunun çarpımının lamba ile çubuk arasındaki yükseklik farkına bölümüdür. İkinci lamba için hesabı yeniden kur.",
+    ],
+    summary: "Her lamba için gölge uzunluğu = yatay uzaklık × çubuk boyu / yükseklik farkı. İki gölge eşitse iki ifadeyi eşitle.",
+    appendSection: true,
+    examples: [equalShadowsExample],
+  }],
   "sayi-basamaklari": [{
     title: keypadTitle,
     figureTitle: keypadTitle,
@@ -1223,6 +1235,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: squareFrameTable,
     examples: [squareFrameExample],
+  }, {
+    title: layeredFoldTitle,
+    figureTitle: layeredFoldTitle,
+    paragraphs: [
+      "Dikdörtgen bir kenarından katlanınca örtülen şerit iki kat olur. İlk kata dik bir kenarı daha katlarsan ortak dikdörtgendeki iki kat ikiyle çarpılır.",
+      "Üstten görünen dört bölgeyi alan ve kat sayısıyla birlikte oku. Başlangıç alanını bulmak için her bölgenin alanını kat sayısıyla çarp ve sonuçları topla.",
+    ],
+    summary: "Yalnız bir kat çizgisinin örttüğü bölgeler 2 kat, iki örtünün kesişimi 4 kat. Kat sayısıyla ağırlıklandırılan alan toplamı ilk kâğıdın alanıdır.",
+    appendSection: true,
+    examples: [layeredFoldExample],
   }],
   "kar-zarar-problemleri": [{
     title: "Sabit gider ve birim katkı başabaşı belirler",

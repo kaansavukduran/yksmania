@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.426.0 · Gölge uçları ve katlanan alan
+
+Çubuğu kaydırıp iki lambanın gölgesini karşılaştır. Kâğıdı önce soldan, sonra alttan katla ve aynı bölgenin kat sayısını izle. İki çizimin adım adım örneği Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-iki-gölge-ve-katlanan-alan)
+
 # ÖSYM Mania 0.425.0 · Tuş konumları ve bağımsız tartım
 
 Bir rakamın iki tuş düzeninde neye karşılık geldiğini gör. Kütle farkını değiştirince eşit çıkan tartımları olasılık tablosunda izle. Her iki model ve çözümlü örneği Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-tuş-konumları-ve-iki-tartım)
