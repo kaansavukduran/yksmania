@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.481.0 adayı · Koordinatlarda eşlik
+
+İki kenarı sabit tutup aralarındaki açıyı değiştir. Üç kenar eşitken iki üçgeni koordinat düzleminde üst üste getir. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--iki-koordinat-çizimi)
+
 # ÖSYM Mania 0.480.0 adayı · Üç deltoidin ortak açısı
 
 Bir kanadı seç ve 120°’yi ikiye böl. Köşegeni adım adım hesapla. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#deltoid--üç-kanadın-ortak-köşesi)

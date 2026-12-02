@@ -1,8 +1,8 @@
 {
-  "version": "0.480.0",
+  "version": "0.481.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç deltoidin birleştiği noktadaki açıyı ölç ve ana köşegeni iki dik üçgenle hesapla. 2026 TYT 36, Deltoid dersinin ÖSYM arşivinde doğrudan açılır.",
-    "en": "Explore the three-kite rotor and its diagonal, with a direct archive link to 2026 TYT question 36."
+    "tr": "Aradaki açı değişince 6 ve 8 birimlik kenarların üçüncüsünün nasıl değiştiğini gör. İki 6–8–10 üçgenini koordinat düzleminde ötele ve köşelerini eşleştir.",
+    "en": "Change the included angle and translate two 6–8–10 triangles to verify congruence."
   }
 }

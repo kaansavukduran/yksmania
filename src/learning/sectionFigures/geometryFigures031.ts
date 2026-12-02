@@ -1,3 +1,4 @@
+import { includedAngleSourceFigure, includedAngleSourceTitle, threeSidesSourceFigure, threeSidesSourceTitle } from "../congruenceSourceCoordinates";
 import { triangleBearingTitle } from "../triangleBearing";
 import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
@@ -1482,6 +1483,8 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [similarityRecallTitle]: similarityRecallFigure,
   [parallelConditionTitle]: parallelConditionFigure,
   [ogmCongruenceTitle]: ogmCongruenceFigure,
+  [includedAngleSourceTitle]: includedAngleSourceFigure,
+  [threeSidesSourceTitle]: threeSidesSourceFigure,
   [equalMeasuresTitle]: equalMeasuresFigure,
   [shapeSimilarityTitle]: shapeSimilarityFigure,
 };

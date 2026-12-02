@@ -146,3 +146,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Deltoid · Üç kanadın ortak köşesi
 
 0.480.0 adayı 2026 TYT Temel Matematik 36 için fiziksel 35., basılı 33. sayfadaki iki çizimi yeniden oluşturur. 6 ve 14 birimlik kenarlar kullanılır. Cevap anahtarının fiziksel 45. sayfasında 36 B’dir. İlk adım değerleri verir. 120°, 60° ve köşegen sonucu adım adım açılır. Deltoid birincil konu olarak bağlandı ve dik üçgen bağı korunuyor. [Resmî kitapçık ve şekil](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35) · [Resmî cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
+
+### Eşlik · İki koordinat çizimi
+
+0.481.0 adayı Kenar-Açı-Kenar Eşliği 5.1 fiziksel 2. sayfadaki A(0, 0), B(6, 0), C(0, 8) çizimini kullanır. Aradaki açı 60°, 90° ve 120° olunca AB 6 ve AC 8 kalır. Açı-Kenar-Açı ve Kenar-Kenar-Kenar Eşliği 5.1 fiziksel 2. sayfadaki ikinci 6–8–10 üçgeni D(10, 0), E(16, 0), F(10, 8) olarak görülür. 10 birim sola öteleme köşeleri çakıştırır. İki çizim ders ve Kopya Kağıdı’nda açılır.

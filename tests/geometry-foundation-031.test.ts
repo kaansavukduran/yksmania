@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
+import { includedAngleSourceFigure, threeSidesSourceFigure } from "../src/learning/congruenceSourceCoordinates";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
 import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
@@ -325,4 +326,21 @@ describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () =
     expect(reasonFor(5, 6, "13√2")).toContain("her durumda13");
     expect(reasonFor(3, 8, "5")).toContain("75≠108");
   });
+});
+
+it("keeps the given 6 and 8 sides and translates all three exact source coordinates", () => {
+  for (const angle of [60, 90, 120]) {
+    const frame = includedAngleSourceFigure.draw(angle, 0, -1);
+    const points = frame.els.find((element) => element.k === "poly")!.ps;
+    const [A, B, C] = points;
+    expect(dist(A, B)).toBe(6);
+    expect(dist(A, C)).toBeCloseTo(8, 12);
+    expect(angleAt(A, B, C)).toBeCloseTo(angle, 12);
+    expect(dist(B, C) ** 2).toBeCloseTo(6 ** 2 + 8 ** 2 - 2 * 6 * 8 * Math.cos(angle * Math.PI / 180), 12);
+    if (angle === 90) expect(points).toEqual([[0, 0], [6, 0], [0, 8]]);
+  }
+  const separated = threeSidesSourceFigure.draw(0, 0, -1).els.filter((element) => element.k === "poly");
+  expect(separated[1].ps).toEqual([[10, 0], [16, 0], [10, 8]]);
+  expect(separated[1].ps.map(([x, y]) => [x - 10, y])).toEqual(separated[0].ps);
+  expect(threeSidesSourceFigure.draw(0, 1, -1).els.filter((element) => element.k === "poly")).toHaveLength(1);
 });
