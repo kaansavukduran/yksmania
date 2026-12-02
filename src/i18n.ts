@@ -188,6 +188,7 @@ const messages: Record<string, string> = {
   studyNotes: "Çalışma notları",
   examChoice: "Sınav seçimi",
   readyNarratives: "hazır anlatım",
+  sharedCountingTopics: "TYT ile ortak konular",
   readyQuestionSets: "hazır soru seti",
   originalQuestions: "özgün soru",
   catalogueHeading: "Konu başlığı",

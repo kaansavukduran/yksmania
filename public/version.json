@@ -1,8 +1,8 @@
 {
-  "version": "0.409.0",
+  "version": "0.410.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Cauchy’nin iç çokgen örneğinde kenar sayısını artır ve daireye kalan alan farkını ölç. Sâlih Zeki’nin çalışmalarının tarihsel bağını oku.",
-    "en": "Increase the number of sides in Cauchy’s polygon example and measure the area gap. Explore the historical context of Sâlih Zeki’s work."
+    "tr": "AYT Matematik’ten TYT ile ortak sayma ve olasılık derslerine geç. Arama, hazır dersleri doğrudan açar.",
+    "en": "Open shared TYT and AYT counting and probability topics directly from AYT Mathematics."
   }
 }

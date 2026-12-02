@@ -5,7 +5,8 @@ import { lessonGuides } from "../learning/guides";
 import { useMemo, useState } from "react";
 import { Search, ChevronDown, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
-import { lessons, subjects } from "../domain/content";
+import { lessons, subjectById, subjects } from "../domain/content";
+import { studyTopicById } from "../domain/studyPlan";
 import curriculum from "../data/curriculum.json";
 import { OsymHeatmap, hasOsymData } from "../components/OsymPatterns";
 import { Empty, SubjectMark } from "../components/Shared";
@@ -18,6 +19,16 @@ import {
   isSourceQuestionLesson,
 } from "../learning/sourceExercises024";
 import { OriginalExerciseReader } from "../learning/OriginalExerciseReader";
+
+const aytMathematicsId = "ayt-matematik";
+const sharedCountingTopics = [
+  "topic-tyt-mat-permutasyon-kaynak-032",
+  "topic-tyt-mat-tekrarli-permutasyon-kaynak-033",
+  "topic-tyt-mat-kombinasyon-kaynak-034",
+  "topic-tyt-mat-binom-kaynak-035",
+  "topic-tyt-mat-olasilik-kaynak-036",
+].map(studyTopicById).filter((topic) => topic !== undefined);
+
 export function Courses({
   start,
   mode = "theory",
@@ -30,12 +41,20 @@ export function Courses({
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
   const query = normalizeSearchText(search);
+  const aytMathematics = subjectById(aytMathematicsId);
+  const matchesSubject = aytMathematics && normalizeSearchText(l(aytMathematics.name)).includes(query);
+  const sharedMatches = sharedCountingTopics.filter((topic) =>
+    matchesSubject || normalizeSearchText(topic.title).includes(query) ||
+    (topic.id !== "topic-tyt-mat-olasilik-kaynak-036" && "sayma".includes(query)),
+  );
+  const showShared = mode === "theory" && exam === "AYT" && sharedMatches.length > 0;
   const filtered = useMemo(
     () =>
       subjects.filter(
         (s) =>
           s.exam === exam &&
-          (normalizeSearchText(l(s.name)).includes(query) ||
+          ((showShared && s.id === aytMathematicsId) ||
+            normalizeSearchText(l(s.name)).includes(query) ||
             lessons.some(
               (lesson) =>
                 lesson.subjectId === s.id &&
@@ -46,7 +65,7 @@ export function Courses({
             ) ||
             s.topics.some((v) => normalizeSearchText(v).includes(query))),
       ),
-    [exam, query, l, mode],
+    [exam, query, l, mode, showShared],
   );
   return (
     <>
@@ -144,6 +163,20 @@ export function Courses({
               </button>
               {expanded && (
                 <div className="subject-content">
+                  {showShared && subject.id === aytMathematicsId && (
+                    <nav className="ready-topic-list shared-course-links" aria-labelledby="shared-counting-title">
+                      <h3 id="shared-counting-title">{t("sharedCountingTopics")}</h3>
+                      <ul>
+                        {sharedMatches.map((topic) => (
+                          <li key={topic.id}>
+                            <a className="ready-topic" href={`#/topic?id=${encodeURIComponent(topic.id)}`}>
+                              {topic.title.endsWith("syon") ? <>{topic.title.slice(0, -3)}<wbr />yon</> : topic.title}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </nav>
+                  )}
                   {!!ready.length && (
                     <div className="ready-topic-list">
                       <h3>

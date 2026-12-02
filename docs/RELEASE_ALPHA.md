@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.410.0 · AYT Matematik’te ortak konular
+
+Konu Anlatımı’nda AYT Matematik’i aç. Permütasyon, tekrarlı permütasyon, kombinasyon, binom ve olasılık aynı yerden açılır. Ders araması ortak konuları da bulur. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md)
+
 # ÖSYM Mania 0.409.0 · İç çokgen ve daire
 
 Çokgenin kenarlarını artır. Dairenin içinde kalan alanla çokgenin alanı arasındaki farkı ölç. Cauchy ve Sâlih Zeki’nin çalışmaları ders ve Kopya Kağıdı’nda grafik, tablo ve çözümlü örnekle anlatılır. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md)

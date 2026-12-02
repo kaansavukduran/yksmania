@@ -2657,6 +2657,20 @@ progress::-moz-progress-bar {
   color: var(--muted);
   margin-top: 0.25rem;
 }
+.shared-course-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.shared-course-links .ready-topic {
+  display: block;
+  hyphens: auto;
+}
+@media (max-width: 430px) {
+  .subject-content:has(> .shared-course-links) {
+    padding-inline: 0;
+  }
+}
 .curriculum-details {
   border-top: 1px solid var(--border);
   padding: 1rem 0;
