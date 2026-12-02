@@ -53,7 +53,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         "tek-cift-isaret": 5,
         "asal-sayilar": 7,
         faktoriyel: 5,
-        "sayi-basamaklari": 5,
+        "sayi-basamaklari": 6,
         "bolme-bolunebilme": 7,
         "havuz-problemleri": 5,
         "carpanlara-ayirma": 5,

@@ -9,6 +9,7 @@ import { experimentalProbabilityTitle } from "../src/learning/experimentalProbab
 import { mirrorLetterTitle } from "../src/learning/mirrorLetterCount";
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
+import { scalesTitle } from "../src/learning/keypadAndMeasurements";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
 // Forge062 TYT Matematik kaynak dersleri: rehberi olup figürü olmayan son 12
@@ -35,7 +36,7 @@ const SUPPLEMENTS: Record<string, readonly string[]> = {
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
   "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle],
   "tyt-mat-binom-kaynak-035": [staircasePathsTitle],
-  "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle],
+  "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle],
 };
 const fig = (guide: string, title: string) => {
   const def = sectionFigures[guide]?.[title];

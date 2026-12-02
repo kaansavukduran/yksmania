@@ -11,6 +11,7 @@ import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
+import { keypadExample, keypadTitle, scalesExample, scalesTable, scalesTitle } from "./keypadAndMeasurements";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -407,6 +408,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "sayi-basamaklari": [{
+    title: keypadTitle,
+    figureTitle: keypadTitle,
+    paragraphs: [
+      "Tuşların yerleri kaymışsa satır ve sütunu takip et. Birinci düzende basılan bir tuş, ikinci düzende aynı konumda başka rakam yazabilir.",
+      "Tuşlanan her rakamı kendi konumuna göre çevir. Toplama makinenin içinde yapıldığı için ekranda görülen hazır toplam tuş eşlemesiyle çevrilmez.",
+    ],
+    summary: "Bilinen toplananı konum eşlemesiyle çevir, diğer toplananı ikinci toplamdan çıkar ve onun rakamlarını ilk tuş düzenine geri çevir.",
+    appendSection: true,
+    examples: [keypadExample],
+  }],
   "basit-esitsizlikler": [...depth207Supplements["basit-esitsizlikler"], {
     title: branchingOrderTitle,
     figureTitle: branchingOrderTitle,
@@ -1062,6 +1074,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: tetraMeetingTable,
     examples: [tetraMeetingExample],
+  }, {
+    title: scalesTitle,
+    figureTitle: scalesTitle,
+    paragraphs: [
+      "Ölçülen değer, gerçek kütle ile ölçüm hatasının toplamıdır. İki sonuç eşitse birinci hata eksi ikinci hata, gerçek kütle farkına eşittir.",
+      "Birinci ve ikinci ölçüm bağımsızsa her hata çifti için iki olasılığı çarp. Eşitlik veren hücreleri topla. Her hücrenin ağırlığı kendi yüzdelerinden gelir.",
+    ],
+    summary: "Ölçüm eşitliği için hata farkı, gerçek kütle farkı kadar olmalı. Bağımsız hata olasılıklarını çarp ve eşitliği sağlayan ayrık çiftleri topla.",
+    table: scalesTable,
+    appendSection: true,
+    examples: [scalesExample],
   }],
   "veri-analizi": [{
     title: "Ham ölçümleri eş genişlikli sınıflara ayır",

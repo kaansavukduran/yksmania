@@ -4,6 +4,7 @@ import { osymRows } from "../src/learning/osym";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { studyGuide } from "../src/learning/guides";
 import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
+import { scalesTitle } from "../src/learning/keypadAndMeasurements";
 import { fromA, fromB, tetraMeeting, tetraMeetingExampleTitle, tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { tetraMeetingFigure } from "../src/learning/sectionFigures/tetrahedronMeetingFigure";
 
@@ -28,8 +29,8 @@ it("enumerates all nine equally likely tetrahedron routes and draws each outcome
 it("keeps the earlier probability example and binds the new one to the sheet and official page", () => {
   const lesson = "tyt-mat-olasilik-kaynak-036";
   const topic = `topic-${lesson}`;
-  expect(studyGuide(lesson)?.sections.slice(-2).map(({ title }) => title))
-    .toEqual([experimentalProbabilityTitle, tetraMeetingTitle]);
+  expect(studyGuide(lesson)?.sections.slice(-3).map(({ title }) => title))
+    .toEqual([experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle]);
   expect(studyCheatSheet(topic)?.examples.find(({ title }) => title === tetraMeetingExampleTitle)?.stepFigures)
     .toEqual([tetraMeetingTitle, undefined, undefined]);
   expect(topicPatternSummary(osymRows, topic, "AYT")?.matches).toContainEqual(expect.objectContaining({

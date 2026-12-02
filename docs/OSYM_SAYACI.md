@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.424.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.425.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -157,3 +157,7 @@ Fiziksel 22–33 (basılı 20–31) arasındaki bütün Temel Matematik sayfalar
 ### 2018 TYT oklarla sıra ve basamak yolları
 
 Temel Matematik 27 fiziksel 29 (basılı 27), 28 fiziksel 30 (basılı 28). Fiziksel 42 anahtarında sırasıyla **E** ve **C**. Ok sorusunda A ve E, 6 ile 7’yi iki sırada alabilir. G = 4 olduğundan A + E + G her iki durumda 17. Basamak sorusundaki dört inişin her birinde iki geçerli yol seçeneği var. Toplam 16 yol, varışa göre 1, 4, 6, 4 ve 1 olarak dağılır. Derslerde özgün örnekler bu iki yapıyı etkileşimli çizim ve ayrı Kopya Kağıdı çözümüyle anlatır. [Ok çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=29) · [Basamak çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=30) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+### 2018 TYT tuş konumları ve iki tartım
+
+Temel Matematik 23 fiziksel 28 (basılı 26), 29 fiziksel 30 (basılı 28). Fiziksel 42 anahtarında ikisi de **D**. 23. sorudaki tuş eşlemesinde 29 ikinci makinede 83 olur. 95 − 83 = 12, ilk makinede 78’e döner. İlk toplam 29 + 78 = 107. 29. sorunun eşit ölçüm çiftleri, daha hafif kişinin fazla ve ötekinin doğru ölçülmesi veya birincinin doğru ve ötekinin eksik ölçülmesidir. İki bağımsız çiftin toplamı %10 + %15 = %25. Konu anlatımı ve ayrı Kopya Kağıdı, yeni sayılarla iki tuş düzenini ve üçe üç olasılık tablosunu açar. [Tuş düzenleri](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=28) · [Tartım sorusu](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=30) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)

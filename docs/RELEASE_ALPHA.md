@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.425.0 · Tuş konumları ve bağımsız tartım
+
+Bir rakamın iki tuş düzeninde neye karşılık geldiğini gör. Kütle farkını değiştirince eşit çıkan tartımları olasılık tablosunda izle. Her iki model ve çözümlü örneği Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-tuş-konumları-ve-iki-tartım)
+
 # ÖSYM Mania 0.424.0 · Oklarla sıra ve basamak yolları
 
 Okların hangi sayıları sıraladığını gör. Sırası değişebilen iki sayının toplamını karşılaştır. Aynı basamağa gelen yolları Pascal satırında say. İki model adım adım çözümleriyle Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-oklarla-sıra-ve-basamak-yolları)

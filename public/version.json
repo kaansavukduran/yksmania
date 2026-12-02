@@ -1,8 +1,8 @@
 {
-  "version": "0.424.0",
+  "version": "0.425.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki kola ayrılan okları farklı yerleşimlerde karşılaştır. Basamaklarda farklı yollar aynı varışta birleşince Pascal sayılarını gör.",
-    "en": "Compare two valid assignments in an arrow diagram and count staircase paths that meet at the same destination."
+    "tr": "İki sayı düzeninde aynı tuş konumlarını karşılaştır. Tartım farkını değiştirip aynı ölçümü üreten bağımsız hata çiftlerini bul.",
+    "en": "Compare digit positions on two keypads and see which independent weighing errors produce the same reading."
   }
 }
