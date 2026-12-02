@@ -1,8 +1,8 @@
 {
-  "version": "0.437.0",
+  "version": "0.438.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2019 TYT Fen’de 20 soru sayfasını aç. Soy Ağaçları’nda iki olası anne genotipini seçip çocuğun olasılığını karşılaştır.",
-    "en": "Open all 20 science question pages from 2019 TYT and compare both inheritance branches in a pedigree."
+    "tr": "2019 TYT Türkçe’de 40 sorunun kitapçık sayfasını aç. Akışı bozan cümleyi çıkarıp kalan düşünceyi kontrol et.",
+    "en": "Open the source page for any of the 40 Turkish questions from 2019 TYT and try removing the sentence that disrupts a paragraph."
   }
 }

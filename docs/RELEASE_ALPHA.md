@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.438.0 · 2019 TYT Türkçe sayfaları
+
+2019 TYT Türkçe’deki 40 sorunun doğrudan kitapçık sayfasını kendi konusundan aç. Paragrafta akışı bozan cümle dersinde bir cümleyi çıkarıp kalan gönderme bağlarını incele. [Soru sayfaları ve cevap anahtarı](OSYM_SAYACI.md#2019-tyt-türkçe-sayfaları)
+
 # ÖSYM Mania 0.437.0 · 2019 TYT Fen ve soy ağacı
 
 2019 TYT Fen’in 20 fiziksel soru sayfasına ulaş. Soy ağacından taşıyıcılık olasılığını bul ve iki genotipin çocuk tablolarını karşılaştır. Kopya Kağıdı’nda çözümle birlikte açılır. [Kaynak sayfaları](OSYM_SAYACI.md#2019-tyt-fen-sayfaları)
