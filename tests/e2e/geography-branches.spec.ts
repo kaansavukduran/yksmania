@@ -1,0 +1,37 @@
+import { expect, test } from "@playwright/test";
+import { geographyBranchesExampleTitle, geographyBranchesTitle } from "../../src/learning/geographyBranches";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("araştırma dalları kaynak sayfası ve çevrimdışı Kopya Kağıdı’yla açılır", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=doga-insan-cografya");
+  const archive = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  const more = archive.getByRole("button", { name: /Tümünü göster/ });
+  if (await more.isVisible()) await more.click();
+  const item = archive.getByRole("listitem").filter({ hasText: /2019 TYT · Sosyal Bilimler · 6[.] soru/ });
+  await expect(item.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=18"]')).toBeVisible();
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: geographyBranchesTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${geographyBranchesTitle}"]`;
+  const model = page.locator(selector).first();
+  await model.getByRole("button", { name: "Nüfus", exact: true }).press("Enter");
+  await expect(model).toContainText("farklı illere taşınan kişi sayısı");
+  await model.getByRole("button", { name: "Siyasi", exact: true }).press("Enter");
+  await expect(model).toContainText("sınır anlaşmaları");
+  await model.getByRole("button", { name: "Toprak", exact: true }).press("Enter");
+  await expect(model).toContainText("Alüvyal toprak");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("dallar.png"));
+  await page.goto("./#/cheatsheets?topic=detail-37");
+  const example = page.locator(".worked-example").filter({ hasText: geographyBranchesExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

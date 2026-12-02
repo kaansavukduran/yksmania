@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.441.0 · Coğrafya dalları
+
+Bir havzada altı farklı araştırma sorusunu seç. Göç, sınır ve ulaşımın insanla ilişkisini şemada gör. Akarsu, toprak ve bitkiyi fiziki coğrafyaya bağla. Açılır şema ve çözümlü örnek Kopya Kağıdı’nda da çalışır. [Kaynak eşleştirmesi](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
+
 # ÖSYM Mania 0.440.0 · Haritada yaşam süresi
 
 Ülkenin sınırını izle ve rengini lejanttaki yıl aralığına bağla. 2019 kitapçığındaki tarihsel tahminden altı ülkeyi aynı haritada karşılaştır. Tablo ve çözümlü örnek Kopya Kağıdı’nda da açılır. [Kaynak ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
