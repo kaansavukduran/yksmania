@@ -39,6 +39,12 @@ const cases = [
     hint: "Pisagor eşitliğinde hangi büyüklükler toplanıyor? Birimleri karşılaştır.",
     answer: "Kenarları doğrudan topladı. Kareler 36 + 64 = 100 eder. Karekök alınca hipotenüs 10 birim çıkar.",
     given: ["8", "6", "c"], solved: ["8", "6", "10"],
+  }, {
+    short: "Karekök", label: "5 ve 12 birim", width: 12, height: 5,
+    question: "Dik kenarlar 5 ve 12 birim. Kareler toplamı 169 ise hipotenüs kaç birim?",
+    hint: "Önce c² = 169 yaz. Bir uzunluğu pozitif karekök verir.",
+    answer: "c = √169 = 13 birim. 5² + 12² = 25 + 144 = 169.",
+    given: ["12", "5", "c"], solved: ["12", "5", "13"],
   },
 ];
 
@@ -54,7 +60,8 @@ export const rightTrianglePracticeFigure: FigureDef = {
     const [aLabel, bLabel, cLabel] = step === 2 ? solved : given;
     const menuSize = Math.max(width, height);
     const labels = cases.map(({ short }, i) => txt(
-      v(menuSize * (0.12 + (i % 3) * 0.38), height + menuSize * (i < 3 ? 0.42 : 0.14)),
+      i === cases.length - 1 ? v(menuSize / 2, height + menuSize * 0.7)
+        : v(menuSize * (0.12 + (i % 3) * 0.38), height + menuSize * (i < 3 ? 0.42 : 0.14)),
       short, "c", { pick: i },
     ));
     let triangle: El[];
@@ -81,5 +88,5 @@ export const rightTrianglePracticeSupplement = {
     "Bir alıştırma seç. Önce hangi uzunlukların verildiğini ve hangi büyüklüğün sorulduğunu söyle. İşlemi yap ve sonucunu verilen ölçülerle denetle.",
     "Her alıştırma için ipucunu ve cevabı ayrı açabilirsin. Başka alıştırmaya geçtiğinde kendi çözümünü denemen için ilk adım açılır.",
   ],
-  summary: "Altı kısa alıştırmada önce yöntemi seç. İpucunu ve cevabı hazır olduğunda aç.",
+  summary: "Yedi kısa alıştırmada önce yöntemi seç. İpucunu ve cevabı hazır olduğunda aç.",
 };

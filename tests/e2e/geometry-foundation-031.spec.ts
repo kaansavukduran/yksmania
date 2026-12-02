@@ -254,6 +254,7 @@ test("right triangle practice reveals tips and answers in order and resets on a 
     ["8 ve 8 birim", "c = √(64 + 64) = 8√2 birim"],
     ["7 ve 10 birim", "Alan = 7 · 10 / 2 = 35 birim²"],
     ["4 ve 9 birimlik izdüşümler", "h = √(4 · 9) = 6 birim"],
+    ["5 ve 12 birim", "c = √169 = 13 birim"],
   ];
   for (const [label, answer] of steps) {
     await lesson.getByRole("button", { name: label, exact: true }).press("Enter");
@@ -308,6 +309,39 @@ test("the 10 meter ladder shows both exact angle cases in the lesson and sheet o
   const sheet = page.locator(`.cheat-section ${selector}`);
   await sheet.getByRole("button", { name: "İleri", exact: true }).press("Enter");
   await expect(sheet).toContainText("Düşey: 10 · sin 60° = 5√3 m");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
+test("right triangle conditions transfer to coordinates, angles and a bisector offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const distance = page.locator('.guide-section figure[data-section-figure="Yatay ve düşey farktan uzaklığı bul"]');
+  await expect(distance.getByRole("img")).toHaveAccessibleName(/A\(1; 2\) ile B\(7; 10\)/);
+  const distanceNext = distance.getByRole("button", { name: "İleri", exact: true });
+  await distanceNext.press("Enter");
+  await expect(distance).toContainText("Yatay fark 7 − 1 = 6, düşey fark 10 − 2 = 8");
+  await distanceNext.press("Enter");
+  await expect(distance).toContainText("√(36 + 64) = 10 birim");
+  const angles = page.locator('.guide-section figure[data-section-figure="Verilen kenarın karşısındaki açıyı değiştir"]');
+  await angles.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(angles).toContainText("Hipotenüs 10 birim");
+  await angles.getByRole("slider", { name: "5 birimlik kenarın karşısındaki açı" }).press("ArrowRight");
+  await expect(angles).toContainText("Hipotenüs 10/√3 birim");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const altitude = page.locator('.cheat-section figure[data-section-figure="Dikme ve açıortayın ayırdığı parçalar"]');
+  await expect(altitude).toContainText("Alan = 13 · 6 / 2 = 39 birim²");
+  await expect(altitude).toContainText("√52 · √117 / 2 = 39 birim²");
+  await altitude.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(altitude).toContainText("BT = 5,2, TC = 7,8 birim");
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
   expect(learning(await stored(page))).toEqual(before);
 });

@@ -7,6 +7,7 @@ import { componentFigure, componentTitle, ladderFigure, ladderTitle, ratioRepair
 import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangleHeights";
 import { rightTriangleMethodsFigure, rightTriangleMethodsTitle } from "../rightTriangleMethods";
 import { rightTrianglePracticeFigure, rightTrianglePracticeTitle } from "../rightTrianglePractice";
+import { altitudeConditionFigure, altitudeConditionTitle, changedAngleFigure, changedAngleTitle, distanceFigure, distanceTitle } from "../rightTriangleTransfer";
 import {
   add,
   ang,
@@ -849,6 +850,9 @@ const dikUcgen: Record<string, FigureDef> = {
   [rightTriangleMethodsTitle]: rightTriangleMethodsFigure,
   [rightTrianglePracticeTitle]: rightTrianglePracticeFigure,
   [ladderTitle]: ladderFigure,
+  [distanceTitle]: distanceFigure,
+  [changedAngleTitle]: changedAngleFigure,
+  [altitudeConditionTitle]: altitudeConditionFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",
