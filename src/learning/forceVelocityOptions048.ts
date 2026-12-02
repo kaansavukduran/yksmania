@@ -1,8 +1,5 @@
 import { txt, type Question } from "../domain/model";
-import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
-
-type Figure = Extract<SourceQuestionFigureSpec, { kind: "geometry" }>;
-type Point = readonly [number, number];
+import { timePlot } from "./sourceTimePlot";
 const mass = 2;
 const force = 4;
 const seconds = 3;
@@ -37,49 +34,12 @@ export const forceVelocityQuestion = {
   },
 } satisfies Question;
 
-const plot = (t: number, value: number): Point => [70 + t * 75, 194 - value * 14];
-const origin = plot(0, 0);
-const axes = [
-  { from: origin, to: [325, 194] as Point },
-  { from: [318, 188] as Point, to: [325, 194] as Point },
-  { from: [318, 200] as Point, to: [325, 194] as Point },
-  { from: origin, to: [70, 61] as Point },
-  { from: [64, 68] as Point, to: [70, 61] as Point },
-  { from: [76, 68] as Point, to: [70, 61] as Point },
-];
-
-function timePlot(title: string, axis: string, label: string, unit: string, [start, end]: readonly [number, number]): Figure {
-  const last = plot(seconds, end);
-  const values = [...new Set([start, end])].filter((value) => value > 0);
-  return {
-    kind: "geometry",
-    title,
-    alt: `Yatay eksen zaman (saniye), düşey eksen ${label} (${unit}). Başlangıçta ${start}, ${seconds}. saniyede ${end}. İki nokta düz çizgiyle birleşir.`,
-    caption: null,
-    viewBox: [0, -18, 381, 323],
-    segments: [
-      ...axes,
-      { from: plot(seconds, 0), to: last, dashed: true },
-      { from: plot(0, end), to: last, dashed: true },
-      { from: plot(0, start), to: last, emphasis: true },
-    ],
-    points: [{ at: last }],
-    labels: [
-      { at: [70, 42], text: `${axis} (${unit})`, anchor: "start" },
-      { at: [325, 285], text: "t (s)", anchor: "end" },
-      { at: [42, 230], text: "0" },
-      { at: [last[0], 230], text: String(seconds) },
-      ...values.map((value) => ({ at: [31, plot(0, value)[1] + 5] as Point, text: String(value) })),
-    ],
-  };
-}
-
 export const forceVelocityFigureData = {
   readings,
-  optionFigures: readings.map((reading, i) => timePlot(optionLabels[i], "v", "hız", "m/s", reading)),
-  hintFigure: timePlot("Sabit net kuvvet", "F", "net kuvvet", "N", [force, force]),
+  optionFigures: readings.map((reading, i) => timePlot(optionLabels[i], "v", "hız", "m/s", reading, seconds)),
+  hintFigure: timePlot("Sabit net kuvvet", "F", "net kuvvet", "N", [force, force], seconds),
   stepFigures: [
-    timePlot("Sabit ivme", "a", "ivme", "m/s²", [acceleration, acceleration]),
-    timePlot("Başlangıçtan son hıza", "v", "hız", "m/s", readings[forceVelocityQuestion.answer]),
+    timePlot("Sabit ivme", "a", "ivme", "m/s²", [acceleration, acceleration], seconds),
+    timePlot("Başlangıçtan son hıza", "v", "hız", "m/s", readings[forceVelocityQuestion.answer], seconds),
   ],
 };

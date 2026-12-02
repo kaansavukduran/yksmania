@@ -10,6 +10,7 @@ import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTr
 import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absoluteValueQuestionFigures";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
+import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -306,6 +307,16 @@ const velocityQuestion = {
   hint: forceVelocityQuestion.hint.tr,
   explanation: forceVelocityQuestion.explanation.tr,
   guidance: forceVelocityQuestion.guidance,
+};
+
+const travelSpeedQuestion = {
+  id: speedTableQuestion.id,
+  prompt: speedTableQuestion.prompt.tr,
+  options: speedTableQuestion.options.map((option) => option.tr),
+  answer: speedTableQuestion.answer,
+  hint: speedTableQuestion.hint.tr,
+  explanation: speedTableQuestion.explanation.tr,
+  guidance: speedTableQuestion.guidance,
 };
 const balloonQuestion = {
   id: airBuoyancyQuestion.id,
@@ -698,6 +709,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 42. sayfa, basılı 40. sayfa",
     itemLabel: "Sabit kuvvet, ivme ve hız–zaman grafiklerinin özgün uygulaması",
     figures: forceVelocityFigureData,
+  }],
+  [travelSpeedQuestion.id, {
+    stemRevision: stemRevision(travelSpeedQuestion),
+    helpRevision: helpRevision(travelSpeedQuestion, travelSpeedQuestion.guidance),
+    title: "2018 TYT Fen Bilimleri",
+    pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
+    itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
+    figures: speedTableFigureData,
   }],
 ]);
 

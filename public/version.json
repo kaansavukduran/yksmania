@@ -1,8 +1,8 @@
 {
-  "version": "0.432.0",
+  "version": "0.433.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Prizmanın yüzlerini sırayla çıkar ve iç içe silindirlerde eşit su hacmini gör. İki örneğe Kopya Kağıdı’ndan da ulaş.",
-    "en": "Exclude individual faces of a prism and explore equal water volumes in two concentric cylinders."
+    "tr": "Doğrusal Hareket’te yol tablosunu oku, beş sürat grafiğini karşılaştır ve her zaman aralığını adım adım denetle.",
+    "en": "Read a distance table, compare five speed graphs, and check each time interval step by step."
   }
 }

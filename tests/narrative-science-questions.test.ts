@@ -76,14 +76,14 @@ it("checks signed-particle, density, motion and energy answers with independent 
   expect(answer("ns-energy-5")).toBe(`${1800 / 60} W`);
   expect(answer("ns-water-2")).toBe(String(10 ** (6 - 4)));
 });
-it("publishes each reviewed science question set on its actual lesson, with no orphaned bank entries", () => {
+it("publishes each reviewed science question set and its documented addition in their intended order", () => {
   for (const [lessonId, questions] of Object.entries(
     narrativeScienceQuestions,
   )) {
     const lesson = lessons.find((candidate) => candidate.id === lessonId);
     expect(lesson, lessonId).toBeDefined();
-    expect(lesson!.questions.map((question) => question.id)).toEqual(
-      questions.map((question) => question.id),
-    );
+    const expected = questions.map((question) => question.id);
+    if (lessonId === "dogrusal-hareket") expected.splice(1, 0, "dogrusal-hareket-yol-tablosu-surat");
+    expect(lesson!.questions.map((question) => question.id)).toEqual(expected);
   }
 });

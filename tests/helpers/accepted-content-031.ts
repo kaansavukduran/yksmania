@@ -15,6 +15,15 @@ export function beforeFoundation031Registration(source: string): string {
   // Reverse only additive registration lines; every earlier byte is
   // still compared with the unchanged historical SHA-256 by the source gate.
   return source
+    .replace('import { speedTableQuestion } from "../learning/speedTableQuestion";\n', "")
+    .replace(
+      "  const questions =\n    foundation013QuestionsByLesson[expanded.id] ??\n    foundationQuestionsByLesson[expanded.id] ??\n    expanded.questions;\n",
+      "",
+    )
+    .replace(
+      '    questions: expanded.id === "dogrusal-hareket"\n      ? [...questions.slice(0, 1), speedTableQuestion, ...questions.slice(1)]\n      : questions,\n',
+      "    questions:\n      foundation013QuestionsByLesson[expanded.id] ??\n      foundationQuestionsByLesson[expanded.id] ??\n      expanded.questions,\n",
+    )
     .replace('import { waterReflectionQuestion } from "../learning/waterReflectionQuestion136";\n', "")
     .replace(
       '  ...forge012PhysicsLessons.map((lesson) => lesson.id === "su-dalgalari"\n    ? { ...lesson, questions: [...lesson.questions, waterReflectionQuestion] }\n    : lesson),\n',

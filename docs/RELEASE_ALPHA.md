@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.433.0 · Tabloya uygun sürat grafiği
+
+Alınan yolun ölçümlerinden beş sürat–zaman grafiğini karşılaştır. İlk aralığı ipucunda, her aralığın artışını çözümde aç. Uygun grafiği seçmek için son ölçümün yanında ara ölçümleri de denetle. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#birikimli-yol-tablosundan-sürat-grafiğine)
+
 # ÖSYM Mania 0.432.0 · Prizmanın yüzleri ve eşit hacim
 
 Açınımda bir yüzü çıkar, kalan alanı diğer iki durumla karşılaştır. İç içe silindirlerde su seviyesi değişirken iç daire ile dış halkanın alanını gör. İki çözüm Kopya Kağıdı’nda da açılır. [Kitapçık ve öğretim örnekleri](TTKB2026_TYT_GEOMETRI.md#prizmanın-yüzleri-ve-eşit-hacim)
