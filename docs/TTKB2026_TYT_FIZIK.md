@@ -71,3 +71,7 @@ Fiziksel 4. sayfadaki 2020 TYT Fen 3 atfının resmî soru şekli fiziksel 37. v
 ## İp yönü ve prizmanın iki yüzeyi
 
 0.488.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 3. sayfa E3/E4/E5 maddelerini yeniden kurar. Üstten ip 18 N okuduğunda 30 N ağırlık için kaldırma 12 N. Alttan tutulan 1 L ve 0,3 kg cisim için 7 N gerilme aşağı yönlüdür. İp kesilince ilk net 7 N yukarı ile sonunda 0,3 L batan yüzme dengesi ayrı gösterilir. Alt ve üst yüzeyler arası 0,3 m olan prizmanın 20 ve 50 N kuvvetleri, 0,3 m daha derinde 50 ve 80 N olur. Net 30 N kalır. Sayısal karşılaştırma Ek pratik kapsamındadır. [OGM Fizik 10, çevrimiçi s.31 / basılı s.99](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fizik/10/unite2/files/basic-html/page31.html)
+
+## Kaldırma kuvvetinde yöntem ve hata onarımı
+
+0.489.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 2. sayfa E1, 3. sayfa E2 ve 5. sayfa iki hesap yolunu çözümlü örnekler olarak açar. 2 L kapalı kutuda 20 N, 0,6 kg serbest blokta 6 N ve 0,6 L, 0,75 kg serbest blokta 0,75 L hesaplanır. Fiziksel 5. sayfanın beş koşulu tabloda, 5–6. sayfaların P1–P10 ve R1/R2 alıştırmaları 10+4 puansız karta yerleştirildi. Sıvı türü, ip yönü, verilen hacim veya derinlik gerektiği yerde kartın içinde yazılıdır.

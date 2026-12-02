@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.489.0 adayı · Kaldırma provası
+
+Verilen duruma göre ilk işlemi seç. Çözümlü örneklerde şekli aç. On alıştırma ve dört hata onarımının yanıtını kendi çözümünden sonra gör. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#kaldırma-kuvvetinde-yöntem-ve-hata-onarımı)
+
 # ÖSYM Mania 0.488.0 adayı · İp ve basınç kuvvetleri
 
 İpin yukarı veya aşağı çekmesini dengede ayrı denetle. Prizma aynı boyda derine inince iki basınç kuvveti birlikte büyür ve aralarındaki fark kalır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#ip-yönü-ve-prizmanın-iki-yüzeyi)
