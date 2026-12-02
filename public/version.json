@@ -1,8 +1,8 @@
 {
-  "version": "0.413.0",
+  "version": "0.414.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Abonelik ücretini tam sayılı adımlarla artır. Gelir grafiğindeki sürekli tepeyi ve gerçek fiyat kararlarını ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Raise a subscription price in fixed steps. Compare the continuous revenue peak to the available prices in the lesson and sheet."
+    "tr": "Rolle’nin yatay teğet koşullarını dört grafikte ayrı ayrı denetle. Köşe, farklı uç ve kopukluk örnekleri ders ve Kopya Kağıdı’nda.",
+    "en": "Check the three conditions for Rolle’s theorem across four graphs in the lesson and sheet."
   }
 }

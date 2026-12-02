@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.414.0 · Yatay teğet için üç koşul
+
+Düzgün eğriyi, köşeyi, farklı uçları ve kopuk ucu karşılaştır. Ders ve Kopya Kağıdı, Rolle koşullarını ve yatay teğetin yerini aynı grafiklerle açıklar. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#rollenin-teoremi)
+
 # ÖSYM Mania 0.413.0 · Fiyat adımları ve gelir
 
 Abone fiyatını artır. Grafikteki sürekli tepeyi geçerli iki fiyatla karşılaştır. Ders ve Kopya Kağıdı tabloyu ve çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-fiyat-adımlarında-gelir)

@@ -3,6 +3,7 @@ import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTit
 import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
 import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../derivativeZeroGraph";
 import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, revenueNumber, subscriptionRevenue } from "../discreteRevenue";
+import { rolleCases, rolleConditionsTitle, rolleEndpoints, rolleLeft, rolleRight } from "../rolleConditions";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -341,6 +342,38 @@ const discreteRevenue: FigureDef = {
   },
 };
 
+const rolleConditions: FigureDef = {
+  caption: "Dört grafiği sırayla karşılaştır. Çizginin uçlarını ve içerideki biçimini, tablodaki üç koşulla birlikte oku.",
+  alt: "Dört ayrı grafik aynı kapalı aralıkta gösterilir. İlkinde yatay teğet, diğerlerinde köşe, farklı uç değerleri veya açık uç bulunur.",
+  steps: rolleCases.map(({ title }) => title),
+  draw: (_, step) => {
+    const model = rolleCases[step] ?? rolleCases[0];
+    const [left, right] = rolleEndpoints(model);
+    const curveEndpoint = model.f(rolleRight);
+    const els = axes(-0.32, 4.5, -0.38, 4.8, [2, 4], [2, 4]);
+    els.push(plot(model.f, rolleLeft, rolleRight, "b"));
+    if (model.endpoint !== undefined && model.endpoint !== curveEndpoint) {
+      els.push(pt(v(rolleRight, curveEndpoint), undefined, "ne", "b", true));
+    }
+    els.push(pt(v(rolleLeft, left), undefined, "ne", "ink"), pt(v(rolleRight, right), undefined, "ne", "ink"));
+    if (model.horizontalAt !== undefined) {
+      const x = model.horizontalAt;
+      const y = model.f(x);
+      els.push(seg(v(x - 0.75, y), v(x + 0.75, y), { tone: "c", dash: true, bold: true }), pt(v(x, y), undefined, "ne", "c"));
+    }
+    const continuity = model.continuous ? "Kapalı aralıkta sürekli." : "Sağ uçta süreklilik bozulur.";
+    const derivative = model.differentiable ? "İç aralıkta türevli." : "İç aralığın köşesinde türev yok.";
+    return {
+      els,
+      readout: [
+        `f(x) = ${model.formula}. Uç değerleri ${left} ve ${right}.`,
+        `${continuity} ${derivative}`,
+        model.horizontalAt === undefined ? "Bu grafikte yatay teğet yok." : `Yatay teğet x = ${model.horizontalAt}’de.`,
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -351,6 +384,7 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "ayt-turev-alma-kurallari": {
     "Türev küçük aralıktaki değişimi ölçer": secant,
+    [rolleConditionsTitle]: rolleConditions,
   },
   "turev-teget": {
     [derivativeZeroTitle]: derivativeZero,

@@ -101,6 +101,7 @@ import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, 
 import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./limitHistory";
 import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from "./derivativeZeroGraph";
 import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } from "./discreteRevenue";
+import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
   title: string;
@@ -119,6 +120,18 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-turev-alma-kurallari": [{
+    title: rolleConditionsTitle,
+    figureTitle: rolleConditionsTitle,
+    paragraphs: [
+      "Michel Rolle, 1691’de yayımlanan çalışmasında polinom denklemlerinin köklerini incelemek için art arda yeni polinomlar kuruyordu. Bugün adıyla anılan teorem, kökler arasındaki davranışı türev ve yatay teğetle ilişkilendirir.",
+      "Bir fonksiyon kapalı aralıkta sürekli, iç aralıkta türevli ve iki uçta eşit değerli ise içeride en az bir yerde türevi sıfırdır. Grafikte köşe, farklı uçlar veya kopuk bir uç bu koşullardan birini bozar. Her durumu grafikten ve tablodan ayrı denetle.",
+    ],
+    summary: "Süreklilik kapalı aralıkta, türev iç aralıkta ve uç değerleri eşit. Üçü birlikteyse içeride türevi sıfır olan en az bir nokta vardır.",
+    appendSection: true,
+    table: rolleConditionsTable,
+    examples: [rolleExample],
+  }],
   "ayt-limit-sureklilik": [{
     title: "Köklü farkta eşlenikle çarp",
     paragraphs: [rationalizationScope],
