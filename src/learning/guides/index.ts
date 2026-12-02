@@ -574,8 +574,10 @@ export function studyGuide(lessonId: string) {
   if (guide && supplements) {
     let sections = guide.sections;
     let examples = guide.examples;
-    for (const { title, figureTitle, paragraphs, appendSection, workedStep, tableLayout, table, examples: extra } of supplements) {
+    let recall = guide.recall;
+    for (const { title, figureTitle, paragraphs, appendSection, workedStep, tableLayout, table, examples: extra, recall: extraRecall } of supplements) {
       if (extra) examples = [...examples, ...extra];
+      if (extraRecall) recall = [...recall, ...extraRecall];
       sections = appendSection
         ? [...sections, { title, figureTitle, paragraphs, table }]
         : sections.map((section) => section.title === title
@@ -594,7 +596,7 @@ export function studyGuide(lessonId: string) {
           : example);
       }
     }
-    return { ...guide, sections, examples };
+    return { ...guide, sections, examples, recall };
   }
   return guide;
 }

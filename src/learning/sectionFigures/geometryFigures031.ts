@@ -12,6 +12,7 @@ import { paperFoldFigure, paperFoldTitle, scaleFromVertexFigure, scaleFromVertex
 import { similarityMethodsFigure, similarityMethodsTitle } from "../similarityMethods";
 import { similarityApplicationsFigure, similarityApplicationsTitle } from "../similarityApplications";
 import { includedAngleFigure, includedAngleTitle } from "../similarityConditions";
+import { similarityRecallFigure, similarityRecallTitle } from "../similarityRecall";
 import {
   add,
   ang,
@@ -1474,6 +1475,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [similarityMethodsTitle]: similarityMethodsFigure,
   [similarityApplicationsTitle]: similarityApplicationsFigure,
   [includedAngleTitle]: includedAngleFigure,
+  [similarityRecallTitle]: similarityRecallFigure,
 };
 
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];

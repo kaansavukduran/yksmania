@@ -491,11 +491,13 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
     let sections = sheet.sections;
     let examples = sheet.examples;
     let cautions = sheet.cautions;
-    for (const { title, figureTitle, summary, appendSection, sheetTitle = title, workedStep, tableLayout, table, examples: extra } of supplements) {
+    let recall = sheet.recall;
+    for (const { title, figureTitle, summary, appendSection, sheetTitle = title, workedStep, tableLayout, table, examples: extra, recall: extraRecall } of supplements) {
       if (extra) {
         examples = [...examples, ...extra.map(cheatExample)];
         cautions = [...cautions, ...extra.map(({ pitfall }) => pitfall)];
       }
+      if (extraRecall) recall = [...recall, ...extraRecall];
       sections = appendSection
         ? [...sections, { title, figureTitle, text: summary ? [summary] : [], table }]
         : sections.map((section) => section.title === sheetTitle
@@ -514,7 +516,7 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
           : example);
       }
     }
-    return { ...sheet, sections, examples, cautions };
+    return { ...sheet, sections, examples, cautions, recall };
   }
   return sheet;
 }

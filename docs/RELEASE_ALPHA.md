@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.471.0 adayı · Benzerliği bakmadan hatırla
+
+On üç kısa alıştırmayı ayrı aç. Paralel kesitte önce üst alanı, sonra alt bölgeyi çizimde denetle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--kısa-hatırlama)
+
 # ÖSYM Mania 0.470.0 adayı · Benzerlik koşulunu dene
 
 Kesişen doğrularda paralel taban eklendiğinde 4 ve 10’luk tabanları karşılaştır. İki kenar oranı değişince aynı 60° açının nereye kadar yeterli olduğunu gör. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--açı-ve-kenar-koşulları)

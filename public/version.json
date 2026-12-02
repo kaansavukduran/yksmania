@@ -1,8 +1,8 @@
 {
-  "version": "0.470.0",
+  "version": "0.471.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Paralellik eklenince ikinci açıyı bul. Aradaki açı aynı kalırken bir kenarı değiştir ve benzerlik koşulunu denetle.",
-    "en": "Find the second matching angle, then change a side length and test the side-angle-side condition."
+    "tr": "Benzerlikte on üç kısa alıştırmayı bakmadan çöz. Yanıtı açıp işlemini denetle. Paralel kesitte üst ve alt alan paylarını çizimde karşılaştır.",
+    "en": "Try thirteen recall prompts, then check the two area fractions on the parallel-cut drawing."
   }
 }

@@ -126,3 +126,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Benzerlik · açı ve kenar koşulları
 
 0.470.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 7 ve 8’deki AA, KAK, alan ve parça yöntemlerini karşılaştırır. Kesişen doğrularda tabanlar ilk konumda farklı doğrultularda, ikinci konumda paraleldir. 4 ve 10 tabanlarına göre 6’nın karşılığı 15 olur. 60° örneğinde 2–3 ve 4–6 benzerken üçüncü kenarlar √7 ve 2√7. 4–5 örneğinde 5/3 ile 4/2 farklılaşır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+## Üçgende Benzerlik · kısa hatırlama
+
+0.471.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 9 ve 11’deki on alıştırmayı ve büyütme hatasını işler. S. 8 M3 amblem alanı ile s. 10 ve 12 Y1 alan-karekök alıştırması da bulunur. 1/2 paralel kesit aynı çizimde üstte 1/4 ve altta 3/4 verir. Cevaplar ders ve Kopya Kağıdı’nda ayrı açılır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)

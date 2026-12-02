@@ -49,7 +49,7 @@ import { regionalConflictSupplements } from "./regionalConflicts342";
 import { particleCoordinatesSource006 } from "./particleCoordinatesSource006";
 import { glucoseSource005 } from "./glucoseSource005";
 import { germinationSource002, germinationTotal } from "./germinationSource002";
-import type { GuideSection, WorkedExample } from "./guides/types";
+import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
 import { numberDepth202Supplements } from "./numberDepth202";
 import { depth211Supplements } from "./depth211";
 import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDepth203";
@@ -72,6 +72,7 @@ import { similarityWorksheetSupplements } from "./similarityWorksheet";
 import { similarityMethodsSupplement } from "./similarityMethods";
 import { similarityApplicationsSupplement } from "./similarityApplications";
 import { similarityConditionsSupplements } from "./similarityConditions";
+import { similarityRecallSupplement } from "./similarityRecall";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -168,6 +169,7 @@ interface TheorySupplement {
   workedStep?: { title: string; index: number };
   /** Extra worked examples appended after the accepted guide examples (display only). */
   examples?: readonly WorkedExample[];
+  recall?: ReadonlyArray<LessonGuide["recall"][number]>;
 }
 
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
@@ -532,6 +534,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     similarityMethodsSupplement,
     similarityApplicationsSupplement,
     ...similarityConditionsSupplements,
+    similarityRecallSupplement,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

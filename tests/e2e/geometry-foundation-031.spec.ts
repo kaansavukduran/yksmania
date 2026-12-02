@@ -487,6 +487,41 @@ test("similarity changes the geometric givens before accepting AA or SAS offline
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("similarity recall and remaining-area drawing stay ungraded offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const area = page.locator('.guide-section figure[data-section-figure="Paralel kesitte üst ve alt alan payları"]');
+  const next = area.getByRole("button", { name: "İleri", exact: true });
+  await expect(area).not.toContainText("3/4");
+  await next.press("Enter");
+  await expect(area).toContainText("(1/2)² = 1/4");
+  await next.press("Enter");
+  await expect(area).toContainText("1 − 1/4 = 3/4");
+  const repair = page.locator(".guide-recall details").filter({ hasText: "Alan ve çevre kaç katına çıkar?" });
+  await expect(repair.locator("p")).toBeHidden();
+  await repair.locator("summary").press("Enter");
+  await expect(repair.locator("p")).toBeVisible();
+  await expect(repair.locator("p")).toContainText("Alan 2 · 2 = 4 kat");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const roots = page.locator(".cheat-recall-card").filter({ hasText: "alanları 49 ve 81" });
+  const answer = roots.locator(".cheat-recall-answer");
+  await expect(answer).toHaveCount(0);
+  await roots.getByRole("button", { name: "Yanıtı göster", exact: true }).press("Enter");
+  await expect(answer).toContainText("√(49/81) = 7/9");
+  await roots.getByRole("button", { name: "Yanıtı gizle", exact: true }).press("Enter");
+  await expect(answer).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");
