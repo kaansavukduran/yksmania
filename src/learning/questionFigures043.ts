@@ -11,6 +11,7 @@ import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absolute
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
+import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -317,6 +318,15 @@ const travelSpeedQuestion = {
   hint: speedTableQuestion.hint.tr,
   explanation: speedTableQuestion.explanation.tr,
   guidance: speedTableQuestion.guidance,
+};
+const cardPairQuestion = {
+  id: cardSumQuestion.id,
+  prompt: cardSumQuestion.prompt.tr,
+  options: cardSumQuestion.options.map(({ tr }) => tr),
+  answer: cardSumQuestion.answer,
+  hint: cardSumQuestion.hint.tr,
+  explanation: cardSumQuestion.explanation.tr,
+  guidance: cardSumQuestion.guidance,
 };
 const balloonQuestion = {
   id: airBuoyancyQuestion.id,
@@ -717,6 +727,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [cardPairQuestion.id, {
+    stemRevision: stemRevision(cardPairQuestion),
+    helpRevision: helpRevision(cardPairQuestion, cardPairQuestion.guidance),
+    title: "2019 TYT Temel Matematik",
+    pageLabel: "Fiziksel 31. sayfa, basılı 29. sayfa",
+    itemLabel: "30. sorudaki sayı kartları, özgün kart değerleri",
+    figures: cardSumFigureData,
   }],
 ]);
 

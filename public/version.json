@@ -1,8 +1,8 @@
 {
-  "version": "0.441.0",
+  "version": "0.442.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir havzadaki araştırma sorularını seçip fiziki ve beşerî coğrafya dallarını şemada izle. Kopya Kağıdı’nda aynı şemayla iki araştırmayı karşılaştır.",
-    "en": "Explore geography branches with research questions about one river basin."
+    "tr": "2019 TYT’nin iki sorusunu Kombinasyon ve Olasılık derslerinden aç. Özgün kart alıştırmasında altı eş olası çifti ipucu ve çözüm tablosunda karşılaştır.",
+    "en": "Open two 2019 TYT source records from Combinations and Probability. Compare six equally likely pairs in the new practice question."
   }
 }

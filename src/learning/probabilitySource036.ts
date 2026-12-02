@@ -5,6 +5,7 @@ import {
 import { txt, type Lesson } from "../domain/model";
 import type { CheatSheet } from "./cheatsheetContent";
 import type { LessonGuide } from "./guides/types";
+import { cardSumQuestion } from "./cardSumProbability";
 import { probabilityExamples200, probabilitySection200, probabilitySheet200 } from "./countingDepth200";
 import { probabilityPractice036 } from "./probabilityStatisticsPractice041";
 import { probabilitySource036Sections } from "./probabilitySource036Teaching";
@@ -137,7 +138,7 @@ export const probabilityLesson036: Lesson = {
     title: txt(title),
     text: txt(paragraphs.join("\n\n")),
   })),
-  questions: probabilityPractice036,
+  questions: [...probabilityPractice036, cardSumQuestion],
   source: txt(probabilityGuide036.source),
   tags: ["Özgün öğretim soruları"],
 };

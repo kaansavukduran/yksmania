@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.442.0 · Dört karttan altı çift
+
+Kombinasyon ve Olasılık derslerinden 2019 TYT Matematik’in 29. ve 30. sorularına ulaş. Özgün alıştırmada dört kartı gör, ipucunda ilk üç çifti oluştur ve çözüm adımlarında hangi toplamın iki kez çıktığını denetle. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.441.0 · Coğrafya dalları
 
 Bir havzada altı farklı araştırma sorusunu seç. Göç, sınır ve ulaşımın insanla ilişkisini şemada gör. Akarsu, toprak ve bitkiyi fiziki coğrafyaya bağla. Açılır şema ve çözümlü örnek Kopya Kağıdı’nda da çalışır. [Kaynak eşleştirmesi](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
