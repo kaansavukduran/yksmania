@@ -1,8 +1,8 @@
 {
-  "version": "0.431.0",
+  "version": "0.432.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir sileceğin taradığı alanı ölç ve ortak kenarlı çokgenlerde kalan açıyı bul. İki çizim de Kopya Kağıdı’nda adım adım açılır.",
-    "en": "Measure a wiper’s swept area and find an angle in two regular polygons with a shared side."
+    "tr": "Prizmanın yüzlerini sırayla çıkar ve iç içe silindirlerde eşit su hacmini gör. İki örneğe Kopya Kağıdı’ndan da ulaş.",
+    "en": "Exclude individual faces of a prism and explore equal water volumes in two concentric cylinders."
   }
 }

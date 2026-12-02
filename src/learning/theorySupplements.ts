@@ -10,6 +10,7 @@ import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { coordinateMapSupplements } from "./coordinateMaps";
 import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
+import { faceSupplement, tankSupplement } from "./solidMeasurements";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1411,7 +1412,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: cubeCornerTable,
     examples: [cubeCornerExample],
-  }],
+  }, faceSupplement],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     figureTitle: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
@@ -1468,7 +1469,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Kesit alanı 144π ve uzaklık 5 ise a=12 ve R=13. Küre hacmi 8788π/3 birim³.",
     appendSection: true,
-  }, solidSupplement206],
+  }, solidSupplement206, tankSupplement],
   "kartezyen-carpim": [{
     title: "Koordinat gösterimi ayrık noktaların kümesidir",
     figureTitle: "Koordinat gösterimi ayrık noktaların kümesidir",

@@ -62,3 +62,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Silecek alanı ve ortak çokgen kenarı
 
 0.431.0 adayında 36. sorunun cam alanının yarısı koşulu, kaynak kaydında düzeltildi. 120°’de silecek 8π birim² tarar. Camın alanı 16π, yarıçapı 4√2. Anahtar A. 37. sorudaki 72° ve 40° dış dönüşler, tepe açısı 32° olan bir ikizkenar üçgen kurar. 140°’den taban açısı 74° çıkarılınca 66° kalır. Anahtar B. Soru, Çokgenler dersine birincil ve Üçgende Açılar dersine ikincil olarak bağlandı. Daire ve Çokgenler derslerindeki öğretim örneklerinde çizim, kontrol ve çözüm ayrı adımlardadır. [Sorular, fiziksel s.32](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=32) · [Anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+## Prizmanın yüzleri ve eşit hacim
+
+0.432.0 adayında 39. sorudaki 82, 79 ve 74’lük kalan alanlar prizmanın açınımına bağlanır. Üç kalan alanın toplamı bütün alanın 5/2 katı. Sonuç 94 birim², anahtar C. 40. soruda eşit hacimler, iç daire ve dış halkanın farklı taban alanlarıyla karşılaştırılır. Dış su yüksekliği içtekinin dörtte biri olduğunda dış yarıçap iç yarıçapın √5 katı. Anahtar B. İki soru kitapçıkta metinle verilir. Öğretim örnekleri işlemin geçtiği yüzleri ve su kesitlerini çizimde açar. [Sorular, fiziksel s.33](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=33) · [Anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
