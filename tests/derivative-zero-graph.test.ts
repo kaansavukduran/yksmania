@@ -5,6 +5,7 @@ import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { gardenAreaTitle } from "../src/learning/gardenArea";
 import { derivativeSignTitle } from "../src/learning/derivativeSign";
 import { discreteRevenueTitle } from "../src/learning/discreteRevenue";
+import { quotientTangentTitle } from "../src/learning/quotientTangent";
 import { derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../src/learning/derivativeZeroGraph";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
@@ -26,10 +27,10 @@ it("draws the derivative of the same function in all four slider states", () => 
 });
 
 it("keeps earlier derivative models and binds physical page 30 to the existing topic", () => {
-  expect(studyGuide("turev-teget")?.sections.slice(-4).map(({ title }) => title))
-    .toEqual([derivativeSignTitle, gardenAreaTitle, derivativeZeroTitle, discreteRevenueTitle]);
-  expect(studyCheatSheet("detail-476")?.examples.slice(-2).map(({ stepFigures }) => stepFigures?.[0]))
-    .toEqual([derivativeZeroTitle, discreteRevenueTitle]);
+  expect(studyGuide("turev-teget")?.sections.slice(-5).map(({ title }) => title))
+    .toEqual([derivativeSignTitle, gardenAreaTitle, derivativeZeroTitle, discreteRevenueTitle, quotientTangentTitle]);
+  expect(studyCheatSheet("detail-476")?.examples.slice(-3).map(({ stepFigures }) => stepFigures?.[0]))
+    .toEqual([derivativeZeroTitle, discreteRevenueTitle, quotientTangentTitle]);
   const source = osymRows.find(({ y, e, test, q }) => y === 2018 && e === "AYT" && test === "Matematik" && q === 19);
   expect(source).toMatchObject({ a: "A", physicalPage: 30, topic: "detail-476" });
 });

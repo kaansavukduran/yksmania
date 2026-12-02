@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.415.0 · Eğri ve teğetin eksen kesişimleri
+
+Parametreyi değiştir. Rasyonel eğri ve kesikli teğetin ortak noktasını ve y eksenini kestikleri iki yüksekliği karşılaştır. Bölüm kuralıyla yapılan çözüm Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-rasyonel-eğriye-teğet)
+
 # ÖSYM Mania 0.414.0 · Yatay teğet için üç koşul
 
 Düzgün eğriyi, köşeyi, farklı uçları ve kopuk ucu karşılaştır. Ders ve Kopya Kağıdı, Rolle koşullarını ve yatay teğetin yerini aynı grafiklerle açıklar. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#rollenin-teoremi)

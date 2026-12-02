@@ -101,6 +101,7 @@ import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, 
 import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./limitHistory";
 import { derivativeZeroExample, derivativeZeroTable, derivativeZeroTitle } from "./derivativeZeroGraph";
 import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } from "./discreteRevenue";
+import { quotientTangentExample, quotientTangentTitle } from "./quotientTangent";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -535,6 +536,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: discreteRevenueTable,
     examples: [discreteRevenueExample],
+  }, {
+    title: quotientTangentTitle,
+    figureTitle: quotientTangentTitle,
+    paragraphs: [
+      "Pay sabit olsa bile bölüm x’e bağlıdır. Bölüm kuralında ikinci terim paydanın değişimini yakalar. f(x) = 2m/(x + m) için f′(x) = −2m/(x + m)² ve x ≠ −m.",
+      "f′(m) doğrunun eğimini, f(m) temas noktasının yüksekliğini verir. Doğru denklemi y = f(m) + f′(m)(x − m). m değiştiğinde eğim değişir ve teğetin y kesişimi 3/2 kalır.",
+    ],
+    summary: "Bölüm kuralıyla eğimi bul. Ortak nokta ve eğimle teğeti yaz. Eksen kesişimi için teğet denkleminde x = 0 kullan.",
+    appendSection: true,
+    examples: [quotientTangentExample],
   }],
   "ekoloji-populasyon": [populationSeriesSupplement],
   "doga-insan-cografya": [{

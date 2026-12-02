@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
 import { osymRows } from "../src/learning/osym";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
-import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, subscriptionRevenue } from "../src/learning/discreteRevenue";
+import { continuousRevenueBest, discreteRevenueExampleTitle, discreteRevenueTitle, maxPriceSteps, subscriptionRevenue } from "../src/learning/discreteRevenue";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
 it("enumerates every permitted price and draws the corresponding exact revenue", () => {
@@ -23,5 +23,6 @@ it("enumerates every permitted price and draws the corresponding exact revenue",
 it("preserves the official question link and makes the example visible in the sheet", () => {
   const source = osymRows.find(({ y, e, test, q }) => y === 2018 && e === "AYT" && test === "Matematik" && q === 22);
   expect(source).toMatchObject({ a: "D", physicalPage: 30, topic: "detail-476" });
-  expect(studyCheatSheet("detail-476")?.examples.at(-1)?.stepFigures?.[0]).toBe(discreteRevenueTitle);
+  expect(studyCheatSheet("detail-476")?.examples.find(({ title }) => title === discreteRevenueExampleTitle)?.stepFigures?.[0])
+    .toBe(discreteRevenueTitle);
 });

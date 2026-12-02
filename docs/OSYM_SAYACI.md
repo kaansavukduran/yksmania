@@ -33,7 +33,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.414.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.415.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -47,12 +47,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 1 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 0 |
-| AYT Matematik | 273 | 183 | 21 | 69 | 131 |
+| AYT Matematik | 273 | 183 | 21 | 69 | 132 |
 | AYT Geometri | 87 | 37 | 12 | 38 | 43 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.659** | **36** | **150** | **490** |
+| **Toplam** | **1.845** | **1.659** | **36** | **150** | **491** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -107,6 +107,10 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 ### 2018 AYT türev grafiğinden sıralama
 
 2018 AYT Matematik 19, fiziksel 30 (basılı 28). Türev grafiği (0; 2), (1; 0) ve (2; 1) noktalarından geçer. 0 ile 1 arasında ve 1 ile 2 arasında pozitif olduğundan f(0) < f(1) < f(2). Fiziksel 50’deki Matematik anahtarı **A**. Özgün ders örneği farklı koordinatlarla önce türev grafiğini, sonra ilgili fonksiyonu gösterir. Türev grafiği aşağı kaydırılınca negatif aralık oluşur. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB fiziksel 147](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=147)
+
+### 2018 AYT rasyonel eğriye teğet
+
+2018 AYT Matematik 21, fiziksel 30 (basılı 28). Bölüm kuralı temas noktasındaki eğimi −1/(4a) verir. Verilen −1/8 ile a = 2. Temas yüksekliği 1/2, teğetin y kesişimi 3/4. Toplam 13/4 eşleşir. Fiziksel 50’de Matematik anahtarı **C**. Özgün ders örneği farklı katsayı kullanır ve parametre değişince temasın ve iki ayrı eksen kesişiminin davranışını gösterir. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB fiziksel 147](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=147)
 
 ### 2018 AYT fiyat adımlarında gelir
 

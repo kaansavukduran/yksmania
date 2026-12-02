@@ -410,10 +410,11 @@
   "topicNote": "rasyonel eğriye teğet",
   "pattern": "Rasyonel eğriye bir noktada teğet doğrunun denkleminden parametrelerin toplamını bulma.",
   "skill": "Teğet eğimini türevle eşitler, noktanın hem eğride hem doğruda olmasını kullanır.",
-  "trap": "Türevde zincir kuralını atlayıp eğimi yanlış hesaplamak.",
+  "trap": "Teğetin y eksenini kestiği yüksekliği eğrinin y ekseni kesişimiyle karıştırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2018,

@@ -1,8 +1,8 @@
 {
-  "version": "0.414.0",
+  "version": "0.415.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Rolle’nin yatay teğet koşullarını dört grafikte ayrı ayrı denetle. Köşe, farklı uç ve kopukluk örnekleri ders ve Kopya Kağıdı’nda.",
-    "en": "Check the three conditions for Rolle’s theorem across four graphs in the lesson and sheet."
+    "tr": "Bölüm kuralıyla teğetin eğimini bul. Eğrinin ve teğetin eksen kesişimlerini ders ve Kopya Kağıdı’nda aynı grafikte karşılaştır.",
+    "en": "Use the quotient rule to find the tangent slope, then compare the curve and tangent intercepts in the lesson and sheet."
   }
 }

@@ -4,6 +4,7 @@ import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../l
 import { derivativeZeroPivot, derivativeZeroTitle, shiftedDerivative, shiftedFunction } from "../derivativeZeroGraph";
 import { continuousRevenueBest, discreteRevenueTitle, maxPriceSteps, revenueNumber, subscriptionRevenue } from "../discreteRevenue";
 import { rolleCases, rolleConditionsTitle, rolleEndpoints, rolleLeft, rolleRight } from "../rolleConditions";
+import { quotientTangent, quotientTangentTitle } from "../quotientTangent";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -374,6 +375,39 @@ const rolleConditions: FigureDef = {
   },
 };
 
+const quotientTangentFigure: FigureDef = {
+  caption: "m’yi değiştir. Eğri ile kesikli teğetin temasına ve y eksenini kestiği iki farklı yüksekliğe bak. Grafikte yalnız x ≥ 0 bölümü gösterilir.",
+  alt: "Azalan rasyonel eğri ve kesikli teğet. Temas noktası ve teğetin y eksenini kestiği nokta işaretli.",
+  param: { label: "Parametre m", min: 1, max: 4, step: 1, init: 3 },
+  draw: (m) => {
+    const { f, height, slope, intercept, tangent } = quotientTangent(m);
+    const x = (value: number) => value * 0.6;
+    const y = (value: number) => value * 1.8;
+    const end = Math.min(8, 3 * m);
+    const els = axes(-0.28, 5.25, -0.35, 4.25);
+    for (const tick of [2, 4, 6, 8]) {
+      els.push(seg(v(x(tick), -0.1), v(x(tick), 0.1), { tone: "ink" }), txt(v(x(tick), -0.18), String(tick), "s", { small: true }));
+    }
+    for (const tick of [1, 1.5, 2]) {
+      els.push(seg(v(-0.09, y(tick)), v(0.09, y(tick)), { tone: "ink" }), txt(v(-0.2, y(tick)), fmt(tick), "w", { small: true }));
+    }
+    els.push(
+      plot((u) => y(f(u / 0.6)), 0, x(8), "b"),
+      seg(v(0, y(intercept)), v(x(end), y(tangent(end))), { tone: "c", dash: true, bold: true }),
+      seg(v(x(m), 0), v(x(m), y(height)), { tone: "muted", dash: true, thin: true }),
+      pt(v(x(m), y(height)), undefined, "ne", "b"),
+      pt(v(0, y(intercept)), undefined, "ne", "c"),
+    );
+    return {
+      els,
+      readout: [
+        `m = ${m}. Temas noktası (${m}; ${height}). Eğim ${fmt(slope, 3)} (−1/${2 * m}).`,
+        `Teğetin y kesişimi ${fmt(intercept)}. Eğrinin y kesişimi ${f(0)}.`,
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -389,6 +423,7 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "turev-teget": {
     [derivativeZeroTitle]: derivativeZero,
     [discreteRevenueTitle]: discreteRevenue,
+    [quotientTangentTitle]: quotientTangentFigure,
   },
   "ayt-belirli-integral": {
     "Belirli integral bir aralıktaki net birikimdir": riemann,

@@ -13,7 +13,8 @@ test("ayrık fiyat artışı ile sürekli tepe çevrimdışı karşılaştırıl
   const source = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
   const more = source.getByRole("button", { name: /Tümünü göster/ });
   if (await more.isVisible()) await more.click();
-  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30"]')).toHaveCount(2);
+  const question = source.getByRole("listitem").filter({ hasText: "2018 AYT · Matematik · 22. soru" });
+  await expect(question.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=30"]')).toHaveCount(1);
   const contents = page.locator(".guide-contents details");
   if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
   await contents.getByRole("button", { name: discreteRevenueTitle, exact: true }).click();
