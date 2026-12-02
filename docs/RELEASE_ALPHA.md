@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.424.0 · Oklarla sıra ve basamak yolları
+
+Okların hangi sayıları sıraladığını gör. Sırası değişebilen iki sayının toplamını karşılaştır. Aynı basamağa gelen yolları Pascal satırında say. İki model adım adım çözümleriyle Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-oklarla-sıra-ve-basamak-yolları)
+
 # ÖSYM Mania 0.423.0 · Birim fiyat ve bardak yüksekliği
 
 Konutun satış gelirini arsa alışına aktar. Bir kuledeki bardak sayısını değiştirip iki kulenin toplam boyunu tek kuleyle karşılaştır. Tablo ve çözümlü örnekler Kopya Kağıdı’nda da açılır. 2018 TYT Matematik’in 40 sorusunun kitapçık sayfası bağlı. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-matematik-kitapçığının-40-sorusu)

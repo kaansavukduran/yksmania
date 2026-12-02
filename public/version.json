@@ -1,8 +1,8 @@
 {
-  "version": "0.423.0",
+  "version": "0.424.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Birim fiyat tablosuyla iki satışı sırayla hesapla ve iç içe bardakların yüksekliğini karşılaştır. 2018 TYT Matematik’in 40 soru sayfasını aç.",
-    "en": "Read unit prices across two sales, compare cup stacks, and open the official pages for all 40 TYT mathematics questions from 2018."
+    "tr": "İki kola ayrılan okları farklı yerleşimlerde karşılaştır. Basamaklarda farklı yollar aynı varışta birleşince Pascal sayılarını gör.",
+    "en": "Compare two valid assignments in an arrow diagram and count staircase paths that meet at the same destination."
   }
 }

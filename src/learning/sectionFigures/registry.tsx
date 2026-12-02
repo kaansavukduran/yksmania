@@ -187,6 +187,7 @@ import { biologyFigures060Genetics } from "./biologyFigures060Genetics";
 import { biologyFigures060Reproduction } from "./biologyFigures060Reproduction";
 import { biologyFigures060Digestion } from "./biologyFigures060Digestion";
 import { mathFigures060TytNumbers } from "./mathFigures060TytNumbers";
+import { branchingPathsFigures } from "./branchingPathsFigures";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -455,6 +456,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   biologyFigures060Reproduction,
   biologyFigures060Digestion,
   mathFigures060TytNumbers,
+  branchingPathsFigures,
   mathFigures060TytAlgebra,
   mathFigures060TytData,
   mathFigures060TytProblems,

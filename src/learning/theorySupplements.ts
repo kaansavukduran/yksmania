@@ -10,6 +10,7 @@ import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
+import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -406,6 +407,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "basit-esitsizlikler": [...depth207Supplements["basit-esitsizlikler"], {
+    title: branchingOrderTitle,
+    figureTitle: branchingOrderTitle,
+    paragraphs: [
+      "Okları küçükten büyüğe oku. Aynı düğümden çıkan iki ok iki ayrı karşılaştırmadır. Bir kolun ötekinden küçük olduğunu yalnız bu oklardan çıkaramazsın.",
+      "Sırası değişebilen iki etiket aynı iki değeri paylaşıyorsa bu değerlerin toplamı değişmez. İki geçerli yerleşimi de dene ve aranan ifadeyi karşılaştır.",
+    ],
+    summary: "Ok zincirinin zorunlu kıldığı sırayı kur. Sırası belirsiz değerler aynı iki yer arasında değişiyorsa toplamları sabit kalır.",
+    appendSection: true,
+    examples: [branchingOrderExample],
+  }],
   "birinci-dereceden-denklemler": [...depth207Supplements["birinci-dereceden-denklemler"], {
     title: transferBalanceTitle,
     figureTitle: transferBalanceTitle,
@@ -1022,6 +1034,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: "Hedef üssü bir denklemle bul",
     sheetTitle: "Hedef üs",
     paragraphs: [],
+  }, {
+    title: staircasePathsTitle,
+    figureTitle: staircasePathsTitle,
+    paragraphs: [
+      "Her adımda iki seçim varsa n adımlı 2ⁿ yol vardır. Yolları varışa göre ayırmak istediğinde aynı noktaya gelen iki ayrı aileyi topla.",
+      "Sadece sol veya sadece sağ seçilerek ulaşılan uçlara birer yol gelir. Aradaki noktalar üst sıradaki iki komşunun toplamını alır. Bu sayılar Pascal satırını oluşturur.",
+    ],
+    summary: "Her varış için üst iki komşunun yol sayılarını topla. Aynı adım sırasındaki bütün varışları topladığında 2ⁿ yol elde edilir.",
+    appendSection: true,
+    examples: [staircasePathsExample],
   }],
   "tyt-mat-olasilik-kaynak-036": [{
     title: "Yeni bilgi geldiğinde paydayı değiştir",

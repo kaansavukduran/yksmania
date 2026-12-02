@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.423.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.424.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 0 |
-| TYT Matematik | 269 | 231 | 0 | 38 | 29 |
+| TYT Matematik | 269 | 232 | 0 | 37 | 29 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 90 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 0 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.661** | **36** | **148** | **547** |
+| **Toplam** | **1.845** | **1.662** | **36** | **147** | **547** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -153,3 +153,7 @@ Temel Matematik 7 fiziksel 23 (basılı 21), 10 fiziksel 24 (basılı 22). Fizik
 Fiziksel 22–33 (basılı 20–31) arasındaki bütün Temel Matematik sayfaları ile fiziksel 42’deki yanıt sütunu görsel olarak karşılaştırıldı. Son 13 soru adresi eklendi. 27. sorunun oklarla sıralaması Basit Eşitsizlikler’e, 29. sorunun birlikte gerçekleşen iki tartım sonucu Olasılık’a bağlandı. 28. sorunun basamaklı yol sayısında ders ve çizim çalışması açık.
 
 18. soruda 150 m² konutun satış geliri 480.000 TL, bu bedelle alınan 24 dönüm arsanın kârı 120.000 TL. 25. sorudaki 6 ve 9 bardaklı kulelerin toplamını 18 bardak paylaşınca ilk bardağın boyu, sonraki her artışın dört katı olur. Buna göre 8 ve 12 bardak 23 bardaklı kuleyle aynı toplam yüksekliği verir. Uygulamadaki özgün tablo ve kule çizimi farklı sayılarla aynı becerileri anlatımda ve ayrı Kopya Kağıtlarında işler. [Birim fiyat tablosu](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=26) · [Bardak kuleleri](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=28) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+### 2018 TYT oklarla sıra ve basamak yolları
+
+Temel Matematik 27 fiziksel 29 (basılı 27), 28 fiziksel 30 (basılı 28). Fiziksel 42 anahtarında sırasıyla **E** ve **C**. Ok sorusunda A ve E, 6 ile 7’yi iki sırada alabilir. G = 4 olduğundan A + E + G her iki durumda 17. Basamak sorusundaki dört inişin her birinde iki geçerli yol seçeneği var. Toplam 16 yol, varışa göre 1, 4, 6, 4 ve 1 olarak dağılır. Derslerde özgün örnekler bu iki yapıyı etkileşimli çizim ve ayrı Kopya Kağıdı çözümüyle anlatır. [Ok çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=29) · [Basamak çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=30) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)

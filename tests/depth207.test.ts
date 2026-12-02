@@ -9,6 +9,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { transferBalanceExample, transferBalanceTitle } from "../src/learning/rulerAndBalance";
+import { branchingOrderExample, branchingOrderTitle } from "../src/learning/branchingPaths";
 import {
   absExamples207, absRows207, absSpecs207, absSupplement207,
   equationExamples207, equationStart207, equationSteps207, equationSupplement207,
@@ -25,6 +26,11 @@ const added207 = {
   "basit-esitsizlikler": [inequalitySupplement207, inequalityExamples207],
   "mutlak-deger": [absSupplement207, absExamples207],
 } as const;
+
+const laterSupplements = {
+  "birinci-dereceden-denklemler": { title: transferBalanceTitle, example: transferBalanceExample },
+  "basit-esitsizlikler": { title: branchingOrderTitle, example: branchingOrderExample },
+};
 
 type Pt = [number, number];
 const sub = (p: Pt, q: Pt): Pt => [p[0] - q[0], p[1] - q[1]];
@@ -47,10 +53,10 @@ describe("depth 0.207.0", () => {
     for (const [id, [supplement, examples]] of Object.entries(added207)) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = id === "birinci-dereceden-denklemler";
+      const later = laterSupplements[id as keyof typeof laterSupplements];
       const position = later ? -2 : -1;
-      const expectedExamples = later ? [...examples, transferBalanceExample] : examples;
-      if (later) expect(shown.sections.at(-1)?.title).toBe(transferBalanceTitle);
+      const expectedExamples = later ? [...examples, later.example] : examples;
+      if (later) expect(shown.sections.at(-1)?.title).toBe(later.title);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections).toHaveLength(raw.sections.length + theorySupplements[id]!.filter((x) => x.appendSection).length);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);

@@ -39,7 +39,7 @@ TYT;Türkçe;Sözcükte yapı;detail-251;sozcukte-yapi;37;12;12;12;2;1;5;ek-fabr
 TYT;Biyoloji;Enzimler;detail-8;enzimler;38;21;7;21;7;2;5;enzim-firininin-sicaklik-grafigi;6;5;2;3;2;1;1
 TYT;Biyoloji;Vitaminler;detail-9;vitaminler;39;20;6;20;6;1;5;iki-vitamin-cekmecesi;6;6;1;1;1;0;0
 TYT;Matematik;Birinci Dereceden Denklemler;detail-203;birinci-dereceden-denklemler;40;8;8;8;5;1;6;payda-freni;6;6;1;2;1;2;2
-TYT;Matematik;Basit Eşitsizlikler;detail-204;basit-esitsizlikler;41;8;7;8;4;1;7;eksi-ayna-gecidi;6;6;0;1;0;1;1
+TYT;Matematik;Basit Eşitsizlikler;detail-204;basit-esitsizlikler;41;9;8;9;5;1;7;eksi-ayna-gecidi;7;7;1;2;1;1;1
 TYT;Tarih;Yerleşme ve Devletleşme Sürecinde Selçuklu;detail-232;selcuklu-yerlesme-devletlesme;42;20;6;20;6;1;4;selcuklu-cizelgesinin-uc-duragi;4;4;0;0;0;0;0
 TYT;Kimya;Katman elektron dizilimi;detail-147;katman-elektron-dizilimi;43;7;5;7;4;1;2;elektron-katlarinin-asansoru;6;6;0;1;0;2;2
 TYT;Tarih;Beylikten Devlete Osmanlı Siyaseti;detail-233;osmanli-kurulus-siyaseti;44;16;6;16;6;1;5;sogut-arsivinin-iki-kurulus-kayitcisi;4;4;0;1;0;2;2
@@ -507,5 +507,5 @@ TYT;Geometri;Üçgen ve paralelkenarda alan;lesson:alan-donusumleri;alan-donusum
 TYT;Matematik;Permütasyon;topic-tyt-mat-permutasyon-kaynak-032;tyt-mat-permutasyon-kaynak-032;506;9;6;7;6;2;6;sirali-sahne-biletleri;7;7;1;2;1;2;2
 TYT;Matematik;Tekrarlı permütasyon;topic-tyt-mat-tekrarli-permutasyon-kaynak-033;tyt-mat-tekrarli-permutasyon-kaynak-033;507;7;5;6;5;1;4;etiketsiz-ikiz-maskeler;6;5;0;1;0;1;1
 TYT;Matematik;Kombinasyon;topic-tyt-mat-kombinasyon-kaynak-034;tyt-mat-kombinasyon-kaynak-034;508;7;5;6;5;2;6;kulup-yedek-secimi;6;6;0;1;0;1;1
-TYT;Matematik;Binom açılımı;topic-tyt-mat-binom-kaynak-035;tyt-mat-binom-kaynak-035;509;7;5;6;5;1;7;pascal-cadirinin-katsayisi;5;5;0;1;0;2;2
+TYT;Matematik;Binom açılımı;topic-tyt-mat-binom-kaynak-035;tyt-mat-binom-kaynak-035;509;8;6;7;6;1;7;pascal-cadirinin-katsayisi;6;6;1;2;1;2;2
 TYT;Matematik;Olasılık;topic-tyt-mat-olasilik-kaynak-036;tyt-mat-olasilik-kaynak-036;510;9;7;8;7;4;7;olasilik-yazi-carki;8;8;2;3;2;3;3
