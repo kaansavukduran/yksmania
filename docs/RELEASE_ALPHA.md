@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.405.0 · Adayı kendi koşuluyla sına
+
+Asal bölen adaylarını iki eşitlikte karşılaştır. Tanımlı işlemde 2’ye ve 5’e bölünebilme durumlarını ayrı seç. Asal Sayılar ve Bölme Bölünebilme dersleri aynı örnekleri Kopya Kağıdı’nda açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-asal-bölen-ve-tanımlı-işlem)
+
 # ÖSYM Mania 0.404.0 · 15’e bölünebilme
 
 Son basamağı değiştir. Rakam toplamının 3’e bölünmesini ve son basamağın 5 koşulunu ayrı oku. Ders ve Kopya Kağıdı iki koşulu aynı örnek ve tabloda gösterir. [TYT Matematik](TTKB2026_TYT_MATEMATIK.md)

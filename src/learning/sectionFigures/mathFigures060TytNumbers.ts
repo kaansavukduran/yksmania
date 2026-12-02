@@ -1,3 +1,5 @@
+import { divisionChoiceTitle, primePairTitle } from "../numberConditionCases";
+import { divisionChoiceFigure, primePairFigure } from "./numberConditionFigures";
 import { divisibilityFifteenTitle } from "../divisibilityFifteen";
 import { divisibilityFifteenFigure } from "./divisibilityFifteenFigure";
 import { circleRemainderTitle } from "../circularRemainders";
@@ -669,6 +671,7 @@ export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>>
     "Üslerde koşulu ve tabanı koru": powerSign,
   },
   "asal-sayilar": {
+    [primePairTitle]: primePairFigure,
     "Bölen denemesi neden karekökte biter?": sqrtTest,
     "Asal çarpan ağacı ve üç farklı sayaç": factorTree,
     "Aralarında asal olmak, ikisinin de asal olması değildir": coprime,
@@ -690,6 +693,7 @@ export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>>
   "bolme-bolunebilme": {
     [circleRemainderTitle]: circularRemainderFigure,
     [divisibilityFifteenTitle]: divisibilityFifteenFigure,
+    [divisionChoiceTitle]: divisionChoiceFigure,
     "Eşitlik tek başına bölme işlemi değildir": groups7,
     "Negatif sayıda kalan ve program işareti": negRemainder,
     "11 için işaretli ağırlık tablosu": elevenTest,

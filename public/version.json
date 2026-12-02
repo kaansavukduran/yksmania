@@ -1,8 +1,8 @@
 {
-  "version": "0.404.0",
+  "version": "0.405.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Son basamağı değiştir ve 15’e bölünebilme için 3 ile 5 koşullarını ayrı ayrı denetle. Örnek ve tablo Kopya Kağıdı’nda açılır.",
-    "en": "Change the last digit and check the rules for 3 and 5 separately. Use both to test divisibility by 15 in the lesson and sheet."
+    "tr": "Asal bölen adayını iki eşitlikte dene. Tanımlı işlemde her adayı kendi bölünebilme koşuluyla karşılaştır. İki örnek Kopya Kağıdı’nda açılır.",
+    "en": "Compare prime divisor candidates across two equations. Check each candidate for a piecewise operation against its divisibility conditions."
   }
 }

@@ -93,6 +93,8 @@ import { circleRemainderExample, circleRemainderTable, circleRemainderTitle } fr
 
 import { divisibilityFifteenExample, divisibilityFifteenTable, divisibilityFifteenTitle } from "./divisibilityFifteen";
 
+import { divisionChoiceExample, divisionChoiceTable, divisionChoiceTitle, primePairExample, primePairTable, primePairTitle } from "./numberConditionCases";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -1101,6 +1103,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Altı A×B ikilisinden (2;2) ve (2;3) çıkar. Dört ikili kalır. (2;1) kalır.",
   }],
+  "asal-sayilar": [...numberDepth202Supplements["asal-sayilar"], {
+    title: primePairTitle,
+    figureTitle: primePairTitle,
+    paragraphs: [
+      "Bir asal sayı çarpan olarak yer alıyorsa, eşitliğin sağ tarafındaki tam sayıyı böler. Bu özellik adayları az sayıda asal bölenle sınırlar.",
+      "Her aday çift için iki eşitlikten ayrı z hesapla. Sonuçlar eşitse z’nin asal ve diğer ikisinden farklı olduğunu da doğrula.",
+    ],
+    summary: "Asal bölenleri listele, iki eşitlikteki z değerlerini karşılaştır ve kalan adayı her koşulla sına.",
+    appendSection: true,
+    table: primePairTable,
+    examples: [primePairExample],
+  }],
   "bolme-bolunebilme": [{
     title: circleRemainderTitle,
     figureTitle: circleRemainderTitle,
@@ -1123,6 +1137,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: divisibilityFifteenTable,
     examples: [divisibilityFifteenExample],
+  }, {
+    title: divisionChoiceTitle,
+    figureTitle: divisionChoiceTitle,
+    paragraphs: [
+      "İşlem, sayının bir bölene tam bölünüp bölünmediğine göre iki değer alabilir. İki ayrı bölen varsa olası dört durumu yaz.",
+      "Eşitliği her durumda çöz. Bulunan aday sayının başlangıçta seçtiğin bölünebilme ve bölünmeme şartlarını yeniden denetle.",
+    ],
+    summary: "Dört durumu ayır. Bir denklem adayı ancak kendi bölünebilme koşullarını sağlarsa çözümdür.",
+    appendSection: true,
+    table: divisionChoiceTable,
+    examples: [divisionChoiceExample],
   }],
   "mantik-onerme": [{
     title: implicationFigureTitle,
