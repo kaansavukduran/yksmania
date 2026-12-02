@@ -1,8 +1,8 @@
 {
-  "version": "0.460.0",
+  "version": "0.461.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tepkime grafiğinde her tepeyi önceki düzeyden ölç. İki engeli ve toplam entalpi farkını Kopya Kağıdı’nda da karşılaştır.",
-    "en": "Measure each reaction peak from the preceding level. Compare both barriers and the total enthalpy change in the review sheet as well."
+    "tr": "Tepkime sorusunda üç düzeyi grafikte oku. İleri ve geri engeli, ardından toplam entalpi farkını çözüm adımlarında aç.",
+    "en": "Read the three energy levels in the question graph, then open the forward barrier, reverse barrier and total enthalpy steps."
   }
 }

@@ -15,6 +15,7 @@ import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
 import { carrierQuestionFigures, carrierQuestionId } from "./carrierQuestionFigures";
 import { springSpeedQuestionFigures, springSpeedQuestionId } from "./springSpeedQuestionFigures";
+import { reactionPathQuestionFigures, reactionPathQuestionId } from "./reactionPathQuestionFigures";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -495,6 +496,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 176. sayfa, 12.2.1.3",
     itemLabel: "İdeal yayda konuma bağlı sürat. Özgün öğretim sorusu.",
     figures: springSpeedQuestionFigures,
+  }],
+  [reactionPathQuestionId, {
+    stemRevision: "0c16d53a9ed34f",
+    helpRevision: "0289931f136472",
+    title: "2026 AYT Fen Bilimleri · enerji grafiği",
+    pageLabel: "Fiziksel 44. sayfa, 20. soru",
+    itemLabel: "Ortak beceri enerji düzeyinden engeli okumak. Tek basamaklı grafik ve değerler özgün.",
+    figures: reactionPathQuestionFigures,
   }],
   [freezingQuestionId, {
     stemRevision: "19a260d2369db5",

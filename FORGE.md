@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.461.0 · Enerji grafiği soru kartında
+
+Mevcut özgün AYT Kimya kartı verilen üç enerji düzeyini çizimde gösterir. Kök revizyonu ile ipucu ve çözüm revizyonu ayrı doğrulanır. İleri engel, geri engel ve toplam entalpi farkı üç yardım adımında açılır. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
+
 ## 0.460.0 · AYT Kimya’da iki basamağın enerji engeli
 
 2026 AYT Fen 20’nin grafiği ve E anahtarı doğrulandı. Özgün iki basamaklı grafikte ikinci tepe daha yüksek, ilk engel daha büyük. Aynı düşey ölçek üzerinden iki engel ve toplam ΔH ders ve Kopya Kağıdı’nda ayrı ölçülür. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)

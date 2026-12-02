@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.461.0 · Soru kartında enerji grafiği
+
+Girenin, tepenin ve ürünün düzeyini karttaki grafikten oku. İpucu hangi düzeyleri karşılaştıracağını söyler. İki engel ve ΔH çözümde ayrı açılır. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
+
 # ÖSYM Mania 0.460.0 · Her tepeyi kendi başlangıcından ölç
 
 Tepkime grafiğinde iki etkinleşme engelini seç. İlk ve son düzeyden toplam entalpi farkını ayrıca bul. Ders ve Kopya Kağıdı aynı grafiği açar. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-20)
