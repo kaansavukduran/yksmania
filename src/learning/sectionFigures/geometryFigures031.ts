@@ -13,6 +13,7 @@ import { similarityMethodsFigure, similarityMethodsTitle } from "../similarityMe
 import { similarityApplicationsFigure, similarityApplicationsTitle } from "../similarityApplications";
 import { includedAngleFigure, includedAngleTitle } from "../similarityConditions";
 import { similarityRecallFigure, similarityRecallTitle } from "../similarityRecall";
+import { parallelConditionFigure, parallelConditionTitle } from "../similarityParallel";
 import {
   add,
   ang,
@@ -1476,6 +1477,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [similarityApplicationsTitle]: similarityApplicationsFigure,
   [includedAngleTitle]: includedAngleFigure,
   [similarityRecallTitle]: similarityRecallFigure,
+  [parallelConditionTitle]: parallelConditionFigure,
 };
 
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];

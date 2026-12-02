@@ -130,3 +130,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Benzerlik · kısa hatırlama
 
 0.471.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 9 ve 11’deki on alıştırmayı ve büyütme hatasını işler. S. 8 M3 amblem alanı ile s. 10 ve 12 Y1 alan-karekök alıştırması da bulunur. 1/2 paralel kesit aynı çizimde üstte 1/4 ve altta 3/4 verir. Cevaplar ders ve Kopya Kağıdı’nda ayrı açılır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+## Üçgende Benzerlik · paralellik kalkınca
+
+0.472.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 10 ve 12 Y2/Y3 maddeleri ve koşul onarımını açar. AD = 5, DB = 10, BC = 21 ile paralel kesit 7. E, AC’nin ortasına kayınca AD/AB = 1/3 ile AE/AC = 1/2 ayrılır. Üçgen kenarları 6–8–10 ile 9–12–15 için oran 3/2, alan oranı 9/4. S. 3’ün 25/49 alan oranı örneği de kısa alıştırmada yer alır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)

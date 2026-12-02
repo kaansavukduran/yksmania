@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.472.0 adayı · Paralellik ve kenar oranı
+
+Önce 7 birimlik kesiti hesapla. E noktası kayınca aynı koşulun neden kalktığını çizimle denetle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--paralellik-kalkınca)
+
 # ÖSYM Mania 0.471.0 adayı · Benzerliği bakmadan hatırla
 
 On üç kısa alıştırmayı ayrı aç. Paralel kesitte önce üst alanı, sonra alt bölgeyi çizimde denetle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--kısa-hatırlama)

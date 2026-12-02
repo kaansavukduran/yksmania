@@ -1,8 +1,8 @@
 {
-  "version": "0.471.0",
+  "version": "0.472.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Benzerlikte on üç kısa alıştırmayı bakmadan çöz. Yanıtı açıp işlemini denetle. Paralel kesitte üst ve alt alan paylarını çizimde karşılaştır.",
-    "en": "Try thirteen recall prompts, then check the two area fractions on the parallel-cut drawing."
+    "tr": "Üçgende paralel kesitin uzunluğunu bul. E noktası kayınca adımın hangi varsayıma bağlı olduğunu ve iki kenar oranının nasıl ayrıldığını gör.",
+    "en": "Find the parallel cut, then move a point to see when the side ratios no longer match."
   }
 }
