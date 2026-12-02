@@ -82,3 +82,7 @@ Fiziksel 44. sayfada (basılı 42) Fe ve Pt elektrotları, Fe²⁺ ve Fe³⁺ ç
 ## 2026 AYT Fen 24
 
 Fiziksel 45. sayfadaki (basılı 43) açık formülde halka ve yan zincir birlikte görülüyor. Üçlü bağın iki ucundaki karbon sp, halkadaki karbonlar sp². Fiziksel 50’deki Fen anahtarında cevap **C**. Özgün ders ve Kopya Kağıdı, halkasız beş karbonlu bir zincirde çift ve üçlü bağı farklı yerlerde gösterir. Öğrenci beş atomu tek tek seçerek yerel hibritleşme ile bütün molekülün σ ve π bağlarını ayrı sayar. [Soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=45) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50) · [TTKB fiziksel 202](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=202)
+
+## 2026 AYT Fen 26
+
+Fiziksel 45. sayfada (basılı 43) çift bağın sağındaki karbon iki metil taşır. Aynı iki grup, ayrı cis ve trans izomerlerinin oluşmasını engeller. Fiziksel 50’deki Fen anahtarında yanlış adlandırma **C**. Uygulamadaki farklı 2-metil-2-büten örneğiyle aynı koşul çalışılır. Mevcut Alkenler dersinin dördüncü görsel adımı, Kopya Kağıdı’ndaki karşılaştırma çözümüne de bağlandı. [Soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=45) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50) · [TTKB fiziksel 202](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=202)

@@ -1,0 +1,34 @@
+import { expect, test } from "@playwright/test";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("çift bağın sağındaki eş grupları ders ve Kopya Kağıdı’nda gösterir", async ({ page, context }, info) => {
+  const title = "Cis–trans için önce iki karbonu incele";
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ayt-alkenler");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: title, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${title}"]`;
+  const model = page.locator(selector).first();
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await expect(model).toContainText("cis-2-büten");
+  await forward.press("Enter");
+  await expect(model).toContainText("trans-2-büten");
+  await forward.press("Enter");
+  await expect(model).toContainText("sol karbonda iki H var");
+  await forward.press("Enter");
+  await expect(model).toContainText("Sağ karbon iki CH₃ taşır.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("iki-metil.png"));
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-451");
+  const example = page.locator(".worked-example").filter({ hasText: "Geometrik çift mümkün mü?" });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+});

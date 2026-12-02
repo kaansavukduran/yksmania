@@ -1,8 +1,8 @@
 {
-  "version": "0.463.0",
+  "version": "0.464.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Açık formülde beş karbonu seç, hibritleşmelerini karşılaştır ve σ ile π bağlarını ayrı say. Aynı örneği Kopya Kağıdı’nda aç.",
-    "en": "Select the five carbons in the structural formula to count hybridization and bonds, and open the same example in the review sheet."
+    "tr": "Çift bağın iki ucundaki grupları ayrı karşılaştır. İki metil aynı karbon üzerindeyken neden cis ve trans oluşmadığını Kopya Kağıdı’nda da gör.",
+    "en": "Compare the groups on both ends of the double bond. See why two methyl groups on one carbon prevent cis and trans forms."
   }
 }

@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.464.0 · Çift bağın sağındaki eş gruplar
+
+2026 AYT Fen 26 ve C anahtarı doğrulandı. Mevcut üç görsel duruma ikinci karbonunda iki metil bulunan 2-metil-2-büten eklendi. Mevcut çözümlü örnek aynı figürü Kopya Kağıdı’nda açar. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-26)
+
 ## 0.463.0 · Açık formülde karbonları seç
 
 2026 AYT Fen 24 ve C anahtarı doğrulandı. Açık formülden yerel hibritleşme ve toplam bağ sayımı için kısa, özgün bir karbon zinciri kullanıldı. Aynı çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-24)

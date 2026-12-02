@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.464.0 · Bir uçta iki aynı grup
+
+Çift bağın iki ucundaki grupları tek tek karşılaştır. Son adımda iki metilin cis ve trans ayrımını nasıl engellediğini gör. [Kaynak ve mevcut örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-26)
+
 # ÖSYM Mania 0.463.0 · Karbon zincirinde hibritleşme
 
 Beş karbonu sırayla seç. Yerel sp, sp² ve sp³ türlerini, ardından zincirdeki σ ve π bağlarını say. Aynı örneği Kopya Kağıdı’nda aç. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-24)

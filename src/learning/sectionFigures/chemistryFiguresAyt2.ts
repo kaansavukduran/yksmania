@@ -82,9 +82,9 @@ const tetra: FigureDef = {
 /* ---------- 3. Cis–trans ---------- */
 const cisTrans: FigureDef = {
   caption:
-    "İleri ile çift bağın iki karbonuna ayrı ayrı bak. Cis–trans için her iki karbonda da birbirinden farklı iki grup olmalı. 2-bütende her karbonda bir H ve bir CH₃ var: aynı tarafta (cis) ya da çapraz (trans) dizilebilir. Pi bağı dönmeyi engellediği için ikisi ayrı maddedir. 1-bütende bir karbon iki H taşır; cis–trans yoktur.",
-  alt: "İki karbonun çift bağla bağlandığı yapı; her karbona yukarı ve aşağı açılı iki grup bağlı. Adımlarda cis-2-büten, trans-2-büten ve 1-büten gösterilir.",
-  steps: ["cis-2-büten", "trans-2-büten", "1-büten"],
+    "Çift bağın iki karbonuna ayrı ayrı bak. Bir uçta iki grup aynıysa cis–trans oluşmaz. 2-bütenin iki yönelişini, 1-bütendeki iki H’yi ve 2-metil-2-bütendeki iki CH₃’ü karşılaştır.",
+  alt: "İki karbonun çift bağla bağlandığı açık formül. Dört adımda cis-2-büten, trans-2-büten, solunda iki H bulunan 1-büten ve sağında iki CH₃ bulunan 2-metil-2-büten gösterilir.",
+  steps: ["cis-2-büten", "trans-2-büten", "1-büten", "2-metil-2-büten"],
   draw: (_v, step) => {
     const c1: V = v(-0.8, 0);
     const c2: V = v(0.8, 0);
@@ -92,6 +92,7 @@ const cisTrans: FigureDef = {
       ["CH₃", "H", "CH₃", "H"],
       ["CH₃", "H", "H", "CH₃"],
       ["H", "H", "CH₂CH₃", "H"],
+      ["CH₃", "H", "CH₃", "CH₃"],
     ];
     const [lu, ld, ru, rd] = groups[step];
     const ends: [V, string][] = [
@@ -114,6 +115,7 @@ const cisTrans: FigureDef = {
       ["cis: iki CH₃ çift bağ ekseninin aynı tarafında. Molekül hafif polar; kaynama noktası trans izomerden biraz yüksek.", "Sol karbon: H ≠ CH₃ · sağ karbon: H ≠ CH₃ → cis–trans mümkün."],
       ["trans: iki CH₃ çapraz. Dipoller büyük ölçüde birbirini götürür; daha simetrik paketlenir.", "cis ↔ trans dönüşümü için pi bağının kırılması gerekir; oda koşulunda kendiliğinden olmaz."],
       ["1-büten: sol karbonda iki H var. Grupları yer değiştirsen de aynı molekül çıkar; cis–trans yoktur.", "Kural: iki karbonun her birinde iki farklı grup. Biri bile aynı ikili taşırsa izomer çıkmaz."],
+      ["Sağ karbon iki CH₃ taşır. Bu çift bağ çevresinde ayrı cis ve trans izomerleri oluşmaz.", "Sol karbon H ile CH₃ taşısa da koşul her iki uçta sağlanmalı."],
     ];
     return { els, readout: rows[step] };
   },

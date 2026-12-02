@@ -532,6 +532,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "fotoelektrik-olay": [...photoelectricReview, photoelectricArrivalSupplement],
   "ayt-tepkime-hizi": [reactionStageBarriersSupplement],
   hibritlesme: [carbonChainHybridizationSupplement],
+  "ayt-alkenler": [{
+    title: "Cis–trans için önce iki karbonu incele",
+    figureTitle: "Cis–trans için önce iki karbonu incele",
+    paragraphs: [],
+    summary: "Çift bağ karbonlarının her birinde iki farklı grup ara. 2-metil-2-bütende sağ karbon iki metil taşır ve cis–trans oluşmaz.",
+    workedStep: { title: "Geometrik çift mümkün mü?", index: 1 },
+  }],
   "elektrik-akimi": [{
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",
