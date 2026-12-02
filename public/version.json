@@ -1,8 +1,8 @@
 {
-  "version": "0.484.0",
+  "version": "0.485.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kesişen doğrularda iki ters açı çiftinden eş kenarları çıkar. Eşlik için 32 kısa, puansız alıştırmayı konu anlatımı veya Kopya Kağıdı’ndan aç.",
-    "en": "Use both pairs of vertical angles to prove equal sides and try 32 unscored congruence review prompts."
+    "tr": "Aynı cismin serbest yüzme, tam batma ve iple tutulma durumlarını karşılaştır. 2020 TYT’nin ilgili soru bağlantısını ve görselli çözümü aç.",
+    "en": "Compare floating, fully immersed and tethered states, and open an illustrated example linked to 2020 TYT."
   }
 }

@@ -41,6 +41,7 @@ import { mebiArchimedesOverflowFigures } from "./mebiArchimedesOverflowFigures";
 import { mebiBuoyancyEquilibriumFigures } from "./mebiBuoyancyEquilibriumFigures";
 import { mebiAirBuoyancyFigures } from "./mebiAirBuoyancyFigures";
 import { mebiAtomizerFigures } from "./mebiAtomizerFigures";
+import { buoyancyConditions, buoyancySourceConditionsTitle, sourceBuoyancyState } from "../buoyancySourceConditions";
 
 const rect = (x: number, y: number, w: number, h: number, tone: "a" | "b" | "c" | "muted" | "ink", fill = true): El =>
   poly([v(x, y), v(x + w, y), v(x + w, y + h), v(x, y + h)], { fill: fill ? (tone === "ink" ? "muted" : tone) : undefined, tone, thin: !fill });
@@ -192,6 +193,46 @@ const kaldirma: Record<string, FigureDef> = {
   ...mebiArchimedesOverflowFigures,
   ...mebiBuoyancyEquilibriumFigures,
   ...mebiAirBuoyancyFigures,
+  [buoyancySourceConditionsTitle]: {
+    caption: "Yoğunluğu değiştir. Önce batan hacmi, sonra yukarı ve aşağı kuvvetleri karşılaştır.",
+    alt: "Su çizgisi ölçekli kapta aynı blok serbest yüzebilir, sıvıda tam batık konumda bırakılabilir veya alttan iple tutulabilir. Kaldırma oku yukarı, ağırlık ve varsa alt ipin gerilmesi aşağı yönlüdür.",
+    picks: buoyancyConditions.map(({ label, detail }) => ({ label, title: label, detail: [detail] })),
+    param: { label: "Sıvı özkütlesi", min: 800, max: 1400, step: 100, init: 1000, unit: " kg/m³" },
+    draw: (density, _, pick = -1) => {
+      const { id } = buoyancyConditions[pick] ?? buoyancyConditions[0];
+      const { displacedLitres, weightNewtons, buoyancyNewtons, downwardTension, upwardsNet } = sourceBuoyancyState(density, id);
+      const surface = 3.45;
+      const blockHeight = 1.55;
+      const bottom = id === "floating" ? surface - blockHeight * displacedLitres : 1.35;
+      const center = bottom + blockHeight / 2;
+      const arrowScale = 0.13;
+      const conclusion = id === "floating"
+        ? "Serbest dengede kaldırma ağırlığa eşit. Özkütleyi artırınca yalnız batan hacim azalır."
+        : id === "tethered"
+          ? `İp ${fmt(downwardTension)} N aşağı çeker. Ağırlıkla birlikte kaldırmayı dengeler.`
+          : `İlk net kuvvet ${fmt(upwardsNet)} N yukarı. Blok bırakıldıktan sonra yükselmeye başlar.`;
+      return {
+        els: [
+          ...water(0, 0, 5.6, surface),
+          tank(0, 0, 5.6, surface + 0.82),
+          seg(v(0, surface), v(5.6, surface), { tone: "b", thin: true }),
+          rect(2.03, bottom, 1.54, blockHeight, "ink"),
+          rect(2.03, bottom, 1.54, blockHeight * displacedLitres, "a"),
+          ...force(v(0.86, center), v(0, -weightNewtons * arrowScale), "G", "warn", "w"),
+          ...force(v(4.74, center), v(0, buoyancyNewtons * arrowScale), "Fₖ", "a", "e"),
+          ...(downwardTension ? [
+            seg(v(2.80, 0), v(2.80, bottom), { tone: "muted", dash: true, thin: true }),
+            ...force(v(2.80, bottom), v(0, -downwardTension * arrowScale), "T", "c", "e"),
+          ] : []),
+        ],
+        readout: [
+          `Toplam hacim 1 L. Batan hacim ${fmt(displacedLitres, 3)} L.`,
+          `Yukarı kaldırma ${fmt(buoyancyNewtons)} N. Aşağı ağırlık ${fmt(weightNewtons)} N.`,
+          conclusion,
+        ],
+      };
+    },
+  },
   "Arşimet: yer değiştiren sıvının ağırlığı": {
     caption: "Her ayar, çıkış ağzına kadar dolu kapla başlayan ayrı bir denemedir. Cismi seçilen konumda tut ve ölçü kabındaki sıvıyı oku. Aynı hacimde su ve yağdaki kaldırma oklarını karşılaştır.",
     alt: "Çıkış ağzına kadar dolu taşırma kabında batma miktarı değişen bir cisim. Sağdaki ölçü kabı, taşan sıvıyı gösterir. Batan kısım boyalıdır. Yukarı ok, kaldırma kuvvetinin yönünü ve göreli büyüklüğünü gösterir.",
@@ -231,7 +272,7 @@ const kaldirma: Record<string, FigureDef> = {
   },
   "Serbest yüzmede önce Fk=G yaz": {
     caption:
-      "Cismin yoğunluğunu değiştir: serbest yüzen homojen cisimde batan oran V_b/V = ρ_cisim/ρ_sıvı. Yoğunluk sıvınınkine ulaşınca cisim tamamen batar.",
+      "Serbest yüzen homojen cisimde batan oran V_b/V = ρ_cisim/ρ_sıvı. Cisimle sıvının özkütleleri eşit olduğunda cisim bütünüyle sıvı içinde askıda kalabilir.",
     alt: "Su yüzeyinde yüzen blok; suyun altında kalan kısmı boyalı, oran sürgüyle değişiyor.",
     param: { label: "Cisim yoğunluğu (kg/m³)", min: 100, max: 1000, step: 50, init: 600 },
     draw: (rho) => {

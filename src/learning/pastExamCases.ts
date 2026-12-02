@@ -1,4 +1,5 @@
 import { probabilityTeachingCase036, statisticsTeachingCase037 } from "./probabilityStatistics041Official";
+import { buoyancy2020Reference, buoyancy2020TeachingCase } from "./buoyancySourceConditions";
 import {
   lineAnglesTeachingCase042, triangleAnglesTeachingCase042, triangleSidesTeachingCase042,
 } from "./geometryConditions042Official";
@@ -23,6 +24,7 @@ export interface ExamTeachingCase {
 // Original teaching variants. The source references are verified separately;
 // these bodies are not advertised as verbatim official examination questions.
 export const examTeachingCases: Record<string, ExamTeachingCase> = {
+  [buoyancy2020Reference.id]: buoyancy2020TeachingCase,
   "2021-TYT-MAT-1": {
     prompt:
       "Boş bir kap 280 g, suyla tamamen doluyken 400 g geliyor. Aynı kap kısmen suyla doluyken 355 g geldiğine göre kapasitesinin kaçta kaçı suyla doludur? Kap her ölçümde aynıdır; suyun yoğunluğu değişmiyor.",

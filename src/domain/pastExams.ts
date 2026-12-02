@@ -1,4 +1,5 @@
 import { probabilityReference036, statisticsReference037 } from "../learning/probabilityStatistics041Official";
+import { buoyancy2020Reference } from "../learning/buoyancySourceConditions";
 import {
   lineAnglesReference042, triangleAnglesReference042, triangleSidesReference042,
 } from "../learning/geometryConditions042Official";
@@ -31,6 +32,7 @@ export interface PastExamReference {
 // Question bodies/images stay in their official PDFs or the user's local copy.
 // Every association below was checked on the question page and answer source.
 export const pastExamReferences: PastExamReference[] = [
+  buoyancy2020Reference,
   {
     id: "2021-TYT-MAT-1",
     bookletId: "2021-tyt",

@@ -53,3 +53,9 @@ Bu denetim yerel kaynak ve çalışma ağacını salt okunur kullandı. ÖSYM ki
 ## Üç ortamda kırılma ve tam yansıma
 
 2018 TYT Fen Bilimleri 7’de iki kaynak ışın çizimi ve dört yol olasılığı vardır. K’den L’ye yaklaşma ve K’den M’ye uzaklaşma, L > K > M sırasını verir. Uygun yollar II, III ve IV, anahtar E. 0.435.0 adayının ders ve Kopya Kağıdı örneği ortak gelme açısını korur. L’nin üç örnek kırıcılığı ile son geçişte normalden uzaklaşma, ara yüzey boyunca ilerleme ve tam yansıma çizilir. Örnek, kırıcılık sırasını ve sınırın göreli konumunu ayrı öğretir. [Resmî soru, fiziksel s.36](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=36) · [Resmî anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+## Üç batma koşulu ve 2020 TYT Fen 3
+
+0.485.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 1. sayfadaki serbest yüzme, tam batık bırakılma ve alttan iple denge çizimlerini özgün vektörlerle karşılaştırır. Oklar ortak kuvvet ölçeğindedir ve yoğunluğu değiştirince batan hacimle birlikte güncellenir. Tam batık bırakılmada aynı anda hareketin başlangıcı, iple tutulmada kuvvet dengesi gösterilir. Sayısal ilişki ek pratiktir.
+
+Fiziksel 4. sayfadaki 2020 TYT Fen 3 atfının resmî soru şekli fiziksel 37. ve basılı 35. sayfada, A anahtarı fiziksel 44. sayfada doğrulandı. Özgün öğretim kartında kökte sıvı çizgisi ve serbest blok bulunur. Çözüm açıldıkça iki denklem ve son durum şekli görünür. 0,55 L ve 0,50 L değerleri öğretim hesabına aittir. [Resmî soru](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=37) · [Resmî anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=44)

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.485.0 adayı · Kaldırma kuvveti
+
+Bir bloğun serbest yüzme, tam batık bırakılma ve alttan iple tutulma durumlarını karşılaştır. 2020 TYT Fen 3 bağlantısı özgün şekilli örnek ve adım adım çözüm içerir. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#üç-batma-koşulu-ve-2020-tyt-fen-3)
+
 # ÖSYM Mania 0.484.0 adayı · Eşlik provası
 
 Kesişen doğrularda aynı verilenlerden iki ayrı eş kenar çiftini çıkar. Konu anlatımı ve Kopya Kağıdı’nda 16 KAK ve 16 AKA/KKK alıştırmasının yanıtları ayrı açılır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--karışık-prova-ve-ters-açı)
