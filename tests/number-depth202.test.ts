@@ -3,9 +3,10 @@ import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
 import {
-  factorialBig202, factorialExamples202, factorialZeroRows202, parityExamples202, parityRows202,
+  factorialBig202, factorialExamples202, factorialZeroRows202, numberDepth202Supplements, parityExamples202, parityRows202,
   primeDecades202, primeExamples202, primesUpTo202,
 } from "../src/learning/numberDepth202";
+import { primePairExample, primePairTitle } from "../src/learning/numberConditionCases";
 
 const isPrime = (n: number) => n > 1 && Array.from({ length: Math.floor(Math.sqrt(n)) - 1 }, (_, i) => i + 2).every((d) => n % d !== 0);
 
@@ -19,14 +20,22 @@ describe("number depth 0.202.0", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
-      expect(shown.sections.at(-1)!.table?.layout).toBe("table");
-      expect(shown.examples.slice(-2)).toEqual(added);
+      const chapter = numberDepth202Supplements[id][0];
+      const followingTitles = id === "asal-sayilar" ? [primePairTitle] : [];
+      const expectedExamples = id === "asal-sayilar" ? [...added, primePairExample] : added;
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title))
+        .toEqual([chapter.title, ...followingTitles]);
+      expect(shown.sections[raw.sections.length].table).toBe(chapter.table);
+      expect(chapter.table.layout).toBe("table");
+      expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const sheet = studyCheatSheet(lessonTopic[id])!;
-      expect(sheet.sections.at(-1)!.table).toBe(shown.sections.at(-1)!.table);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(added.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(added.map(({ pitfall }) => pitfall));
+      expect(sheet.sections.slice(-1 - followingTitles.length).map(({ title }) => title))
+        .toEqual([chapter.title, ...followingTitles]);
+      expect(sheet.sections.at(-1 - followingTitles.length)!.table).toBe(chapter.table);
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title))
+        .toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
     }
   });
 

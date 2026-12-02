@@ -1,8 +1,8 @@
 {
-  "version": "0.405.0",
+  "version": "0.406.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Asal bölen adayını iki eşitlikte dene. Tanımlı işlemde her adayı kendi bölünebilme koşuluyla karşılaştır. İki örnek Kopya Kağıdı’nda açılır.",
-    "en": "Compare prime divisor candidates across two equations. Check each candidate for a piecewise operation against its divisibility conditions."
+    "tr": "Beş harfli dizilişte ayna çiftlerini birer kez say. Sesli ve sessiz başlayan iki durumu ders ve Kopya Kağıdı’nda ayrı karşılaştır.",
+    "en": "Count each mirrored pair once in a five-letter arrangement. Compare vowel-first and consonant-first cases in the lesson and sheet."
   }
 }

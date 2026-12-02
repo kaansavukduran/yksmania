@@ -6,6 +6,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
 import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
+import { mirrorLetterTitle } from "../src/learning/mirrorLetterCount";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
 // Forge062 TYT Matematik kaynak dersleri: rehberi olup figürü olmayan son 12
@@ -30,6 +31,7 @@ const COUNTS: Record<string, number> = {
 const ALL = Object.keys(COUNTS);
 const SUPPLEMENTS: Record<string, readonly string[]> = {
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
+  "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle],
   "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle],
 };
 const fig = (guide: string, title: string) => {
@@ -64,6 +66,7 @@ describe("Forge062 TYT Matematik kaynak dersleri bölüm figürleri", () => {
     const perm = "tyt-mat-permutasyon-kaynak-032";
     const repeat = "tyt-mat-tekrarli-permutasyon-kaynak-033";
     expect(Object.keys(sectionFigures[perm])).toEqual([
+      mirrorLetterTitle,
       "Her dolan yuva bir seçeneği eksiltir",
       "Sabit, gerekli ve yasak öğeler açık bir yuva hesabı ister",
       "Komşu olanları birlikte say, sadece önce gelenleri eşleştir",

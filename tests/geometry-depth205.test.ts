@@ -13,6 +13,7 @@ import {
   quadExamples205, quadExamples205Worked, quadSupplement205, similarityExamples205, similarityScales205,
   similaritySupplement205, trapezoidExamples205, trapezoidSets205, trapezoidSupplement205,
 } from "../src/learning/geometryDepth205";
+import { squareFrameTitle } from "../src/learning/parallelogramAreas";
 
 type Pt = [number, number];
 const added205 = {
@@ -118,7 +119,11 @@ describe("geometry depth 0.205.0", () => {
       }
     }
     // Daha önceki ekler korunur.
-    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.at(-2)!.title).toBe("Orta noktalarla iç kareyi kur");
+    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.slice(-3).map(({ title }) => title)).toEqual([
+      "Orta noktalarla iç kareyi kur",
+      quadSupplement205.title,
+      squareFrameTitle,
+    ]);
     expect(theorySupplements["tyt-geo-yamuk-deltoid-032"]).toHaveLength(2);
   });
 

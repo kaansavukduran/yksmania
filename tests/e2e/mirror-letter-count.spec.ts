@@ -1,0 +1,45 @@
+import { expect, test } from "@playwright/test";
+import { mirrorLetterExampleTitle, mirrorLetterTitle } from "../../src/learning/mirrorLetterCount";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("ayna çiftleri ve iki başlangıcın sayısı çevrimdışı güncellenir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const selector = `[data-section-figure="${mirrorLetterTitle}"]`;
+  const lesson = "tyt-mat-permutasyon-kaynak-032";
+  await page.goto(`./#/lesson?id=${lesson}`);
+  const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  const more = source.getByRole("button", { name: /Tümünü göster/ });
+  if (await more.isVisible()) await more.click();
+  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29"]')).toBeVisible();
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: mirrorLetterTitle, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const slider = figure.getByRole("slider", { name: "Sesli harf çeşidi", exact: true });
+  await expect(figure).toContainText("2 × 3 × 2 = 12 diziliş.");
+  await figure.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(figure).toContainText("3 × 2 × 3 = 18 diziliş.");
+  await slider.press("End");
+  await expect(figure).toContainText("3 × 4 × 3 = 36 diziliş.");
+  await slider.press("Home");
+  await expect(figure).toContainText("3 × 1 × 3 = 9 diziliş.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("ayna-harfleri-320.png") });
+
+  await page.goto(`./#/cheatsheets?topic=topic-${lesson}`);
+  const example = page.locator(".worked-example").filter({ hasText: mirrorLetterExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  const row = page.getByRole("row").filter({ hasText: "Sessiz başla" });
+  await expect(row.getByRole("cell").last()).toHaveAccessibleName("18");
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

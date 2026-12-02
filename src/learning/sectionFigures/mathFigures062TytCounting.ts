@@ -1,3 +1,5 @@
+import { mirrorLetterTitle } from "../mirrorLetterCount";
+import { mirrorLetterFigure } from "./mirrorLetterFigure";
 import { separatedPermutations032 } from "../separatedPermutationsSource032Model";
 import { waypointPaths033 } from "../waypointPathsSource033Model";
 import { experimentalProbabilityTitle } from "../experimentalProbability";
@@ -711,6 +713,7 @@ const bagTree: FigureDef = {
 
 export const mathFigures062TytCounting: Record<string, Record<string, FigureDef>> = {
   "tyt-mat-permutasyon-kaynak-032": {
+    [mirrorLetterTitle]: mirrorLetterFigure,
     "Her dolan yuva bir seçeneği eksiltir": slots,
     "Sabit, gerekli ve yasak öğeler açık bir yuva hesabı ister": digitSlots,
     "Komşu olanları birlikte say, sadece önce gelenleri eşleştir": adjacent,

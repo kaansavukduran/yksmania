@@ -95,6 +95,8 @@ import { divisibilityFifteenExample, divisibilityFifteenTable, divisibilityFifte
 
 import { divisionChoiceExample, divisionChoiceTable, divisionChoiceTitle, primePairExample, primePairTable, primePairTitle } from "./numberConditionCases";
 
+import { mirrorLetterExample, mirrorLetterTable, mirrorLetterTitle } from "./mirrorLetterCount";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -773,6 +775,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     sheetTitle: "Boşluklar",
     paragraphs: [],
     summary: "Dört sıradan kişi için beş boşluğun üçü seçilir. Her seçimde farklı A, B ve C altı sırada yerleşir. 4!·C(5,3)·3!=1.440.",
+  }, {
+    title: mirrorLetterTitle,
+    figureTitle: mirrorLetterTitle,
+    paragraphs: [
+      "Beş kutu iki yönden aynı okunacaksa ilk harf son harfi, ikinci harf dördüncü harfi belirler. Ortadaki üçüncü harf ayrı seçilir.",
+      "Sesli ve sessiz harflerin komşuluğu dönüşümlü olacaksa ilk tür seçilince beş kutunun türü belli olur. Her başlangıçta bağımsız seçimleri çarp. Birbiriyle kesişmeyen iki başlangıcı topla.",
+    ],
+    summary: "Ayna çiftlerini birer kez say. Sesli ve sessiz başlangıçları ayrı çarp, sonunda iki sonucu topla.",
+    appendSection: true,
+    table: mirrorLetterTable,
+    examples: [mirrorLetterExample],
   }],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.406.0 · Ayna çiftleriyle sayma
+
+Beş harfli dizilişte bağımsız seçilen üç yeri gör. Sesli ve sessiz başlangıçların sayılarını, farklı sesli harf adetleriyle karşılaştır. Kopya Kağıdı tabloyu ve örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-ayna-çiftleriyle-sayma)
+
 # ÖSYM Mania 0.405.0 · Adayı kendi koşuluyla sına
 
 Asal bölen adaylarını iki eşitlikte karşılaştır. Tanımlı işlemde 2’ye ve 5’e bölünebilme durumlarını ayrı seç. Asal Sayılar ve Bölme Bölünebilme dersleri aynı örnekleri Kopya Kağıdı’nda açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-asal-bölen-ve-tanımlı-işlem)

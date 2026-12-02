@@ -286,6 +286,8 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "physicalPage": 29,
+  "sharedTytTopics": ["topic-tyt-mat-permutasyon-kaynak-032"],
   "topicNote": "kısıtlı palindrom sayma",
   "pattern": "Harf ardışıklığı kısıtlarıyla beş harfli simetrik dizilişlerin sayısını bulma.",
   "skill": "Simetriden bağımsız konumları belirler, kısıtın ünlü-ünsüz dönüşümlü dizilişe zorladığını görür.",

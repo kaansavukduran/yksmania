@@ -5,6 +5,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { radicalValue203 } from "../src/learning/geometryDepth203";
+import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDistances";
 import {
   circleAngleRows206, circleAngleSupplement206, circleExamples206, fracValue206,
   polygonExamples206, polygonRows206, polygonSupplement206, powerExamples206, powerRows206, powerSignSupplement206,
@@ -53,23 +54,28 @@ describe("geometry and powers depth 0.206.0", () => {
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
-      expect(last.title).toBe(added.title);
-      expect(last.figureTitle).toBe(added.title);
-      expect(last.table?.layout).toBe("table");
-      expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      const followingSections = id === "tyt-geo-dik-prizmalar-032" ? [cubeCornerTitle] : [];
+      const followingExamples = id === "tyt-geo-dik-prizmalar-032" ? [cubeCornerExample] : [];
+      expect(shown.sections.slice(-1 - followingSections.length).map(({ title }) => title))
+        .toEqual([added.title, ...followingSections]);
+      const section = shown.sections.at(-1 - followingSections.length)!;
+      expect(section.figureTitle).toBe(added.title);
+      expect(section.table?.layout).toBe("table");
+      expect(section.table!.rows.every((row) => row.length === section.table!.headers.length)).toBe(true);
+      expect(shown.examples.slice(-2 - followingExamples.length)).toEqual([...examples, ...followingExamples]);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       // Earlier supplements of the same lesson stay in place before the new one.
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(theorySupplements[id]!.at(-1 - followingSections.length)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
-      expect(sheetSection.table).toBe(last.table);
+      const sheetSection = sheet.sections.at(-1 - followingSections.length)!;
+      expect(sheetSection.table).toBe(section.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.title);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-2 - followingExamples.length).map(({ title }) => title))
+        .toEqual([...examples, ...followingExamples].map(({ title }) => title));
+      expect(sheet.cautions.slice(-2 - followingExamples.length))
+        .toEqual([...examples, ...followingExamples].map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         expect(`${example.title} ${example.prompt} ${example.answer}`).not.toMatch(/ÖSYM|resmî|resmi sınav/i);
