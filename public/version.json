@@ -1,8 +1,8 @@
 {
-  "version": "0.491.0",
+  "version": "0.492.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir prizmayı düşeyden ikiye ayır. Parçalar tek başına, yan yana ve üst üste dururken zemindeki yükü, temas alanını ve basıncı aynı çizimde karşılaştır.",
-    "en": "Cut a prism lengthwise and compare the supported weight, contact area, and pressure for four different arrangements."
+    "tr": "Basınç konusuna 2021 ve 2022 TYT kaynak bağlantıları eklendi. Özgün çalışmalarda römork yükü ile su jetinin yükselmesini çizim, ipucu ve çözümle incele.",
+    "en": "Study wheel contact pressure and pipe jets with original diagrams, hints, and solutions linked to verified past exam pages."
   }
 }

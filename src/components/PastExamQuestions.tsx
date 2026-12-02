@@ -19,6 +19,13 @@ function TeachingCase({ id }: { id: string }) {
       {item.illustrations?.figures.map((figure) => (
         <SourceQuestionFigure key={figure.title} figure={figure} />
       ))}
+      {item.hint && (
+        <details>
+          <summary>İpucu</summary>
+          <p>{item.hint.message}</p>
+          <SourceQuestionFigure figure={item.hint.figure} />
+        </details>
+      )}
       <ol>
         {item.steps.slice(0, count).map((step, i) => {
           const illustration = item.illustrations?.steps[i];

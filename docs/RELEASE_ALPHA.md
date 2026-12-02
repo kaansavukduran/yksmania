@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.492.0 adayı · Tekerleğin yükü, suyun yükselişi
+
+İki özgün uygulama 2021 ve 2022 TYT Fen 3 kaynak sayfalarına bağlanır. Aracın temasını ve boru kesitini çizimden oku. İpucu ve çözüm adımlarını ayrı aç. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#basınçta-2021-ve-2022-tyt-fen-3)
 # ÖSYM Mania 0.491.0 adayı · Kesilmiş prizmayı yerleştir
 
 Prizmanın tek yarım, yan yana ve üst üste düzenini aç. Dört satırlı tabloda zeminin taşıdığı yükü, temas alanını ve basıncı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#katı-basıncında-temas-alanı-ve-zemin-tepkisi)

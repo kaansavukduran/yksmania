@@ -1,3 +1,4 @@
+import { cartPressureReference, cartPressureTeachingCase, pipePressureReference, pipePressureTeachingCase } from "./pressureOfficialCases";
 import { probabilityTeachingCase036, statisticsTeachingCase037 } from "./probabilityStatistics041Official";
 import { buoyancy2020Reference, buoyancy2020TeachingCase } from "./buoyancySourceConditions";
 import {
@@ -14,6 +15,7 @@ import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 export interface ExamTeachingCase {
   prompt: string;
   steps: string[];
+  hint?: { message: string; figure: SourceQuestionFigureSpec };
   answer: string;
   pitfall: string;
   illustrations?: {
@@ -362,4 +364,6 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   "2025-TYT-MAT-29": permutationTeachingCase032,
   "2018-TYT-MAT-28": repeatedPermutationTeachingCase033,
   [buoyancy2020Reference.id]: buoyancy2020TeachingCase,
+  [cartPressureReference.id]: cartPressureTeachingCase,
+  [pipePressureReference.id]: pipePressureTeachingCase,
 };

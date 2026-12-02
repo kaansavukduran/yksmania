@@ -1,3 +1,4 @@
+import { cartPressureReference, pipePressureReference } from "../learning/pressureOfficialCases";
 import { probabilityReference036, statisticsReference037 } from "../learning/probabilityStatistics041Official";
 import { buoyancy2020Reference } from "../learning/buoyancySourceConditions";
 import {
@@ -549,6 +550,8 @@ export const pastExamReferences: PastExamReference[] = [
   triangleAnglesReference042,
   triangleSidesReference042,
   buoyancy2020Reference,
+  cartPressureReference,
+  pipePressureReference,
 ];
 // Selected companion links leave all earlier source records and their topic lists intact.
 const sourceCompanionReferences: Record<string, readonly string[]> = {
