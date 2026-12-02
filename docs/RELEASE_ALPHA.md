@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.4 · Aynı iki üçgenden iki dörtgen
+
+Kareyi köşegeninden ayır ve iki parçayı paralelkenar oluşturacak biçimde birleştir. Ders ve Kopya Kağıdı alanı, çevreyi ve dış kenarların değişimini aynı çizimde gösterir. Kubad-Abad motifinden hareketle iki kareyi döndürerek ortak sekizgeni bul. [Kazanım ve kaynak](TTKB2026_TYT_GEOMETRI.md#iki-parçayla-dörtgen)
+
 # ÖSYM Mania 0.347.3 · Üçgende açılar ve geometri terimleri
 
 Ali Kuşçu’nun matematik eseri ve Atatürk’ün Geometri kitabı Üçgende Açılar dersine eklendi. Çizim, tek açının adını bütün üçgenden ayırır ve Kopya Kağıdı’nda da görünür. [Kaynaklar](TTKB2026_TYT_GEOMETRI.md#geometri-terimleri)

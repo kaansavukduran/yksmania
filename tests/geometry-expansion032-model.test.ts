@@ -1,4 +1,5 @@
 import { describe, it, expect } from "vitest";
+import { quadrilateralReassemblyFigure } from "../src/learning/quadrilateralReassembly";
 import {
   polygon032,
   trapezoid032,
@@ -16,6 +17,23 @@ const shoelace = (p: { x: number; y: number }[]) =>
     }, 0),
   ) / 2;
 describe("032 geometric quantities are independent of illustration projection", () => {
+  it("reassembles the same two right triangles without changing their area", () => {
+    const tiles = quadrilateralReassemblyFigure.draw(0, 1).els.filter((element) => element.k === "poly");
+    expect(tiles).toHaveLength(4);
+    for (const { ps } of tiles) {
+      expect(shoelace(ps.map(([x, y]) => ({ x, y })))).toBe(18);
+      const lengths = ps.map(([x, y], index) => {
+        const [nextX, nextY] = ps[(index + 1) % ps.length];
+        return Math.hypot(x - nextX, y - nextY);
+      }).sort((a, b) => a - b);
+      expect(lengths.slice(0, 2)).toEqual([6, 6]);
+      expect(lengths[2]).toBeCloseTo(6 * Math.sqrt(2));
+    }
+    const [a, b, c] = tiles[2].ps;
+    const [e] = tiles[3].ps;
+    expect(tiles[3].ps.slice(1)).toEqual([c, b]);
+    expect(shoelace([a, b, e, c].map(([x, y]) => ({ x, y })))).toBe(36);
+  });
   it("triangulates every supported regular polygon with the correct combinatorics and actual side lengths", () => {
     for (let n = 3; n <= 12; n++) {
       const m = polygon032(n, 7);

@@ -46,6 +46,37 @@ const learning = (s: AppState) => ({
   unlocked: s.unlocked,
   examSessions: s.examSessions,
 });
+
+test("two triangle pieces change the perimeter while keeping the area offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const selector = 'figure[data-section-figure="İki üçgenle kareden paralelkenara"]';
+  await page.goto("./#/lesson?id=tyt-geo-dortgen-hiyerarsi-032");
+  const lesson = page.locator(`.guide-section ${selector}`);
+  await expect(lesson).toContainText("Toplam alan 36 cm²");
+  await expect(lesson).toContainText("Karenin çevresi 24 cm");
+  await lesson.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(lesson).toContainText("toplam alanı 36 cm²");
+  await expect(lesson).toContainText("yaklaşık 28,97 cm");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dortgen-hiyerarsi-032");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await expect(sheet.getByRole("img")).toHaveAccessibleName(/aynı ölçekte/);
+  await sheet.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(sheet).toContainText("yaklaşık 28,97 cm");
+  const motif = page.locator('.cheat-section figure[data-section-figure="Sekiz köşeli motifi karelerden oku"]');
+  await expect(motif).toContainText("Dört eş kenar, dört dik açı");
+  await motif.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(motif).toContainText("Ortak alanın 8 kenarı var");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 async function open(page: Page, id: string) {
   await page.goto(`/#/lesson?id=tyt-geo-${id}-032`);
   const lab = page.locator(".g032-lab");
