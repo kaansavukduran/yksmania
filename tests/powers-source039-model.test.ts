@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { powerAnatomyFigure, sourceLogAxis } from "../src/learning/sectionFigures/powersSourceDiagrams";
 import { powersScaleFromSource } from "../src/learning/sectionFigures/powersScaleFromSource";
 import {
   power039Fraction as F, power039IntegerPower, power039Anatomy,
@@ -86,4 +87,21 @@ it("rebuilds the two official givens and scales only after finding the amount pe
     expect(scaled.readout?.[0]).toContain(scientific);
   }
   expect(729 * 10 ** 6).toBe(30 ** 6);
+});
+
+it("matches exponent to factor count and puts source values at actual logarithmic coordinates", () => {
+  for (const exponent of [1, 2, 3, 4, 5]) {
+    const anatomy = powerAnatomyFigure.draw(exponent, 0, -1);
+    expect(anatomy.els.filter((el) => el.k === "poly")).toHaveLength(exponent);
+    expect(anatomy.readout?.[1]).toContain(String(2 ** exponent));
+  }
+  const expectedTicks = ["10⁻⁶", "10⁻³", "10⁰", "10³", "10⁶", "10⁹"];
+  for (const [step, value] of [810_000_000, 0.00042].entries()) {
+    const axis = sourceLogAxis.draw(0, step, -1);
+    const x = axis.els.find((el) => el.k === "pt")?.p[0];
+    expect(x).toBeCloseTo(12 * (Math.log10(value) + 6) / 15, 12);
+    const ticks = axis.els.filter((el) => el.k === "text").filter((el) => expectedTicks.includes(el.s));
+    expect(ticks.map((el) => el.s)).toEqual(expectedTicks);
+    expect(ticks.map((el) => el.p[0])).toEqual([0, 2.4, 4.8, 7.2, 9.6, 12]);
+  }
 });

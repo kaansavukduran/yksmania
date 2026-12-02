@@ -35,3 +35,39 @@ test("both source givens and the per-school diagram open in the offline lesson a
   }
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("counts actual factors and marks both source values on an offline logarithmic axis", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
+  for (const [path, section] of [
+    [`./#/lesson?id=${lesson}`, ".guide-section"],
+    [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
+  ]) {
+    await page.goto(path);
+    const anatomySelector = `${section} figure[data-section-figure="Taban ve üs çarpımı nasıl gösterir"]`;
+    const anatomy = page.locator(anatomySelector);
+    await expect(anatomy).toContainText("2⁴ = 2 · 2 · 2 · 2 = 16");
+    const count = anatomy.getByRole("slider", { name: "Çarpan sayısı" });
+    await count.press("End");
+    await expect(anatomy).toContainText("2⁵ = 2 · 2 · 2 · 2 · 2 = 32");
+    expect((await page.evaluate(svgLayoutAudit, { scope: anatomySelector, figuresOnly: true, explore: true })).issues).toEqual([]);
+
+    const axisSelector = `${section} figure[data-section-figure="10’un kuvvetlerinde gerçek konum"]`;
+    const axis = page.locator(axisSelector);
+    const graphic = axis.getByRole("img");
+    await expect(graphic.getByText("8,1 × 10⁸", { exact: true })).toBeVisible();
+    await expect(axis).toContainText("8,9085");
+    await expect(graphic.getByText("10⁹", { exact: true })).toBeVisible();
+    await axis.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+    await expect(graphic.getByText("4,2 × 10⁻⁴", { exact: true })).toBeVisible();
+    await expect(axis).toContainText("0,00042");
+    expect((await page.evaluate(svgLayoutAudit, { scope: axisSelector, figuresOnly: true, explore: true })).issues).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  }
+  expect(learning(await storage(page))).toEqual(before);
+});

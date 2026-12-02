@@ -103,3 +103,7 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 ### Üslü Sayılar · Günlük veriden birim başına
 
 0.474.1, Üslü Sayılar 1.3.0 kâğıdının fiziksel 9. sayfası ile 2019 MSÜ Temel Matematik 2. sorusunun fiziksel 24., basılı 22. sayfasını karşılaştırır. Kamu spotunun iki verisi aynı çizime alındı. Bir okulun karşılığı ile farklı hedef okul sayıları üç adımda açılır. ÖSYM kitapçığında cevap E ve değer 30⁶ olarak görülür. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2019/MSU/internetkitapcigi07042019.pdf#page=24)
+
+### Üslü Sayılar · Çarpan ve ölçek
+
+0.475.0 adayı Üslü Sayılar 1.3.0 fiziksel 2. ve 4. sayfalardaki iki öğretim çizimini konu ve Kopya Kağıdı’na bağlar. Taban 2, üs 1 ile 5 arasında değişir. 8,1 × 10⁸ ve 4,2 × 10⁻⁴, 10 üzeri eksi 6 ile 10 üzeri 9 arasında konumlandırılır.

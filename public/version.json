@@ -1,8 +1,8 @@
 {
-  "version": "0.474.1",
+  "version": "0.475.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgenlerde eşlik ve benzerliği yeni çizimlerle karşılaştır. Üslü Sayılar’da bir kamu spotunun iki verisini birleştir ve okul sayısını değiştirerek toplamı denetle.",
-    "en": "Explore triangle congruence, similarity, and per-unit scaling using the two givens from an official practice source."
+    "tr": "Üslü Sayılar’da 2’nin kuvvetini gerçek çarpan sayısına bağla. Büyük ve küçük iki sayının 10’un kuvvetleri üzerindeki gerçek yerini konu anlatımında ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Count factors in a power, then place a large and a small number on the same logarithmic scale."
   }
 }

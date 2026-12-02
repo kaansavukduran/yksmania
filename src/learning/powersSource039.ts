@@ -29,6 +29,7 @@ export const powersSource039Pack: Powers039Pack = {
     {
       code: "S01",
       title: "Çarpan sayısını sıkıştıran bir yazım",
+      figureTitle: "Taban ve üs çarpımı nasıl gösterir",
       paragraphs: [
         "3+3+3+3=4·3, eşit terimlerin toplamını kısaltır. 3·3·3·3=3^4 ise eşit çarpanların çarpımını kısaltır. Bu iki işlem farklıdır: 4·3=12, 3^4=81. a^n yazımında a taban, n üstür. Pozitif tam sayı n, a’nın kaç kez çarpan olduğunu söyler. 2^5 beş tane 2’nin çarpımıdır; 2 ile 5’in çarpımı değildir.",
         "Bu ünitede tam sayı üsler negatif, sıfır ve pozitif tam sayıları; rasyonel üsler tam sayıların paydası sıfır olmayan oranlarını anlatır. Gerçek sayılar sayı doğrusundaki değerlerdir. Önce kesir işlemlerini ve işlem sırasını hatırla: çarpma/bölme, toplama/çıkarmadan önce yapılır. Kesrin paydası 0 olamaz. Her yeni kuvvet kuralında hangi ifadelerin tanımlı olduğunu ayrıca denetle.",
@@ -417,6 +418,14 @@ export const powersSource039Pack: Powers039Pack = {
         "(9²·27)/3⁴ ifadesinde 9=3^□ ve 27=3^□. Payın toplam üssünü □ kutusuna yaz. Paydanın 4 üssünü çıkardıktan sonra sonucu bul. Kutuları doldurduğunda “Ortak tabana çevirirken boşlukları doldur” başlıklı örnekte çözümü adım adım aç.",
         "Şimdi dört kısa işlem dene: 3²+3³’ü ortak çarpanla bul. (5²)³’ü tek kuvvet ve sayı olarak yaz. 5^-2’nin değerini ve işaretini gerekçelendir. 0,0009’u bilimsel gösterime çevirip geri aç. Sonuçları “Dört yanlışın ilk bozulduğu adım” örneğini açarak karşılaştır; ilk hatalı geçişi düzelt ve farklı sayılarla yeniden dene.",
       ],
+    },
+    {
+      code: "S41",
+      title: "10’un kuvvetlerinde gerçek konum",
+      paragraphs: [
+        "10⁻⁶, 10⁻³, 10⁰, 10³, 10⁶ ve 10⁹ aynı genişlikte aralıklarla gösteriliyor. Her adım 1000 kat. 8,1 × 10⁸ işareti 10⁹’a yakın, ancak biraz solundadır. Küçük sayıya geçip 4,2 × 10⁻⁴ işaretinin 10⁻⁶ ve 10⁻³ arasına geldiğini denetle.",
+      ],
+      figureTitle: "10’un kuvvetlerinde gerçek konum",
     },
   ],
   examples: [
@@ -2901,6 +2910,7 @@ export const powersSource039Pack: Powers039Pack = {
   sheet: [
     {
       title: "Tanım ve parantez",
+      figureTitle: "Taban ve üs çarpımı nasıl gösterir",
       text: [
         "a^n, n pozitif tam sayıysa n tane a çarpanıdır. 3⁴=81;4·3=12.",
         "-2⁴=-16; (-2)⁴=16. Tek üslerde değerlerin çakışması genel eşitlik değildir.",
@@ -2986,6 +2996,7 @@ export const powersSource039Pack: Powers039Pack = {
     },
     {
       title: "Eksen ve süreç",
+      figureTitle: "10’un kuvvetlerinde gerçek konum",
       text: [
         "Logaritmik eksende eşit aralık eşit oran demektir;8,1×10⁸,10⁹’un tam üstünde değildir. Yaklaşık konumu 8,9085’tir.",
         "Başlangıç N adım 0’dadır. Pozitif q için adım t: Nq^t. 200·2⁶=12800;80·(1/2)⁴=5.",
