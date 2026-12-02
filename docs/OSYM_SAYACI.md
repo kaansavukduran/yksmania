@@ -237,3 +237,7 @@ Fiziksel 40’taki 13. soruda saf su, K ve L’nin donma başlangıçları 0, �
 2025 TYT Fen 19’un soy ağacında 2 numara aa. Etkilenen kızı 4, annesi 1’in de a verdiğini kanıtlar. Etkilenmemiş oğlu 5 babadan a, anneden A aldığı için Aa. 6 aa ise 5 ve 6’nın her çocuğu en az bir a taşır. 3 numaranın AA veya Aa olduğu kesinleşmediğinden II zorunlu çıkmaz. Fiziksel 43 anahtarı C. Uygulamadaki özgün soy ağacı aynı çıkarımı farklı kişilerle gösterir, çocuk sonuçları AA ve Aa eş için ayrı açılır. [Soru çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=41)
 
 2025 TYT Fen 15’teki taşıyıcı yapı, mevcut özgün glikoz sorusunda verilenlerden yararlanarak çizildi. Soru kökünde 6 ve 2 birim ile taşıyıcı var. İpucu derişim, yön ve enerji gözlemini ayırır. Net ok ve kolaylaştırılmış difüzyonla uyumluluk gerekçesi çözüm açılınca görünür. [ÖSYM zar çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=40)
+
+### 2026 TYT 36 · Deltoid ve dik üçgen
+
+Fiziksel 35. sayfada iki şekil ve fiziksel 45. sayfada B anahtarı görüldü. Birincil uygulama karşılığı Yamuk ve Deltoid, ortak karşılık Dik Üçgen. Üç kanadın kısa kenarı 6 ve uzun kenarı 14. Ortak 120° açıdan 3 ve 13 birimlik köşegen parçaları bulunur. [Kaynak görsel](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35)

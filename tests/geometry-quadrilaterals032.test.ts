@@ -1,3 +1,4 @@
+import { turbineGeometry } from "../src/learning/deltoidTurbine";
 import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import {
@@ -197,4 +198,22 @@ describe("032 dörtgen öğretimi: koşul, bağımsız aritmetik ve cevap bağla
     expect(shoelace(rectangle)).toBe(48);
     expect(8 * -8 + 6 * 6).not.toBe(0);
   });
+});
+
+it("places three equal wings on shared short sides and derives the 2026 source diagonal", () => {
+  for (const outer of [12, 13, 14, 15, 16]) {
+    const g = turbineGeometry(outer);
+    const distance = (a: readonly number[], b: readonly number[]) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+    expect(distance(g.joint, g.left)).toBeCloseTo(6, 12);
+    expect(distance(g.joint, g.rightEdge)).toBeCloseTo(6, 12);
+    expect(distance(g.left, g.tip)).toBeCloseTo(outer, 12);
+    expect(distance(g.rightEdge, g.tip)).toBeCloseTo(outer, 12);
+    expect(distance(g.joint, g.middle)).toBe(3);
+    expect(g.diagonal).toBeCloseTo(3 + Math.sqrt(outer ** 2 - 27), 12);
+    for (const [index, wing] of g.wings.entries()) {
+      const neighbor = g.wings[(index + 1) % 3];
+      expect(distance(wing[1], neighbor[3])).toBeCloseTo(0, 12);
+    }
+  }
+  expect(turbineGeometry(14).diagonal).toBe(16);
 });

@@ -1,3 +1,4 @@
+import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
 import { photoelectricArrivalSupplement } from "./photoelectricArrival";
@@ -1432,7 +1433,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "13 ve 20 yan kenarlar, BD=24. Yarım BD=12’den diğer köşegen parçaları 5 ve 16 çıkar. Alan 252, çevre 66.",
     sheetTitle: "Deltoid",
-  }, trapezoidSupplement205],
+  }, trapezoidSupplement205, turbineSupplement],
   "faiz-problemleri": [{
     title: "Ayı ve günü oranla aynı döneme çevir",
     figureTitle: "Ayı ve günü oranla aynı döneme çevir",

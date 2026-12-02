@@ -93,6 +93,14 @@ describe("processed ÖSYM booklets", () => {
     }
   });
 
+  it("links 2026 TYT 36 directly from Deltoid and preserves its right-triangle mapping", () => {
+    const topic = "topic-tyt-geo-yamuk-deltoid-032";
+    expect(rowsForTopic(osymRows, topic)).toContainEqual(expect.objectContaining({
+      y: 2026, e: "TYT", q: 36, a: "B", physicalPage: 35, form: "şekil",
+      topic, topic2: "topic-tyt-geo-dik-ucgen-031",
+    }));
+  });
+
   it("places verified triangle-angle and auxiliary-line questions on their detailed topics", () => {
     const angles = "topic-tyt-geo-ucgende-acilar-031";
     const centers = "topic-tyt-geo-ucgen-merkezleri-031";

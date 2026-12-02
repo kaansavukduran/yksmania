@@ -1,8 +1,8 @@
 {
-  "version": "0.479.0",
+  "version": "0.480.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üslü Sayılar’da dört örneği önce doğrudan hesapla, sonra kısa yolu aç. Ortak taban, aynı üs, ortak çarpan ve bilimsel yazım koşullarını sonuçla birlikte karşılaştır.",
-    "en": "Compare direct and shorter methods for four exponent and scientific notation examples."
+    "tr": "Üç deltoidin birleştiği noktadaki açıyı ölç ve ana köşegeni iki dik üçgenle hesapla. 2026 TYT 36, Deltoid dersinin ÖSYM arşivinde doğrudan açılır.",
+    "en": "Explore the three-kite rotor and its diagonal, with a direct archive link to 2026 TYT question 36."
   }
 }

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.480.0 adayı · Üç deltoidin ortak açısı
+
+Bir kanadı seç ve 120°’yi ikiye böl. Köşegeni adım adım hesapla. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#deltoid--üç-kanadın-ortak-köşesi)
+
 # ÖSYM Mania 0.479.0 adayı · Aynı değere iki yol
 
 Dört üslü ifade için doğrudan hesap ve kısa yol arasında geç. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--doğrudan-ve-kısa-yol)

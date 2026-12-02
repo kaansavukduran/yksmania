@@ -142,3 +142,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Eş ölçüler ve şekil ölçeği · OGM
 
 0.474.0 adayı OGM “Üçgenlerde Eşlik ve Benzerlik” fiziksel 1. sayfasındaki eş doğru parçaları ve açılar ile benzer eşkenar üçgenleri ve çemberleri derste ve Kopya Kağıdı’nda gösterir. Ölçüler öğretim için seçildi. Açı açıklığı ve ölçek çizimin kendi verisinden hesaplanır.
+
+### Deltoid · Üç kanadın ortak köşesi
+
+0.480.0 adayı 2026 TYT Temel Matematik 36 için fiziksel 35., basılı 33. sayfadaki iki çizimi yeniden oluşturur. 6 ve 14 birimlik kenarlar kullanılır. Cevap anahtarının fiziksel 45. sayfasında 36 B’dir. İlk adım değerleri verir. 120°, 60° ve köşegen sonucu adım adım açılır. Deltoid birincil konu olarak bağlandı ve dik üçgen bağı korunuyor. [Resmî kitapçık ve şekil](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35) · [Resmî cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)

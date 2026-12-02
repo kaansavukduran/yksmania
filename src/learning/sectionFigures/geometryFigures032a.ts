@@ -1,3 +1,4 @@
+import { turbineFigure, turbineTitle } from "../deltoidTurbine";
 import { quadrilateralReassemblyFigure, quadrilateralReassemblyTitle } from "../quadrilateralReassembly";
 import { tileMotifFigure, tileMotifTitle } from "../tileMotif";
 import {
@@ -722,6 +723,7 @@ const dortgenHiyerarsi: Record<string, FigureDef> = {
 };
 
 const yamukDeltoid: Record<string, FigureDef> = {
+  [turbineTitle]: turbineFigure,
   "İsimden önce verilen dörtgeni oku": {
     caption:
       "AB ∥ CD ise AB ve CD tabandır, AD ve BC yan kenardır. AC ve BD ise köşegendir; bir köşegen yan kenar değildir.",

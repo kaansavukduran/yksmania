@@ -1924,7 +1924,7 @@
   "a": "B",
   "c": "TYT-GEO-12",
   "c2": "TYT-GEO-05",
-  "topic": null,
+  "topic": "topic-tyt-geo-yamuk-deltoid-032",
   "topic2": "topic-tyt-geo-dik-ucgen-031",
   "topicNote": "deltoit ve merkez açı",
   "pattern": "Üç deltoit bir noktada birleşerek oluşan biçimde bir deltoidin uzun köşegenini bulma.",

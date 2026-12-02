@@ -13,6 +13,7 @@ import {
   quadExamples205, quadExamples205Worked, quadSupplement205, similarityExamples205, similarityScales205,
   similaritySupplement205, trapezoidExamples205, trapezoidSets205, trapezoidSupplement205,
 } from "../src/learning/geometryDepth205";
+import { turbineTitle } from "../src/learning/deltoidTurbine";
 import { squareFrameTitle } from "../src/learning/parallelogramAreas";
 import { layeredFoldTitle } from "../src/learning/shadowsAndFolds";
 
@@ -126,7 +127,11 @@ describe("geometry depth 0.205.0", () => {
       squareFrameTitle,
       layeredFoldTitle,
     ]);
-    expect(theorySupplements["tyt-geo-yamuk-deltoid-032"]).toHaveLength(2);
+    expect(theorySupplements["tyt-geo-yamuk-deltoid-032"]?.map(({ title }) => title)).toEqual([
+      "Deltoidde alanı dört dik üçgenle tamamla",
+      trapezoidSupplement205.title,
+      turbineTitle,
+    ]);
   });
 
   it("recomputes every center row with floating-point constructions", () => {
