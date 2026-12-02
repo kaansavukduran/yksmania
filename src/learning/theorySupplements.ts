@@ -87,6 +87,8 @@ import { triangleBearingExample, triangleBearingTable, triangleBearingTitle } fr
 
 import { cubeCornerExample, cubeCornerTable, cubeCornerTitle } from "./cubeCornerDistances";
 
+import { counterexampleTable, divisorCounterexample, implicationFigureTitle, implicationSignsExample, implicationSignsTable } from "./logicSourceExamples";
+
 interface TheorySupplement {
   title: string;
   figureTitle?: string;
@@ -1096,13 +1098,22 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Altı A×B ikilisinden (2;2) ve (2;3) çıkar. Dört ikili kalır. (2;1) kalır.",
   }],
   "mantik-onerme": [{
-    title: "İse yalnız doğru öncül ve yanlış sonuçta yanlıştır",
-    figureTitle: "İse yalnız doğru öncül ve yanlış sonuçta yanlıştır",
+    title: implicationFigureTitle,
+    figureTitle: implicationFigureTitle,
     paragraphs: [],
+    summary: "Koşul yanlışsa öncül doğru, sonuç yanlış. Önce doğruluk değerlerini belirle, sonra sayıların işaretlerini bul.",
+    table: implicationSignsTable,
+    examples: [implicationSignsExample],
   }, {
     title: "Koşullu önermenin dört biçimini ayır",
     tableLayout: "table",
     paragraphs: [],
+  }, {
+    title: "Her için karşı örnek, bazı için tanık ara",
+    paragraphs: [],
+    summary: "Karşı örnek genel iddianın öncüllerini sağlar ve sonucunu yanlış yapar.",
+    table: counterexampleTable,
+    examples: [divisorCounterexample],
   }],
   "kumeler": [{
     title: "Üç kümenin ayrık bölgelerini içten dışa doldur",

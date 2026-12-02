@@ -377,12 +377,18 @@ const deMorgan: FigureDef = {
 const implication: FigureDef = {
   caption:
     "p ⇒ q doğruluk tablosu: yalnız p = 1 ve q = 0 satırında 0 (vurgulu satır); diğer üç durumda 1. Son sütun p′ ∨ q her satırda aynı değeri verir: p ⇒ q ≡ p′ ∨ q. Öncül yanlışken koşul biçimsel olarak doğrudur; bu bir nedensellik iddiası değildir.",
-  alt: "Dört sütunlu tablo: p, q, p ⇒ q, p′ ∨ q; ikinci satırda (1, 0) iki sonuç sütununda da 0 ve uyarı rengiyle vurgulu.",
-  draw: () => {
-    const els = truthTable(["p", "q", "p ⇒ q", "p′ ∨ q"], [(p, q) => (p && !q ? 0 : 1), (p, q) => (!p || q ? 1 : 0)], (_r, _c, val) => (val ? "a" : "warn"), 1.7);
+  alt: "Dört sütunlu tablo: p, q, p ⇒ q, p′ ∨ q. İkinci satırda doğru öncül ve yanlış sonuç için koşul 0. Seçilen satırın doğruluğu metin olarak da verilir.",
+  steps: ROWS.map(([p, q]) => `Öncül ${p}, sonuç ${q}`),
+  draw: (_value, step) => {
+    const [p, q] = ROWS[step] ?? ROWS[0];
+    const isFalse = p === 1 && q === 0;
+    const els = truthTable(["p", "q", "p ⇒ q", "p′ ∨ q"], [(p, q) => (p && !q ? 0 : 1), (p, q) => (!p || q ? 1 : 0)], (row, _column, value) => {
+      if (row === step) return value ? "b" : "warn";
+      return value ? "muted" : "warn";
+    }, 1.7);
     els.push(txt(v(4 * 1.7 + 0.3, 2 * 0.72 + 0.36), "kural bozulur", "e", { tone: "warn", small: true, bold: true }));
     els.push(...pad(-0.3, 3.9, 10.6, -0.3));
-    return { els, readout: ["Tek yanlış satır: doğru öncül, yanlış sonuç.", "p, q için yeterli; q, p için gereklidir."] };
+    return { els, readout: [`Öncül ${p}, sonuç ${q}. Koşul ${isFalse ? "yanlış" : "doğru"}.`, "Tek yanlış satır: doğru öncül, yanlış sonuç.", "p, q için yeterli; q, p için gereklidir."] };
   },
 };
 

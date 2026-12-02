@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.402.0 · Yanlış koşul ve karşı örnek
+
+Doğruluk tablosunda öncül ve sonuç satırlarını seç. Yanlış koşuldan sayı işaretlerini çıkar ve bir bölünebilme iddiasını karşı örnekle sına. İki örnek ayrı Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-mantık-ve-karşı-örnek)
+
 # ÖSYM Mania 0.401.0 · Üç küpte köşe uzaklığı
 
 Düz sıra ve L biçimindeki küp düzenlerini karşılaştır. Aynı hesap, iki köşeyi çizimde birleştirir ve üç dik farkı gösterir. Kopya Kağıdı tabloyu ve yeni çözümü açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-birim-küpler)
