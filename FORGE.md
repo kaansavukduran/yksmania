@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.454.0 · ÖSYM görsel kayıt tablosu
+
+Soru dizinindeki dört görsel biçim, gerçek fiziksel PDF adresi olanlar ve adresi bekleyenler olarak raporlanır. Uygulamadaki kök, şık, ipucu ve çözüm görselleri aynı raporda kendi sayımıyla görünür. [Konu kapsamı](docs/KONU_KAPSAMI.md#ösym-kitapçıklarındaki-görsel-soru-kayıtları)
+
 ## 0.453.0 · Otozomal çekinik soy ağacı
 
 2025 TYT Fen 19 fiziksel 41 ve anahtar C doğrulandı. Özgün üç adımlı soy ağacı, kesin a aleli ile eşin genotipine bağlı sonuçları ayrı gösterir. Aynı model Kopya Kağıdı’nın adımlarında kullanılır. [Kaynak karşılaştırması](docs/OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)

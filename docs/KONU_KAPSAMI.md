@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.453.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.454.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -73,6 +73,29 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | **Toplam** | 6671 | 57 | 3 | 58 | 1421 | 58 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
+
+## ÖSYM kitapçıklarındaki görsel soru kayıtları
+
+Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu tablodan çıkarıldı. Dört biçim sütunu, dizinde fiziksel PDF adresi bulunan satırların kayıtlı ana biçimini sayar. Son sütunda fiziksel adresi bekleyen bu dört biçim yer alır. Soru kökü, seçenek ve çözümdeki çizimler ayrı denetlenir. [Soru dizini](OSYM_SAYACI.md#derslere-göre-soru-yerleşimi)
+
+| Ders | Soru kaydı | Fiziksel adresi var | Şekil | Grafik | Tablo | Harita | Görsel biçimli, adresi açık |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| TYT Türkçe | 360 | 80 | 0 | 0 | 0 | 0 | 0 |
+| TYT Matematik | 268 | 66 | 26 | 7 | 4 | 0 | 82 |
+| TYT Geometri | 91 | 91 | 76 | 0 | 0 | 0 | 0 |
+| TYT Fizik | 63 | 63 | 25 | 5 | 5 | 0 | 0 |
+| TYT Kimya | 63 | 21 | 0 | 0 | 4 | 0 | 11 |
+| TYT Biyoloji | 54 | 18 | 6 | 0 | 0 | 0 | 13 |
+| TYT Tarih | 45 | 10 | 0 | 0 | 0 | 1 | 0 |
+| TYT Coğrafya | 45 | 10 | 1 | 1 | 0 | 3 | 17 |
+| TYT Felsefe | 90 | 21 | 0 | 0 | 0 | 0 | 0 |
+| TYT Din | 45 | 10 | 0 | 0 | 0 | 0 | 1 |
+| AYT Matematik | 273 | 149 | 13 | 18 | 1 | 0 | 34 |
+| AYT Geometri | 87 | 51 | 32 | 0 | 0 | 0 | 22 |
+| AYT Fizik | 126 | 56 | 25 | 3 | 0 | 0 | 33 |
+| AYT Kimya | 117 | 54 | 3 | 2 | 1 | 0 | 15 |
+| AYT Biyoloji | 117 | 54 | 7 | 3 | 0 | 0 | 9 |
+| **Toplam** | 1844 | 754 | 214 | 39 | 15 | 4 | 237 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 

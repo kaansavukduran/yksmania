@@ -1,8 +1,8 @@
 {
-  "version": "0.453.0",
+  "version": "0.454.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Soy ağacında hangi alelin kesin geçtiğini çizimden izle. İki eş genotipinin sonuçlarını ayrı incele ve aynı örneği Kopya Kağıdı’nda aç.",
-    "en": "Trace a guaranteed allele in the pedigree, compare two possible partner genotypes and open the same example in the cheat sheet."
+    "tr": "Konu kapsamı raporu, resmî kitapçık dizinindeki şekil, grafik, tablo ve harita kayıtlarını derslere göre sayıyor. Fiziksel sayfası açık olanlar ayrı gösteriliyor.",
+    "en": "The course coverage report counts official question forms by subject and shows which diagrams, graphs, tables and maps still need verified page links."
   }
 }

@@ -16,7 +16,7 @@ const server = await createServer({
 });
 try {
   const [plan, content, guides, sheets, videos, academy, foundations, figures, figureIds,
-    questionView, practice, help, sources, conceptHelp] = await Promise.all([
+    questionView, practice, help, sources, conceptHelp, official] = await Promise.all([
     "/src/domain/studyPlan.ts",
     "/src/domain/content.ts",
     "/src/learning/guides/index.ts",
@@ -31,6 +31,7 @@ try {
     "/src/learning/questionHelp.ts",
     "/src/learning/sourceExercises024.ts",
     "/src/learning/sectionFigures/hintFigure.ts",
+    "/src/learning/osym/index.ts",
   ].map((path) => server.ssrLoadModule(path)));
   const { rows: sourceProgress } = JSON.parse(await readFile(join(root, "docs/ILERLEME.json"), "utf8"));
   const { version } = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
@@ -248,6 +249,34 @@ try {
     ...sourceProgress.map((entry, i) => rowText(entry.name, subjectTallies[i])),
     rowText("**Toplam**", cardKeys.map((_, i) => subjectTallies.reduce((sum, values) => sum + values[i], 0))),
     "", "Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.",
+  );
+  const visualForms = ["şekil", "grafik", "tablo", "harita"];
+  const emptyBookletVisuals = () => ({ rows: 0, addressed: 0, withoutPage: 0, ...Object.fromEntries(visualForms.map((form) => [form, 0])) });
+  const bookletVisualsBySubject = new Map();
+  for (const question of official.osymRows) {
+    if (question.a === "iptal") continue;
+    const tally = bookletVisualsBySubject.get(question.subject) ?? emptyBookletVisuals();
+    const visual = visualForms.includes(question.form);
+    tally.rows++;
+    if (question.physicalPage) {
+      tally.addressed++;
+      if (visual) tally[question.form]++;
+    } else if (visual) {
+      tally.withoutPage++;
+    }
+    bookletVisualsBySubject.set(question.subject, tally);
+  }
+  const bookletValues = (tally) => [tally.rows, tally.addressed, ...visualForms.map((form) => tally[form]), tally.withoutPage];
+  const bookletTallies = sourceProgress.map(({ id }) => bookletValues(bookletVisualsBySubject.get(id) ?? emptyBookletVisuals()));
+  table.push(
+    "", "## ÖSYM kitapçıklarındaki görsel soru kayıtları", "",
+    "Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu tablodan çıkarıldı. Dört biçim sütunu, dizinde fiziksel PDF adresi bulunan satırların kayıtlı ana biçimini sayar. Son sütunda fiziksel adresi bekleyen bu dört biçim yer alır. Soru kökü, seçenek ve çözümdeki çizimler ayrı denetlenir. [Soru dizini](OSYM_SAYACI.md#derslere-göre-soru-yerleşimi)",
+    "",
+    "| Ders | Soru kaydı | Fiziksel adresi var | Şekil | Grafik | Tablo | Harita | Görsel biçimli, adresi açık |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ...sourceProgress.map((entry, i) => rowText(entry.name, bookletTallies[i])),
+    rowText("**Toplam**", bookletValues(emptyBookletVisuals()).map((_, i) =>
+      bookletTallies.reduce((sum, values) => sum + values[i], 0))),
   );
   table.push("", "[Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)", "",
     "[Derslere göre 2026 TTKB kapsam kontrolü ve açık maddeler](TTKB2026_KAPSAM.md)", "");

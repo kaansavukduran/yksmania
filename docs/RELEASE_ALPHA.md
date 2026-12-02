@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.454.0 · Kitapçık görselleri için kapsam tablosu
+
+Konu kapsamı raporunda resmî soru dizininin dört görsel biçimi derslere göre gösterilir. Fiziksel adresi açık görsel kayıtlar ayrı okunur. [Görsel kayıt tablosu](KONU_KAPSAMI.md#ösym-kitapçıklarındaki-görsel-soru-kayıtları)
+
 # ÖSYM Mania 0.453.0 · Soy ağacında kesin alel
 
 Bir ebeveynden kesin gelen aleli izle. Diğer ebeveynin iki olası genotipini ayrı aç ve sonucu Kopya Kağıdı’nda kontrol et. [Kitapçık karşılaştırması](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
