@@ -1,8 +1,8 @@
 {
-  "version": "0.407.0",
+  "version": "0.408.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dörtyüzlüde iki robotun yollarını seç. Karşılaşma olasılığını ders ve Kopya Kağıdı’ndaki dokuz durumla hesapla.",
-    "en": "Choose the routes of two robots on a tetrahedron. Count nine outcomes in the lesson and cheat sheet."
+    "tr": "Limit ve süreklilikte açık ve dolu noktaları karşılaştır. Bölüm koşulunu ve iki birleşimi ders ve Kopya Kağıdı’nda denetle.",
+    "en": "Compare open and closed points. Explore when the quotient rule applies and how two piecewise joints meet."
   }
 }

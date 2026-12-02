@@ -1,4 +1,5 @@
-import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -182,10 +183,75 @@ const mirror: FigureDef = {
   },
 };
 
+const quotientLimit: FigureDef = {
+  caption: "Ortak limiti değiştir. Kesişen doğru parçalarının açık noktası yaklaşımı gösterir. Dolu noktalar x = 1’deki iki ayrı değerdir.",
+  alt: "İki eğik doğru, x = 1’de aynı açık uçta buluşur. Biri daha dik. İki dolu nokta ortak uçtan bir birim yukarıda ve aşağıda.",
+  param: { label: "Ortak limit", min: 0, max: 2, step: 2, init: 0 },
+  draw: (common) => {
+    const { pivot, fNear, gNear, fAtPoint, gAtPoint, ratioLimit } = limitNeighborhood;
+    const els = axes(-0.22, 2.2, -1.52, 3.65, [1], [-1, 1, 2, 3]);
+    els.push(
+      seg(v(pivot, -1.28), v(pivot, 3.35), { tone: "muted", dash: true, thin: true }),
+      seg(v(0.43, fNear(0.43, common)), v(pivot, common), { tone: "b", bold: true }),
+      seg(v(pivot, common), v(1.65, fNear(1.65, common)), { tone: "b", bold: true }),
+      seg(v(0.43, gNear(0.43, common)), v(pivot, common), { tone: "c", bold: true }),
+      seg(v(pivot, common), v(1.86, gNear(1.86, common)), { tone: "c", bold: true }),
+      pt(v(pivot, common), undefined, "ne", "ink", true),
+      pt(v(pivot, fAtPoint(common)), undefined, "ne", "b"),
+      pt(v(pivot, gAtPoint(common)), undefined, "ne", "c"),
+    );
+    return {
+      els,
+      readout: [
+        `Dolu noktalar: f(1) = ${fmt(fAtPoint(common))}, g(1) = ${fmt(gAtPoint(common))}. İki limit de ${common}.`,
+        `Farkın limiti ${common} − ${common} = 0. Bölümün limiti ${ratioLimit(common)}.`,
+        common === 0 ? "0/0’da bölüm kuralı sonuç vermez. Çevrede ortak çarpanı ayır: 2(x − 1)/(x − 1) = 2."
+          : "Paydanın limiti sıfırdan farklı. Bölümün limiti 2/2 = 1.",
+      ],
+    };
+  },
+};
+
+const continuityJoints: FigureDef = {
+  caption: "Orta parçanın eğimini değiştir. Model sol uçta 6’yı korur. Sağ uçta, dolu noktanın dış daldaki açık uca ulaşıp ulaşmadığını denetle.",
+  alt: "İki dış parabol ve aralarında düz bir orta parça. Dolu uçlar, kapalı orta aralığa ait. Dış dallar sınır noktalarında açık uçla biter.",
+  steps: ["Sol uç x = −1", "Sağ uç x = 2"],
+  param: { label: "Orta parçanın eğimi a", min: -2, max: 0, step: 1, init: 0 },
+  draw: (slope, step) => {
+    const { first, second, left, right, middle } = jointLimits;
+    const leftY = left(first);
+    const outsideRightY = right(second);
+    const middleRightY = middle(second, slope);
+    const focus = step === 0 ? first : second;
+    const els = axes(-3.05, 4.2, -0.4, 7.2, [-1, 2], [3, 6]);
+    els.push(
+      seg(v(focus, 0), v(focus, 6.6), { tone: "muted", dash: true, thin: true }),
+      plot(left, -2.75, first, "b"),
+      seg(v(first, leftY), v(second, middleRightY), { tone: "ink", bold: true }),
+      plot(right, second, 3.7, "c"),
+      pt(v(first, leftY), undefined, "ne", "ink"),
+      pt(v(second, middleRightY), undefined, "ne", "ink"),
+    );
+    if (outsideRightY !== middleRightY) {
+      els.push(pt(v(second, outsideRightY), undefined, "ne", "c", true));
+    }
+    return {
+      els,
+      readout: [
+        `a = ${fmt(slope)}, b = ${fmt(6 + slope)}. Sol uçta iki dalın değeri ${leftY}.`,
+        `Sağ uçta orta parça ${middleRightY}, dış dalın limiti ${outsideRightY}.`,
+        outsideRightY === middleRightY ? "İki birleşim de sürekli." : "Sol birleşim sürekli. Sağ birleşimde değerler farklı.",
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
     "Ortak çarpanı silerken deliği koru": hole,
+    [quotientLimitTitle]: quotientLimit,
+    [continuityJointsTitle]: continuityJoints,
   },
   "ayt-turev-alma-kurallari": {
     "Türev küçük aralıktaki değişimi ölçer": secant,

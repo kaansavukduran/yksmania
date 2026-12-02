@@ -334,7 +334,8 @@
   "trap": "Limit eşitliğinden fonksiyon değerlerinin de eşit olduğunu çıkarmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2018,
@@ -353,7 +354,8 @@
   "trap": "Kırılma noktasında komşu parçanın yanlış formülünü kullanmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2018,

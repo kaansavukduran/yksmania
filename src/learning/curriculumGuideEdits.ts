@@ -7,9 +7,13 @@ import { transformerExtraScope, transformerNumericalExamples, transformerObserva
 
 import { circuitElementsExample } from "./circuitElements";
 import { resonanceObservationExample } from "./resonanceObservation";
+import { rationalizationScope } from "./limitConditions";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  "ayt-limit-sureklilik": {
+    examples: { updates: { "Eşlenik": { scopeNote: rationalizationScope } } },
+  },
   transformatorler: {
     examples: {
       additions: [{ index: 0, item: transformerObservationExample }],

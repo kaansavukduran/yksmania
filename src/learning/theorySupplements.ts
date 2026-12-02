@@ -97,6 +97,7 @@ import { divisionChoiceExample, divisionChoiceTable, divisionChoiceTitle, primeP
 
 import { mirrorLetterExample, mirrorLetterTable, mirrorLetterTitle } from "./mirrorLetterCount";
 import { tetraMeetingExample, tetraMeetingTable, tetraMeetingTitle } from "./tetrahedronMeeting";
+import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, quotientLimitExample, quotientLimitTable, quotientLimitTitle, rationalizationScope } from "./limitConditions";
 
 interface TheorySupplement {
   title: string;
@@ -115,6 +116,33 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-limit-sureklilik": [{
+    title: "Köklü farkta eşlenikle çarp",
+    paragraphs: [rationalizationScope],
+    summary: rationalizationScope,
+  }, {
+    title: quotientLimitTitle,
+    figureTitle: quotientLimitTitle,
+    paragraphs: [
+      "İki fonksiyonun sonlu limiti aynı L ise farkın limiti L − L = 0. Limit, noktanın çevresindeki davranışa dayandığı için f ve g’nin o noktadaki değerleri farklı olabilir.",
+      "L sıfırdan farklıysa bölümün limiti L/L = 1. L = 0 ise önce bölümün çevrede tanımlı olup olmadığını ve nasıl sadeleştiğini denetle. Şekilde iki doğru 0’a giderken bölüm 2, ortak yaklaşım 2 olduğunda bölüm 1 olur.",
+    ],
+    summary: "Ortak sonlu limit farkı sıfır yapar. Bölümü 1 bulmak için ortak limitin sıfırdan farklı olduğunu denetle.",
+    appendSection: true,
+    table: quotientLimitTable,
+    examples: [quotientLimitExample],
+  }, {
+    title: continuityJointsTitle,
+    figureTitle: continuityJointsTitle,
+    paragraphs: [
+      "Parça değişen her noktada sol yaklaşımı, nokta değerini ve sağ yaklaşımı ayrı yaz. Burada orta aralık iki ucu da içeriyor. Sol uçta dış dal 6, sağ uçta dış dal 3 değerine yaklaşıyor.",
+      "Sürgü orta dalın eğimini değiştirirken sabiti ilk birleşimi koruyacak biçimde ayarlar. İkinci birleşim yalnız a = −1, b = 5 iken kapanır.",
+    ],
+    summary: "−a + b = 6 ve 2a + b = 3 eşitlikleri iki farklı uçtan gelir. Birini sağlamak tüm fonksiyonu sürekli yapmaz.",
+    appendSection: true,
+    table: continuityJointsTable,
+    examples: [continuityJointsExample],
+  }],
   transformatorler: [{
     title: transformerObservationSection,
     figureTitle: transformerObservationTitle,

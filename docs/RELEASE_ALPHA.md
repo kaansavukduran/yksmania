@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.408.0 · Limit ve süreklilik grafikleri
+
+Ortak limit sıfır olduğunda iki fonksiyonun bölümünü karşı örnekle incele. Orta parçanın eğimini değiştirerek parçalı bir fonksiyonun iki birleşimini denetle. İki model ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-ortak-limit-ve-süreklilik)
+
 # ÖSYM Mania 0.407.0 · Dörtyüzlüde karşılaşma
 
 İki robotun yollarını seç. Ortak ayrıtı, ortak hedefi ve ayrı yolları çizimde gör. Olasılık dersi ve Kopya Kağıdı dokuz yol çiftini aynı tabloda gösterir. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-dörtyüzlüde-karşılaşma)
