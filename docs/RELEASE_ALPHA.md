@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.473.0 adayı · Eşlik ölçütleri
+
+Üç farklı verilenle eş üçgenleri çiz. Yansıtılmış üçgende hangi açı ve kenarların karşılıklı olduğunu seç. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-eşlik--ogm-örnekleri)
+
 # ÖSYM Mania 0.472.0 adayı · Paralellik ve kenar oranı
 
 Önce 7 birimlik kesiti hesapla. E noktası kayınca aynı koşulun neden kalktığını çizimle denetle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--paralellik-kalkınca)

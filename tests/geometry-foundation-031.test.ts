@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
-import { dist } from "../src/learning/sectionFigures/figureKit";
+import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
+import { ogmCongruenceFigure } from "../src/learning/geometryCongruenceOgm";
 import {
   geometryFoundation031Guides as guides,
   geometryFoundation031Lessons as lessons,
@@ -29,6 +30,27 @@ const answer = (unit: number, number: number) => {
 };
 
 describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () => {
+  it("represents the actual OGM congruence measurements in each mirrored pair", () => {
+    for (const pick of [0, 1, 2]) {
+      const [left, right] = ogmCongruenceFigure.draw(0, 0, pick).els.filter((element) => element.k === "poly");
+      const lengths = ([a, b, c]: typeof left.ps) => [dist(a, b), dist(a, c), dist(b, c)];
+      const sides = lengths(left.ps);
+      lengths(right.ps).forEach((side, index) => expect(side).toBeCloseTo(sides[index], 9));
+      const [a, b, c] = left.ps;
+      if (pick === 0) {
+        expect(sides[0]).toBeCloseTo(9, 9);
+        expect(sides[1]).toBeCloseTo(12, 9);
+        expect(angleAt(a, b, c)).toBeCloseTo(55, 9);
+      } else if (pick === 1) {
+        expect(sides[0]).toBeCloseTo(6, 9);
+        expect(angleAt(a, b, c)).toBeCloseTo(50, 9);
+        expect(angleAt(b, a, c)).toBeCloseTo(65, 9);
+      } else {
+        [4, 6, 8].forEach((side, index) => expect(sides[index]).toBeCloseTo(side, 9));
+      }
+    }
+  });
+
   it("adds actual parallel bases and exact scale only at the second AA stage", () => {
     const figure = geometryFigures031["tyt-geo-eslik-benzerlik-031"]["Benzerliği hangi veriler kanıtlar?"];
     for (const step of [0, 1]) {

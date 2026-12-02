@@ -134,3 +134,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Benzerlik · paralellik kalkınca
 
 0.472.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 10 ve 12 Y2/Y3 maddeleri ve koşul onarımını açar. AD = 5, DB = 10, BC = 21 ile paralel kesit 7. E, AC’nin ortasına kayınca AD/AB = 1/3 ile AE/AC = 1/2 ayrılır. Üçgen kenarları 6–8–10 ile 9–12–15 için oran 3/2, alan oranı 9/4. S. 3’ün 25/49 alan oranı örneği de kısa alıştırmada yer alır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+## Üçgende Eşlik · OGM örnekleri
+
+0.473.0 adayı OGM Materyal 9. sınıf Üçgenlerde Eşlik ve Benzerlik tek fiziksel sayfasındaki KAK, AKA ve KKK eşlik çizimlerini yeniden kurar. Verilenler 9 ve 12 ile 55°, 50° ve 65° ile 6, ardından 4–6–8. Karşılıklı kenarların ölçüleri ve açıların yerleri aynıdır. Ders ve Kopya Kağıdı aynı modeli kullanır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)

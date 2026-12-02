@@ -74,6 +74,7 @@ import { similarityApplicationsSupplement } from "./similarityApplications";
 import { similarityConditionsSupplements } from "./similarityConditions";
 import { similarityRecallSupplement } from "./similarityRecall";
 import { similarityParallelSupplement } from "./similarityParallel";
+import { ogmCongruenceSupplement } from "./geometryCongruenceOgm";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -537,6 +538,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...similarityConditionsSupplements,
     similarityRecallSupplement,
     similarityParallelSupplement,
+    ogmCongruenceSupplement,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

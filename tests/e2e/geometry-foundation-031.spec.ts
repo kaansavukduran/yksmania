@@ -555,6 +555,36 @@ test("similarity stops using the same ratio when the point moves off the paralle
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("OGM congruence figures show the exact three sets of givens offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const selector = 'figure[data-section-figure="Üç eşlik ölçütünü çizimde dene"]';
+  const model = page.locator(`.guide-section ${selector}`);
+  await expect(model.getByRole("img").getByText("55°", { exact: true })).toHaveCount(2);
+  await model.getByRole("button", { name: "Açı–kenar–açı", exact: true }).press("Enter");
+  await expect(model.getByRole("img").getByText("50°", { exact: true })).toHaveCount(2);
+  await expect(model).not.toContainText("180° − 50° − 65° = 65°");
+  await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(model).toContainText("180° − 50° − 65° = 65°");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("img").getByText("KKK", { exact: true }).click();
+  await expect(sheet.getByRole("img").getByText("8", { exact: true })).toHaveCount(2);
+  await sheet.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(sheet).toContainText("KKK eşliğiyle ABC ≅ DEF");
+  await expect(sheet.locator("..").getByRole("table").getByRole("row")).toHaveCount(4);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

@@ -1,8 +1,8 @@
 {
-  "version": "0.472.0",
+  "version": "0.473.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgende paralel kesitin uzunluğunu bul. E noktası kayınca adımın hangi varsayıma bağlı olduğunu ve iki kenar oranının nasıl ayrıldığını gör.",
-    "en": "Find the parallel cut, then move a point to see when the side ratios no longer match."
+    "tr": "Eşlikte üç ölçütü örneklerle karşılaştır. Yansıtılan üçgende kenarları ve açıyı tek tek eşleştir. KAK, AKA ve KKK ile hangi bilginin yeterli olduğunu gör.",
+    "en": "Compare three congruence criteria using mirrored triangles and precise given sides and angles."
   }
 }
