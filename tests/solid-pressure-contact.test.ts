@@ -29,7 +29,9 @@ it("attaches the two exact faces, conversion table and step figure to both reade
   const firstTitle = "Santimetrekareden pascala geç";
   expect(guide?.examples.find(({ title }) => title === firstTitle)?.answer).toBe("4000 Pa = 4 kPa.");
   expect(sheet?.examples.find(({ title }) => title === firstTitle)?.answer).toBe("4000 Pa = 4 kPa. 4000 Pa · 0,015 m² = 60 N.");
-  const secondTitle = "İp ile zeminin taşıdığı yükü ayır";
+  const secondTitle = "Destek varken zemindeki basınç";
+  expect(guide?.examples.filter(({ answer }) => answer.startsWith("2500 Pa"))).toHaveLength(1);
+  expect(sheet?.examples.filter(({ answer }) => answer.startsWith("2500 Pa"))).toHaveLength(1);
   const guidedStep = guide?.examples.find(({ title }) => title === secondTitle)?.steps[1];
   expect(typeof guidedStep === "object" ? guidedStep.figureTitle : undefined).toBe(blockSupportTitle);
   expect(sheet?.examples.find(({ title }) => title === secondTitle)?.stepFigures?.[1]).toBe(blockSupportTitle);

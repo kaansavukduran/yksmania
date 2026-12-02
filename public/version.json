@@ -1,8 +1,8 @@
 {
-  "version": "0.493.0",
+  "version": "0.494.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Derinliği değiştirip aynı noktada suyun basınç katkısını ve atmosferle birlikte toplam basıncı ayrı grafik ölçeklerinde incele. Çözüm Kopya Kağıdı’nda da açılır.",
-    "en": "Move the depth marker and compare the water pressure contribution and the total pressure at the same point."
+    "tr": "Yağ ve suyun taban basıncına katkısını ayrı hesapla. U borusunda yağ kalınlığını değiştir ve bağlı suyun iki tarafta hangi düzeye geldiğini çizimde izle.",
+    "en": "Compare the pressure contributions from oil and water and see their shared level in an open U-tube."
   }
 }

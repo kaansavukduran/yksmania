@@ -93,20 +93,6 @@ const examples: WorkedExample[] = [
     check: "4000 Pa · 0,015 m² = 60 N.",
     pitfall: "Formülde 150 cm² doğrudan kullanılırsa çıkan birim N/cm² olur. Bu sayı pascal değildir.",
   },
-  {
-    title: "İp ile zeminin taşıdığı yükü ayır",
-    scopeNote: "Ek pratik",
-    prompt: "8 kg’lık blok 0,02 m² yüzeyiyle yatay zeminde. İp 30 N yukarı çekiyor ve blok dengede. g = 10 m/s². Zemine yapılan basıncı bul.",
-    strategy: "Önce üç düşey kuvvetin yönünü belirle. Basınç için zeminin taşıdığı yükü kullan.",
-    steps: [
-      { label: "Ağırlığı hesapla", explanation: "8 kg’lık kütlenin ağırlığı aşağı yönlü 80 N’dur.", expression: "8 · 10 = 80 N" },
-      { label: "Dengeyi kur", explanation: "Tepki ve ip yukarı, ağırlık aşağı. Çizimde F ipi, N zeminin tepkisini gösterir.", expression: "N + 30 = 80 N", figureTitle: blockSupportTitle },
-      { label: "Basıncı bul", explanation: "Zemine aktarılan 50 N’luk kuvvet 0,02 m² alana dağılır.", expression: "50 / 0,02 = 2500 Pa" },
-    ],
-    answer: "2500 Pa.",
-    check: "İp yokken 4000 Pa. Aynı büyüklükte aşağı itişte 5500 Pa. Yukarı çekiş 80 N’ı aşarsa basınç sıfır.",
-    pitfall: "Denge denkleminde ipi unutup 80 N’un tamamını zemine yükleme. Zemin cismi aşağı çekemez.",
-  },
 ];
 
 export const solidPressureContactSupplements = [
@@ -132,6 +118,7 @@ export const solidPressureContactSupplements = [
     appendSection: true as const,
     paragraphs: ["Cisim duruyorsa zemin tepkisi ve uygulanan düşey kuvvetin toplamı ağırlığı dengeler. İp yukarı çekince tepki azalır. El aşağı bastırınca tepki artar. Aynı taban alanında basınç da tepkiyle birlikte değişir.", "Yukarı kuvvet ağırlığa eşit olduğunda zeminin taşıdığı yük sıfırdır. Çekiş daha büyükse cisim yükselmeye başlar ve temas kesilir."],
     summary: "Temas varsa zemin tepkisi 80 − F newtondur. Temas kesilirse tepki ve basınç sıfırdır. Basınç, tepkinin 0,02 m²’ye bölümüdür.",
+    workedStep: { title: "Destek varken zemindeki basınç", index: 1 },
     examples,
   },
 ];

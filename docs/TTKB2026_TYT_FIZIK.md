@@ -89,3 +89,7 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 12. sayfadaki iki sınav bağı, özgün 
 ## Derinlik grafiğinde su ve atmosfer
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 3. sayfadaki derinlik–basınç grafiği, 0, 0,5 ve 1 m yatay işaretleri ve 0, 5, 10 kPa değerleriyle çizilir. Toplam görünümde yüzey 100 kPa ve diğer işaretler 105, 110 kPa. İki eğim de 10 kPa/m. Fiziksel 8. sayfa Ö4’te aynı 0,8 m noktasının su katkısı 8 kPa, toplam basıncı 108 kPa. Ders ve Kopya Kağıdı sürgüyü ve hesap adımını paylaşır.
+
+## Yağ ve suyun ayrı katkısı
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 8. sayfa Ö5 ve açık U borusu, iki çizim ve iki çözüm adımıyla ders ve Kopya Kağıdı’na bağlandı. 0,30 m yağ ve 0,40 m su için tabandaki sıvı katkısı 2400 + 4000 = 6400 Pa. Aynı hava basıncına açık U borusunda 0,25 m yağ, aynı düzeyin üstünde 0,20 m suya karşılık gelir. Sabit su hacminde eş kesitli iki koldaki yükselme ve alçalma eşittir. Ö2’nin mevcut çözümüne 30 N'luk ip çizimi eklendi, aynı sayılarla ikinci bir örnek açılmıyor.

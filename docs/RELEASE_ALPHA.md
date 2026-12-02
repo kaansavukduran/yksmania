@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.494.0 adayı · Yağ ve su aynı kapta
+
+Katman kalınlığını değiştir ve basınç katkılarını ayrı oku. Açık U borusunda yağ-su sınırıyla suyun kendi yüzeyini karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#yağ-ve-suyun-ayrı-katkısı)
 # ÖSYM Mania 0.493.0 adayı · Derindeki basınç
 
 Derinliği sürgüyle seç. Suyun katkısı ve toplam basınç arasında geçerken grafiğin yüzey değerini oku. Çözümlü örnek ders ve Kopya Kağıdı’nda açılır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#derinlik-grafiğinde-su-ve-atmosfer)

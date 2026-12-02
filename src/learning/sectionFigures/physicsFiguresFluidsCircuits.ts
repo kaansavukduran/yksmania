@@ -1,3 +1,4 @@
+import { sourceOilWaterFigures } from "../sourceLayerPressure";
 import { depthPressureFigure, depthPressureTitle } from "../hydrostaticPressureReference";
 import { prismRearrangementFigure, prismRearrangementTitle } from "../prismPressureRearrangement";
 import { solidPressureContactFigures } from "../solidPressureContact";
@@ -65,6 +66,7 @@ const meter = (c: V, letter: string, tone: "a" | "c"): El[] => [circle(c, 0.32, 
 
 const basinc: Record<string, FigureDef> = {
   ...solidPressureContactFigures,
+  ...sourceOilWaterFigures,
   [depthPressureTitle]: depthPressureFigure,
   [prismRearrangementTitle]: prismRearrangementFigure,
   ...mebiAtomizerFigures,
