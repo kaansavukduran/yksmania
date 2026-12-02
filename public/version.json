@@ -1,8 +1,8 @@
 {
-  "version": "0.465.0",
+  "version": "0.465.1",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Geometri’de yardımcı elemanları, dörtgenleri, prizma açınımını ve dik üçgenleri yeni çizimlerle çalış. Bugün kartında Aion sola bakar.",
-    "en": "Study triangle measurements, quadrilaterals, prism nets and right triangles with the new figures. Aion faces left on the Today card."
+    "tr": "Dik üçgende yatay ve düşey bileşenleri çizimde ölç. Tanjant, sinüs ve kosinüsün paydalarını adım adım karşılaştır.",
+    "en": "Measure horizontal and vertical components in a right triangle. Compare the denominators of tangent, sine and cosine step by step."
   }
 }

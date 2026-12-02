@@ -84,6 +84,41 @@ test("right triangle worksheet models explain the perimeter and fixed reach offl
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("right triangle projections and ratio repair work offline without awarding progress", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const projections = page.locator('.guide-section figure[data-section-figure="Eğik uzunluğu iki dik bileşene ayır"]');
+  await expect(projections.getByRole("img")).toHaveAccessibleName(/Eğik kenar 8 birimdir/);
+  await expect(projections).not.toContainText("4√3 br");
+  const next = projections.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(projections).toContainText("Yatay: 8 · cos 60° = 4 br. Düşey: 8 · sin 60° = 4√3 br.");
+  const angle = projections.getByRole("slider", { name: "Yatayla yapılan açı" });
+  await angle.press("ArrowLeft");
+  await expect(angle).toHaveValue("45");
+  await expect(projections).toContainText("Yatay: 8 · cos 45° = 4√2 br. Düşey: 8 · sin 45° = 4√2 br.");
+  await angle.press("ArrowLeft");
+  await expect(angle).toHaveValue("30");
+  await next.press("Enter");
+  await expect(projections).toContainText("Kareler toplamı 48 + 16 = 64 = 8²");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const repair = page.locator('.cheat-section figure[data-section-figure="Tanjantta doğru paydayı seç"]');
+  const step = repair.getByRole("button", { name: "İleri", exact: true });
+  await step.press("Enter");
+  await expect(repair).toContainText("tan θ = 7/24");
+  await step.press("Enter");
+  await expect(repair).toContainText("cos θ = 24/25. 7/25 ise sin θ’dır");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

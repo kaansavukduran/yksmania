@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
+import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
+import { dist } from "../src/learning/sectionFigures/figureKit";
 import {
   geometryFoundation031Guides as guides,
   geometryFoundation031Lessons as lessons,
@@ -193,6 +195,26 @@ describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () =
     expect(
       question(3, 7).guidance!.optionReasons[question(3, 7).answer],
     ).toContain("125");
+  });
+
+  it("bileşen çiziminde eğik uzunluğu ve dikliği her açıda korur", () => {
+    for (const [angle, horizontal, vertical] of [
+      [30, 4 * Math.sqrt(3), 4],
+      [45, 4 * Math.sqrt(2), 4 * Math.sqrt(2)],
+      [60, 4, 4 * Math.sqrt(3)],
+    ]) {
+      const triangle = componentFigure.draw(angle, 2, -1).els.find((el) => el.k === "poly")!;
+      const [origin, foot, tip] = triangle.ps;
+      expect(foot[1]).toBe(origin[1]);
+      expect(tip[0]).toBe(foot[0]);
+      expect(dist(origin, foot)).toBeCloseTo(horizontal, 12);
+      expect(dist(foot, tip)).toBeCloseTo(vertical, 12);
+      expect(dist(origin, tip)).toBeCloseTo(8, 12);
+    }
+    const repair = ratioRepairFigure.draw(0, 2, -1).els.find((el) => el.k === "poly")!;
+    const [origin, foot, tip] = repair.ps;
+    expect(dist(foot, tip) / dist(origin, foot)).toBe(7 / 24);
+    expect(dist(origin, foot) / dist(origin, tip)).toBe(24 / 25);
   });
 
   it("benzerlikte karşılıklı parçayı, yönü ve alanın karesini ayırır", () => {

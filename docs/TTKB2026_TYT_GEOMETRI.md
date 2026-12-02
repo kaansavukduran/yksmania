@@ -57,6 +57,10 @@ TTKB 2026 PDF’sinin fiziksel 129. sayfasında 9.4.2.1(c) karşılıklı yardı
 
 0.337.0, Dik Üçgenler Kopya Kağıdı 5.2’nin fiziksel 2. sayfasındaki koordinat çizimini ve metinle verilen alan ispatını işler. Birinci modelde A(0; 0), B(6; 0), C(0; 8) ve H(3,84; 2,88) eş aralıklı eksenlerde görünür. İkinci model aynı dört dik üçgenle iç karenin alanını görsel olarak türetir. Okunabilir değerler, çözüm ve çizimler aynı ölçüleri kullanır. 2026 TTKB fiziksel 131’de `9.4.4.1–2`. Belgenin diğer sayfa ve maddeleri özel kaynak kaydında açık. [Resmî kazanımlar](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=131) · [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
 
+## Dik Üçgenler · bileşenler ve oran onarımı
+
+0.465.1 adayı, Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 10’daki Q-T ve Q-TR maddelerini, s. 12’deki gerekçelerle eşleştirir. Yeni çizimler önce verilenleri, sonra işlemi açar. 8 birim ve 60° için yatay 4, düşey 4√3 birim bulunur. 7–24–25 üçgeninde tanjantın paydası 24, kosinüsün paydası 25’tir. Kaynaktaki örnekler ders ve Kopya Kağıdı’na işlendi. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
 ## Yerleşimi doğrulanacak başlıklar
 
 - `11.2.1.3–4`, s. 140, doğrunun eğimi/denklemi ve noktanın doğruya uzaklığı, AYT Geometri `detail-404`/`dogrunun-analitigi` altında bulundu.

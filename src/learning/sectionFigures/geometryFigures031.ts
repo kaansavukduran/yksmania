@@ -3,6 +3,7 @@ import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle } from "../rightTriangleWorksheet";
+import { componentFigure, componentTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
 import {
   add,
   ang,
@@ -838,6 +839,8 @@ const ucgenEsitsizligi: Record<string, FigureDef> = {
 const dikUcgen: Record<string, FigureDef> = {
   [perimeterTriangleTitle]: perimeterTriangleFigure,
   [fixedReachTitle]: fixedReachFigure,
+  [componentTitle]: componentFigure,
+  [ratioRepairTitle]: ratioRepairFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",

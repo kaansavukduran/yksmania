@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.1 adayı · Dik üçgende bileşenler ve oranlar
+
+8 birimlik çizgiyi 30°, 45° ve 60° konumlarında incele. Bir sonraki örnekte θ’nın karşısı 7 iken tanjantın paydasını düzelt. Her iki çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--bileşenler-ve-oran-onarımı)
+
 # ÖSYM Mania 0.465.0 adayı · Birleştirilmiş geometri ve içerik
 
 TYT Geometri paketleri ve Bugün kartındaki Aion yön düzeltmesi, biriken 0.464.0 içerikleriyle aynı dalda yer alır. [TYT Geometri kaynak denetimi](TTKB2026_TYT_GEOMETRI.md)
