@@ -1,8 +1,8 @@
 {
-  "version": "0.462.0",
+  "version": "0.463.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Demir ve platin pilinde elektronları ve köprü iyonlarını ayrı izle. Aynı gerilim hesabını Kopya Kağıdı’nda aç.",
-    "en": "Follow the electrons and bridge ions separately in the iron–platinum cell, then open the same voltage calculation in the review sheet."
+    "tr": "Açık formülde beş karbonu seç, hibritleşmelerini karşılaştır ve σ ile π bağlarını ayrı say. Aynı örneği Kopya Kağıdı’nda aç.",
+    "en": "Select the five carbons in the structural formula to count hybridization and bonds, and open the same example in the review sheet."
   }
 }

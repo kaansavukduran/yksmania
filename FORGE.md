@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.463.0 · Açık formülde karbonları seç
+
+2026 AYT Fen 24 ve C anahtarı doğrulandı. Açık formülden yerel hibritleşme ve toplam bağ sayımı için kısa, özgün bir karbon zinciri kullanıldı. Aynı çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-24)
+
 ## 0.462.0 · Demir ve platin yarı hücreleri
 
 2026 AYT Fen 23 ve D anahtarı doğrulandı. Özgün ders ve Kopya Kağıdı örneği platin yüzeyini, demirin yükseltgenmesini, tel ve köprü yönlerini ayrı gösterir. [Kaynak karşılaştırması](docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-23)
@@ -1084,10 +1088,10 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Matematik | 17 / 17 | 17 · 56 | 253 / 253 · %100,00 | 2 / 17 · %11,76 | 273 soru · 9 kitapçık | 0 |
 | AYT Geometri | 4 / 4 | 4 · 57 | 45 / 45 · %100,00 | 1 / 4 · %25,00 | 87 soru · 9 kitapçık | 0 |
 | AYT Fizik | 46 / 46 | 46 · 188 | 541 / 541 · %100,00 | 7 / 46 · %15,22 | 126 soru · 9 kitapçık | 0 |
-| AYT Kimya | 55 / 55 | 55 · 155 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
+| AYT Kimya | 55 / 55 | 55 · 156 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 330 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 2692** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 2693** | **6.671 / 6.671 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |

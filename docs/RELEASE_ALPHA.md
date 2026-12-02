@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.463.0 · Karbon zincirinde hibritleşme
+
+Beş karbonu sırayla seç. Yerel sp, sp² ve sp³ türlerini, ardından zincirdeki σ ve π bağlarını say. Aynı örneği Kopya Kağıdı’nda aç. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-24)
+
 # ÖSYM Mania 0.462.0 · Demir ve platin yarı hücreleri
 
 İki elektrodun görevini ayır. Elektron okunu ve tuz köprüsündeki iki iyon yönünü ayrı aç. Aynı örnek Kopya Kağıdı’nda da çalışır. [Kaynak karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-23)

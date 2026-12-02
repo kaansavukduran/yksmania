@@ -2,6 +2,7 @@ import { photoelectricReview } from "./photoelectricReview";
 import { photoelectricArrivalSupplement } from "./photoelectricArrival";
 import { reactionStageBarriersSupplement } from "./reactionStageBarriers";
 import { ironPlatinumCellSupplement } from "./ironPlatinumCell";
+import { carbonChainHybridizationSupplement } from "./carbonChainHybridization";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
@@ -530,6 +531,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, ...depth215Supplements["mendel-genetigi"]],
   "fotoelektrik-olay": [...photoelectricReview, photoelectricArrivalSupplement],
   "ayt-tepkime-hizi": [reactionStageBarriersSupplement],
+  hibritlesme: [carbonChainHybridizationSupplement],
   "elektrik-akimi": [{
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",

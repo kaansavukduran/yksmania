@@ -203,6 +203,7 @@ import { pendulumSpeedFigure, pendulumSpeedTitle } from "../simplePendulumSpeed"
 import { photoelectricArrivalFigure, photoelectricArrivalTitle } from "../photoelectricArrival";
 import { reactionStageBarriersFigure, reactionStageBarriersTitle } from "../reactionStageBarriers";
 import { ironPlatinumCellFigure, ironPlatinumCellTitle } from "../ironPlatinumCell";
+import { carbonChainHybridizationFigure, carbonChainHybridizationTitle } from "../carbonChainHybridization";
 import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler";
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
@@ -546,6 +547,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "fotoelektrik-olay": { [photoelectricArrivalTitle]: photoelectricArrivalFigure } },
   { "ayt-tepkime-hizi": { [reactionStageBarriersTitle]: reactionStageBarriersFigure } },
   { "elektrokimyasal-piller": { [ironPlatinumCellTitle]: ironPlatinumCellFigure } },
+  { hibritlesme: { [carbonChainHybridizationTitle]: carbonChainHybridizationFigure } },
   { "doppler-etkisi": { [parallelDopplerTitle]: parallelDopplerFigure } },
   { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
