@@ -41,6 +41,8 @@ export interface OsymRow {
   sharedTytTopics?: readonly string[];
   /** Sub-topic in a few words; every row has one. */
   topicNote: string;
+  /** Verified difference between the historic method and the current curriculum. */
+  scopeNote?: string;
   pattern: string;
   skill: string;
   trap: string;
@@ -130,6 +132,12 @@ export function unplacedGroups(rows: readonly OsymRow[], subjectId: string): Not
   return [...groups]
     .map(([note, list]) => ({ note, count: list.length, years: [...new Set(list.map((r) => r.y))].sort((a, b) => a - b) }))
     .sort((a, b) => b.count - a.count || a.note.localeCompare(b.note, "tr"));
+}
+
+export function rowsWithoutTopic(rows: readonly OsymRow[], subjectId: string): OsymRow[] {
+  return rows
+    .filter((row) => row.subject === subjectId && !row.topic && !row.topic2 && !row.sharedTytTopics?.length)
+    .sort(byBookletOrder);
 }
 
 export interface FormShare {

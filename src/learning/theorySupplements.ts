@@ -105,6 +105,7 @@ import { quotientTangentExample, quotientTangentTitle } from "./quotientTangent"
 import { integralBoundsExample, integralBoundsTitle, integralRegionsExample, integralRegionsTitle } from "./integralRegions";
 import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjectionTitle } from "./areaRatioTrigonometry";
 import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
+import { logarithmicRulersExample, logarithmicRulersTitle } from "./logarithmicRulers";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -124,6 +125,17 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-logaritma": [{
+    title: logarithmicRulersTitle,
+    figureTitle: logarithmicRulersTitle,
+    paragraphs: [
+      "Logaritmik ölçek pozitif sayıları x = log₁₀ n konumuna yerleştirir. Eşit işaret uzaklıkları aynı sayı oranını gösterir. 1 ile 2, 5 ile 10 ve 20 ile 40 aynı aralığı kaplar.",
+      "Bir cetveli sabit s kadar kaydır. Aynı doğrultudaki işaretler log₁₀ üst − log₁₀ alt = s koşulunu sağlar. Her çifte üst / alt = 10ˢ uygulanır.",
+    ],
+    summary: "Logaritmik cetvelde eşit uzaklık eşit orandır. ∆ = log₁₀(üst / alt).",
+    appendSection: true,
+    examples: [logarithmicRulersExample],
+  }],
   "donusum-oteleme-donme": [{
     title: squareReflectionTitle,
     figureTitle: squareReflectionTitle,

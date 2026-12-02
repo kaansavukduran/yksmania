@@ -9,6 +9,7 @@ import {
   formShares,
   processedYears,
   rowsForHeading,
+  rowsWithoutTopic,
   subjectHeatmap,
   topicPatternSummary,
   unplacedGroups,
@@ -22,25 +23,26 @@ const sharedTytTopics = new Set(osymRows.flatMap((row) => row.sharedTytTopics ??
 const span = (years: number[]) => (years.length > 1 ? `${years[0]}–${years[years.length - 1]}` : `${years[0]}`);
 const DIFFICULTY = ["", "tek adım", "iki adım ya da yorum", "çok adımlı, ayırt edici"];
 
-function PatternItem({ row, activeTopic }: { row: OsymRow; activeTopic?: string }) {
+function PatternItem({ row, activeTopic, archive = false }: { row: OsymRow; activeTopic?: string; archive?: boolean }) {
   const booklet = officialBooklets.find(({ year, exam }) => year === row.y && exam === row.e);
   const reference = row.physicalPage ? `#page=${row.physicalPage}` : "";
   return (
     <li className="osym-pattern">
       <p className="osym-place small muted">
-        {bookletPlace(row)} · {row.form} · {DIFFICULTY[row.difficulty]}
-        {row.context ? " · gündelik yaşam bağlamı" : ""}
+        {archive ? `${row.y} ${row.e} · ${row.q}. soru` : `${bookletPlace(row)} · ${row.form} · ${DIFFICULTY[row.difficulty]}`}
+        {!archive && row.context ? " · gündelik yaşam bağlamı" : ""}
       </p>
-      <p className="osym-pattern-title">{row.pattern}</p>
-      <p>
-        <strong>Ölçtüğü beceri:</strong> {row.skill}
-      </p>
-      <p>
-        <strong>Tuzak:</strong> {row.trap}
-      </p>
+      <p className="osym-pattern-title">{archive ? row.topicNote : row.pattern}</p>
+      {!archive && <>
+        <p><strong>Ölçtüğü beceri:</strong> {row.skill}</p>
+        <p><strong>Tuzak:</strong> {row.trap}</p>
+      </>}
+      {row.scopeNote && <p className="small">{row.scopeNote}</p>}
       {booklet && (
         <a className="text-button" href={`${booklet.url}${reference}`} target="_blank" rel="noopener noreferrer">
-          {row.physicalPage ? "ÖSYM’de soru sayfasını aç (internet)" : "ÖSYM kitapçığını aç (internet)"}
+          {archive
+            ? row.physicalPage ? `ÖSYM · sayfa ${row.physicalPage}` : "ÖSYM kitapçığı"
+            : row.physicalPage ? "ÖSYM’de soru sayfasını aç (internet)" : "ÖSYM kitapçığını aç (internet)"}
         </a>
       )}
       {row.sharedTytTopics?.map((id) => {
@@ -144,12 +146,14 @@ export function OsymHeatmap({
 }) {
   const [byCount, setByCount] = useState(true);
   const [open, setOpen] = useState<string | null>(null);
+  const [showUnlinked, setShowUnlinked] = useState(false);
   const exam = examOfSubject(subjectId);
   if (!processedYears(osymRows, exam).length) return null;
   const map = subjectHeatmap(osymRows, subjectId, topics);
   if (!map.questions) return null;
   const rows = byCount ? [...map.rows].sort((a, b) => b.total - a.total) : map.rows;
   const loose = unplacedGroups(osymRows, subjectId);
+  const unlinked = rowsWithoutTopic(osymRows, subjectId);
   const forms = formShares(osymRows, subjectId).slice(0, 4);
   return (
     <section
@@ -165,8 +169,8 @@ export function OsymHeatmap({
       </div>
       <p className="muted small">
         {map.years.length > 1 ? `${span(map.years)} arası ${map.years.length} ${exam} kitapçığında` : `${map.years[0]} ${exam} kitapçığında`}{" "}
-        bu dersten {map.questions} soru işlendi. Sayılar
-        soru adedidir, sütunlar yılın son iki hanesidir; boş kutu o yıl sorulmadığını gösterir. Başlığa dokununca o başlığın soru kalıpları açılır.
+        bu dersten {map.questions} soru kaydı var. Sütunlar yılın son iki hanesini gösterir.
+        Başlığı açıp o yıl eşleşen soru kalıplarına ulaşabilirsin.
       </p>
       <div className="osym-map-head" aria-hidden="true">
         <span />
@@ -194,7 +198,7 @@ export function OsymHeatmap({
               <span
                 key={map.years[i]}
                 className={`osym-cell${n ? ` n${Math.min(n, 3)}` : ""}`}
-                aria-label={`${map.years[i]}: ${n ? `${n} soru` : "çıkmadı"}`}
+                aria-label={`${map.years[i]}: ${n ? `${n} soru` : "eşleşen kayıt yok"}`}
               >
                 {n || ""}
               </span>
@@ -217,6 +221,16 @@ export function OsymHeatmap({
           <strong>Başlık listesine sığmayan soru türleri:</strong>{" "}
           {loose.map((g) => `${g.note} (${g.count})`).join(" · ")}
         </p>
+      )}
+      {unlinked.length > 0 && (
+        <details className="osym-unlinked" onToggle={(event) => setShowUnlinked(event.currentTarget.open)}>
+          <summary>Derse bağlanmamış {unlinked.length} soru kaydı</summary>
+          {showUnlinked && (
+            <ul className="osym-patterns" role="list">
+              {unlinked.map((row) => <PatternItem key={`${row.y}-${row.e}-${row.test}-${row.q}`} row={row} archive />)}
+            </ul>
+          )}
+        </details>
       )}
       <p className="small">
         <strong>Soru biçimi:</strong> {forms.map((f) => `${f.form} %${f.percent}`).join(" · ")}

@@ -10,6 +10,8 @@ sayıyla fark yok. Arşiv kataloğu (13 sütun, 1.001 satır) ve rehber PDF'i k�
 YKS dönemi kitapçıkları: 2018–2026 arası her yıl TYT ve AYT (cevap anahtarı aynı dosyada); ayrıca 2018 örnek
 soru kitapçığı. 1999–2009 ÖSS, 2010–2017 YGS ve LYS aynı klasördedir.
 
+1 Aralık 2026 salt okunur Drive envanterinde 99_ÖSYM altında 1.002 ayrı PDF görülüyor. 20 Kasım aktarım sayıları o tarihe ait. Güncel kaynak sürümleri için tamlık doğrulaması açık.
+
 <!-- sayac:osym-pdf islenen=18 toplam=1001 -->
 
 | Klasör | Öncelik | PDF (sayım) | İşlenen | Kapsam notu |
@@ -33,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.418.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.419.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -47,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 1 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 0 |
-| AYT Matematik | 273 | 183 | 21 | 69 | 139 |
-| AYT Geometri | 87 | 37 | 12 | 38 | 47 |
+| AYT Matematik | 273 | 183 | 21 | 69 | 149 |
+| AYT Geometri | 87 | 37 | 12 | 38 | 51 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.659** | **36** | **150** | **502** |
+| **Toplam** | **1.845** | **1.659** | **36** | **150** | **516** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -127,3 +129,9 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 ### 2018 AYT analitik geometri ve kare dönüşümü
 
 Matematik 31 fiziksel 33 (basılı 31), 33–35 fiziksel 34 (basılı 32). Fiziksel 50 Matematik anahtarı sırasıyla **C, E, D, B**. 31’de ağırlık merkezinden köşeler (9; 9) ve (−3; 3) bulunur. 33’te doğru kare merkezinden geçer ve x eksenini 20’de keser. 34’te en yakın noktalar (2; 0) ve (0; 4), uzaklık 2√5. 35’te üç dönüşümün bileşkesi y = x aynası, sabit köşeler A ve C. Kareli iki örnek, farklı boyut ve değiştirilebilir değerlerle ders ve Kopya Kağıdı’nda açılır. [Birinci sayfa](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=33) · [İkinci sayfa](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=34) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB doğru](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=140) · [TTKB dönüşümler](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=145)
+
+### 2018 AYT Matematik kitapçığının 40 sorusu
+
+2018 AYT Matematik testinin fiziksel 25–36 (basılı 23–34) sayfalarındaki 40 sorusu fiziksel 50’deki Matematik cevap sütunuyla doğrulandı. Her kayıt kendi soru sayfasını açar. 14 yeni fiziksel bağlantı eklendi. Kapsam notları 20 ve 24’teki tarihsel türev ve integral yöntemleri ile 36–38 ve 40’taki elips, iç çarpım ve izdüşüm için görünür. 36–38 ve 40’ın ders bağı açık. AYT Geometri sıklık haritasındaki “Derse bağlanmamış soru kaydı” bölümü bu dört kayda erişir. [Matematik testinin başı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=25) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)
+
+Fiziksel 27’deki 10. soruda üst ve alt cetveldeki çakışmalar 42/28 = 33/x oranını verir. Özgün ders örneği 36 ve 24 hizasını 27 ve 18 ile karşılaştırır. Cetveldeki tüm işaretler aynı logaritmik ölçekle çizilir. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=27) · [TTKB logaritma](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=144)

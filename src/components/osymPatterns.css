@@ -59,6 +59,21 @@
 .osym-pattern-title {
   font-weight: 600;
 }
+.osym-unlinked > summary {
+  cursor: pointer;
+  padding-block: 0.65rem;
+  font-weight: 600;
+}
+.osym-unlinked > ul {
+  margin-block-start: 0.5rem;
+}
+.osym-unlinked .osym-pattern {
+  padding: 0.55rem 0;
+  border: 0;
+  border-block-start: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+}
 .osym-panel > button {
   justify-self: start;
   min-height: 44px;

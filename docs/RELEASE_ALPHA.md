@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.419.0 · 2018 kitapçık sayfaları ve logaritmik cetvel
+
+2018 AYT Matematik’in 40 sorusunun resmî sayfasına ulaş. Ders bağı açık geometri sorularını sıklık haritasından aç. Logaritma dersindeki iki cetveli kaydır ve aynı oranı çözümlü Kopya Kağıdı örneğinde gör. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-matematik-kitapçığının-40-sorusu)
+
 # ÖSYM Mania 0.418.0 · Karede eş alan ve sabit köşeler
 
 Karenin merkezinden geçen doğrunun eğimini değiştir. Dönme ve yansıma dizisini adım adım uygulayıp hangi köşelerin başlangıç yerine döndüğünü gör. İki örnek Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-analitik-geometri-ve-kare-dönüşümü)

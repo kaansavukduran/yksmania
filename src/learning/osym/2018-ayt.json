@@ -16,7 +16,8 @@
   "trap": "i kare yerine 1 alıp gerçel kısımlarda işaret hatası yapmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2018,
@@ -140,7 +141,8 @@
   "trap": "f(0) için doğrudan x yerine 0 koymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2018,
@@ -159,7 +161,8 @@
   "trap": "Kesişen grafiklerin birbirine göre konumunu eksene göre işaret sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2018,
@@ -178,7 +181,8 @@
   "trap": "Yalnız verilen iki kökü kullanıp polinomun derecesini eksik kurmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2018,
@@ -197,7 +201,8 @@
   "trap": "Uzaklık farkını sayılar arasındaki doğrudan farka eşit saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2018,
@@ -216,7 +221,8 @@
   "trap": "Aritmetik ortalamayı toplama eşit alıp ikiye bölmeyi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -235,7 +241,8 @@
   "trap": "Ortak farkın sıfır çözümünü terimlerin farklı olması koşuluna rağmen elemeden bırakmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -254,7 +261,8 @@
   "trap": "x içindeki ötelemenin yönünü ters alıp tepe noktasını yanlış tarafa kaydırmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -273,7 +281,8 @@
   "trap": "Ortak çarpanı sadeleştirmeden uzun açılımda işlem hatası yapmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2018,
@@ -394,7 +403,9 @@
   "trap": "Örüntünün dönemini yanlış belirleyip ikinin kuvvetini eksik ya da fazla almak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30,
+  "scopeNote": "Tarihsel yöntem. 2026 TTKB temel türev kurallarında bu yüksek mertebe türev uygulaması yer almıyor."
  },
  {
   "y": 2018,
@@ -474,7 +485,8 @@
   "form": "hesap",
   "difficulty": 3,
   "context": false,
-  "physicalPage": 31
+  "physicalPage": 31,
+  "scopeNote": "Tarihsel yöntem. 2026 TTKB belirsiz integral bölümünde kısmi integrasyon yer almıyor."
  },
  {
   "y": 2018,
@@ -715,7 +727,9 @@
   "trap": "Odak uzaklığını yarı büyük eksen sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 35,
+  "scopeNote": "Tarihsel konu. 2026 TTKB bu bölümde çemberi işler."
  },
  {
   "y": 2018,
@@ -734,7 +748,9 @@
   "trap": "Ardışık olmayan kenar vektörleri arasındaki açıyı da dar sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35,
+  "scopeNote": "Tarihsel yöntem. 2026 TTKB ile ortak yönü, çiftleri sayma ve olasılıktır."
  },
  {
   "y": 2018,
@@ -753,7 +769,9 @@
   "trap": "İzdüşüm uzunluklarını vektörlerin uzunluğuyla çarpılmış iç çarpım sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35,
+  "scopeNote": "Tarihsel yöntem. 2026 TTKB fizikte vektörün eksen bileşenlerini işler."
  },
  {
   "y": 2018,
@@ -793,7 +811,9 @@
   "trap": "İzdüşüm uzunluğunu doğrudan parçanın uzunluğu almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36,
+  "scopeNote": "Tarihsel konu. 2026 TTKB geometri eşlemesi açık."
  },
  {
   "y": 2018,

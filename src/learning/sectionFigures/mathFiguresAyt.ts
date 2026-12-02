@@ -7,6 +7,7 @@ import { rolleCases, rolleConditionsTitle, rolleEndpoints, rolleLeft, rolleRight
 import { quotientTangent, quotientTangentTitle } from "../quotientTangent";
 import { integralBounds, integralBoundsTitle, integralRegions, integralRegionsTitle } from "../integralRegions";
 import { areaRatioModel, areaRatioTitle, ratioHeight, ratioWidth, triangleRadius, trigProjectionModel, trigProjectionTitle } from "../areaRatioTrigonometry";
+import { logRulerAlignment, logarithmicRulersTitle, rulerPairs } from "../logarithmicRulers";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -545,6 +546,42 @@ const trigProjectionFigure: FigureDef = {
   },
 };
 
+const logarithmicRulersFigure: FigureDef = {
+  caption: "Alt cetveli kaydır. A ve B kılavuzlarında üstteki sayının alttakine oranını karşılaştır.",
+  alt: "Özdeş iki logaritmik cetvel, alt cetvel sağa kaydırılmış. A ve B dik kılavuzları iki üst işareti alttaki karşılıklarına bağlar.",
+  param: { label: "Üst / alt oranı", min: 1, max: 2, step: 0.25, init: 1.5 },
+  draw: (ratio) => {
+    const { shift, matches } = logRulerAlignment(ratio);
+    const scale = 5.5;
+    const x = (value: number) => scale * Math.log10(value);
+    const els: El[] = [];
+    for (const [offset, level] of [[0, 1], [scale * shift, -1]]) {
+      els.push(poly([v(offset, level - 0.17), v(offset + x(40), level - 0.17), v(offset + x(40), level + 0.17), v(offset, level + 0.17)], { tone: "muted", fill: "muted", thin: true }));
+      for (const mark of [1, 2, 5, 10, 20, 40]) {
+        const at = offset + x(mark);
+        els.push(
+          seg(v(at, level - 0.19), v(at, level + 0.19), { tone: "ink" }),
+          txt(v(at, level + Math.sign(level) * 0.37), String(mark), level > 0 ? "n" : "s", { small: true }),
+        );
+      }
+    }
+    for (const [index, top] of rulerPairs.entries()) {
+      const tone = index === 0 ? "a" : "b";
+      const at = x(top);
+      els.push(
+        seg(v(at, -1), v(at, 1), { tone, dash: true }),
+        pt(v(at, 1), undefined, "ne", tone),
+        pt(v(at, -1), undefined, "ne", tone),
+        txt(v(at, 0), index === 0 ? "A" : "B", "c", { tone, small: true }),
+      );
+    }
+    return { els, readout: [
+      `A (${rulerPairs[0]} ↔ ${fmt(matches[0], 2)}) · B (${rulerPairs[1]} ↔ ${fmt(matches[1], 2)})`,
+      `İki hizalanmada da üst / alt = ${fmt(ratio, 2)}. Kayma ≈ ${fmt(shift)} birim.`,
+    ] };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
@@ -576,5 +613,6 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "ayt-logaritma": {
     "Grafik tersliğin koordinat değişimidir": mirror,
+    [logarithmicRulersTitle]: logarithmicRulersFigure,
   },
 };
