@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.439.0 · 2019 TYT Sosyal Bilimler ve iklim haritası
+
+2019 TYT Sosyal Bilimler’deki 25 sorunun kitapçık sayfasına ulaş. Dünya’da Bitkiler dersinde dört kıyıyı haritadan seç ve yaz kuraklığını karşılaştır. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-sosyal-bilimler-sayfaları)
+
 # ÖSYM Mania 0.438.0 · 2019 TYT Türkçe sayfaları
 
 2019 TYT Türkçe’deki 40 sorunun doğrudan kitapçık sayfasını kendi konusundan aç. Paragrafta akışı bozan cümle dersinde bir cümleyi çıkarıp kalan gönderme bağlarını incele. [Soru sayfaları ve cevap anahtarı](OSYM_SAYACI.md#2019-tyt-türkçe-sayfaları)

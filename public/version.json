@@ -1,8 +1,8 @@
 {
-  "version": "0.438.0",
+  "version": "0.439.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2019 TYT Türkçe’de 40 sorunun kitapçık sayfasını aç. Akışı bozan cümleyi çıkarıp kalan düşünceyi kontrol et.",
-    "en": "Open the source page for any of the 40 Turkish questions from 2019 TYT and try removing the sentence that disrupts a paragraph."
+    "tr": "2019 TYT Sosyal Bilimler’de 25 soru sayfasını aç. İki yarım küredeki kıyıların yaz kuraklığını haritada karşılaştır.",
+    "en": "Open the final 25 source records from the 2019 TYT booklet and compare summer drought across two hemispheres."
   }
 }

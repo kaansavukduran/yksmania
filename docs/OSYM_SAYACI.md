@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.438.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.439.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -45,16 +45,16 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 14 |
 | TYT Biyoloji | 54 | 54 | 0 | 0 | 12 |
-| TYT Tarih | 45 | 45 | 0 | 0 | 5 |
-| TYT Coğrafya | 45 | 45 | 0 | 0 | 5 |
-| TYT Felsefe | 90 | 90 | 0 | 0 | 11 |
-| TYT Din Kültürü | 45 | 45 | 0 | 0 | 5 |
+| TYT Tarih | 45 | 45 | 0 | 0 | 10 |
+| TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
+| TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
+| TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
 | AYT Matematik | 273 | 183 | 21 | 69 | 149 |
 | AYT Geometri | 87 | 37 | 12 | 38 | 51 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.663** | **36** | **146** | **710** |
+| **Toplam** | **1.845** | **1.663** | **36** | **146** | **735** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -179,6 +179,10 @@ Sosyal 8’de fiziksel 17’deki 12 aylık yağış/sıcaklık grafiğinin yanı
 ### 2019 TYT Türkçe sayfaları
 
 2019 TYT Türkçe’nin 40 kaydı fiziksel 3–16, basılı 1–14 ve fiziksel 43’teki cevap anahtarıyla karşılaştırıldı. Fiziksel 6’daki 13. sorunun seçenekleri dört sözcük türünü sütun sırasına göre verir. Fiziksel 8’deki 21. soru aynı olgunun ayrıntıları ile odak dışı cümleyi ayırmayı ölçer, anahtar A. İlgili özgün ders ve Kopya Kağıdı, bir cümle çıkarıldığında kalan gönderme bağlarını gösterir. [İlk Türkçe sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=3) · [13. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=6) · [21. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=8) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+### 2019 TYT Sosyal Bilimler sayfaları
+
+Sosyal Bilimler’in 25 kaydı fiziksel 17–23, basılı 15–21 ve fiziksel 43’teki cevap anahtarıyla karşılaştırıldı. Fiziksel 18’deki 7. soruda Kaliforniya ve güneybatı Avustralya I ve IV, anahtar B. Özgün ders haritasında dört kıyı ayrı seçilir. Kaliforniya ve güneybatı Avustralya’da yaz kuraklığının takvimi farklıdır, bitki yapısı benzerdir. 6. sorunun beşerî coğrafya sınıflandırma şeması ve 9. sorunun aralıklı renk lejantı ayrı çalışmalar olarak açık. 125 kitapçık adresi doğrulandı. Görsel rolleri ve uygulama karşılıkları için denetim sürüyor. [İlk sosyal sayfa](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=17) · [7. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=18) · [9. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=19) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
 
 ### 2019 TYT Matematik sayfaları
 

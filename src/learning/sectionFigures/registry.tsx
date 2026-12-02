@@ -198,6 +198,7 @@ import { chargeChainFigure, chargeChainTitle } from "../chargeSignChain";
 import { threeMediaFigure, threeMediaTitle } from "../threeMediaRefraction";
 import { lightGridFigure, lightGridTitle } from "../lightPassingGrid";
 import { xLinkedFigure, xLinkedTitle } from "../xLinkedPedigree";
+import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -524,6 +525,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "isigin-kirilmasi": { [threeMediaTitle]: threeMediaFigure } },
   { kumeler: { [lightGridTitle]: lightGridFigure } },
   { "soy-agaclari": { [xLinkedTitle]: xLinkedFigure } },
+  { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

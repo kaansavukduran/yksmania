@@ -15,6 +15,7 @@ import { chargeChainSupplement } from "./chargeSignChain";
 import { threeMediaSupplement } from "./threeMediaRefraction";
 import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
+import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -399,6 +400,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth214Supplements,
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement],
+  "dunya-bitkileri": [mediterraneanCoastsSupplement],
   ...depth216Supplements,
   ...depth217Supplements,
   ...depth218Supplements,
