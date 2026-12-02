@@ -62,7 +62,7 @@ export const sourceLogAxis: FigureDef = {
           const at = axisWidth * (e - minExponent) / (maxExponent - minExponent);
           return [
             seg(v(at, -0.13), v(at, 0.13), { tone: "muted" }),
-            txt(v(at, -0.3), `10${sup(e)}`, "s", { small: true }),
+            txt(v(at, -0.3), `10${sup(e)}`, "s"),
           ];
         }),
         pt(v(x, 0), undefined, "n", "b"),
@@ -72,7 +72,7 @@ export const sourceLogAxis: FigureDef = {
       ],
       readout: [
         `${entry.notation} = ${entry.title}. Logaritmik konumu yaklaşık ${nf(point.exponentPositionApprox, 4)}.`,
-        "İşaretin yatay konumu sayının kendisiyle değil, 10’un bu sayıyı veren üssüyle belirlenir.",
+        "Yatay konumu bulmak için 10’un hangi kuvvetinin bu sayıyı verdiğini hesapla.",
       ],
     };
   },

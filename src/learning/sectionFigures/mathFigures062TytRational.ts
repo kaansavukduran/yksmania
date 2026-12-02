@@ -1,3 +1,4 @@
+import { powersAnatomyTitle, powersScaleTitle, powersSourceAxisTitle } from "../powersSourceSupplements";
 import { powerAnatomyFigure, sourceLogAxis } from "./powersSourceDiagrams";
 import { powersScaleFromSource } from "./powersScaleFromSource";
 import { power039Fraction, power039Scalar, power039ScientificInput } from "../powersSource039Model";
@@ -413,9 +414,9 @@ export const mathFigures062TytRational: Record<string, Record<string, FigureDef>
   },
   "tyt-mat-uslu-sayilar-kaynak-039": {
     "Normalleştirirken miktarı korumak": scientificNormalization,
-    "Günlük veriden okul başına miktara geç": powersScaleFromSource,
-    "Taban ve üs çarpımı nasıl gösterir": powerAnatomyFigure,
-    "10’un kuvvetlerinde gerçek konum": sourceLogAxis,
+    [powersScaleTitle]: powersScaleFromSource,
+    [powersAnatomyTitle]: powerAnatomyFigure,
+    [powersSourceAxisTitle]: sourceLogAxis,
     "Negatif üs: karşılık, eksi sonuç değil": ladderPow,
     "İç içe kuvvet: çarpım nerede ortaya çıkar?": nested,
     "Asal tabana geçmek neden işe yarar?": primeBase,

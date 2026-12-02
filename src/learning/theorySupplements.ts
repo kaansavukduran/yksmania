@@ -1,3 +1,4 @@
+import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
 import { photoelectricArrivalSupplement } from "./photoelectricArrival";
 import { reactionStageBarriersSupplement } from "./reactionStageBarriers";
@@ -178,6 +179,7 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "tyt-mat-uslu-sayilar-kaynak-039": powersSourceSupplements,
   "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,

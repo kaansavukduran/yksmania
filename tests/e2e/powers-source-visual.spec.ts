@@ -10,7 +10,7 @@ test("both source givens and the per-school diagram open in the offline lesson a
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
 
   const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
-  const selector = 'figure[data-section-figure="Günlük veriden okul başına miktara geç"]';
+  const selector = 'figure[data-section-figure="Günlük veriyi birim başına ölçekle"]';
   for (const [path, section] of [
     [`./#/lesson?id=${lesson}`, ".guide-section"],
     [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
@@ -49,7 +49,7 @@ test("counts actual factors and marks both source values on an offline logarithm
     [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
   ]) {
     await page.goto(path);
-    const anatomySelector = `${section} figure[data-section-figure="Taban ve üs çarpımı nasıl gösterir"]`;
+    const anatomySelector = `${section} figure[data-section-figure="Çarpan sayısını sıkıştıran bir yazım"]`;
     const anatomy = page.locator(anatomySelector);
     await expect(anatomy).toContainText("2⁴ = 2 · 2 · 2 · 2 = 16");
     const count = anatomy.getByRole("slider", { name: "Çarpan sayısı" });

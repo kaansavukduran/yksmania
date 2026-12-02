@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.475.1 adayı · Geometri ve Üslü Sayılar
+
+Dik üçgen kenarlarını ve benzerlik koşullarını adım adım izle. Üslü ifadeyi çarpanlarla aç, kaynak örneğini logaritmik doğru üzerinde ve kamu spotunu birim başına hesapla. [Geometri](TTKB2026_TYT_GEOMETRI.md) · [Üslü Sayılar](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--çarpan-ve-ölçek)
+
 # ÖSYM Mania 0.475.0 adayı · Üs ve sayı doğrusu
 
 Üssü değiştirerek çarpanları say. Aynı logaritmik doğruya 810 milyon ile 0,00042’yi yerleştir. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--çarpan-ve-ölçek)

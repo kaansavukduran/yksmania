@@ -12,6 +12,7 @@ import { balancedPlantChoicesTitle } from "../src/learning/balancedPlantChoices"
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
 import { binomialHistoryTitle } from "../src/learning/binomialHistory";
+import { powersSourceAxisTitle } from "../src/learning/powersSourceSupplements";
 import { scalesTitle } from "../src/learning/keypadAndMeasurements";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
@@ -26,7 +27,7 @@ const COUNTS: Record<string, number> = {
   "tyt-mat-rasyonel-kaynak-035": 6,
   "tyt-mat-dogrusal-denklemler-kaynak-036": 5,
   "tyt-mat-basit-esitsizlikler-kaynak-037": 8,
-  "tyt-mat-uslu-sayilar-kaynak-039": 6,
+  "tyt-mat-uslu-sayilar-kaynak-039": 8,
   // Derinleştirme (0.200) her sayma dersinin tablo bölümüne bir figür ekledi.
   "tyt-mat-permutasyon-kaynak-032": 6,
   "tyt-mat-tekrarli-permutasyon-kaynak-033": 6,
@@ -36,6 +37,7 @@ const COUNTS: Record<string, number> = {
 };
 const ALL = Object.keys(COUNTS);
 const SUPPLEMENTS: Record<string, readonly string[]> = {
+  "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
   "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
   "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],
