@@ -1,10 +1,34 @@
+import type { GuideSection } from "./guides/types";
+
+export const powersMethodsTitle = "Yöntemi işlemin yapısına göre seç";
+export const powersMethodsSheetTitle = "Yöntem, denetim ve hatırlama";
 export const powersAnatomyTitle = "Çarpan sayısını sıkıştıran bir yazım";
 export const powersScaleTitle = "Günlük veriyi birim başına ölçekle";
 export const powersDecayTitle = "Yüzde azalmadan kalan çarpana geç";
 export const powersFadedTitle = "Ortak tabanı kurarken üç boşluğu doldur";
 export const powersSourceAxisTitle = "10’un kuvvetlerinde gerçek konum";
 
+const methodsTable: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  headers: ["Soruda ne var?", "İlk hamle", "Koşulu kontrol et"],
+  rows: [
+    ["Aynı tabanda çarpım veya bölüm", "Çarpımda üsleri topla. Bölümde paydanın üssünü payınkinden çıkar.", "Bölümde ortak taban sıfırdan farklı olmalı."],
+    ["İç içe kuvvet", "Dış üs ile iç üssü çarp.", "Tam sayı üslerde ifadeleri, kesirli üslerde önce tabanı denetle."],
+    ["Toplam veya fark", "Ortak en küçük kuvveti dışarı al.", "Dağıtıp başlangıç ifadesine dön."],
+    ["İki kuvvet eşit", "Ortak tabanı kurup üsleri eşitle.", "Gerçek üslerde taban pozitif ve 1’den farklı olmalı."],
+    ["Ortak pozitif tabanda karşılaştırma", "Tabanın 1’e göre yerini belirle.", "0 < a < 1 ise üs büyüdükçe değer küçülür."],
+    ["Bilimsel gösterim", "Katsayıyı ayarla, 10’un üssünü dengele.", "Katsayının mutlak değeri 1’e eşit veya büyük, 10’dan küçük olmalı."],
+    ["Katlanarak değişme", "Başlangıcı 0. adıma yaz.", "Çarpanı tamamlanan adım sayısı kadar uygula."],
+  ],
+};
+
 export const powersSourceSupplements = [
+  {
+    title: powersMethodsTitle,
+    sheetTitle: powersMethodsSheetTitle,
+    table: methodsTable,
+    paragraphs: [],
+  },
   {
     title: powersDecayTitle,
     sheetTitle: "Toplam, kesirli üs ve yüzde azalma",

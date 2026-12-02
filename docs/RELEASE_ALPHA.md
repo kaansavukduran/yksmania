@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.478.0 adayı · Üslü sayılarda ilk hamle
+
+Yedi işlem türünü, önce uygulanacak hamle ve geçerlilik koşuluyla karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--yöntem-koşulları)
+
 # ÖSYM Mania 0.477.0 adayı · Önce üç boşluğu doldur
 
 Ortak tabanı iki dönüşümle kur. Paydaki işlemi ve bölüm sonucunu ayrı aç. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--azaltılmış-destek)

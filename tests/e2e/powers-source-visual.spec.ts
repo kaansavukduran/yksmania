@@ -138,3 +138,34 @@ test("opens the exact common-base gaps and ungraded recall in normal offline stu
   await expect(card).toContainText("Sırasıyla 2, 3 ve 7");
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("reads the same seven exponent methods by their conditions in the offline sheet", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page, true);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
+  for (const [path, region] of [
+    [`./#/lesson?id=${lesson}`, "Yöntemi işlemin yapısına göre seç tablosu"],
+    [`./#/cheatsheets?topic=topic-${lesson}`, "Yöntem, denetim ve hatırlama tablosu"],
+  ]) {
+    await page.goto(path);
+    const table = page.getByRole("region", { name: region, exact: true });
+    await expect(table.getByRole("columnheader")).toHaveText(["Soruda ne var?", "İlk hamle", "Koşulu kontrol et"]);
+    await expect(table.getByRole("row")).toHaveCount(8);
+    await expect(table.getByRole("row").filter({ hasText: "İki kuvvet eşit" })).toContainText("pozitif ve 1’den farklı");
+    await expect(table.getByRole("row").filter({ hasText: "Ortak pozitif tabanda karşılaştırma" })).toContainText("üs büyüdükçe değer küçülür");
+    await expect(table.getByRole("row").filter({ hasText: "Katlanarak değişme" })).toContainText("Başlangıcı 0. adıma yaz");
+    for (const cell of await table.getByRole("row").nth(1).getByRole("cell").all()) {
+      const header = await cell.getAttribute("headers");
+      expect(header).toBeTruthy();
+      expect(await page.evaluate((id) => document.getElementById(id ?? "")?.getAttribute("scope"), header)).toBe("col");
+    }
+    await table.focus();
+    await expect(table).toBeFocused();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  }
+  expect(learning(await storage(page))).toEqual(before);
+});

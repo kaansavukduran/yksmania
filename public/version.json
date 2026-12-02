@@ -1,8 +1,8 @@
 {
-  "version": "0.477.0",
+  "version": "0.478.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yalnız ilk ipucuyla üç boşluğu doldur. Ortak tabana çevirme, paydaki üsleri birleştirme ve bölme adımlarını ayrı aç. Kopya Kağıdı’nda aynı örneği tekrar hatırla.",
-    "en": "Fill three gaps, then reveal the common-base steps and try the example again in the cheat sheet."
+    "tr": "Üslü Sayılar Kopya Kağıdı’nda yedi işlem türünü ilk hamle ve koşuluyla birlikte karşılaştır. Taban aralığını, sıfır koşulunu ve başlangıç adımını tek tabloda bul.",
+    "en": "Use an accessible seven-row reference to choose the first valid exponent operation."
   }
 }
