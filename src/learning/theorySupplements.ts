@@ -17,6 +17,7 @@ import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
 import { autosomalPedigreeSupplement } from "./autosomalPedigree";
 import { pendulumSpeedSupplement } from "./simplePendulumSpeed";
+import { parallelDopplerSupplement } from "./parallelDoppler";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
@@ -313,7 +314,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: "Bir spektrum çizgisini karşılaştır",
     paragraphs: [],
     summary: "Aynı çizginin referansını kullan. Doğrultu boyunca uzaklaşan ışık kaynağında çizgi daha uzun dalga boyuna, yaklaşanda daha kısa dalga boyuna kayar.",
-  }],
+  }, parallelDopplerSupplement],
   "isik-teorileri": [{
     title: slitObservationSectionTitle,
     figureTitle: slitObservationTitle,

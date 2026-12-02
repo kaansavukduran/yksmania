@@ -200,6 +200,7 @@ import { lightGridFigure, lightGridTitle } from "../lightPassingGrid";
 import { xLinkedFigure, xLinkedTitle } from "../xLinkedPedigree";
 import { autosomalPedigreeFigure, autosomalPedigreeTitle } from "../autosomalPedigree";
 import { pendulumSpeedFigure, pendulumSpeedTitle } from "../simplePendulumSpeed";
+import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler";
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
 import { geographyBranchesFigure, geographyBranchesTitle } from "../geographyBranches";
@@ -539,6 +540,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { kumeler: { [lightGridTitle]: lightGridFigure } },
   { "soy-agaclari": { [xLinkedTitle]: xLinkedFigure, [autosomalPedigreeTitle]: autosomalPedigreeFigure } },
   { "basit-harmonik-hareket": { [pendulumSpeedTitle]: pendulumSpeedFigure } },
+  { "doppler-etkisi": { [parallelDopplerTitle]: parallelDopplerFigure } },
   { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },

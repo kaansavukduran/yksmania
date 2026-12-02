@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+import { parallelDopplerExampleTitle, parallelDopplerTitle } from "../../src/learning/parallelDoppler";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("aynı yönde giden araçlarda konumu, kapanan aralığı ve tizliği birlikte gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=doppler-etkisi");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: parallelDopplerTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${parallelDopplerTitle}"]`;
+  const model = page.locator(selector).first();
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await expect(model).toContainText("Arkadaki hızlı sürücü");
+  await expect(model).toContainText("Duyulan ses tizleşir.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("surucu-arkada.png"));
+  await forward.press("Enter");
+  await expect(model).toContainText("Öndeki yavaş sürücü");
+  await expect(model).toContainText("Duyulan ses tizleşir.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("surucu-onde.png"));
+  await forward.press("Enter");
+  await expect(model).toContainText("Duyulan ses değişmez.");
+  await forward.press("Enter");
+  await expect(model).toContainText("Duyulan ses kalınlaşır.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-394");
+  const example = page.locator(".worked-example").filter({ hasText: parallelDopplerExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

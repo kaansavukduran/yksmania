@@ -1,8 +1,8 @@
 {
-  "version": "0.457.0",
+  "version": "0.458.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yay sorusunda dönüş noktalarını, dengeyi ve verilen konumu aynı eksende oku. Sürat hesabını çözüm adımlarında aç.",
-    "en": "Read the turning points, equilibrium and given spring position on one axis, then open the speed calculation in the solution."
+    "tr": "Doppler dersinde aynı yönde giden araçları seç. Aralık değişirken duyulan sesi ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Choose vehicles travelling in the same direction and compare the pitch as their gap changes in the Doppler lesson and review sheet."
   }
 }

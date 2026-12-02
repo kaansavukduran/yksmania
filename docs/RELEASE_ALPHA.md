@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.458.0 · Aynı yönde giderken Doppler
+
+Önde veya arkada giden sürücüyü seç. İki araç arasındaki açıklığı ve duyulan sesi beş durumda karşılaştır. Aynı çözüm Kopya Kağıdı’nda açılır. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-11)
+
 # ÖSYM Mania 0.457.0 · Yay sorusunda konum ve sürat
 
 Yayın iki dönüş noktasını, dengeyi ve +6 cm konumunu soru kartında oku. İpucu iki uzunluğu ayırır. Sürat hesabı ve iki yön, çözüm adımlarında açılır. [Kazanım](TTKB2026_AYT_FIZIK.md#yayda-konuma-bağlı-sürat)
