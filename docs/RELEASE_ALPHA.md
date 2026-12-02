@@ -1,3 +1,27 @@
+# ÖSYM Mania 0.449.0 · İki çıkışlı koridor
+
+Sayı Problemleri’nde çıkılan oda ile yolda sayılan odaları aynı çizimde ayır. Altı durumu sırayla incele ve Kopya Kağıdı’nda iki yol toplamından oda numaralarını bul. [Resmî soru ve özgün örnek](OSYM_SAYACI.md#2025-ve-2026-tyt-matematik--fonksiyon-kombinasyon-ve-olasılık)
+
+# ÖSYM Mania 0.448.0 · Eşit seçim ve yasak çift
+
+Kombinasyon’da iki bahçenin türleri ayrıntılı tabloda, kalan seçimler üç adımlı çizimde okunur. Beş resmî TYT soru adresi doğrulandı. [Soru ve öğretim eşleşmeleri](OSYM_SAYACI.md#2025-ve-2026-tyt-matematik--fonksiyon-kombinasyon-ve-olasılık)
+
+# ÖSYM Mania 0.447.0 · Park düzenleri ve altı AYT bağlantısı
+
+Permütasyon’da araç türlerini önce ayrı şeritlere yerleştir, ardından her türün kendi sırasını bul. 2025 ve 2026 AYT’nin altı sorusu Binom, Permütasyon ve Olasılık ortak derslerine bağlı. [Kitapçık karşılaştırması](OSYM_2025_2026_AYT_KITAPCIKLARI.md#binom-permütasyon-ve-olasılık--ortak-ders-bağlantıları)
+
+# ÖSYM Mania 0.446.0 · Üçgenin kat izi
+
+Açık ve katlı üçgen arasında geç. B açısını değiştirip orta dikmenin yerini ve üç uzunluğun sırasını oku. Aynı çizim Kopya Kağıdı’nın çözümünde de açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
+# ÖSYM Mania 0.445.0 · Grafikten bileşke
+
+İlk fonksiyonun çıktısını ikinci grafiğin girdisi olarak kullan. Aynı girişte iki sıranın sonucunu karşılaştır. 2019 TYT’nin iki ilgili sorusu AYT Fonksiyonlar’da ayrı arşiv başlığıyla açılır. [Kaynak ve örnek](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
+# ÖSYM Mania 0.444.0 · Kutudaki boncuklar
+
+Dışarıdaki iki ucu say, tek tekrarın farka katkısını hesapla. Tekrar sayısını değiştirerek kutudaki farkı denetle. Aynı çizim ve çözümlü örnek Sayı Problemleri Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.443.0 · İki yola dik uzaklık
 
 Mutlak Değer’de bir noktayı sağa veya sola taşı. Dik yolları ayrı seç ve yakınlık sırasını denetle. İki nokta eşit uzaklıkta olduğunda sıra satırında eşitlik görünür. Örnek Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)

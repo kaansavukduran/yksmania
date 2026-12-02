@@ -1,8 +1,8 @@
 {
-  "version": "0.443.0",
+  "version": "0.449.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mutlak Değer’de iki dik yola olan uzaklıkları çizimde karşılaştır. Bir noktayı hareket ettir ve en yakın noktaların ne zaman eşit uzaklıkta olduğunu gör.",
-    "en": "Compare perpendicular distances to two roads. Move one point to see when distances are tied."
+    "tr": "Sayı Problemleri’nde altı oda arasında geçiş yap. Her oda için hangi numaraların toplandığını koridor çiziminde ve Kopya Kağıdı örneğinde gör.",
+    "en": "Explore six rooms, see which room numbers count along each exit route, and open the same worked corridor example in the cheat sheet."
   }
 }

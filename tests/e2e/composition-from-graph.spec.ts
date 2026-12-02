@@ -1,0 +1,36 @@
+import { expect, test } from "@playwright/test";
+import { compositionFromGraphExampleTitle, compositionFromGraphTitle } from "../../src/learning/compositionFromGraph";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("iki bileşkeyi grafikte karşılaştırır ve geçmiş TYT’yi ayrı gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ayt-fonksiyonlar");
+  const historical = page.getByRole("region", { name: "TYT’de bu konu daha önce nasıl soruldu?" });
+  await expect(historical.getByRole("listitem").filter({ hasText: "2019 TYT" })).toHaveCount(2);
+  await expect(historical.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=27"]')).toHaveCount(2);
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: compositionFromGraphTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${compositionFromGraphTitle}"]`;
+  const model = page.locator(selector).first();
+  await expect(model).toContainText("g(0,4) = 2,6.");
+  await expect(model).toContainText("f(2,6) = 2,3.");
+  await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(model).toContainText("g(1,2) = 1,8.");
+  await model.getByRole("slider", { name: "Girdi", exact: true }).press("End");
+  await expect(model).toContainText("g(1,4) = 1,6.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("bileşke.png"));
+  await page.goto("./#/cheatsheets?topic=detail-463");
+  const example = page.locator(".worked-example").filter({ hasText: compositionFromGraphExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

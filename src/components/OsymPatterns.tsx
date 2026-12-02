@@ -20,6 +20,7 @@ import "./osymPatterns.css";
 
 const FIRST = 4;
 const sharedTytTopics = new Set(osymRows.flatMap((row) => row.sharedTytTopics ?? []));
+const relatedAytTopics = new Set(osymRows.flatMap((row) => row.relatedAytTopics ?? []));
 const span = (years: number[]) => (years.length > 1 ? `${years[0]}–${years[years.length - 1]}` : `${years[0]}`);
 const DIFFICULTY = ["", "tek adım", "iki adım ya da yorum", "çok adımlı, ayırt edici"];
 
@@ -54,6 +55,13 @@ function PatternItem({ row, activeTopic, archive = false }: { row: OsymRow; acti
           </a>
         );
       })}
+      {row.relatedAytTopics?.map((id) => {
+        if (id === activeTopic) return null;
+        const topic = studyTopicById(id);
+        return topic && <a key={id} className="text-button" href={`#/topic?id=${encodeURIComponent(id)}`}>
+          İlgili konuyu çalış · {topic.title}
+        </a>;
+      })}
     </li>
   );
 }
@@ -79,6 +87,9 @@ export function OsymTopicPanel({
       {sharedTytTopics.has(topicId) && (
         <TopicExamPatterns topicId={topicId} exam="AYT" embedded={embedded} shared />
       )}
+      {relatedAytTopics.has(topicId) && (
+        <TopicExamPatterns topicId={topicId} exam="TYT" embedded={embedded} shared />
+      )}
     </>
   );
 }
@@ -97,9 +108,12 @@ function TopicExamPatterns({ topicId, exam, embedded, shared = false }: {
   const { matches: mine, years, cells } = summary;
   const shown = all ? mine : mine.slice(0, FIRST);
   const headingId = `osym-${exam}-${topicId}`;
+  const title = shared
+    ? exam === "AYT" ? "AYT’de bu ortak konu nasıl soruldu?" : "TYT’de bu konu daha önce nasıl soruldu?"
+    : "ÖSYM bu konuyu nasıl sordu?";
   return (
     <section className={embedded ? "osym-panel osym-embedded" : "panel osym-panel"} aria-labelledby={headingId}>
-      <h2 id={headingId}>{shared ? "AYT’de bu ortak konu nasıl soruldu?" : "ÖSYM bu konuyu nasıl sordu?"}</h2>
+      <h2 id={headingId}>{title}</h2>
       <p className="muted small">
         İşlenen {years.length} {exam} kitapçığında ({span(years)}) bu başlıkla eşleşen {mine.length} soru var.
       </p>
