@@ -106,3 +106,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Dik Üçgenler · merdivenin açısı
 
 0.465.8 adayı Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 5’teki merdiven örneğini açar. Merdivenin boyu 10 metredir. 30° için yatay uzaklık 5√3 m ve yükseklik 5 m, 60° için yatay uzaklık 5 m ve yükseklik 5√3 m bulunur. Çizim iki konumu aynı ölçekle karşılaştırır, Pisagor hesabı 100 m² verir. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
+## Dik Üçgenler · koşul değişince
+
+0.466.0 adayı Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 4 ve 11’deki 5–12–13 kısa provayı, s. 8 M1, M2 ve M3 aktarımını ve s. 12 dikme koşulunu eşleştirir. (1;2) ve (7;10) noktaları arasındaki uzaklık 10 birim. 5 birimlik karşı kenar 30°’de hipotenüsü 10, 60°’de 10/√3 yapar. 4 ve 9 birimlik izdüşümlerle yükseklik 6, alan 39 olur. Aynı köşeden çizilen açıortay hipotenüsü 5,2 ve 7,8 olarak böler. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.466.0 adayı · Dik üçgeni yeni durumlara taşı
+
+Koordinat farklarından uzaklığı bul. Aynı karşı kenarla iki açıyı dene. Dikme ve açıortayın farklı izdüşümlerini karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--koşul-değişince)
+
 # ÖSYM Mania 0.465.9 adayı · Fotosentez ve türev çizimleri
 
 Karbondioksit ve trioz fosfatın akışları ayrıldı. Türev grafiğinde x etiketleri seçilen noktadan uzağa taşındı. [Önceki yayın kontrolü](https://github.com/kaansavukduran/yksmania/actions/runs/46960172464/job/143749674233)

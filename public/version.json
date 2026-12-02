@@ -1,8 +1,8 @@
 {
-  "version": "0.465.9",
+  "version": "0.466.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fotosentez çiziminde karbondioksit ve trioz fosfat ayrıldı. Türev grafiğinin x etiketleri teğet noktasını örtmez.",
-    "en": "Photosynthesis input and output labels have more room, and x labels stay clear of the tangent point."
+    "tr": "Dik üçgeni koordinatlara taşı. Karşısındaki açı değişince kenarı yeniden bul. Dikme ile açıortayın ayaklarını karşılaştır.",
+    "en": "Use a right triangle to find coordinate distance. Change the angle, then compare where the altitude and bisector meet the base."
   }
 }
