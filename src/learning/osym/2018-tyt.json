@@ -2197,7 +2197,8 @@
   "trap": "Katlı oranlar kanununu kurama sonradan eklendi diye dışlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2018,
@@ -2216,7 +2217,8 @@
   "trap": "İyonlaşma enerjisi eğilimini ters çevirip en büyük değeri en küçük sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2018,
@@ -2235,7 +2237,8 @@
   "trap": "İki atomlu aynı elementin bağını polar saymak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -2254,7 +2257,8 @@
   "trap": "Buhar basıncı ile kaynama sıcaklığını doğru orantılı sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -2273,7 +2277,8 @@
   "trap": "Organik çözücü kullanımını su bazlı mürekkeplerle çeliştiği için yanlış saymak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -2292,7 +2297,8 @@
   "trap": "Bütün sıvıların birbiriyle karıştığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -2311,7 +2317,8 @@
   "trap": "Üçlü bağlı hidrokarbonu adının benzerliğinden alkol sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2018,
@@ -2330,7 +2337,8 @@
   "trap": "Tek bir projeden elde edilen sonucu teori oluşturma sanmak.",
   "form": "deney",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2018,
@@ -2349,7 +2357,8 @@
   "trap": "Her iki geçişin de kendiliğinden olduğunu sanıp derişim yönünü okumamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2018,
@@ -2368,7 +2377,8 @@
   "trap": "Başka canlılarda da bulunan uçma ya da kanat özelliğini ayırt edici sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2018,
@@ -2387,7 +2397,8 @@
   "trap": "Hayvan hücresine özgü boğumlanmayı tüm hücrelerde görülür sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2018,
@@ -2406,7 +2417,8 @@
   "trap": "Göz rengini otozomal sanıp cinsiyetler arası fark olmayacağını düşünmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2018,
@@ -2425,6 +2437,7 @@
   "trap": "Bol güneş alan bölgede ışık rekabeti olmayacağını sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  }
 ]

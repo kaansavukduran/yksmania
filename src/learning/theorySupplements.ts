@@ -13,6 +13,7 @@ import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
 import { keypadExample, keypadTitle, scalesExample, scalesTable, scalesTitle } from "./keypadAndMeasurements";
 import { equalShadowsExample, equalShadowsTitle, layeredFoldExample, layeredFoldTitle } from "./shadowsAndFolds";
+import { bondFamiliesExample, bondFamiliesTable, bondFamiliesTitle, comparableTransportExample, comparableTransportTitle } from "./bondsAndMembrane";
 import { gridSightLinesLesson, gridSightLinesSupplement } from "./gridSightLines";
 import { cyprusMapSupplement } from "./cyprusMap346";
 import { cyprusTimelineSupplement } from "./cyprusTimeline345";
@@ -409,6 +410,29 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "kovalent-bag-polar-apolar": [{
+    title: bondFamiliesTitle,
+    figureTitle: bondFamiliesTitle,
+    paragraphs: [
+      "İyonik yapıda artı ve eksi yüklü iyonları bul. Ortak bir elektron çiftini paylaştıkları için bir arada duran kovalent atomlardan farklıdırlar.",
+      "Kovalent bağda elektronu daha güçlü çeken uç kısmi negatif olur. Aynı iki atom bağ kurduğunda ortak çift iki yana eşit çekilir. Burada bağın kutupluluğuna bakıyoruz.",
+    ],
+    summary: "Tam yüklü iyonların çekimi iyonik bağdır. Paylaşılan çift eşit dağılırsa apolar, eşit dağılmazsa polar kovalent bağ oluşur.",
+    table: bondFamiliesTable,
+    appendSection: true,
+    examples: [bondFamiliesExample],
+  }],
+  "hucre-zarinda-madde-alisverisleri": [...depth212Supplements["hucre-zarinda-madde-alisverisleri"], {
+    title: comparableTransportTitle,
+    figureTitle: comparableTransportTitle,
+    paragraphs: [
+      "Her şekli kendi başına oku. Sayılar eş hacimlere ait olduğu için çok tanecikli bölge daha derişiktir. Ok aşağı yönelse bile geçiş derişim farkıyla aynı yönde veya ters yönde olabilir.",
+      "Bu modelde elektriksel kuvveti dışarıda tutuyoruz. Kanalda çözünmüş madde çoktan aza hareket eder. ATP kullanan pompa, maddeyi azdan çoğa taşır. İki geçişte de zar proteini vardır.",
+    ],
+    summary: "Okun biçimine bakıp karar verme. Başlangıç ve varış derişimlerini karşılaştır. Kolaylaştırılmış difüzyon ve aktif pompa ortak olarak zar proteini kullanabilir.",
+    appendSection: true,
+    examples: [comparableTransportExample],
+  }],
   "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,

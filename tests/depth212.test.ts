@@ -5,6 +5,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
+import { comparableTransportExample, comparableTransportTitle } from "../src/learning/bondsAndMembrane";
 import {
   asexual212, asexualExamples212, asexualSupplement212, matchOrganelles212, meiosisExamples212, meiosisRows212,
   meiosisSupplement212, mitosisExamples212, mitosisRows212, mitosisSupplement212, offspring212, organelleExamples212,
@@ -47,14 +48,18 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
     for (const [id, [added, examples]] of Object.entries(lessons212)) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const hasNewTransport = id === "hucre-zarinda-madde-alisverisleri";
+      const addedSectionCount = hasNewTransport ? 2 : 1;
+      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample] : examples;
+      if (hasNewTransport) expect(shown.sections.at(-1)?.title).toBe(comparableTransportTitle);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       // Published revisions stay as they were; the supplement only appends.
       const revised = studyGuideWithSourceRevisions(id)!;
-      expect(shown.sections.slice(0, -1)).toEqual(revised.sections);
+      expect(shown.sections.slice(0, -addedSectionCount)).toEqual(revised.sections);
       expect(revised.sections.map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const last = shown.sections.at(-addedSectionCount)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(last.paragraphs).toEqual(added.paragraphs);
@@ -62,19 +67,20 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, -2)).toEqual(revised.examples);
+      expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
+      expect(shown.examples.slice(0, -expectedExamples.length)).toEqual(revised.examples);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(theorySupplements[id]).toEqual([added]);
+      expect(theorySupplements[id]!.map(({ title }) => title)).toEqual(hasNewTransport ? [added.title, comparableTransportTitle] : [added.title]);
+      expect(theorySupplements[id]![0]).toEqual(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      const sheetSection = sheet.sections.at(-addedSectionCount)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length, key).toBeGreaterThan(5);

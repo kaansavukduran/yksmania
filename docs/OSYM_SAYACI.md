@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.426.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.427.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -43,8 +43,8 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Matematik | 269 | 232 | 0 | 37 | 29 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 90 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
-| TYT Kimya | 63 | 63 | 0 | 0 | 0 |
-| TYT Biyoloji | 54 | 54 | 0 | 0 | 0 |
+| TYT Kimya | 63 | 63 | 0 | 0 | 7 |
+| TYT Biyoloji | 54 | 54 | 0 | 0 | 6 |
 | TYT Tarih | 45 | 45 | 0 | 0 | 0 |
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 1 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.662** | **36** | **147** | **547** |
+| **Toplam** | **1.845** | **1.662** | **36** | **147** | **560** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -165,3 +165,7 @@ Temel Matematik 23 fiziksel 28 (basılı 26), 29 fiziksel 30 (basılı 28). Fizi
 ### 2018 TYT iki gölge ve katlanan alan
 
 Temel Matematik 31 fiziksel 30 (basılı 28), 34 fiziksel 31 (basılı 29). Fiziksel 42 anahtarı **C** ve **D**. 31. soruda ortak gölge uzunluğu s ise sol lambaya uzaklık 2s, sağ lambaya uzaklık 4s. Direkler arası 9 m olduğundan s = 1,5 m. 34. soruda üst sağ A tek kat, üst sol B ve alt sağ D ikişer kat, alt sol C dört kattır. İlk alan a + 2b + 4c + 2d. Uygulamadaki özgün modellerde çubuğun yeri ve kat genişliği değiştirilebilir. Ölçüler ile çizim aynı bağıntıdan üretilir. [İki lamba](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=30) · [Katlama](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=31) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+### 2018 TYT Fen kitapçığının 20 sorusu
+
+Fen Bilimleri testinin fiziksel 34–40 (basılı 32–38) arasındaki yedi sayfası ve fiziksel 42 cevap sütunu karşılaştırıldı. Kimya ve Biyoloji’deki son 13 soru adresi kodda yerini aldı. Bağ türlerini karşılaştıran 10. soruda fiziksel 37’deki tablo A seçeneğine çıkar. İki zarlı taşıma çizimi olan 16. soruda fiziksel 39’daki ortak özellik zar proteinidir, cevap B. Özgün modeller ve çözümlü Kopya Kağıtları aynı becerileri farklı taneciklerle çalıştırır. [Bağ tablosu](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=37) · [Zar çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=39) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)

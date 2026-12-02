@@ -1,8 +1,8 @@
 {
-  "version": "0.426.0",
+  "version": "0.427.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çubuğu kaydırıp iki lambanın gölgesini ayrı ölç. Kâğıdı iki yönde katla, kat sayısıyla başlangıçtaki alanı geri bul.",
-    "en": "Move a stick to compare shadows from two lights. Fold paper in two directions and recover its area from the layers."
+    "tr": "İyonik ve kovalent bağ modellerini karşılaştır. Zar geçişinde derişim ile ok yönünü ayır. 2018 TYT Fen’in yirmi kitapçık kaydını aç.",
+    "en": "Compare ionic and covalent bonds, relate membrane transport to the concentration gradient, and open the 2018 science booklet records."
   }
 }

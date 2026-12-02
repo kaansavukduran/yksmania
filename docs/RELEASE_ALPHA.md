@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.427.0 · Bağ çeşidi ve iki zar geçişi
+
+Tam yüklü iyonları, kısmi yükü ve eşit elektron paylaşımını karşılaştır. Zar çiziminde iki ok aynı yöne giderken derişimin neden iki farklı biçimde değiştiğini gör. İki örnek Kopya Kağıdı’nda da açılır. 2018 TYT Fen’in 20 sorusunun kitapçık sayfası bağlı. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-fen-kitapçığının-20-sorusu)
+
 # ÖSYM Mania 0.426.0 · Gölge uçları ve katlanan alan
 
 Çubuğu kaydırıp iki lambanın gölgesini karşılaştır. Kâğıdı önce soldan, sonra alttan katla ve aynı bölgenin kat sayısını izle. İki çizimin adım adım örneği Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-iki-gölge-ve-katlanan-alan)
