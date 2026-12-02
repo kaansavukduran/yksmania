@@ -1,8 +1,8 @@
 {
-  "version": "0.483.0",
+  "version": "0.484.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç kaynak örneğinde eş kenarı seç, eksik açıyı hesapla ve kenarın iki ucunda hangi açılara bakacağını çizimde gör.",
-    "en": "Work through three source examples to find missing angles and identify the endpoints of the equal side."
+    "tr": "Kesişen doğrularda iki ters açı çiftinden eş kenarları çıkar. Eşlik için 32 kısa, puansız alıştırmayı konu anlatımı veya Kopya Kağıdı’ndan aç.",
+    "en": "Use both pairs of vertical angles to prove equal sides and try 32 unscored congruence review prompts."
   }
 }

@@ -1,5 +1,6 @@
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { theorySupplements } from "./theorySupplements";
+import type { RecallEntry } from "./guides/types";
 import { probabilitySheet036 } from "./probabilitySource036";
 import { statisticsSource037QuickText } from "./statisticsSource037Revision";
 import { countingSheets034035 } from "./countingSources034035";
@@ -153,7 +154,7 @@ export interface CheatSheet {
   sections: CheatSection[];
   cautions: string[];
   examples: CheatExample[];
-  recall: { prompt: string; answer: string }[];
+  recall: RecallEntry[];
   source: string;
 }
 

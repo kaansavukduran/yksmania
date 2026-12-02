@@ -158,3 +158,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Eşlik · İki açıyı verilen kenara bağla
 
 0.483.0 adayı Açı-Kenar-Açı ve Kenar-Kenar-Kenar Eşliği 5.1 fiziksel 4. sayfa örnek 1/2 ve 5. sayfa G1’deki üç durumu yeniden kurar. AB = 9, AC = 8 ve BC = 7 durumlarında üçüncü açılar sırasıyla 75°, 50° ve 70° çıkar. Açıların konumları gerçek ölçülerden hesaplanır. Son adım verilen kenarın iki ucundaki açıları vurgular. Çizim ders ve Kopya Kağıdı’nda açılır.
+
+### Eşlik · Karışık prova ve ters açı
+
+0.484.0 adayı Kenar-Açı-Kenar ve AKA/KKK Eşliği 5.1 özetlerinin fiziksel 9–12. sayfalarındaki 26 prova ve 6 onarım/kısa uygulamayı iki açılır grupta sunar. Yanıtlar tek tek açılır ve puan sayılmaz. KAK fiziksel 4. sayfa örnek 2 ile 10/12. sayfa Y3 için aynı kesişimi iki farklı ters açıyla inceleyen bir öğretim çizimi vardır. İşaretler ve karşılıklı kenarlar çizimin koordinatlarından doğrulanır.

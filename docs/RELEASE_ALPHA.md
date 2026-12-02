@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.484.0 adayı · Eşlik provası
+
+Kesişen doğrularda aynı verilenlerden iki ayrı eş kenar çiftini çıkar. Konu anlatımı ve Kopya Kağıdı’nda 16 KAK ve 16 AKA/KKK alıştırmasının yanıtları ayrı açılır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--karışık-prova-ve-ters-açı)
+
 # ÖSYM Mania 0.483.0 adayı · Eş kenarın uçları
 
 AB, AC veya BC kenarını seç. Eksik iç açıyı tamamla ve Açı–Kenar–Açı eşliğinin hangi iki açıyla kurulduğunu gör. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--iki-açıyı-verilen-kenara-bağla)

@@ -1,6 +1,7 @@
 import { sourceCoordinateCongruence } from "./congruenceSourceCoordinates";
 import { geometryConsistencySupplement } from "./congruenceSourceConsistency";
 import { anglePairSourceSupplement } from "./congruenceSourceAnglePairs";
+import { congruenceSourceRecallSupplements } from "./congruenceSourceRecall";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -550,6 +551,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...sourceCoordinateCongruence,
     geometryConsistencySupplement,
     anglePairSourceSupplement,
+    ...congruenceSourceRecallSupplements,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

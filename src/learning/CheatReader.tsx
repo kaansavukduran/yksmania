@@ -7,6 +7,7 @@ import { VisualLab } from "./VisualLab";
 import { typeset } from "../domain/typeset";
 import { SourceQuestionFigure } from "./SourceQuestionFigure";
 import { GuideTable } from "./GuideTable";
+import { RecallGroups } from "./RecallGroups";
 
 const SectionFigure = lazy(() =>
   import("./sectionFigures/registry").then((module) => ({ default: module.SectionFigure })),
@@ -213,9 +214,9 @@ export function CheatReader({
           <p className="muted small">
             Cevabı açmadan önce kendi cümlenle söyle.
           </p>
-          {sheet.recall.map((item, i) => (
-            <Recall key={`${sheet.topicId}-${i}`} {...item} />
-          ))}
+          <RecallGroups items={sheet.recall} renderItem={(item, index) => (
+            <Recall key={`${sheet.topicId}-${index}`} {...item} />
+          )} />
         </section>
       )}
       {lesson && (

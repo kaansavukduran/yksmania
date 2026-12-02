@@ -18,6 +18,7 @@ import { resolveGuideStep } from "./guides/position";
 import { geometryFoundation031Ids } from "../data/supplementalTopics031";
 import { recallChecksFor } from "./recallChecks";
 import { RecallCheckCard } from "./RecallCheckCard";
+import { RecallGroups } from "./RecallGroups";
 
 const visualFirstLessonIds = new Set<string>([
   "tyt-mat-mutlak-deger-kaynak-038",
@@ -434,12 +435,12 @@ export function GuidedReading({
             Cevabı açmadan kendi cümlelerinle söyle. Puan veya ustalık kaydı
             oluşturmaz.
           </p>
-          {guide.recall.map((item) => (
+          <RecallGroups items={guide.recall} renderItem={(item) => (
             <details key={item.prompt}>
               <summary>{typeset(item.prompt)}</summary>
               <p>{typeset(item.answer)}</p>
             </details>
-          ))}
+          )} />
           {recallSupplement}
         </section>
       )}

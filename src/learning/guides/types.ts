@@ -14,12 +14,17 @@ export interface WorkedExample {
   check: string;
   pitfall: string;
 }
+export interface RecallEntry {
+  prompt: string;
+  answer: string;
+  group?: string;
+}
 export interface LessonGuide {
   id: string;
   minutes: number;
   objectives: string[];
   sections: GuideSection[];
   examples: WorkedExample[];
-  recall: { prompt: string; answer: string }[];
+  recall: RecallEntry[];
   source: string;
 }

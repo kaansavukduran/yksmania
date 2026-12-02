@@ -1,6 +1,7 @@
 import { includedAngleSourceFigure, includedAngleSourceTitle, threeSidesSourceFigure, threeSidesSourceTitle } from "../congruenceSourceCoordinates";
 import { geometryConsistencyFigure, geometryConsistencyTitle } from "../congruenceSourceConsistency";
 import { anglePairSourceFigure, anglePairSourceTitle } from "../congruenceSourceAnglePairs";
+import { crossedEqualLengthsFigure, crossedEqualLengthsTitle } from "../congruenceSourceRecall";
 import { triangleBearingTitle } from "../triangleBearing";
 import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
@@ -1489,6 +1490,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [threeSidesSourceTitle]: threeSidesSourceFigure,
   [geometryConsistencyTitle]: geometryConsistencyFigure,
   [anglePairSourceTitle]: anglePairSourceFigure,
+  [crossedEqualLengthsTitle]: crossedEqualLengthsFigure,
   [equalMeasuresTitle]: equalMeasuresFigure,
   [shapeSimilarityTitle]: shapeSimilarityFigure,
 };

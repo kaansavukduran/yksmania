@@ -3,6 +3,7 @@ import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { includedAngleSourceFigure, threeSidesSourceFigure } from "../src/learning/congruenceSourceCoordinates";
 import { geometryConsistencyFigure } from "../src/learning/congruenceSourceConsistency";
 import { anglePairSourceFigure } from "../src/learning/congruenceSourceAnglePairs";
+import { akaKkkSourceRecall, crossedEqualLengthsFigure, kakSourceRecall } from "../src/learning/congruenceSourceRecall";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
 import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
@@ -34,6 +35,28 @@ const answer = (unit: number, number: number) => {
 };
 
 describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () => {
+  it("keeps the two KAK proofs attached to distinct vertical angles", () => {
+    const frames = [1, 2].map((step) => crossedEqualLengthsFigure.draw(0, step, -1));
+    const halfAngles = frames.map(({ els }) => {
+      const [left, right] = els.filter((element) => element.k === "poly");
+      const [o, a, b] = left.ps;
+      const [intersection, c, d] = right.ps;
+      expect(o).toEqual(intersection);
+      expect(dist(o, a)).toBeCloseTo(dist(o, c), 10);
+      expect(dist(o, b)).toBeCloseTo(dist(o, d), 10);
+      expect(dist(a, b)).toBeCloseTo(dist(c, d), 10);
+      const angle = angleAt(o, a, b);
+      expect(angle).toBeCloseTo(angleAt(o, c, d), 10);
+      return angle;
+    });
+    expect(halfAngles[0] + halfAngles[1]).toBeCloseTo(180, 10);
+    expect(frames[0].readout?.join()).toContain("AB = CD");
+    expect(frames[1].readout?.join()).toContain("AD = CB");
+    expect(kakSourceRecall).toHaveLength(16);
+    expect(akaKkkSourceRecall).toHaveLength(16);
+    expect(new Set([...kakSourceRecall, ...akaKkkSourceRecall].map((item) => item.prompt)).size).toBe(32);
+  });
+
   it("preserves the actual endpoints of each source AKA length", () => {
     const cases = [
       { angles: [47, 58, 75], side: [0, 1], length: 9 },
