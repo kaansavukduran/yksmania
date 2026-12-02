@@ -8,6 +8,7 @@ import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
 import { linearMotionGraphSupplement } from "./linearMotionGraphs";
 import { realCoordinateSupplement } from "./realCoordinateGeometry";
+import { coordinateMapSupplements } from "./coordinateMaps";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1370,7 +1371,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "AP:PB=1:2 için P=A+(B−A)/3. (−2; 1)+(3; 2)=(1; 3).",
     appendSection: true,
-  }],
+  }, ...coordinateMapSupplements],
   "hiz-problemleri": [{
     title: "Grafik ile çözümü geri denetle",
     figureTitle: "Grafik ile çözümü geri denetle",

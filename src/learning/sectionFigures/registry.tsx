@@ -191,6 +191,7 @@ import { branchingPathsFigures } from "./branchingPathsFigures";
 import { keypadAndMeasurementsFigures } from "./keypadAndMeasurementsFigures";
 import { shadowsAndFoldsFigures } from "./shadowsAndFoldsFigures";
 import { bondsAndMembraneFigures } from "./bondsAndMembraneFigures";
+import { rangeFigure, rangeTitle, scaleFigure, scaleTitle } from "../coordinateMaps";
 import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
@@ -510,6 +511,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   keypadAndMeasurementsFigures,
   shadowsAndFoldsFigures,
   bondsAndMembraneFigures,
+  { "noktanin-analitigi": { [rangeTitle]: rangeFigure, [scaleTitle]: scaleFigure } },
   geometryFigures063Sheets,
   { "tyt-geo-paralelkenar-ozel-dortgenler-032": { "Orta noktalarla iç kareyi kur": squareFromMidpoints } },
   mathFigures064Sheets,

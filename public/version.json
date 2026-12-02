@@ -1,8 +1,8 @@
 {
-  "version": "0.429.0",
+  "version": "0.430.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkiye İklimi’ndeki iki soruda yağış sütunlarını ve rüzgârın geldiği yamacı gör. İpucu ve çözüm çizimleri ayrı adımlarda açılır.",
-    "en": "Read rainfall bars and a windward slope in two climate exercises with separately revealed hints and solutions."
+    "tr": "Noktanın Analitiği’nde uçuş sınırını değiştir ve harita ölçeğini bul. İki örneği Kopya Kağıdı’nda adım adım aç.",
+    "en": "Change the flight range, calibrate a map, and compare two distances in coordinate geometry."
   }
 }

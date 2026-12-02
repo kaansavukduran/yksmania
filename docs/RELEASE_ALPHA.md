@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.430.0 · Haritada menzil ve ölçek
+
+Çemberin dışındaki noktaları ayır ve menzildeki en uzak noktayı bul. Bilinen bir uzaklıktan harita ölçeğini çıkarıp ikinci yolu kilometreye çevir. İki etkileşimli örnek ders ve Kopya Kağıdı’nda açılır. [Kaynaklar ve öğretim karşılıkları](TTKB2026_TYT_GEOMETRI.md#haritada-menzil-ve-ölçek)
+
 # ÖSYM Mania 0.429.0 · İki coğrafya sorusunda ayrı görsel adımlar
 
 Türkiye İklimi alıştırmasında üç yaz ayının yağışını sütunlardan oku. Kuzeyden gelen havanın dağla karşılaştığı kesiti incele. Sonuçlar çözümde, ilgili işlem veya çıkarım adımında açılır. [Ders ve kaynak karşılaştırması](TTKB2026_TYT_COGRAFYA.md#iki-iklim-sorusunda-görsel-yardım)

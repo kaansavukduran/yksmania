@@ -54,3 +54,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 0.400.0 adayında ikizkenar rota, kuzeye göre ters yön, iç açı ve dönüş çizimi aynı noktalarla çalışır. Kopya Kağıdı ilgili örneği ve yön tablosunu gösterir. [ÖSYM soru sayfası karşılaştırması](OSYM_SAYACI.md#2018-ayt-pusula-ve-üçgen) · [Öğrenci akışı](../tests/e2e/triangle-bearing.spec.ts)
 
 0.401.0 adayında üç küp, düz sıra ve L biçimine alınabilir. Seçili köşeler ve üç dik koordinat farkı aynı modelden gelir. ÖSYM soru sayfası, ders, Kopya Kağıdı ve çözümlü örnek bağlantıları doğrulandı. [Kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-birim-küpler) · [Öğrenci akışı](../tests/e2e/cube-corner-distances.spec.ts)
+
+## Haritada menzil ve ölçek
+
+0.430.0 adayının Noktanın Analitiği dersi, 2018 TYT Temel Matematik 35 ve 38’deki harita verilerini iki öğretim örneğine bağlar. 35’in kare kenarı 1 km, uçuş sınırı 4 km ve anahtar B. 38’in AB doğru uzaklığı 10 koordinat birimi ve gerçekte 6 km. Aynı ölçek AC’yi 7,8 km’ye dönüştürür. Anahtar A. Ders ve Kopya Kağıdı’nda menzil çemberi, altındaki uzaklık listesiyle aynı veriyi kullanır. İkinci örneğin kesikli kolları seçili doğru parçasının koordinat farklarını gösterir. [35. soru, fiziksel s.32](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=32) · [38. soru, fiziksel s.33](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=33) · [Anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
