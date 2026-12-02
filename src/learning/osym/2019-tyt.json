@@ -2196,7 +2196,8 @@
   "trap": "Mn'yi magnezyum, Pb'yi çinko sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2215,7 +2216,8 @@
   "trap": "Kütle numarasını nötron sayısı sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2234,7 +2236,8 @@
   "trap": "Kovalent bağı elektron alışverişi sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2253,7 +2256,8 @@
   "trap": "Soy gazın elektron alma eğiliminin yüksek olduğunu sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -2272,7 +2276,8 @@
   "trap": "Tepkime yok sonucunu yüksek aktiflik sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2291,7 +2296,8 @@
   "trap": "Payda olarak çözelti yerine yalnız su kütlesini kullanmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2310,7 +2316,8 @@
   "trap": "PET ya da PVC'yi kaplama malzemesi sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2329,7 +2336,8 @@
   "trap": "Baz eşitliğinin RNA için de geçerli olduğunu sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -2348,7 +2356,8 @@
   "trap": "Hücre duvarı, ribozom ya da kamçıyı yalnız ökaryotlara özgü sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2367,7 +2376,8 @@
   "trap": "Bakterilerin yaptığı yoğurt fermantasyonunu mantarlara yüklemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2386,7 +2396,8 @@
   "trap": "Haploit erkekte sperm üretiminin mayozla olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -2405,7 +2416,8 @@
   "trap": "Annenin kesin taşıyıcı olduğunu varsayıp sonucu 1/2 bulmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2019,
@@ -2424,6 +2436,7 @@
   "trap": "En çok bireye sahip üretici basamağı en çok etkilenen sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  }
 ]

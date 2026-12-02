@@ -12,7 +12,7 @@ type Sex = "e" | "k";
 type Person = { at: V; sex: Sex; on: boolean; label?: string; carrier?: boolean; tone?: Tone; mark?: string };
 const S = 0.42;
 
-function person(p: Person): El[] {
+export function person(p: Person): El[] {
   const [x, y] = p.at;
   const tone = p.tone ?? (p.on ? "warn" : "ink");
   const els: El[] = [];
@@ -24,7 +24,7 @@ function person(p: Person): El[] {
   return els;
 }
 /** Mating line between a and b and drop lines to the children. */
-function family(a: V, b: V, kids: V[]): El[] {
+export function family(a: V, b: V, kids: V[]): El[] {
   const els: El[] = [seg(v(a[0] + S, a[1]), v(b[0] - S, b[1]), { tone: "ink" })];
   const mx = (a[0] + b[0]) / 2;
   const sib = a[1] - 1.25;

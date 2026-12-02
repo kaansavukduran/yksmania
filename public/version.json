@@ -1,8 +1,8 @@
 {
-  "version": "0.436.0",
+  "version": "0.437.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2019 TYT Matematik’te 40 soru sayfasını aç. Kümeler’de iki katmanı üst üste getirerek ortak açık alanı ölç.",
-    "en": "Open the source pages for all 40 mathematics records in 2019 TYT and measure the overlap of two grids."
+    "tr": "2019 TYT Fen’de 20 soru sayfasını aç. Soy Ağaçları’nda iki olası anne genotipini seçip çocuğun olasılığını karşılaştır.",
+    "en": "Open all 20 science question pages from 2019 TYT and compare both inheritance branches in a pedigree."
   }
 }

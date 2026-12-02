@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.437.0 · 2019 TYT Fen ve soy ağacı
+
+2019 TYT Fen’in 20 fiziksel soru sayfasına ulaş. Soy ağacından taşıyıcılık olasılığını bul ve iki genotipin çocuk tablolarını karşılaştır. Kopya Kağıdı’nda çözümle birlikte açılır. [Kaynak sayfaları](OSYM_SAYACI.md#2019-tyt-fen-sayfaları)
+
 # ÖSYM Mania 0.436.0 · 2019 TYT Matematik ve iki katmanlı ızgara
 
 2019 TYT Matematik testindeki 40 sorunun fiziksel sayfasına ulaş. Kümeler’de camın iki yüzünü ayrı ayrı aç, eş küçük karelerde kesişimi ölç. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
