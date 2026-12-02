@@ -130,6 +130,46 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,
   ],
+  "tyt-geo-eslik-benzerlik-031": [
+    ...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"],
+    {
+      title: "Yükseklik, kenarortay ve açıortayın ölçeği",
+      figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği",
+      appendSection: true,
+      paragraphs: [
+        "ABC ile A′B′C′ benzer olsun ve A, A′ köşesine karşılık gelsin. Yükseklik karşı tabana dik iner. Kenarortay karşı tabanın orta noktasına gider. İç açıortay tepedeki açıyı iki eş parçaya böler. Üç doğru parçasının ucu aynı noktada olmak zorunda değildir.",
+        "Ölçek değişirken dik açı, orta nokta ve eş açı özellikleri korunur. Bu yüzden her parçanın karşılığı çizimde belirlenebilir. Sağdaki uzunluk soldakinin k katıysa üç karşılıklı parça da aynı k oranıyla değişir. k = 1’de her parça kendi karşılığına eşittir. Önce A ↔ A′ köşe eşlemesini, sonra karşılıklı parçaları kontrol et.",
+      ],
+      summary: "A ↔ A′ ise karşılıklı yükseklikler, kenarortaylar ve açıortaylar aynı k oranıyla değişir. Sol yükseklik 6 birim ve k = 1/2 ise sağ yükseklik 3 birimdir. k = 1’de üçgenler eştir ve karşılıklı uzunluklar aynı kalır.",
+      examples: [
+        {
+          title: "Karşılıklı yüksekliği bul",
+          prompt: "Soldaki ABC üçgeninin BC tabanı 12 birim ve A’dan inen dik yüksekliği 6 birim. Benzer A′B′C′ üçgeninin B′C′ tabanı 6 birim. A′ yüksekliği kaç birimdir?",
+          strategy: "Karşılıklı tabanlardan sağ / sol oranını bul. Aynı oranı karşılıklı yüksekliklere uygula.",
+          steps: [
+            {
+              label: "Karşılıkları bul",
+              explanation: "BC ile B′C′ tabanları ve A ile A′ tepeleri karşılıklıdır.",
+            },
+            {
+              label: "Oranı hesapla",
+              expression: "k = 6/12 = 1/2",
+              explanation: "Sağdaki üçgenin bütün karşılıklı uzunlukları yarıya inmiştir.",
+            },
+            {
+              label: "Yüksekliği hesapla",
+              expression: "6 · (1/2) = 3",
+              figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği",
+              explanation: "Sürgüyü %50’ye getir. Sağdaki dikme 3 birimdir. Kenarortay ve açıortayın uzunlukları da aynı oranla değişir.",
+            },
+          ],
+          answer: "3 birim",
+          check: "3/6 = 6/12. İki oran da sağ / sol yönünde 1/2’dir.",
+          pitfall: "Yükseklik bir uzunluktur. k², alan karşılaştırmasında kullanılır.",
+        },
+      ],
+    },
+  ],
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,

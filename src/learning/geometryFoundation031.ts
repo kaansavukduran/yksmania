@@ -1699,7 +1699,6 @@ const packs031: FoundationPack031[] = [
       "KKK, KAK, AKA eşlik ve AA, KAK, KKK benzerlik koşullarını gerekçelendir.",
       "Paralel doğruların oluşturduğu orantılı parçaları doğru eşleştir.",
       "Uzunluk, çevre ve alan oranlarını aynı yönde hesapla.",
-      "Karşılıklı yükseklik, kenarortay ve açıortayları belirle ve uzunluk oranlarını bul.",
     ],
     sections: [
       {
@@ -1779,13 +1778,6 @@ const packs031: FoundationPack031[] = [
         paragraphs: [
           "6, 8 ve 10 birimlik iki üçgenin karşılıklı kenarları eşleşirse yönleri ters olsa da KKK eşliği vardır. A ile D, B ile E, C ile F karşılıklıysa AB ile DE, AC ile DF, BC ile EF aynı çiftlerdir.",
           "İkincide uzunluklar 9, 12 ve 15 olursa her oran 3/2 çıkar. Karşılıklı açılar ve üçgenin biçimi korunur. Uzunlukların aynı olması şartı sağlanmadığı için bu durumda KKK benzerliği vardır.",
-        ],
-      },
-      {
-        title: "Yükseklik, kenarortay ve açıortayın ölçeği",
-        paragraphs: [
-          "ABC ile A′B′C′ benzer olsun ve A, A′ köşesine karşılık gelsin. Yükseklik karşı tabana dik iner. Kenarortay karşı tabanın orta noktasına gider. İç açıortay tepedeki açıyı iki eş parçaya böler. Üç doğru parçasının ucu aynı noktada olmak zorunda değildir.",
-          "Ölçek değişirken dik açı, orta nokta ve eş açı özellikleri korunur. Bu yüzden her parçanın karşılığı çizimde belirlenebilir. Sağdaki uzunluk soldakinin k katıysa üç karşılıklı parça da aynı k oranıyla değişir. k = 1’de her parça kendi karşılığına eşittir. Önce A ↔ A′ köşe eşlemesini, sonra karşılıklı parçaları kontrol et.",
         ],
       },
     ],
@@ -1880,19 +1872,6 @@ const packs031: FoundationPack031[] = [
         answer: "27 birim².",
         check: "Üst, orta ve alt şeritler sırasıyla 9, 27 ve 45 birim². Toplam 81.",
         pitfall: "Eş yüksekliklerden üç eş alan sonucu çıkmaz. Bu örnekte yalnız orta şerit 27 çıkar.",
-      },
-      {
-        title: "Karşılıklı yüksekliği bul",
-        prompt: "Soldaki ABC üçgeninin BC tabanı 12 birim ve A’dan inen dik yüksekliği 6 birim. Benzer A′B′C′ üçgeninin B′C′ tabanı 6 birim. A′ yüksekliği kaç birimdir?",
-        strategy: "Karşılıklı tabanlardan sağ / sol oranını bul. Aynı oranı karşılıklı yüksekliklere uygula.",
-        steps: [
-          { label: "Karşılıkları bul", explanation: "BC ile B′C′ tabanları ve A ile A′ tepeleri karşılıklıdır." },
-          { label: "Oranı hesapla", expression: "k = 6/12 = 1/2", explanation: "Sağdaki üçgenin bütün karşılıklı uzunlukları yarıya inmiştir." },
-          { label: "Yüksekliği hesapla", expression: "6 · (1/2) = 3", figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği", explanation: "Sürgüyü %50’ye getir. Sağdaki dikme 3 birimdir. Kenarortay ve açıortayın uzunlukları da aynı oranla değişir." },
-        ],
-        answer: "3 birim",
-        check: "3/6 = 6/12. İki oran da sağ / sol yönünde 1/2’dir.",
-        pitfall: "Yükseklik bir uzunluktur. k², alan karşılaştırmasında kullanılır.",
       },
     ],
     recall: [
@@ -2920,14 +2899,6 @@ const quickSheets031: Record<string, FoundationQuickSheet031> = {
         ],
       },
       {
-        title: "Karşılıklı yardımcı elemanlar",
-        figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği",
-        text: [
-          "A ↔ A′ ise A’dan inen yükseklik A′ yüksekliğiyle, kenarortay kenarortayla, iç açıortay iç açıortayla eşleştirilir. Sağ / sol benzerlik oranı k ise üç uzunluğun da oranı k’dır.",
-          "Sol yükseklik 6 birim ve k = 1/2 ise sağ yükseklik 3 birimdir. k = 1’de üçgenler eştir ve karşılıklı uzunlukların her çifti eşittir.",
-        ],
-      },
-      {
         title: "Üç eş yükseklikli şerit",
         figureTitle: "Eş yükseklik, farklı alan",
         text: ["Tepeden alan payları 1/9 → 4/9 → 9/9 birikir. Ardışık farklar 1/9, 3/9 ve 5/9. Toplam alan 81 ise şeritler 9, 27 ve 45 birim²."],
@@ -2938,7 +2909,7 @@ const quickSheets031: Record<string, FoundationQuickSheet031> = {
       "Alanı uzunluk oranıyla çarpma;k² gerekir.",
       "Gölge modeli aynı anda,düz zemin,dik nesne ve paralel ışın koşullarına dayanır.",
     ],
-    exampleIndexes: [0, 1, 3, 4],
+    exampleIndexes: [0, 1, 3],
     recallIndexes: [0, 1, 2],
   },
   "tyt-geo-ucgen-merkezleri-031": {
