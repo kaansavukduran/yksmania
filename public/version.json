@@ -1,8 +1,8 @@
 {
-  "version": "0.417.0",
+  "version": "0.418.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Parabol altında iki alanın oranını değiştir. Aynı ışındaki iki dik üçgeni ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Compare two areas under a parabola and two similar right triangles on a shared ray in the lesson and sheet."
+    "tr": "Kareyi eş alanlara bölen doğruyu ve dönüşümlerden sonra sabit kalan köşeleri ders ve Kopya Kağıdı’nda çizimle incele.",
+    "en": "Draw the line that bisects a square and follow the vertices fixed by a sequence of transformations."
   }
 }

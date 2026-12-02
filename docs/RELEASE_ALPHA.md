@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.418.0 · Karede eş alan ve sabit köşeler
+
+Karenin merkezinden geçen doğrunun eğimini değiştir. Dönme ve yansıma dizisini adım adım uygulayıp hangi köşelerin başlangıç yerine döndüğünü gör. İki örnek Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-analitik-geometri-ve-kare-dönüşümü)
+
 # ÖSYM Mania 0.417.0 · İki alan ve iki üçgen
 
 Parabolün katsayısıyla üst ve alt alanların oranını değiştir. Yarım çemberde iki dik üçgen aynı açıyla büyürken uzunlukları karşılaştır. Ders ve Kopya Kağıdı iki çözümlü örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-parabol-bölgesi-ve-trigonometri)

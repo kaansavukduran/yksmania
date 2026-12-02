@@ -104,6 +104,7 @@ import { discreteRevenueExample, discreteRevenueTable, discreteRevenueTitle } fr
 import { quotientTangentExample, quotientTangentTitle } from "./quotientTangent";
 import { integralBoundsExample, integralBoundsTitle, integralRegionsExample, integralRegionsTitle } from "./integralRegions";
 import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjectionTitle } from "./areaRatioTrigonometry";
+import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -123,6 +124,17 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "donusum-oteleme-donme": [{
+    title: squareReflectionTitle,
+    figureTitle: squareReflectionTitle,
+    paragraphs: [
+      "Önce kareyi çiz. Dönme, hangi köşelerin yansıtılacak eksen üzerinde olacağını değiştirir. Eksene taşınan köşelerin koordinatları yansımada aynı kalır.",
+      "Son dönmeyi ilk dönmenin tersi seçince sabit kalan köşeler yerlerine döner. y ekseninin başlangıçtaki karşılığı, 90° − α yönündeki doğrudur.",
+    ],
+    summary: "Döndür, y ekseninde yansıt, geri döndür. Sabit noktaları, aynanın ilk karedeki doğrusu üzerinde ara.",
+    appendSection: true,
+    examples: [squareReflectionExample],
+  }],
   "ayt-belirli-integral": [{
     title: integralBoundsTitle,
     figureTitle: integralBoundsTitle,
@@ -548,6 +560,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "2x−y±3=0 doğrularının dik uzaklığı |3−(−3)|/√(2²+(−1)²)=6/√5. Dik ayak H(2,4;1,8). Sabitler eşitse uzaklık sıfır.",
     appendSection: true,
+  }, {
+    title: squareBisectionTitle,
+    figureTitle: squareBisectionTitle,
+    paragraphs: [
+      "Karenin köşegenlerinin kesiştiği nokta aynı zamanda simetri merkezidir. Bu noktadan geçen bir doğru, iki bölgeyi 180° döndürünce birebir eşleştirir ve alanları eşit olur.",
+      "Eğim ve merkezle y − y₀ = m(x − x₀) denklemini kur. x ekseni kesişimini bulmak için y = 0 yaz.",
+    ],
+    summary: "Eş alan doğrusu kare merkezinden geçer. Eğimle denklemi yaz ve eksen kesişimini ayrı hesapla.",
+    appendSection: true,
+    examples: [squareBisectionExample],
   }],
   "ayt-fonksiyonlar": [{
     title: "Parçalı fonksiyonda açık ve dolu ucu ayır",

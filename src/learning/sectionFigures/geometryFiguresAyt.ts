@@ -30,6 +30,7 @@ import {
 import { axes } from "./geometryFiguresArea";
 import { reflectLine021 } from "../forge021Geometry";
 import { centerQuarterTurn, reverseTransformation, reverseTransformationTitle, rotationCenter, rotationFromCenterTitle, rotationStart } from "../translationMethods072";
+import { analyticSide, reflectionSquare, squareBisection, squareBisectionTitle, squareLabels, squareReflection, squareReflectionTitle } from "../squareAnalyticGeometry";
 
 const xy = (p: V, d = 2) => `(${fmt(p[0], d)}; ${fmt(p[1], d)})`;
 /** Visible part of ax + by + c = 0 inside a window, as a drawable line. */
@@ -66,7 +67,44 @@ const curve = (f: (x: number) => number, x0: number, x1: number, tone: "a" | "b"
     { open: true, tone },
   );
 
+function coordinateArrows(x0: number, x1: number, y0: number, y1: number): El[] {
+  return [
+    vec(v(x0, 0), v(x1, 0), { tone: "ink" }),
+    vec(v(0, y0), v(0, y1), { tone: "ink" }),
+    txt(v(x1, 0), "x", "se", { small: true }),
+    txt(v(0, y1), "y", "ne", { small: true }),
+  ];
+}
+
+const squareReflectionFigure: FigureDef = {
+  caption: "Kareyi döndür, y eksenine yansıt ve geri döndür. Son adımda köşeleri ilk konumlarıyla karşılaştır.",
+  alt: "Orijin merkezli A, B, C, D karesi ve aynı köşelerin dönüşümden sonraki konumları. Son adımda bileşke yansımanın doğrusu kesikli çizgiyle gösterilir.",
+  param: { label: "Dönme açısı (derece)", min: 30, max: 60, step: 15, init: 45 },
+  steps: ["Başlangıç", "Döndür", "y eksenine yansıt", "Geri döndür"],
+  draw: (angle, step) => {
+    const { states, fixed, mirrorAngle } = squareReflection(angle);
+    const points = states[step] ?? states[0];
+    const els = coordinateArrows(-3.3, 3.3, -3.3, 3.3);
+    if (step !== 0) els.push(poly(reflectionSquare, { tone: "muted", dash: true, thin: true }));
+    if (step === 3) els.push(seg(pol(4, mirrorAngle + 180), pol(4, mirrorAngle), { tone: "c", dash: true, bold: true }));
+    els.push(poly([...points], { tone: "b", fill: "b", bold: true }));
+    for (const [index, point] of points.entries()) {
+      const label = squareLabels[index];
+      const isFixed = step === 3 && fixed.includes(label);
+      const direction = point[1] < -0.1 ? "s" : point[1] > 0.1 ? "n" : point[0] < 0 ? "w" : "e";
+      els.push(pt(point, label, direction, isFixed ? "c" : "b"));
+    }
+    return { els, readout: [
+      points.map((point, index) => `${squareLabels[index]}${xy(point)}`).join(" · "),
+      step === 3
+        ? `Aynanın x ekseniyle açısı ${mirrorAngle}°. ${fixed.length ? `Sabit köşeler ${fixed.join(" ve ")}.` : "Köşelerin tümü yer değiştirir."}`
+        : "İlk karenin sınırını sonraki konumlarla karşılaştır.",
+    ] };
+  },
+};
+
 const otelemeDonme: Record<string, FigureDef> = {
+  [squareReflectionTitle]: squareReflectionFigure,
   [reverseTransformationTitle]: {
     caption: "En son yapılan dönmeyi geri al. Sonraki adımda ötelemeyi geri alarak başlangıcı bul.",
     alt: "Koordinat düzleminde Q’dan başlayan ters yol. Birinci adımda saat yönünde dönme, ikinci adımda sola ve yukarı öteleme görülür.",
@@ -1005,7 +1043,43 @@ const parallelDistance: FigureDef = {
   },
 };
 
+const squareBisectionFigure: FigureDef = {
+  caption: "Eğimi değiştir. Her iki renkli parça da karenin merkezindeki yarım dönüşle diğer parçaya taşınır.",
+  alt: "Eksenler üzerindeki kareyi merkezinden geçen bir doğru iki eş alana böler. İkinci adımda doğrunun x ekseni kesişimi de işaretlenir.",
+  param: { label: "Doğrunun eğimi", min: -0.75, max: -0.25, step: 0.25, init: -0.5 },
+  steps: ["Eş alanları karşılaştır", "Eksen kesişimini bul"],
+  draw: (slope, step) => {
+    const { intercept, height, xIntercept, halfArea } = squareBisection(slope);
+    const side = analyticSide;
+    const left = v(0, intercept);
+    const rightBoundary = v(side, height(side));
+    const xEnd = step === 0 ? side : xIntercept;
+    const axis = coordinateArrows(-0.25, xEnd + 0.65, -0.25, side + 0.65);
+    const ticks = [side / 2, side].flatMap((value) => [
+      seg(v(value, -0.07), v(value, 0.07), { tone: "ink" }),
+      seg(v(-0.07, value), v(0.07, value), { tone: "ink" }),
+      txt(v(value, -0.15), String(value), "s", { small: true }),
+      txt(v(-0.15, value), String(value), "w", { small: true }),
+    ]);
+    return { els: [
+      poly([v(0, 0), v(side, 0), rightBoundary, left], { tone: "a", fill: "a", thin: true }),
+      poly([left, rightBoundary, v(side, side), v(0, side)], { tone: "b", fill: "b", thin: true }),
+      ...axis,
+      ...ticks,
+      seg(left, v(xEnd, height(xEnd)), { tone: "ink", bold: true }),
+      pt(v(side / 2, side / 2), "M", "ne", "ink"),
+      ...(step === 1 ? [pt(v(xIntercept, 0), "K", "n", "ink")] : []),
+    ], readout: [
+      `Her iki bölge de ${halfArea} birim². M(3; 3) her eğimde doğru üzerinde kalır.`,
+      step === 0
+        ? `Karenin iki kenarındaki yükseklikler ${fmt(intercept, 2)} ve ${fmt(height(side), 2)}.`
+        : `y = 0 olduğunda K${xy(v(xIntercept, 0))}.`,
+    ] };
+  },
+};
+
 const dogru: Record<string, FigureDef> = {
+  [squareBisectionTitle]: squareBisectionFigure,
   "Paralel doğruların dik uzaklığını bul": parallelDistance,
   "Denklem, bir nokta kümesini anlatır": {
     caption:

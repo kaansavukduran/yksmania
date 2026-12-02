@@ -614,7 +614,8 @@
   "trap": "Ağırlık merkezini kenarortayın orta noktası sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2018,
@@ -654,7 +655,8 @@
   "trap": "Doğrunun bir köşeden geçtiğini varsaymak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2018,
@@ -673,7 +675,8 @@
   "trap": "Tek noktada kesişmeyi içten teğetlik sanıp yarıçapları yanlış kurmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2018,
@@ -692,7 +695,8 @@
   "trap": "Dönme yönlerini karıştırıp yansıma eksenini y=-x doğrusu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2018,
