@@ -4,6 +4,7 @@ import { divisibilityFifteenTitle } from "../src/learning/divisibilityFifteen";
 import { circleRemainderTitle } from "../src/learning/circularRemainders";
 import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
 import { dualPieTitle } from "../src/learning/tytChartComparisons";
+import { beadRepeatTitle } from "../src/learning/beadRepeat";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 
@@ -47,7 +48,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
         "temel-kavramlar": 9, // Includes the coordinate-plane and ruler figures.
         "kesir-problemleri": 5,
-        "sayi-problemleri": 6,
+        "sayi-problemleri": 7,
         "bilimsel-gosterim-katsayi": 5,
         // Derinleştirme (0.202) tablo bölümlerine birer figür ekledi.
         "tek-cift-isaret": 5,
@@ -64,6 +65,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
     }
     expect(sectionFigures["temel-kavramlar"][realCoordinateTitle]).toBeDefined();
     expect(sectionFigures["asal-sayilar"][primePairTitle]).toBeDefined();
+    expect(sectionFigures["sayi-problemleri"][beadRepeatTitle]).toBeDefined();
     expect(Object.keys(sectionFigures["bolme-bolunebilme"]).sort()).toEqual([
       "Eşitlik tek başına bölme işlemi değildir",
       "Negatif sayıda kalan ve program işareti",

@@ -77,7 +77,7 @@ TYT;Tarih;Klasik Çağda Osmanlı Toplum Düzeni;detail-238;klasik-cag-osmanli-t
 TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri-osmanli;76;12;6;12;4;1;3;antlasma-masasinin-kaymayan-tarihleri;4;3;0;1;0;1;1
 TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;18;9;18;4;1;7;kok-ayiran-golem;13;8;2;3;2;2;2
 TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi;2;2;0;1;0;2;2
-TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;14;8;14;5;1;7;sira-tutan-parantez;6;6;1;3;1;3;3
+TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;15;9;15;6;1;7;sira-tutan-parantez;7;7;3;4;3;3;3
 TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;hucre-kapisinda-kapsit-karti;6;4;0;2;0;2;2
 TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;uc-ust-alemin-gise-karti;4;4;0;1;0;1;1
 TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;tatli-su-otobusunun-kofulu;3;2;0;1;0;1;1
@@ -351,7 +351,7 @@ AYT;Fizik;Dönerek öteleme hareketi;detail-386;donerek-oteleme-hareketi;349;13;
 AYT;Geometri;Dönüşümler: Öteleme ve Dönme;detail-405;donusum-oteleme-donme;350;17;8;17;8;1;3;donup-tasinan-kargo-pulu;15;7;5;6;5;2;2
 AYT;Geometri;Dönüşümler: Yansıma ve Simetri;detail-406;donusum-yansima-simetri;351;12;4;12;4;1;3;ayna-cizgisinin-degisen-yerleri;11;1;0;0;0;0;0
 AYT;Geometri;Çemberin analitiği;detail-407;cemberin-analitigi;352;14;4;14;4;2;5;cemberde-tek-temas-fisi;13;6;0;0;0;0;0
-AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;21;5;21;5;1;7;cift-kapi-sensoru;3;3;1;2;1;0;0
+AYT;Matematik;Fonksiyonlar;detail-463;ayt-fonksiyonlar;353;22;6;22;6;1;7;cift-kapi-sensoru;4;4;3;3;3;0;0
 TYT;Felsefe;Din Felsefesi;detail-103;din-felsefesi;354;19;6;19;6;1;1;iki-cemberin-tasan-kenari;3;3;0;1;0;1;1
 TYT;Felsefe;Siyaset Felsefesi;detail-104;siyaset-felsefesi;355;23;6;23;6;1;2;kural-kapisi-uc-muhur;5;5;0;1;0;1;1
 TYT;Felsefe;Sanat Felsefesi;detail-105;sanat-felsefesi;356;21;7;21;7;1;2;resmin-iki-ayri-gozu;6;6;2;2;2;1;1
@@ -479,7 +479,7 @@ AYT;Kimya;Nanoteknoloji ve Bilimsel Gelişmeler;detail-462;ayt-nanoteknoloji-gel
 AYT;Biyoloji;Bitkilerde Döllenme ve Çimlenme;detail-356;bitkilerde-dollenme-cimlenme;478;24;8;24;8;1;5;cift-dollenmenin-iki-ayri-odasi;5;1;0;0;0;0;0
 AYT;Biyoloji;Canlılar ve Çevre;detail-357;canlilar-ve-cevre;479;24;8;24;8;1;3;kalenin-cesitlilik-kapisi;6;1;0;0;0;0;0
 TYT;Geometri;Temel açılar ve paralel doğrular;topic-tyt-geo-temel-acilar-031;tyt-geo-temel-acilar-031;480;9;6;7;5;1;7;paralel-korsani;9;8;1;1;1;2;2
-TYT;Geometri;Üçgende açılar;topic-tyt-geo-ucgende-acilar-031;tyt-geo-ucgende-acilar-031;481;12;8;9;7;3;16;dis-acinin-kapisi;10;8;2;3;1;1;1
+TYT;Geometri;Üçgende açılar;topic-tyt-geo-ucgende-acilar-031;tyt-geo-ucgende-acilar-031;481;13;9;10;8;3;16;dis-acinin-kapisi;11;9;4;4;3;1;1
 TYT;Geometri;Üçgen eşitsizliği ve açı–kenar ilişkisi;topic-tyt-geo-ucgen-esitsizligi-031;tyt-geo-ucgen-esitsizligi-031;482;12;7;8;6;1;4;cubuk-kapanma-krizi;8;4;0;1;0;2;2
 TYT;Geometri;Dik üçgen: Pisagor ve Öklid;topic-tyt-geo-dik-ucgen-031;tyt-geo-dik-ucgen-031;483;12;7;9;5;1;6;hipotenus-ekspresi;12;11;1;4;1;2;2
 TYT;Geometri;Üçgenlerde eşlik ve benzerlik;topic-tyt-geo-eslik-benzerlik-031;tyt-geo-eslik-benzerlik-031;484;13;7;8;6;3;8;kelebek-klonlayici;13;9;2;6;1;1;1
@@ -504,7 +504,7 @@ TYT;Geometri;Daire, daire dilimi, çevre ve alan;topic-tyt-geo-daire-040;tyt-geo
 TYT;Geometri;Silindir, koni ve küre;topic-tyt-geo-silindir-koni-kure-040;tyt-geo-silindir-koni-kure-040;503;15;6;9;6;6;8;konik-roket-kabini;14;13;1;5;1;1;1
 TYT;Geometri;Dik üçgende trigonometrik oranlar;topic-tyt-geo-trigonometrik-oranlar-040;tyt-geo-trigonometrik-oranlar-040;504;11;6;6;6;1;0;sinus-bakim-kati;11;8;1;1;1;3;2
 TYT;Geometri;Üçgen ve paralelkenarda alan;lesson:alan-donusumleri;alan-donusumleri;505;10;6;10;2;1;5;bastan-kaymayan-alan;10;7;0;1;0;0;0
-TYT;Matematik;Permütasyon;topic-tyt-mat-permutasyon-kaynak-032;tyt-mat-permutasyon-kaynak-032;506;9;6;7;6;2;6;sirali-sahne-biletleri;7;7;1;2;1;2;2
+TYT;Matematik;Permütasyon;topic-tyt-mat-permutasyon-kaynak-032;tyt-mat-permutasyon-kaynak-032;506;10;7;8;7;2;6;sirali-sahne-biletleri;8;8;3;3;3;2;2
 TYT;Matematik;Tekrarlı permütasyon;topic-tyt-mat-tekrarli-permutasyon-kaynak-033;tyt-mat-tekrarli-permutasyon-kaynak-033;507;7;5;6;5;1;4;etiketsiz-ikiz-maskeler;6;5;0;1;0;1;1
 TYT;Matematik;Kombinasyon;topic-tyt-mat-kombinasyon-kaynak-034;tyt-mat-kombinasyon-kaynak-034;508;7;5;6;5;2;6;kulup-yedek-secimi;6;6;0;1;0;1;1
 TYT;Matematik;Binom açılımı;topic-tyt-mat-binom-kaynak-035;tyt-mat-binom-kaynak-035;509;8;6;7;6;1;7;pascal-cadirinin-katsayisi;6;6;1;2;1;2;2

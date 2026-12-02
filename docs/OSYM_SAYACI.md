@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.443.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.447.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 236 | 0 | 33 | 60 |
+| TYT Matematik | 269 | 237 | 0 | 32 | 60 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 14 |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 21 | 69 | 149 |
+| AYT Matematik | 273 | 183 | 27 | 63 | 149 |
 | AYT Geometri | 87 | 37 | 12 | 38 | 51 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.666** | **36** | **143** | **735** |
+| **Toplam** | **1.845** | **1.667** | **42** | **136** | **735** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -195,6 +195,12 @@ Fiziksel 19’daki 9. sorunun lejantında Umman 75–79 yıl sınıfında, anaht
 Fiziksel 31’deki 29. soru Kombinasyon’a bağlandı. Sabah için 70 ekip seçimi arasından en deneyimli üçünün birlikte olduğu 10 durum çıkarılır. Sonuç 60, anahtar D. 30. soru Olasılık’a bağlandı. Dört sayı kartı altı eş olası çift verir. Kaynaktaki iki çiftin toplamı 18, anahtar C. Özgün alıştırma farklı dört değer kullanır. Kartlar kökte, ilk eşleşmeler ipucunda ve tüm çiftler çözümde açılır. [29. ve 30. sorular](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=31) · [TTKB 10.1.1–10.1.2](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=133)
 
 Fiziksel 25’teki 6. soru Mutlak Değer’e bağlandı. Ana caddeye dik uzaklıklar ağaçları tanımlar. Ara sokağa dik uzaklıklar armut, elma, ceviz sırasını verir, anahtar B. Özgün bahçe modelinde koordinatlar verilidir. C yatay hareket ederken ana yola uzaklığı değişir ve ara yola uzaklığı sabit kalır. [6. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=25) · [TTKB 9.3.3.3](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=127)
+
+Fiziksel 30’daki 25. soru Sayı Problemleri’ne bağlandı. Kaynakta dıştaki sarı ve mavi sayılarının farkı 9 − 4 = 5. İç fark 2 eklenince yedi tekrar ve 42 boncuk çıkar, anahtar C. Özgün model iki ucu, bir tekrarı ve iç farkı ayrı adımda gösterir. [25. soru](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=30)
+
+Fiziksel 27’deki 14 ve 15. soruların ikisi de A anahtarıyla doğrulandı. 14’te verilen iki eşitlik g(1) = 0 ve f(2) = 0 verir. 15’te önce iç fonksiyon okunur, çıktı öbür grafiğin girdisi olur. 2019 TYT kayıtları AYT Fonksiyonlar’da ayrı geçmiş TYT başlığıyla açılır. Özgün çizim ve örnek iki hesap sırasını farklı doğrularla gösterir. 2027 için TYT kapsam yerleşimi açık. [14–15. sorular](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=27) · [TTKB 10.2.2](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=135)
+
+Fiziksel 31’deki 31. sorunun açık ve katlı kâğıt şekilleri ile D anahtarı kontrol edildi. Kat izi üzerindeki D için |DA| = |DB|. Kaynakta ∠BAD = 40°, ∠CAD = 40° ve ∠ACD = 60° olduğundan ∠ADC = 80°. Böylece |AE| < |AD| = |BD| < |AC|. Üçgende Açılar’daki özgün dik üçgen, açı değiştikçe bu sıralamanın hangi koşulda değiştiğini gösterir. [İki kaynak şekli](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=31) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
 
 ### 2019 TYT Fen sayfaları
 

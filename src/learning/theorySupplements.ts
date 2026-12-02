@@ -19,6 +19,10 @@ import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
+import { beadRepeatSupplement } from "./beadRepeat";
+import { compositionFromGraphSupplement } from "./compositionFromGraph";
+import { triangleCornerFoldSupplement } from "./triangleCornerFold";
+import { parkingOrderSupplement } from "./parkingOrder";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -695,7 +699,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
-  }, functionTransformationSupplement],
+  }, functionTransformationSupplement, compositionFromGraphSupplement],
   "turev-teget": [derivativeSignSupplement, gardenAreaSupplement, {
     title: derivativeZeroTitle,
     figureTitle: derivativeZeroTitle,
@@ -1068,7 +1072,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: mirrorLetterTable,
     examples: [mirrorLetterExample],
-  }],
+  }, parkingOrderSupplement],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     figureTitle: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
@@ -1227,7 +1231,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "n bardak için h + (n − 1)d yaz. İki kulenin toplamından bir kez h çıkar, d’ye böl ve ilk bardak için 1 ekle.",
     appendSection: true,
     examples: [stackExample],
-  }],
+  }, beadRepeatSupplement],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",
@@ -1255,7 +1259,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: triangleBearingTable,
     examples: [triangleBearingExample],
-  }],
+  }, triangleCornerFoldSupplement],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",
