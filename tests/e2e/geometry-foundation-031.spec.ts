@@ -380,6 +380,44 @@ test("similarity scales an exact coordinate triangle and unfolds the two source 
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("similarity chooses the first ratio in four source examples offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const selector = 'figure[data-section-figure="Benzerlikte ilk oranı seç"]';
+  const model = page.locator(`.guide-section ${selector}`);
+  const next = model.getByRole("button", { name: "İleri", exact: true });
+  const cases = [
+    ["Karşılıklı kenarlar", "AB/DE = 8/12 = 2/3", "BC = 15 · 2/3 = 10 birim"],
+    ["Alandan kenara", "√(4/9) = 2/3", "21 · 2/3 = 14 birim"],
+    ["İç paralel kesit", "6 + 4 = 10", "15 · 6/10 = 9 birim"],
+    ["Alt bölgeden bütüne", "1 − 9/25 = 16/25", "64 · 25/16 = 100 birim²"],
+  ];
+  for (const [name, operation, answer] of cases) {
+    await model.getByRole("button", { name, exact: true }).press("Enter");
+    await expect(model).toContainText("1/3");
+    await expect(model).not.toContainText(answer);
+    await next.press("Enter");
+    await expect(model).toContainText(operation);
+    await next.press("Enter");
+    await expect(model).toContainText(answer);
+  }
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("img").getByText("Kesit", { exact: true }).click();
+  await expect(sheet).toContainText("AD = 6, DB = 4 ve BC = 15");
+  await expect(sheet.locator("..").getByRole("table").getByRole("row")).toHaveCount(5);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

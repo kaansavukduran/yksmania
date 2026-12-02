@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.468.0 adayı · Benzerlikte ilk oran
+
+Karşılıklı kenar, alan oranı, iç paralel ve kalan bölge için ilk işlemi çizimle seç. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--dört-ilk-işlem)
+
 # ÖSYM Mania 0.467.0 adayı · Benzerlik ve kâğıt katlama
 
 A köşesinden ölçeği değiştir. İki farklı katlama çizgisinde yansıyan köşeyi ve taşan alanı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--ölçek-ve-katlama)

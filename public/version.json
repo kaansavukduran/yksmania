@@ -1,8 +1,8 @@
 {
-  "version": "0.467.0",
+  "version": "0.468.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgeni aynı köşeden küçült ve alanı karşılaştır. İki kat yerinde kâğıdın hangi bölümünün dışarı taştığını izle.",
-    "en": "Scale a triangle about its vertex, then compare the area. Move between two folds and see which part of the paper extends past the edge."
+    "tr": "Benzerlikte dört farklı verilenle işe başla. İlk oranı kur, sonra sonucu şekille denetle.",
+    "en": "Choose the first ratio in four similarity examples, then check the result against the drawing."
   }
 }

@@ -114,3 +114,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Benzerlik · ölçek ve katlama
 
 0.467.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 2’deki A(0;0), B(6;0), C(0;8) çizimini veriyle kurar. Yarı ölçekte koordinatlar (3;0) ve (0;4), çevre 12 ve alan 6 birim² olur. Fiziksel s. 6’daki 2026 TYT Temel Matematik 35, resmî kitapçık fiziksel s. 35 ve anahtar s. 45 ile doğrulandı. Uygulama çiziminde 6 ve 10 birimlik kesitler, C’nin yansıması ve 48 birim² taşan bölgeden tam alan 108 hesaplanır. [Resmî soru](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35) · [Resmî anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45) · [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+## Üçgende Benzerlik · dört ilk işlem
+
+0.468.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 1 ve 4’teki dört çalışmayı ayrı seçilebilir çizimlerle açar. Karşılıklı kenar 8/12’den 10, alan 16/36 ve kenar 21’den 14, iç paralelde 6/10’dan 9 ve alt bölge 64 ile alan payı 16/25’ten tam alan 100 bulunur. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
