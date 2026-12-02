@@ -1,8 +1,8 @@
 {
-  "version": "0.478.0",
+  "version": "0.479.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üslü Sayılar Kopya Kağıdı’nda yedi işlem türünü ilk hamle ve koşuluyla birlikte karşılaştır. Taban aralığını, sıfır koşulunu ve başlangıç adımını tek tabloda bul.",
-    "en": "Use an accessible seven-row reference to choose the first valid exponent operation."
+    "tr": "Üslü Sayılar’da dört örneği önce doğrudan hesapla, sonra kısa yolu aç. Ortak taban, aynı üs, ortak çarpan ve bilimsel yazım koşullarını sonuçla birlikte karşılaştır.",
+    "en": "Compare direct and shorter methods for four exponent and scientific notation examples."
   }
 }

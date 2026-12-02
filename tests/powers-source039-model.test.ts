@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { powersMethodRoutes } from "../src/learning/sectionFigures/powersMethodRoutes";
 import { fadedPowerExample } from "../src/learning/sectionFigures/powersFadedExample";
 import { powersDecayFigure } from "../src/learning/sectionFigures/powersDecayFigure";
 import { powerAnatomyFigure, sourceLogAxis } from "../src/learning/sectionFigures/powersSourceDiagrams";
@@ -128,4 +129,22 @@ it("keeps the reduced-support result behind the three common-base transformation
   expect(frames[3].readout?.[0]).toContain(`3³ = ${9 ** 2 * 27 / 3 ** 4}.`);
   const hasResult = (step: number) => frames[step].els.some((el) => el.k === "text" && el.s === "3³ = 27");
   expect([0, 1, 2, 3].map(hasResult)).toEqual([false, false, false, true]);
+});
+
+it("shows the four direct and shorter results with the actual equality at their source", () => {
+  expect(2 ** 18).toBe(8 ** 6);
+  expect(2 ** 5 * 5 ** 5).toBe(10 ** 5);
+  expect(5 ** 3 - 5 ** 2).toBe(4 * 5 ** 2);
+  expect(42 / 100_000).toBeCloseTo(4.2 * 10 ** -4, 15);
+  const pairs = [
+    ["262.144 = 262.144", "8⁶ = (2³)⁶ = 2¹⁸"],
+    ["100.000", "10⁵"],
+    ["100", "4 · 5ⁿ"],
+    ["4,2 × 10⁻⁴", "4,2 × 10⁻⁴"],
+  ];
+  for (const [pick, stages] of pairs.entries()) {
+    for (const [stage, result] of stages.entries()) {
+      expect(powersMethodRoutes.draw(0, stage, pick).els.filter((el) => el.k === "text").map((el) => el.s)).toContain(result);
+    }
+  }
 });

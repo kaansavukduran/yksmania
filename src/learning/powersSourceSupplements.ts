@@ -1,5 +1,6 @@
 import type { GuideSection } from "./guides/types";
 
+export const powersMethodRoutesTitle = "Aynı sonucu iki yöntemle bul";
 export const powersMethodsTitle = "Yöntemi işlemin yapısına göre seç";
 export const powersMethodsSheetTitle = "Yöntem, denetim ve hatırlama";
 export const powersAnatomyTitle = "Çarpan sayısını sıkıştıran bir yazım";
@@ -68,5 +69,14 @@ export const powersSourceSupplements = [
       prompt: "9² · 27 ÷ 3⁴ için üç boşluk. 9 = 3 üzeri □, 27 = 3 üzeri □, pay = 3 üzeri □. Sonuç kaç?",
       answer: "Sırasıyla 2, 3 ve 7. Payda ile bölüm 3⁷ ÷ 3⁴ = 3³ = 27.",
     }],
+  },
+  {
+    title: powersMethodRoutesTitle,
+    figureTitle: powersMethodRoutesTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Önce doğrudan hesapla. Kısa yolu açınca iki ifadede ortak taban, aynı üs, ortak çarpan veya bilimsel yazım koşulunu ara. En sonda biçim değişse de değerin aynı kaldığını denetle.",
+    ],
+    summary: "Kısa yöntemi uygun koşulda seç. Ortak kuvveti açarak ve bilimsel yazımı sayıya çevirerek sonucu kontrol et.",
   },
 ];

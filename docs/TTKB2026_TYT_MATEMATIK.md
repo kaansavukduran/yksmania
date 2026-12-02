@@ -119,3 +119,7 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 ### Üslü Sayılar · Yöntem koşulları
 
 0.478.0 adayı Üslü Sayılar 1.3.0 fiziksel 10. sayfanın yedi yöntem koşulunu gerçek tablo olarak hem derste hem Kopya Kağıdı’nda gösterir. Yöntem, sorunun işlem işareti ve taban koşuluyla birlikte okunur.
+
+### Üslü Sayılar · Doğrudan ve kısa yol
+
+0.479.0 adayı Üslü Sayılar 1.3.0 fiziksel 10. sayfa 5.2’deki dört doğrudan ve kısa yol örneğini seçilebilir adımlarla kurar. Kaynak örnekleri eşit kuvvet, aynı üs, ortak kuvvet ve bilimsel gösterimdir.

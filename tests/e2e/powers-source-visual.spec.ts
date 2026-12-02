@@ -169,3 +169,38 @@ test("reads the same seven exponent methods by their conditions in the offline s
   }
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("compares two methods for four source examples with both offline readers", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
+  const methods = [
+    ["Eşit kuvvetler", "262.144 = 262.144", "8⁶ = (2³)⁶ = 2¹⁸"],
+    ["Aynı üs", "100.000", "10⁵"],
+    ["Ortak kuvvet", "100", "4 · 5ⁿ"],
+    ["Bilimsel gösterim", "42 ÷ 100.000", "4,2 × 10⁻⁴"],
+  ];
+  for (const [path, section] of [
+    [`./#/lesson?id=${lesson}`, ".guide-section"],
+    [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
+  ]) {
+    await page.goto(path);
+    const scope = `${section} figure[data-section-figure="Aynı sonucu iki yöntemle bul"]`;
+    const model = page.locator(scope);
+    for (const [label, usual, compact] of methods) {
+      const chart = model.getByRole("img");
+      await model.getByRole("button", { name: label, exact: true }).press("Enter");
+      await expect(chart.getByText(usual, { exact: true })).toBeVisible();
+      await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+      await expect(chart.getByText(compact, { exact: true })).toBeVisible();
+      await expect(model).toContainText("Geçerlilik koşulu");
+      await model.getByRole("button", { name: "Geri", exact: true }).press("Enter");
+    }
+    expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).issues).toEqual([]);
+  }
+  expect(learning(await storage(page))).toEqual(before);
+});

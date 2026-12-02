@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.479.0 adayı · Aynı değere iki yol
+
+Dört üslü ifade için doğrudan hesap ve kısa yol arasında geç. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--doğrudan-ve-kısa-yol)
+
 # ÖSYM Mania 0.478.0 adayı · Üslü sayılarda ilk hamle
 
 Yedi işlem türünü, önce uygulanacak hamle ve geçerlilik koşuluyla karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--yöntem-koşulları)
