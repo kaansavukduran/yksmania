@@ -158,6 +158,43 @@ test("right triangle height uses projections or area and the old slider keeps it
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("right triangle area follows the given lengths and equal legs offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const selector = 'figure[data-section-figure="Alan ve uzunluk arasında iki yol"]';
+  const lesson = page.locator(`.guide-section ${selector}`);
+  await expect(lesson).toContainText("Hipotenüs 10 ve bir dik kenar 6 birim");
+  await expect(lesson).not.toContainText("24 birim²");
+  const next = lesson.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(lesson).toContainText("diğer dik kenar 8 birim");
+  await next.press("Enter");
+  await expect(lesson).toContainText("Alan = 6 · 8 / 2 = 24 birim²");
+  const slope = page.locator('.guide-section figure[data-section-figure="Dik yolda eğim ve uzunluk"]');
+  await expect(slope).toContainText("Sinüs: sin α = 5/13");
+  await expect(slope).toContainText("Eğim: tan α = 5/12");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("button", { name: "Alan ve eş dik kenarlar", exact: true }).press("Enter");
+  await expect(sheet).not.toContainText("8√2");
+  const sheetNext = sheet.getByRole("button", { name: "İleri", exact: true });
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("Dik kenarların her biri 8 birim");
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("Hipotenüs = √(8² + 8²) = 8√2 birim");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

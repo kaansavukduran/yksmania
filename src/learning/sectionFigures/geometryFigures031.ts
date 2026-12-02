@@ -2,7 +2,7 @@ import { triangleBearingTitle } from "../triangleBearing";
 import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
-import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle } from "../rightTriangleWorksheet";
+import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle, triangleAreaCasesFigure, triangleAreaCasesTitle } from "../rightTriangleWorksheet";
 import { componentFigure, componentTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
 import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangleHeights";
 import {
@@ -843,6 +843,7 @@ const dikUcgen: Record<string, FigureDef> = {
   [componentTitle]: componentFigure,
   [ratioRepairTitle]: ratioRepairFigure,
   [projectionHeightsTitle]: projectionHeightsFigure,
+  [triangleAreaCasesTitle]: triangleAreaCasesFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",
@@ -866,6 +867,7 @@ const dikUcgen: Record<string, FigureDef> = {
         ],
         readout: [
           `Eğim: tan α = ${rise}/${run}.`,
+          `Sinüs: sin α = ${rise}/${Number.isInteger(length) ? length : `√(${run ** 2 + rise ** 2})`}.`,
           `Eğik yol: √(${run}² + ${rise}²) ${Number.isInteger(length) ? "=" : "≈"} ${fmt(length, 2)} m.`,
         ],
       };

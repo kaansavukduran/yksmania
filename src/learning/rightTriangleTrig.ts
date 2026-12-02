@@ -110,5 +110,17 @@ export const ratioRepairSupplement = {
     answer: "Tanjantın paydası 24 olmalı. cos θ = 24/25.",
     check: "sin θ / cos θ = (7/25) / (24/25) = 7/24.",
     pitfall: "Açıya değen iki kenardan hangisinin dik kenar olduğunu kontrol et.",
+  }, {
+    title: "Aynı karşı kenarla iki farklı oran",
+    prompt: "5–12–13 dik üçgeninde θ, 5 birimlik kenarın karşısında. sin θ = __/13 ve tan θ = __/__ ifadelerini tamamla.",
+    strategy: "İki oranda pay aynı karşı dik kenar. Paydaları şekle bakarak ayır.",
+    steps: [
+      { label: "Verilenleri işaretle", explanation: "13 hipotenüstür. θ’nın karşısı 5, komşu dik kenarı 12 birimdir.", figureTitle: "Dik yolda eğim ve uzunluk" },
+      { label: "Sinüsün paydasını seç", expression: "sin θ = 5/13", explanation: "Karşı dik kenarı hipotenüse böl." },
+      { label: "Tanjantın paydasını seç", expression: "tan θ = 5/12", explanation: "Karşı dik kenarı komşu dik kenara böl." },
+    ],
+    answer: "sin θ = 5/13 ve tan θ = 5/12.",
+    check: "cos θ = 12/13. (5/13) / (12/13) = 5/12.",
+    pitfall: "Her iki oranın paydasına da 13 yazma.",
   }],
 };

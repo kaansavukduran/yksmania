@@ -1,8 +1,8 @@
 {
-  "version": "0.465.3",
+  "version": "0.465.4",
   "channel": "alpha",
   "notes": {
-    "tr": "Çizimlerde sürgünün gösterdiği sayı ve hesap aynı değeri kullanır. Çember örneği doğru açı adımlarıyla oynar, karışımda 8,9 grama ulaşılır.",
-    "en": "The slider and calculation use the same value. Circle playback follows the correct angle steps, and the mixture reaches 8.9 grams."
+    "tr": "Dik üçgende verilen kenarlardan alanı, ikizkenar üçgende verilen alandan hipotenüsü bul. Aynı çizimi ders ve Kopya Kağıdı’nda kullan.",
+    "en": "Find area from the sides of a right triangle, then find the hypotenuse from an isosceles right triangle’s area. Use the same diagram in the lesson and cheat sheet."
   }
 }

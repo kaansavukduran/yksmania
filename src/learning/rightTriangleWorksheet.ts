@@ -1,4 +1,4 @@
-import { ang, dim, poly, right, seg, v, type FigureDef } from "./sectionFigures/figureKit";
+import { ang, dim, poly, right, seg, ticks, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 export const perimeterTriangleTitle = "30°’lik dik üçgende çevreden kenara";
 
@@ -90,4 +90,87 @@ export const fixedReachSupplement = {
     "İlk konumda direk 60 cm olduğu için ipin alt ucunun yerden yüksekliği 14 cm’dir. Pisagor ile yatay açıklık 48 cm çıkar. İkinci konumda aynı 48 cm’yi kullanarak yeni düşey farkı 64 cm bul. Buna 46 cm ekleyince direğin boyu 110 cm, artış 50 cm olur.",
   ],
   summary: "2024 TYT Matematik 33. İp 46 cm. Eğik uzaklıklar 50 ve 80 cm. İlk düşey fark 14 cm’den yatay açıklık 48 cm çıkar. Yeni fark 64 cm, direk 110 cm, artış 50 cm. Resmî anahtar C.",
+};
+
+export const triangleAreaCasesTitle = "Alan ve uzunluk arasında iki yol";
+
+const givenHypotenuse = 10;
+const givenLeg = 6;
+const inferredLeg = Math.sqrt(givenHypotenuse ** 2 - givenLeg ** 2);
+const givenArea = 32;
+const equalLeg = Math.sqrt(2 * givenArea);
+
+const areaCaseReadout = [
+  ["Hipotenüs 10 ve bir dik kenar 6 birim. Diğer dik kenarı x ile göster.",
+    "x² = 10² − 6² = 64 olduğundan diğer dik kenar 8 birim.",
+    "Alan = 6 · 8 / 2 = 24 birim². Kontrol: 36 + 64 = 100."],
+  ["Alan 32 birim² ve dik kenarlar eşit. İki dik kenarı da x ile göster.",
+    "x²/2 = 32 ⇒ x² = 64. Dik kenarların her biri 8 birim.",
+    "Hipotenüs = √(8² + 8²) = 8√2 birim. Kontrol: 8 · 8 / 2 = 32."],
+];
+
+export const triangleAreaCasesFigure: FigureDef = {
+  caption: "Önce hangi ölçünün verildiğini seç. Eksik kenarı bulduktan sonra alanı veya hipotenüsü denetle.",
+  alt: "Dik kenarları yatay ve düşey olan üçgen. İkinci seçimde dik kenarlar eş işaretli ve alan 32 birimkare.",
+  picks: [
+    { label: "Hipotenüs ve bir dik kenar", title: "Verilen uzunluklar", detail: ["Hipotenüs 10 ve bir dik kenar 6 birim."] },
+    { label: "Alan ve eş dik kenarlar", title: "Verilen alan", detail: ["İkizkenar dik üçgenin alanı 32 birim²."] },
+  ],
+  steps: ["Verilenleri yerleştir", "Eksik dik kenarı bul", "Sonucu denetle"],
+  draw: (_value, step, pick) => {
+    const isEqual = pick === 1;
+    const horizontal = isEqual ? equalLeg : inferredLeg;
+    const vertical = isEqual ? equalLeg : givenLeg;
+    const a = v(0, 0), b = v(horizontal, 0), c = v(0, vertical);
+    const labelHeight = vertical * 1.23;
+    return {
+      els: [
+        txt(v(horizontal * 0.16, labelHeight), "Uzunluk", "c", { pick: 0 }),
+        txt(v(horizontal * 0.84, labelHeight), "Alan", "c", { pick: 1 }),
+        poly([a, b, c], { fill: "a" }),
+        right(a, b, c),
+        ...(isEqual ? [ticks(a, b), ticks(a, c)] : []),
+        dim(a, b, step === 0 ? "x" : `${horizontal}`, c),
+        dim(a, c, isEqual && step === 0 ? "x" : `${vertical}`, b),
+        dim(b, c, isEqual ? (step === 2 ? "8√2" : "c") : `${givenHypotenuse}`, a),
+      ],
+      readout: [areaCaseReadout[isEqual ? 1 : 0][step]],
+    };
+  },
+};
+
+export const triangleAreaCasesSupplement = {
+  title: triangleAreaCasesTitle,
+  figureTitle: triangleAreaCasesTitle,
+  appendSection: true as const,
+  paragraphs: [
+    "Dik üçgende alan, birbirine dik iki kenarın çarpımının yarısıdır. Hipotenüs ve bir dik kenar verilirse önce karelerin farkından eksik dik kenarı bul, sonra alanı hesapla.",
+    "İkizkenar dik üçgende dik kenarlar eşittir. Alanı S, dik kenarı x diye yazarsan 2S = x². Kök alınca x bulunur. Hipotenüs bu uzunluğun √2 katıdır.",
+  ],
+  summary: "Hipotenüs 10 ve dik kenar 6 ise diğer dik kenar 8, alan 24 birim². İkizkenar dik üçgende alan 32 ise iki dik kenar 8, hipotenüs 8√2 birim.",
+  examples: [{
+    title: "10 birimlik hipotenüsten alana",
+    prompt: "Hipotenüs 10 birim, bir dik kenar 6 birim. Diğer dik kenar ve alan nedir?",
+    strategy: "Alan için iki dik kenar gerekir. Önce eksik dik kenarı Pisagor’la bul.",
+    steps: [
+      { label: "Üç kenarın rolünü ayır", expression: "x² + 6² = 10²", explanation: "10, dik açının karşısındaki hipotenüstür.", figureTitle: triangleAreaCasesTitle },
+      { label: "Pozitif kökü al", expression: "x² = 100 − 36 = 64 ⇒ x = 8", explanation: "Uzunluk pozitif olmalıdır." },
+      { label: "Alanı hesapla", expression: "6 · 8 / 2 = 24", explanation: "Bir dik kenar taban, diğeri o tabanın yüksekliğidir." },
+    ],
+    answer: "Diğer dik kenar 8 birim, alan 24 birim².",
+    check: "6² + 8² = 10².",
+    pitfall: "Alanı 6 · 10 / 2 yazma. 10 hipotenüstür.",
+  }, {
+    title: "Eş dik kenarları alandan çıkar",
+    prompt: "İkizkenar dik üçgenin alanı 32 birim². Hipotenüs kaç birimdir?",
+    strategy: "Dik kenarların ikisini de x ile göster. Önce alan eşitliğini kur.",
+    steps: [
+      { label: "Alanı yaz", expression: "x · x / 2 = 32", explanation: "Eş kenarlar birbirine diktir." },
+      { label: "Uzunluğu bul", expression: "x² = 64 ⇒ x = 8", explanation: "Alanla uzunluğun birimleri farklıdır." },
+      { label: "Hipotenüsü bul", expression: "√(8² + 8²) = √128 = 8√2", explanation: "İki eş karenin toplamının karekökünü al." },
+    ],
+    answer: "Hipotenüs 8√2 birim.",
+    check: "8 · 8 / 2 = 32 birim².",
+    pitfall: "32 sayısını kenar olarak kullanma. Bu değer alandır.",
+  }],
 };

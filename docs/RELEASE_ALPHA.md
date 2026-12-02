@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.4 adayı · Dik üçgende alandan ve kenardan başla
+
+Önce hipotenüsle bir dik kenardan alanı bul. İkinci çizimde alanı verilen ikizkenar dik üçgenin hipotenüsüne ulaş. Eğik yol örneği sinüs ve tanjantın paydalarını karşılaştırır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--alandan-uzunluğa)
+
 # ÖSYM Mania 0.465.3 adayı · Çizimdeki sürgü ve hesap aynı değerde
 
 Trigonometrik oranlarda 37° açılır ve klavyeyle 38° olur. Çemberde animasyon 70° üzerinden sayılan 20° adımlarla ilerler. DNA eşlenmesinde 0,35 ve 0,36 ayrı gösterilir. Karışım çizimi saf çinkoyu gösteren 8,9 g ucuna ulaşır.
