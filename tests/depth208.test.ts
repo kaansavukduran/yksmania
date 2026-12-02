@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
+import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import {
   arithmeticExamples208, arithmeticRows208, arithmeticSupplement208, chainExamples208, chainMinTotal208, chainRows208,
@@ -43,7 +44,9 @@ describe("depth 0.208.0 TYT Matematik", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = id === "temel-kavramlar" ? [realCoordinateSupplement] : [];
+      const later = id === "temel-kavramlar"
+        ? [realCoordinateSupplement]
+        : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }] : [];
       const expectedSections = [supplement, ...later];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
@@ -61,7 +64,10 @@ describe("depth 0.208.0 TYT Matematik", () => {
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
       }
-      expect(theorySupplements[id]!.slice(-expectedSections.length)).toEqual(expectedSections);
+      const applied = theorySupplements[id]!.slice(-expectedSections.length);
+      expect(applied[0]).toEqual(supplement);
+      expect(applied.map(({ title, examples }) => ({ title, examples })))
+        .toEqual(expectedSections.map(({ title, examples }) => ({ title, examples })));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;

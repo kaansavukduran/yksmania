@@ -1256,7 +1256,8 @@
   "trap": "Payları toplayıp ya da yalnız bir bölmeyi yapıp çarpımı unutmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 22
  },
  {
   "y": 2018,
@@ -1275,7 +1276,8 @@
   "trap": "Adım sayısını tabana, bölme sayısını üsse koymak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 22
  },
  {
   "y": 2018,
@@ -1294,7 +1296,8 @@
   "trap": "Alt bölme yüksekliğine eşit ya da altında kalan kökü seçmek.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 22
  },
  {
   "y": 2018,
@@ -1313,7 +1316,8 @@
   "trap": "Negatif bir sayıyı çıkarmanın işaretini yanlış işlemek.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 22
  },
  {
   "y": 2018,
@@ -1332,7 +1336,8 @@
   "trap": "Karenin kenar sayısını göz ardı edip yalnız içteki sayıları çarpmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 23
  },
  {
   "y": 2018,
@@ -1351,7 +1356,8 @@
   "trap": "Verilen yanlış sıralamayı tersine çevirmenin doğru sonucu vereceğini sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 23
  },
  {
   "y": 2018,
@@ -1370,7 +1376,8 @@
   "trap": "İki cetvel arasındaki birleşimde kenar boşluklarından birini atlamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 23
  },
  {
   "y": 2018,
@@ -1389,7 +1396,8 @@
   "trap": "Önceki güne göre artışı başlangıç değerine eklemeden aralık olarak almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 23
  },
  {
   "y": 2018,
@@ -1408,7 +1416,8 @@
   "trap": "Üssün tekliği değiştirdiğini sanıp tabanın tekliğine bakmamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2018,
@@ -1427,7 +1436,8 @@
   "trap": "Taşınan ağırlığın yalnız bir kefeyi etkilediğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2018,
@@ -1446,7 +1456,8 @@
   "trap": "Dikdörtgen bölgelerin ab terimini kendisinin karşıladığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2018,
@@ -1465,7 +1476,8 @@
   "trap": "Dokuz basamaklı sayıyı gerekli sanıp en küçük sayıyı kaçırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2018,

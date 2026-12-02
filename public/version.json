@@ -1,8 +1,8 @@
 {
-  "version": "0.420.0",
+  "version": "0.421.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç grafiği aynı x değerinde oku. İki daire grafiğinden top başına kütleyi ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Compare three curves at the same x value, then read per-item mass from two pie charts in the lesson and sheet."
+    "tr": "Bir dilimi yeniden böl ve bütün içindeki payı gör. Köklü yüksekliği iki sınırla ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Split one portion and read its share of the whole, then compare a radical height with two bounds."
   }
 }

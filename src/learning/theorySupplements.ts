@@ -107,6 +107,7 @@ import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjection
 import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
 import { logarithmicRulersExample, logarithmicRulersTitle } from "./logarithmicRulers";
 import { chartOrderExample, chartOrderTitle, dualPieExample, dualPieTitle } from "./tytChartComparisons";
+import { fractionOfPieceExample, fractionOfPieceTitle, rootHeightExample, rootHeightTitle } from "./fractionAndRootComparison";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 
 interface TheorySupplement {
@@ -403,6 +404,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "rasyonel-sayilar": [...depth208Supplements["rasyonel-sayilar"], {
+    title: fractionOfPieceTitle,
+    figureTitle: fractionOfPieceTitle,
+    paragraphs: [
+      "Bir dilimi yeniden paylaştırırken ilk payda bütünün eş dilim sayısıdır. İkinci payda yalnız seçilen dilimin kaç eş parçaya ayrıldığını gösterir.",
+      "Bir küçük payı bütünle karşılaştırmak için iki payı çarp. Arkadaşların tüm paylarını birleştirdiğinde ilk dilimi geri elde edersin.",
+    ],
+    summary: "Bir dilimin 1/k’si, bütünün 1/(6k)’sidir. k küçük pay toplanınca bütünün 1/6’sı elde edilir.",
+    appendSection: true,
+    examples: [fractionOfPieceExample],
+  }],
   [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement],
   "mendel-genetigi": [{
@@ -1056,6 +1068,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       check: "Şekilde √5’i seç. Yaklaşık 2,236 değeri bulduğun dar aralığın içinde kalır.",
       pitfall: "Yaklaşık ondalık değeri karekökün tam değeri gibi eşitlikle yazmak.",
     }],
+  }, {
+    title: rootHeightTitle,
+    figureTitle: rootHeightTitle,
+    paragraphs: [
+      "Üst bölmenin alt ve üst sınırları aynı başlangıç noktasından ölçülür. İşaretin yüksekliğini iki sınırla aynı metre ölçeğinde karşılaştır.",
+      "Sınırlar pozitif olduğu için karelerini alırken eşitsizlik yönü korunur. 1,6² = 2,56 ve 2,2² = 4,84. Kök içindeki sayıyı bu aralıkta denetle.",
+    ],
+    summary: "Önce yükseklik aralığını yaz. Pozitif uçları karele ve kökün içindeki sayıyı çıkan aralıkla karşılaştır.",
+    appendSection: true,
+    examples: [rootHeightExample],
   }],
   "oran-oranti": [{
     title: "Pompa sayısını değiştir, sabit işi koru",

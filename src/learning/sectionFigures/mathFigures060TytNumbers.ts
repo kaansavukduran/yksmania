@@ -4,6 +4,7 @@ import { divisibilityFifteenTitle } from "../divisibilityFifteen";
 import { divisibilityFifteenFigure } from "./divisibilityFifteenFigure";
 import { circleRemainderTitle } from "../circularRemainders";
 import { circularRemainderFigure } from "./circularRemainderFigure";
+import { fractionOfPiece, fractionOfPieceTitle, lowerShelf, radicalHeight, rootHeightTitle, upperShelf, wholePieces } from "../fractionAndRootComparison";
 import { realCoordinateFigure, realCoordinateTitle } from "../realCoordinateGeometry";
 import { poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, interval, nf, numberLine, pad, rect, sup, token, zs } from "./mathFigures060TytKit";
@@ -654,7 +655,64 @@ const modTable: FigureDef = {
   },
 };
 
+const fractionOfPieceFigure: FigureDef = {
+  caption: "Üst sıranın ilk diliminde arkadaş sayısını değiştir. Bir arkadaşın küçük payını bütün dikdörtgenle karşılaştır.",
+  alt: "Bütün dikdörtgen altı eş alana bölünmüş. Üst sol alan tekrar eş parçalara ayrılır ve bunların biri vurgulanır.",
+  param: { label: "Dilimdeki arkadaş sayısı", min: 2, max: 5, step: 1, init: 3 },
+  draw: (shares) => {
+    const { numerator, denominator } = fractionOfPiece(shares);
+    const width = 2.2;
+    const height = 1.45;
+    const els: El[] = [];
+    for (let index = 0; index < wholePieces; index += 1) {
+      if (index !== 3) {
+        els.push(rect((index % 3) * width, Math.floor(index / 3) * height, width, height, "muted"));
+      }
+    }
+    for (let index = 0; index < shares; index += 1) {
+      els.push(rect(index * width / shares, height, width / shares, height, index === 0 ? "a" : "b"));
+    }
+    return { els, readout: [
+      `Seçilen dilime göre pay 1/${shares}. Bütüne göre pay ${numerator}/${denominator}.`,
+      `${shares} × 1/${denominator} = 1/${wholePieces}. Payların toplamı ilk dilimdir.`,
+    ] };
+  },
+};
+
+const rootHeightFigure: FigureDef = {
+  caption: "Kök içindeki sayıyı değiştir. İşaretin alt ve üst sınırla aynı metre ölçeğinde yerini oku.",
+  alt: "İki bölmeli dolabın üst bölmesi boyalı. Yanındaki düşey ölçekte seçilen köklü yüksekliğin noktası işaretli.",
+  param: { label: "Kök içindeki sayı n", min: 2, max: 6, step: 1, init: 3 },
+  draw: (radicand) => {
+    const { height, inside } = radicalHeight(radicand);
+    const y = (metres: number) => metres * 2;
+    const axis = 3.3;
+    const els: El[] = [
+      rect(0, 0, 2.2, y(lowerShelf), "muted"),
+      rect(0, y(lowerShelf), 2.2, y(upperShelf - lowerShelf), "b"),
+      seg(v(0, 0), v(axis + 0.24, 0), { tone: "ink", bold: true }),
+      vec(v(axis, -0.11), v(axis, y(2.72)), { tone: "ink" }),
+      txt(v(axis, y(2.72)), "m", "ne", { small: true }),
+      txt(v(-0.18, y(lowerShelf)), nf(lowerShelf, 1), "w", { small: true }),
+      txt(v(-0.18, y(upperShelf)), nf(upperShelf, 1), "w", { small: true }),
+      txt(v(-0.18, 0), "0", "w", { small: true }),
+      seg(v(0, y(height)), v(axis, y(height)), { tone: inside ? "c" : "warn", dash: true, thin: true }),
+      pt(v(axis, y(height)), `√${radicand}`, "e", inside ? "c" : "warn"),
+    ];
+    return { els, readout: [
+      `√${radicand} ≈ ${nf(height, 3)} m. ${inside ? "İşaret üst bölmenin içinde." : "İşaret üst bölmenin dışında."}`,
+      `Kareli sınırlar ${nf(lowerShelf ** 2, 2)} < n < ${nf(upperShelf ** 2, 2)}.`,
+    ] };
+  },
+};
+
 export const mathFigures060TytNumbers: Record<string, Record<string, FigureDef>> = {
+  "rasyonel-sayilar": {
+    [fractionOfPieceTitle]: fractionOfPieceFigure,
+  },
+  "koklu-sayilar": {
+    [rootHeightTitle]: rootHeightFigure,
+  },
   "temel-kavramlar": {
     [realCoordinateTitle]: realCoordinateFigure,
     "Rakam yazım aracıdır, sayı bir değerdir": placeValue,

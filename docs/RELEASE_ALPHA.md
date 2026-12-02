@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.421.0 · Dilim payı ve köklü yükseklik
+
+Bir dilimin kaç eş paya ayrıldığını değiştir. Köklü yüksekliği dolabın iki sınırıyla aynı ölçekte karşılaştır. İki çözümlü örnek Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-dilimin-payı-ve-köklü-yükseklik)
+
 # ÖSYM Mania 0.420.0 · Üç çizgi ve iki daire grafiği
 
 Düşey kılavuzla üç çizgiyi aynı x’te karşılaştır. Adet ve kütle dairelerinden top başına kütleyi bul. İki çizim ve çözümlü örnekleri ayrı Kopya Kağıdı’nda açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-düşey-okuma-ve-iki-daire-grafiği)
