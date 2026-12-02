@@ -107,3 +107,7 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 ### Üslü Sayılar · Çarpan ve ölçek
 
 0.475.0 adayı Üslü Sayılar 1.3.0 fiziksel 2. ve 4. sayfalardaki iki öğretim çizimini konu ve Kopya Kağıdı’na bağlar. Taban 2, üs 1 ile 5 arasında değişir. 8,1 × 10⁸ ve 4,2 × 10⁻⁴, 10 üzeri eksi 6 ile 10 üzeri 9 arasında konumlandırılır.
+
+### Üslü Sayılar · Yüzde azalma
+
+0.476.0 adayında Üslü Sayılar 1.3.0 fiziksel 8. sayfadaki 800, 400, 200, 100 dizisi adım adım açılır. Kalan pay ve sütun yüksekliği aynı rasyonel hesaptan gelir. %0’da miktar korunur. %100’de ilk turdan itibaren sıfır olur.

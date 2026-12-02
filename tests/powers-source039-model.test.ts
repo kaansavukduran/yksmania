@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { powersDecayFigure } from "../src/learning/sectionFigures/powersDecayFigure";
 import { powerAnatomyFigure, sourceLogAxis } from "../src/learning/sectionFigures/powersSourceDiagrams";
 import { powersScaleFromSource } from "../src/learning/sectionFigures/powersScaleFromSource";
 import {
@@ -103,5 +104,17 @@ it("matches exponent to factor count and puts source values at actual logarithmi
     const ticks = axis.els.filter((el) => el.k === "text").filter((el) => expectedTicks.includes(el.s));
     expect(ticks.map((el) => el.s)).toEqual(expectedTicks);
     expect(ticks.map((el) => el.p[0])).toEqual([0, 2.4, 4.8, 7.2, 9.6, 12]);
+  }
+});
+
+it("compares remaining stock by completed rounds and keeps round zero at 800", () => {
+  for (const [percent, final] of [[0, 800], [25, 337.5], [50, 100], [75, 12.5], [100, 0]]) {
+    expect(powersDecayFigure.draw(percent, 0).readout?.[1]).toBe("Henüz tur tamamlanmadı. Başlangıç 800 birim.");
+    const end = powersDecayFigure.draw(percent, 3);
+    expect(end.readout?.[1]).toContain(` = ${String(final).replace(".", ",")} birim.`);
+    const bars = end.els.filter((el) => el.k === "poly");
+    expect(bars).toHaveLength(percent === 100 ? 1 : 4);
+    expect(bars[0].ps[2][1]).toBeCloseTo(4.8, 12);
+    if (percent !== 100) expect(bars[3].ps[2][1]).toBeCloseTo(4.8 * final / 800, 12);
   }
 });

@@ -27,7 +27,7 @@ const COUNTS: Record<string, number> = {
   "tyt-mat-rasyonel-kaynak-035": 6,
   "tyt-mat-dogrusal-denklemler-kaynak-036": 5,
   "tyt-mat-basit-esitsizlikler-kaynak-037": 8,
-  "tyt-mat-uslu-sayilar-kaynak-039": 8,
+  "tyt-mat-uslu-sayilar-kaynak-039": 9,
   // Derinleştirme (0.200) her sayma dersinin tablo bölümüne bir figür ekledi.
   "tyt-mat-permutasyon-kaynak-032": 6,
   "tyt-mat-tekrarli-permutasyon-kaynak-033": 6,

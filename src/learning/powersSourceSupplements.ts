@@ -1,8 +1,15 @@
 export const powersAnatomyTitle = "Çarpan sayısını sıkıştıran bir yazım";
 export const powersScaleTitle = "Günlük veriyi birim başına ölçekle";
+export const powersDecayTitle = "Yüzde azalmadan kalan çarpana geç";
 export const powersSourceAxisTitle = "10’un kuvvetlerinde gerçek konum";
 
 export const powersSourceSupplements = [
+  {
+    title: powersDecayTitle,
+    sheetTitle: "Toplam, kesirli üs ve yüzde azalma",
+    figureTitle: powersDecayTitle,
+    paragraphs: [],
+  },
   {
     title: powersAnatomyTitle,
     sheetTitle: "Tanım ve parantez",

@@ -71,3 +71,35 @@ test("counts actual factors and marks both source values on an offline logarithm
   }
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("separates starting stock from completed decay rounds offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
+  for (const [path, section] of [
+    [`./#/lesson?id=${lesson}`, ".guide-section"],
+    [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
+  ]) {
+    await page.goto(path);
+    const scope = `${section} figure[data-section-figure="Yüzde azalmadan kalan çarpana geç"]`;
+    const model = page.locator(scope);
+    const next = model.getByRole("button", { name: "İleri", exact: true });
+    const slider = model.getByRole("slider", { name: "Her turdaki azalma" });
+    await expect(model).toContainText("Henüz tur tamamlanmadı. Başlangıç 800 birim.");
+    await expect(model.getByRole("img").getByText("400", { exact: true })).toHaveCount(0);
+    for (const step of ["1. tur: 800 × 0,5 = 400", "2. tur: 400 × 0,5 = 200", "3. tur: 200 × 0,5 = 100"]) {
+      await next.press("Enter");
+      await expect(model).toContainText(step);
+    }
+    await slider.press("End");
+    await expect(model).toContainText("3. tur: 0 × 0 = 0");
+    await slider.press("Home");
+    await expect(model).toContainText("3. tur: 800 × 1 = 800");
+    expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).issues).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  }
+  expect(learning(await storage(page))).toEqual(before);
+});
