@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+import { kayseriClimateExampleTitle, kayseriClimateTitle } from "../../src/learning/mgmClimateNormals334";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("the verified climate source, chart and worked example open at 320 px offline", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=turkiye-iklimi");
+  const patterns = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
+  const more = patterns.getByRole("button", { name: /Tümünü göster/ });
+  if (await more.isVisible()) await more.click();
+  const record = patterns.getByRole("listitem").filter({ hasText: /2018 TYT · .* · 8[.] soru/ });
+  await expect(record.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=17"]')).toBeVisible();
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: kayseriClimateTitle, exact: true }).click();
+  const selector = `[data-section-figure="${kayseriClimateTitle}"]`;
+  const model = page.locator(selector).first();
+  await expect(model).toContainText("Kayseri · Temmuz: 22,7 °C, 11,9 mm.");
+  await model.getByRole("slider", { name: /Ay/ }).press("Home");
+  await expect(model).toContainText("Kayseri · Ocak: −1,0 °C, 38,0 mm.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = model.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("kayseri-320.png") });
+  await page.goto("./#/cheatsheets?topic=detail-45");
+  const section = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: kayseriClimateTitle, exact: true }) });
+  await expect(section.getByRole("row", { name: /Ocak.*−1,0.*38,0/ })).toBeVisible();
+  const example = page.locator(".worked-example").filter({ hasText: kayseriClimateExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

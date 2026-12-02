@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.428.0 · 2018 TYT kitapçığı ve Kayseri iklimi
+
+2018 TYT kitapçığındaki 125 soru kaydından fiziksel sayfasına ulaş. Türkiye İklimi dersinde MGM’nin 1991–2020 Kayseri sıcaklık ve yağış değerlerini aynı ayda ayrı eksenlerden oku. Grafik ve çözüm Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-kitapçığının-125-soru-kaydı)
+
 # ÖSYM Mania 0.427.0 · Bağ çeşidi ve iki zar geçişi
 
 Tam yüklü iyonları, kısmi yükü ve eşit elektron paylaşımını karşılaştır. Zar çiziminde iki ok aynı yöne giderken derişimin neden iki farklı biçimde değiştiğini gör. İki örnek Kopya Kağıdı’nda da açılır. 2018 TYT Fen’in 20 sorusunun kitapçık sayfası bağlı. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-tyt-fen-kitapçığının-20-sorusu)

@@ -22,50 +22,66 @@ export const mgmClimateNormals = [
 
 const x = (index: number) => 0.55 + index * 0.92;
 const temperatureY = (temperature: number) => 5.45 + temperature * 0.132;
-const rainY = (rain: number) => rain * 0.0131;
 const plotEnd = 11.0;
+
+type ClimateSeries = {
+  city: string;
+  temperature: readonly number[];
+  precipitation: readonly number[];
+};
+const standardAxes = {
+  rainTicks: [0, 100, 200, 300],
+  rainTop: 350,
+  rainScale: 0.0131,
+  temperatureTicks: [0, 10, 20, 30],
+  temperatureTop: 33,
+  format: fmt,
+};
+const monthParameter = { label: "Ay (1 Ocak, 12 Aralık)", min: 1, max: 12, step: 1, init: 10 };
+
+function drawClimate(month: number, series: ClimateSeries, axis = standardAxes) {
+  const rainY = (rain: number) => rain * axis.rainScale;
+  const monthIndex = Math.min(months.length, Math.max(1, Math.round(month))) - 1;
+  const monthX = x(monthIndex);
+  const els: El[] = [
+    seg(v(0, 0), v(plotEnd, 0), { tone: "ink" }),
+    seg(v(0, 0), v(0, rainY(axis.rainTop)), { tone: "ink" }),
+    seg(v(0, temperatureY(axis.temperatureTicks[0])), v(plotEnd, temperatureY(axis.temperatureTicks[0])), { tone: "ink" }),
+    seg(v(0, temperatureY(axis.temperatureTicks[0])), v(0, temperatureY(axis.temperatureTop)), { tone: "ink" }),
+    txt(v(plotEnd / 2, rainY(axis.rainTop)), "Yağış (mm)", "n", { small: true }),
+    txt(v(0, temperatureY(axis.temperatureTop)), "Sıcaklık (°C)", "nw", { small: true }),
+    ...axis.rainTicks.flatMap((value) => [
+      seg(v(0, rainY(value)), v(plotEnd, rainY(value)), { thin: true, tone: "muted" }),
+      txt(v(0, rainY(value)), String(value).replace("-", "−"), "w", { small: true }),
+    ]),
+    ...axis.temperatureTicks.flatMap((value) => [
+      seg(v(0, temperatureY(value)), v(plotEnd, temperatureY(value)), { thin: true, tone: "muted" }),
+      txt(v(0, temperatureY(value)), String(value).replace("-", "−"), "w", { small: true }),
+    ]),
+    seg(v(monthX, temperatureY(axis.temperatureTicks[0])), v(monthX, temperatureY(axis.temperatureTop - 2)), { dash: true, tone: "c" }),
+    poly(series.temperature.map((temperature, index) => v(x(index), temperatureY(temperature))), { open: true, tone: "a", bold: true }),
+    ball(v(monthX, temperatureY(series.temperature[monthIndex])), 0.1, "a"),
+    ...series.precipitation.map((rain, index) => {
+      const left = x(index) - 0.30;
+      const right = x(index) + 0.30;
+      const height = rainY(rain);
+      const tone = index === monthIndex ? "c" : "b";
+      return poly([v(left, 0), v(right, 0), v(right, height), v(left, height)], { fill: tone, tone, thin: true });
+    }),
+    ...[0, 3, 6, 9].map((index) => txt(v(x(index), -0.18), months[index].slice(0, 3), "s", { small: true })),
+  ];
+  return {
+    els,
+    readout: [`${series.city} · ${months[monthIndex]}: ${axis.format(series.temperature[monthIndex])} °C, ${axis.format(series.precipitation[monthIndex])} mm.`],
+  };
+}
 
 export const mgmClimateFigure: FigureDef = {
   caption: "MGM’nin 1991–2020 il normalleri. Üstte ortalama sıcaklık çizgisi, altta aylık toplam yağış ortalaması. Şehir ve ayı değiştir. Aynı ay iki grafikte de işaretlenir.",
   alt: "Aylar iki grafikte aynı sırada. Üst grafik derece Celsius cinsinden sıcaklığı çizgiyle, alt grafik milimetre cinsinden yağışı sütunlarla gösterir. Şehir seçimi iki grafiği değiştirir. Seçili ayın değerleri okunabilir.",
-  param: { label: "Ay (1 Ocak, 12 Aralık)", min: 1, max: 12, step: 1, init: 10 },
+  param: monthParameter,
   steps: mgmClimateNormals.map(({ city }) => city),
-  draw: (month, step) => {
-    const series = mgmClimateNormals[step] ?? mgmClimateNormals[0];
-    const monthIndex = Math.min(months.length, Math.max(1, Math.round(month))) - 1;
-    const monthX = x(monthIndex);
-    const els: El[] = [
-      seg(v(0, 0), v(plotEnd, 0), { tone: "ink" }),
-      seg(v(0, 0), v(0, rainY(350)), { tone: "ink" }),
-      seg(v(0, temperatureY(0)), v(plotEnd, temperatureY(0)), { tone: "ink" }),
-      seg(v(0, temperatureY(0)), v(0, temperatureY(33)), { tone: "ink" }),
-      txt(v(0, rainY(350)), "Yağış (mm)", "nw", { small: true }),
-      txt(v(0, temperatureY(33)), "Sıcaklık (°C)", "nw", { small: true }),
-      ...[0, 100, 200, 300].flatMap((value) => [
-        seg(v(0, rainY(value)), v(plotEnd, rainY(value)), { thin: true, tone: "muted" }),
-        txt(v(0, rainY(value)), String(value), "w", { small: true }),
-      ]),
-      ...[0, 10, 20, 30].flatMap((value) => [
-        seg(v(0, temperatureY(value)), v(plotEnd, temperatureY(value)), { thin: true, tone: "muted" }),
-        txt(v(0, temperatureY(value)), String(value), "w", { small: true }),
-      ]),
-      seg(v(monthX, temperatureY(0)), v(monthX, temperatureY(31)), { dash: true, tone: "c" }),
-      poly(series.temperature.map((temperature, index) => v(x(index), temperatureY(temperature))), { open: true, tone: "a", bold: true }),
-      ball(v(monthX, temperatureY(series.temperature[monthIndex])), 0.1, "a"),
-      ...series.precipitation.map((rain, index) => {
-        const left = x(index) - 0.30;
-        const right = x(index) + 0.30;
-        const height = rainY(rain);
-        const tone = index === monthIndex ? "c" : "b";
-        return poly([v(left, 0), v(right, 0), v(right, height), v(left, height)], { fill: tone, tone, thin: true });
-      }),
-      ...[0, 3, 6, 9].map((index) => txt(v(x(index), -0.18), months[index].slice(0, 3), "s", { small: true })),
-    ];
-    return {
-      els,
-      readout: [`${series.city} · ${months[monthIndex]}: ${fmt(series.temperature[monthIndex], 1)} °C, ${fmt(series.precipitation[monthIndex], 1)} mm.`],
-    };
-  },
+  draw: (month, step) => drawClimate(month, mgmClimateNormals[step] ?? mgmClimateNormals[0]),
 };
 
 const climateTable: NonNullable<GuideSection["table"]> = {
@@ -102,4 +118,63 @@ export const mgmClimateSupplement = {
   summary: "MGM 1991–2020 normalleri. İki ilin aynı ayını karşılaştırırken ölçü ve birimi eşitle. Üst grafik sıcaklık (°C), alt grafik yağış (mm).",
   table: climateTable,
   examples: [comparison],
+};
+
+export const kayseriClimateTitle = "Kayseri’de yağış ve sıcaklığı birlikte oku";
+export const kayseriClimateExampleTitle = "Kayseri grafiğinde kış ve yazı karşılaştır";
+// MGM Kayseri, k=H, 1991–2020. Preserve the monthly source precision.
+export const kayseriClimateNormals = {
+  city: "Kayseri",
+  temperature: [-1.0, 0.5, 5.6, 10.7, 15.1, 19.3, 22.7, 22.6, 18.0, 12.4, 5.4, 0.8],
+  precipitation: [38.0, 38.9, 49.6, 46.9, 57.9, 40.6, 11.9, 9.5, 14.0, 32.3, 29.3, 39.3],
+} as const;
+
+const kayseriObservationFormat = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const kayseriObservation = (value: number) => kayseriObservationFormat.format(value).replace("-", "−");
+
+const kayseriAxes = {
+  rainTicks: [0, 20, 40, 60],
+  rainTop: 72,
+  rainScale: 0.059,
+  temperatureTicks: [-5, 0, 10, 20],
+  temperatureTop: 27,
+  format: kayseriObservation,
+};
+
+export const kayseriClimateFigure: FigureDef = {
+  caption: "MGM’nin 1991–2020 Kayseri normalleri. Ayı değiştir. Sıcaklığı üstteki çizgiden, yağışı alttaki sütundan oku.",
+  alt: "Aynı ay sırasını paylaşan iki grafik. Üstte sıcaklığın sıfırın altına da inebildiği derece Celsius ölçeği, altta milimetre cinsinden yağış sütunları.",
+  param: { ...monthParameter, init: 7 },
+  draw: (month) => drawClimate(month, kayseriClimateNormals, kayseriAxes),
+};
+
+const kayseriComparison: WorkedExample = {
+  title: kayseriClimateExampleTitle,
+  prompt: "Kayseri’nin aylık iklim normallerine göre ortalama sıcaklık farkı en geniş iki ay hangisi? Sıcak yaz aylarında yağış en yüksek düzeyinde mi?",
+  strategy: "Sıcaklık çizgisinin uçlarını ve yağış sütunlarını ayrı ölçülerde incele.",
+  steps: [
+    { label: "Sıcaklık aralığını oku", explanation: "En soğuk ortalama ocakta −1,0 °C, en sıcak temmuzda 22,7 °C. Fark 22,7 − (−1,0) = 23,7 °C.", figureTitle: kayseriClimateTitle },
+    { label: "Aynı ayın yağışına bak", explanation: "Temmuzda 11,9 mm, ağustosta 9,5 mm. Mayıs sütunu 57,9 mm ile en yüksek. En sıcak ve en yağışlı ay aynı değil." },
+    { label: "İki işareti birlikte yorumla", explanation: "Kış ve yaz sıcaklıkları belirgin ayrılıyor. Yazın en sıcak iki ayda yağış da ilkbahara göre düşük." },
+  ],
+  answer: "Ocak ile temmuz arasında 23,7 °C var. Yazın en sıcak aylar yağışın en yüksek olduğu zaman değil.",
+  check: "Grafikte iki ayrı eksen adı var. 22,7 °C ve 11,9 mm aynı aya ait iki farklı ölçü.",
+  pitfall: "Aynı ayın sıcaklık çizgisi ile yağış sütununu aynı ölçekte karşılaştırma.",
+};
+
+export const kayseriClimateSupplement = {
+  title: kayseriClimateTitle,
+  figureTitle: kayseriClimateTitle,
+  appendSection: true as const,
+  paragraphs: [
+    "Meteoroloji Genel Müdürlüğü’nün 1991–2020 Kayseri normallerinde sıcaklık çizgisi ocakta sıfırın altındadır. Ayı seçtiğinde iki panelde aynı aya ait değerleri oku.",
+    "Yağışın en çok olduğu ayı sütunlardan, en sıcak ayı çizgiden bul. Bu iki ayın farklı olması, yaz sıcaklığına bakarak yağışın da yüksek olduğunu söylemeyi engeller.",
+  ],
+  summary: "Kayseri’nin ocak ve temmuz sıcaklık farkı 23,7 °C. Mayısta yağış 57,9 mm, temmuzda 11,9 mm. Sıcaklık ve yağışı ayrı eksenlerden oku.",
+  table: {
+    headers: ["Ay", "Sıcaklık (°C)", "Yağış (mm)"],
+    rows: months.map((month, index) => [month, kayseriObservation(kayseriClimateNormals.temperature[index]), kayseriObservation(kayseriClimateNormals.precipitation[index])]),
+    layout: "table" as const,
+  },
+  examples: [kayseriComparison],
 };
