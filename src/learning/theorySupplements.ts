@@ -17,6 +17,7 @@ import { mgmClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
 import { tileMotifSupplement } from "./tileMotif";
+import { prismScalePaperSupplement } from "./prismScalePaper";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -869,7 +870,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "6 cm’den 2 cm’ye. Hacim 216 cm³ kalır. 27 küçük küpün yüzeyleri toplamı 648 cm².",
     appendSection: true,
-  }, prismSupplement206],
+  }, prismSupplement206, prismScalePaperSupplement],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     figureTitle: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",

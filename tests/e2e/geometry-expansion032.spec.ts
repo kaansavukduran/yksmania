@@ -47,6 +47,32 @@ const learning = (s: AppState) => ({
   examSessions: s.examSessions,
 });
 
+test("a prism net uses graph-paper dimensions and the correct scale factors offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const selector = 'figure[data-section-figure="Prizma açınımını kareli kâğıda çiz"]';
+  await page.goto("./#/lesson?id=tyt-geo-dik-prizmalar-032");
+  const net = page.locator(`.guide-section ${selector}`);
+  await expect(net.getByRole("img")).toHaveAccessibleName(/dört yan yüz/i);
+  await expect(net).toContainText("6 × 4 × 3 cm");
+  await expect(net).toContainText("108 cm²");
+  await expect(net).toContainText("72 cm³");
+  await net.getByRole("slider").press("End");
+  await expect(net).toContainText("1 : 5");
+  await expect(net).toContainText("17,28 cm²");
+  await expect(net).toContainText("≈ 4,61 cm³");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-prizmalar-032");
+  await expect(page.locator(`.cheat-section ${selector}`)).toContainText("108 cm²");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("two triangle pieces change the perimeter while keeping the area offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.emulateMedia({ reducedMotion: "reduce" });

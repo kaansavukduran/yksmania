@@ -1,8 +1,8 @@
 {
-  "version": "0.347.4",
+  "version": "0.347.5",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir kareyi köşegeninden iki üçgene ayırıp aynı parçalarla paralelkenar kur. Alanın neden sabit kaldığını ve çevrenin neden değiştiğini çizimde karşılaştır.",
-    "en": "Reassemble two triangles from a square into a parallelogram and compare the area and perimeter."
+    "tr": "Dik prizma açınımını kareli kâğıtta farklı ölçeklerle çiz. Ders ve Kopya Kağıdı’nda uzunluk, yüzey alanı ve hacmin nasıl değiştiğini karşılaştır.",
+    "en": "Draw a prism net on graph paper at different scales and compare lengths, surface area and volume."
   }
 }
