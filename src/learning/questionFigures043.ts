@@ -13,6 +13,7 @@ import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityO
 import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
+import { carrierQuestionFigures, carrierQuestionId } from "./carrierQuestionFigures";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -478,6 +479,14 @@ const bindings = new Map<string, FigureBinding>([
       figures: { ...rightTriangleQuestionFigures[index], optionFigures: index === 1 ? rightTriangleOptionFigures : undefined },
     },
   ]),
+  [carrierQuestionId, {
+    stemRevision: "15164f1ccdb1e9",
+    helpRevision: "0bd2d4c2c4d3df",
+    title: "2025 TYT Fen Bilimleri · zar proteini",
+    pageLabel: "Fiziksel 40. sayfa, 15. soru",
+    itemLabel: "Ortak beceri: taşıyıcı proteini tanıma. Glikoz derişimleri özgün örneğe ait.",
+    figures: carrierQuestionFigures,
+  }],
   [freezingQuestionId, {
     stemRevision: "19a260d2369db5",
     helpRevision: "10d1fcb1986dc5",

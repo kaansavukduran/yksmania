@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.455.0 · Glikoz taşıyıcısı sorusu
+
+Mevcut özgün soruda hücrenin iki yanı şekille okunur. Net yön oku ve enerji çıkarımı kaydedilen çözüm adımlarında açılır. [Kaynak ve öğretim karşılığı](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
+
 # ÖSYM Mania 0.454.0 · Kitapçık görselleri için kapsam tablosu
 
 Konu kapsamı raporunda resmî soru dizininin dört görsel biçimi derslere göre gösterilir. Fiziksel adresi açık görsel kayıtlar ayrı okunur. [Görsel kayıt tablosu](KONU_KAPSAMI.md#ösym-kitapçıklarındaki-görsel-soru-kayıtları)

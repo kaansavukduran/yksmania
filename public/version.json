@@ -1,8 +1,8 @@
 {
-  "version": "0.454.0",
+  "version": "0.455.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Konu kapsamı raporu, resmî kitapçık dizinindeki şekil, grafik, tablo ve harita kayıtlarını derslere göre sayıyor. Fiziksel sayfası açık olanlar ayrı gösteriliyor.",
-    "en": "The course coverage report counts official question forms by subject and shows which diagrams, graphs, tables and maps still need verified page links."
+    "tr": "Glikoz sorusunda hücrenin iki yanını kendi kartında gör. İpucunda yön ile enerji bilgisini ayır. Net geçiş oku ve çıkarım çözümde açılır.",
+    "en": "See both sides of the membrane in the glucose question. Check direction and energy separately, then open the arrow and inference in the solution steps."
   }
 }

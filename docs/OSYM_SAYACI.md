@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.454.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.455.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -235,3 +235,5 @@ Fiziksel 40’taki 13. soruda saf su, K ve L’nin donma başlangıçları 0, �
 2025 TYT Fen 15’in fiziksel 40’taki çizimi, I glikoprotein, II kolesterol, III taşıyıcı, IV kanal ve V fosfolipit olarak okundu. V için lipoprotein ve reseptör denildiği için anahtar E. Uygulamadaki özgün zar kesitinde beş yapı yeni numara sırasıyla ayrı seçilir. Aynı çizim ders ile ayrı Kopya Kağıdı’ndaki çözümlü örnekte kullanılır. [Zar kesiti](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=40)
 
 2025 TYT Fen 19’un soy ağacında 2 numara aa. Etkilenen kızı 4, annesi 1’in de a verdiğini kanıtlar. Etkilenmemiş oğlu 5 babadan a, anneden A aldığı için Aa. 6 aa ise 5 ve 6’nın her çocuğu en az bir a taşır. 3 numaranın AA veya Aa olduğu kesinleşmediğinden II zorunlu çıkmaz. Fiziksel 43 anahtarı C. Uygulamadaki özgün soy ağacı aynı çıkarımı farklı kişilerle gösterir, çocuk sonuçları AA ve Aa eş için ayrı açılır. [Soru çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=41)
+
+2025 TYT Fen 15’teki taşıyıcı yapı, mevcut özgün glikoz sorusunda verilenlerden yararlanarak çizildi. Soru kökünde 6 ve 2 birim ile taşıyıcı var. İpucu derişim, yön ve enerji gözlemini ayırır. Net ok ve kolaylaştırılmış difüzyonla uyumluluk gerekçesi çözüm açılınca görünür. [ÖSYM zar çizimi](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=40)

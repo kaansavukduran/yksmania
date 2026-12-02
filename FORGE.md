@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.455.0 · Taşıyıcı üzerinden glikoz sorusu
+
+Mevcut özgün f093-membrane-2 kartına zarın iki yanını gösteren çizim, ilk ipucu tablosu, net ok ve iki çözüm tablosu eklendi. Soru ve yardım revizyonları ayrı doğrulanır. [Kaynak karşılaştırması](docs/OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
+
 ## 0.454.0 · ÖSYM görsel kayıt tablosu
 
 Soru dizinindeki dört görsel biçim, gerçek fiziksel PDF adresi olanlar ve adresi bekleyenler olarak raporlanır. Uygulamadaki kök, şık, ipucu ve çözüm görselleri aynı raporda kendi sayımıyla görünür. [Konu kapsamı](docs/KONU_KAPSAMI.md#ösym-kitapçıklarındaki-görsel-soru-kayıtları)
