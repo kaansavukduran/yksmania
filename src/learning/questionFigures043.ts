@@ -4,6 +4,7 @@ import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionF
 import { parallelogramAreaCardFigures, parallelogramAreaCardId } from "./parallelogramAreas";
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { molarMassQuestionFigures } from "./molarMassQuestion341";
+import { cornerDerivativeFigures, cornerDerivativeQuestionId } from "./cornerDerivativeQuestion";
 import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTriangleQuestionFigures";
 import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absoluteValueQuestionFigures";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
@@ -445,6 +446,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 63 ve 65. sayfalar, basılı 61 ve 63",
     itemLabel: "Mol kütlesi tablosu ve mol hesabının özgün uygulaması",
     figures: molarMassQuestionFigures,
+  }],
+  [cornerDerivativeQuestionId, {
+    stemRevision: "0cc2a348712538",
+    helpRevision: "1eaf2379d0a835",
+    title: "TTKB 2026 YKS Matematik kazanımları",
+    pageLabel: "Fiziksel 147. sayfa · 12.5.2.2",
+    itemLabel: "Köşede soldan ve sağdan türev, özgün öğretim sorusu",
+    figures: cornerDerivativeFigures,
   }],
   [solarNoonQuestionId, {
     stemRevision: "1aa616daeb1dc3",

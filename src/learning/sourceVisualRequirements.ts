@@ -16,6 +16,7 @@ const requirements = new Map<string, RequiredSourceVisuals>([
     { stem: true, hint: true, stepIndexes: [0, 1, 2], optionIndexes: index === 1 ? [0, 1, 2, 3, 4] : undefined },
   ]),
   ["m1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
+  ["dt-4", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["yay-dalgalari-atma-uretme-suresi", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["dalgalara-giris-titresim-yonu-cizimleri", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["yay-dalgalari-tepe-cukur-karsilasma-sekli", { stem: true, hint: true, stepIndexes: [0, 1] }],

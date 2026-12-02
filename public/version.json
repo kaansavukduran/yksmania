@@ -1,8 +1,8 @@
 {
-  "version": "0.411.0",
+  "version": "0.412.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tek noktada sıfır olan türevi ve eksenin altına inen türevi karşılaştır. Fonksiyonun sırasını ders ve Kopya Kağıdı’nda çizimden oku.",
-    "en": "Compare a derivative with an isolated zero to one that becomes negative. Read the corresponding function values in the lesson and sheet."
+    "tr": "Mutlak değer sorusunda grafiği ve iki yönlü ipucunu aç. Üç çözüm görselinde köşedeki süreklilikle iki ayrı eğimi karşılaştır.",
+    "en": "Read the absolute-value question with a graph, a visual hint, and three distinct solution figures."
   }
 }

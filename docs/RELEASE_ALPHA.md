@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.412.0 · Mutlak değer köşesinde görsel çözüm
+
+Mevcut mutlak değer sorusunu grafikten oku. İpucu iki yaklaşımı işaretler. Çözüm, eğimleri ve ortak nokta değerini ayrı gösterir. [TTKB 12.5.2.2](TTKB2026_AYT_MATEMATIK_GEOMETRI.md#mutlak-değer-köşesi)
+
 # ÖSYM Mania 0.411.0 · Türev grafiğinden sıralama
 
 Türev grafiğini yukarı ve aşağı kaydır. Bir noktada sıfıra değen türevle bir aralık boyunca negatif olan türevin etkisini aynı fonksiyonda karşılaştır. Grafik ve çözümlü örnek ayrı Kopya Kağıdı’nda açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-türev-grafiğinden-sıralama)
