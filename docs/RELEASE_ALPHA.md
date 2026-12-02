@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.482.0 adayı · Eşlikte veri denetimi
+
+6, 8 ve 60° ile kurulan üçgenin üçüncü kenarını çizimde ölç. Verilen 9 birimle karşılaştır ve denklemi düzeltilen uzunlukla yeniden kur. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--veri-çelişkisi)
+
 # ÖSYM Mania 0.481.0 adayı · Koordinatlarda eşlik
 
 İki kenarı sabit tutup aralarındaki açıyı değiştir. Üç kenar eşitken iki üçgeni koordinat düzleminde üst üste getir. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--iki-koordinat-çizimi)

@@ -1,8 +1,8 @@
 {
-  "version": "0.481.0",
+  "version": "0.482.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aradaki açı değişince 6 ve 8 birimlik kenarların üçüncüsünün nasıl değiştiğini gör. İki 6–8–10 üçgenini koordinat düzleminde ötele ve köşelerini eşleştir.",
-    "en": "Change the included angle and translate two 6–8–10 triangles to verify congruence."
+    "tr": "6 ve 8 birimlik kenarlarla 60°’lik açının belirlediği üçgeni çiz. Dikmeyi kur, üçüncü kenarı verilen sayıyla karşılaştır ve çelişkiyi düzelt.",
+    "en": "Construct the 6–8 triangle with a 60° included angle, measure its third side and repair the inconsistent value."
   }
 }

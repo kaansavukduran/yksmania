@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { includedAngleSourceFigure, threeSidesSourceFigure } from "../src/learning/congruenceSourceCoordinates";
+import { geometryConsistencyFigure } from "../src/learning/congruenceSourceConsistency";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
 import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
@@ -32,6 +33,26 @@ const answer = (unit: number, number: number) => {
 };
 
 describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () => {
+  it("checks the KAK example and repairs only the incompatible third side", () => {
+    const frame = (step: number) => geometryConsistencyFigure.draw(0, step, -1);
+    const triangle = frame(0).els.find((element) => element.k === "poly")!;
+    const [a, b, c] = triangle.ps;
+    expect(dist(a, b)).toBeCloseTo(6, 9);
+    expect(dist(a, c)).toBeCloseTo(8, 9);
+    expect(angleAt(a, b, c)).toBeCloseTo(60, 9);
+    const cosineLaw = Math.sqrt(6 ** 2 + 8 ** 2 - 2 * 6 * 8 * Math.cos(Math.PI / 3));
+    expect(dist(b, c)).toBeCloseTo(cosineLaw, 9);
+    const foot = frame(1).els.find((element) => element.k === "pt" && element.label === "H");
+    expect(foot?.k === "pt" ? foot.p : undefined).toEqual([4, 0]);
+    const lengths = (step: number) => frame(step).els.flatMap((element) =>
+      element.k === "seg" ? [dist(element.a, element.b)] : []
+    );
+    expect(lengths(2)[0]).toBe(9);
+    expect(lengths(2)[1]).toBeCloseTo(cosineLaw, 9);
+    lengths(3).forEach((length) => expect(length).toBeCloseTo(cosineLaw, 9));
+    expect(frame(3).readout).toContain("EF = 2√13 seçilince iki çizgi aynı uzunlukta olur. Bu veride 2x + 1 = 2√13, x = (2√13 − 1)/2.");
+  });
+
   it("represents the actual OGM congruence measurements in each mirrored pair", () => {
     for (const pick of [0, 1, 2]) {
       const [left, right] = ogmCongruenceFigure.draw(0, 0, pick).els.filter((element) => element.k === "poly");

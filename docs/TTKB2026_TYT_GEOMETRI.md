@@ -150,3 +150,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Eşlik · İki koordinat çizimi
 
 0.481.0 adayı Kenar-Açı-Kenar Eşliği 5.1 fiziksel 2. sayfadaki A(0, 0), B(6, 0), C(0, 8) çizimini kullanır. Aradaki açı 60°, 90° ve 120° olunca AB 6 ve AC 8 kalır. Açı-Kenar-Açı ve Kenar-Kenar-Kenar Eşliği 5.1 fiziksel 2. sayfadaki ikinci 6–8–10 üçgeni D(10, 0), E(16, 0), F(10, 8) olarak görülür. 10 birim sola öteleme köşeleri çakıştırır. İki çizim ders ve Kopya Kağıdı’nda açılır.
+
+### Eşlik · Veri çelişkisi
+
+0.482.0 adayı Kenar-Açı-Kenar Eşliği 5.1 fiziksel 5. sayfa G1 maddesindeki 6, 8, 60° ve EF = 9 verilerini kullanır. Kaynaktaki kosinüs doğrulaması bağımsız kontrolde kullanıldı. Uygulama C’den indirilen dikmeyle 2 ve 4√3 kenarlarını oluşturur, ardından aynı ölçekli iki parçada 9 ile 2√13’ü karşılaştırır. Düzeltilen durumda uzunluklar eşitlenir. Ders ve Kopya Kağıdı aynı dört aşamayı gösterir.
