@@ -1,8 +1,8 @@
 {
-  "version": "0.487.0",
+  "version": "0.488.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Metal yükü tekneden suya taşı. Teknenin kaldırmasını ve toplam yer değiştiren suyu ayrı hesapla. Kapta su çizgisinin ne kadar indiğini gör.",
-    "en": "Move metal cargo from the boat to the water and separately measure the boat’s buoyancy and the tank water level."
+    "tr": "Dinamometreyle alttan bağlı ipi karşılaştır. İp kesilince ilk hareketi, son dengeyi ve prizmanın iki yüzeyindeki kuvvetleri ayrı aç.",
+    "en": "Compare upward and downward tension, and read both pressure forces on a submerged prism."
   }
 }

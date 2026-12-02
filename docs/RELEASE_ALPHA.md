@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.488.0 adayı · İp ve basınç kuvvetleri
+
+İpin yukarı veya aşağı çekmesini dengede ayrı denetle. Prizma aynı boyda derine inince iki basınç kuvveti birlikte büyür ve aralarındaki fark kalır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#ip-yönü-ve-prizmanın-iki-yüzeyi)
+
 # ÖSYM Mania 0.487.0 adayı · Tekne ve metal yük
 
 Yük teknedeyken ve dibe battığında teknenin kaldırmasını ve toplam su yer değiştirmesini ayrı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#tekne-yükü-su-seviyesini-nasıl-değiştirir)

@@ -1,7 +1,7 @@
 # Güncel durum
 
-- 0.487.0 adayı metal yük tekneden düşünce kuvveti ve su seviyesini ayrı ölçer. 0.475.1 ana dalda, yayın durumu ana dal CI üzerinden izlenir. [Kaynak sayfaları](../docs/TTKB2026_TYT_FIZIK.md#tekne-yükü-su-seviyesini-nasıl-değiştirir) · [Ana dal CI](https://github.com/kaansavukduran/yksmania/actions/runs/46981794885)
-- 2 Aralık 2026’da GitHub Pages, Cloudflare ve masaüstü Release 0.347.2. [Ana dal CI](https://github.com/kaansavukduran/yksmania/actions/runs/46947699682) · [0.347.2 paketleri](https://github.com/kaansavukduran/yksmania/releases/tag/v0.347.2-alpha.1)
+- 0.488.0 adayı iki ip yönünü, kesilme anını ve üst/alt basınç kuvvetlerini gösterir. 0.475.1 ana dal CI ve masaüstü Release tamamlandı. [Kaynak sayfaları](../docs/TTKB2026_TYT_FIZIK.md#ip-yönü-ve-prizmanın-iki-yüzeyi) · [Ana dal CI](https://github.com/kaansavukduran/yksmania/actions/runs/46981794885) · [Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.475.1-alpha.1)
+- 2 Aralık 2026’da Cloudflare 0.475.1. GitHub Pages için ayrı yayın ve kullanım doğrulaması sürüyor. [Cloudflare](https://yksmania.pages.dev/) · [GitHub Pages işi](https://github.com/kaansavukduran/yksmania/actions/runs/46991018532)
 - 510 konu için anlatım, örnek, Kopya Kağıdı, video ve hikâye kaydı var. Ayrıntı açıkları ders raporlarında. [2026 TTKB](../docs/TTKB2026_KAPSAM.md) · [Konu ve görsel tablosu](../docs/KONU_KAPSAMI.md)
 - ÖSYM dizininde 1.845 kaydın 1.714’ü doğrudan veya ortak derse bağlı, 755’inde fiziksel adres var. [Soru yerleşimleri](../docs/OSYM_SAYACI.md)
 - Önceki yayınlar ve test kanıtları [durum geçmişinde](HISTORY.md). [Yayın kuralları](OPS.md) · [Kaynak ilerlemesi](../docs/ILERLEME.md)

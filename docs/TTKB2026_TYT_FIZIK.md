@@ -67,3 +67,7 @@ Fiziksel 4. sayfadaki 2020 TYT Fen 3 atfının resmî soru şekli fiziksel 37. v
 ## Tekne yükü su seviyesini nasıl değiştirir
 
 0.487.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 3–4. sayfaların E6 örneği ve MEBİ Tarama Testi 7 soru 24 fiziksel 57. ve basılı 55. sayfadaki tekne çizimiyle bağlantılıdır. MEBİ fiziksel 87’de anahtar B. 0,8 kg yük teknedeyken 0,8 L ek su yer değiştirir. Suya düşüp battığında yalnız 0,1 L yer değiştirir. Ölçekli uygulama modeli, toplam yer değiştirmedeki 0,7 L azalmayı ve teknenin kaldırmasındaki 8 N azalmayı ayrı verir. Modelin 700 cm² kap alanında su 1 cm iner. Sayısal çalışma Ek pratik olarak anlatım ve Kopya Kağıdı’nda açılır.
+
+## İp yönü ve prizmanın iki yüzeyi
+
+0.488.0 adayı Sıvılarda Kaldırma Kuvveti 1.0 fiziksel 3. sayfa E3/E4/E5 maddelerini yeniden kurar. Üstten ip 18 N okuduğunda 30 N ağırlık için kaldırma 12 N. Alttan tutulan 1 L ve 0,3 kg cisim için 7 N gerilme aşağı yönlüdür. İp kesilince ilk net 7 N yukarı ile sonunda 0,3 L batan yüzme dengesi ayrı gösterilir. Alt ve üst yüzeyler arası 0,3 m olan prizmanın 20 ve 50 N kuvvetleri, 0,3 m daha derinde 50 ve 80 N olur. Net 30 N kalır. Sayısal karşılaştırma Ek pratik kapsamındadır. [OGM Fizik 10, çevrimiçi s.31 / basılı s.99](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fizik/10/unite2/files/basic-html/page31.html)
