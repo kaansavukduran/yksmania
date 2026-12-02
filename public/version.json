@@ -1,8 +1,8 @@
 {
-  "version": "0.482.0",
+  "version": "0.483.0",
   "channel": "alpha",
   "notes": {
-    "tr": "6 ve 8 birimlik kenarlarla 60°’lik açının belirlediği üçgeni çiz. Dikmeyi kur, üçüncü kenarı verilen sayıyla karşılaştır ve çelişkiyi düzelt.",
-    "en": "Construct the 6–8 triangle with a 60° included angle, measure its third side and repair the inconsistent value."
+    "tr": "Üç kaynak örneğinde eş kenarı seç, eksik açıyı hesapla ve kenarın iki ucunda hangi açılara bakacağını çizimde gör.",
+    "en": "Work through three source examples to find missing angles and identify the endpoints of the equal side."
   }
 }

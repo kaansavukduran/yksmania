@@ -154,3 +154,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Eşlik · Veri çelişkisi
 
 0.482.0 adayı Kenar-Açı-Kenar Eşliği 5.1 fiziksel 5. sayfa G1 maddesindeki 6, 8, 60° ve EF = 9 verilerini kullanır. Kaynaktaki kosinüs doğrulaması bağımsız kontrolde kullanıldı. Uygulama C’den indirilen dikmeyle 2 ve 4√3 kenarlarını oluşturur, ardından aynı ölçekli iki parçada 9 ile 2√13’ü karşılaştırır. Düzeltilen durumda uzunluklar eşitlenir. Ders ve Kopya Kağıdı aynı dört aşamayı gösterir.
+
+### Eşlik · İki açıyı verilen kenara bağla
+
+0.483.0 adayı Açı-Kenar-Açı ve Kenar-Kenar-Kenar Eşliği 5.1 fiziksel 4. sayfa örnek 1/2 ve 5. sayfa G1’deki üç durumu yeniden kurar. AB = 9, AC = 8 ve BC = 7 durumlarında üçüncü açılar sırasıyla 75°, 50° ve 70° çıkar. Açıların konumları gerçek ölçülerden hesaplanır. Son adım verilen kenarın iki ucundaki açıları vurgular. Çizim ders ve Kopya Kağıdı’nda açılır.

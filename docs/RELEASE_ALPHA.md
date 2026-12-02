@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.483.0 adayı · Eş kenarın uçları
+
+AB, AC veya BC kenarını seç. Eksik iç açıyı tamamla ve Açı–Kenar–Açı eşliğinin hangi iki açıyla kurulduğunu gör. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--iki-açıyı-verilen-kenara-bağla)
+
 # ÖSYM Mania 0.482.0 adayı · Eşlikte veri denetimi
 
 6, 8 ve 60° ile kurulan üçgenin üçüncü kenarını çizimde ölç. Verilen 9 birimle karşılaştır ve denklemi düzeltilen uzunlukla yeniden kur. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eşlik--veri-çelişkisi)

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { includedAngleSourceFigure, threeSidesSourceFigure } from "../src/learning/congruenceSourceCoordinates";
 import { geometryConsistencyFigure } from "../src/learning/congruenceSourceConsistency";
+import { anglePairSourceFigure } from "../src/learning/congruenceSourceAnglePairs";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
 import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
@@ -33,6 +34,35 @@ const answer = (unit: number, number: number) => {
 };
 
 describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () => {
+  it("preserves the actual endpoints of each source AKA length", () => {
+    const cases = [
+      { angles: [47, 58, 75], side: [0, 1], length: 9 },
+      { angles: [60, 70, 50], side: [0, 2], length: 8 },
+      { angles: [50, 60, 70], side: [1, 2], length: 7 },
+    ];
+    cases.forEach(({ angles, side: [i, j], length }, pick) => {
+      const firstFrame = anglePairSourceFigure.draw(0, 0, pick);
+      const lastFrame = anglePairSourceFigure.draw(0, 2, pick);
+      const triangles = firstFrame.els.filter((element) => element.k === "poly");
+      expect(triangles).toHaveLength(2);
+      triangles.forEach(({ ps }) => {
+        expect(dist(ps[i], ps[j])).toBeCloseTo(length, 9);
+        angles.forEach((angle, index) => {
+          expect(angleAt(ps[index], ps[(index + 1) % 3], ps[(index + 2) % 3])).toBeCloseTo(angle, 9);
+        });
+      });
+      expect(firstFrame.els.filter((element) => element.k === "angle")).toHaveLength(4);
+      expect(lastFrame.els.filter((element) => element.k === "angle")).toHaveLength(4);
+      const emphasized = lastFrame.els.filter((element) => element.k === "seg");
+      const finalTriangles = lastFrame.els.filter((element) => element.k === "poly");
+      expect(emphasized).toHaveLength(2);
+      emphasized.forEach((edge, index) => {
+        expect(edge.a).toEqual(finalTriangles[index].ps[i]);
+        expect(edge.b).toEqual(finalTriangles[index].ps[j]);
+      });
+    });
+  });
+
   it("checks the KAK example and repairs only the incompatible third side", () => {
     const frame = (step: number) => geometryConsistencyFigure.draw(0, step, -1);
     const triangle = frame(0).els.find((element) => element.k === "poly")!;
