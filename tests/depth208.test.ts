@@ -1,4 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { beadRepeatSupplement } from "../src/learning/beadRepeat";
+import { corridorRoomSumsSupplement } from "../src/learning/corridorRoomSums";
+import { serpentineCabinetSupplement } from "../src/learning/serpentineCabinet";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -26,6 +29,13 @@ const added = [
   ["rasyonel-sayilar", repeatingSupplement208, repeatingExamples208],
 ] as const;
 
+const laterWordSections = [
+  { title: stackTitle, examples: [stackExample] },
+  beadRepeatSupplement,
+  corridorRoomSumsSupplement,
+  serpentineCabinetSupplement,
+];
+
 /* Bağımsız kesin aritmetik: BigInt kesirler. */
 type F = [bigint, bigint];
 const bgcd = (a: bigint, b: bigint): bigint => (b === 0n ? (a < 0n ? -a : a) : bgcd(b, a % b));
@@ -49,7 +59,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
       const later = id === "temel-kavramlar"
         ? [realCoordinateSupplement, { title: rulerMarginsTitle, examples: [rulerMarginsExample] }]
         : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }]
-        : id === "sayi-problemleri" ? [{ title: stackTitle, examples: [stackExample] }] : [];
+        : id === "sayi-problemleri" ? laterWordSections : [];
       const expectedSections = [supplement, ...later];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
@@ -91,7 +101,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["temel-kavramlar"]!.slice(3).map(({ title, examples }) => ({ title, examples })))
       .toEqual([{ title: rulerMarginsTitle, examples: [rulerMarginsExample] }]);
     expect(theorySupplements["sayi-problemleri"]!.slice(1).map(({ title, examples }) => ({ title, examples })))
-      .toEqual([wordSupplement208, { title: stackTitle, examples: [stackExample] }].map(({ title, examples }) => ({ title, examples })));
+      .toEqual([wordSupplement208, ...laterWordSections].map(({ title, examples }) => ({ title, examples })));
     expect(theorySupplements["kesir-problemleri"]).toHaveLength(2);
   });
 

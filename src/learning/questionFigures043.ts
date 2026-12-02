@@ -12,6 +12,7 @@ import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAcce
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
 import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
+import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
 import { springWorkFigures, springWorkQuestionId } from "./springWork057";
 import { translationQuestionFigures, translationQuestionId } from "./translationQuestion069";
@@ -477,6 +478,14 @@ const bindings = new Map<string, FigureBinding>([
       figures: { ...rightTriangleQuestionFigures[index], optionFigures: index === 1 ? rightTriangleOptionFigures : undefined },
     },
   ]),
+  [freezingQuestionId, {
+    stemRevision: "19a260d2369db5",
+    helpRevision: "10d1fcb1986dc5",
+    title: "2025 TYT Fen Bilimleri · donma sıcaklığı",
+    pageLabel: "Fiziksel 40. sayfa, 13. soru",
+    itemLabel: "Ortak beceri: tanecik derişimi. Bu soru özgün şeker ve tuz verilerini kullanır.",
+    figures: freezingQuestionFigures,
+  }],
   ["m1", {
     stemRevision: "0b80eb34e861ae",
     helpRevision: "1973d6e85e4c49",

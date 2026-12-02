@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.443.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.451.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | Ders | Konu | Anlatım figürü | Etkileşimli anlatım | Örnek adımında figür | Kağıt bölümünde figür | Kağıt çözümünde figür |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 33 | 33 | 33 | 1 | 16 | 1 |
-| TYT Matematik | 45 | 45 | 45 | 23 | 41 | 22 |
+| TYT Matematik | 45 | 45 | 45 | 24 | 41 | 23 |
 | TYT Geometri | 19 | 19 | 19 | 14 | 19 | 13 |
 | TYT Fizik | 24 | 24 | 24 | 14 | 24 | 14 |
 | TYT Kimya | 55 | 55 | 55 | 1 | 50 | 1 |
@@ -47,7 +47,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 7 | 9 | 7 |
 | AYT Kimya | 55 | 55 | 55 | 7 | 9 | 7 |
 | AYT Biyoloji | 75 | 75 | 75 | 5 | 5 | 5 |
-| **Toplam** | 510 | 510 | 510 | 99 | 266 | 97 |
+| **Toplam** | 510 | 510 | 510 | 100 | 266 | 98 |
 
 ## Soru ekranındaki görseller
 
@@ -59,7 +59,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | TYT Matematik | 913 | 9 | 0 | 9 | 149 | 9 |
 | TYT Geometri | 231 | 12 | 1 | 12 | 99 | 12 |
 | TYT Fizik | 320 | 24 | 2 | 25 | 101 | 25 |
-| TYT Kimya | 535 | 1 | 0 | 1 | 137 | 1 |
+| TYT Kimya | 535 | 2 | 0 | 2 | 137 | 2 |
 | TYT Biyoloji | 515 | 0 | 0 | 0 | 133 | 0 |
 | TYT Tarih | 390 | 0 | 0 | 0 | 65 | 0 |
 | TYT Coğrafya | 400 | 3 | 0 | 3 | 123 | 3 |
@@ -70,7 +70,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | AYT Fizik | 541 | 0 | 0 | 0 | 115 | 0 |
 | AYT Kimya | 680 | 0 | 0 | 0 | 86 | 0 |
 | AYT Biyoloji | 907 | 0 | 0 | 0 | 226 | 0 |
-| **Toplam** | 6671 | 56 | 3 | 57 | 1421 | 57 |
+| **Toplam** | 6671 | 57 | 3 | 58 | 1421 | 58 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 

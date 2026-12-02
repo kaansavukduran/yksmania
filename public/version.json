@@ -1,8 +1,8 @@
 {
-  "version": "0.443.0",
+  "version": "0.451.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mutlak Değer’de iki dik yola olan uzaklıkları çizimde karşılaştır. Bir noktayı hareket ettir ve en yakın noktaların ne zaman eşit uzaklıkta olduğunu gör.",
-    "en": "Compare perpendicular distances to two roads. Move one point to see when distances are tied."
+    "tr": "İki çözeltinin verilenlerini soru kartındaki tabloda karşılaştır. Tanecik hesabı ipucunda, donma alçalması oranı çözümde açılır. 2025 TYT Fen’in yirmi soru sayfası doğrulandı.",
+    "en": "Compare two solutions in the question table, then open the particle calculation and freezing comparison separately. All 20 science question page links for 2025 TYT are verified."
   }
 }

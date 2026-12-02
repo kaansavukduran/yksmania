@@ -45,3 +45,16 @@ Dokuz soru, şekil ve verilenlerin okunabildiği boyutta ayrıca incelendi. AYT 
 2026 Matematik 9’da kümelerin içerilmesini şekilden okumak gerekiyor. Kümeler dersine 1–49 aralığındaki sayılarla özgün bir şema eklendi. Öğrenci aynı sayının çift, asal, sonu 4 olan ve iki basamaklı gruplarındaki durumunu değiştirebilir. Şema ilişkileri, tablo koşulları, çözümlü örnek ise alt küme ve kesişimin nasıl ayırt edildiğini gösterir. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=kumeler) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-222) · [ÖSYM fiziksel 30](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30) · [TTKB fiziksel 126](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=126)
 
 2025 Matematik 3, eşit aralıklı sayı doğrusunda mutlak değer ilişkisini kullanır. Mutlak Değer dersindeki 7 ve 8. özgün alıştırmalarda sayı doğrusu verilenleri, ipucu uzaklığın yönlerini ve çözüm adımları sonucu gösterir. Soruların seçenek ve cevapları önceki kayıtlarla aynı kalır. Resmî soru kendi kitapçık bağlantısından açılır. [Mutlak Değer dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-mutlak-deger-kaynak-038) · [ÖSYM fiziksel 26](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=26) · [TTKB fiziksel 127 · 9.3.3.3](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=127)
+
+## Binom, Permütasyon ve Olasılık · ortak ders bağlantıları
+
+| Kitapçık | Soru | Fiziksel sayfa | Anahtar | Uygulama dersi |
+| --- | ---: | ---: | --- | --- |
+| 2025 AYT Matematik | 14 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=29) | E | Binom açılımı |
+| 2025 AYT Matematik | 15 | [30](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=30) | A | Permütasyon |
+| 2025 AYT Matematik | 16 | [30](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=30) | B | Olasılık |
+| 2026 AYT Matematik | 14 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=31) | E | Binom açılımı |
+| 2026 AYT Matematik | 15 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=31) | B | Permütasyon |
+| 2026 AYT Matematik | 16 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=31) | E | Olasılık |
+
+2026’nın 15. sorusundaki şekil üç şeritte ikişer park yeri verir. İki çıkış grubunun şeritlerdeki sayısı (1, 1, 1) veya (0, 1, 2) dağılımının altı sırasıdır. Yedi tür düzeninin her birinde 3! × 3! sıralama var ve toplam 252. Özgün öğretim örneğinde iki araç erken, dördü geç çıkar. Altı tür dağılımı 6 × 2! × 4! = 288 düzen üretir. Şekil, ders ve ayrı Kopya Kağıdı’nda aynı yerleşimlerden açılır. [2025 anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=50) · [2026 anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
