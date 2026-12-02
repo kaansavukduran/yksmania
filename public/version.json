@@ -1,8 +1,8 @@
 {
-  "version": "0.347.1",
+  "version": "0.347.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Aion, Bugün ekranının ana kartında sola bakar. Hikâye ekranlarında sağa dönük kalır ve fare hareketine tepki vermeye devam eder.",
-    "en": "Aion faces left on the Today card. The story screens keep the right-facing pose and pointer tracking."
+    "tr": "Üçgenlerde Eşlik ve Benzerlik dersinde üçgenin ölçeğini değiştirerek yüksekliği, kenarortayı ve açıortayı karşılaştır. Çizim Kopya Kağıdı’nda da açılır.",
+    "en": "Compare corresponding altitudes, medians and angle bisectors as you scale a triangle in the lesson and cheat sheet."
   }
 }

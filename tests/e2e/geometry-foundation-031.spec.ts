@@ -58,6 +58,44 @@ async function open(page: Page, id: string) {
 const triangleChapterFigure =
   '[data-section-figure="Üç köşe bir üçgeni nasıl oluşturur?"] svg';
 
+test("corresponding triangle lines remain measurable in the lesson and sheet offline", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "matrix");
+  await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
+  await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
+  await expect(page.locator(".save-status")).toContainText("Bu cihazda kaydedildi");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const title = "Yükseklik, kenarortay ve açıortayın ölçeği";
+  const figureSelector = `figure[data-section-figure="${title}"]`;
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const figure = page.locator(`.guide-section ${figureSelector}`);
+  await expect(figure.getByRole("img")).toHaveAccessibleName(/bir dikme, bir kenarortay ve bir açıortay/);
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 3 birim");
+  const slider = figure.getByRole("slider", { name: /Sağ \/ sol uzunluk oranı/ });
+  await slider.press("ArrowRight");
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 3,3 birim");
+  await slider.press("End");
+  await expect(figure).toContainText("Üçgenler eş ve karşılıklı uzunluklar aynı.");
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 6 birim");
+  const audit = await new AxeBuilder({ page }).include(`.guide-section ${figureSelector}`).withTags(["wcag2a", "wcag2aa"]).analyze();
+  expect(audit.violations).toEqual([]);
+  await figure.screenshot({ path: info.outputPath("equal-320px.png") });
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${figureSelector}`);
+  await expect(sheet).toContainText("Yükseklik (sol → sağ): 6 → 3 birim");
+  await sheet.getByRole("slider").press("End");
+  await expect(sheet).toContainText("Üçgenler eş ve karşılıklı uzunluklar aynı.");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 async function vertexDragCoordinates(vertex: Locator) {
   return vertex.evaluate((node: SVGCircleElement) => {
     const matrix = node.getScreenCTM();

@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.2 · Benzer üçgenlerde yardımcı elemanlar
+
+Ölçeği değiştirip iki üçgenin yükseklik, kenarortay ve açıortaylarını karşılaştır. Çizim ve örnek, konu anlatımında ve ayrı Kopya Kağıdı’nda açılır. [Kazanım denetimi](TTKB2026_TYT_GEOMETRI.md#yardımcı-elemanların-ölçeği)
+
 # ÖSYM Mania 0.347.1 · Bugün kartında Aion
 
 Bugün kartında Aion sola dönük. Hikâye ekranlarında sağa dönük. Fare takibi ekranın yönüne göre çalışır.

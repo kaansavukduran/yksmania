@@ -6,7 +6,7 @@
 | --- | ---: | --- |
 | [TYT Türkçe](TTKB2026_TYT_TURKCE.md) | 33 | Metnin amacını ve hedef kitlesini görsel öğeleriyle birlikte yorumlama |
 | [TYT Matematik](TTKB2026_TYT_MATEMATIK.md) | 45 | Gerçek sayılarla düzlemdeki noktalar arasındaki eşleme |
-| [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Eşlik ve benzerlik koşullarının çizimde gerekçelendirilmesi |
+| [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Üçgende açılar dersinde geometriye tarihsel katkılar ve Atatürk’ün geometri çalışması |
 | [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Konum ve hız grafiklerini eksen, birim ve eğim üzerinden ayırma |
 | [TYT Kimya](TTKB2026_TYT_KIMYA.md) | 55 | Açık kalan bağ, çözünme ve tanecik çizimlerini ilgili Kağıt maddelerine bağlama |
 | [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | Ebeveyn seçimiyle kurulan Punnett karesi |

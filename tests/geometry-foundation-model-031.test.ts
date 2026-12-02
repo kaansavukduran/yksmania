@@ -9,6 +9,8 @@ import {
   geometry031Similarity,
   geometry031Triangle,
 } from "../src/learning/geometryFoundation031Model";
+import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
+import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
 
 describe("031 geometri: şekille aynı koordinatlardan gelen matematik", () => {
   it("dar, dik ve geniş üçgenlerin açıları 180° eder; şekil dışına taşan tepeyi de kapsar", () => {
@@ -125,6 +127,32 @@ describe("031 geometri: şekille aynı koordinatlardan gelen matematik", () => {
     expect(geometry031Similarity(1).small.area).toBe(40);
     for (const invalid of [0, -1, 1.01, NaN])
       expect(() => geometry031Similarity(invalid)).toThrow(RangeError);
+  });
+  it("çizilen yükseklik, kenarortay ve açıortayı her ölçekte karşılaştırır", () => {
+    const figure = geometryFigures031["tyt-geo-eslik-benzerlik-031"]["Yükseklik, kenarortay ve açıortayın ölçeği"];
+    for (let percent = 50; percent <= 100; percent += 5) {
+      const elements = figure.draw(percent, 0).els;
+      const segments = elements.filter((part) => part.k === "seg");
+      const triangles = elements.filter((part) => part.k === "poly");
+      expect(segments).toHaveLength(6);
+      expect(triangles).toHaveLength(2);
+      for (const [index, { ps }] of triangles.entries()) {
+        const [a, b, c] = ps;
+        const [altitude, median, bisector] = segments.slice(index * 3, index * 3 + 3);
+        expect(altitude.a).toEqual(a);
+        expect(median.a).toEqual(a);
+        expect(bisector.a).toEqual(a);
+        expect(altitude.b[1]).toBe(b[1]);
+        expect(altitude.b[0]).toBe(a[0]);
+        expect(median.b).toEqual([(b[0] + c[0]) / 2, b[1]]);
+        expect(angleAt(a, b, bisector.b)).toBeCloseTo(angleAt(a, bisector.b, c), 10);
+      }
+      for (let i = 0; i < 3; i++) {
+        const left = segments[i];
+        const right = segments[i + 3];
+        expect(dist(right.a, right.b) / dist(left.a, left.b)).toBeCloseTo(percent / 100, 10);
+      }
+    }
   });
   it("H ve O'yu geniş üçgende dışarıda tutar; yükseklikler dik ve çevrel yarıçaplar eşittir", () => {
     const dot = (u: { x: number; y: number }, v: { x: number; y: number }) =>
