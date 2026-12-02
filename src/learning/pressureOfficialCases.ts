@@ -44,7 +44,6 @@ function cartFigure({ title, cargo, area, note }: (typeof wheelCases)[number]): 
   return {
     kind: "geometry",
     title,
-    caption: "Şema bir aracın üzerindeki yükü gösterir.",
     alt: `${note}. Boş araç 300 N. Üzerinde ${cargo} N yük var. Tekerleklerin toplam temas alanı ${area} santimetrekare.`,
     viewBox: [0, 0, 238, 133],
     circles: wheelCenters.map((x) => ({ center: [x, 88], radius: 10 })),
@@ -134,7 +133,7 @@ function pipeFigure(hole: "K" | "L"): Geometry {
   return {
     kind: "geometry",
     title: `${hole} kesitinde küçük çıkış`,
-    caption: "İki çıkış aynı yükseklikte. Çizimden jet yüksekliği okunmaz.",
+    ...(hole === "K" ? { caption: "İki çıkış aynı yükseklikte. Çizimden jet yüksekliği okunmaz." } : {}),
     alt: `Yatay su borusunda geniş K ve dar L kesiti. Yalnız ${hole} noktasında küçük çıkış açık. Çıkışın üstündeki kesikli çizgi ölçülecek düşey yüksekliği gösterir.`,
     viewBox: [0, 0, 264, 133],
     segments: [
@@ -158,8 +157,8 @@ function pipeFigure(hole: "K" | "L"): Geometry {
 const jetChoices: SourceQuestionFigureSpec = {
   kind: "table",
   title: "Sürat ve yükselme adayları",
-  alt: "Beş olası cevap. Her satır L kesitindeki yatay sürati ve daha yüksek jetin hangi çıkışta olacağını eşleştirir.",
-  headers: ["Satır", "L sürati", "Daha yüksek jet"],
+  alt: "L sürati ve daha yüksek jet için beş eşleşme.",
+  headers: ["No", "L sürati", "Daha yüksek jet"],
   rows: [
     ["I", "2 m/s", "K"],
     ["II", "4 m/s", "Aynı"],
