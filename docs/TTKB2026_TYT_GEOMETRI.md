@@ -69,6 +69,10 @@ TTKB 2026 PDF’sinin fiziksel 129. sayfasında 9.4.2.1(c) karşılıklı yardı
 
 0.465.4 adayı Dik Üçgenler Kopya Kağıdı 5.2’nin fiziksel s. 10 Y1 ve Y3 maddelerini s. 12 anahtarlarıyla eşleştirir. İlk çizimde hipotenüs 10 ve dik kenar 6 ile diğer kenar 8 ve alan 24 bulunur. İkinci çizimde alan 32 ile eş dik kenarlar 8, hipotenüs 8√2 olur. S. 5 F-T ve s. 12’deki 5–12–13 örneğinin sinüs ve tanjantı mevcut eğim çizimine bağlandı. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
 
+## Dik Üçgenler · yöntem seçimi
+
+0.465.6 adayı Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 4’teki dört çözümlü örneği tek seçimli çizimde açar. 9 ve 12’den hipotenüs 15, 17 ve 8’den öteki dik kenar 15, 18 ve 30° ile kenarlar 9 ve 9√3, 6–8–10 üçgeninde hipotenüse ait yükseklik 4,8 birim çıkar. Fiziksel s. 3 ve 7’deki yöntem ve koşullar aynı bölümde tabloya bağlanır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
 ## Yerleşimi doğrulanacak başlıklar
 
 - `11.2.1.3–4`, s. 140, doğrunun eğimi/denklemi ve noktanın doğruya uzaklığı, AYT Geometri `detail-404`/`dogrunun-analitigi` altında bulundu.

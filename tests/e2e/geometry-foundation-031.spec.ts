@@ -195,6 +195,45 @@ test("right triangle area follows the given lengths and equal legs offline", asy
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("the right triangle method follows each given case and the source decision table offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const selector = 'figure[data-section-figure="Verilene göre ilk işlemi seç"]';
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const section = page.locator(".guide-section").filter({ has: page.locator(selector) });
+  await expect(section.getByRole("table")).toContainText("Üç kenar, diklik bilinmiyor");
+  await expect(section.getByRole("table")).toContainText("Hipotenüs bir dik kenarın √2 katı");
+  const lesson = section.locator(selector);
+  await expect(lesson).not.toContainText("h = 4,8");
+  const next = lesson.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(lesson).toContainText("Alan = 6 · 8 / 2 = 24");
+  await next.press("Enter");
+  await expect(lesson).toContainText("h = 4,8 birim");
+  await lesson.getByRole("img").getByText("Özel açı", { exact: true }).click();
+  await expect(lesson).toContainText("Uzun dik kenar 9√3 birim");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("button", { name: "İki dik kenar", exact: true }).press("Enter");
+  const sheetNext = sheet.getByRole("button", { name: "İleri", exact: true });
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("c² = 9² + 12² = 81 + 144 = 225");
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("c = √225 = 15 birim");
+  await sheet.getByRole("button", { name: "Hipotenüs ve dik kenar", exact: true }).press("Enter");
+  await expect(sheet).toContainText("x = √225 = 15 birim");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

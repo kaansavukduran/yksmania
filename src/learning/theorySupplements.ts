@@ -65,6 +65,7 @@ import { fixedReachSupplement, perimeterTriangleSupplement, triangleAreaCasesSup
 import { componentSupplement, ratioRepairSupplement } from "./rightTriangleTrig";
 import { binomialHistorySupplement } from "./binomialHistory";
 import { projectionHeightsSupplement } from "./rightTriangleHeights";
+import { rightTriangleMethodsSupplement } from "./rightTriangleMethods";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -646,6 +647,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ratioRepairSupplement,
     projectionHeightsSupplement,
     triangleAreaCasesSupplement,
+    rightTriangleMethodsSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
