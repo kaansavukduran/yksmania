@@ -7,6 +7,8 @@ import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
 import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
 import { mirrorLetterTitle } from "../src/learning/mirrorLetterCount";
+import { parkingOrderTitle } from "../src/learning/parkingOrder";
+import { balancedPlantChoicesTitle } from "../src/learning/balancedPlantChoices";
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
 import { scalesTitle } from "../src/learning/keypadAndMeasurements";
@@ -34,7 +36,8 @@ const COUNTS: Record<string, number> = {
 const ALL = Object.keys(COUNTS);
 const SUPPLEMENTS: Record<string, readonly string[]> = {
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
-  "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle],
+  "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
+  "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],
   "tyt-mat-binom-kaynak-035": [staircasePathsTitle],
   "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle],
 };
@@ -76,6 +79,7 @@ describe("Forge062 TYT Matematik kaynak dersleri bölüm figürleri", () => {
       "Komşu olanları birlikte say, sadece önce gelenleri eşleştir",
       "Birbirine karışabilen gruplara önce yer ayır",
       "Birbirinden ayrı kişilere ayrı boşluklar ver",
+      parkingOrderTitle,
       "Altı kişiyle sıralı ve sırasız sayıyı yan yana oku",
     ]);
     expect(Object.keys(sectionFigures[repeat])).toEqual([

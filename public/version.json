@@ -1,8 +1,8 @@
 {
-  "version": "0.443.0",
+  "version": "0.448.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mutlak Değer’de iki dik yola olan uzaklıkları çizimde karşılaştır. Bir noktayı hareket ettir ve en yakın noktaların ne zaman eşit uzaklıkta olduğunu gör.",
-    "en": "Compare perpendicular distances to two roads. Move one point to see when distances are tied."
+    "tr": "İki bahçeden eşit sayıda tür seç. Yasak ikilinin hangi düzenleri elediğini tabloda ve adım adım çizimde gör. Beş yeni resmî TYT sayfası ilgili derslerden açılır.",
+    "en": "Choose the same number of plants for two gardens, remove the forbidden pair in each step, and open five verified TYT question locations from their lessons."
   }
 }

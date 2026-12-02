@@ -19,6 +19,11 @@ import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
+import { beadRepeatSupplement } from "./beadRepeat";
+import { compositionFromGraphSupplement } from "./compositionFromGraph";
+import { triangleCornerFoldSupplement } from "./triangleCornerFold";
+import { parkingOrderSupplement } from "./parkingOrder";
+import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -695,7 +700,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
-  }, functionTransformationSupplement],
+  }, functionTransformationSupplement, compositionFromGraphSupplement],
   "turev-teget": [derivativeSignSupplement, gardenAreaSupplement, {
     title: derivativeZeroTitle,
     figureTitle: derivativeZeroTitle,
@@ -1068,7 +1073,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: mirrorLetterTable,
     examples: [mirrorLetterExample],
-  }],
+  }, parkingOrderSupplement],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     figureTitle: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
@@ -1082,7 +1087,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     sheetTitle: "Üçgen, doğru ve köşegen",
     paragraphs: [],
     summary: "Yalnız dört tanesi doğrusal sekiz nokta için 56−4=52 üçgen, 28−6+1=23 doğru. Aynı doğruyu veren altı çift bir doğruya karşılık gelir.",
-  }],
+  }, balancedPlantChoicesSupplement],
   "tyt-mat-binom-kaynak-035": [{
     title: "Seçim sayısıyla sayısal çarpanı birbirinden ayır",
     sheetTitle: "Pascal ve işaret",
@@ -1227,7 +1232,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "n bardak için h + (n − 1)d yaz. İki kulenin toplamından bir kez h çıkar, d’ye böl ve ilk bardak için 1 ekle.",
     appendSection: true,
     examples: [stackExample],
-  }],
+  }, beadRepeatSupplement],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",
@@ -1255,7 +1260,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: triangleBearingTable,
     examples: [triangleBearingExample],
-  }],
+  }, triangleCornerFoldSupplement],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",

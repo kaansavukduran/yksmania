@@ -1,0 +1,34 @@
+import { expect, test } from "@playwright/test";
+import { triangleCornerFoldExampleTitle, triangleCornerFoldTitle } from "../../src/learning/triangleCornerFold";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("üçgenin kat izini ve kenar ölçülerini çevrimdışı gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const topicId = "topic-tyt-geo-ucgende-acilar-031";
+  await page.goto("./#/lesson?id=tyt-geo-ucgende-acilar-031");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: triangleCornerFoldTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${triangleCornerFoldTitle}"]`;
+  const model = page.locator(selector).first();
+  await expect(model).toContainText("ED, AB’yi E’de dik keser.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("acik.png"));
+  await model.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(model).toContainText("B, A’ya geldi. |BD| = |AD|.");
+  await model.getByRole("slider", { name: "B açısı (°)", exact: true }).press("ArrowLeft");
+  await expect(model).toContainText("|AE| = 3,46, |BD| = 4, |AC| = 4 birim.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("katlandi.png"));
+  await page.goto(`./#/cheatsheets?topic=${topicId}`);
+  const example = page.locator(".worked-example").filter({ hasText: triangleCornerFoldExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
