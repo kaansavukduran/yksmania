@@ -19,6 +19,7 @@ export const derivativeSignFigure: FigureDef = {
     const { yScale, bounds, marks } = axis[mode];
     const { value, slope } = derivativeExampleAt(x, mode);
     const p = (x: number, y: number) => v(2 * x, yScale * y);
+    const xLabelRow = bounds[0] - 0.5 / yScale;
     const reach = Math.min(0.5, 1.5 / Math.max(1, Math.abs(slope)));
     const first = derivativeFrom;
     const last = derivativeTo;
@@ -34,7 +35,9 @@ export const derivativeSignFigure: FigureDef = {
       txt(p(2.85, 0), "x", "e", { small: true }),
       txt(p(0, bounds[1]), "f(x)", "n", { small: true }),
       ...[-1, 1, 2].flatMap((n) => [
-        seg(p(n, -0.25), p(n, 0.25), { tone: "muted" }), txt(p(n, -0.25), fmt(n), "s", { small: true }),
+        seg(p(n, xLabelRow), p(n, 0), { tone: "muted", dash: true, thin: true }),
+        seg(p(n, -0.25), p(n, 0.25), { tone: "ink" }),
+        txt(p(n, xLabelRow), fmt(n), "s", { small: true }),
       ]),
       ...marks.flatMap((n) => [
         seg(p(-0.06, n), p(0.06, n), { tone: "muted" }), txt(p(-0.09, n), fmt(n), "w", { small: true }),

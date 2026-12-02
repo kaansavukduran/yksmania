@@ -52,8 +52,9 @@ export const rightTrianglePracticeFigure: FigureDef = {
     const index = Math.max(0, pick);
     const { width, height, question, hint, answer, given, solved } = cases[index];
     const [aLabel, bLabel, cLabel] = step === 2 ? solved : given;
+    const menuSize = Math.max(width, height);
     const labels = cases.map(({ short }, i) => txt(
-      v(width * (0.12 + (i % 3) * 0.38), height + width * (i < 3 ? 0.3 : 0.12)),
+      v(menuSize * (0.12 + (i % 3) * 0.38), height + menuSize * (i < 3 ? 0.42 : 0.14)),
       short, "c", { pick: i },
     ));
     let triangle: El[];

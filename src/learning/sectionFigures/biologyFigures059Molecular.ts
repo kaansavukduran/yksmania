@@ -177,10 +177,10 @@ const twoStages = mk({
       T(58, 28, "ışık, H₂O", "c", { bold: light, tone: lightTone }),
       A(132, 70, 132, 47, light ? "c" : "muted", { bold: light }),
       T(132, 28, "O₂", "c", { bold: light, tone: light ? "c" : "muted" }),
-      A(390, 47, 390, 70, carbonTone, { bold: carbon }),
-      T(390, 28, "CO₂", "c", { bold: carbon, tone: carbonTone }),
-      A(465, 70, 465, 47, carbonTone, { bold: carbon }),
-      T(465, 28, "trioz fosfat", "c", { bold: carbon, tone: carbonTone }),
+      A(376, 47, 376, 70, carbonTone, { bold: carbon }),
+      T(376, 28, "CO₂", "c", { bold: carbon, tone: carbonTone }),
+      A(478, 70, 478, 47, carbonTone, { bold: carbon }),
+      T(478, 28, "trioz fosfat", "c", { bold: carbon, tone: carbonTone }),
     ];
     const readout = [
       ["Tilakoit zarındaki tepkimeler ışık enerjisiyle ATP ve NADPH üretir. Su parçalandığında O₂ açığa çıkar."],

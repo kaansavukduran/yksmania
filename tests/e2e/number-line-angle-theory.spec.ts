@@ -1483,10 +1483,14 @@ test("The logic truth table retains the same false row in the lesson and sheet",
   await prepare(page, true);
   const before = learning(await storage(page));
   await context.setOffline(true);
-  const model = figure(page, "İse yalnız doğru öncül ve yanlış sonuçta yanlıştır");
-  const table = page.getByRole("table").filter({ hasText: "İlk koşul" });
   for (const route of ["/#/lesson?id=mantik-onerme", "/#/cheatsheets?topic=detail-224"]) {
     await page.goto(route);
+    const model = page.locator(':is(.guide-section, .cheat-section) > figure[data-section-figure="İse yalnız doğru öncül ve yanlış sonuçta yanlıştır"]');
+    await expect(model).toHaveCount(1);
+    const table = page.getByRole("table").filter({
+      has: page.getByRole("columnheader", { name: "Yanlış olduğu satır", exact: true }),
+    });
+    await expect(table).toHaveCount(1);
     await expect(model).toContainText("Tek yanlış satır: doğru öncül, yanlış sonuç");
     await expect(table.getByRole("row", { name: /İlk koşul/ })).toContainText(/p\s*=\s*1,\s*q\s*=\s*0/);
     await checkFrame(page, model);

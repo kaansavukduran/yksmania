@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.9 adayı · Fotosentez ve türev çizimleri
+
+Karbondioksit ve trioz fosfatın akışları ayrıldı. Türev grafiğinde x etiketleri seçilen noktadan uzağa taşındı. [Önceki yayın kontrolü](https://github.com/kaansavukduran/yksmania/actions/runs/46960172464/job/143749674233)
+
 # ÖSYM Mania 0.465.8 adayı · Merdivenin açısını değiştir
 
 10 metrelik merdivenin yatay uzaklığı ve düşey yüksekliği, 30° ve 60° için aynı ölçekli çizimde karşılaştırılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--merdivenin-açısı)

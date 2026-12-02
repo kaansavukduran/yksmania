@@ -184,6 +184,7 @@ const testedTopics = [
       "4/7",
       "Bağımsız ve ayrık değil.",
       "Gözlenen oran 7/20’dir.",
+      "13",
     ],
     reference: "2025 TYT · Temel Matematik · Soru 30",
     letter: "B",
@@ -307,6 +308,10 @@ for (const course of testedTopics) {
       await expect(page.locator(".question-meta > span").first()).toHaveText(
         `Soru ${index + 1} / ${course.answers.length}`,
       );
+      if (course.lesson === probability.lesson && index === 8) {
+        const cards = page.getByRole("figure", { name: "Seçilecek dört kart" });
+        await expect(cards.locator("svg text")).toHaveText(["2", "5", "8", "11"]);
+      }
       const options = page.locator(".answer-options .answer");
       await expect(options).toHaveCount(5);
       await options
@@ -342,6 +347,9 @@ for (const course of testedTopics) {
     const session = after.sessions.at(-1)!;
     expect(session.lessonId).toBe(course.lesson);
     expect(session.responses).toHaveLength(course.answers.length);
+    if (course.lesson === probability.lesson) {
+      expect(session.responses.at(-1)?.questionId).toBe("tyt-olasilik-iki-kartta-ayni-toplam");
+    }
     expect(
       after.reviews
         .filter((review) => review.originSessionId === session.id)

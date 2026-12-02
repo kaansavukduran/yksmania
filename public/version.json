@@ -1,8 +1,8 @@
 {
-  "version": "0.465.8",
+  "version": "0.465.9",
   "channel": "alpha",
   "notes": {
-    "tr": "On metrelik merdiveni iki açıya getir. Aynı boyla yatay uzaklığın ve yüksekliğin nasıl değiştiğini çizimde karşılaştır.",
-    "en": "Set a 10-meter ladder to two angles and compare how its height and horizontal reach change."
+    "tr": "Fotosentez çiziminde karbondioksit ve trioz fosfat ayrıldı. Türev grafiğinin x etiketleri teğet noktasını örtmez.",
+    "en": "Photosynthesis input and output labels have more room, and x labels stay clear of the tangent point."
   }
 }

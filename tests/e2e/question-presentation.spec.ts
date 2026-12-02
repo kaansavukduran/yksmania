@@ -43,6 +43,7 @@ const cases = [
   {
     lessonId: "dogrusal-hareket",
     questionId: "ns-motion-4",
+    questionOrder: ["ns-motion-1", "dogrusal-hareket-yol-tablosu-surat", "ns-motion-2", "ns-motion-3", "ns-motion-4", "ns-motion-5"],
     prompt:
       "Doğrusal hareket yapan bir cismin hız–zaman ilişkisinin ilk bölümü boyunca hızı sıfır veya pozitif, ikinci bölümü boyunca sıfır veya negatiftir. İlk bölümdeki işaretli alan +12 m, ikinci bölümdeki işaretli alan −5 m’dir. Başka bölüm yoktur. Toplam yer değiştirme ve alınan yol nedir?",
     conditions: [
@@ -54,6 +55,7 @@ const cases = [
   {
     lessonId: "enerji-ve-hareket",
     questionId: "ns-energy-4",
+    questionOrder: ["ns-energy-1", "ns-energy-2", "ns-energy-3", "ns-energy-4", "ns-energy-5"],
     prompt:
       "Başlangıçta mekanik enerjisi 200 J olan bir sistemde mekanik enerji yalnız kinetik enerji ile yerçekimi potansiyel enerjisinin toplamıdır. Mekanik enerjinin 40 J kadarı iç enerjiye aktarılır; mekanik enerjiyi değiştiren başka bir aktarım yoktur. Son yerçekimi potansiyel enerjisi 60 J ise son kinetik enerji nedir?",
     conditions: [
@@ -150,20 +152,27 @@ for (const item of cases) {
     test.setTimeout(90_000);
     const lesson = lessonById(item.lessonId)!;
     const rawQuestions = JSON.stringify(lesson.questions);
-    expect(lesson.questions).toHaveLength(5);
-    expect(lesson.questions[3].id).toBe(item.questionId);
+    expect(lesson.questions.map((question) => question.id)).toEqual(item.questionOrder);
+    const targetIndex = item.questionOrder.indexOf(item.questionId);
+    const maxScore = item.questionOrder.length;
+    const score = `${maxScore - 1}/${maxScore}`;
     const note = `Sunum revizyonu kaydı: ${item.questionId}; ÇĞİÖŞÜ +12 −5.`;
     const selections = lesson.questions.map((question, index) =>
-      index === 3
+      index === targetIndex
         ? (question.answer + 1) % question.options.length
         : question.answer,
     );
     const responses = lesson.questions.map((question, index) => ({
       questionId: question.id,
       selected: selections[index],
-      correct: index !== 3,
+      correct: index !== targetIndex,
       assisted: false,
       confidence: "medium",
+      ...(question.id === "dogrusal-hareket-yol-tablosu-surat" ? {
+        visibleFigureRevision: "1c3902ee50c49a",
+        optionFigureRevision: "181134403dc407",
+        solutionFigureRevision: "1c598305c91a3c",
+      } : {}),
     }));
 
     await page.goto("/");
@@ -183,9 +192,9 @@ for (const item of cases) {
     const startedAt = (await stored(page)).draft!.startedAt;
     expect(startedAt).toBeGreaterThan(0);
 
-    for (let index = 0; index < 3; index++) {
+    for (let index = 0; index < targetIndex; index++) {
       await expect(page.locator(".question-meta")).toContainText(
-        `Soru ${index + 1} / 5`,
+        `Soru ${index + 1} / ${maxScore}`,
       );
       await expect(page.locator(".question-panel h2")).toHaveText(typeset(lesson.questions[index].prompt.tr));
       await checkStudyAnswer(page, selections[index], true);
@@ -195,15 +204,15 @@ for (const item of cases) {
     }
 
     await expectConditions(page.locator(".question-panel h2"), item);
-    await checkStudyAnswer(page, selections[3], false);
+    await checkStudyAnswer(page, selections[targetIndex], false);
     await expect
       .poll(async () => (await stored(page)).draft?.responses)
-      .toEqual(responses.slice(0, 4));
-    const checkedFourth = (await stored(page)).draft!;
-    expect(checkedFourth).toMatchObject({
+      .toEqual(responses.slice(0, targetIndex + 1));
+    const checkedTarget = (await stored(page)).draft!;
+    expect(checkedTarget).toMatchObject({
       lessonId: item.lessonId,
-      index: 3,
-      selected: selections[3],
+      index: targetIndex,
+      selected: selections[targetIndex],
       checked: true,
       note,
       startedAt,
@@ -217,18 +226,18 @@ for (const item of cases) {
     await expect(
       page.getByRole("textbox", { name: "Notun", exact: true }),
     ).toHaveValue(note);
-    expect((await stored(page)).draft).toEqual(checkedFourth);
+    expect((await stored(page)).draft).toEqual(checkedTarget);
     await page
       .getByRole("button", { name: "Sonraki soru", exact: true })
       .click();
-    await expect(page.locator(".question-panel h2")).toHaveText(typeset(lesson.questions[4].prompt.tr));
-    await checkStudyAnswer(page, selections[4], true);
+    await expect(page.locator(".question-panel h2")).toHaveText(typeset(lesson.questions[targetIndex + 1].prompt.tr));
+    await checkStudyAnswer(page, selections[targetIndex + 1], true);
     await page
       .getByRole("button", { name: "Çalışmayı kaydet", exact: true })
       .click();
     await expect(
       page.locator(".result-stats > div").first().locator("strong"),
-    ).toHaveText("4/5");
+    ).toHaveText(score);
     await expect.poll(async () => (await stored(page)).sessions.length).toBe(1);
     const completed = await stored(page);
     expect(completed.draft).toBeNull();
@@ -242,13 +251,13 @@ for (const item of cases) {
     });
     expect(
       completed.sessions[0].responses.filter((response) => response.correct),
-    ).toHaveLength(4);
+    ).toHaveLength(maxScore - 1);
     const sessionBytes = JSON.stringify(completed.sessions);
 
     await page.reload();
     await expect(
       page.locator(".result-stats > div").first().locator("strong"),
-    ).toHaveText("4/5");
+    ).toHaveText(score);
     await nav(page, "Yanlışlarım");
     await expect(page.locator(".mistake-card")).toHaveCount(1);
     await expectConditions(page.locator(".mistake-card h2"), item);
@@ -259,7 +268,7 @@ for (const item of cases) {
     await testInfo.attach("presentation-study-persisted-state.json", {
       body: Buffer.from(
         JSON.stringify(
-          { canonicalNote: note, startedAt, checkedFourth, completed, viewed },
+          { canonicalNote: note, startedAt, checkedTarget, completed, viewed },
           null,
           2,
         ),
