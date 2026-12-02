@@ -15,6 +15,7 @@ import { chargeChainSupplement } from "./chargeSignChain";
 import { threeMediaSupplement } from "./threeMediaRefraction";
 import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
+import { autosomalPedigreeSupplement } from "./autosomalPedigree";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
@@ -411,7 +412,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
   ...depth215Supplements,
-  "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement],
+  "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],
   "dunya-bitkileri": [mediterraneanCoastsSupplement],
   "dunya-nufus-dagilisi": [lifeExpectancySupplement],
   ...depth216Supplements,

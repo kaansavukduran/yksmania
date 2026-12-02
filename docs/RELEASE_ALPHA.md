@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.453.0 · Soy ağacında kesin alel
+
+Bir ebeveynden kesin gelen aleli izle. Diğer ebeveynin iki olası genotipini ayrı aç ve sonucu Kopya Kağıdı’nda kontrol et. [Kitapçık karşılaştırması](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)
+
 # ÖSYM Mania 0.452.0 · Hücre zarının beş yapısı
 
 Zar kesitinde fosfolipidi, kolesterolü ve üç protein yapısını tek tek seç. Çözümlü örnek ve aynı çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](OSYM_SAYACI.md#2025-tyt-fen-bilimleri-sayfaları)

@@ -9,6 +9,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { xLinkedSupplement } from "../src/learning/xLinkedPedigree";
+import { autosomalPedigreeSupplement } from "../src/learning/autosomalPedigree";
 import {
   bloodExamples215, bloodSupplement215, deviationExamples215, deviationSupplement215, gameteExamples215, gameteSupplement215,
   mendelExamples215, mendelSupplement215, pedigreeExamples215, trioSupplement215, xExamples215, xSupplement215,
@@ -78,7 +79,7 @@ describe("depth 0.215.0 TYT Biyoloji kalıtım", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = id === "soy-agaclari" ? [xLinkedSupplement] : [];
+      const later = id === "soy-agaclari" ? [xLinkedSupplement, autosomalPedigreeSupplement] : [];
       const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);

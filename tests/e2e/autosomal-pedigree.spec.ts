@@ -1,0 +1,34 @@
+import { expect, test } from "@playwright/test";
+import { autosomalPedigreeExampleTitle, autosomalPedigreeTitle } from "../../src/learning/autosomalPedigree";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("soy ağacındaki kesin aleli ve iki olası eş genotipini çevrimdışı gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=soy-agaclari");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: autosomalPedigreeTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${autosomalPedigreeTitle}"]`;
+  const model = page.locator(selector).first();
+  await expect(model).toContainText("Efe babasından kesin a alır.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("soy-agaci.png"));
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await forward.press("Enter");
+  await expect(model).toContainText("Aa ve Aa.");
+  await forward.press("Enter");
+  await expect(model).toContainText("Aa ve aa.");
+  await expect(model).toContainText("Özelliği gösterme olasılığı 1/2.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-30");
+  const example = page.locator(".worked-example").filter({ hasText: autosomalPedigreeExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
