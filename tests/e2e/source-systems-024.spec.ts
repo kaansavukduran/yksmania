@@ -595,9 +595,13 @@ for (const sectionCount of [undefined, 11]) {
     await expect(page.locator(".guide-examples h2")).toHaveText(
       "Çözümlü örnekler",
     );
-    await expect(page.locator(".worked-example")).toHaveCount(12);
+    const examples = page.locator(".guide-examples .worked-example > summary");
+    await expect(examples).toHaveCount(17);
+    await expect(examples.nth(11)).toHaveText("İki eğriye ortak teğet");
+    await expect(examples.nth(12)).toHaveText("Yerel tepe ile mutlak en yüksek değeri ayır");
+    await expect(examples.last()).toHaveText("Eğimden parametreye, teğetten eksene");
     await expect(page.locator(".learning-journey")).toContainText(
-      "Sayfa 20 / 21",
+      "Sayfa 25 / 26",
     );
     await expect(
       page
@@ -621,7 +625,7 @@ for (const sectionCount of [undefined, 11]) {
     );
     await expect
       .poll(async () => (await stored(page))?.explorations["guide:turev-teget"])
-      .toEqual({ step: 20, guided: true, sectionCount: 19 });
+      .toEqual({ step: 25, guided: true, sectionCount: 24 });
     expect((await stored(page))!.explorations.derivative).toEqual(
       before.explorations.derivative,
     );

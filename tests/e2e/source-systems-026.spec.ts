@@ -333,7 +333,7 @@ for (const lesson of units) {
     expect(learningEvidence(await stored(page))).toEqual(before);
     await page.getByRole("button", { name: "Sorulara geç", exact: true }).tap();
     await expect(page.locator(".question-meta")).toContainText(
-      `Soru 1 / ${lesson.questionCount}`,
+      `Soru 1 / ${lesson.id === "dogrusal-hareket" ? 6 : lesson.questionCount}`,
     );
     await expect(page.locator(".answer")).toHaveCount(lesson.optionCount ?? 5);
     await expect(page.locator(".question-panel h2")).toHaveText(

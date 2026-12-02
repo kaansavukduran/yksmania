@@ -485,6 +485,11 @@ for (const target of guardedCases) {
       await expect(page.locator(".answer > span:nth-child(2)")).toHaveText(
         previous.options.map((option) => typeset(option.tr)),
       );
+      const membrane = previous.id === "f093-membrane-2";
+      if (membrane) {
+        const figure = page.getByRole("figure", { name: "Zarın iki yanındaki glikoz" });
+        await expect(figure.locator("svg text")).toHaveText(["Dış · 6", "İç · 2", "Taşıyıcı"]);
+      }
       await page.locator(".answer").nth(previous.answer).click();
       await page
         .getByRole("button", { name: "Cevabı kontrol et", exact: true })
@@ -496,6 +501,10 @@ for (const target of guardedCases) {
         correct: true,
         assisted: false,
         confidence: "medium",
+        ...(membrane ? {
+          visibleFigureRevision: "00b9d83c2f8682",
+          solutionFigureRevision: "1fce52592481cc",
+        } : {}),
       });
       await expect
         .poll(async () => (await stored(page)).draft?.responses)
