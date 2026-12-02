@@ -19,6 +19,7 @@ import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
+import { beadRepeatSupplement } from "./beadRepeat";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -1227,7 +1228,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "n bardak için h + (n − 1)d yaz. İki kulenin toplamından bir kez h çıkar, d’ye böl ve ilk bardak için 1 ekle.",
     appendSection: true,
     examples: [stackExample],
-  }],
+  }, beadRepeatSupplement],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",

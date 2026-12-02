@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.444.0 · Kutudaki boncuklar
+
+Dışarıdaki iki ucu say, tek tekrarın farka katkısını hesapla. Tekrar sayısını değiştirerek kutudaki farkı denetle. Aynı çizim ve çözümlü örnek Sayı Problemleri Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)
+
 # ÖSYM Mania 0.443.0 · İki yola dik uzaklık
 
 Mutlak Değer’de bir noktayı sağa veya sola taşı. Dik yolları ayrı seç ve yakınlık sırasını denetle. İki nokta eşit uzaklıkta olduğunda sıra satırında eşitlik görünür. Örnek Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](OSYM_SAYACI.md#2019-tyt-matematik-sayfaları)

@@ -1793,7 +1793,7 @@
   "a": "C",
   "c": null,
   "c2": null,
-  "topic": null,
+  "topic": "detail-210",
   "topic2": null,
   "topicNote": "renkli örüntüde sayma",
   "pattern": "Tekrarlı renk dizisindeki bileziğin kutu dışındaki boncuklarından toplam taş sayısını bulma.",
