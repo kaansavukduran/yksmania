@@ -3,6 +3,7 @@ import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { geometryFigures031 } from "../src/learning/sectionFigures/geometryFigures031";
 import { componentFigure, ratioRepairFigure } from "../src/learning/rightTriangleTrig";
 import { angleAt, dist } from "../src/learning/sectionFigures/figureKit";
+import { equalMeasuresFigure, shapeSimilarityFigure } from "../src/learning/ogmShapeSimilarity";
 import { ogmCongruenceFigure } from "../src/learning/geometryCongruenceOgm";
 import {
   geometryFoundation031Guides as guides,
@@ -256,6 +257,27 @@ describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () =
     const [origin, foot, tip] = repair.ps;
     expect(dist(foot, tip) / dist(origin, foot)).toBe(7 / 24);
     expect(dist(origin, foot) / dist(origin, tip)).toBe(24 / 25);
+  });
+
+  it("eş açının açıklığını ve şekil ölçeğini çizimin gerçek ölçülerine bağlar", () => {
+    const segments = equalMeasuresFigure.draw(0, 0, -1).els.filter((el) => el.k === "seg");
+    expect(segments.map((line) => dist(line.a, line.b))).toEqual([4, 4]);
+    const rays = equalMeasuresFigure.draw(0, 1, -1).els.filter((el) => el.k === "ray");
+    expect(dist(rays[0].a, rays[0].b)).not.toBeCloseTo(dist(rays[2].a, rays[2].b));
+    for (let i = 0; i < rays.length; i += 2) {
+      expect(angleAt(rays[i].a, rays[i].b, rays[i + 1].b)).toBeCloseTo(45, 10);
+    }
+    for (const scale of [1, 1.25, 1.5, 1.75, 2]) {
+      const triangles = shapeSimilarityFigure.draw(scale, 0, -1).els.filter((el) => el.k === "poly");
+      for (const [index, { ps }] of triangles.entries()) {
+        for (let side = 0; side < 3; side++) {
+          expect(dist(ps[side], ps[(side + 1) % 3])).toBeCloseTo(4 * (index === 0 ? 1 : scale), 10);
+        }
+      }
+      const model = shapeSimilarityFigure.draw(scale, 1, -1);
+      expect(model.els.filter((el) => el.k === "circle").map((el) => el.r)).toEqual([2, 2 * scale]);
+      expect(model.readout?.join(" ").includes("eş ve benzerdir")).toBe(scale === 1);
+    }
   });
 
   it("benzerlikte karşılıklı parçayı, yönü ve alanın karesini ayırır", () => {

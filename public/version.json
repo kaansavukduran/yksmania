@@ -1,8 +1,8 @@
 {
-  "version": "0.473.0",
+  "version": "0.474.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eşlikte üç ölçütü örneklerle karşılaştır. Yansıtılan üçgende kenarları ve açıyı tek tek eşleştir. KAK, AKA ve KKK ile hangi bilginin yeterli olduğunu gör.",
-    "en": "Compare three congruence criteria using mirrored triangles and precise given sides and angles."
+    "tr": "Eş doğru parçalarını ve açıları adım adım karşılaştır. Ölçeği değiştirerek eşkenar üçgen ve çemberlerin hangi ölçülerinin birlikte değiştiğini çizimde izle.",
+    "en": "Compare equal segments and angles, then change the scale of equilateral triangles and circles."
   }
 }

@@ -138,3 +138,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Eşlik · OGM örnekleri
 
 0.473.0 adayı OGM Materyal 9. sınıf Üçgenlerde Eşlik ve Benzerlik tek fiziksel sayfasındaki KAK, AKA ve KKK eşlik çizimlerini yeniden kurar. Verilenler 9 ve 12 ile 55°, 50° ve 65° ile 6, ardından 4–6–8. Karşılıklı kenarların ölçüleri ve açıların yerleri aynıdır. Ders ve Kopya Kağıdı aynı modeli kullanır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+### Eş ölçüler ve şekil ölçeği · OGM
+
+0.474.0 adayı OGM “Üçgenlerde Eşlik ve Benzerlik” fiziksel 1. sayfasındaki eş doğru parçaları ve açılar ile benzer eşkenar üçgenleri ve çemberleri derste ve Kopya Kağıdı’nda gösterir. Ölçüler öğretim için seçildi. Açı açıklığı ve ölçek çizimin kendi verisinden hesaplanır.

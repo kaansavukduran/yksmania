@@ -14,6 +14,7 @@ import { similarityApplicationsFigure, similarityApplicationsTitle } from "../si
 import { includedAngleFigure, includedAngleTitle } from "../similarityConditions";
 import { similarityRecallFigure, similarityRecallTitle } from "../similarityRecall";
 import { parallelConditionFigure, parallelConditionTitle } from "../similarityParallel";
+import { equalMeasuresFigure, equalMeasuresTitle, shapeSimilarityFigure, shapeSimilarityTitle } from "../ogmShapeSimilarity";
 import { ogmCongruenceFigure, ogmCongruenceTitle } from "../geometryCongruenceOgm";
 import {
   add,
@@ -1480,6 +1481,8 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [similarityRecallTitle]: similarityRecallFigure,
   [parallelConditionTitle]: parallelConditionFigure,
   [ogmCongruenceTitle]: ogmCongruenceFigure,
+  [equalMeasuresTitle]: equalMeasuresFigure,
+  [shapeSimilarityTitle]: shapeSimilarityFigure,
 };
 
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];

@@ -585,6 +585,37 @@ test("OGM congruence figures show the exact three sets of givens offline", async
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("OGM equal angles and shape scale open on the normal offline study routes", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const measuresTitle = "Doğru parçasında ve açıda eşliği gör";
+  const measures = page.locator(`.guide-section figure[data-section-figure="${measuresTitle}"]`);
+  await expect(measures.getByRole("img").getByText("4", { exact: true })).toHaveCount(2);
+  await measures.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(measures.getByRole("img").getByText("45°", { exact: true })).toHaveCount(2);
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const shapeTitle = "Eşkenar üçgenleri ve çemberleri ölçekle";
+  const shapes = page.locator(`.cheat-section figure[data-section-figure="${shapeTitle}"]`);
+  await expect(shapes).toContainText("4 → 6 birim");
+  const slider = shapes.getByRole("slider", { name: "Sağ / sol ölçek" });
+  await slider.press("Home");
+  await expect(shapes).toContainText("İki şekil eş ve benzerdir");
+  await shapes.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await slider.press("End");
+  await expect(shapes).toContainText("2 → 4 birim");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

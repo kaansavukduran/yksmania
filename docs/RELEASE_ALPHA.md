@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.474.0 adayı · Açı ve şekil ölçeği
+
+Eş açıların açıklığını karşılaştır. Aynı ölçeği eşkenar üçgene ve çembere uygulayarak hangi ölçülerin değiştiğini izle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eş-ölçüler-ve-şekil-ölçeği--ogm)
+
 # ÖSYM Mania 0.473.0 adayı · Eşlik ölçütleri
 
 Üç farklı verilenle eş üçgenleri çiz. Yansıtılmış üçgende hangi açı ve kenarların karşılıklı olduğunu seç. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-eşlik--ogm-örnekleri)
