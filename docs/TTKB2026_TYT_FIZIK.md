@@ -45,3 +45,7 @@ Bu denetim yerel kaynak ve çalışma ağacını salt okunur kullandı. ÖSYM ki
 ## Birikimli yol tablosundan sürat grafiğine
 
 2018 TYT Fen Bilimleri 2’nin kökünde yol–zaman tablosu, beş şıkkında ayrı sürat–zaman grafikleri vardır. Resmî anahtar C. 0.433.0 adayında Doğrusal Hareket’e eklenen özgün alıştırma 0, 2, 4 ve 6 saniyede 0, 8, 16 ve 24 metre kullanır. Bir yükselen seçenek son ölçümü karşılar ama ara ölçümleri karşılamaz. Öğrenci ipucunda ilk iki ölçümü, çözümde üç aralığı ve uyumlu grafiği sırayla açar. Bu verilerle uyumlu seçenek Grafik II’dir. Eşit aralıkların ortalamaları, tek başına aralık içindeki her anın süratini belirlemez. [Resmî soru, fiziksel s.34](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=34) · [Resmî anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+## Üç kürede iki uygun işaret dizilimi
+
+2018 TYT Fen Bilimleri 5, K–L itmesi ve L–M çekmesine uyan işaretleri tabloyla sorar. Resmî seçenekler arasındaki uygun satır D, (−, −, +). 0.434.0 adayındaki öğretim örneği cisimlerin ikili kuvvet yönlerini çizer. K’nin işareti değişince iki geçerli dizilim, (+, +, −) ve (−, −, +), aynı kuvvet yönleriyle okunur. İki satır Durgun Elektrik dersi, çözümü ve Kopya Kağıdı’nda yer alır. [Resmî soru, fiziksel s.35](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=35) · [Resmî anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)

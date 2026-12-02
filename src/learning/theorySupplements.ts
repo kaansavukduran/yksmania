@@ -11,6 +11,7 @@ import { realCoordinateSupplement } from "./realCoordinateGeometry";
 import { coordinateMapSupplements } from "./coordinateMaps";
 import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "./solidMeasurements";
+import { chargeChainSupplement } from "./chargeSignChain";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -136,6 +137,7 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,

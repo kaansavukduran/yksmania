@@ -1,8 +1,8 @@
 {
-  "version": "0.433.0",
+  "version": "0.434.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doğrusal Hareket’te yol tablosunu oku, beş sürat grafiğini karşılaştır ve her zaman aralığını adım adım denetle.",
-    "en": "Read a distance table, compare five speed graphs, and check each time interval step by step."
+    "tr": "Durgun Elektrik’te üç kürenin yük işaretini değiştir. Okları, iki uygun işaret dizilimini ve Kopya Kağıdı’ndaki çözümü incele.",
+    "en": "Flip the charges of three spheres, compare the force arrows, and inspect both valid sign combinations."
   }
 }

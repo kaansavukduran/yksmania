@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.434.0 · İtme ve çekmede yük işareti
+
+Önce iten çifti, sonra çeken çifti çizimde izle. İlk kürenin işaretini değiştirip aynı yönleri koruyan ikinci dizilimi bul. İki satırı çözüm ve Kopya Kağıdı’nda karşılaştır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-kürede-iki-uygun-işaret-dizilimi)
+
 # ÖSYM Mania 0.433.0 · Tabloya uygun sürat grafiği
 
 Alınan yolun ölçümlerinden beş sürat–zaman grafiğini karşılaştır. İlk aralığı ipucunda, her aralığın artışını çözümde aç. Uygun grafiği seçmek için son ölçümün yanında ara ölçümleri de denetle. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#birikimli-yol-tablosundan-sürat-grafiğine)
