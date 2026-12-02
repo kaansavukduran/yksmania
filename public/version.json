@@ -1,8 +1,8 @@
 {
-  "version": "0.490.0",
+  "version": "0.491.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç dersinde aynı bloğu iki yüzü üzerinde karşılaştır, ipin zemindeki yükü nasıl değiştirdiğini çizimde izle ve iki çözümlü örneği Kopya Kağıdı’nda aç.",
-    "en": "Turn the block onto two faces, explore the effect of a vertical force on contact pressure and work through two examples."
+    "tr": "Bir prizmayı düşeyden ikiye ayır. Parçalar tek başına, yan yana ve üst üste dururken zemindeki yükü, temas alanını ve basıncı aynı çizimde karşılaştır.",
+    "en": "Cut a prism lengthwise and compare the supported weight, contact area, and pressure for four different arrangements."
   }
 }

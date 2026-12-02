@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.491.0 adayı · Kesilmiş prizmayı yerleştir
+
+Prizmanın tek yarım, yan yana ve üst üste düzenini aç. Dört satırlı tabloda zeminin taşıdığı yükü, temas alanını ve basıncı karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#katı-basıncında-temas-alanı-ve-zemin-tepkisi)
 # ÖSYM Mania 0.490.0 adayı · Zeminin taşıdığı yük
 
 Bloğu döndür ve temas alanını karşılaştır. Yatay zemindeki 8 kg’lık bloğa yukarı çekiş veya aşağı itiş uygula. İki çözümlü örnekte birim dönüşümünü ve kuvvet dengesini uygula. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#katı-basıncında-temas-alanı-ve-zemin-tepkisi)
