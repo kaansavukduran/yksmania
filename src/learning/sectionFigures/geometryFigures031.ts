@@ -4,6 +4,7 @@ import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle } from "../rightTriangleWorksheet";
 import { componentFigure, componentTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
+import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangleHeights";
 import {
   add,
   ang,
@@ -841,6 +842,7 @@ const dikUcgen: Record<string, FigureDef> = {
   [fixedReachTitle]: fixedReachFigure,
   [componentTitle]: componentFigure,
   [ratioRepairTitle]: ratioRepairFigure,
+  [projectionHeightsTitle]: projectionHeightsFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",
@@ -964,7 +966,7 @@ const dikUcgen: Record<string, FigureDef> = {
     caption:
       "Hipotenüs 10 sabit; H'nin yerini değiştir. h² = p·q her konumda sağlanır ve alan iki yoldan aynı çıkar.",
     alt: "BC = 10 hipotenüslü dik üçgen; A'dan inen yükseklik h, BH = p ve HC = q parçaları sürgüyle değişir.",
-    param: { label: "p = BH", min: 1, max: 9, step: 0.5, init: 3.6 },
+    param: { label: "p = BH", min: 1, max: 9, step: 0.1, init: 3.6 },
     draw: (p) => {
       const q = 10 - p;
       const h = Math.sqrt(p * q);

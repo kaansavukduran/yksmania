@@ -1,8 +1,8 @@
 {
-  "version": "0.465.1",
+  "version": "0.465.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgende yatay ve düşey bileşenleri çizimde ölç. Tanjant, sinüs ve kosinüsün paydalarını adım adım karşılaştır.",
-    "en": "Measure horizontal and vertical components in a right triangle. Compare the denominators of tangent, sine and cosine step by step."
+    "tr": "Dik üçgende yüksekliği önce 1 ve 8 birimlik izdüşümlerden, sonra 8 ve 15 birimlik dik kenarlardan bul. Aynı çizimi Kopya Kağıdı’nda çevrimdışı da aç.",
+    "en": "Find the altitude of a right triangle from projection lengths 1 and 8, then from legs 8 and 15. Open the same diagram offline in the cheat sheet."
   }
 }

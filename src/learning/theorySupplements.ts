@@ -63,6 +63,7 @@ import { tileMotifSupplement } from "./tileMotif";
 import { prismScalePaperSupplement } from "./prismScalePaper";
 import { fixedReachSupplement, perimeterTriangleSupplement } from "./rightTriangleWorksheet";
 import { componentSupplement, ratioRepairSupplement } from "./rightTriangleTrig";
+import { projectionHeightsSupplement } from "./rightTriangleHeights";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -642,6 +643,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     fixedReachSupplement,
     componentSupplement,
     ratioRepairSupplement,
+    projectionHeightsSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],

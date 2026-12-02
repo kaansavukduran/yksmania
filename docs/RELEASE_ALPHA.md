@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.2 adayı · Dik üçgende yüksekliği iki yolla bul
+
+İzdüşümler verildiğinde çarpımlarını, dik kenarlar verildiğinde alanı kullan. Ders ve Kopya Kağıdı’nda aynı çizimi iki veriyle aç. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--izdüşüm-ve-yükseklik)
+
 # ÖSYM Mania 0.465.1 adayı · Dik üçgende bileşenler ve oranlar
 
 8 birimlik çizgiyi 30°, 45° ve 60° konumlarında incele. Bir sonraki örnekte θ’nın karşısı 7 iken tanjantın paydasını düzelt. Her iki çizim Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--bileşenler-ve-oran-onarımı)

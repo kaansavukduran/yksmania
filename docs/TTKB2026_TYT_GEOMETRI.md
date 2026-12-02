@@ -61,6 +61,10 @@ TTKB 2026 PDF’sinin fiziksel 129. sayfasında 9.4.2.1(c) karşılıklı yardı
 
 0.465.1 adayı, Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 10’daki Q-T ve Q-TR maddelerini, s. 12’deki gerekçelerle eşleştirir. Yeni çizimler önce verilenleri, sonra işlemi açar. 8 birim ve 60° için yatay 4, düşey 4√3 birim bulunur. 7–24–25 üçgeninde tanjantın paydası 24, kosinüsün paydası 25’tir. Kaynaktaki örnekler ders ve Kopya Kağıdı’na işlendi. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
 
+## Dik Üçgenler · izdüşüm ve yükseklik
+
+0.465.2 adayı, Dik Üçgenler Kopya Kağıdı 5.2’nin fiziksel s. 5 F ve s. 10 Y2 örneklerini s. 12’deki anahtarla karşılaştırır. İzdüşümler 1 ve 8 ise yükseklik 2√2 birim, dik kenarlar 3 ve 6√2 birim. Dik kenarlar 8 ve 15 ise hipotenüs 17 birim ve iki alan hesabından yükseklik 120/17 birim. Aynı çizim farklı verilenlerle etkileşimli açılır. Önceki Öklid modelinin varsayılan 3,6 değeri kaydırıcıyla eşleştirildi. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
 ## Yerleşimi doğrulanacak başlıklar
 
 - `11.2.1.3–4`, s. 140, doğrunun eğimi/denklemi ve noktanın doğruya uzaklığı, AYT Geometri `detail-404`/`dogrunun-analitigi` altında bulundu.

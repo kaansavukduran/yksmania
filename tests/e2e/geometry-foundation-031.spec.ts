@@ -119,6 +119,45 @@ test("right triangle projections and ratio repair work offline without awarding 
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("right triangle height uses projections or area and the old slider keeps its stated value", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const previous = page.locator('.guide-section figure[data-section-figure="Öklid yüksekliği ve alanla ikinci yol"]');
+  const slider = previous.getByRole("slider", { name: /p = BH/ });
+  await expect(slider).toHaveValue("3.6");
+  await slider.press("ArrowRight");
+  await expect(slider).toHaveValue("3.7");
+  const selector = 'figure[data-section-figure="Verilen kenardan yüksekliğe iki yol"]';
+  const lesson = page.locator(`.guide-section ${selector}`);
+  await expect(lesson.getByRole("img")).toHaveAccessibleName(/A’dan inen dikme BC’yi H’de iki parçaya ayırır/);
+  await lesson.getByRole("img").getByText("Alan", { exact: true }).click();
+  await expect(lesson.getByRole("button", { name: "Dik kenarlar 8 ve 15", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await lesson.getByRole("img").getByText("İzdüşüm", { exact: true }).click();
+  await expect(lesson).not.toContainText("2√2");
+  const next = lesson.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(lesson).toContainText("AH² = 1 · 8 = 8, AH = 2√2");
+  await next.press("Enter");
+  await expect(lesson).toContainText("Dik kenarlar 3 ve 6√2 birim");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("button", { name: "Dik kenarlar 8 ve 15", exact: true }).press("Enter");
+  const sheetNext = sheet.getByRole("button", { name: "İleri", exact: true });
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("BC = √(64 + 225) = 17 birim");
+  await sheetNext.press("Enter");
+  await expect(sheet).toContainText("17 · AH / 2 = 60 eşitliğinden AH = 120/17 birim");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");
