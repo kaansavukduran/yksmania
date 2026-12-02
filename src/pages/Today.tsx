@@ -127,7 +127,7 @@ export function Today({
           <span className="hero-progress-chip" title="Çalıştığın konular manzarayı renklendirir.">
             {theoryDone.toLocaleString(state.settings.locale)} / {studyTopics.length.toLocaleString(state.settings.locale)} konu çalışıldı
           </span>
-          <Aion size={240} />
+          <Aion size={240} facing="left" />
           <span className="art-caption">AIONIA</span>
         </div>
       </section>

@@ -1,8 +1,8 @@
 {
-  "version": "0.347.0",
+  "version": "0.347.1",
   "channel": "alpha",
   "notes": {
-    "tr": "2018–2026 TYT Katı Cisimler için 18 doğrulanmış soru bağı eklendi. Dik Prizmalar ile Silindir, Koni ve Küre’den doğrudan resmî kitapçık sayfasına git.",
-    "en": "Find 18 source-checked solid geometry questions from the 2018–2026 TYT booklets. Open the exact official pages from the prism and cylinder topics."
+    "tr": "Aion, Bugün ekranının ana kartında sola bakar. Hikâye ekranlarında sağa dönük kalır ve fare hareketine tepki vermeye devam eder.",
+    "en": "Aion faces left on the Today card. The story screens keep the right-facing pose and pointer tracking."
   }
 }

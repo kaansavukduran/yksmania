@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.347.1 · Bugün kartında Aion
+
+Bugün kartında Aion sola dönük. Hikâye ekranlarında sağa dönük. Fare takibi ekranın yönüne göre çalışır.
+
 # ÖSYM Mania 0.347.0 · TYT Katı Cisimler soru kaynakları
 
 2018–2026 kitapçıklarındaki 18 katı cisim sorusunun doğrulanan sayfalarına Dik Prizmalar ve Silindir, Koni ve Küre konularından ulaş. Fiziksel kitapçık sayfası ve resmî cevap anahtarı ayrı kaydedildi. [Katı cisimler soru tablosu](OSYM_TYT_KATI_CISIMLER.md)
