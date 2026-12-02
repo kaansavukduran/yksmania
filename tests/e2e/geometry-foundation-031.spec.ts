@@ -280,6 +280,38 @@ test("right triangle practice reveals tips and answers in order and resets on a 
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("the 10 meter ladder shows both exact angle cases in the lesson and sheet offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const selector = 'figure[data-section-figure="Merdivenin boyu sabit, açısı değişiyor"]';
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const lesson = page.locator(`.guide-section ${selector}`);
+  await expect(lesson.getByRole("img")).toHaveAccessibleName(/10 metre uzunluğunda/);
+  await expect(lesson).not.toContainText("5√3 m");
+  const next = lesson.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(lesson).toContainText("Yatay: 10 · cos 60° = 5 m. Düşey: 10 · sin 60° = 5√3 m.");
+  const slider = lesson.getByRole("slider", { name: "Yatayla yapılan açı" });
+  await slider.press("Home");
+  await expect(slider).toHaveValue("30");
+  await next.press("Enter");
+  await expect(lesson).toContainText("Yatay: 10 · cos 30° = 5√3 m. Düşey: 10 · sin 30° = 5 m.");
+  await expect(lesson).toContainText("Kareler toplamı 75 + 25 = 100 = 10²");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(sheet).toContainText("Düşey: 10 · sin 60° = 5√3 m");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

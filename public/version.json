@@ -1,8 +1,8 @@
 {
-  "version": "0.465.7",
+  "version": "0.465.8",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgendeki altı kısa provada önce kendin çöz. İpucunu ve cevabı ayrı aç. Yeni alıştırmada çözüm başlangıçta kapalıdır.",
-    "en": "Try six short right-triangle exercises on your own. Open the hint and answer separately. Each new exercise starts with the solution hidden."
+    "tr": "On metrelik merdiveni iki açıya getir. Aynı boyla yatay uzaklığın ve yüksekliğin nasıl değiştiğini çizimde karşılaştır.",
+    "en": "Set a 10-meter ladder to two angles and compare how its height and horizontal reach change."
   }
 }

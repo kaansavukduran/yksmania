@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.8 adayı · Merdivenin açısını değiştir
+
+10 metrelik merdivenin yatay uzaklığı ve düşey yüksekliği, 30° ve 60° için aynı ölçekli çizimde karşılaştırılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--merdivenin-açısı)
+
 # ÖSYM Mania 0.465.7 adayı · Dik üçgende karışık prova
 
 Kenar, alan, yükseklik ve hata onarımı alıştırmalarını önce kendin çöz. Aynı çizim anlatım ve Kopya Kağıdı’nda açılır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--karışık-prova)

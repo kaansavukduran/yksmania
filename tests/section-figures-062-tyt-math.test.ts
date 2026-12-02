@@ -11,6 +11,7 @@ import { parkingOrderTitle } from "../src/learning/parkingOrder";
 import { balancedPlantChoicesTitle } from "../src/learning/balancedPlantChoices";
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
+import { binomialHistoryTitle } from "../src/learning/binomialHistory";
 import { scalesTitle } from "../src/learning/keypadAndMeasurements";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
@@ -38,7 +39,7 @@ const SUPPLEMENTS: Record<string, readonly string[]> = {
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
   "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
   "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],
-  "tyt-mat-binom-kaynak-035": [staircasePathsTitle],
+  "tyt-mat-binom-kaynak-035": [staircasePathsTitle, binomialHistoryTitle],
   "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle],
 };
 const fig = (guide: string, title: string) => {

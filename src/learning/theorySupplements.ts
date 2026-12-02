@@ -62,7 +62,7 @@ import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
 import { tileMotifSupplement } from "./tileMotif";
 import { prismScalePaperSupplement } from "./prismScalePaper";
 import { fixedReachSupplement, perimeterTriangleSupplement, triangleAreaCasesSupplement } from "./rightTriangleWorksheet";
-import { componentSupplement, ratioRepairSupplement } from "./rightTriangleTrig";
+import { componentSupplement, ladderSupplement, ratioRepairSupplement } from "./rightTriangleTrig";
 import { binomialHistorySupplement } from "./binomialHistory";
 import { projectionHeightsSupplement } from "./rightTriangleHeights";
 import { rightTriangleMethodsSupplement } from "./rightTriangleMethods";
@@ -650,6 +650,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     triangleAreaCasesSupplement,
     rightTriangleMethodsSupplement,
     rightTrianglePracticeSupplement,
+    ladderSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],

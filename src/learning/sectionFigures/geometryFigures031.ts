@@ -3,7 +3,7 @@ import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
 import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle, triangleAreaCasesFigure, triangleAreaCasesTitle } from "../rightTriangleWorksheet";
-import { componentFigure, componentTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
+import { componentFigure, componentTitle, ladderFigure, ladderTitle, ratioRepairFigure, ratioRepairTitle } from "../rightTriangleTrig";
 import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangleHeights";
 import { rightTriangleMethodsFigure, rightTriangleMethodsTitle } from "../rightTriangleMethods";
 import { rightTrianglePracticeFigure, rightTrianglePracticeTitle } from "../rightTrianglePractice";
@@ -848,6 +848,7 @@ const dikUcgen: Record<string, FigureDef> = {
   [triangleAreaCasesTitle]: triangleAreaCasesFigure,
   [rightTriangleMethodsTitle]: rightTriangleMethodsFigure,
   [rightTrianglePracticeTitle]: rightTrianglePracticeFigure,
+  [ladderTitle]: ladderFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",

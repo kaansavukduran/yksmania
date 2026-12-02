@@ -2,44 +2,56 @@ import { ang, dim, poly, right, v, type FigureDef } from "./sectionFigures/figur
 
 export const componentTitle = "Eğik uzunluğu iki dik bileşene ayır";
 export const ratioRepairTitle = "Tanjantta doğru paydayı seç";
+export const ladderTitle = "Merdivenin boyu sabit, açısı değişiyor";
 
-const length = 8;
-const exactComponents: Readonly<Record<number, readonly [string, string]>> = {
-  30: ["4√3", "4"],
-  45: ["4√2", "4√2"],
-  60: ["4", "4√3"],
-};
+function componentModel(length: number, unit: string, caption: string, alt: string): FigureDef {
+  const half = length / 2;
+  const exactComponents: Readonly<Record<number, readonly [string, string]>> = {
+    30: [`${half}√3`, `${half}`],
+    45: [`${half}√2`, `${half}√2`],
+    60: [`${half}`, `${half}√3`],
+  };
+  return {
+    caption,
+    alt,
+    param: { label: "Yatayla yapılan açı", min: 30, max: 60, step: 15, init: 60, unit: "°" },
+    steps: ["Verileni çiz", "Bileşenleri ölç", "Pisagor ile kontrol et"],
+    draw: (angle, step) => {
+      const radians = angle * Math.PI / 180;
+      const [horizontal, vertical] = exactComponents[angle];
+      const origin = v(0, 0);
+      const foot = v(length * Math.cos(radians), 0);
+      const tip = v(foot[0], length * Math.sin(radians));
+      const horizontalSquare = Math.round(foot[0] ** 2);
+      const verticalSquare = Math.round(tip[1] ** 2);
+      return {
+        els: [
+          poly([origin, foot, tip], { fill: "a" }),
+          right(foot, origin, tip),
+          ang(origin, foot, tip, `${angle}°`, { tone: "a" }),
+          dim(origin, tip, `${length} ${unit}`, foot),
+          dim(origin, foot, step === 0 ? "yatay" : `${horizontal} ${unit}`, tip),
+          dim(foot, tip, step === 0 ? "düşey" : `${vertical} ${unit}`, origin),
+        ],
+        readout: [
+          step === 0 ? `Açının komşusu yatay, karşısı düşey kenardır. İkisini ${length} ${unit === "br" ? "birim" : "metre"}den bul.`
+            : `Yatay: ${length} · cos ${angle}° = ${horizontal} ${unit}. Düşey: ${length} · sin ${angle}° = ${vertical} ${unit}.`,
+          ...(step === 2 ? [`Kareler toplamı ${horizontalSquare} + ${verticalSquare} = ${length ** 2} = ${length}².`] : []),
+        ],
+      };
+    },
+  };
+}
 
-export const componentFigure: FigureDef = {
-  caption: "Açı değiştikçe eğik kenar 8 birim kalır. Yatay ve düşey uzunlukları karşılaştır.",
-  alt: "Dik üçgenin açısı solda yatay kenarla ölçülür. Eğik kenar 8 birimdir. Sağdaki dikme düşey bileşeni, taban yatay bileşeni gösterir.",
-  param: { label: "Yatayla yapılan açı", min: 30, max: 60, step: 15, init: 60, unit: "°" },
-  steps: ["Verileni çiz", "Bileşenleri ölç", "Pisagor ile kontrol et"],
-  draw: (angle, step) => {
-    const radians = angle * Math.PI / 180;
-    const [horizontal, vertical] = exactComponents[angle];
-    const origin = v(0, 0);
-    const foot = v(length * Math.cos(radians), 0);
-    const tip = v(foot[0], length * Math.sin(radians));
-    const horizontalSquare = Math.round(foot[0] ** 2);
-    const verticalSquare = Math.round(tip[1] ** 2);
-    return {
-      els: [
-        poly([origin, foot, tip], { fill: "a" }),
-        right(foot, origin, tip),
-        ang(origin, foot, tip, `${angle}°`, { tone: "a" }),
-        dim(origin, tip, "8 br", foot),
-        dim(origin, foot, step === 0 ? "yatay" : `${horizontal} br`, tip),
-        dim(foot, tip, step === 0 ? "düşey" : `${vertical} br`, origin),
-      ],
-      readout: [
-        step === 0 ? "Açının komşusu yatay, karşısı düşey kenardır. İkisini 8 birimden bul."
-          : `Yatay: 8 · cos ${angle}° = ${horizontal} br. Düşey: 8 · sin ${angle}° = ${vertical} br.`,
-        ...(step === 2 ? [`Kareler toplamı ${horizontalSquare} + ${verticalSquare} = 64 = 8².`] : []),
-      ],
-    };
-  },
-};
+export const componentFigure = componentModel(8, "br",
+  "Açı değiştikçe eğik kenar 8 birim kalır. Yatay ve düşey uzunlukları karşılaştır.",
+  "Dik üçgenin açısı solda yatay kenarla ölçülür. Eğik kenar 8 birimdir. Sağdaki dikme düşey bileşeni, taban yatay bileşeni gösterir.",
+);
+
+export const ladderFigure = componentModel(10, "m",
+  "On metrelik merdiveni önce 30°, ardından 60° konumuna getir.",
+  "Merdiven 10 metre uzunluğunda. Soldaki açı zeminle ölçülür. Sağa doğru yatay uzaklık ve uçtaki düşey yükseklik bir dik üçgen oluşturur.",
+);
 
 export const ratioRepairFigure: FigureDef = {
   caption: "Açıyı işaretle ve tanjant ile kosinüsün paydalarını çizimde karşılaştır.",
@@ -122,5 +134,28 @@ export const ratioRepairSupplement = {
     answer: "sin θ = 5/13 ve tan θ = 5/12.",
     check: "cos θ = 12/13. (5/13) / (12/13) = 5/12.",
     pitfall: "Her iki oranın paydasına da 13 yazma.",
+  }],
+};
+
+export const ladderSupplement = {
+  title: ladderTitle,
+  figureTitle: ladderTitle,
+  appendSection: true as const,
+  paragraphs: [
+    "On metrelik merdivenin alt ucundan düşey duvara olan uzaklık açının komşusudur. Üst ucun zeminden yüksekliği açının karşısıdır. Açı değişince merdiven aynı kalır, iki dik kenar değişir.",
+  ],
+  summary: "10 m merdivende 30° için yatay uzaklık 5√3 m, yükseklik 5 m. 60° için yatay uzaklık 5 m, yükseklik 5√3 m.",
+  examples: [{
+    title: "Merdiveni 30° ve 60° konumlarında karşılaştır",
+    prompt: "10 m uzunluğundaki bir merdiven zeminle önce 30°, sonra 60° açı yapıyor. Her durumda yatay uzaklık ve düşey yükseklik nedir?",
+    strategy: "Açı zeminde olduğundan yükseklik sinüsle, yatay uzaklık kosinüsle bulunur.",
+    steps: [
+      { label: "30° için iki uzunluk", expression: "10 · sin 30° = 5 m; 10 · cos 30° = 5√3 m", explanation: "Küçük açı ile zeminden yükselme yatay uzaklıktan kısadır.", figureTitle: ladderTitle },
+      { label: "60° için iki uzunluk", expression: "10 · sin 60° = 5√3 m; 10 · cos 60° = 5 m", explanation: "Tümler açılara geçince komşu ve karşı uzunlukların değerleri yer değiştirir.", figureTitle: ladderTitle },
+      { label: "Eğik uzunluğu denetle", expression: "5² + (5√3)² = 25 + 75 = 100 = 10²", explanation: "Her durumda kareler toplamı aynı merdiven uzunluğunu verir." },
+    ],
+    answer: "30° için yatay 5√3 m, düşey 5 m. 60° için yatay 5 m, düşey 5√3 m.",
+    check: "Dikleşen merdivenin üst ucu yükselirken tabanı duvara yaklaşır.",
+    pitfall: "Açı zeminle ölçülüyor. Yüksekliği kosinüsle çarpmadan önce karşı kenarı işaretle.",
   }],
 };

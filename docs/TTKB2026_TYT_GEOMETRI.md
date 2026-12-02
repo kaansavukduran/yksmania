@@ -102,3 +102,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Prizmanın yüzleri ve eşit hacim
 
 0.432.0 adayında 39. sorudaki 82, 79 ve 74’lük kalan alanlar prizmanın açınımına bağlanır. Üç kalan alanın toplamı bütün alanın 5/2 katı. Sonuç 94 birim², anahtar C. 40. soruda eşit hacimler, iç daire ve dış halkanın farklı taban alanlarıyla karşılaştırılır. Dış su yüksekliği içtekinin dörtte biri olduğunda dış yarıçap iç yarıçapın √5 katı. Anahtar B. İki soru kitapçıkta metinle verilir. Öğretim örnekleri işlemin geçtiği yüzleri ve su kesitlerini çizimde açar. [Sorular, fiziksel s.33](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=33) · [Anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+## Dik Üçgenler · merdivenin açısı
+
+0.465.8 adayı Dik Üçgenler Kopya Kağıdı 5.2 fiziksel s. 5’teki merdiven örneğini açar. Merdivenin boyu 10 metredir. 30° için yatay uzaklık 5√3 m ve yükseklik 5 m, 60° için yatay uzaklık 5 m ve yükseklik 5√3 m bulunur. Çizim iki konumu aynı ölçekle karşılaştırır, Pisagor hesabı 100 m² verir. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
