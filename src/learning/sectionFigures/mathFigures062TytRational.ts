@@ -1,5 +1,6 @@
+import { fadedPowerExample } from "./powersFadedExample";
 import { powersDecayFigure } from "./powersDecayFigure";
-import { powersAnatomyTitle, powersDecayTitle, powersScaleTitle, powersSourceAxisTitle } from "../powersSourceSupplements";
+import { powersAnatomyTitle, powersDecayTitle, powersFadedTitle, powersScaleTitle, powersSourceAxisTitle } from "../powersSourceSupplements";
 import { powerAnatomyFigure, sourceLogAxis } from "./powersSourceDiagrams";
 import { powersScaleFromSource } from "./powersScaleFromSource";
 import { power039Fraction, power039Scalar, power039ScientificInput } from "../powersSource039Model";
@@ -419,6 +420,7 @@ export const mathFigures062TytRational: Record<string, Record<string, FigureDef>
     [powersAnatomyTitle]: powerAnatomyFigure,
     [powersSourceAxisTitle]: sourceLogAxis,
     [powersDecayTitle]: powersDecayFigure,
+    [powersFadedTitle]: fadedPowerExample,
     "Negatif üs: karşılık, eksi sonuç değil": ladderPow,
     "İç içe kuvvet: çarpım nerede ortaya çıkar?": nested,
     "Asal tabana geçmek neden işe yarar?": primeBase,

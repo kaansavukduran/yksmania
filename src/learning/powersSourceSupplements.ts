@@ -1,6 +1,7 @@
 export const powersAnatomyTitle = "Çarpan sayısını sıkıştıran bir yazım";
 export const powersScaleTitle = "Günlük veriyi birim başına ölçekle";
 export const powersDecayTitle = "Yüzde azalmadan kalan çarpana geç";
+export const powersFadedTitle = "Ortak tabanı kurarken üç boşluğu doldur";
 export const powersSourceAxisTitle = "10’un kuvvetlerinde gerçek konum";
 
 export const powersSourceSupplements = [
@@ -30,5 +31,18 @@ export const powersSourceSupplements = [
       "Her işaret 10’un üssünü 3 artırır. 8,1 × 10⁸ işaretini 10⁹’un hemen solunda bul. Küçük sayıya geçince 4,2 × 10⁻⁴, 10⁻⁶ ve 10⁻³ arasına gelir.",
     ],
     summary: "Logaritmik doğruda 3 üs farkı, 1000 kat oranı gösterir. Sayının konumu 10’un o sayıyı veren üssüdür.",
+  },
+  {
+    title: powersFadedTitle,
+    figureTitle: powersFadedTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "9² · 27 payını ve 3⁴ paydasını ayrı oku. Önce 9 ile 27’yi 3 tabanında yaz. Paydaki ortak tabana geçince üsleri çarpma ve toplama adımlarında ayrı işle.",
+    ],
+    summary: "Önce iki tabanı 3’ün kuvveti olarak yaz. Parantez dışındaki 2’yi yalnız 9’un üssüne uygula.",
+    recall: [{
+      prompt: "9² · 27 ÷ 3⁴ için üç boşluk. 9 = 3 üzeri □, 27 = 3 üzeri □, pay = 3 üzeri □. Sonuç kaç?",
+      answer: "Sırasıyla 2, 3 ve 7. Payda ile bölüm 3⁷ ÷ 3⁴ = 3³ = 27.",
+    }],
   },
 ];

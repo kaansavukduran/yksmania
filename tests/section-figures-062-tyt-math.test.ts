@@ -12,7 +12,7 @@ import { balancedPlantChoicesTitle } from "../src/learning/balancedPlantChoices"
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
 import { binomialHistoryTitle } from "../src/learning/binomialHistory";
-import { powersSourceAxisTitle } from "../src/learning/powersSourceSupplements";
+import { powersFadedTitle, powersSourceAxisTitle } from "../src/learning/powersSourceSupplements";
 import { scalesTitle } from "../src/learning/keypadAndMeasurements";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 
@@ -37,7 +37,7 @@ const COUNTS: Record<string, number> = {
 };
 const ALL = Object.keys(COUNTS);
 const SUPPLEMENTS: Record<string, readonly string[]> = {
-  "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle],
+  "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle, powersFadedTitle],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
   "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
   "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],

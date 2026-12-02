@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { fadedPowerExample } from "../src/learning/sectionFigures/powersFadedExample";
 import { powersDecayFigure } from "../src/learning/sectionFigures/powersDecayFigure";
 import { powerAnatomyFigure, sourceLogAxis } from "../src/learning/sectionFigures/powersSourceDiagrams";
 import { powersScaleFromSource } from "../src/learning/sectionFigures/powersScaleFromSource";
@@ -117,4 +118,14 @@ it("compares remaining stock by completed rounds and keeps round zero at 800", (
     expect(bars[0].ps[2][1]).toBeCloseTo(4.8, 12);
     if (percent !== 100) expect(bars[3].ps[2][1]).toBeCloseTo(4.8 * final / 800, 12);
   }
+});
+
+it("keeps the reduced-support result behind the three common-base transformations", () => {
+  const frames = [0, 1, 2, 3].map((step) => fadedPowerExample.draw(0, step, -1));
+  expect(frames[0].readout?.[0]).toContain("boşluğu doldur");
+  expect(frames[1].readout?.[0]).toContain("9 = 3² ve 27 = 3³");
+  expect(frames[2].readout?.[0]).toContain("4 + 3 = 7");
+  expect(frames[3].readout?.[0]).toContain(`3³ = ${9 ** 2 * 27 / 3 ** 4}.`);
+  const hasResult = (step: number) => frames[step].els.some((el) => el.k === "text" && el.s === "3³ = 27");
+  expect([0, 1, 2, 3].map(hasResult)).toEqual([false, false, false, true]);
 });

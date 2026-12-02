@@ -1,8 +1,8 @@
 {
-  "version": "0.476.0",
+  "version": "0.477.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Her turda değişen stok miktarını 800 birimden başlayarak çizimde izle. Yüzde 0, 50 ve 100 azalmayı karşılaştır, başlangıç ile tamamlanan tur sayısını ayır.",
-    "en": "Follow an 800-unit stock across three rounds and compare different percentage decreases."
+    "tr": "Yalnız ilk ipucuyla üç boşluğu doldur. Ortak tabana çevirme, paydaki üsleri birleştirme ve bölme adımlarını ayrı aç. Kopya Kağıdı’nda aynı örneği tekrar hatırla.",
+    "en": "Fill three gaps, then reveal the common-base steps and try the example again in the cheat sheet."
   }
 }

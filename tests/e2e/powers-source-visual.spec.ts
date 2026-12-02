@@ -103,3 +103,38 @@ test("separates starting stock from completed decay rounds offline", async ({ pa
   }
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("opens the exact common-base gaps and ungraded recall in normal offline study", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await prepare(page);
+  const before = learning(await storage(page));
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const lesson = "tyt-mat-uslu-sayilar-kaynak-039";
+  for (const [path, section] of [
+    [`./#/lesson?id=${lesson}`, ".guide-section"],
+    [`./#/cheatsheets?topic=topic-${lesson}`, ".cheat-section"],
+  ]) {
+    await page.goto(path);
+    const selector = `${section} figure[data-section-figure="Ortak tabanı kurarken üç boşluğu doldur"]`;
+    const figure = page.locator(selector);
+    const next = figure.getByRole("button", { name: "İleri", exact: true });
+    const answer = figure.getByRole("img").getByText("3³ = 27", { exact: true });
+    await expect(figure.getByRole("img").getByText("9 = 3 üzeri □", { exact: true })).toBeVisible();
+    await expect(answer).toHaveCount(0);
+    await next.press("Enter");
+    await expect(figure).toContainText("9 = 3² ve 27 = 3³");
+    await next.press("Enter");
+    await expect(figure).toContainText("4 + 3 = 7");
+    await expect(answer).toHaveCount(0);
+    await next.press("Enter");
+    await expect(answer).toBeVisible();
+    expect((await page.evaluate(svgLayoutAudit, { scope: selector, figuresOnly: true, explore: true })).issues).toEqual([]);
+  }
+  const card = page.locator(".cheat-recall-card").filter({ hasText: "üç boşluk" });
+  await expect(card).not.toContainText("Sırasıyla 2, 3 ve 7");
+  await card.getByRole("button", { name: "Yanıtı göster", exact: true }).press("Enter");
+  await expect(card).toContainText("Sırasıyla 2, 3 ve 7");
+  expect(learning(await storage(page))).toEqual(before);
+});

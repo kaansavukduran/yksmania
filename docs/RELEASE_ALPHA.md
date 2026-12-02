@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.477.0 adayı · Önce üç boşluğu doldur
+
+Ortak tabanı iki dönüşümle kur. Paydaki işlemi ve bölüm sonucunu ayrı aç. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--azaltılmış-destek)
+
 # ÖSYM Mania 0.476.0 adayı · Yüzde azalmanın adımları
 
 800 birimden başla. Azalma yüzdesini ayarla ve her turun kalan miktarını ayrı aç. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--yüzde-azalma)

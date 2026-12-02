@@ -111,3 +111,7 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 ### Üslü Sayılar · Yüzde azalma
 
 0.476.0 adayında Üslü Sayılar 1.3.0 fiziksel 8. sayfadaki 800, 400, 200, 100 dizisi adım adım açılır. Kalan pay ve sütun yüksekliği aynı rasyonel hesaptan gelir. %0’da miktar korunur. %100’de ilk turdan itibaren sıfır olur.
+
+### Üslü Sayılar · Azaltılmış destek
+
+0.477.0 adayında Üslü Sayılar 1.3.0 fiziksel 6 ve 15. sayfalardaki azaltılmış örnek, normal derste ve Kopya Kağıdı’nda aynı adımla açılır. 9 ve 27 için önce 2 ve 3, pay için 7 düşünülür. 27 sonucu ve geri çarpma yalnız son adımda gösterilir. Hatırlama puansızdır.
