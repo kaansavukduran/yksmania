@@ -70,6 +70,7 @@ import { rightTrianglePracticeSupplement } from "./rightTrianglePractice";
 import { rightTriangleTransferSupplements } from "./rightTriangleTransfer";
 import { similarityWorksheetSupplements } from "./similarityWorksheet";
 import { similarityMethodsSupplement } from "./similarityMethods";
+import { similarityApplicationsSupplement } from "./similarityApplications";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -528,6 +529,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     ...similarityWorksheetSupplements,
     similarityMethodsSupplement,
+    similarityApplicationsSupplement,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

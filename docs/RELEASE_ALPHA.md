@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.469.0 adayı · Benzerlik provası
+
+Paralel kesit, kenar parçası, alan farkı ve çevreden alan hesabını puansız dene. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--parça-ve-alan-provası)
+
 # ÖSYM Mania 0.468.0 adayı · Benzerlikte ilk oran
 
 Karşılıklı kenar, alan oranı, iç paralel ve kalan bölge için ilk işlemi çizimle seç. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--dört-ilk-işlem)

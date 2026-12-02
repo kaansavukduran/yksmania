@@ -10,6 +10,7 @@ import { rightTrianglePracticeFigure, rightTrianglePracticeTitle } from "../righ
 import { altitudeConditionFigure, altitudeConditionTitle, changedAngleFigure, changedAngleTitle, distanceFigure, distanceTitle } from "../rightTriangleTransfer";
 import { paperFoldFigure, paperFoldTitle, scaleFromVertexFigure, scaleFromVertexTitle } from "../similarityWorksheet";
 import { similarityMethodsFigure, similarityMethodsTitle } from "../similarityMethods";
+import { similarityApplicationsFigure, similarityApplicationsTitle } from "../similarityApplications";
 import {
   add,
   ang,
@@ -1469,6 +1470,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [scaleFromVertexTitle]: scaleFromVertexFigure,
   [paperFoldTitle]: paperFoldFigure,
   [similarityMethodsTitle]: similarityMethodsFigure,
+  [similarityApplicationsTitle]: similarityApplicationsFigure,
 };
 
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];

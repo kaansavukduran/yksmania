@@ -418,6 +418,43 @@ test("similarity chooses the first ratio in four source examples offline", async
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("similarity practice with exact source givens separates hint and answer offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const selector = 'figure[data-section-figure="Benzerlikte eksik parçayı bul"]';
+  const model = page.locator(`.guide-section ${selector}`);
+  const next = model.getByRole("button", { name: "İleri", exact: true });
+  const cases = [
+    ["Kalan kenarı bul", "her küçük kenarı bütün karşılığıyla", "AC = 12 ve EC = 4 birim"],
+    ["Alan farkını kullan", "alan payları 9 ve 25", "Küçük alan 9u = 36, büyük alan 25u = 100 birim²"],
+    ["Paralel çizginin boyu", "paralel parçalarda da vardır", "DE/15 = 4/10. DE = 6 birim"],
+    ["Çevreden alana geç", "k = 18/30", "13,5 · 25/9 = 37,5 birim²"],
+  ];
+  for (const [label, hint, answer] of cases) {
+    await model.getByRole("button", { name: label, exact: true }).press("Enter");
+    await expect(model).not.toContainText(answer);
+    await next.press("Enter");
+    await expect(model).toContainText(hint);
+    await expect(model).not.toContainText(answer);
+    await next.press("Enter");
+    await expect(model).toContainText(answer);
+  }
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await sheet.getByRole("img").getByText("Fark", { exact: true }).click();
+  await expect(sheet).toContainText("Büyük alan 64 birim² fazla");
+  await expect(sheet).not.toContainText("25u = 100");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

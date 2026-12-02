@@ -1,8 +1,8 @@
 {
-  "version": "0.468.0",
+  "version": "0.469.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Benzerlikte dört farklı verilenle işe başla. İlk oranı kur, sonra sonucu şekille denetle.",
-    "en": "Choose the first ratio in four similarity examples, then check the result against the drawing."
+    "tr": "Benzerlikte dört kısa prova dene. Eksik kenarı, paralel çizgiyi ve alanı hesapla. İpucu ve cevap sırayla açılır.",
+    "en": "Work through four similarity exercises with separate hints and answers."
   }
 }
