@@ -59,7 +59,7 @@ it("keeps the verified AYT Geometry connections visible without changing TYT que
 it("keeps the verified AYT Mathematics connections in the relevant TYT lessons", () => {
   const sharedRows = osymRows.filter((row) => row.subject === "ayt-matematik" && row.sharedTytTopics);
   expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
-    [2018, 2], [2018, 3], [2018, 4], [2018, 5], [2018, 6], [2018, 15],
+    [2018, 2], [2018, 3], [2018, 4], [2018, 5], [2018, 6], [2018, 15], [2018, 16],
     [2025, 2], [2025, 3], [2025, 4], [2025, 5], [2025, 6], [2025, 9], [2025, 10],
     [2026, 1], [2026, 2], [2026, 3], [2026, 4], [2026, 5], [2026, 9], [2026, 10],
   ]);

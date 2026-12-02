@@ -1,8 +1,8 @@
 {
-  "version": "0.406.0",
+  "version": "0.407.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Beş harfli dizilişte ayna çiftlerini birer kez say. Sesli ve sessiz başlayan iki durumu ders ve Kopya Kağıdı’nda ayrı karşılaştır.",
-    "en": "Count each mirrored pair once in a five-letter arrangement. Compare vowel-first and consonant-first cases in the lesson and sheet."
+    "tr": "Dörtyüzlüde iki robotun yollarını seç. Karşılaşma olasılığını ders ve Kopya Kağıdı’ndaki dokuz durumla hesapla.",
+    "en": "Choose the routes of two robots on a tetrahedron. Count nine outcomes in the lesson and cheat sheet."
   }
 }

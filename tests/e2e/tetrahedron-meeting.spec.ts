@@ -1,0 +1,44 @@
+import { expect, test } from "@playwright/test";
+import { tetraMeetingExampleTitle, tetraMeetingTitle } from "../../src/learning/tetrahedronMeeting";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("dörtyüzlüde ortak ayrıt ile ortak hedef çevrimdışı karşılaştırılır", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  const lesson = "tyt-mat-olasilik-kaynak-036";
+  const selector = `[data-section-figure="${tetraMeetingTitle}"]`;
+  await page.goto(`./#/lesson?id=${lesson}`);
+  const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
+  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29"]')).toBeVisible();
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: tetraMeetingTitle, exact: true }).click();
+  const figure = page.locator(selector).first();
+  const slider = figure.getByRole("slider", { name: "B robotunun seçimi", exact: true });
+  const next = figure.getByRole("button", { name: "İleri", exact: true });
+  await expect(figure).toContainText("Aynı ayrıtı ters yönlerde seçtiler. Karşılaşırlar.");
+  await slider.press("ArrowRight");
+  await expect(figure).toContainText("Yolları ve hedefleri ayrıdır. Karşılaşmazlar.");
+  await next.press("Enter");
+  await expect(figure).toContainText("Aynı hedef köşede karşılaşırlar.");
+  await next.press("Enter");
+  await slider.press("End");
+  await expect(figure).toContainText("A robotunun hedefi D. B robotunun hedefi D.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("dortyuzlu-320.png") });
+
+  await page.goto(`./#/cheatsheets?topic=topic-${lesson}`);
+  const example = page.locator(".worked-example").filter({ hasText: tetraMeetingExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  await expect(page.getByRole("cell", { name: "Ortak hedef", exact: true })).toHaveCount(2);
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

@@ -1,5 +1,7 @@
 import { mirrorLetterTitle } from "../mirrorLetterCount";
 import { mirrorLetterFigure } from "./mirrorLetterFigure";
+import { tetraMeetingTitle } from "../tetrahedronMeeting";
+import { tetraMeetingFigure } from "./tetrahedronMeetingFigure";
 import { separatedPermutations032 } from "../separatedPermutationsSource032Model";
 import { waypointPaths033 } from "../waypointPathsSource033Model";
 import { experimentalProbabilityTitle } from "../experimentalProbability";
@@ -742,6 +744,7 @@ export const mathFigures062TytCounting: Record<string, Record<string, FigureDef>
   },
   "tyt-mat-olasilik-kaynak-036": {
     [experimentalProbabilityTitle]: trialFigure,
+    [tetraMeetingTitle]: tetraMeetingFigure,
     "Örnek uzay hangi sonuçların sayıldığını belirler": diceGrid,
     "En az biri ve tam biri ayır": coinTree,
     "Ortak sonuçları birleşimde bir kez say": venn,

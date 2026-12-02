@@ -33,7 +33,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.406.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.407.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Bu dizinde bağ yok | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -47,12 +47,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 1 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 0 |
-| AYT Matematik | 273 | 183 | 20 | 70 | 126 |
+| AYT Matematik | 273 | 183 | 21 | 69 | 127 |
 | AYT Geometri | 87 | 37 | 12 | 38 | 43 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.659** | **35** | **151** | **485** |
+| **Toplam** | **1.845** | **1.659** | **36** | **150** | **486** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -95,3 +95,7 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 ### 2018 AYT ayna çiftleriyle sayma
 
 2018 AYT Matematik 15, fiziksel 29 (basılı 27), tekrar kullanılabilen 3 sesli ve 4 sessiz harften beşli ayna dizilişi ister. İki sesli veya iki sessiz yan yana gelmez. İki başlangıç için 36 ve 48 diziliş çıkar. Fiziksel 50’de Matematik anahtarı **B**. Özgün örnekte iki sesli ve üç sessiz kullanılır. Ayna bağları ve seçim sayıları Permütasyon dersinde 10.1.1.1’in çarpma ve toplama yöntemleriyle açılır. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB fiziksel 133](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=133)
+
+### 2018 AYT dörtyüzlüde karşılaşma
+
+2018 AYT Matematik 16, fiziksel 29 (basılı 27). Kaynak şekli düzgün dörtyüzlünün iki başlangıç köşesini ve arkadaki üç ayrıtı gösterir. Dokuz eş olası seçim çiftinin birinde aynı ayrıt, ikisinde ortak hedef seçilir. Fiziksel 50’de Matematik anahtarı **A**. Olasılık dersi, aynı ilişkileri iki robotun seçilebilir okları ve dokuz hücreli tabloyla gösterir. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [TTKB fiziksel 134](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=134)

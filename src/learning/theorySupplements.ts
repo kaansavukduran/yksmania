@@ -96,6 +96,7 @@ import { divisibilityFifteenExample, divisibilityFifteenTable, divisibilityFifte
 import { divisionChoiceExample, divisionChoiceTable, divisionChoiceTitle, primePairExample, primePairTable, primePairTitle } from "./numberConditionCases";
 
 import { mirrorLetterExample, mirrorLetterTable, mirrorLetterTitle } from "./mirrorLetterCount";
+import { tetraMeetingExample, tetraMeetingTable, tetraMeetingTitle } from "./tetrahedronMeeting";
 
 interface TheorySupplement {
   title: string;
@@ -824,7 +825,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     sheetTitle: "Koşul",
     paragraphs: [],
     summary: "Toplam en az 9 ise 10 eş olasılıklı çift kalır. Bunların dördünde ilk zar 6’dır. Koşullu olasılık 4/10=2/5. Birlikte gerçekleşme 4/36.",
-  }, experimentalProbabilitySupplement],
+  }, experimentalProbabilitySupplement, {
+    title: tetraMeetingTitle,
+    figureTitle: tetraMeetingTitle,
+    paragraphs: [
+      "Her köşeden üç ayrıt çıkar. A ve B’deki iki robot, kendi ayrıtını diğerinden bağımsız ve eş olasılıkla seçerse birinci robotun her seçimine ikinci robotun üç seçimi karşılık gelir. Bu yüzden dokuz eş olası çift vardır.",
+      "İki robot aynı ayrıtı zıt yönde geçebilir. Farklı ayrıtlarda ise yalnız ortak hedef C veya D olduğunda karşılaşırlar. Tablodaki her hücre tek bir yol çifti gösterir.",
+    ],
+    summary: "Dokuz çiftin birinde aynı ayrıt, ikisinde ortak hedef seçilir. Karşılaşma olasılığı 3/9 = 1/3.",
+    appendSection: true,
+    table: tetraMeetingTable,
+    examples: [tetraMeetingExample],
+  }],
   "veri-analizi": [{
     title: "Ham ölçümleri eş genişlikli sınıflara ayır",
     figureTitle: "Ham ölçümleri eş genişlikli sınıflara ayır",

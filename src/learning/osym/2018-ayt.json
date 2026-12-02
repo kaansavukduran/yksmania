@@ -313,7 +313,9 @@
   "trap": "Yalnız aynı köşeye varma durumunu sayıp ortak ayrıttaki karşılaşmayı atlamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29,
+  "sharedTytTopics": ["topic-tyt-mat-olasilik-kaynak-036"]
  },
  {
   "y": 2018,

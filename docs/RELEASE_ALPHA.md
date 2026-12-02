@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.407.0 · Dörtyüzlüde karşılaşma
+
+İki robotun yollarını seç. Ortak ayrıtı, ortak hedefi ve ayrı yolları çizimde gör. Olasılık dersi ve Kopya Kağıdı dokuz yol çiftini aynı tabloda gösterir. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-dörtyüzlüde-karşılaşma)
+
 # ÖSYM Mania 0.406.0 · Ayna çiftleriyle sayma
 
 Beş harfli dizilişte bağımsız seçilen üç yeri gör. Sesli ve sessiz başlangıçların sayılarını, farklı sesli harf adetleriyle karşılaştır. Kopya Kağıdı tabloyu ve örneği açar. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-ayna-çiftleriyle-sayma)
