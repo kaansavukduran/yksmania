@@ -2,6 +2,7 @@ import { cubeCornerTitle } from "../cubeCornerDistances";
 import { cubeCornerFigure } from "./cubeCornerFigure";
 import { squareFrameTitle } from "../parallelogramAreas";
 import { squareFrameFigure } from "./squareFrameFigure";
+import { prismScalePaperFigure, prismScalePaperTitle } from "../prismScalePaper";
 import {
   add,
   ang,
@@ -289,6 +290,7 @@ const p3 = (p: P3, label: string, at: "n" | "ne" | "e" | "se" | "s" | "sw" | "w"
 
 const dikPrizmalar: Record<string, FigureDef> = {
   [cubeCornerTitle]: cubeCornerFigure,
+  [prismScalePaperTitle]: prismScalePaperFigure,
   "Küp bölünürken toplam yüzey nasıl değişir?": {
     caption: "Ayrıtı 6 cm olan küpün her ayrıtına eş parçalar yerleştir. Küçük küpleri ayrı cisimler olarak düşününce temas yüzleri de dışarıya açılır.",
     alt: "İlk adımda büyük küpün görünen üç yüzünde eş parçaların çizgileri var. İkinci adım aynı ölçekte tek bir küçük küp gösteriyor.",

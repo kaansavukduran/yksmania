@@ -1,8 +1,8 @@
 {
-  "version": "0.464.0",
+  "version": "0.465.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çift bağın iki ucundaki grupları ayrı karşılaştır. İki metil aynı karbon üzerindeyken neden cis ve trans oluşmadığını Kopya Kağıdı’nda da gör.",
-    "en": "Compare the groups on both ends of the double bond. See why two methyl groups on one carbon prevent cis and trans forms."
+    "tr": "TYT Geometri’de yardımcı elemanları, dörtgenleri, prizma açınımını ve dik üçgenleri yeni çizimlerle çalış. Bugün kartında Aion sola bakar.",
+    "en": "Study triangle measurements, quadrilaterals, prism nets and right triangles with the new figures. Aion faces left on the Today card."
   }
 }

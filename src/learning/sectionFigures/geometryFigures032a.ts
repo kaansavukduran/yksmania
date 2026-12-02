@@ -1,3 +1,5 @@
+import { quadrilateralReassemblyFigure, quadrilateralReassemblyTitle } from "../quadrilateralReassembly";
+import { tileMotifFigure, tileMotifTitle } from "../tileMotif";
 import {
   add,
   ang,
@@ -327,6 +329,8 @@ const cokgenler: Record<string, FigureDef> = {
 };
 
 const dortgenHiyerarsi: Record<string, FigureDef> = {
+  [quadrilateralReassemblyTitle]: quadrilateralReassemblyFigure,
+  [tileMotifTitle]: tileMotifFigure,
   "Dört köşe, iki köşegen ve bir kapalı çevre": {
     caption:
       "Köşeler çevre boyunca sırayla okunur: ABCD'de kenarlar AB, BC, CD, DA; köşegenler AC ve BD. Ortadaki papyon çizimi basit dörtgen değildir.",

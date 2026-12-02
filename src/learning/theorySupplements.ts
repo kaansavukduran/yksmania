@@ -58,6 +58,10 @@ import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import { kayseriClimateSupplement, mgmClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
+import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
+import { tileMotifSupplement } from "./tileMotif";
+import { prismScalePaperSupplement } from "./prismScalePaper";
+import { fixedReachSupplement, perimeterTriangleSupplement } from "./rightTriangleWorksheet";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
 import {
@@ -476,7 +480,45 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Her lamba için gölge uzunluğu = yatay uzaklık × çubuk boyu / yükseklik farkı. İki gölge eşitse iki ifadeyi eşitle.",
     appendSection: true,
     examples: [equalShadowsExample],
-  }],
+  },
+    {
+      title: "Yükseklik, kenarortay ve açıortayın ölçeği",
+      figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği",
+      appendSection: true,
+      paragraphs: [
+        "ABC ile A′B′C′ benzer olsun ve A, A′ köşesine karşılık gelsin. Yükseklik karşı tabana dik iner. Kenarortay karşı tabanın orta noktasına gider. İç açıortay tepedeki açıyı iki eş parçaya böler. Üç doğru parçasının ucu aynı noktada olmak zorunda değildir.",
+        "Ölçek değişirken dik açı, orta nokta ve eş açı özellikleri korunur. Bu yüzden her parçanın karşılığı çizimde belirlenebilir. Sağdaki uzunluk soldakinin k katıysa üç karşılıklı parça da aynı k oranıyla değişir. k = 1’de her parça kendi karşılığına eşittir. Önce A ↔ A′ köşe eşlemesini, sonra karşılıklı parçaları kontrol et.",
+      ],
+      summary: "A ↔ A′ ise karşılıklı yükseklikler, kenarortaylar ve açıortaylar aynı k oranıyla değişir. Sol yükseklik 6 birim ve k = 1/2 ise sağ yükseklik 3 birimdir. k = 1’de üçgenler eştir ve karşılıklı uzunluklar aynı kalır.",
+      examples: [
+        {
+          title: "Karşılıklı yüksekliği bul",
+          prompt: "Soldaki ABC üçgeninin BC tabanı 12 birim ve A’dan inen dik yüksekliği 6 birim. Benzer A′B′C′ üçgeninin B′C′ tabanı 6 birim. A′ yüksekliği kaç birimdir?",
+          strategy: "Karşılıklı tabanlardan sağ / sol oranını bul. Aynı oranı karşılıklı yüksekliklere uygula.",
+          steps: [
+            {
+              label: "Karşılıkları bul",
+              explanation: "BC ile B′C′ tabanları ve A ile A′ tepeleri karşılıklıdır.",
+            },
+            {
+              label: "Oranı hesapla",
+              expression: "k = 6/12 = 1/2",
+              explanation: "Sağdaki üçgenin bütün karşılıklı uzunlukları yarıya inmiştir.",
+            },
+            {
+              label: "Yüksekliği hesapla",
+              expression: "6 · (1/2) = 3",
+              figureTitle: "Yükseklik, kenarortay ve açıortayın ölçeği",
+              explanation: "Sürgüyü %50’ye getir. Sağdaki dikme 3 birimdir. Kenarortay ve açıortayın uzunlukları da aynı oranla değişir.",
+            },
+          ],
+          answer: "3 birim",
+          check: "3/6 = 6/12. İki oran da sağ / sol yönünde 1/2’dir.",
+          pitfall: "Yükseklik bir uzunluktur. k², alan karşılaştırmasında kullanılır.",
+        },
+      ],
+    },
+  ],
   "sayi-basamaklari": [{
     title: keypadTitle,
     figureTitle: keypadTitle,
@@ -595,6 +637,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
+    perimeterTriangleSupplement,
+    fixedReachSupplement,
+  ],
+  "tyt-geo-dortgen-hiyerarsi-032": [
+    ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
+    quadrilateralReassemblySupplement,
+    tileMotifSupplement,
   ],
   "ikinci-dunya-savasi-sonrasi": [
     ...depth235Supplements["ikinci-dunya-savasi-sonrasi"],
@@ -1280,7 +1329,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: triangleBearingTable,
     examples: [triangleBearingExample],
-  }, triangleCornerFoldSupplement],
+  }, triangleCornerFoldSupplement,
+    {
+      title: "Geometriyi anlatmak için ortak sözcükler",
+      figureTitle: "Geometriyi anlatmak için ortak sözcükler",
+      appendSection: true,
+      paragraphs: [
+        "Ali Kuşçu’nun er-Risâletü’l-Muhammediyye adlı matematik kitabında geometrik şekillerin tanımları, alanlar ve bazı hesapların ispatları yer alır. Eser Osmanlı medreselerinde ders kitabı olarak kullanıldı. Tanımın çizimden önce verilmesi, hangi şekli ve hangi büyüklüğü incelediğimizi açıklar.",
+        "Mustafa Kemal Atatürk’ün Geometri kitabı 1937’de yayımlandı. Kitap, geometriyi Türkçe terimlerle öğretmeye katkı sağladı. Eski metindeki zaviye terimi bugün açı, müselles ise üçgen olarak kullanılır. Çizimde ∠ABC yazarken ortadaki B harfi açının köşesidir. ABC üçgeni ise üç kenarın oluşturduğu bütün şekildir.",
+      ],
+      summary: "Eski metinlerde zaviye açı, müselles üçgendir. ∠ABC’nin köşesi B’dir. Ali Kuşçu’nun kitabı alanları ve ispatları işler. Atatürk’ün 1937’de yayımlanan Geometri kitabı Türkçe terimlerle öğretime katkı sağladı.",
+    },
+  ],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",
@@ -1451,7 +1511,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: cubeCornerTable,
     examples: [cubeCornerExample],
-  }, faceSupplement],
+  }, faceSupplement, prismScalePaperSupplement],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     figureTitle: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",

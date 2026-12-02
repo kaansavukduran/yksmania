@@ -6,7 +6,7 @@
 | --- | ---: | --- |
 | [TYT Türkçe](TTKB2026_TYT_TURKCE.md) | 33 | Metnin amacını ve hedef kitlesini görsel öğeleriyle birlikte yorumlama |
 | [TYT Matematik](TTKB2026_TYT_MATEMATIK.md) | 45 | Döneme bağlı gelir ve giderleri aynı bütçe tablosunda karşılaştırma |
-| [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Eşlik ve benzerlik koşullarının çizimde gerekçelendirilmesi |
+| [TYT Geometri](TTKB2026_TYT_GEOMETRI.md) | 19 | Daire ve daire diliminde Arşimet bağlamı ve doğrulama örneği |
 | [TYT Fizik](TTKB2026_TYT_FIZIK.md) | 24 | Optik çizimlerin ilgili Kopya Kağıdı maddelerine bağlanması |
 | [TYT Kimya](TTKB2026_TYT_KIMYA.md) | 55 | Açık kalan bağ, çözünme ve tanecik çizimlerini ilgili Kağıt maddelerine bağlama |
 | [TYT Biyoloji](TTKB2026_TYT_BIYOLOJI.md) | 36 | AB0 gösterimlerinin eşleştirilmesi ve eşey kromozomlarının gamet seçimi |

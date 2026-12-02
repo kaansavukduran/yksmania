@@ -2,6 +2,7 @@ import { triangleBearingTitle } from "../triangleBearing";
 import { triangleBearingFigure } from "./triangleBearingFigure";
 import { gridSightLinesFigure, gridSightLinesTitle } from "../gridSightLines";
 import { equilateralDistancesFigure, equilateralDistancesTitle } from "../equilateralDistances330";
+import { fixedReachFigure, fixedReachTitle, perimeterTriangleFigure, perimeterTriangleTitle } from "../rightTriangleWorksheet";
 import {
   add,
   ang,
@@ -320,6 +321,17 @@ const temelAcilar: Record<string, FigureDef> = {
 };
 
 const ucgendeAcilar: Record<string, FigureDef> = {
+  "Geometriyi anlatmak için ortak sözcükler": {
+    caption: "∠ABC’de yay, B’deki açıyı gösterir. ABC üçgenini üç kenarı birlikte oluşturur.",
+    alt: "ABC üçgeninde B köşesindeki iç açı bir yay ile işaretli. Yay tek açıyı, kapalı üç kenar üçgeni gösterir.",
+    draw: () => {
+      const A = v(1.3, 3), B = v(0, 0), C = v(5, 0);
+      return {
+        els: [tri(A, B, C, "b"), ang(B, C, A, "∠ABC", { tone: "a", r: 27 }), pt(A, "A", "n"), pt(B, "B", "sw"), pt(C, "C", "se")],
+        readout: ["Zaviye → açı", "Müselles → üçgen"],
+      };
+    },
+  },
   "İki dik uzaklığın toplamı": {
     caption: "P’yi taban boyunca kaydır. ABP ile APC alanları değişir. Eş yan kenarlara inen iki dik uzaklığın toplamı yan yüksekliğe eşit kalır.",
     alt: "AB ve AC beşer birim, BC altı birim olan ikizkenar üçgen. Taban üzerindeki P noktası A ile birleşiyor. P’den AB ve AC’ye iki dik parça çizilmiş.",
@@ -824,6 +836,8 @@ const ucgenEsitsizligi: Record<string, FigureDef> = {
 };
 
 const dikUcgen: Record<string, FigureDef> = {
+  [perimeterTriangleTitle]: perimeterTriangleFigure,
+  [fixedReachTitle]: fixedReachFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",
@@ -1008,6 +1022,48 @@ const dikUcgen: Record<string, FigureDef> = {
 };
 
 const eslikBenzerlik: Record<string, FigureDef> = {
+  "Yükseklik, kenarortay ve açıortayın ölçeği": {
+    caption:
+      "Sağdaki üçgenin ölçeğini değiştir. Dik işaret yüksekliği, kesikli çizgi kenarortayı, açı yayları açıortayı gösterir.",
+    alt: "Solda ABC, sağda A′B′C′ üçgeni. Her tepe karşı tabana bir dikme, bir kenarortay ve bir açıortay ile bağlı.",
+    param: { label: "Sağ / sol uzunluk oranı (%)", min: 50, max: 100, step: 5, init: 50 },
+    draw: (percent) => {
+      const A = v(2, 6), B = v(0, 0), C = v(12, 0);
+      const H = foot(A, B, C);
+      const M = mid(B, C);
+      const K = meet(A, incenter(A, B, C), B, C);
+      const scale = percent / 100;
+      const translate = (point: V) => add(mul(point, scale), v(15, 0));
+
+      function triangle(transform: (point: V) => V, suffix: string): El[] {
+        const [a, b, c, h, m, k] = [A, B, C, H, M, K].map(transform);
+        return [
+          tri(a, b, c),
+          seg(a, h, { tone: "a" }),
+          right(h, c, a),
+          seg(a, m, { tone: "b", dash: true }),
+          seg(a, k, { tone: "c" }),
+          ang(a, b, k, undefined, { tone: "c", r: 12 }),
+          ang(a, k, c, undefined, { tone: "c", r: 12 }),
+          pt(a, `A${suffix}`, "n"),
+          pt(b, `B${suffix}`, "sw"),
+          pt(c, `C${suffix}`, "se"),
+        ];
+      }
+
+      return {
+        els: [...triangle((point) => point, ""), ...triangle(translate, "′")],
+        readout: [
+          ...([["Yükseklik", H], ["Kenarortay", M], ["Açıortay", K]] as const).map(
+            ([label, point]) => `${label} (sol → sağ): ${fmt(dist(A, point), 2)} → ${fmt(dist(translate(A), translate(point)), 2)} birim`,
+          ),
+          scale === 1
+            ? "Oran 1. Üçgenler eş ve karşılıklı uzunluklar aynı."
+            : `Üç karşılıklı uzunluğun sağ / sol oranı ${fmt(scale, 2)}.`,
+        ],
+      };
+    },
+  },
   "Eş yükseklik, farklı alan": {
     caption: "İki kesim tabana paralel. Sürgüyle bir şerit seç ve alanını tepeden biriken iki alanın farkında gör.",
     alt: "Eşkenar üçgen, tabana paralel iki çizgiyle eş yükseklikte üç şeride ayrılmış. Seçilen şerit vurgulanıyor.",

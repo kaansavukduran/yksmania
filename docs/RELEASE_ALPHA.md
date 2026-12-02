@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.0 adayı · Birleştirilmiş geometri ve içerik
+
+TYT Geometri paketleri ve Bugün kartındaki Aion yön düzeltmesi, biriken 0.464.0 içerikleriyle aynı dalda yer alır. [TYT Geometri kaynak denetimi](TTKB2026_TYT_GEOMETRI.md)
+
 # ÖSYM Mania 0.464.0 · Bir uçta iki aynı grup
 
 Çift bağın iki ucundaki grupları tek tek karşılaştır. Son adımda iki metilin cis ve trans ayrımını nasıl engellediğini gör. [Kaynak ve mevcut örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-26)
@@ -467,6 +471,30 @@ Temel Açılar dersinde hedefi hareket ettir. İki görüş çizgisinin engelle 
 # ÖSYM Mania 0.348.0 · TYT Geometri kitapçık sayfaları
 
 Açılar, dikdörtgen ve kare alanı, yamuk ve üçgen konularında 14 yeni resmî soru bağı eklendi. Şekil, cevap anahtarı ve fiziksel sayfa 17 soru için karşılaştırıldı. [Açı ve dörtgen soru tablosu](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+
+# ÖSYM Mania 0.347.6 · Dik üçgende çevre ve iki konum
+
+30°’lik dik üçgende çevreyi ortak çarpana ayır. 2024 TYT Matematik 33’ün iki konumunda ip uzunluğu ile eğik uzaklığı özgün çizimde karşılaştır. [2024 kaynak kaydı](OSYM_TYT_DIK_UCGEN.md#2024-tyt-matematik-33)
+
+# ÖSYM Mania 0.347.5 · Dik prizmayı ölçekli kâğıda çiz
+
+Altı yüzü kareli kâğıda aktar. Ölçeği değiştirip ayrıtları, açınım alanını ve küçük maketin hacmini karşılaştır. [Kazanım](TTKB2026_TYT_GEOMETRI.md#ölçekli-prizma-açınımı)
+
+# ÖSYM Mania 0.347.4 · Aynı iki üçgenden iki dörtgen
+
+Kareyi köşegeninden ayır ve iki parçayı paralelkenar oluşturacak biçimde birleştir. Ders ve Kopya Kağıdı alanı, çevreyi ve dış kenarların değişimini aynı çizimde gösterir. Kubad-Abad motifinden hareketle iki kareyi döndürerek ortak sekizgeni bul. [Kazanım ve kaynak](TTKB2026_TYT_GEOMETRI.md#iki-parçayla-dörtgen)
+
+# ÖSYM Mania 0.347.3 · Üçgende açılar ve geometri terimleri
+
+Ali Kuşçu’nun matematik eseri ve Atatürk’ün Geometri kitabı Üçgende Açılar dersine eklendi. Çizim, tek açının adını bütün üçgenden ayırır ve Kopya Kağıdı’nda da görünür. [Kaynaklar](TTKB2026_TYT_GEOMETRI.md#geometri-terimleri)
+
+# ÖSYM Mania 0.347.2 · Benzer üçgenlerde yardımcı elemanlar
+
+Ölçeği değiştirip iki üçgenin yükseklik, kenarortay ve açıortaylarını karşılaştır. Çizim ve örnek, konu anlatımında ve ayrı Kopya Kağıdı’nda açılır. [Kazanım denetimi](TTKB2026_TYT_GEOMETRI.md#yardımcı-elemanların-ölçeği)
+
+# ÖSYM Mania 0.347.1 · Bugün kartında Aion
+
+Bugün kartında Aion sola dönük. Hikâye ekranlarında sağa dönük. Fare takibi ekranın yönüne göre çalışır.
 
 # ÖSYM Mania 0.347.0 · TYT Katı Cisimler soru kaynakları
 

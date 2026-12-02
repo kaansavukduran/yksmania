@@ -1,5 +1,7 @@
 # Drive görev listesindeki video bağlantıları
 
+2 Aralık 2026. Güncel görev listesindeki 2.162 benzersiz YouTube adresinin tamamı 0.347.1 kaynak kataloğuyla eşleşti. Bu kontrol bağlantı adreslerini kapsar.
+
 1 Aralık 2026. Görev listesindeki 2.162 benzersiz YouTube adresinin tamamı canlı 0.329.0 kaynak kataloğunda bire bir kayıtlıydı. 0.147.0 ile eklenen 79 benzersiz adres, 14 kaynak konu etiketinden 10 dersin toplam 82 video kaydına bağlanıyor. Canlı 320 px tarayıcıda 10 dersin her birini açarak 82 adres ve konu etiketi eşleşmesi doğrulandı. YouTube oynatma durumu ayrı kontroldür.
 
 # Kaynak 031 — görsel geometri ve konuya bağlı videolar

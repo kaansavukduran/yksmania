@@ -979,7 +979,7 @@ test("pixel atlas keeps all 32 planted-foot anchors; pointer and click change po
       exact: true,
     });
   const before = await actor.boundingBox();
-  await expect(actor).toHaveCSS("scale", "-1 1");
+  await expect(actor).toHaveCSS("scale", "1");
   await button.click();
   await expect.poll(() => actor.getAttribute("data-reaction")).not.toBe("idle");
   const first = await actor.getAttribute("data-reaction");
@@ -989,14 +989,15 @@ test("pixel atlas keeps all 32 planted-foot anchors; pointer and click change po
     .poll(() => actor.getAttribute("data-reaction"), { timeout: 4000 })
     .toBe("idle");
   await page.mouse.move(before!.x - 80, before!.y + before!.height * 0.35);
-  await expect(actor).toHaveAttribute("data-frame", "13");
+  await expect(actor).toHaveAttribute("data-frame", "11");
   // The old idle timeout reset Aion's gaze even while the cursor was on-screen.
   await page.waitForTimeout(1300);
-  await expect(actor).toHaveAttribute("data-frame", "13");
-  await page.mouse.move(before!.x + before!.width * 0.95, before!.y + before!.height * 0.35);
   await expect(actor).toHaveAttribute("data-frame", "11");
+  await page.mouse.move(before!.x + before!.width * 0.95, before!.y + before!.height * 0.35);
+  await expect(actor).toHaveAttribute("data-frame", "13");
   expect(await actor.boundingBox()).toEqual(before);
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(actor).toHaveCSS("scale", "1");
   await expect(actor).toHaveAttribute("data-frame", "0");
   await expect(button).toBeDisabled();
   await page.waitForTimeout(300);

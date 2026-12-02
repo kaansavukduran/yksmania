@@ -21,9 +21,11 @@ const gazeBySector = [11, 8, 9, 10, 13, 15, 14, 14, 11];
 export function Aion({
   celebrate = false,
   size = 192,
+  facing = "right",
 }: {
   celebrate?: boolean;
   size?: number;
+  facing?: "left" | "right";
 }) {
   const { state } = useApp();
   const root = useRef<HTMLButtonElement>(null);
@@ -109,7 +111,9 @@ export function Aion({
       const box = root.current?.getBoundingClientRect();
       if (!box || !mouse) return;
       // Convert the pointer to the original sprite coordinates before choosing a gaze frame.
-      const dx = box.right - mouse.clientX - box.width * 0.35;
+      const spriteX =
+        facing === "left" ? mouse.clientX - box.left : box.right - mouse.clientX;
+      const dx = spriteX - box.width * 0.35;
       const dy = mouse.clientY - (box.y + box.height * 0.35);
       const sector = Math.round(Math.atan2(dy, dx) / (Math.PI / 4));
       setGaze(Math.abs(dx) + Math.abs(dy) < 25 ? 12 : gazeBySector[sector + 4]);
@@ -137,7 +141,7 @@ export function Aion({
       window.removeEventListener("blur", reset);
       if (pendingFrame !== undefined) cancelAnimationFrame(pendingFrame);
     };
-  }, [allowed, visible, pageActive]);
+  }, [allowed, visible, pageActive, facing]);
   const shown = allowed ? (reaction ? frame : (gaze ?? frame)) : 0;
   const anchor = atlas.frames[shown];
   const cell = atlas.width / atlas.columns;
@@ -165,6 +169,7 @@ export function Aion({
         className="aion-sprite"
         role="img"
         aria-label="Aion"
+        data-facing={facing}
         data-frame={shown}
         data-gaze={gaze ?? "idle"}
         data-reaction={allowed ? (reaction?.action ?? "idle") : "off"}

@@ -58,6 +58,89 @@ async function open(page: Page, id: string) {
 const triangleChapterFigure =
   '[data-section-figure="Üç köşe bir üçgeni nasıl oluşturur?"] svg';
 
+test("right triangle worksheet models explain the perimeter and fixed reach offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  const perimeter = page.locator('.guide-section figure[data-section-figure="30°’lik dik üçgende çevreden kenara"]');
+  await expect(perimeter).toContainText("kısa kenarı a ile göster");
+  const next = perimeter.getByRole("button", { name: "İleri", exact: true });
+  await next.press("Enter");
+  await expect(perimeter).toContainText("a(3 + √3)");
+  await next.press("Enter");
+  await expect(perimeter).toContainText("hipotenüs 12, alan 18√3");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  const reach = page.locator('.cheat-section figure[data-section-figure="İp aynı uzunlukta kalırken direk uzar"]');
+  await expect(reach).toContainText("Yatay açıklık √(50² − 14²) = 48 cm");
+  await reach.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(reach).toContainText("Yeni direk 64 + 46 = 110 cm. Artış 110 − 60 = 50 cm");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
+test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  const figureSelector = 'figure[data-section-figure="Geometriyi anlatmak için ortak sözcükler"]';
+  await page.goto("./#/lesson?id=tyt-geo-ucgende-acilar-031");
+  const guide = page.locator(".guide-section").filter({ has: page.locator(figureSelector) });
+  await expect(guide).toContainText("Ali Kuşçu’nun er-Risâletü’l-Muhammediyye");
+  await expect(guide).toContainText("Geometri kitabı 1937’de yayımlandı");
+  await expect(guide.getByRole("img")).toHaveAccessibleName(/B köşesindeki iç açı/);
+  await expect(guide.locator(figureSelector)).toContainText("Zaviye → açı");
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-ucgende-acilar-031");
+  await expect(page.locator(`.cheat-section ${figureSelector}`)).toContainText("Müselles → üçgen");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});
+
+test("corresponding triangle lines remain measurable in the lesson and sheet offline", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "matrix");
+  await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
+  await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
+  await expect(page.locator(".save-status")).toContainText("Bu cihazda kaydedildi");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+
+  const title = "Yükseklik, kenarortay ve açıortayın ölçeği";
+  const figureSelector = `figure[data-section-figure="${title}"]`;
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const figure = page.locator(`.guide-section ${figureSelector}`);
+  await expect(figure.getByRole("img")).toHaveAccessibleName(/bir dikme, bir kenarortay ve bir açıortay/);
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 3 birim");
+  const slider = figure.getByRole("slider", { name: /Sağ \/ sol uzunluk oranı/ });
+  await slider.press("ArrowRight");
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 3,3 birim");
+  await slider.press("End");
+  await expect(figure).toContainText("Üçgenler eş ve karşılıklı uzunluklar aynı.");
+  await expect(figure).toContainText("Yükseklik (sol → sağ): 6 → 6 birim");
+  const audit = await new AxeBuilder({ page }).include(`.guide-section ${figureSelector}`).withTags(["wcag2a", "wcag2aa"]).analyze();
+  expect(audit.violations).toEqual([]);
+  await figure.screenshot({ path: info.outputPath("equal-320px.png") });
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${figureSelector}`);
+  await expect(sheet).toContainText("Yükseklik (sol → sağ): 6 → 3 birim");
+  await sheet.getByRole("slider").press("End");
+  await expect(sheet).toContainText("Üçgenler eş ve karşılıklı uzunluklar aynı.");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 async function vertexDragCoordinates(vertex: Locator) {
   return vertex.evaluate((node: SVGCircleElement) => {
     const matrix = node.getScreenCTM();

@@ -150,6 +150,11 @@ test("paragraph evidence and the independent prompt fit a narrow large-text view
   await page.emulateMedia({ reducedMotion: "reduce" });
   await prepare(page, true);
   await context.setOffline(true);
+  await page.goto("./#/today");
+  const todayMascot = page.locator(".hero-art").getByRole("img", { name: "Aion", exact: true });
+  await expect(todayMascot).toBeVisible();
+  await expect(todayMascot).toHaveCSS("scale", "1");
+  await expect(todayMascot).toHaveAttribute("data-frame", "0");
   await page.goto("./#/academy");
   const mascot = page.locator(".academy-mascot").getByRole("img", { name: "Aion", exact: true });
   await expect(mascot).toBeVisible();
