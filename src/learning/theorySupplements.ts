@@ -12,6 +12,7 @@ import { coordinateMapSupplements } from "./coordinateMaps";
 import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "./solidMeasurements";
 import { chargeChainSupplement } from "./chargeSignChain";
+import { threeMediaSupplement } from "./threeMediaRefraction";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
@@ -392,6 +393,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
   ...depth215Supplements,
   ...depth216Supplements,

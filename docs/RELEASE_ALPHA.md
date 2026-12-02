@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.435.0 · Üç ortam ve sınır açısı
+
+Normale yaklaşan ve uzaklaşan iki ışından ortamları sırala. Son adımda L’nin kırıcılığını değiştirip kırılmayı, ara yüzey boyunca ilerlemeyi ve tam yansımayı gör. Aynı örnek Kopya Kağıdı’nda açılır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-ortamda-kırılma-ve-tam-yansıma)
+
 # ÖSYM Mania 0.434.0 · İtme ve çekmede yük işareti
 
 Önce iten çifti, sonra çeken çifti çizimde izle. İlk kürenin işaretini değiştirip aynı yönleri koruyan ikinci dizilimi bul. İki satırı çözüm ve Kopya Kağıdı’nda karşılaştır. [Kitapçık ve öğretim karşılığı](TTKB2026_TYT_FIZIK.md#üç-kürede-iki-uygun-işaret-dizilimi)

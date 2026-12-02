@@ -49,3 +49,7 @@ Bu denetim yerel kaynak ve çalışma ağacını salt okunur kullandı. ÖSYM ki
 ## Üç kürede iki uygun işaret dizilimi
 
 2018 TYT Fen Bilimleri 5, K–L itmesi ve L–M çekmesine uyan işaretleri tabloyla sorar. Resmî seçenekler arasındaki uygun satır D, (−, −, +). 0.434.0 adayındaki öğretim örneği cisimlerin ikili kuvvet yönlerini çizer. K’nin işareti değişince iki geçerli dizilim, (+, +, −) ve (−, −, +), aynı kuvvet yönleriyle okunur. İki satır Durgun Elektrik dersi, çözümü ve Kopya Kağıdı’nda yer alır. [Resmî soru, fiziksel s.35](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=35) · [Resmî anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+## Üç ortamda kırılma ve tam yansıma
+
+2018 TYT Fen Bilimleri 7’de iki kaynak ışın çizimi ve dört yol olasılığı vardır. K’den L’ye yaklaşma ve K’den M’ye uzaklaşma, L > K > M sırasını verir. Uygun yollar II, III ve IV, anahtar E. 0.435.0 adayının ders ve Kopya Kağıdı örneği ortak gelme açısını korur. L’nin üç örnek kırıcılığı ile son geçişte normalden uzaklaşma, ara yüzey boyunca ilerleme ve tam yansıma çizilir. Örnek, kırıcılık sırasını ve sınırın göreli konumunu ayrı öğretir. [Resmî soru, fiziksel s.36](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=36) · [Resmî anahtar, fiziksel s.42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)

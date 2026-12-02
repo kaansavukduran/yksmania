@@ -1,8 +1,8 @@
 {
-  "version": "0.434.0",
+  "version": "0.435.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Durgun Elektrik’te üç kürenin yük işaretini değiştir. Okları, iki uygun işaret dizilimini ve Kopya Kağıdı’ndaki çözümü incele.",
-    "en": "Flip the charges of three spheres, compare the force arrows, and inspect both valid sign combinations."
+    "tr": "Işığın K, L ve M ortamlarından geçişini izle. Kırılmayı, sınır açısını ve tam yansımayı Kopya Kağıdı’nda da karşılaştır.",
+    "en": "Compare refraction, the critical angle, and total internal reflection at three optical interfaces."
   }
 }
