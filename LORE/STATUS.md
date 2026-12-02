@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.459.0 adayı fotoelektrikte elektronun kopması ve anoda ulaşması için gereken iki koşulu aynı şekil ve Kopya Kağıdı çözümüyle gösterir. [2026 AYT Fen 13](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-13)
 - 0.458.0 adayı Doppler dersinde aynı yönde giden servis ve sürücüyü beş konum ve hız örneğiyle karşılaştırır. [2026 AYT Fen 11](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-11)
 - 0.457.0 adayı mevcut AYT yay kartına işaretli konum ekseni, ipucu ve üç çözüm tablosu bağlar. [Kazanım](../docs/TTKB2026_AYT_FIZIK.md#yayda-konuma-bağlı-sürat)
 - 0.456.0 adayı AYT Fizik’te dört sarkaç konumunu aynı hareket geometrisi ve enerji hesabından çizer. Çözümlü örneği Kopya Kağıdı’nda da açılır. [Kaynak karşılaştırması](../docs/OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-10)

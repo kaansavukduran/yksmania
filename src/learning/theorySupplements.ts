@@ -1,4 +1,5 @@
 import { photoelectricReview } from "./photoelectricReview";
+import { photoelectricArrivalSupplement } from "./photoelectricArrival";
 import { functionTransformationSupplement } from "./functionTransformationTeaching";
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
@@ -525,7 +526,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Ebeveyn çiftini değiştir, ardından seçili kutuya gelen iki aleli oku. AA ebeveyn yalnız A gameti verir. Kenarda A’nın iki kez yazılması, eş paylı dört kutuyu korur."],
     summary: "Bir gamet her ebeveynden gelir. Aynı genotipi veren kutuları say. Tam baskınlıkta AA ve Aa görünüşlerini birlikte say.",
   }, ...depth215Supplements["mendel-genetigi"]],
-  "fotoelektrik-olay": photoelectricReview,
+  "fotoelektrik-olay": [...photoelectricReview, photoelectricArrivalSupplement],
   "elektrik-akimi": [{
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",

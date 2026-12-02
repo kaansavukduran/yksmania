@@ -1,0 +1,33 @@
+import { expect, test } from "@playwright/test";
+import { photoelectricArrivalExampleTitle, photoelectricArrivalTitle } from "../../src/learning/photoelectricArrival";
+import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("fotoelektrikte kopmama ile ters gerilimde geri dönmeyi ayrı gösterir", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=fotoelektrik-olay");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").press("Enter");
+  await contents.getByRole("button", { name: photoelectricArrivalTitle, exact: true }).press("Enter");
+  const selector = `[data-section-figure="${photoelectricArrivalTitle}"]`;
+  const model = page.locator(selector).first();
+  const forward = model.getByRole("button", { name: "İleri", exact: true });
+  await expect(model).toContainText("Katottan elektron kopmaz. Akım yok.");
+  await forward.press("Enter");
+  await expect(model).toContainText("Elektron kopar. Ters gerilim anoda ulaşmasını engeller. Akım yok.");
+  await captureStudyDiagram(page, model.getByRole("img"), info.outputPath("elektron-geri-doner.png"));
+  await forward.press("Enter");
+  await expect(model).toContainText("En hızlı elektron anoda 0,2 eV ile ulaşır.");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-401");
+  const example = page.locator(".worked-example").filter({ hasText: photoelectricArrivalExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img").first()).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

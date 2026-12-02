@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.459.0 · Fotoelektrikte kopma ve varış
+
+Elektronun çıkmadığı, çıkıp döndüğü ve anoda ulaştığı üç durumu seç. Fotoelektrik dersinde ve Kopya Kağıdı’nda aynı enerji ve gerilim değerleriyle karşılaştır. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-13)
+
 # ÖSYM Mania 0.458.0 · Aynı yönde giderken Doppler
 
 Önde veya arkada giden sürücüyü seç. İki araç arasındaki açıklığı ve duyulan sesi beş durumda karşılaştır. Aynı çözüm Kopya Kağıdı’nda açılır. [Kaynak ve özgün örnek](OSYM_2025_2026_AYT_KITAPCIKLARI.md#2026-ayt-fen-11)

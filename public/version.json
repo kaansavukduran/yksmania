@@ -1,8 +1,8 @@
 {
-  "version": "0.458.0",
+  "version": "0.459.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doppler dersinde aynı yönde giden araçları seç. Aralık değişirken duyulan sesi ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Choose vehicles travelling in the same direction and compare the pitch as their gap changes in the Doppler lesson and review sheet."
+    "tr": "Fotoelektrikte kopma ve anoda ulaşma koşullarını üç görsel adımda karşılaştır. Aynı örneği Kopya Kağıdı’nda aç.",
+    "en": "Compare electron emission and anode arrival in three visual steps, then open the same worked example in the review sheet."
   }
 }
