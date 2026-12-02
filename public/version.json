@@ -1,8 +1,8 @@
 {
-  "version": "0.465.4",
+  "version": "0.465.5",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik üçgende verilen kenarlardan alanı, ikizkenar üçgende verilen alandan hipotenüsü bul. Aynı çizimi ders ve Kopya Kağıdı’nda kullan.",
-    "en": "Find area from the sides of a right triangle, then find the hypotenuse from an isosceles right triangle’s area. Use the same diagram in the lesson and cheat sheet."
+    "tr": "Binom katsayısının iki komşudan nasıl oluştuğunu gör. Aynı sayıyı hece dizilişlerinde, iki terimli açılımda ve kuvvet hesabında kullan.",
+    "en": "See how a binomial coefficient comes from two neighbors. Use the same number to count syllable arrangements, expand a binomial, and check a power."
   }
 }

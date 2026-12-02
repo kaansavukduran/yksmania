@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.465.5 adayı · Binom katsayısının üç kullanımı
+
+İki uzun hecenin yerlerini say, aynı katsayıyı açılımda ve bir kuvvet hesabında oku. Hindistan, Çin, İslam matematiği ve Pascal’ın tarihsel bağları ders ve Kopya Kağıdı’nda açılır. [Kaynak karşılaştırması](TTKB2026_TYT_MATEMATIK.md#binom-katsayılarının-tarihsel-bağlamı)
+
 # ÖSYM Mania 0.465.4 adayı · Dik üçgende alandan ve kenardan başla
 
 Önce hipotenüsle bir dik kenardan alanı bul. İkinci çizimde alanı verilen ikizkenar dik üçgenin hipotenüsüne ulaş. Eğik yol örneği sinüs ve tanjantın paydalarını karşılaştırır. [Kaynak karşılaştırması](TTKB2026_TYT_GEOMETRI.md#dik-üçgenler--alandan-uzunluğa)

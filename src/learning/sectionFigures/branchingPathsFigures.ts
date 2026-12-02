@@ -2,6 +2,7 @@ import {
   branchingOrderTitle, orderEdges, orderRanks, staircaseCounts, staircasePathsTitle, type OrderNode,
 } from "../branchingPaths";
 import { circle, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
+import { binomialHistoryFigure, binomialHistoryTitle } from "../binomialHistory";
 import { cell } from "./mathFigures060TytKit";
 
 const staircase: FigureDef = {
@@ -64,6 +65,6 @@ const orderModel: FigureDef = {
 };
 
 export const branchingPathsFigures = {
-  "tyt-mat-binom-kaynak-035": { [staircasePathsTitle]: staircase },
+  "tyt-mat-binom-kaynak-035": { [staircasePathsTitle]: staircase, [binomialHistoryTitle]: binomialHistoryFigure },
   "basit-esitsizlikler": { [branchingOrderTitle]: orderModel },
 };

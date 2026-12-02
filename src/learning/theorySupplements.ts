@@ -63,6 +63,7 @@ import { tileMotifSupplement } from "./tileMotif";
 import { prismScalePaperSupplement } from "./prismScalePaper";
 import { fixedReachSupplement, perimeterTriangleSupplement, triangleAreaCasesSupplement } from "./rightTriangleWorksheet";
 import { componentSupplement, ratioRepairSupplement } from "./rightTriangleTrig";
+import { binomialHistorySupplement } from "./binomialHistory";
 import { projectionHeightsSupplement } from "./rightTriangleHeights";
 import { electionProceduresSupplement } from "./electionProcedures338";
 import { postwarAlignmentSupplement, postwarEconomySupplement } from "./postwarPolicy339";
@@ -1189,7 +1190,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Her varış için üst iki komşunun yol sayılarını topla. Aynı adım sırasındaki bütün varışları topladığında 2ⁿ yol elde edilir.",
     appendSection: true,
     examples: [staircasePathsExample],
-  }],
+  }, binomialHistorySupplement],
   "tyt-mat-olasilik-kaynak-036": [{
     title: "Yeni bilgi geldiğinde paydayı değiştir",
     figureTitle: "Yeni bilgi geldiğinde paydayı değiştir",
