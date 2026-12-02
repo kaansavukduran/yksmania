@@ -11,6 +11,7 @@ import { altitudeConditionFigure, altitudeConditionTitle, changedAngleFigure, ch
 import { paperFoldFigure, paperFoldTitle, scaleFromVertexFigure, scaleFromVertexTitle } from "../similarityWorksheet";
 import { similarityMethodsFigure, similarityMethodsTitle } from "../similarityMethods";
 import { similarityApplicationsFigure, similarityApplicationsTitle } from "../similarityApplications";
+import { includedAngleFigure, includedAngleTitle } from "../similarityConditions";
 import {
   add,
   ang,
@@ -1286,10 +1287,10 @@ const eslikBenzerlik: Record<string, FigureDef> = {
     steps: ["Yalnız ters açılar", "AB ∥ DC eklenince"],
     draw: (_, step) => {
       const O = v(0, 0);
-      const A = v(-3, 2);
-      const B = v(1, 2);
-      const C = v(-1.5, -3);
-      const D = v(4.5, -3);
+      const A = v(-3.6, 4.8);
+      const B = v(0.4, 4.8);
+      const C = mul(B, step === 1 ? -2.5 : -1.65);
+      const D = mul(A, -2.5);
       const els: El[] = [
         tri(O, A, B),
         tri(O, C, D),
@@ -1307,12 +1308,13 @@ const eslikBenzerlik: Record<string, FigureDef> = {
           par(C, D, 1, "muted"),
           ang(A, O, B, undefined, { tone: "b", fill: true, r: 22 }),
           ang(D, C, O, undefined, { tone: "b", fill: true, r: 22 }),
+          dim(A, B, "4", O), dim(C, D, "10", O), dim(O, A, "6", B), dim(O, D, "15", C),
         );
       return {
         els,
         readout:
           step === 1
-            ? ["İki açı çifti eşit ⇒ OAB ∼ OCD (AA)"]
+            ? ["İki açı çifti eşit ⇒ OAB ∼ OCD (AA)", "CD/AB = 10/4. OC = 6 · 10/4 = 15 birim."]
             : ["Tek açı çifti benzerlik için yetmez"],
       };
     },
@@ -1471,6 +1473,7 @@ const eslikBenzerlik: Record<string, FigureDef> = {
   [paperFoldTitle]: paperFoldFigure,
   [similarityMethodsTitle]: similarityMethodsFigure,
   [similarityApplicationsTitle]: similarityApplicationsFigure,
+  [includedAngleTitle]: includedAngleFigure,
 };
 
 const merkezSteps = ["Kenarortay", "Açıortay", "Yükseklik", "Kenar orta dikmesi", "Hepsi birlikte"];

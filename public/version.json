@@ -1,8 +1,8 @@
 {
-  "version": "0.469.0",
+  "version": "0.470.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Benzerlikte dört kısa prova dene. Eksik kenarı, paralel çizgiyi ve alanı hesapla. İpucu ve cevap sırayla açılır.",
-    "en": "Work through four similarity exercises with separate hints and answers."
+    "tr": "Paralellik eklenince ikinci açıyı bul. Aradaki açı aynı kalırken bir kenarı değiştir ve benzerlik koşulunu denetle.",
+    "en": "Find the second matching angle, then change a side length and test the side-angle-side condition."
   }
 }

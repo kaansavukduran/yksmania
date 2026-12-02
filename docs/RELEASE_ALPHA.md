@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.470.0 adayı · Benzerlik koşulunu dene
+
+Kesişen doğrularda paralel taban eklendiğinde 4 ve 10’luk tabanları karşılaştır. İki kenar oranı değişince aynı 60° açının nereye kadar yeterli olduğunu gör. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--açı-ve-kenar-koşulları)
+
 # ÖSYM Mania 0.469.0 adayı · Benzerlik provası
 
 Paralel kesit, kenar parçası, alan farkı ve çevreden alan hesabını puansız dene. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#üçgende-benzerlik--parça-ve-alan-provası)

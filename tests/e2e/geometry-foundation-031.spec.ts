@@ -455,6 +455,38 @@ test("similarity practice with exact source givens separates hint and answer off
   expect(learning(await stored(page))).toEqual(before);
 });
 
+test("similarity changes the geometric givens before accepting AA or SAS offline", async ({ page, context }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/settings");
+  await setThemePreference(page, "dark");
+  const before = learning(await stored(page));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await page.goto("./#/lesson?id=tyt-geo-eslik-benzerlik-031");
+  const aa = page.locator('.guide-section figure[data-section-figure="Benzerliği hangi veriler kanıtlar?"]');
+  await expect(aa).toContainText("Tek açı çifti benzerlik için yetmez");
+  await aa.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(aa).toContainText("OC = 6 · 10/4 = 15 birim");
+  const selector = 'figure[data-section-figure="Aynı açıyla iki kenar oranını denetle"]';
+  const sas = page.locator(`.guide-section ${selector}`);
+  await expect(sas).toContainText("4/2 = 6/3 = 2");
+  await sas.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(sas).toContainText("Sağ üçüncü kenar 2√7");
+  await sas.getByRole("slider", { name: "Sağdaki taban" }).press("Home");
+  await expect(sas).toContainText("5/3 oranı farklı");
+  await expect(sas).toContainText("Sağ üçüncü kenar √21");
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031");
+  const sheet = page.locator(`.cheat-section ${selector}`);
+  await expect(sheet).toContainText("KAK benzerliği var");
+  const methodTable = page.getByRole("table").filter({ hasText: "40° + 60° + 80°" });
+  await expect(methodTable.getByRole("row")).toHaveCount(5);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  expect(learning(await stored(page))).toEqual(before);
+});
+
 test("the historical geometry terms identify the correct parts of the drawing offline", async ({ page, context }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto("./#/settings");

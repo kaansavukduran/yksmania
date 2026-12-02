@@ -122,3 +122,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ## Üçgende Benzerlik · parça ve alan provası
 
 0.469.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 4’teki azaltılmış çevre–alan uygulamasını ve fiziksel s. 5 G1, G2, F maddelerini işler. Kalan kenar 4, iki alan 36 ve 100, kesit 6, çevreden hesaplanan büyük alan 37,5. İpucu ve cevap ayrı açılır. Çizim, ilgili kenarları ve alanları aynı orandan üretir. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)
+
+## Üçgende Benzerlik · açı ve kenar koşulları
+
+0.470.0 adayı Üçgende Benzerlik Kopya Kağıdı 5.1 fiziksel s. 7 ve 8’deki AA, KAK, alan ve parça yöntemlerini karşılaştırır. Kesişen doğrularda tabanlar ilk konumda farklı doğrultularda, ikinci konumda paraleldir. 4 ve 10 tabanlarına göre 6’nın karşılığı 15 olur. 60° örneğinde 2–3 ve 4–6 benzerken üçüncü kenarlar √7 ve 2√7. 4–5 örneğinde 5/3 ile 4/2 farklılaşır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-eslik-benzerlik-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031)

@@ -29,6 +29,25 @@ const answer = (unit: number, number: number) => {
 };
 
 describe("031 temel geometri: bağımsız öğretim ve matematik denetimi", () => {
+  it("adds actual parallel bases and exact scale only at the second AA stage", () => {
+    const figure = geometryFigures031["tyt-geo-eslik-benzerlik-031"]["Benzerliği hangi veriler kanıtlar?"];
+    for (const step of [0, 1]) {
+      const [upper, lower] = figure.draw(0, step).els.filter((element) => element.k === "poly");
+      const [O, A, B] = upper.ps;
+      const [, D, C] = lower.ps;
+      expect(A[1]).toBe(B[1]);
+      expect(dist(A, B)).toBeCloseTo(4, 10);
+      expect(dist(O, A)).toBeCloseTo(6, 10);
+      expect(dist(O, C)).toBeCloseTo(15, 10);
+      if (step === 0) expect(C[1]).not.toBe(D[1]);
+      else {
+        expect(C[1]).toBe(D[1]);
+        expect(dist(C, D)).toBeCloseTo(10, 10);
+        expect(dist(O, C) / dist(O, A)).toBeCloseTo(dist(C, D) / dist(A, B), 10);
+      }
+    }
+  });
+
   it("keeps only positive intersections on the ray for the nonincluded angle", () => {
     const figure = geometryFigures031["tyt-geo-eslik-benzerlik-031"]["Arada olmayan açı iki üçgene izin verebilir"];
     for (const [radius, count] of [[2, 0], [2.5, 1], [4, 2], [5, 1], [5.5, 1]]) {
