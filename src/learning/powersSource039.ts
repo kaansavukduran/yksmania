@@ -2,6 +2,8 @@ import { txt, type Lesson, type Question } from "../domain/model";
 import type { QuestionGuidance } from "../domain/questionHelpModel";
 import type { LessonGuide, GuideSection, WorkedExample } from "./guides/types";
 import type { CheatSheet, CheatSection } from "./cheatsheetContent";
+const powersScaleFromSourceTitle = "Günlük veriden okul başına miktara geç";
+
 interface Powers039Item extends QuestionGuidance {
   code: string;
   prompt: string;
@@ -345,6 +347,7 @@ export const powersSource039Pack: Powers039Pack = {
     {
       code: "S38",
       title: "Günlük veriyi birim başına ölçekle",
+      figureTitle: powersScaleFromSourceTitle,
       paragraphs: [
         "2019 MSÜ Temel Matematik 2. sorudaki verilerle çözüm kurgusu: günlük 6 milyon ekmek üzerinden üç günde 18 milyon ekmek eder. Üç günlük eşdeğer iki okula karşılık geldiğinden okul başına 9 milyon ekmek bulunur. 81 okul için 81·9·10⁶=729·10⁶ gerekir. Önce günlük toplamı üç güne çıkar, sonra iki okula böl, ardından okul sayısıyla çarp.",
         "81=3⁴ ve 9=3² olduğundan 81·9·10⁶=3⁶·10⁶=(3·10)⁶=30⁶=729 000 000. Standart bilimsel yazım 7,29×10⁸’dir. Kontrol için toplamı okul başına 9 milyona böl; 81 okul elde edersin. Resmî kitapçık PDF 24. sayfa, basılı 22’de E sonucunu gösterir. 8,1×10⁸ ise bu derste ayrı bir normalleştirme ve sayı doğrusu örneğidir.",
@@ -3007,6 +3010,7 @@ export const powersSource039Pack: Powers039Pack = {
     },
     {
       title: "Birim başına ölçekleme ve geri kontrol",
+      figureTitle: powersScaleFromSourceTitle,
       text: [
         "Önce gün sayısıyla toplamı bul, sonra karşılık gelen birim sayısına böl. Bulduğun birim başı değeri hedef birim sayısıyla çarp.",
         "Okul başına 9 milyon ve 81 okul için 81·9·10⁶=30⁶=7,29×10⁸. Kontrol: toplam / okul başına miktar = 81 okul.",

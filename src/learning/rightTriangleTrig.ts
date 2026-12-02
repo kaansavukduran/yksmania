@@ -2,6 +2,7 @@ import { ang, dim, poly, right, v, type FigureDef } from "./sectionFigures/figur
 
 export const componentTitle = "Eğik uzunluğu iki dik bileşene ayır";
 export const ratioRepairTitle = "Tanjantta doğru paydayı seç";
+export const ratioGivensTitle = "5–12–13 üçgeninin üç kenarı";
 export const ladderTitle = "Merdivenin boyu sabit, açısı değişiyor";
 
 function componentModel(length: number, unit: string, caption: string, alt: string): FigureDef {
@@ -52,6 +53,27 @@ export const ladderFigure = componentModel(10, "m",
   "On metrelik merdiveni önce 30°, ardından 60° konumuna getir.",
   "Merdiven 10 metre uzunluğunda. Soldaki açı zeminle ölçülür. Sağa doğru yatay uzaklık ve uçtaki düşey yükseklik bir dik üçgen oluşturur.",
 );
+
+export const ratioGivensFigure: FigureDef = {
+  caption: "Örnekte üç uzunluk sabit. θ’ya göre iki dik kenarın hangisi karşıda, hangisi komşu, işaretle.",
+  alt: "Soldaki teta açısının karşısındaki dik kenar 5, komşu dik kenar 12 ve hipotenüs 13 birim.",
+  draw: () => {
+    const origin = v(0, 0);
+    const foot = v(12, 0);
+    const tip = v(12, 5);
+    return {
+      els: [
+        poly([origin, foot, tip], { fill: "a" }),
+        right(foot, origin, tip),
+        ang(origin, foot, tip, "θ", { tone: "a", r: 42 }),
+        dim(foot, tip, "5", origin, "c"),
+        dim(origin, foot, "12", tip, "a"),
+        dim(origin, tip, "13", foot, "b"),
+      ],
+      readout: ["Karşı dik kenar 5, komşu dik kenar 12, hipotenüs 13 birim."],
+    };
+  },
+};
 
 export const ratioRepairFigure: FigureDef = {
   caption: "Açıyı işaretle ve tanjant ile kosinüsün paydalarını çizimde karşılaştır.",
@@ -127,7 +149,7 @@ export const ratioRepairSupplement = {
     prompt: "5–12–13 dik üçgeninde θ, 5 birimlik kenarın karşısında. sin θ = __/13 ve tan θ = __/__ ifadelerini tamamla.",
     strategy: "İki oranda pay aynı karşı dik kenar. Paydaları şekle bakarak ayır.",
     steps: [
-      { label: "Verilenleri işaretle", explanation: "13 hipotenüstür. θ’nın karşısı 5, komşu dik kenarı 12 birimdir.", figureTitle: "Dik yolda eğim ve uzunluk" },
+      { label: "Verilenleri işaretle", explanation: "13 hipotenüstür. θ’nın karşısı 5, komşu dik kenarı 12 birimdir.", figureTitle: ratioGivensTitle },
       { label: "Sinüsün paydasını seç", expression: "sin θ = 5/13", explanation: "Karşı dik kenarı hipotenüse böl." },
       { label: "Tanjantın paydasını seç", expression: "tan θ = 5/12", explanation: "Karşı dik kenarı komşu dik kenara böl." },
     ],

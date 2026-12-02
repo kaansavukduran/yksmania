@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { powersScaleFromSource } from "../src/learning/sectionFigures/powersScaleFromSource";
 import {
   power039Fraction as F, power039IntegerPower, power039Anatomy,
   power039Laws, power039SameExponent, power039PrimeSubstitution,
@@ -68,4 +69,21 @@ it("ignores corrupt restored controls without writing or accepting impossible mo
   expect(restoredPower039Value("PowersSource039Lab.mode","unknown","anatomy")).toBe("anatomy");
   expect(restoredPower039Value("Anatomy.outside",true,false)).toBe(true);
   expect(restoredPower039Value("Anatomy.outside","true",false)).toBe(false);
+});
+
+it("rebuilds the two official givens and scales only after finding the amount per school", () => {
+  const stem = powersScaleFromSource.draw(81, 0, -1);
+  expect(stem.els.filter((el) => el.k === "text").map((el) => el.s)).toEqual([
+    "Kamu spotunun verileri", "6 milyon ekmek / gün", "3 günlük miktar → 2 okul",
+  ]);
+  expect(stem.readout?.join(" ")).not.toMatch(/729|30⁶/);
+  const split = powersScaleFromSource.draw(81, 1, -1);
+  expect(split.els.filter((el) => el.k === "text" && el.s === "9 milyon")).toHaveLength(2);
+  for (const [schools, millions, scientific] of [[1, 9, "9 × 10⁶"], [2, 18, "1,8 × 10⁷"], [81, 729, "7,29 × 10⁸"]] as const) {
+    expect(millions).toBe(6 * 3 / 2 * schools);
+    const scaled = powersScaleFromSource.draw(schools, 2, -1);
+    expect(scaled.els.filter((el) => el.k === "text").map((el) => el.s)).toContain(`${millions} milyon ekmek`);
+    expect(scaled.readout?.[0]).toContain(scientific);
+  }
+  expect(729 * 10 ** 6).toBe(30 ** 6);
 });

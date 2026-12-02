@@ -24,6 +24,14 @@ test("dik üçgenin özeti, ÖSYM kaynak bağı ve görselli çözümü gerçek 
   const sheetModel = page.locator('[data-section-figure="Dik yolda eğim ve uzunluk"]');
   await expect(sheetModel).toContainText("= 13 m");
   await sheetModel.getByRole("slider", { name: /Dikey yükselme/ }).press("End");
+  const ratioExample = page.locator(".cheat-examples > details").filter({
+    has: page.getByText("Aynı karşı kenarla iki farklı oran", { exact: true }),
+  });
+  await ratioExample.getByText("Aynı karşı kenarla iki farklı oran", { exact: true }).click();
+  await ratioExample.getByText("Çözümü adım adım gör", { exact: true }).click();
+  const ratioGiven = page.locator('figure[data-section-figure="5–12–13 üçgeninin üç kenarı"]');
+  await expect(ratioGiven.getByRole("img")).toHaveAccessibleName(/komşu dik kenar 12.*hipotenüs 13/);
+  await expect(ratioGiven.getByRole("slider")).toHaveCount(0);
   await expect(sheetModel).toContainText("= 15 m");
 
   await page.goto(`/#/lesson?id=${lesson}`);

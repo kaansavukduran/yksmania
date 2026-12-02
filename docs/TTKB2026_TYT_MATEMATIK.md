@@ -99,3 +99,7 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 0.404.0 adayında fiziksel 127, 9.3.2.1’in 15’e bölünebilme maddesi işlendi. 28□ ve 24□ için son basamak değişir. Rakam toplamı ve son basamak kontrolleri ortak hesapla şekil, tablo ve örneğe gider. 243 yalnız 3, 245 yalnız 5, 240 ve 285 ikisini birden sağlar. [Öğrenci akışı](../tests/e2e/divisibility-fifteen.spec.ts) · [TTKB fiziksel 127](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=127)
 
 0.405.0 adayında asal bölen adayları ile koşula göre tanımlı bölme işlemi iki ayrı öğrenci modelinde denetlendi. Her model kendi örneği, tablo ve Kopya Kağıdı bağlantısıyla açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-asal-bölen-ve-tanımlı-işlem) · [Öğrenci akışı](../tests/e2e/number-condition-cases.spec.ts)
+
+### Üslü Sayılar · Günlük veriden birim başına
+
+0.474.1, Üslü Sayılar 1.3.0 kâğıdının fiziksel 9. sayfası ile 2019 MSÜ Temel Matematik 2. sorusunun fiziksel 24., basılı 22. sayfasını karşılaştırır. Kamu spotunun iki verisi aynı çizime alındı. Bir okulun karşılığı ile farklı hedef okul sayıları üç adımda açılır. ÖSYM kitapçığında cevap E ve değer 30⁶ olarak görülür. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2019/MSU/internetkitapcigi07042019.pdf#page=24)

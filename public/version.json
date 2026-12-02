@@ -1,8 +1,8 @@
 {
-  "version": "0.474.0",
+  "version": "0.474.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Eş doğru parçalarını ve açıları adım adım karşılaştır. Ölçeği değiştirerek eşkenar üçgen ve çemberlerin hangi ölçülerinin birlikte değiştiğini çizimde izle.",
-    "en": "Compare equal segments and angles, then change the scale of equilateral triangles and circles."
+    "tr": "Üçgenlerde eşlik ve benzerliği yeni çizimlerle karşılaştır. Üslü Sayılar’da bir kamu spotunun iki verisini birleştir ve okul sayısını değiştirerek toplamı denetle.",
+    "en": "Explore triangle congruence, similarity, and per-unit scaling using the two givens from an official practice source."
   }
 }

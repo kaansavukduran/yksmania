@@ -1,3 +1,4 @@
+import { powersScaleFromSource } from "./powersScaleFromSource";
 import { power039Fraction, power039Scalar, power039ScientificInput } from "../powersSource039Model";
 import { pt, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { cell, frac, nf, pad, rect, sup, tn } from "./mathFigures062TytKit";
@@ -411,6 +412,7 @@ export const mathFigures062TytRational: Record<string, Record<string, FigureDef>
   },
   "tyt-mat-uslu-sayilar-kaynak-039": {
     "Normalleştirirken miktarı korumak": scientificNormalization,
+    "Günlük veriden okul başına miktara geç": powersScaleFromSource,
     "Negatif üs: karşılık, eksi sonuç değil": ladderPow,
     "İç içe kuvvet: çarpım nerede ortaya çıkar?": nested,
     "Asal tabana geçmek neden işe yarar?": primeBase,

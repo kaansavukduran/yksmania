@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.474.1 adayı · Birim başına ölçek
+
+Bir kamu spotundaki iki veriyi kullan. Bir okul başına gereken miktarı bul ve hedef okul sayısını değiştir. Dik üçgen örneğindeki 5, 12 ve 13 ölçüsü artık örnek çiziminde sabittir. [Kaynak ve uygulama](TTKB2026_TYT_MATEMATIK.md#üslü-sayılar--günlük-veriden-birim-başına)
+
 # ÖSYM Mania 0.474.0 adayı · Açı ve şekil ölçeği
 
 Eş açıların açıklığını karşılaştır. Aynı ölçeği eşkenar üçgene ve çembere uygulayarak hangi ölçülerin değiştiğini izle. [Kaynak ve uygulama](TTKB2026_TYT_GEOMETRI.md#eş-ölçüler-ve-şekil-ölçeği--ogm)
