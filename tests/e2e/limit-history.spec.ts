@@ -1,0 +1,41 @@
+import { expect, test } from "@playwright/test";
+import { limitHistoryExampleTitle, limitHistoryTitle } from "../../src/learning/limitHistory";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("çokgen çembere yaklaşırken alan farkı ve tarihsel bağ çevrimdışı görülür", async ({ page, context }, info) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  await page.goto("./#/lesson?id=ayt-limit-sureklilik");
+  const contents = page.locator(".guide-contents details");
+  if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
+  await contents.getByRole("button", { name: limitHistoryTitle, exact: true }).click();
+  await expect(page.getByText(/Cauchy, 1821’de Cours d’analyse/)).toBeVisible();
+  await expect(page.getByText(/Kâmûs-ı Riyâziyyât’ı matematik terimlerini/)).toBeVisible();
+  const selector = `[data-section-figure="${limitHistoryTitle}"]`;
+  const figure = page.locator(selector).first();
+  const slider = figure.getByRole("slider", { name: "Kenar sayısı", exact: true });
+  await expect(figure).toContainText("12 kenar, 12 eş üçgen.");
+  await expect(figure).toContainText("Eksik alan yaklaşık 0,1416 birim².");
+  await slider.press("Home");
+  await expect(figure).toContainText("Çokgenin alanı 2 birim².");
+  const diagram = figure.getByRole("img");
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("ic-kare-320.png") });
+  await slider.press("End");
+  await expect(figure).toContainText("Eksik alan yaklaşık 0,0358 birim².");
+  expect((await page.evaluate(svgLayoutAudit, { scope: selector, explore: true })).issues).toEqual([]);
+  await diagram.evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
+  await diagram.screenshot({ path: info.outputPath("ic-cokgen-320.png") });
+
+  await page.goto("./#/cheatsheets?topic=detail-474");
+  const example = page.locator(".worked-example").filter({ hasText: limitHistoryExampleTitle });
+  await example.locator(":scope > summary").press("Enter");
+  await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+  await expect(example.locator(selector).getByRole("img")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+});

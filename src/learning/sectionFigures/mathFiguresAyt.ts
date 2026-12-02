@@ -1,5 +1,6 @@
 import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
+import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
 
 /*
  * AYT Matematik: limit, türev, belirli integral, logaritma. Every curve is
@@ -246,12 +247,36 @@ const continuityJoints: FigureDef = {
   },
 };
 
+const limitHistory: FigureDef = {
+  caption: "Kenar sayısını artır. Birim daire sabit kalır. İç çokgenin köşeleri çember üzerinde çoğalırken kaplanmayan alanı karşılaştır.",
+  alt: "Sabit bir çemberin içindeki çokgenin tüm köşeleri çemberde. Merkezden iki komşu köşeye çizilen doğrular bir üçgeni gösterir.",
+  param: { label: "Kenar sayısı", min: 4, max: 24, step: 2, init: 12 },
+  draw: (sides) => {
+    const { area, gap, vertices } = unitInscribedPolygon(sides);
+    return {
+      els: [
+        circle(v(0, 0), 1, { tone: "ink", bold: true }),
+        poly(vertices, { tone: "c", fill: "c", thin: true }),
+        poly([v(0, 0), vertices[0], vertices[1]], { tone: "b", fill: "b", bold: true }),
+        pt(v(0, 0), undefined, "ne", "ink"),
+        txt(v(-1.22, 1.15), " ", "c"),
+        txt(v(1.22, -1.15), " ", "c"),
+      ],
+      readout: [
+        `${sides} kenar, ${sides} eş üçgen. Çokgenin alanı ${formatPolygonArea(area)} birim².`,
+        `Daire alanı π birim². Eksik alan yaklaşık ${formatPolygonArea(gap)} birim².`,
+      ],
+    };
+  },
+};
+
 export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "ayt-limit-sureklilik": {
     "Soldan ve sağdan yaklaşımı sırala": sides,
     "Ortak çarpanı silerken deliği koru": hole,
     [quotientLimitTitle]: quotientLimit,
     [continuityJointsTitle]: continuityJoints,
+    [limitHistoryTitle]: limitHistory,
   },
   "ayt-turev-alma-kurallari": {
     "Türev küçük aralıktaki değişimi ölçer": secant,

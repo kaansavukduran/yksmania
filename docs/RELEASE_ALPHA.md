@@ -1,3 +1,7 @@
+# ÖSYM Mania 0.409.0 · İç çokgen ve daire
+
+Çokgenin kenarlarını artır. Dairenin içinde kalan alanla çokgenin alanı arasındaki farkı ölç. Cauchy ve Sâlih Zeki’nin çalışmaları ders ve Kopya Kağıdı’nda grafik, tablo ve çözümlü örnekle anlatılır. [2026 TTKB kapsamı](TTKB2026_AYT_MATEMATIK_GEOMETRI.md)
+
 # ÖSYM Mania 0.408.0 · Limit ve süreklilik grafikleri
 
 Ortak limit sıfır olduğunda iki fonksiyonun bölümünü karşı örnekle incele. Orta parçanın eğimini değiştirerek parçalı bir fonksiyonun iki birleşimini denetle. İki model ve çözümlü örnek ayrı Kopya Kağıdı’nda da açılır. [ÖSYM kaynak karşılaştırması](OSYM_SAYACI.md#2018-ayt-ortak-limit-ve-süreklilik)

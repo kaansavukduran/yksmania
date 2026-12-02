@@ -98,6 +98,7 @@ import { divisionChoiceExample, divisionChoiceTable, divisionChoiceTitle, primeP
 import { mirrorLetterExample, mirrorLetterTable, mirrorLetterTitle } from "./mirrorLetterCount";
 import { tetraMeetingExample, tetraMeetingTable, tetraMeetingTitle } from "./tetrahedronMeeting";
 import { continuityJointsExample, continuityJointsTable, continuityJointsTitle, quotientLimitExample, quotientLimitTable, quotientLimitTitle, rationalizationScope } from "./limitConditions";
+import { limitHistoryExample, limitHistoryTable, limitHistoryTitle } from "./limitHistory";
 
 interface TheorySupplement {
   title: string;
@@ -142,6 +143,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: continuityJointsTable,
     examples: [continuityJointsExample],
+  }, {
+    title: limitHistoryTitle,
+    figureTitle: limitHistoryTitle,
+    paragraphs: [
+      "Cauchy, 1821’de Cours d’analyse girişinde limiti bir sabit değere istenildiği kadar yaklaşma fikriyle açıkladı. Örneklerinden biri, kenar sayısı büyüyen iç çokgenlerin alanının dairenin alanına yaklaşmasıdır.",
+      "Çember değişmez. Kenar sayısı arttıkça iç çokgenin kaplamadığı alan küçülür. Ölçüde gördüğün 0,0358 birim², 24 kenardaki yaklaşık farktır. Daha çok kenarda fark küçülmeye devam eder.",
+      "Sâlih Zeki’nin Kâmûs-ı Riyâziyyât’ı matematik terimlerini Türkçe açıklayan bir başvuru eseri, Âsâr-ı Bâkıye’si ise matematik tarihine ilişkin bir çalışmadır. MEB, limit ve süreklilik konusunun tarihsel gelişiminde bu eserleri örnek verir.",
+    ],
+    summary: "İç çokgenin alanı, kenar sayısı arttıkça daire alanına yaklaşır. Cauchy yaklaşımı bu örnekle anlatır. Sâlih Zeki’nin eserleri kavramların Türkçe aktarımını ve tarihini incelemeye yardımcı olur.",
+    appendSection: true,
+    table: limitHistoryTable,
+    examples: [limitHistoryExample],
   }],
   transformatorler: [{
     title: transformerObservationSection,

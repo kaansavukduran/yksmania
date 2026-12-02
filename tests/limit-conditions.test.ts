@@ -4,6 +4,7 @@ import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { osymRows } from "../src/learning/osym";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle, rationalizationScope } from "../src/learning/limitConditions";
+import { limitHistoryTitle } from "../src/learning/limitHistory";
 
 const lesson = "ayt-limit-sureklilik";
 
@@ -40,14 +41,14 @@ it("preserves previous examples, labels optional rationalization in both views, 
   const guide = studyGuide(lesson)!;
   const sheet = studyCheatSheet("detail-474")!;
   expect(guide.sections.map(({ title }) => title)).toEqual([
-    ...accepted.sections.map(({ title }) => title), quotientLimitTitle, continuityJointsTitle,
+    ...accepted.sections.map(({ title }) => title), quotientLimitTitle, continuityJointsTitle, limitHistoryTitle,
   ]);
   expect(guide.examples.slice(0, accepted.examples.length).map(({ title, answer }) => [title, answer]))
     .toEqual(accepted.examples.map(({ title, answer }) => [title, answer]));
   expect(guide.examples.find(({ title }) => title === "Eşlenik")?.scopeNote).toBe(rationalizationScope);
   expect(sheet.examples.find(({ title }) => title === "Eşlenik")?.scopeNote).toBe(rationalizationScope);
-  expect(sheet.examples.slice(-2).map(({ stepFigures }) => stepFigures?.[0]))
-    .toEqual([quotientLimitTitle, continuityJointsTitle]);
+  expect(sheet.examples.slice(-3).map(({ stepFigures }) => stepFigures?.[0]))
+    .toEqual([quotientLimitTitle, continuityJointsTitle, limitHistoryTitle]);
   const source = osymRows.filter((row) => row.y === 2018 && row.e === "AYT" && row.test === "Matematik" && [17, 18].includes(row.q));
   expect(source.map(({ q, a, physicalPage, topic }) => [q, a, physicalPage, topic]))
     .toEqual([[17, "B", 29, "detail-474"], [18, "E", 29, "detail-474"]]);
