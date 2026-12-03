@@ -2,6 +2,8 @@ import { pollinationToSeedTitle } from "../pollinationToSeed";
 import { pollinationToSeedFigure } from "./pollinationToSeedFigure";
 import { seedStorageTitle } from "../seedAndFruitStructure";
 import { seedStructureComparisonFigure } from "./seedStructureComparisonFigure";
+import { germinationComparisonTitle } from "../germinationObservation";
+import { germinationComparisonFigure } from "./germinationComparisonFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -203,6 +205,7 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
     "Çift döllenmede ne çift?": double,
     "Tek lokusta ebeveyn katkısı": locus,
     [seedStorageTitle]: seedStructureComparisonFigure,
+    [germinationComparisonTitle]: germinationComparisonFigure,
     "Sıcaklık aralığı ve hız": temp,
     "Yaş kütle, kuru kütle ve kaynak akışı": mass,
   },
