@@ -1,3 +1,4 @@
+import { integralZeroCountTitle } from "./integralZeroCount";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 import { seg, txt, vec, v, type FigureDef } from "./sectionFigures/figureKit";
@@ -57,6 +58,7 @@ export const academyAytIntegral = [
     ],
     method: "Hızın zamana göre belirli integrali yer değiştirmedir. Pozitif hızın alanı eklenir, negatif hızın mutlak alanı çıkarılır. Toplam yol, hızın mutlak değerinin integralidir. Yön değişiminde aralık hızı sıfır yapan noktalardan ayrılır.",
     activity: { figureTitle: "Hızdan yer değiştirme ile yolu ayır", instructions: "Süreyi hızın sıfır olduğu anın ötesine taşı. Yolun artmaya devam etmesiyle yer değiştirmenin azalmasını karşılaştır." },
+    relatedActivity: { figureTitle: integralZeroCountTitle, instructions: "Vagonun başlangıç değerini değiştir. İşaretli alanlar aynı kalırken biriken değerin sıfıra ulaştığı noktaları izle." },
     example: { question: "Vagon önce 5 m ileri, sonra 2 m geri gidiyor. Yer değiştirme ve toplam yol nedir?", steps: ["İleri pozitif seçilirse yer değiştirme 5 − 2 = 3 m.", "Yol iki hareketin büyüklüğüdür, 5 + 2 = 7 m."] },
     challenge: {
       title: "İkinci Vagon Fişi",

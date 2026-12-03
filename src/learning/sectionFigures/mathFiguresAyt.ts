@@ -1,3 +1,5 @@
+import { integralZeroCountTitle } from "../integralZeroCount";
+import { integralZeroCountFigure } from "./integralZeroCountFigure";
 import { ang, ball, circle, poly, pt, right as rightAngle, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { continuityJointsTitle, jointLimits, limitNeighborhood, quotientLimitTitle } from "../limitConditions";
 import { formatPolygonArea, limitHistoryTitle, unitInscribedPolygon } from "../limitHistory";
@@ -603,6 +605,7 @@ export const mathFiguresAyt: Record<string, Record<string, FigureDef>> = {
     "Belirli integral bir aralıktaki net birikimdir": riemann,
     "Hızdan yer değiştirme ile yolu ayır": motion,
     [integralBoundsTitle]: integralBoundsFigure,
+    [integralZeroCountTitle]: integralZeroCountFigure,
   },
   "ayt-alan-riemann": {
     [integralRegionsTitle]: integralRegionsFigure,

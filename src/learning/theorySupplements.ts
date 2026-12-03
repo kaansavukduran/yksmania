@@ -1,3 +1,4 @@
+import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
 import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
 import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
@@ -392,6 +393,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Artan grafikte sol uçlardan alt toplam, sağ uçlardan üst toplam çıkar. Sıkı artan bir grafikte gerçek integral iki toplamın arasındadır.",
     appendSection: true,
     examples: [integralBoundsExample],
+  }, {
+    title: integralZeroCountTitle,
+    figureTitle: integralZeroCountTitle,
+    paragraphs: [
+      "Bir noktadaki f değeri ile o noktaya gelene kadar f′ grafiğinde biriken işaretli alanı ayır. Sonraki f değerini bulmak için önceki f değerine aradaki işaretli alanı ekle.",
+      "f′ aralığın içinde sürekli pozitifse f artar, negatifse azalır. f’nin iki uç değeri zıt işaretliyse bu aralıkta tek kök vardır. Uçlardan biri tam sıfırsa, komşu aralıkta tekrar sayma.",
+    ],
+    summary: "İşaretli alanları sırayla biriktir. Kökü bulmak için biriken f değerinin sıfıra ulaştığı noktaları izle.",
+    appendSection: true,
+    examples: [integralZeroCountExample],
   }],
   "ayt-alan-riemann": [{
     title: integralRegionsTitle,
