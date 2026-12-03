@@ -92,3 +92,7 @@ Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağı
 0.610.0’da mevcut öğretim sorusu üç yaş grubunu aynı ölçekte gösterir. 2023 TYT Sosyal Bilimler 8’in fiziksel 17, basılı 15. sayfasındaki nüfus piramitlerinden tek kesitte hangi gözlemlerin yapılabildiği karşılaştırıldı. Uygulamanın çizimindeki değerler özgün sorunun örnek verileridir.
 
 İpucu aynı taraftaki komşu yaş gruplarına yönlendirir. Çözüm ortadaki çubuğu vurgular, aynı dağılımı oluşturabilecek iki senaryoyu gösterir ve kesin neden için hangi kayıtların gerektiğini açıklar. Yardım kademesi ve doğru cevap, çevrimdışı yenileme ve oturumu bitirme sonrasında yardımlı olarak kaydedildi. 320 px yerleşim, 3 birim ve 2 tarayıcı testi geçti. [ÖSYM’de ortak grafik becerisi](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=17) · [Tarayıcı kabulü](../tests/e2e/population-notch-figures610.spec.ts)
+
+## Yirmi altı Coğrafya Kopya Kağıdı görseli
+
+Coğrafyanın tarihinden yerel saate, ışın açısı ve basınçtan yer şekilleri, su, toprak, bitki, yerleşme, nüfus ve çevreye kadar 26 kağıtta aynı ders bölümüyle eşleşen modeller açılır. Şekiller, grafikler, haritalar ve karşılaştırma tabloları ilgili harita okuma veya çıkarım adımını öğretir. 320 px ve büyük metinde her modelde bir klavye etkileşimi çevrimdışı denendi. Öğrenme geçmişi ve puan değişmedi. [Konu kapsamı](KONU_KAPSAMI.md)

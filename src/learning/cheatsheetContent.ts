@@ -1,4 +1,5 @@
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
+import { geographyStudySheetFigures } from "./geographyStudySheetFigures";
 import { mathStudySheetFigures } from "./mathStudySheetFigures";
 import { socialStudySheetFigures } from "./socialStudySheetFigures";
 import { theorySupplements } from "./theorySupplements";
@@ -490,7 +491,7 @@ export const builtInCheatSheets = new Map<string, CheatSheet>(
 // Published additions are shown in the reader without changing the original
 // catalog snapshot used by the existing preservation checks.
 const reviewedSheetFigureTitles = new Map<string, string>(
-  [...tytTurkishStudySheetFigures, ...mathStudySheetFigures, ...socialStudySheetFigures]
+  [...tytTurkishStudySheetFigures, ...mathStudySheetFigures, ...socialStudySheetFigures, ...geographyStudySheetFigures]
     .map(([topicId, , title]) => [topicId, title]),
 );
 
