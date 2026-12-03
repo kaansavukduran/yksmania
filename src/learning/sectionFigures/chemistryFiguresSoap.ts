@@ -1,8 +1,10 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { personalCareTitle } from "../mebiPersonalCare";
+import { mebiPersonalCareFigure } from "./mebiPersonalCareFigure";
 
 /*
  * TYT Kimya · Sabun, deterjan ve temizlik maddeleri. Şemalar ölçekli değildir;
- * misel kesiti çok sayıda taneciğin düzenini gösterir. Sertlik modeli ideal
+ * yağ damlası kesiti çevresindeki taneciklerin düzenini gösterir. Sertlik modeli ideal
  * 2 RCOO⁻ + M²⁺ → (RCOO)₂M(k) çökelmesidir; asit modeli RCOO⁻ + H⁺ → RCOOH.
  * ÖSYM bağı: 2017 LYS2 Kimya 29 (yapılmış sınav, resmî cevap E); çözüm özgündür.
  * Sayısal örnekler özgündür.
@@ -164,6 +166,7 @@ const limes: FigureDef = {
 
 export const chemistryFiguresSoap: Record<string, Record<string, FigureDef>> = {
   "sabun-deterjan-temizlik": {
+    [personalCareTitle]: mebiPersonalCareFigure,
     "Aynı taneciğin iki farklı bölgesi": anatomy,
     "Kirin çevrelenmesinden durulamaya": micelle,
     "Sabunlaşmada üç ester bağı": saponification,

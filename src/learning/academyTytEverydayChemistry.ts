@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { personalCareTitle } from "./mebiPersonalCare";
 
 export const academyTytEverydayChemistry = [
   {
@@ -13,6 +14,10 @@ export const academyTytEverydayChemistry = [
     ],
     method: "Bir yüzey etkin maddenin suyla etkileşen hidrofilik başı ve yağla etkileşen hidrofobik kuyruğu vardır. Yağ çevresinde kuyruklar yağa, başlar suya yönelerek yağın suda dağılmasını ve durulamada taşınmasını kolaylaştırır.",
     activity: { figureTitle: "Kirin çevrelenmesinden durulamaya", instructions: "Çevreleme ve durulama adımlarını ayrı izle. Başların ve kuyrukların hangi ortamda durduğunu söyle." },
+    relatedActivity: {
+      figureTitle: personalCareTitle,
+      instructions: "Baron Köpük beş ürünü rafta karıştırdı. Ambalajın gösterdikleriyle ancak etiketten öğrenilen bilgileri ayır.",
+    },
     example: { question: "Yağ damlasının çevresindeki baş grupları dıştaki suya mı, içteki yağa mı bakar?", steps: ["Baş grupları hidrofiliktir.", "Suya dönük kalırlar. Yağa doğru uzanan kısımlar kuyruklardır."] },
     challenge: {
       title: "İkinci Tabak Deneyi",

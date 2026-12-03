@@ -212,6 +212,7 @@ import { acidMetalReadingTable, acidMetalReadingTitle, dailyPhTable, dailyPhTitl
 import { acidDepositionTable, acidDepositionTitle } from "./mebiAcidDeposition";
 import { acidRainEffectExample, acidRainEffectsTable, acidRainEffectsTitle, cleanerLabelSafetyTitle, cleanerSafetyTable, dailyAcidContextTable, dailyAcidContextTitle, saltIonMotionTitle, saltUsesTable, saltUsesTitle } from "./mebiAcidRainAndSalts";
 import { cleaningComparisonTable, cleaningComparisonTitle, cleaningExample, cleaningPhotoSupplements, dropletRinseTitle } from "./mebiCleaningSamples";
+import { personalCareExample, personalCareTable, personalCareTitle } from "./mebiPersonalCare";
 
 interface TheorySupplement {
   title: string;
@@ -570,7 +571,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Sabun ile bir deterjan örneğinin aynı kir ve su koşulları altında nasıl davrandığını karşılaştır. Formül ve su sertliği bilinmeden yalnız görünüşten temizlik verimi hesaplanamaz."],
     summary: "Sabun ve deterjan, suda davranışları ve içerikleriyle karşılaştırılır. İkisi de kir ve yüzey koşullarına bağlı çalışır.",
     table: cleaningComparisonTable,
-  }, ...cleaningPhotoSupplements, ...depth216Supplements["sabun-deterjan-temizlik"]],
+  }, ...cleaningPhotoSupplements, {
+    title: personalCareTitle,
+    figureTitle: personalCareTitle,
+    appendSection: true,
+    paragraphs: ["Kaynakta görülen beş ürün biçimini karşılaştır. Ambalaj, ürünün nasıl sunulduğunu gösterir. İçerik ve amaç etiketle doğrulanır. Aynı biçimdeki iki ürün farklı bileşenler taşıyabilir."],
+    summary: "Ürünün görünüşünü, etiket bilgisini ve kullanım amacını ayrı oku. Çamaşır suyunu başka temizleyicilerle karıştırma.",
+    table: personalCareTable,
+    examples: [personalCareExample],
+  }, ...depth216Supplements["sabun-deterjan-temizlik"]],
   ...depth217Supplements,
   ...depth218Supplements,
   ...depth219Supplements,

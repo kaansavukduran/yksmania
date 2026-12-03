@@ -1,8 +1,8 @@
 {
-  "version": "0.550.0",
+  "version": "0.551.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sabun ve deterjanı üç fotoğrafla karşılaştır. Yağ damlasını saran başları ve kuyrukları adım adım izle.",
-    "en": "Compare soap and detergent with three photos. Follow how the heads and tails surround an oil droplet."
+    "tr": "TYT Kimya’da atom, madde halleri, karışımlar ve günlük kimya için yeni kaynak görselleri ve çözümlü örnekler.",
+    "en": "New source-based figures and worked examples for atoms, states of matter, mixtures and everyday chemistry."
   }
 }
