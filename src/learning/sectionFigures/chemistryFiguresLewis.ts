@@ -1,7 +1,8 @@
-import { ball, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { ball, lerp, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitle, waterLewisStep } from "../lewisBudgetMethods";
 import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep } from "../lewisDiatomic";
 import { berylliumLewisStep, mebiLewisSymbols, mebiLewisSymbolsTitle, octetBoundaryCount, octetBoundaryExamples, octetBoundsTitle } from "../lewisOctetBounds";
+import { ionicLewisFinalTitle, ionicLewisTransferTitle, ionicTransferCounts } from "../mebiIonicLewisTransfer";
 
 /*
  * TYT Kimya · Kimyasal türler ve Lewis yapısı. Nokta = 1 değerlik elektronu,
@@ -313,7 +314,50 @@ const mebiSymbols: FigureDef = {
   }),
 };
 
+function ionicLewisDrawing(progress: number) {
+  const after = progress >= 1;
+  const sodium = v(-2.15, 0), chlorine = v(2.15, 0);
+  const start = v(sodium[0] + 0.45, 0), finish = v(chlorine[0] - 0.42, 0.09);
+  const elbow = v(0, 1.6);
+  const electron = lerp(lerp(start, elbow, progress), lerp(elbow, finish, progress), progress);
+  const els = [
+    atom(sodium, after ? "Na⁺" : "Na"), atom(chlorine, "Cl"),
+    ...[90, 0, 270].flatMap((angle) => dots(chlorine, angle, 2)),
+    ball(v(chlorine[0] - 0.42, after ? -0.09 : 0), 0.055, "a"),
+    ball(electron, 0.075, "warn"),
+    ...(after ? bracket(1.49, 2.85, -0.75, 0.75, "−") : []),
+    txt(v(-2.9, 1.45), " ", "c"), txt(v(3.3, -1.3), " ", "c"),
+  ];
+  if (after) {
+    els.push(vec(v(-1.29, -0.45), v(-0.25, -0.45), { tone: "b" }), vec(v(1.3, -0.45), v(0.25, -0.45), { tone: "b" }));
+  } else {
+    els.push(vec(v(-1.34, 0.84), v(1.32, 0.84), { dash: true, tone: "warn" }));
+  }
+  const count = ionicTransferCounts(after);
+  const readout = after
+    ? [`Na⁺: ${count.sodium} toplam elektron, 0 nokta. Cl⁻: ${count.chlorine} toplam elektron, 8 nokta.`, `Toplam ${count.total} elektron korunur. İki iyon birbirine doğru çekilir.`]
+    : progress === 0
+      ? [`Na: ${count.sodium} toplam elektron, 1 nokta. Cl: ${count.chlorine} toplam elektron, 7 nokta.`]
+      : [`Na’nın dış elektronu aktarım yolunda. Çizimde 7 sabit nokta ve taşınan 1 nokta var.`];
+  return { els, readout };
+}
+
+const ionicTransfer: FigureDef = {
+  caption: "Aktarım kontrolünü ilerlet. Tek nokta Na’dan ayrılır ve Cl’nin dördüncü çiftini tamamlar. Karşılıklı oklar oluşan iyonların çekimini gösterir.",
+  alt: "Solda Na, sağda Cl. Vurgu renkli tek elektron soldan sağa taşınır. Son durumda noktasız Na artı ile sekiz noktalı, ayraç içinde Cl eksi görünür.",
+  param: { label: "Elektron aktarımı", min: 0, max: 1, step: 0.02, init: 0, once: true, playMs: 3600 },
+  draw: ionicLewisDrawing,
+};
+
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
+  "iyonik-bag-ve-guclu-etkilesimler": {
+    [ionicLewisTransferTitle]: ionicTransfer,
+    [ionicLewisFinalTitle]: {
+      caption: "Bir noktanın yer değiştirmesi iki iyon oluşturur. Proton sayıları ve bütün elektronların toplamı korunur.",
+      alt: "Na bir artı yüklü ve Lewis noktası yok. Cl bir eksi yüklü ve dört nokta çifti taşıyor.",
+      draw: () => ionicLewisDrawing(1),
+    },
+  },
   "kimyasal-turler-lewis": {
     "Noktaları yerleştir; yönlere anlam yükleme": place,
     "Yüklü tek atomlu türde iki ayrı elektron hesabı": osym,

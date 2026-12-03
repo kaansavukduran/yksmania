@@ -1,8 +1,8 @@
 {
-  "version": "0.512.0",
+  "version": "0.513.0",
   "channel": "alpha",
   "notes": {
-    "tr": "CO₂ ve NO sorularında verilen bağları ve noktaları kartta gör. Düzeltme çizimi ve sayım tablosu yalnız ilgili çözüm adımında, yardım kaydedilince açılır.",
-    "en": "Read the given Lewis structures in two existing questions, then reveal the corrected drawing or count in the matching step."
+    "tr": "Sodyumdan klora geçen elektronu adım adım izle. Lewis noktaları değişirken toplam 28 elektron korunur. Çizimi ayrı Kopya Kağıdı’nda da dene.",
+    "en": "Follow one electron from sodium to chlorine, and check the unchanged total in the offline lesson and cheat sheet."
   }
 }

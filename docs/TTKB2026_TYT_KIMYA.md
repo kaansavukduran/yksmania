@@ -118,3 +118,9 @@ Bu prova puan üretmez. Ders ve ayrı Kopya Kağıdı bağlantıları kaynak dü
 0.512.0’da mevcut CO₂ kartının kökünde iki tek bağ ve on iki nokta görünür. Çözümün ikinci işlem adımında iki çift bağ ve sekiz nokta çizilir. Toplam 16 elektron korunur. Nötr NO kartının kökü verilen iki bağ çizgisini ve yedi noktayı taşır. Sayım tablosu ile eşleşmemiş elektronun yerel açıklaması ayrı çözüm adımlarında açılır. NO, 7. sayfadaki yük ve radikal ayrımını uygulayan özgün karttır.
 
 Soru metni ve seçenekler önceki sürümle eş. Uyumlu eski kök aynı çizimi alabilir, farklı yardım revizyonu için çözüm çizimleri açılmaz. Normal ders, çevrimdışı yeniden açılış ve önceki Lewis şık görsellerinin deneme sonucu doğrulandı.
+
+## Na’dan Cl’ye bir elektronun aktarımı
+
+0.513.0 adayı MEBİ TYT Kimya Konu Özetleri fiziksel 38, basılı 36. sayfanın nokta aktarımını İyonik Bağ ve Güçlü Etkileşimler dersinde ve ayrı Kopya Kağıdı’nda açar. Na’nın bir, Cl’nin yedi noktasından başlanır. Hareket eden tek nokta Cl’nin dördüncü çiftini tamamlar. Son durumda Na⁺ 10, Cl⁻ 18 elektron taşır. Nötr atomların 11 ve 17 elektronuyla aynı 28 toplamı korunur. Zıt yüklerin çekimi iki karşılıklı okla gösterilir.
+
+Aynı kaynak sayfadaki genişleyen kristal ve geometrik birim hücrenin en sade formül oranıyla karşılaştırması açık.
