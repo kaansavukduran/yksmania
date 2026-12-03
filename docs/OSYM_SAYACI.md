@@ -35,11 +35,11 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.603.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.609.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
+| TYT Türkçe | 360 | 360 | 0 | 0 | 360 |
 | TYT Matematik | 269 | 260 | 0 | 9 | 89 |
 | TYT Geometri | 91 | 91 | 0 | 0 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
@@ -54,11 +54,26 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 116 | 1 | 0 | 54 |
-| **Toplam** | **1.845** | **1.700** | **136** | **9** | **937** |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **1.217** |
 
 TYT Matematikte doğrudan ya da ortak bağı olmayan dokuz tarihsel kayıt ilgili AYT dersine bağlıdır. 0.606.0’da TYT Matematik → ÖSYM sıklık haritası bu dokuz kaydı kendi başlığı altında gösterir. Her satır resmî fiziksel soru sayfasına ve ilgili AYT dersine gider. Dersin içinde TYT’deki tarihsel görünüm açılır. Dokuz kaydın tümü 320 px ve çevrimdışı arşiv akışında bağlantılarıyla denendi. [Tarayıcı kabulü](../tests/e2e/tyt-math-historical-archive606.spec.ts)
 
 TYT Geometri dizinindeki 91 soru bir dersle eşleşir ve fiziksel soru sayfasını açar. 2024’ün 31 ve 32. soruları, ders dizini ile mevcut çözümlü örnekte aynı soru sayfasına bağlanır. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+
+
+### 2020–2026 TYT Türkçe soru sayfaları
+
+Her yılın Türkçe testindeki 40 soru için başlangıç numarası ve fiziksel PDF sayfası doğrulandı. 97 soru sayfasının numaralı başlangıçları ve yedi cevap anahtarı görüntülendi. 280 yeni sayfa bağlantısı mevcut derslere eklendi. 2018 ve 2019’la birlikte 360/360 Türkçe kaydı hem dersine hem fiziksel soru sayfasına bağlanır. Önceki cevaplar ve ders yerleşimleri korundu. Bu denetim Türkçe sorularının başlangıç sayfalarını ve cevap anahtarlarını kapsar. [Öğrenci akışı](../tests/e2e/tyt-turkce-pages609.spec.ts)
+
+| Yıl | Fiziksel Türkçe sayfaları | Basılı sayfalar | Anahtar ve kaynak özeti |
+| --- | --- | --- | --- |
+| 2020 | [3–16](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=3) | 1–14 | [Fiziksel 44](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=44) · SHA-256 `cb221da0c0e474d1958426635c1a607349a4b76a27e27f0b0ea69528c857883d` |
+| 2021 | [3–17](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=3) | 1–15 | [Fiziksel 45](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=45) · SHA-256 `c9220ca9ffdee89ba220bf3cdd3f34ce02f8c0e2b1a3a20b42d7ff810f73d95b` |
+| 2022 | [3–16](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=3) | 1–14 | [Fiziksel 45](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=45) · SHA-256 `52dcd45bdcc11b9ce170f473b1a9a73a7fbe3c025cba74cbd5a3ccb99a1384cf` |
+| 2023 | [3–15](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=3) | 1–13 | [Fiziksel 42](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=42) · SHA-256 `0dc9541d881211c8fa0b27524a061b37e61838c13d3f7bf4feceee549e45d1ff` |
+| 2024 | [3–15](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=3) | 1–13 | [Fiziksel 43](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=43) · SHA-256 `5b517eba3f596ed1e9d2073e84023696c40a1f6a2347d7db0aa8c20ece63b64e` |
+| 2025 | [3–16](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=3) | 1–14 | [Fiziksel 43](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=43) · SHA-256 `f14164d59354dc92098b3c1722e44380b1465e6ebbef7bcaed1c0cbd8e15a1b9` |
+| 2026 | [3–16](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=3) | 1–14 | [Fiziksel 45](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45) · SHA-256 `5216b6fa034f6a50258670527f78f636b1d783b0b8530aee23bf7f7384594347` |
 
 ### Zaman, takvim ve tarihsel fonksiyon bağlantıları
 

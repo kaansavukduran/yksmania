@@ -16,7 +16,8 @@
   "trap": "İlk boşluğa uyan ama ikinci boşlukla anlamı bozan ikiliyi seçmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2023,
@@ -35,7 +36,8 @@
   "trap": "Bir sözcüğün gerçek anlamlı kullanımını (merdiven basamağı gibi) mecaz anlamla karıştırmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2023,
@@ -54,7 +56,8 @@
   "trap": "Sözü büyük yazarları öne çıkarma ya da toplumu eğitme gibi genel bir amaçla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2023,
@@ -73,7 +76,8 @@
   "trap": "Uygun ortam yerine düşüncenin kaynağı ya da toplumca benimsenmesi yargısına kaymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2023,
@@ -92,7 +96,8 @@
   "trap": "Cümlede olmayan yetişkin dünyası ya da zorluklarla baş etme gibi genellemeleri seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2023,
@@ -111,7 +116,8 @@
   "trap": "Bir cümlede geçen tarihi bilgiyi etkilerin bilinmezliği yorumuna genişletmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2023,
@@ -130,7 +136,8 @@
   "trap": "Sıfat görevli bir grubu yanlış isme bağlayarak şair yerine edebiyatı niteleyen biçimi seçmek.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2023,
@@ -149,7 +156,8 @@
   "trap": "Zarf tümleci olan zaman ifadesindeki edatı yer tamlayıcısına aitmiş gibi saymak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2023,
@@ -168,7 +176,8 @@
   "trap": "Kalıcı isim olmuş sözcükleri ya da çekimli fiilleri fiilimsi sanmak.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2023,
@@ -187,7 +196,8 @@
   "trap": "Ünsüzle biten köke gelen -yor ekindeki kaynaştırma ünlüsünü daralma sanmak.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2023,
@@ -206,7 +216,8 @@
   "trap": "Ayrı yazılan ikilemeleri ya da zarf öbeklerini bitişik yazılması gereken sözcükle karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2023,
@@ -225,7 +236,8 @@
   "trap": "Anlam kayması olmayan tamlamayı bitişik yazılan birleşik isimlerle aynı saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2023,
@@ -244,7 +256,8 @@
   "trap": "Örnek sıralamadan önceki yere iki nokta yerine nokta, cümle içindeki sıralamaya noktalı virgül koymak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2023,
@@ -263,7 +276,8 @@
   "trap": "Konuşmada cevapsız kalmayı gösteren üç noktayı tamamlanmamış cümle kuralına bağlamak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2023,
@@ -282,7 +296,8 @@
   "trap": "Karşılaştırma bulunduğu için yazarın öneri de getirdiğini sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2023,
@@ -301,7 +316,8 @@
   "trap": "Konuyla aynı sözcükleri taşıdığı için büyük kedilerle ilgili kapanış cümlesini uyumlu sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2023,
@@ -320,7 +336,8 @@
   "trap": "Yeni bir kişi adı geçen cümleyi bölüm başlangıcı sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2023,
@@ -339,7 +356,8 @@
   "trap": "Haritaların varlığını anlatan cümleden hemen sonra yerleştirip kanıt zincirini bölmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2023,
@@ -358,7 +376,8 @@
   "trap": "Teknolojiyi öne çıkaran ama aynanın işlevini atlayan seçeneği seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2023,
@@ -377,7 +396,8 @@
   "trap": "Parçada geçen bir ayrıntıyı (birlikte okunabilirlik) zorunluluk gibi genellemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2023,
@@ -396,7 +416,8 @@
   "trap": "Geçmiş ve şimdi karşılaştırması gibi metinde açıkça yapılmayan bir işlemi karaktere yüklemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2023,
@@ -415,7 +436,8 @@
   "trap": "Doğayı yücelten ama parçanın modernlik eleştirisine dayanmayan seçeneği seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2023,
@@ -434,7 +456,8 @@
   "trap": "Cevapta geçen tek bir sözcüğe (gerçek, roman) bakıp soruyu ona göre seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2023,
@@ -453,7 +476,8 @@
   "trap": "Anıdaki karıştırılma olayını sanatçı üzerindeki kişisel etki sorusuyla eşleştirmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2023,
@@ -472,7 +496,8 @@
   "trap": "Parçadaki bir adımı (görme ya da konum) ana düşünce sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2023,
@@ -491,7 +516,8 @@
   "trap": "Olumsuz genelleme gibi başka bir bilişsel çarpıtmayı anlatılan türle karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2023,
@@ -510,7 +536,8 @@
   "trap": "Kültürden bağımsızlık gibi parçanın tersini söyleyen seçeneği kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2023,
@@ -529,7 +556,8 @@
   "trap": "Risk almamak bilgisinden yola çıkıp metinde olmayan bir öneriyi çıkarım sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2023,
@@ -548,7 +576,8 @@
   "trap": "Örneklerden birinin genel karşılığını (plan yapamama ile düzenleme) gözden kaçırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 10
  },
  {
   "y": 2023,
@@ -567,7 +596,8 @@
   "trap": "Huzurla okuyabilme ifadesini okuma mekânının düzeni gibi fiziksel bir ölçüt sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 11
  },
  {
   "y": 2023,
@@ -586,7 +616,8 @@
   "trap": "Sosyal medya fenomenlerinin anılmasını reklamların bu uygulamalarda kullanıldığı bilgisi sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 11
  },
  {
   "y": 2023,
@@ -605,7 +636,8 @@
   "trap": "Duyguyu bastırmayı, duygu paylaşımı ya da kendini tanıma önerisine örnek sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 11
  },
  {
   "y": 2023,
@@ -624,7 +656,8 @@
   "trap": "Beynin uyaranları olduğu gibi işlediğini söyleyen seçeneği parçayla uyumlu sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2023,
@@ -643,7 +676,8 @@
   "trap": "Kızının kitabı sevmesini diğer okurlar için genel bir etki sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2023,
@@ -662,7 +696,8 @@
   "trap": "Düşlerin iç içeliğini anlatan ifadeyi gerçekliği ayırt edememe ile karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2023,
@@ -681,7 +716,8 @@
   "trap": "Okuru düşle kurmacayı ayırmaya iten seçeneği seçmek; parça bocalamayı vurgular.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2023,
@@ -700,7 +736,8 @@
   "trap": "Yapının modern sanatı başlattığını ya da evrensel simge olduğunu metinde varmış gibi okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 14
  },
  {
   "y": 2023,
@@ -719,7 +756,8 @@
   "trap": "Parçada yeni malzemenin sanata girmesinden söz edildiği için toplumsal yapı yargısını da kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 14
  },
  {
   "y": 2023,
@@ -738,7 +776,8 @@
   "trap": "İlk kez ya da en kapsamlı gibi metinde olmayan üstünlük ifadelerine kanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2023,
@@ -757,7 +796,8 @@
   "trap": "Psikologlara esin kaynağı olmasını görüşlerin onlarca geliştirildiği bilgisi sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2023,

@@ -1,8 +1,8 @@
 {
-  "version": "0.608.0",
+  "version": "0.609.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Büyük İklim Tipleri ve Türkiye İklimi derslerinde Ankara ve Antalya’nın MGM normallerini aynı ölçeklerde karşılaştır. Kış yağışının yıllık payını Kopya Kağıdı ve Aion’un grafik mahkemesinde incele.",
-    "en": "Compare Ankara and Antalya climate normals on a shared scale, with monthly tables and a winter rainfall example in both geography lessons, the copy sheets and the existing Aion story."
+    "tr": "2020–2026 TYT Türkçe’de 280 soru kendi resmî kitapçık sayfasını açar. 2018–2026 dizinindeki 360 Türkçe sorusunun ders bağı ve fiziksel adresi bulunur.",
+    "en": "Add verified physical booklet pages for 280 TYT Turkish questions from 2020–2026. All 360 indexed Turkish questions keep their existing lesson links."
   }
 }

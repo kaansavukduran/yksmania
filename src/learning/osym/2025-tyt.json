@@ -16,7 +16,8 @@
   "trap": "Sözcüğün çağrıştırdığı genel olumlu anlamla yetinip tam karşılığı aramamak.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2025,
@@ -35,7 +36,8 @@
   "trap": "Deyimi tek tek sözcüklerinin anlamıyla yorumlayıp ters anlamlı açıklamayı kabul etmek.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2025,
@@ -54,7 +56,8 @@
   "trap": "Mecazı izleyiciden değil yönetmenden beklenen bir eylem olarak okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2025,
@@ -73,7 +76,8 @@
   "trap": "İlk boşluğa uyan seçeneği görüp ikinci boşluğun karşıtlık ilişkisini denetlememek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2025,
@@ -92,7 +96,8 @@
   "trap": "Belirtmek ile önermek arasındaki fiil farkını gözden kaçırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2025,
@@ -111,7 +116,8 @@
   "trap": "Neden ile sonucu yer değiştiren ya da yeni bir yargı ekleyen birleştirmeyi seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2025,
@@ -130,7 +136,8 @@
   "trap": "Ortak sözcük taşıyan ama yargısı farklı olan seçeneğe yönelmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2025,
@@ -149,7 +156,8 @@
   "trap": "Uzun sıfat tamlamalarını ayrı öge saymak ya da yüklemin türüne takılmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2025,
@@ -168,7 +176,8 @@
   "trap": "Zarf-fiil ekli sözcüğü sıfat-fiil sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2025,
@@ -187,7 +196,8 @@
   "trap": "Belirtme durumu ekini üçüncü kişi iyelik eki sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2025,
@@ -206,7 +216,8 @@
   "trap": "Tür bildiren ortak adın özel ada dâhil olup olmadığını ayırt edememek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2025,
@@ -225,7 +236,8 @@
   "trap": "Alışılmış bitişik yazımı doğru sanmak.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2025,
@@ -244,7 +256,8 @@
   "trap": "Sıfat ile nitelediği ad arasına konan virgülü doğru saymak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2025,
@@ -263,7 +276,8 @@
   "trap": "Soru anlamı taşıyan ilk cümle bitişini virgülle geçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2025,
@@ -282,7 +296,8 @@
   "trap": "Alıntıyı tanık gösterme sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2025,
@@ -301,7 +316,8 @@
   "trap": "Konuya yakın bir sözcük taşıyan cümleyi akışa uygun sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2025,
@@ -320,7 +336,8 @@
   "trap": "Coğrafi betimlemenin devamı olan cümleyi yeni bölüm sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2025,
@@ -339,7 +356,8 @@
   "trap": "Öyküdeki bir ayrıntıya dayanan ama genel fikri vermeyen seçeneği almak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2025,
@@ -358,7 +376,8 @@
   "trap": "Sporcunun kendisiyle ilgili genel bir etkeni örnekle bağlantısız seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2025,
@@ -377,7 +396,8 @@
   "trap": "Parçada geçen bir sözcüğü abartarak genelleyen seçeneği kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2025,
@@ -396,7 +416,8 @@
   "trap": "Parçada yalnız hayvanlarda gözlenen sonucu insanlara özgü farklılık sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2025,
@@ -415,7 +436,8 @@
   "trap": "Kavramın tersini (çevreyi suçlama) anlatan seçeneği doğru sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2025,
@@ -434,7 +456,8 @@
   "trap": "Birinci soruyu doğru bulup ikinci yanıtın odağını denetlememek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2025,
@@ -453,7 +476,8 @@
   "trap": "Kalıtımı deneyimden üstün tutan yargıyı parçada varmış gibi kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2025,
@@ -472,7 +496,8 @@
   "trap": "Dil becerisi gibi parçada geçmeyen yararı seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2025,
@@ -491,7 +516,8 @@
   "trap": "Parçadaki tek bir örneği genel bir işlev olarak abartmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 11
  },
  {
   "y": 2025,
@@ -510,7 +536,8 @@
   "trap": "Parçada dolaylı geçen bir bilgiyi değinilmemiş sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 11
  },
  {
   "y": 2025,
@@ -529,7 +556,8 @@
   "trap": "Yakın anlamlı bir etkiyi (empati, odaklanma) parçada yok sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 11
  },
  {
   "y": 2025,
@@ -548,7 +576,8 @@
   "trap": "Otobiyografik öge ile benzer senaryolar arasındaki farkı gözden kaçırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2025,
@@ -567,7 +596,8 @@
   "trap": "Mantıklı görünen ama parçada geçmeyen bir bilgiyi parçaya mal etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2025,
@@ -586,7 +616,8 @@
   "trap": "Teknolojinin yapının yerini aldığı bilgisini tersine çevirmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2025,
@@ -605,7 +636,8 @@
   "trap": "Restorasyondan söz edildiği için kullanılan tekniğe de değinildiğini sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2025,
@@ -624,7 +656,8 @@
   "trap": "Yapının eski olduğu bilgisini bölgenin en eskisi olma yargısıyla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2025,
@@ -643,7 +676,8 @@
   "trap": "Uyarıya uyarak davranışı değiştirmeyi bağımsızlık sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 14
  },
  {
   "y": 2025,
@@ -662,7 +696,8 @@
   "trap": "Parçada geçmeyen renk ya da gelenek ayrıntısına yönelmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2025,
@@ -681,7 +716,8 @@
   "trap": "Grafiğin değerini reddettiğini sanıp aşırı yorum yapmak.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2025,
@@ -700,7 +736,8 @@
   "trap": "Evrensellik vurgusunu yerellik vurgusunun yerine koymak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2025,
@@ -719,7 +756,8 @@
   "trap": "Değişim temasını geçmişi güncelleme bilgisiyle karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2025,
@@ -738,7 +776,8 @@
   "trap": "Eleştirmenlerin tutumunu sanatçının tutumuyla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2025,
@@ -757,7 +796,8 @@
   "trap": "Kişinin dağınıklığı yadırgamasını bütüncül sunumu yadırgamak sanmak.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2025,

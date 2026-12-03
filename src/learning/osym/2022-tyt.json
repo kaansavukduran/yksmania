@@ -16,7 +16,8 @@
   "trap": "İlk boşluğa uyan çiftte ikinci sözcüğün yanlış anlam yönü taşıdığını gözden kaçırmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2022,
@@ -35,7 +36,8 @@
   "trap": "Mecazı başkalarına öykünmek ya da ön yargı kırmak gibi yakın ama farklı bir anlamla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2022,
@@ -54,7 +56,8 @@
   "trap": "Görelilik bildiren bir sözcüğü sıklık bildiren bir sözcükle eş anlamlı saymak.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2022,
@@ -73,7 +76,8 @@
   "trap": "Tip, sıradanlık gibi çağrışımlara takılıp tekdüzelik anlamını kaçırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 3
  },
  {
   "y": 2022,
@@ -92,7 +96,8 @@
   "trap": "Cinsiyet farkını yaş grubu sorusuyla ilişkili sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2022,
@@ -111,7 +116,8 @@
   "trap": "Konusu benzer ama yargısı farklı olan özgünlük cümlesini seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2022,
@@ -130,7 +136,8 @@
   "trap": "Adlandırmanın sebebi verilmeyen cümlede bir gerekçe varmış gibi okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2022,
@@ -149,7 +156,8 @@
   "trap": "İyelik ekini belirtme hâl eki sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 4
  },
  {
   "y": 2022,
@@ -168,7 +176,8 @@
   "trap": "İsmi niteleyen işaret sözcüğünü zarf ya da zamir sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2022,
@@ -187,7 +196,8 @@
   "trap": "Yüklemi isim soylu olan seçeneklerde nesne bulunmadığını gözden kaçırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2022,
@@ -206,7 +216,8 @@
   "trap": "Özel ad, unvan ya da sayı yazımında yanlış aramak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2022,
@@ -225,7 +236,8 @@
   "trap": "Bitişik yazılan birleşik sıfatı yanlış sanıp tezlik fiilindeki fazla heceyi görmemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2022,
@@ -244,7 +256,8 @@
   "trap": "Adlar sıralandığı için oraya da nokta konacağını düşünmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 5
  },
  {
   "y": 2022,
@@ -263,7 +276,8 @@
   "trap": "Özneden sonra konan virgülü listedeki bir kurala bağlamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2022,
@@ -282,7 +296,8 @@
   "trap": "Konuyu ilk kez adlandıran cümle yerine bir sonraki örnek cümlesinden bölmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2022,
@@ -301,7 +316,8 @@
   "trap": "Olayın aşamalarını gösteren sözcüğü görüp o cümleyi gereğinden erkene koymak.",
   "form": "sıralama",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2022,
@@ -320,7 +336,8 @@
   "trap": "Yüzyıl karşılaştırması yaptığı için ilk cümleyi giriş sayıp elemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 6
  },
  {
   "y": 2022,
@@ -339,7 +356,8 @@
   "trap": "Yazmaya teşvik eden ama başka bir deyişle ifadesiyle eşleşmeyen cümleyi seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2022,
@@ -358,7 +376,8 @@
   "trap": "Toplumun ya da estetiğin rolünü öne çıkaran yakın görüşleri seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2022,
@@ -377,7 +396,8 @@
   "trap": "Ölçüm yöntemine bağlı farklılığı fiziki değişim sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2022,
@@ -396,7 +416,8 @@
   "trap": "Ekonomik başarıyı ya da uzman görüşünü parçanın iletisi sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 7
  },
  {
   "y": 2022,
@@ -415,7 +436,8 @@
   "trap": "Gizli tutulan bilgiden bilimin engellendiği sonucunu çıkarmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2022,
@@ -434,7 +456,8 @@
   "trap": "Piyasa ilişkilerini her ikisinde de bulunduğu hâlde ayırt edici sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2022,
@@ -453,7 +476,8 @@
   "trap": "Yolculuk benzetmesini düşünme biçimi öğrenme olarak yorumlamak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 8
  },
  {
   "y": 2022,
@@ -472,7 +496,8 @@
   "trap": "Dinleyici ilgisi ya da deneyimle ilgili yan unsurları ana ileti sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2022,
@@ -491,7 +516,8 @@
   "trap": "Arkeoloji benzetmesini mesleğin bu bilimden yararlandığı biçiminde okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2022,
@@ -510,7 +536,8 @@
   "trap": "Destanın toplumsal işlevlerini sayan cümleyi asıl neden sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 9
  },
  {
   "y": 2022,
@@ -529,7 +556,8 @@
   "trap": "Arkadaşlık sorununu rekabet sorunu gibi okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2022,
@@ -548,7 +576,8 @@
   "trap": "Sürekli kendini kanıtlama çabasını kendiyle yarış sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 10
  },
  {
   "y": 2022,
@@ -567,7 +596,8 @@
   "trap": "Çevirmenin zorlanmasını okurun zorlanması olarak okumak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 11
  },
  {
   "y": 2022,
@@ -586,7 +616,8 @@
   "trap": "Bilinç akışı tekniğini akılcılıkla eş tutmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 11
  },
  {
   "y": 2022,
@@ -605,7 +636,8 @@
   "trap": "Tanıdık unsurların sevgiyi kalıcı kıldığını sanmak.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2022,
@@ -624,7 +656,8 @@
   "trap": "Geleneksel manzaradan ayrılmayı günümüz anlayışının dışında kalmak sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 12
  },
  {
   "y": 2022,
@@ -643,7 +676,8 @@
   "trap": "Çöpe atılacak ürünü bildirmesini tasarruf bilinci oluşturma sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 13
  },
  {
   "y": 2022,
@@ -662,7 +696,8 @@
   "trap": "Kurgu ile gerçek karşıtlığına sığınmayı parçanın söylediği sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 14
  },
  {
   "y": 2022,
@@ -681,7 +716,8 @@
   "trap": "Suçun en başta verildiğini unutup olayların suça doğru geliştiğini kabul etmek.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 14
  },
  {
   "y": 2022,
@@ -700,7 +736,8 @@
   "trap": "Sürekli koşuşturmayı keşif çabası olarak yorumlamak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2022,
@@ -719,7 +756,8 @@
   "trap": "Yalnız kalmayı insanlardan kaçmak olarak yorumlamak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 15
  },
  {
   "y": 2022,
@@ -738,7 +776,8 @@
   "trap": "Örnek bilim insanlarının çalıştığı alanları disiplin anlatımı sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2022,
@@ -757,7 +796,8 @@
   "trap": "Bilimin amacına dair alıntıları ifade biçimi vurgusuyla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2022,
