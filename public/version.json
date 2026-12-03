@@ -1,8 +1,8 @@
 {
-  "version": "0.633.0",
+  "version": "0.635.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih, Felsefe, Din Kültürü ve Coğrafya Kopya Kağıtlarına elli bir ders görseli, tablo, grafik ve harita bağlantısı eklendi. Tüm bağlantılar açık bölümde klavyeyle çalışır.",
-    "en": "Adds fifty-one linked lesson visuals to the history, philosophy, religious studies, and geography quick sheets, including keyboard-operated comparisons and charts."
+    "tr": "AYT Biyolojide 63 Kopya Kağıdı bölümü derslerindeki etkileşimli görsellerle açılır. İnsan fizyolojisi, enerji ve bitki biyolojisi dahil 75 konunun tümü en az bir bölüm figürü içerir.",
+    "en": "Adds matching lesson diagrams to 63 AYT biology quick-sheet sections. All 75 AYT biology topics now have at least one section diagram."
   }
 }

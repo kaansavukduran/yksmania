@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.634–0.635 adayları
+
+- İnsan fizyolojisinde 39, kalıtım, enerji ve bitki biyolojisi dahil 24 bölüm çizimi Kopya Kağıtlarına bağlandı. Biyoloji’de 75 konunun tamamı bölüm içinde figür açar. İdeal DNA kopya sayımı grafiği log₂ sıfırdan başlar. Birleşik adayda 67 birim kontrolü ve yedi çevrimdışı tarayıcı akışı geçti. [Biyoloji kapsamı](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
 ## 3 Aralık 2026 · 0.630–0.633 adayları
 
 - 17 Türkçe, dokuz Matematik, 25 Tarih, Felsefe ve Din Kültürü, 26 Coğrafya Kopya Kağıdı bölümüne aynı konudaki ders figürleri bağlandı. Coğrafya’da 40, Tarih’te 24, Felsefe’de 17 ve Din Kültürü’nde 20 konunun her birinde bölüm figürü açılır. 0.633.0 adayında 79 odaklı birim kontrolü ve altı çevrimdışı tarayıcı akışı geçti. [Konu tablosu](../docs/KONU_KAPSAMI.md)
