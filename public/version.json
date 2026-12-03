@@ -1,8 +1,8 @@
 {
-  "version": "0.510.0",
+  "version": "0.511.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Lewis çizimine başlamadan türü ve ana grubu seç. İlk hatayı ve doğru yöntemi dört tabloda karşılaştır. Tablolar ayrı Kopya Kağıdı’nda çevrimdışı da açılır.",
-    "en": "Choose the right Lewis method and diagnose common errors in four accessible offline reference tables."
+    "tr": "Lewis için 13 bağımsız prova ve iki hata onarımı ekledik. Önce çöz, sonra gerekçeyi aç. Aynı çalışmalar anlatım ve Kopya Kağıdı’nda çevrimdışı çalışır.",
+    "en": "Practice Lewis structures with 13 independent prompts and two repairs, with answers hidden until requested."
   }
 }

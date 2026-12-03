@@ -95,8 +95,6 @@ Fiziksel 4. sayfadaki Na⁺, Mg²⁺, Cl⁻ ve S²⁻ karşılaştırması, nokt
 
 0.508.0 adayı, fiziksel 6. sayfadaki N₂, O₂, OH⁻ ve O₂²⁻ çizimlerini dört seçimle açar. Çizgi sayısını bağ mertebesi belirler. Nokta çiftleri, toplam bütçe ve her atomun çevresindeki elektron sayısı aynı modelden gelir. O₂’de 4 ortak ve 8 yalnız elektron, O₂²⁻’te 2 ortak ve 12 yalnız elektron okunur. Ayrı Kopya Kağıdı da peroksitin son adımında 2− yüklü çizimi gösterir.
 
-Fiziksel 10–11. sayfalardaki bağımsız prova açık.
-
 MEBİ TYT Kimya Konu Özetleri’nin 96 fiziksel sayfasından 37–40, basılı 35–38. sayfalar metin ve görüntüyle karşılaştırıldı. Fiziksel 38’de H, He, Li, O sembolleri ve Na → Cl elektron aktarım çizimi, fiziksel 40’ta HCl’deki bağ çifti ile F₂, O₂ ve N₂’nin çizimleri var. Bu işte HCl, O₂ ve N₂’nin bağ ve nokta sayıları yeniden çizilen örneklerle karşılaştırıldı. İyonik bağ, geçiş metali adları ve polarite tabloları kendi derslerine bağlanır.
 
 ## Merkez atomun çevresindeki elektronları say
@@ -108,3 +106,9 @@ MEBİ fiziksel 38’deki H, He, Li ve O sembolleri, dört ayrı çizim olarak ay
 ## Verilen türden doğru Lewis yoluna
 
 0.510.0 adayı, güncel Kopya Kâğıdı’nın fiziksel 2, 4 ve 9. sayfalarından dört semantik tablo ekler. Dört tür ve sekiz ana grup kendi açıklamasının altında. Yedi sık hatanın her satırında uygulanabilir onarım, beş soru biçiminde ise ilk hamle ve son denetim bulunur. Mg²⁺ için kısa yol, H₂O’nun daha önce doğrulanmış yapısı ve Cl/Cl⁻/S²⁻ karşı örnekleri iki okuyucuda da açılır. Geçiş metallerine basit ana grup kuralı uygulanmaz.
+
+## Lewis bağımsız prova ve hata onarımı
+
+0.511.0 adayı, fiziksel 10–11. sayfalardaki 13 beceriyi anlatım ve ayrı Kopya Kağıdı’nda iki kapalı grup halinde açar. Nötr grup sayımı, iyon bütçesi, ortak ve yalnız çiftler, formül birimi, amonyak/amonyum, duet, He, BF₃ ve peroksit örneklerinin gerekçesi isteyince görünür. İki onarım, pozitif yükün bütçeden çıkarılmasını ve nötr O₂ çiziminde iki elektronluk fazlanın bağ değişimiyle giderilmesini çalıştırır. Fiziksel 12’deki Cl/Cl⁻, NH₃/NH₄⁺, O₂/O₂²⁻ ve OH⁻/OH• koşulları ilgili tablo ve çizimlerde karşılaştırılır.
+
+Bu prova puan üretmez. Ders ve ayrı Kopya Kağıdı bağlantıları kaynak düzeyinde izlenir. Bütün arşivin güncel tamlık sayısı ile iki canlı adresteki kabul ayrı kayıt gerektirir.

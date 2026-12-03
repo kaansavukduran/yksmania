@@ -186,6 +186,7 @@ import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./roll
 import { lewisDiatomicSupplement } from "./lewisDiatomic";
 import { lewisOctetSupplements } from "./lewisOctetBounds";
 import { lewisSourceMethodSupplements } from "./lewisSourceMethods";
+import { lewisSourceReview } from "./lewisSourceReview";
 
 interface TheorySupplement {
   title: string;
@@ -205,7 +206,7 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements],
+  "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
   "tyt-mat-uslu-sayilar-kaynak-039": powersSourceSupplements,
   "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{

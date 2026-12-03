@@ -409,7 +409,7 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
           steps: example.steps.map((step, index) => index === figureStep.index ? { ...step, figureTitle: figureStep.figureTitle } : step),
         };
       }),
-      source: `${guide.source} Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı 5.1 fiziksel 3. sayfadaki dört çizim ve yedi yöntem adımı ile fiziksel 4. sayfadaki dört iyon karşılaştırması işlendi. Fiziksel 6. sayfanın N₂, O₂, OH⁻ ve O₂²⁻ çizimleri ortak elektron ve yalnız çift hesabına bağlandı. Fiziksel 7. sayfadaki BF₃ ile gaz fazındaki BeH₂ ayrı bütçelerle çizildi. MEBİ fiziksel 38, basılı 36. sayfadaki H, He, Li ve O sembolleri ayrı karşılaştırılır. Kopya Kâğıdı’nın fiziksel 2, 4 ve 9. sayfalarından tür, ana grup, ilk hata ve yöntem seçimi tabloları eklendi.`,
+      source: `${guide.source} Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı 5.1 fiziksel 3. sayfadaki dört çizim ve yedi yöntem adımı ile fiziksel 4. sayfadaki dört iyon karşılaştırması işlendi. Fiziksel 6. sayfanın N₂, O₂, OH⁻ ve O₂²⁻ çizimleri ortak elektron ve yalnız çift hesabına bağlandı. Fiziksel 7. sayfadaki BF₃ ile gaz fazındaki BeH₂ ayrı bütçelerle çizildi. MEBİ fiziksel 38, basılı 36. sayfadaki H, He, Li ve O sembolleri ayrı karşılaştırılır. Kopya Kâğıdı’nın fiziksel 2, 4 ve 9. sayfalarından tür, ana grup, ilk hata ve yöntem seçimi tabloları eklendi. Fiziksel 10–11. sayfalardaki beceriler 13 bağımsız prova ve iki onarım örneğine, fiziksel 12. sayfadaki yük değişimleri ilgili çizimlere bağlandı.`,
     };
   }
   if (guide?.id === "donusum-oteleme-donme") {
