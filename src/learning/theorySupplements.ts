@@ -208,6 +208,7 @@ import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, 
 import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "./mebiComparedSolutions";
 import { brineThresholdTable, brineThresholdTitle, pureWaterPhaseEnergySupplement, waterConductivityTable, waterConductivityTitle } from "./mebiWaterComparisons";
 import { membraneSeparationExample, membraneSeparationTitle, metalMeltingTable, metalMeltingTitle, separationFamiliesTable, separationFamiliesTitle } from "./mebiSeparationMethods";
+import { acidMetalReadingTable, acidMetalReadingTitle, dailyPhTable, dailyPhTitle, indicatorReadingTable, indicatorReadingTitle, naturalIndicatorTitle } from "./mebiIndicatorReadings";
 
 interface TheorySupplement {
   title: string;
@@ -493,6 +494,31 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "dunya-bitkileri": [mediterraneanCoastsSupplement],
   "dunya-nufus-dagilisi": [lifeExpectancySupplement],
   ...depth216Supplements,
+  "asit-baz-tuz-ozellikleri": [{
+    title: indicatorReadingTitle,
+    figureTitle: indicatorReadingTitle,
+    paragraphs: ["Geçiş aralığı göstergenin cinsine ve ölçüm koşullarına bağlıdır. Aynı pH’ta bir gösterge renk değiştirirken diğeri ilk rengini koruyabilir."],
+    summary: "Renk değişimi bir pH aralığı hakkında bilgi verir. Göstergeyi, geçiş aralığını ve örneğin rengini birlikte oku.",
+    table: indicatorReadingTable,
+  }, {
+    title: naturalIndicatorTitle,
+    figureTitle: naturalIndicatorTitle,
+    appendSection: true,
+    paragraphs: ["Siyah üzüm, kuşburnu ve çay için okul kaynağındaki örnekleri yan yana incele. Özütün bileşimi ve örneğin kendi rengi gözlemi etkileyebilir."],
+    summary: "Bitkisel göstergede iki örnek renk karşılaştırılır. Kesin pH için kalibrasyon veya uygun ölçüm gerekir.",
+  }, {
+    title: dailyPhTitle,
+    paragraphs: ["Tablo, belirli örneklere ait kaynak değerlerini karşılaştırır. Bazı ürünler farklı bileşimde satılır. Tablodaki sayıyı her ürüne aynı pH etiketi olarak uygulama."],
+    summary: "Örnek pH’ları değerlendirirken bileşim, sıcaklık ve derişimi dikkate al.",
+    table: dailyPhTable,
+  }, ...depth216Supplements["asit-baz-tuz-ozellikleri"]],
+  "asit-baz-metaller": [{
+    title: acidMetalReadingTitle,
+    figureTitle: acidMetalReadingTitle,
+    paragraphs: ["Metal sınıfları, tepkime ortamı ve gözlemler birlikte değerlendirilerek ayrılır. Al için iki ortamı ayrı aç. Etkin yüzey ve tepkime koşulları sonucu etkiler."],
+    summary: "Gazın görülmesi tek başına metal sınıfını veya gaz türünü belirlemez. Soruda verilen ortamı ve gözlemi beraber değerlendir.",
+    table: acidMetalReadingTable,
+  }, ...depth216Supplements["asit-baz-metaller"]],
   ...depth217Supplements,
   ...depth218Supplements,
   ...depth219Supplements,

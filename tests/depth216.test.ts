@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { acidMetalReadingTable, dailyPhTable, indicatorReadingTable } from "../src/learning/mebiIndicatorReadings";
 import {
   dailyExamples216, dailySupplement216, metalExamples216, metalSupplement216, mixExamples216, mixSupplement216,
   saltExamples216, saltSupplement216, saponExamples216, saponSupplement216,
@@ -20,6 +21,11 @@ const added = [
   ["hayatimizda-asit-baz", dailySupplement216, dailyExamples216],
   ["sabun-deterjan-temizlik", saponSupplement216, saponExamples216],
 ] as const;
+
+const laterTables: Readonly<Record<string, readonly unknown[]>> = {
+  "asit-baz-tuz-ozellikleri": [indicatorReadingTable, undefined, dailyPhTable],
+  "asit-baz-metaller": [acidMetalReadingTable],
+};
 
 /* Bağımsız denetim için yazım yardımcıları: modülün biçimlendiricisini kullanmaz. */
 const tr = (x: number, min = 2) => {
@@ -74,7 +80,7 @@ describe("depth 0.216.0 TYT Kimya asit-baz", () => {
       }
       expect(JSON.stringify({ supplement, examples })).not.toMatch(/NaN|undefined|Infinity/);
       expect(theorySupplements[id]!.at(-1)).toBe(supplement);
-      expect(theorySupplements[id]).toHaveLength(1);
+      expect(theorySupplements[id]!.map(({ table }) => table)).toEqual([...(laterTables[id] ?? []), supplement.table]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;

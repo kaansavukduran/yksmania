@@ -127,6 +127,8 @@ export type El =
       k: "poly";
       ps: V[];
       fill?: Tone;
+      /** Observed swatch color, independent of the interface theme. */
+      swatch?: `#${string}`;
       open?: boolean;
       bare?: boolean;
       smooth?: boolean;
@@ -192,6 +194,7 @@ export const poly = (
   ps: V[],
   s: Style & {
     fill?: Tone;
+    swatch?: `#${string}`;
     open?: boolean;
     bare?: boolean;
     smooth?: boolean;
@@ -1059,6 +1062,7 @@ function Render({
           <polygon
             key={i}
             points={pts(el.ps.map(P))}
+            style={el.swatch ? { fill: el.swatch } : undefined}
             className={`${cls(el.tone)} sf-stroke${el.dash ? " sf-dash" : ""}${el.thin ? " sf-thin" : ""}${el.bold ? " sf-bold" : ""} ${el.fill ? `sf-fill-${el.fill}` : "sf-nofill"}${el.open ? " sf-open" : ""}${el.bare ? " sf-bare" : ""}`}
           />
         );

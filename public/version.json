@@ -1,8 +1,8 @@
 {
-  "version": "0.547.0",
+  "version": "0.548.0",
   "channel": "alpha",
   "notes": {
-    "tr": "SO₂ ve NOₓ’in asit birikimine giden yollarını karşılaştır. Yağışla taşınma ve kuru birikimi aynı çizimde incele.",
-    "en": "Compare sulfur and nitrogen pathways to acid deposition and read the separate wet and dry routes."
+    "tr": "Kimyasal ve bitkisel göstergelerin renklerini karşılaştır. pH örnekleri ve metal sınıfları derste ve Kopya Kağıdı’nda.",
+    "en": "Compare chemical and plant indicator colors. Read pH examples and metal classifications in the lesson and cheat sheet."
   }
 }

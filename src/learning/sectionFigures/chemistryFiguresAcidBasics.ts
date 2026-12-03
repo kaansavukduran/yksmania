@@ -1,10 +1,10 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { indicatorReadings, indicatorReadingTitle, indicatorSwatches, naturalIndicators, naturalIndicatorTitle } from "../mebiIndicatorReadings";
 
 /*
  * TYT Kimya · Asit, baz ve tuzlar: genel özellikler. Sıcaklık 25 °C (nötr pH 7).
- * İndikatör geçiş aralıkları yaklaşık değerlerdir (OpenStax Chemistry 2e 14.7):
- * metil oranj 3,1–4,4; turnusol 4,5–8,3; fenolftalein 8,3–10,0. Renkler yazıyla
- * verilir; çubuk tonları rengin kendisi değildir. Tanecik çizimleri şematiktir.
+ * İndikatör geçiş aralıkları yaklaşık öğretim değerleridir.
+ * Renk örnekleri adlarıyla birlikte verilir. Tanecik çizimleri şematiktir.
  */
 
 const rect = (x0: number, x1: number, y0: number, y1: number, tone: Tone, fill = true): El =>
@@ -12,29 +12,42 @@ const rect = (x0: number, x1: number, y0: number, y1: number, tone: Tone, fill =
 const f = (x: number, d = 1) => x.toFixed(d).replace(".", ",");
 
 // 1 · İndikatör bir aralık okur.
-const IND = [
-  { name: "Metil oranj", lo: 3.1, hi: 4.4, acid: "kırmızı", base: "sarı" },
-  { name: "Turnusol", lo: 4.5, hi: 8.3, acid: "kırmızı", base: "mavi" },
-  { name: "Fenolftalein", lo: 8.3, hi: 10.0, acid: "renksiz", base: "pembe" },
-];
 const indicators: FigureDef = {
   caption:
-    "İndikatör bir aralık okur, tek bir pH değil. pH’ı kaydır: her göstergenin geçiş aralığı gri bantla, o pH’taki rengi yazıyla gösterilir (aralıklar yaklaşık, 25 °C). Fenolftaleinin renksiz kalması asit kanıtı değildir: pH 7 ve pH 8 de renksizdir. Metil oranjın sarısı tek başına baz kanıtı değildir.",
-  alt: "0–14 pH ekseni üzerinde üç gösterge satırı: geçiş bantları ve seçilen pH’ta okunan renk adları.",
+    "pH’ı kaydır. Gri bant yaklaşık renk geçişini, sağdaki örnek renk ve yazı seçilen pH’taki okumayı gösterir. Fenolftalein pH 7’de renksiz kalabilir. Metil oranj bazı asidik örneklerde de sarıdır.",
+  alt: "0–14 pH ekseni üzerinde üç gösterge satırı. Yaklaşık geçiş bantları, sağda temsili renk alanı ve renk adı vardır.",
   param: { label: "pH", min: 0, max: 14, step: 0.5, init: 8, unit: "" },
   draw: (pH) => {
     const k = 0.5, els: El[] = [seg(v(0, -2.3), v(14 * k, -2.3), { thin: true, tone: "muted" })];
     [0, 7, 14].forEach((t) => els.push(txt(v(t * k, -2.6), String(t), "c", { small: true, tone: "muted" })));
     els.push(txt(v(3.5 * k, -2.95), "asidik", "c", { small: true, tone: "warn" }), txt(v(10.5 * k, -2.95), "bazik", "c", { small: true, tone: "b" }));
-    IND.forEach((d, i) => {
-      const y = -i * 0.75, col = pH < d.lo ? d.acid : pH > d.hi ? d.base : "geçiş";
+    indicatorReadings.forEach((d, i) => {
+      const y = -i * 0.75;
+      const col = d.name === "Fenolftalein" && pH >= 13 ? "solabilir" : pH < d.lo ? d.acid : pH > d.hi ? d.base : "geçiş";
       els.push(txt(v(-0.2, y), d.name, "w", { small: true, bold: true }), seg(v(0, y), v(14 * k, y), { thin: true, tone: "muted" }), rect(d.lo * k, d.hi * k, y - 0.15, y + 0.15, "muted"));
-      els.push(txt(v(14 * k + 0.2, y), col, "e", { small: true, bold: true, tone: col === "geçiş" ? "muted" : "a" }));
+      els.push(poly([v(7.18, y - 0.16), v(7.61, y - 0.16), v(7.61, y + 0.16), v(7.18, y + 0.16)], { tone: "ink", thin: true, swatch: indicatorSwatches[col] }));
+      els.push(txt(v(7.78, y), col, "e", { small: true, bold: true }));
     });
-    els.push(seg(v(pH * k, 0.4), v(pH * k, -2.3), { tone: "a", dash: true }), txt(v(pH * k, 0.6), `pH ${f(pH)}`, "c", { small: true, bold: true, tone: "a" }));
-    els.push(txt(v(-2.2, 0.9), " ", "c"), txt(v(8.6, -3.2), " ", "c"));
+    els.push(seg(v(pH * k, 0.55), v(pH * k, -2.3), { tone: "a", dash: true }), txt(v(pH * k, 1.05), `pH ${f(pH)}`, "c", { small: true, bold: true, tone: "a" }));
+    els.push(txt(v(-2.2, 1.32), " ", "c"), txt(v(9.48, -3.2), " ", "c"));
     const cls = pH < 7 ? "asidik" : pH > 7 ? "bazik" : "nötr";
-    return { els, readout: [`pH ${f(pH)}: ${cls} (25 °C). Sınıf pH’tan, renk göstergenin aralığından okunur.`, "Kesin pH için göstergenin renk ölçeği ya da pH metre gerekir."] };
+    return { els, readout: [`pH ${f(pH)}: ${cls} (25 °C). Sınıf pH’tan, renk göstergenin aralığından okunur.`, pH >= 13 ? "Çok bazik ortamda fenolftaleinin pembe rengi zamanla solabilir." : "Kesin pH için uygun renk ölçeği veya pH metre gerekir."] };
+  },
+};
+
+const plantColors: FigureDef = {
+  caption: "MEBİ’deki bitkisel gösterge örneklerini seç. Renk alanları örneğin rengini yaklaşık gösterir.",
+  alt: "Asidik ve bazik örnek için iki renk alanı ve renk adları. Siyah üzüm, kuşburnu ve çay sırayla seçilir.",
+  steps: naturalIndicators.map(({ name }) => name),
+  draw: (_value, step) => {
+    const { acid, acidColor, base, baseColor, note } = naturalIndicators[step];
+    const els: El[] = [];
+    for (const [x0, label, color, name] of [[0, "Asidik örnek", acidColor, acid], [3.45, "Bazik örnek", baseColor, base]] as const) {
+      els.push(poly([v(x0, 0.2), v(x0 + 2.65, 0.2), v(x0 + 2.65, 1.25), v(x0, 1.25)], { tone: "ink", thin: true, swatch: color }));
+      els.push(txt(v(x0 + 1.325, 1.48), label, "n", { small: true }));
+      els.push(txt(v(x0 + 1.325, -0.02), name, "s", { small: true, bold: true }));
+    }
+    return { els, readout: [note, "Bu örneklerde tam pH ölçeği verilmez."] };
   },
 };
 
@@ -117,7 +130,8 @@ const salts: FigureDef = {
 
 export const chemistryFiguresAcidBasics: Record<string, Record<string, FigureDef>> = {
   "asit-baz-tuz-ozellikleri": {
-    "İndikatör bir aralık okur": indicators,
+    [indicatorReadingTitle]: indicators,
+    [naturalIndicatorTitle]: plantColors,
     "Formüldeki harf tek başına yetmez": formulas,
     "Kuvvet ile derişimi ayır": strength,
     "Her tuz çözeltisi nötr değildir": salts,
