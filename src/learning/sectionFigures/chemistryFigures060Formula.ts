@@ -1,6 +1,8 @@
 import { ball, circle, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { axes, box, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { hbars, sb, vstack } from "./chemistryFigures060Kit";
+import { conservationBoundaryTitle } from "../mebiConservationBoundary";
+import { mebiConservationBoundaryFigure } from "./mebiConservationBoundaryFigure";
 
 /*
  * Forge060 Kimya: formül ve mol hesapları. Basit / molekül formülü (C 3,6 g,
@@ -331,6 +333,7 @@ export const chemistryFigures060Formula: Record<string, Record<string, FigureDef
     "Gaz hacminde önce sıcaklık ve basıncı oku": gasVol,
   },
   "kutle-korunumu-sabit-oran": {
+    [conservationBoundaryTitle]: mebiConservationBoundaryFigure,
     "Ürün toplamı ile son karışım farklıdır": leftover,
     "Grafikte korunumu takip et": progressGraph,
     "Atom oranı, kütle oranı değildir": atomVsMass,

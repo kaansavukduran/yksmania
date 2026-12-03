@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "../src/learning/mebiConservationBoundary";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -58,9 +59,14 @@ describe("TYT Kimya depth 0.219.0", () => {
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
       expect(shown.examples.slice(0, raw.examples.length).map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples).toHaveLength(raw.examples.length + 2);
-      expect(theorySupplements[id]).toEqual([added]);
+      const boundaryAdded = id === "kutle-korunumu-sabit-oran";
+      const expectedExamples = boundaryAdded ? [...examples, conservationBoundaryExample] : examples;
+      expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
+      expect(shown.examples).toHaveLength(raw.examples.length + expectedExamples.length);
+      expect(theorySupplements[id]).toEqual(boundaryAdded ? [added, expect.objectContaining({
+        title: conservationBoundaryTitle, figureTitle: conservationBoundaryTitle,
+        table: conservationBoundaryTable, examples: [conservationBoundaryExample],
+      })] : [added]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -69,8 +75,8 @@ describe("TYT Kimya depth 0.219.0", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheetText(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const field of [example.title, example.prompt, example.strategy, example.answer, example.check, example.pitfall]) expect(field.trim().length).toBeGreaterThan(10);

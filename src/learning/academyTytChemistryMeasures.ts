@@ -1,6 +1,8 @@
 import { waterConservationTitle } from "./mebiWaterConservation";
 import { brownMotionTitle } from "./mebiBrownMotion";
 import { pollutionPreventionTitle } from "./mebiPollutionPrevention";
+import { conservationBoundaryTitle } from "./mebiConservationBoundary";
+import { multipleRatiosTitle } from "./mebiMultipleRatios";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytChemistryMeasures = [
@@ -100,6 +102,10 @@ export const academyTytChemistryMeasures = [
     ],
     method: "Kapalı sistemin toplam kütlesi korunur. Bir maddenin artması, o kısmın ürüne dönüşmediği anlamına gelir. Son karışım kütlesi, ürünler ve artanların toplamıdır.",
     activity: { figureTitle: "Ürün toplamı ile son karışım farklıdır", instructions: "Tepkime tamamlandığında ürün ve artanı ayrı tart. İki değerin toplamını başlangıçla karşılaştır." },
+    relatedActivity: {
+      figureTitle: conservationBoundaryTitle,
+      instructions: "Terazi bu kez kabını açıyor. Kalay ve karbon örneklerinde giren ve çıkan maddeleri izle. Kalan katının kütlesi hangi örnekte artıyor?",
+    },
     example: { question: "Başlangıç 36 g, artan 5 g. Tek ürünün kütlesi kaç gram?", steps: ["Kutu kapalı. Son toplam yine 36 g.", "Ürün 36 − 5 = 31 g."] },
     challenge: {
       title: "İkinci Kapalı Kutu",
@@ -148,6 +154,10 @@ export const academyTytChemistryMeasures = [
     ],
     method: "Aynı iki element birden fazla bileşik yaparsa birinin sabit kütlesine karşı diğerinin kütleleri küçük tam sayı oranıyla karşılaştırılabilir. Ham sayıları bölmeden önce ortak element kütlesini eşitle.",
     activity: { figureTitle: "Kütle verilerinden oran bul", instructions: "Referans kütleyi sabitle. İkinci örneği ölçekleyip diğer elementin oranını hesapla." },
+    relatedActivity: {
+      figureTitle: multipleRatiosTitle,
+      instructions: "Gözlem defterinde CO ve CO₂’nin sırası sabit. Karbon yerine oksijeni eşitleyince hangi kütleleri karşılaştırdığını söyle.",
+    },
     example: { question: "I’de 2 g A ve 3 g B. II’de 4 g A ve 9 g B. Eşit A için B oranı I : II?", steps: ["I’i ikiyle çarp. Aynı 4 g A’ya 6 g B gelir.", "B oranı 6 : 9 = 2 : 3."] },
     challenge: {
       title: "İkinci Terazi",

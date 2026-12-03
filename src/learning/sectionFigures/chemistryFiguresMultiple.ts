@@ -1,4 +1,6 @@
 import { ball, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { multipleRatiosTitle } from "../mebiMultipleRatios";
+import { mebiMultipleRatiosFigure } from "./mebiMultipleRatiosFigure";
 
 /*
  * Katlı oranlar kanunu. Mass bars for FeO and Fe₂O₃ with iron equalised,
@@ -114,16 +116,15 @@ const scale: FigureDef = {
 const simple: FigureDef = {
   caption:
     "İleri ile C₂H₄ ve C₃H₆ moleküllerini karbon başına grupla. Her C'ye 2 H düşer: ikisinin de basit formülü CH₂'dir. Eşit karbonda hidrojen oranı 1 : 1 çıkar; farklı bir katlı oran aranmaz.",
-  alt: "Solda iki karbonlu, sağda üç karbonlu zincir; her karbonun altında iki hidrojen. Son adımda her C ve iki H'si kesik çerçeveyle CH₂ grubu olarak işaretli.",
+  alt: "Solda iki karbon, sağda üç karbon sayılır. Her C'nin altında iki H bulunur. Son adımda kesik çerçeveler birer CH₂ sayım grubunu işaretler.",
   steps: ["İki molekül", "Karbon başına grupla"],
   draw: (_v, step) => {
     const els: El[] = [];
     const mol = (x0: number, n: number, name: string) => {
       for (let i = 0; i < n; i++) {
         const x = x0 + i * 1.3;
-        if (i > 0) els.push(seg(v(x - 1.0, 0), v(x - 0.3, 0), { tone: "ink" }));
         els.push(ball(v(x, 0), 0.3, "muted", "C"));
-        for (const dx of [-0.35, 0.35]) els.push(seg(v(x + dx * 0.4, -0.28), v(x + dx, -0.85), { tone: "ink", thin: true }), ball(v(x + dx, -1.0), 0.17, "b", "H"));
+        for (const dx of [-0.35, 0.35]) els.push(ball(v(x + dx, -0.86), 0.17, "b", "H"));
         if (step === 1) els.push(poly([v(x - 0.65, 0.45), v(x + 0.65, 0.45), v(x + 0.65, -1.35), v(x - 0.65, -1.35)], { tone: "c", dash: true, thin: true }));
       }
       els.push(txt(v(x0 + ((n - 1) * 1.3) / 2, 0.6), name, "n", { tone: "ink", small: true, bold: true }));
@@ -142,6 +143,7 @@ const simple: FigureDef = {
 
 export const chemistryFiguresMultiple: Record<string, Record<string, FigureDef>> = {
   "katli-oranlar": {
+    [multipleRatiosTitle]: mebiMultipleRatiosFigure,
     "Referans elementi sabit tut": iron,
     "Eşitleme bir örnek büyütmesidir": formulas,
     "Kütle verilerinden oran bul": scale,

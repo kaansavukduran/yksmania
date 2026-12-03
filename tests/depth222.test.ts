@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { multipleRatiosTable, multipleRatiosTitle } from "../src/learning/mebiMultipleRatios";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -82,7 +83,9 @@ describe("TYT Kimya hesaplama derinleştirmesi 0.222.0", () => {
       for (const row of last.table!.rows) expect(row).toHaveLength(last.table!.headers.length);
       expect(shown.examples.slice(0, -2)).toEqual(raw.examples);
       expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(theorySupplements[id]).toEqual([supplement]);
+      expect(theorySupplements[id]).toEqual(id === "katli-oranlar" ? [supplement, expect.objectContaining({
+        title: multipleRatiosTitle, figureTitle: multipleRatiosTitle, table: multipleRatiosTable,
+      })] : [supplement]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const section = sheet.sections.at(-1)!;

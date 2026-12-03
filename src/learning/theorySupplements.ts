@@ -199,6 +199,8 @@ import { phaseApplicationsSupplement } from "./mebiPhaseApplications";
 import { crystalPhotoSupplements } from "./mebiCrystalSamples";
 import { covalentSourcePairsSupplement } from "./mebiCovalentPairs";
 import { waterBoraneSupplement } from "./mebiWaterBoranePolarity";
+import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "./mebiConservationBoundary";
+import { multipleRatiosTable, multipleRatiosTitle } from "./mebiMultipleRatios";
 
 interface TheorySupplement {
   title: string;
@@ -494,6 +496,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "hidrojen-bagi": [...depth220Supplements["hidrojen-bagi"], hydrideBoilingSupplement, hydrogenDonorSupplement],
   ...depth221Supplements,
   ...depth222Supplements,
+  "kutle-korunumu-sabit-oran": [...depth219Supplements["kutle-korunumu-sabit-oran"], {
+    title: conservationBoundaryTitle,
+    figureTitle: conservationBoundaryTitle,
+    paragraphs: ["Tabloda kabın kendi kütlesi hesaba katılmaz. Açık düzende yalnız kapta kalan katı tartılır. Sınırdan giren oksijeni veya çıkan karbon dioksidi oklarla takip et."],
+    summary: "Kapta kalan madde kütlesi = başlangıç + giren − çıkan. Yalnız katının tartıldığı düzende gazları giriş ve çıkışta ayrıca say.",
+    table: conservationBoundaryTable,
+    examples: [conservationBoundaryExample],
+  }],
+  "katli-oranlar": [...depth222Supplements["katli-oranlar"], {
+    title: multipleRatiosTitle,
+    figureTitle: multipleRatiosTitle,
+    paragraphs: ["Çubuklar eşitlenen elementin kütlesini göstermez. Yalnız öteki elementin kütlesini verir. Bölme sırası iki adımda da CO / CO₂."],
+    summary: "Karbon sabitse 16/32 = 1/2 oksijen oranıdır. Oksijen sabitse 24/12 = 2/1 karbon oranıdır. Bölme sırası iki adımda da CO / CO₂.",
+    table: multipleRatiosTable,
+  }],
   ...depth223Supplements,
   "katilar-viskozite": [...depth223Supplements["katilar-viskozite"], ...crystalPhotoSupplements],
   "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
