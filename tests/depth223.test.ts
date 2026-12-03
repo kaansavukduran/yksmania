@@ -1,3 +1,4 @@
+import { crystalPhotoSupplements } from "../src/learning/mebiCrystalSamples";
 import { mebiChangeSupplements } from "../src/learning/mebiChangeExamples";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
@@ -34,7 +35,7 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       const raw = lessonGuides.get(id)!;
       expect(raw, id).toBeDefined();
       const shown = studyGuide(id)!;
-      const later = id === "fiziksel-kimyasal-degisimler" ? mebiChangeSupplements : [];
+      const later = id === "fiziksel-kimyasal-degisimler" ? mebiChangeSupplements : id === "katilar-viskozite" ? crystalPhotoSupplements : [];
       const laterTitles = later.map(({ title }) => title);
       const laterExamples = later.flatMap(({ examples }) => examples ?? []);
       const sections = shown.sections.slice(0, shown.sections.length - later.length);

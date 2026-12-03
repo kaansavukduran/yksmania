@@ -196,6 +196,7 @@ import { mebiChangeSupplements } from "./mebiChangeExamples";
 import { mebiAirSupplements } from "./mebiAirDistillation";
 import { phaseParticleSupplement } from "./mebiPhysicalStates";
 import { phaseApplicationsSupplement } from "./mebiPhaseApplications";
+import { crystalPhotoSupplements } from "./mebiCrystalSamples";
 
 interface TheorySupplement {
   title: string;
@@ -492,6 +493,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth221Supplements,
   ...depth222Supplements,
   ...depth223Supplements,
+  "katilar-viskozite": [...depth223Supplements["katilar-viskozite"], ...crystalPhotoSupplements],
   "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
   "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
   ...depth224Supplements,

@@ -1,3 +1,4 @@
+import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -629,6 +630,7 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
+  ["katilar-viskozite", mebiCrystalPhotos],
   ["maddenin-halleri", new Map([[mebiNitrogenDewarPhoto.title, {
     figure: mebiNitrogenDewarPhoto,
     url: nitrogenDewarSource,

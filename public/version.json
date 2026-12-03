@@ -1,8 +1,8 @@
 {
-  "version": "0.524.0",
+  "version": "0.525.0",
   "channel": "alpha",
   "notes": {
-    "tr": "LPG, LNG, itici maddeler ve soğutucularda taneciklerin fazını karşılaştır. Hangi amaçla gaz ya da sıvı elde edildiğini gör.",
-    "en": "Compare how LPG, LNG, propellants and refrigerants use different phase changes."
+    "tr": "Halit, elmas, şeker ve altını gerçek fotoğraflarında incele. Dış görünüşü, kristali bir arada tutan taneciklerden ayır.",
+    "en": "Inspect halite, diamond, sugar, and gold in authentic photos, then distinguish appearance from crystal bonding."
   }
 }

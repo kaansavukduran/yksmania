@@ -426,6 +426,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "maddenin-halleri") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 47, basılı 45. sayfadaki kuru hava bileşimi ve ısıtma–soğutma ekseni, NIST saf madde verileriyle ayrı ayrı bağlandı. Çizim ve lisanslı Dewar fotoğrafı aynı kaynak konusunu işler. Fiziksel 45, basılı 43. sayfadaki dört hâl tablosu ve tanecik yerleşimleri ortak çekirdek sayısına bağlandı. Lav ile plazmanın ayrımı korundu. Fiziksel 46, basılı 44. sayfadaki dört sanayi örneği, tanecik düzeni ve faz geçişleriyle karşılaştırıldı.` };
   }
+  if (guide?.id === "katilar-viskozite") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 48, basılı 46. sayfadaki iyonik, kovalent ağ, moleküler ve metalik kristal örnekleri dört lisanslı gerçek fotoğrafla karşılaştırıldı. Görünür biçim ile iç bağlanma ayrıca açıklanır.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

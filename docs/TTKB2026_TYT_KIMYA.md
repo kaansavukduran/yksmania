@@ -188,3 +188,9 @@ Model zamanı klavyeyle değiştirilebilir. Azaltılmış hareket tercihinde oto
 0.524.0 adayı MEBİ fiziksel 46, basılı 44. sayfadaki dört uygulamayı tek seçilebilir şemada açar. LPG ve LNG örneklerinde sıvılaşma, itici maddede genleşme, soğutucuda enerji alarak buharlaşma gösterilir. Sıvılaştırılmış itici örneğinin başlangıcında sıvı ve buhar birlikte çizilir. Sıkıştırılmış gazla çalışan ürünlerin de bulunduğu açıklanır.
 
 Dört satırlı tablo süreci ve amacı ayrı tutar. LPG’nin propan ve bütan ağırlıklı, LNG’nin metanca zengin karışım olduğu çözümlü örnekte karşılaştırılır. Dört şekil ve önceki tanecik modeli ders ile Kopya Kağıdı’nda 320 piksel ve çevrimdışı sınandı.
+
+## Dört kristal türüne gerçek örnekler
+
+0.525.0 adayı MEBİ fiziksel 48, basılı 46. sayfadaki dört sınıfı gerçek örneklerle karşılaştırır. Halit iyonik, elmas kovalent ağ, sakkaroz moleküler, altın metalik kristal örneğidir. Kaya tuzu ve küp şekerin köşeli görünmesi aynı tür kristal oldukları anlamına gelmez. Çözümlü örnek dış biçimi ve tanecik düzeyindeki kanıtı ayrı adımlarda ele alır.
+
+Fotoğraflar kadrajları korunarak 560 piksel genişliğe ve WebP biçimine dönüştürüldü. Her fotoğrafın yazarı, özgün kaydı ve CC BY-SA 4.0 lisansı kendi bölümünde yer alır. Ders ve Kopya Kağıdı’nda dört görsel çevrimdışı açıldı. Büyütme, Escape ve odağın geri dönmesi klavyeyle sınandı. [Halit](https://commons.wikimedia.org/w/index.php?title=File:Halite-rock-salt-inowroclaw-poland.jpg&oldid=955511610) · [Elmas](https://commons.wikimedia.org/w/index.php?title=File:Assortment_of_diamonds.jpg&oldid=984477792) · [Şeker](https://commons.wikimedia.org/w/index.php?title=File:W%C3%BCrfelzucker_--_2018_--_3564.jpg&oldid=1308933354) · [Altın](https://commons.wikimedia.org/w/index.php?title=File:Gold_Nugget.jpg&oldid=1275107163)
