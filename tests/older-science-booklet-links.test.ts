@@ -6,7 +6,7 @@ import { osymRows } from "../src/learning/osym";
 it.each([
   { year: 2018, question: 16, page: 42, key: "C", bookPages: 50, shared: ["detail-177"], topic: null },
   { year: 2018, question: 26, page: 44, key: "C", bookPages: 50, shared: ["detail-7"], topic: null },
-  { year: 2018, question: 34, page: 46, key: "D", bookPages: 50, shared: [], topic: null },
+  { year: 2018, question: 34, page: 46, key: "D", bookPages: 50, shared: [], topic: "detail-289" },
   { year: 2021, question: 30, page: 45, key: "D", bookPages: 49, shared: [], topic: "detail-291" },
   { year: 2023, question: 30, page: 45, key: "A", bookPages: 50, shared: ["detail-7", "detail-8"], topic: null },
 ])("links verified $year AYT Science question $question from p$page with key $key", ({ year, question, page, key, bookPages, shared, topic }) => {
