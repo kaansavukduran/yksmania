@@ -1,3 +1,6 @@
+# ÖSYM Mania 0.497.0 adayı · Manometre ve iki gaz kabı
+
+Gaz kolunun yüksekliğini ve karşı kolun açık ya da vakumlu olmasını değiştir. Aynı ısıtmada rijit kapta basıncı, serbest pistonda hacmi karşılaştır. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#gaz-basıncında-sınır-ve-ısıtma)
 # ÖSYM Mania 0.496.0 adayı · Pistonun işi, tankın kuvveti
 
 Küçük pistonu indirip taşınan sıvıyı ve işi oku. Tankta su yüksekliğini değiştirerek taban ve duvar kuvvetini ayrı hesapla. [Kaynak ve uygulama](TTKB2026_TYT_FIZIK.md#pistonlarda-iş-tankta-yüzey-kuvveti)

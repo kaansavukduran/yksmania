@@ -1,8 +1,8 @@
 {
-  "version": "0.496.0",
+  "version": "0.497.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pistonlar hareket ederken aynı sıvı hacmini ve işi takip et. Su yüksekliği değiştikçe yatay tabana ve düşey duvara uygulanan kuvvetleri ayrı ölç.",
-    "en": "Follow the transferred volume and ideal work in a hydraulic lift, then compare forces on a tank’s base and wall."
+    "tr": "Su manometresinde iki kolu karşılaştır ve gaz basıncını doğru yönde hesapla. Aynı sıcaklıkta rijit kap ile serbest pistonu ayrı çizimlerde incele.",
+    "en": "Compare the two limbs of a water manometer and see how the same temperature changes pressure or volume under different constraints."
   }
 }

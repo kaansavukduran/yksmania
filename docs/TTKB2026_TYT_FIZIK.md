@@ -101,3 +101,7 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 13. sayfa M4 ve M6, MEBİ TYT Fizik Taram
 ## Pistonlarda iş, tankta yüzey kuvveti
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 9. sayfa Ö6’da 5 ve 100 cm² pistonlar için 60 N, 20 cm, 1200 N, 1 cm ve her iki tarafta 12 J, aynı sıvı hacminden hesaplanır. Eşit basınç artışı ideal koşuldur. Yükseklik farkının etkisi hesaba katılırsa ek terim gerekir. Ö7’de 0,60 m su ve 0,20 m² taban, 1200 N düşey kuvvet verir. Düşey duvar 0,50 m geniş ve 0,30 m² ıslak alanlıdır. Basınç 0’dan 6000 Pa’ya doğrusal değiştiği için ortalama 3000 Pa ve kuvvet 900 N. Duvardaki oklar dağılımı, ders ve Kopya Kağıdı ise iki hesabın adımlarını gösterir.
+
+## Gaz basıncında sınır ve ısıtma
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 4 ve 10. sayfa Ö8/Ö9. Su manometresinde 15 cm fark, 100 kPa atmosferde 101,5 veya 98,5 kPa; vakum karşısında 1,5 kPa. 300 K, 100 kPa ve 2 L başlayan iki kap 450 K’ye ısınınca rijit kap 150 kPa ve 2 L, sabit yükte pistonlu kap 100 kPa ve 3 L. Kaynak fiziksel 13. sayfa M12, MEBİ TYT Fizik Tarama Testi 7 fiziksel 54, basılı 52. sayfa ve fiziksel 87’deki A anahtarıyla eşleşti. Atmosfer basıncı, yükseklik, su derinliği ve gaz basıncı için dört araç ders ve Kopya Kağıdı’nda okunabilir tabloda açılır.
