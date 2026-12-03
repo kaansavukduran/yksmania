@@ -238,6 +238,8 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
+import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
 import { apertureExample, apertureTitle, dialChordExample, dialChordTitle } from "./apertureAndDial";
 import { pairedConeVolumeExample, pairedConeVolumeTitle, sharpenedRodExample, sharpenedRodTitle } from "./coneVolumeTransfer";
 import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTitle } from "./circleIntersections";
@@ -2462,6 +2464,46 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Yüzde kayıp = ikinci uçtaki hacim farkı / başlangıç hacmi × 100.",
     examples: [sharpenedRodExample],
+    appendSection: true,
+  }],
+  "ayt-fotosentez-tepkimeler": [{
+    title: phaseComparisonTitle,
+    table: phaseComparison,
+    paragraphs: [
+      "Işığa bağlı evrede su parçalanınca oksijen çıkar. Tilakoit zarındaki tepkimelerde ATP ve NADPH hazır hâle gelir. Stromadaki karbon bağlama bu taşıyıcılara dayanır.",
+      "Girdi ve ürünü evreye göre oku. Örneğin ATP birinci evrenin ürünü, ikinci evrenin girdisidir.",
+    ],
+    summary: "Tilakoit ATP ve NADPH sağlar. Stroma bunları kullanıp CO₂’nin karbonunu organik ürüne katar.",
+    appendSection: true,
+  }, {
+    title: organicCarbonTitle,
+    figureTitle: organicCarbonTitle,
+    paragraphs: [
+      "Stromadan çıkan üç karbonlu şeker fosfata trioz fosfat denir. Bu molekül şeker yapımında kullanılabildiği gibi başka organik bileşiklere giden yolları da besler.",
+      "Şemada şeker ve yağın karbonunu izle. Amino asit ve nükleotit yolunda karbon iskeletine eklenen azot kaynağına da dikkat et.",
+    ],
+    summary: "Bağlanan karbon şeker, yağ ve azotlu organik maddelerin yapımında kullanılabilir.",
+    examples: [organicCarbonExample],
+    appendSection: true,
+  }],
+  "ayt-fotosentez-solunum": [{
+    title: processComparisonTitle,
+    table: processComparison,
+    paragraphs: [
+      "Bitki hücresinin organik maddesinde kimyasal enerji depolanabilir. Oksijenli solunum bu enerjinin bir bölümünü hücrenin kullanabileceği ATP’ye aktarır.",
+      "Bir yaprak, fotosentez ve solunumu ışıkta aynı anda yapabilir. Dışarıda ölçülen net gaz değişimi iki sürecin hız farkına bağlıdır.",
+    ],
+    summary: "Fotosentezde ışık enerjisi organik maddenin oluşumuna katkı verir. Solunumda organik besinden ATP elde edilir.",
+    appendSection: true,
+  }, {
+    title: matterExchangeTitle,
+    figureTitle: matterExchangeTitle,
+    paragraphs: [
+      "Şemada O₂ ve organik besin solunuma, CO₂ ve su fotosenteze gidebilir. Hücreler bu maddeleri başka dokulardan veya çevreden de alabilir.",
+      "Işık oku enerji girişini gösterir. Kök gibi kloroplast taşımayan bir hücre, uygun organik besin ve oksijenle solunum yapabilir.",
+    ],
+    summary: "İki organel bazı maddeleri paylaşabilir. Enerji ışıkla girer ve organik madde ile ATP üzerinden aktarılabilir.",
+    examples: [matterExchangeExample],
     appendSection: true,
   }],
   "kartezyen-carpim": [{

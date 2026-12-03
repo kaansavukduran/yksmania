@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.581.0 adayı AYT Biyoloji’de fotosentez ve solunum için iki tablo, iki adımlı şema ve iki örnek ekler. 320 pikselde ders ve Kopya Kağıdı çevrimdışı doğrulandı. [Dört kaynak sayfası](../docs/TTKB2026_AYT_BIYOLOJI.md#fotosentez-tepkimeleri-ve-solunum--mebi-kaynak-görselleri)
 - 0.580.0 adayı topun sığacağı açıklıkları ve saat kadranındaki kirişleri karşılaştırır. İki eski AYT sorusu kendi sayfasına bağlandı. [Soru yerleşimleri](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-iç-teğetlik-ve-kadran)
 - 0.579.0 adayı eski AYT koni sorularını ortak derse bağlar. Konilerin dik kesiti ve çubuğun ilk/son hacmi, ders ile Kopya Kağıdı’nda çevrimdışı karşılaştırılır. [Soru yerleşimleri](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-koni-hacmi)
 - 0.578.0 adayı üç AYT çember sorusunu ortak derse bağlar. Kiriş ve teğetlik çizimleri ders ve Kopya Kağıdı’nda çevrimdışı çalışır. [Soru yerleşimleri](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-çember-ve-daire)
