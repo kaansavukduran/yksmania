@@ -242,3 +242,9 @@ Aynı sayfadaki Celsius ve Kelvin göstergeleri ortak yükseklikte hareket eder.
 0.533.0 adayı MEBİ fiziksel 53–54, basılı 51–52. sayfalardaki iki sıcaklık–zaman grafiğini aynı 100 g saf su modeliyle üretir. İki yönde de zaman soldan sağa ilerler. Aynı enerji farklarından, sabit net güçle t = Q / P bağıntısı kullanılarak süre bulunur. Tablo beş bölgeyi olay adı ve süreyle gösterir. Kaynakta ikinci kez IV diye işaretlenen son ısıtma bölgesi grafikte V olarak okunur.
 
 Net güç 100 W’den 200 W’ye çıktığında, soğutmadaki yoğuşma 2260 saniyeden 1130 saniyeye, donma 334 saniyeden 167 saniyeye iner. Yaklaşık 100 °C ve 0 °C eşikleri aynı kalır. Bu değerler sabit 1 atm ve kayıpsız, sabit net güç modeline aittir. Önceki enerji ekseni ayrı görselde erişilebilir. İki okuyucuda 320 pikselde, klavyeyle çevrimdışı sınandı.
+
+## Gaz molekülü ve Brown hareketi
+
+0.534.0 adayı MEBİ fiziksel 55, basılı 53. sayfadaki hareket terimini IUPAC tanımıyla karşılaştırır. Gaz molekülünün çarpışmalar arasındaki doğrusal kesitleri, akışkanda askıdaki daha büyük taneciğin eş süreli konumlarından ayrı okunur. Noktalar ve oklar şematik örnektir. İki durum aynı sürgüyle gezilir. [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/B00748)
+
+Çizim Plazma Sahnesinin Yük Sayacı bölümünde açılır. Kapalı şişe sayacı, Buhar Kabında İki Yön bölümünde. Düzeltilen basınç eğrisi, Zirvenin Kaynama Derecesi bölümünde. Üç bölüm aynı konu sırasından açıldı. Modelleri gezmek ilerleme veya puan üretmedi. Ders, ayrı Kopya Kağıdı, hikâye yolları ve önceki buhar dengesi akışı çevrimdışı sınandı.

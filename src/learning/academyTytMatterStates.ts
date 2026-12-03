@@ -1,3 +1,5 @@
+import { boilingExternalPressureTitle } from "./mebiBoilingPressure";
+import { closedVaporTitle } from "./mebiClosedVapor";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytMatterStates = [
@@ -133,6 +135,10 @@ export const academyTytMatterStates = [
     ],
     method: "Sıvısı kalmış kapalı kapta sabit sıcaklıkta buharlaşma ve yoğuşma eşit hıza ulaştığında dinamik denge kurulur. Denge buhar basıncı sabittir. Tanecikler geçmeye devam eder.",
     activity: { figureTitle: "Kapalı kapta ters olay birikir", instructions: "Başlangıçtan dengeye kadar iki olayın hızını izle. Hızlar eşitlendiğinde tanecik hareketini kontrol et." },
+    relatedActivity: {
+      figureTitle: closedVaporTitle,
+      instructions: "Kap aynı soruyu bu kez taneciklerle sayıyor. Denge adımında iki yönde geçişleri ve buharda kalan toplamı karşılaştır.",
+    },
     example: { question: "Kapalı kapta buharlaşma 12, yoğuşma 12 tanecik/s. Buhar sayısı nasıl değişir?", steps: ["Aynı sürede giren ve çıkan tanecik sayıları eşit.", "Net sayı değişmez. İki süreç sürer."] },
     challenge: {
       title: "Denge Ölçümü",
@@ -157,6 +163,10 @@ export const academyTytMatterStates = [
     ],
     method: "Sıvının buhar basıncı dış basınca eşit olduğunda kaynama başlar. Aynı sıvıda dış basınç azalırsa kaynama sıcaklığı düşer. Basınç yükselirse daha yüksek sıcaklık gerekir.",
     activity: { figureTitle: "Alçak basınç ve düdüklü tencere", instructions: "Dış basıncı değiştir ve sıvının buhar basıncıyla nerede eşitlendiğini izle." },
+    relatedActivity: {
+      figureTitle: boilingExternalPressureTitle,
+      instructions: "Aşçının iki basınç kaydını karşılaştır. 700 ve 720 mmHg’de aynı su hangi sıcaklığa ulaştığında kaynar?",
+    },
     example: { question: "Aynı saf suyu deniz seviyesinden daha düşük basınçta ısıtırsak kaynama sıcaklığı nasıl değişir?", steps: ["Ulaşılması gereken dış basınç daha düşük.", "Buhar basıncı daha düşük sıcaklıkta eşit olur. Kaynama sıcaklığı düşer."] },
     challenge: {
       title: "İki Basınç",

@@ -1,3 +1,4 @@
+import { brownMotionTitle, motionTable } from "../mebiBrownMotion";
 import { phaseTimeExample, phaseTimeTable, phaseTimeTitle } from "../mebiPhaseTime";
 import { gasMeasurementTable, pairedThermometerTitle, pistonCompressionExample, pistonCompressionTitle } from "../mebiGasMeasurements";
 import { feltTemperatureExample, feltTemperatureTable, feltTemperatureTitle } from "../mebiFeltTemperature";
@@ -526,10 +527,13 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
             ],
           };
         }
+        if (section.title === brownMotionTitle) {
+          return { ...section, figureTitle: brownMotionTitle, table: motionTable };
+        }
         return section;
       }),
       examples: [...guide.examples, pistonCompressionExample, phaseTimeExample],
-      source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı. Fiziksel 53–54, basılı 51–52. sayfalardaki sıcaklık–zaman grafikleri sabit net güçle yeniden çizildi. Zaman iki yönde de artar.`,
+      source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı. Fiziksel 53–54, basılı 51–52. sayfalardaki sıcaklık–zaman grafikleri sabit net güçle yeniden çizildi. Zaman iki yönde de artar. Fiziksel 55, basılı 53. sayfadaki gaz molekülü izi ve askı taneciğinin Brown hareketi IUPAC tanımıyla ayrıldı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

@@ -1,3 +1,5 @@
+import { brownMotionTitle } from "../mebiBrownMotion";
+import { mebiBrownMotionFigure } from "./mebiBrownMotionFigure";
 import { phaseTimeTitle } from "../mebiPhaseTime";
 import { mebiPhaseTimeFigure } from "./mebiPhaseTimeFigure";
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
@@ -84,6 +86,7 @@ export const chemistryFiguresPhaseCurve: Record<string, Record<string, FigureDef
   "gazlar-hal-degisim-plazma": {
     "Enerji grafiğinde beş bölge": fiveRegions,
     [phaseTimeTitle]: mebiPhaseTimeFigure,
+    [brownMotionTitle]: mebiBrownMotionFigure,
     "Plazmanın yük taşıyıcıları": plasma,
     "İlk hata denetim sırası": threshold,
   },

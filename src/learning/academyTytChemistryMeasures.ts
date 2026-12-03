@@ -1,3 +1,4 @@
+import { brownMotionTitle } from "./mebiBrownMotion";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytChemistryMeasures = [
@@ -13,6 +14,10 @@ export const academyTytChemistryMeasures = [
     ],
     method: "Plazma, hareketli iyonlar ve elektronlar içeren iyonlaşmış gazdır. Elektrik alan bu taşıyıcıların hareketini etkileyebilir. Plazmanın bütünü yaklaşık yüksüzken içinde farklı işaretli yükler bulunabilir.",
     activity: { figureTitle: "Plazmanın yük taşıyıcıları", instructions: "Modelde nötr tanecikleri, iyonları ve elektronları ayrı bul. Elektriksel davranışın hangi taneciklerden geldiğini açıkla." },
+    relatedActivity: {
+      figureTitle: brownMotionTitle,
+      instructions: "Sahnedeki hareketli yükleri saydıktan sonra iki hareket izini karşılaştır. Hangisi tek gaz molekülünün, hangisi akışkanda askıda duran daha büyük taneciğin izi?",
+    },
     example: { question: "Nötr gaz atomu bir elektron kaybeder. Hangi iki tanecik oluşur?", steps: ["Atom çekirdeğinde protonlar durur, elektron sayısı bir azalır.", "Pozitif iyon ile ayrılan elektron ayrı hareket edebilir."] },
     challenge: {
       title: "Sahnenin İkinci Kaydı",
