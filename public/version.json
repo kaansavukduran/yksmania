@@ -1,8 +1,8 @@
 {
-  "version": "0.600.0",
+  "version": "0.601.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir serada dışarıdaki gün ışığını, örtünün gölgesini ve ek aydınlatmayı değiştir. Yaprağa ulaşan toplamı ders ve Kopya Kağıdı’nda aynı çizimle karşılaştır.",
-    "en": "Change the daylight, shade and supplemental light in a greenhouse. Compare the total reaching a leaf in the lesson and its study sheet."
+    "tr": "2024 TYT’nin eş dönüş ve ikizkenar açı soruları kendi dersinde listelenir. İki soru için kitapçık sayfasına ve görselli çözümlü örneğe aynı konudan ulaşabilirsin.",
+    "en": "Find both 2024 TYT angle questions in their lessons. Each lesson links to the verified booklet page and the existing illustrated worked example."
   }
 }

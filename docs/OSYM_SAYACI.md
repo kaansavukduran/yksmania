@@ -35,13 +35,13 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.598.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.601.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
 | TYT Matematik | 269 | 260 | 0 | 9 | 89 |
-| TYT Geometri | 91 | 89 | 0 | 2 | 91 |
+| TYT Geometri | 91 | 91 | 0 | 0 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 21 |
 | TYT Biyoloji | 54 | 54 | 0 | 0 | 18 |
@@ -54,9 +54,9 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.697** | **136** | **12** | **857** |
+| **Toplam** | **1.845** | **1.699** | **136** | **10** | **857** |
 
-TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+TYT Geometri dizinindeki 91 soru bir dersle eşleşir ve fiziksel soru sayfasını açar. 2024’ün 31 ve 32. soruları, ders dizini ile mevcut çözümlü örnekte aynı soru sayfasına bağlanır. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
 ### Zaman, takvim ve tarihsel fonksiyon bağlantıları
 
