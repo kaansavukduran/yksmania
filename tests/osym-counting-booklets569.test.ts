@@ -24,6 +24,9 @@ const verified = [
   [2024, 25, 32, "C", choose, null],
   [2024, 29, 33, "E", choose, null],
   [2024, 30, 34, "B", probability, choose],
+  [2025, 9, 26, "A", "detail-210", null],
+  [2025, 20, 29, "B", "detail-210", null],
+  [2025, 25, 31, "D", "detail-210", null],
   [2025, 26, 31, "B", "detail-210", null],
   [2025, 28, 32, "A", "detail-210", null],
 ] as const;

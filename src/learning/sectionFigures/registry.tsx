@@ -17,6 +17,8 @@ import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
 import type { ComponentType } from "react";
 import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThresholdTitle } from "../weeklyTime";
 import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
+import { equalGroupTitle, packageChoiceTitle, paintedRowTitle } from "../constraintGroups";
+import { equalGroupFigure, packageChoiceFigure, paintedRowFigure } from "./constraintGroupsFigures";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -589,6 +591,9 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
     [weeklyScheduleTitle]: weeklyScheduleFigure,
     [weeklyThresholdTitle]: weeklyThresholdFigure,
     [weeklyOffsetTitle]: weeklyOffsetFigure,
+    [packageChoiceTitle]: packageChoiceFigure,
+    [equalGroupTitle]: equalGroupFigure,
+    [paintedRowTitle]: paintedRowFigure,
   } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },

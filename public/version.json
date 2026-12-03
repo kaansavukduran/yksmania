@@ -1,8 +1,8 @@
 {
-  "version": "0.571.0",
+  "version": "0.572.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Zaman çizelgesinde ortak süreyi bul, haftalık çizelgeden artan günleri say ve geriye doğru saat hesabında gece yarısı sınırını izle.",
-    "en": "Compare overlapping intervals, count remaining weekdays, and trace midnight crossings while calculating time backwards."
+    "tr": "Kutu stokları, eşit toplamlı gruplar ve iki yönlü yolları Sayı Problemleri’nde incele. Üç yeni 2025 TYT soru bağlantısı derste açılır.",
+    "en": "Explore package stock, equal-total groups, and two-ended paths. Three newly verified 2025 TYT question links are available in the lesson."
   }
 }

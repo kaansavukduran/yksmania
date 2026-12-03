@@ -231,6 +231,7 @@ import { groupNamesTitle, periodicFamilyTable, periodicMapTitle, periodicOrderTi
 import { oxideTrendTable, oxideTrendTitle, periodicTrendsTable, periodicTrendsTitle } from "./mebiPeriodicTrends";
 import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "./mebiIonization";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTable, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "./weeklyTime";
+import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, packageStockTable, paintedRowExample, paintedRowTitle, rowClueTable } from "./constraintGroups";
 
 interface TheorySupplement {
   title: string;
@@ -1968,6 +1969,38 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Saati dakikaya çevir. Gece yarısı geçince bir önceki güne git ve saat hesabına 1440 dakika ekle. Haftanın günü yedi günde tekrarlanır.",
     appendSection: true,
     examples: [weeklyOffsetExample],
+  }, {
+    title: packageChoiceTitle,
+    figureTitle: packageChoiceTitle,
+    paragraphs: [
+      "Kutu sayısı ile kutuların içindeki parça sayısı iki ayrı toplamdır. Bir ekip için üç kutu seç ve kutulardaki parçaların toplamını 7 yap. Kutular kapalı olduğu için bir kutunun içini iki ekibe bölemezsin.",
+      "İki ekibin kutu türleri aynı olacaksa bir ekip için kullandığın her türün adedini ikiyle çarp. Bu ihtiyacı stok tablosuyla karşılaştır. Bir ekibe uyan plan iki ekibe yetmeyebilir.",
+    ],
+    summary: "Önce ekip başına kutu adedi ve parça toplamını sağla. Sonra her türün bütün ekipler için gereken adedini stokla karşılaştır.",
+    table: packageStockTable,
+    appendSection: true,
+    examples: [packageChoiceExample],
+  }, {
+    title: equalGroupTitle,
+    figureTitle: equalGroupTitle,
+    paragraphs: [
+      "Bütün fişlerin toplamı 26 ise iki eşit toplamın her biri 13’tür. Grup büyüklüklerinin eşit olması gerekmez. Altı fiş için 1 ve 5, 2 ve 4, 3 ve 3 büyüklükleri denenebilir.",
+      "Grubun kendi büyüklüğünü gösteren fişi taşıması gerekiyor. Grupların önce zorunlu fişlerini düşün. Bir fişi iki grupta birden kullanamazsın.",
+    ],
+    summary: "Her grubun hedef toplamı genel toplamın yarısıdır. Büyüklüğe göre gereken zorunlu fişleri yerleştir, sonra hedefi tamamla.",
+    appendSection: true,
+    examples: [equalGroupExample],
+  }, {
+    title: paintedRowTitle,
+    figureTitle: paintedRowTitle,
+    paragraphs: [
+      "Yedi kutunun birinden çıkışa yürüyen kişi kendi bulunduğu kutuyu saymıyor. Altı kutuyu geçen biri ancak bir uçtan diğer uca gidebilir. İki yeşil kutu görmesi gereken kişi yalnız bir yeşil kutu olduğu bilinen bir yolun içinde kalamaz.",
+      "A ve B’nin geçebildiği iki yönü bu koşulla karşılaştır. C’nin konumunu öbür uca çevirirsen bütün sıra ters döner. Geçilen kutu adetleri ve başlangıç renkleri aynı kalır.",
+    ],
+    summary: "Geçilen kutu adediyle yön adaylarını çıkar. Kesişen yollarda olası renkleri say. Başlangıç kutusunu kişinin kendi sayımına ekleme.",
+    table: rowClueTable,
+    appendSection: true,
+    examples: [paintedRowExample],
   }],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",

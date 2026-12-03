@@ -16,6 +16,7 @@ import { stackExample, stackTitle } from "../src/learning/priceAndStack";
 import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "../src/learning/weeklyTime";
+import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, paintedRowExample, paintedRowTitle } from "../src/learning/constraintGroups";
 import {
   arithmeticExamples208, arithmeticRows208, arithmeticSupplement208, chainExamples208, chainMinTotal208, chainRows208,
   chainSupplement208, placeValueExamples208, placeValueRows208, placeValueSupplement208, repeatingExamples208,
@@ -39,6 +40,9 @@ const laterWordSections = [
   { title: weeklyScheduleTitle, examples: [weeklyScheduleExample] },
   { title: weeklyThresholdTitle, examples: [weeklyThresholdExample] },
   { title: weeklyOffsetTitle, examples: [weeklyOffsetExample] },
+  { title: packageChoiceTitle, examples: [packageChoiceExample] },
+  { title: equalGroupTitle, examples: [equalGroupExample] },
+  { title: paintedRowTitle, examples: [paintedRowExample] },
 ];
 
 /* Bağımsız kesin aritmetik: BigInt kesirler. */

@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.571.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.572.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 257 | 0 | 12 | 86 |
+| TYT Matematik | 269 | 260 | 0 | 9 | 89 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 21 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.687** | **42** | **116** | **774** |
+| **Toplam** | **1.845** | **1.690** | **42** | **113** | **777** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -282,3 +282,15 @@ Fiziksel 40’taki 13. soruda saf su, K ve L’nin donma başlangıçları 0, �
 ### 2026 TYT 36 · Deltoid ve dik üçgen
 
 Fiziksel 35. sayfada iki şekil ve fiziksel 45. sayfada B anahtarı görüldü. Birincil uygulama karşılığı Yamuk ve Deltoid, ortak karşılık Dik Üçgen. Üç kanadın kısa kenarı 6 ve uzun kenarı 14. Ortak 120° açıdan 3 ve 13 birimlik köşegen parçaları bulunur. [Kaynak görsel](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=35)
+
+### 2025 TYT kutu, grup ve yol problemleri
+
+Üç soruda verilenler ve Matematik cevap anahtarı asıl kitapçıkta incelendi. Üçü de Sayı Problemleri’ne bağlandı. Kutu sorusunun kökü ve seçenekleri şekillidir. Ders ve Kopya Kağıdı, aynı beceriyi farklı sayılarla çizimler ve tablo üzerinden öğretir. Diğer iki soru, koşulların karşılaştırıldığı özgün grup ve yol çizimlerine bağlanır. Sınav şekil ve şıkları asıl soru sayfasında bulunur.
+
+| 2025 TYT soru | Fiziksel sayfa | Basılı sayfa | Anahtar sayfası / şık | Uygulama karşılığı |
+| --- | --- | --- | --- | --- |
+| 9 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=26) | 24 | 43 / A | Kutu adedi, parça toplamı ve eldeki stok |
+| 20 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=29) | 27 | 43 / B | Eşit toplam ve grubun zorunlu fişi |
+| 25 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=31) | 29 | 43 / D | İki uçtan çıkışta geçilen kutuların renkleri |
+
+TYT Matematik’in doğrudan bağı olmayan dokuz kaydı güncel TYT anlatımına eklenmeden ilgili tarihsel AYT derslerinden açılır. Doğrudan ve tarihsel bağların her biri ders ve sınav başlığını korur.

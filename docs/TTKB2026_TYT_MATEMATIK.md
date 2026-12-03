@@ -129,3 +129,9 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 Sayı Problemleri’nde dört tam haftadan artan günler, birikimin ilk hedef günü, gece yarısından önceki saat ve eş zamanlı işlerin örtüşmesi dört özgün örnekle çalışılır. Ders ve Kopya Kağıdı aynı veri ve çizimleri kullanır. Haftalık çizelge Aion’un Sıra Tutan Parantez hikâyesinin inceleme bölümünde de açılır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-problemleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-210) · [Kitapçık sayfası ve anahtarlar](OSYM_SAYACI.md#zaman-takvim-ve-tarihsel-fonksiyon-bağlantıları)
 
 0.571.0 adayında normal girişten 320 pikselde çizelge ve grafikler, klavye, çevrimdışı yeniden açılış ve kayıt eşitliği iki tarayıcı senaryosuyla doğrulandı. Dört modelin aritmetiği ve eski örnek sırası 17 dosyada 3.487 birim kontrolüyle geçti. Bu dört model 2022 ve 2025 TYT’deki beceriler için özgün öğretim örnekleridir.
+
+## Paket, grup ve yol problemlerinde koşullar
+
+Kutuların parçaları ve stokları seçilerek iki ekibe aynı planın yetip yetmediği görülür. Fiş gruplarında, grup büyüklüğüne eşit sayılı fiş ve 13 hedef toplamı birlikte denetlenir. İki uçlu kutu sırasında ise geçen kişi için başlangıç kutusu sayılmaz. Başlangıç ucu değiştirildiğinde yönler ve numaralar ters döner, bulunan renkler korunur. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-problemleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-210) · [2025 TYT bağlantıları](OSYM_SAYACI.md#2025-tyt-kutu-grup-ve-yol-problemleri)
+
+0.572.0 adayı 18 dosyada 3.496 birim kontrolünü ve üç normal Chromium akışını geçti. İki renkli 128 sıra ve iki yön ayrı tarandı. Üç model, ders ve Kopya Kağıdı’nda 320 pikselde klavyeyle ve çevrimdışı açıldı. Şekil kontrolleri not, puan veya öğrenme kaydı oluşturmadı.
