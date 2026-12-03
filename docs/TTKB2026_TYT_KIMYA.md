@@ -396,3 +396,9 @@ Ders ve Kopya Kağıdı’nda her portre düşünce, yöntem veya deney açıkla
 0.558.0 adayı MEBİ fiziksel 15, basılı 13. sayfadaki ilaç, petrokimya, boya, gübre, arıtım ve tekstil örneklerini altı özgün çizimle tanıtır. Her çizimin altında sektörde yapılan bir iş ve araştırılabilecek bir soru bulunur. Arıtım çizimi, giriş ve çıkış suyunu ve askıdaki parçacıkların bir kısmının tutulmasını gösterir. Çözümlü örnek aynı tesisteki nicel analiz ve süreç tasarımı görevlerini ayırır.
 
 Beş meslek şemasında eczacı, kimyager, kimya öğretmeni, kimya mühendisi ve metalurji ve malzeme mühendisi ayrı seçilir. Örnek katkılar iki semantik tabloda da okunur. Ders ve Kopya Kağıdı, klavyeyle 320 pikselde ve çevrimdışı sınandı. Analiz ve alev çizimleri aynı sürümde tekrar denendi.
+
+## Madde ağacı ve altının işaretleri
+
+0.559.0 adayı MEBİ fiziksel 16, basılı 14. sayfadaki saf madde ve karışım ağacını dört seçilebilir örneğe bağlar. O₂, NaCl, tuzlu su ve su-yağ örneklerinin her biri için izlenen dal ile sınıflandırmanın nedeni birlikte görünür. Saf su örneğinde atom sayısı oranı 2:1, yaklaşık hidrojen ve oksijen kütlelerinin oranı 1:8 olarak adım adım hesaplanır. Moleküler bileşik ve iyonik örgü ayrımı tabloda korunur.
+
+Fiziksel 17, basılı 15. sayfadaki altın işaretleri Güneş, noktalı çember ve çember içindeki G olarak sırayla çizilir. Güncel Au ayrı adımda gösterilir. Dalton’un 1808 tarihli dördüncü levhasındaki G işareti görüldü. Harf Etiketinin Kapısı hikâyesi güncel sembole bağlanır. İki şema, tablolar, klavye ve çevrimdışı akış 320 pikselde sınandı. [Dalton’un dördüncü levhası, Science History Institute](https://digital.sciencehistory.org/works/0c483k09s/viewer/zw12z592q) · [Berzelius’un gösterim önerisi](https://webserver.lemoyne.edu/~giunta/berzelius.html)

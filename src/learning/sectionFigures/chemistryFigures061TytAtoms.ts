@@ -6,6 +6,8 @@ import { table } from "./biologyFigures059TytKit";
 import { hbars, sb, sci } from "./chemistryFigures060Kit";
 import { nf } from "./physicsFigures058Kit";
 import { pickRows } from "./historyFigures061TytKit";
+import { goldSignTitle, matterTreeTitle } from "../symbolHistoryAndMatter";
+import { goldSignFigure, matterTreeFigure } from "./symbolHistoryAndMatterFigures";
 
 /*
  * TYT Kimya · Periyodik sistem ve iyonlar, kimyanın sembolik dili, gerçek
@@ -444,6 +446,8 @@ export const chemistryFigures061TytAtoms: Record<string, Record<string, FigureDe
     "İyonlaşma enerjisi ile elektronegatiflik farklı kavramlardır": trends,
   },
   "sembolik-dil": {
+    [matterTreeTitle]: matterTreeFigure,
+    [goldSignTitle]: goldSignFigure,
     "Molekül olmak ile bileşik olmak aynı şey değil": species,
     "Sembolü harf harf doğru oku": symbolRead,
     "Alt indis, parantez ve katsayının görevi": formulaCount,

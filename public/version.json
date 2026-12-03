@@ -1,8 +1,8 @@
 {
-  "version": "0.558.0",
+  "version": "0.559.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İlaçtan tekstile altı kimya sektörünü ve beş mesleğin projedeki işini çizimlerle incele. Bir su arıtma örneğinde ölçüm ile tasarımı ayır.",
-    "en": "Explore six chemistry sectors and five professions with diagrams. Distinguish chemical measurement from process design in a worked water treatment example."
+    "tr": "Saf madde ve karışımı dört örnekte karşılaştır. Altının tarihsel sembollerini izle ve suda atom sayısıyla kütle oranını ayır.",
+    "en": "Compare pure substances and mixtures in four examples. Trace historical symbols for gold and distinguish atomic counts from mass ratios in water."
   }
 }

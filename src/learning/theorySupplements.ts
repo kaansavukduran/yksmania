@@ -220,6 +220,7 @@ import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, hist
 import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
 import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTable, industryFieldsTitle, industryWaterExample } from "./industryFields";
+import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMatterTitle, pureWaterMassExample } from "./symbolHistoryAndMatter";
 
 interface TheorySupplement {
   title: string;
@@ -1385,6 +1386,29 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       rows: [["Al", "2", "6"], ["S", "3", "9"], ["O", "12", "36"], ["Toplam", "17", "51"]],
       layout: "table",
     },
+  }, {
+    title: matterTreeTitle,
+    figureTitle: matterTreeTitle,
+    paragraphs: ["Önce örneğin bileşiminin sabit olup olmadığına bak. Saf maddede tek element türü varsa element, birden çok element sabit oranla kimyasal olarak birleşmişse bileşiktir. Karışımda bileşen oranları değişebilir. Karışım örneğinin her yerinde aynı bileşim varsa homojen, ayrı bölgelerde veya fazlarda değişiyorsa heterojendir."],
+    summary: "Önce bileşim, sonra örneğin farklı bölgelerindeki dağılım. Dört sınıfı şekil üzerinden izle.",
+    appendSection: true,
+  }, {
+    title: pureMatterTitle,
+    paragraphs: ["Saf su ve buz birlikteyken iki faz vardır. Kimyasal tür her iki fazda da H₂O olabilir. Faz sayısı ve bileşen sayısı ayrı bilgilerdir. Saf bir elementin veya bileşiğin hâl değişim sıcaklığı karşılaştırılırken basınç belirtilir."],
+    summary: "Saflık kimyasal bileşimle ilgilidir. Hâl değişiminde aynı saf madde iki fazda bulunabilir.",
+    table: pureMatterTable,
+    examples: [pureWaterMassExample],
+    appendSection: true,
+  }, {
+    title: goldSignTitle,
+    figureTitle: goldSignTitle,
+    paragraphs: [
+      "Berzelius 1813–1814’te yayımlanan metninde çizim yerine element adından gelen harfleri kullanmayı önerdi. Bugün ilk harf büyük, varsa ikinci harf küçüktür. Karbon C, klor Cl, krom Cr ile yazılır.",
+      "Bazı semboller Türkçe adla aynı harflerden başlamaz. Au, Latince aurum ile ilişkilidir. Helyumun adı Güneş anlamındaki helios, magnezyumunki Magnesia, aynştaynyumunki Einstein ile bağlantılıdır.",
+    ],
+    summary: "Güneş, noktalı çember ve çember içindeki G tarihsel örneklerdir. Altının bugün kullanılan sembolü Au.",
+    table: goldSignsTable,
+    appendSection: true,
   }, notationSupplement225],
   "mineraller": [{
     title: "Ham miktarı değil, karşılanan gereksinimi karşılaştır",

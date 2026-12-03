@@ -12,6 +12,7 @@ import {
 } from "../src/learning/depth225";
 import { oilAppearanceTitle } from "../src/learning/mebiFoodAndOil";
 import { chemistryPeriodTitle } from "../src/learning/mebiChemistryHistory";
+import { goldSignTitle, matterTreeTitle, pureMatterTitle } from "../src/learning/symbolHistoryAndMatter";
 
 const lessons225 = {
   "simyadan-kimyaya": [historySupplement225, historyExamples225],
@@ -25,6 +26,7 @@ const portraitTitles = [
 ];
 const relatedSections: Readonly<Record<string, readonly string[]>> = {
   "simyadan-kimyaya": [chemistryPeriodTitle, ...portraitTitles],
+  "sembolik-dil": [matterTreeTitle, pureMatterTitle, goldSignTitle],
   "polimer-kozmetik-ilac": ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi"],
   "polimer-gida-ilac-yag": [oilAppearanceTitle],
 };
@@ -114,7 +116,13 @@ describe("TYT Kimya depth 0.225", () => {
       ...portraitTitles,
       historySupplement225.title,
     ]);
-    expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual(["Alt indis, parantez ve katsayının görevi", notationSupplement225.title]);
+    expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual([
+      "Alt indis, parantez ve katsayının görevi",
+      matterTreeTitle,
+      pureMatterTitle,
+      goldSignTitle,
+      notationSupplement225.title,
+    ]);
     expect(theorySupplements["polimer-kozmetik-ilac"]!.map(({ title }) => title)).toEqual([
       "Bir veya birden fazla monomer",
       "Polimeri üründeki göreviyle eşleştir",

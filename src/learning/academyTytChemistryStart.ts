@@ -1,6 +1,7 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
+import { goldSignTitle } from "./symbolHistoryAndMatter";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const atomCard: FigureDef = {
@@ -80,6 +81,7 @@ export const academyTytChemistryStart = [
     ],
     method: "Element sembolünün ilk harfi büyük, varsa ikinci harfi küçüktür. Formülde her yeni büyük harf bir element sembolünün başlangıcı olabilir. Co tek başına kobaltı, CO ise C ve O içeren karbon monoksiti gösterir.",
     activity: { figureTitle: "Sembolü harf harf doğru oku", instructions: "Büyük ve küçük harfleri karşılaştır. Gösterimde kaç ayrı element olduğunu say." },
+    relatedActivity: { figureTitle: goldSignTitle, instructions: "Dört gösterime bak. Yeni bir etiket yazarken altın için kullanılan güncel sembolü bul." },
     example: { question: "Co ve CO gösterimleri neden farklı?", steps: ["Co tek bir element sembolü, kobalt.", "CO iki ayrı sembol içerir. Bir karbon ve bir oksijen gösterir."] },
     challenge: {
       title: "İki Harfli Raf",
