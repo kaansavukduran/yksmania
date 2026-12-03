@@ -247,6 +247,7 @@ import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle 
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
+import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
@@ -1155,6 +1156,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
+  "kemosentez-enerji-karbon": [{
+    title: carbonEnergyTitle,
+    figureTitle: carbonEnergyTitle,
+    paragraphs: [
+      "Oksijenli fotosentez örneğinde ışık enerji aktarımını başlatır. Kemosentez örneği, inorganik maddenin oksidasyonundan enerji sağlar. İkisinde de CO₂ organik ürünün karbon kaynağı olabilir.",
+      "Işık, kimyasal enerji ve CO₂ üç ayrı koşuldur. Deney çiziminde her seferinde ilk koşulla karşılaştır ve yalnız değişen girdiyi bul. CO₂ kesildiğinde iki örnekte de sürekli yeni karbon bağlanamaz.",
+    ],
+    summary: "Karbonun kaynağı iki örnekte CO₂. Sürekli üretim için fotosentezde ışık, kemosentezde uygun kimyasal enerji gerekir.",
+    table: carbonEnergyTable,
+    appendSection: true,
+    examples: [carbonEnergyExample],
+  }],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",
     figureTitle: "Işık artışı ve doygunluk platosu",

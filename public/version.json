@@ -1,8 +1,8 @@
 {
-  "version": "0.598.0",
+  "version": "0.599.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2020 AYT’den 13 matematik kaydını ilgili derslerden aç. Çokgen sembollerinde ortak çarpanları aynı çizimde sadeleştir.",
-    "en": "Open 13 mathematics records from the 2020 AYT through their related lessons and cancel common factors in polygon expressions."
+    "tr": "Işık, kimyasal enerji ve CO₂ değişince fotosentez ile kemosentezin hangi koşullarda sürebildiğini iki akıştan izle.",
+    "en": "Change light, chemical energy, and carbon dioxide to see when photosynthesis and chemosynthesis can continue."
   }
 }

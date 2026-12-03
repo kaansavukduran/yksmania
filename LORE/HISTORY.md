@@ -2,6 +2,19 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.587–0.598 adayları
+
+| Aday | Doğrulanan kaynak ve gerçek uygulama karşılığı | Yerel kanıt |
+| --- | --- | --- |
+| 0.587–0.588 | Engelmann gözlemi ve iki aydınlatmada sıcaklık. Ders, ayrı Kopya Kağıdı ve sıcaklık için Akademi. | [Biyoloji kaynakları](../docs/TTKB2026_AYT_BIYOLOJI.md#ışığın-dalga-boyu--engelmann-gözlemi) |
+| 0.589–0.590 | 2023 AYT Geometri ders eşleşmeleri, 2019 ve 2020 fiziksel sayfaları. Üçgen şeritleri ve ortak dik kenar. | 0.590’da 107 birim ve 8 tarayıcı. [Kaynaklar](../docs/OSYM_SAYACI.md#2023-ayt-geometri-konu-yerleşimleri) |
+| 0.591 | CO₂ grafiği ve yatay aralık. | 3.432 birim ve 7 tarayıcı. [Biyoloji kaynakları](../docs/TTKB2026_AYT_BIYOLOJI.md#co₂-artışı-ve-yatay-aralık) |
+| 0.592–0.594 | Elips, kenar vektörleri, dik ve uzay izdüşümleri. AYT Geometri’de 87/87 kayıtta ders bağı ve fiziksel sayfa. | 0.594’te 120 birim ve 14 tarayıcı. [Geometri kaynakları](../docs/OSYM_SAYACI.md#2018-ayt-elipste-odak-uzaklıkları) |
+| 0.595–0.596 | 2023 ve 2024 AYT’de 14 matematik eşleşmesi. Tezgâh ve eş merkezli kart çizimleri. | 0.596’da 124 birim ve 17 tarayıcı. [Matematik kaynakları](../docs/OSYM_SAYACI.md#2023-ayt-temel-matematik-ve-tezgâh-düzeni) |
+| 0.597–0.598 | 2019 ve 2020 AYT’de 22 matematik eşleşmesi. Venn, koltuk ve çokgen çarpımı çizimleri. | 0.598’de 129 birim ve 20 tarayıcı. [Matematik kaynakları](../docs/OSYM_SAYACI.md#2019-ayt-ortak-matematik--venn-bölgeleri-ve-koltuklar) |
+
+0.586.0’ın yayın akışı tarayıcı kontrollerinde kesildi. 0.592.0 kaynağında EBOB ve EKOK’un 14 bölümünün sırası, genişletilmiş ÖSYM listesindeki dörtyüzlü kaydı ve tarihsel notların doğru sayfalara bağlandığı tekrar denendi. Birim CI 630 dosyada 6.977 kontrolü geçti. Yerel `/yksmania/` kabulünde 118 akış ve 535 çevrimdışı Akademi bölümü doğrulandı. Canlı doğrulama ayrı izlenir. [0.586.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47083447920) · [0.592.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47092332562)
+
 ## 2 Aralık 2026 · 0.344–0.346 yayın denetimi
 
 - 0.344.0 Pages ve Windows/Linux yayımlandı. 535 hikâye, önceki notlar, ayarlar, yarım hikâye ve 3/7/21 tekrar tarihleri çevrimdışı denendi. İndirilen AppImage çevrimdışı yeniden açıldı. [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46835983780) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.344.0-alpha.1)
