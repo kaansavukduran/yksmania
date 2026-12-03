@@ -1,8 +1,8 @@
 {
-  "version": "0.587.0",
+  "version": "0.588.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Engelmann gözleminde üç ışık bandını karşılaştır. Bakteri dağılımından oksijen üretimi hakkında hangi çıkarımın yapılabileceğini ders ve Kopya Kağıdı’nda incele.",
-    "en": "Compare three light bands in Engelmann’s observation. Explore what bacterial distribution tells us about oxygen production in the lesson and the cheat sheet."
+    "tr": "Fotosentez hızını aynı sıcaklıkta iki ışık koşulunda karşılaştır. Hızın değişimini ders ve Kopya Kağıdı’ndaki ortak grafikten oku.",
+    "en": "Compare photosynthesis rates at the same temperature under two light conditions. Read the change in rate from the same graph in the lesson and the cheat sheet."
   }
 }

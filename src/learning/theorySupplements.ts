@@ -239,6 +239,7 @@ import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quoti
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
+import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
@@ -1128,6 +1129,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce bakteri dağılımını oku. Sonra gözlem koşullarında göreli oksijen üretimine ulaş. Çizim nicel ölçüm vermez.",
     appendSection: true,
     examples: [spectrumObservationExample],
+  }, {
+    title: photosynthesisTemperatureTitle,
+    figureTitle: photosynthesisTemperatureTitle,
+    paragraphs: [
+      "Sıcaklık, fotosentezde görev alan enzimlerin çalışma hızını etkiler. Başka bir etken sınırlıyken sıcaklık değişiminin etkisi küçük kalabilir. Aynı sıcaklıkta iki ışık koşulunu, aynı ışıkta iki sıcaklığı karşılaştır.",
+      "Bu temsilî örnekte güçlü ışık eğrisi 30 °C’ye kadar daha hızlı yükselir. Daha sıcak uçta iki eğri de düşer. Uygun sıcaklık aralığı bitkiye ve koşullara göre değişir.",
+    ],
+    summary: "Bir eğride aynı ışık koşulundaki iki sıcaklığı seç. İki eğriyi karşılaştırırken sıcaklığı sabit tut.",
+    appendSection: true,
+    examples: [photosynthesisTemperatureExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",
