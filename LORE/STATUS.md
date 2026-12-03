@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.544.0 adayı etenin üç formülünü ve aynı yüzde verime çıkan iki yolu gösterir. Sırada MEBİ fiziksel 73–75, basılı 71–73. sayfalardaki karışımlar ve hareketli iyonlar var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#yapı-formülü-ve-ayırt-edilemeyen-verim)
+- 0.545.0 adayı çözelti, kolloid ve kaba süspansiyonu karşılaştırır. Şeker, NaCl ve zayıf asit modelinde hareketli iyonlar ayrı sayılır. Sırada MEBİ fiziksel 76–78, basılı 74–76. sayfalardaki derişim ve hâl grafiği var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#karışımda-faz-tanecik-ve-yük)
 - 0.494.0 iki web adresinde çevrimdışı ve eski kayıtlarla doğrulandı. 0.500.1 main’de. Yeni CI sürüyor. [Pages](https://kaansavukduran.github.io/yksmania/) · [Cloudflare](https://yksmania.pages.dev/) · [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47030735737)
 - Basınç ve Kaldırma Kuvveti paketi ölçüm tablolarını ve çizimleri derse, ayrı Kopya Kağıdı’na ve soru adımlarına bağlar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_FIZIK.md#basınçta-yöntem-ve-bağımsız-prova)
 - 510 konu için anlatım, örnek, Kopya Kağıdı, video ve hikâye kaydı var. Ayrıntı açıkları ders raporlarında. [2026 TTKB](../docs/TTKB2026_KAPSAM.md) · [Konu ve görsel tablosu](../docs/KONU_KAPSAMI.md)

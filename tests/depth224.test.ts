@@ -1,4 +1,5 @@
 import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
+import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "../src/learning/mebiAqueousParticles";
 import { landWaterPollutionExample } from "../src/learning/mebiLandWaterPollution";
 import { pollutionPreventionExample } from "../src/learning/mebiPollutionPrevention";
 import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
@@ -20,6 +21,7 @@ import {
 } from "../src/learning/depth224";
 
 const sourceExamples: Partial<Record<string, readonly (typeof acidDepositionExample)[]>> = {
+  "karisim-sinif-cozunme": [aqueousExample],
   "su-hayat-cevre": [waterStockExample, conservationExample, waterHardnessExample],
   "doga-ve-kimya": [acidDepositionExample, landWaterPollutionExample, pollutionPreventionExample],
 };
@@ -86,7 +88,14 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       }
       expect(JSON.stringify({ supplement, examples })).not.toMatch(/NaN|undefined|Infinity|\[object/);
       expect(theorySupplements[id]!.at(-1)).toBe(supplement);
-      expect(theorySupplements[id]).toHaveLength(1);
+      if (id === "karisim-sinif-cozunme") {
+        expect(theorySupplements[id]).toEqual([
+          expect.objectContaining({ title: purityPhasesTitle, table: purityPhasesTable }),
+          expect.objectContaining({ title: mixtureSizeTitle, figureTitle: mixtureSizeTitle, table: mixtureSizeTable }),
+          expect.objectContaining({ title: aqueousParticlesTitle, figureTitle: aqueousParticlesTitle, table: aqueousTable, examples: [aqueousExample] }),
+          supplement,
+        ]);
+      } else expect(theorySupplements[id]).toHaveLength(1);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;

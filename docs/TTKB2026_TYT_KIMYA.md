@@ -310,3 +310,9 @@ Fiziksel 68–69, basılı 66–67. sayfalardaki genel tepkime sınıfları mevc
 0.544.0 adayı MEBİ fiziksel 70–71, basılı 68–69. sayfalardaki üç formül gösterimini AYT Basit ve Molekül Formül dersinde açar. Eten için CH₂ en sade oran, C₂H₄ atom sayımı, H₂C=CH₂ bağ düzenidir. Yapı adımında karbonlar arasında iki paralel çizgi, dört hidrojen için dört tek bağ görülür. Basit Formülün Küçük Fişi’nde aynı çizim açılır. Formül, sınırlayıcı giren, tepkimeli karışım ve verim konuları kendi ders bağlantılarını kullanır.
 
 Fiziksel 72, basılı 70. sayfanın yedi etkeni verim dersinde kontrol noktalarına dönüşür. İki örnekte kuramsal ürün 100 g ve ayrılan ürün 70 g’dır. Oluşan ürünün 70 g veya 100 g olması aradaki mekanizmayı değiştirir. Son verim ikisinde de %70’tir. Ders, ayrı Kopya Kağıdı ve Fırının Verim Fişi’nde aynı model klavyeyle çevrimdışı sınandı. Sırada fiziksel 73–75, basılı 71–73. sayfalarda çözelti, kolloid ve hareketli iyonlar var.
+
+## Karışımda faz, tanecik ve yük
+
+0.545.0 adayı MEBİ fiziksel 73–74, basılı 71–72. sayfalardaki sınıflandırmayı iki tabloda verir. Element, bileşik ve karışım bileşime göre tanımlanır. Tuzlu su, seyreltik süt ve çamurlu su ise tanecik ölçeği ve gözlemle karşılaştırılır. Tyndall çizimi ışık saçılmasıyla, tablo geniş boyut aralıkları ve çökelme davranışıyla birlikte okunur.
+
+Fiziksel 75, basılı 73. sayfadaki iletkenlik örnekleri altı çözünen birimi üzerinden gösterilir. Şeker moleküler dağılır ve ek iyon oluşturmaz. NaCl modelinde altı Na⁺ ve altı Cl⁻ bulunur. Zayıf asit örneğinde dört HF molekülü kalır, iki H₃O⁺ ve iki F⁻ oluşur. Zayıf örneğin oranı temsili çizim sayısıdır. Elektronla iletkenlik, sulu iyon taşıyıcılarından ayrı satırda açıklanır. Anlatım, ayrı Kopya Kağıdı ve Korsan Süspansiyon’un Lambası 320 pikselde klavyeyle çevrimdışı sınandı.

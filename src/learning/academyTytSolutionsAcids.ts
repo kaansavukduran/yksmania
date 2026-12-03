@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { aqueousParticlesTitle } from "./mebiAqueousParticles";
 
 export const academyTytSolutionsAcids = [
   {
@@ -13,6 +14,10 @@ export const academyTytSolutionsAcids = [
     ],
     method: "Çözelti, incelenen ölçekte homojendir ve çözünmüş türler molekül veya iyon düzeyinde dağılır. Kolloidler daha büyük tanecikler içerir ve ışığı saçabilir. Süspansiyondaki iri tanecikler zamanla çökebilir.",
     activity: { figureTitle: "Dağılan ve dağıtıcı fazı adlandır", instructions: "Bir karışım seç. Dağılan maddenin ve sürekli ortamın hâllerini ayrı oku." },
+    relatedActivity: {
+      figureTitle: aqueousParticlesTitle,
+      instructions: "Korsan üç saydam kabı ayırmak istiyor. İçlerindeki nötr tanecikleri ve iyonları karşılaştırıp hangisinin yük taşıyıcıları olduğunu söyle.",
+    },
     example: { question: "Havada dağılmış sıvı su damlacıklarından oluşan sisin fazları neler?", steps: ["Dağılan tanecikler sıvı damlacıklardır.", "Damlalar gaz ortamına dağılır. Bu bir aerosoldür."] },
     challenge: {
       title: "Bandırma Kabının Son Hâli",

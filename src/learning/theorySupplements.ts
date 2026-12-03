@@ -204,6 +204,7 @@ import { multipleRatiosTable, multipleRatiosTitle } from "./mebiMultipleRatios";
 import { gasConditions, gasConditionsTitle, molBridgeTitle, molSymbols, silverMassExample, silverMassTable, silverMassTitle } from "./mebiMolQuantities";
 import { phaseReadingExample, protonTransferTable, protonTransferTitle, reactionNotationTable, reactionNotationTitle } from "./mebiReactionNotation";
 import { etheneStructureTable, etheneStructureTitle, yieldCauses, yieldLossExample, yieldLossTitle } from "./mebiStructureYield";
+import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "./mebiAqueousParticles";
 
 interface TheorySupplement {
   title: string;
@@ -571,6 +572,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
   "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
   ...depth224Supplements,
+  "karisim-sinif-cozunme": [{
+    title: purityPhasesTitle,
+    paragraphs: ["Önce kaç farklı madde olduğunu, sonra kaç fazın ayırt edildiğini sor. Bir bardaktaki buz ve saf su, aynı bileşiğin iki farklı fazıdır."],
+    summary: "Element ve bileşik saf madde sınıflarıdır. Bir maddenin saf olması kaç fazının görülebileceğini belirlemez.",
+    table: purityPhasesTable,
+  }, {
+    title: mixtureSizeTitle,
+    figureTitle: mixtureSizeTitle,
+    paragraphs: ["Tanecik boyutlarını yaklaşık aralıklarıyla oku. Işığın saçılması, çökelme ve süzme ayrı gözlemlerdir. Bir karışıma tek gözlemden kesin etiket koymak yerine örnekleri birlikte karşılaştır."],
+    summary: "Çözelti molekül ve iyon ölçeğinde, kolloid orta bölgede, kaba süspansiyon daha iri parçacıklarda görülür. Boyut bölgeleri yaklaşık ders aralıklarıdır.",
+    table: mixtureSizeTable,
+  }, {
+    title: aqueousParticlesTitle,
+    figureTitle: aqueousParticlesTitle,
+    appendSection: true,
+    paragraphs: ["İyonik NaCl çözündüğünde iyonları ayrılır. Zayıf asit örneğinde suyla tepkime sonucunda yeni iyonlar oluşur. Şeker molekülleri ise nötr kalır. Ölçülen iletkenliğe iyon derişimi ve iyonların hareketliliği birlikte etki eder."],
+    summary: "NaCl suda iyonlarına ayrılır. Zayıf asit kısmen iyon oluşturur, şeker molekül olarak çözünür. İletkenliği yorumlamak için hareketli yük taşıyıcılarını bul.",
+    table: aqueousTable,
+    examples: [aqueousExample],
+  }, ...depth224Supplements["karisim-sinif-cozunme"]],
   ...depth225Supplements,
   ...depth226Supplements,
   ...depth227Supplements,

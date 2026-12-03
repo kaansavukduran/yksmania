@@ -1,4 +1,6 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { aqueousParticlesTitle } from "../mebiAqueousParticles";
+import { mebiAqueousParticlesFigure } from "./mebiAqueousParticlesFigure";
 
 /*
  * TYT Kimya · Karışımlar ve çözünme. Tanecik ve kap çizimleri şematiktir.
@@ -165,6 +167,7 @@ const filter: FigureDef = {
 
 export const chemistryFiguresMixtures: Record<string, Record<string, FigureDef>> = {
   "karisim-sinif-cozunme": {
+    [aqueousParticlesTitle]: mebiAqueousParticlesFigure,
     "Dağılan ve dağıtıcı fazı adlandır": kinds,
     "Tekdüze görünüm çözeltinin tek kanıtı değil": tyndall,
     "Hidratasyonda yön önemlidir": hydration,
