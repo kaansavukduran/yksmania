@@ -8,7 +8,7 @@ const reserveLevel = 244;
 const heightScale = 27;
 
 export const capillaryRiseFigure = mk({
-  caption: "20 °C su, üç açık cam boru. Borular aynı su seviyesinden başlar. Yükseklikler, seçilen temas açısına göre ortak bir ölçekle çizilir.",
+  caption: "Kılcallık modeli 20 °C su ve üç açık cam boru kullanır. Seçilen temas açısında bütün yükseklikler ortak bir ölçekle çizilir. Boru genişlikleri görünürlük için büyütülmüştür.",
   alt: "Bir su kabına üç dik cam boru batırılmış. Soldan sağa yarıçaplar 0,25, 0,50 ve 1,00 milimetre. Çizgi kabın durgun su düzeyini gösteriyor. Denge yükseklikleri her borunun altında santimetre olarak veriliyor.",
   h: 443,
   param: { label: "Temas açısı", min: 0, max: 90, step: 15, init: 0, unit: "°" },
@@ -44,7 +44,7 @@ export const capillaryRiseFigure = mk({
 });
 
 export const rootPressureStepsFigure = mk({
-  caption: "Kök basıncına giden sırayı izle. İyon yükleme ve su girişini, daha sonra iletim yolunda oluşan basınçtan ayır.",
+  caption: "Kök basıncına giden üç aşama şeması. İyon yükleme ve su girişini, iletim yolunda oluşan basınçtan ayır.",
   alt: "Üstten alta üç kutu: ksileme iyon yükleme, su girişi, pozitif basınç. Oklar sıralamayı, vurgulu kutu seçilen adımı gösteriyor.",
   h: 320,
   steps: rootPressureSteps.map(({ title }) => title),

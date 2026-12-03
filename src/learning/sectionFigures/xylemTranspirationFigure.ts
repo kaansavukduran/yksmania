@@ -82,7 +82,7 @@ function rootDetail(): El[] {
 
 const details = [leafDetail, vesselDetail, rootDetail];
 export const xylemTranspirationFigure = mk({
-  caption: "Ağaçta suyun yönü ve üç ayrıntı. Yaprakta buhar çıkışını, ksilemde kesintisiz sıvı sütununu ve kökte su girişini ayrı adımlarda izle.",
+  caption: "Ağaçta suyun yönünü gösteren şema. Yaprakta buhar çıkışını, ksilemde kesintisiz sıvı sütununu ve kökte su girişini ayrı adımlarda izle.",
   alt: "Sol tarafta kökleri, gövdesi ve yaprakları olan ağaç, yanında yukarı bakan su oku. Sağdaki ayrıntı sırasıyla yaprağın stomadan buhar çıkışını, ksilemde iki çeper arasındaki su sütununu ve toprak suyunun emici tüye girişini gösteriyor.",
   h: 448,
   steps: transpirationPathSteps.map(({ title }) => title),

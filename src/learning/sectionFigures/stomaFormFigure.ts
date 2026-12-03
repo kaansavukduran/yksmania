@@ -19,7 +19,7 @@ function label(x: number, y: number, xLabel: number, yLabel: number, text: strin
 }
 
 export const guardCellDetailFigure = mk({
-  caption: "Açık bir stomayı üç adımda incele. Gözenek, hücreleri çevreleyen çeper ve hücre içi yapılar büyütülerek çizilmiştir.",
+  caption: "Açık stomanın şeması. Gözenek, çeper ve hücre içi yapılar üç adımda gösterilir.",
   alt: "İki böbrek biçimli bekçi hücresinin arasında açık gözenek. Çizimde çevredeki epidermis hücreleri, gözenek yanındaki kalın çeper, dıştaki ince çeper, çekirdek, koful ve kloroplastlar ayrı adımlarda işaretleniyor.",
   h: 345,
   steps: guardCellDetailSteps.map(({ title }) => title),
