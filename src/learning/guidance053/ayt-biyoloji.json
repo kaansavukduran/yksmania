@@ -1201,8 +1201,8 @@
   "h": "18f1206d832440",
   "guidance": {
    "knowledge": [
-    "Işıktan bağımsız tepkimeler (Calvin döngüsü): ışığı doğrudan kullanmayan, ışık tepkimelerinin ürettiği ATP ve NADPH'yi kullanan tepkimeler.",
-    "Enzim: tepkimeyi hızlandıran protein; çalışması sıcaklık gibi koşullara bağlıdır."
+    "Fotosentezde tilakoit zarı ile stroma farklı tepkimelere ev sahipliği yapar.",
+    "Bir evrenin doğrudan kullandığı girdiyle başka bir evreden aldığı desteği ayrı düşün."
    ],
    "strategy": "Kökteki 'ışıktan bağımsız' adının neyi anlattığını doğru yorumla: foton kullanılmaz ama ışığın ürettiği taşıyıcılara bağımlılık sürer.",
    "steps": [
@@ -1226,8 +1226,8 @@
   "h": "1c34ca3b4479bb",
   "guidance": {
    "knowledge": [
-    "Karbon iskeleti: fotosentezle CO₂'den yapılan, C, H ve O içeren şeker molekülleri.",
-    "Amino asitler ayrıca azot (N) içerir. Atomlar tepkimelerde yoktan var edilmez; azot dışarıdan (örneğin nitrat ya da amonyum olarak) alınmalıdır."
+    "Atom türlerini girdi ve ürün tarafında ayrı listele.",
+    "Bir ürünün içindeki her elementin kaynağını izlemek, madde hesabını kontrol etmeyi sağlar."
    ],
    "strategy": "Element korunumu kuralını uygula: CO₂ ve suda azot yoktur; azot içeren ürün için bir azot kaynağı ve onu bağlayacak enzim yolları gerekir.",
    "steps": [

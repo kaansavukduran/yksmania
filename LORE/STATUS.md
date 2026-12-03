@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.583.0 adayı iki mevcut AYT Biyoloji sorusuna kök, ipucu ve aşamalı çözüm çizimleri ekler. Büyük yazı, çevrimdışı yardım kaydı ve eski soru sürümleri doğrulandı. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#fotosentez-sorularında-kök-ipucu-ve-çözüm)
 - 0.582.0 adayı yansıma, çember kesişimi ve dönen ışınları gerçek koordinatlarla açar. Üç eski AYT sorusu doğrulandı. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-analitik-geometri-ve-dönüşüm)
 - 0.581.0 adayı AYT Biyoloji’de fotosentez ve solunum için iki tablo, iki adımlı şema ve iki örnek ekler. 320 pikselde ders ve Kopya Kağıdı çevrimdışı doğrulandı. [Dört kaynak sayfası](../docs/TTKB2026_AYT_BIYOLOJI.md#fotosentez-tepkimeleri-ve-solunum--mebi-kaynak-görselleri)
 - 0.580.0 adayı topun sığacağı açıklıkları ve saat kadranındaki kirişleri karşılaştırır. İki eski AYT sorusu kendi sayfasına bağlandı. [Soru yerleşimleri](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-iç-teğetlik-ve-kadran)

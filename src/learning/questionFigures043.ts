@@ -1,6 +1,7 @@
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import { nitrogenQuestionFigures, nitrogenQuestionId, phaseQuestionFigures, phaseQuestionId } from "./photosynthesisQuestionFigures";
 import { parallelogramAreaCardFigures, parallelogramAreaCardId } from "./parallelogramAreas";
 import { solarNoonFigures, solarNoonQuestionId } from "./solarNoonQuestion340";
 import { molarMassQuestionFigures } from "./molarMassQuestion341";
@@ -762,6 +763,22 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 99. sayfa, basılı 97",
     itemLabel: "Negatif iletken kürenin topraklanması, özgün soru",
     figures: groundingQuestionFigures,
+  }],
+  [phaseQuestionId, {
+    stemRevision: "06387638293406",
+    helpRevision: "19ed5513bceacd",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 2",
+    pageLabel: "Fiziksel 59–60. sayfalar, basılı 179–180",
+    itemLabel: "Fotosentez evreleri ve taşıyıcıların bağlantısı, özgün soru",
+    figures: phaseQuestionFigures,
+  }],
+  [nitrogenQuestionId, {
+    stemRevision: "04500f004a856b",
+    helpRevision: "10b0bd53972457",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 2",
+    pageLabel: "Fiziksel 61. sayfa, basılı 181",
+    itemLabel: "Karbon iskeleti ve azotlu ürünlere giden yol, özgün soru",
+    figures: nitrogenQuestionFigures,
   }],
   [translationQuestionId, {
     stemRevision: "1616a8a36ab750",

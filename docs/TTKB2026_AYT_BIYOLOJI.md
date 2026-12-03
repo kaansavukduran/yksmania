@@ -115,3 +115,9 @@ Sayılarda sıra anlatım bölümü / rehberde çözümlü örnek / kağıt böl
 Gündüz ölçülen net CO₂ hareketi iki sürecin hızına bağlıdır. Bitki su ve CO₂’yi çevresinden alabilir, kök hücresine şeker başka dokulardan ulaşabilir ve taze kütle suya da bağlıdır. Bu koşullar kaynak karşılaştırmasının uygulamadaki yorumuna dahildir.
 
 Adayda içerik kontrolü ve derleme geçti. 29 dosyada 3.587 birim kontrolü ve 22 Chromium akışı geçti. 320 pikselde her iki ders ve Kopya Kağıdı çevrimdışı açıldı. Tablo başlıkları, klavye odağı, ileri/geri şema adımları, eski evre görselleri ve öğrenci kaydına yazmama denendi. Bu incelemenin kapsamı tabloda belirtilen dört sayfadır.
+
+### Fotosentez sorularında kök, ipucu ve çözüm
+
+0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.
+
+320 pikselde %200 arayüz ölçeği ve %150 yazıyla başlayan etiket denetimi, yeniden düzenlemeden sonra geçti. Her iki sorunun üç çözüm adımı, çevrimdışı yeniden açılış ve yardımlı oturum kaydı doğrulandı. Eski soru veya açıklama sürümüne uygun görünmeyen yardım çizimlerini bağlamama kontrolü geçti. [Soru görseli sayıları](KONU_KAPSAMI.md#soru-ekranındaki-görseller)

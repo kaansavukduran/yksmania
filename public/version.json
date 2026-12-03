@@ -1,5 +1,5 @@
 {
-  "version": "0.582.0",
+  "version": "0.583.0",
   "channel": "alpha",
   "notes": {
     "tr": "Görünen daire parçasının kirişini ölç ve iki çemberin hangi katsayıda içten ya da dıştan teğet olduğunu dene. Üç AYT geometri sorusu ilgili derse bağlandı.",
