@@ -108,3 +108,11 @@ Yukarıdaki dört bulgu ilk denetimi kaydeder. Sonraki adayların ders ve Kopya 
 ## Yayda konuma bağlı sürat
 
 12.2.1.3 kazanımı, konuma göre hız ve ivme hesabı ister. Özgün yay sorusunda eksen, −10 ile +10 cm arasındaki hareketi ve +6 cm konumunu gösterir. İpucu dengeye göre uzanımı ve genliği tanımlar. Çözüm cm² cinsinden kare farkını, cm cinsinden karekökü ve cm/s cinsinden sürati ayrı gösterir. Dönüş yönü hızın işaretini değiştirir. Aynı konumda iki yönde de sürat 32 cm/s’dir. [TTKB fiziksel 176](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=176)
+
+## 36 Kopya Kağıdı görseli ve iki fizik ayrımı
+
+0.636 çalışmasında doğrulanmış konu başlıklarından 36 ders çizimi aynı adı taşıyan Kopya Kağıdı bölümlerine bağlandı. Hareket grafiğinde işaretli alan, elektrik alanında yönlü toplam ve Kepler örneğinde eşit sürede taranan alanlar kartın içinden değiştirilebilir. [Resmî TTKB konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=168)
+
+Moment kolunda kuvvetin kesikli etki doğrusu ile eksenden çizilen dik parça ayrı işaretlenir. Üç nicelik etiketi dar ekranda birbirinden ayrıldı. Klavye, 0° ile 180° arasındaki 13 konumu ve şekil yerleşimini açtı. Elektromanyetik dalga çizimi, sıfır olmayan anlık enerji akısının yönünü ve iki alan bileşeninin sıfır olduğu anı ayrı verir. Dalganın yayılma oku ikisinde de aynı yönü gösterir. [Tork Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-371) · [Tarayıcı denetimi](../tests/e2e/ayt-physics-sheet-figures636.spec.ts)
+
+320 piksel, %200 arayüz ve %150 yazıyla 36 etkileşim çevrimdışı açıldı. Kartlar arasında ilerlemek ve figürleri çalıştırmak öğrenci ilerlemesini değiştirmedi.

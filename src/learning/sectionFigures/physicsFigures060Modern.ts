@@ -293,7 +293,7 @@ const pz = (x: number, y: number, z: number): V => v(x + DZ[0] * z, y + DZ[1] * 
 
 const emWave: FigureDef = {
   caption:
-    "Boşlukta düzlem dalga, eğik izdüşüm (ölçekli değil). Fazı (zamanı) değiştir: E +y doğrultusunda, B +z doğrultusunda salınır; ikisi aynı fazda sıfırdan geçer ve tepe yapar. E×B her anda +x’i gösterir; desen +x yönünde ilerler. Eğrilerin eşit yüksekliği E₀ = cB₀ normalizasyonudur, sayısal eşitlik değil.",
+    "Boşlukta düzlem dalga, eğik izdüşüm (ölçekli değil). E, y ekseninde, B, z ekseninde aynı fazda salınır. Alanlar sıfırdan farklıyken E×B, +x yönündedir. İkisi sıfırken o noktada anlık enerji akısı sıfırdır. Dalganın deseni +x yönünde ilerler. Eğri yükseklikleri E₀ = cB₀ ile normalize edilmiştir.",
   alt: "Yatay x ekseni boyunca dikey düzlemde sinüs biçimli E eğrisi ve ona dik eğik düzlemde aynı fazlı B eğrisi; eksenden eğrilere uzanan kısa alan okları ve sağa ilerleme oku.",
   param: { label: "Faz ωt", min: 0, max: 360, step: 15, init: 0, unit: "°", plain: true },
   draw: (ph) => {
@@ -313,15 +313,24 @@ const emWave: FigureDef = {
       if (Math.abs(e) > 0.15) els.push(seg(v(x, 0), v(x, e), { tone: "a", thin: true }), seg(v(x, 0), pz(x, 0, e), { tone: "b", thin: true }));
     }
     els.push(txt(v(0.6, 2.4), "E (y): dolu", "e", { tone: "a", small: true, bold: true }), txt(v(0.6, 1.95), "B (z): kesikli", "e", { tone: "b", small: true, bold: true }));
-    els.push(vec(v(5.2, 2.0), v(7.2, 2.0), { tone: "c", bold: true }), txt(v(7.3, 2.0), "E×B: +x", "e", { tone: "c", small: true, bold: true }));
+    els.push(vec(v(5.2, 2.0), v(7.2, 2.0), { tone: "c", bold: true }), txt(v(7.3, 2.0), "Yayılma: +x", "e", { tone: "c", small: true, bold: true }));
     els.push(...pad(-1.6, 2.6, 10.2, -2.2));
-    return { els, readout: [`x = 0’da E/E₀ = B/B₀ = cos${ph}° = ${nf(Math.cos(R(ph)), 2)}.`, "E₀ = 120 V/m ise B₀ = E₀/c = 4,00·10⁻⁷ T; birimler farklı, oran c."] };
+    const zeroAtOrigin = ph % 180 === 90;
+    const component = zeroAtOrigin ? 0 : f(0);
+    return {
+      els,
+      readout: [
+        `x = 0’da E(y)/E₀ = B(z)/B₀ = cos${ph}° = ${nf(component, 2)}.`,
+        zeroAtOrigin ? "x = 0’da anlık enerji akısı sıfır. Dalga +x yönünde yayılmayı sürdürür." : "x = 0’da anlık enerji akısı +x yönündedir.",
+        "E₀ = 120 V/m ise B₀ = E₀/c = 4,00·10⁻⁷ T.",
+      ],
+    };
   },
 };
 
 const flowSquare: FigureDef = {
   caption:
-    "Normalize alanlar E/E₀ ve B/B₀ aynı fazdadır (iki eğri çakışır); alt panel E·B çarpımıdır ve enerji akışı ile orantılıdır. Fazı değiştir: alanlar birlikte işaret değiştirdiğinde çarpım yine pozitiftir, akış hep +x’tir; alanların sıfır olduğu yerde anlık akış sıfırdır, dalga geri dönmez.",
+    "Üstte E’nin y bileşeni ve B’nin z bileşeni kendi genliklerine bölünmüştür. Alttaki cos²(kx − ωt) eğrisi, bu işaretli bileşenlerin çarpımını ve normalize anlık enerji akısını gösterir. İki bileşen birlikte işaret değiştirince akı +x yönünde kalır. Bileşenler sıfır olduğunda akı da sıfırdır.",
   alt: "Üst panelde aynı fazlı iki çakışan kosinüs eğrisi (dolu E, kesikli B); alt panelde hep sıfırın üstünde kalan kare kosinüs eğrisi ve seçili x = 0 noktaları.",
   param: { label: "Faz ωt", min: 0, max: 360, step: 15, init: 45, unit: "°", plain: true },
   draw: (ph) => {
@@ -331,10 +340,18 @@ const flowSquare: FigureDef = {
     els.push(poly(curve(f, 0, X1, 80, (x) => x, (y) => top + A * y), { open: true, tone: "a", bold: true }));
     els.push(poly(curve(f, 0, X1, 80, (x) => x, (y) => top + A * y), { open: true, tone: "b", dash: true }));
     els.push(poly(curve((x) => f(x) ** 2, 0, X1, 80, (x) => x, (y) => A * y), { open: true, tone: "c", bold: true }));
-    els.push(txt(v(X1 + 0.15, top), "E/E₀, B/B₀", "e", { tone: "a", small: true }), txt(v(X1 + 0.15, 0), "E·B ∝ akış", "e", { tone: "c", small: true }));
+    els.push(txt(v(X1 + 0.15, top), "E(y)/E₀, B(z)/B₀", "e", { tone: "a", small: true }), txt(v(X1 + 0.15, 0), "cos² ∝ akı", "e", { tone: "c", small: true }));
     els.push(pt(v(0, top + A * f(0)), undefined, "e", "a"), pt(v(0, A * f(0) ** 2), undefined, "e", "c"));
     els.push(...pad(-0.4, top + A + 0.4, 10.6, -0.5));
-    return { els, readout: [`x = 0: E/E₀ = B/B₀ = ${nf(f(0), 2)}, çarpım ${nf(f(0) ** 2, 2)} (negatif olmaz).`, "E ve B birlikte ters dönünce E×B yönü değişmez: hep +x."] };
+    const zeroAtOrigin = ph % 180 === 90;
+    const component = zeroAtOrigin ? 0 : f(0);
+    return {
+      els,
+      readout: [
+        `x = 0: E(y)/E₀ = B(z)/B₀ = ${nf(component, 2)}, normalize enerji akısı = ${nf(component ** 2, 2)}.`,
+        zeroAtOrigin ? "x = 0’da E×B sıfır vektörüdür." : "x = 0’da E×B +x yönündedir.",
+      ],
+    };
   },
 };
 
