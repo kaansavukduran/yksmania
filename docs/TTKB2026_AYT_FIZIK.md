@@ -134,3 +134,9 @@ Kök çizimi 4 m açıklığı, 2 m’deki çubuk ağırlığını ve 3 m’deki
 MEBİ AYT Fizik Konu Özetleri’nin fiziksel 112–114. sayfaları, basılı 110–112, metin ve görsel olarak karşılaştırıldı. Fiziksel 114’te iki düzenek var. Ağırlık dahilse ipin gerilmesi yukarı ve sola yönelir. Ağırlık ihmal edilirse gerilme yalnız yatay kuvveti dengeler. Fiziksel 112–113’teki alanın yönü, yük işareti ve kuvvet okları ayrımı bu örnekte de kullanılır.
 
 Aynı özgün çizim ders ve Kopya Kağıdı’nda yer alır. Ağırlık/elektrik kuvveti oranı, ipin yönünü ve gerilmenin bileşenlerini aynı dengeden hesaplar. Oran 0, 1 ve 2 iken ipin düşeyle açısı sırasıyla 90°, 45° ve yaklaşık 26,6° olur. Aradaki değerler dahil dokuz konum, 320 pikselde büyük yazı ve klavyeyle denendi. Çizim çevrimdışı yeniden açıldı ve öğrenci ilerlemesini değiştirmedi. [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-378) · [Tarayıcı denetimi](../tests/e2e/plate-tension-evidence640.spec.ts)
+
+## Aralık değişirken üreteç bağlantısı
+
+MEBİ AYT Fizik Konu Özetleri’nin fiziksel 112. sayfası (basılı 110), üretecin bağlı ve ayrılmış olduğu iki düzenekte levha aralığını karşılaştırır. Bağlı durumda gerilim sabittir ve aralık üç katına çıktığında alan ilk değerinin üçte biri olur. Bağlantı kesildikten sonra yük ve levha alanı sabit, kenar etkileri ihmal edilebilir kabul edilir. Bu koşullarda alan aynı kalır ve gerilim üç katına çıkar.
+
+Ders ve Kopya Kağıdı, aynı başlangıç değerlerini kullanan iki ayrı düzenek gösterir. Devre bağlantısı görünür biçimde değişir. Alan oklarının uzunluğu ve E/E₀ değeri aynı hesapla güncellenir. Aralık ve bağlantı klavyeyle, 320 pikselde büyük yazıyla ve çevrimdışı sınandı. [Tarayıcı denetimi](../tests/e2e/plate-connection-evidence641.spec.ts)

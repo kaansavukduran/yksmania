@@ -1,6 +1,7 @@
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { plateDropLessonId, plateDropSupplement } from "./plateDropEvidence";
 import { plateTensionSupplement } from "./plateTensionEvidence";
+import { plateConnectionSupplement } from "./plateConnectionEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -305,7 +306,7 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  [plateDropLessonId]: [plateDropSupplement, plateTensionSupplement],
+  [plateDropLessonId]: [plateDropSupplement, plateTensionSupplement, plateConnectionSupplement],
   "ayt-kodon-antikodon": [{
     title: "Antikodon karşılıklı ve antiparaleldir",
     figureTitle: codonDirectionsTitle,

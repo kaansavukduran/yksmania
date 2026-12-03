@@ -4,6 +4,8 @@ import { plateDropTitle } from "../plateDropEvidence";
 import { plateDropFigure } from "./plateDropEvidenceFigure";
 import { plateTensionTitle } from "../plateTensionEvidence";
 import { plateTensionFigure } from "./plateTensionEvidenceFigure";
+import { plateConnectionTitle } from "../plateConnectionEvidence";
+import { plateConnectionFigure } from "./plateConnectionEvidenceFigure";
 
 /*
  * AYT Fizik (Forge058) · Elektrik alan, elektriksel potansiyel, düzgün alan
@@ -394,6 +396,7 @@ export const physicsFigures058Electric: Record<string, Record<string, FigureDef>
   "duzgun-alan-paralel-levhalar": {
     [plateDropTitle]: plateDropFigure,
     [plateTensionTitle]: plateTensionFigure,
+    [plateConnectionTitle]: plateConnectionFigure,
     "Gerilimle uzaklık alanı birlikte belirler": fieldGap,
     "Potansiyel levhalar arasında nasıl değişir?": linearV,
     "Ağırlığı ekleyince net kuvveti çiz": weightField,
