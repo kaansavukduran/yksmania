@@ -1,8 +1,8 @@
 {
-  "version": "0.592.0",
+  "version": "0.593.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2018’in elips sorusunu Çemberin Analitiği dersinden aç. İki odak uzaklığını değiştirerek elipsin eksenlerini bul.",
-    "en": "Open the historical 2018 ellipse question from the circle geometry lesson. Change the two focus distances to find the ellipse axes."
+    "tr": "Düzgün çokgenin kenar yönlerini karşılaştır. Dik izdüşümlerin işaretlerini değiştirerek vektörün uzunluğunu incele.",
+    "en": "Compare the edge directions of a regular polygon. Change the signs of perpendicular projections to explore vector length."
   }
 }

@@ -18,17 +18,16 @@ test("geçmiş geometri soruları telefon ekranında resmî sayfalarıyla açıl
   const map = geometry.getByRole("region", { name: "ÖSYM sıklık haritası", exact: true });
   const historical = map.locator(".osym-unlinked");
   const summary = historical.locator("summary");
-  await expect(summary).toHaveText("Derse bağlanmamış 38 soru kaydı");
+  await expect(summary).toHaveText("Derse bağlanmamış 1 soru kaydı");
   await expect(historical.getByRole("listitem")).toHaveCount(0);
   await summary.press("Enter");
-  await expect(historical.getByRole("listitem")).toHaveCount(38);
-  const ellipse = historical.getByRole("listitem").filter({ hasText: "2018 AYT · 36. soru" });
-  await expect(ellipse).toContainText("Tarihsel konu.");
-  await expect(ellipse.getByRole("link", { name: "ÖSYM · sayfa 35", exact: true }))
-    .toHaveAttribute("href", `${booklet}#page=35`);
-  const projection = historical.getByRole("listitem").filter({ hasText: "2018 AYT · 40. soru" });
-  await expect(projection.locator(`a[href="${booklet}#page=36"]`)).toBeVisible();
-  await ellipse.screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
+  const projection = historical.getByRole("listitem");
+  await expect(projection).toHaveCount(1);
+  await expect(projection).toContainText("2018 AYT · 40. soru");
+  await expect(projection).toContainText("Tarihsel konu. 2026 TTKB geometri eşlemesi açık.");
+  await expect(projection.getByRole("link", { name: "ÖSYM · sayfa 36", exact: true }))
+    .toHaveAttribute("href", `${booklet}#page=36`);
+  await projection.screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
   await summary.press("Space");
   await expect(historical.getByRole("listitem")).toHaveCount(0);
   expect(learning(await storage(page))).toEqual(before);

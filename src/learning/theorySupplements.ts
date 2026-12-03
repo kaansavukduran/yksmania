@@ -248,6 +248,7 @@ import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransfe
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
+import { polygonDotExample, polygonDotTitle, projectionLengthExample, projectionLengthTitle } from "./historicalVectors";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
@@ -329,6 +330,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Zıt dönüşleri topla. Diklik 90° veya 270° ile sağlanır. Işın sayısı dönüş sayısından bir fazladır.",
     appendSection: true,
     examples: [rotatingRaysExample],
+  }, {
+    title: polygonDotTitle,
+    figureTitle: polygonDotTitle,
+    paragraphs: [
+      "Düzgün çokgenin çevresini aynı yönde dolaşırken her köşede 360°/n dönersin. İki kenar vektörünü ortak başlangıca taşı ve aralarındaki küçük açıyı ölç.",
+      "Sıfırdan farklı iki vektörün iç çarpımı, büyüklükleri ile bu açının kosinüsünün çarpımıdır. Dar açıda pozitif, dik açıda sıfır, geniş açıda negatiftir. Sırasız çiftleri sayarken ilk ve son kenarın komşuluğunu da hesaba kat.",
+    ],
+    summary: "Ardışık iki kenar yönü arasında 360°/n vardır. Pozitif iç çarpım için küçük açı 90°’den küçük olmalı.",
+    appendSection: true,
+    examples: [polygonDotExample],
   }],
   "donusum-yansima-simetri": [{
     title: fixedMirrorTitle,
@@ -1362,6 +1373,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Eş alan doğrusu kare merkezinden geçer. Eğimle denklemi yaz ve eksen kesişimini ayrı hesapla.",
     appendSection: true,
     examples: [squareBisectionExample],
+  }, {
+    title: projectionLengthTitle,
+    figureTitle: projectionLengthTitle,
+    paragraphs: [
+      "İzdüşüm, vektörün seçilen doğrultu üzerindeki bileşenidir. İki doğrultu birbirine dikse, vektörün ucundan her birine düşen dikmeler aynı dik üçgenin kenarlarını belirler.",
+      "Bir bileşenin yönünü ters çevirince işareti değişir. Karesi aynı kaldığından vektörün uzunluğu da değişmez. Pisagor için kullanacağın iki doğrultunun önce dikliğini denetle.",
+    ],
+    summary: "Dik doğrultulardaki bileşen uzunluklarının karelerini topla ve karekökünü al.",
+    appendSection: true,
+    examples: [projectionLengthExample],
   }],
   "ayt-fonksiyonlar": [{
     title: "Parçalı fonksiyonda açık ve dolu ucu ayır",

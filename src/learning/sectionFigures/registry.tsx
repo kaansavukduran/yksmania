@@ -51,6 +51,8 @@ import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
 import { fixedMirrorFigure, originSecantFigure } from "./axisGeometryFigures";
 import { historicalEllipseTitle } from "../historicalEllipse";
 import { historicalEllipseFigure } from "./historicalEllipseFigure";
+import { polygonDotTitle, projectionLengthTitle } from "../historicalVectors";
+import { polygonDotFigure, projectionLengthFigure } from "./historicalVectorsFigures";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -637,7 +639,8 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-dik-prizmalar-032": { [steppedPrismTitle]: steppedPrismFigure } },
   { "ayt-trigonometri": { [chordAngleTitle]: chordAngleFigure } },
   { "ayt-toplam-fark-yarim-aci": { [curveAngleTitle]: curveAngleFigure } },
-  { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
+  { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure, [polygonDotTitle]: polygonDotFigure } },
+  { "dogrunun-analitigi": { [projectionLengthTitle]: projectionLengthFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure, [historicalEllipseTitle]: historicalEllipseFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
