@@ -6,6 +6,7 @@ import { torqueHingeSupplement } from "./torqueHingeEvidence";
 import { torquePulleySupplement } from "./torquePulleyEvidence";
 import { torqueInclineSupplement } from "./torqueInclineEvidence";
 import { hillContactSupplement } from "./hillContactEvidence";
+import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -312,6 +313,7 @@ const factorialMultipleSupplement: TheorySupplement = {
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
   "tork-denge": [torqueHingeSupplement, torqueInclineSupplement, torquePulleySupplement],
   "cembersel-hareket": [hillContactSupplement],
+  "elektromanyetik-induksiyon": [fluxProjectionSupplement],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

@@ -176,3 +176,9 @@ Uygulamadaki 40 N ağırlıklı örnekte, açı 15° ile 75° arasında değişi
 2026 AYT Fen Bilimleri 8’in fiziksel 41. (basılı 39.) sayfası, tepe noktasındaki aracı, teğet sürati ve 50 m yarıçapı gösterir. 10 m/s süratte merkeze doğru ivme 2 m/s² olur. g = 10 m/s² ise aracın yola uyguladığı kuvvetin ağırlığına oranı 4/5 çıkar. Fiziksel 50. sayfadaki cevap A. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=41) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
 
 Ders ve Kopya Kağıdı’ndaki özgün 15 m/s örneği oranı 0,55 bulur. Sürat 25 m/s’ye yükseltilince yolun araca normal kuvveti kaybolur. Model yolun aracı çember boyunca aşağı çektiğini varsaymaz. Altı sürat konumu, dar ekran, klavye, büyük yazı ve çevrimdışı yeniden yükleme denendi. [Tarayıcı denetimi](../tests/e2e/hill-contact646.spec.ts)
+
+## Manyetik alana dik izdüşüm
+
+2026 AYT Fen Bilimleri 6’nın fiziksel 41. (basılı 39.) sayfası üç yüzeyi önden, alana yerleşimlerini yandan gösterir. Kitapçıkta 20 cm kenarlı karenin dik izdüşümü 200 cm², 20 cm çaplı dairenin alanı π = 3 ile 300 cm² ve dikdörtgenin alanı 200 cm²’dir. Aynı düzgün alanda |Φₗ| > |Φₖ| = |Φₘ| olur. Fiziksel 50. sayfadaki cevap C. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=41) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+Özgün örnek farklı boyutlar kullanır. Yandan görünüş açının yüzey düzlemine göre verildiğini, dik izdüşüm alanların nasıl değiştiğini gösterir. Kare 30°’de dikdörtgenle eşit izdüşüme gelir, 75°’de daireyi de geçer. Ders ve Kopya Kağıdı’nda yedi açı 320 pikselde klavyeyle ve çevrimdışı doğrulandı. [Tarayıcı denetimi](../tests/e2e/flux-projection647.spec.ts)
