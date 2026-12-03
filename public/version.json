@@ -1,8 +1,8 @@
 {
-  "version": "0.536.0",
+  "version": "0.537.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kaçak debisinden günlük su kaybını hesapla. On önlemde su miktarının ve kalitesinin nasıl korunduğunu karşılaştır.",
-    "en": "Calculate daily water loss from a leak and compare ten ways to protect water quantity and quality."
+    "tr": "Suyun CaCO₃ eşdeğerini kaydırıcıyla değiştir. USGS’nin dört sertlik aralığını ve ölçüm sınırlarını karşılaştır.",
+    "en": "Change the calcium carbonate equivalent and read the four USGS water hardness bands."
   }
 }

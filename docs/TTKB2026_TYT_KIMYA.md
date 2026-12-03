@@ -260,3 +260,9 @@ Net güç 100 W’den 200 W’ye çıktığında, soğutmadaki yoğuşma 2260 sa
 0.536.0 adayı MEBİ fiziksel 56, basılı 54. sayfadaki on önlemi suyun miktarı ve kalitesiyle ilişkilendirir. Kaçak onarımı veya daha kısa açık kalma süresi tüketimi azaltır. Kirletici önleme ve uygun arıtım kaliteyi etkiler. Yeniden kullanımda hedef kullanımın kalite koşulu aranır. Dünya Su Günü, BM Genel Kurulu’nun 1992 kararıyla 22 Mart olarak belirlenmiştir. İlk kutlama 1993’tür. [BM kararı A/RES/47/193](https://digitallibrary.un.org/record/159180)
 
 Varsayımsal ve sabit 50 mL/dk kaçak debisi bir günde 72 L kayıp verir. Öğrenci debiyi sıfıra ve 100 mL/dk’ya alıp aynı hesaptan 0 ve 144 L/gün sonuçlarını görür. Grafik, çözümlü örnek ve on satırlı tablo ders, ayrı Kopya Kağıdı ve Musluğun Su Bütçesi bölümünde 320 pikselde çevrimdışı sınandı.
+
+## Suyun sertlik aralıkları
+
+0.537.0 adayı MEBİ fiziksel 57, basılı 55. sayfadaki Ca²⁺ ve Mg²⁺ etkisini USGS’nin CaCO₃ eşdeğeri sınıflandırmasına bağlar. Sabun tortusu, yüzeyde kireç ve çözünmüş iyon ölçümü ayrı gözlemlerdir. Sürgüde 60 mg/L yumuşak grubun son değeri, 61 mg/L orta sert grubun ilk tam sayı değeridir. Sınıf, suyun kullanım amacına uygunluğu için tek başına yeterli ölçüm değildir. [USGS su sertliği](https://www.usgs.gov/water-science-school/science/hardness-water)
+
+Örnekte 80 ve 120 mg/L ölçümleri aynı sınıfta kalır. Sayısal karşılaştırmada 120 mg/L daha serttir. Dört satır, sınır geçişi ve önceki kaçak hesabı iki okuyucuda 320 pikselde, klavyeyle çevrimdışı sınandı.

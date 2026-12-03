@@ -1,3 +1,4 @@
+import { waterHardnessExample, waterHardnessTable, waterHardnessTitle } from "../mebiWaterHardness";
 import { conservationExample, conservationTable, waterConservationTitle } from "../mebiWaterConservation";
 import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
 import { brownMotionTitle, motionTable } from "../mebiBrownMotion";
@@ -558,10 +559,18 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
             "BM Genel Kurulu 1992’de aldığı kararla Dünya Su Günü’nü 22 Mart olarak belirledi. İlk olarak 1993’te kutlandı. Tabloda her önlem için su miktarını mı, su kalitesini mi etkilediğini kontrol et.",
           ],
         };
+        if (section.title === waterHardnessTitle) return {
+          ...section,
+          figureTitle: waterHardnessTitle,
+          table: waterHardnessTable,
+          paragraphs: [...section.paragraphs,
+            "USGS su sertliğini CaCO₃ eşdeğeri mg/L ile sınıflandırır. 60 mg/L yumuşak grubun üst sınırıdır. 61 mg/L orta sert grubuna girer. Sabun tortusu ve ısıtıcıdaki kireç, bu iyonların etkisine örnektir. İçme suyu değerlendirmesi ayrı analiz gerektirir.",
+          ],
+        };
         return section;
       }),
-      examples: [...guide.examples, waterStockExample, conservationExample],
-      source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu. Aynı sayfanın on koruma önlemi zincirdeki etkilerine bağlandı. 22 Mart, BM Genel Kurulu kararıyla doğrulandı.`,
+      examples: [...guide.examples, waterStockExample, conservationExample, waterHardnessExample],
+      source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu. Aynı sayfanın on koruma önlemi zincirdeki etkilerine bağlandı. 22 Mart, BM Genel Kurulu kararıyla doğrulandı. Fiziksel 57, basılı 55. sayfanın sertlik ve birikim örnekleri USGS’nin dört aralığıyla bağlandı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

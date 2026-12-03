@@ -1,3 +1,4 @@
+import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
 import { conservationExample } from "../src/learning/mebiWaterConservation";
 import { waterStockExample } from "../src/learning/mebiWaterStock";
 import { describe, expect, it } from "vitest";
@@ -70,7 +71,7 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       expect(shown.examples.slice(raw.examples.length, -2)).toEqual(
-        id === "su-hayat-cevre" ? [waterStockExample, conservationExample] : [],
+        id === "su-hayat-cevre" ? [waterStockExample, conservationExample, waterHardnessExample] : [],
       );
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
