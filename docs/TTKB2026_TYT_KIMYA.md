@@ -162,3 +162,9 @@ Ders ve ayrı Kopya Kağıdı’nda üç yönlenme klavyeyle çevrimdışı aç�
 0.520.0 adayı, MEBİ fiziksel 42, basılı 40. sayfadaki yaklaşık 40 kJ/mol işaretini iki karşı örnekle açar. 25 °C’de suyun buharlaşması için yaklaşık 44 kJ/mol, H₂’nin H atomlarına ayrışması için 436 kJ/mol gösterilir. İki çubuk da işareti aşar. Suyun molekül içi bağları korunur, H₂’nin H–H bağı ayrışmada kopar. Enerjiler NIST standart oluşum entalpilerinden hesaplandı. [Su](https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on) · [H atomu](https://webbook.nist.gov/cgi/cbook.cgi?ID=C12385136&Mask=1)
 
 Şema, üç sütunlu tablo ve çözümlü örnek dersle ayrı Kopya Kağıdı’nda klavyeyle çevrimdışı açıldı.
+
+## Değişim örneklerinde kimlik kanıtı
+
+0.521.0 adayı, MEBİ fiziksel 44, basılı 42. sayfadaki 29 örneği üç tabloda açar. On iki fiziksel değişimde korunan tür, on beş kimyasal örnekte oluşan tür açıklanır. Metalin iletimi ve gökkuşağı, gözlenen fiziksel özellik olarak ayrıca okunur. Karışım oluşturan alaşım ile yeni intermetalik bileşik üreten süreç aynı yargıya bağlanmaz.
+
+Çözümlü örnekte sütten yoğurt oluşurken laktik asit meydana geldiği, tarif edilen ayran adımında ise suyla seyreltme yapıldığı karşılaştırılır. Ders ve ayrı Kopya Kağıdı 320 pikselde çevrimdışı açıldı. Önceki değişim tablosu ve çizimi korundu.

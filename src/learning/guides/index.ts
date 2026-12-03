@@ -420,6 +420,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
       source: `${guide.source} MEBİ fiziksel 42, basılı 40. sayfadaki yaklaşık enerji işareti, NIST standart entalpilerinden hesaplanan iki süreçte başlangıç ve son tür çizimleriyle karşılaştırıldı.`,
     };
   }
+  if (guide?.id === "fiziksel-kimyasal-degisimler") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 44, basılı 42. sayfanın 29 örneği kimlik kanıtıyla incelendi. Görünüş ve özellik örnekleri, yeni tür oluşan süreçlerden ayrıldı.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

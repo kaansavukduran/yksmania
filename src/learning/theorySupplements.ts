@@ -192,6 +192,7 @@ import { naclCellSupplement } from "./mebiNaClCell";
 import { mebiIonicNameSupplements } from "./mebiIonicNames";
 import { hydrideBoilingSupplement } from "./mebiHydrideBoiling";
 import { hydrogenDonorSupplement } from "./mebiHydrogenDonors";
+import { mebiChangeSupplements } from "./mebiChangeExamples";
 
 interface TheorySupplement {
   title: string;
@@ -488,6 +489,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth221Supplements,
   ...depth222Supplements,
   ...depth223Supplements,
+  "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
   ...depth224Supplements,
   ...depth225Supplements,
   ...depth226Supplements,

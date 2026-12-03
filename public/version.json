@@ -1,8 +1,8 @@
 {
-  "version": "0.520.0",
+  "version": "0.521.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Suyu buharlaştırma ve H₂’yi ayırma adımlarını karşılaştır. Enerji kadar başlangıç ve son taneciğin kimliğine de bak.",
-    "en": "Compare water vaporization with H₂ dissociation by tracing the particles as well as the process energy."
+    "tr": "MEBİ’deki 29 örnekte türün kimliğini incele. Sütten yoğurt ve yoğurttan ayranı hangi yeni ürünün oluştuğuna bakarak ayır.",
+    "en": "Trace substance identity across 29 source examples, including the difference between fermentation and dilution."
   }
 }
