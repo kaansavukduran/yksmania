@@ -1,8 +1,8 @@
 {
-  "version": "0.631.0",
+  "version": "0.633.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Türkçe, TYT Matematik ve AYT Matematikte yirmi altı Kopya Kağıdı bölümüne ilgili dersin etkileşimli görselleri bağlandı. Mevcut anlatım, tablo ve çözümlü örnekler korundu.",
-    "en": "Adds the matching interactive lesson figures to twenty-six Turkish and mathematics quick-sheet sections. Existing lessons, tables and examples are preserved."
+    "tr": "TYT Tarih, Felsefe, Din Kültürü ve Coğrafya Kopya Kağıtlarına elli bir ders görseli, tablo, grafik ve harita bağlantısı eklendi. Tüm bağlantılar açık bölümde klavyeyle çalışır.",
+    "en": "Adds fifty-one linked lesson visuals to the history, philosophy, religious studies, and geography quick sheets, including keyboard-operated comparisons and charts."
   }
 }

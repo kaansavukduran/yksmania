@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.630–0.633 adayları
+
+- 17 Türkçe, dokuz Matematik, 25 Tarih, Felsefe ve Din Kültürü, 26 Coğrafya Kopya Kağıdı bölümüne aynı konudaki ders figürleri bağlandı. Coğrafya’da 40, Tarih’te 24, Felsefe’de 17 ve Din Kültürü’nde 20 konunun her birinde bölüm figürü açılır. 0.633.0 adayında 79 odaklı birim kontrolü ve altı çevrimdışı tarayıcı akışı geçti. [Konu tablosu](../docs/KONU_KAPSAMI.md)
+
 ## 3 Aralık 2026 · 0.627–0.629 adayları
 
 - 0.627’de karşılıklı 3′ ve 5′ uçlar, aynı antikodonun iki yazımını gösterir. 0.628’de eylemin aynı kaldığı iki metinde niyet kanıtı karşılaştırılır. 0.629’da mevcut polizom kartının kök, ipucu ve üç çözüm görseli ayrıldı. Üç çevrimdışı tarayıcı akışı geçti. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Din Kültürü](../docs/TTKB2026_TYT_DIN_KULTURU.md)
