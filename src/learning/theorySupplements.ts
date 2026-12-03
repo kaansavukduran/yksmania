@@ -239,6 +239,7 @@ import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quoti
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
+import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
@@ -1001,6 +1002,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     geometryConsistencySupplement,
     anglePairSourceSupplement,
     ...congruenceSourceRecallSupplements,
+    {
+      title: triangleAreaBandsTitle,
+      figureTitle: triangleAreaBandsTitle,
+      paragraphs: [
+        "Tabana paralel bir kesim, tepede bütün üçgene benzer bir küçük üçgen oluşturur. Küçük üçgenin alan payı, tepesinden kesime kadarki yüksekliğin toplam yüksekliğe oranının karesidir.",
+        "Bir şeridin alanı, iki ardışık kesime kadar biriken alanların farkıdır. Eşit yükseklik adımları aşağıya doğru büyüyen alanlar verir. Eşit alanda kesim yüksekliği, birikimli alan payının kareköküyle bulunur.",
+      ],
+      summary: "Tepeye kadar biriken alanı yükseklik oranının karesiyle hesapla. İki birikimli alanı çıkararak aradaki şeridi bul.",
+      appendSection: true,
+      examples: [triangleAreaBandsExample],
+    },
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,

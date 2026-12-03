@@ -1,8 +1,8 @@
 {
-  "version": "0.588.0",
+  "version": "0.589.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fotosentez hızını aynı sıcaklıkta iki ışık koşulunda karşılaştır. Hızın değişimini ders ve Kopya Kağıdı’ndaki ortak grafikten oku.",
-    "en": "Compare photosynthesis rates at the same temperature under two light conditions. Read the change in rate from the same graph in the lesson and the cheat sheet."
+    "tr": "2023 AYT Geometri sorularını ilgili derslerden aç. Bir üçgende eşit yükseklikte ve eşit alanda şeritleri karşılaştır.",
+    "en": "Open 2023 AYT Geometry questions from the related lessons. Compare strips of equal height and equal area in a triangle."
   }
 }

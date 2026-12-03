@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.586.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.589.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -50,11 +50,11 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
 | AYT Matematik | 273 | 183 | 54 | 36 | 169 |
-| AYT Geometri | 87 | 38 | 25 | 24 | 69 |
+| AYT Geometri | 87 | 39 | 32 | 16 | 69 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.691** | **82** | **72** | **815** |
+| **Toplam** | **1.845** | **1.692** | **89** | **64** | **815** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -394,3 +394,20 @@ Kaynakta açıklıkların büyüklükleri ve saat işaretleri şekilden okunur. 
 | 2022 | 31 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=34) | 32 | Fiziksel 50, E |
 
 0.586.0’da 2021 kaydı Trigonometrik Fonksiyonlar ve Toplam, Fark ve Yarım Açı Formülleri’ne, 2022 kaydı Toplam, Fark ve Yarım Açı Formülleri’ne doğrudan bağlanıyor. Özgün modellerde kiriş uzunluklarından yarım açı oranı, ışınların eğimlerinden açı farkı bulunuyor. İki model de kendi dersinde ve Kopya Kağıdı’nda açılıyor. 33 dosyada 3.603 birim denetimi ve 13 tarayıcı akışı geçti. İki model 320 pikselde, klavyeyle ve çevrimdışı denendi.
+
+### 2023 AYT geometri konu yerleşimleri
+
+| Matematik sorusu | Fiziksel sayfa | Basılı sayfa | Anahtar | Ders |
+| ---: | ---: | ---: | :---: | --- |
+| 31 | [33](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=33) | 31 | C | Çemberde Açı ve Kiriş, Trigonometrik Oranlar |
+| 32 | [33](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=33) | 31 | A | Üçgenlerde Eşlik ve Benzerlik |
+| 33 | [33](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=33) | 31 | E | Üçgende Açılar |
+| 34 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=34) | 32 | C | Dik Üçgen |
+| 35 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=34) | 32 | B | Daire ve Daire Dilimi |
+| 36 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=34) | 32 | E | Çemberde Açı ve Kiriş |
+| 39 | [35](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=35) | 33 | B | Öteleme ve Dönme |
+| 40 | [36](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=36) | 34 | C | Dik Prizmalar |
+
+Cevaplar fiziksel 50. sayfadaki Matematik sütunundan doğrulandı. 37 ve 38’in önceki ders bağlarıyla birlikte 2023 Geometri dizinindeki on soru ilgili dersten açılır. 32. sorudaki benzerlik ilişkisi, kendi örneğinde iki ile beş şerit arasında eşit yükseklik ve eşit alanı karşılaştıran bir çizimle çalışılır. [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
+
+Çizim, ders ve Kopya Kağıdı’nda 320 pikselde çevrimdışı çalıştı. Şerit sayısı ve kesim türü klavyeyle değişti. 45 birim denetimi ve yedi tarayıcı akışı geçti. [Öğrenci akışı](../tests/e2e/triangle-area-bands589.spec.ts)
