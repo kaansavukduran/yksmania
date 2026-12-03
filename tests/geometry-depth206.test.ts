@@ -14,6 +14,7 @@ import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTi
 import { pairedConeVolumeExample, pairedConeVolumeTitle, sharpenedRodExample, sharpenedRodTitle } from "../src/learning/coneVolumeTransfer";
 import { cornerCutExample, cornerCutTitle } from "../src/learning/geometryConstraints";
 import { steppedPrismExample, steppedPrismTitle } from "../src/learning/steppedPrism";
+import { spaceProjectionExample, spaceProjectionTitle } from "../src/learning/historicalSpaceProjection";
 import {
   circleAngleRows206, circleAngleSupplement206, circleExamples206, fracValue206,
   polygonExamples206, polygonRows206, polygonSupplement206, powerExamples206, powerRows206, powerSignSupplement206,
@@ -55,8 +56,8 @@ const lessons206 = {
 } as const;
 const laterByLesson = new Map([
   ["tyt-geo-dik-prizmalar-032", {
-    sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title, cornerCutTitle, steppedPrismTitle],
-    examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples, cornerCutExample, steppedPrismExample],
+    sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title, cornerCutTitle, steppedPrismTitle, spaceProjectionTitle],
+    examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples, cornerCutExample, steppedPrismExample, spaceProjectionExample],
   }],
   ["tyt-geo-cokgenler-032", {
     sections: [polygonSupplement.title, apertureTitle],

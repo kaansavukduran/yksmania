@@ -20,6 +20,11 @@ Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 0.586.0’ın yayın akışı tarayıcı kontrollerinde kesildi. 0.592.0 kaynağında EBOB ve EKOK’un 14 bölümünün sırası, genişletilmiş ÖSYM listesindeki dörtyüzlü kaydı ve tarihsel notların doğru sayfalara bağlandığı tekrar denendi. Birim CI 630 dosyada 6.977 kontrolü geçti. Yerel `/yksmania/` kabulünde 118 akış ve 535 çevrimdışı Akademi bölümü doğrulandı. Canlı doğrulama ayrı izlenir. [0.586.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47083447920) · [0.592.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47092332562)
 
+## 3 Aralık 2026 · 0.592.0 yayın denetimi
+
+- 6.977 birim kontrolü, yedi tarayıcı grubu ve Windows/Linux paketleri `1039e38618ebe0396a7d6e1bd4c95666a073526b` kaynağıyla geçti. Pages ve Cloudflare’da 118’er akış, 535 çevrimdışı Akademi bölümü ve önceki not, taslak, tema ve 3/7/21 tekrar kayıtları doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47092332562) · [Pages kabulü](https://github.com/kaansavukduran/yksmania/actions/runs/47101497329) · [Cloudflare](https://yksmania.pages.dev/)
+- Yayımlanmış AppImage önceki profil kopyasıyla açıldı. Windows kabulü CI’da yapıldı. Kişisel Android paketi ayrı debug imzasıyla üretildi ve içindeki 360 web dosyası normal derlemeyle bayt düzeyinde eşleşti. Fiziksel Android cihaz denemesi bekliyor. [Windows ve Linux paketleri](https://github.com/kaansavukduran/yksmania/releases/tag/v0.592.0-alpha.1) · [Kişisel Android derlemesi](https://github.com/kaansavukduran/yksmania/actions/runs/47101586133)
+
 ## 3 Aralık 2026 · 0.570.1 yayın denetimi
 
 - Kaynak `997e3270bfd64927e7f6c9e193fdf5f07767dc8f`. Yedi tarayıcı işi, Windows ve Linux paket kontrolleri tamamlandı. İki web adresinde derste ve Kopya Kağıdı’nda 118 element, çevrimdışı açılış ve eski not, taslak, ayar, oturum ve tekrar kayıtları doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47069519728) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47078249013) · [Cloudflare](https://yksmania.pages.dev/)
