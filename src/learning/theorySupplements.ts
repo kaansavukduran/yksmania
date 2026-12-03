@@ -1,3 +1,4 @@
+import { regionalRuleSupplement } from "./regionalRuleEvidence";
 import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
 import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
@@ -298,6 +299,7 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "turklerin-islamiyeti-kabulu": [regionalRuleSupplement],
   "islam-dusuncesinde-mezhepler": [{
     title: "İmamiye ve Zeydiye",
     figureTitle: interpretationBranchesTitle,

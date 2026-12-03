@@ -1,3 +1,4 @@
+import { regionalRuleFigure, regionalRuleTitle } from "../regionalRuleEvidence";
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { boardFig, rectEl, stepsFig, timelineFig } from "./historyFigures059Kit";
 import { flowEls, flowPickFig, labeledTimeline, type FlowNode } from "./historyFigures061TytKit";
@@ -361,6 +362,7 @@ export const historyFigures061TytEarly: Record<string, Record<string, FigureDef>
     "Kavimler Göçü ve Avrupa Hunları": migration,
   },
   "turklerin-islamiyeti-kabulu": {
+    [regionalRuleTitle]: regionalRuleFigure,
     "Bir tarih değil, uzun bir süreç": levels,
     "Talas’ın önceki ve sonraki halkaları": talas,
     "Etkeni söylemek yetmez, nasıl etkilediğini açıkla": factors,

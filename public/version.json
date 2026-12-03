@@ -1,8 +1,8 @@
 {
-  "version": "0.617.0",
+  "version": "0.618.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Din Kültürü’nde yorum farklılıklarının altı nedeni seçilebilir örneklerle açıklanıyor. Ders ve ayrı Kopya Kağıdı aynı neden–etki zincirini kullanıyor.",
-    "en": "Six causes of interpretive differences now have selectable original examples. The lesson and separate study sheet share the same cause-and-effect diagrams."
+    "tr": "TYT Tarih’te melikin bölge yönetimi, para basma izni ve dış ilişkilerinin sınırı üç ayrı adımda gösteriliyor. Aynı çizim ders, Kopya Kağıdı ve Talas hikâyesinde açılıyor.",
+    "en": "The TYT History lesson now compares regional administration, permission to mint coins and limits on foreign relations in three interactive steps."
   }
 }

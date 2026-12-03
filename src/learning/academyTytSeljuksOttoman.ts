@@ -1,3 +1,4 @@
+import { regionalRuleTitle } from "./regionalRuleEvidence";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytSeljuksOttoman = [
@@ -37,6 +38,7 @@ export const academyTytSeljuksOttoman = [
     ],
     method: "Talas, Türklerle İslam dünyası arasındaki ilişkiler bağlamında ele alınan bir dönüm noktasıdır. İslamiyet’in kabulü farklı Türk topluluklarında farklı zamanlarda ve çok sayıda etkenle gelişti. Olay ve uzun süreç arasında ayrım yap.",
     activity: { figureTitle: "Bir tarih değil, uzun bir süreç", instructions: "Çizgide bir olay ile farklı dönemlerdeki kabulleri ayır. Tek tarihin neden bütün süreci açıklamadığını söyle." },
+    relatedActivity: { figureTitle: regionalRuleTitle, instructions: "Arşivin sonraki bir duraktaki yönetim kaydını aç. Bölge görevi, para basma izni ve dış siyaset hangi kutulardan geçiyor?" },
     example: { question: "751’de Talas’ın gerçekleşmesi bütün Türk topluluklarının o yıl İslamiyet’i kabul ettiğini kanıtlar mı?", steps: ["751 bir olayın tarihidir.", "Toplulukların kabulleri farklı zamanlarda gerçekleşir, tek tarih yeterli kanıt vermez."] },
     challenge: {
       title: "İkinci Süreç Bileti",
