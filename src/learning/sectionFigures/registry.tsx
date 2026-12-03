@@ -1,3 +1,6 @@
+import { airDistillationTitle, nitrogenDewarLicence, nitrogenDewarSource } from "../mebiAirDistillation";
+import { mebiAirDistillationFigure } from "./mebiAirDistillationFigure";
+import { mebiNitrogenDewarPhoto } from "./mebiNitrogenDewarPhoto";
 import "./sectionFigures.css";
 import { SectionFigureView, type FigureDef } from "./figureKit";
 import { SourceQuestionFigure, type SourceQuestionFigureSpec } from "../SourceQuestionFigure";
@@ -622,6 +625,12 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
+  ["maddenin-halleri", new Map([[mebiNitrogenDewarPhoto.title, {
+    figure: mebiNitrogenDewarPhoto,
+    url: nitrogenDewarSource,
+    credit: "MikeRun · Wikimedia Commons · 600 px WebP",
+    licence: nitrogenDewarLicence,
+  }]])],
   ["su-dalgalari", new Map([[coastalWaterPhoto.title, {
     figure: coastalWaterPhoto,
     url: coastalWaterSource,
@@ -632,6 +641,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
 
 const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
+  "maddenin-halleri": { [airDistillationTitle]: mebiAirDistillationFigure },
 };
 
 export function sectionFigureDefinition(guideId: string, title: string) {

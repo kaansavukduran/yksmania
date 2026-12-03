@@ -1,6 +1,6 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 
-export const bondEnergyTitle = "Enerjiyi ve taneciğin kimliğini birlikte oku";
+export const bondEnergyTitle = "Enerji sayısını ve gözlenen olayı ayrı oku";
 export const courseEnergyCue = 40;
 export const energyProcesses = [
   { name: "Suyu buharlaştır", reaction: "H₂O(sıvı) → H₂O(gaz)", energy: 44, identityChanges: false, detail: "O–H bağları korunur. Ayrılanlar ayrı H₂O molekülleridir." },
@@ -27,7 +27,7 @@ const example: WorkedExample = {
 };
 
 export const bondEnergySupplement = {
-  title: "Enerji sayısını ve gözlenen olayı ayrı oku",
+  title: bondEnergyTitle,
   figureTitle: bondEnergyTitle,
   paragraphs: ["Kaynakta yaklaşık 40 kJ/mol, güçlü ve zayıf etkileşimler için bir sınıf ipucu olarak kullanılır. Aynı bağın oluşması enerji açığa çıkarır, kopması enerji ister. Bir olayın toplam enerjisini gördüğünde taneciğin kimliğine de bak. Tablodaki değerler 25 °C’de bir mol belirtilen süreç içindir."],
   table,

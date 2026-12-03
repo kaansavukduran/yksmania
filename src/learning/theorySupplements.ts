@@ -193,6 +193,7 @@ import { mebiIonicNameSupplements } from "./mebiIonicNames";
 import { hydrideBoilingSupplement } from "./mebiHydrideBoiling";
 import { hydrogenDonorSupplement } from "./mebiHydrogenDonors";
 import { mebiChangeSupplements } from "./mebiChangeExamples";
+import { mebiAirSupplements } from "./mebiAirDistillation";
 
 interface TheorySupplement {
   title: string;
@@ -489,6 +490,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth221Supplements,
   ...depth222Supplements,
   ...depth223Supplements,
+  "maddenin-halleri": mebiAirSupplements,
   "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
   ...depth224Supplements,
   ...depth225Supplements,

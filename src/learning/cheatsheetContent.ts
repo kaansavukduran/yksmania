@@ -491,7 +491,7 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
   const lessonId = storedSheet?.lessonId;
   if (!lessonId) return storedSheet;
 
-  const guide = curriculumGuideEdits[lessonId] || ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari", "kimyasal-turler-lewis", "iyonik-bag-ve-guclu-etkilesimler", "iyonik-bilesik-adlandirma", "kovalent-adlandirma-metalik-bag", "hidrojen-bagi", "zayif-etkilesimler", "fiziksel-kimyasal-degisimler"].includes(lessonId)
+  const guide = curriculumGuideEdits[lessonId] || ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari", "kimyasal-turler-lewis", "iyonik-bag-ve-guclu-etkilesimler", "iyonik-bilesik-adlandirma", "kovalent-adlandirma-metalik-bag", "hidrojen-bagi", "zayif-etkilesimler", "fiziksel-kimyasal-degisimler", "maddenin-halleri"].includes(lessonId)
     ? studyGuideWithSourceRevisions(lessonId)
     : undefined;
   const sheet = guide ? lessonSheet(lessonId, guide) : storedSheet;

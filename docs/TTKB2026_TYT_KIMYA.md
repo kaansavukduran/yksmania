@@ -168,3 +168,11 @@ Ders ve ayrı Kopya Kağıdı’nda üç yönlenme klavyeyle çevrimdışı aç�
 0.521.0 adayı, MEBİ fiziksel 44, basılı 42. sayfadaki 29 örneği üç tabloda açar. On iki fiziksel değişimde korunan tür, on beş kimyasal örnekte oluşan tür açıklanır. Metalin iletimi ve gökkuşağı, gözlenen fiziksel özellik olarak ayrıca okunur. Karışım oluşturan alaşım ile yeni intermetalik bileşik üreten süreç aynı yargıya bağlanmaz.
 
 Çözümlü örnekte sütten yoğurt oluşurken laktik asit meydana geldiği, tarif edilen ayran adımında ise suyla seyreltme yapıldığı karşılaştırılır. Ders ve ayrı Kopya Kağıdı 320 pikselde çevrimdışı açıldı. Önceki değişim tablosu ve çizimi korundu.
+
+## Havadan azot ve oksijeni ayırmada kaynama sınırları
+
+0.522.0 adayı MEBİ fiziksel 47, basılı 45. sayfadaki kuru havayı %78 azot, %21 oksijen ve %1 diğer gazlar tablosuyla gösterir. Normal basınçtaki yaklaşık −195,8 ve −183 °C işaretleri ayrı saf maddelere aittir. Sürgüyle sıcaklığı değiştirince −190 °C’de saf azot gaz, saf oksijen sıvı görünür. Hava karışımı ısınırken buharın azotça, soğurken ilk sıvının oksijence zenginleşme eğilimi ayrı adımlarda okunur. [NIST azot](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7727379&Mask=4) · [NIST oksijen](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=4)
+
+Sıvı azot için kullanılan bir Dewar kabının gerçek fotoğrafı derste ve Kopya Kağıdı’nda çevrimdışı büyütülebilir. MikeRun’un CC BY-SA 4.0 fotoğrafı, kadraj korunarak 600 × 400 WebP biçiminde paketlendi. Fotoğraftaki kırağı gözlenebilir. Azotun kaynama noktası ayrı veriden gelir. [Wikimedia Commons kaynak sürümü](https://commons.wikimedia.org/w/index.php?title=File:Filling-of-dewar-container-with-liquid-nitrogen.jpg&oldid=1252761847) · [Lisans](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Klavye, dar ekran, çevrimdışı görüntü ve fotoğraf odak dönüşü iki okuyucuda sınandı. Önceki bağ enerjisi çizimi ait olduğu ders bölümünün adıyla eşleştirildi.
