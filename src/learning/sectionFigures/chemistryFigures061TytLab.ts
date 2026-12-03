@@ -1,3 +1,5 @@
+import { acidDepositionTitle } from "../mebiAcidDeposition";
+import { mebiAcidDepositionFigure } from "./mebiAcidDepositionFigure";
 import { waterHardnessTitle } from "../mebiWaterHardness";
 import { mebiWaterHardnessFigure } from "./mebiWaterHardnessFigure";
 import { waterConservationTitle } from "../mebiWaterConservation";
@@ -374,6 +376,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
     "Derişimi eşitle, sertlikte eksik veriyi ara": concentration,
   },
   "doga-ve-kimya": {
+    [acidDepositionTitle]: mebiAcidDepositionFigure,
     "Su döngüsü arıtmaya eşit değildir": waterCycle,
     "Suya besin fazlası ve oksijen dengesi": eutrophication,
     "Hava: sera etkisi ile ozonun konumu": atmosphere,

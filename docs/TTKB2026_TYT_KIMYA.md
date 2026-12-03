@@ -266,3 +266,9 @@ Varsayımsal ve sabit 50 mL/dk kaçak debisi bir günde 72 L kayıp verir. Öğr
 0.537.0 adayı MEBİ fiziksel 57, basılı 55. sayfadaki Ca²⁺ ve Mg²⁺ etkisini USGS’nin CaCO₃ eşdeğeri sınıflandırmasına bağlar. Sabun tortusu, yüzeyde kireç ve çözünmüş iyon ölçümü ayrı gözlemlerdir. Sürgüde 60 mg/L yumuşak grubun son değeri, 61 mg/L orta sert grubun ilk tam sayı değeridir. Sınıf, suyun kullanım amacına uygunluğu için tek başına yeterli ölçüm değildir. [USGS su sertliği](https://www.usgs.gov/water-science-school/science/hardness-water)
 
 Örnekte 80 ve 120 mg/L ölçümleri aynı sınıfta kalır. Sayısal karşılaştırmada 120 mg/L daha serttir. Dört satır, sınır geçişi ve önceki kaçak hesabı iki okuyucuda 320 pikselde, klavyeyle çevrimdışı sınandı.
+
+## Asit birikiminin üç yolu
+
+0.538.0 adayı MEBİ fiziksel 58, basılı 56. sayfadaki şemayı üç adımda açar. Kükürt dioksit ve azot oksitler atmosferde farklı tepkimelerle sülfürik asit ve nitrik asit içeren bileşiklere yol açabilir. Bulut ve yağışla taşınan ıslak birikim ile gaz veya parçacıkların yüzeye ulaştığı kuru birikim ayrı gösterilir. Normal yağmurun yaklaşık pH 5,6 değeri çözünmüş karbon dioksit ve karbonik asitle açıklanır. [EPA asit birikimi](https://www.epa.gov/acidrain/what-acid-rain)
+
+Çözümlü örnekte bir tesisin kükürt dioksit salımı düşüyor ve azot oksit salımı sürüyor. Öğrenci şemadan açık kalan yolu ayırır. Üç adımlı çizim, tablo ve önceki su sertliği modeli 320 pikselde, klavyeyle ve çevrimdışı sınandı. Sıradaki fiziksel 59, basılı 57. sayfada su ve toprak kirleticilerinin taşınma yolları var.

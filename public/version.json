@@ -1,8 +1,8 @@
 {
-  "version": "0.537.0",
+  "version": "0.538.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Suyun CaCO₃ eşdeğerini kaydırıcıyla değiştir. USGS’nin dört sertlik aralığını ve ölçüm sınırlarını karşılaştır.",
-    "en": "Change the calcium carbonate equivalent and read the four USGS water hardness bands."
+    "tr": "SO₂ ve NOₓ’in asit birikimine giden yollarını karşılaştır. Yağışla taşınma ve kuru birikimi aynı çizimde incele.",
+    "en": "Compare sulfur and nitrogen pathways to acid deposition and read the separate wet and dry routes."
   }
 }

@@ -1,3 +1,4 @@
+import { acidDepositionExample, acidDepositionTable, acidDepositionTitle } from "../mebiAcidDeposition";
 import { waterHardnessExample, waterHardnessTable, waterHardnessTitle } from "../mebiWaterHardness";
 import { conservationExample, conservationTable, waterConservationTitle } from "../mebiWaterConservation";
 import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
@@ -571,6 +572,21 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
       }),
       examples: [...guide.examples, waterStockExample, conservationExample, waterHardnessExample],
       source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu. Aynı sayfanın on koruma önlemi zincirdeki etkilerine bağlandı. 22 Mart, BM Genel Kurulu kararıyla doğrulandı. Fiziksel 57, basılı 55. sayfanın sertlik ve birikim örnekleri USGS’nin dört aralığıyla bağlandı.`,
+    };
+  }
+  if (guide?.id === "doga-ve-kimya") {
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => section.title === acidDepositionTitle ? {
+        ...section,
+        figureTitle: acidDepositionTitle,
+        table: acidDepositionTable,
+        paragraphs: [...section.paragraphs,
+          "SO₂’den sülfata, NOₓ’ten nitrata giden yolları ayrı seç. Yağış, sis veya karla taşınma ıslak birikimdir. Gaz ve parçacıklar yağış olmadan da yüzeye ulaşabilir. Çözünmüş CO₂ nedeniyle temiz yağışta bile pH yaklaşık 5,6 olabilir.",
+        ],
+      } : section),
+      examples: [...guide.examples, acidDepositionExample],
+      source: `${guide.source} MEBİ fiziksel 58, basılı 56. sayfadaki SO₂ ve NOₓ yolları EPA’nın atmosferde dönüşüm, ıslak ve kuru birikim ayrımıyla karşılaştırıldı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

@@ -1,3 +1,4 @@
+import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
 import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
 import { conservationExample } from "../src/learning/mebiWaterConservation";
 import { waterStockExample } from "../src/learning/mebiWaterStock";
@@ -15,6 +16,11 @@ import {
   concExamples224, concSupplement224, envExamples224, envSupplement224, mixExamples224, mixSupplement224,
   sepExamples224, sepSupplement224, waterExamples224, waterSupplement224,
 } from "../src/learning/depth224";
+
+const sourceExamples: Partial<Record<string, readonly (typeof acidDepositionExample)[]>> = {
+  "su-hayat-cevre": [waterStockExample, conservationExample, waterHardnessExample],
+  "doga-ve-kimya": [acidDepositionExample],
+};
 
 const added = [
   ["karisim-sinif-cozunme", mixSupplement224, mixExamples224, 8, 4],
@@ -70,9 +76,7 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       section.table!.rows.forEach((row) => expect(row).toHaveLength(section.table!.headers.length));
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples.slice(raw.examples.length, -2)).toEqual(
-        id === "su-hayat-cevre" ? [waterStockExample, conservationExample, waterHardnessExample] : [],
-      );
+      expect(shown.examples.slice(raw.examples.length, -2)).toEqual(sourceExamples[id] ?? []);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
