@@ -10,7 +10,7 @@ sayıyla fark yok. Arşiv kataloğu (13 sütun, 1.001 satır) ve rehber PDF'i k�
 YKS dönemi kitapçıkları: 2018–2026 arası her yıl TYT ve AYT (cevap anahtarı aynı dosyada); ayrıca 2018 örnek
 soru kitapçığı. 1999–2009 ÖSS, 2010–2017 YGS ve LYS aynı klasördedir.
 
-1 Aralık 2026 salt okunur Drive envanterinde 99_ÖSYM altında 1.002 ayrı PDF görülüyor. 20 Kasım aktarım sayıları o tarihe ait. Güncel kaynak sürümleri için tamlık doğrulaması açık.
+3 Aralık 2026 salt okunur Drive envanterinde 99_ÖSYM altında 1.002 ayrı PDF sayıldı. 20 Kasım aktarım sayıları o tarihe ait. Güncel kaynak sürümleri için tamlık doğrulaması açık. [Fiziksel PDF envanteri](ISLEME_SAYACI.md)
 
 <!-- sayac:osym-pdf islenen=18 toplam=1001 -->
 

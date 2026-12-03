@@ -1,8 +1,35 @@
 # İşleme sayacı
 
-Her geliştirme turunda güncellenir. Sayılar yalnız gerçekten yapılmış işi gösterir; bir PDF'nin okunması, uygulamadaki içeriğin o PDF'yi tamamen kapsadığı anlamına gelmez.
+## Fiziksel Drive envanteri · 3 Aralık 2026
 
-23 Kasım 2026 saat 13.37 UTC’de 258 klasörün sayfalaması tamamlandı. Güncel kanonik envanterde 9.984 benzersiz fiziksel PDF var. 99_ÖSYM alt ağacındaki 1.002 PDF bu toplamın içinde. Önceki envanterden 1.003 yeni kimlik ve 320 değişmiş dosya bilgisi işlendi. Tarihsel yedi tam aktarım kendi sürümünün kanıtıyla saklandı ve değişen sürümler yeniden incelemeye açıldı.
+20.07–20.09 UTC arasında `02_YKS` altındaki 258 klasörün 305 liste sayfası okundu. Benzersiz dosya kimliğiyle 9.984 fiziksel PDF sayıldı. 99_ÖSYM’deki 1.002 PDF toplamın içinde. Tabloda her dosya bulunduğu klasörde bir kez yer alır. Bir PDF birden çok dersin içeriğini kapsayabilir.
+
+| Klasör | Fiziksel PDF |
+| --- | ---: |
+| TYT Biyoloji | 555 |
+| TYT Coğrafya | 629 |
+| TYT Din Kültürü ve Ahlak Bilgisi | 24 |
+| TYT Felsefe | 478 |
+| TYT Fizik | 794 |
+| TYT Kimya | 629 |
+| TYT Matematik | 708 |
+| TYT Tarih | 986 |
+| TYT Türkçe | 1.380 |
+| AYT Biyoloji | 516 |
+| AYT Fizik | 597 |
+| AYT Kimya | 448 |
+| AYT Matematik | 471 |
+| Denemeler | 19 |
+| Kopya Kâğıtları | 524 |
+| Çalışma programları, öneriler, kamplar ve ortak kaynaklar | 224 |
+| 99_ÖSYM | 1.002 |
+| **Toplam** | **9.984** |
+
+Bu sayım dosya listesini ölçer. Güncel tam ve kısmi aktarım durumları özel işleme defterinden yeniden doğrulanmayı bekliyor. Uygulamadaki ders, örnek, Kopya Kağıdı ve video kapsamı konu tablosunda izlenir. [Konu tablosu](KONU_KAPSAMI.md) · [ÖSYM kayıtları](OSYM_SAYACI.md)
+
+## Kanonik defterin tarihli kaydı · 23 Kasım 2026
+
+23 Kasım 2026 saat 13.37 UTC’de 258 klasörün sayfalaması tamamlandı. O günün kanonik envanterinde 9.984 benzersiz fiziksel PDF vardı. 99_ÖSYM alt ağacındaki 1.002 PDF bu toplama dahildi. Önceki envanterden 1.003 yeni kimlik ve 320 değişmiş dosya bilgisi işlendi. Tarihsel yedi tam aktarım kendi sürümünün kanıtıyla saklandı ve değişen sürümler yeniden incelemeye açıldı.
 
 | Güncel sürüm için defterdeki durum | PDF |
 | --- | ---: |
