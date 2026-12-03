@@ -152,3 +152,9 @@ Sınırlı levha boyuna sahip özgün örnekte ivme her iki yönde değiştirile
 MEBİ AYT Fizik Konu Özetleri’nin fiziksel 90. sayfasındaki (basılı 88) üst düzenek, O’ya bağlı türdeş çubuğu yatay kuvvetle dengeler. Kitaptaki 4d yüksekliğinde sola çekiş ve ortadaki aşağı ağırlığın moment kolları 4d ve 2d’dir. Menteşeden geçen iki tepki O’ya göre moment oluşturmaz. Sağ ve yukarı yönlü tepkiler ayrı ayrı yatay kuvveti ve ağırlığı dengeler.
 
 Özgün çizim beş bağlantı yüksekliğinde kuvvet oklarını aynı denge hesabından üretir. 40 N ağırlık ve 4d yüksekliği için yatay çekiş 20 N’dur. Ders ve Kopya Kağıdı’nda şekil ile çözümlü örnek açıldı. 320 piksel, büyük yazı, klavye ve çevrimdışı kullanım denendi. [Tarayıcı denetimi](../tests/e2e/torque-hinge643.spec.ts)
+
+## İki sabit makaranın çubuğa uyguladığı tork
+
+MEBİ AYT Fizik Konu Özetleri fiziksel 91. (basılı 89.) sayfada ağırlığı ihmal edilen çubuğun makara düzenini ve serbest cisim şemasını ayrı gösterir. Sol uçtaki ip aşağı, sağ uçtaki ip yukarı çeker. Eksenin farklı yanlarında uygulandıkları için iki ip kuvvetinin O’ya göre torku aynı yönlüdür. Sağ uçta asılı yük ters yönde tork üretir.
+
+Uygulamada öğrenci makara çiziminden çubuk kuvvetlerine geçebilir. 40 N yükte her ip 30 N çeker ve destek 40 N yukarı iter. Beş yük değeri ders ve Kopya Kağıdı’nda klavyeyle çevrimdışı açıldı. [Tarayıcı denetimi](../tests/e2e/torque-pulley643.spec.ts)

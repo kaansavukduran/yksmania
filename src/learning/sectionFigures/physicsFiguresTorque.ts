@@ -1,6 +1,8 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { beamLoad, beamSpan, beamWeight, exampleLoadPosition, torqueBeamAt } from "../torqueBeamModel";
 import { hingeGrid, hingeWeight, hingeWidth, torqueHingeAt, torqueHingeTitle } from "../torqueHingeEvidence";
+import { torquePulleyTitle } from "../torquePulleyEvidence";
+import { torquePulleyFigure } from "./torquePulleyEvidenceFigure";
 
 /*
  * AYT Fizik · Tork ve denge. Uzunluklar ölçekli, kuvvet ok boyları şematiktir.
@@ -160,6 +162,7 @@ const hingedBeam: FigureDef = {
 export const physicsFiguresTorque: Record<string, Record<string, FigureDef>> = {
   "tork-denge": {
     [torqueHingeTitle]: hingedBeam,
+    [torquePulleyTitle]: torquePulleyFigure,
     "Moment kolu çubuğun boyu değildir": arm,
     "Net kuvvet ve net moment birlikte": beam,
     "Kuvvet çifti sıfır bileşke, sıfır olmayan moment": couple,

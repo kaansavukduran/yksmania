@@ -21,6 +21,7 @@ it("opens the same verified diagram and worked example in both study surfaces", 
   for (const content of [guide, sheet]) {
     expect(content.sections.find((section) => section.title === torqueHingeTitle)?.figureTitle).toBe(torqueHingeTitle);
   }
-  expect(guide.examples.at(-1)?.steps[0].figureTitle).toBe(torqueHingeTitle);
-  expect(sheet.examples.at(-1)?.stepFigures?.[0]).toBe(torqueHingeTitle);
+  const exampleTitle = "Menteşeye bağlı eğik çubuğu yatay kuvvetle tut";
+  expect(guide.examples.find((example) => example.title === exampleTitle)?.steps[0].figureTitle).toBe(torqueHingeTitle);
+  expect(sheet.examples.find((example) => example.title === exampleTitle)?.stepFigures?.[0]).toBe(torqueHingeTitle);
 });

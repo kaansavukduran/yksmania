@@ -3,6 +3,7 @@ import { plateDropLessonId, plateDropSupplement } from "./plateDropEvidence";
 import { plateTensionSupplement } from "./plateTensionEvidence";
 import { plateConnectionSupplement } from "./plateConnectionEvidence";
 import { torqueHingeSupplement } from "./torqueHingeEvidence";
+import { torquePulleySupplement } from "./torquePulleyEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -307,7 +308,7 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  "tork-denge": [torqueHingeSupplement],
+  "tork-denge": [torqueHingeSupplement, torquePulleySupplement],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
