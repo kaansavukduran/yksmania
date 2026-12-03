@@ -1,8 +1,8 @@
 {
-  "version": "0.626.0",
+  "version": "0.627.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kas Doku, Protein Sentezi, Su Dalgaları ve Türkçe için yeni görsel anlatımlar ve soru çözümleri eklendi. Ayarlardaki güncelleme tek düğmeyle yeni sürümü açıyor.",
-    "en": "Includes revised learning and question visuals for biology, waves and Turkish. Settings applies the waiting web update with one action."
+    "tr": "Çözüm paneli, yardım kaydı onaylandıktan sonra açılır. İlk çözüm adımına klavyeyle geçişte bekleyen kayıt tamamlanır ve ilerleme korunur.",
+    "en": "The solution panel opens after the help level is saved, so keyboard navigation reaches the next available step."
   }
 }
