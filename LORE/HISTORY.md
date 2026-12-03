@@ -2,6 +2,10 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.665–0.667 adayları
+
+- MEBİ AYT Biyoloji fiziksel 86–88’deki dokuz fotoğraf rolü, lisanslı gözlemlerle ders ve Kopya Kağıdı’na bağlandı. Yaprak yüzeyi, tüyler ve sıvı ile gaz geçiş yolları ayrı bölümlerde açılıyor. Üç geçidin karşılaştırması seçilebilir tabloda ve adımlı kesitlerde gösteriliyor. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
 ## 3 Aralık 2026 · 0.660–0.664 adayları
 
 - MEBİ AYT Biyoloji fiziksel 82–85’teki depo, destek ve iletim dokuları, fotoğraflar, karşılaştırma tabloları ve adımlı çizimlerle derse ve Kopya Kağıdı’na bağlandı. Paralel levhalarda 2026 AYT atfının altında şekilli özgün örnek açılır. Eski soru ve atıfların içerik ve sıra denetimleri korundu. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Levha sorusunun tarayıcı denetimi](../tests/e2e/plate-drop-evidence639.spec.ts)

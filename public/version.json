@@ -1,8 +1,8 @@
 {
-  "version": "0.664.0",
+  "version": "0.667.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bitki dokularını mikroskop fotoğraflarıyla incele, su ve şeker taşıyan hücreleri adım adım karşılaştır. Paralel levhalarda hareketi şekilli bir örnekle çöz. Bugün ekranında çevrimdışı hazırlığın durumunu görebilirsin.",
-    "en": "Examine plant tissues in micrographs and compare water- and sugar-transporting cells step by step. Work through an illustrated parallel-plate problem and see when offline study is ready."
+    "tr": "Bitki dokularını fotoğraflarla incele. Stomaları, bitki tüylerini ve yaprak kenarındaki damlaları karşılaştır. Paralel levhalarda hareketi şekilli bir örnekle çöz.",
+    "en": "Examine plant tissues in photographs. Compare stomata, plant hairs and droplets at leaf edges. Work through an illustrated parallel-plate problem."
   }
 }
