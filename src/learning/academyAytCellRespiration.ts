@@ -1,6 +1,7 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { respirationTransferTitle } from "./respirationTransferEvidence";
 import { anaerobicEnergyTitle } from "./anaerobicEnergyEvidence";
+import { chemiosmosisComparisonTitle } from "./chemiosmosisComparisonEvidence";
 
 export const academyAytCellRespiration = [
   {
@@ -178,6 +179,10 @@ export const academyAytCellRespiration = [
     activity: {
       figureTitle: "Brüt ve net: ölçülen fark",
       instructions: "Brüt ve tüketilen miktarların çizgilerini ayrı oku. Aynı değerlerde net işaretin nerede olduğunu bul."
+    },
+    relatedActivity: {
+      figureTitle: chemiosmosisComparisonTitle,
+      instructions: "İki organel de ATP üretir. Her çizimde protonların ATP sentazdan hangi bölmeye döndüğünü bul."
     },
     example: {
       question: "Bir modelde iki zıt gaz akışı aynı büyüklükteyse net sonuç nedir?",

@@ -252,7 +252,7 @@ const membrane = (top: string, bottom: string, pumpLabel: string, caption2: stri
   ];
   return els;
 };
-const photoSynthase: FigureDef = {
+export const photoSynthase: FigureDef = {
   caption:
     "Kloroplastta kemiosmoz (özgün şema, ölçekli değil): elektron taşıma basamakları protonları lümende biriktirir; ATP sentaz protonların lümenden stromaya dönüşünü ADP + Pi → ATP tepkimesine bağlar (fotofosforilasyon). Elektron akışı, proton taşınması ve ATP sentezi bağlantılı ama ayrı olaylardır.",
   alt: "Yatay tilakoit zarı. Üstte lümen, altta stroma. Zarda elektron taşıma kutusu stromadan lümene H⁺ okları taşıyor; zar boyunca e⁻ oku. Sağda ATP sentaz, lümenden stromaya H⁺ oku ve stroma tarafında ATP oluşumu.",
@@ -385,7 +385,7 @@ const krebsLedger: FigureDef = {
   },
 };
 
-const mitoSynthase: FigureDef = {
+export const mitoSynthase: FigureDef = {
   caption:
     "Mitokondride kemiosmoz (özgün şema, ölçekli değil): ETS etkinliği protonları matriksten zarlar arası boşluğa taşır; protonlar ATP sentazdan matrikse dönerken ATP oluşur. ATP sentazın ATP yapan başı matrikse bakar. Elektronun yolu ile protonun zarı geçiş yönü aynı çizgi değildir.",
   alt: "Yatay iç zar. Üstte zarlar arası boşluk, altta matriks. ETS kutusu matriksten yukarı H⁺ okları taşıyor; zar boyunca e⁻ oku. Sağda ATP sentaz, yukarıdan matrikse H⁺ oku ve matriks tarafında ATP oluşumu.",

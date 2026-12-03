@@ -134,6 +134,12 @@ Fiziksel 71 (basılı 191) metin ve görüntü olarak incelendi. Kaynaktaki doğ
 
 Klasik ders, ayrı Kopya Kağıdı ve Aion hikâyesi aynı üç adımı açar. Yerel derleme, 22 odaklı birim kontrolü ve bu paketteki üç solunum akışının Chromium kabulü geçti. 320 pikselde büyük yazı, klavye, çevrimdışı yeniden açılış ve öğrenme kaydının korunması sınandı. [Oksijensiz Solunum](https://kaansavukduran.github.io/yksmania/#/lesson?id=solunum-oksijensiz-alicilar) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-339) · [Tarayıcı kabulü](../tests/e2e/anaerobic-energy650.spec.ts)
 
+### Mitokondri ve kloroplastta ATP sentaz
+
+MEBİ Bölüm 2 fiziksel 73 (basılı 193) metin ve görüntü olarak incelendi. Yan yana karşılaştırma, iki mevcut organel çiziminin adımları ve seçilebilir bir HTML tablosuyla açılır. Mitokondride protonlar zarlar arası boşluktan matrikse, kloroplastta tilakoit lümeninden stromaya döner. Tablo, birikme bölmesini ve ATP’nin üretildiği tarafı ayrı satırlarda verir. Işığa bağlı elektron akışının vericisi ve alıcısı ayrı ders çiziminde yer alır. [Fotosentez ve Solunum](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-fotosentez-solunum) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-341)
+
+Yerel derleme, sekiz odaklı birim kontrolü ve 320 pikselde üç öğrenci yüzeyini açan çevrimdışı Chromium akışı geçti. Tablo sütunları, iki SVG, klavye, Aion hikâyesinde inceleme aşamasının yeniden açılması ve çalışma kaydına etkisi sınandı. [Tarayıcı kabulü](../tests/e2e/chemiosmosis-comparison651.spec.ts)
+
 ### Fotosentez sorularında kök, ipucu ve çözüm
 
 0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.

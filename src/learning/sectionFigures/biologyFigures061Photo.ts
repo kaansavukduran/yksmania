@@ -1,6 +1,8 @@
 import { type El, type FigureDef } from "./figureKit";
-import { A, B, C, L, PL, R, S, T, chain, lead, mk, table, tableFig } from "./biologyFigures060Kit";
+import { A, B, C, L, PL, R, S, T, chain, lead, mk, table } from "./biologyFigures060Kit";
 import { bars, graph, tr } from "./biologyFigures061Kit";
+import { chemiosmosisComparisonTitle } from "../chemiosmosisComparisonEvidence";
+import { mitoSynthase, photoSynthase } from "./biologyFigures059Molecular";
 
 /*
  * AYT Biyoloji · Fotosentez ve solunum, fotosentezin genel yapısı (Forge061).
@@ -73,18 +75,15 @@ const daily = mk({
   },
 });
 
-const chemi = tableFig({
-  caption:
-    "İki organelde ortak ilke: kemiosmoz (bölüm metninden): elektron aktarımı protonları bir bölmede biriktirir, protonların ATP sentaz üzerinden dönüşü ATP sentezine bağlanır. Ortak ilke proton itici güçtür; bölmeler aynı değildir. ATP sentaz enerjiyi yoktan yaratmaz.",
-  alt: "Üç satırlı tablo: mitokondride protonlar zarlar arası boşlukta birikir ve matrikse döner; kloroplastta tilakoit lümeninde birikir ve stromaya döner; elektron kaynağı mitokondride besinler, kloroplastta ışıkla bağlantılı akış.",
-  headers: ["", "Mitokondri", "Kloroplast"],
-  rows: [
-    ["Birikme", "zarlar arası\nboşluk", "tilakoit\nlümeni"],
-    ["Dönüş", "→ matriks", "→ stroma"],
-    ["Elektron\nakışı", "besinlerin\nyükseltgenmesi", "ışıkla\nbağlantılı"],
-  ],
-  readout: ["Kloroplast stromasını yapraktaki stoma açıklığıyla karıştırma.", "Protonların dönüşü ATP sentaz üzerinden olur."],
-});
+export const chemi: FigureDef = {
+  caption: "İki çizimde ATP sentazın hangi bölmeye baktığını karşılaştır.",
+  alt: "Mitokondri ve kloroplast arasında geçiş yapılır. Her çizimde protonların zar boyunca biriktiği yöne, ATP sentazdan geri dönüşüne ve ATP’nin üretildiği bölmeye ayrı oklar vardır.",
+  steps: ["Mitokondri", "Kloroplast"],
+  draw: (value, step, selection) => {
+    const figure = step === 0 ? mitoSynthase : photoSynthase;
+    return figure.draw(value, 0, selection);
+  },
+};
 
 const electrons = mk({
   caption:
@@ -226,7 +225,7 @@ export const biologyFigures061Photo: Record<string, Record<string, FigureDef>> =
   "ayt-fotosentez-solunum": {
     "Brüt ve net: ölçülen fark": net,
     "Işık dengeleme noktası": comp,
-    "İki organelde ortak ilke: kemiosmoz": chemi,
+    [chemiosmosisComparisonTitle]: chemi,
     "Elektron vericisi ve son alıcı": electrons,
     "Grafiği okuyarak düşün": daily,
   },

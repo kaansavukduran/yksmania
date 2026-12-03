@@ -10,6 +10,7 @@ import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
 import { respirationTransferSupplement } from "./respirationTransferEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
+import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -2901,7 +2902,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [organicCarbonExample],
     appendSection: true,
   }],
-  "ayt-fotosentez-solunum": [{
+  "ayt-fotosentez-solunum": [chemiosmosisComparisonSupplement, {
     title: processComparisonTitle,
     table: processComparison,
     paragraphs: [
