@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.542.0 adayı mol dönüşümünü iki kola ayırır. Gaz koşulları ve gümüş izotopları aynı ders kaydında ayrı şekillerle açılır. Sırada MEBİ fiziksel 66–69, basılı 64–67. sayfalardaki tepkime dili var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#mol-sayımı-ve-gümüş-ölçümü)
+- 0.543.0 adayı denklemde faz etiketini ve proton aktarımını ayrı modellerde gösterir. Sırada MEBİ fiziksel 70–72, basılı 68–70. sayfalardaki formül gösterimleri ve verim var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#denklemde-faz-ve-proton-aktarımı)
 - 0.494.0 iki web adresinde çevrimdışı ve eski kayıtlarla doğrulandı. 0.500.1 main’de. Yeni CI sürüyor. [Pages](https://kaansavukduran.github.io/yksmania/) · [Cloudflare](https://yksmania.pages.dev/) · [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47030735737)
 - Basınç ve Kaldırma Kuvveti paketi ölçüm tablolarını ve çizimleri derse, ayrı Kopya Kağıdı’na ve soru adımlarına bağlar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_FIZIK.md#basınçta-yöntem-ve-bağımsız-prova)
 - 510 konu için anlatım, örnek, Kopya Kağıdı, video ve hikâye kaydı var. Ayrıntı açıkları ders raporlarında. [2026 TTKB](../docs/TTKB2026_KAPSAM.md) · [Konu ve görsel tablosu](../docs/KONU_KAPSAMI.md)

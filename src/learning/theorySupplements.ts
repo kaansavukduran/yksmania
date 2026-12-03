@@ -202,6 +202,7 @@ import { waterBoraneSupplement } from "./mebiWaterBoranePolarity";
 import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "./mebiConservationBoundary";
 import { multipleRatiosTable, multipleRatiosTitle } from "./mebiMultipleRatios";
 import { gasConditions, gasConditionsTitle, molBridgeTitle, molSymbols, silverMassExample, silverMassTable, silverMassTitle } from "./mebiMolQuantities";
+import { phaseReadingExample, protonTransferTable, protonTransferTitle, reactionNotationTable, reactionNotationTitle } from "./mebiReactionNotation";
 
 interface TheorySupplement {
   title: string;
@@ -496,6 +497,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "kovalent-adlandirma-metalik-bag": [...depth220Supplements["kovalent-adlandirma-metalik-bag"], covalentPrefixSupplement, mebiCovalentNamesSupplement],
   "hidrojen-bagi": [...depth220Supplements["hidrojen-bagi"], hydrideBoilingSupplement, hydrogenDonorSupplement],
   ...depth221Supplements,
+  "tepkimeler-denklemler": [...depth221Supplements["tepkimeler-denklemler"], {
+    title: reactionNotationTitle,
+    figureTitle: reactionNotationTitle,
+    paragraphs: ["Bir denklemde formülleri ve hâl işaretlerini birlikte oku. Tüm belirtilen maddeler aynı gaz fazında olabilir. Ürün suyu sıvı hâlde gösterdiğinde ise ürünlerde gaz ve sıvı faz birlikte vardır."],
+    summary: "Ok yönü, katsayı, formül ve hâl etiketi ayrı bilgi verir. Gaz miktarına yalnız gaz fazındaki türleri kat.",
+    table: reactionNotationTable,
+    examples: [phaseReadingExample],
+  }],
+  "tepkime-turleri": [...depth221Supplements["tepkime-turleri"], {
+    title: protonTransferTitle,
+    figureTitle: protonTransferTitle,
+    paragraphs: ["H⁺(suda) kısaltması, protonun suyla ilişkisini açık yazmak istediğinde H₃O⁺ ile gösterilir. H₃O⁺ + OH⁻ → 2 H₂O yazımında önce H, sonra O atomlarını ve yükü say."],
+    summary: "Sulu örnekte H₃O⁺ proton verir ve su kalır. Proton alan OH⁻ ikinci suyu oluşturur. NH₃ ile HCl örneğinde proton aktarımı NH₄Cl verir.",
+    table: protonTransferTable,
+  }],
   ...depth222Supplements,
   "mol": [{
     title: molBridgeTitle,

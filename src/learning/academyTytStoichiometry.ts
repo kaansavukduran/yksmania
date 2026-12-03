@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { reactionNotationTitle } from "./mebiReactionNotation";
 
 export const academyTytStoichiometry = [
   {
@@ -109,6 +110,10 @@ export const academyTytStoichiometry = [
     ],
     method: "Denklemde her elementin toplam atom sayısı iki tarafta eşit olmalıdır. Bir formülün önündeki katsayı bütün atomlarını çarpar. İyonik denklemde toplam yük de korunur. Son katsayılar ortak bölen varsa sadeleştirilir.",
     activity: { figureTitle: "Katsayı değişir, kimlik değişmez", instructions: "Formülü ve katsayıyı ayrı incele. Bir katsayıyı artırınca hangi atomların sayısı birlikte değişiyor?" },
+    relatedActivity: {
+      figureTitle: reactionNotationTitle,
+      instructions: "Kâtip aynı tepkimenin iki çıkış fişini buldu. Her fişte suyun hâlini ve gaz miktarına hangi türlerin girdiğini oku.",
+    },
     example: { question: "H₂ + O₂ → H₂O nasıl dengelenir?", steps: ["Sağdaki O atomunu ikiye çıkarmak için 2H₂O yaz.", "Sağdaki dört H için solda 2H₂ yaz. Son katsayılar 2, 1, 2."] },
     challenge: {
       title: "Magnezyum Rafı",

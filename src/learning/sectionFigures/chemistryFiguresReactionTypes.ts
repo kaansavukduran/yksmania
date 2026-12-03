@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { protonTransferTitle } from "../mebiReactionNotation";
+import { mebiProtonTransferFigure } from "./mebiReactionNotationFigures";
 
 /*
  * TYT Kimya · Tepkime türleri. TYT çekirdeği (2026 TTKB 10.1.3.1): yanma,
@@ -114,6 +116,7 @@ const electron: FigureDef = {
 
 export const chemistryFiguresReactionTypes: Record<string, Record<string, FigureDef>> = {
   "tepkime-turleri": {
+    [protonTransferTitle]: mebiProtonTransferFigure,
     "Sınıflandırmadan önce ölçütü seç": criteria,
     "Çökelmede yeni katıyı ayırt et": pbi2,
     "Tam iyon ve net iyon denklemi": netIonic,

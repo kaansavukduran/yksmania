@@ -298,3 +298,9 @@ Fiziksel 62, basılı 60. sayfada bölme sırası CO / CO₂ kalır. Karbon sabi
 Sembol tablosu n, m, V, N, M, Vₘ ve Nₐ’yı nicelikleriyle verir. İdeal gazda 1 atm’de 0 °C için yaklaşık 22,4 L/mol, 25 °C için 24,5 L/mol kullanılır. İki sıcaklık aynı mol sürgüsüyle karşılaştırılır. Mol miktarı 3 olduğunda grafikte 67,2 L ve 73,5 L görünür.
 
 Fiziksel 64, basılı 62. sayfadaki 106,90509 değeri CIAAW’ye göre ¹⁰⁷Ag’nin tek atom kütlesidir. Aynı doğruda ¹⁰⁹Ag için yaklaşık 108,904756 u, doğal örnek ortalaması için yaklaşık 107,8682 u gösterilir. Nötron örneği, tam sayılı 107 kütle numarasından 47’yi çıkarır. Model ders, ayrı Kopya Kağıdı ve İzotop Kefelerinin Oylaması bölümünde çevrimdışı sınandı. Sırada fiziksel 66–69’un denklem gösterimi ve tepkime türleri var. [CIAAW gümüş](https://ciaaw.org/silver.htm)
+
+## Denklemde faz ve proton aktarımı
+
+0.543.0 adayı MEBİ fiziksel 66–67, basılı 64–65. sayfalardaki denklem gösterimini altı satırda açıklar. Yön, koşul, katsayı ve formül birbirinden ayrılır. Her iki çizimde de C, H ve O sayıları aynıdır. Üründeki su (g) yerine (s) olduğunda gaz hesabına yalnız CO₂ girer. Çözümlü örnek ve Atom Deposunun Mühürleri etkinliği bu ayrımı kullanır.
+
+Fiziksel 68–69, basılı 66–67. sayfalardaki genel tepkime sınıfları mevcut ölçüt tablosuyla karşılaştırıldı. Yeni proton aktarımı çiziminde sulu örnek H₃O⁺ + OH⁻ → 2 H₂O biçiminde açılır. İkinci örnekte HCl’den NH₃’e proton geçer ve NH₄Cl oluşur. İki model ders ve ayrı Kopya Kağıdı’nda 320 pikselde, klavyeyle çevrimdışı sınandı. Sıradaki fiziksel 70–72, basılı 68–70. sayfalarda basit, molekül ve yapı formülleri ile yüzde verim yer alır.

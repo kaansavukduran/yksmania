@@ -1,4 +1,6 @@
 import { ball, poly, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { reactionNotationTitle } from "../mebiReactionNotation";
+import { mebiReactionPhaseFigure } from "./mebiReactionNotationFigures";
 
 /*
  * TYT Kimya · Kimyasal tepkimeler ve denkleştirme. Atom envanteri: her element
@@ -134,6 +136,7 @@ const conserved: FigureDef = {
 
 export const chemistryFiguresBalancing: Record<string, Record<string, FigureDef>> = {
   "tepkimeler-denklemler": {
+    [reactionNotationTitle]: mebiReactionPhaseFigure,
     "Atom envanterini iki sütuna ayır": missing,
     "Etanın yanmasını sırayla kur": ethane,
     "Katsayı değişir, kimlik değişmez": identity,
