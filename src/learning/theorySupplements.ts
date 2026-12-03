@@ -219,6 +219,7 @@ import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oil
 import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, historicalCraftsTitle, historicalTransitionTable, scienceEvidenceExample, scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
 import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
+import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTable, industryFieldsTitle, industryWaterExample } from "./industryFields";
 
 interface TheorySupplement {
   title: string;
@@ -1434,6 +1435,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Bir su örneğinde önce hangi bileşenin bulunduğuna bak. Sonra o bileşenin derişimini ölç. ‘Kalsiyum var’ bir tür bildirir. ‘25 mg/L kalsiyum iyonu’ bir litre başına düşen kütleyi gösterir."],
     summary: "Nitel analiz bileşenin kimliğini, nicel analiz miktarını veya derişimini belirler.",
     table: analyticalBranchesTable,
+    appendSection: true,
+  }, {
+    title: industryFieldsTitle,
+    figureTitle: industryFieldsTitle,
+    paragraphs: ["İlaç, petrokimya, boya, gübre, arıtım ve tekstil birer uygulama alanıdır. Bir sektörde birden çok kimya disiplini çalışabilir. Görselde örneği seç, yapılan işi ve bu işle ilgili soruyu oku."],
+    summary: "Sektör örneğini önce tanı. Disiplini belirlemek için yapılan işe bak.",
+    table: industryFieldsTable,
+    examples: [industryWaterExample],
+    appendSection: true,
+  }, {
+    title: chemistryProfessionsTitle,
+    figureTitle: chemistryProfessionsTitle,
+    paragraphs: ["Bir ilacın niteliğini ölçen, üretim sürecini tasarlayan ve güvenli kullanım bilgisini değerlendiren ekipler farklı görevler üstlenebilir. Şema, mesleklerin bir proje içinde hangi amaçla birlikte çalışabildiğini gösterir."],
+    summary: "Bir projenin alanı ortak olabilir. Hangi mesleğin neden gerekli olduğunu görev üzerinden açıkla.",
+    table: chemistryProfessionsTable,
     appendSection: true,
   }, disciplineSupplement210],
   "bilimsel-yontem": [{

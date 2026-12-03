@@ -390,3 +390,9 @@ Ders ve Kopya Kağıdı’nda her portre düşünce, yöntem veya deney açıkla
 0.557.0 adayı MEBİ fiziksel 14, basılı 12. sayfadaki yedi disiplin için mevcut seçilebilir haritayı ve karşılaştırma tablosunu kullanır. Analitik kimyanın iki kolu ayrı şemada aynı örneği ele alır. Nitel sonuç kalsiyum iyonunun varlığını, nicel sonuç örnek derişimini 25 mg/L olarak gösterir. Şema Bileşim Dedektifinin İki Sorusu hikâyesine bağlıdır.
 
 Önceki alev çizimi sodyum, bakır ve lityum için temadan bağımsız renk ve yazılı etiket gösterir. Renk tonu temsili verilir, sodyumun başka renkleri örtmesi açıklanır. İlk tarayıcı denetimi, alev çiziminin Kopya Kağıdı’nda bağlı olmadığını gösterdi. Bağ eklendikten sonra aynı üç renk, tablo ve klavye testi ders ve Kopya Kağıdı’nda geçti. Yeni şema hikâyede de çevrimdışı açıldı. [Royal Society of Chemistry, alev renkleri](https://edu.rsc.org/resources/flame-colours-a-demonstration/760.article)
+
+## Altı sektör ve beş meslek
+
+0.558.0 adayı MEBİ fiziksel 15, basılı 13. sayfadaki ilaç, petrokimya, boya, gübre, arıtım ve tekstil örneklerini altı özgün çizimle tanıtır. Her çizimin altında sektörde yapılan bir iş ve araştırılabilecek bir soru bulunur. Arıtım çizimi, giriş ve çıkış suyunu ve askıdaki parçacıkların bir kısmının tutulmasını gösterir. Çözümlü örnek aynı tesisteki nicel analiz ve süreç tasarımı görevlerini ayırır.
+
+Beş meslek şemasında eczacı, kimyager, kimya öğretmeni, kimya mühendisi ve metalurji ve malzeme mühendisi ayrı seçilir. Örnek katkılar iki semantik tabloda da okunur. Ders ve Kopya Kağıdı, klavyeyle 320 pikselde ve çevrimdışı sınandı. Analiz ve alev çizimleri aynı sürümde tekrar denendi.

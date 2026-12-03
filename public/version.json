@@ -1,8 +1,8 @@
 {
-  "version": "0.557.0",
+  "version": "0.558.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kimya disiplinlerini örnek araştırmalarla karşılaştır. Kalsiyum örneğinde nitel ve nicel analizi ayır, temsili alev renklerini etiketleriyle oku.",
-    "en": "Compare chemistry disciplines through example investigations. Distinguish qualitative and quantitative analysis and read the labelled flame colours."
+    "tr": "İlaçtan tekstile altı kimya sektörünü ve beş mesleğin projedeki işini çizimlerle incele. Bir su arıtma örneğinde ölçüm ile tasarımı ayır.",
+    "en": "Explore six chemistry sectors and five professions with diagrams. Distinguish chemical measurement from process design in a worked water treatment example."
   }
 }

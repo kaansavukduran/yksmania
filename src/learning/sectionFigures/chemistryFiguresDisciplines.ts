@@ -1,6 +1,8 @@
 import { ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { analyticalBranchesTitle, flameAnalysisTitle } from "../disciplineBranches";
 import { analyticalBranchesFigure } from "./analyticalBranchesFigure";
+import { chemistryProfessionsTitle, industryFieldsTitle } from "../industryFields";
+import { chemistryProfessionsFigure, industryFieldsFigure } from "./industryFieldFigures";
 
 /*
  * Kimya disiplinleri. A flame test (qualitative analysis: which element?)
@@ -173,6 +175,8 @@ export const chemistryFiguresDisciplines: Record<string, Record<string, FigureDe
   "kimya-disiplinleri": {
     [flameAnalysisTitle]: analysis,
     [analyticalBranchesTitle]: analyticalBranchesFigure,
+    [industryFieldsTitle]: industryFieldsFigure,
+    [chemistryProfessionsTitle]: chemistryProfessionsFigure,
     "Organik ve anorganik kimya": organic,
     "Fizikokimya, biyokimya ve polimer kimyası": polymer,
     "Endüstriyel kimya ve üretim ölçeği": plant,
