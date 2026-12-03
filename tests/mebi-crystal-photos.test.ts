@@ -15,6 +15,9 @@ it("binds the four observed specimens and locally verified licensed photos", () 
     expect(createHash("sha256").update(bytes).digest("hex")).toBe(media.figure.assetSHA256);
     expect(media.url).toBe(crystalSourceURL(sample));
     expect(media.credit).toContain(sample.author);
-    expect(media.licence).toBe("https://creativecommons.org/licenses/by-sa/4.0/");
+    expect(media.licence).toEqual({
+      label: "CC BY-SA 4.0",
+      url: "https://creativecommons.org/licenses/by-sa/4.0/",
+    });
   }
 });
