@@ -304,3 +304,9 @@ Fiziksel 64, basılı 62. sayfadaki 106,90509 değeri CIAAW’ye göre ¹⁰⁷A
 0.543.0 adayı MEBİ fiziksel 66–67, basılı 64–65. sayfalardaki denklem gösterimini altı satırda açıklar. Yön, koşul, katsayı ve formül birbirinden ayrılır. Her iki çizimde de C, H ve O sayıları aynıdır. Üründeki su (g) yerine (s) olduğunda gaz hesabına yalnız CO₂ girer. Çözümlü örnek ve Atom Deposunun Mühürleri etkinliği bu ayrımı kullanır.
 
 Fiziksel 68–69, basılı 66–67. sayfalardaki genel tepkime sınıfları mevcut ölçüt tablosuyla karşılaştırıldı. Yeni proton aktarımı çiziminde sulu örnek H₃O⁺ + OH⁻ → 2 H₂O biçiminde açılır. İkinci örnekte HCl’den NH₃’e proton geçer ve NH₄Cl oluşur. İki model ders ve ayrı Kopya Kağıdı’nda 320 pikselde, klavyeyle çevrimdışı sınandı. Sıradaki fiziksel 70–72, basılı 68–70. sayfalarda basit, molekül ve yapı formülleri ile yüzde verim yer alır.
+
+## Yapı formülü ve ayırt edilemeyen verim
+
+0.544.0 adayı MEBİ fiziksel 70–71, basılı 68–69. sayfalardaki üç formül gösterimini AYT Basit ve Molekül Formül dersinde açar. Eten için CH₂ en sade oran, C₂H₄ atom sayımı, H₂C=CH₂ bağ düzenidir. Yapı adımında karbonlar arasında iki paralel çizgi, dört hidrojen için dört tek bağ görülür. Basit Formülün Küçük Fişi’nde aynı çizim açılır. Formül, sınırlayıcı giren, tepkimeli karışım ve verim konuları kendi ders bağlantılarını kullanır.
+
+Fiziksel 72, basılı 70. sayfanın yedi etkeni verim dersinde kontrol noktalarına dönüşür. İki örnekte kuramsal ürün 100 g ve ayrılan ürün 70 g’dır. Oluşan ürünün 70 g veya 100 g olması aradaki mekanizmayı değiştirir. Son verim ikisinde de %70’tir. Ders, ayrı Kopya Kağıdı ve Fırının Verim Fişi’nde aynı model klavyeyle çevrimdışı sınandı. Sırada fiziksel 73–75, basılı 71–73. sayfalarda çözelti, kolloid ve hareketli iyonlar var.

@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { silverMassTitle } from "./mebiMolQuantities";
+import { yieldLossTitle } from "./mebiStructureYield";
 
 export const academyTytChemistryYield = [
   {
@@ -62,6 +63,10 @@ export const academyTytChemistryYield = [
     ],
     method: "Yüzde verim = 100 × gerçek ürün miktarı ÷ teorik ürün miktarı. İki miktar aynı maddeye ve birime ait olmalı. Teorik miktar denklem ve sınırlayıcı girenden bulunur.",
     activity: { figureTitle: "Yüzdeyi doğru yönde kur", instructions: "Gerçek ürün miktarını değiştir. Teorik üst sınırın ve yüzdelik payın ne zaman eşitlendiğini bul." },
+    relatedActivity: {
+      figureTitle: yieldLossTitle,
+      instructions: "İki fırın aynı miktarı teslim etti. Ayırmadan önce oluşan miktarlara bakınca fark nerede ortaya çıkıyor?",
+    },
     example: { question: "50 g teorik ürün yerine 40 g elde edildi. Yüzde verim kaç?", steps: ["Miktarlar aynı birimde. 40 ÷ 50 = 0,80.", "0,80 × 100 = %80."] },
     challenge: {
       title: "İkinci Teslim",

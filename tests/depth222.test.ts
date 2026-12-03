@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { multipleRatiosTable, multipleRatiosTitle } from "../src/learning/mebiMultipleRatios";
+import { yieldCauses, yieldLossExample, yieldLossTitle } from "../src/learning/mebiStructureYield";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -81,11 +82,12 @@ describe("TYT Kimya hesaplama derinleştirmesi 0.222.0", () => {
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       for (const row of last.table!.rows) expect(row).toHaveLength(last.table!.headers.length);
-      expect(shown.examples.slice(0, -2)).toEqual(raw.examples);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(theorySupplements[id]).toEqual(id === "katli-oranlar" ? [supplement, expect.objectContaining({
-        title: multipleRatiosTitle, figureTitle: multipleRatiosTitle, table: multipleRatiosTable,
-      })] : [supplement]);
+      const expectedExamples = id === "yuzde-verim" ? [...examples, yieldLossExample] : examples;
+      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
+      const source = id === "katli-oranlar" ? { title: multipleRatiosTitle, table: multipleRatiosTable }
+        : id === "yuzde-verim" ? { title: yieldLossTitle, table: yieldCauses, examples: [yieldLossExample] } : undefined;
+      expect(theorySupplements[id]).toEqual(source ? [supplement, expect.objectContaining({ ...source, figureTitle: source.title })] : [supplement]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const section = sheet.sections.at(-1)!;
@@ -94,8 +96,8 @@ describe("TYT Kimya hesaplama derinleştirmesi 0.222.0", () => {
       expect(section.text).toEqual([supplement.summary]);
       expect(section.figureTitle).toBe(supplement.figureTitle);
       expect(supplement.summary.length).toBeLessThan(330);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length, `${id} ${key}`).toBeGreaterThan(5);
         expect(example.steps.length).toBeGreaterThanOrEqual(3);

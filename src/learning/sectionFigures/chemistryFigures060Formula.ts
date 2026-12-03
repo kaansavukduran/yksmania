@@ -3,6 +3,8 @@ import { axes, box, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { hbars, sb, vstack } from "./chemistryFigures060Kit";
 import { conservationBoundaryTitle } from "../mebiConservationBoundary";
 import { mebiConservationBoundaryFigure } from "./mebiConservationBoundaryFigure";
+import { etheneStructureTitle } from "../mebiStructureYield";
+import { mebiEtheneStructureFigure } from "./mebiStructureYieldFigures";
 
 /*
  * Forge060 Kimya: formül ve mol hesapları. Basit / molekül formülü (C 3,6 g,
@@ -322,6 +324,7 @@ const elemGraph: FigureDef = {
 
 export const chemistryFigures060Formula: Record<string, Record<string, FigureDef>> = {
   "basit-ve-molekul-formul": {
+    [etheneStructureTitle]: mebiEtheneStructureFigure,
     "Üç sütunlu çözüm tablosu kur": columns,
     "Kesirli oranı tüm sütunlarda aynı katla gider": fraction,
     "Yüzde bileşimde 100 gram seçmek bir kolaylıktır": percent,

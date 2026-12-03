@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { etheneStructureTitle } from "./mebiStructureYield";
 
 export const academyAytCarbonFoundation = [
   {
@@ -37,6 +38,10 @@ export const academyAytCarbonFoundation = [
     ],
     method: "Basit formül element atomlarının en küçük tam sayı oranıdır. Molekül formülü bu oranın pozitif tam sayı katıdır. Ortak kat k = molekülün molar kütlesi / basit formülün molar kütlesi. Her alt indis aynı k ile çarpılır.",
     activity: { figureTitle: "Molekül formülüne geçişin ortak katı", instructions: "Molar kütle ile formül birimi kütlesinin ayrıldığı adımı aç. Ortak katın bütün alt indislere uygulandığını doğrula." },
+    relatedActivity: {
+      figureTitle: etheneStructureTitle,
+      instructions: "Yazıcı bu kez eteni üç ayrı biçimde yazdırdı. Hangi fişte iki karbon arasındaki bağı görebiliyorsun?",
+    },
     example: { question: "Basit formül CH₂, basit formül kütlesi 14 g/mol ve molekül molar kütlesi 42 g/mol. Molekül formülü?", steps: ["k = 42/14 = 3.", "C ve H alt indislerini 3 ile çarp. C₃H₆ elde edilir."] },
     challenge: {
       title: "Genişleyen Oksijen Fişi",

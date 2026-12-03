@@ -5,6 +5,8 @@ import {
 import { seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { box, pad } from "./physicsFigures058Kit";
 import { token } from "./mathFigures060TytKit";
+import { yieldLossTitle } from "../mebiStructureYield";
+import { mebiYieldLossFigure } from "./mebiStructureYieldFigures";
 
 /*
  * 0.222.0 TYT Kimya hesaplama çizimleri. Çubuk boyları, jetonlar ve bütün
@@ -206,7 +208,7 @@ const solidFigure = (): FigureDef => {
 };
 
 export const depthFigures222: Record<string, Record<string, FigureDef>> = {
-  "yuzde-verim": { [yieldSection222.title]: yieldFigure() },
+  "yuzde-verim": { [yieldSection222.title]: yieldFigure(), [yieldLossTitle]: mebiYieldLossFigure },
   "safsizlik-problemleri": { [puritySection222.title]: purityFigure() },
   "tepkimeli-karisim": { [mixSection222.title]: mixFigure() },
   "katli-oranlar": { [multipleSection222.title]: multipleFigure() },

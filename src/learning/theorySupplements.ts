@@ -203,6 +203,7 @@ import { conservationBoundaryExample, conservationBoundaryTable, conservationBou
 import { multipleRatiosTable, multipleRatiosTitle } from "./mebiMultipleRatios";
 import { gasConditions, gasConditionsTitle, molBridgeTitle, molSymbols, silverMassExample, silverMassTable, silverMassTitle } from "./mebiMolQuantities";
 import { phaseReadingExample, protonTransferTable, protonTransferTitle, reactionNotationTable, reactionNotationTitle } from "./mebiReactionNotation";
+import { etheneStructureTable, etheneStructureTitle, yieldCauses, yieldLossExample, yieldLossTitle } from "./mebiStructureYield";
 
 interface TheorySupplement {
   title: string;
@@ -513,6 +514,22 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: protonTransferTable,
   }],
   ...depth222Supplements,
+  "basit-ve-molekul-formul": [{
+    title: etheneStructureTitle,
+    figureTitle: etheneStructureTitle,
+    paragraphs: ["Basit formül atom türlerini ve en küçük tam sayı oranını verir. Molekül formülü bir moleküldeki atomları sayar. Yapı formülü, bağları da gösterir. Eten örneğinde orta iki çizgi C=C çift bağıdır."],
+    summary: "Eten için basit formül CH₂, molekül formülü C₂H₄, yapı H₂C=CH₂. Üç gösterimde verilen bilgi farklıdır.",
+    appendSection: true,
+    table: etheneStructureTable,
+  }],
+  "yuzde-verim": [...depth222Supplements["yuzde-verim"], {
+    title: yieldLossTitle,
+    figureTitle: yieldLossTitle,
+    paragraphs: ["Ayrılan saf ürün kütlesi her iki örnekte de 70 g’dır. Ayırma öncesi oluşan miktarı ölçersen iki yolu ayırabilirsin. Reaktif saflığı, dönüşüm, yan ürünler, toplama ve ölçüm ayrı denetim noktalarıdır."],
+    summary: "Gerçek ürün / teorik ürün × 100. Aynı oran, az ürün oluşması veya ayırma kaybı gibi farklı süreçlerden çıkabilir.",
+    table: yieldCauses,
+    examples: [yieldLossExample],
+  }],
   "mol": [{
     title: molBridgeTitle,
     figureTitle: molBridgeTitle,
