@@ -23,10 +23,11 @@ test("geçmiş geometri soruları telefon ekranında resmî sayfalarıyla açıl
   await summary.press("Enter");
   const records = historical.getByRole("listitem");
   await expect(records).toHaveCount(3);
-  for (const [index, [question, physicalPage]] of [[37, 35], [38, 35], [40, 36]].entries()) {
+  const expected = [[37, 35, "Tarihsel yöntem."], [38, 35, "Tarihsel yöntem."], [40, 36, "Tarihsel konu."]] as const;
+  for (const [index, [question, physicalPage, note]] of expected.entries()) {
     const row = records.nth(index);
     await expect(row).toContainText(`2018 AYT · ${question}. soru`);
-    await expect(row).toContainText("Tarihsel yöntem.");
+    await expect(row).toContainText(note);
     await expect(row.getByRole("link", { name: `ÖSYM · sayfa ${physicalPage}`, exact: true }))
       .toHaveAttribute("href", `${booklet}#page=${physicalPage}`);
   }
