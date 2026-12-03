@@ -247,6 +247,7 @@ import { spectrumObservationExample, spectrumObservationTable, spectrumObservati
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
+import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
@@ -350,6 +351,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "İki kesişim için merkezin doğruya dik uzaklığı < yarıçap. Eşitlikte teğetlik oluşur.",
     appendSection: true,
     examples: [originSecantExample],
+  }, {
+    title: historicalEllipseTitle,
+    figureTitle: historicalEllipseTitle,
+    paragraphs: [
+      "Bir elipste her noktanın iki odağa olan uzaklıkları toplamı sabittir. Bu toplam uzun eksenin uzunluğudur. Bir odaktan geçen düşey doğru ile elipsin kesişim noktası verilirse bu uzaklıklar çizimden hesaplanır.",
+      "Düşey uzaklık doğrudan yüksekliktir. Öbür odağa uzaklık için yatayda iki odak aralığını, düşeyde aynı yüksekliği kullan ve Pisagor uygula. Toplamın yarısı uzun yarı eksendir. Odaklar birleşirse iki uzaklık eşit olur ve şekil çembere dönüşür.",
+    ],
+    summary: "Elipsin iki odak uzaklığını topla. Yarı uzun eksen, bu toplamın yarısıdır.",
+    appendSection: true,
+    examples: [historicalEllipseExample],
   }],
   "ayt-belirli-integral": [{
     title: integralBoundsTitle,

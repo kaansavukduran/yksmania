@@ -1,8 +1,8 @@
 {
-  "version": "0.591.0",
+  "version": "0.592.0",
   "channel": "alpha",
   "notes": {
-    "tr": "CO₂ artarken fotosentez hızının yükseldiği ve yatay kaldığı bölgeleri ders ve Kopya Kağıdı’ndaki grafikten oku.",
-    "en": "Read the rising and level parts of the carbon dioxide and photosynthesis graph in the lesson and the cheat sheet."
+    "tr": "2018’in elips sorusunu Çemberin Analitiği dersinden aç. İki odak uzaklığını değiştirerek elipsin eksenlerini bul.",
+    "en": "Open the historical 2018 ellipse question from the circle geometry lesson. Change the two focus distances to find the ellipse axes."
   }
 }

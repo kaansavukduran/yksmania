@@ -49,6 +49,8 @@ import { steppedPrismTitle } from "../steppedPrism";
 import { steppedPrismFigure } from "./steppedPrismFigure";
 import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
 import { fixedMirrorFigure, originSecantFigure } from "./axisGeometryFigures";
+import { historicalEllipseTitle } from "../historicalEllipse";
+import { historicalEllipseFigure } from "./historicalEllipseFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -637,7 +639,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "ayt-toplam-fark-yarim-aci": { [curveAngleTitle]: curveAngleFigure } },
   { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
-  { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
+  { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure, [historicalEllipseTitle]: historicalEllipseFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
   { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
