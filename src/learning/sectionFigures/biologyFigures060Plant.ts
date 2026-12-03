@@ -2,6 +2,8 @@ import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { plantSystemsTitle, primaryTissuesTitle } from "../meristemGrowthEvidence";
 import { plantSystemsFigure, primaryTissuesFigure } from "./meristemGrowthEvidenceFigures";
+import { peridermTitle, woodGrowthTitle } from "../woodGrowthEvidence";
+import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -409,6 +411,8 @@ const dicotMono = mk({
 
 export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> = {
   "ayt-meristem-doku": {
+    [woodGrowthTitle]: woodGrowthFigure,
+    [peridermTitle]: peridermFigure,
     [plantSystemsTitle]: plantSystemsFigure,
     [primaryTissuesTitle]: primaryTissuesFigure,
     "Kök ucundaki sıralı bölgeler": tipZones,

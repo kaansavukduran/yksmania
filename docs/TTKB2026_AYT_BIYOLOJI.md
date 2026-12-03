@@ -251,3 +251,11 @@ Soru kimliği, metni, seçenek sırası ve eski yardım kaydı korundu. Değişe
 0.635 çalışmasıyla rekabet ve ekoloji, nükleotit ile DNA eşlenmesi, enerji dönüşümleri ve bitki dokuları dahil 24 Kopya Kağıdı bölümü aynı başlığı anlatan ders çizimine bağlandı. Örneğin kök boyuna kesitinde bölünme, uzama ve olgunlaşma bölgeleri, su taşınmasında ise MPa cinsinden iki su potansiyeli karşılaştırılır. [Resmî konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=220) · [Kopya Kağıdı denetimi](../tests/e2e/ayt-biology-sheet-figures635.spec.ts)
 
 İdeal DNA kopya sayımı grafiğinde bir başlangıç kopyasının log₂ değeri sıfırdır. İlk durum yatay eksende bir nokta, sonraki durumlar döngü sayısına göre yükselen çubuklar olarak gösterilir. Grafikte 0–10 arasındaki iki uç klavyeyle açıldı. 24 figür 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı çalıştı. Öğrenci ilerleme kayıtları figür etkileşiminden önce ve sonra aynıydı. [Biyoteknoloji Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-333)
+
+## Gövdede ikincil büyüme ve periderm
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 79. sayfası, basılı 199, gövdenin kalınlaşma basamaklarını ve mantar kambiyumunun iki yönlü üretimini gösterir. Ders ve Kopya Kağıdı aynı etkileşimli kesiti kullanır. Kesitte önce genç gövde, sonra etkin damar kambiyumu, son olarak genişleyen odun ve dış periderm görülür.
+
+Çözümlü örnek, damar kambiyumundan içe doğru gelişen ikincil ksilemi ve dışa doğru gelişen ikincil floemi, daha dıştaki mantar kambiyumunun ürünlerinden ayırır. Şema odunsu gövdede tipik oluşumu gösterir. Bazı gövdelerde yeni mantar kambiyumları daha içte oluşabilir. Her bitki aynı dokuları aynı sırayla oluşturmaz.
+
+0.655.0 adayında iki yüzey 320 pikselde, %200 arayüz ve %150 yazıyla klavyeden ve çevrimdışı yeniden açılışta sınandı. Üç gövde evresi ve peridermin iki yönü açıldı. Figürle etkileşim öğrenci kaydını değiştirmedi. 11 birim kontrolü ve bir tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/wood-growth655.spec.ts)
