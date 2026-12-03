@@ -1,3 +1,4 @@
+import { mebiWaterVaporPressure, waterVaporPressureTitle } from "../mebiWaterVaporPressure";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 import { at, atom, bond, hbars } from "./chemistryFigures060Kit";
@@ -11,20 +12,15 @@ import { at, atom, bond, hbars } from "./chemistryFigures060Kit";
  * elektronegatiflikleri H 2,20, Cl 3,16, F 3,98 bölümden.
  */
 
-const VP: [number, number][] = [
-  [25, 23.8],
-  [50, 92.5],
-  [70, 233.7],
-  [100, 760],
-];
+const VP = mebiWaterVaporPressure.slice(2);
 const XT = (t: number) => t * 0.06;
 const YP = (p: number) => p * 0.0045;
 
-function vpAxes(): El[] {
+function vpAxes(points: readonly (readonly [number, number])[] = VP): El[] {
   const els: El[] = [...axes(v(0, 0), XT(112), YP(860), "T (°C)", "P* (mmHg)")];
   for (const t of [0, 25, 50, 75, 100]) els.push(...xtick(XT(t), 0, String(t)));
   for (const p of [200, 400, 600, 760]) els.push(...ytick(0, YP(p), String(p)));
-  els.push(poly(VP.map(([t, p]) => v(XT(t), YP(p))), { tone: "muted", open: true, dash: true, thin: true }));
+  els.push(poly(points.map(([t, p]) => v(XT(t), YP(p))), { tone: "muted", open: true, dash: true, thin: true }));
   return els;
 }
 
@@ -32,19 +28,26 @@ function vpAxes(): El[] {
 
 const vpTable: FigureDef = {
   caption:
-    "Su için MEBİ tablo değerleri: 25 °C'de 23,8; 50 °C'de 92,5; 70 °C'de 233,7; 100 °C'de 760 mmHg. Kesikli çizgi yalnız okuma kılavuzudur. İleri ile 25 → 50 °C geçişine bak: Celsius sıcaklığı iki katına çıkarken buhar basıncı yaklaşık 3,9 katına çıkar; değerler doğrusal değildir.",
-  alt: "Yatay eksen sıcaklık (°C), dikey eksen buhar basıncı (mmHg). Dört tablo noktası kesikli çizgiyle birleştirilmiş; hızla yükselen eğilim. İkinci adımda 25 ve 50 °C noktaları vurgulu.",
-  steps: ["Tablo noktaları", "25 → 50 °C"],
-  draw: (_v, step) => {
-    const els = vpAxes();
-    VP.forEach(([t, p], i) => {
-      const on = step === 0 || i < 2;
-      els.push(circle(v(XT(t), YP(p)), 0.09, { tone: on ? "warn" : "muted", fill: on ? "warn" : "muted" }));
-      if (step === 0 && i >= 2) els.push(txt(v(XT(t), YP(p)), nf(p, 1), "w", { tone: "ink", small: true, bold: true }));
-    });
-    if (step === 1) els.push(txt(v(XT(25), YP(23.8) + 0.25), "23,8", "n", { tone: "ink", small: true, bold: true }), txt(v(XT(50), YP(92.5) + 0.25), "92,5", "n", { tone: "ink", small: true, bold: true }));
+    "Altı MEBİ tablo noktasını incele. İleri düğmesiyle düşük ve orta sıcaklıkları karşılaştır. Kesikli çizgi noktaları izlemeyi kolaylaştırır. Çizgi üzerinden kesin ara değer okunmaz.",
+  alt: "Yatay eksen sıcaklık, dikey eksen denge buhar basıncı. Altı nokta yükselen eğilim gösterir. İkinci adım 0 ve 10, üçüncü adım 25 ve 50 dereceyi vurgular. Kesin değerler tabloda da bulunur.",
+  steps: ["Altı ölçüm", "0 → 10 °C", "25 → 50 °C"],
+  draw: (_value, step) => {
+    const els = vpAxes(mebiWaterVaporPressure);
+    const first = (step - 1) * 2;
+    for (const [index, [temperature, pressure]] of mebiWaterVaporPressure.entries()) {
+      const on = step === 0 || index === first || index === first + 1;
+      const tone = on ? "warn" : "muted";
+      els.push(circle(v(XT(temperature), YP(pressure)), 0.09, { tone, fill: tone }));
+    }
     els.push(...pad(-1.4, YP(900), XT(112) + 1.4, -0.8));
-    return { els, readout: step ? ["50 ÷ 25 = 2 ama 92,5 ÷ 23,8 ≈ 3,89.", "Arada verilmemiş sıcaklık için doğrusal aradeğer ayrıca istenmelidir."] : ["Sıcaklık arttıkça doygunluk basıncı artar; 100 °C'de 760 mmHg = 1 atm.", "Noktaları birleştiren çizgi okuma kılavuzudur, ölçüm değil."] };
+    return {
+      els,
+      readout: [
+        "Altı ölçümde de sıcaklık yükseldikçe denge buhar basıncı artar.",
+        "0 °C’de 4,6 mmHg, 10 °C’de 9,2 mmHg ölçülür.",
+        "25 °C’de 23,8 mmHg, 50 °C’de 92,5 mmHg ölçülür. Fark 68,7 mmHg.",
+      ].slice(step, step + 1),
+    };
   },
 };
 
@@ -382,7 +385,7 @@ export const chemistryFigures060Tyt: Record<string, Record<string, FigureDef>> =
   "buharlasma-buhar-basinci": {
     "Kapalı kapta ters olay birikir": closedRates,
     "Denge buhar basıncı koşullu bir özelliktir": sameP,
-    "Gerçek tabloyu oran ezberine tercih et": vpTable,
+    [waterVaporPressureTitle]: vpTable,
   },
   "kaynama-bagil-nem": {
     "Alçak basınç ve düdüklü tencere": boilP,

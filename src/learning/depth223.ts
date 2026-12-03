@@ -1,3 +1,4 @@
+import { mebiWaterVaporPressure } from "./mebiWaterVaporPressure";
 import type { GuideSection, WorkedExample } from "./guides/types";
 
 /*
@@ -184,7 +185,7 @@ export const gasSupplement223 = {
  * ================================================================= */
 
 /** Suyun doygunluk buhar basınçları (mmHg), dersin MEBİ tablo değerleri. */
-export const WATER_VP223: readonly (readonly [number, number])[] = [[25, 23.8], [50, 92.5], [70, 233.7], [100, 760]];
+export const WATER_VP223: readonly (readonly [number, number])[] = mebiWaterVaporPressure.slice(2);
 export const vp223 = (celsius: number) => {
   const row = WATER_VP223.find(([t]) => t === celsius);
   if (!row) throw new Error(`depth223: ${celsius} °C için tablo değeri yok`);

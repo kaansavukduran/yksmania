@@ -435,6 +435,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "molekullerde-polarlik-apolarlik") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 40, basılı 38. sayfadaki su ve ideal tek BH₃ şekilleri ölçülmüş açılarıyla karşılaştırıldı. Bağ katkılarının yönleri toplandı. Merkezdeki yalnız çift sayısı tek başına karar ölçütü olarak kullanılmadı.` };
   }
+  if (guide?.id === "buharlasma-buhar-basinci") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki su dengesi tablosunun altı noktası grafiğe ve semantik tabloya aktarıldı. Tablo ile çizim aynı sayısal veriden gelir.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

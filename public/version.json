@@ -1,8 +1,8 @@
 {
-  "version": "0.527.0",
+  "version": "0.528.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Açısal suyla düzlem üçgen BH₃’ü karşılaştır. Bağ oklarını toplayıp hangisinde net dipol kaldığını gör.",
-    "en": "Compare bent water with planar borane by summing the bond direction arrows."
+    "tr": "Suyun 0–100 °C arasındaki altı denge buhar basıncını grafikte ve tabloda oku. Eş sıcaklık artışlarını karşılaştır.",
+    "en": "Read six water vapor-pressure measurements in a graph and table, then compare equal temperature intervals."
   }
 }

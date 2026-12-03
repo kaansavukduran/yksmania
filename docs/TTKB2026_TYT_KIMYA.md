@@ -206,3 +206,9 @@ Tablo bağ çifti sayısıyla elektronların hangi uca çekildiğini ayrı göst
 0.527.0 adayı MEBİ fiziksel 40, basılı 38. sayfadaki iki geometriyi yeniden çizer. H₂O’da yaklaşık 104,5° bağ açısı ve iki yalnız çift, ideal tek BH₃’te ise 120° arayla üç bağ gösterilir. Açısal suda net yön kalır. Düzlem üçgende üç eş katkı sıfırlanır. Çözümlü örnekte CH₃Cl, merkezde yalnız çift olmasa bile uçların eşdeğer olmayabileceğini gösterir. [OpenStax](https://openstax.org/books/chemistry/pages/7-6-molecular-structure-and-polarity) · [NIST JANAF](https://janaf.nist.gov/pdf/JANAF-FourthEd-1998-Boron.pdf#page=55)
 
 Bağ yönleri ve bileşke aynı trigonometrik modelden çizilir. Ders ve ayrı Kopya Kağıdı klavyeyle, çevrimdışı açıldı. Önceki HCl ve dört kovalent çizim tekrar sınandı.
+
+## Suyun altı buhar basıncı ölçümü
+
+0.528.0 adayı MEBİ fiziksel 50, basılı 48. sayfadaki 0–100 °C ölçümlerinin tamamını mevcut laboratuvarla aynı veri kaydına bağlar. Ders ve ayrı Kopya Kağıdı’nın semantik tablosunda altı satır okunur. Grafikte 0 ve 10 °C’deki 4,6 ve 9,2 mmHg dahil altı nokta işaretlenir. Kesikli çizgi okuma kılavuzudur.
+
+Çözümlü örnek, 0–25 °C aralığındaki 19,2 mmHg artışı 25–50 °C aralığındaki 68,7 mmHg artışla karşılaştırır. Eş sıcaklık aralıkları, basıncın doğrusal artmadığını veriden gösterir. Önceki doygunluk örneklerinin sırası ve bölüm başlıkları korundu.

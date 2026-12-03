@@ -1,14 +1,9 @@
 import { txt, type Lesson, type Question } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
+import { waterVaporPressureExample, waterVaporPressureTable, waterVaporPressureTitle, waterVapourTable } from "./mebiWaterVaporPressure";
 
-export const waterVapourTable = [
-  { temperature: 0, pressure: 4.6 },
-  { temperature: 10, pressure: 9.2 },
-  { temperature: 25, pressure: 23.8 },
-  { temperature: 50, pressure: 92.5 },
-  { temperature: 70, pressure: 233.7 },
-  { temperature: 100, pressure: 760 },
-] as const;
+export { waterVapourTable } from "./mebiWaterVaporPressure";
+
 const bounded = (x: number, min: number, max: number) =>
   Number.isFinite(x) ? Math.max(min, Math.min(max, x)) : min;
 export const solidSamples = [
@@ -531,9 +526,11 @@ const unitData = [
         ],
       },
       {
-        title: "Gerçek tabloyu oran ezberine tercih et",
+        title: waterVaporPressureTitle,
+        figureTitle: waterVaporPressureTitle,
+        table: waterVaporPressureTable,
         paragraphs: [
-          "MEBİ tablosunda su için 25 °C’de 23,8; 50 °C’de 92,5; 70 °C’de 233,7; 100 °C’de 760 mmHg bulunur. Aynı saf sıvının sıcaklığı arttıkça doygunluk basıncı artar. Ancak Celsius sıcaklığını ikiye katlamak buhar basıncını ikiye katlamak değildir; değerler doğrusal bir tablo oluşturmaz.",
+          "Aynı saf sıvının sıcaklığı arttıkça doygunluk basıncı artar. Tablodaki 0–25 °C ve 25–50 °C aralıkları aynı genişliktedir. Bu iki aralıkta basınç artışlarını karşılaştırarak değişimin doğrusal olup olmadığını incele.",
           "Grafikte ölçüm noktalarını birleştiren çizgi yalnız okuma kılavuzu olabilir. Arada verilmemiş bir sıcaklığın kesin basıncını doğrusal aradeğerle hesaplamak için ayrıca böyle bir yaklaşımın istendiği belirtilmelidir. Sınavda önce eksenleri ve birimleri oku; mmHg ile atm karşılaştırılacaksa 760 mmHg=1 atm dönüşümünü yap.",
         ],
       },
@@ -658,6 +655,7 @@ const unitData = [
         check: "Sorunun iki farklı ölçülen büyüklüğü vardır.",
         pitfall: "Hız ile denge basıncını aynı sanma.",
       },
+      waterVaporPressureExample,
     ],
     recall: [
       {
