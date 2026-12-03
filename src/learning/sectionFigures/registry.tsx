@@ -33,6 +33,8 @@ import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
 import { chordAngleTitle, curveAngleTitle } from "../trigCoordinateAngles";
 import { chordAngleFigure, curveAngleFigure } from "./trigCoordinateAnglesFigures";
+import { spectrumObservationTitle } from "../engelmannObservation";
+import { spectrumObservationFigure } from "./engelmannObservationFigure";
 import { pigmentTransferTitle } from "../photosystemTransfer";
 import { pigmentTransferFigure } from "./photosystemTransferFigure";
 import { steppedPrismTitle } from "../steppedPrism";
@@ -627,6 +629,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
+  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },

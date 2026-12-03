@@ -8,7 +8,7 @@ const phases = [
 ] as const;
 
 export const pigmentTransferFigure = mk({
-  caption: "Işığın soğurulmasından ilk elektron aktarımına kadar üç adımdan geç. Her okun üzerindeki sözcük neyin aktarıldığını gösterir.",
+  caption: "Temsilî şemada ışığın soğurulmasından ilk elektron aktarımına kadar üç adımdan geç. Her ok neyin aktarıldığını kendi etiketiyle gösterir.",
   alt: "Üstte foton, sonra yardımcı pigment ve tepkime merkezi, en altta ilk elektron alıcısı. Oklar sırasıyla ışığın soğurulmasını, enerjinin merkeze ve elektronun ilk alıcıya aktarımını gösterir.",
   steps: phases.map(({ label }) => label),
   h: 368,

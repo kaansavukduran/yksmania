@@ -129,3 +129,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2 fiziksel 57. sayfa, basılı 177, kl
 Fiziksel 58. sayfa, basılı 178, ışık bantlarını ve uyarılma enerjisinin pigmentlerden tepkime merkezine ulaşmasını gösterir. Var olan dalga boyu görseline eklenen üç adımlı özgün şema fotonu, uyarılma enerjisini ve ilk alıcıya geçen elektronu ayrı adımlarda gösterir. İki görünüm [Fotosentez Genel Kurallar](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-fotosentez-genel) dersinden ve [ilgili Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-334) üzerinden açılır.
 
 32 dosyada 3.599 birim kontrolü ve 12 tarayıcı akışı geçti. 320 pikselde çevrimdışı tablo başlıkları, ileri/geri erişimi ve şekil yazıları denendi. Görseli incelemek öğrenci ilerlemesine puan yazmadı.
+
+## Işığın dalga boyu · Engelmann gözlemi
+
+0.587.0 adayı MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 63. sayfasındaki, basılı 183, alg ve bakteri dağılımını özgün bir şemada gösterir. Mavi-mor, yeşil ve kırmızı bantlar klavyeyle sırayla açılır. Noktalar nitel dağılımı temsil eder. Tablo ve çözümlü örnek, gözlenen bakteri dağılımı ile oksijen üretimi hakkında yapılan dolaylı çıkarımı ayırır. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336)
+
+Her iki ekranda 320 piksel, %200 arayüz ve %150 yazıyla klavye, ekran okuyucu adı, etiket yerleşimi ve çevrimdışı açılış doğrulandı. Şema öğrenci ilerlemesine yazmadı. Aynı sayfadaki CO₂ grafiği ve yapay ışıklandırma örneği ile fiziksel 62. sayfadaki sıcaklık eğrilerinin kaynak eşlemesi açık. [Tarayıcı denetimi](../tests/e2e/engelmann-observation587.spec.ts)

@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.587.0 adayı Engelmann gözlemindeki üç ışık bandını ders ve Kopya Kağıdı’na taşır. Şekil, semantik tablo ve çözümlü örnek aynı nitel gözlemi kullanır. [MEBİ sayfası ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#ışığın-dalga-boyu--engelmann-gözlemi)
 - 0.586.0 adayı eski AYT trigonometri sorularını iki ayrı derse bağlar. Kiriş ve ışın modelleri ders ve Kopya Kağıdı’nda çalışır. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-trigonometri)
 - 0.585.0 adayı kloroplast yapısını tabloda, pigmentlerde enerji ve elektron aktarımını adımlı çizimde açar. [İki MEBİ sayfası](../docs/TTKB2026_AYT_BIYOLOJI.md#kloroplast-yapısı-ve-pigmentler-arasındaki-aktarım)
 - 0.584.0 adayı, 2021 ve 2022 AYT Geometri’deki 18 kaydın tümünü ders ve fiziksel sayfayla eşler. Basamaklı prizma ders ve Kopya Kağıdı’nda açılır. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-geometri-kitapçık-sayfaları)

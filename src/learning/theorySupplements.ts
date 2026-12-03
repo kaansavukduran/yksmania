@@ -239,6 +239,7 @@ import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quoti
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
+import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
@@ -1116,6 +1117,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: "Işık artışı ve doygunluk platosu",
     paragraphs: [],
     summary: "Önce aynı CO₂ eğrisinde iki ışık değerini karşılaştır. Ardından aynı ışıkta iki CO₂ düzeyine bak. Temsilî eğride hız artışı yavaşlayarak sürer.",
+  }, {
+    title: spectrumObservationTitle,
+    figureTitle: spectrumObservationTitle,
+    table: spectrumObservationTable,
+    paragraphs: [
+      "Engelmann, ışığı renk bantlarına ayırarak ipliksi algin farklı bölümlerini aydınlattı. Algin çevresindeki oksijenli solunum yapan bakterilerin dağılımını gözledi.",
+      "Bakteriler mavi-mor ile kırmızı bantlarda daha yoğun, yeşil bantta daha seyrek toplandı. Bu dağılım, aynı düzenekte algin hangi bölgelerinde daha fazla oksijen açığa çıktığına dolaylı bir işarettir.",
+    ],
+    summary: "Önce bakteri dağılımını oku. Sonra gözlem koşullarında göreli oksijen üretimine ulaş. Çizim nicel ölçüm vermez.",
+    appendSection: true,
+    examples: [spectrumObservationExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",
@@ -1997,7 +2009,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     title: matchingGridTitle,
     figureTitle: matchingGridTitle,
     paragraphs: [
-      "Kapı belirleyen boy aynı olsa da iki ayrı kap iki ayrı seçimdir. Dört ayrı kapak ile yedi ayrı kap, bir kapak ve bir kap seçilince 28 eş olası çift verir.",
+      "Kabın boyu aynı olsa da iki ayrı kap iki ayrı seçimdir. Dört ayrı kapak ile yedi ayrı kap, bir kapak ve bir kap seçilince 28 eş olası çift verir.",
       "Kap boyu kapak boyuna eşitse veya daha küçükse çift uyumludur. Tabloya her uygun seçimi işaretle. Aynı satırdaki işaret sayısı o kapağın kaç kaba uyduğunu gösterir.",
     ],
     summary: "Önce her somut kap ve kapaktan örnek uzayı kur. Uygun hücreleri say ve bütün hücrelerin sayısına böl.",

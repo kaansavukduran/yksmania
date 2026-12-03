@@ -1,8 +1,8 @@
 {
-  "version": "0.586.0",
+  "version": "0.587.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Görünen daire parçasının kirişini ölç ve iki çemberin hangi katsayıda içten ya da dıştan teğet olduğunu dene. Üç AYT geometri sorusu ilgili derse bağlandı.",
-    "en": "Measure the chord of a visible circular segment and compare internal and external tangency as two radii scale. Three AYT Geometry questions link to related lessons."
+    "tr": "Engelmann gözleminde üç ışık bandını karşılaştır. Bakteri dağılımından oksijen üretimi hakkında hangi çıkarımın yapılabileceğini ders ve Kopya Kağıdı’nda incele.",
+    "en": "Compare three light bands in Engelmann’s observation. Explore what bacterial distribution tells us about oxygen production in the lesson and the cheat sheet."
   }
 }
