@@ -1,4 +1,6 @@
 import { ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { historicalCraftsTitle, scienceEvidenceTitle } from "../mebiChemistryHistory";
+import { mebiHistoricalCraftsFigure, mebiScienceEvidenceFigure } from "./mebiChemistryHistoryFigures";
 
 /*
  * Simyadan kimyaya. Aristotle's four qualities as a historical model set
@@ -144,6 +146,8 @@ const closed: FigureDef = {
 
 export const chemistryFiguresAlchemy: Record<string, Record<string, FigureDef>> = {
   "simyadan-kimyaya": {
+    [historicalCraftsTitle]: mebiHistoricalCraftsFigure,
+    [scienceEvidenceTitle]: mebiScienceEvidenceFigure,
     "Dört element düşüncesini tarihsel model olarak oku": aristo,
     "Ayırma tekniğini hedeften seç": separate,
     "Kütleyi hangi sistemde ölçtüğünü belirle": closed,

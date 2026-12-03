@@ -1,8 +1,8 @@
 {
-  "version": "0.554.0",
+  "version": "0.555.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kantinde gıda etiketini okumayı, katkı ve ısıl işlemi ayırmayı dene. Yağ örneklerini ve bozunmayı etkileyen saklama koşullarını karşılaştır.",
-    "en": "Read food labels and distinguish additives from heat treatment. Compare edible oils and storage conditions that affect oxidation."
+    "tr": "Yedi tarihsel zanaat örneğinde ürün ve işlemi ayrı oku. Kimyanın gelişiminde gözlemin, ölçümün ve sınamanın rolünü karşılaştır.",
+    "en": "Read the products and processes in seven historical craft examples. Compare the roles of observation, measurement and testing in chemistry."
   }
 }

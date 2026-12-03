@@ -216,6 +216,7 @@ import { personalCareExample, personalCareTable, personalCareTitle } from "./meb
 import { polymerPatternExample, polymerPatternsTable, polymerPatternsTitle, polymerProductUsesTable, polymerProductUsesTitle, polymerRecyclingTitle } from "./mebiPolymerPatterns";
 import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsTable, medicineFormsTitle, medicineLabelTable, medicineLabelTitle } from "./mebiCosmeticMedicine";
 import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oilAppearanceTitle, oilHandlingExample, oilHandlingTable, oilOxidationTitle } from "./mebiFoodAndOil";
+import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, historicalCraftsTitle, historicalTransitionTable, scienceEvidenceExample, scienceEvidenceTitle } from "./mebiChemistryHistory";
 
 interface TheorySupplement {
   title: string;
@@ -1449,6 +1450,29 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }],
   "simyadan-kimyaya": [{
+    title: "İhtiyaçtan maddeyi değiştirmeye",
+    figureTitle: historicalCraftsTitle,
+    paragraphs: ["Şemada yedi tarihsel bağlam için bir malzeme ve işlem örneği var. Aynı teknik farklı yerlerde ve tarihlerde bulunabilir. Çizimdeki eşleştirme tek bir uygarlığın önceliği olarak okunmaz."],
+    summary: "Zanaat örneklerini malzeme, araç ve işlem bilgileriyle ayrı oku.",
+    table: historicalCraftsTable,
+  }, {
+    title: "Araç, teknik ve ürün birbirinin yerine geçmez",
+    paragraphs: ["Tablodaki her satır başka bir soruya cevap verir. Örneğin imbik bir araç, damıtma bir işlemdir. Deneyde nicel ölçüm ve karşılaştırma, araç adından bağımsız olarak incelenir."],
+    summary: "İmbik araç, damıtma işlem, toplanan esans ürün örneğidir. Sınanabilir açıklama ayrıca ölçüm gerektirir.",
+    table: historicalTransitionTable,
+  }, {
+    title: "Kimyayı bilim yapan yalnız araç değil kanıt düzenidir",
+    figureTitle: scienceEvidenceTitle,
+    paragraphs: ["Açıklamanın denetlenebilmesi için hangi değişimin gözlendiği, neyin ölçüldüğü ve karşılaştırmada hangi şartların korunduğu bilinir."],
+    summary: "Gözleneni, sayı ve birimle ölçüleni, deneyde sınanan açıklamayı ayrı kaydet.",
+    examples: [scienceEvidenceExample],
+  }, {
+    title: chemistryPeriodTitle,
+    appendSection: true,
+    paragraphs: ["MEBİ’nin Hermann Kopp’la ilişkilendirdiği dönem şeması, geniş tarih aralıklarıyla bir okuma çerçevesi verir. Geçişler üst üste gelebilir. Örneğin Lavoisier, kimyadaki nicel çalışmaları 1800’den önce yayımlamıştır."],
+    summary: "Dönem adlarını çalışma eğilimleri olarak oku. Ölçüme dayalı kimya tek bir yılda başlamaz.",
+    table: chemistryPeriodTable,
+  }, {
     title: "Kütleyi hangi sistemde ölçtüğünü belirle",
     figureTitle: "Kütleyi hangi sistemde ölçtüğünü belirle",
     paragraphs: [

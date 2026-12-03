@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const atomCard: FigureDef = {
@@ -28,6 +29,7 @@ export const academyTytChemistryStart = [
     ],
     method: "Gözlemden bilimsel sonuç çıkarmak için neyi ölçtüğünü ve koşulları belirt. Kimyasal süreçte madde alışverişi olmayan kapalı sistemin toplam kütlesi korunur. Açık kapta dışarı çıkan gaz tartılan kütleyi azaltabilir.",
     activity: { figureTitle: "Kütleyi hangi sistemde ölçtüğünü belirle", instructions: "Açık ve kapalı sınırı karşılaştır. Tartıya hangi maddelerin dahil olduğunu göster." },
+    relatedActivity: { figureTitle: scienceEvidenceTitle, instructions: "Gözlem, ölçüm ve sınama adımlarını aç. Tartıdan aldığın sayıyla bu sayıdan çıkardığın açıklamayı ayır." },
     example: { question: "Açık kaptan 2 g gaz çıkıyor. Tartı neden 2 g az okuyor?", steps: ["Gaz ölçüm sınırının dışına geçti.", "Madde kaybolmadı. Yalnız tartılan sistemden ayrıldı."] },
     challenge: {
       title: "Kapalı Kabın Defteri",

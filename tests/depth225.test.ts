@@ -11,6 +11,7 @@ import {
   parseFormula225, ppChain225, resinCodes225, resinExamples225, resinSupplement225, threePacks225,
 } from "../src/learning/depth225";
 import { oilAppearanceTitle } from "../src/learning/mebiFoodAndOil";
+import { chemistryPeriodTitle } from "../src/learning/mebiChemistryHistory";
 
 const lessons225 = {
   "simyadan-kimyaya": [historySupplement225, historyExamples225],
@@ -51,9 +52,12 @@ describe("TYT Kimya depth 0.225", () => {
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      const appended = id === "polimer-kozmetik-ilac"
-        ? ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi", added.title]
-        : id === "polimer-gida-ilac-yag" ? [oilAppearanceTitle, added.title] : [added.title];
+      const relatedSections: Record<string, string[]> = {
+        "simyadan-kimyaya": [chemistryPeriodTitle],
+        "polimer-kozmetik-ilac": ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi"],
+        "polimer-gida-ilac-yag": [oilAppearanceTitle],
+      };
+      const appended = [...(relatedSections[id] ?? []), added.title];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const last = shown.sections.at(-1)!;
@@ -98,7 +102,14 @@ describe("TYT Kimya depth 0.225", () => {
   });
 
   it("keeps the earlier simya and sembolik-dil supplements in front of the new ones", () => {
-    expect(theorySupplements["simyadan-kimyaya"]!.map(({ title }) => title)).toEqual(["Kütleyi hangi sistemde ölçtüğünü belirle", historySupplement225.title]);
+    expect(theorySupplements["simyadan-kimyaya"]!.map(({ title }) => title)).toEqual([
+      "İhtiyaçtan maddeyi değiştirmeye",
+      "Araç, teknik ve ürün birbirinin yerine geçmez",
+      "Kimyayı bilim yapan yalnız araç değil kanıt düzenidir",
+      chemistryPeriodTitle,
+      "Kütleyi hangi sistemde ölçtüğünü belirle",
+      historySupplement225.title,
+    ]);
     expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual(["Alt indis, parantez ve katsayının görevi", notationSupplement225.title]);
     expect(theorySupplements["polimer-kozmetik-ilac"]!.map(({ title }) => title)).toEqual([
       "Bir veya birden fazla monomer",
