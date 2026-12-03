@@ -132,3 +132,9 @@ Soru metni ve seçenekler önceki sürümle eş. Uyumlu eski kök aynı çizimi 
 0.515.0 adayı MEBİ fiziksel 39–40, basılı 37–38’deki iyon adlarını altı yük grubunda, değişken metalleri beş satırda gösterir. Cıva(I) için Hg₂²⁺ yazılır. Roma rakamı her Hg’nin yükseltgenme basamağıdır. Grupla ilgili toplam yük 2+.
 
 On iki örneğin formülü, adı ve toplam yükü aynı veriden hesaplanır. Ca²⁺ ve O²⁻ oranı sadeleşerek CaO olur, hidroksit grubunun üç kopyası Al(OH)₃ olarak yazılır. Kaynakta ters indisle gösterilen alüminyum oksidin doğru formülü Al₂O₃. İki alüminyumun +6 yükünü üç oksidin −6 yükü karşılar.
+
+## Aion’un Kimya hikâyelerinde iki inceleme
+
+0.516.0’da Lewis Çiftlerinin Gişesi, HCl, H₂O, NH₃ ve CO₂’nin bağ çiftlerini mevcut öğrenme adımında karşılaştırır. Zıt Yüklerin Çekim Salonu, merkezdeki Na⁺ çevresinde altı Cl⁻ komşuyu seçtirir ve küpün paylarını açar. İki model de önceki ders ve Kopya Kağıdı ile aynı kaynağı kullanır.
+
+İki bölüm de klavyeyle ve çevrimdışı açıldı. Eski görev ve cevaplar korunur. İnceleme açılışı akademik tamamlanma veya XP yazmaz.

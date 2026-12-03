@@ -1,4 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { lewisStructureComparisonTitle } from "./lewisBudgetMethods";
+import { naclCellTitle } from "./mebiNaClCell";
 import { ball, seg, txt, v, vec, type FigureDef } from "./sectionFigures/figureKit";
 
 const dipoles: FigureDef = {
@@ -28,9 +30,11 @@ export const academyTytBonds = [
     scene: [
       { speaker: "Gişeci", text: "Sudaki bütün elektron çiftlerini bağ çizgisine çevirdim." },
       { speaker: "Aion", text: "Bir çift iki atom arasındaysa bağ yapar. Oksijenin yalnız çiftleri başka atomla paylaşılmıyor." },
+      { speaker: "Gişeci", text: "Hidrojen klorüre de amonyağa da sekizer bilet kesmişim. Şimdi kimin yalnız oturduğunu koltuk planından sayacağım." },
     ],
     method: "Lewis gösteriminde değerlik elektronları kullanılır. Tek bağ iki ortak elektron demektir. Bir atom üzerinde paylaşıma girmeyen iki elektron, yalnız çift olarak gösterilir.",
     activity: { figureTitle: "Bağ çifti ile yalnız çifti ayır", instructions: "Çizgi ve nokta çiftlerini ayrı say. Hangisinin iki atom arasında olduğunu göster." },
+    relatedActivity: { figureTitle: lewisStructureComparisonTitle, instructions: "HCl, su ve amonyak için sekiz elektronu bul. Üçünde de aynı sayıda bağ çifti var mı? CO₂’ye geçip bütçeyi tekrar say." },
     example: { question: "H₂O’da O üzerinde kaç yalnız çift bulunur?", steps: ["O’nun 6 değerlik elektronundan ikisi iki O–H bağına katılır.", "Geri kalan 4 elektron, 2 yalnız çift."] },
     challenge: {
       title: "Amonyak Kartı",
@@ -52,9 +56,11 @@ export const academyTytBonds = [
     scene: [
       { speaker: "Sunucu", text: "Elektron el değiştirirken bağı da taşıdı. Sonra iyonlar ayrı kaldı." },
       { speaker: "Aion", text: "Elektron aktarımı iyonları oluşturur. Zıt yüklere sahip bu iyonların çekimi bağı kurar." },
+      { speaker: "Sunucu", text: "Merkezdeki sodyum iyonuna tek kişilik komşu koltuğu ayırmıştım. Altı klorür iyonu kapıda. Küpün krokisini getirin!" },
     ],
     method: "Elektron kaybeden atom katyon, elektron alan atom anyon olabilir. İyonik bağ zıt yüklü iyonlar arasındaki elektrostatik çekimdir. İyonik katıda iyonlar düzenli bir örgü oluşturur.",
     activity: { figureTitle: "Elektron alışverişi iyonu oluşturur; bağ çekimdir", instructions: "Önce nötr atomları, sonra oluşan iyonları incele. İyonları bir arada tutan etkileşimi anlat." },
+    relatedActivity: { figureTitle: naclCellTitle, instructions: "Merkezdeki Na⁺’ın komşularına geç. Sağ, sol, ön, arka, üst ve alttaki altı Cl⁻’yi say." },
     example: { question: "Na⁺ ve Cl⁻ iyonları yan yana. Aralarındaki çekim neye dayanır?", steps: ["İyonların yük işaretleri zıt.", "Zıt yüklerin elektrostatik çekimi iyonik bağdır."] },
     challenge: {
       title: "Magnezyum ve Oksijen",
