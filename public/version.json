@@ -1,8 +1,8 @@
 {
-  "version": "0.505.0",
+  "version": "0.506.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki taşırma kabının ölçümlerini tablodan oku. Taşan suyu tartıdan çıkararak ağırlığı, kaldırmayı ve taban desteğini ayrı hesapla.",
-    "en": "Read the overflow table, then separate object weight, buoyancy and the bottom support force from the scale difference."
+    "tr": "Beş şıktaki Lewis çizimlerinde noktaları say. İyon yükünü ve elektron bütçesini ayrı denetle. 2026 TYT Fen 10 kaynağı da fiziksel sayfa ve anahtara bağlandı.",
+    "en": "Count dots in five Lewis drawings, apply each ion charge, and read the verified 2026 TYT science reference."
   }
 }

@@ -11,6 +11,7 @@ import { source030Reference } from "../learning/cartesianSource030Official";
 import booklets from "../data/official-booklets.json";
 import { source028Reference } from "../learning/factorizationSource028Official";
 import { source029Reference } from "../learning/setsSource029Official";
+import { lewis2026Reference } from "../learning/chemicalLewisChoices";
 export const officialBooklets = booklets;
 export interface PastExamReference {
   id: string;
@@ -552,6 +553,7 @@ export const pastExamReferences: PastExamReference[] = [
   buoyancy2020Reference,
   cartPressureReference,
   pipePressureReference,
+  lewis2026Reference,
 ];
 // Selected companion links leave all earlier source records and their topic lists intact.
 const sourceCompanionReferences: Record<string, readonly string[]> = {

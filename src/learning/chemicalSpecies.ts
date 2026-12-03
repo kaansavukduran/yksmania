@@ -1,5 +1,6 @@
 import { txt, type Lesson } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
+import { lewisChoiceQuestion } from "./chemicalLewisChoices";
 
 export interface SpeciesAtom {
   symbol: string;
@@ -867,7 +868,7 @@ export const chemicalSpeciesLesson: Lesson = {
     title: txt(s.title),
     text: txt(s.paragraphs.join("\n\n")),
   })),
-  questions: originalQuestions.map(
+  questions: [...originalQuestions.map(
     ([prompt, options, answer, hint, explanation, skill], i) => ({
       id: `chemical-species-${i + 1}`,
       prompt: txt(prompt),
@@ -877,7 +878,7 @@ export const chemicalSpeciesLesson: Lesson = {
       explanation: txt(explanation),
       skill,
     }),
-  ),
+  ), lewisChoiceQuestion],
   source: txt(chemicalSpeciesGuide.source),
   tags: ["detail-152", "Lewis", "Kimyasal türler", "Özgün öğretim soruları"],
 };

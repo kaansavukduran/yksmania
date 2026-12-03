@@ -35,6 +35,7 @@ import { buoyancyFloatingQuestionFigures, buoyancyFloatingQuestionId } from "./b
 import { airBuoyancyQuestion, airBuoyancyQuestionFigures } from "./airBuoyancyQuestion098";
 import { dividedFloatsFigures, dividedFloatsQuestion } from "./buoyancyDividedFloatsQuestion";
 import { overflowComparisonFigures, overflowComparisonQuestion } from "./buoyancyOverflowWeightQuestion";
+import { lewisChoiceFigures, lewisChoiceQuestion } from "./chemicalLewisChoices";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
@@ -361,6 +362,15 @@ const overflowQuestion = {
   explanation: overflowComparisonQuestion.explanation.tr,
   guidance: overflowComparisonQuestion.guidance,
 };
+const lewisQuestion = {
+  id: lewisChoiceQuestion.id,
+  prompt: lewisChoiceQuestion.prompt.tr,
+  options: lewisChoiceQuestion.options.map(({ tr }) => tr),
+  answer: lewisChoiceQuestion.answer,
+  hint: lewisChoiceQuestion.hint.tr,
+  explanation: lewisChoiceQuestion.explanation.tr,
+  guidance: lewisChoiceQuestion.guidance,
+};
 const pulseQuestion = {
   id: springPulseQuestion.id,
   prompt: springPulseQuestion.prompt.tr,
@@ -639,6 +649,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 58. sayfa, basılı 56",
     itemLabel: "26. sorudaki taşırma ve ağırlık ilişkisi, özgün ölçümler",
     figures: overflowComparisonFigures,
+  }],
+  [lewisQuestion.id, {
+    stemRevision: stemRevision(lewisQuestion),
+    helpRevision: helpRevision(lewisQuestion, lewisQuestion.guidance),
+    title: "ÖSYM 2026 TYT Fen Bilimleri",
+    pageLabel: "Fiziksel 40. sayfa, basılı 38",
+    itemLabel: "10. sorunun görselli şık yapısı, özgün türler ve çizimler",
+    figures: lewisChoiceFigures,
   }],
   [pulseQuestion.id, {
     stemRevision: stemRevision(pulseQuestion),

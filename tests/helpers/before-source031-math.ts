@@ -147,6 +147,9 @@ const revisions = [
 
 const additions = new Set(revisions.flatMap(({ appendedQuestions }) => appendedQuestions));
 additions.add("sivilarin-kaldirma-kuvveti-havada-balon");
+additions.add("sivilarin-kaldirma-bolmeli-yuzen-bloklar");
+additions.add("sivilarin-kaldirma-tasan-su-terazi-farki");
+additions.add("chemical-species-source-lewis-dot-choices");
 additions.add("yay-dalgalari-atma-uretme-suresi");
 additions.add("dalgalara-giris-titresim-yonu-cizimleri");
 additions.add("yay-dalgalari-esit-kutle-yogunluk-cizimi");
@@ -230,7 +233,7 @@ export function beforeSource031Teaching(
   value: unknown,
 ): unknown {
   if (surface === "lessons" && value && [
-    "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket",
+    "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis",
   ].includes(id)) {
     const lesson = value as Lesson;
     return { ...lesson, questions: beforeSource031Questions(lesson.questions) };

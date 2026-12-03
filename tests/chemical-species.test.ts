@@ -133,8 +133,8 @@ it("ships a substantial standalone native lesson with independently answerable o
   );
   expect(chemicalSpeciesGuide.recall.length).toBeGreaterThanOrEqual(4);
   const questions = chemicalSpeciesLesson.questions;
-  expect(questions).toHaveLength(10);
-  expect(new Set(questions.map((q) => q.id)).size).toBe(10);
+  expect(questions).toHaveLength(11);
+  expect(new Set(questions.map((q) => q.id)).size).toBe(11);
   for (const q of questions) {
     expect(q.options).toHaveLength(5);
     expect(new Set(q.options.map((o) => o.tr)).size).toBe(5);
@@ -156,5 +156,6 @@ it("ships a substantial standalone native lesson with independently answerable o
     "Türün toplam 11 değerlik elektronu vardır ve eşleşmemiş elektron radikal niteliği gösterir",
     "İyonların 1:1 oranını ifade eden formül birimidir; kristalin geometrik birim hücresiyle aynı terim değildir",
     "He bir çiftle; O iki çift ve iki tek noktayla gösterilebilir, kâğıtta döndürmek türü değiştirmez",
+    "Cl⁻",
   ]);
 });

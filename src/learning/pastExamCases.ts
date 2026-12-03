@@ -11,6 +11,7 @@ import { source030TeachingCase } from "./cartesianSource030Official";
 import { source028TeachingCase } from "./factorizationSource028Official";
 import { source029TeachingCase } from "./setsSource029Official";
 import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import { lewis2026Reference, lewis2026TeachingCase } from "./chemicalLewisChoices";
 
 export interface ExamTeachingCase {
   prompt: string;
@@ -366,4 +367,5 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   [buoyancy2020Reference.id]: buoyancy2020TeachingCase,
   [cartPressureReference.id]: cartPressureTeachingCase,
   [pipePressureReference.id]: pipePressureTeachingCase,
+  [lewis2026Reference.id]: lewis2026TeachingCase,
 };
