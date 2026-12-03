@@ -1,8 +1,8 @@
 {
-  "version": "0.523.0",
+  "version": "0.524.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Katıdan plazmaya aynı argon çekirdeklerini izle. Taneciklerin hareketini değiştir ve plazmadaki iyonlarla elektronları say.",
-    "en": "Trace the same argon nuclei through four states, then count the charged particles in plasma."
+    "tr": "LPG, LNG, itici maddeler ve soğutucularda taneciklerin fazını karşılaştır. Hangi amaçla gaz ya da sıvı elde edildiğini gör.",
+    "en": "Compare how LPG, LNG, propellants and refrigerants use different phase changes."
   }
 }

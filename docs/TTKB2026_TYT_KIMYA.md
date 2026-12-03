@@ -182,3 +182,9 @@ Klavye, dar ekran, çevrimdışı görüntü ve fotoğraf odak dönüşü iki ok
 0.523.0 adayı MEBİ fiziksel 45, basılı 43. sayfanın tanecik çizimlerini ve dört hâl tablosunu aynı modelde açar. Katıda parçacıklar konumlarının çevresinde titreşir. Sıvıda yakın komşular yer değiştirir. Gaz kabın hacmine yayılır. Plazma örneğinde 12 argon çekirdeğinden dördü iyonlaşmış gösterilir. 8 nötr Ar, 4 Ar⁺ ve 4 e⁻ toplamda yüksüzdür. Lav ve magma sırf sıcak oldukları için plazma sayılmaz.
 
 Model zamanı klavyeyle değiştirilebilir. Azaltılmış hareket tercihinde otomatik oynatma kapalıdır. Artı ve eksi işaretleri her adımda ayrı okunabilir. Ders ve Kopya Kağıdı’nda çevrimdışı akış ve önceki Dewar görseli tekrar sınandı.
+
+## Dört sanayi örneğinde hâl değişimi
+
+0.524.0 adayı MEBİ fiziksel 46, basılı 44. sayfadaki dört uygulamayı tek seçilebilir şemada açar. LPG ve LNG örneklerinde sıvılaşma, itici maddede genleşme, soğutucuda enerji alarak buharlaşma gösterilir. Sıvılaştırılmış itici örneğinin başlangıcında sıvı ve buhar birlikte çizilir. Sıkıştırılmış gazla çalışan ürünlerin de bulunduğu açıklanır.
+
+Dört satırlı tablo süreci ve amacı ayrı tutar. LPG’nin propan ve bütan ağırlıklı, LNG’nin metanca zengin karışım olduğu çözümlü örnekte karşılaştırılır. Dört şekil ve önceki tanecik modeli ders ile Kopya Kağıdı’nda 320 piksel ve çevrimdışı sınandı.
