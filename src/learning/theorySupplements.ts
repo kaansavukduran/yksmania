@@ -205,6 +205,8 @@ import { gasConditions, gasConditionsTitle, molBridgeTitle, molSymbols, silverMa
 import { phaseReadingExample, protonTransferTable, protonTransferTitle, reactionNotationTable, reactionNotationTitle } from "./mebiReactionNotation";
 import { etheneStructureTable, etheneStructureTitle, yieldCauses, yieldLossExample, yieldLossTitle } from "./mebiStructureYield";
 import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "./mebiAqueousParticles";
+import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "./mebiComparedSolutions";
+import { brineThresholdTable, brineThresholdTitle, pureWaterPhaseEnergySupplement, waterConductivityTable, waterConductivityTitle } from "./mebiWaterComparisons";
 
 interface TheorySupplement {
   title: string;
@@ -572,6 +574,24 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
   "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
   ...depth224Supplements,
+  "cozelti-derisimi": [{
+    title: comparedSolutionsTitle,
+    figureTitle: comparedSolutionsTitle,
+    appendSection: true,
+    paragraphs: ["Derişik ve seyreltik sözcükleri bir karşılaştırmayı anlatır. Bu üç kapta çözelti kütlesi eşittir. Aynı miktar çözeltide daha fazla çözünen, daha yüksek kütlece yüzde verir."],
+    summary: "Örneklerin çözeltisi 120 g. 6, 12 ve 18 g çözünen sırasıyla %5, %10 ve %15 verir. Ortadaki kap ilkinden derişik, sonuncusundan seyreltiktir.",
+    table: comparedSolutionsTable,
+    examples: [comparedSolutionsExample],
+  }, ...depth224Supplements["cozelti-derisimi"]],
+  "koligatif-ayirma": [{
+    title: brineThresholdTitle,
+    figureTitle: brineThresholdTitle,
+    appendSection: true,
+    paragraphs: ["Deniz seviyesi örneğinde sabit 1 atm varsayılır. Uçucu olmayan tuz, saf suya göre ilk kaynama sıcaklığını yükseltir ve ilk donma sıcaklığını düşürür. Su fazdan ayrıldıkça kalan çözeltinin derişimi değişebilir."],
+    summary: "İlk donma tuzlu suda 0 °C’nin altında, ilk kaynama 100 °C’nin üstünde görülebilir. Buradaki karşılaştırma sabit 1 atm ve uçucu olmayan tuz içindir.",
+    table: brineThresholdTable,
+  }, ...depth224Supplements["koligatif-ayirma"]],
+  "gazlar-hal-degisim-plazma": [...depth223Supplements["gazlar-hal-degisim-plazma"], pureWaterPhaseEnergySupplement],
   "karisim-sinif-cozunme": [{
     title: purityPhasesTitle,
     paragraphs: ["Önce kaç farklı madde olduğunu, sonra kaç fazın ayırt edildiğini sor. Bir bardaktaki buz ve saf su, aynı bileşiğin iki farklı fazıdır."],
@@ -591,6 +611,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "NaCl suda iyonlarına ayrılır. Zayıf asit kısmen iyon oluşturur, şeker molekül olarak çözünür. İletkenliği yorumlamak için hareketli yük taşıyıcılarını bul.",
     table: aqueousTable,
     examples: [aqueousExample],
+  }, {
+    title: waterConductivityTitle,
+    appendSection: true,
+    paragraphs: ["µS/cm elektriksel iletkenlik birimidir. Bu örnek tablosunda ölçüm sıcaklıkları verilmediği için değerler su türlerinin sabit özellikleri sayılmaz. EPA damıtık su için yaklaşık 0,5–3 µS/cm örnek aralığı verir. Ölçümleri aynı sıcaklıkta veya sıcaklığa göre düzeltilmiş olarak kıyasla."],
+    summary: "İletkenlik µS/cm ile yazılır. İyonlar ve sıcaklık ölçümü etkiler. Aynı tür suyun farklı örneklerinde değer değişebilir.",
+    table: waterConductivityTable,
   }, ...depth224Supplements["karisim-sinif-cozunme"]],
   ...depth225Supplements,
   ...depth226Supplements,

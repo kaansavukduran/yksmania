@@ -1,4 +1,6 @@
 import { poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { brineThresholdTitle } from "../mebiWaterComparisons";
+import { mebiBrineThresholdFigure } from "./mebiBrineThresholdFigure";
 
 /*
  * TYT Kimya · Koligatif özellikler ve ayırma. Seyreltik ideal model, uçucu
@@ -141,6 +143,7 @@ const crystal: FigureDef = {
 
 export const chemistryFiguresColligative: Record<string, Record<string, FigureDef>> = {
   "koligatif-ayirma": {
+    [brineThresholdTitle]: mebiBrineThresholdFigure,
     "Karşılaştırma koşullarını sabitle": particles,
     "Donma alçalması ve verilen model": fen13,
     "Ayırma hedefini önce seç": methods,

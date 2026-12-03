@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { comparedSolutionsTitle } from "../mebiComparedSolutions";
+import { mebiComparedSolutionsFigure } from "./mebiComparedSolutionsFigure";
 
 /*
  * TYT Kimya · Çözelti derişimi. Çubuklar kütle ölçeklidir. Sayısal örnekler
@@ -132,6 +134,7 @@ const ppm: FigureDef = {
 
 export const chemistryFiguresConcentration: Record<string, Record<string, FigureDef>> = {
   "cozelti-derisimi": {
+    [comparedSolutionsTitle]: mebiComparedSolutionsFigure,
     "Kütlece yüzde çözeltinin payıdır": share,
     "Seyreltmede hangi miktar sabit": dilute,
     "İki çözeltiyi ağırlıklarıyla birleştir": mix,

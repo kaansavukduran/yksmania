@@ -316,3 +316,11 @@ Fiziksel 72, basılı 70. sayfanın yedi etkeni verim dersinde kontrol noktalar�
 0.545.0 adayı MEBİ fiziksel 73–74, basılı 71–72. sayfalardaki sınıflandırmayı iki tabloda verir. Element, bileşik ve karışım bileşime göre tanımlanır. Tuzlu su, seyreltik süt ve çamurlu su ise tanecik ölçeği ve gözlemle karşılaştırılır. Tyndall çizimi ışık saçılmasıyla, tablo geniş boyut aralıkları ve çökelme davranışıyla birlikte okunur.
 
 Fiziksel 75, basılı 73. sayfadaki iletkenlik örnekleri altı çözünen birimi üzerinden gösterilir. Şeker moleküler dağılır ve ek iyon oluşturmaz. NaCl modelinde altı Na⁺ ve altı Cl⁻ bulunur. Zayıf asit örneğinde dört HF molekülü kalır, iki H₃O⁺ ve iki F⁻ oluşur. Zayıf örneğin oranı temsili çizim sayısıdır. Elektronla iletkenlik, sulu iyon taşıyıcılarından ayrı satırda açıklanır. Anlatım, ayrı Kopya Kağıdı ve Korsan Süspansiyon’un Lambası 320 pikselde klavyeyle çevrimdışı sınandı.
+
+## Eşit kütlede derişim ve hâl eşikleri
+
+0.546.0 adayı MEBİ fiziksel 76, basılı 74. sayfanın üç kap çizimini üç eşit çözelti kütlesiyle yeniden kurar. 120 g içinde 6, 12 ve 18 g çözünen sırasıyla %5, %10 ve %15 verir. İkinci kap ilkine göre derişik ve sonuncusuna göre seyreltiktir. Üç adımın hesabı, tablo ve Tuz Kulesinin Yüzde Defteri aynı veriyi kullanır.
+
+Fiziksel 77, basılı 75. sayfadaki iletkenlik değerleri kaynak tablosunun örnekleri olarak verilir. Sıcaklığa bağlı ölçümden su türüne ait sabit bir sayı çıkarılmaz. Aynı sayfanın tuzlu ve saf su grafiği, 1 atm’de ilk kaynamayı ve ilk donmayı ayrı açar. Saf su için yaklaşık 100 °C ve 0 °C işaretlenir. Tuzlu su eğrileri nitel ve şematiktir. Damıtma Kulesinin Seçimi’nde iki yön de gösterilir. [EPA iletkenlik kaynağı](https://archive.epa.gov/water/archive/web/html/vms59.html)
+
+Fiziksel 78, basılı 76. sayfadaki beş ısıtma bölgesi, sıcaklık ve bulunabilen fazlarla ayrı tabloda açılır. Çalışma, önceki gerçek zaman grafiğini ve altı kap örneğini de korur. Yeni tablolar ve şekiller ders, ayrı Kopya Kağıdı ve ilgili hikâyelerde klavyeyle çevrimdışı sınandı. Sıradaki fiziksel 79–81, basılı 77–79. sayfalarda ayırma ve saf metallerin erime sıcaklıkları var.

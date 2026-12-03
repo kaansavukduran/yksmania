@@ -1,5 +1,7 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { aqueousParticlesTitle } from "./mebiAqueousParticles";
+import { comparedSolutionsTitle } from "./mebiComparedSolutions";
+import { brineThresholdTitle } from "./mebiWaterComparisons";
 
 export const academyTytSolutionsAcids = [
   {
@@ -42,6 +44,10 @@ export const academyTytSolutionsAcids = [
     ],
     method: "Kütlece yüzde = 100 × çözünen kütlesi ÷ çözelti kütlesi. Çözeltinin kütlesi çözünen ve çözücünün toplamıdır. Yalnız su eklendiğinde çözünenin kütlesi değişmiyorsa yüzde düşer.",
     activity: { figureTitle: "Kütlece yüzde çözeltinin payıdır", instructions: "Çözünen ve su kütlelerini ayır. Yüzdeyi hesaplarken toplam kabın hangi parçalarını topladığını söyle." },
+    relatedActivity: {
+      figureTitle: comparedSolutionsTitle,
+      instructions: "Bekçinin üç eşit kütleli kabı var. Ortadaki kap hangi örnekten derişik, hangisinden daha seyreltik?",
+    },
     example: { question: "20 g tuzun tamamı 80 g suda çözülüyor. Kütlece yüzde tuz nedir?", steps: ["Çözelti kütlesi 20 + 80 = 100 g.", "20 ÷ 100 × 100 = %20."] },
     challenge: {
       title: "İkinci Tuz Tartısı",
@@ -66,6 +72,10 @@ export const academyTytSolutionsAcids = [
     ],
     method: "Ayırma yöntemi karışımın özelliğine ve hedef ürüne göre seçilir. Uçucu çözücü ile uçucu olmayan çözünende damıtma çözücünün buharını yoğunlaştırır. Süzme, tanecikleri çözünmüş bir tuzu sudan ayırmaz.",
     activity: { figureTitle: "Ayırma hedefini önce seç", instructions: "Çözücüyü toplamak ve katıyı elde etmek için seçilen yöntemleri karşılaştır. Her birinde hangi maddenin nerede kaldığını izle." },
+    relatedActivity: {
+      figureTitle: brineThresholdTitle,
+      instructions: "Kulenin iki kabı aynı basınçta. Tuzlu su saf suya göre hangi sıcaklıkta kaynamaya, hangi sıcaklıkta donmaya başlıyor?",
+    },
     example: { question: "Tuzlu sudan çözünmüş tuzu katı olarak almak için hangi değişim kullanılabilir?", steps: ["Tuz uçucu değil, su buharlaşır.", "Su uzaklaşırken çözeltiden tuz kristalleri elde edilebilir."] },
     challenge: {
       title: "İkinci Çıkış Borusu",

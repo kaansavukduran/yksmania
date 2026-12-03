@@ -114,7 +114,7 @@ TYT;Kimya;Katılar / viskozite;detail-162;katilar-viskozite;112;14;7;14;7;1;4;ba
 TYT;Kimya;Buharlaşma / buhar basıncı;detail-163;buharlasma-buhar-basinci;113;9;8;9;8;1;3;buhar-kabinda-iki-yon;5;4;2;3;2;3;3
 TYT;Kimya;Kaynama , bağıl nem , sıvılar karma test;detail-164;kaynama-bagil-nem;114;10;8;10;8;1;3;zirvenin-kaynama-derecesi;7;6;2;4;2;3;3
 TYT;Tarih;Atatürkçülük ve Türk İnkılabı;detail-246;ataturkculuk-inkilap;115;11;6;11;6;3;3;inkilap-atolyesinin-egitim-panosu;2;2;0;1;0;1;1
-TYT;Kimya;Gazlar , hal değişim grafiği , plazma;detail-165;gazlar-hal-degisim-plazma;116;10;8;10;8;1;3;plazmanin-yuk-sayaci;8;8;2;5;2;4;4
+TYT;Kimya;Gazlar , hal değişim grafiği , plazma;detail-165;gazlar-hal-degisim-plazma;116;11;8;11;8;1;3;plazmanin-yuk-sayaci;8;8;2;5;2;5;5
 TYT;Türkçe;Edat / bağlaç / ünlem;detail-256;edat-baglac-unlem;117;10;5;10;5;1;4;ile-ajani-iki-gorevde;4;4;0;0;0;0;0
 TYT;Biyoloji;Eşeyli Üreme;detail-24;eseyli-ureme;118;9;6;9;6;1;5;zigot-gisesinin-takim-defteri;4;3;0;1;0;1;1
 TYT;Biyoloji;Kalıtıma Giriş;detail-25;kalitima-giris;119;9;6;9;6;1;5;lokus-kutuphane-numarasi;5;5;0;1;0;1;1
@@ -192,8 +192,8 @@ TYT;Kimya;Safsızlık problemleri;detail-181;safsizlik-problemleri;190;9;6;9;6;1
 AYT;Fizik;Bağıl hareket;detail-359;bagil-hareket;191;9;4;9;4;1;4;hareketli-peronun-sifir-kamerasi;5;5;0;1;0;0;0
 TYT;Kimya;Atom kütlesi hesaplama problemleri;detail-182;atom-kutlesi-hesaplari;192;9;7;9;7;1;2;izotop-kefelerinin-oylamasi;4;4;1;2;1;2;2
 TYT;Kimya;Kimyasal hesaplamalar karışım problemleri;detail-183;tepkimeli-karisim;193;9;6;9;6;1;4;iki-gazin-bilet-denetimi;5;5;0;1;0;1;1
-TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;10;7;10;7;1;5;korsan-suspansiyonun-lambasi;8;8;1;3;1;4;4
-TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;9;6;9;6;1;4;tuz-kulesinin-yuzde-defteri;7;7;0;1;0;1;1
+TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;11;7;11;7;1;5;korsan-suspansiyonun-lambasi;8;8;1;3;1;5;5
+TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;10;7;10;7;1;4;tuz-kulesinin-yuzde-defteri;8;8;1;2;1;2;2
 AYT;Fizik;Nehir problemleri;detail-360;nehir-problemleri;196;8;4;8;4;1;3;nehir-biletinin-iki-rotasi;4;4;0;0;0;0;0
 TYT;Matematik;Veri Analizi (İstatistik);detail-225;veri-analizi;197;16;9;16;9;1;3;ortanca-bilet-kuyrugu;6;6;1;2;1;1;1
 TYT;Coğrafya;İç kuvvetler;detail-47;ic-kuvvetler;198;9;6;9;6;1;3;sarsinti-postasinin-dik-izi;7;5;0;1;0;1;1
@@ -206,7 +206,7 @@ AYT;Biyoloji;Endokrin Sistem Tiroit;detail-293;endokrin-tiroit;204;10;4;10;4;1;4
 TYT;Coğrafya;Dış kuvvetler Karstik şekiller;detail-51;karstik-sekiller;205;8;4;8;4;1;1;magara-avizesinin-taban-ikizi;3;3;0;0;0;0;0
 TYT;Coğrafya;Rüzgar ve buzul;detail-52;ruzgar-ve-buzul;206;8;4;8;4;1;2;moren-kuryesinin-kayip-tasiyicisi;4;3;0;0;0;0;0
 TYT;Coğrafya;Dalga ve Akıntılar - Kıyı tipleri;detail-53;dalga-akinti-kiyi-tipleri;207;8;4;8;4;1;2;kiyi-baginin-iki-ucu;4;4;0;0;0;0;0
-TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;16;6;16;6;1;6;damitma-kulesinin-secimi;6;6;0;1;0;1;1
+TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;17;6;17;6;1;6;damitma-kulesinin-secimi;7;7;0;2;0;2;2
 TYT;Kimya;Asit baz ve tuzlar genel özellikler;detail-187;asit-baz-tuz-ozellikleri;209;13;6;13;6;1;5;turnusol-kontesinin-uc-kabi;5;5;0;1;0;1;1
 TYT;Kimya;Asit baz tepkimeleri;detail-188;asit-baz-tepkimeleri;210;13;6;13;6;1;4;notrlesme-masasinin-seyircileri;6;6;0;1;0;1;1
 AYT;Fizik;Newton hareket yasaları;detail-361;ayt-newton-hareket-yasalari;211;10;4;10;4;2;1;makara-bekcisinin-tek-denklemi;5;5;0;0;0;0;0

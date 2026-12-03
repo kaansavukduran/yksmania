@@ -7,6 +7,7 @@ import { waterVaporPressureExample } from "../src/learning/mebiWaterVaporPressur
 import { crystalPhotoSupplements } from "../src/learning/mebiCrystalSamples";
 import { mebiChangeSupplements } from "../src/learning/mebiChangeExamples";
 import { describe, expect, it } from "vitest";
+import { pureWaterPhaseEnergySupplement } from "../src/learning/mebiWaterComparisons";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -47,9 +48,11 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       const raw = lessonGuides.get(id)!;
       expect(raw, id).toBeDefined();
       const shown = studyGuide(id)!;
-      const later = id === "fiziksel-kimyasal-degisimler" ? mebiChangeSupplements : id === "katilar-viskozite" ? crystalPhotoSupplements : [];
+      const later = id === "fiziksel-kimyasal-degisimler" ? mebiChangeSupplements
+        : id === "katilar-viskozite" ? crystalPhotoSupplements
+          : id === "gazlar-hal-degisim-plazma" ? [pureWaterPhaseEnergySupplement] : [];
       const laterTitles = later.map(({ title }) => title);
-      const laterExamples = later.flatMap(({ examples }) => examples ?? []);
+      const laterExamples = later.flatMap((supplement) => "examples" in supplement ? supplement.examples ?? [] : []);
       const sections = shown.sections.slice(0, shown.sections.length - later.length);
       const shownExamples = shown.examples.slice(0, shown.examples.length - laterExamples.length);
       expect(shown.sections.slice(sections.length).map(({ title }) => title)).toEqual(laterTitles);

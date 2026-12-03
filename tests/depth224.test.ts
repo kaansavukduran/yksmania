@@ -1,5 +1,7 @@
 import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
 import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "../src/learning/mebiAqueousParticles";
+import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "../src/learning/mebiComparedSolutions";
+import { brineThresholdTable, brineThresholdTitle, waterConductivityTable, waterConductivityTitle } from "../src/learning/mebiWaterComparisons";
 import { landWaterPollutionExample } from "../src/learning/mebiLandWaterPollution";
 import { pollutionPreventionExample } from "../src/learning/mebiPollutionPrevention";
 import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
@@ -22,6 +24,7 @@ import {
 
 const sourceExamples: Partial<Record<string, readonly (typeof acidDepositionExample)[]>> = {
   "karisim-sinif-cozunme": [aqueousExample],
+  "cozelti-derisimi": [comparedSolutionsExample],
   "su-hayat-cevre": [waterStockExample, conservationExample, waterHardnessExample],
   "doga-ve-kimya": [acidDepositionExample, landWaterPollutionExample, pollutionPreventionExample],
 };
@@ -93,8 +96,17 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
           expect.objectContaining({ title: purityPhasesTitle, table: purityPhasesTable }),
           expect.objectContaining({ title: mixtureSizeTitle, figureTitle: mixtureSizeTitle, table: mixtureSizeTable }),
           expect.objectContaining({ title: aqueousParticlesTitle, figureTitle: aqueousParticlesTitle, table: aqueousTable, examples: [aqueousExample] }),
+          expect.objectContaining({ title: waterConductivityTitle, table: waterConductivityTable }),
           supplement,
         ]);
+      } else if (id === "cozelti-derisimi") {
+        expect(theorySupplements[id]).toEqual([expect.objectContaining({
+          title: comparedSolutionsTitle, figureTitle: comparedSolutionsTitle, table: comparedSolutionsTable, examples: [comparedSolutionsExample],
+        }), supplement]);
+      } else if (id === "koligatif-ayirma") {
+        expect(theorySupplements[id]).toEqual([expect.objectContaining({
+          title: brineThresholdTitle, figureTitle: brineThresholdTitle, table: brineThresholdTable,
+        }), supplement]);
       } else expect(theorySupplements[id]).toHaveLength(1);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
