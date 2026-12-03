@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
+import { floodMapExample, floodMapTitle } from "../src/learning/floodMapLayers";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
@@ -31,32 +32,41 @@ describe("TYT Coğrafya depth 0.231", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(raw.sections.some(({ table }) => table !== undefined), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
+      const hasFloodMap = id === "harita-bilgisi";
+      const appendedTitles = hasFloodMap ? [added.title, floodMapTitle] : [added.title];
+      const appendedExamples = hasFloodMap ? [...examples, floodMapExample] : [...examples];
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appendedTitles);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
-      expect(last.title).toBe(added.title);
-      expect(last.figureTitle).toBe(added.title);
+      const scaleOrDepthSection = shown.sections[raw.sections.length]!;
+      expect(scaleOrDepthSection.title).toBe(added.title);
+      expect(scaleOrDepthSection.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
-      expect(last.paragraphs).toEqual(added.paragraphs);
-      expect(last.table?.layout).toBe("table");
-      expect(last.table!.rows.length).toBeGreaterThanOrEqual(5);
-      expect(last.table!.rows.length).toBeLessThanOrEqual(8);
-      expect(last.table!.headers.length).toBeLessThanOrEqual(5);
-      expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples).toHaveLength(raw.examples.length + 2);
-      expect(theorySupplements[id]).toEqual([added]);
+      expect(scaleOrDepthSection.paragraphs).toEqual(added.paragraphs);
+      expect(scaleOrDepthSection.table?.layout).toBe("table");
+      expect(scaleOrDepthSection.table!.rows.length).toBeGreaterThanOrEqual(5);
+      expect(scaleOrDepthSection.table!.rows.length).toBeLessThanOrEqual(8);
+      expect(scaleOrDepthSection.table!.headers.length).toBeLessThanOrEqual(5);
+      expect(scaleOrDepthSection.table!.rows.every((row) => row.length === scaleOrDepthSection.table!.headers.length)).toBe(true);
+      expect(shown.examples).toEqual([...raw.examples, ...appendedExamples]);
+      expect(theorySupplements[id]).toHaveLength(appendedTitles.length);
+      expect(theorySupplements[id]?.[0]).toBe(added);
+      if (hasFloodMap) {
+        expect(theorySupplements[id]?.[1]).toMatchObject({
+          title: floodMapTitle,
+          figureTitle: floodMapTitle,
+          examples: [floodMapExample],
+        });
+      }
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
-      expect(sheetSection.title).toBe(added.title);
-      expect(sheetSection.table).toBe(last.table);
+      expect(sheet.sections.slice(-appendedTitles.length).map(({ title }) => title)).toEqual(appendedTitles);
+      const sheetSection = sheet.sections.at(-appendedTitles.length)!;
+      expect(sheetSection.table).toBe(scaleOrDepthSection.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheetText(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-appendedExamples.length).map(({ title }) => title)).toEqual(appendedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-appendedExamples.length)).toEqual(appendedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const field of [example.title, example.prompt, example.strategy, example.answer, example.check, example.pitfall]) expect(field.trim().length).toBeGreaterThan(10);

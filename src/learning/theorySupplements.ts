@@ -1,3 +1,4 @@
+import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
 import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
 import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
@@ -302,6 +303,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: interpretationBranchesTitle,
     paragraphs: [],
     workedStep: { title: interpretationBranchesExample, index: 1 },
+  }, {
+    title: "Yorum nedenleri birlikte çalışabilir",
+    figureTitle: interpretationCausesTitle,
+    paragraphs: [],
+    workedStep: { title: interpretationCausesExample, index: 1 },
   }],
   "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
   "tyt-mat-uslu-sayilar-kaynak-039": [...powersSourceSupplements, {
@@ -1249,7 +1255,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [conditioningExample],
   }],
-  "harita-bilgisi": [{
+  "harita-bilgisi": [...depth231Supplements["harita-bilgisi"], {
     title: floodMapTitle,
     figureTitle: floodMapTitle,
     table: floodMapTable,

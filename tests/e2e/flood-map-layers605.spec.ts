@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { floodMapTitle } from "../../src/learning/floodMapLayers";
+import { scaleSection231 } from "../../src/learning/depth231";
 import { learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -13,6 +14,10 @@ test("examines geographic shapes and flood overlap in both offline subjects", as
   for (const [id, topic] of [["harita-bilgisi", "detail-76"], ["afetler-risk", "detail-73"]]) {
     for (const [route, root] of [[`./#/lesson?id=${id}`, ".guide-section"], [`./#/cheatsheets?topic=${topic}`, ".cheat-section"]]) {
       await page.goto(route);
+      if (id === "harita-bilgisi") {
+        const scale = page.locator(`${root} figure[data-section-figure="${scaleSection231.title}"]`);
+        await expect(scale.getByRole("img")).toBeVisible();
+      }
       const scope = `${root} figure[data-section-figure="${floodMapTitle}"]`;
       const figure = page.locator(scope);
       await expect(figure.getByRole("img")).toBeVisible();
