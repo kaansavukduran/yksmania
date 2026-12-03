@@ -1,5 +1,7 @@
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
+import { mathStudySheetFigures } from "./mathStudySheetFigures";
 import { theorySupplements } from "./theorySupplements";
+import { tytTurkishStudySheetFigures } from "./tytTurkishStudySheetFigures";
 import type { RecallEntry } from "./guides/types";
 import { probabilitySheet036 } from "./probabilitySource036";
 import { statisticsSource037QuickText } from "./statisticsSource037Revision";
@@ -486,6 +488,10 @@ export const builtInCheatSheets = new Map<string, CheatSheet>(
 
 // Published additions are shown in the reader without changing the original
 // catalog snapshot used by the existing preservation checks.
+const reviewedSheetFigureTitles = new Map<string, string>(
+  [...tytTurkishStudySheetFigures, ...mathStudySheetFigures].map(([topicId, , title]) => [topicId, title]),
+);
+
 export function studyCheatSheet(topicId: string): CheatSheet | undefined {
   const storedSheet = builtInCheatSheets.get(topicId);
   const lessonId = storedSheet?.lessonId;
@@ -496,12 +502,17 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
     : undefined;
   const sheet = guide ? lessonSheet(lessonId, guide) : storedSheet;
   const supplements = theorySupplements[lessonId];
-  if (sheet && supplements) {
-    let sections = sheet.sections;
+  const reviewedFigure = reviewedSheetFigureTitles.get(topicId);
+  if (sheet && (supplements || reviewedFigure)) {
+    let sections = reviewedFigure ? sheet.sections.map((section) =>
+      section.title === reviewedFigure && !section.figureTitle
+        ? { ...section, figureTitle: reviewedFigure }
+        : section,
+    ) : sheet.sections;
     let examples = sheet.examples;
     let cautions = sheet.cautions;
     let recall = sheet.recall;
-    for (const { title, figureTitle, summary, appendSection, sheetTitle = title, workedStep, tableLayout, table, examples: extra, recall: extraRecall } of supplements) {
+    for (const { title, figureTitle, summary, appendSection, sheetTitle = title, workedStep, tableLayout, table, examples: extra, recall: extraRecall } of supplements ?? []) {
       if (extra) {
         examples = [...examples, ...extra.map(cheatExample)];
         cautions = [...cautions, ...extra.map(({ pitfall }) => pitfall)];

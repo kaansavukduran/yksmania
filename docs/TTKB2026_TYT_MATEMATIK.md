@@ -135,3 +135,7 @@ Sayı Problemleri’nde dört tam haftadan artan günler, birikimin ilk hedef g�
 Kutuların parçaları ve stokları seçilerek iki ekibe aynı planın yetip yetmediği görülür. Fiş gruplarında, grup büyüklüğüne eşit sayılı fiş ve 13 hedef toplamı birlikte denetlenir. İki uçlu kutu sırasında ise geçen kişi için başlangıç kutusu sayılmaz. Başlangıç ucu değiştirildiğinde yönler ve numaralar ters döner, bulunan renkler korunur. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-problemleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-210) · [2025 TYT bağlantıları](OSYM_SAYACI.md#2025-tyt-kutu-grup-ve-yol-problemleri)
 
 0.572.0 adayı 18 dosyada 3.496 birim kontrolünü ve üç normal Chromium akışını geçti. İki renkli 128 sıra ve iki yön ayrı tarandı. Üç model, ders ve Kopya Kağıdı’nda 320 pikselde klavyeyle ve çevrimdışı açıldı. Şekil kontrolleri not, puan veya öğrenme kaydı oluşturmadı.
+
+## Tek-çift ve faktöriyel Kopya Kağıdı görselleri
+
+Tek ve çift birimlerin ikişer eşlenmesi ile faktöriyelde azalan seçimler ayrı Kopya Kağıdı bölümlerinde açılır. Daha önce yayımlanan negatif sayı paritesi, sondaki sıfır tabloları ve çözümlü örnekler korundu. Asal sayılar kaynak kağıdındaki mevcut elek, tek kontrol grubu olarak çevrimdışı 15 asal sayıyı bulur. 49’un 7 ile elenmesi ve 1’in ayrı durumu klavyeyle denendi. Yeniden açılışta elek adımı korunur. [Konu kapsamı](KONU_KAPSAMI.md)
