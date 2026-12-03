@@ -524,6 +524,10 @@ for (const restored of restoredCases) {
           typeof (await stored(page))?.explorations[restored.key]?.[field],
       )
       .toBe(typeof record[field]);
+    // The feedback appears immediately. Reload only after the write is acknowledged.
+    await expect(page.locator(".save-status")).toContainText(
+      "Bu cihazda kaydedildi",
+    );
     const repaired = (await stored(page))!.explorations[restored.key];
     await page.reload();
     if (restored.revealedText)
