@@ -1,8 +1,8 @@
 {
-  "version": "0.605.0",
+  "version": "0.606.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Harita Bilgisi ve Afetler derslerinde yapı noktalarını, yol çizgilerini ve taşkın alanını aç. Alan büyüyünce hangi yerlerin ve yolların çakıştığını çizim ve tabloda izle.",
-    "en": "Toggle place, route, and flood layers in geography and disaster lessons. Change the flood zone and inspect the affected places and roads in the map and its readout."
+    "tr": "ÖSYM sıklık haritası, dokuz geçmiş TYT Matematik sorusunu ilgili AYT dersi ve resmî soru sayfasıyla birlikte gösterir. İlgili dersine bağlı soru kaydı eksik gösterilmez.",
+    "en": "The exam archive groups nine historical TYT Mathematics questions with the related AYT lessons and verified official booklet pages."
   }
 }
