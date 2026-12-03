@@ -21,6 +21,46 @@ const registrationAttempts = (page: Page) => page.evaluate(
   () => (window as Window & { workerRegistrationAttempts?: number }).workerRegistrationAttempts,
 );
 
+test("Today reports offline readiness only after the first worker takes control", async ({ page, context }) => {
+  const stylesheet = Promise.withResolvers<void>();
+  const install = Promise.withResolvers<void>();
+  await context.route(/\/assets\/index-[^/]+\.css$/, async (route) => {
+    if (route.request().serviceWorker()) {
+      install.resolve();
+      await stylesheet.promise;
+    }
+    await route.continue();
+  });
+
+  const footer = page.locator(".hero-foot");
+  const connection = page.locator(".connection");
+  try {
+    await page.goto("./#/today");
+    await install.promise;
+    expect(await page.evaluate(() => navigator.serviceWorker.controller)).toBeNull();
+    await expect(footer).toContainText("Çevrimdışı hazırlık tamamlanmadı");
+    await expect(connection).toHaveText("Bağlantı var");
+    await context.setOffline(true);
+    await expect(connection).toHaveText("Bağlantı yok");
+    await context.setOffline(false);
+
+    await page.goto("./#/settings");
+    await setThemePreference(page, "light");
+    await page.getByRole("button", { name: "Bugün", exact: true }).click();
+    await expect(footer).toContainText("Çevrimdışı hazırlık tamamlanmadı");
+  } finally {
+    stylesheet.resolve();
+  }
+
+  await expect(footer).toHaveText(/ · Çevrimdışı hazır$/, { timeout: 15_000 });
+  expect(await page.evaluate(() => navigator.serviceWorker.controller?.state)).toBe("activated");
+  await context.setOffline(true);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(footer).toHaveText(/ · Çevrimdışı hazır$/);
+  await expect(connection).toHaveText("Çevrimdışı çalışıyor");
+  expect((await storage(page)).settings.theme).toBe("light");
+});
+
 test("a failed initial worker registration recovers without reloading the app", async ({ page, context }) => {
   await rejectInitialRegistrations(page, 1);
   const originalNavigation = await page.goto("./#/settings");

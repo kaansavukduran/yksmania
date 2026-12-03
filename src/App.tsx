@@ -155,6 +155,11 @@ export default function App() {
   const startLock = useRef(false);
   const [route, setRoute] = useState(() => location.hash.slice(1) || "/today");
   const [online, setOnline] = useState(navigator.onLine);
+  const webHosted = !Capacitor.isNativePlatform() &&
+    ["http:", "https:"].includes(location.protocol);
+  const [offlineAvailable, setOfflineAvailable] = useState(
+    () => !webHosted || navigator.serviceWorker?.controller?.state === "activated",
+  );
   const [menu, setMenu] = useState(false);
   const [mobile, setMobile] = useState(
     () => matchMedia("(max-width:850px)").matches,
@@ -165,6 +170,24 @@ export default function App() {
     media.addEventListener("change", listener);
     return () => media.removeEventListener("change", listener);
   }, []);
+  useEffect(() => {
+    const workers = webHosted ? navigator.serviceWorker : undefined;
+    if (!workers) return;
+    let controller: ServiceWorker | null = null;
+    const updateReadiness = () => setOfflineAvailable(controller?.state === "activated");
+    const watchController = () => {
+      controller?.removeEventListener("statechange", updateReadiness);
+      controller = workers.controller;
+      controller?.addEventListener("statechange", updateReadiness);
+      updateReadiness();
+    };
+    workers.addEventListener("controllerchange", watchController);
+    watchController();
+    return () => {
+      workers.removeEventListener("controllerchange", watchController);
+      controller?.removeEventListener("statechange", updateReadiness);
+    };
+  }, [webHosted]);
   useEffect(() => {
     if (!menu) return;
     const onKey = (event: KeyboardEvent) => {
@@ -357,10 +380,7 @@ export default function App() {
       {confirmationDialog}
       <ExamDeadlineWatcher />
       <TrophyToasts />
-      {!Capacitor.isNativePlatform() &&
-        ["http:", "https:"].includes(location.protocol) && (
-          <WebUpdates onReady={updateCallback} />
-        )}
+      {webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
       <a
         className="skip-link"
         href="#main-content"
@@ -473,7 +493,7 @@ export default function App() {
             </span>
             <span className="connection">
               {online ? <Wifi size={15} /> : <WifiOff size={15} />}
-              <span>{t(online ? "online" : "offline")}</span>
+              <span>{t(online ? "online" : offlineAvailable ? "offline" : "noConnection")}</span>
             </span>
           </div>
         </header>
@@ -512,6 +532,7 @@ export default function App() {
         >
           {path === "/today" ? (
             <Today
+              offlineAvailable={offlineAvailable}
               start={(l, r) => {
                 void start(l, r);
               }}
@@ -635,6 +656,7 @@ export default function App() {
             />
           ) : (
             <Today
+              offlineAvailable={offlineAvailable}
               start={(l) => {
                 void start(l);
               }}

@@ -25,9 +25,11 @@ import { DailyStudyPlans } from "../components/StudyPlanning";
 import { studyPlan, completionDates, studyTopics } from "../domain/studyPlan";
 import { academyEpisodeHref, academyJourney } from "../learning/academyJourney";
 export function Today({
+  offlineAvailable,
   start,
   navigate,
 }: {
+  offlineAvailable: boolean;
   start: (lesson: Lesson, reviewId?: string) => void;
   navigate: (route: string) => void;
 }) {
@@ -112,7 +114,7 @@ export function Today({
             </p>
           )}
           <p className="hero-foot small">
-            {contentCounts.readyLessons} {t("readyLessonCount")} · {contentCounts.originalQuestions} {t("originalQuestions")} · {t("available")}
+            {contentCounts.readyLessons} {t("readyLessonCount")} · {contentCounts.originalQuestions} {t("originalQuestions")} · {t(offlineAvailable ? "available" : "offlinePending")}
           </p>
         </div>
         <div className="hero-art">
