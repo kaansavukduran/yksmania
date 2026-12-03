@@ -1,3 +1,4 @@
+import { intentEvidenceFigure, intentEvidenceTitle } from "../intentEvidence";
 import type { FigureDef } from "./figureKit";
 import { flowFig, quadFig, tableFig, treeFig } from "./turkishFigures060Kit";
 
@@ -237,6 +238,7 @@ export const religionFigures061Worship: Record<string, Record<string, FigureDef>
     "Efâlimükellefin: davranışların hüküm dili": rulings,
     "Farzıkifaye: ortak sorumluluk": kifaye,
     "Niyet, ihlas ve riya": intent,
+    [intentEvidenceTitle]: intentEvidenceFigure,
   },
   "din-ve-islam": {
     "Üç âlimin tanımını karşılaştır": definitions,

@@ -1,6 +1,7 @@
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
+import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
 import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
@@ -333,6 +334,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       check: "Şekilde açılan bölüm ilerlerken RNA’nın sol 5′ ucu kalır, sağdaki 3′ ucu büyür.",
       pitfall: "Kalıbın okunma yönüyle ürünün yazılma yönünü aynı sanmak.",
     }],
+  }],
+  "islam-ve-ibadet": [{
+    title: "Niyet, ihlas ve riya",
+    figureTitle: "Niyet, ihlas ve riya",
+    paragraphs: [],
+    summary: "Önce görülen eylemi yaz. Metin amaç cümlesi veriyorsa onu kullan, vermiyorsa niyet hanesini açık bırak.",
+    table: intentEvidenceTable,
+  }, {
+    title: "Eksik niyet verisi sonradan gelirse",
+    figureTitle: intentEvidenceTitle,
+    paragraphs: [],
+    workedStep: { title: "Eksik niyet verisi sonradan gelirse", index: 1 },
   }],
   "turklerin-islamiyeti-kabulu": [regionalRuleSupplement],
   "islam-dusuncesinde-mezhepler": [{

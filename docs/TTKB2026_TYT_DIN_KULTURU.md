@@ -54,3 +54,7 @@
 ## Yorum farklılığının altı nedeni
 
 0.617.0 adayında 10.5.2’deki insan unsuru, sosyal, kültürel, coğrafi, siyasi ve dinî metinle ilgili nedenler altı özgün örneğe bağlandı. Her seçim koşulu, doğrudan etkisini ve yorum sonucunu ayrı gösterir. Şehir adı tek başına coğrafi açıklama sağlamaz. Çevrenin uygulamayı nasıl etkilediği örnekte ayrıca gösterilir. 2026 TYT Sosyal Bilimler 20’nin fiziksel sayfası 23, basılı sayfası 21 ve fiziksel 45’teki anahtarı D. Model derste ve ayrı Kopya Kağıdı’nın çözümünde çevrimdışı doğrulandı. [TTKB fiziksel 62](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=62) · [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=23) · [Öğrenci akışı](../tests/e2e/interpretation-causes617.spec.ts)
+
+## İslam ve ibadet · eylem ile niyet kanıtı
+
+TTKB’nin fiziksel ve basılı 55. sayfasındaki 9.3.4, ibadetlerin temel ilkeleri içinde niyet ve ihlası ele alır. Aynı sahil temizliği eylemini anlatan iki özgün örnekten yalnız ikincisi amaç cümlesi içerir. Ders ve Kopya Kağıdı tablosu görülen eylemi, niyet bilgisini ve metinden çıkarımı ayrı sütunlarda gösterir. Çözümlü örnek ile Aion’un niyet hikâyesinde oklarla bağlanan üç kutunun değişimini klavyeyle izlemek mümkün. 320 px çevrimdışı akışta şekil keşfi öğrenme kaydı üretmedi. [TTKB 9.3.4](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=55)

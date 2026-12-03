@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { intentEvidenceTitle } from "./intentEvidence";
 
 export const academyTytReligionPractice = [
   {
@@ -13,6 +14,10 @@ export const academyTytReligionPractice = [
     ],
     method: "DKAB dersinde niyet, bir eylemin ne amaçla yapıldığıyla ilgilidir. İhlas, ibadette samimiyeti ve Allah'ın rızasını gözetmeyi anlatır. Riya, insanlara gösteriş yapmayı öne çıkarır. Birinin niyetine dışarıdan kesin hüküm vermek yerine soruda açıkça verilen amacı yorumla.",
     activity: { figureTitle: "Niyet, ihlas ve riya", instructions: "Niyet, ihlas ve riya hakkındaki açıklamaları aç. Eylemin dış görünüşü aynıyken amacı hangi bilgi değiştirir?" },
+    relatedActivity: {
+      figureTitle: intentEvidenceTitle,
+      instructions: "Sayıcı sahili temizleyen kişiyi iki kez kaydetti. İkinci kayda hangi bilgi eklendiğini şekil üzerinde izle.",
+    },
     example: { question: "Bir kişi bağışı yalnız kendi adının övülmesi için yaptığını söylüyor. Verilen amaç hangi kavramla ilişkilidir?", steps: ["Eylem bağış yapmaktır. Övgü isteği verilen amaçtır.", "İnsanlara gösteriş amacı, derste riya ile ilişkilendirilir."] },
     challenge: {
       title: "İkinci Niyet Fişi",
