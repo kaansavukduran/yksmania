@@ -1,4 +1,6 @@
 import { ang, ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
+import { hillContactTitle } from "../hillContactEvidence";
+import { hillContactFigure } from "./hillContactEvidenceFigure";
 
 /*
  * AYT Fizik. Uniform circular motion with tangent velocity and inward
@@ -235,7 +237,10 @@ const projectileAngles: FigureDef = {
 
 export const physicsFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "egik-atis": { "45° ve tamamlayıcı açılar nerede geçerli?": projectileAngles },
-  "cembersel-hareket": { "İvme içe bakar, büyüklüğü sabit olabilir": circular },
+  "cembersel-hareket": {
+    "İvme içe bakar, büyüklüğü sabit olabilir": circular,
+    [hillContactTitle]: hillContactFigure,
+  },
   "basit-harmonik-hareket": { "Çembersel hareketin izdüşümü": shm },
   "elektromanyetik-induksiyon": { "Lenz yasası alanı değil değişimi karşılar": lenz },
   "fotoelektrik-olay": { "Kmax-f grafiği": photo },

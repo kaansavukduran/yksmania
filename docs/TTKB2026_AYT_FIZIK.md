@@ -170,3 +170,9 @@ Uygulamadaki 40 N ağırlıklı örnekte, açı 15° ile 75° arasında değişi
 2026 AYT Fen Bilimleri 7’nin fiziksel 41. (basılı 39.) sayfasında direnç, sığaç ve bilinmeyen eleman tek çevrimde çizilir. Şıklar ayrı devre sembollerinden oluşur. Sığacı dengeleyen bobin B seçeneğidir. Fiziksel 50. sayfadaki anahtar B’yi doğrular. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=41) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
 
 Özgün alıştırmada verilen elemanlar direnç ile bobin, aranan eleman sığaçtır. Devre şekli kökte, beş sembol kendi şıkkındadır. Ayrı ipucu reaktansların işaretini düşünmeye çağırır. Çözüm, verilenleri, rezonans koşulunu ve şıkların davranışını sırayla gösterir. 320 pikselde büyük yazıyla etiket sınırları, klavye, çevrimdışı açılış ve yardım seviyesinin yeniden yüklemede korunması denendi. [Tarayıcı denetimi](../tests/e2e/series-circuit-choices645.spec.ts)
+
+## Tümsek tepesinde temas ve merkezcil ivme
+
+2026 AYT Fen Bilimleri 8’in fiziksel 41. (basılı 39.) sayfası, tepe noktasındaki aracı, teğet sürati ve 50 m yarıçapı gösterir. 10 m/s süratte merkeze doğru ivme 2 m/s² olur. g = 10 m/s² ise aracın yola uyguladığı kuvvetin ağırlığına oranı 4/5 çıkar. Fiziksel 50. sayfadaki cevap A. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=41) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+Ders ve Kopya Kağıdı’ndaki özgün 15 m/s örneği oranı 0,55 bulur. Sürat 25 m/s’ye yükseltilince yolun araca normal kuvveti kaybolur. Model yolun aracı çember boyunca aşağı çektiğini varsaymaz. Altı sürat konumu, dar ekran, klavye, büyük yazı ve çevrimdışı yeniden yükleme denendi. [Tarayıcı denetimi](../tests/e2e/hill-contact646.spec.ts)
