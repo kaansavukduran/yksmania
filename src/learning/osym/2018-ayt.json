@@ -833,7 +833,8 @@
   "trap": "Asılı yükle çekmeyi doğrudan kuvvet uygulamakla aynı sayıp ivmeleri eşit almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -852,7 +853,8 @@
   "trap": "Zıt yönlü hız ve ivmeyi paralel saymayıp yalnız aşağı yönlü durumu seçmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2018,
@@ -871,7 +873,8 @@
   "trap": "Hafif olanın daha büyük momentum ya da itme kazandığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2018,
@@ -890,7 +893,8 @@
   "trap": "Kol uzunluklarını kullanıp torku kolla orantılı hesaplamak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2018,
@@ -909,7 +913,8 @@
   "trap": "İp uzunluğunun açıyı etkilediğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2018,
@@ -928,7 +933,8 @@
   "trap": "Sabit kuvvet altında çubuğun sabit hızla gideceğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2018,
@@ -947,7 +953,8 @@
   "trap": "Doğru akımla da sarım oranına göre gerilim indükleneceğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2018,
@@ -966,7 +973,8 @@
   "trap": "Net kuvveti hareket yönünde ya da ağırlık yönünde sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2018,
@@ -985,7 +993,8 @@
   "trap": "Yakın noktada açısal momentumun da büyüdüğünü sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2018,
@@ -1004,7 +1013,8 @@
   "trap": "Sarkaç periyodunda kütleyi de hesaba katmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2018,
@@ -1023,7 +1033,8 @@
   "trap": "Radyodan ses geldiği için yayının ses dalgasıyla taşındığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 41
  },
  {
   "y": 2018,
@@ -1042,7 +1053,8 @@
   "trap": "Tepkimeye giren iki çekirdeğin kendi aralarındaki kararlılık sırasını da şart sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2018,
@@ -1061,7 +1073,8 @@
   "trap": "Eğimin metalden metale değiştiğini ya da dalga boyunu verdiğini sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2018,
@@ -1080,7 +1093,8 @@
   "trap": "Zararlılığı daha büyük hız ya da dalga boyuna bağlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 41
  },
  {
   "y": 2018,
@@ -1099,7 +1113,8 @@
   "trap": "Atom numarası büyük olanın yarıçapı da büyüktür diye sıralamak.",
   "form": "sıralama",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2018,
@@ -1141,7 +1156,8 @@
   "trap": "Ağır gazın ortalama kinetik enerjisini de büyük sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2018,
@@ -1160,7 +1176,8 @@
   "trap": "Derişimin değişmediğini sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2018,
@@ -1179,7 +1196,8 @@
   "trap": "Isı kaybını sıcaklık artışı gibi ekleyerek son sıcaklığı büyük bulmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2018,
@@ -1198,7 +1216,8 @@
   "trap": "İki derişimin aynı anda değiştiği deneyleri karşılaştırmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2018,
@@ -1217,7 +1236,8 @@
   "trap": "Bazın iki hidroksit verdiğini unutup derişimi iki katı bulmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2018,
@@ -1236,7 +1256,8 @@
   "trap": "Tepkime oranını ters yazıp düzeltmeyi yanlış yönde yapmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2018,
@@ -1255,7 +1276,8 @@
   "trap": "Anot yarı hücresinde iyon derişiminin azaldığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2018,
@@ -1274,7 +1296,8 @@
   "trap": "Amitteki azotlu ucu görüp grubu amin sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2018,
@@ -1293,7 +1316,8 @@
   "trap": "Karbona bağlı iki etil grubunu farklı sayıp yapıyı kiral sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2018,
@@ -1335,7 +1359,8 @@
   "trap": "Numaralamayı çift bağdan değil sübstitüentten başlatmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2018,
@@ -1354,7 +1379,8 @@
   "trap": "mRNA sentezinin sitoplazmada olduğunu sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2018,
@@ -1373,7 +1399,8 @@
   "trap": "Suyun parçalanmasını stromada sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2018,
@@ -1392,7 +1419,8 @@
   "trap": "Oksijen taşımayı lenf sistemine yüklemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2018,
@@ -1411,7 +1439,8 @@
   "trap": "Küçük vücutlu canlıda yüzeyden kaybın önemsiz olduğuna inanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 45
  },
  {
   "y": 2018,
@@ -1430,7 +1459,8 @@
   "trap": "Akson çapının ve miyelinin iletim hızını etkilemediğini sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2018,
@@ -1449,7 +1479,8 @@
   "trap": "Bantlı görünümü yalnız kalp kasına özgü sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2018,
@@ -1489,7 +1520,8 @@
   "trap": "Ribozomun yapısına katılmayı tRNA'ya yüklemek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2018,
@@ -1508,7 +1540,8 @@
   "trap": "Klonlama ya da yapay seçilimi gen aktarımıyla karıştırmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2018,
@@ -1527,7 +1560,8 @@
   "trap": "Su ve mineral iletimini parankimaya yüklemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2018,
@@ -1546,7 +1580,8 @@
   "trap": "Polenin tepecikte oluştuğunu sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2018,
@@ -1565,7 +1600,8 @@
   "trap": "Bir türün yoğunluğundaki sert düşüşü avlanma ya da parazitlik sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2018,
@@ -1584,6 +1620,7 @@
   "trap": "Rastgele eş seçimini de dengeyi bozan etken sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 48
  }
 ]

@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.611.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.612.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -92,10 +92,10 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | TYT Din | 45 | 45 | 0 | 0 | 0 | 1 | 0 |
 | AYT Matematik | 273 | 273 | 26 | 38 | 2 | 0 | 0 |
 | AYT Geometri | 87 | 87 | 54 | 0 | 0 | 0 | 0 |
-| AYT Fizik | 126 | 56 | 25 | 3 | 0 | 0 | 33 |
-| AYT Kimya | 117 | 54 | 3 | 2 | 1 | 0 | 15 |
-| AYT Biyoloji | 117 | 54 | 7 | 3 | 0 | 0 | 9 |
-| **Toplam** | 1844 | 1390 | 254 | 67 | 20 | 16 | 152 |
+| AYT Fizik | 126 | 126 | 53 | 5 | 3 | 0 | 0 |
+| AYT Kimya | 117 | 117 | 11 | 5 | 5 | 0 | 0 |
+| AYT Biyoloji | 117 | 117 | 9 | 9 | 1 | 0 | 0 |
+| **Toplam** | 1844 | 1586 | 292 | 78 | 28 | 16 | 95 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 

@@ -830,7 +830,8 @@
   "trap": "Hızları vektörel değil sayısal toplayıp 30 m/s bulmak ya da çıkarma yönünü ters almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2019,
@@ -849,7 +850,8 @@
   "trap": "Uçuş süresini yükseklikle doğru orantılı sanıp oranı 1/2 bulmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2019,
@@ -868,7 +870,8 @@
   "trap": "Momentum değişimini doğrudan kuvvet sanıp 800 değerini seçmek.",
   "form": "hesap",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2019,
@@ -887,7 +890,8 @@
   "trap": "Net kuvvet sıfırsa cismin durduğunu düşünüp momentumu da sıfır saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2019,
@@ -906,7 +910,8 @@
   "trap": "Yükün kürelere eşit dağıldığını sanıp birinci yargıyı doğru kabul etmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -925,7 +930,8 @@
   "trap": "Serbest düşmede tüm cisimlerin aynı ivmeyle düştüğünü düşünüp aynı yükseklik demek.",
   "form": "deney",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2019,
@@ -944,7 +950,8 @@
   "trap": "Bobinin düşük frekansta büyük direnç gösterdiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -963,7 +970,8 @@
   "trap": "Küçük yarıçaplı virajın daha güvenli olduğunu düşünmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -982,7 +990,8 @@
   "trap": "Hız arttığı için açısal momentumun da arttığını sanmak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -1001,7 +1010,8 @@
   "trap": "Eğik düzlemin ya da yer çekiminin frekansı değiştirdiğini düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2019,
@@ -1020,7 +1030,8 @@
   "trap": "Yüksek enerjili gama ışınlarının daha hızlı yayıldığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -1039,7 +1050,8 @@
   "trap": "Atom numarası artışını beta artı bozunmasıyla karıştırmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -1058,7 +1070,8 @@
   "trap": "En uzun dalga boyunu kullanıp 1,8 civarında bir değer seçmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -1077,7 +1090,8 @@
   "trap": "Antiparçacıkla ilgili ilkeyi termal kamerayla eşleştirmek.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2019,
@@ -1096,7 +1110,8 @@
   "trap": "Değerlik elektronlarını birinci katmanda sanmak ya da ikinci katmanda ml=+2 olabileceğini düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2019,
@@ -1115,7 +1130,8 @@
   "trap": "Kareyi almayı unutup oranı doğrudan mol kütlesine uygulamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2019,
@@ -1134,7 +1150,8 @@
   "trap": "Kısmi basınç için toplam hacmin de gerektiğini düşünmek.",
   "form": "deney",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2019,
@@ -1153,7 +1170,8 @@
   "trap": "Molaliteyi çözelti kütlesiyle tanımlamak ya da kilogramı grama çevirmeyi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2019,
@@ -1172,7 +1190,8 @@
   "trap": "Ters çevrilen tepkimenin entalpi işaretini değiştirmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2019,
@@ -1191,7 +1210,8 @@
   "trap": "Katsayı oranını unutup oluşum hızını doğrudan tükenme hızı almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2019,
@@ -1210,7 +1230,8 @@
   "trap": "Kuvvetli asit ile ara noktada tampon oluştuğunu düşünmek.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2019,
@@ -1229,7 +1250,8 @@
   "trap": "Katı eklemenin çözünürlüğü artırdığını düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2019,
@@ -1248,7 +1270,8 @@
   "trap": "Çinkonun demiri yükseltgediğini ya da demirin daha aktif olduğunu sanmak.",
   "form": "deney",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2019,
@@ -1267,7 +1290,8 @@
   "trap": "İyonun yükünü hesaba katmayıp kütleyi iki kat bulmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2019,
@@ -1286,7 +1310,8 @@
   "trap": "Pi bağlarındaki p orbital örtüşmesini göz ardı edip III'ü yanlış saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2019,
@@ -1305,7 +1330,8 @@
   "trap": "Aynı mol kütlesinde dallanmanın kaynama noktasını artırdığını düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2019,
@@ -1324,7 +1350,8 @@
   "trap": "Numaralandırmayı çift bağa en uzak uçtan başlatmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2019,
@@ -1343,7 +1370,8 @@
   "trap": "Fermantasyonda da kemiozmotik ATP üretimi olduğunu sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2019,
@@ -1362,7 +1390,8 @@
   "trap": "Yeşil renk görüldüğü için pigmentin yeşil ışığı soğurduğunu düşünmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2019,
@@ -1381,7 +1410,8 @@
   "trap": "Akciğer atardamarı ile toplardamarının yönünü karıştırmak.",
   "form": "sıralama",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2019,
@@ -1400,7 +1430,8 @@
   "trap": "Monosakkarit ya da amino asidin ağız ve midede oluştuğunu sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2019,
@@ -1419,7 +1450,8 @@
   "trap": "Hastalığı tiroit hormonu fazlalığıyla karıştırıp metabolizmanın arttığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 45
  },
  {
   "y": 2019,
@@ -1438,7 +1470,8 @@
   "trap": "Atık maddelerin de toplama kanalında tamamen geri emildiğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2019,
@@ -1457,7 +1490,8 @@
   "trap": "Asitliğin hemoglobinin oksijen tutma gücünü artırdığını düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2019,
@@ -1476,7 +1510,8 @@
   "trap": "Parçaları birleştiren ligaz ile nükleotit ekleyen polimerazı karıştırmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2019,
@@ -1495,7 +1530,8 @@
   "trap": "Ribozomun hiç çalışmamasını da erken sonlanma sanıp III'ü doğru kabul etmek.",
   "form": "tablo",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2019,
@@ -1514,7 +1550,8 @@
   "trap": "Giberellin eksikliğiyle cücelik ilişkisini yanlış sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2019,
@@ -1533,7 +1570,8 @@
   "trap": "Ksilemi soymuk borusuyla karıştırıp hücrelerin canlı kaldığını düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2019,
@@ -1552,7 +1590,8 @@
   "trap": "Fotosentez yapılacağını düşünüp karbondioksiti gerekli saymak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2019,
@@ -1571,6 +1610,7 @@
   "trap": "Antibiyotik direncini insan etkisi var diye yapay seçilim saymak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 47
  }
 ]

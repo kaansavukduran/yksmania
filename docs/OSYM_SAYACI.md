@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.611.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.612.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -51,10 +51,10 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 45 |
 | AYT Matematik | 273 | 183 | 90 | 0 | 273 |
 | AYT Geometri | 87 | 44 | 43 | 0 | 87 |
-| AYT Fizik | 126 | 126 | 0 | 0 | 56 |
-| AYT Kimya | 117 | 115 | 2 | 0 | 54 |
-| AYT Biyoloji | 117 | 116 | 1 | 0 | 54 |
-| **Toplam** | **1.845** | **1.700** | **136** | **9** | **1.391** |
+| AYT Fizik | 126 | 126 | 0 | 0 | 126 |
+| AYT Kimya | 117 | 115 | 2 | 0 | 117 |
+| AYT Biyoloji | 117 | 116 | 1 | 0 | 117 |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **1.587** |
 
 TYT Matematikte doğrudan ya da ortak bağı olmayan dokuz tarihsel kayıt ilgili AYT dersine bağlıdır. 0.606.0’da TYT Matematik → ÖSYM sıklık haritası bu dokuz kaydı kendi başlığı altında gösterir. Her satır resmî fiziksel soru sayfasına ve ilgili AYT dersine gider. Dersin içinde TYT’deki tarihsel görünüm açılır. Dokuz kaydın tümü 320 px ve çevrimdışı arşiv akışında bağlantılarıyla denendi. [Tarayıcı kabulü](../tests/e2e/tyt-math-historical-archive606.spec.ts)
 
@@ -130,9 +130,25 @@ Sekiz sorunun fiziksel sayfası ve Temel Matematik cevap sütunu doğrulandı. Y
 | 2024 / 29 | [33](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=33) | 31 | 43 / E | Kombinasyon, bir kişiyi sabitleme |
 | 2024 / 30 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=34) | 32 | 43 / B | Olasılık ve Kombinasyon, kısıtlı dağıtım |
 
-### Eski AYT Fen bağlantıları
+### 2018–2026 AYT Fen Bilimleri soru sayfaları
 
-Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı. 2018 ve 2021 kitapçıklarının SHA-256 değerleri kaynak kataloğunda. Diğer soruların fiziksel sayfa denetimi sürüyor. [Kaynak kataloğu](../src/data/official-booklets.json)
+126 Fizik, 117 Kimya ve 117 Biyoloji kaydının 360’ı dersine ve fiziksel kitapçık sayfasına gider. Dokuz resmî kitapçıkta 101 fiziksel sayfadaki numaralı soru girişleri ve dokuz cevap anahtarı kontrol edildi. Önceki 164 sayfa bilgisi doğrulandı ve 196 yeni bağlantı eklendi. Cevaplar, doğrudan ve ortak ders bağları korundu. [Öğrenci akışı](../tests/e2e/ayt-fen-pages612.spec.ts)
+
+| Yıl | Fiziksel soru başlangıçları | Cevap anahtarı |
+| --- | --- | --- |
+| 2018 | [37–48](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=37) | [50](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) |
+| 2019 | [37–47](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=37) | [49](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49) |
+| 2020 | [36–46](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=36) | [48](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48) |
+| 2021 | [37–47](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=37) | [49](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=49) |
+| 2022 | [38–48](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=38) | [50](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=50) |
+| 2023 | [37–48](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=37) | [50](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50) |
+| 2024 | [37–47](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=37) | [49](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49) |
+| 2025 | [37–48](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=37) | [50](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=50) |
+| 2026 | [39–48](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=39) | [50](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50) |
+
+### Eski AYT Fen bağlantılarındaki ders örnekleri
+
+Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı. 2018 ve 2021 kitapçıklarının SHA-256 değerleri kaynak kataloğunda. Bu beş örnek, tam sayfa dizinindeki ders ilişkilerini ayrıntılandırır. [Kaynak kataloğu](../src/data/official-booklets.json)
 
 | Yıl ve soru | Fiziksel PDF · cevap | Öğretim karşılığı |
 | --- | --- | --- |

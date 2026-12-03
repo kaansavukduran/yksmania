@@ -1,8 +1,8 @@
 {
-  "version": "0.611.0",
+  "version": "0.612.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2020–2026 TYT Sosyal Bilimler’de 174 fiziksel sayfa bağlantısı tamamlandı. Tarih, coğrafya, felsefe ve din soruları mevcut derslerinden resmî kitapçığa gidiyor.",
-    "en": "Complete 174 physical booklet page links for TYT Social Sciences. All 225 indexed rows open the official page from their existing subject lessons."
+    "tr": "AYT Fizik, Kimya ve Biyoloji derslerinde 2018–2026 arasındaki 360 ÖSYM soru kaydı artık doğrulanmış kitapçık sayfasına açılıyor. Ders bağlantıları ve önceki cevaplar aynı.",
+    "en": "The 360 indexed AYT Physics, Chemistry and Biology questions now link to their verified physical booklet pages. Lesson assignments and answer keys remain intact."
   }
 }

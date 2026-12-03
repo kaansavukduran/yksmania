@@ -833,7 +833,8 @@
   "trap": "Çapraz konumdaki yükün kuvvetinin iki bileşeni olduğunu unutup yalnız yatay etkileşimi düşünmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2021,
@@ -852,7 +853,8 @@
   "trap": "Ortalama hız yerine atış süratini ya da düşey bileşeni seçmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2021,
@@ -871,7 +873,8 @@
   "trap": "Aşağı doğru atılan topun daha hızlı çarpacağını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2021,
@@ -890,7 +893,8 @@
   "trap": "Dengede net torkun sıfır olduğunu unutup o niceliğin de azaldığını işaretlemek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2021,
@@ -909,7 +913,8 @@
   "trap": "Potansiyeli vektörel toplamaya çalışmak ya da aralık uç değerini olası çözüm saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2021,
@@ -928,7 +933,8 @@
   "trap": "Doğru akımda manyetik alanın sabit kalacağını düşünüp bilyenin bobine yapışık kalacağını sanmak.",
   "form": "deney",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2021,
@@ -947,7 +953,8 @@
   "trap": "Primer ve sekonder sarım oranını gerilim yerine akımla doğru orantılı sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2021,
@@ -966,7 +973,8 @@
   "trap": "Sürat sabit diye net kuvvetin ve ivmenin de sıfır olduğunu sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -985,7 +993,8 @@
   "trap": "Uydunun kütlesini değiştirmenin periyodu etkileyeceğini sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -1004,7 +1013,8 @@
   "trap": "Genliği tepe-çukur arası uzaklık olarak almak.",
   "form": "grafik",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -1023,7 +1033,8 @@
   "trap": "Kırmızı ışığın dalga boyunu yeşilden kısa sanıp saçakların daralacağını düşünmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -1042,7 +1053,8 @@
   "trap": "Nötron sayısının protondan fazla olmasını yalnız kararsızlık belirtisi sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -1061,7 +1073,8 @@
   "trap": "Yaprak açısı eşit olduğu için birini nötr kabul etmek ya da pozitif elektroskobun da boşalacağını sanmak.",
   "form": "deney",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -1080,7 +1093,8 @@
   "trap": "Laser enerjisinin yüksekliği nedeniyle füzyon gerektiğini sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -1099,7 +1113,8 @@
   "trap": "Hidrojen sülfat bileşiğinde hidrojeni ve metali hesaba katmadan basamağı yanlış bulmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -1118,7 +1133,8 @@
   "trap": "Sıcaklık azalmasını hesaba katmayıp hacmi yalnız mol oranıyla iki katına çıkarmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -1137,7 +1153,8 @@
   "trap": "Su kütlesini 100 g sanmak ya da eklenen suyu hesaba katmamak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -1156,7 +1173,8 @@
   "trap": "Molaliteyi çözelti hacmiyle hesaplayıp molariteyle karıştırmak ya da iki atomlu molekülün mol kütlesini yarım almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -1175,7 +1193,8 @@
   "trap": "Giren maddenin katsayısını 2 ile çarpmayı unutmak ya da çıkarma sırasını ters almak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -1194,7 +1213,8 @@
   "trap": "Erlendeki asit hacminin derişim hesabında gereksiz olduğunu sanmak.",
   "form": "deney",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -1213,7 +1233,8 @@
   "trap": "Toplam derece için katsayıları toplamak ya da üçüncü deneyde iki derişimin birlikte değiştiğini sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2021,
@@ -1232,7 +1253,8 @@
   "trap": "Katalizörün ürün miktarını artırdığını sanmak ya da sıkıştırmada gaz mol sayılarını yanlış saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2021,
@@ -1251,7 +1273,8 @@
   "trap": "Kütlesi artan elektrottan elektron çıktığını sanmak ya da kendiliğinden pilde potansiyeli negatif almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2021,
@@ -1270,7 +1293,8 @@
   "trap": "Süreyi dakikadan saniyeye çevirmeyi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2021,
@@ -1289,7 +1313,8 @@
   "trap": "Halkaya bağlı alkinil karbonunu sp2 yerine sp saymak ya da halka karbonlarını sp3 almak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2021,
@@ -1308,7 +1333,8 @@
   "trap": "Halkadaki karbonları sayıp üçüncül alkolü ikincil sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2021,
@@ -1327,7 +1353,8 @@
   "trap": "Halkada iki çift bağ bulunan her yapıyı aromatik saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2021,
@@ -1346,7 +1373,8 @@
   "trap": "Karbondioksit artışının kalbi yavaşlatacağını sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2021,
@@ -1365,7 +1393,8 @@
   "trap": "Sarkomerin kısalmasını iplikçiklerin kendisinin kısalması sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2021,
@@ -1404,7 +1433,8 @@
   "trap": "Verilen havadaki gaz bileşimini yalnız karbondioksitten ibaret sanan yorumu doğru kabul etmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2021,
@@ -1423,7 +1453,8 @@
   "trap": "Dizideki kodon sayısını farklı amino asit sayısına eşit sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2021,
@@ -1442,7 +1473,8 @@
   "trap": "Ezilen böcekleri gözden kaçırıp manda ile böcek ilişkisini kommensalizm sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2021,
@@ -1461,7 +1493,8 @@
   "trap": "Baz kompozisyonu farklı olduğu hâlde fosfodiester bağı sayısının da farklı olacağını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2021,
@@ -1480,7 +1513,8 @@
   "trap": "Eğrinin uzun süre yatay kaldığı popülasyonda erken ölüm oranını yüksek sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2021,
@@ -1499,7 +1533,8 @@
   "trap": "Glikolizde de FAD indirgendiğini sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2021,
@@ -1518,7 +1553,8 @@
   "trap": "Hız ya da ışık şiddeti farkının ürünün türünü değiştireceğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2021,
@@ -1537,7 +1573,8 @@
   "trap": "Spor oluşumunu mitoz sanıp ana hücreden spor oluşumunu seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2021,
@@ -1556,7 +1593,8 @@
   "trap": "Kök basıncını hatırlayıp ksilemdeki taşınmanın aktif taşımayla olduğunu sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2021,
@@ -1575,6 +1613,7 @@
   "trap": "Düşük derişimde düzenleme yapan türün her koşulda düzenleme yaptığını genellemek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  }
 ]
