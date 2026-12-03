@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { pairedConeVolumeExample, pairedConeVolumeTitle, sharpenedRodExample, sharpenedRodTitle } from "./coneVolumeTransfer";
 import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTitle } from "./circleIntersections";
 
 interface TheorySupplement {
@@ -2421,7 +2422,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Kesit alanı 144π ve uzaklık 5 ise a=12 ve R=13. Küre hacmi 8788π/3 birim³.",
     appendSection: true,
-  }, solidSupplement206, tankSupplement],
+  }, solidSupplement206, tankSupplement, {
+    title: pairedConeVolumeTitle,
+    figureTitle: pairedConeVolumeTitle,
+    paragraphs: [
+      "Dik koninin ekseninden geçen kesit bir ikizkenar üçgendir. Alt konide tepeden tabana ilerledikçe kesit yarıçapı yüksekliğe orantılı artar. Üst koni tam oturuyorsa taban yarıçapı bu kesitten gelir.",
+      "Koni hacmi πr²h/3. Yarıçap yarıya inince eş hacim için yükseklik dört katına çıkar. Yerden yüksekliği bulmak için üst koninin taban yüksekliğini de ekle.",
+    ],
+    summary: "Eş hacimli konilerde r²h sabittir. Üst tepenin yüksekliği, tabanın yüksekliği ile koni boyunun toplamıdır.",
+    examples: [pairedConeVolumeExample],
+    appendSection: true,
+  }, {
+    title: sharpenedRodTitle,
+    figureTitle: sharpenedRodTitle,
+    paragraphs: [
+      "Aynı yarıçap ve uzunluk için koni, silindirin üçte biri hacmindedir. Bir uçta silindiri koniye çevirince o parçanın üçte ikisi kadar hacim kaybolur.",
+      "Yüzde azalmada payda ikinci işlemden önceki hacimdir. Önceden biçimlendirilmiş uç başlangıçta zaten koni olduğu için onu tekrar çıkarma.",
+    ],
+    summary: "Yüzde kayıp = ikinci uçtaki hacim farkı / başlangıç hacmi × 100.",
+    examples: [sharpenedRodExample],
+    appendSection: true,
+  }],
   "kartezyen-carpim": [{
     title: "Koordinat gösterimi ayrık noktaların kümesidir",
     figureTitle: "Koordinat gösterimi ayrık noktaların kümesidir",

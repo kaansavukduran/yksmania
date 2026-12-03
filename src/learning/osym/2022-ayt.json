@@ -777,7 +777,11 @@
   "trap": "Yükseklik farkını yarıçap oranı yerine kullanmak ya da tabana eklemeyi unutmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 37,
+  "sharedTytTopics": [
+   "topic-tyt-geo-silindir-koni-kure-040"
+  ]
  },
  {
   "y": 2022,

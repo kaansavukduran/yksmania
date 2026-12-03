@@ -779,7 +779,11 @@
   "trap": "Yüzde azalmayı son hacme göre değil ilk hacme göre kurmamak ya da koni hacmini silindire eşit almak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 36,
+  "sharedTytTopics": [
+   "topic-tyt-geo-silindir-koni-kure-040"
+  ]
  },
  {
   "y": 2021,
