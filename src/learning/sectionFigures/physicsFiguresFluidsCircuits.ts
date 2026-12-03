@@ -1,4 +1,5 @@
 import { sourcePressureFlowFigures } from "../sourcePressureFlow";
+import { pressureRatioFigure, pressureRatioTitle } from "../sourcePressureMethods";
 import { sourcePressureGasFigures } from "../sourcePressureGas";
 import { pressureSurfaceWorkFigures } from "../sourcePressureSurfaceWork";
 import { pressureExperimentFigure, pressureExperimentTitle, pulleyContactFigure, pulleyContactTitle } from "../sourceSolidPressureExperiments";
@@ -71,6 +72,7 @@ const meter = (c: V, letter: string, tone: "a" | "c"): El[] => [circle(c, 0.32, 
 const basinc: Record<string, FigureDef> = {
   ...solidPressureContactFigures,
   ...sourcePressureFlowFigures,
+  [pressureRatioTitle]: pressureRatioFigure,
   ...sourcePressureGasFigures,
   ...pressureSurfaceWorkFigures,
   [pulleyContactTitle]: pulleyContactFigure,

@@ -1,5 +1,6 @@
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { theorySupplements } from "./theorySupplements";
+import { pressureQuickMethods } from "./sourcePressureMethods";
 import type { RecallEntry } from "./guides/types";
 import { probabilitySheet036 } from "./probabilitySource036";
 import { statisticsSource037QuickText } from "./statisticsSource037Revision";
@@ -434,9 +435,13 @@ function lessonSheet(id: string, guideOverride?: LessonGuide): CheatSheet | unde
   if (!reviewed) return sheet;
   // An expanded lesson supplements the already reviewed sheet for this topic.
   // Preserve its examples and cautions instead of replacing them in the map.
+  const [firstSection, ...expandedSections] = sheet.sections;
+  const reviewedSections = firstSection?.title === pressureQuickMethods.title
+    ? [firstSection, ...reviewed.sections, ...expandedSections]
+    : [...reviewed.sections, ...sheet.sections];
   return {
     ...sheet,
-    sections: [...reviewed.sections, ...sheet.sections],
+    sections: reviewedSections,
     examples: [...reviewed.examples, ...sheet.examples],
     cautions: [...new Set([...reviewed.cautions, ...sheet.cautions])],
     recall: [...reviewed.recall, ...sheet.recall],

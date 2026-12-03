@@ -1,8 +1,8 @@
 {
-  "version": "0.498.0",
+  "version": "0.499.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Daralan boruda sürati ve basıncı sırayla hesapla. Az ipuçlu örnekte adımları kendin tamamla ve üç boru kesitinde aynı debiyi çizimden doğrula.",
-    "en": "Work out speed and pressure in stages, then compare three pipe sections carrying the same flow."
+    "tr": "Basınç sorularında yöntemi koşuluna göre seç. Kuvvet ve temas alanı birlikte değiştiğinde sonucu çizimde karşılaştır.",
+    "en": "Choose a pressure method from its real conditions and compare force and contact area in the same diagram."
   }
 }
