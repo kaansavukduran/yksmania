@@ -5,6 +5,7 @@ Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 ## 3 Aralık 2026 · Çözüm panelinin açılışı
 
 - 0.626.0’ın GitHub tarayıcı denetiminde taşma sorusunun bir sonraki çözüm adımı açılmadı. Yardım kaydı beklerken açık görünen paneldeki düğme devre dışıydı. 0.627.0’da panel ve adım düğmeleri, istenen yardım seviyesi onaylanınca açılır. Regresyon senaryosu kayıt onayını bekletip klavyeyle üç çözüm adımını sınar. [0.626.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47151659502) · [Tarayıcı senaryosu](../tests/e2e/buoyancy-overflow-weight.spec.ts)
+- 0.627.0 tarayıcıda düzeldi. Tam testte mevcut çözüm bileşeninin `onSteps` çağrısına fazladan parametre geçtiği görüldü. 0.628.0, yardım seviyesini ortak hesapta belirler ve önceki çağrı biçimini sürdürür. [0.627.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47163699502) · [Birim senaryosu](../tests/question-steps-053.test.ts)
 
 ## 3 Aralık 2026 · 0.616–0.625 adayları
 

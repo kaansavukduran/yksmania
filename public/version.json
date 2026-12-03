@@ -1,8 +1,8 @@
 {
-  "version": "0.627.0",
+  "version": "0.628.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çözüm paneli, yardım kaydı onaylandıktan sonra açılır. İlk çözüm adımına klavyeyle geçişte bekleyen kayıt tamamlanır ve ilerleme korunur.",
-    "en": "The solution panel opens after the help level is saved, so keyboard navigation reaches the next available step."
+    "tr": "Yardım kaydı onaylanınca çözüm paneli açılır ve klavyeyle adımlar izlenir. Eski çözüm kontrollerinin çağrı biçimi ile çalışma geçmişi korunur.",
+    "en": "Validate and record the assistance level before opening the solution, while preserving the established navigation and stored progress."
   }
 }
