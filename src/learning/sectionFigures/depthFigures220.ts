@@ -1,7 +1,7 @@
 import { add, circle, mul, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { enText209 } from "../depth209";
 import {
-  EN_CUE220, LEWIS220, acceptorPairs220, bondRows220, bondTypeSection220, centralLonePairs220, covalentNameSection220, covalentSet220,
+  EN_CUE220, LEWIS220, acceptorPairs220, bondRows220, bondTypeSection220, centralLonePairs220, covalentNameSection220, covalentSet220, mebiCovalentExamples,
   donorH220, gridAnions220, gridCations220, hBondPure220, hbondCountSection220, hbondIds220, interactions220, ionText220, isPolar220,
   lewisCountText220, moleculeFormula220, moleculeName220, nameGridSection220, polarText220, prefix220, saltGrid220, weakMolecules220,
   weakSection220, type Lewis220, type LewisId220,
@@ -97,12 +97,13 @@ const nameGrid: FigureDef = {
 /* ---------- 3 · Ön ekten ad ---------- */
 
 const BALL = 0.95;
+const namingChoices = [...covalentSet220, ...mebiCovalentExamples];
 const covalentBalls: FigureDef = {
-  caption: "Adımla bir molekül seç. Renkli toplar iki elementin atomlarıdır; her grubun altında atom sayısının ön eki yazar. İlk element tek atomsa mono yazılmaz.",
-  alt: "Yan yana iki renkte toplar: soldaki grup birinci elementin, sağdaki grup ikinci elementin atomları. Grupların altında ön ek ve element adı parçaları, en altta molekülün formülü ve adı.",
-  steps: covalentSet220.map(moleculeFormula220),
+  caption: "Adımla bir formül seç. Renkli toplar formüldeki atomları saydırır; her grubun altında atom sayısının ön eki yazar. İlk element tek atomsa mono yazılmaz.",
+  alt: "Yan yana iki renkte toplar: soldaki grup birinci elementin, sağdaki grup ikinci elementin atomları. Grupların altında ön ek ve element adı parçaları, en altta formül ve adı.",
+  steps: namingChoices.map(moleculeFormula220),
   draw: (_value, step) => {
-    const m = covalentSet220[step];
+    const m = namingChoices[step];
     const els: El[] = [];
     const x2 = m.n1 * BALL + 1.5;
     for (let i = 0; i < m.n1; i++) els.push(circle(v(i * BALL + 0.4, 0), 0.4, { fill: "a", tone: "a" }), txt(v(i * BALL + 0.4, 0), m.first, "c", { small: true, bold: true }));

@@ -12,7 +12,7 @@ import { naclCellSupplement } from "../src/learning/mebiNaClCell";
 import { mebiIonicNameSupplements } from "../src/learning/mebiIonicNames";
 import type { WorkedExample } from "../src/learning/guides/types";
 import {
-  LEWIS220, bondRows220, bondTypeExamples220, bondTypeSupplement220, covalentNameExamples220, covalentNameSupplement220, covalentSet220,
+  covalentPrefixSupplement, mebiCovalentExamples, mebiCovalentNamesSupplement, LEWIS220, bondRows220, bondTypeExamples220, bondTypeSupplement220, covalentNameExamples220, covalentNameSupplement220, covalentSet220,
   hbondCountExamples220, hbondCountSupplement220, hbondRows220, interactions220, ionCharge220, nameGridExamples220, nameGridSupplement220,
   saltGrid220, weakExamples220, weakRows220, weakSupplement220,
 } from "../src/learning/depth220";
@@ -28,6 +28,7 @@ const lessons220 = {
 const laterSourceAdditions: Partial<Record<string, readonly { title: string; examples?: readonly WorkedExample[] }[]>> = {
   "iyonik-bag-ve-guclu-etkilesimler": [ionicTransferSupplement, naclCellSupplement],
   "iyonik-bilesik-adlandirma": mebiIonicNameSupplements,
+  "kovalent-adlandirma-metalik-bag": [covalentPrefixSupplement, mebiCovalentNamesSupplement],
 };
 const withoutTail = <T>(items: readonly T[], count: number) => items.slice(0, items.length - count);
 
@@ -175,11 +176,19 @@ describe("TYT Kimya bağ ve etkileşim derinleştirmesi 0.220", () => {
   });
 
   it("regenerates covalent names from atom counts and keeps the lesson's spellings", () => {
+    expect(covalentPrefixSupplement.table.rows).toEqual([
+      ["1", "mono"], ["2", "di"], ["3", "tri"], ["4", "tetra"], ["5", "penta"],
+      ["6", "hekza"], ["7", "hepta"], ["8", "okta"], ["9", "nona"], ["10", "deka"],
+    ]);
     expect(covalentNameSupplement220.table.rows.map((r) => [r[0], r[3], r[4]])).toEqual([
       ["CO", "karbon monoksit", "2"], ["CO₂", "karbon dioksit", "3"], ["NO", "azot monoksit", "2"], ["N₂O", "diazot monoksit", "3"],
       ["N₂O₃", "diazot trioksit", "5"], ["SO₃", "kükürt trioksit", "4"], ["PCl₅", "fosfor pentaklorür", "6"], ["CCl₄", "karbon tetraklorür", "5"],
     ]);
+    expect(mebiCovalentNamesSupplement.table.rows.map((r) => [r[0], r[3], r[4]])).toEqual([
+      ["N₂O₅", "diazot pentaoksit", "7"], ["P₂O₃", "difosfor trioksit", "5"], ["NBr₃", "azot tribromür", "4"],
+    ]);
     for (const m of covalentSet220) expect(countAtoms(covalentNameSupplement220.table.rows[covalentSet220.indexOf(m)][0])).toEqual({ [m.first]: m.n1, [m.second]: m.n2 });
+    mebiCovalentExamples.forEach((m, index) => expect(countAtoms(mebiCovalentNamesSupplement.table.rows[index][0])).toEqual({ [m.first]: m.n1, [m.second]: m.n2 }));
     // Dersin kendi yazımları aynı kuralla üretilir.
     const lessonText = JSON.stringify(lessonGuides.get("kovalent-adlandirma-metalik-bag")).toLocaleLowerCase("tr-TR");
     for (const name of ["karbon monoksit", "karbon dioksit", "fosfor triklorür", "diazot pentaoksit", "diazot tetraoksit", "kükürt hekzaflorür"]) expect(lessonText).toContain(name);
@@ -242,6 +251,7 @@ describe("TYT Kimya bağ ve etkileşim derinleştirmesi 0.220", () => {
     expect(read("iyonik-bilesik-adlandirma", 5)).toContain("Fe₂(SO₄)₃ demir(III) sülfat");
     expect(read("iyonik-bilesik-adlandirma", 3)).toContain("3 · (+1) + 1 · (−3) = 0");
     expect(read("kovalent-adlandirma-metalik-bag", 3)).toContain("diazot monoksit");
+    expect(read("kovalent-adlandirma-metalik-bag", 10)).toContain("NBr₃: 1 N + 3 Br = 4 atom");
     expect(read("zayif-etkilesimler", 2)).toContain("CO₂: 16 değerlik e⁻ = 4 bağ çifti + 4 ortaklanmamış çift");
     expect(read("zayif-etkilesimler", 2)).toContain("Merkez C: 0 çift → apolar");
     expect(read("hidrojen-bagi", 4)).toContain("verici H 0, F/O/N’de çift 2");

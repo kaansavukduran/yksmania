@@ -355,7 +355,7 @@ export const nameGridSupplement220 = {
 
 export const PREFIX220 = ["mono", "di", "tri", "tetra", "penta", "hekza", "hepta", "okta", "nona", "deka"] as const;
 /** İkinci elementin dersteki son adları. */
-const SECOND_ROOT: Partial<Record<Symbol209, string>> = { O: "oksit", F: "florür", Cl: "klorür", S: "sülfür", N: "nitrür" };
+const SECOND_ROOT: Partial<Record<Symbol209 | "Br", string>> = { O: "oksit", F: "florür", Cl: "klorür", Br: "bromür", S: "sülfür", N: "nitrür" };
 /** Ön ek o ile bitip ad o ile başlıyorsa bir o düşer: mono + oksit → monoksit (dersteki “karbon monoksit”). */
 export const joinPrefix220 = (prefix: string, root: string) => (prefix.endsWith("o") && root.startsWith("o") ? prefix + root.slice(1) : prefix + root);
 export const prefix220 = (n: number) => {
@@ -363,7 +363,7 @@ export const prefix220 = (n: number) => {
   if (!p) throw new Error(`depth220: ${n} için ön ek yok`);
   return p;
 };
-export interface Molecule220 { first: Symbol209; n1: number; second: Symbol209; n2: number }
+export interface Molecule220 { first: Symbol209; n1: number; second: Symbol209 | "Br"; n2: number }
 export const moleculeFormula220 = ({ first, n1, second, n2 }: Molecule220) => `${first}${sub220(n1)}${second}${sub220(n2)}`;
 /** İlk element: tek atomsa mono yazılmaz. İkinci element: ön ek her zaman yazılır. */
 export const moleculeName220 = ({ first, n1, second, n2 }: Molecule220) => {
@@ -381,27 +381,33 @@ export const covalentSet220: Molecule220[] = [
   { first: "P", n1: 1, second: "Cl", n2: 5 },
   { first: "C", n1: 1, second: "Cl", n2: 4 },
 ];
+export const mebiCovalentExamples: Molecule220[] = [
+  { first: "N", n1: 2, second: "O", n2: 5 },
+  { first: "P", n1: 2, second: "O", n2: 3 },
+  { first: "N", n1: 1, second: "Br", n2: 3 },
+];
 const firstPart = (m: Molecule220) => (m.n1 === 1 ? `${lowerTr(NAMES209[m.first])} (1, mono yazılmaz)` : `${prefix220(m.n1)} + ${lowerTr(NAMES209[m.first])} (${m.n1})`);
 const secondPart = (m: Molecule220) => `${prefix220(m.n2)} + ${SECOND_ROOT[m.second]} (${m.n2})`;
+const namingRow = (m: Molecule220) => [moleculeFormula220(m), firstPart(m), secondPart(m), moleculeName220(m), String(m.n1 + m.n2)];
 const covalentTable = {
   layout: "table" as const,
   headers: ["Formül", "1. element", "2. element", "Ad", "Toplam atom"],
-  rows: covalentSet220.map((m) => [moleculeFormula220(m), firstPart(m), secondPart(m), moleculeName220(m), String(m.n1 + m.n2)]),
+  rows: covalentSet220.map(namingRow),
 };
 const covByFormula = (f: string) => covalentSet220.find((m) => moleculeFormula220(m) === f)!;
 const [co, co2, no, n2o] = ["CO", "CO₂", "NO", "N₂O"].map(covByFormula);
 const monoNames = covalentSet220.filter((m) => m.n2 === 1);
 
-guard(covalentSet220.every((m) => CLASS_OF209[m.first] === "ametal" && CLASS_OF209[m.second] === "ametal"), "tablodaki bütün moleküller iki ametalden oluşur");
+guard([...covalentSet220, ...mebiCovalentExamples].every((m) => CLASS_OF209[m.first] === "ametal" && (m.second === "Br" || CLASS_OF209[m.second] === "ametal")), "tablodaki bütün moleküller iki ametalden oluşur");
 guard(covalentSet220.every((m) => !moleculeName220(m).startsWith("mono")), "hiçbir ad mono ile başlamaz");
 guard(monoNames.every((m) => moleculeName220(m).endsWith("monoksit")), "ikinci element tek O ise ad monoksit ile biter");
 guard(moleculeName220(co) !== moleculeName220(co2) && moleculeName220(no) !== moleculeName220(n2o), "ikinci mono CO–CO₂ ve NO–N₂O adlarını ayırır");
-guard(new Set(covalentSet220.map(moleculeName220)).size === covalentSet220.length, "sekiz ad birbirinden farklıdır");
+guard(new Set(covalentSet220.map(moleculeName220)).size === covalentSet220.length, "tablodaki adlar birbirinden farklıdır");
 
 export const covalentNameSection220: GuideSection = {
   title: "Atom sayısından ön eki, ön ekten adı üret",
   paragraphs: [
-    `Tablodaki ${covalentSet220.length} molekülün hepsi iki ametalden oluşur. Her satırda alt indisler okunur, sayı ön eke çevrilir: ${PREFIX220.slice(0, 5).map((p, i) => `${i + 1} ${p}`).join(", ")}. İlk elementin adı olduğu gibi söylenir; tek atomsa mono yazılmaz. İkinci elemente her zaman ön ek ve son ad (O oksit, Cl klorür) verilir. Son sütundaki toplam, iki alt indisin toplamıdır.`,
+    `Tablodaki ${covalentSet220.length} molekülün hepsi iki ametalden oluşur. Her satırda alt indisler okunur, sayı ön eke çevrilir: ${PREFIX220.slice(0, 5).map((p, i) => `${i + 1} ${p}`).join(", ")}. İlk elementin adı olduğu gibi söylenir; tek atomsa mono yazılmaz. İkinci elementte ön ek ve son ad birlikte yazılır. O için oksit, Cl için klorür, Br için bromür kullanılır. Son sütundaki toplam, iki alt indisin toplamıdır.`,
     `İkinci element için mono hiç düşmez, çünkü adı ayırır: ${moleculeFormula220(co)} ${moleculeName220(co)}, ${moleculeFormula220(co2)} ${moleculeName220(co2)}; ${moleculeFormula220(no)} ${moleculeName220(no)}, ${moleculeFormula220(n2o)} ${moleculeName220(n2o)}. Mono ile oksit birleşince iki o yan yana gelir ve biri düşer: mono + oksit → monoksit. Diğer ön eklerde harf düşmez: ${moleculeName220(covByFormula("N₂O₃"))}, ${moleculeName220(covByFormula("PCl₅"))}.`,
     `Ad formüle geri okunarak denetlenir: ön ek yoksa ilk element 1, ikinci ön ekin sayısı ikinci alt indistir. Bu şema yalnız iki elementli moleküler bileşikler içindir. NaCl, MgO gibi iyonik bileşiklerde ön ek kullanılmaz; ad katyon ve anyon adlarından kurulur.`,
   ],
@@ -453,6 +459,28 @@ export const covalentNameExamples220: WorkedExample[] = [
     pitfall: "Cl₂O’da ikinci elementin tek atomu için ön eki atlayıp “diklor oksit” demek. İkinci elementte mono her zaman yazılır.",
   },
 ];
+
+export const covalentPrefixTitle = "Birden ona kovalent adlandırma ön ekleri";
+export const covalentPrefixSupplement = {
+  title: covalentPrefixTitle,
+  paragraphs: ["Formüldeki her alt indisi kendi elementinin ön ekiyle eşleştir. İlk element tekse mono yazılmaz."],
+  summary: "İlk element tekse mono atlanır. İkinci elementin ön eki, alt indisi 1 olsa da yazılır.",
+  appendSection: true as const,
+  table: {
+    layout: "table" as const,
+    headers: ["Atom sayısı", "Ön ek"],
+    rows: PREFIX220.map((prefix, index) => [String(index + 1), prefix]),
+  },
+};
+
+export const mebiCovalentNamesTitle = "Üç formülde alt indisten ada";
+export const mebiCovalentNamesSupplement = {
+  title: mebiCovalentNamesTitle,
+  paragraphs: ["N₂O₅, P₂O₃ ve NBr₃’te iki elementi sırayla oku. Özellikle P₂O₃’te di fosfora, tri oksijene aittir. NBr₃’te tek N için ilk mono yazılmaz.", "P₂O₃ fosfor(III) oksidin en basit oranını gösterir. Molekül formülü P₄O₆’dır. Tablodaki beş atom, P₂O₃ gösterimindeki indislerin toplamıdır."],
+  summary: "P₂O₃’te iki P ve üç O, NBr₃’te bir N ve üç Br sayılır. P₂O₃ en basit oranı, P₄O₆ molekülü gösterir.",
+  appendSection: true as const,
+  table: { ...covalentTable, rows: mebiCovalentExamples.map(namingRow) },
+};
 
 export const covalentNameSupplement220 = {
   title: covalentNameSection220.title,

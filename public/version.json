@@ -1,8 +1,8 @@
 {
-  "version": "0.516.0",
+  "version": "0.517.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Lewis Gişesi’nde dört molekülün çiftlerini, Çekim Salonu’nda sodyumun altı komşusunu incele. Aion’la aynı hikâyenin görev adımına çevrimdışı dön.",
-    "en": "Explore molecule sketches and the sodium chloride cell inside the original chemistry stories, even offline."
+    "tr": "On adlandırma ön ekini ve MEBİ’nin altı örneğini incele. Azot tribromürün adını üç brom atomundan kur.",
+    "en": "Compare ten naming prefixes and six source examples, then build the name of nitrogen tribromide from its atom counts."
   }
 }

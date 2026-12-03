@@ -138,3 +138,9 @@ On iki örneğin formülü, adı ve toplam yükü aynı veriden hesaplanır. Ca�
 0.516.0’da Lewis Çiftlerinin Gişesi, HCl, H₂O, NH₃ ve CO₂’nin bağ çiftlerini mevcut öğrenme adımında karşılaştırır. Zıt Yüklerin Çekim Salonu, merkezdeki Na⁺ çevresinde altı Cl⁻ komşuyu seçtirir ve küpün paylarını açar. İki model de önceki ders ve Kopya Kağıdı ile aynı kaynağı kullanır.
 
 İki bölüm de klavyeyle ve çevrimdışı açıldı. Eski görev ve cevaplar korunur. İnceleme açılışı akademik tamamlanma veya XP yazmaz.
+
+## Kovalent adlandırma ve elektron denizi
+
+0.517.0 adayı, MEBİ fiziksel 41, basılı 39. sayfadaki on sayı ön ekini ayrı bir tabloya taşır. CO, CO₂ ve N₂O önceki tabloda bulunur. N₂O₅, P₂O₃ ve NBr₃ için üç örnek daha yer alır. Aynı çizimde atom adedi, formül ve ön ek değişir. P₂O₃, fosfor(III) oksidin en basit oranıdır. Molekül formülü P₄O₆’dır. [Elektron kırınımıyla yapı ölçümü](https://doi.org/10.1021/ja01275a030)
+
+Pozitif metal merkezleri ve yayılmış elektronlar dersin mevcut çiziminde gösterilir. Aynı çizim ayrı Kopya Kağıdı’na bağlandı. İki okuyucuda klavye ve çevrimdışı geçiş sınandı.

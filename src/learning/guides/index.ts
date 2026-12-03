@@ -397,6 +397,14 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "iyonik-bilesik-adlandirma") {
     return { ...guide, source: `${guide.source} MEBİ TYT Kimya Konu Özetleri fiziksel 39–40, basılı 37–38. sayfalardaki iyon yükleri, değişken metal adları ve formül örnekleri yük dengesiyle denetlendi. Cıva(I) için Hg₂²⁺, alüminyum oksit için nötr Al₂O₃ gösterimi kullanıldı.` };
   }
+  if (guide?.id === "kovalent-adlandirma-metalik-bag") {
+    const electronSea = "Elektron denizi modeli neyi temsil eder?";
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => section.title === electronSea ? { ...section, figureTitle: electronSea } : section),
+      source: `${guide.source} MEBİ fiziksel 41, basılı 39. sayfadaki on ön ek ve altı formül örneği yerel tablolara ve atom sayma çizimine bağlandı. Metal örgüsünün pozitif merkezleri ile yayılmış elektronları mevcut elektron denizi modelinde gösterilir.`,
+    };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

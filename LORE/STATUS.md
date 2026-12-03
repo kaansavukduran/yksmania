@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.516.0 adayı, Lewis moleküllerini ve NaCl kristalini mevcut iki Kimya hikâyesinin inceleme adımına bağlar. Sırada MEBİ fiziksel 41, basılı 39. sayfadaki adlandırma tabloları ve metalik bağ çizimi var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#aionun-kimya-hikâyelerinde-iki-inceleme)
+- 0.517.0 adayı MEBİ kovalent adlandırma tablolarını ve elektron denizi çizimini ders ve Kopya Kağıdı’nda açar. Sırada fiziksel 43, basılı 41. sayfadaki üç serili kaynama grafiği var. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#kovalent-adlandırma-ve-elektron-denizi)
 - 0.494.0 ana dalda, CI sürüyor. 0.489.0 iki web adresinde, masaüstü dağıtımında ve kişisel test APK işinde doğrulandı. Eski öğrenme kaydıyla iki web güncellemesi geçti. [0.494.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47015053038) · [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json)
 - Basınç ve Kaldırma Kuvveti adayları, kaynakta bulunan ölçüm tablolarını ve çizimleri derse, ayrı Kopya Kağıdı’na ve ilgili soru adımına bağlar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_FIZIK.md#basınçta-yöntem-ve-bağımsız-prova)
 - 510 konu için anlatım, örnek, Kopya Kağıdı, video ve hikâye kaydı var. Ayrıntı açıkları ders raporlarında. [2026 TTKB](../docs/TTKB2026_KAPSAM.md) · [Konu ve görsel tablosu](../docs/KONU_KAPSAMI.md)
