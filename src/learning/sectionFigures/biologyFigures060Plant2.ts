@@ -8,6 +8,8 @@ import { twigGrowthTitle } from "../stemBudEvidence";
 import { stemBudEvidenceFigure } from "./stemBudEvidenceFigure";
 import { leafAttachmentTitle } from "../leafOuterEvidence";
 import { leafAttachmentFigure } from "./leafAttachmentFigure";
+import { leafSectionDepthTitle } from "../leafSectionEvidence";
+import { leafSectionDepthFigure } from "./leafSectionDepthFigure";
 
 /*
  * AYT Biyoloji · Yaprak, gövde, örtü doku ve temel doku (Forge060). Kesit
@@ -557,6 +559,7 @@ const percent = mk({
 export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> = {
   "ayt-yaprak-yapisi": {
     [leafAttachmentTitle]: leafAttachmentFigure,
+    [leafSectionDepthTitle]: leafSectionDepthFigure,
     "Enine kesitte üç doku sistemini yerleştir": leafSystems,
     "Stoma, iç hava alanını dışarıya açar": leafStoma,
     "Ksilem ve floemi tipik damar içinde ayır": leafVein,

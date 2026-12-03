@@ -1,7 +1,7 @@
 export interface GuideSection {
   title: string;
   paragraphs: string[];
-  table?: { headers: string[]; rows: string[][]; layout?: "table" };
+  table?: { headers: string[]; rows: string[][]; layout?: "table"; rowHeaders?: true };
   figureTitle?: string;
   prediction?: RecallEntry;
 }

@@ -26,16 +26,29 @@ export function GuideTable({
           </tr>
         </thead>
         <tbody role="rowgroup">
-          {table.rows.map((row, rowIndex) => (
-            <tr role="row" key={rowIndex}>
-              {row.map((cell, index) => (
-                <td role="cell" headers={`${prefix}-col-${index}`} key={index}>
-                  <span className="guide-table-cell-label" aria-hidden="true">{typeset(table.headers[index])}</span>
-                  <span className="guide-table-cell-value">{typeset(cell)}</span>
-                </td>
-              ))}
-            </tr>
-          ))}
+          {table.rows.map((row, rowIndex) => {
+            const rowHeader = table.rowHeaders ? `${prefix}-row-${rowIndex}` : undefined;
+            return (
+              <tr role="row" key={rowIndex}>
+                {row.map((cell, index) => {
+                  const column = `${prefix}-col-${index}`;
+                  if (rowHeader && index === 0) {
+                    return (
+                      <th scope="row" role="rowheader" id={rowHeader} headers={column} key={index}>
+                        {typeset(cell)}
+                      </th>
+                    );
+                  }
+                  return (
+                    <td role="cell" headers={rowHeader ? `${column} ${rowHeader}` : column} key={index}>
+                      <span className="guide-table-cell-label" aria-hidden="true">{typeset(table.headers[index])}</span>
+                      <span className="guide-table-cell-value">{typeset(cell)}</span>
+                    </td>
+                  );
+                })}
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
