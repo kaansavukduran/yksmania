@@ -1,6 +1,7 @@
-import { type El, type FigureDef, type Tone } from "./figureKit";
-import { A, B, C, L, PL, R, T, chain, mk, tableFig } from "./biologyFigures060Kit";
+import { type El, type FigureDef } from "./figureKit";
+import { A, B, C, L, PL, R, S, T, chain, mk, tableFig } from "./biologyFigures060Kit";
 import { tr } from "./biologyFigures061Kit";
+import { lightSetupsTitle, lightTreatments, rootGravityTitle, wentSetupsTitle, wentTreatments } from "../coleoptileEvidence";
 
 /*
  * AYT Biyoloji · Bitkilerde hareket ve fotoperiyodizm (Forge061). Sürgün,
@@ -17,11 +18,12 @@ import { tr } from "./biologyFigures061Kit";
  * Sürgün: tabanı (cx, base), boyu h; bend > 0 sola, < 0 sağa kıvrılır.
  * Kenarlar ayrı çizilir ki uzun taraf dış yayda görünsün.
  */
-const stem = (cx: number, base: number, h: number, bend: number, o: { capTone?: Tone; cap?: "opaque" | "clear" | "none"; cut?: boolean; block?: "gel" | "mica" | "agarL" | "agarR" | "agarC" } = {}): El[] => {
+const stem = (cx: number, base: number, h: number, bend: number, o: { cap?: "opaque" | "clear" | "base"; cut?: boolean; block?: "gel" | "mica" | "plain" | "agarL" | "agarR" | "agarC" } = {}): El[] => {
   const n = 10;
+  const centerAt = (t: number) => cx - bend * 60 * t * t;
   const mid: [number, number][] = Array.from({ length: n + 1 }, (_, i) => {
     const t = i / n;
-    return [cx - bend * 60 * t * t, base - h * t];
+    return [centerAt(t), base - h * t];
   });
   const off = (s: number) =>
     mid.map(([x, y], i) => {
@@ -33,15 +35,23 @@ const stem = (cx: number, base: number, h: number, bend: number, o: { capTone?: 
   const els: El[] = [PL(off(-1), { open: true, bold: true, tone: "a" }), PL(off(1), { open: true, bold: true, tone: "a" })];
   const [tx, ty] = mid[n];
   if (!o.cut) {
-    if (o.cap === "opaque") els.push(C(tx, ty, 16, { tone: "ink", fill: "ink" }));
+    if (o.cap === "opaque") els.push(
+      C(tx, ty, 16, { tone: "ink", fill: "ink" }),
+      L(tx - 9, ty - 6, tx + 9, ty - 6, { tone: "ink", bold: true }),
+      L(tx - 10, ty, tx + 10, ty, { tone: "ink", bold: true }),
+      L(tx - 9, ty + 6, tx + 9, ty + 6, { tone: "ink", bold: true }),
+    );
     else if (o.cap === "clear") els.push(C(tx, ty, 16, { tone: "c", dash: true }));
     else els.push(C(tx, ty, 10, { tone: "a", fill: "a" }));
   } else els.push(L(tx - 16, ty, tx + 16, ty, { tone: "warn", bold: true }));
-  if (o.block === "gel") els.push(R(cx - 16, base - h * 0.62, cx + 16, base - h * 0.55, { tone: "c", fill: "c", dash: true }));
-  if (o.block === "mica") els.push(L(cx - 20, base - h * 0.58, cx + 20, base - h * 0.58, { tone: "ink", bold: true }));
+  if (o.cap === "base") els.push(R(cx - 22, base - h * 0.5, cx + 21, base - 13, { tone: "ink", fill: "muted", bold: true }));
+  const separatorX = centerAt(0.58);
+  if (o.block === "gel") els.push(R(separatorX - 17, base - h * 0.62, separatorX + 17, base - h * 0.55, { tone: "c", fill: "c", dash: true }));
+  if (o.block === "mica") els.push(L(separatorX - 20, base - h * 0.58, separatorX + 20, base - h * 0.58, { tone: "ink", bold: true }));
   if (o.block === "agarL") els.push(R(tx - 14, ty - 14, tx, ty, { tone: "warn", fill: "warn" }));
   if (o.block === "agarR") els.push(R(tx, ty - 14, tx + 14, ty, { tone: "warn", fill: "warn" }));
   if (o.block === "agarC") els.push(R(tx - 10, ty - 14, tx + 10, ty, { tone: "warn", fill: "warn" }));
+  if (o.block === "plain") els.push(R(tx - 10, ty - 14, tx + 10, ty, { tone: "muted", dash: true }));
   return els;
 };
 
@@ -62,65 +72,78 @@ const geometry = mk({
   },
 });
 
-type Setup = { name: string; o: Parameters<typeof stem>[4]; light: boolean; bend: number; txt: string };
-const SETUPS: Setup[] = [
-  { name: "Kontrol", o: {}, light: true, bend: 1, txt: "İşlem görmemiş koleoptil ışığa yönelir: karşılaştırma zemini." },
-  { name: "Uç çıkarıldı", o: { cut: true }, light: true, bend: 0, txt: "Uç kaynaklı sinyal ve algılama bölgesi gider; uzama azalır, yönelme kaybolur." },
-  { name: "Opak başlık", o: { cap: "opaque" }, light: true, bend: 0, txt: "Işık uca ulaşmaz; yönelme kaybolur, simetrik uzama sürebilir." },
-  { name: "Saydam başlık", o: { cap: "clear" }, light: true, bend: 1, txt: "Kapak var ama ışık geçer; yönelme sürer: kapak etkisi kontrolü." },
-  { name: "Jelatin blok", o: { block: "gel" }, light: true, bend: 1, txt: "Kimyasal geçebilir; yanıt sürer." },
-  { name: "Mika", o: { block: "mica" }, light: true, bend: 0, txt: "Geçirimsiz bariyer enine bağlantıyı keser; sinyal geçişi engellenebilir." },
-];
 const setups = mk({
   caption:
     "Düzenek sonucunu üç soruyla çöz (klasik koleoptil deneylerinin nitel şeması, ölçekli değil): algılama alanı açık mı, sinyal geçebilir mi, iki tarafın büyümesi eşit mi? Opak uçta ışık algısı, mikada kimyasal yol değişir; her düzenek kontrolle karşılaştırılır.",
-  alt: "Solda ışık okları, ortada koleoptil. Adımlarda kontrol, ucu kesilmiş, opak başlıklı, saydam başlıklı, arasına jelatin blok ve mika konmuş koleoptiller; ışığa yönelenler sola kıvrılmış, diğerleri düz.",
+  alt: "Solda ışık okları, ortada koleoptil. Yedi adımda kontrol, uç çıkarma, opak başlık, saydam başlık, ucu açık alt kılıf, jelatin ve mika karşılaştırılır. Işığa yönelen koleoptiller sola kıvrılmış, diğerleri düz.",
   h: 300,
-  steps: SETUPS.map((s) => s.name),
+  steps: lightTreatments.map(treatment => treatment.name),
   draw: (_v, step) => {
-    const s = SETUPS[step];
-    const els: El[] = [L(100, 280, 360, 280, { tone: "muted" }), ...stem(230, 280, 210, s.bend * 0.45, s.o)];
+    const treatment = lightTreatments[step];
+    const els: El[] = [
+      L(100, 280, 360, 280, { tone: "muted" }),
+      ...stem(230, 280, treatment.cut ? 180 : 210, treatment.bends ? 0.45 : 0, {
+        cap: treatment.cover, cut: treatment.cut, block: treatment.separator,
+      }),
+    ];
     for (let i = 0; i < 3; i++) els.push(A(20, 80 + i * 40, 70, 80 + i * 40, "warn", { thin: true }));
     els.push(T(20, 40, "ışık", "e", { tone: "warn", bold: true }));
-    els.push(T(330, 110, s.name, "e", { tone: "a", bold: true }), T(330, 150, s.bend ? "yönelme var" : "yönelme yok", "e", { tone: s.bend ? "a" : "muted" }));
-    return { els, readout: [`${s.name}: ${s.txt}`, "Yönelme yok sonucunu her durumda hiç büyüme yok ile aynı sayma."] };
+    els.push(T(318, 110, treatment.name, "e", { tone: "a", bold: true }), T(318, 150, treatment.bends ? "yönelme var" : "yönelme yok", "e", { tone: treatment.bends ? "a" : "muted" }));
+    return { els, readout: [treatment.finding, "Yönelmenin durması her durumda uzamanın da durduğunu göstermez."] };
   },
 });
 
-const AGAR = [
-  { name: "Sol yarıda agar", o: { cut: true, block: "agarL" as const }, bend: -1, txt: "Sol tarafta uzama daha çok; tepe sağa kıvrılır." },
-  { name: "Ortada agar", o: { cut: true, block: "agarC" as const }, bend: 0, txt: "Simetrik uzama; karanlıkta bile oluşur." },
-  { name: "Sağ yarıda agar", o: { cut: true, block: "agarR" as const }, bend: 1, txt: "Sağ tarafta uzama daha çok; tepe sola kıvrılır." },
-];
 const agar = mk({
   caption:
-    "Yandaki agar kıvrılma yönünü sınar (karanlıkta nitel deney şeması, ölçekli değil): oksinli agar kesik ucun sol yarısına konursa tepe sağa, sağ yarısına konursa sola kıvrılır; ortada simetrik uzama olur. Işık verilmediği için bu yönelim fototropizma diye adlandırılmaz.",
-  alt: "Karanlık zeminde ucu kesilmiş koleoptil; kesik ucun üstünde küçük agar bloğu. Adımlarda blok sol yarıda, ortada ve sağ yarıda; sürgün sırasıyla sağa, düz ve sola kıvrılıyor.",
+    "Went’in karanlıktaki koleoptil deneyinin ölçekli olmayan şeması. Kesik uç ve oksinsiz agar kontrollerinden sonra uçtan sinyal taşıyan agar ortada veya bir yanda uygulanır. Agarın yeri değiştirilince kıvrılma yönü karşı tarafa döner.",
+  alt: "Altı adım: kesik uç, kontrol agarı, ucun ayrı agar bloğunda bekletilmesi, ortada, solda ve sağda oksinli agar. Son üç adımda koleoptil düz uzar, sağa veya sola kıvrılır.",
   h: 300,
-  steps: AGAR.map((a) => a.name),
+  steps: wentTreatments.map(treatment => treatment.name),
   draw: (_v, step) => {
-    const a = AGAR[step];
-    const els: El[] = [R(60, 20, 472, 290, { tone: "muted", dash: true }), L(120, 280, 412, 280, { tone: "muted" }), ...stem(266, 280, 210, a.bend * 0.45, a.o)];
-    els.push(T(80, 50, "karanlık", "e", { tone: "muted" }), T(80, 80, "oksinli agar", "e", { tone: "warn" }));
-    return { els, readout: [`${a.name}: ${a.txt}`, "Asimetrik kimyasal dağılım büyüme farkı yaratabilir."] };
+    const treatment = wentTreatments[step];
+    const els = [
+      R(50, 18, 482, 290, { tone: "muted", dash: true }),
+      T(266, 42, "Karanlık ortam", "c", { tone: "muted" }),
+    ];
+    if (treatment.transfer) {
+      els.push(
+        ...B(266, 120, "Kesilen uç", { tone: "a", fill: "a" }),
+        A(266, 145, 266, 191, "a", { bold: true }),
+        ...B(266, 218, "Agar blok", { tone: "warn", fill: "warn" }),
+      );
+    } else {
+      els.push(
+        L(120, 280, 412, 280, { tone: "muted" }),
+        ...stem(266, 280, treatment.growth === "Var" ? 200 : 148, treatment.bend * 0.62, {
+          cut: true, block: treatment.block,
+        }),
+      );
+    }
+    return { els, readout: [treatment.finding] };
   },
 });
 
 const gravity = mk({
   caption:
-    "Gravitropizmada referans yerçekimidir (nitel şema, ölçekli değil): yatırılmış saksıda kök yerçekimi yönünde aşağı (pozitif), sürgün ters yönde yukarı (negatif) kıvrılır. Kök ve sürgünün oksin doz yanıtı farklıdır; oksin yalnız su gibi akmaz.",
-  alt: "Yan yatırılmış saksı. Sürgün önce yatay çıkıp yukarı kıvrılıyor; kök yatay çıkıp aşağı kıvrılıyor. Sağda aşağı yönlü yerçekimi oku.",
+    "Yatay hâle getirilen genç bir bitkinin gravitropizma şeması. Sağa uzanan sürgün daha sonra yukarı, sola uzanan kök aşağı kıvrılır. Çizim ölçekli değildir ve geçen süreyi ölçmez.",
+  alt: "Ortada bir tohum, sağda sürgün ve solda kök. İlk adımda ikisi de yatay. Sonraki adımda sürgün yukarı, kök aşağı kıvrılıyor. Sağdaki yerçekimi oku her iki adımda da aşağı.",
   h: 300,
-  draw: () => {
+  steps: ["Yatay konum", "Bir süre sonra"],
+  draw: (_value, step) => {
+    const curved = step === 1;
     const els: El[] = [
-      R(60, 110, 170, 210, { bold: true, tone: "muted" }),
-      PL([[170, 140], [260, 140], [310, 120], [330, 70], [334, 30]], { open: true, bold: true, tone: "a" }),
-      PL([[170, 180], [240, 180], [280, 200], [300, 240], [304, 280]], { open: true, bold: true, tone: "b" }),
-      A(500, 80, 500, 200, "ink", { bold: true }),
+      C(236, 154, 17, { tone: "warn", fill: "warn", bold: true }),
+      S(curved ? [[253, 154], [300, 154], [335, 129], [355, 83]] : [[253, 154], [390, 154]], { open: true, bold: true, tone: "a" }),
+      S(curved ? [[219, 154], [166, 154], [129, 181], [109, 227]] : [[219, 154], [82, 154]], { open: true, bold: true, tone: "b" }),
+      A(469, 109, 469, 224, "ink", { bold: true }),
+      T(444, 252, "yerçekimi", "c", { tone: "ink" }),
+      T(236, 199, "tohum", "c", { tone: "muted" }),
+      T(curved ? 341 : 342, curved ? 56 : 116, curved ? "sürgün: negatif" : "sürgün", "c", { tone: "a", bold: true }),
+      T(curved ? 121 : 125, curved ? 258 : 194, curved ? "kök: pozitif" : "kök", "c", { tone: "b", bold: true }),
     ];
-    els.push(T(488, 60, "yerçekimi", "w", { tone: "ink" }));
-    els.push(T(346, 40, "sürgün: negatif", "e", { tone: "a", bold: true }), T(316, 270, "kök: pozitif", "e", { tone: "b", bold: true }), T(115, 236, "saksı", "c", { tone: "muted" }));
-    return { els, readout: ["Ekranın altı değil fiziksel yerçekimi doğrultusu referanstır.", "Işık yönü de değişiyorsa iki uyaranın etkisini ayırmak gerekir."] };
+    return { els, readout: [curved
+      ? "Kök, yerçekimi yönüne doğru kıvrıldığı için pozitif. Sürgün, yerçekimine ters yöne kıvrıldığı için negatif gravitropizma gösterir."
+      : "Bitki yatay hâle getirilir. Yerçekimi aşağı yönlü kalır. Henüz bir büyüme yanıtı gösterilmez."] };
   },
 });
 
@@ -273,9 +296,9 @@ const leaf = mk({
 export const biologyFigures061Plant2: Record<string, Record<string, FigureDef>> = {
   "bitkilerde-hareket": {
     "Asimetrik uzamanın geometrisini kur": geometry,
-    "Yandaki agar kıvrılma yönünü sınar": agar,
-    "Gravitropizmada referans yerçekimidir": gravity,
-    "Düzenek sonucunu üç soruyla çöz": setups,
+    [wentSetupsTitle]: agar,
+    [rootGravityTitle]: gravity,
+    [lightSetupsTitle]: setups,
     "Uyaranı değiştirerek sınıflamayı sınayabilirsin": classes,
   },
   "bitki-fotoperiyodizm": {
