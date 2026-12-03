@@ -2,6 +2,11 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.655–0.659 adayları
+
+- MEBİ AYT Biyoloji fiziksel 79–81’deki periderm, büyüme halkaları ve yaprak kesiti ders ile Kopya Kağıdı’nda açılır. İki gerçek odun fotoğrafı lisans bilgisiyle görünür. Mezofil modeli mevcut Aion hikâyesinde de çalışır. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- İlk önbellek hazırlığı bitmeden hazır etiketi görünüyordu. Bugün ekranı artık sayfayı denetleyen etkin servis işçisini bekler. 320 pikselde büyük yazının örttüğü yakınlaştırma yüzdesi kendi satırına alındı. Her iki hata eski derlemede tekrarlandı. [Önbellek denetimi](../tests/e2e/sw-registration-retry.spec.ts) · [Görsel denetim](../tests/e2e/annual-ring-photos657.spec.ts)
+
 ## 3 Aralık 2026 · 0.651–0.654 adayları
 
 - Fiziksel 73–78 metin ve görüntüyle incelendi. İki organelin ATP sentaz yönleri, etanol ve laktat yolları, kas–kan–karaciğer ilişkisi, kök ve sürgün kesitleri ve birincil doku oluşumu işlendi. Mikroskop kesitlerinin ayrı lisans ve sahiplik kayıtları ders içinde açılır. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
@@ -37,6 +42,11 @@ Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 ## 3 Aralık 2026 · 0.630–0.633 adayları
 
 - 17 Türkçe, dokuz Matematik, 25 Tarih, Felsefe ve Din Kültürü, 26 Coğrafya Kopya Kağıdı bölümüne aynı konudaki ders figürleri bağlandı. Coğrafya’da 40, Tarih’te 24, Felsefe’de 17 ve Din Kültürü’nde 20 konunun her birinde bölüm figürü açılır. 0.633.0 adayında 79 odaklı birim kontrolü ve altı çevrimdışı tarayıcı akışı geçti. [Konu tablosu](../docs/KONU_KAPSAMI.md)
+
+## 3 Aralık 2026 · Çözüm panelinin açılışı
+
+- 0.626.0’ın GitHub tarayıcı denetiminde taşma sorusunun bir sonraki çözüm adımı açılmadı. Yardım kaydı beklerken açık görünen paneldeki düğme devre dışıydı. 0.627.0’da panel ve adım düğmeleri, istenen yardım seviyesi onaylanınca açılır. Regresyon senaryosu kayıt onayını bekletip klavyeyle üç çözüm adımını sınar. [0.626.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47151659502) · [Tarayıcı senaryosu](../tests/e2e/buoyancy-overflow-weight.spec.ts)
+- 0.627.0 tarayıcıda düzeldi. Tam testte mevcut çözüm bileşeninin `onSteps` çağrısına fazladan parametre geçtiği görüldü. 0.628.0, yardım seviyesini ortak hesapta belirler ve önceki çağrı biçimini sürdürür. [0.627.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47163699502) · [Birim senaryosu](../tests/question-steps-053.test.ts)
 
 ## 3 Aralık 2026 · 0.627–0.629 adayları
 
