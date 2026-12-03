@@ -25,6 +25,8 @@ import { labSignRolesTitle } from "../labSignRoles";
 import { labSignRolesFigure } from "./labSignRoleFigures";
 import { ecosystemContextTitle } from "../substanceContext";
 import { substanceContextFigure } from "./substanceContextFigure";
+import { labApparatusComparisonsTitle, labApparatusTitle, labInstrumentPairs } from "../labApparatus";
+import { labApparatusDrawings, labApparatusFigure } from "./labApparatusFigure";
 
 /*
  * TYT Kimya · Kimyada güvenlik, su ve hayat, doğa ve kimya, fiziksel ve
@@ -134,6 +136,30 @@ const glassware: FigureDef = {
     els.push(...pad(v(0.4, 5.1), v(11.6, -1.0)));
     const sel = pick >= 0 ? WARE[pick] : undefined;
     return { els, readout: [sel ? `${sel.name}: ${sel.what}` : "Bir aracın adına tıkla ya da aşağıdan seç.", "Hangi aracın kalibre edildiği ve ölçüm koşulları önemlidir."] };
+  },
+};
+const basicWareByName = new Map(WARE.map((ware) => [ware.name, ware]));
+const pairLeftDrawings: Record<(typeof labInstrumentPairs)[number]["left"], El[]> = {
+  "Cam balon": labApparatusDrawings.flask,
+  "Pipet": basicWareByName.get("Pipet")!.draw(v(3.95, 0.48)),
+  "Ayırma hunisi": labApparatusDrawings.separator,
+};
+const compareGlassware: FigureDef = {
+  caption: "Çifti seçip gövdeleri, ölçü çizgilerini ve çıkışları karşılaştır. Çizimler görevi gösterir, ölçekli değildir.",
+  alt: "Yan yana iki araç. Cam balon ve balon joje, pipet ve mezür, ayırma hunisi ve büret çiftleri sırayla seçilir.",
+  steps: labInstrumentPairs.map(({ left, right }) => `${left} ve ${right}`),
+  draw: (_value, step) => {
+    const { left, right, feature, use } = labInstrumentPairs[step];
+    return {
+      els: [
+        ...pairLeftDrawings[left],
+        ...basicWareByName.get(right)!.draw(v(8.9, 0.48)),
+        txt(v(3.95, 3.16), left, "c", { small: true, bold: true }),
+        txt(v(8.9, 3.16), right, "c", { small: true, bold: true }),
+        ...pad(v(1.28, 3.68), v(11.72, 0.04)),
+      ],
+      readout: [feature, use],
+    };
   },
 };
 
@@ -377,6 +403,8 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
     [workplacePictogramsTitle]: workplacePictogramFigure,
     [labSignRolesTitle]: labSignRolesFigure,
     [ecosystemContextTitle]: substanceContextFigure,
+    [labApparatusTitle]: labApparatusFigure,
+    [labApparatusComparisonsTitle]: compareGlassware,
     "Tehlike ve risk aynı bilgi değildir": risk,
     "Yanıcı ile oksitleyici farklıdır": flammable,
     "Diğer işaretleri etkileriyle ayır": otherSigns,

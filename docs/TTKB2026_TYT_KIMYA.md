@@ -426,3 +426,9 @@ On çizim, başlıkları ve ilk davranışlarıyla birlikte ders ve Kopya Kağı
 0.563.0 adayı MEBİ fiziksel 21–22, basılı 19–20. sayfalardaki sağlık ve çevre ilişkilerini on üç kimyasal tür için iki tabloda karşılaştırır. Sodyum metali ile sodyum iyonu, klor gazı ile klorür ve karbon monoksit ile karbon dioksit ayrı ele alınır. Asit birikimi ve yer seviyesi ozonu, farklı koşullarla oluşan süreçlerdir. [EPA, asit birikimi](https://www.epa.gov/acidrain/what-acid-rain) · [Dünya Sağlık Örgütü, cıva türleri ve maruziyet](https://www.who.int/news-room/fact-sheets/detail/mercury-and-health)
 
 Şemada besinden gelen sodyum iyonu, bitkinin magnezyum alımı, su ortamında metilcıvanın besin ağına girmesi ve karbon monoksitin hemoglobinle etkileşimi ayrı ayrı açılır. Çözümlü örnek 5 g saf tuzun yaklaşık 2 g sodyum içerdiğini formül kütlesinden bulur. Tablolar, şekil adımları ve çözüm 320 pikselde klavye ve çevrimdışı açılışla sınandı. [Dünya Sağlık Örgütü, tuz ve sodyum kütlesi](https://www.who.int/news-room/fact-sheets/detail/sodium-reduction)
+
+## Laboratuvar araçlarını biçiminden tanı
+
+0.564.0 adayı MEBİ fiziksel 23, basılı 21. sayfadaki araçları tanıma işini genişletir. Daha önce çizilmiş altı aracın yanında cam balon, kroze, spatül, ayırma hunisi, huni, sacayak, baget, ispirto ocağı, saat camı, termometre, deney tüpü ve havan ayrı seçilir. Şemalar görevi ve tanıma özelliğini gösterir. Malzeme ve ısıya dayanım ürünün türüne göre değerlendirilir.
+
+Fiziksel 24, basılı 22. sayfadaki üç karşılaştırma yan yana çizilir. Cam balon ve joje boyun çizgisiyle, pipet ve mezür hacimle ilgili işlevleriyle, ayırma hunisi ve büret muslukları benzer olsa da amaçlarıyla ayırt edilir. On iki tekli şekil, üç çift ve iki tablo, ders ve Kopya Kağıdı’nda 320 pikselde klavye ve çevrimdışı açılışla sınandı.

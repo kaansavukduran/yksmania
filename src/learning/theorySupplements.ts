@@ -225,6 +225,7 @@ import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./
 import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplacePictograms";
 import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
 import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healthContextTitle, sodiumAndSaltExample } from "./substanceContext";
+import { labApparatusComparisons, labApparatusComparisonsTitle, labApparatusTable, labApparatusTitle } from "./labApparatus";
 
 interface TheorySupplement {
   title: string;
@@ -1389,6 +1390,20 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Maddenin kaynağını, taşındığı ortamı ve ulaştığı canlı yapısını ayrı izle. Aynı madde farklı yollardan farklı etkiler gösterebilir.",
     table: ecosystemContextTable,
     examples: [sodiumAndSaltExample],
+    appendSection: true,
+  }, {
+    title: labApparatusTitle,
+    figureTitle: labApparatusTitle,
+    paragraphs: ["Aracın gövdesi, ölçü çizgisi, çıkışı ve malzemesi hangi işe uygun olduğunu anlamana yardım eder. Aynı adla satılan araçlar farklı malzemelerden yapılabilir. Kullanım koşulunu seçerken aracın kendi işaretlerini ve laboratuvar yönergesini oku."],
+    summary: "Adı, biçimi ve görevi birlikte oku. Bir aracın ısıya dayanımı her ürün için aynı kabul edilmez.",
+    table: labApparatusTable,
+    appendSection: true,
+  }, {
+    title: labApparatusComparisonsTitle,
+    figureTitle: labApparatusComparisonsTitle,
+    paragraphs: ["Musluk, boyun veya dereceli çizgi iki farklı araçta da bulunabilir. İstenen iş sabit hacme hazırlamak, hacim aktarmak veya farklı sıvı fazları toplamak olabilir. Önce hedefi belirle, sonra iki araç arasındaki ayırt edici parçaya bak."],
+    summary: "Cam balon ve joje, pipet ve mezür, ayırma hunisi ve büret biçimce benzer parçalar taşıyabilir. Görevleri ayrı öğrenilir.",
+    table: labApparatusComparisons,
     appendSection: true,
   }, {
     title: "İlk ve son büret okumasının farkını al",
