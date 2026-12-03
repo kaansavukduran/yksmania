@@ -46,7 +46,7 @@ test("reuses the oil drop model offline in the lesson and quick sheet", async ({
   await expect(setup).toHaveAccessibleDescription(/Pozitif üst levha/);
   await expect(original.getByText("Net kuvvet", { exact: true })).toHaveCount(0);
   await original.getByRole("button", { name: "Çözümü adım adım aç" }).press("Enter");
-  await expect(original.getByRole("cell", { name: "Elektrik kuvveti", exact: true })).toBeVisible();
+  await expect(original.getByRole("rowheader", { name: "Elektrik kuvveti", exact: true })).toBeVisible();
   const next = original.getByRole("button", { name: "Sonraki çözüm adımı" });
   await next.press("Enter");
   await expect(original.getByRole("cell", { name: "−mg/4", exact: true })).toBeVisible();
