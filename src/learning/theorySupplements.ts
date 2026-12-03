@@ -1,5 +1,6 @@
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
+import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
 import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
@@ -301,6 +302,13 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-kodon-antikodon": [{
+    title: "Antikodon karşılıklı ve antiparaleldir",
+    figureTitle: codonDirectionsTitle,
+    paragraphs: [],
+    summary: "5′AUG3′ karşısında 3′UAC5′ vardır. Antikodonun 5′ ucundan başlarsan aynı diziyi 5′CAU3′ okursun.",
+    workedStep: { title: "Antikodonu iki yönde yaz", index: 1 },
+  }],
   "ayt-protein-sentezi": [{
     title: "RNA polimerazın yönlü çalışması",
     figureTitle: "RNA polimerazın yönlü çalışması",

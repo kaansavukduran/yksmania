@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 
 export const academyAytGeneExpression = [
   {
@@ -21,6 +22,10 @@ export const academyAytGeneExpression = [
     activity: {
       figureTitle: "Okuma çerçevesi üçlüleri belirler",
       instructions: "Özgün satırla bir ve üç bazlık değişim sonrası kutuları karşılaştır. Değişim sonrasındaki kodonların sınırlarını izle."
+    },
+    relatedActivity: {
+      figureTitle: codonDirectionsTitle,
+      instructions: "Mikrobot antikodon fişini ters uçtan okumaya başladı. Önce karşılıklı bazları birleştir, ardından antikodonun 5′ ucundan başla.",
     },
     example: {
       question: "Araya tek baz girince üçlü sınırları nasıl etkilenebilir?",

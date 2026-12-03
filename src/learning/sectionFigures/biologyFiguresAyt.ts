@@ -1,5 +1,7 @@
 import { ball, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
+import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
+
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
  * limiting factor changes along the curve), the ovarian and pituitary
@@ -209,7 +211,10 @@ const nephronBalance: FigureDef = {
 export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "fotosentez-hiz-faktorleri": { "Işık artışı ve doygunluk platosu": light },
   "ureme-menstrual-dongu": { "LH tepesi ve ovulasyon": cycle },
-  "ayt-kodon-antikodon": { "Okuma çerçevesi üçlüleri belirler": frame },
+  "ayt-kodon-antikodon": {
+    "Okuma çerçevesi üçlüleri belirler": frame,
+    [codonDirectionsTitle]: codonDirectionsFigure,
+  },
   "nefron-isleyisi": { "Atılan miktar için üç işlem bilançosu": nephronBalance },
   "sinir-sistemi-aksiyon-potansiyeli": { "Depolarizasyon, repolarizasyon ve hiperpolarizasyon": actionPotential },
 };

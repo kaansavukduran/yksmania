@@ -189,3 +189,9 @@ Gölge, ek aydınlatma ve sıfır gün ışığı durumu 320 piksel, %200 arayü
 2026 AYT Fen Bilimleri 36’nın fiziksel 47. ve basılı 45. sayfasında DNA’nın yerel olarak açıldığı ve RNA’nın uzadığı görülür. Fiziksel 50’deki anahtar C. TTKB fiziksel 221’deki 12.1.2.1(b) protein sentezini görsel öğelerle açıklar. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=47)
 
 0.623.0’da özgün çizimin üç adımı açılan bölgeyi ilerletir. Enzim geçince DNA iplikleri yeniden eşleşir. RNA’nın 5′ ucu sabit kalır ve 3′ ucu uzar. Ders, ayrı Kopya Kağıdı ve Ribozomun Kopya Masası hikâyesi aynı modeli kullanır. Yeni çözümlü örnek, kalıbın okunma yönünü RNA’nın uzama yönüyle karşılaştırır. 320 piksel ve büyük yazıda üç akış çevrimdışı denendi, figür yerleşimi ve kayıt bütünlüğü kontrol edildi. İçerik kontrolü, 25 birim kontrolü ve tarayıcı akışı geçti.
+
+## Kodon ile antikodonun okuma yönü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 41 ve 43. sayfaları, basılı 161 ve 163, metin ve görsel olarak incelendi. 43. sayfadaki başlama çiziminde mRNA 5′→3′ yönünde, karşısındaki antikodon 3′→5′ yönündedir. Uygulama aynı üçlüyü iki farklı okuma yönünde üç adımla gösterir. Çizim bazların sırasını ayırır. Ribozomun yapısını modellemez. UGA karşılaştırması standart genetik kod içindir.
+
+Mevcut örnekte 5′AUG3′ ile 3′UAC5′ hizalanır. İkinci adım aynı antikodonu 5′CAU3′ biçiminde yazar. Ders, ayrı Kopya Kağıdı ve Aion hikâyesinde 320 px, klavye, çevrimdışı açılış ve öğrenme kaydı kontrol edildi. [TTKB 12.1.2.1](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=221)
