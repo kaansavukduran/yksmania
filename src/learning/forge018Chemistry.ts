@@ -817,7 +817,7 @@ units018.push({
     section018(
       "Üçlü nokta tek bir T ve P çifti",
       "Saf bir maddenin katı, sıvı ve buharının dengede bulunabildiği özel T, P çiftine üçlü nokta denir. Üç çizginin buluşması üç ayrı sıcaklık değerini anlatmaz. Bu noktada her fazdan eşit miktar bulunması da zorunlu değildir.",
-      "NIST verisinde CO₂’nin üçlü noktası yaklaşık 216,58 K (−56,6 °C) ve 5,185 bar (5,12 atm) değerlerindedir. 1 atm bunun altında olduğundan uygun sabit basınç ısıtma yolu sıvı bölgesine girmez. Faz şemasını aynı maddenin basıncı farklı günlük örnekleriyle birlikte okumak ezberi azaltır.",
+      "CO₂ için yaklaşık üçlü veri −56,4 °C ve 5,11 atm olarak verilebilir. 1 atm bunun altında olduğundan uygun sabit basınç ısıtma yolu sıvı bölgesine girmez. Faz şemasını aynı maddenin basıncı farklı günlük örnekleriyle birlikte okumak ezberi azaltır.",
     ),
     section018(
       "Kritik nokta eğrinin sonudur",

@@ -11,6 +11,18 @@ import { rationalizationScope } from "./limitConditions";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
+  "ayt-gercek-gaz-faz": {
+    sections: {
+      updates: {
+        "Üçlü nokta tek bir T ve P çifti": {
+          paragraphs: [
+            "Saf bir maddenin katı, sıvı ve buharının dengede bulunabildiği özel T, P çiftine üçlü nokta denir. Üç çizginin buluşması üç ayrı sıcaklık değerini anlatmaz. Bu noktada her fazdan eşit miktar bulunması da zorunlu değildir.",
+            "NIST verisinde CO₂’nin üçlü noktası yaklaşık 216,58 K (−56,6 °C) ve 5,185 bar (5,12 atm) değerlerindedir. 1 atm bunun altında olduğundan uygun sabit basınçta ısıtma yolu sıvı bölgesine girmez.",
+          ],
+        },
+      },
+    },
+  },
   "ayt-limit-sureklilik": {
     examples: { updates: { "Eşlenik": { scopeNote: rationalizationScope } } },
   },
