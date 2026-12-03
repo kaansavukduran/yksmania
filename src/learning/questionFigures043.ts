@@ -36,6 +36,7 @@ import { airBuoyancyQuestion, airBuoyancyQuestionFigures } from "./airBuoyancyQu
 import { dividedFloatsFigures, dividedFloatsQuestion } from "./buoyancyDividedFloatsQuestion";
 import { overflowComparisonFigures, overflowComparisonQuestion } from "./buoyancyOverflowWeightQuestion";
 import { lewisChoiceFigures, lewisChoiceQuestion } from "./chemicalLewisChoices";
+import { carbonDioxideCardFigures, nitrogenMonoxideCardFigures } from "./lewisOriginalCardFigures";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
@@ -657,6 +658,22 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 40. sayfa, basılı 38",
     itemLabel: "10. sorunun görselli şık yapısı, özgün türler ve çizimler",
     figures: lewisChoiceFigures,
+  }],
+  ["chemical-species-5", {
+    stemRevision: "0158171dd66823",
+    helpRevision: "1239e12f35f542",
+    title: "Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı",
+    pageLabel: "Fiziksel 5 ve 11. sayfalar",
+    itemLabel: "CO₂’de verilen tek bağ taslağı ve bütçeye uygun onarım",
+    figures: carbonDioxideCardFigures,
+  }],
+  ["chemical-species-8", {
+    stemRevision: "0d72fe6f438cc9",
+    helpRevision: "0495d1f1b4d211",
+    title: "Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı",
+    pageLabel: "Fiziksel 7. sayfa",
+    itemLabel: "Yük ve radikal ayrımının özgün NO uygulaması",
+    figures: nitrogenMonoxideCardFigures,
   }],
   [pulseQuestion.id, {
     stemRevision: stemRevision(pulseQuestion),

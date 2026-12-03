@@ -1,8 +1,8 @@
 {
-  "version": "0.511.0",
+  "version": "0.512.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Lewis için 13 bağımsız prova ve iki hata onarımı ekledik. Önce çöz, sonra gerekçeyi aç. Aynı çalışmalar anlatım ve Kopya Kağıdı’nda çevrimdışı çalışır.",
-    "en": "Practice Lewis structures with 13 independent prompts and two repairs, with answers hidden until requested."
+    "tr": "CO₂ ve NO sorularında verilen bağları ve noktaları kartta gör. Düzeltme çizimi ve sayım tablosu yalnız ilgili çözüm adımında, yardım kaydedilince açılır.",
+    "en": "Read the given Lewis structures in two existing questions, then reveal the corrected drawing or count in the matching step."
   }
 }

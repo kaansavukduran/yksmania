@@ -112,3 +112,9 @@ MEBİ fiziksel 38’deki H, He, Li ve O sembolleri, dört ayrı çizim olarak ay
 0.511.0 adayı, fiziksel 10–11. sayfalardaki 13 beceriyi anlatım ve ayrı Kopya Kağıdı’nda iki kapalı grup halinde açar. Nötr grup sayımı, iyon bütçesi, ortak ve yalnız çiftler, formül birimi, amonyak/amonyum, duet, He, BF₃ ve peroksit örneklerinin gerekçesi isteyince görünür. İki onarım, pozitif yükün bütçeden çıkarılmasını ve nötr O₂ çiziminde iki elektronluk fazlanın bağ değişimiyle giderilmesini çalıştırır. Fiziksel 12’deki Cl/Cl⁻, NH₃/NH₄⁺, O₂/O₂²⁻ ve OH⁻/OH• koşulları ilgili tablo ve çizimlerde karşılaştırılır.
 
 Bu prova puan üretmez. Ders ve ayrı Kopya Kağıdı bağlantıları kaynak düzeyinde izlenir. Bütün arşivin güncel tamlık sayısı ile iki canlı adresteki kabul ayrı kayıt gerektirir.
+
+## İki mevcut Lewis kartında verilen çizimler
+
+0.512.0’da mevcut CO₂ kartının kökünde iki tek bağ ve on iki nokta görünür. Çözümün ikinci işlem adımında iki çift bağ ve sekiz nokta çizilir. Toplam 16 elektron korunur. Nötr NO kartının kökü verilen iki bağ çizgisini ve yedi noktayı taşır. Sayım tablosu ile eşleşmemiş elektronun yerel açıklaması ayrı çözüm adımlarında açılır. NO, 7. sayfadaki yük ve radikal ayrımını uygulayan özgün karttır.
+
+Soru metni ve seçenekler önceki sürümle eş. Uyumlu eski kök aynı çizimi alabilir, farklı yardım revizyonu için çözüm çizimleri açılmaz. Normal ders, çevrimdışı yeniden açılış ve önceki Lewis şık görsellerinin deneme sonucu doğrulandı.
