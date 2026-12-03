@@ -224,6 +224,7 @@ import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMa
 import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./schoolLabSafety";
 import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplacePictograms";
 import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
+import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healthContextTitle, sodiumAndSaltExample } from "./substanceContext";
 
 interface TheorySupplement {
   title: string;
@@ -1368,6 +1369,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Gözlük, eldiven ve önlük işaretleri kullanılacak donanımı gösterir. Isı, keskin parçalar ve elektrik gibi uyarılar çalışma ortamına ilişkin olabilir. Üç kanatlı radyasyon uyarısının anlamı ayrıdır. Çizimler okul güvenliği örneklerini tanımaya yardım eder. Yerindeki gerçek güvenlik levhasını ve okulun yönergesini izle."],
     summary: "Koruyucu donanım, çalışma alanı uyarısı ve kimyasal etiket farklı durumlarda farklı bilgi verir.",
     table: labSignRolesTable,
+    appendSection: true,
+  }, {
+    title: healthContextTitle,
+    paragraphs: [
+      "Saf metal, iyon ve molekül farklı özelliklere sahip olabilir. Canlılardaki sodyum iyonuyla sodyum metalini, klorür iyonuyla klor gazını ayrı düşün.",
+      "Bir maddenin vücudu nasıl etkilediğini anlatırken kimyasal biçimini, miktarını ve maruziyet yolunu belirt. Tablodaki örnekler bu ilişkileri karşılaştırır.",
+    ],
+    summary: "Aynı element adı farklı kimyasal türlerde geçebilir. Sağlık etkisini yorumlarken türü ve temas yolunu birlikte oku.",
+    table: healthContextTable,
+    appendSection: true,
+  }, {
+    title: ecosystemContextTitle,
+    figureTitle: ecosystemContextTitle,
+    paragraphs: [
+      "Bir madde hava, su veya toprak yoluyla bir ortama ulaşabilir ve kimyasal biçimi değişebilir. Besin ağından taşınmaya örnek olarak metilcıvayı, bitkinin yararlandığı besin elementine örnek olarak magnezyumu karşılaştır.",
+      "Asit birikimi, hava kirliliği ve sera etkisi ayrı süreçlerdir. Karbon monoksit ile karbon dioksitin etkisini tek bir simgeden veya ortak harflerden çıkarmak yanıltır.",
+    ],
+    summary: "Maddenin kaynağını, taşındığı ortamı ve ulaştığı canlı yapısını ayrı izle. Aynı madde farklı yollardan farklı etkiler gösterebilir.",
+    table: ecosystemContextTable,
+    examples: [sodiumAndSaltExample],
     appendSection: true,
   }, {
     title: "İlk ve son büret okumasının farkını al",

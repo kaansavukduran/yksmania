@@ -23,6 +23,8 @@ import { workplacePictogramsTitle } from "../workplacePictograms";
 import { workplacePictogramFigure } from "./workplacePictogramFigure";
 import { labSignRolesTitle } from "../labSignRoles";
 import { labSignRolesFigure } from "./labSignRoleFigures";
+import { ecosystemContextTitle } from "../substanceContext";
+import { substanceContextFigure } from "./substanceContextFigure";
 
 /*
  * TYT Kimya · Kimyada güvenlik, su ve hayat, doğa ve kimya, fiziksel ve
@@ -374,6 +376,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
     [labSafetyStagesTitle]: labSafetyStagesFigure,
     [workplacePictogramsTitle]: workplacePictogramFigure,
     [labSignRolesTitle]: labSignRolesFigure,
+    [ecosystemContextTitle]: substanceContextFigure,
     "Tehlike ve risk aynı bilgi değildir": risk,
     "Yanıcı ile oksitleyici farklıdır": flammable,
     "Diğer işaretleri etkileriyle ayır": otherSigns,

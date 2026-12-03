@@ -420,3 +420,9 @@ Dokuz yerel dosyada siyah işaret, kırmızı çerçeve ve beyaz zemin korundu. 
 0.562.0 adayı MEBİ fiziksel 19, basılı 17. sayfadaki okul güvenliği örneklerini dokuz özgün çizimle tanıtır. Eldiven, gözlük ve önlük alınacak önlemi gösterir. Toksik madde, kesici araç, sıcak yüzey, cam, yangın ve elektrik uyarıları çalışma alanındaki riski belirtir. Üç kanatlı iyonlaştırıcı radyasyon işareti ayrı örnek olarak okunur. Okuldaki gerçek levha ve yönergeye uyulur.
 
 On çizim, başlıkları ve ilk davranışlarıyla birlikte ders ve Kopya Kağıdı’nda 320 pikselde klavyeyle, çevrimdışı sınandı. Dokuz resmî GHS görselinin dosyaları ve kaynak bağlantısı yeniden doğrulandı. Sırada fiziksel 21–22. sayfalardaki kimyasal tür, maruziyet ve çevre ilişkileri var.
+
+## Kimyasal biçim ve maruziyet
+
+0.563.0 adayı MEBİ fiziksel 21–22, basılı 19–20. sayfalardaki sağlık ve çevre ilişkilerini on üç kimyasal tür için iki tabloda karşılaştırır. Sodyum metali ile sodyum iyonu, klor gazı ile klorür ve karbon monoksit ile karbon dioksit ayrı ele alınır. Asit birikimi ve yer seviyesi ozonu, farklı koşullarla oluşan süreçlerdir. [EPA, asit birikimi](https://www.epa.gov/acidrain/what-acid-rain) · [Dünya Sağlık Örgütü, cıva türleri ve maruziyet](https://www.who.int/news-room/fact-sheets/detail/mercury-and-health)
+
+Şemada besinden gelen sodyum iyonu, bitkinin magnezyum alımı, su ortamında metilcıvanın besin ağına girmesi ve karbon monoksitin hemoglobinle etkileşimi ayrı ayrı açılır. Çözümlü örnek 5 g saf tuzun yaklaşık 2 g sodyum içerdiğini formül kütlesinden bulur. Tablolar, şekil adımları ve çözüm 320 pikselde klavye ve çevrimdışı açılışla sınandı. [Dünya Sağlık Örgütü, tuz ve sodyum kütlesi](https://www.who.int/news-room/fact-sheets/detail/sodium-reduction)

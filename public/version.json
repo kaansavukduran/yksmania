@@ -1,8 +1,8 @@
 {
-  "version": "0.562.0",
+  "version": "0.563.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Laboratuvarda donanım, sıcak yüzey, cam ve diğer çalışma alanı uyarılarını çizimlerle tanı. Radyasyon işaretini kimyasal etiketten ayır.",
-    "en": "Recognize protective equipment and workplace warnings from their diagrams. Distinguish the radiation symbol from chemical labels."
+    "tr": "On üç maddenin ve iyonun sağlık ve çevre ilişkilerini karşılaştır. Sodyum ile tuzun kütlesini ayır ve dört örnekte maddenin izlediği yolu oku.",
+    "en": "Compare the health and environmental roles of thirteen substances and ions. Distinguish sodium from salt mass and trace four exposure or uptake paths."
   }
 }
