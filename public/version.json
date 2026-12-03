@@ -1,8 +1,8 @@
 {
-  "version": "0.673.0",
+  "version": "0.677.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kök ve gövde kesitlerini fotoğraflarla karşılaştır. Yaprak damarlarını, sapı ve kını çizimle izle. Asal sayılar eleğini Kopya Kağıdı’nda aç.",
-    "en": "Compare root and stem sections with photographs. Follow leaf veins, petioles and sheaths in diagrams. Open the prime sieve in its study sheet."
+    "tr": "Yaprak dokularını gerçek kesitlerde incele. Oksin, giberellin ve etilen deneylerinde kontrol gruplarını fotoğraf ve tablolarla karşılaştır.",
+    "en": "Examine leaf tissues in real cross-sections. Use photographs and tables to compare the control groups in auxin, gibberellin and ethylene experiments."
   }
 }

@@ -1,5 +1,9 @@
 # Önceki Forge durumları
 
+## 0.677.0 · Yaprak kesiti ve bitki hormonu deneyleri
+
+- MEBİ AYT Biyoloji fiziksel 94–97. sayfalardan yaprak kesiti, gerçek mikroskop görüntüleri, kontrollü hormon gözlemleri ve iki erişilebilir okuyucuda semantik karşılaştırma tabloları. Dört ayrı içerik denetimi, çevrimdışı tarayıcı ve dar ekran kontrolleri. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
 ## 0.673.0 · Yaprak ayası, damar düzeni ve kın
 
 - Fiziksel 93. sayfadan gerçek yaprak ve kın fotoğrafları. İki adımlı sap ve kın çizimi. Uygulamanın ilerleme tabloları güncel figürlerden üretildi. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Konu kapsamı](../docs/KONU_KAPSAMI.md)
