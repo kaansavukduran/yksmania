@@ -1,4 +1,5 @@
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
+import { rootTypeQuestionFigures, rootTypeQuestionId } from "./rootTypeQuestion";
 import { torqueBeamQuestionFigures, torqueBeamQuestionSnapshot, torqueBeamSourceUrl } from "./torqueBeamQuestion";
 import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
 import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
@@ -839,6 +840,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 44. sayfa, basılı 164",
     itemLabel: "Bir mRNA üzerinde ayrı polipeptit zincirleri. Üç ribozomlu öğretim sorusu ve çizim özgündür.",
     figures: polysomeQuestionFigures,
+  }],
+  [rootTypeQuestionId, {
+    stemRevision: "0f325dbefe292a",
+    helpRevision: "08553e0df9565f",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 2",
+    pageLabel: "Fiziksel 89. sayfa, basılı 209",
+    itemLabel: "Ortak beceri: kök düzenini ana eksen ve köklerin bağlantısından okumak. Çizim ve soru özgündür.",
+    figures: rootTypeQuestionFigures,
   }],
   [spinalRootQuestionId, {
     stemRevision: "0f490e03d49c38",
