@@ -1,8 +1,8 @@
 {
-  "version": "0.566.0",
+  "version": "0.567.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Atom ve iyonları beş grafikte karşılaştır. Kütle numarası ile nötron sayısı eksenleri değiştiğinde aynı çekirdek ilişkisini nasıl okuyacağını gör.",
-    "en": "Compare nuclei across five graphs. Read isotope relationships as the horizontal axis changes between mass number and neutron count."
+    "tr": "Periyodik tabloda 118 elementi incele, aileleri seç ve atom numarası ile atom ağırlığının tellür ve iyot sırasını nasıl değiştirdiğini karşılaştır.",
+    "en": "Explore all 118 elements and their families. Compare how atomic number and atomic weight change the order of tellurium and iodine."
   }
 }

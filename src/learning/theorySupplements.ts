@@ -227,6 +227,7 @@ import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
 import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healthContextTitle, sodiumAndSaltExample } from "./substanceContext";
 import { labApparatusComparisons, labApparatusComparisonsTitle, labApparatusTable, labApparatusTitle } from "./labApparatus";
 import { isotopeAxesTitle, isotopeChargesTitle, isotopeChargeTable } from "./mebiIsotopeAxes";
+import { groupNamesTitle, periodicFamilyTable, periodicMapTitle, periodicOrderTitle, periodicPeriodTable } from "./mebiPeriodicTable";
 
 interface TheorySupplement {
   title: string;
@@ -500,7 +501,6 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement],
   ...depth208Supplements,
   ...depth209Supplements,
-  ...depth210Supplements,
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
@@ -1315,6 +1315,35 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: isotopeChargeTable,
     appendSection: true,
   }],
+  "periyodik-sistem": [{
+    title: periodicMapTitle,
+    figureTitle: periodicMapTitle,
+    paragraphs: [
+      "Soldan sağa artan atom numarasını izle. Birinci periyotta 2 element var, altıncı ve yedinci periyotta 32’şer. Bu iki periyodun 14’er elementi yer kazanmak için altta gösterilir. Bu çizimde Lu ve Lr, MEBİ’deki gibi 3. grubun ana tablosunda görünür.",
+      "Tabloyu yana kaydırarak sütunları gör. Grup seçicileri sütunları ve aileleri karşılaştırır. Örneğin H birinci sütundadır, ancak alkali metal seçiminde vurgulanmaz.",
+    ],
+    summary: "7 periyot, 18 grup, 118 element. Periyot büyüklükleri 2, 8, 8, 18, 18, 32 ve 32. Altta çizilen kutular 6. ve 7. periyotların parçalarıdır.",
+    table: periodicPeriodTable,
+    appendSection: true,
+  }, {
+    title: groupNamesTitle,
+    paragraphs: [
+      "Bugün IUPAC sütunları 1’den 18’e numaralandırır. Eski A grubu gösteriminde oksijen grubu 6A, yeni gösterimde 16. gruptur. Ortadaki 3–12 sütunları d-blok bölgesidir. Alttaki iki sıra f-blok bölgesini gösterir.",
+      "Grup adı bütün üyelerin fiziksel hâlini veya sınıfını belirlemez. H ametal, B yarı metaldir. Berilyumun oksidi ve hidroksidi amfoter davranabilir. 18. gruptaki Og’nin tablo yeri bellidir. Özelliklerinin çoğu öngörüye dayanır.",
+    ],
+    summary: "1A → 1, 2A → 2, 3A–8A → 13–18. Kimyasal aile ile metal, yarı metal ve ametal sınıflarını ek örneklerle ayır.",
+    table: periodicFamilyTable,
+    appendSection: true,
+  }, {
+    title: periodicOrderTitle,
+    figureTitle: periodicOrderTitle,
+    paragraphs: [
+      "Mendeleyev 1869’da bağıl atom ağırlıkları ve kimyasal benzerliklerle tablosunu kurdu, bilinmeyen elementler için boşluk bıraktı. Lothar Meyer de benzer düzenlilikler gösterdi. Meyer’in ayrıntılı çalışması 1870’te yayımlandı.",
+      "İyodun bağıl atom ağırlığı tellürünkünden küçük. Mendeleyev iyodu halojenlerle aynı ailede tutmak için tellürden sonra yerleştirdi. Moseley’in X ışını ölçümleri, sıralamanın artan atom numarasıyla uyumunu gösterdi. Bugün Te’nin Z değeri 52, I’nın değeri 53.",
+    ],
+    summary: "Atom ağırlığı sırası I → Te, atom numarası sırası Te → I. Modern tabloda Te önce gelir. Bağıl atom ağırlığı ile bir izotopun kütle numarası farklı verilerdir.",
+    appendSection: true,
+  }, ...depth210Supplements["periyodik-sistem"]],
   "lipitler": [{
     title: "Fosfolipitte iki farklı uç",
     figureTitle: "Fosfolipitte iki farklı uç",

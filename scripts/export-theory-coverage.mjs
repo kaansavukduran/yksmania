@@ -40,6 +40,7 @@ try {
     if (!id || !title) return undefined;
     const image = figures.sectionImageFigures.get(id)?.get(title);
     if (image) return { interactive: false };
+    if (figures.sectionInteractiveTables[id]?.[title]) return { interactive: true };
     const def = figures.sectionFigureDefinition(id, title);
     if (!def) return undefined;
     return { interactive: Boolean(def.param || def.steps?.length > 1 || def.picks?.length > 0) };

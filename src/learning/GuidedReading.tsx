@@ -265,6 +265,8 @@ export function GuidedReading({
       if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
       const el = event.target as HTMLElement | null;
       if (el?.closest("dialog, [role='dialog'], input, textarea, select, [contenteditable='true'], [role='slider'], [role='tablist'], [role='radiogroup'], [role='radio'], [role='listbox'], [role='menu'], [role='grid'], svg, .visual-lab")) return;
+      const scroller = el?.closest("[role='region'][tabindex='0']");
+      if (scroller && scroller.scrollWidth > scroller.clientWidth) return;
       const next = event.key === "ArrowRight" ? current + 1 : current - 1;
       if (next < 0 || next > stages - 1) return;
       event.preventDefault();

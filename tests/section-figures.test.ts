@@ -3,13 +3,13 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { studyGuide } from "../src/learning/guides";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
-import { SectionFigure, sectionFigures, sectionImageFigures } from "../src/learning/sectionFigures/registry";
+import { SectionFigure, sectionFigures, sectionImageFigures, sectionInteractiveTables } from "../src/learning/sectionFigures/registry";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 
 // A renamed section or example reference must fail here instead of
 // silently losing the required drawing in the app.
 describe("section figures", () => {
-  const guideIds = [...new Set([...Object.keys(sectionFigures), ...sectionImageFigures.keys()])];
+  const guideIds = [...new Set([...Object.keys(sectionFigures), ...sectionImageFigures.keys(), ...Object.keys(sectionInteractiveTables)])];
   it("lists exactly the guides that have figures", () => {
     expect([...sectionFigureGuideIds].sort()).toEqual([...guideIds].sort());
   });
@@ -17,6 +17,7 @@ describe("section figures", () => {
   for (const guideId of guideIds) {
     const figures = sectionFigures[guideId] ?? {};
     const photos = sectionImageFigures.get(guideId);
+    const tables = sectionInteractiveTables[guideId] ?? {};
     describe(guideId, () => {
       const guide = studyGuide(guideId);
       it("belongs to an existing guide section or worked solution", () => {
@@ -28,9 +29,20 @@ describe("section figures", () => {
           ),
         ];
         const titles = new Set([...guide!.sections.map((s) => s.title), ...requiredTitles]);
-        for (const title of [...Object.keys(figures), ...(photos?.keys() ?? [])]) expect(titles).toContain(title);
-        for (const title of requiredTitles) expect(figures[title] ?? photos?.get(title), title).toBeDefined();
+        for (const title of [...Object.keys(figures), ...(photos?.keys() ?? []), ...Object.keys(tables)]) expect(titles).toContain(title);
+        for (const title of requiredTitles) expect(figures[title] ?? photos?.get(title) ?? tables[title], title).toBeDefined();
       });
+
+      for (const title of Object.keys(tables)) {
+        it(`renders the interactive source as an accessible table: ${title}`, () => {
+          expect(figures[title]).toBeUndefined();
+          expect(photos?.has(title) ?? false).toBe(false);
+          const html = renderToStaticMarkup(createElement(SectionFigure, { guideId, title }));
+          expect(html).toContain("<table");
+          expect(html).toContain("<caption");
+          expect(html).toContain('aria-pressed="false"');
+        });
+      }
 
       for (const [title, photo] of photos ?? []) {
         it(`renders the source image and its attribution: ${title}`, () => {

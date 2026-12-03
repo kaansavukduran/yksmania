@@ -12,6 +12,9 @@ import { mebiWaterBoraneFigure } from "./mebiWaterBoraneFigure";
 import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
 import { mebiCleaningPhotos } from "./mebiCleaningPhotos";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
+import { periodicMapTitle } from "../mebiPeriodicTable";
+import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
+import type { ComponentType } from "react";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -689,6 +692,10 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
+export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
+  "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
+};
+
 export function sectionFigureDefinition(guideId: string, title: string) {
   return publishedSectionFigures[guideId]?.[title] ?? sectionFigures[guideId]?.[title];
 }
@@ -705,6 +712,8 @@ export function SectionFigure({
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
+  const Table = sectionInteractiveTables[guideId]?.[title];
+  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table /></>;
   if (!def && !photo) return null;
   return (
     <>

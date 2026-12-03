@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { periodicMapTitle } from "./mebiPeriodicTable";
 import { poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const energies = [600, 1200, 4800, 6500];
@@ -37,6 +38,7 @@ export const academyTytPeriodic = [
     ],
     method: "Modern periyodik tablo artan atom numarasına göre düzenlenir. Yatay satır periyot, düşey sütun gruptur. Ana gruplardaki nötr atomlarda elektron bulunan en dış katmanın numarası periyodu gösterir.",
     activity: { figureTitle: "İlk 20 atomda periyot ve ana grup nasıl bulunur?", instructions: "Bir atom seç. Elektron bulunan katman sayısını ve sütununu ayrı ayrı oku." },
+    relatedActivity: { figureTitle: periodicMapTitle, instructions: "Periyotları satır, grupları sütun olarak bul. Alkali metalleri seçip H’nin kutusuna bak." },
     example: { question: "Nötr Na’nın katmanları 2, 8, 1. Periyodu nedir?", steps: ["Elektron bulunan en dış katman üçüncü.", "Na, 3. periyottadır. Son katmandaki 1 grup için ayrıca kullanılır."] },
     challenge: {
       title: "İkinci Adres",
