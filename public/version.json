@@ -1,8 +1,8 @@
 {
-  "version": "0.509.0",
+  "version": "0.510.0",
   "channel": "alpha",
   "notes": {
-    "tr": "BF₃ ve gaz fazındaki BeH₂’nin bağlarını karşılaştır. H, He, Li ve O’nun Lewis noktalarını say. Aynı çizimleri ayrı Kopya Kağıdı’nda aç.",
-    "en": "Compare octet exceptions and the four source Lewis symbols in the lesson and separate offline cheat sheet."
+    "tr": "Lewis çizimine başlamadan türü ve ana grubu seç. İlk hatayı ve doğru yöntemi dört tabloda karşılaştır. Tablolar ayrı Kopya Kağıdı’nda çevrimdışı da açılır.",
+    "en": "Choose the right Lewis method and diagnose common errors in four accessible offline reference tables."
   }
 }
