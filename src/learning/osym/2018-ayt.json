@@ -813,7 +813,8 @@
   "difficulty": 2,
   "context": false,
   "physicalPage": 36,
-  "scopeNote": "Tarihsel konu. 2026 TTKB geometri eşlemesi açık."
+  "sharedTytTopics": ["topic-tyt-geo-dik-prizmalar-032"],
+  "scopeNote": "Tarihsel konu. Dik Prizmalar ile ortak beceri, dik üçgende gerçek uzunluğu bulmaktır."
  },
  {
   "y": 2018,

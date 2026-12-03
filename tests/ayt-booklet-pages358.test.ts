@@ -36,7 +36,7 @@ it("keeps the verified AYT Geometry connections visible without changing TYT que
   const area = "lesson:alan-donusumleri";
   const sharedRows = osymRows.filter((row) => row.subject === "ayt-geometri" && row.sharedTytTopics);
   expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
-    [2018, 30], [2018, 32], [2018, 39],
+    [2018, 30], [2018, 32], [2018, 39], [2018, 40],
     [2019, 33], [2019, 35], [2019, 36], [2019, 38], [2019, 40],
     [2020, 31], [2020, 32], [2020, 34], [2020, 35], [2020, 40],
     [2021, 35], [2021, 36], [2021, 37], [2021, 40], [2022, 35], [2022, 36], [2022, 39], [2022, 40],
@@ -49,6 +49,7 @@ it("keeps the verified AYT Geometry connections visible without changing TYT que
     [circle, [[2026, 34], [2025, 33], [2025, 34], [2023, 31], [2023, 36], [2022, 35], [2022, 36], [2021, 37]]],
     [disc, [[2026, 33], [2026, 34], [2025, 34], [2024, 33], [2024, 34], [2023, 35], [2021, 35], [2020, 35], [2019, 38]]],
     [solids, [[2026, 40], [2025, 40], [2022, 40], [2021, 40], [2020, 40], [2019, 40]]],
+    ["topic-tyt-geo-dik-prizmalar-032", [[2024, 40], [2023, 40], [2022, 39], [2018, 39], [2018, 40]]],
     ["topic-tyt-geo-cokgenler-032", [[2021, 36], [2020, 34], [2019, 36]]],
     [area, [[2026, 32], [2025, 32]]],
   ] as const) {

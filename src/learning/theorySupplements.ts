@@ -249,6 +249,7 @@ import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
 import { polygonDotExample, polygonDotTitle, projectionLengthExample, projectionLengthTitle } from "./historicalVectors";
+import { spaceProjectionExample, spaceProjectionTitle } from "./historicalSpaceProjection";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
@@ -2544,6 +2545,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Kalın basamak iki ince basamak yüksekliğindedir. Ortak uzunluğu bir kez çıkar, yeni üç yüz çiftini topla.",
     examples: [steppedPrismExample],
+    appendSection: true,
+  }, {
+    title: spaceProjectionTitle,
+    figureTitle: spaceProjectionTitle,
+    paragraphs: [
+      "Bir noktanın düzleme dik ayağı, o noktanın düzlem üzerindeki izdüşümüdür. Düzlemdeki A ve B köşelerinden dik ayağa giden parçalar, iki ayrı dik üçgenin tabanlarını oluşturur.",
+      "İki taban eşitse ve yükseklik ortaksa hipotenüsler birbirine eşittir. Çarpımları, ortak uzunluğun karesi olur. İkinci çizimde üçgenleri aç ve iki dik açıyı ayrı denetle.",
+    ],
+    summary: "Eş üçgen tabanları ve ortak dik yükseklik eş hipotenüs verir. Bu iki eş uzunluğun çarpımı taban karesi ile yükseklik karesinin toplamıdır.",
+    examples: [spaceProjectionExample],
     appendSection: true,
   }],
   "grafik-problemleri": [{

@@ -1,8 +1,8 @@
 {
-  "version": "0.593.0",
+  "version": "0.594.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Düzgün çokgenin kenar yönlerini karşılaştır. Dik izdüşümlerin işaretlerini değiştirerek vektörün uzunluğunu incele.",
-    "en": "Compare the edge directions of a regular polygon. Change the signs of perpendicular projections to explore vector length."
+    "tr": "AYT Geometri dizinindeki 87 kaydı ilgili derslerden aç. Düzlem üstündeki iki dik üçgeni ayrı gör ve ortak yüksekliği değiştir.",
+    "en": "Open all 87 indexed AYT Geometry records from their related lessons. Unfold two right triangles and change their shared height."
   }
 }

@@ -16,20 +16,21 @@ test("geçmiş geometri soruları telefon ekranında resmî sayfalarıyla açıl
   await geometry.locator(".subject-header").click();
   await geometry.getByText("ÖSYM sıklık haritası", { exact: true }).press("Enter");
   const map = geometry.getByRole("region", { name: "ÖSYM sıklık haritası", exact: true });
-  const historical = map.locator(".osym-unlinked");
-  const summary = historical.locator("summary");
-  await expect(summary).toHaveText("Derse bağlanmamış 1 soru kaydı");
-  await expect(historical.getByRole("listitem")).toHaveCount(0);
-  await summary.press("Enter");
-  const projection = historical.getByRole("listitem");
-  await expect(projection).toHaveCount(1);
-  await expect(projection).toContainText("2018 AYT · 40. soru");
-  await expect(projection).toContainText("Tarihsel konu. 2026 TTKB geometri eşlemesi açık.");
-  await expect(projection.getByRole("link", { name: "ÖSYM · sayfa 36", exact: true }))
+  await expect(map).toBeVisible();
+  await expect(map.locator(".osym-unlinked")).toHaveCount(0);
+  await page.goto("./#/lesson?id=tyt-geo-dik-prizmalar-032");
+  const shared = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?", exact: true });
+  await expect(shared).toBeVisible();
+  const showAll = shared.getByRole("button", { name: /^Tümünü göster/ });
+  await expect(showAll).toHaveAttribute("aria-expanded", "false");
+  await showAll.press("Enter");
+  const projection = shared.getByRole("listitem").filter({ hasText: "2018 AYT · Matematik · 40. soru" });
+  await expect(projection).toContainText("Tarihsel konu. Dik Prizmalar ile ortak beceri");
+  await expect(projection.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ }))
     .toHaveAttribute("href", `${booklet}#page=36`);
   await projection.screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
-  await summary.press("Space");
-  await expect(historical.getByRole("listitem")).toHaveCount(0);
+  await shared.getByRole("button", { name: "Daha az göster", exact: true }).press("Space");
+  await expect(showAll).toHaveAttribute("aria-expanded", "false");
   expect(learning(await storage(page))).toEqual(before);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
 });
