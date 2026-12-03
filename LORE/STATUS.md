@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.586.0 adayı eski AYT trigonometri sorularını iki ayrı derse bağlar. Kiriş ve ışın modelleri ders ve Kopya Kağıdı’nda çalışır. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-trigonometri)
 - 0.585.0 adayı kloroplast yapısını tabloda, pigmentlerde enerji ve elektron aktarımını adımlı çizimde açar. [İki MEBİ sayfası](../docs/TTKB2026_AYT_BIYOLOJI.md#kloroplast-yapısı-ve-pigmentler-arasındaki-aktarım)
 - 0.584.0 adayı, 2021 ve 2022 AYT Geometri’deki 18 kaydın tümünü ders ve fiziksel sayfayla eşler. Basamaklı prizma ders ve Kopya Kağıdı’nda açılır. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-geometri-kitapçık-sayfaları)
 - 0.583.0 adayı iki mevcut AYT Biyoloji sorusuna kök, ipucu ve aşamalı çözüm çizimleri ekler. Büyük yazı, çevrimdışı yardım kaydı ve eski soru sürümleri doğrulandı. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#fotosentez-sorularında-kök-ipucu-ve-çözüm)
@@ -13,5 +14,5 @@
 - 0.570.0 adayının tarayıcı denetiminde üç senaryo durdu. 0.570.1’de güncellenen aynı senaryolar yerelde geçti. 0.551.1 iki canlı web adresinde doğrulandı. [0.570.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47061602673) · [0.551.1 Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.551.1-alpha.1) · [Cloudflare](https://yksmania.pages.dev/) · [Pages çalışması](https://github.com/kaansavukduran/yksmania/actions/runs/47058835876)
 - Basınç ve Kaldırma Kuvveti paketi ölçüm tablolarını ve çizimleri derse, ayrı Kopya Kağıdı’na ve soru adımlarına bağlar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_FIZIK.md#basınçta-yöntem-ve-bağımsız-prova)
 - 510 konu için anlatım, örnek, Kopya Kağıdı, video ve hikâye kaydı var. Ayrıntı açıkları ders raporlarında. [2026 TTKB](../docs/TTKB2026_KAPSAM.md) · [Konu ve görsel tablosu](../docs/KONU_KAPSAMI.md)
-- Aday ÖSYM dizininde 1.845 kaydın 1.773’ü doğrudan veya ortak derse bağlı, 813’ünde fiziksel adres var. [Soru yerleşimleri](../docs/OSYM_SAYACI.md)
+- Aday ÖSYM dizininde 1.845 kaydın 1.773’ü doğrudan veya ortak derse bağlı, 815’inde fiziksel adres var. [Soru yerleşimleri](../docs/OSYM_SAYACI.md)
 - Önceki yayınlar ve test kanıtları [durum geçmişinde](HISTORY.md). [Yayın kuralları](OPS.md) · [Kaynak ilerlemesi](../docs/ILERLEME.md)

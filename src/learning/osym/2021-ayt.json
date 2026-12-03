@@ -604,7 +604,8 @@
   "trap": "Uzaklığın karesini alırken sinüs-kosinüs koordinatlarını yer değiştirmek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2021,

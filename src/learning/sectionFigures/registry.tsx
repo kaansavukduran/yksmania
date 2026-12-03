@@ -31,6 +31,8 @@ import { productGridTitle } from "../productGrid";
 import { unionProductGridFigure } from "./productGridFigures";
 import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
+import { chordAngleTitle, curveAngleTitle } from "../trigCoordinateAngles";
+import { chordAngleFigure, curveAngleFigure } from "./trigCoordinateAnglesFigures";
 import { pigmentTransferTitle } from "../photosystemTransfer";
 import { pigmentTransferFigure } from "./photosystemTransferFigure";
 import { steppedPrismTitle } from "../steppedPrism";
@@ -619,6 +621,8 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
   { "tyt-geo-dik-prizmalar-032": { [steppedPrismTitle]: steppedPrismFigure } },
+  { "ayt-trigonometri": { [chordAngleTitle]: chordAngleFigure } },
+  { "ayt-toplam-fark-yarim-aci": { [curveAngleTitle]: curveAngleFigure } },
   { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },

@@ -604,7 +604,8 @@
   "trap": "Açıyı iki eğimin farkı olarak doğrudan almak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2022,

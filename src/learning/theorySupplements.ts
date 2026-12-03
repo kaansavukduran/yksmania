@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
@@ -377,7 +378,28 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [areaRatioExample],
   }],
+  "ayt-toplam-fark-yarim-aci": [{
+    title: curveAngleTitle,
+    figureTitle: curveAngleTitle,
+    paragraphs: [
+      "Orijinden bir noktaya giden ışının eğimi y/x’tir. Nokta y = 1/x eğrisindeyse eğim 1/x² olur. Böylece her ışının x ekseniyle yaptığı açının tanjantını bulursun.",
+      "Aradaki açıyı iki eğimin farkı ve çarpımıyla hesapla. Eğri üzerinde K ile L arasına çizilen kirişin eğimi başka bir uzunluk ilişkisi anlatır.",
+    ],
+    summary: "Işınların eğimleri m₁ ve m₂ ise aradaki dar açının tanjantı |m₁ − m₂|/(1 + m₁m₂). Buradaki iki ışın birinci bölgede.",
+    examples: [curveAngleExample],
+    appendSection: true,
+  }],
   "ayt-trigonometri": [{
+    title: chordAngleTitle,
+    figureTitle: chordAngleTitle,
+    paragraphs: [
+      "Çemberde aynı noktadan eksenlere giden iki kirişi çiz. Kirişlerin karelerini dikey ve yatay koordinat farklarının karelerinden bul.",
+      "Formül yarıçapı ortak çarpan olarak taşır. Bir kirişte kosinüs, diğerinde sinüs kalır. Yarım açı bağıntısı bu oranı bir tanjant olarak yazmayı sağlar.",
+    ],
+    summary: "Örneğin ilk bölgede RS²/(2r² − RP²) = (1 − cos θ)/sin θ = tan(θ/2).",
+    examples: [chordAngleExample],
+    appendSection: true,
+  }, {
     title: trigProjectionTitle,
     figureTitle: trigProjectionTitle,
     paragraphs: [
