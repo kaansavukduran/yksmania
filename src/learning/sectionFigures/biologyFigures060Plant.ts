@@ -10,6 +10,8 @@ import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
 import { sieveDevelopmentTitle } from "../phloemEvidence";
 import { radialTransportTitle } from "../radialRootTransport";
 import { radialRootTransportFigure } from "./radialRootTransportFigure";
+import { capillaryRiseTitle, rootPressureStepsTitle } from "../xylemCapillaryEvidence";
+import { capillaryRiseFigure, rootPressureStepsFigure } from "./xylemCapillaryFigures";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -431,6 +433,8 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
   "bitki-madde-tasinmasi": {
     "Su potansiyelinde işareti ve kapsamı yaz": waterPot,
     [radialTransportTitle]: radialRootTransportFigure,
+    [capillaryRiseTitle]: capillaryRiseFigure,
+    [rootPressureStepsTitle]: rootPressureStepsFigure,
     "Terleme çekimini buharlaşma yüzeyinde başlat": cohesion,
     "Çift yönlülüğü ayrı borulara yerleştir": bidir,
   },

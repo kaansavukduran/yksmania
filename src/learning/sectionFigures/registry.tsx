@@ -33,6 +33,8 @@ import { plantMovementPhotos } from "./plantMovementObservationFigures";
 import { nastiObservationPhotos } from "./nastiObservationFigures";
 import { photoperiodObservationPhotos } from "./photoperiodObservationPhotos";
 import { rootAllyPhotos } from "./rootAllyPhotos";
+import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
+import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
@@ -810,6 +812,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["bitkilerde-hareket", new Map([...plantMovementPhotos, ...nastiObservationPhotos])],
   ["bitki-fotoperiyodizm", photoperiodObservationPhotos],
   ["stoma-nodul-mikoriza", rootAllyPhotos],
+  ["bitki-madde-tasinmasi", new Map([[leafEdgeDropsTitle, leafEdgeDropsPhoto]])],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,
