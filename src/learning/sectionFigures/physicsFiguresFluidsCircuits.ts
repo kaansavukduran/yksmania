@@ -1,5 +1,6 @@
 import { sourcePressureFlowFigures } from "../sourcePressureFlow";
 import { pressureRatioFigure, pressureRatioTitle } from "../sourcePressureMethods";
+import { fixedDepthVolumeFigure, fixedDepthVolumeTitle, preservedPressureDifferenceFigure, preservedPressureDifferenceTitle } from "../sourcePressureConditions";
 import { sourceBuoyancyTransferFigures } from "../sourceBuoyancyTransfer";
 import { forceDirectionsFigure, forceDirectionsTitle } from "../sourceBuoyancyMethods";
 import { sourcePressureGasFigures } from "../sourcePressureGas";
@@ -75,6 +76,8 @@ const basinc: Record<string, FigureDef> = {
   ...solidPressureContactFigures,
   ...sourcePressureFlowFigures,
   [pressureRatioTitle]: pressureRatioFigure,
+  [fixedDepthVolumeTitle]: fixedDepthVolumeFigure,
+  [preservedPressureDifferenceTitle]: preservedPressureDifferenceFigure,
   ...sourcePressureGasFigures,
   ...pressureSurfaceWorkFigures,
   [pulleyContactTitle]: pulleyContactFigure,

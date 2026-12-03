@@ -8,35 +8,37 @@ function rect(left: number, bottom: number, right: number, top: number, fill: To
   return poly([v(left, bottom), v(right, bottom), v(right, top), v(left, top)], { fill, tone: fill, thin: true });
 }
 
+export function pascalSensorDrawing(force: number, depths: readonly [number, number] = sensorDepths, depthScale = 1.58) {
+  const { increment, gauges } = pascalGaugePressures(force, depths);
+  const pistonY = 4.6;
+  const pins = depths.map((depth) => pistonY - depthScale * depth);
+  return {
+    els: [
+      rect(0, 0, 5.3, pistonY, "b"),
+      poly([v(0, pistonY + 0.2), v(0, 0), v(5.3, 0), v(5.3, pistonY + 0.2)], { open: true, tone: "ink", bold: true }),
+      seg(v(0, pistonY), v(5.3, pistonY), { tone: "ink", bold: true }),
+      ...(force > 0 ? [vec(v(2.7, pistonY + 0.35 + force / 60), v(2.7, pistonY + 0.15), { tone: "a", bold: true })] : []),
+      txt(v(2.7, pistonY + 0.64 + force / 60), `${number(force)} N`, "n", { small: true }),
+      ...pins.flatMap((y, index) => [
+        seg(v(1.55, y), v(5.3, y), { tone: "muted", dash: true }),
+        pt(v(4.2, y), undefined, "n", "a"),
+        txt(v(1.3, y + 0.14), `${number(depths[index])} m`, "w", { small: true }),
+        txt(v(5.65, y), `${number(gauges[index])} kPa`, "e", { small: true }),
+      ]),
+    ],
+    readout: [
+      `Piston alanı ${number(pistonArea)} m². Her ölçere ${number(increment)} kPa eklenir.`,
+      `${number(depths[0])} m: ${number(gauges[0])} kPa. ${number(depths[1])} m: ${number(gauges[1])} kPa. Fark ${number(gauges[1] - gauges[0])} kPa.`,
+    ],
+  };
+}
+
 export const mebiPascalLayersFigures: Record<string, FigureDef> = {
   [pascalAddedPressureTitle]: {
     caption: "Pistonu itince iki ölçer de aynı artışı gösterir. İki noktanın derinliği değişmez.",
     alt: "Kapalı, su dolu tek kapta piston ve biri 1 metre, diğeri 2 metre derinlikte iki basınç ölçeri var. İki ölçerde aynı basınç artar, başlangıçtaki basınç farkı korunur.",
     param: { label: "Pistona ek kuvvet (N)", min: 0, max: 80, step: 10, init: 40 },
-    draw: (force) => {
-      const { increment, gauges } = pascalGaugePressures(force);
-      const pistonY = 4.6;
-      const pins = sensorDepths.map((depth) => pistonY - 1.58 * depth);
-      return {
-        els: [
-          rect(0, 0, 5.3, pistonY, "b"),
-          poly([v(0, pistonY + 0.2), v(0, 0), v(5.3, 0), v(5.3, pistonY + 0.2)], { open: true, tone: "ink", bold: true }),
-          seg(v(0, pistonY), v(5.3, pistonY), { tone: "ink", bold: true }),
-          ...(force > 0 ? [vec(v(2.7, pistonY + 0.35 + force / 60), v(2.7, pistonY + 0.15), { tone: "a", bold: true })] : []),
-          txt(v(2.7, pistonY + 0.64 + force / 60), `${number(force)} N`, "n", { small: true }),
-          ...pins.flatMap((y, index) => [
-            seg(v(1.55, y), v(5.3, y), { tone: "muted", dash: true }),
-            pt(v(4.2, y), undefined, "n", "a"),
-            txt(v(1.3, y + 0.14), `${sensorDepths[index]} m`, "w", { small: true }),
-            txt(v(5.65, y), `${number(gauges[index])} kPa`, "e", { small: true }),
-          ]),
-        ],
-        readout: [
-          `Piston alanı ${number(pistonArea)} m². Her ölçere ${number(increment)} kPa eklenir.`,
-          `1 m: ${number(gauges[0])} kPa. 2 m: ${number(gauges[1])} kPa. Fark ${number(gauges[1] - gauges[0])} kPa.`,
-        ],
-      };
-    },
+    draw: (force) => pascalSensorDrawing(force),
   },
   [sharedLevelTitle]: {
     caption: "Açık yüzeyden T ve N seviyesine kadar her sıvı katmanını ayrı say.",

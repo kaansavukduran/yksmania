@@ -6,9 +6,9 @@ export const sharedLevelTitle = "Bileşik kapta aynı seviyeden karşılaştır"
 export const sensorDepths = [1, 2] as const;
 export const pistonArea = 0.02;
 
-export function pascalGaugePressures(force: number) {
+export function pascalGaugePressures(force: number, depths: readonly [number, number] = sensorDepths) {
   const increment = force / pistonArea / 1000;
-  return { increment, gauges: sensorDepths.map((depth) => waterPressureKPa(depth) + increment) };
+  return { increment, gauges: depths.map((depth) => waterPressureKPa(depth) + increment) };
 }
 
 export const layerDensity = { left: 800, upperRight: 1000, connected: 1200 } as const;

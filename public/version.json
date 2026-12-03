@@ -1,8 +1,8 @@
 {
-  "version": "0.502.0",
+  "version": "0.503.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kaldırma kuvvetinde hangi yöntemin geçerli olduğunu seç. Üst ip, alt ip ve el kuvvetini aynı ölçekli oklarla karşılaştır.",
-    "en": "Choose a buoyancy method, then compare upward tension, downward tension and a push on the same force scale."
+    "tr": "Farklı biçimdeki kaplarda taban kuvvetini suyun ağırlığından ayır. Piston basıncı artarken iki derinlikteki farkı izle.",
+    "en": "Separate water weight from the force on a container base, and track the pressure gap as piston load changes."
   }
 }

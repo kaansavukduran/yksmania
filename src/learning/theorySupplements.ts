@@ -1,6 +1,7 @@
 import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
 import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
+import { fixedDepthVolumeSupplement, preservedPressureDifferenceSupplement } from "./sourcePressureConditions";
 import { sourcePressureGasSupplements } from "./sourcePressureGas";
 import { pressureSurfaceWorkSupplements } from "./sourcePressureSurfaceWork";
 import { pressureExperimentSupplements } from "./sourceSolidPressureExperiments";
@@ -648,6 +649,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...sourcePressureGasSupplements,
     ...sourcePressureFlowSupplements,
     { ...pressureMethodLimits, appendSection: true, summary: pressureMethodLimits.paragraphs[0], recall: pressureRecall },
+    fixedDepthVolumeSupplement,
+    preservedPressureDifferenceSupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
