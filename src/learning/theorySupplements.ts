@@ -232,6 +232,7 @@ import { oxideTrendTable, oxideTrendTitle, periodicTrendsTable, periodicTrendsTi
 import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "./mebiIonization";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTable, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "./weeklyTime";
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, packageStockTable, paintedRowExample, paintedRowTitle, rowClueTable } from "./constraintGroups";
+import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operationBoardExample, operationBoardTable, polygonRuleExample, polygonRuleTitle } from "./numberPlacements";
 
 interface TheorySupplement {
   title: string;
@@ -919,6 +920,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bilinen toplananı konum eşlemesiyle çevir, diğer toplananı ikinci toplamdan çıkar ve onun rakamlarını ilk tuş düzenine geri çevir.",
     appendSection: true,
     examples: [keypadExample],
+  }, {
+    title: carryValuesTitle,
+    figureTitle: carryValuesTitle,
+    paragraphs: [
+      "ABA yazısında aynı A, yüzler ve birler basamağında aynı rakamı gösterir. Ondalık gösterimde ABA = 100A + 10B + A’dır. A başta olduğu için sıfır olamaz.",
+      "Toplanan sayıları birler hizasından başlat. Her basamakta yerinde kalan rakam toplamın 10 ile bölümünden kalan, sola taşınan elde ise bölümüdür. Üç sayı ile elde iki olabilir.",
+    ],
+    summary: "Yer değiştiren harfin rakamı aynı kalır. Elde değerlerini ayrı yaz, sağdan sola ilerle ve bulunan sayılarla toplamı baştan kontrol et.",
+    appendSection: true,
+    examples: [carryValuesExample],
   }],
   "basit-esitsizlikler": [...depth207Supplements["basit-esitsizlikler"], {
     title: branchingOrderTitle,
@@ -1741,6 +1752,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "İkinci cetveldeki okuma, hizalanan kenarın konumundan ikinci cetvelin sıfır konumu çıkarılarak bulunur.",
     appendSection: true,
     examples: [rulerMarginsExample],
+  }, {
+    title: polygonRuleTitle,
+    figureTitle: polygonRuleTitle,
+    paragraphs: [
+      "Bir soruda çizim yeni bir işlem tanımlayabilir. İşlem kuralını sözden işarete çevir. Bu çizimde her kenar, o kenarın uçlarındaki iki sayı arasındaki uzaklığa karşılık gelir. Eksi işareti uzaklığı etkilemez, çünkü mutlak değeri alınır.",
+      "Bir köşeden başlayıp bütün kenarları dolaş. Son köşeden ilkine geri dönen kenar da sayılır. Ortadaki sayıyı yalnız kuralda söylendiği kadar kullan.",
+    ],
+    summary: "Çizimin tarif ettiği işlemi önce bir şekilde baştan sona yaz. İkinci şekli aynı kuralla oku ve verilen eşitliği kur.",
+    appendSection: true,
+    examples: [polygonRuleExample],
+  }, {
+    title: fourOperationBoardTitle,
+    figureTitle: fourOperationBoardTitle,
+    paragraphs: [
+      "Dört satır aynı rakam havuzunu kullanıyor. Bir rakamı yerleştirdiğinde aynı rakam başka satırın adayı olamaz. Çarpım için çarpan çiftlerini, bölüm için verilen oranı sağlayan sıralı çiftleri düşün.",
+      "Adayı tek olan satırı önce tamamla. Her yerleştirme kalan satırların seçeneklerini azaltır. Çıkarma ve bölmede sıra sonucu değiştirir.",
+    ],
+    table: operationBoardTable,
+    summary: "Satırları tek tek çöz ve her seçimde kalan rakamları güncelle. Sonunda dört sonucu ve her rakamın bir kez kullanıldığını denetle.",
+    appendSection: true,
+    examples: [operationBoardExample],
   }],
   "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",

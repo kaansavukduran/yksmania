@@ -17,6 +17,7 @@ import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fr
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "../src/learning/weeklyTime";
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, paintedRowExample, paintedRowTitle } from "../src/learning/constraintGroups";
+import { fourOperationBoardTitle, operationBoardExample, polygonRuleExample, polygonRuleTitle } from "../src/learning/numberPlacements";
 import {
   arithmeticExamples208, arithmeticRows208, arithmeticSupplement208, chainExamples208, chainMinTotal208, chainRows208,
   chainSupplement208, placeValueExamples208, placeValueRows208, placeValueSupplement208, repeatingExamples208,
@@ -44,6 +45,11 @@ const laterWordSections = [
   { title: equalGroupTitle, examples: [equalGroupExample] },
   { title: paintedRowTitle, examples: [paintedRowExample] },
 ];
+const laterBasicSections = [
+  { title: rulerMarginsTitle, examples: [rulerMarginsExample] },
+  { title: polygonRuleTitle, examples: [polygonRuleExample] },
+  { title: fourOperationBoardTitle, examples: [operationBoardExample] },
+];
 
 /* Bağımsız kesin aritmetik: BigInt kesirler. */
 type F = [bigint, bigint];
@@ -66,7 +72,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       const later = id === "temel-kavramlar"
-        ? [realCoordinateSupplement, { title: rulerMarginsTitle, examples: [rulerMarginsExample] }]
+        ? [realCoordinateSupplement, ...laterBasicSections]
         : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }]
         : id === "sayi-problemleri" ? laterWordSections : [];
       const expectedSections = [supplement, ...later];
@@ -108,7 +114,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["kesir-problemleri"]![0].title).toBe("Kalanın kesri yeni bir taban kullanır");
     expect(theorySupplements["temel-kavramlar"]!.slice(1, 3)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
     expect(theorySupplements["temel-kavramlar"]!.slice(3).map(({ title, examples }) => ({ title, examples })))
-      .toEqual([{ title: rulerMarginsTitle, examples: [rulerMarginsExample] }]);
+      .toEqual(laterBasicSections);
     expect(theorySupplements["sayi-problemleri"]!.slice(1).map(({ title, examples }) => ({ title, examples })))
       .toEqual([wordSupplement208, ...laterWordSections].map(({ title, examples }) => ({ title, examples })));
     expect(theorySupplements["kesir-problemleri"]).toHaveLength(2);

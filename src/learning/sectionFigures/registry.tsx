@@ -19,6 +19,8 @@ import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThres
 import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
 import { equalGroupTitle, packageChoiceTitle, paintedRowTitle } from "../constraintGroups";
 import { equalGroupFigure, packageChoiceFigure, paintedRowFigure } from "./constraintGroupsFigures";
+import { carryValuesTitle, fourOperationBoardTitle, polygonRuleTitle } from "../numberPlacements";
+import { carryValuesFigure, fourOperationBoardFigure, polygonRuleFigure } from "./numberPlacementsFigures";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -583,6 +585,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
+  { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
   { "sayi-problemleri": {
     [beadRepeatTitle]: beadRepeatFigure,
     [corridorRoomSumsTitle]: corridorRoomSumsFigure,

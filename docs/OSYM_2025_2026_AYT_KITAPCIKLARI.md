@@ -86,3 +86,23 @@ Fiziksel 45. sayfadaki (basılı 43) açık formülde halka ve yan zincir birlik
 ## 2026 AYT Fen 26
 
 Fiziksel 45. sayfada (basılı 43) çift bağın sağındaki karbon iki metil taşır. Aynı iki grup, ayrı cis ve trans izomerlerinin oluşmasını engeller. Fiziksel 50’deki Fen anahtarında yanlış adlandırma **C**. Uygulamadaki farklı 2-metil-2-büten örneğiyle aynı koşul çalışılır. Mevcut Alkenler dersinin dördüncü görsel adımı, Kopya Kağıdı’ndaki karşılaştırma çözümüne de bağlandı. [Soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=45) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50) · [TTKB fiziksel 202](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=202)
+
+## İlk sayfadaki ortak matematik becerileri
+
+2023, 2024 ve 2025 Matematik testlerinin aşağıdaki ilk sayfaları ile cevap anahtarları gözle karşılaştırıldı. Üç özgün örnek, kuralı şekilden okuma, sütunda elde ve rakamları birer kez kullanma yöntemini çizimler üzerinde çalıştırıyor. Diğer eşleşmeler mevcut derslerdeki işlem ve koşulları kullanıyor. Soru ve cevap kayıtları AYT başlığını korur.
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Fiziksel anahtar / şık | Ortak ders |
+| --- | --- | --- | --- | --- |
+| 2023 / 1 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=25) | 23 | 50 / E | Temel Kavramlar, şekilden tanımlı işlem |
+| 2023 / 2 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=25) | 23 | 50 / B | Basit Eşitsizlikler, rakam adaylarının elenmesi |
+| 2023 / 3 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=25) | 23 | 50 / A | Üslü Sayılar, ortak taban ve asal çarpanlar |
+| 2023 / 4 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=25) | 23 | 50 / A | Asal Sayılar, kalandan aday eleme |
+| 2024 / 1 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=26) | 24 | 49 / D | Sayı Basamakları, eldeli toplamada eş rakamlar |
+| 2024 / 2 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=26) | 24 | 49 / C | Denklem sistemi ve pozitif karekök |
+| 2024 / 3 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=26) | 24 | 49 / E | Faktöriyel ve bölmede kalan |
+| 2024 / 4 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=26) | 24 | 49 / D | Asal Sayılar ve tek-çift ayrımı |
+| 2025 / 1 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=26) | 24 | 50 / C | Temel Kavramlar, dört işlem kutularında ortak havuz |
+
+2023 / 1’de çokgenlerin üzerindeki etiketler, 2025 / 1’de işlem kutularının yerleri verilenleri taşır. 2024 / 1’in basamak hizası işlemin parçasıdır. Öğretim çizimleri aynı becerileri farklı değerlerle çalıştırır. [Temel Kavramlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=temel-kavramlar) · [Sayı Basamakları](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-basamaklari)
+
+0.573.0 adayında 22 dosyada 3.527 birim kontrolü ve dokuz Chromium akışı geçti. Ortak AYT bağlantıları ve üç öğretim şekli 320 pikselde çevrimdışı açıldı. Filtre, not ve öğrenme kayıtları önceki akıştaki değerlerini korudu.

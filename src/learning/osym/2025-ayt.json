@@ -11,6 +11,7 @@
   "c2": null,
   "topic": null,
   "topic2": null,
+  "sharedTytTopics": ["detail-194"],
   "topicNote": "rakam yerleştirme bulmacası",
   "pattern": "Dört işlem eşitliğindeki kutulara verilen sayıları birer kez yerleştirip işaretli iki kutunun toplamını bulma.",
   "skill": "Çarpım, bölüm, toplam ve fark koşullarını birlikte kullanarak olası atamaları eler.",

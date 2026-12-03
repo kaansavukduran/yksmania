@@ -1,8 +1,8 @@
 {
-  "version": "0.572.0",
+  "version": "0.573.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kutu stokları, eşit toplamlı gruplar ve iki yönlü yolları Sayı Problemleri’nde incele. Üç yeni 2025 TYT soru bağlantısı derste açılır.",
-    "en": "Explore package stock, equal-total groups, and two-ended paths. Three newly verified 2025 TYT question links are available in the lesson."
+    "tr": "Tanımlı işlemi çizimden oku, eldeyi basamak basamak izle ve aynı rakamın tek kutuda kullanılmasını denetle. Dokuz AYT Matematik sorusu ilgili ortak dersten açılır.",
+    "en": "Read a custom operation from a diagram, track digit carries and solve a shared-digit puzzle. Nine verified AYT Mathematics questions are linked to related courses."
   }
 }
