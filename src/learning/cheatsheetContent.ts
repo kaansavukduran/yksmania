@@ -1,3 +1,4 @@
+import { aytBiologyStudySheetFigures } from "./aytBiologyStudySheetFigures";
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { geographyStudySheetFigures } from "./geographyStudySheetFigures";
 import { mathStudySheetFigures } from "./mathStudySheetFigures";
@@ -498,6 +499,7 @@ const reviewedSheetFigureTitles = new Map<string, string>(
     ...socialStudySheetFigures,
     ...geographyStudySheetFigures,
     ...physiologyStudySheetFigures,
+    ...aytBiologyStudySheetFigures,
   ].map(([topicId, , title]) => [topicId, title]),
 );
 

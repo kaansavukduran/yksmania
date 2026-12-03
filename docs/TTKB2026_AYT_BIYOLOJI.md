@@ -207,3 +207,9 @@ Soru kimliği, metni, seçenek sırası ve eski yardım kaydı korundu. Değişe
 0.634 çalışmasında 2026 TTKB’nin fiziksel 215–220. sayfalarına bağlı 39 konunun Kopya Kağıdı bölümünde, konu anlatımıyla aynı seçilebilir çizim açılır. Sinir sisteminin dalları, göz katmanları, sindirim bilançosu, dolaşım ve üremedeki sıra gibi ilişkiler ilgili bölümün sayıları ve terimleriyle gösterilir. Çizimlere ait bilimsel koşullar ve açıklamalar konu anlatımındaki modelden gelir.
 
 39 eşleşme birim düzeyinde sınandı. Dört tarayıcı testinde 39 çizim çevrimdışı, 320 pikselde, klavyeyle, %200 arayüz ve %150 yazı boyutuyla açıldı. Etkileşim öğrenci ilerlemesini değiştirmedi. [Fizyoloji denetimi](../tests/e2e/physiology-sheet-figures634.spec.ts) · [Resmî konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=215)
+
+## Kalıtım, enerji ve bitki biyolojisi Kopya Kağıtları
+
+0.635 çalışmasıyla rekabet ve ekoloji, nükleotit ile DNA eşlenmesi, enerji dönüşümleri ve bitki dokuları dahil 24 Kopya Kağıdı bölümü aynı başlığı anlatan ders çizimine bağlandı. Örneğin kök boyuna kesitinde bölünme, uzama ve olgunlaşma bölgeleri, su taşınmasında ise MPa cinsinden iki su potansiyeli karşılaştırılır. [Resmî konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=220) · [Kopya Kağıdı denetimi](../tests/e2e/ayt-biology-sheet-figures635.spec.ts)
+
+İdeal DNA kopya sayımı grafiğinde bir başlangıç kopyasının log₂ değeri sıfırdır. İlk durum yatay eksende bir nokta, sonraki durumlar döngü sayısına göre yükselen çubuklar olarak gösterilir. Grafikte 0–10 arasındaki iki uç klavyeyle açıldı. 24 figür 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı çalıştı. Öğrenci ilerleme kayıtları figür etkileşiminden önce ve sonra aynıydı. [Biyoteknoloji Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-333)

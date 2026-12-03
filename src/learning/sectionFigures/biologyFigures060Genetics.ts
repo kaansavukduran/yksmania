@@ -148,7 +148,7 @@ const fertilization = mk({
 const pcr = mk({
   caption:
     "PCR ideal sayım modeli (bölümdeki varsayım: başlangıçta iki ucu belirli tam hedef çift DNA, bütün koşullar ideal): her döngü ayrılma, primer bağlanması ve uzama ile kopya sayısını ikiye katlar, N = N₀·2ᵏ. Çubuklar log₂ ölçeklidir. Gerçek örnekte verim ve madde sınırı bu büyümeyi değiştirir.",
-  alt: "Üstte üç kutulu döngü: ayrılma, primer bağlanması, uzama. Altta döngü sayısına göre yükselen çubuklar; düşey eksen log₂ N. Sürgü döngü sayısını 0 ile 10 arasında seçer.",
+  alt: "Üstte üç kutulu döngü: ayrılma, primer bağlanması, uzama. Altta yatay eksende döngü sayısı ve düşey eksende log₂ N. Başlangıçta bir kopya sıfır yüksekliğinde noktayla, daha sonraki değerler yükselen çubuklarla gösterilir.",
   h: 330,
   param: { label: "Döngü sayısı (k)", min: 0, max: 10, step: 1, init: 3 },
   draw: (k) => {
@@ -159,13 +159,24 @@ const pcr = mk({
       A(166, 26, 180, 26, "muted"),
       A(352, 26, 366, 26, "muted"),
     ];
-    const base = 300;
-    els.push(L(30, base, 520, base, { thin: true, tone: "muted" }), T(36, 82, "log₂ N", "e", { tone: "muted" }));
+    const base = 270;
+    els.push(
+      L(30, base, 520, base, { thin: true, tone: "muted" }),
+      L(30, base, 30, 87, { thin: true, tone: "muted" }),
+      T(30, 70, "log₂ N", "e", { tone: "muted" }),
+      T(275, 310, "Döngü sayısı (k)", "c", { tone: "muted" }),
+    );
     for (let i = 0; i <= k; i++) {
       const x = 46 + i * 43;
-      els.push(R(x, base - 18 - i * 18, x + 30, base, { tone: i === k ? "a" : "c", fill: i === k ? "a" : "c" }));
+      const tone = i === k ? "a" : "c";
+      els.push(
+        i === 0
+          ? C(x + 15, base, 4, { tone, fill: tone })
+          : R(x, base - i * 18, x + 30, base, { tone, fill: tone }),
+        T(x + 15, base + 17, String(i), "c", { tone: "muted" }),
+      );
     }
-    els.push(T(46 + k * 43 + 15, base - 36 - k * 18, `${pow2(k)} = ${fmt(2 ** k, 0)}`, k > 7 ? "w" : "c", { bold: true, tone: "a" }));
+    els.push(T(46 + k * 43 + 15, base - 18 - k * 18, `${pow2(k)} = ${fmt(2 ** k, 0)}`, k > 7 ? "w" : "c", { bold: true, tone: "a" }));
     return { els, readout: [`N₀ = 1 hedef çift DNA ile k = ${k}: N = 1 · ${pow2(k)} = ${fmt(2 ** k, 0)} kopya (ideal model).`, "DNA miktarını artırmak protein üretmek değildir."] };
   },
 });
