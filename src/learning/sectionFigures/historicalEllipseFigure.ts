@@ -5,7 +5,13 @@ export const historicalEllipseFigure: FigureDef = {
   caption: "K’yı sağ odağın üzerinde yükselt. İki odak uzaklığının toplamı değiştikçe elipsin uzun eksenini karşılaştır.",
   alt: "Yatay eksen üzerinde E ve F odakları. K, sağ odağın üzerinde bir nokta. E ve F’den K’ya giden çizgilerin toplam uzunluğu yatay elips ekseninin uzunluğudur. Odaklar birleştiğinde elips çembere dönüşür.",
   param: { label: "K’nın yüksekliği", min: 2, max: 5, step: 0.5, init: 3, plain: true },
-  picks: focusChoices.map(focus => ({ label: `Odak uzaklığı ${focus}`, title: `Merkezden odağa ${focus} birim`, detail: [] })),
+  picks: focusChoices.map(focus => ({
+    label: `Odak uzaklığı ${focus}`,
+    title: `Merkezden odağa ${focus} birim`,
+    detail: [focus === 0
+      ? "Odaklar merkezde birleşir. Yarı eksenler eşittir."
+      : `İki odak arasındaki uzaklık ${2 * focus} birimdir. K ile öteki odak arasındaki eğik uzaklık bu aralıkla değişir.`],
+  })),
   draw: (height, _step, pick = -1) => {
     const focus = focusChoices[pick < 0 ? 1 : pick];
     const { a, b, near, far } = ellipseFromFocusHeight(focus, height);
@@ -23,6 +29,7 @@ export const historicalEllipseFigure: FigureDef = {
       seg(e, k, { tone: "b", bold: true }), seg(f, k, { tone: "c", bold: true }),
       pt(k, "K", "ne"), pt(v(a, 0), "A", "se"),
       txt(v(-7.6, -5.7), " ", "c"), txt(v(7.6, 6.0), " ", "c"),
+      ...focusChoices.map((candidate, index) => txt(v((index - 1) * 5, -6.25), `c = ${candidate}`, "c", { pick: index })),
     ];
     if (focus === 0) els.push(pt(f, "E = F", "sw"));
     else els.push(pt(e, "E", "sw"), pt(f, "F", "se"));

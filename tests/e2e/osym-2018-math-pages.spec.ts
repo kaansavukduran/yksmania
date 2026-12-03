@@ -18,17 +18,19 @@ test("geçmiş geometri soruları telefon ekranında resmî sayfalarıyla açıl
   const map = geometry.getByRole("region", { name: "ÖSYM sıklık haritası", exact: true });
   const historical = map.locator(".osym-unlinked");
   const summary = historical.locator("summary");
-  await expect(summary).toHaveText("Derse bağlanmamış 38 soru kaydı");
+  await expect(summary).toHaveText("Derse bağlanmamış 3 soru kaydı");
   await expect(historical.getByRole("listitem")).toHaveCount(0);
   await summary.press("Enter");
-  await expect(historical.getByRole("listitem")).toHaveCount(38);
-  const ellipse = historical.getByRole("listitem").filter({ hasText: "2018 AYT · 36. soru" });
-  await expect(ellipse).toContainText("Tarihsel konu.");
-  await expect(ellipse.getByRole("link", { name: "ÖSYM · sayfa 35", exact: true }))
-    .toHaveAttribute("href", `${booklet}#page=35`);
-  const projection = historical.getByRole("listitem").filter({ hasText: "2018 AYT · 40. soru" });
-  await expect(projection.locator(`a[href="${booklet}#page=36"]`)).toBeVisible();
-  await ellipse.screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
+  const records = historical.getByRole("listitem");
+  await expect(records).toHaveCount(3);
+  for (const [index, [question, physicalPage]] of [[37, 35], [38, 35], [40, 36]].entries()) {
+    const row = records.nth(index);
+    await expect(row).toContainText(`2018 AYT · ${question}. soru`);
+    await expect(row).toContainText("Tarihsel yöntem.");
+    await expect(row.getByRole("link", { name: `ÖSYM · sayfa ${physicalPage}`, exact: true }))
+      .toHaveAttribute("href", `${booklet}#page=${physicalPage}`);
+  }
+  await records.first().screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
   await summary.press("Space");
   await expect(historical.getByRole("listitem")).toHaveCount(0);
   expect(learning(await storage(page))).toEqual(before);
