@@ -16,28 +16,64 @@ import { A, B, T, mk } from "./biologyFigures060Kit";
 /* ---------------- Protein sentezi ---------------- */
 
 const transcription: FigureDef = {
-  caption:
-    "Transkripsiyon yönlüdür (özgün şema, ölçekli değil): RNA polimeraz kalıp ipliği 3′→5′ izler, yeni RNA'nın 3′ ucuna nükleotit ekler; RNA 5′→3′ büyür. Yalnız ilgili bölge yerel olarak açılır. Kalıp ve kodlayan iplik adları o gene göredir.",
-  alt: "Üstte kodlayan DNA ipliği soldan sağa 5′ → 3′, altında kalıp iplik 3′ → 5′. Açılmış bölgede RNA polimeraz kutusu; kalıbın altında soldan polimeraza kadar uzanan RNA zinciri 5′ ucu solda. Adımlarda polimeraz sağa ilerliyor ve RNA uzuyor.",
+  source: {
+    label: "2026 AYT Fen Bilimleri · 36. soru",
+    url: "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=47",
+  },
+  caption: "Modelde açılan kısa DNA bölgesi sağa kayar. İleri’ye basıp yeni RNA’nın hangi ucunun uzadığını izle.",
+  alt: "Üstte kodlayan DNA ipliği, altta kalıp iplik. İki iplik RNA polimerazın çalıştığı kısa bölgede birbirinden ayrılıyor. Açık bölgenin dışında yeniden yan yana geliyorlar. Kalıbın altında RNA’nın yeni nükleotit eklenen 3′ ucu sağda.",
   steps: ["Başlangıç", "Uzama", "Daha ileri"],
-  draw: (_v, step) => {
-    const px = 2 + step * 2;
-    const els: El[] = [
-      seg(v(0, 1.0), v(9, 1.0), { tone: "b", bold: true }),
-      seg(v(0, 0), v(9, 0), { tone: "c", bold: true }),
-      txt(v(-0.2, 1.0), "5′", "w", { small: true, bold: true, tone: "b" }),
-      txt(v(9.2, 1.0), "3′", "e", { small: true, bold: true, tone: "b" }),
-      txt(v(-0.2, 0), "3′", "w", { small: true, bold: true, tone: "c" }),
-      txt(v(9.2, 0), "5′", "e", { small: true, bold: true, tone: "c" }),
-      rect(px - 0.9, -0.5, px + 0.9, 1.5, { tone: "warn", thin: true }),
-      txt(v(px, 1.85), "RNA polimeraz", "n", { small: true, bold: true, tone: "warn" }),
-      seg(v(0.6, -0.9), v(px, -0.9), { tone: "a", bold: true }),
-      txt(v(0.4, -0.9), "5′", "w", { small: true, bold: true, tone: "a" }),
-      arrow(v(px, -0.9), v(px + 0.7, -0.9), "a"),
-      txt(v(px + 0.8, -0.9), "3′ büyür", "e", { small: true, tone: "a" }),
+  draw: (_value, step) => {
+    const center = 2.3 + step * 2;
+    const start = center - 1.35;
+    const finish = center + 1.35;
+    const length = 9;
+    const upper = 0.45;
+    const lower = -0.45;
+    const productY = -1.85;
+    const productStart = 0.5;
+    const growingEnd = center + 0.52;
+    const rails = (side: 1 | -1) => [
+      v(0, side * upper),
+      v(start, side * upper),
+      v(start + 0.48, side * 1.15),
+      v(finish - 0.48, side * 1.15),
+      v(finish, side * upper),
+      v(length, side * upper),
     ];
-    els.push(...pad(v(-1.0, 2.4), v(11.0, -1.4)));
-    return { els, readout: ["Kalıp 3′→5′ okunur; RNA 5′→3′ yönünde uzar.", "RNA oluşumu DNA miktarını iki katına çıkarmaz; karşı iplik de genetik bilgi taşır."] };
+    const pairSpacing = 0.4;
+    const closedPairs = Array.from({ length: Math.floor(length / pairSpacing) }, (_, i) => (i + 0.5) * pairSpacing)
+      .filter(x => x < start - 0.1 || x > finish + 0.1);
+    const els: El[] = [
+      ...closedPairs.map(x => seg(v(x, lower), v(x, upper), { tone: "muted", thin: true })),
+      poly(rails(1), { tone: "b", open: true, bold: true }),
+      poly(rails(-1), { tone: "c", open: true, bold: true }),
+      txt(v(-0.2, upper), "5′", "w", { small: true, bold: true, tone: "b" }),
+      txt(v(length + 0.2, upper), "3′", "e", { small: true, bold: true, tone: "b" }),
+      txt(v(-0.2, lower), "3′", "w", { small: true, bold: true, tone: "c" }),
+      txt(v(length + 0.2, lower), "5′", "e", { small: true, bold: true, tone: "c" }),
+      rect(start - 0.12, -2.05, finish + 0.12, 1.37, { tone: "warn", thin: true, dash: true }),
+      txt(v(center, 1.65), "RNA polimeraz", "n", { small: true, bold: true, tone: "warn" }),
+      ...[-0.29, 0.03, 0.35].map(offset => seg(v(center + offset, -1.15), v(center + offset, productY), { tone: "a", dash: true })),
+      seg(v(productStart, productY), v(growingEnd, productY), { tone: "a", bold: true }),
+      txt(v(productStart - 0.16, productY), "5′", "w", { small: true, bold: true, tone: "a" }),
+      txt(v(growingEnd + 0.2, productY), "3′", "e", { small: true, bold: true, tone: "a" }),
+      arrow(v(center - 0.5, -2.42), v(center + 0.65, -2.42), "a"),
+      txt(v(9.4, productY), "RNA", "e", { small: true, bold: true, tone: "a" }),
+    ];
+    els.push(...pad(v(-1.0, 2.5), v(11, -2.8)));
+    return {
+      els,
+      legend: [
+        { code: "DNA", label: "Kodlayan iplik", tone: "b" },
+        { code: "DNA", label: "Kalıp iplik", tone: "c" },
+        { code: "RNA", label: "Yeni zincir", tone: "a" },
+      ],
+      readout: [
+        "Kalıp 3′→5′ okunur. RNA 5′→3′ yönünde uzar.",
+        "RNA polimerazın önünde DNA kısa bir bölgede açılır. Enzim geçince DNA iplikleri yeniden eşleşir.",
+      ],
+    };
   },
 };
 

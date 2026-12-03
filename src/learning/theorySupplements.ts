@@ -300,6 +300,31 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-protein-sentezi": [{
+    title: "RNA polimerazın yönlü çalışması",
+    figureTitle: "RNA polimerazın yönlü çalışması",
+    paragraphs: [],
+    examples: [{
+      title: "Açılan DNA bölgesini takip et",
+      prompt: "RNA polimeraz kısa bir DNA bölgesinde sağa ilerliyor ve yeni bir RNA oluşturuyor. DNA’nın hangi ipliği 3′→5′ izleniyor? Yeni RNA’nın hangi ucuna nükleotit eklenir?",
+      strategy: "Önce DNA ipliklerinin uçlarını bul. Sonra yeni zincirde eklemenin olduğu ucu izle.",
+      steps: [
+        {
+          label: "Açılan bölge",
+          explanation: "İki DNA ipliği enzimin çalıştığı kısa bölgede ayrılır. Enzim geçtikten sonra iki iplik yeniden eşleşir.",
+          figureTitle: "RNA polimerazın yönlü çalışması",
+        },
+        {
+          label: "Ürünün yönü",
+          explanation: "Alttaki kalıp iplik solda 3′, sağda 5′ uç taşır. Enzim bu kalıbı sağa doğru okur. Yeni RNA’nın sağdaki 3′ ucuna ekleme yapar.",
+          figureTitle: "RNA polimerazın yönlü çalışması",
+        },
+      ],
+      answer: "Alttaki kalıp 3′→5′ okunur. Yeni RNA 5′→3′ uzar.",
+      check: "Şekilde açılan bölüm ilerlerken RNA’nın sol 5′ ucu kalır, sağdaki 3′ ucu büyür.",
+      pitfall: "Kalıbın okunma yönüyle ürünün yazılma yönünü aynı sanmak.",
+    }],
+  }],
   "turklerin-islamiyeti-kabulu": [regionalRuleSupplement],
   "islam-dusuncesinde-mezhepler": [{
     title: "İmamiye ve Zeydiye",

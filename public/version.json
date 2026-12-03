@@ -1,8 +1,8 @@
 {
-  "version": "0.622.0",
+  "version": "0.623.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kas Doku dersindeki sarkomer sorusunda Z çizgileri ve filamentler ayrı görülüyor. İki çözüm çizimi aynı ölçekte sarkomer boyunu ve A bandını karşılaştırıyor.",
-    "en": "The existing muscle question now draws sarcomere boundaries and filaments. The solution uses a shared scale to compare the sarcomere and the A band."
+    "tr": "Protein Sentezi çiziminde açılan DNA bölgesi polimerazla ilerliyor ve yeni RNA’nın uzayan ucu görülüyor. Aynı model çözümlü örnekte, Kopya Kağıdında ve Aion hikâyesinde açılıyor.",
+    "en": "Follow the moving DNA opening and the growing RNA end. The same model appears in the worked example, the cheat sheet and the Aion story."
   }
 }

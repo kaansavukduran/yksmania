@@ -361,7 +361,7 @@ TYT;Türkçe;Paragrafta sıralama;detail-274;paragrafta-siralama;359;15;6;15;6;1
 TYT;Türkçe;Paragrafta cümle ekleme;detail-275;paragrafta-cumle-ekleme;360;15;6;15;6;1;1;metin-koprusunun-eksik-tahtasi;4;4;0;1;0;1;1
 TYT;Türkçe;Paragrafta boşluk doldurma;detail-276;paragrafta-bosluk-doldurma;361;15;6;15;6;1;2;boslugun-iki-anahtari;4;4;0;1;0;1;1
 AYT;Biyoloji;Kodon Antikodon İlişkisi;detail-331;ayt-kodon-antikodon;362;12;4;12;4;1;1;uc-harfin-kayip-sirasi;1;1;0;0;0;1;1
-AYT;Biyoloji;Protein Sentezi;detail-332;ayt-protein-sentezi;363;12;4;12;4;1;6;ribozomun-kopya-masasi;5;4;0;0;0;0;0
+AYT;Biyoloji;Protein Sentezi;detail-332;ayt-protein-sentezi;363;12;5;12;5;1;6;ribozomun-kopya-masasi;5;4;2;1;2;0;0
 AYT;Biyoloji;Biyoteknoloji;detail-333;ayt-biyoteknoloji;364;18;4;18;4;2;6;profillerin-eksik-izin-karti;5;2;0;0;0;0;0
 AYT;Biyoloji;Fotosentez: Genel Kurallar;detail-334;ayt-fotosentez-genel;365;14;6;14;6;1;5;kloroplastin-karbon-giris-fisi;6;3;2;1;2;1;1
 AYT;Fizik;Açısal momentum;detail-387;acisal-momentum;366;12;4;12;4;1;4;buz-patencisinin-kol-fisi;4;4;0;0;0;0;0

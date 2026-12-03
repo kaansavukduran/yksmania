@@ -183,3 +183,9 @@ Gölge, ek aydınlatma ve sıfır gün ışığı durumu 320 piksel, %200 arayü
 2026 AYT Fen Bilimleri 28’in fiziksel 46. ve basılı 44. sayfasındaki şekil üç aralık gösterir. I işareti iki Z çizgisi arasını, II yalnız kalın filamentli iç alanı, III kalın filamentin tamamını kapsar. Kasılmada yalnız III değişmez. Fiziksel 50’deki anahtar B. TTKB fiziksel 216’daki 11.1.2.1(b) görsel öğretimle ilişkilidir. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=46)
 
 0.622.0’da Kas Doku’nun mevcut özgün sorusu iki Z sınırı ve filamentleri kökte çizer. İpucundan sonra iki adım, kısalan Z aralığı ile değişmeyen A bandını ortak ölçekte gösterir. Kartın metni, seçenek sırası ve cevabı korundu. 320 pikselde klavye, büyük yazı ve çevrimdışı yenileme denendi. Yardım açıldıktan sonra cevap yardımlı kaydedildi. İçerik kontrolü, 29 birim kontrolü ve iki tarayıcı akışı geçti.
+
+## RNA polimeraz ve açılan DNA bölgesi
+
+2026 AYT Fen Bilimleri 36’nın fiziksel 47. ve basılı 45. sayfasında DNA’nın yerel olarak açıldığı ve RNA’nın uzadığı görülür. Fiziksel 50’deki anahtar C. TTKB fiziksel 221’deki 12.1.2.1(b) protein sentezini görsel öğelerle açıklar. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=47)
+
+0.623.0’da özgün çizimin üç adımı açılan bölgeyi ilerletir. Enzim geçince DNA iplikleri yeniden eşleşir. RNA’nın 5′ ucu sabit kalır ve 3′ ucu uzar. Ders, ayrı Kopya Kağıdı ve Ribozomun Kopya Masası hikâyesi aynı modeli kullanır. Yeni çözümlü örnek, kalıbın okunma yönünü RNA’nın uzama yönüyle karşılaştırır. 320 piksel ve büyük yazıda üç akış çevrimdışı denendi, figür yerleşimi ve kayıt bütünlüğü kontrol edildi. İçerik kontrolü, 25 birim kontrolü ve tarayıcı akışı geçti.
