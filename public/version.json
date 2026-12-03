@@ -1,8 +1,8 @@
 {
-  "version": "0.535.0",
+  "version": "0.536.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dünya’daki tüm su ile yalnız tatlı su arasında geçiş yap. Buz, yer altı ve yüzey suyunun hangi toplamdan hesaplandığını gör.",
-    "en": "Switch between all water and freshwater, then read the different denominators for ice, groundwater, and surface water."
+    "tr": "Kaçak debisinden günlük su kaybını hesapla. On önlemde su miktarının ve kalitesinin nasıl korunduğunu karşılaştır.",
+    "en": "Calculate daily water loss from a leak and compare ten ways to protect water quantity and quality."
   }
 }

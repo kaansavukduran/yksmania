@@ -254,3 +254,9 @@ Net güç 100 W’den 200 W’ye çıktığında, soğutmadaki yoğuşma 2260 sa
 0.535.0 adayı MEBİ fiziksel 56, basılı 54. sayfanın yaklaşık tuzlu ve tatlı su oranlarını USGS hacim dağılımıyla karşılaştırır. İlk çubuk, tüm suyun yaklaşık %97,5’inin tuzlu ve %2,5’inin tatlı olduğunu gösterir. İkinci çubuk yalnız tatlı suyu yüzde 100 alır ve %68,7 buz ve kalıcı kar, %30,1 tatlı yer altı suyu, %1,2 yüzey ve diğer tatlı su şeklinde böler. Su hacmi payı ile Dünya yüzey alanı payı ayrı niceliklerdir. [USGS dağılım şeması](https://www.usgs.gov/media/images/distribution-water-and-above-earth)
 
 Çözümlü örnek 1000 birimlik temsili toplamı önce 25 birim tatlı suya, sonra yaklaşık 17,18 birim buz ve kara indirger. İki görsel ve tablo aynı veriden gelir. Ders, ayrı Kopya Kağıdı ve önceki gaz hareketi sahneleri çevrimdışı sınandı.
+
+## Su kaynağını koruma ve kaçak hacmi
+
+0.536.0 adayı MEBİ fiziksel 56, basılı 54. sayfadaki on önlemi suyun miktarı ve kalitesiyle ilişkilendirir. Kaçak onarımı veya daha kısa açık kalma süresi tüketimi azaltır. Kirletici önleme ve uygun arıtım kaliteyi etkiler. Yeniden kullanımda hedef kullanımın kalite koşulu aranır. Dünya Su Günü, BM Genel Kurulu’nun 1992 kararıyla 22 Mart olarak belirlenmiştir. İlk kutlama 1993’tür. [BM kararı A/RES/47/193](https://digitallibrary.un.org/record/159180)
+
+Varsayımsal ve sabit 50 mL/dk kaçak debisi bir günde 72 L kayıp verir. Öğrenci debiyi sıfıra ve 100 mL/dk’ya alıp aynı hesaptan 0 ve 144 L/gün sonuçlarını görür. Grafik, çözümlü örnek ve on satırlı tablo ders, ayrı Kopya Kağıdı ve Musluğun Su Bütçesi bölümünde 320 pikselde çevrimdışı sınandı.

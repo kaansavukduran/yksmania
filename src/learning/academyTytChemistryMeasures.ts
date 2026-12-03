@@ -1,3 +1,4 @@
+import { waterConservationTitle } from "./mebiWaterConservation";
 import { brownMotionTitle } from "./mebiBrownMotion";
 import type { AcademyEpisode } from "./academyEpisodes";
 
@@ -66,6 +67,10 @@ export const academyTytChemistryMeasures = [
     ],
     method: "Debi birim zamandaki hacimdir. Değişmiyorsa kullanılan hacim = debi × süre. L/dk ile verilen debide süreyi dakikaya çevir, sonuç litre olur.",
     activity: { figureTitle: "Su bütçesi: hacmi debiden kur", instructions: "Debiyi veya süreyi ayrı değiştir. Toplam su hacmini aynı birimle karşılaştır." },
+    relatedActivity: {
+      figureTitle: waterConservationTitle,
+      instructions: "Sayaç, kimse musluğu kullanmazken de ilerliyor. Kaçak debisini değiştir, bir gün sonunda kaç litre kaybolduğunu bul.",
+    },
     example: { question: "6 L/dk debide musluk 30 saniye açık. Kaç litre?", steps: ["30 s = 0,5 dakika.", "6 × 0,5 = 3 litre."] },
     challenge: {
       title: "İki Kısa Açış",

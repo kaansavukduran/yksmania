@@ -1,3 +1,5 @@
+import { waterConservationTitle } from "../mebiWaterConservation";
+import { mebiWaterConservationFigure } from "./mebiWaterConservationFigure";
 import { waterStockTitle } from "../mebiWaterStock";
 import { mebiWaterStockFigure } from "./mebiWaterStockFigure";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
@@ -363,6 +365,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
   },
   "su-hayat-cevre": {
     [waterStockTitle]: mebiWaterStockFigure,
+    [waterConservationTitle]: mebiWaterConservationFigure,
     "Su bütçesi: hacmi debiden kur": budget,
     "Tasarruf yüzdesinin tabanı": saving,
     "Derişimi eşitle, sertlikte eksik veriyi ara": concentration,

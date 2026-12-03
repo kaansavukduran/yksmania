@@ -1,3 +1,4 @@
+import { conservationExample, conservationTable, waterConservationTitle } from "../mebiWaterConservation";
 import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
 import { brownMotionTitle, motionTable } from "../mebiBrownMotion";
 import { phaseTimeExample, phaseTimeTable, phaseTimeTitle } from "../mebiPhaseTime";
@@ -540,16 +541,27 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "su-hayat-cevre") {
     return {
       ...guide,
-      sections: guide.sections.map((section) => section.title === waterStockTitle ? {
-        ...section,
-        figureTitle: waterStockTitle,
-        table: waterStockTable,
-        paragraphs: [...section.paragraphs,
-          "MEBİ dağılımı yaklaşık %97 tuzlu ve %3 tatlı suyla anlatır. USGS’nin hacim şemasında yaklaşık %97,5 ve %2,5 görülür. Tatlı suyu ikinci çubuğun paydası yapınca buz ve kalıcı kar bunun yaklaşık %68,7’sini kaplar. Yüzdeler tahmini küresel stok paylarıdır.",
-        ],
-      } : section),
-      examples: [...guide.examples, waterStockExample],
-      source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu.`,
+      sections: guide.sections.map((section) => {
+        if (section.title === waterStockTitle) return {
+          ...section,
+          figureTitle: waterStockTitle,
+          table: waterStockTable,
+          paragraphs: [...section.paragraphs,
+            "MEBİ dağılımı yaklaşık %97 tuzlu ve %3 tatlı suyla anlatır. USGS’nin hacim şemasında yaklaşık %97,5 ve %2,5 görülür. Tatlı suyu ikinci çubuğun paydası yapınca buz ve kalıcı kar bunun yaklaşık %68,7’sini kaplar. Yüzdeler tahmini küresel stok paylarıdır.",
+          ],
+        };
+        if (section.title === waterConservationTitle) return {
+          ...section,
+          figureTitle: waterConservationTitle,
+          table: conservationTable,
+          paragraphs: [...section.paragraphs,
+            "BM Genel Kurulu 1992’de aldığı kararla Dünya Su Günü’nü 22 Mart olarak belirledi. İlk olarak 1993’te kutlandı. Tabloda her önlem için su miktarını mı, su kalitesini mi etkilediğini kontrol et.",
+          ],
+        };
+        return section;
+      }),
+      examples: [...guide.examples, waterStockExample, conservationExample],
+      source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu. Aynı sayfanın on koruma önlemi zincirdeki etkilerine bağlandı. 22 Mart, BM Genel Kurulu kararıyla doğrulandı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {
