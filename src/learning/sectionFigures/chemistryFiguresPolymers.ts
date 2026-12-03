@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { polymerPatternsTitle, polymerProductUsesTitle, polymerRecyclingTitle } from "../mebiPolymerPatterns";
+import { mebiPolymerPatternFigure, mebiPolymerProductFigure, mebiPolymerRecyclingFigure } from "./mebiPolymerPatternFigures";
 
 /*
  * TYT Kimya · Polimerler, kozmetik ürünler ve ilaçlar. TYT çekirdeği
@@ -110,6 +112,9 @@ const fourLevels: FigureDef = {
 
 export const chemistryFiguresPolymers: Record<string, Record<string, FigureDef>> = {
   "polimer-kozmetik-ilac": {
+    [polymerPatternsTitle]: mebiPolymerPatternFigure,
+    [polymerProductUsesTitle]: mebiPolymerProductFigure,
+    [polymerRecyclingTitle]: mebiPolymerRecyclingFigure,
     "Etilendeki çift bağ zincirde ne olur?": chain,
     "PE, PP, PVC ve PS aynı malzeme değil": polymers,
     "Krem tekdüze görünebilir": dispersion,

@@ -50,7 +50,10 @@ describe("TYT Kimya depth 0.225", () => {
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
+      const appended = id === "polimer-kozmetik-ilac"
+        ? ["Polimeri üründeki göreviyle eşleştir", added.title]
+        : [added.title];
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const last = shown.sections.at(-1)!;
       expect(last.title).toBe(added.title);
@@ -96,7 +99,13 @@ describe("TYT Kimya depth 0.225", () => {
   it("keeps the earlier simya and sembolik-dil supplements in front of the new ones", () => {
     expect(theorySupplements["simyadan-kimyaya"]!.map(({ title }) => title)).toEqual(["Kütleyi hangi sistemde ölçtüğünü belirle", historySupplement225.title]);
     expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual(["Alt indis, parantez ve katsayının görevi", notationSupplement225.title]);
-    expect(theorySupplements["polimer-kozmetik-ilac"]).toEqual([monomerSupplement225]);
+    expect(theorySupplements["polimer-kozmetik-ilac"]!.map(({ title }) => title)).toEqual([
+      "Bir veya birden fazla monomer",
+      "Polimeri üründeki göreviyle eşleştir",
+      "Zincir düzeni ve malzeme davranışı",
+      "Malzeme kodu bir yaşam döngüsü değildir",
+      monomerSupplement225.title,
+    ]);
     expect(theorySupplements["polimer-gida-ilac-yag"]).toEqual([resinSupplement225]);
   });
 

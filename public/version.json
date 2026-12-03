@@ -1,8 +1,8 @@
 {
-  "version": "0.551.0",
+  "version": "0.552.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Kimya’da atom, madde halleri, karışımlar ve günlük kimya için yeni kaynak görselleri ve çözümlü örnekler.",
-    "en": "New source-based figures and worked examples for atoms, states of matter, mixtures and everyday chemistry."
+    "tr": "Polimer zincirlerini, yedi ürünün malzemesini ve geri dönüşümde toplama, ayırma, işleme adımlarını karşılaştır.",
+    "en": "Compare polymer chains, materials used in seven products, and the collection, sorting, and processing steps in recycling."
   }
 }

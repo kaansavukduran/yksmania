@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { personalCareTitle } from "./mebiPersonalCare";
+import { polymerPatternsTitle } from "./mebiPolymerPatterns";
 
 export const academyTytEverydayChemistry = [
   {
@@ -41,6 +42,10 @@ export const academyTytEverydayChemistry = [
       { speaker: "Aion", text: "Katılmada çift bağdaki bağlardan biri zincir boyunca yeni bağlantılara katılır." },
     ],
     method: "Katılma polimerleşmesinde uygun monomerler tekrar eden bir zincir oluşturur. Etilen CH₂=CH₂ monomerinden polietilenin [−CH₂−CH₂−] n tekrar yapısı oluşur. Zincirin yapısı ve malzemenin özellikleri tek bir monomer molekülünün özelliklerinden farklıdır.",
+    relatedActivity: {
+      figureTitle: polymerPatternsTitle,
+      instructions: "Usta, sekiz parçalı iki zincirin sayısını eşitledi. Dönüşümlü ve bloklu zincirlerin dizilişlerini karşılaştır.",
+    },
     activity: { figureTitle: "Etilendeki çift bağ zincirde ne olur?", instructions: "Zincirin oluşumunu izle. Bir tekrar birimini ve onu yanındaki birime bağlayan çizgiyi seç." },
     example: { question: "Polietilenin bir tekrar biriminde kaç C ve H atomu bulunur?", steps: ["Birim −CH₂−CH₂− biçiminde gösterilir.", "İki C ve dört H atomu vardır."] },
     challenge: {

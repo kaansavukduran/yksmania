@@ -213,6 +213,7 @@ import { acidDepositionTable, acidDepositionTitle } from "./mebiAcidDeposition";
 import { acidRainEffectExample, acidRainEffectsTable, acidRainEffectsTitle, cleanerLabelSafetyTitle, cleanerSafetyTable, dailyAcidContextTable, dailyAcidContextTitle, saltIonMotionTitle, saltUsesTable, saltUsesTitle } from "./mebiAcidRainAndSalts";
 import { cleaningComparisonTable, cleaningComparisonTitle, cleaningExample, cleaningPhotoSupplements, dropletRinseTitle } from "./mebiCleaningSamples";
 import { personalCareExample, personalCareTable, personalCareTitle } from "./mebiPersonalCare";
+import { polymerPatternExample, polymerPatternsTable, polymerPatternsTitle, polymerProductUsesTable, polymerProductUsesTitle, polymerRecyclingTitle } from "./mebiPolymerPatterns";
 
 interface TheorySupplement {
   title: string;
@@ -727,6 +728,30 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: waterConductivityTable,
   }, ...depth224Supplements["karisim-sinif-cozunme"]],
   ...depth225Supplements,
+  "polimer-kozmetik-ilac": [{
+    title: "Bir veya birden fazla monomer",
+    figureTitle: polymerPatternsTitle,
+    paragraphs: ["Sabit sekiz birim seçildiğinde iki farklı dizide A ve B sayısı dörder olabilir. Dönüşümlü ve bloklu örnekleri komşu harflerin yerinden ayır."],
+    summary: "Bir zincir parçasında tür başına sayım ile birimlerin sırası iki ayrı bilgidir.",
+    table: polymerPatternsTable,
+    examples: [polymerPatternExample],
+  }, {
+    title: polymerProductUsesTitle,
+    figureTitle: polymerProductUsesTitle,
+    appendSection: true,
+    paragraphs: ["Yedi üründe malzeme ve işlev bir örnek olarak eşleşir. Aynı biçimdeki ürün başka bir malzemeyle yapılabilir. Ürün etiketinde malzeme işareti varsa onu da oku."],
+    summary: "PE film, PET şişe ve PTFE kaplama farklı uygulamalara örnektir. Kullanım koşulu ve malzeme işareti birlikte değerlendirilir.",
+    table: polymerProductUsesTable,
+  }, {
+    title: "Zincir düzeni ve malzeme davranışı",
+    paragraphs: ["Oyuncak ya da tekstil ürününün malzemesiyle birlikte boyar maddesi, yardımcı bileşenleri ve yaşa uygunluk bilgisi değerlendirilir. Bir polimerin hafif olması bütün sıcaklıklarda kullanım onayı vermez. Gıda teması için ürünün kullanım koşulunu kontrol et."],
+    summary: "Bir polimerin işlevi yapıya, katkılara, işleme ve kullanım koşuluna bağlıdır.",
+  }, {
+    title: "Malzeme kodu bir yaşam döngüsü değildir",
+    figureTitle: polymerRecyclingTitle,
+    paragraphs: ["Döngü şemasında toplama, ayırma ve yeniden işleme ayrı duraklardır. Uygun geri kazanım yeni hammadde ihtiyacını ve düzenli depolamaya giden miktarı azaltabilir. Ulaşılabilen fayda yerel toplama, işleme ve üründeki malzeme koşullarına bağlıdır."],
+    summary: "Bir geri dönüşüm işaretini ürünün gerçekten işlendiği sonucuna çevirmek için toplama ve işleme kanıtı gerekir.",
+  }, ...depth225Supplements["polimer-kozmetik-ilac"]],
   ...depth226Supplements,
   ...depth227Supplements,
   ...depth229Supplements,
