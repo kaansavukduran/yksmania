@@ -1,8 +1,8 @@
 {
-  "version": "0.555.0",
+  "version": "0.556.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yedi tarihsel zanaat örneğinde ürün ve işlemi ayrı oku. Kimyanın gelişiminde gözlemin, ölçümün ve sınamanın rolünü karşılaştır.",
-    "en": "Read the products and processes in seven historical craft examples. Compare the roles of observation, measurement and testing in chemistry."
+    "tr": "Simyadan kimyaya dersinde yedi tarihsel portreyi ve kaynaklarını incele. Her kişinin düşüncesini, kullandığı araçları veya deneysel kanıtını ayrı oku.",
+    "en": "Explore seven historical portraits and their sources in the alchemy lesson. Read each person's ideas, tools or experimental evidence alongside their portrait."
   }
 }

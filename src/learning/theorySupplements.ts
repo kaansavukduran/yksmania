@@ -217,6 +217,7 @@ import { polymerPatternExample, polymerPatternsTable, polymerPatternsTitle, poly
 import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsTable, medicineFormsTitle, medicineLabelTable, medicineLabelTitle } from "./mebiCosmeticMedicine";
 import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oilAppearanceTitle, oilHandlingExample, oilHandlingTable, oilOxidationTitle } from "./mebiFoodAndOil";
 import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, historicalCraftsTitle, historicalTransitionTable, scienceEvidenceExample, scienceEvidenceTitle } from "./mebiChemistryHistory";
+import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
 
 interface TheorySupplement {
   title: string;
@@ -1487,7 +1488,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
-  }, historySupplement225],
+  }, ...chemistryPortraitSupplements, historySupplement225],
   "canli-ozellikleri": [{
     title: "İki farklı sınıflama ekseni",
     figureTitle: "İki farklı sınıflama ekseni",

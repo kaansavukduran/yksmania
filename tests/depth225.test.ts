@@ -20,6 +20,14 @@ const lessons225 = {
   "polimer-gida-ilac-yag": [resinSupplement225, resinExamples225],
 } as const;
 const sheetText = (sheet: NonNullable<ReturnType<typeof studyCheatSheet>>) => JSON.stringify(sheet);
+const portraitTitles = [
+  "Empedokles", "Demokritos", "Aristo", "Câbir bin Hayyan", "Ebû Bekir er-Râzî", "Robert Boyle", "Antoine Lavoisier",
+];
+const relatedSections: Readonly<Record<string, readonly string[]>> = {
+  "simyadan-kimyaya": [chemistryPeriodTitle, ...portraitTitles],
+  "polimer-kozmetik-ilac": ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi"],
+  "polimer-gida-ilac-yag": [oilAppearanceTitle],
+};
 
 /* Bağımsız atom sayıcı (depth225 ayrıştırıcısını kullanmaz); başta katsayı alabilir. */
 function atoms(notation: string): Record<string, number> {
@@ -52,11 +60,6 @@ describe("TYT Kimya depth 0.225", () => {
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      const relatedSections: Record<string, string[]> = {
-        "simyadan-kimyaya": [chemistryPeriodTitle],
-        "polimer-kozmetik-ilac": ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi"],
-        "polimer-gida-ilac-yag": [oilAppearanceTitle],
-      };
       const appended = [...(relatedSections[id] ?? []), added.title];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
@@ -108,6 +111,7 @@ describe("TYT Kimya depth 0.225", () => {
       "Kimyayı bilim yapan yalnız araç değil kanıt düzenidir",
       chemistryPeriodTitle,
       "Kütleyi hangi sistemde ölçtüğünü belirle",
+      ...portraitTitles,
       historySupplement225.title,
     ]);
     expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual(["Alt indis, parantez ve katsayının görevi", notationSupplement225.title]);
