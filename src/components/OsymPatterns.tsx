@@ -144,6 +144,21 @@ function TopicExamPatterns({ topicId, exam, embedded, shared = false }: {
   );
 }
 
+function ArchiveRecords({ rows, title }: { rows: readonly OsymRow[]; title: string }) {
+  const [opened, setOpened] = useState(false);
+  if (rows.length === 0) return null;
+  return (
+    <details className="osym-unlinked" onToggle={(event) => setOpened(event.currentTarget.open)}>
+      <summary>{title}</summary>
+      {opened && (
+        <ul className="osym-patterns" role="list">
+          {rows.map((row) => <PatternItem key={`${row.y}-${row.e}-${row.test}-${row.q}`} row={row} archive />)}
+        </ul>
+      )}
+    </details>
+  );
+}
+
 /** Official heading × year question counts for one subject, most asked first or in heading order. */
 
 export const hasOsymData = (subjectId: string) => osymRows.some((r) => r.subject === subjectId);
@@ -160,14 +175,15 @@ export function OsymHeatmap({
 }) {
   const [byCount, setByCount] = useState(true);
   const [open, setOpen] = useState<string | null>(null);
-  const [showUnlinked, setShowUnlinked] = useState(false);
   const exam = examOfSubject(subjectId);
   if (!processedYears(osymRows, exam).length) return null;
   const map = subjectHeatmap(osymRows, subjectId, topics);
   if (!map.questions) return null;
   const rows = byCount ? [...map.rows].sort((a, b) => b.total - a.total) : map.rows;
   const loose = unplacedGroups(osymRows, subjectId);
-  const unlinked = rowsWithoutTopic(osymRows, subjectId);
+  const withoutDirectPlacement = rowsWithoutTopic(osymRows, subjectId);
+  const historical = withoutDirectPlacement.filter((row) => row.relatedAytTopics?.length);
+  const unlinked = withoutDirectPlacement.filter((row) => !row.relatedAytTopics?.length);
   const forms = formShares(osymRows, subjectId).slice(0, 4);
   return (
     <section
@@ -236,16 +252,8 @@ export function OsymHeatmap({
           {loose.map((g) => `${g.note} (${g.count})`).join(" · ")}
         </p>
       )}
-      {unlinked.length > 0 && (
-        <details className="osym-unlinked" onToggle={(event) => setShowUnlinked(event.currentTarget.open)}>
-          <summary>Derse bağlanmamış {unlinked.length} soru kaydı</summary>
-          {showUnlinked && (
-            <ul className="osym-patterns" role="list">
-              {unlinked.map((row) => <PatternItem key={`${row.y}-${row.e}-${row.test}-${row.q}`} row={row} archive />)}
-            </ul>
-          )}
-        </details>
-      )}
+      <ArchiveRecords rows={historical} title={`İlgili AYT dersine bağlı ${historical.length} geçmiş TYT sorusu`} />
+      <ArchiveRecords rows={unlinked} title={`Derse bağlanmamış ${unlinked.length} soru kaydı`} />
       <p className="small">
         <strong>Soru biçimi:</strong> {forms.map((f) => `${f.form} %${f.percent}`).join(" · ")}
         {" · "}gündelik yaşam bağlamlı %{contextPercent(osymRows, subjectId)}

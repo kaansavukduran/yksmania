@@ -1,3 +1,6 @@
+import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
+import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
+import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
 import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
 import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
@@ -85,7 +88,7 @@ import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDept
 import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
-import { kayseriClimateSupplement, mgmClimateSupplement } from "./mgmClimateNormals334";
+import { kayseriClimateSupplement, mgmClimateSupplement, seasonalClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
 import { tileMotifSupplement } from "./tileMotif";
@@ -294,6 +297,12 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "islam-dusuncesinde-mezhepler": [{
+    title: "İmamiye ve Zeydiye",
+    figureTitle: interpretationBranchesTitle,
+    paragraphs: [],
+    workedStep: { title: interpretationBranchesExample, index: 1 },
+  }],
   "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
   "tyt-mat-uslu-sayilar-kaynak-039": [...powersSourceSupplements, {
     title: quotientPrimeTitle,
@@ -392,6 +401,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Artan grafikte sol uçlardan alt toplam, sağ uçlardan üst toplam çıkar. Sıkı artan bir grafikte gerçek integral iki toplamın arasındadır.",
     appendSection: true,
     examples: [integralBoundsExample],
+  }, {
+    title: integralZeroCountTitle,
+    figureTitle: integralZeroCountTitle,
+    paragraphs: [
+      "Bir noktadaki f değeri ile o noktaya gelene kadar f′ grafiğinde biriken işaretli alanı ayır. Sonraki f değerini bulmak için önceki f değerine aradaki işaretli alanı ekle.",
+      "f′ aralığın içinde sürekli pozitifse f artar, negatifse azalır. f’nin iki uç değeri zıt işaretliyse bu aralıkta tek kök vardır. Uçlardan biri tam sıfırsa, komşu aralıkta tekrar sayma.",
+    ],
+    summary: "İşaretli alanları sırayla biriktir. Kökü bulmak için biriken f değerinin sıfıra ulaştığı noktaları izle.",
+    appendSection: true,
+    examples: [integralZeroCountExample],
   }],
   "ayt-alan-riemann": [{
     title: integralRegionsTitle,
@@ -1102,7 +1121,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [fractionOfPieceExample],
   }],
   [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
-  "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement],
+  "buyuk-iklim-tipleri": [...depth234Supplements["buyuk-iklim-tipleri"], seasonalClimateSupplement],
+  "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement, seasonalClimateSupplement],
   "mendel-genetigi": [{
     title: "Punnett karesini ebeveynlerden kur",
     figureTitle: "Punnett karesini ebeveynlerden kur",
@@ -1228,6 +1248,29 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
     appendSection: true,
     examples: [conditioningExample],
+  }],
+  "harita-bilgisi": [...depth231Supplements["harita-bilgisi"], {
+    title: floodMapTitle,
+    figureTitle: floodMapTitle,
+    table: floodMapTable,
+    paragraphs: [
+      "Coğrafi bilgi sistemi, bir yerdeki konumları ve bu konumlara ait bilgileri birlikte işler. Bir yapının yeri nokta, yolun izi çizgi, bir olayın etkileyebileceği bölge alan olarak gösterilebilir.",
+      "Aynı haritada katmanları ayrı aç. Noktanın alan içinde olup olmadığını ve çizginin alandan geçip geçmediğini farklı sorular olarak kontrol et.",
+    ],
+    summary: "Nokta konumu, çizgi yolu, alan sınırların içini gösterir. Sorgu iki katmanın nerede buluştuğunu hesaplar.",
+    appendSection: true,
+    examples: [floodMapExample],
+  }],
+  "afetler-risk": [{
+    title: floodMapTitle,
+    figureTitle: floodMapTitle,
+    paragraphs: [
+      "Olası taşkın alanının üstüne yapı ve ulaşım katmanları eklenebilir. Bu örtüşme, hangi yerlerin suya maruz kalabileceğini ve bir yolun nerede kesilebileceğini incelemeye yarar.",
+      "Bu öğretim haritasında alanın genişliği seçilebilir ve sınır içeri dahil edilir. Gerçek bir taşkın incelemesinde arazi yüksekliği, su verisi, ölçüm tarihi ve yerel koşullar ayrıca değerlendirilir.",
+    ],
+    summary: "İşaretli alan ile yapıların ve yolların çakışmasını ayrı incele. Maruziyeti konumdan oku.",
+    appendSection: true,
+    examples: [floodMapExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",

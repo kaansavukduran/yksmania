@@ -179,8 +179,8 @@ TYT;Kimya;Kimyasal tepkime türleri;detail-176;tepkime-turleri;177;9;6;9;6;1;3;c
 TYT;Kimya;Denklemli miktar geçiş hesaplamaları;detail-177;denklemli-miktar-gecisi;178;9;6;9;6;1;4;katsayi-koprusunun-gecisi;6;6;0;1;0;1;1
 TYT;Kimya;Sınırlayıcı bileşen hesaplamaları;detail-178;sinirlayici-bilesen;179;9;6;9;6;2;3;az-gorunen-malzemelerin-duellosu;5;5;0;1;0;1;1
 TYT;Kimya;Kimyasal hesaplamalar katı kütlesi değişim problemleri;detail-179;kati-kutlesi-degisimi;180;9;6;9;6;1;1;katinin-kayip-kutlesi;5;5;0;1;0;1;1
-TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;9;6;9;6;1;3;iklim-jurisinin-iki-ekseni;7;7;0;1;0;1;1
-TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;11;8;11;8;1;3;dagin-yagmur-semsiyesi;9;9;2;3;2;3;3
+TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;10;7;10;7;1;3;iklim-jurisinin-iki-ekseni;8;8;1;2;1;2;2
+TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;12;9;12;9;1;3;dagin-yagmur-semsiyesi;10;10;3;4;3;4;4
 TYT;Coğrafya;Dünyanın Tektonik oluşumu;detail-46;dunyanin-tektonik-olusumu;183;10;6;10;6;1;2;okyanus-sirtinin-cift-damgasi;7;5;0;1;0;1;1
 TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;9;6;9;6;1;4;cumle-vincinin-tam-yuku;2;2;0;1;0;1;1
 TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;9;6;9;6;1;4;cumlenin-dort-yonlu-bileti;5;5;0;1;0;1;1
@@ -298,7 +298,7 @@ AYT;Kimya;Molalite /koligatif özellikler;detail-421;ayt-molalite-koligatif;296;
 AYT;Kimya;Çözünürlük;detail-422;ayt-cozunurluk;297;11;5;11;5;1;4;doymus-kabin-taban-fisi;4;4;1;1;1;2;2
 AYT;Kimya;Kimyasal tepkimelerde enerji;detail-423;ayt-tepkimelerde-enerji;298;10;4;10;4;1;4;entalpi-asansorunun-alt-kati;3;3;0;0;0;1;1
 TYT;Coğrafya;Çevre ve Toplum;detail-72;cevre-toplum;299;21;4;21;4;1;3;dere-raporunun-alici-noktasi;4;4;0;0;0;0;0
-TYT;Coğrafya;Afetler;detail-73;afetler-risk;300;23;4;23;4;1;2;risk-kutusunun-iki-tablosu;4;4;0;0;0;1;1
+TYT;Coğrafya;Afetler;detail-73;afetler-risk;300;24;5;24;5;1;2;risk-kutusunun-iki-tablosu;5;5;1;1;1;1;1
 AYT;Fizik;Elektriksel alan;detail-375;elektrik-alan;301;16;8;16;8;1;4;eksi-parcacigin-ters-oku;5;4;0;0;0;0;0
 AYT;Fizik;Elektriksel potansiyel enerji;detail-376;elektriksel-potansiyel-enerji;302;10;4;10;4;1;4;ayrilan-yuklerin-sifir-tabelasi;4;2;0;0;0;0;0
 AYT;Kimya;Entalpi / bağ enerjileri/hess yasası;detail-424;ayt-entalpi-bag-hess;303;12;4;12;4;1;4;hess-haritasinin-ters-otobusu;4;4;2;2;2;3;3
@@ -322,7 +322,7 @@ AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;12;4;12
 AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;321;12;4;12;4;1;2;dongunun-takvim-karsiti;1;1;0;0;0;0;0
 TYT;Coğrafya;Dünya'nın şekli ve hareketleri;detail-74;dunya-sekli-hareket;322;20;6;20;6;1;2;egik-masanin-golgesi;5;5;0;1;0;1;1
 TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;bir-derecelik-cift-bilet;4;4;0;1;0;1;1
-TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;21;6;21;6;1;3;harita-fotokopisinin-kucuk-daglari;4;4;0;1;0;1;1
+TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;22;7;22;7;1;3;harita-fotokopisinin-kucuk-daglari;5;5;1;2;1;2;2
 AYT;Kimya;Dengeye etki eden faktörler/basınç-hacim etkisi;detail-430;ayt-denge-basinc-hacim;325;12;4;12;4;1;2;pistonun-az-mollu-odasi;3;3;0;0;0;0;0
 AYT;Kimya;Sulu çözeltilerde denge/asit baz dengesi;detail-431;ayt-sulu-asit-baz-denge;326;12;4;12;4;1;4;ph-cetvelinin-tamamlayici-parcasi;4;4;0;0;0;0;0
 TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;soru-makinesinin-iki-cekmecesi;5;5;0;2;0;1;1
@@ -430,7 +430,7 @@ AYT;Matematik;Logaritma;detail-472;ayt-logaritma;428;19;7;19;7;1;7;logaritma-ayn
 TYT;Din Kültürü;Din ve hayat;detail-83;din-ve-hayat;429;25;4;25;4;1;1;nakkasin-cebinden-cikan-sayfa;6;6;0;0;0;0;0
 TYT;Din Kültürü;Hz. muhammed ve gençler;detail-84;hz-muhammed-ve-gencler;430;22;6;22;6;1;1;uc-sandalyeli-danisma-odasi;1;1;0;0;0;0;0
 TYT;Din Kültürü;Allah ve insan ilişkisi;detail-85;allah-ve-insan-iliskisi;431;23;6;23;6;1;1;yankisiz-mikrofon;6;6;0;0;0;0;0
-TYT;Din Kültürü;İslam düşüncesinde mezhepler;detail-86;islam-dusuncesinde-mezhepler;432;23;6;23;6;1;2;iki-eksenli-yorum-cekmececi;1;1;0;0;0;0;0
+TYT;Din Kültürü;İslam düşüncesinde mezhepler;detail-86;islam-dusuncesinde-mezhepler;432;23;6;23;6;1;2;iki-eksenli-yorum-cekmececi;2;2;1;1;1;0;0
 TYT;Din Kültürü;Kur'ana göre hz.muhammed;detail-87;kur-ana-gore-hz-muhammed;433;20;6;20;6;1;2;fiil-damgasinin-dort-gozu;4;4;0;0;0;0;0
 AYT;Biyoloji;Bitkisel Organlar - Kök;detail-346;bitki-kok-anatomisi;434;20;6;20;6;1;3;kok-ucunun-on-tamponu;4;1;0;0;0;0;0
 AYT;Matematik;Diziler;detail-473;ayt-diziler;435;16;6;16;6;1;7;ayna-sirasinda-kayip-paket;1;1;0;0;0;0;0
@@ -468,7 +468,7 @@ AYT;Fizik;Compton Saçılması ve De Broglie Dalga Boyu;detail-402;compton-debro
 AYT;Fizik;Modern fiziğin teknolojideki uygulamaları;detail-403;modern-fizik-teknoloji;467;26;7;26;7;1;4;yanki-postasinin-gidis-donusu;6;5;1;1;1;1;1
 TYT;Türkçe;Metin, Tablo ve Görsel Yorumlama;detail-282;metin-tablo-gorsel-yorumlama;468;18;8;18;8;1;1;infografigin-kayip-olcegi;7;6;2;2;2;2;2
 AYT;Matematik;Belirsiz İntegral;detail-477;ayt-belirsiz-integral;469;14;6;14;6;1;3;integral-ailesinin-asma-kilidi;1;1;0;0;0;0;0
-AYT;Matematik;Belirli İntegral;detail-478;ayt-belirli-integral;470;15;7;15;7;1;3;geri-giden-vagonun-birikim-fisi;3;3;1;1;1;0;0
+AYT;Matematik;Belirli İntegral;detail-478;ayt-belirli-integral;470;16;8;16;8;1;3;geri-giden-vagonun-birikim-fisi;4;4;2;2;2;0;0
 AYT;Matematik;Alan ve Riemann;detail-479;ayt-alan-riemann;471;17;8;17;8;1;5;dikdortgen-iscisinin-sol-ucu;6;6;2;2;2;0;0
 AYT;Kimya;Enerji Kaynakları ve Bilimsel Gelişmeler;detail-460;ayt-enerji-kaynaklari-gelismeler;472;24;6;24;6;1;3;guc-istasyonunun-iki-sayaci;1;1;0;0;0;0;0
 TYT;Din Kültürü;İslam düşüncesinde tasavvufi yorumlar;detail-94;islam-dusuncesinde-tasavvufi-yorumlar;473;29;6;29;6;1;1;donen-dosyanin-iki-etiketi;9;9;0;0;0;0;0

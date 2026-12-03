@@ -835,7 +835,8 @@
   "trap": "Cismin ipin doğrultusunda gideceğini sanıp itme kuvvetini hesaba katmamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -854,7 +855,8 @@
   "trap": "Yük araçla birlikte ilerlediği için ona hareket yönünde kuvvet uygulandığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -873,7 +875,8 @@
   "trap": "Kırılmayan cisimde momentum değişiminin de arttığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2022,
@@ -892,7 +895,8 @@
   "trap": "Uzun bıçaklı makasın her zaman daha büyük kuvvet sağladığını sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2022,
@@ -911,7 +915,8 @@
   "trap": "Birinci bölgede sayfaya dik manyetik alanın da düz yol verebileceğini sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2022,
@@ -930,7 +935,8 @@
   "trap": "Enerji kaybını fotonun yavaşlaması olarak yorumlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2022,
@@ -949,7 +955,8 @@
   "trap": "Sarım sayısı fazla olan bobini cihaz tarafına bağlayıp gerilimi yükseltmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2022,
@@ -968,7 +975,8 @@
   "trap": "Okların atılış hızlarını dönme hızlarıyla karıştırmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2022,
@@ -987,7 +995,8 @@
   "trap": "Uzaklık arttıkça açısal momentumun da arttığını sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -1006,7 +1015,8 @@
   "trap": "Geri çağırıcı kuvvetin her an hıza ters olduğunu sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -1025,7 +1035,8 @@
   "trap": "Doppler olayını yalnız ses gibi boyuna dalgalara özgü sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -1044,7 +1055,8 @@
   "trap": "Tüm temel parçacıkların Higgs ile etkileştiğini düşünmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -1063,7 +1075,8 @@
   "trap": "Göreliliği fizik yasalarının gözlemciye göre değiştiği biçiminde yorumlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -1082,7 +1095,8 @@
   "trap": "Ultrasonun da iyonlaştırıcı ışın kullandığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -1101,7 +1115,8 @@
   "trap": "s orbitalinin manyetik kuantum sayısını sıfırdan farklı sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -1120,7 +1135,8 @@
   "trap": "Yoğunluk ile mol kütlesi oranını ters kurmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -1139,7 +1155,8 @@
   "trap": "Tuzun ayrıştığında oluşturduğu iyon sayısını yanlış saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -1158,7 +1175,8 @@
   "trap": "Yoğunluğu mL başına değil litre başına almayı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -1177,7 +1195,8 @@
   "trap": "Ters çevrilen tepkimenin entalpi işaretini değiştirmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -1196,7 +1215,8 @@
   "trap": "Aktifleşme enerjisini tepe değerinin kendisi olarak okumak.",
   "form": "grafik",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -1215,7 +1235,8 @@
   "trap": "Tepkimeler toplanırken sabitlerin de toplandığını sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2022,
@@ -1234,7 +1255,8 @@
   "trap": "Anyon ya da katyon ortak iyonunun etkisinin farklı olacağını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2022,
@@ -1253,7 +1275,8 @@
   "trap": "Gümüş iyonu derişimi karesiyle girdiği halde eşit oranlı artışın potansiyeli değiştirmeyeceğini sanmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2022,
@@ -1272,7 +1295,8 @@
   "trap": "Katotta kütle artışı yerine azalma olduğunu sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2022,
@@ -1291,7 +1315,8 @@
   "trap": "Oksijeni yanma için kullanılan gazdan saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1310,7 +1335,8 @@
   "trap": "Metil ve etil kısımlarının yerini karıştırmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1329,7 +1355,8 @@
   "trap": "Ketonun da Tollens ayıracıyla tepkimeye girdiğini sanmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1348,7 +1375,8 @@
   "trap": "Karaciğeri atlayıp emilen maddenin doğrudan kalbe gittiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1367,7 +1395,8 @@
   "trap": "Kan hücresi üretimini destekleyen hormonun kemikten salgılandığını sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1386,7 +1415,8 @@
   "trap": "Korti organını denge ya da basınç dengelemesiyle ilgili sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2022,
@@ -1405,7 +1435,8 @@
   "trap": "Sarı cismin yıkımının hormon salgısını artırdığını düşünmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2022,
@@ -1424,7 +1455,8 @@
   "trap": "Yüksekliğe çıkmayı eğrinin kendisini kaydıran pH değişimi gibi düşünmek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 46
  },
  {
   "y": 2022,
@@ -1443,7 +1475,8 @@
   "trap": "Büyüme yavaşladığı için çevre direncinin de azaldığını sanmak.",
   "form": "grafik",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2022,
@@ -1462,7 +1495,8 @@
   "trap": "Rekabeti avcılık ilişkisiyle karıştırmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2022,
@@ -1481,7 +1515,8 @@
   "trap": "Bir pirimidinin karşısına herhangi bir pürinin gelebileceğini kabul etmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2022,
@@ -1500,7 +1535,8 @@
   "trap": "Ribozomda peptit bağı oluşumunun enerjisiz gerçekleştiğini sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2022,
@@ -1519,7 +1555,8 @@
   "trap": "Kloroplastta oluşan ATP'yi substrat düzeyinde üretim sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 47
  },
  {
   "y": 2022,
@@ -1538,7 +1575,8 @@
   "trap": "Hidrojen sülfür kullanan her bakteriyi kemosentetik sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 48
  },
  {
   "y": 2022,
@@ -1557,7 +1595,8 @@
   "trap": "Kalınlaşmayı yalnız çift çenekli çiçekli bitkilere özgü sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 48
  },
  {
   "y": 2022,
@@ -1576,6 +1615,7 @@
   "trap": "Potasyum iyonlarının akış yönünü ters kurmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 48
  }
 ]

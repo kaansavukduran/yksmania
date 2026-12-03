@@ -1,3 +1,6 @@
+import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
+import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
+import { spinalRootQuestionFigures, spinalRootQuestionId } from "./spinalRootQuestionFigures";
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
@@ -763,6 +766,30 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 99. sayfa, basılı 97",
     itemLabel: "Negatif iletken kürenin topraklanması, özgün soru",
     figures: groundingQuestionFigures,
+  }],
+  [inertElectrodeQuestionId, {
+    stemRevision: "046ddac32c6f3f",
+    helpRevision: "08996daae6ecde",
+    title: "TTKB 2026 AYT Kimya · Elektrotlar ve elektrokimyasal hücreler",
+    pageLabel: "Fiziksel 200. sayfa · 12.1.2.1(c)",
+    itemLabel: "İnert elektrodun görevi, özgün Zn/Pt alıştırması",
+    figures: inertElectrodeQuestionFigures,
+  }],
+  [populationNotchQuestionId, {
+    stemRevision: "1888b723910b4e",
+    helpRevision: "06c5a904bacde8",
+    title: "2023 TYT Sosyal Bilimler · nüfus piramidi",
+    pageLabel: "Fiziksel 17. sayfa, basılı 15, 8. soru",
+    itemLabel: "Ortak beceri: tek piramidin gösterebildiği bilgiyi okumak. Öğretim kesiti ve değerleri özgün.",
+    figures: populationNotchFigures,
+  }],
+  [spinalRootQuestionId, {
+    stemRevision: "0f490e03d49c38",
+    helpRevision: "05a1aa4931de13",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 1",
+    pageLabel: "Fiziksel 20. sayfa, basılı 18",
+    itemLabel: "Arka kökte duyu girişi ve ön kökte motor çıkış. Kesinti içeren özgün öğretim sorusu.",
+    figures: spinalRootQuestionFigures,
   }],
   [phaseQuestionId, {
     stemRevision: "06387638293406",

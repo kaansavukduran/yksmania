@@ -129,8 +129,8 @@ export const kayseriClimateNormals = {
   precipitation: [38.0, 38.9, 49.6, 46.9, 57.9, 40.6, 11.9, 9.5, 14.0, 32.3, 29.3, 39.3],
 } as const;
 
-const kayseriObservationFormat = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const kayseriObservation = (value: number) => kayseriObservationFormat.format(value).replace("-", "−");
+const climateNormalFormatter = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const formatClimateNormal = (value: number) => climateNormalFormatter.format(value).replace("-", "−");
 
 const kayseriAxes = {
   rainTicks: [0, 20, 40, 60],
@@ -138,7 +138,7 @@ const kayseriAxes = {
   rainScale: 0.059,
   temperatureTicks: [-5, 0, 10, 20],
   temperatureTop: 27,
-  format: kayseriObservation,
+  format: formatClimateNormal,
 };
 
 export const kayseriClimateFigure: FigureDef = {
@@ -173,8 +173,84 @@ export const kayseriClimateSupplement = {
   summary: "Kayseri’nin ocak ve temmuz sıcaklık farkı 23,7 °C. Mayısta yağış 57,9 mm, temmuzda 11,9 mm. Sıcaklık ve yağışı ayrı eksenlerden oku.",
   table: {
     headers: ["Ay", "Sıcaklık (°C)", "Yağış (mm)"],
-    rows: months.map((month, index) => [month, kayseriObservation(kayseriClimateNormals.temperature[index]), kayseriObservation(kayseriClimateNormals.precipitation[index])]),
+    rows: months.map((month, index) => [month, formatClimateNormal(kayseriClimateNormals.temperature[index]), formatClimateNormal(kayseriClimateNormals.precipitation[index])]),
     layout: "table" as const,
   },
   examples: [kayseriComparison],
+};
+
+export const seasonalClimateTitle = "Ankara ile Antalya’nın kış yağışı payını karşılaştır";
+export const seasonalClimateProfiles = [mgmClimateNormals[0], {
+  city: "Antalya",
+  temperature: [9.8, 10.8, 13.1, 16.4, 20.9, 25.7, 28.9, 29, 25.6, 20.9, 15.3, 11.4],
+  precipitation: [210.6, 112.7, 94.5, 63.1, 37, 10.1, 4, 5, 22, 76.6, 152.1, 271.7],
+}] as const;
+
+export function seasonalClimateMeasures({ temperature, precipitation }: ClimateSeries) {
+  const rain = precipitation.map(value => Math.round(value * 10));
+  const total = rain.reduce((sum, month) => sum + month, 0);
+  const winter = rain[11] + rain[0] + rain[1];
+  return {
+    temperatureSpread: Math.round(10 * (Math.max(...temperature) - Math.min(...temperature))) / 10,
+    rainTotal: total / 10,
+    winter: winter / 10,
+    winterShare: Math.round(1000 * winter / total) / 10,
+  };
+}
+
+export const seasonalClimateFigure: FigureDef = {
+  caption: "MGM’nin 1991–2020 il normalleri. Ayı ve ili değiştir. İki ilin sıcaklık ve yağış eksenleri aynı ölçeklerde kalır.",
+  alt: "Üstte derece Celsius cinsinden sıcaklık çizgisi, altta milimetre cinsinden yağış sütunları var. Seçilen ayın iki değeri ve ilin yıllık ölçüleri metinle de gösterilir.",
+  param: { ...monthParameter, init: 1 },
+  steps: seasonalClimateProfiles.map(({ city }) => city),
+  source: { label: "MGM il normalleri", url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=H" },
+  draw: (month, step) => {
+    const profile = seasonalClimateProfiles[step] ?? seasonalClimateProfiles[0];
+    const frame = drawClimate(month, profile);
+    const { temperatureSpread, rainTotal, winterShare } = seasonalClimateMeasures(profile);
+    return {
+      ...frame,
+      readout: [
+        ...frame.readout,
+        `Sıcaklık farkı ${formatClimateNormal(temperatureSpread)} °C. Yıllık yağış toplamı ${formatClimateNormal(rainTotal)} mm.`,
+        `Kış yağışının payı %${formatClimateNormal(winterShare)}.`,
+      ],
+    };
+  },
+};
+
+const [ankaraSeason, antalyaSeason] = seasonalClimateProfiles.map(seasonalClimateMeasures);
+const seasonalClimateExample: WorkedExample = {
+  title: "Kış yağışı yıllık toplamın ne kadarını oluşturur?",
+  prompt: "MGM’nin Ankara ve Antalya normallerine göre kış yağışının yıllık toplam içindeki payı hangi ilde büyüktür?",
+  strategy: "Önce aynı üç ayı topla. Her ili kendi yıllık yağış toplamına böl.",
+  steps: [
+    { label: "Kış aylarını seç", explanation: "Aralık, ocak ve şubat değerlerini tabloda bul. Gerekirse şehir ve ayı grafikten değiştir.", figureTitle: seasonalClimateTitle },
+    {
+      label: "İki payı karşılaştır",
+      explanation: "Kış yağışı miktarını o ilin yıllık toplamına böl ve 100 ile çarp.",
+      expression: `Ankara: ${formatClimateNormal(ankaraSeason.winter)} ÷ ${formatClimateNormal(ankaraSeason.rainTotal)} × 100 ≈ %${formatClimateNormal(ankaraSeason.winterShare)}. Antalya: ${formatClimateNormal(antalyaSeason.winter)} ÷ ${formatClimateNormal(antalyaSeason.rainTotal)} × 100 ≈ %${formatClimateNormal(antalyaSeason.winterShare)}.`,
+    },
+  ],
+  answer: "Kış yağışının payı Antalya’da daha büyük.",
+  check: "İki yüzde de 0 ile 100 arasında. Kış yağışı üç aylık toplam, yıllık yağış on iki aylık toplamdır.",
+  pitfall: "Aylık normallerin toplamından tek bir yılın yağışını veya yarının hava durumunu çıkarma.",
+};
+
+export const seasonalClimateSupplement = {
+  title: seasonalClimateTitle,
+  figureTitle: seasonalClimateTitle,
+  appendSection: true as const,
+  paragraphs: [
+    "Bir yerin yağışı yılın bütün aylarına eşit dağılmayabilir. MGM’nin 1991–2020 il normallerinde aylık ortalama sıcaklık °C ile, aylık toplam yağışların ortalaması mm ile verilir.",
+    "Aynı ölçekli çizimlerde ili ve ayı değiştir. Yıllık toplamı elde etmek için 12 yağış değerini topla. Kışın payı için aralık, ocak ve şubatın yağış toplamını yıllık değere böl. İki ilin aynı aya göre farkını veya kış payını karşılaştırabilirsin.",
+  ],
+  summary: "Sıcaklık aralığı en yüksek ve en düşük aylık ortalamaların farkıdır. Kış payı aralık, ocak ve şubat yağış toplamının 12 ayın toplamına oranıdır.",
+  table: {
+    headers: ["Ay", "Ankara °C", "Ankara mm", "Antalya °C", "Antalya mm"],
+    rows: months.map((month, index) => [month, ...seasonalClimateProfiles.flatMap(({ temperature, precipitation }) =>
+      [formatClimateNormal(temperature[index]), formatClimateNormal(precipitation[index])])]),
+    layout: "table" as const,
+  },
+  examples: [seasonalClimateExample],
 };

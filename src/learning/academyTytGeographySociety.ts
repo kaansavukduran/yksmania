@@ -1,3 +1,4 @@
+import { floodMapTitle } from "./floodMapLayers";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytGeographySociety = [
@@ -133,6 +134,7 @@ export const academyTytGeographySociety = [
     ],
     method: "Tehlike, zarar verebilecek olay veya süreçtir. Maruziyet, insan ve varlıkların tehlike alanında bulunmasıdır. Kırılganlık, maruz kalanların zarar görmeye yatkınlığıdır. Hazırlık, maruziyeti veya kırılganlığı azaltabilir.",
     activity: { figureTitle: "Maruziyet ve kırılganlık farklıdır", instructions: "Maruziyet ve kırılganlık satırlarını aç. Güvenli alana taşınma ile yapıyı güçlendirmenin hangisini etkilediğini karşılaştır." },
+    relatedActivity: { figureTitle: floodMapTitle, instructions: "Aion’la taşkın alanını genişlet. Çakışan yapıları ve yolu ayrı ayrı oku." },
     example: { question: "Taşkın alanındaki okul güvenli konuma taşınıyor. Hangi bileşende değişiklik var?", steps: ["Taşkın olasılığının değiştiği söylenmiyor.", "Okul tehlike alanından çıkarıldığı için maruziyet azalıyor."] },
     challenge: {
       title: "İkinci Hazırlık Kaydı",

@@ -834,7 +834,8 @@
   "trap": "Topun yere göre de düz yukarı çıktığını ya da geride kaldığını düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 36
  },
  {
   "y": 2020,
@@ -853,7 +854,8 @@
   "trap": "Sürtünmeyi tepki kuvveti çarpı katsayı alıp büyük itilen tuğlada daha büyük sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2020,
@@ -872,7 +874,8 @@
   "trap": "Yükselirken ivmenin de yukarı yönlü olduğunu düşünmek.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -891,7 +894,8 @@
   "trap": "Yalnız çember koşulunu hesaplayıp hedefe ulaşma koşulunu karşılaştırmamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -910,7 +914,8 @@
   "trap": "Merkezî çarpışmada hızların yer değiştirdiğini düşünüp K'nin yönünün korunabileceğini sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -929,7 +934,8 @@
   "trap": "Temas kuvvetini kütlelerle orantılı paylaştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2020,
@@ -948,7 +954,8 @@
   "trap": "Elektrik alanda da manyetik alandaki gibi kuvvetin hıza dik olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2020,
@@ -967,7 +974,8 @@
   "trap": "Elektronların yönünü pozitif yük gibi alıp işaretleri ters yazmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2020,
@@ -986,7 +994,8 @@
   "trap": "Yüksek gerilimin enerjiyi daha hızlı ilettiğini düşünmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 38
  },
  {
   "y": 2020,
@@ -1005,7 +1014,8 @@
   "trap": "Merkezcil kuvveti tepki kuvvetiyle karıştırıp en altta en büyük sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -1024,7 +1034,8 @@
   "trap": "Kinetik enerji sabitse net kuvvetin de sıfır olduğunu düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -1043,7 +1054,8 @@
   "trap": "Dönüş yönünün de eylemsizlik momentini değiştirdiğini sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -1062,7 +1074,8 @@
   "trap": "İki çemberin kesiştiği her noktayı düğüm sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -1081,7 +1094,8 @@
   "trap": "Düşey asılı yayda periyodun da çekim ivmesine bağlı olduğunu sanmak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -1100,7 +1114,8 @@
   "trap": "Her alt kabuktaki tüm elektronları ya da yalnız s elektronlarını saymak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -1119,7 +1134,8 @@
   "trap": "Dizilimde 3d'yi dördüncü kabuk sayıp n=4 elektronlarını fazla bulmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -1138,7 +1154,8 @@
   "trap": "Boş kabın hacmini toplam hacme katmamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -1157,7 +1174,8 @@
   "trap": "İki değerlikli tuzda iyon sayısını 1 alıp katsayıyı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -1176,7 +1194,8 @@
   "trap": "İyonlaşma katsayısını atlayıp molaliteyi üç kat büyük bulmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -1195,7 +1214,8 @@
   "trap": "Ters çevrilen tepkimenin entalpi işaretini değiştirmeyi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -1214,7 +1234,8 @@
   "trap": "Eşdeğerlik noktası 7 diye asidin zayıf olabileceğini ya da hacmi yanlış hesaplamak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -1233,7 +1254,8 @@
   "trap": "Katsayıyı çarpan olarak yazmak ya da ürünler için eksi işaret koymak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -1252,7 +1274,8 @@
   "trap": "Eklenen maddeyi artan ürün sanmak ya da ilk düz bölgeyi dengesiz kabul etmek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2020,
@@ -1271,7 +1294,8 @@
   "trap": "İndirgenen tür ile indirgen türü karıştırmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2020,
@@ -1290,7 +1314,8 @@
   "trap": "Elektronların katottan anoda aktığını ya da tuz köprüsü anyonlarının katoda gittiğini düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2020,
@@ -1309,7 +1334,8 @@
   "trap": "Potansiyeli düşük iyonun bakır tarafından indirgenebileceğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2020,
@@ -1328,7 +1354,8 @@
   "trap": "Hidrojenin de hibritleştiğini ya da C-H bağının pi bağı olduğunu düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2020,
@@ -1347,7 +1374,8 @@
   "trap": "Sindirim enzimlerini de hormonlar gibi kanla taşınan maddeler sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2020,
@@ -1366,7 +1394,8 @@
   "trap": "Hücre içi sindirimi insan sindirim kanalına genellemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2020,
@@ -1385,7 +1414,8 @@
   "trap": "Merceği korneadan önce yerleştirmek.",
   "form": "sıralama",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2020,
@@ -1404,7 +1434,8 @@
   "trap": "Sinirsel iletimi de herkese ulaşan yayın gibi düşünüp motor nöron seçeneğini seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 44
  },
  {
   "y": 2020,
@@ -1423,7 +1454,8 @@
   "trap": "Süzüntüde olmayan maddenin idrara hiç geçemeyeceğini sanıp salgılamayı unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 44
  },
  {
   "y": 2020,
@@ -1442,7 +1474,8 @@
   "trap": "Kısmi basınç farkının düşük olmasını da alışverişi artırır sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2020,
@@ -1461,7 +1494,8 @@
   "trap": "Hızı polimerazın nükleotit ekleme hızına ya da kromozom biçimine bağlamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2020,
@@ -1480,7 +1514,8 @@
   "trap": "Başlangıç kodonunun karşılığı olan amino asidi de protein sentezinin ürünü saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2020,
@@ -1499,7 +1534,8 @@
   "trap": "Şifrenin canlıdan canlıya değiştiğini, evrensel olmadığını sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2020,
@@ -1518,7 +1554,8 @@
   "trap": "Tüm fotosentezcilerin kloroplast taşıdığını düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 45
  },
  {
   "y": 2020,
@@ -1537,7 +1574,8 @@
   "trap": "Açığa çıkan karbondioksitteki oksijenin solunan oksijenden geldiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  },
  {
   "y": 2020,
@@ -1556,7 +1594,8 @@
   "trap": "Her iki tarafın yararlandığı ilişkiyi amensalizm sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 46
  },
  {
   "y": 2020,
@@ -1575,6 +1614,7 @@
   "trap": "Alan savunan bireylerin de kümelendiğini düşünmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 46
  }
 ]

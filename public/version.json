@@ -1,8 +1,8 @@
 {
-  "version": "0.603.0",
+  "version": "0.616.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Matematik ve Geometri’de 360 kayıt doğrulanmış kitapçık sayfasını açar. TYT Geometri’de iki açı sorusunu ilgili dersten bul. Fotosentez, sera aydınlatması ve öğrenilmiş tepkiyi yeni etkileşimlerle incele.",
-    "en": "Open verified booklet pages for 360 AYT Mathematics and Geometry records. Find the two TYT angle questions in their lessons, and explore new models for photosynthesis, greenhouse lighting, and learned responses."
+    "tr": "2018–2026 YKS dizinindeki 1.845 soru kendi dersine ve doğrulanmış kitapçık sayfasına gidiyor. Türev, iklim, afet, omurilik, nüfus, pil ve Din Kültürü’nde yeni görsel anlatımlar var.",
+    "en": "All 1,845 indexed 2018–2026 YKS questions lead to their lessons and verified booklet pages. New interactive diagrams and explanations span seven curriculum areas."
   }
 }

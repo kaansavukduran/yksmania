@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { kayseriClimateSupplement, mgmClimateSupplement } from "../src/learning/mgmClimateNormals334";
+import { kayseriClimateSupplement, mgmClimateSupplement, seasonalClimateSupplement } from "../src/learning/mgmClimateNormals334";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -119,8 +119,8 @@ describe("TYT Coğrafya 2 depth 0.234", () => {
       dogaInsanSupplement234.title,
       "Araştırma sorusundan coğrafya dalına",
     ]);
-    expect(theorySupplements["buyuk-iklim-tipleri"]).toEqual([climateSupplement234]);
-    expect(theorySupplements["turkiye-iklimi"]).toEqual([turkeyClimateSupplement234, mgmClimateSupplement, kayseriClimateSupplement]);
+    expect(theorySupplements["buyuk-iklim-tipleri"]).toEqual([climateSupplement234, seasonalClimateSupplement]);
+    expect(theorySupplements["turkiye-iklimi"]).toEqual([turkeyClimateSupplement234, mgmClimateSupplement, kayseriClimateSupplement, seasonalClimateSupplement]);
     expect(theorySupplements["dunyanin-tektonik-olusumu"]).toEqual([tectonicSupplement234]);
     expect(theorySupplements["ic-kuvvetler"]).toEqual([internalSupplement234]);
   });

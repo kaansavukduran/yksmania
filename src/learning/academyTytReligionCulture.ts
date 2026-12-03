@@ -1,3 +1,4 @@
+import { interpretationBranchesTitle } from "./islamicInterpretationBranches";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytReligionCulture = [
@@ -37,6 +38,7 @@ export const academyTytReligionCulture = [
     ],
     method: "DKAB dersinde itikadi yorumlar inanç konularına, amelî-fıkhi yorumlar uygulama ve davranış hükümlerine odaklanır. Bazı tarihî sınıflamalarda itikadi ve siyasi yorumlar aynı başlıkta anılır. Bir ekolü anlamak için hangi soruna nasıl yaklaştığına bakılır.",
     activity: { figureTitle: "Birden çok etiket çelişki olmak zorunda değil", instructions: "İleri ile inanç ve fıkıh dallarını aç. İki etiketin aynı kişide hangi farklı konuları anlatabildiğini incele." },
+    relatedActivity: { figureTitle: interpretationBranchesTitle, instructions: "İki alt çekmeceyi sırayla aç. Ardından kesik çizginin bağladığı fıkıh kartını incele." },
     example: { question: "Bir yorum ahiret inancını, bir başkası mirasın uygulanışını tartışıyor. Konu eksenleri nedir?", steps: ["Ahiret inancı itikadi alana girer.", "Mirasın uygulama hükümleri fıkhi alana girer."] },
     challenge: {
       title: "İkinci Yorum Fişi",

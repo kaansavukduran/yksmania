@@ -2,6 +2,13 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.604–0.615 adayları
+
+- Türevden kök sayımı, Coğrafya’da CBS katmanları ve Ankara–Antalya yağış karşılaştırması, Omurilik ve Nüfus Piramidi soru görselleri çevrimdışı öğrenci akışında denendi. AYT Kimya’da Zn/Pt alıştırmasının kök, ipucu ve iki çözüm görseli açılır. TYT Din Kültürü’nde Şia çatısı ve Caferilik ilişkisi, ders, Kopya Kağıdı ve hikâyede seçilebilir. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [Din Kültürü denetimi](../docs/TTKB2026_TYT_DIN_KULTURU.md)
+- 2018–2026 dizininde 1.845 soru kaydı ilgili ders ve fiziksel PDF sayfasıyla eşleşti. Dokuz tarihsel TYT kaydı ilgili AYT dersine gider. .609–.613 paketlerinin yeni bağlantıları kitapçık sayfaları ve cevap anahtarlarıyla karşılaştırıldı. [Ders ders dağılım](../docs/OSYM_SAYACI.md#derslere-göre-soru-yerleşimi)
+- 0.603.0’ın ilk CI çalışmasında aynı fiziksel sayfadaki iki farklı prizma sorusu tek bağlantı sanıldı. Güncel test 39 ve 40. soruların her birini kendi kartındaki bağlantıyla sınar. [İlk CI](https://github.com/kaansavukduran/yksmania/actions/runs/47110878198) · [Prizma testi](../tests/e2e/cube-corner-distances.spec.ts)
+
+
 ## 3 Aralık 2026 · 0.599–0.603 adayları
 
 - 0.599–0.600 fotosentez ve kemosentez karşılaştırmasını, sera gün ışığını ve ek aydınlatmayı çevrimdışı açar. 0.602’de 2018 AYT’nin dört gözlemli koşullanma şekli sinir sistemi dersinde, Kopya Kağıdı’nda ve Aion’un hikâyesinde karşılaştırılır. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
