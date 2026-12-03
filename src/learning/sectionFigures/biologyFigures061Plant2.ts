@@ -2,6 +2,8 @@ import { type El, type FigureDef } from "./figureKit";
 import { A, B, C, L, PL, R, S, T, chain, mk, tableFig } from "./biologyFigures060Kit";
 import { tr } from "./biologyFigures061Kit";
 import { lightSetupsTitle, lightTreatments, rootGravityTitle, wentSetupsTitle, wentTreatments } from "../coleoptileEvidence";
+import { rootStimuliTitle } from "../plantMovementObservations";
+import { rootStimuliFigure } from "./plantMovementObservationFigures";
 
 /*
  * AYT Biyoloji · Bitkilerde hareket ve fotoperiyodizm (Forge061). Sürgün,
@@ -298,6 +300,7 @@ export const biologyFigures061Plant2: Record<string, Record<string, FigureDef>> 
     "Asimetrik uzamanın geometrisini kur": geometry,
     [wentSetupsTitle]: agar,
     [rootGravityTitle]: gravity,
+    [rootStimuliTitle]: rootStimuliFigure,
     [lightSetupsTitle]: setups,
     "Uyaranı değiştirerek sınıflamayı sınayabilirsin": classes,
   },

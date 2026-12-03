@@ -33,6 +33,7 @@ import { auxinExperimentSupplements } from "./auxinExperimentEvidence";
 import { plantHormoneSupplements } from "./plantHormoneEvidence";
 import { ethyleneSupplements } from "./ethyleneEvidence";
 import { coleoptileSupplements } from "./coleoptileEvidence";
+import { plantMovementSupplements } from "./plantMovementObservations";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -362,7 +363,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "ayt-govde-yapisi": [...stemHabitSupplements, ...stemBudSupplements],
   "ayt-yaprak-yapisi": [...leafOuterSupplements, ...leafSectionSupplements],
   "bitki-hormonlari": [...auxinExperimentSupplements, ...plantHormoneSupplements, ...ethyleneSupplements],
-  "bitkilerde-hareket": coleoptileSupplements,
+  "bitkilerde-hareket": [...coleoptileSupplements, ...plantMovementSupplements],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
