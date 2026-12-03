@@ -273,7 +273,7 @@ try {
     "", "## ÖSYM kitapçıklarındaki görsel soru kayıtları", "",
     "Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu tablodan çıkarıldı. Dört biçim sütunu, dizinde fiziksel PDF adresi bulunan satırların kayıtlı ana biçimini sayar. Son sütunda fiziksel adresi bekleyen bu dört biçim yer alır. Soru kökü, seçenek ve çözümdeki çizimler ayrı denetlenir. [Soru dizini](OSYM_SAYACI.md#derslere-göre-soru-yerleşimi)",
     "",
-    "| Ders | Soru kaydı | Fiziksel adresi var | Şekil | Grafik | Tablo | Harita | Görsel biçimli, adresi açık |",
+    "| Ders | Soru kaydı | Fiziksel adresi var | Şekil | Grafik | Tablo | Harita | Görsel biçimli, sayfa adresi eksik |",
     "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ...sourceProgress.map((entry, i) => rowText(entry.name, bookletTallies[i])),
     rowText("**Toplam**", bookletValues(emptyBookletVisuals()).map((_, i) =>

@@ -1,3 +1,4 @@
+import { tytTurkishStudySheetFigures } from "./tytTurkishStudySheetFigures";
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
@@ -310,6 +311,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5′AUG3′ karşısında 3′UAC5′ vardır. Antikodonun 5′ ucundan başlarsan aynı diziyi 5′CAU3′ okursun.",
     workedStep: { title: "Antikodonu iki yönde yaz", index: 1 },
   }],
+  ...Object.fromEntries(tytTurkishStudySheetFigures.map(([, lessonId, title]) => [
+    lessonId, [{ title, figureTitle: title, paragraphs: [] }],
+  ])),
   "ayt-protein-sentezi": [{
     title: "Bir mRNA'da birden çok ribozom",
     figureTitle: "Bir mRNA'da birden çok ribozom",

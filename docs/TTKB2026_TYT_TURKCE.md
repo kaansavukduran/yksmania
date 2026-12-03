@@ -66,3 +66,9 @@ Dönem şiiri, tiyatro tarihi, yazar/eser listesi, yazılı ürün üretimi ve s
 TTKB fiziksel 11’de A.4.3, metin ile konu, amaç ve hedef kitle arasındaki ilişkiyi kurmayı ister. 0.624.0, Paragrafa Giriş dersinde kitap takas rafı hakkında iki özgün metni karşılaştırır. Öğrenci duyurusu katılıma çağırır. Görevli metni rafı hazırlamak için yönerge verir. Her seçim aynı konuyu, farklı okur ve amacı, ayrıca metindeki dayanağı gösterir.
 
 Karşılaştırma tablosu ve çözümlü örnek ayrı Kopya Kağıdı’nda açılır. İki metin mevcut Paragraf Gemisine İlk Binilen Yer hikâyesine bağlıdır. 320 pikselde, büyük yazı ve klavyede çevrimdışı karşılaştırma geçti. Önceki paragraf yapısı çizimi, tablosu ve örnekleri ayrıca korundu. İçerik kontrolü, 22 birim kontrolü ve üç yüzeyi açan tarayıcı akışı geçti.
+
+## Kopya Kağıdı’nda 17 ek görsel bağlantısı
+
+Sözcükte yapı, isimler, sıfatlar, zamirler, zarflar, edat/bağlaç/ünlem, fiiller, fiilde çatı, yazım, noktalama, anlatım bozukluğu, sözcükte anlam ve beş paragraf başlığının Kopya Kağıdı bölümlerinde mevcut ders çizimleri açılır. Aynı bölüm metni ve örnekler kullanılır. Her kağıt için bir işlem, sınıflandırma veya okuma modelinin eşleşmesi denetlendi. Dersin kaynak kapsamı yukarıdaki ilgili satırda kayıtlı.
+
+17 ayrı bağlantı, her çizimin değiştirilebilir bir durumunu 320 px, %200 arayüz ve %150 yazıda klavyeyle çevrimdışı açarak doğrulandı. Okuma ve görsel inceleme öğrenme verisi yazmadı. [Konu kapsamı ve görsel sayaçları](KONU_KAPSAMI.md)
