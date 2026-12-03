@@ -111,3 +111,11 @@ Sonraki AYT Kimya işi fiziksel sayfa 196’daki 11.3.1.1. İyonların çevresin
 ## Bağ enerjisi çizimi ve verilen değer
 
 0.389.0 adayında TTKB fiziksel 197, 11.4.3.1 ile ilgili bağ enerjisi çizimi ders örneğiyle eşitlendi. Örnekte Cl–Cl için 242 kJ/mol veriliyor. Çizimdeki +678 kJ koparma ve −862 kJ oluşum okları yaklaşık −184 kJ net fark verir. Aynı değerler Kopya Kağıdı tablosunda ve son çözüm adımında görülür. [Tarayıcı senaryosu](../tests/e2e/bond-energy-teaching.spec.ts)
+
+## Kopya Kağıtlarında ortak ders çizimleri
+
+0.637 çalışmasında 42 Kopya Kağıdı bölümü, derslerindeki aynı başlığı açıklayan çizime bağlandı. Eş elektronlu iyonların yarıçap sırası, gaz basıncı, çözelti paydaları, denge anı ve organik yapı gibi ilişkiler birim, eksen ve basamaklarıyla görünür. Aynı bölümün açıklaması ve çalışılan örnek korunur. [Resmî konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=194)
+
+Faz şemasında CO₂’nin üçlü noktası için NIST’teki 216,58 K ve 5,185 bar değerleri kullanıldı. Dönüşümle yaklaşık −56,6 °C ve 5,12 atm elde edilir. Açık zincirli alkan çizimi, tek karbon için CH₄ ile birden fazla karbonlu düz zincirin uç ve iç gruplarını ayırır. Dallanmış iskeletin genel formülü aynı karbon sayısı için değişmez. [NIST faz verisi](https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Mask=4)
+
+42 çizim 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı klavyeden açıldı. Beş tarayıcı akışında yerleşim ve öğrenci kaydının etkileşimden etkilenmediği doğrulandı. [Tarayıcı denetimi](../tests/e2e/ayt-chemistry-sheet-figures637.spec.ts)

@@ -397,7 +397,7 @@ function co2Base(els: El[]) {
 }
 const triple: FigureDef = {
   caption:
-    "İleri ile CO₂'nin şematik faz şemasını oku (ölçekli değil). Üç sınır eğrisi üçlü noktada (−56,4 °C; 5,11 atm) buluşur: bu tek bir T, P çiftidir. 1 atm üçlü nokta basıncının altında olduğundan sabit 1 atm'de ısıtılan katı CO₂ sıvı bölgesine girmeden doğrudan gaza geçer (süblimleşme).",
+    "İleri ile CO₂'nin şematik faz şemasını oku (ölçekli değil). Üç sınır eğrisi üçlü noktada (−56,6 °C; 5,12 atm) buluşur: bu tek bir T, P çiftidir. 1 atm üçlü nokta basıncının altında olduğundan sabit 1 atm'de ısıtılan katı CO₂ sıvı bölgesine girmeden doğrudan gaza geçer (süblimleşme).",
   alt: "Sıcaklık yatay, basınç dikey eksende faz şeması: katı (sol üst), sıvı (orta üst), gaz (sağ alt) bölgeleri; üç eğrinin buluştuğu üçlü nokta işaretli. Son adımda üçlü noktanın altından geçen yatay 1 atm çizgisi ve üzerinde soldan sağa ok.",
   steps: ["Bölgeler ve sınırlar", "Üçlü nokta", "1 atm'de ısıtma"],
   draw: (_v, step) => {
@@ -406,7 +406,7 @@ const triple: FigureDef = {
     els.push(txt(v(1.3, 3.4), "katı", "c", { tone: "a", bold: true }), txt(v(4.6, 3.9), "sıvı", "c", { tone: "b", bold: true }), txt(v(6.9, 0.3), "gaz", "c", { tone: "c", bold: true }));
     if (step >= 1) {
       els.push(ball(tp, 0.13, "warn"), txt(v(3.15, 1.5), "üçlü nokta", "e", { tone: "warn", small: true, bold: true }));
-      els.push(seg(v(0, tp[1]), tp, { tone: "muted", dash: true, thin: true }), ...ytick(0, tp[1], "5,11 atm"));
+      els.push(seg(v(0, tp[1]), tp, { tone: "muted", dash: true, thin: true }), ...ytick(0, tp[1], "5,12 atm"));
     }
     if (step >= 2) {
       els.push(seg(v(0, 0.75), v(7.6, 0.75), { tone: "muted", dash: true, thin: true }), ...ytick(0, 0.75, "1 atm"));
@@ -416,8 +416,8 @@ const triple: FigureDef = {
     els.push(...pad(-1.6, 5.5, 9.0, -0.7));
     const rows: [string, string][] = [
       ["Bölge içinde tek faz, eğri üzerinde iki faz dengede bulunur.", "Sıcaklık yatay, basınç dikey: izobar yatay yol, izoterm dikey yoldur."],
-      ["Üçlü nokta: katı, sıvı ve buhar birlikte dengede; CO₂ için yaklaşık −56,4 °C ve 5,11 atm.", "Üç çizginin buluşması üç ayrı sıcaklık değildir; üç fazdan eşit miktar bulunması da gerekmez."],
-      ["1 atm < 5,11 atm: yatay ısıtma yolu katı–gaz sınırını keser, sıvı bölgesine hiç girmez.", "Kuru buzun açık havada erimeden buharlaşması bu yüzdendir."],
+      ["Üçlü nokta: katı, sıvı ve buhar birlikte dengede; CO₂ için yaklaşık −56,6 °C ve 5,12 atm.", "Üç çizginin buluşması üç ayrı sıcaklık değildir; üç fazdan eşit miktar bulunması da gerekmez."],
+      ["1 atm < 5,12 atm: yatay ısıtma yolu katı–gaz sınırını keser, sıvı bölgesine hiç girmez.", "Kuru buzun açık havada erimeden buharlaşması bu yüzdendir."],
     ];
     return { els, readout: rows[step] };
   },

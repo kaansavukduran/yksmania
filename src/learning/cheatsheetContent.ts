@@ -1,5 +1,6 @@
 import { aytBiologyStudySheetFigures } from "./aytBiologyStudySheetFigures";
 import { aytPhysicsStudySheetFigures } from "./aytPhysicsStudySheetFigures";
+import { aytChemistryStudySheetFigures } from "./aytChemistryStudySheetFigures";
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { geographyStudySheetFigures } from "./geographyStudySheetFigures";
 import { mathStudySheetFigures } from "./mathStudySheetFigures";
@@ -502,6 +503,7 @@ const reviewedSheetFigureTitles = new Map<string, string>(
     ...physiologyStudySheetFigures,
     ...aytBiologyStudySheetFigures,
     ...aytPhysicsStudySheetFigures,
+    ...aytChemistryStudySheetFigures,
   ].map(([topicId, , title]) => [topicId, title]),
 );
 

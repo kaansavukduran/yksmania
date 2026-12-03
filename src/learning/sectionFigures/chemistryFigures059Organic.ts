@@ -147,8 +147,8 @@ const sChar: FigureDef = {
 
 const formula: FigureDef = {
   caption:
-    "Sürgüyle karbon sayısını değiştir. n karbonlu halkasız iskelette n − 1 C–C bağlantısı vardır; bunlar 2(n − 1) değerlik ucunu kullanır. Geriye H için 4n − 2(n − 1) = 2n + 2 uç kalır: CₙH₂ₙ₊₂. Uçtaki karbonlar CH₃, aradakiler CH₂ taşır.",
-  alt: "Zikzak bir karbon zinciri; her karbonun yanında CH₃ ya da CH₂ yazıyor. Okumada formül ve değerlik sayımı.",
+    "Sürgüyle karbon sayısını değiştir. n karbonlu halkasız iskelette n − 1 C–C bağlantısı vardır; bunlar 2(n − 1) değerlik ucunu kullanır. Geriye H için 4n − 2(n − 1) = 2n + 2 uç kalır: CₙH₂ₙ₊₂. Çizimdeki düz zincirde iki uç CH₃, aradaki karbonlar CH₂’dir. Tek karbonlu metan CH₄’tür. Dallanmış zincirde H sayısı karbonun komşularına göre değişir.",
+  alt: "Bir karbon için CH₄. İki veya daha fazla karbon için düz zincir: uçlarda CH₃, arada CH₂ etiketleri.",
   param: { label: "Karbon sayısı n", min: 1, max: 8, step: 1, init: 4, unit: "" },
   draw: (n) => {
     const els: El[] = [];
