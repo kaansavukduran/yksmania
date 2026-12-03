@@ -1,5 +1,4 @@
 import { expect, type Page } from "@playwright/test";
-import { captureStudyDiagram } from "./revisedCourse";
 import { svgLayoutAudit } from "./svgAudit";
 
 export async function verifyQuickSheetFigure(page: Page, topic: string, title: string, screenshot: string) {
@@ -19,6 +18,19 @@ export async function verifyQuickSheetFigure(page: Page, topic: string, title: s
     await slider.press(atMaximum ? "ArrowLeft" : "ArrowRight");
   }
   await expect.poll(() => figure.innerText()).not.toBe(previous);
-  await captureStudyDiagram(page, graphic, screenshot);
+  await page.evaluate(async () => { await document.fonts.ready; });
+  const { clip, unobstructed } = await graphic.evaluate(async (element) => {
+    element.scrollIntoView({ block: "center", behavior: "instant" });
+    await new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+    const { x, y, width, height } = element.getBoundingClientRect();
+    const unobstructed = [y + 10, y + height - 10].every(position =>
+      document.elementsFromPoint(x + width / 2, position)[0]?.closest("svg") === element,
+    );
+    return { clip: { x, y, width, height }, unobstructed };
+  });
+  expect(unobstructed).toBe(true);
+  expect(clip.y).toBeGreaterThanOrEqual(0);
+  expect(clip.y + clip.height).toBeLessThanOrEqual(page.viewportSize()!.height);
+  await page.screenshot({ path: screenshot, clip });
   expect.soft((await page.evaluate(svgLayoutAudit, { scope: selector })).issues).toEqual([]);
 }

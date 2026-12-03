@@ -201,3 +201,9 @@ Mevcut örnekte 5′AUG3′ ile 3′UAC5′ hizalanır. İkinci adım aynı anti
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 44. sayfası, basılı 164, sonlanma çizimini ve aynı mRNA üzerindeki dört ribozomu gösteren polizom çizimini içerir. Mevcut özgün alıştırma üç ribozom kullanır. Soru kökünde tek mRNA ve üç ribozom görünür. İpucu şablonun ve ribozomların yerini okutur. Aynı eski üç çözüm adımı şablonu sayar, ribozomlara ayrı bağlanan zincirleri gösterir ve biten ürünlerin aynı diziyi taşımasını açıklar.
 
 Soru kimliği, metni, seçenek sırası ve eski yardım kaydı korundu. Değişen yardım sırasına eski çizim bağlanmaz. 320 px, %200 arayüz ve %150 yazı boyutunda kök, ipucu, üç çözüm adımı ve yardım kaydının çevrimdışı yeniden açılışı denendi. Polizomun mevcut çözümlü örneği Kopya Kağıdı’ndaki çizime de bağlı. [TTKB 12.1.2.1](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=221)
+
+## İnsan Fizyolojisi Kopya Kağıtlarında bölüm çizimleri
+
+0.634 çalışmasında 2026 TTKB’nin fiziksel 215–220. sayfalarına bağlı 39 konunun Kopya Kağıdı bölümünde, konu anlatımıyla aynı seçilebilir çizim açılır. Sinir sisteminin dalları, göz katmanları, sindirim bilançosu, dolaşım ve üremedeki sıra gibi ilişkiler ilgili bölümün sayıları ve terimleriyle gösterilir. Çizimlere ait bilimsel koşullar ve açıklamalar konu anlatımındaki modelden gelir.
+
+39 eşleşme birim düzeyinde sınandı. Dört tarayıcı testinde 39 çizim çevrimdışı, 320 pikselde, klavyeyle, %200 arayüz ve %150 yazı boyutuyla açıldı. Etkileşim öğrenci ilerlemesini değiştirmedi. [Fizyoloji denetimi](../tests/e2e/physiology-sheet-figures634.spec.ts) · [Resmî konu listesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=215)
