@@ -1,8 +1,8 @@
 {
-  "version": "0.507.0",
+  "version": "0.508.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dört Lewis çiziminde ortak ve yalnız çiftleri karşılaştır. Yedi denetim adımını ve iyonların elektron tablosunu Kimya anlatımında ve Kopya Kağıdı’nda aç.",
-    "en": "Compare four Lewis structures, use the seven-step method, and distinguish whole-ion electrons from Lewis dots offline."
+    "tr": "Dört Lewis çiziminde bağı, yalnız çiftleri ve toplam yükü karşılaştır. Peroksitin elektron bütçesini son çizim adımında ve ayrı Kopya Kağıdı’nda denetle.",
+    "en": "Compare bond order, lone pairs and charge in four Lewis structures, with an offline worked example for peroxide."
   }
 }

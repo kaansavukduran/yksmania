@@ -89,4 +89,12 @@ Bu raporda repo ve kanonik kayıt değiştirilmedi. Tarayıcı, çevrimdışı �
 
 0.507.0’da fiziksel 3. sayfadaki HCl, H₂O, NH₃ ve CO₂ çizimleri aynı figürde dört seçim olarak açılır. Her seçim bağ çizgilerini ve yalnız elektron noktalarını değiştirir. İlk üç yapıda sekiz, CO₂’de on altı değerlik elektronu sayılır. Yedi yöntem adımı anlatım ile ayrı Kopya Kağıdı’nda tablo halinde. Su, amonyum ve CO₂ çizimleri ilgili çözüm adımlarında da yer alır.
 
-Fiziksel 4. sayfadaki Na⁺, Mg²⁺, Cl⁻ ve S²⁻ karşılaştırması, nokta sayısı ile iyonun bütün elektronlarının aynı işlemde neden farklı çıktığını gösterir. p6’daki oksijen ve peroksit ile p7’deki istisnaların yeni karşılaştırması açık.
+Fiziksel 4. sayfadaki Na⁺, Mg²⁺, Cl⁻ ve S²⁻ karşılaştırması, nokta sayısı ile iyonun bütün elektronlarının aynı işlemde neden farklı çıktığını gösterir.
+
+## Oksijen ve peroksitte bağ mertebesi
+
+0.508.0 adayı, fiziksel 6. sayfadaki N₂, O₂, OH⁻ ve O₂²⁻ çizimlerini dört seçimle açar. Çizgi sayısını bağ mertebesi belirler. Nokta çiftleri, toplam bütçe ve her atomun çevresindeki elektron sayısı aynı modelden gelir. O₂’de 4 ortak ve 8 yalnız elektron, O₂²⁻’te 2 ortak ve 12 yalnız elektron okunur. Ayrı Kopya Kağıdı da peroksitin son adımında 2− yüklü çizimi gösterir.
+
+Fiziksel 7. sayfadaki BF₃ ve BeH₂’nin merkez çevresi karşılaştırması ile 9–11. sayfalardaki yöntem ve bağımsız prova açık.
+
+MEBİ TYT Kimya Konu Özetleri’nin 96 fiziksel sayfasından 37–40, basılı 35–38. sayfalar metin ve görüntüyle karşılaştırıldı. Fiziksel 38’de H, He, Li, O sembolleri ve Na → Cl elektron aktarım çizimi, fiziksel 40’ta HCl’deki bağ çifti ile F₂, O₂ ve N₂’nin çizimleri var. Bu işte HCl, O₂ ve N₂’nin bağ ve nokta sayıları yeniden çizilen örneklerle karşılaştırıldı. İyonik bağ, geçiş metali adları ve polarite tabloları kendi derslerine bağlanır.

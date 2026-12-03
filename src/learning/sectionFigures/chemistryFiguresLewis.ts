@@ -1,5 +1,6 @@
 import { ball, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitle, waterLewisStep } from "../lewisBudgetMethods";
+import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep } from "../lewisDiatomic";
 
 /*
  * TYT Kimya · Kimyasal türler ve Lewis yapısı. Nokta = 1 değerlik elektronu,
@@ -241,8 +242,54 @@ function workedStructure(molecule: Mol): FigureDef {
 const countComparison: FigureDef = {
   caption: "Çizgiler ortak çiftleri, iki nokta ise yalnız çifti gösterir. Her çizgi ve her nokta çifti iki elektrondur. Çizimler bağ açısı ölçmez.",
   alt: "Seçilen molekülün bağ çizgileri ve atomlarındaki yalnız elektron çiftleri.",
-  picks: compareMolecules.map(({ label, detail }) => ({ label, title: label, detail })),
-  draw: (_value, _step, pick = -1) => countedStructure(compareMolecules[Math.max(0, pick)]),
+  picks: compareMolecules.map(({ label, detail }) => ({ label, title: `${label} · Lewis yapısı`, detail })),
+  draw: (_value, _step, pick = -1) => {
+    const selected = Math.max(0, pick);
+    const frame = countedStructure(compareMolecules[selected]);
+    frame.els.push(...compareMolecules.map(({ label }, index) =>
+      txt(v(-1.65 + 1.1 * index, -1.9), label, "c", { bold: index === selected, tone: index === selected ? "a" : "ink", pick: index })));
+    return frame;
+  },
+};
+
+function diatomicLewis(index: number) {
+  const structure = diatomicStructures[index];
+  const { label, left, right, charge, order } = structure;
+  const { budget, shared, leftPairs, rightPairs } = diatomicElectronBudget(structure);
+  const a = v(-0.8, 0), b = v(0.8, 0);
+  const els = [
+    atom(a, left), atom(b, right), ...bond(a, b, order),
+    ...[180, 90, 270].slice(0, leftPairs).flatMap((angle) => dots(a, angle, 2)),
+    ...[0, 90, 270].slice(0, rightPairs).flatMap((angle) => dots(b, angle, 2)),
+    ...(charge ? bracket(-1.55, 1.55, -0.75, 0.75, charge === -2 ? "2−" : "−") : []),
+    txt(v(-2, 1.35), " ", "c"), txt(v(2.25, -1.35), " ", "c"),
+  ];
+  const lone = 2 * (leftPairs + rightPairs);
+  return {
+    els,
+    readout: [
+      `${label}: ${shared} ortak + ${lone} yalnız = ${budget} değerlik elektronu.`,
+      `Bağ mertebesi ${order}. ${left} çevresi ${shared + 2 * leftPairs}, ${right} çevresi ${shared + 2 * rightPairs} elektron.`,
+    ],
+  };
+}
+
+const compareDiatomic: FigureDef = {
+  caption: "Tek, çift ve üçlü bağda her çizgi iki elektrondur. Köşeli ayraç ve dışındaki yük bütün iyonu gösterir.",
+  alt: "Seçilen iki atomlu türün bağ çizgileri, yalnız çiftleri ve varsa iyonun yükü.",
+  picks: diatomicStructures.map(({ label }, index) => ({ label, title: `${label} · Lewis yapısı`, detail: [[
+    "Altı ortak elektron, iki azotun da çevresinde sayılır.",
+    "Nötr O₂’nin bu çizimi, ölçülen manyetik davranışı açıklamaz.",
+    "H’nin tek bağındaki iki elektron duet için yeterli.",
+    "İyonun 2− yükü, tüm çizimin ayracına yazılır. İki oksijen arasında kovalent bağ bulunur.",
+  ][index]] })),
+  draw: (_value, _step, pick = -1) => {
+    const selected = pick < 0 ? 1 : pick;
+    const frame = diatomicLewis(selected);
+    frame.els.push(...diatomicStructures.map(({ label }, index) =>
+      txt(v(-1.65 + 1.1 * index, -1.3), label, "c", { bold: index === selected, tone: index === selected ? "a" : "ink", pick: index })));
+    return frame;
+  },
 };
 
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
@@ -257,5 +304,11 @@ export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = 
     [waterLewisStep]: workedStructure(water),
     [ammoniumLewisStep]: workedStructure(ammonium),
     [carbonDioxideLewisStep]: workedStructure(carbonDioxide),
+    [lewisDiatomicTitle]: compareDiatomic,
+    [peroxideLewisStep]: {
+      caption: "İki oksijen de üç yalnız çift taşır. Toplam yük, köşeli ayracın dışında 2− olarak görünür.",
+      alt: "Peroksit iyonunda tek O–O bağı, altı yalnız elektron çifti ve toplam iki eksi yük.",
+      draw: () => diatomicLewis(3),
+    },
   },
 };

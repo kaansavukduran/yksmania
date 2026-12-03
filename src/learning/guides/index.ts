@@ -409,7 +409,7 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
           steps: example.steps.map((step, index) => index === figureStep.index ? { ...step, figureTitle: figureStep.figureTitle } : step),
         };
       }),
-      source: `${guide.source} Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı 5.1 fiziksel 3. sayfadaki dört çizim ve yedi yöntem adımı ile fiziksel 4. sayfadaki dört iyon karşılaştırması işlendi.`,
+      source: `${guide.source} Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı 5.1 fiziksel 3. sayfadaki dört çizim ve yedi yöntem adımı ile fiziksel 4. sayfadaki dört iyon karşılaştırması işlendi. Fiziksel 6. sayfanın N₂, O₂, OH⁻ ve O₂²⁻ çizimleri ortak elektron ve yalnız çift hesabına bağlandı.`,
     };
   }
   if (guide?.id === "donusum-oteleme-donme") {
