@@ -1,3 +1,5 @@
+import { bondEnergyTitle } from "../mebiBondEnergy";
+import { mebiBondEnergyFigure } from "./mebiBondEnergyFigure";
 import { ball, circle, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { pad, rect } from "./biologyFigures059Kit";
 import { table } from "./biologyFigures059TytKit";
@@ -455,5 +457,6 @@ export const chemistryFigures061TytAtoms: Record<string, Record<string, FigureDe
     "Etkileşimi adlandırmadan önce çifti yaz": pairTable,
     "İyon–polar çift: iyon–dipol": ionDipole,
     "London eğilimini koşullarıyla karşılaştır": london,
+    [bondEnergyTitle]: mebiBondEnergyFigure,
   },
 };

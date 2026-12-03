@@ -1,8 +1,8 @@
 {
-  "version": "0.519.0",
+  "version": "0.520.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Amonyak ve suda verici ile alıcının yerini değiştir. İki HF arasındaki noktalı teması aynı çizimle incele.",
-    "en": "Switch the donor and acceptor in ammonia and water, then find the dotted contact between two HF molecules."
+    "tr": "Suyu buharlaştırma ve H₂’yi ayırma adımlarını karşılaştır. Enerji kadar başlangıç ve son taneciğin kimliğine de bak.",
+    "en": "Compare water vaporization with H₂ dissociation by tracing the particles as well as the process energy."
   }
 }

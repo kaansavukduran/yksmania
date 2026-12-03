@@ -156,3 +156,9 @@ NH₃’ün −33 °C dolayındaki değeri PH₃’ten yüksek, SbH₃’ten dü
 0.519.0 adayı, MEBİ fiziksel 43, basılı 41. sayfadaki iki molekül çizimini üç adımda açar. NH₃ ve H₂O sırayla verici olur. HF çiftinde vericinin H’si kendi F’sine düz çizgiyle, komşunun F’sine noktalı çizgiyle bağlanır. İki olası NH₃–H₂O yönü ayrı şekillerdir. Çözümlü örneğin ikinci adımı rolleri değiştirir.
 
 Ders ve ayrı Kopya Kağıdı’nda üç yönlenme klavyeyle çevrimdışı açıldı. Her seçimin atom ve düz çizgi sayısı ayrıca denetlendi. Bir önceki kaynama grafiği yeniden sınandı.
+
+## Bağ enerjisi ve tanecik kimliği
+
+0.520.0 adayı, MEBİ fiziksel 42, basılı 40. sayfadaki yaklaşık 40 kJ/mol işaretini iki karşı örnekle açar. 25 °C’de suyun buharlaşması için yaklaşık 44 kJ/mol, H₂’nin H atomlarına ayrışması için 436 kJ/mol gösterilir. İki çubuk da işareti aşar. Suyun molekül içi bağları korunur, H₂’nin H–H bağı ayrışmada kopar. Enerjiler NIST standart oluşum entalpilerinden hesaplandı. [Su](https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTC=on&cTG=on) · [H atomu](https://webbook.nist.gov/cgi/cbook.cgi?ID=C12385136&Mask=1)
+
+Şema, üç sütunlu tablo ve çözümlü örnek dersle ayrı Kopya Kağıdı’nda klavyeyle çevrimdışı açıldı.

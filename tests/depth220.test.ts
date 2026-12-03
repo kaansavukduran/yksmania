@@ -1,3 +1,4 @@
+import { bondEnergySupplement } from "../src/learning/mebiBondEnergy";
 import { hydrogenDonorSupplement } from "../src/learning/mebiHydrogenDonors";
 import { hydrideBoilingSupplement } from "../src/learning/mebiHydrideBoiling";
 import { describe, expect, it } from "vitest";
@@ -84,7 +85,7 @@ describe("TYT Kimya bağ ve etkileşim derinleştirmesi 0.220", () => {
       const revised = studyGuideWithSourceRevisions(id)!;
       expect(shownExamples.slice(0, -2)).toEqual(revised.examples);
       expect(sections.slice(0, -1)).toEqual(revised.sections);
-      expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
+      expect(revised.examples).toEqual(id === "zayif-etkilesimler" ? [...raw.examples, ...bondEnergySupplement.examples] : raw.examples);
       expect(withoutTail(theorySupplements[id]!, later.length).at(-1)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);

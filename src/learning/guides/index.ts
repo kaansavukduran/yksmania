@@ -1,3 +1,4 @@
+import { bondEnergySupplement } from "../mebiBondEnergy";
 import { theorySupplements } from "../theorySupplements";
 import { reverseTransformationExample, reverseTransformationSection, rotationFromCenterExample, rotationFromCenterSection, transformationMethods } from "../translationMethods072";
 import { electroscopeExample, electroscopeSection } from "../electroscopeInduction070";
@@ -407,6 +408,17 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   }
   if (guide?.id === "hidrojen-bagi") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 43, basılı 41. sayfadaki 15–17. grup grafiğinin periyot ekseni ve on iki veri noktası yeniden kuruldu. Tablodaki yaklaşık normal kaynama sıcaklıkları tam °C’ye yuvarlatıldı. Aynı sayfadaki NH₃–H₂O ve HF temasları, molekül içindeki bağlar ile komşu tanecik arasındaki temas ayrı çizilerek gösterilir.` };
+  }
+  if (guide?.id === "zayif-etkilesimler") {
+    const { title, figureTitle, paragraphs, table, examples } = bondEnergySupplement;
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => section.title === title
+        ? { ...section, figureTitle, table, paragraphs: [...section.paragraphs, ...paragraphs] }
+        : section),
+      examples: [...guide.examples, ...examples],
+      source: `${guide.source} MEBİ fiziksel 42, basılı 40. sayfadaki yaklaşık enerji işareti, NIST standart entalpilerinden hesaplanan iki süreçte başlangıç ve son tür çizimleriyle karşılaştırıldı.`,
+    };
   }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
