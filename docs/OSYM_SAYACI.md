@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.589.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.590.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 54 | 36 | 169 |
-| AYT Geometri | 87 | 39 | 32 | 16 | 69 |
+| AYT Matematik | 273 | 183 | 54 | 36 | 171 |
+| AYT Geometri | 87 | 41 | 42 | 4 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.692** | **89** | **64** | **815** |
+| **Toplam** | **1.845** | **1.694** | **99** | **52** | **835** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -411,3 +411,14 @@ Kaynakta açıklıkların büyüklükleri ve saat işaretleri şekilden okunur. 
 Cevaplar fiziksel 50. sayfadaki Matematik sütunundan doğrulandı. 37 ve 38’in önceki ders bağlarıyla birlikte 2023 Geometri dizinindeki on soru ilgili dersten açılır. 32. sorudaki benzerlik ilişkisi, kendi örneğinde iki ile beş şerit arasında eşit yükseklik ve eşit alanı karşılaştıran bir çizimle çalışılır. [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
 
 Çizim, ders ve Kopya Kağıdı’nda 320 pikselde çevrimdışı çalıştı. Şerit sayısı ve kesim türü klavyeyle değişti. 45 birim denetimi ve yedi tarayıcı akışı geçti. [Öğrenci akışı](../tests/e2e/triangle-area-bands589.spec.ts)
+
+### 2019 ve 2020 AYT matematik kitapçığının son on sorusu
+
+| Yıl | Matematik soruları | Fiziksel sayfalar | Cevap anahtarı |
+| --- | --- | --- | --- |
+| 2019 | 31, 32–35, 36–39, 40 | [33–36](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=33) | [49](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49) |
+| 2020 | 31, 32–33, 34–36, 37–40 | [32–35](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=32) | [48](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48) |
+
+20 fiziksel sayfa bağlantısı ve 12 konu bağı eklendi. AYT Geometri dizinindeki 87 kayıt kendi kitapçık sayfasını açıyor. Dördünde tarihsel konu yerleşimi açık. 2020 / 31’de ölçülen iki eğik uzaklıktan ortak dik kenarı ayırma yöntemi özgün bir çizim ve örnekle çalışılır. [Dik Üçgen dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
+
+107 birim denetimi ve sekiz tarayıcı akışı geçti. İki üçgen çizimi 320 pikselde, büyük yazıyla ve çevrimdışı ders ile Kopya Kağıdı’ndan açıldı. [Öğrenci akışı](../tests/e2e/sensor-right-triangle590.spec.ts)

@@ -239,6 +239,7 @@ import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quoti
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
+import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
@@ -1208,6 +1209,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTrianglePracticeSupplement,
     ladderSupplement,
     ...rightTriangleTransferSupplements,
+    {
+      title: sensorRightTriangleTitle,
+      figureTitle: sensorRightTriangleTitle,
+      paragraphs: [
+        "Bir araba düz bir hat üzerinde ilerlerken işarete olan eğik uzaklığı değişir. İşaretin ilerleme doğrusuna yatay uzaklığı iki konumda aynı kalır.",
+        "Son kalan x, ilerleme d ve ortak yatay kenar a olsun. İki eğik uzaklığın kareleri a² + (x + d)² ve a² + x² olur. Birini ötekinden çıkarınca ortak a² gider. Kalan 2xd + d² ile x bulunur.",
+      ],
+      summary: "İki eğik ölçünün karesini al. Aynı yanal uzaklığın karesi farkta gider. (x + d)² − x² = 2xd + d².",
+      appendSection: true,
+      examples: [sensorRightTriangleExample],
+    },
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],

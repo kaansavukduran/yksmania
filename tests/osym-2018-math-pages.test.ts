@@ -18,8 +18,8 @@ it("matches all 40 Mathematics questions to the physical page and answer column"
 
 it("preserves the topic gaps and historical scope notes near the official reference", () => {
   const pending = rowsWithoutTopic(osymRows, "ayt-geometri");
-  expect(pending).toHaveLength(16);
-  expect(pending.filter(({ y }) => y >= 2021 && y <= 2023)).toEqual([]);
+  expect(pending).toHaveLength(4);
+  expect(pending.every(({ y }) => y === 2018)).toBe(true);
   expect(pending.filter(({ y }) => y === 2018).map(({ q, physicalPage }) => [q, physicalPage]))
     .toEqual([[36, 35], [37, 35], [38, 35], [40, 36]]);
   expect(pending.filter(({ y }) => y === 2018).every(({ scopeNote }) => scopeNote?.includes("2026"))).toBe(true);

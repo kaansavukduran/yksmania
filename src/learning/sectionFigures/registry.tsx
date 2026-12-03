@@ -33,6 +33,8 @@ import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
 import { chordAngleTitle, curveAngleTitle } from "../trigCoordinateAngles";
 import { chordAngleFigure, curveAngleFigure } from "./trigCoordinateAnglesFigures";
+import { sensorRightTriangleTitle } from "../sensorRightTriangle";
+import { sensorRightTriangleFigure } from "./sensorRightTriangleFigure";
 import { triangleAreaBandsTitle } from "../triangleAreaBands";
 import { triangleAreaBandsFigure } from "./triangleAreaBandsFigure";
 import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
@@ -624,6 +626,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
   { "tyt-geo-trigonometrik-oranlar-040": { [archDiagonalTitle]: archDiagonalFigure }, "tyt-geo-daire-040": { [concentricSlicesTitle]: concentricSlicesFigure, [equalWireArcsTitle]: equalWireArcsFigure } },
   { "tyt-geo-eslik-benzerlik-031": { [triangleAreaBandsTitle]: triangleAreaBandsFigure } },
+  { "tyt-geo-dik-ucgen-031": { [sensorRightTriangleTitle]: sensorRightTriangleFigure } },
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },

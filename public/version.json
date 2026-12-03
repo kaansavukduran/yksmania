@@ -1,8 +1,8 @@
 {
-  "version": "0.589.0",
+  "version": "0.590.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2023 AYT Geometri sorularını ilgili derslerden aç. Bir üçgende eşit yükseklikte ve eşit alanda şeritleri karşılaştır.",
-    "en": "Open 2023 AYT Geometry questions from the related lessons. Compare strips of equal height and equal area in a triangle."
+    "tr": "2019 ve 2020 AYT Geometri sorularına ilgili derslerden ulaş. İki ölçümdeki dik üçgenlerin ortak kenarını karşılaştır.",
+    "en": "Reach 2019 and 2020 AYT Geometry questions from the related lessons. Compare the shared side of two right triangles in a measurement problem."
   }
 }
