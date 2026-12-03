@@ -1,8 +1,8 @@
 {
-  "version": "0.610.0",
+  "version": "0.611.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nüfus piramidi sorusuna aynı ölçekle çizilmiş erkek ve kadın çubukları eklendi. İpucu üç yaş aralığını karşılaştırıyor, çözüm dar çubuğu ve yorumun sınırını adım adım gösteriyor.",
-    "en": "The population pyramid question now shows aligned age bands, a comparison hint and staged visuals that explain what can be inferred from a single graph."
+    "tr": "2020–2026 TYT Sosyal Bilimler’de 174 fiziksel sayfa bağlantısı tamamlandı. Tarih, coğrafya, felsefe ve din soruları mevcut derslerinden resmî kitapçığa gidiyor.",
+    "en": "Complete 174 physical booklet page links for TYT Social Sciences. All 225 indexed rows open the official page from their existing subject lessons."
   }
 }

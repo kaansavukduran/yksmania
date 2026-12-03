@@ -816,7 +816,8 @@
   "trap": "Roma'nın bölünmesini metinde yer almadığı hâlde bu antlaşmanın sonucu saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2024,
@@ -835,7 +836,8 @@
   "trap": "Ahlat kuşatması yüzünden Akkoyunlu ya da Karakoyunlu gibi sonraki devletleri seçmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2024,
@@ -854,7 +856,8 @@
   "trap": "Safevilerin Osmanlı'nın Habsburglarla uğraşmasından yararlanmasını ittifak sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 16
  },
  {
   "y": 2024,
@@ -873,7 +876,8 @@
   "trap": "Çağrıyı ilk direnişin o kentte başladığı ya da hükûmetin görevlendirdiği biçiminde yorumlamak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2024,
@@ -892,7 +896,8 @@
   "trap": "Halifeliğin kaldırılmasını Lozan öncesine yerleştirmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2024,
@@ -911,7 +916,8 @@
   "trap": "Atmosferin güneş enerjisini süzdüğünü unutup doğrudan ilettiğini sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2024,
@@ -930,7 +936,8 @@
   "trap": "Kayın ve ladin gören her kuzey kıyısını, örneğin Batı Karadeniz'i aynı saymak.",
   "form": "harita",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2024,
@@ -949,7 +956,8 @@
   "trap": "Piramitte gösterilmeyen okuryazarlık gibi verileri piramitten çıkarmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2024,
@@ -968,7 +976,8 @@
   "trap": "Kurak alanlarda karstik şekillerin yaygın olduğunu sanmak.",
   "form": "harita",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2024,
@@ -987,7 +996,8 @@
   "trap": "Kütle hareketlerinin en çok Marmara'nın kuzeyinde olduğunu sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2024,
@@ -1006,7 +1016,8 @@
   "trap": "Felsefenin bütün çağlara hitap ettiği yönündeki genel kanıyı parçaya yüklemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2024,
@@ -1025,7 +1036,8 @@
   "trap": "Bilim insanının ahlaki sorumluluğunu ana vurgu sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2024,
@@ -1044,7 +1056,8 @@
   "trap": "Kırılganlığı iyilikten vazgeçme gerekçesi ya da riskten kaçma önerisi sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2024,
@@ -1063,7 +1076,8 @@
   "trap": "İlk neden kanıtı ya da düzen kanıtıyla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2024,
@@ -1082,7 +1096,8 @@
   "trap": "Dış dünyanın yokluğunu savunan idealist yorumu bu görüşe yüklemek.",
   "form": "paragraf",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2024,
@@ -1101,7 +1116,8 @@
   "trap": "Aracısız dua vurgusunu sadelik özelliği olarak da saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2024,
@@ -1120,7 +1136,8 @@
   "trap": "Gözleme dayalı yargıyı akla, akla dayalı yargıyı duyuya bağlamak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2024,
@@ -1139,7 +1156,8 @@
   "trap": "Kıskanmadan imrenmeyi anlatan değeri tevazu ile karıştırmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2024,
@@ -1158,7 +1176,8 @@
   "trap": "Dirilişi anlatan ifadeyi hesaba çekilme anlamına genişletmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2024,
@@ -1177,7 +1196,8 @@
   "trap": "Yalnız anne-babaya saygıyı anlatan ayeti kapsamlı sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 22
  },
  {
   "y": 2024,
@@ -1197,7 +1217,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 22
  },
  {
   "y": 2024,
@@ -1217,7 +1238,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 22
  },
  {
   "y": 2024,
@@ -1237,7 +1259,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2024,
@@ -1257,7 +1280,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2024,
@@ -1277,7 +1301,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2024,

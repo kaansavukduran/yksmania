@@ -816,7 +816,8 @@
   "trap": "Farklılık vurgusunu kültürel etkileşime kapalılık biçiminde aşırı yorumlamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2026,
@@ -835,7 +836,8 @@
   "trap": "Hutbe ve para gibi egemenlik alametlerini tam bağımsızlık sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2026,
@@ -854,7 +856,8 @@
   "trap": "Kurucunun kendisi yönetebildiği için vakfın onunla sona erdiğini sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2026,
@@ -873,7 +876,8 @@
   "trap": "Açıklamada geçen yer adlarından işgalin bölgesel sınırlı görüldüğünü çıkarmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2026,
@@ -892,7 +896,8 @@
   "trap": "Hukuk birliği ya da kişi hakları gibi maddede bulunmayan konuları da işaretlemek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2026,
@@ -911,7 +916,8 @@
   "trap": "Yaz yağışını muson ya da savan ile karıştırıp sıcaklık eksenini gözden kaçırmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2026,
@@ -930,7 +936,8 @@
   "trap": "Dağlık her alanı volkanik sanmak; Akdeniz kıyısındaki kalkerli sahayı karıştırmak.",
   "form": "harita",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2026,
@@ -949,7 +956,8 @@
   "trap": "Ekvatoral yağmur ormanını su kıtlığı olan yer sanmak.",
   "form": "harita",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2026,
@@ -968,7 +976,8 @@
   "trap": "Doğal bölgeleri de amaçlı bölge sanıp sınırlarının hızla değiştiğini düşünmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2026,
@@ -987,7 +996,8 @@
   "trap": "Arama kurtarma ya da geçici barınma gibi kriz faaliyetlerini risk yönetimi sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2026,
@@ -1006,7 +1016,8 @@
   "trap": "Kesin çözüm üretme ya da deneysel açıklama gibi bilime özgü nitelikleri seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 19
  },
  {
   "y": 2026,
@@ -1025,7 +1036,8 @@
   "trap": "Testte iletişim kullanıldığı için düşünmenin ölçütünü iletişim yeteneği sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2026,
@@ -1044,7 +1056,8 @@
   "trap": "Geleceğin değişebilir ya da boş olduğunu söyleyen özgür irade seçeneğine kaymak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2026,
@@ -1063,7 +1076,8 @@
   "trap": "Bir sözdeki şans vurgusunu özgür irade problemi olarak okumak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2026,
@@ -1082,7 +1096,8 @@
   "trap": "Hareketin yanılsama olduğunu söyleyen seçeneği film örneğinden çıkarmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2026,
@@ -1101,7 +1116,8 @@
   "trap": "Zorlamanın yönünü ters çevirip inancı kabul etmeye zorlama sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2026,
@@ -1120,7 +1136,8 @@
   "trap": "Duyular ve kalp sorumluluğundan aklın güvenilirliği yargısının doğrudan çıktığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 22
  },
  {
   "y": 2026,
@@ -1139,7 +1156,8 @@
   "trap": "Güvenilirlik gibi bilinen ama parçada vurgulanmayan bir özelliği seçmek.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 22
  },
  {
   "y": 2026,
@@ -1158,7 +1176,8 @@
   "trap": "Ayetteki tek bir ayrıntıyı ana vurgu olarak seçmek.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 22
  },
  {
   "y": 2026,
@@ -1177,7 +1196,8 @@
   "trap": "Dinî metinlerden kaynaklanan sebebi de örneklerde var sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 23
  },
  {
   "y": 2026,
@@ -1197,7 +1217,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2026,
@@ -1217,7 +1238,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 24
  },
  {
   "y": 2026,
@@ -1237,7 +1259,8 @@
   "form": "eşleştirme",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 24
  },
  {
   "y": 2026,
@@ -1257,7 +1280,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 24
  },
  {
   "y": 2026,
@@ -1277,7 +1301,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 24
  },
  {
   "y": 2026,

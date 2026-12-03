@@ -816,7 +816,8 @@
   "trap": "Erken Türk toplulukları denince metinde olmayan göçebe yaşamı kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2020,
@@ -835,7 +836,8 @@
   "trap": "Tek bir devletle anlaşma yapıldığını tüm Hristiyanların temsili sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2020,
@@ -854,7 +856,8 @@
   "trap": "Batı tarzı her yeniliği, ör. askerî ya da diplomatik adımları, aynı amaca bağlamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2020,
@@ -873,7 +876,8 @@
   "trap": "Kronolojiyi denetlemeden dönemin bilinen bir gelişmesini etki olarak kabul etmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 17
  },
  {
   "y": 2020,
@@ -892,7 +896,8 @@
   "trap": "Barış konferansı ya da ikili antlaşmaları genel kazanım olarak düşünmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2020,
@@ -911,7 +916,8 @@
   "trap": "Ozon tabakasını ya da iyon katmanını en alttaki katmana yerleştirmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2020,
@@ -930,7 +936,8 @@
   "trap": "Volkanik ya da derinlik kayaçlarını göl oluşumuyla eşleştirmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2020,
@@ -949,7 +956,8 @@
   "trap": "Genç nüfusun genişliğine bakıp artış hızının da okunabileceğini sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2020,
@@ -968,7 +976,8 @@
   "trap": "İklim bölgesi sınırlarının kısa sürede değişeceğini düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 18
  },
  {
   "y": 2020,
@@ -987,7 +996,8 @@
   "trap": "Ani yağışlı çöllerde sel olabileceğini aşırı genelleyip muson alanını seçmek.",
   "form": "harita",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2020,
@@ -1006,7 +1016,8 @@
   "trap": "Haz sözcüğü geçtiği için sınırsız zevk yargısını filozofa yüklemek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2020,
@@ -1025,7 +1036,8 @@
   "trap": "Evrenin düzeninden yola çıkan kanıtı bu argümanla karıştırmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2020,
@@ -1044,7 +1056,8 @@
   "trap": "Örneğin akla dayandığını görüp eleştirilenin akıl olduğunu sanmak.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 19
  },
  {
   "y": 2020,
@@ -1063,7 +1076,8 @@
   "trap": "Özgürlük vurgusuna takılıp bilginin önemini dışarıda bırakan çifti seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2020,
@@ -1082,7 +1096,8 @@
   "trap": "Dış müdahalenin yokluğunu özgürlüğün tam tanımı sanmak.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2020,
@@ -1101,7 +1116,8 @@
   "trap": "Tebliğin başarısı ya da emanete riayet gibi metinde vurgulanmayan özellikleri seçmek.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2020,
@@ -1120,7 +1136,8 @@
   "trap": "Her ayetin ayrı ele alınmasını nesnellik sanıp kural kabul etmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 20
  },
  {
   "y": 2020,
@@ -1139,7 +1156,8 @@
   "trap": "Ayet kaynağının aynı sureden olmasına bakıp konuyu denetlememek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2020,
@@ -1158,7 +1176,8 @@
   "trap": "Ahiret vurgusuna takılıp ölümü sevinçle karşılama gibi aşırı yargı seçmek.",
   "form": "paragraf",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2020,
@@ -1177,7 +1196,8 @@
   "trap": "Yanlış kabullerin kaldırılması gibi genel ama asıl vurguyu karşılamayan seçeneği seçmek.",
   "form": "paragraf",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 21
  },
  {
   "y": 2020,
@@ -1197,7 +1217,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 22
  },
  {
   "y": 2020,
@@ -1217,7 +1238,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 22
  },
  {
   "y": 2020,
@@ -1237,7 +1259,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 22
  },
  {
   "y": 2020,
@@ -1257,7 +1280,8 @@
   "form": "paragraf",
   "difficulty": 1,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2020,
@@ -1277,7 +1301,8 @@
   "form": "paragraf",
   "difficulty": 2,
   "context": false,
-  "alt": true
+  "alt": true,
+  "physicalPage": 23
  },
  {
   "y": 2020,
