@@ -1,6 +1,14 @@
 import type { ReactNode } from "react";
+import { typeset } from "../domain/typeset";
 import type { RecallEntry } from "./guides/types";
 import "./recallGroups.css";
+
+export function ReadingPrediction({ prompt, answer }: RecallEntry) {
+  return <details className="recall-group reading-prediction">
+    <summary>{typeset(prompt)}</summary>
+    <p>{typeset(answer)}</p>
+  </details>;
+}
 
 export function RecallGroups({
   items,

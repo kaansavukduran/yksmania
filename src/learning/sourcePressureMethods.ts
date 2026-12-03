@@ -1,5 +1,6 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { fmt, poly, seg, txt, v, vec, type FigureDef } from "./sectionFigures/figureKit";
+import { pressureFirstPrediction } from "./sourcePressureRecall";
 
 export const pressureRatioTitle = "Kuvvet ile alan birlikte değişirse";
 const ratios = [
@@ -45,6 +46,7 @@ export const pressureRatioFigure: FigureDef = {
 
 export const pressureQuickMethods: GuideSection = {
   title: "Basınç sorusunda önce neye bakmalısın?",
+  prediction: pressureFirstPrediction,
   paragraphs: [
     "İstenen büyüklüğün birimini yaz. Basınç paskalla (Pa), yüzeye dik kuvvet newtonla (N) ölçülür. Aynı basınç daha geniş bir yüzeyde daha büyük kuvvet oluşturur.",
     "Duruma uyan satırı seç. Bir düzenekte birden fazla adım gerekebilir. Örneğin yağla suyun ayrı katkılarını topla, ardından taban alanıyla çarparak kuvveti bul.",

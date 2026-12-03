@@ -14,9 +14,12 @@ it("changes pressure only by the ratio of the two simultaneous changes", () => {
 it("places the nine method rows before the examples and preserves the supporting figure", () => {
   const guide = studyGuide("basinc");
   const sheet = studyCheatSheet("detail-125");
+  expect(guide?.quickReference?.title).toBe(pressureQuickMethods.title);
+  expect(guide?.quickReference?.table?.rows).toHaveLength(9);
+  expect(guide?.sections[0].title).not.toBe(pressureQuickMethods.title);
+  expect(sheet?.sections[0].title).toBe(pressureQuickMethods.title);
+  expect(sheet?.sections[0].table?.rows).toHaveLength(9);
   for (const reader of [guide, sheet]) {
-    expect(reader?.sections[0].title).toBe(pressureQuickMethods.title);
-    expect(reader?.sections[0].table?.rows).toHaveLength(9);
     const limits = reader?.sections.find(({ title }) => title === pressureMethodLimits.title);
     expect(limits?.table?.rows).toHaveLength(4);
     expect(limits?.figureTitle).toBe(pressureRatioTitle);

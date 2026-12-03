@@ -3,6 +3,7 @@ export interface GuideSection {
   paragraphs: string[];
   table?: { headers: string[]; rows: string[][]; layout?: "table" };
   figureTitle?: string;
+  prediction?: RecallEntry;
 }
 export interface WorkedExample {
   title: string;
@@ -24,6 +25,7 @@ export interface LessonGuide {
   minutes: number;
   objectives: string[];
   sections: GuideSection[];
+  quickReference?: GuideSection;
   examples: WorkedExample[];
   recall: RecallEntry[];
   source: string;

@@ -18,7 +18,7 @@ import { resolveGuideStep } from "./guides/position";
 import { geometryFoundation031Ids } from "../data/supplementalTopics031";
 import { recallChecksFor } from "./recallChecks";
 import { RecallCheckCard } from "./RecallCheckCard";
-import { RecallGroups } from "./RecallGroups";
+import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 
 const visualFirstLessonIds = new Set<string>([
   "tyt-mat-mutlak-deger-kaynak-038",
@@ -372,6 +372,16 @@ export function GuidedReading({
           </div>
         </details>
       </nav>
+      {shown(0) && guide.quickReference && (
+        <section className="guide-section">
+          <h2>{typeset(guide.quickReference.title)}</h2>
+          {guide.quickReference.prediction && <ReadingPrediction {...guide.quickReference.prediction} />}
+          {guide.quickReference.paragraphs.map((paragraph) => <p key={paragraph}>{typeset(paragraph)}</p>)}
+          {guide.quickReference.table && (
+            <GuideTable title={guide.quickReference.title} table={guide.quickReference.table} idPrefix={`${prefix}-quick-reference`} />
+          )}
+        </section>
+      )}
       {guide.sections.map(
         (section, i) =>
           shown(i) && (

@@ -7,7 +7,7 @@ import { VisualLab } from "./VisualLab";
 import { typeset } from "../domain/typeset";
 import { SourceQuestionFigure } from "./SourceQuestionFigure";
 import { GuideTable } from "./GuideTable";
-import { RecallGroups } from "./RecallGroups";
+import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 
 const SectionFigure = lazy(() =>
   import("./sectionFigures/registry").then((module) => ({ default: module.SectionFigure })),
@@ -115,6 +115,7 @@ export function CheatReader({
         {sheet.sections.map((section, i) => (
           <section className="cheat-section" key={`${section.title}-${i}`}>
             <h2>{typeset(section.title)}</h2>
+            {section.prediction && <ReadingPrediction {...section.prediction} />}
             {section.text.map((text, j) => (
               <p key={j}>
                 <ClozeText text={typeset(text)} testing={testing} />

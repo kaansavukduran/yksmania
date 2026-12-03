@@ -1,8 +1,8 @@
 {
-  "version": "0.499.0",
+  "version": "0.500.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç sorularında yöntemi koşuluna göre seç. Kuvvet ve temas alanı birlikte değiştiğinde sonucu çizimde karşılaştır.",
-    "en": "Choose a pressure method from its real conditions and compare force and contact area in the same diagram."
+    "tr": "Basıncı sekiz karışık prova ve dört hata onarımıyla çalış. İlk tahmini anlatımdan önce yap, çözümünü istediğinde aç.",
+    "en": "Practise pressure with eight mixed prompts and four repairs. Make a prediction before the lesson and reveal the explanation when ready."
   }
 }

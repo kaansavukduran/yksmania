@@ -105,3 +105,13 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 9. sayfa Ö6’da 5 ve 100 cm² pistonlar
 ## Gaz basıncında sınır ve ısıtma
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 4 ve 10. sayfa Ö8/Ö9. Su manometresinde 15 cm fark, 100 kPa atmosferde 101,5 veya 98,5 kPa; vakum karşısında 1,5 kPa. 300 K, 100 kPa ve 2 L başlayan iki kap 450 K’ye ısınınca rijit kap 150 kPa ve 2 L, sabit yükte pistonlu kap 100 kPa ve 3 L. Kaynak fiziksel 13. sayfa M12, MEBİ TYT Fizik Tarama Testi 7 fiziksel 54, basılı 52. sayfa ve fiziksel 87’deki A anahtarıyla eşleşti. Atmosfer basıncı, yükseklik, su derinliği ve gaz basıncı için dört araç ders ve Kopya Kağıdı’nda okunabilir tabloda açılır.
+
+## Basınçta yöntem ve bağımsız prova
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 11. sayfada önce debiden sürat, sonra aynı yükseklikte enerji dengesinden statik basınç bulunur. İki aşamalı çizimlerde 6 → 3 cm² ve 8 → 4 cm² kesitleri için sonuçlar 4 m/s ve 114 kPa, 2 m/s ve 108,5 kPa. Ö11’in sonuçları öğrenci adımı açtıkça görünür. Fiziksel 13. sayfa M19, MEBİ Tarama Testi 7 fiziksel 55 ve anahtar 87 ile eşleştirildi. Üç kesit çizimi aynı debiden türetilir. Bu öğretim örnekleri kaynak sorudan ayrı gösterilir.
+
+Fiziksel 1, 14 ve 15. sayfalardaki dokuz yöntem satırı ve dört geçerlilik karşılaştırması ders başında ve Kopya Kağıdı’nda bulunur. Yeni çizim kuvvet ve temas alanı değişimini eşzamanlı gösterir. 15–18. sayfaların isteğe bağlı ön tahmini, sekiz karışık prova ve dört onarım çalışması cevap açılırlarıyla işler. Bu etkileşimler puan, ustalık veya tekrar tarihi yazmaz. Ana dersin kayıtlı sayfa sırası korunur.
+
+Ünitenin resmî açık erişimli MEBİ PDF’siyle Drive kopyasının dosya özeti eşleşti. Fiziksel 132–145, basılı 130–143. sayfaların metni ve görsel düzeni incelendi. [MEBİ TYT Fizik Konu Özetleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=132)
+
+0.500.0 adayının yerel derlemesi, iki ders okuyucusunda çevrimdışı klavye, 320–1280 px çizimler ve eski 0.487.0 kayıt konumu doğrulandı. Bu kaynak eşlemesi, bütün geçmiş yılların Basınç sorularının tarandığı anlamına gelmez. [Konu kapsamı](KONU_KAPSAMI.md) · [Yayın durumu](../LORE/STATUS.md)
