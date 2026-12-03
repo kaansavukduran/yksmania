@@ -2,6 +2,9 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.648–0.650 adayları
+
+- MEBİ AYT Biyoloji fiziksel 66–71 metin ve görsel olarak incelendi. Piruvatın taşınması ile NADH aktarımı, besinlerin girişleri, bezelye ölçümünde kontrol ve iki ATP yolu ders ile Kopya Kağıdı’nda açılır. İki model Aion’un mevcut hikâyelerine bağlandı. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
 
 ## 3 Aralık 2026 · 0.644–0.647 adayları
 

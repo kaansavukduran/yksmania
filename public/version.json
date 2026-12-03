@@ -1,8 +1,8 @@
 {
-  "version": "0.647.0",
+  "version": "0.650.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Manyetik akıyı, tümsekte temas sınırını ve eğik kuvvetin momentini etkileşimli çizimlerle incele. Seri devre alıştırmasında soru şekli ve beş devre sembolü kendi yerinde açılır.",
-    "en": "Explore magnetic flux, contact at a hill crest, and inclined-force torque. The original resonance exercise includes a circuit and five schematic choices."
+    "tr": "Piruvat ile NADH’ın yollarını, besinlerin solunuma girişini ve bezelye ölçümünü çizimle izle. Oksijensiz solunumda iki ATP üretim yolunu ders, Kopya Kağıdı ve Aion hikâyesinde karşılaştır.",
+    "en": "Trace pyruvate and NADH, compare fuel entry points and the pea respirometer, and explore two routes to ATP in anaerobic respiration."
   }
 }
