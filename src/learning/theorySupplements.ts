@@ -211,6 +211,7 @@ import { membraneSeparationExample, membraneSeparationTitle, metalMeltingTable, 
 import { acidMetalReadingTable, acidMetalReadingTitle, dailyPhTable, dailyPhTitle, indicatorReadingTable, indicatorReadingTitle, naturalIndicatorTitle } from "./mebiIndicatorReadings";
 import { acidDepositionTable, acidDepositionTitle } from "./mebiAcidDeposition";
 import { acidRainEffectExample, acidRainEffectsTable, acidRainEffectsTitle, cleanerLabelSafetyTitle, cleanerSafetyTable, dailyAcidContextTable, dailyAcidContextTitle, saltIonMotionTitle, saltUsesTable, saltUsesTitle } from "./mebiAcidRainAndSalts";
+import { cleaningComparisonTable, cleaningComparisonTitle, cleaningExample, cleaningPhotoSupplements, dropletRinseTitle } from "./mebiCleaningSamples";
 
 interface TheorySupplement {
   title: string;
@@ -557,6 +558,19 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çamaşır suyunu başka temizlik ürünü veya dezenfektanla karıştırma. Ürün etiketi, güvenli saklama ve atık adımlarını gösterir.",
     table: cleanerSafetyTable,
   }, ...depth216Supplements["hayatimizda-asit-baz"]],
+  "sabun-deterjan-temizlik": [{
+    title: dropletRinseTitle,
+    figureTitle: dropletRinseTitle,
+    paragraphs: ["İlk karede yağlı kir yüzeydedir. İkinci karede bazı kuyruklar yağa yönelir. Son karede kir yüzeyden ayrılmış bir damladır ve başlar çevredeki suyla temas eder."],
+    summary: "Yağ damlası su içinde çevrelenip dağılabilir. Durulama, yüzeyden ayrılan kiri taşır.",
+    examples: [cleaningExample],
+  }, {
+    title: cleaningComparisonTitle,
+    appendSection: true,
+    paragraphs: ["Sabun ile bir deterjan örneğinin aynı kir ve su koşulları altında nasıl davrandığını karşılaştır. Formül ve su sertliği bilinmeden yalnız görünüşten temizlik verimi hesaplanamaz."],
+    summary: "Sabun ve deterjan, suda davranışları ve içerikleriyle karşılaştırılır. İkisi de kir ve yüzey koşullarına bağlı çalışır.",
+    table: cleaningComparisonTable,
+  }, ...cleaningPhotoSupplements, ...depth216Supplements["sabun-deterjan-temizlik"]],
   ...depth217Supplements,
   ...depth218Supplements,
   ...depth219Supplements,

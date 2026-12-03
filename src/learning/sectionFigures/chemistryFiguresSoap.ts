@@ -36,15 +36,15 @@ const anatomy: FigureDef = {
   },
 };
 
-// 2 · Kirin çevrelenmesi ve misel.
+// 2 · Yağ damlasının çevrelenmesi ve durulanması.
 const MSTAGES = [
   { title: "1 · Yağlı kir yüzeyde", text: "Su yağlı kiri tek başına uzaklaştıramaz: yağ ile su sınırlı karışır." },
   { title: "2 · Kuyruklar yağa girer", text: "Hidrofob kuyruklar yağa, hidrofil başlar suya yönelir; karıştırma teması artırır." },
-  { title: "3 · Misel suda dağılır", text: "Kuyruklar içte kiri sarar, başlar dışta suya dönük; durulama dağılmış kiri taşır." },
+  { title: "3 · Yağ damlası ayrılır", text: "Kuyruklar içte kiri sarar, başlar dışta suya dönük. Durulama dağılmış damlayı taşır." },
 ];
 const micelle: FigureDef = {
   caption:
-    "Kirin çevrelenmesinden durulamaya. Aşamayı ilerlet: yüzeydeki yağ damlasına kuyruklar girer, başlar suya bakar; sonunda kir, başları dışa dönük bir kümenin (misel) içinde suya dağılır. Misel tek bir sabun iyonu değildir; çok sayıda taneciğin düzenidir. Kesit ölçekli değildir.",
+    "Aşamayı ilerlet. Kuyruklar yüzeydeki yağ damlasına, başlar suya yönelir. Çevrelenen yağ damlası yüzeyden ayrılıp suda dağılabilir. Çizim yağ içeren damlanın kesitini gösterir.",
   alt: "Yüzey çizgisi üstünde yağ damlası; aşamalara göre çevresine dizilen kuyruk–baş tanecikleri ve yüzeyden ayrılan küme.",
   param: { label: "Aşama", min: 0, max: 2, step: 1, init: 2, unit: "" },
   draw: (s) => {

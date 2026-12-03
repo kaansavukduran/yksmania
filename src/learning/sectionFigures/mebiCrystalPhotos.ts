@@ -18,6 +18,6 @@ export const mebiCrystalPhotos = new Map(crystalSamples.map((sample, index) => {
     figure,
     url: crystalSourceURL(sample),
     credit: `${sample.author} · Wikimedia Commons · 560 px WebP`,
-    licence: crystalPhotoLicence,
+    licence: { label: "CC BY-SA 4.0", url: crystalPhotoLicence },
   }] as const;
 }));

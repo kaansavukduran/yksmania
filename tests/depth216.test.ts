@@ -11,6 +11,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { acidMetalReadingTable, dailyPhTable, indicatorReadingTable } from "../src/learning/mebiIndicatorReadings";
 import { acidDepositionTable } from "../src/learning/mebiAcidDeposition";
 import { acidRainEffectsTable, cleanerSafetyTable, dailyAcidContextTable, saltUsesTable } from "../src/learning/mebiAcidRainAndSalts";
+import { cleaningComparisonTable, cleaningSamples } from "../src/learning/mebiCleaningSamples";
 import {
   dailyExamples216, dailySupplement216, metalExamples216, metalSupplement216, mixExamples216, mixSupplement216,
   saltExamples216, saltSupplement216, saponExamples216, saponSupplement216,
@@ -28,6 +29,7 @@ const laterTables: Readonly<Record<string, readonly unknown[]>> = {
   "asit-baz-tuz-ozellikleri": [indicatorReadingTable, undefined, dailyPhTable, undefined, saltUsesTable],
   "asit-baz-metaller": [acidMetalReadingTable],
   "hayatimizda-asit-baz": [dailyAcidContextTable, acidDepositionTable, acidRainEffectsTable, cleanerSafetyTable],
+  "sabun-deterjan-temizlik": [undefined, cleaningComparisonTable, ...cleaningSamples.map(() => undefined)],
 };
 
 /* Bağımsız denetim için yazım yardımcıları: modülün biçimlendiricisini kullanmaz. */

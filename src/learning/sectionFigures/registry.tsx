@@ -10,6 +10,7 @@ import { boilingExternalPressureFigure } from "./mebiBoilingPressureFigure";
 import { waterBoraneTitle } from "../mebiWaterBoranePolarity";
 import { mebiWaterBoraneFigure } from "./mebiWaterBoraneFigure";
 import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
+import { mebiCleaningPhotos } from "./mebiCleaningPhotos";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -656,28 +657,29 @@ type LessonPhoto = {
   figure: Extract<SourceQuestionFigureSpec, { kind: "image" }>;
   url: string;
   credit: string;
-  licence?: string;
+  licence?: { label: string; url: string };
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
   ["katilar-viskozite", mebiCrystalPhotos],
+  ["sabun-deterjan-temizlik", mebiCleaningPhotos],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,
     url: boilingKettleSource,
     credit: "Jakub T. Jankiewicz · Wikimedia Commons · 534 × 640 WebP",
-    licence: boilingKettleLicence,
+    licence: { label: "CC BY-SA 4.0", url: boilingKettleLicence },
   }]])],
   ["maddenin-halleri", new Map([[mebiNitrogenDewarPhoto.title, {
     figure: mebiNitrogenDewarPhoto,
     url: nitrogenDewarSource,
     credit: "MikeRun · Wikimedia Commons · 600 px WebP",
-    licence: nitrogenDewarLicence,
+    licence: { label: "CC BY-SA 4.0", url: nitrogenDewarLicence },
   }]])],
   ["su-dalgalari", new Map([[coastalWaterPhoto.title, {
     figure: coastalWaterPhoto,
     url: coastalWaterSource,
     credit: "RenataAp · Wikimedia Commons · 960 px",
-    licence: coastalWaterLicence,
+    licence: { label: "CC BY-SA 4.0", url: coastalWaterLicence },
   }]])],
 ]);
 
@@ -714,7 +716,7 @@ export function SectionFigure({
           {photo.licence && (
             <>
               {" · "}
-              <a className="small" href={photo.licence} target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+              <a className="small" href={photo.licence.url} target="_blank" rel="noopener noreferrer">{photo.licence.label}</a>
             </>
           )}
         </>
