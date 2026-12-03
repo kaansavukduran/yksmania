@@ -37,12 +37,13 @@ it("keeps the verified AYT Geometry connections visible without changing TYT que
   const sharedRows = osymRows.filter((row) => row.subject === "ayt-geometri" && row.sharedTytTopics);
   expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
     [2018, 30], [2018, 32], [2018, 39],
+    [2024, 31], [2024, 33], [2024, 34],
     [2025, 32], [2025, 33], [2025, 34], [2025, 40],
     [2026, 29], [2026, 32], [2026, 33], [2026, 34], [2026, 40],
   ]);
   for (const [topicId, pairs] of [
     [circle, [[2026, 34], [2025, 33], [2025, 34]]],
-    [disc, [[2026, 33], [2026, 34], [2025, 34]]],
+    [disc, [[2026, 33], [2026, 34], [2025, 34], [2024, 33], [2024, 34]]],
     [solids, [[2026, 40], [2025, 40]]],
     [area, [[2026, 32], [2025, 32]]],
   ] as const) {

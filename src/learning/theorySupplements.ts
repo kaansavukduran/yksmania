@@ -233,6 +233,7 @@ import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable }
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTable, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "./weeklyTime";
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, packageStockTable, paintedRowExample, paintedRowTitle, rowClueTable } from "./constraintGroups";
 import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operationBoardExample, operationBoardTable, polygonRuleExample, polygonRuleTitle } from "./numberPlacements";
+import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concentricSlicesTitle, equalWireArcsExample, equalWireArcsTitle } from "./circleMeasurements";
 
 interface TheorySupplement {
   title: string;
@@ -1043,6 +1044,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
     halfTurnTrigonometrySupplement,
+    {
+      title: archDiagonalTitle,
+      figureTitle: archDiagonalTitle,
+      paragraphs: [
+        "Yarım çemberin üstündeki iki dikdörtgen köşesi aynı yüksekliktedir. Yatay aralığın orta noktası yay merkezinin hizasındadır. O’dan yan kenarın orta noktası M’ye uzanan doğru küçük üçgenin hipotenüsüdür.",
+        "Küçük üçgenin yatay kenarı dikdörtgen genişliğinin, düşey kenarı yüksekliğinin yarısıdır. Dikdörtgenin köşegenini bulmak için önce sinüsle OM’yi, sonra iki katını hesapla.",
+      ],
+      summary: "Yüksekliğin yarısını sinüs değerine bölerek OM’yi bul. Dikdörtgenin köşegeni 2 · |OM| olur.",
+      appendSection: true,
+      examples: [archDiagonalExample],
+    },
   ],
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
@@ -2185,7 +2197,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "r=6 ve α=60° için dilim 6π, üçgen 9√3, küçük parça 6π−9√3 birim².",
     sheetTitle: "Halka ve parça",
-  }, sectorSupplement203, sweepSupplement],
+  }, sectorSupplement203, sweepSupplement, {
+    title: concentricSlicesTitle,
+    figureTitle: concentricSlicesTitle,
+    paragraphs: [
+      "Eş merkezli dairelerde açılar aynı olsa bile daha büyük yarıçaplı dilimin alanı daha büyüktür. Bir grubun payı, aldığı dilim sayısı bölü toplam dilim sayısıdır. Önce her grubun kullandığı daireyi ayırt et.",
+      "Dış dairenin altı dilimi ve iç dairenin dört dilimi için alanlar 6πR²/10 ve 4πr²/10. Oranı alırken π ve ortak paydayı sadeleştir.",
+    ],
+    summary: "Eş sayıda toplam dilimde alan oranı (seçilen dış dilim sayısı · R²) / (seçilen iç dilim sayısı · r²).",
+    appendSection: true,
+    examples: [concentricSlicesExample],
+  }, {
+    title: equalWireArcsTitle,
+    figureTitle: equalWireArcsTitle,
+    paragraphs: [
+      "Bükülen telin uzunluğu sabitse her biçimde aynı yay uzunluğu kullanılır. Merkez açısı değişince yarıçap da değişir. Kiriş, telin iki ucunu birleştiren düz çizgidir.",
+      "Merkezden kirişe dik doğru, merkez açısını ikiye böler. Merkezden kirişe kadar olan uzaklık yarıçapın bu yarım açının kosinüsüyle çarpımıdır. Yayın kirişten yükselişini bulmak için bu uzaklığı yarıçaptan çıkar.",
+    ],
+    summary: "Yay uzunluğu L, açı θ radyan ise r = L/θ. Kiriş üstü yükseklik r · (1 − cos(θ/2)).",
+    appendSection: true,
+    examples: [equalWireArcsExample],
+  }],
   "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement],
   "havuz-problemleri": [{
     title: "Gecikmiş açılış yeni evre başlatır",

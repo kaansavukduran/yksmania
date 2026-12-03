@@ -106,3 +106,13 @@ Fiziksel 45. sayfada (basılı 43) çift bağın sağındaki karbon iki metil ta
 2023 / 1’de çokgenlerin üzerindeki etiketler, 2025 / 1’de işlem kutularının yerleri verilenleri taşır. 2024 / 1’in basamak hizası işlemin parçasıdır. Öğretim çizimleri aynı becerileri farklı değerlerle çalıştırır. [Temel Kavramlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=temel-kavramlar) · [Sayı Basamakları](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-basamaklari)
 
 0.573.0 adayında 22 dosyada 3.527 birim kontrolü ve dokuz Chromium akışı geçti. Ortak AYT bağlantıları ve üç öğretim şekli 320 pikselde çevrimdışı açıldı. Filtre, not ve öğrenme kayıtları önceki akıştaki değerlerini korudu.
+
+## 2024 AYT çember ve daire ölçüleri
+
+| Matematik sorusu | Şeklin taşıdığı bilgi | Fiziksel sayfa | Basılı sayfa | 49. sayfada cevap | Öğretim karşılığı |
+| --- | --- | --- | --- | --- | --- |
+| 31 | Dikdörtgen köşeleri, yarım çember ve ortadaki uzaklık | [34](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=34) | 32 | B | Trigonometrik Oranlar’da köşegen ve yarı boyut |
+| 33 | Eş merkezli alan sınırları ve eş dilimler | [34](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=34) | 32 | D | Daire’de seçilen dilim payları ve alan oranı |
+| 34 | Sabit uzunluktaki telin iki yay biçimi | [35](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=35) | 33 | C | Daire’de yarıçap, kiriş ve kiriş üstü yükselti |
+
+Ders ve Kopya Kağıdı üç farklı özgün veri kümesini kullanır. Değiştirilebilen açı ve yarıçap değerleri doğrudan çizime bağlanır. 0.574.0 adayında 23 dosyada 3.536 birim kontrolü ve on tarayıcı senaryosu geçti. Üç çizim 320 pikselde, klavyeyle ve çevrimdışı normal girişten doğrulandı. [Trigonometrik Oranlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-trigonometrik-oranlar-040) · [Daire](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-daire-040)
