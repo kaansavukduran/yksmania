@@ -44,6 +44,7 @@ import { carbonDioxideCardFigures, nitrogenMonoxideCardFigures } from "./lewisOr
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
+import { waterPassageFigures, waterPassageSnapshot } from "./waterPassageEvidence";
 import { waterReflectionQuestion, waterReflectionQuestionFigures } from "./waterReflectionQuestion136";
 import { springDensityQuestion, springDensityQuestionFigures } from "./springDensityQuestion124";
 import {
@@ -702,6 +703,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 157. sayfa, basılı 155",
     itemLabel: "Simetrik atmaların üst üste binmesi, özgün öğretim sorusu",
     figures: springOverlapQuestionFigures,
+  }],
+  [waterPassageSnapshot.id, {
+    stemRevision: stemRevision(waterPassageSnapshot),
+    helpRevision: helpRevision(waterPassageSnapshot, waterPassageSnapshot.guidance),
+    title: "2026 TYT Fen Bilimleri · Su dalgaları",
+    pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
+    itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
+    figures: waterPassageFigures,
   }],
   [waterQuestion.id, {
     stemRevision: stemRevision(waterQuestion),

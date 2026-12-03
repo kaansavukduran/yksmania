@@ -55,6 +55,7 @@ import { convexFocusCm, convexWater, convexWaterReflectedTitle, convexWaterTitle
 
 import { strobeDiskRate, strobeSchoolCases, strobeSnapshot, strobeWavelengthCm, stroboscopeTitle } from "../mebiStroboscope";
 import { refractionAngle, refractionCaseTitles, refractionStages, waterRefractionAt, waterRefractionTitle } from "../mebiWaterRefraction";
+import { waterPassageSourceUrl } from "../waterPassageEvidence";
 import { waterSlopeAt, waterSlopePhase, waterSlopeRatio, waterSlopeTitle } from "../mebiWaterSlope";
 import { interfaceDepth, joinCm, tankLengthCm, twoTankDepthTitle, waterDepthAt, waterDepthTimes, waterDepthTitle } from "../mebiWaterDepth";
 
@@ -1723,6 +1724,7 @@ const su: Record<string, FigureDef> = {
     },
   },
   [waterDepthTitle]: {
+    source: { label: "2026 TYT Fen Bilimleri · 6. soru", url: waterPassageSourceUrl },
     caption: "Tek çubuk iki bölgede aynı frekansı sürdürür. Bölge sırasını ve zamanı değiştir. Yan kesitte tepe, üstte aynı tepenin çizgisi ilerler.",
     alt: "İki derinlikli dalga leğeni, orta birleşim dik kesikli. Üstte derinlik kesiti ve su profili, altta üstten görünümde aynı tepe çizgileri var.",
     param: {

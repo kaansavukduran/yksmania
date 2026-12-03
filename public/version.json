@@ -1,8 +1,8 @@
 {
-  "version": "0.620.0",
+  "version": "0.621.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Türkçe Cümlenin Ögeleri dersinde uzun yüklemin sınırı iki cümleyle karşılaştırılır. Görsel ve çözümlü örnek Kopya Kağıdında ve ilgili Aion hikâyesinde de açılır.",
-    "en": "Compare the full predicate across two sentences in TYT Turkish. The visual and worked example also appear in the cheat sheet and the related Aion story."
+    "tr": "Su dalgaları sorusunda iki bölgenin hızları ve ilk tepe aralığı çiziliyor. İpucu ortak kaynak ritmini, çözüm ise 8 ve 4 santimetreyi aynı ölçekte gösteriyor.",
+    "en": "The water-wave practice card shows both speeds and the given crest interval. Its hint shows the shared rhythm and its solution compares both intervals at a common scale."
   }
 }

@@ -1,4 +1,5 @@
 import { txt, type Lesson } from "../domain/model";
+import { waterPassageGuidance, waterPassageQuestionFields } from "./waterPassageEvidence";
 import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
 
 type Q = [string, string[], string, string];
@@ -189,12 +190,7 @@ const water: Pack = {
       "v=λf kullan.",
       "λ=24/4=6 cm. 96, süratle frekansı çarpar; doğru boyut uzunluk değildir.",
     ],
-    [
-      "Durgun iki bölgede v₁=40, v₂=20 cm/s. Aynı kaynağın ilk dalga boyu 8 cm. İkinci dalga boyu?",
-      ["4 cm", "8 cm", "16 cm", "2 cm", "20 cm"],
-      "Sınırda kaynak frekansı korunur.",
-      "λ₂/λ₁=v₂/v₁=1/2, dolayısıyla λ₂=4 cm. Frekans iki kat veya yarı olmaz.",
-    ],
+    waterPassageQuestionFields,
     [
       "Su dalgası farklı derinlikli bölge sınırına dik geliyor. Sürat ikinci bölgede daha küçük. Hangi sonuç doğru?",
       [
@@ -1207,6 +1203,7 @@ export const forge012PhysicsLessons: Lesson[] = packs.map((p) => ({
       hint: txt(hint),
       explanation: txt(explanation),
       skill: p.id,
+      ...(p === water && i === 1 ? { guidance: waterPassageGuidance } : {}),
     };
   }),
 }));
