@@ -1495,7 +1495,6 @@ const pack: PrimePack032 = {
     },
     {
       title: "Bölen sınırı ve elek",
-      figureTitle: "Birden çok sayıyı birlikte ele: 1–50 eleği",
       text: [
         "Asallık için p²≤n koşulundaki asal adayların tamamını dene. Tek uygun bölen bileşikliği kanıtlar. 1–50 eleğinde 1’i dışla; 2,3,5,7’nin kendisi dışındaki katlarını ele. Eşitlik dahildir. 49 için 7’yi de dene.",
       ],

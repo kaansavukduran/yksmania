@@ -26,6 +26,7 @@ import { surfacePassageSupplements } from "./surfacePassagesEvidence";
 import { rootTypeSupplements } from "./rootTypeEvidence";
 import { rootCrossSectionSupplements } from "./rootCrossSectionEvidence";
 import { stemHabitSupplements } from "./stemHabitEvidence";
+import { stemBudSupplements } from "./stemBudEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -330,6 +331,12 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "tyt-mat-asal-kaynak-032": [{
+    title: "Birden çok sayıyı birlikte ele: 1–50 eleği",
+    figureTitle: "Birden çok sayıyı birlikte ele: 1–50 eleği",
+    sheetTitle: "Bölen sınırı ve elek",
+    paragraphs: [],
+  }],
   "tork-denge": [torqueHingeSupplement, torqueInclineSupplement, torquePulleySupplement],
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
@@ -346,7 +353,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "ayt-iletim-doku": [...xylemFormationSupplements, ...phloemSupplements],
   "bitki-ortu-doku": [...leafEpidermisSupplements, ...leafSurfaceSupplements, ...surfacePassageSupplements],
   "bitki-kok-anatomisi": [...rootTypeSupplements, ...rootCrossSectionSupplements],
-  "ayt-govde-yapisi": stemHabitSupplements,
+  "ayt-govde-yapisi": [...stemHabitSupplements, ...stemBudSupplements],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

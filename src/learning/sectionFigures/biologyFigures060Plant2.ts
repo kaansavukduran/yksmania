@@ -4,6 +4,8 @@ import { mesophyllSectionTitle } from "../leafMesophyllEvidence";
 import { collenchymaTitle } from "../groundTissueEvidence";
 import { passageComparisonSection } from "../surfacePassagesEvidence";
 import { leafMesophyllEvidenceFigure } from "./leafMesophyllEvidenceFigure";
+import { twigGrowthTitle } from "../stemBudEvidence";
+import { stemBudEvidenceFigure } from "./stemBudEvidenceFigure";
 
 /*
  * AYT Biyoloji · Yaprak, gövde, örtü doku ve temel doku (Forge060). Kesit
@@ -559,6 +561,7 @@ export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> 
     "Su sıvı yoldan buhar yoluna geçer": leafWater,
   },
   "ayt-govde-yapisi": {
+    [twigGrowthTitle]: stemBudEvidenceFigure,
     "Düğüm, iki düğüm arası ve yaprak izini ayır": nodes,
     "Tipik tek çenekli kesitte demetleri izle": monoStem,
     "Tipik çift çenekli kesitte halkayı kur": dicotStem,

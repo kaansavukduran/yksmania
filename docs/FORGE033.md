@@ -78,3 +78,5 @@ Bu dal kanonik PDF kapanış sayısını değiştirmez. Tabanın güncel 8.936 P
 TYT Asal Sayılar Kopya Kağıdı’nın 19 Kasım 2026 tarihli 1.2 sürümünde, fiziksel 3. sayfadaki elek asal sayıları sayısal ızgarada işaretler. 0.670.0 çalışması, dersteki aynı altı adımlı eleği “Bölen sınırı ve elek” bölümüne bağladı. 1 ayrı tutulur. Öğrenci 2, 3, 5 ve 7’nin katlarını sırayla eler ve 49’un ancak 7 adımında gittiğini görür. Son adımda 15 asal kalır.
 
 320 pikselde, %200 arayüz ve %150 yazıyla bütün adımlar klavyeden, çevrimdışı açıldı. Son adımda odak “Geri” düğmesine geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/prime-sheet-sieve670.spec.ts)
+
+İlk birleşik adayda görsel bağlantısı ham Kopya Kağıdı kaydına yazıldığı için eski kaynak değerlerini karşılaştıran testler başarısız oldu. Bağlantı okur ekranının var olan ek içerik düzenine taşındı. Ham kayıt eski değerine döndü. İlgili geçmiş kaynak doğrulamaları ve çevrimdışı elek akışı tekrar geçti.
