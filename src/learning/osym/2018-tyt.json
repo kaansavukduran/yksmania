@@ -1594,6 +1594,7 @@
   "c": "TYT-MAT-30",
   "c2": null,
   "topic": null,
+  "relatedAytTopics": ["detail-464", "detail-463"],
   "topic2": null,
   "topicNote": "bileşke polinomun kökü",
   "pattern": "Bir polinomun kendisiyle bileşkesinin kökü olan sayıları öncüllerden seçme.",
@@ -1603,7 +1604,7 @@
   "difficulty": 2,
   "context": false,
   "physicalPage": 25,
-  "scopeNote": "2018 TYT sorusu. Uygulamada bileşke AYT Fonksiyonlar dersinde açıklanır."
+  "scopeNote": "2018 TYT sorusu. Polinom kökleri AYT Polinomlar, bileşke yöntemi AYT Fonksiyonlar dersinde açıklanır."
  },
  {
   "y": 2018,

@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.570.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.571.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 253 | 0 | 16 | 81 |
+| TYT Matematik | 269 | 257 | 0 | 12 | 86 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 21 |
@@ -54,9 +54,22 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.683** | **42** | **120** | **769** |
+| **Toplam** | **1.845** | **1.687** | **42** | **116** | **774** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+
+### Zaman, takvim ve tarihsel fonksiyon bağlantıları
+
+Dört zaman problemi Sayı Problemleri dersine bağlandı. Örtüşen işlem süreleri, haftalık çizelge, ilk hedef günü ve gece yarısı geçişi özgün etkileşimlerde açılır. İki tarihsel fonksiyon ve polinom sorusu ilgili AYT derslerinden erişilir.
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Anahtar sayfası / şık | Ders karşılığı |
+| --- | --- | --- | --- | --- |
+| 2018 / 15 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=25) | 23 | 42 / B | AYT Polinomlar ve Fonksiyonlar, bileşkenin kökü |
+| 2022 / 12 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=28) | 26 | 45 / B | AYT Fonksiyonlar, iki grafiği aynı apsislerden okuma |
+| 2022 / 26 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=31) | 29 | 45 / A | Sayı Problemleri, örtüşen süreler |
+| 2022 / 28 | [32](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=32) | 30 | 45 / D | Sayı Problemleri, haftalık birikim ve ilk eşik |
+| 2025 / 26 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=31) | 29 | 43 / B | Sayı Problemleri, haftalık çizelgede artan günler |
+| 2025 / 28 | [32](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=32) | 30 | 43 / A | Sayı Problemleri, geri sayım ve tarih sınırı |
 
 ### 2020–2021 TYT sayma, olasılık ve tarihsel fonksiyon soruları
 

@@ -230,6 +230,7 @@ import { isotopeAxesTitle, isotopeChargesTitle, isotopeChargeTable } from "./meb
 import { groupNamesTitle, periodicFamilyTable, periodicMapTitle, periodicOrderTitle, periodicPeriodTable } from "./mebiPeriodicTable";
 import { oxideTrendTable, oxideTrendTitle, periodicTrendsTable, periodicTrendsTitle } from "./mebiPeriodicTrends";
 import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "./mebiIonization";
+import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTable, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "./weeklyTime";
 
 interface TheorySupplement {
   title: string;
@@ -1926,7 +1927,48 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "n bardak için h + (n − 1)d yaz. İki kulenin toplamından bir kez h çıkar, d’ye böl ve ilk bardak için 1 ekle.",
     appendSection: true,
     examples: [stackExample],
-  }, beadRepeatSupplement, corridorRoomSumsSupplement, serpentineCabinetSupplement],
+  }, beadRepeatSupplement, corridorRoomSumsSupplement, serpentineCabinetSupplement, {
+    title: overlapWindowTitle,
+    figureTitle: overlapWindowTitle,
+    paragraphs: [
+      "Her işi başladığı andan bittiği ana kadar bir şerit olarak çiz. Birlikte geçirilen süre şeritlerin ortak aralığıdır. Başlangıç ve bitiş çizgilerinin arasını ayrı ayrı say.",
+      "A ve B’nin üst üste geldiği aralık 8–28 dakika. C’nin erken veya geç konumu üçlü ortak süreyi 12 dakika yapabilir. Tek işin sürdüğü toplam süre, iki aday arasındaki farkı gösterir.",
+    ],
+    summary: "Süreleri zaman çizgisine yerleştir. Önce ortak aralığı kullanarak aday konumları bul. Sonra tek işin çalıştığı aralıkları topla.",
+    appendSection: true,
+    examples: [overlapWindowExample],
+  }, {
+    title: weeklyScheduleTitle,
+    figureTitle: weeklyScheduleTitle,
+    paragraphs: [
+      "31 takvim günü, dört tam hafta ve üç gündür. Her tam yedi gün haftanın her gününü bir kez içerir. Dört haftalık 16 Matematik ve 20 Fen oturumunu verilen toplamlardan çıkar.",
+      "Kalan üç gün için her olası başlangıcı dene. Son gün Pazar olunca bir sonraki gün Pazartesi olur. Boş oturumlu günler de takvimde birer gündür.",
+    ],
+    summary: "Gün sayısını 7’ye böl. Tam haftaların oturumlarını çıkar. Kalan ardışık günleri haftalık çizelgede bir arada say.",
+    table: weeklyScheduleTable,
+    appendSection: true,
+    examples: [weeklyScheduleExample],
+  }, {
+    title: weeklyThresholdTitle,
+    figureTitle: weeklyThresholdTitle,
+    paragraphs: [
+      "Cuma günü başlayıp her gün kart biriktiriyorsun. Hafta içi 6 ve hafta sonu 9 kart geliyor. Başladığın gün de kart toplarsın. Yedi günlük toplam 48 karttır.",
+      "Hedefe ulaşılan ilk günü ararken bir önceki toplam hedefin altında kalmalıdır. Günlük artış hedefi geçebilir. Örneğin 62 karttan 68 karta çıkan kişi 63 kartlık hedefi o gün sağlamıştır.",
+    ],
+    summary: "Tam haftayı say, sonra günlük değerleri sırayla biriktir. İlk hedef gününde önceki toplam < hedef ≤ son toplam koşulu sağlanır.",
+    appendSection: true,
+    examples: [weeklyThresholdExample],
+  }, {
+    title: weeklyOffsetTitle,
+    figureTitle: weeklyOffsetTitle,
+    paragraphs: [
+      "24 saat 1440 dakikadır. Önce saati ve geçen süreyi dakikaya çevir. Çıkarma gece yarısının önüne götürüyorsa haftanın günü de geriye değişir.",
+      "Bir takvim tarihi verildiyse ay sınırında geçen ayın kaç gün olduğunu kontrol et. Yedi günlük tam fark haftanın gününü korur. Okunuşu örneğin hangi gün ve saat olarak birlikte ver.",
+    ],
+    summary: "Saati dakikaya çevir. Gece yarısı geçince bir önceki güne git ve saat hesabına 1440 dakika ekle. Haftanın günü yedi günde tekrarlanır.",
+    appendSection: true,
+    examples: [weeklyOffsetExample],
+  }],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",

@@ -123,3 +123,9 @@ Denklem ve eşitsizlik sistemlerinin her ikisi de genişletilmiş derslerde bulu
 ### Üslü Sayılar · Doğrudan ve kısa yol
 
 0.479.0 adayı Üslü Sayılar 1.3.0 fiziksel 10. sayfa 5.2’deki dört doğrudan ve kısa yol örneğini seçilebilir adımlarla kurar. Kaynak örnekleri eşit kuvvet, aynı üs, ortak kuvvet ve bilimsel gösterimdir.
+
+## Takvim ve zaman çizelgesi
+
+Sayı Problemleri’nde dört tam haftadan artan günler, birikimin ilk hedef günü, gece yarısından önceki saat ve eş zamanlı işlerin örtüşmesi dört özgün örnekle çalışılır. Ders ve Kopya Kağıdı aynı veri ve çizimleri kullanır. Haftalık çizelge Aion’un Sıra Tutan Parantez hikâyesinin inceleme bölümünde de açılır. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-problemleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-210) · [Kitapçık sayfası ve anahtarlar](OSYM_SAYACI.md#zaman-takvim-ve-tarihsel-fonksiyon-bağlantıları)
+
+0.571.0 adayında normal girişten 320 pikselde çizelge ve grafikler, klavye, çevrimdışı yeniden açılış ve kayıt eşitliği iki tarayıcı senaryosuyla doğrulandı. Dört modelin aritmetiği ve eski örnek sırası 17 dosyada 3.487 birim kontrolüyle geçti. Bu dört model 2022 ve 2025 TYT’deki beceriler için özgün öğretim örnekleridir.

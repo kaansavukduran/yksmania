@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { weeklyScheduleTitle } from "./weeklyTime";
 import { ball, dim, mid, pol, poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const octagon: FigureDef = {
@@ -207,6 +208,7 @@ export const academyTytProblems = [
       figureTitle: "İşlemin cümledeki sırasını parantezle koru",
       instructions: "Aynı x için sırayı değiştir. Parantezin yalnız bir işlemi değil tüm ara sonucu tuttuğunu gör.",
     },
+    relatedActivity: { figureTitle: weeklyScheduleTitle, instructions: "Atölye çizelgesinde dört tam haftayı ayır. Artan üç günde iki oturum türünü say." },
     example: {
       question: "Sayının üç fazlasının iki katı 20 ise sayı nedir?",
       steps: ["2(x + 3) = 20, ikiye bölünce x + 3 = 10.", "x = 7. Önce 3 ekle: 10. Sonra ikiyle çarp: 20."],

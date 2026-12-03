@@ -1,8 +1,8 @@
 {
-  "version": "0.570.0",
+  "version": "0.571.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2020 ve 2021 TYT’deki doğrulanmış permütasyon, kombinasyon ve olasılık sorularına ulaş. İki tarihsel fonksiyon sorusu ilgili AYT dersinde açılır.",
-    "en": "Open verified 2020 and 2021 TYT questions on permutations, combinations and probability, plus two historical function questions in the related AYT lesson."
+    "tr": "Zaman çizelgesinde ortak süreyi bul, haftalık çizelgeden artan günleri say ve geriye doğru saat hesabında gece yarısı sınırını izle.",
+    "en": "Compare overlapping intervals, count remaining weekdays, and trace midnight crossings while calculating time backwards."
   }
 }

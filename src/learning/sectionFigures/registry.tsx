@@ -15,6 +15,8 @@ import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
 import type { ComponentType } from "react";
+import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThresholdTitle } from "../weeklyTime";
+import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -583,6 +585,10 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
     [beadRepeatTitle]: beadRepeatFigure,
     [corridorRoomSumsTitle]: corridorRoomSumsFigure,
     [serpentineCabinetTitle]: serpentineCabinetFigure,
+    [overlapWindowTitle]: overlapWindowFigure,
+    [weeklyScheduleTitle]: weeklyScheduleFigure,
+    [weeklyThresholdTitle]: weeklyThresholdFigure,
+    [weeklyOffsetTitle]: weeklyOffsetFigure,
   } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },

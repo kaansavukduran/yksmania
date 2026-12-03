@@ -21,5 +21,9 @@ it("places the combination and probability questions and keeps the functions in 
     .toEqual([[2026, "A", 33], [2025, "B", 32]]);
   const historical = topicPatternSummary(osymRows, "detail-463", "TYT")?.matches;
   expect(historical?.map(({ y, q, a, physicalPage, topic }) => [y, q, a, physicalPage, topic]))
-    .toEqual([[2026, 12, "B", 28, null], [2025, 13, "C", 27, null], [2019, 14, "A", 27, null], [2019, 15, "A", 27, null]]);
+    .toEqual([
+      [2026, 12, "B", 28, null], [2025, 13, "C", 27, null], [2023, 12, "B", 26, null], [2022, 12, "B", 28, null],
+      [2020, 13, "B", 27, null], [2020, 14, "A", 27, null],
+      [2019, 14, "A", 27, null], [2019, 15, "A", 27, null], [2018, 15, "B", 25, null],
+    ]);
 });
