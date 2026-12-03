@@ -24,6 +24,8 @@ it("keeps the original section diagram and binds the new comparison to its examp
   const sheet = studyCheatSheet("detail-79")!;
   expect(guide.sections.find(item => item.title === section)).toMatchObject({ figureTitle: section, table: intentEvidenceTable });
   expect(sheet.sections.find(item => item.title === section)).toMatchObject({ figureTitle: section, table: intentEvidenceTable });
+  expect(guide.sections.find(item => item.title === intentEvidenceTitle)?.figureTitle).toBe(intentEvidenceTitle);
+  expect(sheet.sections.find(item => item.title === intentEvidenceTitle)?.figureTitle).toBe(intentEvidenceTitle);
   expect(guide.examples.find(item => item.title === example)?.steps[1].figureTitle).toBe(intentEvidenceTitle);
   expect(sheet.examples.find(item => item.title === example)?.stepFigures?.[1]).toBe(intentEvidenceTitle);
   expect(academyEpisodeForLesson(lesson)?.relatedActivity?.figureTitle).toBe(intentEvidenceTitle);

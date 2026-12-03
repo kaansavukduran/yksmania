@@ -348,9 +348,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce görülen eylemi yaz. Metin amaç cümlesi veriyorsa onu kullan, vermiyorsa niyet hanesini açık bırak.",
     table: intentEvidenceTable,
   }, {
-    title: "Eksik niyet verisi sonradan gelirse",
+    title: intentEvidenceTitle,
     figureTitle: intentEvidenceTitle,
-    paragraphs: [],
+    paragraphs: [
+      "Bir tanık sahilin temizlendiğini anlatabilir. Metinde amacı kimin söylediğini ayrıca işaretle. Kişinin kendi beyanını ve tanığın tahminini ayrı kaydet.",
+    ],
+    summary: "Amaç cümlesini kimin kurduğunu işaretle. Kişinin beyanını ve tanığın tahminini ayrı kaydet.",
+    appendSection: true,
     workedStep: { title: "Eksik niyet verisi sonradan gelirse", index: 1 },
   }],
   "turklerin-islamiyeti-kabulu": [regionalRuleSupplement],

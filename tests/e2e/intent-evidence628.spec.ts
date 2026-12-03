@@ -13,6 +13,8 @@ test("compares the same action and different evidence offline on all three surfa
   const before = learning(await storage(page));
   for (const route of ["/lesson?id=islam-ve-ibadet", "/cheatsheets?topic=detail-79"]) {
     await page.goto(`./#${route}`);
+    const reading = page.locator(`.guide-section ${selector}, .cheat-section ${selector}`);
+    await expect(reading.getByRole("img")).toBeVisible();
     const exercise = page.locator(".worked-example").filter({ hasText: "Eksik niyet verisi sonradan gelirse" });
     await exercise.locator(":scope > summary").press("Enter");
     if (route.includes("cheatsheets")) {
