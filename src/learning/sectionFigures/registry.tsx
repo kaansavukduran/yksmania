@@ -1,3 +1,5 @@
+import { floodMapTitle } from "../floodMapLayers";
+import { floodMapFigure } from "./floodMapLayersFigure";
 import { pairedThermometerTitle, pistonCompressionTitle } from "../mebiGasMeasurements";
 import { mebiGasCompressionFigure, mebiPairedThermometerFigure } from "./mebiGasMeasurementFigures";
 import { feltTemperatureTitle } from "../mebiFeltTemperature";
@@ -646,6 +648,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "dunya-bitkileri": { [mediterraneanCoastsTitle]: mediterraneanCoastsFigure } },
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
+  { "harita-bilgisi": { [floodMapTitle]: floodMapFigure }, "afetler-risk": { [floodMapTitle]: floodMapFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
   {
     "temel-kavramlar": {

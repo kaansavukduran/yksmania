@@ -1,3 +1,4 @@
+import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
 import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
 import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
 import { pressureMethodLimits } from "./sourcePressureMethods";
@@ -1239,6 +1240,29 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
     appendSection: true,
     examples: [conditioningExample],
+  }],
+  "harita-bilgisi": [{
+    title: floodMapTitle,
+    figureTitle: floodMapTitle,
+    table: floodMapTable,
+    paragraphs: [
+      "Coğrafi bilgi sistemi, bir yerdeki konumları ve bu konumlara ait bilgileri birlikte işler. Bir yapının yeri nokta, yolun izi çizgi, bir olayın etkileyebileceği bölge alan olarak gösterilebilir.",
+      "Aynı haritada katmanları ayrı aç. Noktanın alan içinde olup olmadığını ve çizginin alandan geçip geçmediğini farklı sorular olarak kontrol et.",
+    ],
+    summary: "Nokta konumu, çizgi yolu, alan sınırların içini gösterir. Sorgu iki katmanın nerede buluştuğunu hesaplar.",
+    appendSection: true,
+    examples: [floodMapExample],
+  }],
+  "afetler-risk": [{
+    title: floodMapTitle,
+    figureTitle: floodMapTitle,
+    paragraphs: [
+      "Olası taşkın alanının üstüne yapı ve ulaşım katmanları eklenebilir. Bu örtüşme, hangi yerlerin suya maruz kalabileceğini ve bir yolun nerede kesilebileceğini incelemeye yarar.",
+      "Bu öğretim haritasında alanın genişliği seçilebilir ve sınır içeri dahil edilir. Gerçek bir taşkın incelemesinde arazi yüksekliği, su verisi, ölçüm tarihi ve yerel koşullar ayrıca değerlendirilir.",
+    ],
+    summary: "İşaretli alan ile yapıların ve yolların çakışmasını ayrı incele. Maruziyeti konumdan oku.",
+    appendSection: true,
+    examples: [floodMapExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",

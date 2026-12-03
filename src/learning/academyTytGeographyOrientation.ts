@@ -1,3 +1,4 @@
+import { floodMapTitle } from "./floodMapLayers";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { ang, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -156,6 +157,7 @@ export const academyTytGeographyOrientation = [
     ],
     method: "Kesir ölçekte 1:n, harita üzerindeki bir birimin arazide n aynı birim olduğunu söyler. Haritayı yarı boyuta indirmek kesir ölçeğin paydasını iki katına çıkarır. Haritayla birlikte orantılı küçülen grafik ölçek doğru okumayı korur.",
     activity: { figureTitle: "Boyut değişirse hangi ölçek geçerli?", instructions: "Haritanın boyutunu değiştir. Harita çizgisi, basılı sayı ve ölçek çubuğunu karşılaştır." },
+    relatedActivity: { figureTitle: floodMapTitle, instructions: "Aion’un haritasında noktaları, çizgileri ve alanı ayrı katmanlar olarak aç. Taşkınla hangi yolun kesiştiğini karşılaştır." },
     example: { question: "1:50.000 ölçekli haritayı doğrusal olarak iki kat büyütünce yeni kesir ölçek nedir?", steps: ["Aynı arazi aralığı artık kâğıtta iki kat uzun.", "Bir kâğıt biriminin karşılığı yarıya iner; yeni ölçek 1:25.000 olur."] },
     challenge: {
       title: "Atölyenin İkinci Fotokopisi",

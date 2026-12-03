@@ -1,8 +1,8 @@
 {
-  "version": "0.604.0",
+  "version": "0.605.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Türev grafiğinin işaretli alanlarını ve başlangıç değerini birleştir. Fonksiyonun nerede sıfıra ulaştığını ders, Kopya Kağıdı ve vagon hikâyesinde iki ayrı grafikte gör.",
-    "en": "Add signed areas under the derivative to the initial value. Find the zeros of the accumulated function in the lesson, study sheet, and existing wagon episode."
+    "tr": "Harita Bilgisi ve Afetler derslerinde yapı noktalarını, yol çizgilerini ve taşkın alanını aç. Alan büyüyünce hangi yerlerin ve yolların çakıştığını çizim ve tabloda izle.",
+    "en": "Toggle place, route, and flood layers in geography and disaster lessons. Change the flood zone and inspect the affected places and roads in the map and its readout."
   }
 }
