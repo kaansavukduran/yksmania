@@ -1,7 +1,8 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
-import { A, B, C, L, PL, R, S, T, chain, lead, mk, table, tw } from "./biologyFigures060Kit";
+import { A, B, C, L, PL, R, S, T, chain, lead, mk, tw } from "./biologyFigures060Kit";
 import { mesophyllSectionTitle } from "../leafMesophyllEvidence";
 import { collenchymaTitle } from "../groundTissueEvidence";
+import { passageComparisonSection } from "../surfacePassagesEvidence";
 import { leafMesophyllEvidenceFigure } from "./leafMesophyllEvidenceFigure";
 
 /*
@@ -389,21 +390,47 @@ const periderm = mk({
   },
 });
 
-const gates = mk({
-  caption:
-    "Üç geçidi aynı ölçütlerle karşılaştır (bölümdeki tablodan): stoma bekçi hücreleriyle ayarlanan gaz geçidi, hidatot ksilemle ilişkili sıvı çıkış yolu, lentisel peridermli yüzeyde gaz alışverişine katkı veren gevşek doku bölgesidir. Su buharı çıkışı tek başına stoma kanıtı değildir.",
-  alt: "Dört satırlı tablo: ölçüt, stoma, hidatot ve lentisel. Yer, denetim, suyun hâli ve ana ilişki satırları.",
-  h: 452,
-  draw: () => {
-    const rows = [
-      ["Yer", "yaprak,\ngenç\ngövde", "yaprak\nucu ve\nkenarı", "peridermli\nyüzey"],
-      ["Denetim", "bekçi\nhücresi\nturgoru", "etkin\naçma-\nkapama yok", "bekçi\nhücresi\nçifti yok"],
-      ["Su hâli", "buhar", "iyonlu\nsıvı", "biraz\nbuhar"],
-      ["İlişki", "gaz\nalışverişi,\nterleme", "ksilem,\ngutasyon", "iç doku\ngaz\nalışverişi"],
-    ];
-    const heads = ["", "Stoma", "Hidatot", "Lentisel"];
-    return { els: table(heads, rows).els, readout: ["Mineralli damla ve ksilem bağlantısı birlikte hidatot için daha güçlü kanıttır.", "Kloroplastlı bekçi hücresini gözenek boşluğundan ayır."] };
+const passageViews = [
+  {
+    label: "Stoma",
+    readout: "İki bekçi hücresi açıklığı düzenler. Gazlar derişim farkına göre hareket eder. Su, terlemede buhar hâlinde çıkar.",
+    els: [
+      R(56, 136, 190, 170, { tone: "muted", fill: "muted" }), R(342, 136, 471, 170, { tone: "muted", fill: "muted" }),
+      C(214, 153, 22, { tone: "c", fill: "c" }), C(318, 153, 22, { tone: "c", fill: "c" }),
+      A(254, 96, 254, 207, "a", { bold: true }), A(278, 207, 278, 96, "a", { bold: true }),
+      T(266, 65, "Dış hava"), T(266, 240, "Yaprak içi"),
+      ...lead(210, 133, 175, 114, "Bekçi hücresi", "c", true, "w"),
+    ],
   },
+  {
+    label: "Hidatot",
+    readout: "Su ve çözünmüş maddeler ksilemden yaprak ucuna ilerleyebilir. Damla sıvıdır. Çiy, havadaki su buharı yoğunlaştığında oluşur.",
+    els: [
+      S([[54, 146], [162, 120], [325, 130], [384, 154], [325, 179], [158, 196], [54, 168]], { tone: "c", fill: "c" }),
+      A(69, 156, 329, 156, "b", { bold: true }), A(329, 153, 378, 114, "b", { bold: true }),
+      S([[402, 72], [386, 104], [402, 118], [418, 104]], { tone: "b", fill: "b" }),
+      T(159, 226, "Ksilem"), T(403, 53, "Sıvı damla"),
+    ],
+  },
+  {
+    label: "Lentisel",
+    readout: "Peridermdeki gevşek doku aralıkları iç ve dış ortam arasında gaz geçişine katkı verir. Bekçi hücreleriyle düzenlenen bir gözenek yapısı bulunmaz.",
+    els: [
+      R(59, 131, 207, 188, { tone: "warn", fill: "warn" }), R(325, 131, 472, 188, { tone: "warn", fill: "warn" }),
+      C(229, 152, 10, { tone: "c", fill: "c" }), C(303, 142, 10, { tone: "c", fill: "c" }),
+      C(244, 184, 9, { tone: "c", fill: "c" }), C(292, 179, 9, { tone: "c", fill: "c" }),
+      A(258, 96, 258, 207, "a", { bold: true }), A(276, 207, 276, 96, "a", { bold: true }),
+      T(266, 65, "Dış hava"), T(266, 240, "İç doku"), T(397, 215, "Periderm"),
+    ],
+  },
+];
+
+const gates = mk({
+  caption: "Ölçeksiz modelde gaz geçişini ve sıvı damlanın yolunu karşılaştır.",
+  alt: "Stomada iki bekçi hücresi arasında gaz geçer. Hidatotta ksilem yolu yaprak ucunda sıvı damlaya ulaşır. Lentiselde gevşek hücrelerin arasından dış hava iç dokuya bağlanır.",
+  h: 280,
+  steps: passageViews.map(({ label }) => label),
+  draw: (_value, step) => ({ els: passageViews[step].els, readout: [passageViews[step].readout] }),
 });
 
 /* ---------------- Temel doku ---------------- */
@@ -544,7 +571,7 @@ export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> 
     "Su potansiyelini toplayarak suyun yönünü bul": psiFig,
     "Çözünen → su → turgor → şekil zinciri": guardChain,
     "Kalınlaşan organda periderm gelişir": periderm,
-    "Üç geçidi aynı ölçütlerle karşılaştır": gates,
+    [passageComparisonSection]: gates,
   },
   "ayt-temel-doku": {
     [mesophyllSectionTitle]: leafMesophyllEvidenceFigure,
