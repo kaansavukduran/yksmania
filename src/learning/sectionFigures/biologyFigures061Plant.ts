@@ -5,6 +5,8 @@ import { waterStressHormoneTitle } from "../plantHormoneEvidence";
 import { ethyleneVentilationTitle } from "../ethyleneEvidence";
 import { ethyleneVentilationFigure } from "./ethyleneEvidenceFigures";
 import { hormoneExamplesFigure } from "./hormoneExamplesFigure";
+import { guardCellDetailTitle } from "../stomaFormEvidence";
+import { guardCellDetailFigure } from "./stomaFormFigure";
 
 /*
  * AYT Biyoloji · Stoma-nodül-mikoriza ve bitkisel hormonlar (Forge061).
@@ -322,6 +324,7 @@ export const biologyFigures061Plant: Record<string, Record<string, FigureDef>> =
   "stoma-nodul-mikoriza": {
     "Üç yapıyı yer ve görevden ayır": three,
     "İyon değişimi önce osmotik durumu etkiler": stoma,
+    [guardCellDetailTitle]: guardCellDetailFigure,
     "ABA bir sinyal zincirine katılır": aba,
     "Nodülde bitki ve bakterinin katkısını iki okla çiz": nodule,
     "Mikoriza tiplerini tek dış kılıfa indirgeme": myc,

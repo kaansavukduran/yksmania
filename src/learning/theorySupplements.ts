@@ -40,6 +40,7 @@ import { radialTransportSupplements } from "./radialRootTransport";
 import { mineralFormSupplements, rootAllySupplements } from "./rootMineralEvidence";
 import { xylemCapillarySupplements } from "./xylemCapillaryEvidence";
 import { transpirationPathSupplement } from "./xylemTranspirationEvidence";
+import { stomaFormSupplements } from "./stomaFormEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -374,7 +375,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-madde-tasinmasi": [
     ...radialTransportSupplements, ...mineralFormSupplements, ...xylemCapillarySupplements, transpirationPathSupplement,
   ],
-  "stoma-nodul-mikoriza": rootAllySupplements,
+  "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
