@@ -1,5 +1,6 @@
 import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
 import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
+import { sarcomereQuestionFigures, sarcomereQuestionSnapshot } from "./sarcomerePassageEvidence";
 import { spinalRootQuestionFigures, spinalRootQuestionId } from "./spinalRootQuestionFigures";
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
@@ -791,6 +792,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 17. sayfa, basılı 15, 8. soru",
     itemLabel: "Ortak beceri: tek piramidin gösterebildiği bilgiyi okumak. Öğretim kesiti ve değerleri özgün.",
     figures: populationNotchFigures,
+  }],
+  [sarcomereQuestionSnapshot.id, {
+    stemRevision: stemRevision(sarcomereQuestionSnapshot),
+    helpRevision: helpRevision(sarcomereQuestionSnapshot, sarcomereQuestionSnapshot.guidance),
+    title: "2026 AYT Fen Bilimleri · Sarkomer",
+    pageLabel: "Fiziksel 46. sayfa, basılı 44, 28. soru",
+    itemLabel: "Ortak beceri: A bandını ve sarkomer boyunu ayırmak. Çizim ve öğretim alıştırması özgün.",
+    figures: sarcomereQuestionFigures,
   }],
   [spinalRootQuestionId, {
     stemRevision: "0f490e03d49c38",

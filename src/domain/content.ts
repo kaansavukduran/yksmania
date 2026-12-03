@@ -78,6 +78,7 @@ import { forge018PhysicsLessons } from "../learning/forge018Physics";
 import { forge018GeographyLessons } from "../learning/forge018Geography";
 import { forge018TurkishLessons } from "../learning/forge018Turkish";
 import { forge018MathLessons } from "../learning/forge018Math";
+import { sarcomereQuestionSnapshot } from "../learning/sarcomerePassageEvidence";
 import { forge017BiologyLessons } from "../learning/forge017Biology";
 import { forge017ChemistryALessons } from "../learning/forge017ChemistryA";
 import { forge017ChemistryBLessons } from "../learning/forge017ChemistryB";
@@ -1007,7 +1008,12 @@ const baseLessons: Lesson[] = [
   ...forge018GeographyLessons,
   ...forge018TurkishLessons,
   ...forge018MathLessons,
-  ...forge017BiologyLessons,
+  ...forge017BiologyLessons.map((lesson) => lesson.id === "kas-doku" ? {
+    ...lesson,
+    questions: lesson.questions.map((question) => question.id === sarcomereQuestionSnapshot.id
+      ? { ...question, guidance: sarcomereQuestionSnapshot.guidance }
+      : question),
+  } : lesson),
   ...forge017ChemistryALessons,
   ...forge017ChemistryBLessons,
   ...forge017GeographyLessons,

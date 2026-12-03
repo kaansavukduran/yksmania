@@ -1,3 +1,4 @@
+import { sarcomereBookletPage } from "../sarcomerePassageEvidence";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, hi, pad } from "./biologyFigures059Kit";
 
@@ -72,6 +73,7 @@ const sarcMap: FigureDef = {
   draw: () => ({ els: sarcomere(2.6, true), readout: ["Sarkomer 2,6 µm örneğinde: A 1,6; I toplamı 2,6 − 1,6 = 1,0; H = 2,6 − 2,0 = 0,6 µm.", "H, A'nın dışında ayrı bir toplam uzunluk değil, A'nın içindeki alt bölgedir."] }),
 };
 const sliding: FigureDef = {
+  source: { label: "2026 AYT Fen Bilimleri · 28. soru", url: sarcomereBookletPage },
   caption:
     "Kayan filament modeli: sürgü sarkomer boyunu (L) 2,0–3,2 µm arasında değiştirir. Filament boyları sabittir, dolayısıyla A = 1,6 µm değişmez; I toplamı = L − 1,6, H = en büyük(0, L − 2,0). Kısalmada I ve H daralır, L = 2,0'da H kaybolur. Bu aralık gerçek kuvvet-uzunluk eğrisinin tamamı değildir.",
   alt: "Sürgüyle boyu değişen sarkomer: Z çizgileri birbirine yaklaştıkça ince filamentler kalın filamentin üzerine kayar; A bandı aynı kalırken yarım I bantları ve H bölgesi daralır.",
