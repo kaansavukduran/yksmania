@@ -283,3 +283,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 82. sayfası, basıl�
 Levha kollenkimasının gerçek mürver kesiti için Vigo Üniversitesinin atlas sayfası incelendi. Bu gözlem referansı çevrimiçi kaynaktadır. Uygulama içindeki çevrimdışı levha karşılığı özgün öğretim şemasıdır. [Üniversite atlası](https://mmegias.webs.uvigo.es/02-english/1-vegetal/v-imagenes-grandes/colenquima_laminar.php)
 
 0.660.0 çalışmasında üç birim kontrolü ve iki tarayıcı akışı geçti. Tablo, iki fotoğraf, şema, fotoğraf kapatınca klavye odağı ve çevrimdışı yeniden açılış 320 pikselde, %200 arayüz ve %150 yazıyla sınandı. [Tarayıcı denetimi](../tests/e2e/ground-tissue660.spec.ts)
+
+## Destek lifleri ve taş hücreleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 83. sayfası, basılı 203, floem çevresindeki destek liflerini ve ayvada taş hücrelerini ayrı mikroskop kesitlerinde gösterir. Uygulamada aynı iki gözlem rolü, ayçiçeğinde floem lifleri ve armutta taş hücreleriyle işlenir. Ayçiçeği enine kesiti liflerin demetin dışındaki yerini, armut kesiti ise kalın çeperli hücre kümelerini gösterir. Lif uzunluğu için boyuna görünüm, hücre çeperi ve doku farkı için seçilebilir karşılaştırma tablosu kullanılır. [Ayçiçeği gözlemi](https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg) · [Armut gözlemi](https://commons.wikimedia.org/wiki/File:Sclereids_in_Pyrus_pear_(36452689110).jpg)
+
+0.661.0 çalışmasında dört birim kontrolü ve iki tarayıcı akışı geçti. Hem ders hem Kopya Kağıdı 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. İki fotoğrafın klavye odağı ve tablonun hücreleri doğrulandı. [Tarayıcı denetimi](../tests/e2e/support-cells661.spec.ts)
