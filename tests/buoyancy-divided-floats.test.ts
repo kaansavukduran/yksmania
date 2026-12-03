@@ -12,7 +12,7 @@ it("reads weight from submerged volume and density from its fraction", () => {
 });
 
 it("binds the source drawing through the normal lesson and guards all saved help roles", () => {
-  const question = lessons.find(({ id }) => id === "sivilarin-kaldirma-kuvveti")!.questions.at(-1)!;
+  const question = lessons.find(({ id }) => id === "sivilarin-kaldirma-kuvveti")!.questions[11];
   expect(question).toBe(dividedFloatsQuestion);
   const view = practiceQuestionView({ id: question.id, prompt: question.prompt.tr, options: question.options.map(({ tr }) => tr), answer: question.answer, hint: question.hint.tr, explanation: question.explanation.tr, guidance: question.guidance });
   const presentation = sourceQuestionPresentation(view);

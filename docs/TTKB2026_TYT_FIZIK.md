@@ -129,3 +129,5 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 5–6, U5/U6. Tabanları 0,02 m² ve su d
 ## Yüzen bloklarda bölme ve özkütle
 
 MEBİ TYT Fizik Tarama Testi 7, 28. soru, fiziksel 58 ve basılı 56. sayfada karşılaştırıldı. Fiziksel 87’deki anahtar D. Kaynak çiziminde toplam/batan bölmeler 3/2, 2/1 ve 4/2. 0.504.0 adayındaki özgün öğretim kartı P için 4/3, R için 2/1, S için 6/3 bölme kullanır. Öğrenci kaynakla aynı tür veriyi doğrudan soru kökündeki vektörden okur. İpucu ve üç çözüm görseli doğru yardım düzeyi kaydedildikten sonra açılır. Cevap, özgün şık sırasına göre B. Bu ayrım Kaynak 013 ve Tarama Testi 7 kapsamını görünür kılar.
+
+MEBİ Tarama Testi 7, 26. soru aynı fiziksel 58. sayfada, anahtar C fiziksel 87’de kontrol edildi. Özgün 0.505.0 ölçüm tablosunda iki blok 250 mL su taşırır, K’nin terazisi 6 N artar ve L’ninki değişmez. İki kaldırma 2,5 N iken ağırlıklar 8,5 ve 2,5 N. Özgün C seçeneği 6 N taban desteğini açıklar. Veri tablosu soru kökünde, hesap görselleri ipucu ve ilgili çözüm adımlarında. Kaynakta 27’nin kütle–hacim grafiği ve katmanı, 28’in eş bölmeli su şekli ayrı çalışmalarda korundu.

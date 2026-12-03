@@ -2,6 +2,7 @@ import { expect, it } from "vitest";
 import { lessons } from "../src/domain/content";
 import { airBuoyancyQuestion } from "../src/learning/airBuoyancyQuestion098";
 import { dividedFloatsQuestion } from "../src/learning/buoyancyDividedFloatsQuestion";
+import { overflowComparisonQuestion } from "../src/learning/buoyancyOverflowWeightQuestion";
 import { balloonForce } from "../src/learning/mebiAirBuoyancy";
 import { practiceQuestionView } from "../src/learning/practiceQuestionView";
 import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
@@ -19,6 +20,7 @@ it("on eski soru kimliğinin sırasını ve balon sorusunun kaynak rollerini kor
     ...Array.from({ length: 10 }, (_, i) => `sivilarin-kaldirma-kuvveti-q${i + 1}`),
     airBuoyancyQuestion.id,
     dividedFloatsQuestion.id,
+    overflowComparisonQuestion.id,
   ]);
   const q = lesson.questions[10];
   const view = practiceQuestionView({ id: q.id, prompt: q.prompt.tr, options: q.options.map(({ tr }) => tr), answer: q.answer, hint: q.hint.tr, explanation: q.explanation.tr, guidance: q.guidance });

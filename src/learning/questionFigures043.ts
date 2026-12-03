@@ -34,6 +34,7 @@ import { archimedesQuestionFigures, archimedesQuestionId } from "./archimedesQue
 import { buoyancyFloatingQuestionFigures, buoyancyFloatingQuestionId } from "./buoyancyFloatingQuestion097";
 import { airBuoyancyQuestion, airBuoyancyQuestionFigures } from "./airBuoyancyQuestion098";
 import { dividedFloatsFigures, dividedFloatsQuestion } from "./buoyancyDividedFloatsQuestion";
+import { overflowComparisonFigures, overflowComparisonQuestion } from "./buoyancyOverflowWeightQuestion";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
@@ -351,6 +352,15 @@ const floatsQuestion = {
   explanation: dividedFloatsQuestion.explanation.tr,
   guidance: dividedFloatsQuestion.guidance,
 };
+const overflowQuestion = {
+  id: overflowComparisonQuestion.id,
+  prompt: overflowComparisonQuestion.prompt.tr,
+  options: overflowComparisonQuestion.options.map(({ tr }) => tr),
+  answer: overflowComparisonQuestion.answer,
+  hint: overflowComparisonQuestion.hint.tr,
+  explanation: overflowComparisonQuestion.explanation.tr,
+  guidance: overflowComparisonQuestion.guidance,
+};
 const pulseQuestion = {
   id: springPulseQuestion.id,
   prompt: springPulseQuestion.prompt.tr,
@@ -621,6 +631,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 58. sayfa, basılı 56",
     itemLabel: "28. sorudaki eş hacim bölmeleri, özgün çizim ve değerler",
     figures: dividedFloatsFigures,
+  }],
+  [overflowQuestion.id, {
+    stemRevision: stemRevision(overflowQuestion),
+    helpRevision: helpRevision(overflowQuestion, overflowQuestion.guidance),
+    title: "MEBİ TYT Fizik Tarama Testi 7",
+    pageLabel: "Fiziksel 58. sayfa, basılı 56",
+    itemLabel: "26. sorudaki taşırma ve ağırlık ilişkisi, özgün ölçümler",
+    figures: overflowComparisonFigures,
   }],
   [pulseQuestion.id, {
     stemRevision: stemRevision(pulseQuestion),
