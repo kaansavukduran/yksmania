@@ -196,7 +196,7 @@ const extendedPracticeCounts: Record<string, number> = {
   "yas-problemleri": 16,
   "yuzde-problemleri": 16,
   "kar-zarar-problemleri": 16,
-  "sivilarin-kaldirma-kuvveti": 11,
+  "sivilarin-kaldirma-kuvveti": 13,
   "dalgalara-giris": 11,
   "yay-dalgalari": 13,
 };

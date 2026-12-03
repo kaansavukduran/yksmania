@@ -45,10 +45,15 @@ const rays: Path[] = [
   { y: -1, kind: "straight" },
   { y: -2.3, kind: "straight" },
 ];
+const rayCounts = {
+  straight: rays.filter(({ kind }) => kind === "straight").length,
+  deflect: rays.filter(({ kind }) => kind === "deflect").length,
+  back: rays.filter(({ kind }) => kind === "back").length,
+};
 const rutherford: FigureDef = {
   caption:
-    "Oynat ile alfa taneciklerini altın levhaya gönder. Çoğu sapmadan geçer (atomun büyük kısmı boşluklu), çekirdeğe çok yaklaşan birkaçı büyük açıyla sapar, biri geri döner (pozitif yük ve kütle küçük bir merkezde).",
-  alt: "Soldan sağa giden sekiz alfa izi; ortada dikey altın levha ve levhadaki atomların küçük pozitif çekirdekleri. Altı iz düz geçer, ikisi büyük açıyla sapar, biri geri döner.",
+    "Oynat ile alfa taneciklerinin üç örnek yolunu izle. Çizim düz geçen, büyük açıyla sapan ve geri dönen izleri gösterir. İz sayıları öğretim örneğidir.",
+  alt: `Altın levhaya yönelen ${rays.length} örnek iz. ${rayCounts.straight} iz düz, ${rayCounts.deflect} iz sapıyor, ${rayCounts.back} iz geri dönüyor. Alfa taneciği, artı iki yüklü helyum çekirdeğidir.`,
   param: { label: "Zaman", min: 0, max: 1, step: 0.01, init: 1, once: true, playMs: 5000 },
   draw: (t) => {
     const els: El[] = [];
@@ -56,32 +61,26 @@ const rutherford: FigureDef = {
     els.push(poly([v(FOIL_X - 0.25, -3), v(FOIL_X + 0.25, -3), v(FOIL_X + 0.25, 4.6), v(FOIL_X - 0.25, 4.6)], { tone: "c", fill: "c", thin: true }));
     for (const n of nuclei) els.push(circle(n, 0.75, { tone: "muted", dash: true, thin: true }), circle(n, 0.12, { tone: "a", fill: "a" }));
     els.push(txt(v(FOIL_X, 4.85), "altın levha", "n", { tone: "c", small: true }));
-    els.push(txt(v(0, 4.85), "alfa (α⁺) kaynağı", "ne", { tone: "b", small: true }));
-    let straight = 0;
-    let deflected = 0;
-    let back = 0;
+    els.push(txt(v(0, 4.85), "Alfa · He²⁺", "ne", { tone: "b", small: true }));
+    const p1 = Math.min(1, t * 2);
+    const p2 = Math.max(0, Math.min(1, t * 2 - 1));
     for (const r of rays) {
       const start = v(0, r.y);
       // Path: approach to foil (or nucleus), then exit.
       const hit = r.kind === "straight" ? v(FOIL_X, r.y) : v(FOIL_X - (r.kind === "back" ? 0.3 : 0.15), r.y);
       const end = r.kind === "straight" ? v(11, r.y) : (r.out as V);
-      const p1 = Math.min(1, t * 2);
-      const p2 = Math.max(0, Math.min(1, t * 2 - 1));
       const head = p2 === 0 ? lerp(start, hit, p1) : lerp(hit, end, p2);
       els.push(seg(start, p2 === 0 ? head : hit, { tone: "b", thin: true }));
       if (p2 > 0) els.push(seg(hit, head, { tone: r.kind === "straight" ? "b" : "warn", thin: r.kind === "straight", bold: r.kind !== "straight" }));
       els.push(dot(head, r.kind === "straight" ? "b" : "warn"));
-      if (p2 >= 1) {
-        if (r.kind === "straight") straight++;
-        else if (r.kind === "back") back++;
-        else deflected++;
-      }
     }
+    const { straight, deflect, back } = p2 === 1 ? rayCounts : { straight: 0, deflect: 0, back: 0 };
     return {
       els,
       readout: [
-        `Geçen: ${straight} · büyük sapan: ${deflected} · geri dönen: ${back}`,
+        `Geçen: ${straight} · büyük sapan: ${deflect} · geri dönen: ${back}`,
         "Gözlem: çoğu geçti, azı saptı. Çıkarım: atom büyük ölçüde boşluklu, pozitif yük ve kütle küçük bir çekirdekte.",
+        "Çizimdeki iz sayısı gözlenen yolları tanıtmak için seçildi. Tarihsel deneyde ölçülen bir oranı temsil etmez.",
       ],
     };
   },

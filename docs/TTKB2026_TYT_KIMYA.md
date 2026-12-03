@@ -432,3 +432,9 @@ On çizim, başlıkları ve ilk davranışlarıyla birlikte ders ve Kopya Kağı
 0.564.0 adayı MEBİ fiziksel 23, basılı 21. sayfadaki araçları tanıma işini genişletir. Daha önce çizilmiş altı aracın yanında cam balon, kroze, spatül, ayırma hunisi, huni, sacayak, baget, ispirto ocağı, saat camı, termometre, deney tüpü ve havan ayrı seçilir. Şemalar görevi ve tanıma özelliğini gösterir. Malzeme ve ısıya dayanım ürünün türüne göre değerlendirilir.
 
 Fiziksel 24, basılı 22. sayfadaki üç karşılaştırma yan yana çizilir. Cam balon ve joje boyun çizgisiyle, pipet ve mezür hacimle ilgili işlevleriyle, ayırma hunisi ve büret muslukları benzer olsa da amaçlarıyla ayırt edilir. On iki tekli şekil, üç çift ve iki tablo, ders ve Kopya Kağıdı’nda 320 pikselde klavye ve çevrimdışı açılışla sınandı.
+
+## Rutherford deneyindeki izler
+
+0.565.0 adayı MEBİ fiziksel 25–26, basılı 23–24. sayfalardaki atom modellerini mevcut karşılaştırma çizimleriyle ilişkilendirir. Rutherford çiziminde alfa taneciği He²⁺ olarak etiketlenir. Sekiz temsili izden beşi düz geçer, ikisi büyük açıyla sapar, biri geri döner. Sayaç çizilen izlerden hesaplanır ve gerçek deneydeki oranı belirtmez. Rutherford’un saçılma makalesi 1911 tarihlidir. [Rutherford, 1911](https://www.tandfonline.com/doi/full/10.1080/14786440508637080)
+
+Ders ve ayrı Kopya Kağıdı’nda çizim, alternatif açıklama, klavye ile ilk ve son adım, sayaç ve kayıtların korunması 320 pikselde çevrimdışı doğrulandı. Laboratuvar araçlarının önceki çalışma akışı da geçti.

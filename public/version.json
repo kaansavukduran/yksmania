@@ -1,8 +1,8 @@
 {
-  "version": "0.564.0",
+  "version": "0.565.0",
   "channel": "alpha",
   "notes": {
-    "tr": "On iki laboratuvar aracını biçimiyle tanı. Cam balon ve joje, pipet ve mezür, ayırma hunisi ve büreti yan yana karşılaştır.",
-    "en": "Recognize twelve laboratory instruments by their shapes. Compare three similar instrument pairs side by side in the lesson and summary sheet."
+    "tr": "Rutherford’un saçılma çiziminde helyum çekirdeğinin yükünü ve sekiz örnek izi karşılaştır. Modelin yayımlandığı tarih ile deneysel bulgunun tarihini ayır.",
+    "en": "Inspect the alpha particle charge and eight example traces in Rutherford scattering. Distinguish experimental discoveries from the dates of the published models."
   }
 }

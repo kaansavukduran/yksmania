@@ -1315,6 +1315,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }],
   "atom-modelleri": [{
+    title: "Rutherford: çoğu geçer, azı güçlü sapar",
+    figureTitle: "Rutherford: çoğu geçer, azı güçlü sapar",
+    paragraphs: [
+      "Alfa taneciği iki protonlu, iki nötronlu bir helyum çekirdeğidir ve yükü +2’dir. Üç farklı izin hangi gözlem türünü temsil ettiğini oku. Çizimdeki oranlar, tarihsel deneyin ölçüm tablosu değildir.",
+      "Thomson’un elektronla ilgili deneysel bulgusu 1897, atom modeli önerisi 1904 tarihlidir. Rutherford’un saçılma sonuçlarını yorumlayan makalesi 1911’de yayımlandı. Model yılı ile önceki deneyin yılı farklı olabilir.",
+    ],
+    summary: "Alfa He²⁺. Düz giden, sapan ve geri dönen yolların verdiği bilgiyi ayır. Tarihsel ölçüm oranını örnek çizimden çıkarma.",
+  }, {
     title: "Aynı enerji farkını iki geçiş yolunda karşılaştır",
     figureTitle: "Aynı enerji farkını iki geçiş yolunda karşılaştır",
     paragraphs: [
