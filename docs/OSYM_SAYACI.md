@@ -35,12 +35,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.569.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.570.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
-| TYT Matematik | 269 | 249 | 0 | 20 | 75 |
+| TYT Matematik | 269 | 253 | 0 | 16 | 81 |
 | TYT Geometri | 91 | 89 | 0 | 2 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 21 |
@@ -54,9 +54,22 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.679** | **42** | **124** | **763** |
+| **Toplam** | **1.845** | **1.683** | **42** | **120** | **769** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+
+### 2020–2021 TYT sayma, olasılık ve tarihsel fonksiyon soruları
+
+Altı soru için Temel Matematik cevap sütunu ve fiziksel sayfa karşılaştırıldı. Dört kayıt ilgili TYT dersine doğrudan bağlı. 2020 TYT 13 ve 14, AYT Fonksiyonlar dersinde tarihsel TYT başlığı altında görünür.
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Anahtar sayfası / şık | Ders karşılığı |
+| --- | --- | --- | --- | --- |
+| 2020 / 13 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=27) | 25 | 44 / B | AYT Fonksiyonlar, grafikte tam sayı noktalarını karşılaştırma |
+| 2020 / 14 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=27) | 25 | 44 / A | AYT Fonksiyonlar, bileşkeden değer bulma |
+| 2020 / 29 | [32](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=32) | 30 | 44 / B | Permütasyon, kısıtlı eşleştirmeleri sayma |
+| 2020 / 30 | [32](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=32) | 30 | 44 / B | Olasılık ve Permütasyon, şekilden satır ve sütun koşulu okuma |
+| 2021 / 29 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=34) | 32 | 45 / B | Kombinasyon, tümleyen seçimle eleman sayısı |
+| 2021 / 30 | [35](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=35) | 33 | 45 / E | Olasılık ve Kombinasyon, görseldeki kareleri seçme |
 
 ### 2022–2024 TYT sayma, olasılık ve tarihsel fonksiyon sorusu
 

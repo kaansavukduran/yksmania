@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.569.0 adayı 2022–2024 TYT’den sekiz resmî soru sayfasını doğrular. Yedi doğrudan konu bağı ve bir tarihsel TYT–AYT bağlantısı eklendi. Sırada 2020 ve 2021 TYT Matematik soruları var. [ÖSYM yerleşimleri](../docs/OSYM_SAYACI.md#20222024-tyt-sayma-olasılık-ve-tarihsel-fonksiyon-sorusu)
+- 0.570.0 adayı 2020–2024 TYT’den 14 resmî soru sayfasını doğrular. On bir doğrudan konu bağı ve üç tarihsel TYT–AYT bağlantısı eklendi. Sırada zaman ve takvim konulu problemler var. [ÖSYM yerleşimleri](../docs/OSYM_SAYACI.md#20202021-tyt-sayma-olasılık-ve-tarihsel-fonksiyon-soruları)
 - 0.568.0 adayı sekiz periyodik eğilimi, üç iyonlaşma dizisini ve beş oksit örneğini açar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_KIMYA.md#periyodik-eğilimlerin-yönü-ve-sınırı)
 - 0.551.1 ana dalda GitHub doğrulamasında. 0.500.1 iki canlı web adresinde ve yayımlanan Linux kurulumunda doğrulandı. [0.551.1 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47051603920) · [0.500.1 Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.500.1-alpha.1) · [Cloudflare](https://yksmania.pages.dev/) · [Pages çalışması](https://github.com/kaansavukduran/yksmania/actions/runs/47040869504)
 - Basınç ve Kaldırma Kuvveti paketi ölçüm tablolarını ve çizimleri derse, ayrı Kopya Kağıdı’na ve soru adımlarına bağlar. [Kaynak ve kapsam](../docs/TTKB2026_TYT_FIZIK.md#basınçta-yöntem-ve-bağımsız-prova)
