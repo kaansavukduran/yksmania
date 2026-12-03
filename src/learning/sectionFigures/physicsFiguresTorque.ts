@@ -1,4 +1,5 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { beamLoad, beamSpan, beamWeight, exampleLoadPosition, torqueBeamAt } from "../torqueBeamModel";
 
 /*
  * AYT Fizik · Tork ve denge. Uzunluklar ölçekli, kuvvet ok boyları şematiktir.
@@ -53,19 +54,26 @@ const beam: FigureDef = {
   caption:
     "4 m türdeş çubuk (40 N, ağırlık ortada), uçlarda A ve B destekleri; 60 N yükün konumunu değiştir. A’ya göre tork: 4·R_B = 40·2 + 60·x; düşey denge: R_A + R_B = 100 N. Bilinmeyen desteği eksen seçmek onu yok etmez, bir denkleme erteler.",
   alt: "Yatay çubuk, iki uçta üçgen destek; ortada 40 N ağırlık oku, seçilen konumda 60 N yük oku, desteklerde yukarı tepki okları.",
-  param: { label: "Yük konumu x (A’dan)", min: 0, max: 4, step: 0.5, init: 3, unit: " m" },
+  param: { label: "Yük konumu x (A’dan)", min: 0, max: beamSpan, step: 0.5, init: exampleLoadPosition, unit: " m" },
   draw: (x) => {
-    const K = 1.6, RB = (40 * 2 + 60 * x) / 4, RA = 100 - RB, S = 0.018;
-    const els: El[] = [rect(0, 4 * K, 0, 0.08, "muted"), ...pivot(v(0, -0.08)), ...pivot(v(4 * K, -0.08))];
-    els.push(vec(v(2 * K, 0), v(2 * K, -40 * S), { tone: "c" }), txt(v(2 * K - 0.12, -0.4), "40 N", "w", { small: true, tone: "c" }));
-    els.push(vec(v(x * K, 0.1), v(x * K, 0.1 - 60 * S), { tone: "warn", bold: true }), txt(v(x * K, -60 * S - 0.2), "60 N", "c", { small: true, tone: "warn" }));
+    const model = torqueBeamAt(x);
+    const K = 1.6, { reactionA: RA, reactionB: RB } = model, S = 0.018;
+    const right = beamSpan * K;
+    const center = model.weightPosition * K;
+    const load = model.loadPosition * K;
+    const els: El[] = [rect(0, right, 0, 0.08, "muted"), ...pivot(v(0, -0.08)), ...pivot(v(right, -0.08))];
+    els.push(vec(v(center, 0), v(center, -beamWeight * S), { tone: "c" }), txt(v(center - 0.12, -0.4), `${beamWeight} N`, "w", { small: true, tone: "c" }));
+    els.push(vec(v(load, 0.1), v(load, 0.1 - beamLoad * S), { tone: "warn", bold: true }), txt(v(load, -beamLoad * S - 0.2), `${beamLoad} N`, "c", { small: true, tone: "warn" }));
     els.push(vec(v(0, 0.1), v(0, 0.1 + RA * S), { tone: "a" }), txt(v(-0.15, 0.35), `R_A = ${f2(RA, 1)}`, "w", { small: true, bold: true, tone: "a" }));
-    els.push(vec(v(4 * K, 0.1), v(4 * K, 0.1 + RB * S), { tone: "b" }), txt(v(4 * K + 0.15, 0.35), `R_B = ${f2(RB, 1)}`, "e", { small: true, bold: true, tone: "b" }));
-    els.push(txt(v(-0.35, -0.3), "A", "w", { small: true }), txt(v(4 * K + 0.35, -0.3), "B", "e", { small: true }));
-    els.push(txt(v(-2.2, 1.6), " ", "c"), txt(v(4 * K + 2.2, -1.6), " ", "c"));
+    els.push(vec(v(right, 0.1), v(right, 0.1 + RB * S), { tone: "b" }), txt(v(right + 0.15, 0.35), `R_B = ${f2(RB, 1)}`, "e", { small: true, bold: true, tone: "b" }));
+    els.push(txt(v(-0.35, -0.3), "A", "w", { small: true }), txt(v(right + 0.35, -0.3), "B", "e", { small: true }));
+    els.push(txt(v(-2.2, 1.6), " ", "c"), txt(v(right + 2.2, -1.6), " ", "c"));
     return {
       els,
-      readout: [`x = ${f2(x, 1)} m: R_B = (80 + 60·${f2(x, 1)})/4 = ${f2(RB, 1)} N, R_A = 100 − ${f2(RB, 1)} = ${f2(RA, 1)} N.`, "Kontrol: B’ye göre 4·R_A = 40·2 + 60·(4 − x). Çubuğun kendi ağırlığını unutmak yanlış tepki verir."],
+      readout: [
+        `x = ${f2(x, 1)} m: R_B = (${model.weightMoment} + ${beamLoad}·${f2(x, 1)})/${beamSpan} = ${f2(RB, 1)} N, R_A = ${model.totalWeight} − ${f2(RB, 1)} = ${f2(RA, 1)} N.`,
+        `Kontrol: B’ye göre ${beamSpan}·R_A = ${beamWeight}·${model.weightPosition} + ${beamLoad}·(${beamSpan} − x). Çubuğun kendi ağırlığını unutmak yanlış tepki verir.`,
+      ],
     };
   },
 };

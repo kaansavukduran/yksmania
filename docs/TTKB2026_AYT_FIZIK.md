@@ -116,3 +116,9 @@ Yukarıdaki dört bulgu ilk denetimi kaydeder. Sonraki adayların ders ve Kopya 
 Moment kolunda kuvvetin kesikli etki doğrusu ile eksenden çizilen dik parça ayrı işaretlenir. Üç nicelik etiketi dar ekranda birbirinden ayrıldı. Klavye, 0° ile 180° arasındaki 13 konumu ve şekil yerleşimini açtı. Elektromanyetik dalga çizimi, sıfır olmayan anlık enerji akısının yönünü ve iki alan bileşeninin sıfır olduğu anı ayrı verir. Dalganın yayılma oku ikisinde de aynı yönü gösterir. [Tork Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-371) · [Tarayıcı denetimi](../tests/e2e/ayt-physics-sheet-figures636.spec.ts)
 
 320 piksel, %200 arayüz ve %150 yazıyla 36 etkileşim çevrimdışı açıldı. Kartlar arasında ilerlemek ve figürleri çalıştırmak öğrenci ilerlemesini değiştirmedi.
+
+## Tork sorusunda iki destek ve moment kolları
+
+2026 AYT Fen Bilimleri 4’ün fiziksel 40. ve basılı 38. sayfasında birbirine zıt moment üreten iki dik kuvvet var. Menteşeye uzaklıkları 0,40 m ve 1,20 m. Fiziksel 50’deki A anahtarı 15 N ile eşleşir. Uygulamadaki iki destekli çubuk, eksen seçme ve momentleri toplama becerisi için hazırlanmış ayrı özgün bir sorudur. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=40)
+
+Kök çizimi 4 m açıklığı, 2 m’deki çubuk ağırlığını ve 3 m’deki yükü gösterir. İpucunda A’nın eksen olarak seçilmesi görünür. Üç çözüm adımı iki saat yönü momentini, B’deki ters yön momentini ve toplam kuvveti sırayla açar. Çözüme ait tepki büyüklükleri kökte ve ipucunda gizlidir. 320 pikselde klavye, büyük yazı, yardım kaydı ve çevrimdışı yeniden açma gerçek öğrenci akışında denendi. [Tarayıcı denetimi](../tests/e2e/torque-beam-question638.spec.ts)

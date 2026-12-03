@@ -1,4 +1,5 @@
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
+import { torqueBeamQuestionFigures, torqueBeamQuestionSnapshot, torqueBeamSourceUrl } from "./torqueBeamQuestion";
 import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
 import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
 import { sarcomereQuestionFigures, sarcomereQuestionSnapshot } from "./sarcomerePassageEvidence";
@@ -270,6 +271,7 @@ type FigureBinding = {
   title: string;
   pageLabel: string;
   itemLabel: string;
+  publicUrl?: string;
   figures: {
     figure?: SourceQuestionFigureSpec;
     optionFigures?: readonly SourceQuestionFigureSpec[];
@@ -802,6 +804,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Ortak beceri: A bandını ve sarkomer boyunu ayırmak. Çizim ve öğretim alıştırması özgün.",
     figures: sarcomereQuestionFigures,
   }],
+  [torqueBeamQuestionSnapshot.id, {
+    stemRevision: stemRevision(torqueBeamQuestionSnapshot),
+    helpRevision: "0b7a982e66324b",
+    title: "2026 AYT Fen Bilimleri · Tork",
+    pageLabel: "Fiziksel 40. sayfa, basılı 38, 4. soru",
+    itemLabel: "Ortak beceri: eksen seçimi ve moment dengesi. İki destekli çubuk alıştırması özgün öğretim sorusudur.",
+    publicUrl: torqueBeamSourceUrl,
+    figures: torqueBeamQuestionFigures,
+  }],
   [polysomeQuestionId, {
     stemRevision: stemRevision(polysomeQuestionSnapshot),
     helpRevision: "1b33f6eadd4c18",
@@ -927,6 +938,7 @@ export function questionFigures043(question: QuestionForFigures) {
       title: binding.title,
       pageLabel: binding.pageLabel,
       itemLabel: binding.itemLabel,
+      ...(binding.publicUrl ? { publicUrl: binding.publicUrl } : {}),
     },
     originalExerciseId: question.id,
     figure: binding.figures.figure,
