@@ -17,6 +17,7 @@ export const torqueBeamSourceUrl = "https://dokuman.osym.gov.tr/pdfdokuman/2026/
 
 const model = torqueBeamAt(exampleLoadPosition);
 const scale = 94;
+const forceScale = 1.6;
 const x = (distance: number) => 77 + distance * scale;
 const level = 185;
 
@@ -42,28 +43,31 @@ function measure(end: number, at: number): Segment[] {
     { from: [x(end), at - 6], to: [x(end), at + 6] },
   ];
 }
+const beamAndLoads = [
+  { from: [x(0), level], to: [x(beamSpan), level] } satisfies Segment,
+  ...support(x(0)), ...support(x(beamSpan)),
+  ...verticalArrow(x(model.weightPosition), level - beamWeight * forceScale, level),
+  ...verticalArrow(x(model.loadPosition), level - beamLoad * forceScale, level),
+  ...measure(model.weightPosition, 302),
+  ...measure(model.loadPosition, 373),
+  ...measure(beamSpan, 444),
+];
 const beam: Geometry = {
   kind: "geometry",
   title: "İki destek üzerindeki çubuk ve yük",
   alt: "A ve B destekleri 4 metre arayla. Tepki kuvvetleri yukarı yönlü. A’dan 2 metre ötede çubuğun 40 newton ağırlığı, 3 metre ötede 60 newtonluk yük aşağı yönlüdür.",
-  caption: "Yatay aralıklar ölçekli. Kuvvet okları yönü gösterir.",
+  caption: "Aşağı oklar verilen kuvvetlerle orantılıdır. Tepki okları yönü gösterir.",
   viewBox: [0, 0, 530, 470],
   segments: [
-    { from: [x(0), level], to: [x(beamSpan), level] },
-    ...support(x(0)), ...support(x(beamSpan)),
+    ...beamAndLoads,
     ...verticalArrow(x(0), level, 79),
     ...verticalArrow(x(beamSpan), level, 79),
-    ...verticalArrow(x(model.weightPosition), 79, level),
-    ...verticalArrow(x(model.loadPosition), 135, level),
-    ...measure(model.weightPosition, 302),
-    ...measure(model.loadPosition, 373),
-    ...measure(beamSpan, 444),
   ],
   labels: [
     { at: [x(0), 65], text: "Rₐ", anchor: "middle" },
     { at: [x(beamSpan), 65], text: "Rᵦ", anchor: "middle" },
-    { at: [x(model.weightPosition), 65], text: `${beamWeight} N`, anchor: "middle" },
-    { at: [x(model.loadPosition), 120], text: `${beamLoad} N`, anchor: "middle" },
+    { at: [x(model.weightPosition) - 68, 129], text: `${beamWeight} N`, anchor: "middle" },
+    { at: [x(model.loadPosition) - 22, 72], text: `${beamLoad} N`, anchor: "middle" },
     { at: [x(0), 249], text: "A", anchor: "middle" },
     { at: [x(beamSpan), 249], text: "B", anchor: "middle" },
     { at: [x(model.weightPosition / 2), 288], text: `${model.weightPosition} m`, anchor: "middle" },
@@ -107,8 +111,13 @@ export const torqueBeamQuestionFigures = {
       title: "İki tepki toplam ağırlığı taşır",
       alt: `A’da yukarı ${model.reactionA} ve B’de yukarı ${model.reactionB} newton. Aşağı toplam ${model.totalWeight} newton. Kuvvetler dengede.`,
       caption: `${model.reactionA} N + ${model.reactionB} N = ${beamWeight} N + ${beamLoad} N.`,
+      segments: [
+        ...beamAndLoads,
+        ...verticalArrow(x(0), level, level - model.reactionA * forceScale),
+        ...verticalArrow(x(beamSpan), level, level - model.reactionB * forceScale),
+      ],
       labels: beam.labels!.map(label => label.text === "Rₐ"
-        ? { ...label, text: `${model.reactionA} N` }
+        ? { ...label, at: [x(0), 114], text: `${model.reactionA} N` }
         : label.text === "Rᵦ" ? { ...label, text: `${model.reactionB} N` } : label),
     },
   ],
