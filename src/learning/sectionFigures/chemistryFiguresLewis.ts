@@ -1,6 +1,7 @@
+import { covalentSourcePairsTitle, mebiCovalentStructures } from "../mebiCovalentPairs";
 import { ball, lerp, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitle, waterLewisStep } from "../lewisBudgetMethods";
-import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep } from "../lewisDiatomic";
+import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep, type DiatomicStructure } from "../lewisDiatomic";
 import { berylliumLewisStep, mebiLewisSymbols, mebiLewisSymbolsTitle, octetBoundaryCount, octetBoundaryExamples, octetBoundsTitle } from "../lewisOctetBounds";
 import { ionicLewisFinalTitle, ionicLewisTransferTitle, ionicTransferCounts } from "../mebiIonicLewisTransfer";
 import { naclCellTitle, naclShareTitle } from "../mebiNaClCell";
@@ -267,8 +268,7 @@ const countComparison: FigureDef = {
   },
 };
 
-function diatomicLewis(index: number) {
-  const structure = diatomicStructures[index];
+function diatomicLewis(structure: DiatomicStructure) {
   const { label, left, right, charge, order } = structure;
   const { budget, shared, leftPairs, rightPairs } = diatomicElectronBudget(structure);
   const a = v(-0.8, 0), b = v(0.8, 0);
@@ -300,10 +300,28 @@ const compareDiatomic: FigureDef = {
   ][index]] })),
   draw: (_value, _step, pick = -1) => {
     const selected = pick < 0 ? 1 : pick;
-    const frame = diatomicLewis(selected);
+    const frame = diatomicLewis(diatomicStructures[selected]);
     frame.els.push(...diatomicStructures.map(({ label }, index) =>
       txt(v(-1.65 + 1.1 * index, -1.3), label, "c", { bold: index === selected, tone: index === selected ? "a" : "ink", pick: index })));
     return frame;
+  },
+};
+
+export const mebiCovalentPairsFigure: FigureDef = {
+  caption: "H ve Cl’nin tek noktalarını izle. Ortak çift bir çizgiye dönüşür. Sonraki üç türde tek, çift ve üçlü bağı karşılaştır.",
+  alt: "Birinci adımda ayrı H ve Cl Lewis sembolleri. Sonraki adımlarda HCl, F₂, O₂ ve N₂’nin çizgileri ve yalnız elektron çiftleri.",
+  steps: ["Ayrı H ve Cl", ...mebiCovalentStructures.map(({ label }) => label)],
+  draw: (_value, step) => {
+    if (step > 0) return diatomicLewis(mebiCovalentStructures[step - 1]);
+    const hydrogen = v(-1.25, 0), chlorine = v(1.25, 0);
+    return {
+      els: [
+        atom(hydrogen, "H"), ...dots(hydrogen, 0, 1, "b"), atom(chlorine, "Cl"), ...dots(chlorine, 180, 1, "b"),
+        ...[0, 90, 270].flatMap((angle) => dots(chlorine, angle, 2)),
+        txt(v(0, 0), "+", "c"), txt(v(0, -0.87), "Ayrı atomlar", "c", { small: true }),
+      ],
+      readout: ["H bir, Cl yedi değerlik elektronu getirir. Birer tek elektron ortak çifti kurar."],
+    };
   },
 };
 
@@ -352,6 +370,7 @@ const ionicTransfer: FigureDef = {
 };
 
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
+  "kovalent-bag-polar-apolar": { [covalentSourcePairsTitle]: mebiCovalentPairsFigure },
   "iyonik-bag-ve-guclu-etkilesimler": {
     [ionicLewisTransferTitle]: ionicTransfer,
     [naclCellTitle]: naclLatticeFigure,
@@ -377,7 +396,7 @@ export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = 
     [peroxideLewisStep]: {
       caption: "İki oksijen de üç yalnız çift taşır. Toplam yük, köşeli ayracın dışında 2− olarak görünür.",
       alt: "Peroksit iyonunda tek O–O bağı, altı yalnız elektron çifti ve toplam iki eksi yük.",
-      draw: () => diatomicLewis(3),
+      draw: () => diatomicLewis(diatomicStructures[3]),
     },
     [berylliumLewisStep]: {
       caption: "İki Be–H bağı toplam dört elektron kullanır. Her H çevresinde iki elektron bulunur.",

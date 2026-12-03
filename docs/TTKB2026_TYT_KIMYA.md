@@ -194,3 +194,9 @@ Dört satırlı tablo süreci ve amacı ayrı tutar. LPG’nin propan ve bütan 
 0.525.0 adayı MEBİ fiziksel 48, basılı 46. sayfadaki dört sınıfı gerçek örneklerle karşılaştırır. Halit iyonik, elmas kovalent ağ, sakkaroz moleküler, altın metalik kristal örneğidir. Kaya tuzu ve küp şekerin köşeli görünmesi aynı tür kristal oldukları anlamına gelmez. Çözümlü örnek dış biçimi ve tanecik düzeyindeki kanıtı ayrı adımlarda ele alır.
 
 Fotoğraflar kadrajları korunarak 560 piksel genişliğe ve WebP biçimine dönüştürüldü. Her fotoğrafın yazarı, özgün kaydı ve CC BY-SA 4.0 lisansı kendi bölümünde yer alır. Ders ve Kopya Kağıdı’nda dört görsel çevrimdışı açıldı. Büyütme, Escape ve odağın geri dönmesi klavyeyle sınandı. [Halit](https://commons.wikimedia.org/w/index.php?title=File:Halite-rock-salt-inowroclaw-poland.jpg&oldid=955511610) · [Elmas](https://commons.wikimedia.org/w/index.php?title=File:Assortment_of_diamonds.jpg&oldid=984477792) · [Şeker](https://commons.wikimedia.org/w/index.php?title=File:W%C3%BCrfelzucker_--_2018_--_3564.jpg&oldid=1308933354) · [Altın](https://commons.wikimedia.org/w/index.php?title=File:Gold_Nugget.jpg&oldid=1275107163)
+
+## HCl, F₂, O₂ ve N₂’de ortak elektronlar
+
+0.526.0 adayı MEBİ fiziksel 40, basılı 38. sayfada H ile Cl’nin ayrı noktalarından bağ oluşumuna geçer. HCl’de bir ortak çift ve Cl’de üç yalnız çift sayılır. F₂, O₂ ve N₂’nin bir, iki ve üç bağ çizgisi kendi elektron bütçesinden üretilir. F₂’de toplam 14, O₂’de 12, N₂’de 10 değerlik elektronu vardır.
+
+Tablo bağ çifti sayısıyla elektronların hangi uca çekildiğini ayrı gösterir. Ders ve Kopya Kağıdı’nda çizimler klavyeyle çevrimdışı değiştirildi. O₂–peroksit karşılaştırması ve Maddenin Hâlleri’nin önceki üç çizimi aynı tarayıcı çalışmasında yeniden sınandı. Üç hâl çizimi standart figür kaydında kendi bölüm ve çözüm başlıklarına bağlıdır.

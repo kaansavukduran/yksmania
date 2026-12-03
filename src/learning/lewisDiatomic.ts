@@ -1,7 +1,15 @@
 import type { WorkedExample } from "./guides/types";
 
-type Atom = "H" | "N" | "O";
-const valence: Record<Atom, number> = { H: 1, N: 5, O: 6 };
+type Atom = "H" | "N" | "O" | "F" | "Cl";
+const valence: Record<Atom, number> = { H: 1, N: 5, O: 6, F: 7, Cl: 7 };
+
+export interface DiatomicStructure {
+  label: string;
+  left: Atom;
+  right: Atom;
+  charge: -2 | -1 | 0;
+  order: 1 | 2 | 3;
+}
 
 export const lewisDiatomicTitle = "Azot, oksijen ve oksijenli iyonların Lewis çizimi";
 export const peroxideLewisStep = "Peroksitin O–O bağı ve altı yalnız çifti";
@@ -13,12 +21,12 @@ export const diatomicStructures = [
   { label: "O₂²⁻", left: "O", right: "O", charge: -2, order: 1 },
 ] as const;
 
-export function diatomicElectronBudget({ left, right, charge, order }: (typeof diatomicStructures)[number]) {
+export function diatomicElectronBudget({ left, right, charge, order }: DiatomicStructure) {
   return {
     budget: valence[left] + valence[right] - charge,
     shared: 2 * order,
     leftPairs: (left === "H" ? 1 : 4) - order,
-    rightPairs: 4 - order,
+    rightPairs: (right === "H" ? 1 : 4) - order,
   };
 }
 

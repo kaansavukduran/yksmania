@@ -197,6 +197,7 @@ import { mebiAirSupplements } from "./mebiAirDistillation";
 import { phaseParticleSupplement } from "./mebiPhysicalStates";
 import { phaseApplicationsSupplement } from "./mebiPhaseApplications";
 import { crystalPhotoSupplements } from "./mebiCrystalSamples";
+import { covalentSourcePairsSupplement } from "./mebiCovalentPairs";
 
 interface TheorySupplement {
   title: string;
@@ -520,7 +521,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: bondFamiliesTable,
     appendSection: true,
     examples: [bondFamiliesExample],
-  }],
+  }, covalentSourcePairsSupplement],
   "hucre-zarinda-madde-alisverisleri": [...depth212Supplements["hucre-zarinda-madde-alisverisleri"], {
     title: comparableTransportTitle,
     figureTitle: comparableTransportTitle,

@@ -429,6 +429,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "katilar-viskozite") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 48, basılı 46. sayfadaki iyonik, kovalent ağ, moleküler ve metalik kristal örnekleri dört lisanslı gerçek fotoğrafla karşılaştırıldı. Görünür biçim ile iç bağlanma ayrıca açıklanır.` };
   }
+  if (guide?.id === "kovalent-bag-polar-apolar") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 40, basılı 38. sayfadaki H ve Cl noktalarının ortaklaşması ile F₂, O₂ ve N₂’nin tek, çift ve üçlü bağ çizimleri ayrı adımlara bağlandı.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

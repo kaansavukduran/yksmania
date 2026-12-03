@@ -611,6 +611,13 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   depthFigures234,
   depthFigures235,
   depthFigures236,
+  {
+    "maddenin-halleri": {
+      [airDistillationTitle]: mebiAirDistillationFigure,
+      [particleStatesTitle]: mebiPhysicalStatesFigure,
+      [phaseApplicationsTitle]: mebiPhaseApplicationsFigure,
+    },
+  },
 ];
 export const sectionFigures: Record<string, Record<string, FigureDef>> = {};
 for (const pack of figurePacks)
@@ -647,7 +654,6 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
 
 const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
-  "maddenin-halleri": { [airDistillationTitle]: mebiAirDistillationFigure, [particleStatesTitle]: mebiPhysicalStatesFigure, [phaseApplicationsTitle]: mebiPhaseApplicationsFigure },
 };
 
 export function sectionFigureDefinition(guideId: string, title: string) {

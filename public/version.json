@@ -1,8 +1,8 @@
 {
-  "version": "0.525.0",
+  "version": "0.526.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Halit, elmas, şeker ve altını gerçek fotoğraflarında incele. Dış görünüşü, kristali bir arada tutan taneciklerden ayır.",
-    "en": "Inspect halite, diamond, sugar, and gold in authentic photos, then distinguish appearance from crystal bonding."
+    "tr": "H ve Cl’nin elektronlarını ortak çiftte topla. F₂, O₂ ve N₂’nin tek, çift ve üçlü bağlarını nokta sayısıyla karşılaştır.",
+    "en": "Trace the shared pair in HCl, then count the points and single, double, and triple bonds in F₂, O₂, and N₂."
   }
 }
