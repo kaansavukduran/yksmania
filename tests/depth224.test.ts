@@ -1,4 +1,5 @@
 import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
+import { landWaterPollutionExample } from "../src/learning/mebiLandWaterPollution";
 import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
 import { conservationExample } from "../src/learning/mebiWaterConservation";
 import { waterStockExample } from "../src/learning/mebiWaterStock";
@@ -19,7 +20,7 @@ import {
 
 const sourceExamples: Partial<Record<string, readonly (typeof acidDepositionExample)[]>> = {
   "su-hayat-cevre": [waterStockExample, conservationExample, waterHardnessExample],
-  "doga-ve-kimya": [acidDepositionExample],
+  "doga-ve-kimya": [acidDepositionExample, landWaterPollutionExample],
 };
 
 const added = [

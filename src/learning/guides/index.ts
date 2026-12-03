@@ -1,4 +1,5 @@
 import { acidDepositionExample, acidDepositionTable, acidDepositionTitle } from "../mebiAcidDeposition";
+import { landWaterPollutionExample, landWaterPollutionTable, landWaterPollutionTitle } from "../mebiLandWaterPollution";
 import { waterHardnessExample, waterHardnessTable, waterHardnessTitle } from "../mebiWaterHardness";
 import { conservationExample, conservationTable, waterConservationTitle } from "../mebiWaterConservation";
 import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
@@ -577,16 +578,27 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "doga-ve-kimya") {
     return {
       ...guide,
-      sections: guide.sections.map((section) => section.title === acidDepositionTitle ? {
-        ...section,
-        figureTitle: acidDepositionTitle,
-        table: acidDepositionTable,
-        paragraphs: [...section.paragraphs,
-          "SO₂’den sülfata, NOₓ’ten nitrata giden yolları ayrı seç. Yağış, sis veya karla taşınma ıslak birikimdir. Gaz ve parçacıklar yağış olmadan da yüzeye ulaşabilir. Çözünmüş CO₂ nedeniyle temiz yağışta bile pH yaklaşık 5,6 olabilir.",
-        ],
-      } : section),
-      examples: [...guide.examples, acidDepositionExample],
-      source: `${guide.source} MEBİ fiziksel 58, basılı 56. sayfadaki SO₂ ve NOₓ yolları EPA’nın atmosferde dönüşüm, ıslak ve kuru birikim ayrımıyla karşılaştırıldı.`,
+      sections: guide.sections.map((section) => {
+        if (section.title === acidDepositionTitle) return {
+          ...section,
+          figureTitle: acidDepositionTitle,
+          table: acidDepositionTable,
+          paragraphs: [...section.paragraphs,
+            "SO₂’den sülfata, NOₓ’ten nitrata giden yolları ayrı seç. Yağış, sis veya karla taşınma ıslak birikimdir. Gaz ve parçacıklar yağış olmadan da yüzeye ulaşabilir. Çözünmüş CO₂ nedeniyle temiz yağışta bile pH yaklaşık 5,6 olabilir.",
+          ],
+        };
+        if (section.title === landWaterPollutionTitle) return {
+          ...section,
+          figureTitle: landWaterPollutionTitle,
+          table: landWaterPollutionTable,
+          paragraphs: [...section.paragraphs,
+            "Atığı, taşınma yolunu ve ulaştığı ortamı eşleştir. Aynı derede görünür plastik parçaları ve çözünmüş fosfat bulunabilir. Örneğin bazı gübreler ve deterjanlar fosfat girdisine katkı yapar. Fosfatın kaynağı ve derişimi, plastik parça sayısından ayrı ölçülür.",
+          ],
+        };
+        return section;
+      }),
+      examples: [...guide.examples, acidDepositionExample, landWaterPollutionExample],
+      source: `${guide.source} MEBİ fiziksel 58, basılı 56. sayfadaki SO₂ ve NOₓ yolları EPA’nın atmosferde dönüşüm, ıslak ve kuru birikim ayrımıyla karşılaştırıldı. Fiziksel 59, basılı 57. sayfadaki altı su ve toprak kirleticisi, örnek taşınma yollarına ve önleme bağlandı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

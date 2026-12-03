@@ -272,3 +272,9 @@ Varsayımsal ve sabit 50 mL/dk kaçak debisi bir günde 72 L kayıp verir. Öğr
 0.538.0 adayı MEBİ fiziksel 58, basılı 56. sayfadaki şemayı üç adımda açar. Kükürt dioksit ve azot oksitler atmosferde farklı tepkimelerle sülfürik asit ve nitrik asit içeren bileşiklere yol açabilir. Bulut ve yağışla taşınan ıslak birikim ile gaz veya parçacıkların yüzeye ulaştığı kuru birikim ayrı gösterilir. Normal yağmurun yaklaşık pH 5,6 değeri çözünmüş karbon dioksit ve karbonik asitle açıklanır. [EPA asit birikimi](https://www.epa.gov/acidrain/what-acid-rain)
 
 Çözümlü örnekte bir tesisin kükürt dioksit salımı düşüyor ve azot oksit salımı sürüyor. Öğrenci şemadan açık kalan yolu ayırır. Üç adımlı çizim, tablo ve önceki su sertliği modeli 320 pikselde, klavyeyle ve çevrimdışı sınandı. Sıradaki fiziksel 59, basılı 57. sayfada su ve toprak kirleticilerinin taşınma yolları var.
+
+## Su ve toprakta altı taşınma yolu
+
+0.539.0 adayı MEBİ fiziksel 59, basılı 57. sayfanın altı kirletici grubunu taşınma yolu ve ulaştığı ortamla ilişkilendirir. Çizim ve HTML tablo ortak veri kullanır. Plastik parça, fosfat girdisi, atık yağ, metal iyonu, atık pil ve tesis atığı sırayla seçilir. Fosfat girdisi ve oksijen ilişkisi ayrı göl modeline bağlıdır. Pillerin içeriği ve toplama yolu türüne göre değerlendirilir. [EPA besin kirliliği kaynakları](https://www.epa.gov/nutrientpollution/sources-and-solutions) · [EPA atık piller](https://www.epa.gov/recycle/used-household-batteries)
+
+Çözümlü örnek, ızgarada tutulan plastik parçayı aynı ızgaradan geçebilen çözünmüş fosfattan ayırır. Altı görsel adım ve tablo ders ile ayrı Kopya Kağıdı’nda 320 pikselde, klavyeyle ve çevrimdışı sınandı. Fiziksel 59’daki atmosferin işlevleri ve fiziksel 60, basılı 58. sayfadaki önleme seçenekleri sıradaki pakette ele alınır.
