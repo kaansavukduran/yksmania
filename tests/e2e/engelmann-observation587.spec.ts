@@ -22,7 +22,7 @@ test("compares the three Engelmann light bands offline in the lesson and separat
     const scope = `${section} figure[data-section-figure="Engelmann gözleminde ışık bandını ve oksijen işaretini ayır"]`;
     const model = page.locator(scope);
     await expect(model.getByRole("img")).toHaveAccessibleName(/yeşil bölgede seyrek/);
-    await expect(model).toContainText("Sayıları ölçüm verisi değildir.");
+    await expect(model).toContainText("Noktalar, bakterilerin seyrek ve yoğun olduğu bölgeleri temsilen gösterir.");
     const next = model.getByRole("button", { name: "İleri", exact: true });
     await expect(model).toContainText("Mavi-mor bölgede toplanma belirgin");
     await next.press("Enter");

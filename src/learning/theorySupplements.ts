@@ -241,6 +241,7 @@ import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matc
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
+import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
@@ -1152,6 +1153,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bir eğride aynı ışık koşulundaki iki sıcaklığı seç. İki eğriyi karşılaştırırken sıcaklığı sabit tut.",
     appendSection: true,
     examples: [photosynthesisTemperatureExample],
+  }, {
+    title: carbonSupplyTitle,
+    figureTitle: carbonSupplyTitle,
+    paragraphs: [
+      "Fotosentez sırasında karbon, CO₂’den organik maddelere geçer. Diğer koşullar sabitken düşük CO₂ düzeyinde artan CO₂, fotosentez hızını artırabilir.",
+      "Modelde yükselen çizginin yataylaştığı yere kadar CO₂ artışı hızda değişim oluşturuyor. Yatay aralıkta başka bir etken sınırlıyor olabilir. Hangi etken olduğunu belirlemek için her seferinde tek koşulu değiştir.",
+    ],
+    summary: "Önce yükselen aralıktaki iki noktayı karşılaştır. Yatay aralıkta düşey değer aynı kalır. Eksenler örnek göreli değerler taşır.",
+    appendSection: true,
+    examples: [carbonSupplyExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",

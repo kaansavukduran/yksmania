@@ -7,7 +7,7 @@ const positions = [95, 266, 437];
 const dots = [[-44, -42], [12, 42], [-16, -46], [0, -24], [18, -44], [40, -33], [-30, 37], [-26, -29], [35, 38]];
 
 export const spectrumObservationFigure = mk({
-  caption: "Bir bandı seç ve ipliksi algin çevresindeki dağılımı incele. Noktalar bakterileri temsil eder. Sayıları ölçüm verisi değildir.",
+  caption: "Bir bandı seç ve ipliksi algin çevresindeki dağılımı incele. Noktalar, bakterilerin seyrek ve yoğun olduğu bölgeleri temsilen gösterir.",
   alt: "Yatay bir alg ipliği mavi-mor, yeşil ve kırmızı olarak etiketlenmiş üç banttan geçer. Etrafındaki bakteri işaretleri yeşil bölgede seyrek, diğer iki bölgede daha sık yer alır.",
   steps: observationBands.map(({ label }) => label),
   h: 245,

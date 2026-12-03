@@ -37,6 +37,8 @@ import { sensorRightTriangleTitle } from "../sensorRightTriangle";
 import { sensorRightTriangleFigure } from "./sensorRightTriangleFigure";
 import { triangleAreaBandsTitle } from "../triangleAreaBands";
 import { triangleAreaBandsFigure } from "./triangleAreaBandsFigure";
+import { carbonSupplyTitle } from "../photosynthesisCarbonSupply";
+import { carbonSupplyFigure } from "./photosynthesisCarbonSupplyFigure";
 import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
 import { photosynthesisTemperatureFigure } from "./photosynthesisTemperatureFigure";
 import { spectrumObservationTitle } from "../engelmannObservation";
@@ -637,7 +639,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
-  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure } },
+  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },
