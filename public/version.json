@@ -1,8 +1,8 @@
 {
-  "version": "0.548.0",
+  "version": "0.549.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kimyasal ve bitkisel göstergelerin renklerini karşılaştır. pH örnekleri ve metal sınıfları derste ve Kopya Kağıdı’nda.",
-    "en": "Compare chemical and plant indicator colors. Read pH examples and metal classifications in the lesson and cheat sheet."
+    "tr": "Asit birikiminin dört etkisini incele. Ürün etiketlerini, hareketli iyonları ve beş yaygın tuzu karşılaştır.",
+    "en": "Explore four effects of acid deposition. Compare product labels, mobile ions and five common salts."
   }
 }

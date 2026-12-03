@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { acidRainEffectsTitle } from "./mebiAcidRainAndSalts";
 import { aqueousParticlesTitle } from "./mebiAqueousParticles";
 import { comparedSolutionsTitle } from "./mebiComparedSolutions";
 import { brineThresholdTitle } from "./mebiWaterComparisons";
@@ -172,6 +173,10 @@ export const academyTytSolutionsAcids = [
     ],
     method: "Kireç taşı CaCO₃, sönmemiş kireç CaO, sönmüş kireç Ca(OH)₂ olarak modellenir. Kalsiyum karbonat ısıtılınca CaO ve CO₂ oluşturabilir. CaO suyla tepkimeye girince Ca(OH)₂ oluşur.",
     activity: { figureTitle: "Kirecin üç ayrı adı", instructions: "Üç türü sırayla seç. Hangi okta gaz ayrıldığını, hangi okta suyun girdi olduğunu oku." },
+    relatedActivity: {
+      figureTitle: acidRainEffectsTitle,
+      instructions: "Arşivdeki taş eserden göle geç. Temas yolunun ve etkinin nasıl değiştiğini söyle.",
+    },
     example: { question: "CaCO₃ → CaO + CO₂ denkleminde katı ürünün yaygın adı nedir?", steps: ["Katı ürün CaO’dur. CO₂ gazdır.", "CaO sönmemiş kireçtir."] },
     challenge: {
       title: "İkinci Arşiv Kartı",

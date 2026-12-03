@@ -134,6 +134,7 @@ import { chemistryFiguresNeutralization } from "./chemistryFiguresNeutralization
 import { chemistryFiguresAcidBasics } from "./chemistryFiguresAcidBasics";
 import { chemistryFiguresAcidMetals } from "./chemistryFiguresAcidMetals";
 import { chemistryFiguresDailyAcids } from "./chemistryFiguresDailyAcids";
+import { mebiAcidRainAndSaltFigures } from "./mebiAcidRainAndSaltFigures";
 import { chemistryFiguresBalancing } from "./chemistryFiguresBalancing";
 import { chemistryFiguresReactionTypes } from "./chemistryFiguresReactionTypes";
 import { chemistryFiguresStoichPath } from "./chemistryFiguresStoichPath";
@@ -433,6 +434,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   chemistryFiguresAcidBasics,
   chemistryFiguresAcidMetals,
   chemistryFiguresDailyAcids,
+  mebiAcidRainAndSaltFigures,
   chemistryFiguresBalancing,
   chemistryFiguresReactionTypes,
   chemistryFiguresStoichPath,

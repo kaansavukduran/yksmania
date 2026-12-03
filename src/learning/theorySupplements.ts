@@ -209,6 +209,8 @@ import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitl
 import { brineThresholdTable, brineThresholdTitle, pureWaterPhaseEnergySupplement, waterConductivityTable, waterConductivityTitle } from "./mebiWaterComparisons";
 import { membraneSeparationExample, membraneSeparationTitle, metalMeltingTable, metalMeltingTitle, separationFamiliesTable, separationFamiliesTitle } from "./mebiSeparationMethods";
 import { acidMetalReadingTable, acidMetalReadingTitle, dailyPhTable, dailyPhTitle, indicatorReadingTable, indicatorReadingTitle, naturalIndicatorTitle } from "./mebiIndicatorReadings";
+import { acidDepositionTable, acidDepositionTitle } from "./mebiAcidDeposition";
+import { acidRainEffectExample, acidRainEffectsTable, acidRainEffectsTitle, cleanerLabelSafetyTitle, cleanerSafetyTable, dailyAcidContextTable, dailyAcidContextTitle, saltIonMotionTitle, saltUsesTable, saltUsesTitle } from "./mebiAcidRainAndSalts";
 
 interface TheorySupplement {
   title: string;
@@ -511,6 +513,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Tablo, belirli örneklere ait kaynak değerlerini karşılaştırır. Bazı ürünler farklı bileşimde satılır. Tablodaki sayıyı her ürüne aynı pH etiketi olarak uygulama."],
     summary: "Örnek pH’ları değerlendirirken bileşim, sıcaklık ve derişimi dikkate al.",
     table: dailyPhTable,
+  }, {
+    title: "Tuz: kristal ve çözelti farklı gösterilir",
+    figureTitle: saltIonMotionTitle,
+    paragraphs: ["Üç durumdaki yük taşıyıcılarını karşılaştır. Çözeltide maddenin gerçekten çözünüp iyon verebilmesi önemlidir. NaCl gibi yaygın tuzlar oda koşullarında kristaldir. Fiziksel özellikleri bileşiğe göre değişir."],
+    summary: "Kristalde iyonlar örgüde kalır. Eriyikte veya tuz yeterince çözündüğünde hareketli iyonlar akım taşıyabilir.",
+  }, {
+    title: "Tanıdık tuzları karıştırma",
+    figureTitle: saltUsesTitle,
+    paragraphs: ["Beş örneği formül, günlük ad ve sulu davranışla karşılaştır. Kalsiyum karbonat az çözünür. CaCO₃’ün asitle CO₂ oluşturması ile ısıtıldığında CaO ve CO₂’ye dönüşmesi farklı süreçlerdir."],
+    summary: "Yemek sodası ve çamaşır sodası farklı tuzlardır. Kireç taşının az çözünmesi bir pH değeri vermez.",
+    table: saltUsesTable,
   }, ...depth216Supplements["asit-baz-tuz-ozellikleri"]],
   "asit-baz-metaller": [{
     title: acidMetalReadingTitle,
@@ -519,6 +532,31 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Gazın görülmesi tek başına metal sınıfını veya gaz türünü belirlemez. Soruda verilen ortamı ve gözlemi beraber değerlendir.",
     table: acidMetalReadingTable,
   }, ...depth216Supplements["asit-baz-metaller"]],
+  "hayatimizda-asit-baz": [{
+    title: dailyAcidContextTitle,
+    paragraphs: ["Örneklerde ürünün içeriğiyle kullanım bağlamını beraber oku. Doğal folat ile zenginleştirmede kullanılan folik asidi ayır."],
+    summary: "İçeceğin gazlı olması şeker miktarını göstermez. NaOH’nin bir üretimde kullanılması, son ürünün saf NaOH olduğu anlamına gelmez.",
+    table: dailyAcidContextTable,
+  }, {
+    title: "Doğal yağmur ve ek asit yükü",
+    figureTitle: acidDepositionTitle,
+    paragraphs: ["Çizim, ıslak ve kuru birikim yollarını ayrı gösterir. Kaynağın gaz etiketli asit ürünleri burada suyla ilişkili damla ve birikim süreçleri olarak okunur."],
+    summary: "CO₂ arka plan asitliğine, SOₓ ve NOₓ dönüşümleri ilave asit birikimine katkı verebilir.",
+    table: acidDepositionTable,
+  }, {
+    title: "Kaynak ile etkilenen yer ayrı olabilir",
+    figureTitle: acidRainEffectsTitle,
+    paragraphs: ["Aynı asit yükü taşa temas edebilir, toprağa sızabilir veya suya taşınabilir. Havza ve yüzeyin asidi tamponlama kapasitesi sonucu değiştirir."],
+    summary: "Asit birikiminin etkisi, temas yolu ve alıcının bileşimine bağlıdır. Toprak, orman, taş eser ve suyu ayrı düşün.",
+    table: acidRainEffectsTable,
+    examples: [acidRainEffectExample],
+  }, {
+    title: "Birlikte kullanmak nötrlemek değildir",
+    figureTitle: cleanerLabelSafetyTitle,
+    paragraphs: ["Temizlik ürününün etiketini, uygun yüzeyi ve saklama koşullarını kontrol et. Ürünleri ayrı tut. Bazı kimyasallar boru ve yüzeylere zarar verebilir veya giderden su ortamına taşınabilir."],
+    summary: "Çamaşır suyunu başka temizlik ürünü veya dezenfektanla karıştırma. Ürün etiketi, güvenli saklama ve atık adımlarını gösterir.",
+    table: cleanerSafetyTable,
+  }, ...depth216Supplements["hayatimizda-asit-baz"]],
   ...depth217Supplements,
   ...depth218Supplements,
   ...depth219Supplements,
