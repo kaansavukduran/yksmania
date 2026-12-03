@@ -28,6 +28,11 @@ export type SimilarOffer =
 type Panel = { title: string; paragraphs: string[] };
 const STEP_TOPIC = [" · soru ne istiyor, temel kavramlar", " · verilenler ve yöntem seçimi"];
 
+function firstSolutionLevel(level: number, panelCount: number) {
+  if (panelCount < 2) return panelCount + 1;
+  return level < 2 ? level + 1 : level;
+}
+
 /*
  * Two ways to use this component:
  * - Raw (no `onSteps`): the historical progressive help. Each level opens the
@@ -63,8 +68,8 @@ export function QuestionHelp({
   reviewed?: boolean;
   /** The step-by-step panel is open; only offered when the caller holds that state. */
   steps?: boolean;
-  /** The panel opens once the requested level is available. */
-  onSteps?: (open: boolean, requiredLevel?: number) => void;
+  /** Opens (true) or collapses (false) the step-by-step panel. */
+  onSteps?: (open: boolean) => void;
   /** The learner closed the full solution to try a similar item alone. */
   hidden?: boolean;
   onHidden?: (hidden: boolean) => void;
@@ -179,8 +184,8 @@ export function QuestionHelp({
     }
     // Opening is help. A card without a guide has no steps: its existing
     // explanation is the whole panel. After the hint, open the next step.
-    const target = !stepped ? total : level === 0 ? 1 : level === 1 ? 2 : level;
-    onSteps(true, target);
+    const target = firstSolutionLevel(level, panels.length);
+    onSteps(true);
     if (target > level) onLevel(target);
   };
   const retry = onHidden && (
@@ -643,8 +648,8 @@ export function GuidedQuestionHelp(
         }}
         polish
         steps={open}
-        onSteps={(next, requiredLevel = level) => {
-          if (next) set({ open: true, openAt: requiredLevel, shown: undefined, hidden: false });
+        onSteps={(next) => {
+          if (next) set({ open: true, openAt: firstSolutionLevel(level, panels.length), shown: undefined, hidden: false });
           else set({ open: false, closedAt: level, playing: false });
         }}
         hidden={current.hidden}
