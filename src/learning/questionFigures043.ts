@@ -1,3 +1,4 @@
+import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
 import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
 import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
 import { sarcomereQuestionFigures, sarcomereQuestionSnapshot } from "./sarcomerePassageEvidence";
@@ -800,6 +801,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 46. sayfa, basılı 44, 28. soru",
     itemLabel: "Ortak beceri: A bandını ve sarkomer boyunu ayırmak. Çizim ve öğretim alıştırması özgün.",
     figures: sarcomereQuestionFigures,
+  }],
+  [polysomeQuestionId, {
+    stemRevision: stemRevision(polysomeQuestionSnapshot),
+    helpRevision: "1b33f6eadd4c18",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 2",
+    pageLabel: "Fiziksel 44. sayfa, basılı 164",
+    itemLabel: "Bir mRNA üzerinde ayrı polipeptit zincirleri. Üç ribozomlu öğretim sorusu ve çizim özgündür.",
+    figures: polysomeQuestionFigures,
   }],
   [spinalRootQuestionId, {
     stemRevision: "0f490e03d49c38",

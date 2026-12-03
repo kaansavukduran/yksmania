@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.627–0.629 adayları
+
+- 0.627’de karşılıklı 3′ ve 5′ uçlar, aynı antikodonun iki yazımını gösterir. 0.628’de eylemin aynı kaldığı iki metinde niyet kanıtı karşılaştırılır. 0.629’da mevcut polizom kartının kök, ipucu ve üç çözüm görseli ayrıldı. Üç çevrimdışı tarayıcı akışı geçti. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Din Kültürü](../docs/TTKB2026_TYT_DIN_KULTURU.md)
+
 ## 3 Aralık 2026 · 0.616–0.625 adayları
 
 | Aday | İçerik ve kabul |

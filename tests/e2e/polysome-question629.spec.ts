@@ -1,0 +1,56 @@
+import { expect, test } from "@playwright/test";
+import { polysomeQuestionFigures, polysomeQuestionId } from "../../src/learning/polysomeQuestion";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test("shows three preserved polysome solution tiers and restores the revealed draft offline", async ({ page, context }, info) => {
+  test.setTimeout(60000);
+  await page.setViewportSize({ width: 320, height: 870 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=ayt-protein-sentezi");
+  await page.getByRole("button", { name: "Sorulara geç", exact: true }).press("Enter");
+  const options = page.locator(".answer-options .answer");
+  const check = page.getByRole("button", { name: "Cevabı kontrol et", exact: true });
+  const nextQuestion = page.getByRole("button", { name: "Sonraki soru", exact: true });
+  for (let attempt = 0; attempt < 6; attempt++) {
+    await options.first().click();
+    await check.press("Enter");
+    await nextQuestion.press("Enter");
+  }
+  await expect(page.locator(".question-meta")).toContainText("Soru 7 / 10");
+  const figures = polysomeQuestionFigures;
+  const figure = (name: string) => page.getByRole("figure", { name, exact: true });
+  const stem = figure(figures.figure.title);
+  const hint = figure(figures.hintFigure.title);
+  const [template, chains, recap] = figures.stepFigures.map(({ title }) => figure(title));
+  await expect(stem.getByRole("img")).toHaveAccessibleDescription(figures.figure.alt);
+  await expect(hint).toHaveCount(0);
+  for (const step of [template, chains, recap]) await expect(step).toHaveCount(0);
+  const initial = await storage(page);
+  await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
+  await expect(hint.getByRole("img")).toBeVisible();
+  await expect(chains).toHaveCount(0);
+  await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
+  const advance = page.getByRole("button", { name: "Sonraki adım", exact: true });
+  await advance.press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(3);
+  await expect(template.getByRole("table")).toBeVisible();
+  await expect(chains).toHaveCount(0);
+  await advance.press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(4);
+  await expect(chains.getByRole("img")).toBeVisible();
+  expect((await page.evaluate(svgLayoutAudit, { scope: `figure[aria-label="${figures.stepFigures[1].title}"]` })).issues).toEqual([]);
+  await chains.screenshot({ path: info.outputPath("polizom-320.png") });
+  await advance.press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
+  await expect(recap.getByRole("row")).toHaveCount(4);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(recap.getByRole("row")).toHaveCount(4);
+  expect(learning({ ...(await storage(page)), draft: initial.draft })).toEqual(learning(initial));
+  await options.nth(4).click();
+  await check.press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.responses.at(-1)).toMatchObject({ questionId: polysomeQuestionId, correct: true, assisted: true });
+});

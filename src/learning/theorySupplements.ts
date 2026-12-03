@@ -311,6 +311,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     workedStep: { title: "Antikodonu iki yönde yaz", index: 1 },
   }],
   "ayt-protein-sentezi": [{
+    title: "Bir mRNA'da birden çok ribozom",
+    figureTitle: "Bir mRNA'da birden çok ribozom",
+    paragraphs: [],
+    summary: "Şablon bir tane. Aynı anda bu şablonu izleyen her ribozom kendi polipeptit zincirini uzatır.",
+    workedStep: { title: "Polizomun üç ayrı ürünü", index: 1 },
+  }, {
     title: "RNA polimerazın yönlü çalışması",
     figureTitle: "RNA polimerazın yönlü çalışması",
     paragraphs: [],

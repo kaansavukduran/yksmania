@@ -195,3 +195,9 @@ Gölge, ek aydınlatma ve sıfır gün ışığı durumu 320 piksel, %200 arayü
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 41 ve 43. sayfaları, basılı 161 ve 163, metin ve görsel olarak incelendi. 43. sayfadaki başlama çiziminde mRNA 5′→3′ yönünde, karşısındaki antikodon 3′→5′ yönündedir. Uygulama aynı üçlüyü iki farklı okuma yönünde üç adımla gösterir. Çizim bazların sırasını ayırır. Ribozomun yapısını modellemez. UGA karşılaştırması standart genetik kod içindir.
 
 Mevcut örnekte 5′AUG3′ ile 3′UAC5′ hizalanır. İkinci adım aynı antikodonu 5′CAU3′ biçiminde yazar. Ders, ayrı Kopya Kağıdı ve Aion hikâyesinde 320 px, klavye, çevrimdışı açılış ve öğrenme kaydı kontrol edildi. [TTKB 12.1.2.1](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=221)
+
+## Polizom · paylaşılan mRNA ve ayrı polipeptitler
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 44. sayfası, basılı 164, sonlanma çizimini ve aynı mRNA üzerindeki dört ribozomu gösteren polizom çizimini içerir. Mevcut özgün alıştırma üç ribozom kullanır. Soru kökünde tek mRNA ve üç ribozom görünür. İpucu şablonun ve ribozomların yerini okutur. Aynı eski üç çözüm adımı şablonu sayar, ribozomlara ayrı bağlanan zincirleri gösterir ve biten ürünlerin aynı diziyi taşımasını açıklar.
+
+Soru kimliği, metni, seçenek sırası ve eski yardım kaydı korundu. Değişen yardım sırasına eski çizim bağlanmaz. 320 px, %200 arayüz ve %150 yazı boyutunda kök, ipucu, üç çözüm adımı ve yardım kaydının çevrimdışı yeniden açılışı denendi. Polizomun mevcut çözümlü örneği Kopya Kağıdı’ndaki çizime de bağlı. [TTKB 12.1.2.1](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=221)
