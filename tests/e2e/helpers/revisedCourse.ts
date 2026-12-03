@@ -31,6 +31,7 @@ export function learning(state: AppState) {
 }
 
 export async function captureStudyDiagram(page: Page, diagram: Locator, path: string) {
+  await page.evaluate(async () => { await document.fonts.ready; });
   await expect.poll(() => diagram.evaluate(async (element) => {
     element.scrollIntoView({ block: "center", behavior: "instant" });
     await new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
@@ -39,9 +40,7 @@ export async function captureStudyDiagram(page: Page, diagram: Locator, path: st
       document.elementsFromPoint(box.x + box.width / 2, y)[0]?.closest("svg") === element,
     );
   })).toBe(true);
-  const box = await diagram.boundingBox();
-  if (!box) throw new Error("The teaching diagram must remain in view");
-  await page.screenshot({ clip: box, path });
+  await diagram.screenshot({ path });
 }
 
 export async function openCourse(page: Page, entry: { lesson: string; search: string; title?: string }) {

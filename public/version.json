@@ -1,8 +1,8 @@
 {
-  "version": "0.551.0",
+  "version": "0.551.1",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Kimya’da atom, madde halleri, karışımlar ve günlük kimya için yeni kaynak görselleri ve çözümlü örnekler.",
-    "en": "New source-based figures and worked examples for atoms, states of matter, mixtures and everyday chemistry."
+    "tr": "TYT Kimya’da yeni kaynak görselleri ve çözümlü örnekler. Asit birikimi ve hidrürlerin kaynama grafiğindeki etiketler telefon ekranında ayrıldı.",
+    "en": "New source-based chemistry figures and worked examples. Labels in the acid deposition diagram and hydride boiling chart are spaced for narrow screens."
   }
 }

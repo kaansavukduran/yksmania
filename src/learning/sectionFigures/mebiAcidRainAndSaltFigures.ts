@@ -12,14 +12,16 @@ const rainEffects: FigureDef = {
     const { label, route, result, detail } = acidRainEffects[step];
     return {
       els: [
-        box(0, 0, 2.2, 0.9, "warn"), box(2.75, 0, 4.95, 0.9, "b"), box(5.5, 0, 7.7, 0.9, "a"),
-        txt(v(1.1, 0.45), "Asit birikimi", "c", { small: true, bold: true }),
-        txt(v(3.85, 0.45), route, "c", { small: true }),
-        txt(v(6.6, 0.45), result, "c", { small: true, bold: true }),
-        txt(v(6.6, 1.2), label, "n", { small: true }),
-        vec(v(2.26, 0.45), v(2.67, 0.45), { tone: "ink" }),
-        vec(v(5.02, 0.45), v(5.42, 0.45), { tone: "ink" }),
-        ...pad(-0.3, 1.83, 8.05, -0.33),
+        box(0.78, 3.03, 7.22, 3.94, "warn"),
+        box(0.78, 1.54, 7.22, 2.45, "b"),
+        box(0.78, 0.05, 7.22, 0.96, "a"),
+        txt(v(4, 3.485), "Asit birikimi", "c", { small: true, bold: true }),
+        txt(v(4, 1.995), route, "c", { small: true }),
+        txt(v(4, 0.505), result, "c", { small: true, bold: true }),
+        txt(v(4, 4.23), label, "n", { small: true }),
+        vec(v(4, 2.98), v(4, 2.54), { tone: "ink", thin: true }),
+        vec(v(4, 1.49), v(4, 1.05), { tone: "ink", thin: true }),
+        ...pad(-0.05, 4.65, 8.05, -0.3),
       ],
       readout: [detail],
     };

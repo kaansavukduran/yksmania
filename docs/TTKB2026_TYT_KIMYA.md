@@ -354,3 +354,9 @@ Yağ damlası çizimi yüzeydeki kirden durulamaya üç adımı ve baş-kuyruk y
 0.551.0 adayı MEBİ fiziksel 88, basılı 86. sayfadaki beş ürün örneğinin tanıma işlevi için özgün çizimler kullanır. Pompalı sıvı sabun, şampuan, diş macunu ve fırça, etiketli çamaşır suyu ve katı hipoklorit örneği ayrı açılır. Ambalaj biçimi çizimde, bileşen ve işlev örnekleri etiket bölümünde okunur. Çözümlü örnekte aynı görünümlü iki diş macununun içerik kanıtı karşılaştırılır. [ADA, diş macunu ve florür](https://www.ada.org/resources/ada-library/oral-health-topics/toothpastes) · [CDC, el temizliği](https://www.cdc.gov/clean-hands/about/index.html) · [CDC, temizlik ürünlerinin ayrı tutulması](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html)
 
 Beş çizim, etiket bilgileri ve ürün tablosu ders ve Kopya Kağıdı’nda doğrulandı. Aynı etkinlik Yağlı Tabağın Kaçış Tüneli hikâyesine bağlıdır. Klavyeyle bütün ürünlere geçiş, dar ekran yerleşimi, çevrimdışı açılış ve öğrenme kaydının korunması sınandı.
+
+## Dar ekranda iki şeklin okunması
+
+0.551.0 tarayıcı denetiminde asit birikimi şemasındaki temas ve etki etiketleri, hidrür grafiğinde ise iki grup etiketi birbirine değiyordu. 0.551.1 adayında asit birikimi adımları dikey dizildi. Grafikte grup etiketleri, ilgili son noktaya bağlanan kısa çizgilerle ayrıldı. Aynı yerleşim denetimi 320 ve 375 pikselde geçti. [GitHub tarayıcı raporu](https://github.com/kaansavukduran/yksmania/actions/runs/47045428728)
+
+Lewis yapısı testinde çizimin görünürlük kontrolü ve ekran görüntüsü korundu. Yakalama, sayfa üzerindeki geçici koordinat yerine doğrudan çizim öğesini kullanır. Kaldırma kuvveti testi, on eski soru ile üç yeni sorudan oluşan bankayı 13 kart üzerinden doğrular. Dört ilgili öğrenci akışı ikişer kez çevrimdışı sınandı.
