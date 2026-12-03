@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.576.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.577.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 44 | 46 | 157 |
+| AYT Matematik | 273 | 183 | 54 | 36 | 167 |
 | AYT Geometri | 87 | 37 | 17 | 33 | 51 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.690** | **64** | **91** | **785** |
+| **Toplam** | **1.845** | **1.690** | **74** | **81** | **795** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -310,4 +310,23 @@ Her iki kitapçığın Matematik 1–4. soruları fiziksel 26 ve basılı 24. sa
 | 2022 / 3 | C | Faktöriyel kısaltma ve en küçük ortak kat |
 | 2022 / 4 | A | İki yeni asal çarpanın ortak ve ayrı etkileri |
 
-0.576.0 adayı asal kuvvetlerin farkını Üslü Sayılar’a, ortak faktöriyeli Faktöriyel ile EBOB ve EKOK’a bağlar. Özgün çizimler ilgili Kopya Kağıdı’nda da çalışır. 25 dosyada 3.555 birim kontrolü, 13 tarayıcı akışı ve 320 pikselde çevrimdışı kullanım doğrulandı.
+0.577.0 adayı asal kuvvetlerin farkını Üslü Sayılar’a, ortak faktöriyeli Faktöriyel ile EBOB ve EKOK’a bağlar. Özgün çizimler ilgili Kopya Kağıdı’nda da çalışır. 25 dosyada 3.555 birim kontrolü, 13 tarayıcı akışı ve 320 pikselde çevrimdışı kullanım doğrulandı.
+
+### 2021 ve 2022 AYT kümeler, mantık ve sayma
+
+İki kitapçığın Matematik sayfaları ve her yılın cevap anahtarı görsel olarak incelendi. 2022 / 12’de ayrık koordinat noktaları, 2022 / 15’te ise kap ve kapak sayıları şeklin içinde verilir. Özgün ders çizimleri bu bilgileri farklı küme ve kap verileriyle öğretir, kaynak sayfası bağlantıda açılır.
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Anahtar fiziksel sayfası / şık | Ortak ders |
+| --- | --- | --- | --- | --- |
+| 2021 / 8 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=27) | 25 | 49 / E | Mantık, bileşik önermeden koşul çıkarma |
+| 2021 / 11 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=28) | 26 | 49 / A | Kartezyen çarpımda birleşim ve eleman sayısı |
+| 2021 / 14 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=29) | 27 | 49 / D | Koşullu olasılık, uygun çiftlerin oluşturduğu payda |
+| 2021 / 15 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=29) | 27 | 49 / D | Kombinasyon, seçim kapasitesini karşılaştırma |
+| 2021 / 16 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=29) | 27 | 49 / C | Binomda katsayılar toplamı ve istenen terim |
+| 2022 / 8 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=27) | 25 | 50 / D | Mantık, koşullu önermenin yanlışlık koşulu |
+| 2022 / 12 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=28) | 26 | 50 / C | Kartezyen çarpım grafiğinde satır ve ortak sütun |
+| 2022 / 13 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=29) | 27 | 50 / C | Binomda simetrik terimlerin katsayıları |
+| 2022 / 14 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=29) | 27 | 50 / A | Kombinasyon, sınırı sağlayan ayrık çiftler |
+| 2022 / 15 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=29) | 27 | 50 / C | Olasılık, nesneler arasındaki uyum tablosu |
+
+0.577.0 adayında 26 dosyada 3.570 birim kontrolü ve 16 tarayıcı akışı geçti. Nokta sayısı, koşullu çiftlerin paydası ve uygun kap eşleşmeleri aynı verilerden hesaplanır. Üç çizim ve on kaynak bağlantısı, ders ve ayrı Kopya Kağıdı akışlarında 320 pikselde çevrimdışı denendi.

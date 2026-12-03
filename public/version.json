@@ -1,8 +1,8 @@
 {
-  "version": "0.576.0",
+  "version": "0.577.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Asal çarpanların üslerini ve ortak faktöriyeli görsellerden takip et. 2021 ve 2022 AYT Matematik’ten sekiz doğrulanmış soru ilgili derste açılır.",
-    "en": "Follow prime exponents and common factorials in the lessons. Eight verified 2021 and 2022 AYT mathematics questions open in the related study topic."
+    "tr": "Kartezyen çarpımda ortak sütunları seç, verilen koşulla kalan çiftleri say ve kapların uyum tablosunu incele. On AYT sorusu ilgili ortak derste açılır.",
+    "en": "Select common columns in a Cartesian product, count eligible pairs, and check a compatibility table. Ten AYT questions link to their related courses."
   }
 }

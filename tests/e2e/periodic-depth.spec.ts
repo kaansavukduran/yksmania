@@ -15,7 +15,7 @@ test("four new lessons expose explanations, actual changing models and saved off
   await page.goto("/");
   for (const id of ids) {
     await page.goto("/#/lesson?id=" + id);
-    await expectGuideSections(page, 7);
+    await expectGuideSections(page, id === "iyonlasma-enerjisi" ? 8 : 7);
     const lab = page.locator(".periodic-comparison");
     await expect(lab).toBeVisible();
     const first = await lab.getByLabel("İncelenecek durum").inputValue();

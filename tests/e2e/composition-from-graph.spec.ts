@@ -11,6 +11,9 @@ test("iki bileşkeyi grafikte karşılaştırır ve geçmiş TYT’yi ayrı gös
   const before = learning(await storage(page));
   await page.goto("./#/lesson?id=ayt-fonksiyonlar");
   const historical = page.getByRole("region", { name: "TYT’de bu konu daha önce nasıl soruldu?" });
+  const expandHistory = historical.getByRole("button", { name: /Tümünü göster/ });
+  await expect(expandHistory).toBeVisible();
+  await expandHistory.press("Enter");
   await expect(historical.getByRole("listitem").filter({ hasText: "2019 TYT" })).toHaveCount(2);
   await expect(historical.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=27"]')).toHaveCount(2);
   const contents = page.locator(".guide-contents details");

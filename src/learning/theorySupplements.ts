@@ -236,6 +236,8 @@ import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operatio
 import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concentricSlicesTitle, equalWireArcsExample, equalWireArcsTitle } from "./circleMeasurements";
 import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle } from "./geometryConstraints";
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
+import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
+import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 
 interface TheorySupplement {
   title: string;
@@ -1918,6 +1920,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: scalesTable,
     appendSection: true,
     examples: [scalesExample],
+  }, {
+    title: conditionalGridTitle,
+    figureTitle: conditionalGridTitle,
+    paragraphs: [
+      "İki farklı fiş seçerken sırası önemli olmayan her çift bir hücredir. Aynı fiş iki kez seçilemediğinden köşegen yoktur. Her çift yalnız bir kez sayılır.",
+      "En az bir fişin 3’ün katı olduğu biliniyorsa 3 veya 6 içermeyen çiftleri ele. Payda kalan çiftlerin sayısıdır. Toplamı 3’ün katı olanları bu kalanların içinde ara.",
+    ],
+    summary: "Koşula uyan çiftleri örnek uzay olarak al. İstenen olayı bu çiftler arasında say ve oranla.",
+    appendSection: true,
+    examples: [conditionalGridExample],
+  }, {
+    title: matchingGridTitle,
+    figureTitle: matchingGridTitle,
+    paragraphs: [
+      "Kapı belirleyen boy aynı olsa da iki ayrı kap iki ayrı seçimdir. Dört ayrı kapak ile yedi ayrı kap, bir kapak ve bir kap seçilince 28 eş olası çift verir.",
+      "Kap boyu kapak boyuna eşitse veya daha küçükse çift uyumludur. Tabloya her uygun seçimi işaretle. Aynı satırdaki işaret sayısı o kapağın kaç kaba uyduğunu gösterir.",
+    ],
+    summary: "Önce her somut kap ve kapaktan örnek uzayı kur. Uygun hücreleri say ve bütün hücrelerin sayısına böl.",
+    appendSection: true,
+    examples: [matchingGridExample],
   }],
   "veri-analizi": [{
     title: "Ham ölçümleri eş genişlikli sınıflara ayır",
@@ -2386,6 +2408,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "A={1,2}, B={1,2,3} için altı ikili vardır. C={2}, D={2,3} için yalnız (2;2) ve (2;3) çıkar. (2;1) kalır, çünkü ikinci bileşen 1, D’de bulunmaz. Bir ikiliyi çıkarmak için iki üyelik birlikte sağlanmalıdır.",
     ],
     summary: "Altı A×B ikilisinden (2;2) ve (2;3) çıkar. Dört ikili kalır. (2;1) kalır.",
+  }, {
+    title: productGridTitle,
+    figureTitle: productGridTitle,
+    paragraphs: [
+      "Kartezyen çarpımda ilk kümenin elemanları sütunlara, ikinci kümeninkiler satırlara yerleşir. Ortak elemanlar birleşimde birer kez bulunur. Kesişimde yalnız iki kümenin de taşıdığı elemanlar kalır.",
+      "Bir sütun kaldığında o sütundaki her satırla bir ikili oluşur. İkinci küme aynıysa her sütundaki nokta sayısı değişmez. A ve B’nin ortak eleman sayısı, |A| + |B| − |A ∪ B| ile bulunur.",
+    ],
+    summary: "Birleşim tüm farklı sütunları, kesişim ortak sütunları verir. Nokta sayısı sütun adedi × satır adedidir.",
+    table: productSetTable,
+    appendSection: true,
+    examples: [productGridExample],
   }],
   "asal-sayilar": [...numberDepth202Supplements["asal-sayilar"], {
     title: primePairTitle,

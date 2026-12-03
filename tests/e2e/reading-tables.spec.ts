@@ -23,11 +23,14 @@ async function lesson(page: Page, title: string) {
   await expect(page.locator(".study-title h1")).toHaveText(title);
 }
 
-async function verifyTable(page: Page, cards: boolean, font = 15) {
+const soilWords = ["anlam", "birikimi", "baskın", "Tuz", "su", "suyu", "kireçli", "Halomorfik", "doygunluk"];
+const historicalMaterialWords = ["Mezopotamya", "Öğütme", "Hindistan", "Mürekkep", "Mayalanma", "Alaşım"];
+
+async function verifyTable(page: Page, cards: boolean, font = 15, tableWords = soilWords) {
   await turnToGuideContent(page, page.locator(".guide-table"));
   const region = page.locator(".guide-table").first();
   await expect(region).toBeVisible();
-  const geometry = await region.evaluate((element) => {
+  const geometry = await region.evaluate((element, wordsToInspect) => {
     const headers = [...element.querySelectorAll("th")].map((e) =>
       e.textContent!.trim(),
     );
@@ -55,26 +58,14 @@ async function verifyTable(page: Page, cards: boolean, font = 15) {
       )
         continue;
       for (const match of node.textContent!.matchAll(/\p{L}+/gu)) {
-        if (
-          ![
-            "anlam",
-            "birikimi",
-            "baskın",
-            "Tuz",
-            "su",
-            "suyu",
-            "kireçli",
-            "Halomorfik",
-            "doygunluk",
-          ].includes(match[0])
-        )
-          continue;
+        if (!wordsToInspect.includes(match[0])) continue;
         const range = document.createRange();
         range.setStart(node, match.index!);
         range.setEnd(node, match.index! + match[0].length);
         words.push({
           word: match[0],
           fragments: range.getClientRects().length,
+          contentCell: Boolean(node.parentElement.closest(".guide-table-cell-value")),
         });
       }
     }
@@ -87,7 +78,7 @@ async function verifyTable(page: Page, cards: boolean, font = 15) {
       documentWidth: document.documentElement.scrollWidth,
       viewport: innerWidth,
     };
-  });
+  }, tableWords);
   expect(geometry.words.length).toBeGreaterThan(0);
   for (const word of geometry.words) expect(word.fragments, word.word).toBe(1);
   expect(geometry.content).toBeLessThanOrEqual(geometry.width + 1);
@@ -157,18 +148,20 @@ test("reading tables retain desktop rows and the same complete content after rot
 }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("/");
-  for (const title of [
-    "Dünya’da topraklar: katlar, süreç ve kanıt",
-    "Simyadan kimyaya: amaç, yöntem ve kanıt",
+  for (const { title, words } of [
+    { title: "Dünya’da topraklar: katlar, süreç ve kanıt", words: soilWords },
+    { title: "Simyadan kimyaya: amaç, yöntem ve kanıt", words: historicalMaterialWords },
   ]) {
     await page.setViewportSize({ width: 1440, height: 1000 });
     await lesson(page, title);
-    const desktop = await verifyTable(page, false);
+    const desktop = await verifyTable(page, false, 15, words);
     await page.setViewportSize({ width: 320, height: 900 });
-    const phone = await verifyTable(page, true);
+    const phone = await verifyTable(page, true, 15, words);
     expect(phone.headers).toEqual(desktop.headers);
     expect(phone.rows.map((row) => row.map((cell) => cell.text))).toEqual(
       desktop.rows.map((row) => row.map((cell) => cell.text)),
     );
+    const valueWords = (table: typeof desktop) => table.words.filter(word => word.contentCell).map(({ word }) => word);
+    expect(valueWords(phone)).toEqual(valueWords(desktop));
   }
 });
