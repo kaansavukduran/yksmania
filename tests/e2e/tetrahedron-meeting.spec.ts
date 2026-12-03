@@ -12,8 +12,14 @@ test("dörtyüzlüde ortak ayrıt ile ortak hedef çevrimdışı karşılaştır
   const lesson = "tyt-mat-olasilik-kaynak-036";
   const selector = `[data-section-figure="${tetraMeetingTitle}"]`;
   await page.goto(`./#/lesson?id=${lesson}`);
-  const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
-  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29"]')).toBeVisible();
+  const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?", exact: true });
+  await expect(source).toBeVisible();
+  const showAll = source.getByRole("button", { name: /^Tümünü göster/ });
+  if (await showAll.isVisible()) await showAll.press("Enter");
+  const officialRecord = source.locator(".osym-pattern").filter({ hasText: "2018 AYT · Matematik · 16. soru" });
+  const questionPage = officialRecord.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ });
+  await expect(questionPage).toBeVisible();
+  await expect(questionPage).toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=29");
   const contents = page.locator(".guide-contents details");
   if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
   await contents.getByRole("button", { name: tetraMeetingTitle, exact: true }).click();
