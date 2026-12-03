@@ -1,8 +1,8 @@
 {
-  "version": "0.606.0",
+  "version": "0.607.0",
   "channel": "alpha",
   "notes": {
-    "tr": "ÖSYM sıklık haritası, dokuz geçmiş TYT Matematik sorusunu ilgili AYT dersi ve resmî soru sayfasıyla birlikte gösterir. İlgili dersine bağlı soru kaydı eksik gösterilmez.",
-    "en": "The exam archive groups nine historical TYT Mathematics questions with the related AYT lessons and verified official booklet pages."
+    "tr": "Omurilik sorusunda duyu girişi ve motor yol ayrı çizildi. Tablolu ipucu ve üç görselli çözüm adımı çevrimdışı açılır; soru kimliği ve eski öğrenme kayıtları korunur.",
+    "en": "The spinal cord practice question now has a circuit, a separate hint table and three gated solution visuals. The question identity and saved learning records are preserved."
   }
 }

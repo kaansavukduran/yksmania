@@ -1,3 +1,4 @@
+import { spinalRootQuestionFigures, spinalRootQuestionId } from "./spinalRootQuestionFigures";
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
@@ -763,6 +764,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 99. sayfa, basılı 97",
     itemLabel: "Negatif iletken kürenin topraklanması, özgün soru",
     figures: groundingQuestionFigures,
+  }],
+  [spinalRootQuestionId, {
+    stemRevision: "0f490e03d49c38",
+    helpRevision: "05a1aa4931de13",
+    title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 1",
+    pageLabel: "Fiziksel 20. sayfa, basılı 18",
+    itemLabel: "Arka kökte duyu girişi ve ön kökte motor çıkış. Kesinti içeren özgün öğretim sorusu.",
+    figures: spinalRootQuestionFigures,
   }],
   [phaseQuestionId, {
     stemRevision: "06387638293406",
