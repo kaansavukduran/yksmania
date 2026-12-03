@@ -615,7 +615,7 @@
   "a": "B",
   "c": "AYT-GEO-01",
   "c2": null,
-  "topic": null,
+  "topic": "detail-405",
   "topic2": null,
   "topicNote": "dönen ışınlarda açı ve diklik",
   "pattern": "Sabit adımla zıt yönde dönen iki ışın kaynağında diklik koşullarından ışın sayısını bulma.",
@@ -623,7 +623,8 @@
   "trap": "İkinci diklikte açı toplamını 90 derece alıp 270 derece durumunu düşünmemek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2022,

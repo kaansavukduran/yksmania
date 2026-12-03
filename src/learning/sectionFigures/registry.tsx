@@ -31,6 +31,10 @@ import { productGridTitle } from "../productGrid";
 import { unionProductGridFigure } from "./productGridFigures";
 import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
+import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
+import { fixedMirrorFigure, originSecantFigure } from "./axisGeometryFigures";
+import { rotatingRaysTitle } from "../rotatingRays";
+import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
 import { organicCarbonFigure } from "./mebiPhotosynthesisPhasesFigure";
 import { matterExchangeTitle } from "../mebiPhotosynthesisRespiration";
@@ -610,6 +614,9 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
+  { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
+  { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
+  { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },

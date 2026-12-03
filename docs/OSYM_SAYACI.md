@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.580.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.582.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -50,11 +50,11 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
 | AYT Matematik | 273 | 183 | 54 | 36 | 167 |
-| AYT Geometri | 87 | 37 | 24 | 26 | 58 |
+| AYT Geometri | 87 | 38 | 24 | 25 | 61 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.690** | **81** | **74** | **802** |
+| **Toplam** | **1.845** | **1.691** | **81** | **73** | **805** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -359,3 +359,13 @@ Kitapçıklardaki önce ve sonra çizimi ile ortak dik kesit ayrı ayrı kontrol
 | 2022 / 36 | [35](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=35) | 33 | 50 / E | Çemberde açı ve kiriş, eşit aralıkların dik üçgene dönüşmesi |
 
 Kaynakta açıklıkların büyüklükleri ve saat işaretleri şekilden okunur. Adayda özgün ölçülerle her açıklığın iç teğet çapı ve kadranın paralel kirişleri çizilir. 0.580.0 için 29 dosyada 3.585 birim kontrolü ve 19 tarayıcı akışı geçti. Şekiller, değişen değerlerin sonucu ve Kopya Kağıdı 320 pikselde çevrimdışı doğrulandı.
+
+### 2021 ve 2022 AYT analitik geometri ve dönüşüm
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Anahtar fiziksel sayfası / şık | Ders |
+| --- | --- | --- | --- | --- |
+| 2021 / 38 | [36](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=36) | 34 | 49 / A | Yansıma ve simetri, bir sabit noktadan iki olası görüntü |
+| 2021 / 39 | [36](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=36) | 34 | 49 / D | Çemberin analitiği, eğim değişirken iki kesişim |
+| 2022 / 32 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=34) | 32 | 50 / B | Öteleme ve dönme, sabit açılarla dönen iki ışının dikliği |
+
+İki analitik soru için farklı ölçülerle etkileşimli çizimler, dönen iki ışın için özgün bir adım karşılaştırması eklendi. 0.582.0 adayında 30 dosyada 3.593 birim kontrolü geçti. Tarayıcı paketinde 22 mevcut akış geçti. Yeni akışta saptanan etiket çakışması giderildi ve üç modelin mobil ders ile Kopya Kağıdı akışı aynı denetimle çevrimdışı tekrar geçti.

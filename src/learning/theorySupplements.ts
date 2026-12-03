@@ -238,6 +238,8 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
+import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
 import { apertureExample, apertureTitle, dialChordExample, dialChordTitle } from "./apertureAndDial";
@@ -308,6 +310,38 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Döndür, y ekseninde yansıt, geri döndür. Sabit noktaları, aynanın ilk karedeki doğrusu üzerinde ara.",
     appendSection: true,
     examples: [squareReflectionExample],
+  }, {
+    title: rotatingRaysTitle,
+    figureTitle: rotatingRaysTitle,
+    paragraphs: [
+      "İlk ışınlar aynı yönde. Işınların başlangıçlarını üst üste taşıyınca yönlerini karşılaştırabilirsin. Bir kalem sağa, öteki sola döndüğü için ilk yönlerine göre dönüşleri toplanır.",
+      "Doğrultular arasındaki toplam açı 90° veya 270° olduğunda ışınlar diktir. Birinci ışın 0. dönüşte çizilir. Dokuzuncu ışında sekiz dönüş yapılmıştır.",
+    ],
+    summary: "Zıt dönüşleri topla. Diklik 90° veya 270° ile sağlanır. Işın sayısı dönüş sayısından bir fazladır.",
+    appendSection: true,
+    examples: [rotatingRaysExample],
+  }],
+  "donusum-yansima-simetri": [{
+    title: fixedMirrorTitle,
+    figureTitle: fixedMirrorTitle,
+    paragraphs: [
+      "Aynanın üzerinden geçen bir sabit nokta, hem P’ye hem P’nin görüntüsüne aynı uzaklıktadır. Olası görüntüler bu nokta merkezli bir çember üzerinde aranabilir.",
+      "Görüntünün x ekseninde olduğu söylenirse çemberle eksenin kesişimlerini bul. Her kesişim için P ile görüntünün orta dikmesi olası ayna doğrusudur.",
+    ],
+    summary: "Verilen sabit nokta merkez, P’ye uzaklığı yarıçap. Görüntüler eksendeki ortak noktalardır.",
+    appendSection: true,
+    examples: [fixedMirrorExample],
+  }],
+  "cemberin-analitigi": [{
+    title: originSecantTitle,
+    figureTitle: originSecantTitle,
+    paragraphs: [
+      "Orijinden geçen doğrunun eğimi değiştikçe merkezden indirilen dikmenin boyu değişir. Dikme yarıçaptan kısaysa iki ortak nokta, eşitse bir ortak nokta vardır.",
+      "Negatif ve pozitif eş büyüklükteki eğimlerde merkezin doğruya uzaklığı aynıdır. İki nokta istendiğinde eşitsizliğin iki ucu açıktır.",
+    ],
+    summary: "İki kesişim için merkezin doğruya dik uzaklığı < yarıçap. Eşitlikte teğetlik oluşur.",
+    appendSection: true,
+    examples: [originSecantExample],
   }],
   "ayt-belirli-integral": [{
     title: integralBoundsTitle,

@@ -745,7 +745,8 @@
   "trap": "Simetri doğrusunu bulmaya uğraşıp ikinci olası çözümü gözden kaçırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2021,
@@ -764,7 +765,8 @@
   "trap": "Tam kareye tamamlamada yarıçapı yanlış bulmak ya da teğet durumunu aralığa katmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2021,
