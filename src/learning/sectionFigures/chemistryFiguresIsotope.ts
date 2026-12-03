@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, type El, type FigureDef } from "./figureKit";
+import { silverMassTitle } from "../mebiMolQuantities";
+import { mebiSilverIsotopesFigure } from "./mebiSilverIsotopesFigure";
 
 /*
  * Atom kütlesi: the average atomic mass as a balance point. The two isotope
@@ -13,7 +15,7 @@ const fmt = (x: number, d = 2) => x.toLocaleString("tr-TR", { maximumFractionDig
 /* ---------- 1. Ağırlıklı ortalama: denge noktası ---------- */
 const balance: FigureDef = {
   caption:
-    "Sürgüyle ağır izotopun (Cl-37) atomca yüzdesini değiştir. Her top %5 bolluktur. Ortalama atom kütlesi, cetvelin dengede kaldığı noktadır: 35 × (1 − x) + 37 × x. Doğadaki klorda %25 Cl-37 için 35,5 u. Ortalama her zaman iki kütlenin arasında ve bol olana yakındır.",
+    "Sürgüyle ağır izotopun (Cl-37) atomca yüzdesini değiştir. Her top %5 bolluktur. Ortalama atom kütlesi, cetvelin dengede kaldığı noktadır: 35 × (1 − x) + 37 × x. Yuvarlanmış öğretim örneğinde %25 Cl-37 için 35,5 u bulunur. Ortalama iki kütlenin arasında ve bol olana yakındır.",
   alt: "35 ile 37 arasında işaretli yatay bir cetvel; 35 noktasının üstünde mavi, 37 noktasının üstünde turuncu top yığınları; cetvelin altındaki üçgen destek ağırlıklı ortalamada.",
   param: { label: "Cl-37 atomca yüzdesi", min: 0, max: 100, step: 5, init: 25, unit: "%" },
   draw: (p) => {
@@ -65,6 +67,7 @@ const equalMass: FigureDef = {
 
 export const chemistryFiguresIsotope: Record<string, Record<string, FigureDef>> = {
   "atom-kutlesi-hesaplari": {
+    [silverMassTitle]: mebiSilverIsotopesFigure,
     "Atom bolluğu ağırlığı belirler": balance,
     "Kütle yüzdesi atom yüzdesi değildir": equalMass,
   },

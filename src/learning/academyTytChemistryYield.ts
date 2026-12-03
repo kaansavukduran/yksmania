@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { silverMassTitle } from "./mebiMolQuantities";
 
 export const academyTytChemistryYield = [
   {
@@ -109,6 +110,10 @@ export const academyTytChemistryYield = [
     ],
     method: "Ortalama atom kütlesi, izotop kütlelerinin atom sayısı paylarıyla ağırlıklı toplamıdır. Yüzdeleri 100’e böl. Ortalama en bol izotopa yaklaşır ve izotop kütlelerinin dışında kalmaz.",
     activity: { figureTitle: "Atom bolluğu ağırlığı belirler", instructions: "Bollukları değiştir. Ortalama kütlenin hangi izotopa yaklaştığını izle ve uçlarda kontrol et." },
+    relatedActivity: {
+      figureTitle: silverMassTitle,
+      instructions: "Terazi gerçek gümüş ölçümlerini getiriyor. Önce iki izotopu, sonra ikisinin arasında kalan doğal ortalamayı seç.",
+    },
     example: { question: "20 u izotopu %75, 22 u izotopu %25. Ortalama atom kütlesi nedir?", steps: ["20 × 0,75 = 15, 22 × 0,25 = 5,5.", "Toplam 20,5 u. Daha bol 20 u izotopuna yakın."] },
     challenge: {
       title: "İkinci Numunenin Tartısı",

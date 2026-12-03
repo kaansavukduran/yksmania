@@ -290,3 +290,11 @@ Fiziksel 59–60’ın atmosfer maddelerinde sesin havada iletimi, fotosentez, s
 0.541.0 adayı MEBİ fiziksel 61, basılı 59. sayfanın üç tartımını aynı madde hesabıyla gösterir. Kapalı düzende içerik 135 g kalır. Açık düzende kalayın katı kütlesi 119 g’dan 135 g’a çıkar. Karbon örneğinde, bütünüyle yanmanın ardından gaz kaptan ayrılır ve kalan katı sıfırdır. Oklar giren 32 g oksijen ve çıkan 44 g karbon dioksidi gösterir. Çözümlü örnek, 2,4 + 3 g başlangıçtan kapta kalan 1,2 g’ı çıkarıp 4,2 g gazı bulur.
 
 Fiziksel 62, basılı 60. sayfada bölme sırası CO / CO₂ kalır. Karbon sabitken oksijen kütleleri 16 g ve 32 g, oksijen sabitken karbon kütleleri 24 g ve 12 g’dır. Şekil ve tablo bu değerlerden üretilir. Aynı basit formül örneğindeki C ve H sayımından bağ çizgileri çıkarıldı. İki model ders, ayrı Kopya Kağıdı ve ilgili Aion hikâyelerinde 320 pikselde, klavyeyle çevrimdışı sınandı. Sırada fiziksel 63–65’in mol tanımı, gümüş örneği ve gaz koşulları var.
+
+## Mol sayımı ve gümüş ölçümü
+
+0.542.0 adayı MEBİ fiziksel 63 ve 65, basılı 61 ve 63. sayfalardaki mol dönüşümlerini güncel SI ile ilişkilendirir. Bir mol tam olarak 6,02214076 × 10²³ varlıktır. 12 g karbon-12 bağı eski tanımın dayanağıdır. Fiziksel 63’te ilk kütle satırında basılan pozitif üs yerine bir karbon-12 atomunun gram kütlesi yaklaşık 1,99 × 10⁻²³ olarak gösterilir. 36 g su önce 2 mol suya çevrilir. Bu değerden bir kol 2 Nₐ molekülü, diğer kol 4 mol H atomunu verir. [BIPM mol tanımı](https://www.bipm.org/en/si-base-units/mole)
+
+Sembol tablosu n, m, V, N, M, Vₘ ve Nₐ’yı nicelikleriyle verir. İdeal gazda 1 atm’de 0 °C için yaklaşık 22,4 L/mol, 25 °C için 24,5 L/mol kullanılır. İki sıcaklık aynı mol sürgüsüyle karşılaştırılır. Mol miktarı 3 olduğunda grafikte 67,2 L ve 73,5 L görünür.
+
+Fiziksel 64, basılı 62. sayfadaki 106,90509 değeri CIAAW’ye göre ¹⁰⁷Ag’nin tek atom kütlesidir. Aynı doğruda ¹⁰⁹Ag için yaklaşık 108,904756 u, doğal örnek ortalaması için yaklaşık 107,8682 u gösterilir. Nötron örneği, tam sayılı 107 kütle numarasından 47’yi çıkarır. Model ders, ayrı Kopya Kağıdı ve İzotop Kefelerinin Oylaması bölümünde çevrimdışı sınandı. Sırada fiziksel 66–69’un denklem gösterimi ve tepkime türleri var. [CIAAW gümüş](https://ciaaw.org/silver.htm)

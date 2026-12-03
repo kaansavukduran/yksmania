@@ -201,6 +201,7 @@ import { covalentSourcePairsSupplement } from "./mebiCovalentPairs";
 import { waterBoraneSupplement } from "./mebiWaterBoranePolarity";
 import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "./mebiConservationBoundary";
 import { multipleRatiosTable, multipleRatiosTitle } from "./mebiMultipleRatios";
+import { gasConditions, gasConditionsTitle, molBridgeTitle, molSymbols, silverMassExample, silverMassTable, silverMassTitle } from "./mebiMolQuantities";
 
 interface TheorySupplement {
   title: string;
@@ -496,6 +497,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "hidrojen-bagi": [...depth220Supplements["hidrojen-bagi"], hydrideBoilingSupplement, hydrogenDonorSupplement],
   ...depth221Supplements,
   ...depth222Supplements,
+  "mol": [{
+    title: molBridgeTitle,
+    figureTitle: molBridgeTitle,
+    paragraphs: ["n mol miktarıdır, N tanecik sayısıdır. Molün tanımı 2019’dan beri tam olarak belirtilmiş varlık sayısına dayanır. 12 g karbon-12 bağlantısı eski tanımın dayanağıdır. Bir karbon-12 atomunun kütlesi yaklaşık 1,99 × 10⁻²³ g ölçeğindedir."],
+    summary: "Mol miktarına kütle, tanecik sayısı veya verilen koşullardaki gaz hacminden geçilebilir. Nₐ tam değeri 6,02214076 × 10²³ mol⁻¹, sorulardaki 6,02 × 10²³ yaklaşık değerdir.",
+    table: molSymbols,
+  }, {
+    title: gasConditionsTitle,
+    figureTitle: gasConditionsTitle,
+    paragraphs: ["Gaz için hacimden mol’e geçerken n = V / Vₘ kullan. Tabloda basınç eşit ve sıcaklık farklıdır."],
+    summary: "Gaz hacmini molar hacme bölmeden önce sıcaklığı, basıncı ve maddenin gaz hâlinde olduğunu kontrol et.",
+    table: gasConditions,
+  }],
+  "atom-kutlesi-hesaplari": [...depth219Supplements["atom-kutlesi-hesaplari"], {
+    title: silverMassTitle,
+    figureTitle: silverMassTitle,
+    paragraphs: ["¹⁰⁷Ag’deki 107, proton ve nötron sayıları toplamıdır. Ölçülen yaklaşık 106,90509 u tek izotop atomuna aittir. Doğal gümüş için yaklaşık 107,8682 u ortalama ayrı bir istatistiktir. Doğal değerler CIAAW tablosundan alınmıştır."],
+    summary: "Kütle numarası tam sayı, izotop kütlesi u ile ölçülen değer, doğal örnek kütlesi atomca ağırlıklı ortalamadır.",
+    table: silverMassTable,
+    examples: [silverMassExample],
+  }],
   "kutle-korunumu-sabit-oran": [...depth219Supplements["kutle-korunumu-sabit-oran"], {
     title: conservationBoundaryTitle,
     figureTitle: conservationBoundaryTitle,

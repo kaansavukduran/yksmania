@@ -177,27 +177,29 @@ const molar: FigureDef = {
 
 const bridge: FigureDef = {
   caption:
-    "Sürgüyle su kütlesini değiştir. Köprü: n = m ÷ M (M = 18 g/mol), N = n · Nₐ. Soru H atomu istiyorsa bir adım daha var: her molekülde 2 H. 36 g su → 2 mol → 2Nₐ molekül → 4 mol H atomu. Ters yönde 2 mol · 18 = 36 g kontrolü.",
-  alt: "Soldan sağa dört kutu: kütle, mol, molekül sayısı, H atomu molü; aralarında ÷ 18, × Nₐ, × 2 oklu adımlar.",
+    "Önce suyun mol miktarını bul. Ardından üst kolda Nₐ ile çarparak molekül sayısına, alt kolda 2 ile çarparak H atomu molüne geç. İki hesap da suyun mol miktarından başlar.",
+  alt: "Solda kütleden su molüne giden ok vardır. Su molünden iki kol ayrılır. Üstte Avogadro sabiti ile çarparak molekül sayısına, altta iki ile çarparak H atomu miktarına gidilir.",
   param: { label: "Su kütlesi m (g)", min: 9, max: 72, step: 9, init: 36, unit: "g" },
   draw: (m) => {
     const n = m / 18;
-    const boxes = [`${m} g`, `${nf(n, 2)} mol`, `${nf(n, 2)} Nₐ`, `${nf(2 * n, 2)} mol H`];
-    const ops = ["÷ 18", "× Nₐ", "× 2"];
-    const tones: Tone[] = ["muted", "a", "b", "c"];
     const els: El[] = [];
-    const W = 2.3;
-    const G = 1.1;
-    boxes.forEach((b, i) => {
-      const x = i * (W + G);
-      els.push(box(x, 0, x + W, 1.0, tones[i]), txt(v(x + W / 2, 0.5), b, "c", { tone: "ink", small: true, bold: true }));
-      if (i < 3) {
-        els.push(vec(v(x + W + 0.08, 0.5), v(x + W + G - 0.08, 0.5), { tone: "ink" }));
-        els.push(txt(v(x + W + G / 2, 0.75), ops[i], "n", { tone: "warn", small: true, bold: true }));
-      }
-    });
-    ["kütle", "mol", "molekül", "H atomu"].forEach((s, i) => els.push(txt(v(i * (W + G) + W / 2, 0), s, "s", { tone: "muted", small: true })));
-    els.push(...pad(-0.3, 1.8, 4 * W + 3 * G + 0.3, -0.9));
+    const nodes: readonly [number, number, string, string, Tone][] = [
+      [0, 0, `${m} g`, "Kütle", "muted"],
+      [3.4, 0, `${nf(n, 2)} mol`, "Su miktarı", "a"],
+      [8.2, 1.05, `${nf(n, 2)} Nₐ`, "Molekül sayısı", "b"],
+      [8.2, -1.05, `${nf(2 * n, 2)} mol H`, "H atomu miktarı", "c"],
+    ];
+    for (const [x, y, value, label, tone] of nodes) {
+      els.push(box(x, y - 0.4, x + 2.05, y + 0.4, tone));
+      els.push(txt(v(x + 1.025, y), value, "c", { small: true, bold: true }));
+      els.push(txt(v(x + 1.025, y - 0.45), label, "s", { small: true }));
+    }
+    els.push(
+      vec(v(2.15, 0), v(3.3, 0), { tone: "ink" }), txt(v(2.72, 0.25), "÷ 18", "n", { small: true }),
+      vec(v(5.55, 0.12), v(8.1, 1.05), { tone: "b" }), txt(v(6.65, 0.85), "× Nₐ", "n", { small: true }),
+      vec(v(5.55, -0.12), v(8.1, -1.05), { tone: "c" }), txt(v(6.65, -0.89), "× 2", "s", { small: true }),
+      ...pad(-0.45, 1.8, 10.8, -2.02),
+    );
     return { els, readout: [`n = ${m} ÷ 18 = ${nf(n, 2)} mol; molekül = ${nf(n, 2)}Nₐ; H atomu = ${nf(2 * n, 2)} mol.`, `Kontrol: ${nf(n, 2)} mol · 18 g/mol = ${m} g.`] };
   },
 };

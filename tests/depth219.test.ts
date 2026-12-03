@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "../src/learning/mebiConservationBoundary";
+import { silverMassExample, silverMassTable, silverMassTitle } from "../src/learning/mebiMolQuantities";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -59,13 +60,16 @@ describe("TYT Kimya depth 0.219.0", () => {
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
       expect(shown.examples.slice(0, raw.examples.length).map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      const boundaryAdded = id === "kutle-korunumu-sabit-oran";
-      const expectedExamples = boundaryAdded ? [...examples, conservationBoundaryExample] : examples;
+      const source = id === "kutle-korunumu-sabit-oran"
+        ? { title: conservationBoundaryTitle, table: conservationBoundaryTable, example: conservationBoundaryExample }
+        : id === "atom-kutlesi-hesaplari"
+          ? { title: silverMassTitle, table: silverMassTable, example: silverMassExample }
+          : undefined;
+      const expectedExamples = source ? [...examples, source.example] : examples;
       expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples).toHaveLength(raw.examples.length + expectedExamples.length);
-      expect(theorySupplements[id]).toEqual(boundaryAdded ? [added, expect.objectContaining({
-        title: conservationBoundaryTitle, figureTitle: conservationBoundaryTitle,
-        table: conservationBoundaryTable, examples: [conservationBoundaryExample],
+      expect(theorySupplements[id]).toEqual(source ? [added, expect.objectContaining({
+        title: source.title, figureTitle: source.title, table: source.table, examples: [source.example],
       })] : [added]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
