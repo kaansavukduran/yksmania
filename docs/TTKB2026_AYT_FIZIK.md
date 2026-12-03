@@ -146,3 +146,9 @@ Ders ve Kopya Kağıdı, aynı başlangıç değerlerini kullanan iki ayrı düz
 MEBİ AYT Fizik Konu Özetleri’nin fiziksel 113. sayfasındaki (basılı 111) düşey kuvvet ve hareket çizimleri incelendi. Uygulamadaki özgün modelde alan sıfıra indiğinde elektrik alanı okları ile elektrik kuvveti kaybolur. Ağırlık kalır ve bileşke aşağı yönlüdür. Ağırlık ile elektrik kuvvetinin eşit olduğu durumda iki kuvvet görünür ve net kuvvet sıfırdır.
 
 Sınırlı levha boyuna sahip özgün örnekte ivme her iki yönde değiştirilebilir. Çıkış 0,2 s sürer. İvme büyüklüğü 5 m/s² olduğunda çıkış ve temas aynı noktada gerçekleşir. Daha büyük ivmede tanecik sağ uçtan önce ilgili levhaya değer. Çizgi ve olay metni tek fizik hesabını kullanır. Ders ile Kopya Kağıdı’nda 21 ivme değeri klavyeyle, büyük yazıyla ve çevrimdışı denendi. [Tarayıcı denetimi](../tests/e2e/plate-transit642.spec.ts)
+
+## Eğik çubukta yatay kuvvet ve menteşe
+
+MEBİ AYT Fizik Konu Özetleri’nin fiziksel 90. sayfasındaki (basılı 88) üst düzenek, O’ya bağlı türdeş çubuğu yatay kuvvetle dengeler. Kitaptaki 4d yüksekliğinde sola çekiş ve ortadaki aşağı ağırlığın moment kolları 4d ve 2d’dir. Menteşeden geçen iki tepki O’ya göre moment oluşturmaz. Sağ ve yukarı yönlü tepkiler ayrı ayrı yatay kuvveti ve ağırlığı dengeler.
+
+Özgün çizim beş bağlantı yüksekliğinde kuvvet oklarını aynı denge hesabından üretir. 40 N ağırlık ve 4d yüksekliği için yatay çekiş 20 N’dur. Ders ve Kopya Kağıdı’nda şekil ile çözümlü örnek açıldı. 320 piksel, büyük yazı, klavye ve çevrimdışı kullanım denendi. [Tarayıcı denetimi](../tests/e2e/torque-hinge643.spec.ts)

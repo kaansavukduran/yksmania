@@ -1,5 +1,6 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { beamLoad, beamSpan, beamWeight, exampleLoadPosition, torqueBeamAt } from "../torqueBeamModel";
+import { hingeGrid, hingeWeight, hingeWidth, torqueHingeAt, torqueHingeTitle } from "../torqueHingeEvidence";
 
 /*
  * AYT Fizik · Tork ve denge. Uzunluklar ölçekli, kuvvet ok boyları şematiktir.
@@ -111,8 +112,54 @@ const door: FigureDef = {
   },
 };
 
+const hingedBeam: FigureDef = {
+  caption: "Her düzenekte türdeş çubuk 40 N ve üst ucu O’nun 4d sağında (d = 0,5 m). Farklı düşey yüksekliklerde sola çekişi ve menteşe kuvvetlerini karşılaştır.",
+  alt: "O menteşesinden sağa yukarı uzanan çubuk. Üst uçta sola çekiş, ortada aşağı ağırlık, O’da sağa ve yukarı tepki. Kuvvet kolları kesikli çizgilerle gösterilir.",
+  param: { label: "Üst ucun yüksekliği (d)", min: 2, max: 6, step: 1, init: 4, plain: true },
+  draw: (heightInGridUnits) => {
+    const { height, weightArm, pull, reactionX, reactionY } = torqueHingeAt(heightInGridUnits);
+    const width = hingeWidth / hingeGrid;
+    const tip = v(width, heightInGridUnits);
+    const center = v(width / 2, heightInGridUnits / 2);
+    const origin = v(0, 0);
+    const forceScale = 0.031;
+    const els: El[] = [
+      seg(v(-0.28, -0.42), v(-0.28, 6.5), { tone: "muted", bold: true }),
+      seg(v(-0.28, tip[1]), tip, { tone: "muted", dash: true, thin: true }),
+      seg(v(-0.65, 0), v(-0.65, tip[1]), { tone: "muted", thin: true }),
+      seg(v(-0.73, tip[1]), v(-0.57, tip[1]), { tone: "muted", thin: true }),
+      seg(v(-0.73, 0), v(-0.57, 0), { tone: "muted", thin: true }),
+      seg(origin, tip, { tone: "ink", bold: true }),
+      seg(origin, v(center[0], 0), { tone: "muted", dash: true, thin: true }),
+      seg(v(center[0], 0), center, { tone: "muted", dash: true, thin: true }),
+      ball(origin, 0.105, "ink"),
+      ball(center, 0.08, "ink"),
+      vec(tip, v(tip[0] - pull * forceScale, tip[1]), { tone: "a", bold: true }),
+      vec(center, v(center[0], center[1] - hingeWeight * forceScale), { tone: "warn", bold: true }),
+      vec(origin, v(reactionX * forceScale, 0), { tone: "b", bold: true }),
+      vec(origin, v(0, reactionY * forceScale), { tone: "b", bold: true }),
+      txt(v(tip[0] + 0.25, tip[1]), "F", "e", { small: true, tone: "a" }),
+      txt(v(center[0] + 0.24, center[1] - hingeWeight * forceScale / 2), "G", "e", { small: true, tone: "warn" }),
+      txt(v(0, reactionY * forceScale + 0.23), "Nᵧ", "c", { small: true, tone: "b" }),
+      txt(v(reactionX * forceScale / 2, -0.25), "Nₓ", "c", { small: true, tone: "b" }),
+      txt(v(-0.52, -0.20), "O", "w", { small: true }),
+      txt(v(-0.84, tip[1] / 2), `${heightInGridUnits}d`, "w", { small: true }),
+      txt(v(center[0], -0.24), "2d", "c", { small: true }),
+      txt(v(4.9, 6.5), " ", "c"), txt(v(-1.5, -0.86), " ", "c"),
+    ];
+    return {
+      els,
+      readout: [
+        `Tork dengesi: F · ${f2(height)} m = 40 N · ${f2(weightArm)} m. Sola çekiş F = ${f2(pull)} N.`,
+        `Menteşenin kuvvetleri: sağa ${f2(reactionX)} N, yukarı ${f2(reactionY)} N.`,
+      ],
+    };
+  },
+};
+
 export const physicsFiguresTorque: Record<string, Record<string, FigureDef>> = {
   "tork-denge": {
+    [torqueHingeTitle]: hingedBeam,
     "Moment kolu çubuğun boyu değildir": arm,
     "Net kuvvet ve net moment birlikte": beam,
     "Kuvvet çifti sıfır bileşke, sıfır olmayan moment": couple,
