@@ -7,6 +7,7 @@ import { torquePulleySupplement } from "./torquePulleyEvidence";
 import { torqueInclineSupplement } from "./torqueInclineEvidence";
 import { hillContactSupplement } from "./hillContactEvidence";
 import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
+import { respirationTransferSupplement } from "./respirationTransferEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -314,6 +315,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tork-denge": [torqueHingeSupplement, torqueInclineSupplement, torquePulleySupplement],
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
+  "solunum-oksijenli-bilanco": [respirationTransferSupplement],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

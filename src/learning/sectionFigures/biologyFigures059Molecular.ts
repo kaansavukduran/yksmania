@@ -1,6 +1,8 @@
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, box, hi, pad, rect } from "./biologyFigures059Kit";
 import { A, B, T, mk } from "./biologyFigures060Kit";
+import { respirationTransferTitle } from "../respirationTransferEvidence";
+import { respirationTransferFigure } from "./respirationTransferEvidenceFigure";
 
 /*
  * AYT Biyoloji · Protein sentezi, fotosentez tepkimeleri ve oksijenli solunum
@@ -436,6 +438,7 @@ export const biologyFigures059Molecular: Record<string, Record<string, FigureDef
     "Bir çıkış, beş yenileme": calvinRegen,
   },
   "solunum-oksijenli-bilanco": {
+    [respirationTransferTitle]: respirationTransferFigure,
     "Hangi evre hangi bölmede?": compartments,
     "Glikolizin geri ödemesi ve net kazancı": glycolysis,
     "İki turun defterini kapat": krebsLedger,

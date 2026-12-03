@@ -116,6 +116,12 @@ Gündüz ölçülen net CO₂ hareketi iki sürecin hızına bağlıdır. Bitki 
 
 Adayda içerik kontrolü ve derleme geçti. 29 dosyada 3.587 birim kontrolü ve 22 Chromium akışı geçti. 320 pikselde her iki ders ve Kopya Kağıdı çevrimdışı açıldı. Tablo başlıkları, klavye odağı, ileri/geri şema adımları, eski evre görselleri ve öğrenci kaydına yazmama denendi. Bu incelemenin kapsamı tabloda belirtilen dört sayfadır.
 
+### Piruvatın girişi ve NADH’ın elektron aktarımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin 66–70. fiziksel sayfaları (basılı 186–190) metin ve görsel olarak incelendi. Fiziksel 68’deki piruvat oku ile 69’daki mekik açıklaması iki ayrı yol olarak çizildi. Piruvat matrikse taşınır. Sitozolik NADH’ın indirgeme eşdeğeri malat-aspartat mekiğinde malat üzerinden aktarılır ve matrikste ayrı bir NADH oluşur. Fiziksel 68’de piruvat ile NADH’ı birlikte içeri geçiriyor gibi okunan cümle, bu mekanizmaya uygun biçimde açıklandı. Çizim ayrıntılı ATP ve taşıyıcı hesabı gerektirmez. [Piruvat oksidasyonu](https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle) · [Mitokondri ve elektron aktarımı](https://www.ncbi.nlm.nih.gov/books/NBK9896/) · [Malat-aspartat mekiği](https://pmc.ncbi.nlm.nih.gov/articles/PMC7247050/)
+
+Üç çizim adımı, çözümlü örnek ve Aion’un inceleme etkinliği aynı yolları kullanır. Yerel derleme, 17 odaklı birim kontrolü ve üç ekranı açan bir Chromium akışı geçti. 320 pikselde klavyeyle ilerleme, azaltılmış hareket, SVG etiketleri, çevrimdışı yeniden açılış ve öğrenme kaydının korunması sınandı. Fiziksel 70’teki besin giriş şeması ve bezelye ölçümünün uygulama karşılığı bu paketin dışında kaldı. [Oksijenli Solunum](https://kaansavukduran.github.io/yksmania/#/lesson?id=solunum-oksijenli-bilanco) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-338) · [Tarayıcı kabulü](../tests/e2e/respiration-transfer648.spec.ts)
+
 ### Fotosentez sorularında kök, ipucu ve çözüm
 
 0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.

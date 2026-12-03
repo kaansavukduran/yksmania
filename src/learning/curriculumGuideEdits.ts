@@ -268,6 +268,16 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
     }
   },
   "solunum-oksijenli-bilanco": {
+    "sections": {
+      "updates": {
+        "Sitozolik NADH’ın kendisi iç zarı geçmez": {
+          "paragraphs": [
+            "Glikolizin NADH’ı sitozolde oluşur. Bu molekül mitokondrinin iç zarından doğrudan geçemez. Malat-aspartat mekiği elektron eşdeğerini malat üzerinden aktarır ve matrikste ayrı bir NADH oluşur. Gliserol fosfat mekiği elektronları zincire farklı bir noktadan verir.",
+            "Düz ok piruvatın kendi molekülünün taşınmasını, kesikli ok malat üzerinden elektron eşdeğeri aktarımını gösterir. Kullanılan mekik, ATP bilançosunun tahminini etkileyebilir."
+          ]
+        }
+      }
+    },
     "examples": {
       "updates": {
         "Üç glikozun glikoliz defteri": {

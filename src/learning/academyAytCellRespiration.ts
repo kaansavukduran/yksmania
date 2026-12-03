@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { respirationTransferTitle } from "./respirationTransferEvidence";
 
 export const academyAytCellRespiration = [
   {
@@ -21,6 +22,10 @@ export const academyAytCellRespiration = [
     activity: {
       figureTitle: "Hangi evre hangi bölmede?",
       instructions: "Sitoplazma, matriks ve iç zarı seç. Her birine doğru süreci yerleştir."
+    },
+    relatedActivity: {
+      figureTitle: respirationTransferTitle,
+      instructions: "Baron iki yol için tek bilet kesmiş. Piruvatın taşıyıcıdan geçişini ve malatın hangi yükü devraldığını ayrı aç."
     },
     example: {
       question: "Krebs döngüsü mitokondrinin hangi kısmıyla ilişkilidir?",
