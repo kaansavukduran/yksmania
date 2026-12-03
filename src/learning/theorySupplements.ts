@@ -13,6 +13,7 @@ import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
 import { fermentationFatesSupplements } from "./fermentationFatesEvidence";
 import { meristemMicroscopeSupplements } from "./meristemMicroscopeEvidence";
+import { meristemGrowthSupplements } from "./meristemGrowthEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -323,7 +324,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "solunum-oksijenli-bilanco": [respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
-  "ayt-meristem-doku": meristemMicroscopeSupplements,
+  "ayt-meristem-doku": [...meristemGrowthSupplements, ...meristemMicroscopeSupplements],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
