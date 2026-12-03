@@ -54,6 +54,7 @@ import { beadRepeatSupplement } from "./beadRepeat";
 import { compositionFromGraphSupplement } from "./compositionFromGraph";
 import { triangleCornerFoldSupplement } from "./triangleCornerFold";
 import { parkingOrderSupplement } from "./parkingOrder";
+import { priceStandExample, priceStandTitle } from "./priceStand";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
@@ -2004,7 +2005,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: mirrorLetterTable,
     examples: [mirrorLetterExample],
-  }, parkingOrderSupplement],
+  }, parkingOrderSupplement, {
+    title: priceStandTitle,
+    figureTitle: priceStandTitle,
+    paragraphs: [
+      "Tezgâhın her sütunu bir ürün çifti. Öndeki ürünün fiyatı daha küçükse çifti seçtiğin anda ön ve arka yer belirlenir.",
+      "Sabit arka orta fiyat, ön orta seçimlerini sınırlar. Ön ortayı yerleştirince kalan dört üründen sol sütun için iki ürün seç. Sağ sütun kalan ikisiyle belirlenir.",
+    ],
+    summary: "4 ön orta seçimi × 6 sol sütun çifti = 24 düzen. Fiyat sırası her sütunda tek yerleşime izin verir.",
+    examples: [priceStandExample],
+    appendSection: true,
+  }],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     figureTitle: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",

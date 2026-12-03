@@ -1,8 +1,8 @@
 {
-  "version": "0.594.0",
+  "version": "0.595.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Geometri dizinindeki 87 kaydı ilgili derslerden aç. Düzlem üstündeki iki dik üçgeni ayrı gör ve ortak yüksekliği değiştir.",
-    "en": "Open all 87 indexed AYT Geometry records from their related lessons. Unfold two right triangles and change their shared height."
+    "tr": "2023 AYT’nin dokuz temel matematik sorusunu ilgili derslerden aç. Tezgâh düzenlerini fiyatlarına göre değiştirerek say.",
+    "en": "Open nine 2023 AYT mathematics records from their related lessons and count market layouts by changing their prices."
   }
 }
