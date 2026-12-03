@@ -84,3 +84,9 @@ Bu raporda repo ve kanonik kayıt değiştirilmedi. Tarayıcı, çevrimdışı �
 0.506.0 adayı, güncel Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı’nın fiziksel 4 ve 8. sayfalarını 2026 TYT Fen Bilimleri 10. sorusuyla karşılaştırır. Kitapçığın fiziksel 40, basılı 38. sayfasındaki beş çizim Na, Mg²⁺, S²⁻, Ca ve F⁻ için sırasıyla 8, 2, 8, 8 ve 7 nokta gösterir. S²⁻’ün sekiz noktası ve 2− yükü sorunun C seçeneğindedir. Resmî anahtar fiziksel 45. sayfada C’yi verir. [2026 TYT soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=40) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
 
 Özgün uygulama kartı aynı beceriyi K, Ca²⁺, Cl⁻, Al ve N³⁻ çizimleriyle çalıştırır. Beş şekil kendi şıkkında yer alır. İpucunda yükün işareti, çözümün üç adımında nötr atom bütçesi, iyon bütçesi ve çizim karşılaştırması açılır. Çevrimdışı ders ile deneme sonuç ekranında şıklar ve yardım kaydı doğrulandı. Kaynağın bütün öğretim maddeleri için tam aktarım kararı açık.
+
+## Lewis yapısını çiz ve bütçeyi denetle
+
+0.507.0’da fiziksel 3. sayfadaki HCl, H₂O, NH₃ ve CO₂ çizimleri aynı figürde dört seçim olarak açılır. Her seçim bağ çizgilerini ve yalnız elektron noktalarını değiştirir. İlk üç yapıda sekiz, CO₂’de on altı değerlik elektronu sayılır. Yedi yöntem adımı anlatım ile ayrı Kopya Kağıdı’nda tablo halinde. Su, amonyum ve CO₂ çizimleri ilgili çözüm adımlarında da yer alır.
+
+Fiziksel 4. sayfadaki Na⁺, Mg²⁺, Cl⁻ ve S²⁻ karşılaştırması, nokta sayısı ile iyonun bütün elektronlarının aynı işlemde neden farklı çıktığını gösterir. p6’daki oksijen ve peroksit ile p7’deki istisnaların yeni karşılaştırması açık.

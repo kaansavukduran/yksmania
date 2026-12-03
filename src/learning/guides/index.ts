@@ -7,6 +7,7 @@ import { wireMaterialSection, wireResistanceExample, wireResistanceTitle } from 
 import { meterConnectionsTitle, ohmMeasurementSection, ohmSlopeExample } from "../mebiOhmReadings";
 import { brickPressureExample, brickPressureSection, uprightPrismSection } from "../mebiSolidPressure";
 import { pressureQuickMethods, pressureRatioExample } from "../sourcePressureMethods";
+import { ammoniumLewisStep, carbonDioxideLewisStep, lewisIonCounts, lewisQuickMethod, lewisStructureComparison, waterLewisStep } from "../lewisBudgetMethods";
 import { equalDepthSection, fillingGraphExample, fillingGraphSection } from "../mebiHydrostaticFilling";
 import { pascalAddedPressureSection, sharedLevelExample, sharedLevelSection } from "../mebiPascalLayers";
 import { baseForceSection, surfaceForceExample, surfaceForceSection } from "../mebiHydrostaticForces";
@@ -390,6 +391,27 @@ for (const extension of forge020BiologyGuideExtensions) {
 
 export function studyGuideWithSourceRevisions(lessonId: string) {
   const guide = curriculumGuideView(clarifiedGuideView(lessonGuides.get(lessonId)));
+  if (guide?.id === "kimyasal-turler-lewis") {
+    const stepByExample = new Map([
+      ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],
+      ["3 · Amonyak ile amonyum aynı çizim değildir", { index: 3, figureTitle: ammoniumLewisStep }],
+      ["4 · CO₂: doğru toplam, yanlış dağılım", { index: 2, figureTitle: carbonDioxideLewisStep }],
+    ]);
+    return {
+      ...guide,
+      quickReference: lewisQuickMethod,
+      sections: [...guide.sections, lewisStructureComparison, lewisIonCounts],
+      examples: guide.examples.map((example) => {
+        const figureStep = stepByExample.get(example.title);
+        if (!figureStep) return example;
+        return {
+          ...example,
+          steps: example.steps.map((step, index) => index === figureStep.index ? { ...step, figureTitle: figureStep.figureTitle } : step),
+        };
+      }),
+      source: `${guide.source} Kimyasal Türler ve Lewis Yapısı Kopya Kâğıdı 5.1 fiziksel 3. sayfadaki dört çizim ve yedi yöntem adımı ile fiziksel 4. sayfadaki dört iyon karşılaştırması işlendi.`,
+    };
+  }
   if (guide?.id === "donusum-oteleme-donme") {
     const components = "Öteleme vektörünün iki bileşenini oku";
     const triangle = "Şekli köşe köşe taşı, bağıntıyı geri denetle";

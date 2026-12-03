@@ -432,9 +432,6 @@ function lessonSheet(id: string, guideOverride?: LessonGuide): CheatSheet | unde
         : []),
     source: guide?.source ?? narrative?.source ?? lesson.source.tr,
   };
-  if (!reviewed) return sheet;
-  // An expanded lesson supplements the already reviewed sheet for this topic.
-  // Preserve its examples and cautions instead of replacing them in the map.
   const reference = guide?.quickReference;
   const quickSections = reference ? [{
     title: reference.title,
@@ -442,6 +439,9 @@ function lessonSheet(id: string, guideOverride?: LessonGuide): CheatSheet | unde
     table: reference.table,
     prediction: reference.prediction,
   }] : [];
+  if (!reviewed) return reference ? { ...sheet, sections: [...quickSections, ...sheet.sections] } : sheet;
+  // An expanded lesson supplements the already reviewed sheet for this topic.
+  // Preserve its examples and cautions instead of replacing them in the map.
   return {
     ...sheet,
     sections: [...quickSections, ...reviewed.sections, ...sheet.sections],
@@ -491,7 +491,7 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
   const lessonId = storedSheet?.lessonId;
   if (!lessonId) return storedSheet;
 
-  const guide = curriculumGuideEdits[lessonId] || ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari"].includes(lessonId)
+  const guide = curriculumGuideEdits[lessonId] || ["enerji-ve-hareket", "isi-ve-sicaklik", "hal-degisimi", "donusum-oteleme-donme", "durgun-elektrik", "elektrik-akimi", "basinc", "sivilarin-kaldirma-kuvveti", "dalgalara-giris", "yay-dalgalari", "su-dalgalari", "ses-deprem-dalgalari", "kimyasal-turler-lewis"].includes(lessonId)
     ? studyGuideWithSourceRevisions(lessonId)
     : undefined;
   const sheet = guide ? lessonSheet(lessonId, guide) : storedSheet;

@@ -1,4 +1,5 @@
 import { ball, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitle, waterLewisStep } from "../lewisBudgetMethods";
 
 /*
  * TYT Kimya · Kimyasal türler ve Lewis yapısı. Nokta = 1 değerlik elektronu,
@@ -127,7 +128,7 @@ const co2: FigureDef = {
 
 // 4 · Bağ çifti ve yalnız çift.
 type Mol = { label: string; bonds: number; lone: number; total: number; draw: () => El[]; detail: string[] };
-const MOLS: Mol[] = [
+const [water, ammonia, ammonium, nitrogen] = [
   {
     label: "H₂O", bonds: 2, lone: 2, total: 8,
     draw: () => { const O = v(0, 0), H1 = v(-1.1, -0.6), H2 = v(1.1, -0.6); return [atom(O, "O"), atom(H1, "H"), atom(H2, "H"), ...bond(O, H1, 1), ...bond(O, H2, 1), ...dots(O, 60, 2), ...dots(O, 120, 2)]; },
@@ -148,7 +149,8 @@ const MOLS: Mol[] = [
     draw: () => { const a = v(-0.65, 0), b = v(0.65, 0); return [atom(a, "N"), atom(b, "N"), ...bond(a, b, 3), ...dots(a, 180, 2), ...dots(b, 0, 2)]; },
     detail: ["Bütçe 2×5 = 10: üçlü bağ (6) + her N’de bir yalnız çift (4).", "Bağ elektronları iki atomun çevresinde de sayılır ama bütçede bir kez."],
   },
-];
+] satisfies Mol[];
+const MOLS = [water, ammonia, ammonium, nitrogen];
 const pairs: FigureDef = {
   caption:
     "Çizgiler ortak (bağ) çiftleri, nokta çiftleri yalnız çiftleri gösterir; her ikisi de 2 elektrondur. Bir türe tıkla: çizimi açılır ve bağ çifti, yalnız çift ve toplam elektron sayımı yazılır. Toplam e⁻ = 2 × (bütün çiftler).",
@@ -203,6 +205,46 @@ const radical: FigureDef = {
   },
 };
 
+const hydrogenChloride: Mol = {
+  label: "HCl", bonds: 1, lone: 3, total: 8,
+  draw: () => {
+    const h = v(-0.75, 0), cl = v(0.75, 0);
+    return [atom(h, "H"), atom(cl, "Cl"), ...bond(h, cl, 1), ...[0, 90, 270].flatMap((angle) => dots(cl, angle, 2))];
+  },
+  detail: ["HCl: tek bağda 2, Cl’de üç yalnız çiftte 6 elektron."],
+};
+const carbonDioxide: Mol = {
+  label: "CO₂", bonds: 4, lone: 4, total: 16,
+  draw: () => {
+    const left = v(-1.4, 0), center = v(0, 0), right = v(1.4, 0);
+    return [atom(left, "O"), atom(center, "C"), atom(right, "O"), ...bond(left, center, 2), ...bond(center, right, 2),
+      ...[left, right].flatMap((oxygen) => [90, 270].flatMap((angle) => dots(oxygen, angle, 2)))];
+  },
+  detail: ["CO₂: iki çift bağda 8, O atomlarının dört yalnız çiftinde 8 elektron."],
+};
+
+const compareMolecules = [hydrogenChloride, water, ammonia, carbonDioxide];
+
+function countedStructure(molecule: Mol) {
+  const { label, bonds, lone, draw } = molecule;
+  return {
+    els: [...draw(), txt(v(-2, 1.6), " ", "c"), txt(v(2, -1.65), " ", "c")],
+    readout: [`${label}: ${bonds} bağ çifti ve ${lone} yalnız çift. Toplam ${2 * (bonds + lone)} değerlik elektronu.`],
+  };
+}
+
+function workedStructure(molecule: Mol): FigureDef {
+  const { readout } = countedStructure(molecule);
+  return { caption: molecule.detail[0], alt: readout[0], draw: () => countedStructure(molecule) };
+}
+
+const countComparison: FigureDef = {
+  caption: "Çizgiler ortak çiftleri, iki nokta ise yalnız çifti gösterir. Her çizgi ve her nokta çifti iki elektrondur. Çizimler bağ açısı ölçmez.",
+  alt: "Seçilen molekülün bağ çizgileri ve atomlarındaki yalnız elektron çiftleri.",
+  picks: compareMolecules.map(({ label, detail }) => ({ label, title: label, detail })),
+  draw: (_value, _step, pick = -1) => countedStructure(compareMolecules[Math.max(0, pick)]),
+};
+
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
   "kimyasal-turler-lewis": {
     "Noktaları yerleştir; yönlere anlam yükleme": place,
@@ -211,5 +253,9 @@ export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = 
     "Bağ çifti ile yalnız çifti ayır": pairs,
     "Duet ve oktet bir denetimdir; sınırsız kural değildir": bf3,
     "Radikal: yükten farklı bir soru": radical,
+    [lewisStructureComparisonTitle]: countComparison,
+    [waterLewisStep]: workedStructure(water),
+    [ammoniumLewisStep]: workedStructure(ammonium),
+    [carbonDioxideLewisStep]: workedStructure(carbonDioxide),
   },
 };

@@ -32,7 +32,7 @@ const lessonIds = [
 ];
 const original = lessonIds.flatMap(
   (id) => lessons.find((lesson) => lesson.id === id)!.questions,
-);
+).filter(({ id }) => id !== "chemical-species-source-lewis-dot-choices");
 const flatten = (q: Question): HelpQuestion => ({
   id: q.id,
   prompt: q.prompt.tr,

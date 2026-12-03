@@ -1,8 +1,8 @@
 {
-  "version": "0.506.0",
+  "version": "0.507.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Beş şıktaki Lewis çizimlerinde noktaları say. İyon yükünü ve elektron bütçesini ayrı denetle. 2026 TYT Fen 10 kaynağı da fiziksel sayfa ve anahtara bağlandı.",
-    "en": "Count dots in five Lewis drawings, apply each ion charge, and read the verified 2026 TYT science reference."
+    "tr": "Dört Lewis çiziminde ortak ve yalnız çiftleri karşılaştır. Yedi denetim adımını ve iyonların elektron tablosunu Kimya anlatımında ve Kopya Kağıdı’nda aç.",
+    "en": "Compare four Lewis structures, use the seven-step method, and distinguish whole-ion electrons from Lewis dots offline."
   }
 }
