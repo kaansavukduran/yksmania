@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { priceStandTitle } from "./priceStand";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const queueTimes = [12, 4, 9, 4, 6, 24, 5];
@@ -26,6 +27,10 @@ export const academyTytCountingFinish = [
     ],
     method: "n farklı öğeden r tanesi tekrar olmadan sıraya dizilirse ilk yere n, sonra n − 1 seçenek gelir. r yerin seçenek sayılarını çarp. Yer değişince sonuç değişiyorsa sıralama yapılmıştır.",
     activity: { figureTitle: "Her dolan yuva bir seçeneği eksiltir", instructions: "Yuvaları sırayla doldur. Hangi seçeneğin ne zaman düştüğünü gözle." },
+    relatedActivity: {
+      figureTitle: priceStandTitle,
+      instructions: "Sahne arkasındaki tezgâhta ucuz bilet öne konuyor. Ön orta bileti değiştir ve sol sütun için kaç çift kaldığını say.",
+    },
     example: { question: "Dört oyuncudan baş ve yardımcı iki rol kaç biçimde atanır?", steps: ["Baş rol için 4, yardımcı için 3 seçenek.", "4 × 3 = 12 rol dağıtımı. İki oyuncu yer değiştirirse dağıtım değişir."] },
     challenge: {
       title: "Üç Ayrı Rol",

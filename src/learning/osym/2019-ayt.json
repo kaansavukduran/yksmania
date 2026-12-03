@@ -4,6 +4,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 1,
+  "physicalPage": 26,
   "subject": "ayt-matematik",
   "a": "A",
   "c": "AYT-MAT-10",
@@ -35,7 +36,9 @@
   "trap": "Çıkarılan sayıları toplamdan yalnız bir kez düşüp toplamlarını 24 bulmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-194"]
  },
  {
   "y": 2019,
@@ -54,7 +57,9 @@
   "trap": "Rakamların farklı olma koşulunu unutup C için ilk uyan değeri seçmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-200", "detail-199"]
  },
  {
   "y": 2019,
@@ -73,7 +78,9 @@
   "trap": "Ortak çarpanı 5 yerine 2 seçmek ya da boyalı bölgede üçüncü kümenin dışlandığını gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-222", "detail-197"]
  },
  {
   "y": 2019,
@@ -92,7 +99,9 @@
   "trap": "Periyodu 2 sanıp 75 tek olduğu için yalnız ilk adım sonucunu yazmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27,
+  "sharedTytTopics": ["detail-199"]
  },
  {
   "y": 2019,
@@ -111,13 +120,16 @@
   "trap": "Veya'nın değilini alırken De Morgan kuralını uygulamayıp q ya da r'yi doğru bırakmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27,
+  "sharedTytTopics": ["detail-224"]
  },
  {
   "y": 2019,
   "e": "AYT",
   "test": "Matematik",
   "q": 7,
+  "physicalPage": 27,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-19",
@@ -137,6 +149,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 8,
+  "physicalPage": 27,
   "subject": "ayt-matematik",
   "a": "E",
   "c": "AYT-MAT-04",
@@ -156,6 +169,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 9,
+  "physicalPage": 28,
   "subject": "ayt-matematik",
   "a": "A",
   "c": "AYT-MAT-03",
@@ -175,6 +189,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 10,
+  "physicalPage": 28,
   "subject": "ayt-matematik",
   "a": "E",
   "c": "AYT-MAT-01",
@@ -206,13 +221,16 @@
   "trap": "a'yı pozitif varsayıp b ile c'nin eşit çıktığı durumu fark etmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28,
+  "sharedTytTopics": ["detail-205"]
  },
  {
   "y": 2019,
   "e": "AYT",
   "test": "Matematik",
   "q": 12,
+  "physicalPage": 28,
   "subject": "ayt-matematik",
   "a": "A",
   "c": "AYT-MAT-07",
@@ -232,6 +250,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 13,
+  "physicalPage": 29,
   "subject": "ayt-matematik",
   "a": "C",
   "c": "AYT-MAT-09",
@@ -251,6 +270,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 14,
+  "physicalPage": 29,
   "subject": "ayt-matematik",
   "a": "C",
   "c": "AYT-MAT-19",
@@ -270,6 +290,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 15,
+  "physicalPage": 29,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-19",
@@ -289,6 +310,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 16,
+  "physicalPage": 29,
   "subject": "ayt-matematik",
   "a": "A",
   "c": "AYT-MAT-21",
@@ -308,6 +330,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 17,
+  "physicalPage": 30,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-11",
@@ -339,7 +362,9 @@
   "trap": "Hiçbir kümede olmayan rakamları dışlamak ya da boş küme yasağını unutmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30,
+  "sharedTytTopics": ["detail-222"]
  },
  {
   "y": 2019,
@@ -358,7 +383,9 @@
   "trap": "Karşı karşıya olan çiftleri ya da kişilerin yer değiştirmesini saymamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30,
+  "sharedTytTopics": ["topic-tyt-mat-permutasyon-kaynak-032"]
  },
  {
   "y": 2019,
@@ -377,13 +404,16 @@
   "trap": "Kartı geri konmuş sayıp olasılıkları 3/4 ve 1/4 ile sabit tutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30,
+  "sharedTytTopics": ["topic-tyt-mat-olasilik-kaynak-036"]
  },
  {
   "y": 2019,
   "e": "AYT",
   "test": "Matematik",
   "q": 21,
+  "physicalPage": 31,
   "subject": "ayt-matematik",
   "a": "B",
   "c": "AYT-MAT-26",
@@ -403,6 +433,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 22,
+  "physicalPage": 31,
   "subject": "ayt-matematik",
   "a": "C",
   "c": "AYT-MAT-27",
@@ -422,6 +453,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 23,
+  "physicalPage": 31,
   "subject": "ayt-matematik",
   "a": "A",
   "c": "AYT-MAT-29",
@@ -441,6 +473,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 24,
+  "physicalPage": 31,
   "subject": "ayt-matematik",
   "a": "C",
   "c": "AYT-MAT-29",
@@ -460,6 +493,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 25,
+  "physicalPage": 32,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-28",
@@ -479,6 +513,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 26,
+  "physicalPage": 32,
   "subject": "ayt-matematik",
   "a": "B",
   "c": "AYT-MAT-30",
@@ -498,6 +533,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 27,
+  "physicalPage": 32,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-36",
@@ -517,6 +553,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 28,
+  "physicalPage": 33,
   "subject": "ayt-matematik",
   "a": "B",
   "c": "AYT-MAT-35",
@@ -536,6 +573,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 29,
+  "physicalPage": 33,
   "subject": "ayt-matematik",
   "a": "D",
   "c": "AYT-MAT-36",
@@ -555,6 +593,7 @@
   "e": "AYT",
   "test": "Matematik",
   "q": 30,
+  "physicalPage": 33,
   "subject": "ayt-matematik",
   "a": "C",
   "c": "AYT-MAT-35",

@@ -35,13 +35,13 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.592.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.603.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 80 |
 | TYT Matematik | 269 | 260 | 0 | 9 | 89 |
-| TYT Geometri | 91 | 89 | 0 | 2 | 91 |
+| TYT Geometri | 91 | 91 | 0 | 0 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
 | TYT Kimya | 63 | 63 | 0 | 0 | 21 |
 | TYT Biyoloji | 54 | 54 | 0 | 0 | 18 |
@@ -49,14 +49,14 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 54 | 36 | 171 |
-| AYT Geometri | 87 | 42 | 42 | 3 | 87 |
+| AYT Matematik | 273 | 183 | 90 | 0 | 273 |
+| AYT Geometri | 87 | 44 | 43 | 0 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
-| AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.695** | **99** | **51** | **835** |
+| AYT Biyoloji | 117 | 116 | 1 | 0 | 54 |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **937** |
 
-TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
+TYT Geometri dizinindeki 91 soru bir dersle eşleşir ve fiziksel soru sayfasını açar. 2024’ün 31 ve 32. soruları, ders dizini ile mevcut çözümlü örnekte aynı soru sayfasına bağlanır. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
 ### Zaman, takvim ve tarihsel fonksiyon bağlantıları
 
@@ -107,7 +107,7 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 | --- | --- | --- |
 | 2018 · 16 | [42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=42) · C | TYT Denklemli Miktar Geçişi. Verilen tepkimede tam tüketim, mol oranı ve ürün kütlesi. TTKB fiziksel 189 · 10.1.4.1. |
 | 2018 · 26 | [44](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=44) · C | TYT Proteinler. Amino asit, peptit bağı ve oluşan ürünün türü. TTKB fiziksel 208 · 9.1.2.1(c). |
-| 2018 · 34 | [46](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · D | Klasik koşullanmanın dört deneyli şekli tarihsel kitapçıkta. TTKB fiziksel 215’teki refleks yayı kazanımı bu deneyi ayrıca belirtmediğinden doğrudan ders bağı açık. |
+| 2018 · 34 | [46](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · D | Klasik koşullanmanın dört deneyli şekli tarihsel kitapçıkta. Sinir Sistemi Omurilik dersi öğrenilmiş ve doğuştan gelen tepkileri karşılaştırır. Kapsam notu, 2026 TTKB fiziksel 215’teki temel refleks yayı çalışmasıyla farkı açıklar. |
 | 2021 · 30 | [45](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=45) · D | AYT Endokrin Sistem Hipotalamus. Hormonun taşınması, hedef hücredeki reseptör ve sinirsel yanıtla karşılaştırma. TTKB fiziksel 215 · 11.1.1.2. |
 | 2023 · 30 | [45](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=45) · A | TYT Proteinler ve Enzimler. Protein yapılı olabilme özelliği. 2026 AYT Endokrin kazanımı hormon yapısını kapsam dışında bırakır. TTKB fiziksel 208 ve 215. |
 
@@ -173,13 +173,23 @@ Matematik 31 fiziksel 33 (basılı 31), 33–35 fiziksel 34 (basılı 32). Fizik
 
 ### 2018 AYT Matematik kitapçığının 40 sorusu
 
-2018 AYT Matematik testinin fiziksel 25–36 (basılı 23–34) sayfalarındaki 40 sorusu fiziksel 50’deki Matematik cevap sütunuyla doğrulandı. Her kayıt kendi soru sayfasını açar. 14 yeni fiziksel bağlantı eklendi. Kapsam notları 20 ve 24’teki tarihsel türev ve integral yöntemleri ile 36–38 ve 40’taki elips, iç çarpım ve izdüşüm için görünür. 37, 38 ve 40’ın ders bağı açık. AYT Geometri sıklık haritasındaki “Derse bağlanmamış soru kaydı” bölümü bu üç kayda erişir. [Matematik testinin başı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=25) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)
+2018 AYT Matematik testinin fiziksel 25–36 (basılı 23–34) sayfalarındaki 40 sorusu fiziksel 50’deki Matematik cevap sütunuyla doğrulandı. Her kayıt kendi soru sayfasını açar. 14 yeni fiziksel bağlantı eklendi. Kapsam notları 20 ve 24’teki tarihsel türev ve integral yöntemleri ile 36–38 ve 40’taki elips, iç çarpım ve izdüşüm için görünür. Geometri olarak dizinlenen 11 soru ilgili dersleri açar. [Matematik testinin başı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=25) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)
 
 Fiziksel 27’deki 10. soruda üst ve alt cetveldeki çakışmalar 42/28 = 33/x oranını verir. Özgün ders örneği 36 ve 24 hizasını 27 ve 18 ile karşılaştırır. Cetveldeki tüm işaretler aynı logaritmik ölçekle çizilir. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=27) · [TTKB logaritma](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=144)
 
 ### 2018 AYT elipste odak uzaklıkları
 
 Matematik 36, fiziksel 35 ve basılı 33’te, bir düşey doğruyu ve elipsin iki odağını birlikte gösterir. K noktasının odaklara uzaklıkları 2 ve 2√2 olduğundan uzun yarı eksen 1 + √2’dir. Fiziksel 50’deki Matematik anahtarı A. Çemberin Analitiği dersinde tarihsel kapsam notuyla açılır. Özgün örnekte odak uzaklığı ve K’nın yüksekliği değiştirilebilir. Odaklar birleştiğinde elips çembere dönüşür. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=35) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=cemberin-analitigi) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-407)
+
+### 2018 AYT kenar vektörleri ve dik izdüşümler
+
+Matematik 37 ve 38 fiziksel 35’te, basılı 33’te. Matematik anahtarında sırasıyla A ve B. 37’de düzgün beşgenin komşu kenarları 72° yapar. On sırasız çiftin beşinde iç çarpım pozitiftir. Öteleme ve Dönme dersindeki özgün örnek altıgenden başlar, kenar sayısı ve iki kenar arasındaki adım değiştirilebilir.
+
+38’de iki doğrultu birbirine diktir. İzdüşüm boyları 3 ve 1 olduğundan vektörün boyu √10’dur. Doğrunun Analitiği’ndeki özgün model 4 ve 2 bileşenlerinden başlar. İşaret değişince izdüşümün yönü, uzaklık değişince vektörün boyu değişir. İki ders eşlemesi tarihsel kapsam notunu korur. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=35) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [Öteleme ve Dönme](https://kaansavukduran.github.io/yksmania/#/lesson?id=donusum-oteleme-donme) · [Doğrunun Analitiği](https://kaansavukduran.github.io/yksmania/#/lesson?id=dogrunun-analitigi)
+
+### 2018 AYT düzlemde iz ve uzayda uzunluk
+
+Matematik 40 fiziksel 36’da, basılı 34’te. Kaynak şekli bir düzlemi, iki eğik parçayı ve dış noktayı gösterir. Düzlemdeki her izdüşüm 2 birim, ortak dik yükseklik 4 birim olduğu için iki uzaklığın çarpımı 2² + 4² = 20. Matematik anahtarı fiziksel 50’de E. Dik Prizmalar’daki özgün örnekte düzlemdeki kenar 3 birim. Ortak yüksekliği değiştirip ikisini düzlemsel iki dik üçgen olarak açmak mümkündür. AYT Geometri dizininde ilgili dersi ve fiziksel soru sayfasını açabilen 87 kayıt var. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=36) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50) · [Dik Prizmalar](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-prizmalar-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-prizmalar-032)
 
 ### 2018 TYT düşey okuma ve iki daire grafiği
 
@@ -426,3 +436,62 @@ Cevaplar fiziksel 50. sayfadaki Matematik sütunundan doğrulandı. 37 ve 38’i
 20 fiziksel sayfa bağlantısı ve 12 konu bağı eklendi. AYT Geometri dizinindeki 87 kayıt kendi kitapçık sayfasını açıyor. Dördünde tarihsel konu yerleşimi açık. 2020 / 31’de ölçülen iki eğik uzaklıktan ortak dik kenarı ayırma yöntemi özgün bir çizim ve örnekle çalışılır. [Dik Üçgen dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-ucgen-031) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031)
 
 107 birim denetimi ve sekiz tarayıcı akışı geçti. İki üçgen çizimi 320 pikselde, büyük yazıyla ve çevrimdışı ders ile Kopya Kağıdı’ndan açıldı. [Öğrenci akışı](../tests/e2e/sensor-right-triangle590.spec.ts)
+
+### 2023 AYT temel matematik ve tezgâh düzeni
+
+Fiziksel 26–28 ile Matematik anahtarının bulunduğu fiziksel 50 karşılaştırıldı. Önceden fiziksel adresi olan dokuz kayıt ilgili ortak derslere bağlandı.
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 5–8 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=26) / 24 | D, E, D, C | Eşitsizlik, mutlak değer, bölünebilme ve asal sayılar |
+| 9, 10, 12 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=27) / 25 | A, E, A | Kartezyen çarpım, mantık ve binom |
+| 13, 14 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=28) / 26 | B, B | Permütasyon ve olasılık |
+
+13. sorudaki iki sıra üç sütun ve sabit arka orta yerleşimi, farklı fiyatlarla etkileşimli tezgâh çiziminde çalışılır. Her ön orta seçimi için altı sol sütun çifti oluşur. Aion’un mevcut Sıralı Sahne Biletleri bölümünde aynı model inceleme sırasında açılır. [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032) · [Hikâye](https://kaansavukduran.github.io/yksmania/#/academy?id=sirali-sahne-biletleri) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
+
+### 2024 AYT ortak matematik ve eş merkezli kartlar
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 8 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=27) / 25 | A | Kartezyen çarpım |
+| 9 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=28) / 26 | B | Mantık ve kümeler |
+| 14–16 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=29) / 27 | C, B, E | Permütasyon, olasılık ve binom |
+
+14. soruda üstten görünmeyen tam bir kart aranır. On farklı kartta küçük ve büyük yarıçap çiftini seçmenin 45 yolu vardır. Seçilen küçük kart büyük olanın hemen altına gelir. Görünen diğer kartlar küçükten büyüğe sıralanır. Uygulamadaki beş kartlı özgün model aynı sırayı yandan, görünen halkaları üstten gösterir. [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)
+
+### 2019 AYT ortak matematik · Venn bölgeleri ve koltuklar
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 2–4 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=26) / 24 | E, D, E | Temel Kavramlar, sayı basamakları, bölünebilme, kümeler ve asal sayılar |
+| 5–6 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=27) / 25 | A, B | Sayı basamakları ve mantık |
+| 11 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=28) / 26 | B | Mutlak değer |
+| 18–20 | [30](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=30) / 28 | E, B, A | Kümeler, permütasyon ve olasılık |
+
+4. soruda ortak asal 5, diğer asallar 7 ve 11. İki farklı asal çifti üçüncü kümenin dışındaki iki ayrı bölgede görünür. Özgün Venn çiziminde farklı asallar ve sayılar üzerinde her bölünebilme koşulu ayrı denetlenir. 19. soruda altı koltukta 15 sırasız çiftin 4’ü yan yana, 3’ü karşı karşıyadır. Kalan 8 çiftten 8 × 2 × 4! = 384 düzen çıkar. Etkileşimli masada sıra başına koltuk ve çift türü değiştirilebilir. [Kümeler](https://kaansavukduran.github.io/yksmania/#/lesson?id=kumeler) · [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49)
+
+### 2020 AYT ortak matematik · çokgen işlemleri
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 1–4 | [25](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=25) / 23 | B, B, E, D | Temel Kavramlar, Asal Sayılar ve Üslü Sayılar |
+| 5–9 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=26) / 24 | D, B, D, A, E | Eşitsizlik, mutlak değer, basamak ve denklem, Kartezyen Çarpım ve Kümeler |
+| 12 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=27) / 25 | B | Üslü Sayılar |
+| 17 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=29) / 27 | E | Binom |
+| 25–26 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=31) / 29 | D, D | Kombinasyon ve Olasılık |
+
+4. soruda sekizgen ve altıgen iki çarpım listesine dönüşür. Ortak altı çarpan sadeleşince 5 × 12 = 60 kalır. Üç kenarlı, içinde 2 yazan seçenek 3 × 4 × 5 ile aynı sonucu verir. Özgün örnekte sekizgen ve altıgen farklı başlangıç değerleri kullanır. Çizimde kalan uçları bulup sonuçla aynı değerdeki üçgeni seçebilirsin. [Temel Kavramlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=temel-kavramlar) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-194) · [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48)
+
+
+### 2019–2022 AYT Matematik soru adresleri
+
+Dört Matematik testi, fiziksel soru sayfaları ve Matematik cevap sütunları karşılaştırıldı. Dört kitapçıkta 160 kaydın cevap harfi ve önceden girilmiş 80 fiziksel adres doğruydu. Kalan 80 fiziksel adres eklendi. 2018–2026 AYT Matematik testi dizinindeki 360 kaydın (273 Matematik, 87 Geometri) tamamı fiziksel soru sayfası taşır.
+
+| Yıl | Fiziksel soru sayfaları | Basılı sayfa | Fiziksel anahtar | Yeni adres |
+| --- | --- | --- | --- | ---: |
+| 2019 | [26–36](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=26) | 24–34 | [49](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49) | 21 |
+| 2020 | [25–35](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=25) | 23–33 | [48](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48) | 17 |
+| 2021 | [26–36](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=26) | 24–34 | [49](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=49) | 21 |
+| 2022 | [26–37](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=26) | 24–35 | [50](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=50) | 21 |
+
+0.603.0 adayında fiziksel sayfa ve cevap eşleşmeleri 43 birim kontrolünün parçası olarak geçti. Her yıldan bir yeni bağlantı normal soru ekranında klavyeyle açıldı. Çevrimdışı ekran doğru kitapçık adresini verdi. Dış PDF bağlantısı internet gerektirir. Toplam 8 tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/ayt-math-physical603.spec.ts)

@@ -117,6 +117,7 @@ describe("processed ÖSYM booklets", () => {
       [2023, 31, 31, "E", "topic2", angles],
       [2023, 32, 32, "B", "topic", angles],
       [2023, 33, 32, "D", "topic", angles],
+      [2024, 32, 34, "E", "topic", angles],
       [2025, 33, 33, "E", "topic2", angles],
       [2026, 31, 34, "E", "topic2", angles],
     ] as const;
@@ -128,7 +129,7 @@ describe("processed ÖSYM booklets", () => {
     }
 
     const existing = { y: 2024, e: "TYT", test: "Temel Matematik", q: 32 };
-    expect(angleRows).not.toContainEqual(expect.objectContaining(existing));
+    expect(angleRows.filter(({ y, e, test, q }) => y === existing.y && e === existing.e && test === existing.test && q === existing.q)).toHaveLength(1);
     expect(pastExamReferencesForTopic(angles)).toContainEqual(expect.objectContaining({
       bookletId: "2024-tyt", test: existing.test, question: existing.q, page: 34, answerPage: 43, answer: "E",
     }));

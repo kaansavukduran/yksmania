@@ -16,24 +16,35 @@ test("geçmiş geometri soruları telefon ekranında resmî sayfalarıyla açıl
   await geometry.locator(".subject-header").click();
   await geometry.getByText("ÖSYM sıklık haritası", { exact: true }).press("Enter");
   const map = geometry.getByRole("region", { name: "ÖSYM sıklık haritası", exact: true });
-  const historical = map.locator(".osym-unlinked");
-  const summary = historical.locator("summary");
-  await expect(summary).toHaveText("Derse bağlanmamış 3 soru kaydı");
-  await expect(historical.getByRole("listitem")).toHaveCount(0);
-  await summary.press("Enter");
-  const records = historical.getByRole("listitem");
-  await expect(records).toHaveCount(3);
-  const expected = [[37, 35, "Tarihsel yöntem."], [38, 35, "Tarihsel yöntem."], [40, 36, "Tarihsel konu."]] as const;
-  for (const [index, [question, physicalPage, note]] of expected.entries()) {
-    const row = records.nth(index);
-    await expect(row).toContainText(`2018 AYT · ${question}. soru`);
-    await expect(row).toContainText(note);
-    await expect(row.getByRole("link", { name: `ÖSYM · sayfa ${physicalPage}`, exact: true }))
-      .toHaveAttribute("href", `${booklet}#page=${physicalPage}`);
+  await expect(map).toBeVisible();
+  await expect(map.locator(".osym-unlinked")).toHaveCount(0);
+
+  for (const [topic, q, note] of [
+    ["detail-405", 37, "Tarihsel yöntem. 2026 TTKB ile ortak yönü, çiftleri sayma ve olasılıktır."],
+    ["detail-404", 38, "Tarihsel yöntem. 2026 TTKB fizikte vektörün eksen bileşenlerini işler."],
+  ] as const) {
+    await page.goto(`./#/topic?id=${topic}&mode=questions`);
+    const panel = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?", exact: true });
+    const more = panel.getByRole("button", { name: /^Tümünü göster/ });
+    if (await more.isVisible()) await more.press("Enter");
+    const record = panel.getByRole("listitem").filter({ hasText: `2018 AYT · Matematik · ${q}. soru` });
+    await expect(record).toContainText(note);
+    await expect(record.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ })).toHaveAttribute("href", `${booklet}#page=35`);
   }
-  await records.first().screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
-  await summary.press("Space");
-  await expect(historical.getByRole("listitem")).toHaveCount(0);
+
+  await page.goto("./#/lesson?id=tyt-geo-dik-prizmalar-032");
+  const shared = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?", exact: true });
+  await expect(shared).toBeVisible();
+  const showAll = shared.getByRole("button", { name: /^Tümünü göster/ });
+  await expect(showAll).toHaveAttribute("aria-expanded", "false");
+  await showAll.press("Enter");
+  const projection = shared.getByRole("listitem").filter({ hasText: "2018 AYT · Matematik · 40. soru" });
+  await expect(projection).toContainText("Tarihsel konu. Dik Prizmalar ile ortak beceri");
+  await expect(projection.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ }))
+    .toHaveAttribute("href", `${booklet}#page=36`);
+  await projection.screenshot({ path: info.outputPath("tarihsel-soru-320.png") });
+  await shared.getByRole("button", { name: "Daha az göster", exact: true }).press("Space");
+  await expect(showAll).toHaveAttribute("aria-expanded", "false");
   expect(learning(await storage(page))).toEqual(before);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
 });

@@ -16,14 +16,11 @@ it("matches all 40 Mathematics questions to the physical page and answer column"
     .toEqual(expected.map(([page, answer], index) => [index + 1, page, answer]));
 });
 
-it("preserves the topic gaps and historical scope notes near the official reference", () => {
-  const pending = rowsWithoutTopic(osymRows, "ayt-geometri");
-  expect(pending).toHaveLength(3);
-  expect(pending.every(({ y }) => y === 2018)).toBe(true);
-  expect(pending.filter(({ y }) => y === 2018).map(({ q, physicalPage }) => [q, physicalPage]))
-    .toEqual([[37, 35], [38, 35], [40, 36]]);
-  expect(pending.filter(({ y }) => y === 2018).every(({ scopeNote }) => scopeNote?.includes("2026"))).toBe(true);
-  expect(pending.every(({ topic, topic2, sharedTytTopics }) => !topic && !topic2 && !sharedTytTopics?.length)).toBe(true);
+it("links the geometry archive while preserving the historical scope notes", () => {
+  expect(rowsWithoutTopic(osymRows, "ayt-geometri")).toEqual([]);
+  const historical = osymRows.filter(({ y, e, test, q }) => y === 2018 && e === "AYT" && test === "Matematik" && [36, 37, 38, 40].includes(q));
+  expect(historical.map(({ q, physicalPage }) => [q, physicalPage])).toEqual([[36, 35], [37, 35], [38, 35], [40, 36]]);
+  expect(historical.every(({ scopeNote }) => scopeNote?.includes("Tarihsel"))).toBe(true);
 });
 
 it("aligns corresponding ticks at the same rendered positions for every allowed ratio", () => {

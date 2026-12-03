@@ -54,6 +54,11 @@ import { beadRepeatSupplement } from "./beadRepeat";
 import { compositionFromGraphSupplement } from "./compositionFromGraph";
 import { triangleCornerFoldSupplement } from "./triangleCornerFold";
 import { parkingOrderSupplement } from "./parkingOrder";
+import { priceStandExample, priceStandTitle } from "./priceStand";
+import { concentricStackExample, concentricStackTitle } from "./concentricStack";
+import { primeRegionsExample, primeRegionsTitle } from "./primeRegions";
+import { oppositeSeatsExample, oppositeSeatsTitle } from "./oppositeSeats";
+import { polygonProductsExample, polygonProductsTitle } from "./polygonProducts";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
@@ -242,12 +247,17 @@ import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle 
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
+import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle } from "./greenhouseLight";
+import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
+import { conditioningExample, conditioningTitle } from "./conditionedResponse";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
+import { polygonDotExample, polygonDotTitle, projectionLengthExample, projectionLengthTitle } from "./historicalVectors";
+import { spaceProjectionExample, spaceProjectionTitle } from "./historicalSpaceProjection";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
@@ -329,6 +339,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Zıt dönüşleri topla. Diklik 90° veya 270° ile sağlanır. Işın sayısı dönüş sayısından bir fazladır.",
     appendSection: true,
     examples: [rotatingRaysExample],
+  }, {
+    title: polygonDotTitle,
+    figureTitle: polygonDotTitle,
+    paragraphs: [
+      "Düzgün çokgenin çevresini aynı yönde dolaşırken her köşede 360°/n dönersin. İki kenar vektörünü ortak başlangıca taşı ve aralarındaki küçük açıyı ölç.",
+      "Sıfırdan farklı iki vektörün iç çarpımı, büyüklükleri ile bu açının kosinüsünün çarpımıdır. Dar açıda pozitif, dik açıda sıfır, geniş açıda negatiftir. Sırasız çiftleri sayarken ilk ve son kenarın komşuluğunu da hesaba kat.",
+    ],
+    summary: "Ardışık iki kenar yönü arasında 360°/n vardır. Pozitif iç çarpım için küçük açı 90°’den küçük olmalı.",
+    appendSection: true,
+    examples: [polygonDotExample],
   }],
   "donusum-yansima-simetri": [{
     title: fixedMirrorTitle,
@@ -1138,6 +1158,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
+  "kemosentez-enerji-karbon": [{
+    title: carbonEnergyTitle,
+    figureTitle: carbonEnergyTitle,
+    paragraphs: [
+      "Oksijenli fotosentez örneğinde ışık enerji aktarımını başlatır. Kemosentez örneği, inorganik maddenin oksidasyonundan enerji sağlar. İkisinde de CO₂ organik ürünün karbon kaynağı olabilir.",
+      "Işık, kimyasal enerji ve CO₂ üç ayrı koşuldur. Deney çiziminde her seferinde ilk koşulla karşılaştır ve yalnız değişen girdiyi bul. CO₂ kesildiğinde iki örnekte de sürekli yeni karbon bağlanamaz.",
+    ],
+    summary: "Karbonun kaynağı iki örnekte CO₂. Sürekli üretim için fotosentezde ışık, kemosentezde uygun kimyasal enerji gerekir.",
+    table: carbonEnergyTable,
+    appendSection: true,
+    examples: [carbonEnergyExample],
+  }],
   "fotosentez-hiz-faktorleri": [{
     title: "Işık artışı ve doygunluk platosu",
     figureTitle: "Işık artışı ve doygunluk platosu",
@@ -1174,6 +1206,28 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce yükselen aralıktaki iki noktayı karşılaştır. Yatay aralıkta düşey değer aynı kalır. Eksenler örnek göreli değerler taşır.",
     appendSection: true,
     examples: [carbonSupplyExample],
+  }, {
+    title: greenhouseLightTitle,
+    figureTitle: greenhouseLightTitle,
+    table: greenhouseLightTable,
+    paragraphs: [
+      "Kışın günler kısaldığında ve güneş ışınları daha eğik geldiğinde seranın aldığı ışık azalabilir. Bulut, gölge, bitki sıklığı ve örtünün ışık geçirgenliği yaprağın aldığı ışığı da etkiler.",
+      "Yaprağa ulaşan gün ışığını ve lambanın katkısını ayrı izle. Daha fazla ışığın fotosentez hızına etkisi, sıcaklık ve CO₂ gibi diğer koşullara da bağlıdır.",
+    ],
+    summary: "Dışarıdaki ışığın örtüden geçen kısmını bul. Yaprağa ulaşan ek ışığı bu değere ekle.",
+    appendSection: true,
+    examples: [greenhouseLightExample],
+  }],
+  "sinir-sistemi-omurilik": [{
+    title: conditioningTitle,
+    figureTitle: conditioningTitle,
+    paragraphs: [
+      "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
+      "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
+    ],
+    summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
+    appendSection: true,
+    examples: [conditioningExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",
@@ -1362,6 +1416,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Eş alan doğrusu kare merkezinden geçer. Eğimle denklemi yaz ve eksen kesişimini ayrı hesapla.",
     appendSection: true,
     examples: [squareBisectionExample],
+  }, {
+    title: projectionLengthTitle,
+    figureTitle: projectionLengthTitle,
+    paragraphs: [
+      "İzdüşüm, vektörün seçilen doğrultu üzerindeki bileşenidir. İki doğrultu birbirine dikse, vektörün ucundan her birine düşen dikmeler aynı dik üçgenin kenarlarını belirler.",
+      "Bir bileşenin yönünü ters çevirince işareti değişir. Karesi aynı kaldığından vektörün uzunluğu da değişmez. Pisagor için kullanacağın iki doğrultunun önce dikliğini denetle.",
+    ],
+    summary: "Dik doğrultulardaki bileşen uzunluklarının karelerini topla ve karekökünü al.",
+    appendSection: true,
+    examples: [projectionLengthExample],
   }],
   "ayt-fonksiyonlar": [{
     title: "Parçalı fonksiyonda açık ve dolu ucu ayır",
@@ -1954,6 +2018,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Satırları tek tek çöz ve her seçimde kalan rakamları güncelle. Sonunda dört sonucu ve her rakamın bir kez kullanıldığını denetle.",
     appendSection: true,
     examples: [operationBoardExample],
+  }, {
+    title: polygonProductsTitle,
+    figureTitle: polygonProductsTitle,
+    paragraphs: [
+      "Bu sorularda kenar sayısı bir işlem kuralının parçası. Çokgeni çarpım listesine çevir. İlk çarpanın ve toplam çarpan sayısının nereden geldiğini ayrı kontrol et.",
+      "Pay ve paydada aynı sıfırdan farklı sayı varsa birer kez sadeleşir. Sonra kalan sayıları çarp. Sonucu gösteren çokgeni seçerken aynı kuralı seçeneklere de uygula.",
+    ],
+    summary: "Çokgeni çarpım listesine çevir. Her ortak çarpanı birer kez sil ve kalanları çarp.",
+    appendSection: true,
+    examples: [polygonProductsExample],
   }],
   "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
@@ -1982,7 +2056,37 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: mirrorLetterTable,
     examples: [mirrorLetterExample],
-  }, parkingOrderSupplement],
+  }, parkingOrderSupplement, {
+    title: priceStandTitle,
+    figureTitle: priceStandTitle,
+    paragraphs: [
+      "Tezgâhın her sütunu bir ürün çifti. Öndeki ürünün fiyatı daha küçükse çifti seçtiğin anda ön ve arka yer belirlenir.",
+      "Sabit arka orta fiyat, ön orta seçimlerini sınırlar. Ön ortayı yerleştirince kalan dört üründen sol sütun için iki ürün seç. Sağ sütun kalan ikisiyle belirlenir.",
+    ],
+    summary: "4 ön orta seçimi × 6 sol sütun çifti = 24 düzen. Fiyat sırası her sütunda tek yerleşime izin verir.",
+    examples: [priceStandExample],
+    appendSection: true,
+  }, {
+    title: concentricStackTitle,
+    figureTitle: concentricStackTitle,
+    paragraphs: [
+      "Aynı merkezdeki kartlara üstten bak. Bir kart, üstündeki en geniş kartı aşıyorsa onun dışında bir halka olarak görünür.",
+      "Tam bir kartın gizlenmesi için görünenlerin sırası küçükten büyüğe olmalı. Gizlenen kartı, kendisinden büyük bir kartın hemen altına ekle. Seçilen her küçük ve büyük kart çifti bir yerleşim verir.",
+    ],
+    summary: "Görünen kartlar küçükten büyüğe sıralanır. Gizlenecek kart ve hemen üstündeki daha büyük kart seçilince sıra belirlenir.",
+    examples: [concentricStackExample],
+    appendSection: true,
+  }, {
+    title: oppositeSeatsTitle,
+    figureTitle: oppositeSeatsTitle,
+    paragraphs: [
+      "Koltuk çifti için önce iki kişiyi unut. Aynı sıradaki ardışık koltuklar yan yana, ayrı sıralardaki aynı sütun karşı karşıya sayılır. Bu iki durum aynı çifte uygulanmaz.",
+      "Yasak çiftleri bütün sırasız çiftlerden çıkar. Uygun çiftin iki koltuğuna iki kişi ters sırayla da oturabilir. Son olarak kalan kişileri boş koltuklara sırala.",
+    ],
+    summary: "Bütün koltuk çiftlerinden yan yana ve karşı karşıya çiftleri çıkar. Kalan çiftleri iki kişi ve ardından diğer kişiler için sırala.",
+    examples: [oppositeSeatsExample],
+    appendSection: true,
+  }],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     figureTitle: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
@@ -2524,6 +2628,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kalın basamak iki ince basamak yüksekliğindedir. Ortak uzunluğu bir kez çıkar, yeni üç yüz çiftini topla.",
     examples: [steppedPrismExample],
     appendSection: true,
+  }, {
+    title: spaceProjectionTitle,
+    figureTitle: spaceProjectionTitle,
+    paragraphs: [
+      "Bir noktanın düzleme dik ayağı, o noktanın düzlem üzerindeki izdüşümüdür. Düzlemdeki A ve B köşelerinden dik ayağa giden parçalar, iki ayrı dik üçgenin tabanlarını oluşturur.",
+      "İki taban eşitse ve yükseklik ortaksa hipotenüsler birbirine eşittir. Çarpımları, ortak uzunluğun karesi olur. İkinci çizimde üçgenleri aç ve iki dik açıyı ayrı denetle.",
+    ],
+    summary: "Eş üçgen tabanları ve ortak dik yükseklik eş hipotenüs verir. Bu iki eş uzunluğun çarpımı taban karesi ile yükseklik karesinin toplamıdır.",
+    examples: [spaceProjectionExample],
+    appendSection: true,
   }],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
@@ -2755,7 +2869,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, digitSetsSupplement, lightGridSupplement],
+  }, digitSetsSupplement, lightGridSupplement, {
+    title: primeRegionsTitle,
+    figureTitle: primeRegionsTitle,
+    paragraphs: [
+      "Bir sayının asal sayıya bölümünden kalan sıfırsa o asalın katları kümesine girer. Venn şemasında her çember ayrı bir üyelik koşulu gösterir.",
+      "İki kümenin kesişimi, üçüncü kümeye de giren sayıları içerebilir. Üçüncü kümeyi farkla çıkarırsan şeklin yalnız o iki çemberde kalan parçasını alırsın.",
+    ],
+    summary: "Kesişimde iki bölünebilme koşulu birlikte sağlanır. Fark varsa çıkarılan kümenin çemberi dışında kal.",
+    examples: [primeRegionsExample],
+    appendSection: true,
+  }],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",

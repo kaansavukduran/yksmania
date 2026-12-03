@@ -39,6 +39,12 @@ import { triangleAreaBandsTitle } from "../triangleAreaBands";
 import { triangleAreaBandsFigure } from "./triangleAreaBandsFigure";
 import { carbonSupplyTitle } from "../photosynthesisCarbonSupply";
 import { carbonSupplyFigure } from "./photosynthesisCarbonSupplyFigure";
+import { greenhouseLightTitle } from "../greenhouseLight";
+import { greenhouseLightFigure } from "./greenhouseLightFigure";
+import { carbonEnergyTitle } from "../carbonEnergyComparison";
+import { carbonEnergyFigure } from "./carbonEnergyFigure";
+import { conditioningTitle } from "../conditionedResponse";
+import { conditioningFigure } from "./conditionedResponseFigure";
 import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
 import { photosynthesisTemperatureFigure } from "./photosynthesisTemperatureFigure";
 import { spectrumObservationTitle } from "../engelmannObservation";
@@ -51,6 +57,20 @@ import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
 import { fixedMirrorFigure, originSecantFigure } from "./axisGeometryFigures";
 import { historicalEllipseTitle } from "../historicalEllipse";
 import { historicalEllipseFigure } from "./historicalEllipseFigure";
+import { polygonDotTitle, projectionLengthTitle } from "../historicalVectors";
+import { polygonDotFigure, projectionLengthFigure } from "./historicalVectorsFigures";
+import { spaceProjectionTitle } from "../historicalSpaceProjection";
+import { spaceProjectionFigure } from "./historicalSpaceProjectionFigure";
+import { priceStandTitle } from "../priceStand";
+import { priceStandFigure } from "./priceStandFigure";
+import { concentricStackTitle } from "../concentricStack";
+import { concentricStackFigure } from "./concentricStackFigure";
+import { primeRegionsTitle } from "../primeRegions";
+import { primeRegionsFigure } from "./primeRegionsFigure";
+import { oppositeSeatsTitle } from "../oppositeSeats";
+import { oppositeSeatsFigure } from "./oppositeSeatsFigure";
+import { polygonProductsTitle } from "../polygonProducts";
+import { polygonProductsFigure } from "./polygonProductsFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -615,7 +635,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-dik-prizmalar-032": { [faceTitle]: faceFigure }, "tyt-geo-silindir-koni-kure-040": { [tankTitle]: tankFigure } },
   { "durgun-elektrik": { [chargeChainTitle]: chargeChainFigure } },
   { "isigin-kirilmasi": { [threeMediaTitle]: threeMediaFigure } },
-  { kumeler: { [lightGridTitle]: lightGridFigure } },
+  { kumeler: { [lightGridTitle]: lightGridFigure, [primeRegionsTitle]: primeRegionsFigure } },
   { "soy-agaclari": { [xLinkedTitle]: xLinkedFigure, [autosomalPedigreeTitle]: autosomalPedigreeFigure } },
   { "basit-harmonik-hareket": { [pendulumSpeedTitle]: pendulumSpeedFigure } },
   { "fotoelektrik-olay": { [photoelectricArrivalTitle]: photoelectricArrivalFigure } },
@@ -627,21 +647,31 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
-  { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
+  {
+    "temel-kavramlar": {
+      [polygonRuleTitle]: polygonRuleFigure,
+      [fourOperationBoardTitle]: fourOperationBoardFigure,
+      [polygonProductsTitle]: polygonProductsFigure,
+    },
+    "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure },
+  },
   { "tyt-geo-trigonometrik-oranlar-040": { [archDiagonalTitle]: archDiagonalFigure }, "tyt-geo-daire-040": { [concentricSlicesTitle]: concentricSlicesFigure, [equalWireArcsTitle]: equalWireArcsFigure } },
   { "tyt-geo-eslik-benzerlik-031": { [triangleAreaBandsTitle]: triangleAreaBandsFigure } },
   { "tyt-geo-dik-ucgen-031": { [sensorRightTriangleTitle]: sensorRightTriangleFigure } },
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
-  { "tyt-geo-dik-prizmalar-032": { [steppedPrismTitle]: steppedPrismFigure } },
+  { "tyt-geo-dik-prizmalar-032": { [steppedPrismTitle]: steppedPrismFigure, [spaceProjectionTitle]: spaceProjectionFigure } },
   { "ayt-trigonometri": { [chordAngleTitle]: chordAngleFigure } },
   { "ayt-toplam-fark-yarim-aci": { [curveAngleTitle]: curveAngleFigure } },
-  { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
+  { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure, [polygonDotTitle]: polygonDotFigure } },
+  { "dogrunun-analitigi": { [projectionLengthTitle]: projectionLengthFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure, [historicalEllipseTitle]: historicalEllipseFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
-  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure } },
+  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure, [greenhouseLightTitle]: greenhouseLightFigure } },
+  { "kemosentez-enerji-karbon": { [carbonEnergyTitle]: carbonEnergyFigure } },
+  { "sinir-sistemi-omurilik": { [conditioningTitle]: conditioningFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },
@@ -660,7 +690,12 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },
-  { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure } },
+  { "tyt-mat-permutasyon-kaynak-032": {
+    [parkingOrderTitle]: parkingOrderFigure,
+    [priceStandTitle]: priceStandFigure,
+    [concentricStackTitle]: concentricStackFigure,
+    [oppositeSeatsTitle]: oppositeSeatsFigure,
+  } },
   { "tyt-mat-kombinasyon-kaynak-034": { [balancedPlantChoicesTitle]: balancedPlantChoicesFigure } },
   { "hucre-zarinda-madde-alisverisleri": { [membraneCrossSectionTitle]: membraneCrossSectionFigure } },
   geometryFigures063Sheets,

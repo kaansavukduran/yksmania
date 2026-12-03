@@ -1,8 +1,8 @@
 {
-  "version": "0.592.0",
+  "version": "0.603.0",
   "channel": "alpha",
   "notes": {
-    "tr": "87 AYT Geometri kaydından resmî soru sayfasını aç, elips ve dik üçgenleri ölçülerini değiştirerek incele. Fotosentezde ışığı, sıcaklığı ve CO₂’yi ayrı grafiklerle karşılaştır.",
-    "en": "Open the booklet pages for 87 AYT Geometry records, explore ellipses and right triangles, and compare light, temperature, and carbon dioxide in photosynthesis."
+    "tr": "AYT Matematik ve Geometri’de 360 kayıt doğrulanmış kitapçık sayfasını açar. TYT Geometri’de iki açı sorusunu ilgili dersten bul. Fotosentez, sera aydınlatması ve öğrenilmiş tepkiyi yeni etkileşimlerle incele.",
+    "en": "Open verified booklet pages for 360 AYT Mathematics and Geometry records. Find the two TYT angle questions in their lessons, and explore new models for photosynthesis, greenhouse lighting, and learned responses."
   }
 }

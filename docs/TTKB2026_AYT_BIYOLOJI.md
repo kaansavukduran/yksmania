@@ -146,4 +146,28 @@ Grafik Aion’un Işığın Durmayan Platosu bölümünde de inceleme sırasınd
 
 0.591.0 adayı MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 63. sayfasındaki, basılı 183, CO₂ grafiğini iki aralıkla öğretir. Temsilî ölçekte CO₂ 2/10’dan 4/10’a çıktığında fotosentez hızı 40’tan 80 birime yükselir. Aynı büyüklükteki artış 6/10 ile 8/10 arasında hızı değiştirmez. Model, kaynakta tanımlanmayan ölçüm birimini göreli ölçekle ifade eder. Etiketler, tablo ve örnek aynı değerleri kullanır.
 
-Ders ve Kopya Kağıdı’ndaki iki aralık 320 piksel, %200 arayüz, %150 yazı, klavye ve çevrimdışı yeniden açılışta denendi. Yardımcı grafik öğrenci ilerlemesine yazmadı. Etiketlerin sığması için grafik çerçevesi genişletildikten sonra 5 dosyada 3.432 birim kontrolü ve 7 tarayıcı akışı geçti. Aynı sayfadaki sera fotoğrafı ve kış aydınlatması örneği açık. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336) · [Tarayıcı denetimi](../tests/e2e/photosynthesis-carbon-supply591.spec.ts)
+Ders ve Kopya Kağıdı’ndaki iki aralık 320 piksel, %200 arayüz, %150 yazı, klavye ve çevrimdışı yeniden açılışta denendi. Yardımcı grafik öğrenci ilerlemesine yazmadı. Etiketlerin sığması için grafik çerçevesi genişletildikten sonra 5 dosyada 3.432 birim kontrolü ve 7 tarayıcı akışı geçti. Aynı sayfadaki kış aydınlatması bir sonraki bölümde ele alınır. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336) · [Tarayıcı denetimi](../tests/e2e/photosynthesis-carbon-supply591.spec.ts)
+
+## MEBİ fotosentez ve kemosentez karşılaştırması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 64 ve 65. sayfaları, basılı 184 ve 185. İlk sayfadaki inorganik oksidasyon, ATP ve CO₂ özümlemesi ilişkisi mevcut enerji akışı çiziminde. Nitrifikasyonun iki basamağı mevcut azot çiziminde amonyum, nitrit ve nitrat üzerinden izleniyor. İkinci sayfadaki endüstriyel örnekler mevcut arıtma ve biyomadencilik anlatımına bağlı.
+
+0.599.0 adayı ikinci sayfadaki karşılaştırmayı semantik tablo ve iki akış çizimiyle çalıştırır. Oksijenli fotosentez ve kemosentez örneklerinde girdi, aktarma ve ürün ayrı tutulur. İlk duruma göre her koşulda tek girdi kesilir. Işıksız durumda kimyasal koşullar sürüyorsa kemosentez devam edebilir. Model sürekli karbon bağlama koşullarını karşılaştırır. [Kemosentez](https://kaansavukduran.github.io/yksmania/#/lesson?id=kemosentez-enerji-karbon) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-337) · [Aion ile inceleme](https://kaansavukduran.github.io/yksmania/#/academy?id=kemosentezin-iki-ayri-girdisi)
+
+Ders, Kopya Kağıdı ve hikâye akışları 320 pikselde çevrimdışı çalıştı. Yardımcı modelin öğrenci puanına ve çalışma kayıtlarına yazmadığı doğrulandı. Aday pakette 22 dosyada 134 birim kontrolü ve 22 tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/carbon-energy599.spec.ts)
+
+
+## Serada ışığın bitkiye ulaşması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2, fiziksel 63 ve basılı 183. Sayfanın alt bölümü bir ek aydınlatma fotoğrafı ve sera içindeki ışığı etkileyen sekiz koşul veriyor. Kış ve ek aydınlatma bağlamı dersin tablosunda ve yaprağa ulaşan iki ışık yolunu gösteren özgün vektör kesitte işlenir. Kaynaktaki 4,5 saat ifadesi kısa güneşlenme süresine ilişkin uygulama bağlamıdır. Modeldeki 8, 4 ve 2 örnek göreli ışık birimleridir. Bu değerlerle gerçek sera ölçümü veya verim hesabı yapılamaz.
+
+0.600.0 adayında aynı seçilebilir kesit, ders ve Kopya Kağıdı’nın çözümlü örneğinde açılır. Sonuç önce örtünün geçirdiği ışığı hesaplar, sonra lambanın katkısını ekler. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336)
+
+Gölge, ek aydınlatma ve sıfır gün ışığı durumu 320 piksel, %200 arayüz ve %150 yazıyla klavyeden açıldı. SVG yerleşimi ve çevrimdışı yeniden açılış sınandı. Modeli çalıştırmak öğrenci kaydına yazmadı. Paket 135 birim kontrolünü ve 22 tarayıcı regresyonunu geçti. Sera denetimi gerçek İleri düğmesine bağlanıp aynı derlemede yeniden çalıştırıldı ve geçti. [Tarayıcı denetimi](../tests/e2e/greenhouse-light600.spec.ts)
+
+
+## Refleks yayı ve öğrenilmiş tepki
+
+2018 AYT Fen Bilimleri 34, fiziksel 46 ve basılı 44. Kaynaktaki çizimler dört gözlemde ses, besin ve tepkinin sırasını verir. Aynı ses ikinci gözlemde tepki oluşturmaz. Son gözlemde yine besin yokken tepki oluşur. Kaynak bu karşılaştırmayla II ve III’e ulaşır. Fiziksel 50’de cevap D. 2026 TTKB fiziksel 215’teki omurilik ve refleks yayı, ayrı bir temel kazanım olarak dersin önceki bölümünde yer alır.
+
+0.602.0 adayında özgün dört durumlu çizim ders, Kopya Kağıdı ve Refleks Otobüsünün Kısa Durağı hikâyesinde aynı koşulları gösterir. 320 piksel, büyük yazı, klavye ve çevrimdışı akışta 32 birim kontrolü ve 6 tarayıcı testi geçti. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=sinir-sistemi-omurilik) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-289) · [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)

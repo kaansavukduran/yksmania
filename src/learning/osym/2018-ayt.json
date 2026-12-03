@@ -740,7 +740,7 @@
   "a": "A",
   "c": null,
   "c2": null,
-  "topic": null,
+  "topic": "detail-405",
   "topic2": null,
   "topicNote": "vektör iç çarpımının işareti",
   "pattern": "Düzgün beşgenin kenar vektörlerinden rastgele iki tanesinin iç çarpımı pozitif çıkma olasılığını bulma.",
@@ -761,7 +761,7 @@
   "a": "B",
   "c": null,
   "c2": null,
-  "topic": null,
+  "topic": "detail-404",
   "topic2": null,
   "topicNote": "vektörün dik izdüşümü",
   "pattern": "İki vektör üzerine izdüşüm uzunlukları verilen vektörün uzunluğunu bulma.",
@@ -813,7 +813,8 @@
   "difficulty": 2,
   "context": false,
   "physicalPage": 36,
-  "scopeNote": "Tarihsel konu. 2026 TTKB geometri eşlemesi açık."
+  "sharedTytTopics": ["topic-tyt-geo-dik-prizmalar-032"],
+  "scopeNote": "Tarihsel konu. Dik Prizmalar ile ortak beceri, dik üçgende gerçek uzunluğu bulmaktır."
  },
  {
   "y": 2018,
@@ -1460,7 +1461,8 @@
   "a": "D",
   "c": "AYT-BIO-01",
   "c2": null,
-  "topic": null,
+  "topic": "detail-289",
+  "scopeNote": "Tarihsel koşullanma örneği. Ders bağı, doğuştan ve öğrenilmiş tepkileri karşılaştırmak içindir.",
   "topic2": null,
   "topicNote": "klasik koşullanma deneyi · tarihsel kaynak",
   "pattern": "Koşullanma öncesi, sırası ve sonrası deney dizisinden ulaşılabilecek yargıları seçme.",

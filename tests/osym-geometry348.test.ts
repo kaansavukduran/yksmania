@@ -1,8 +1,10 @@
 import { expect, it } from "vitest";
 import { pastExamReferencesForTopic } from "../src/domain/pastExams";
-import { rowsForTopic } from "../src/domain/osymPatterns";
+import { rowsForTopic, rowsWithoutTopic } from "../src/domain/osymPatterns";
 import { osymRows } from "../src/learning/osym";
 
+const sourceAngles = "topic-tyt-geo-acilar-kaynak-pekitirme-032";
+const triangleAngles = "topic-tyt-geo-ucgende-acilar-031";
 const angles = "topic-tyt-geo-temel-acilar-031";
 const rightTriangle = "topic-tyt-geo-dik-ucgen-031";
 const rectangle = "topic-tyt-geo-paralelkenar-ozel-dortgenler-032";
@@ -18,8 +20,8 @@ const checked = [
   [2022, 31, 33, "D", angles],
   [2022, 35, 34, "C", rectangle],
   [2023, 36, 33, "A", rectangle],
-  [2024, 31, 34, "D", null],
-  [2024, 32, 34, "E", null],
+  [2024, 31, 34, "D", sourceAngles],
+  [2024, 32, 34, "E", triangleAngles],
   [2024, 36, 35, "D", rectangle],
   [2024, 37, 36, "A", trapezoid],
   [2025, 31, 32, "D", angles],
@@ -45,15 +47,16 @@ it("pins each diagram and answer key to the source page and the skills the quest
 
 it("retains both 2024 angle questions in their existing solved-source cards", () => {
   const verified = [
-    ["topic-tyt-geo-acilar-kaynak-pekitirme-032", 31, "D"],
-    ["topic-tyt-geo-ucgende-acilar-031", 32, "E"],
+    [sourceAngles, 31, "D"],
+    [triangleAngles, 32, "E"],
   ] as const;
   for (const [topic, question, answer] of verified) {
     expect(pastExamReferencesForTopic(topic)).toContainEqual(expect.objectContaining({
       bookletId: "2024-tyt", test: "Temel Matematik", question, page: 34, answerPage: 43, answer,
     }));
-    expect(rowsForTopic(osymRows, topic)).not.toContainEqual(expect.objectContaining({
-      y: 2024, e: "TYT", test: "Temel Matematik", q: question,
-    }));
+    const listed = rowsForTopic(osymRows, topic).filter(({ y, e, test, q }) =>
+      y === 2024 && e === "TYT" && test === "Temel Matematik" && q === question);
+    expect(listed).toEqual([expect.objectContaining({ a: answer, physicalPage: 34, form: "şekil" })]);
   }
+  expect(rowsWithoutTopic(osymRows, "tyt-geometri")).toEqual([]);
 });

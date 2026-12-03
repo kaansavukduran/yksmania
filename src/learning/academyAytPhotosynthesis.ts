@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
+import { carbonEnergyTitle } from "./carbonEnergyComparison";
 
 export const academyAytPhotosynthesis = [
   {
@@ -222,6 +223,10 @@ export const academyAytPhotosynthesis = [
     activity: {
       figureTitle: "Üç ayrı soruyu sırayla sor",
       instructions: "Enerji, elektron ve karbon kaynağı etiketlerini aç. Işık olmadan enerji akışının nasıl gösterildiğini oku."
+    },
+    relatedActivity: {
+      figureTitle: carbonEnergyTitle,
+      instructions: "Aion iki hattın başlangıçta açık olduğunu gösteriyor. Bir girdiyi kes ve hangi hattın yeni karbon bağlamayı sürdürebildiğini karşılaştır."
     },
     example: {
       question: "Bir canlı inorganik bileşik dönüşümünden enerji sağlıyor ve CO₂ bağlıyor. Buradaki ayrı roller neler?",
