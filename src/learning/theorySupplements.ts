@@ -25,6 +25,7 @@ import { leafSurfaceSupplements } from "./leafSurfaceObservations";
 import { surfacePassageSupplements } from "./surfacePassagesEvidence";
 import { rootTypeSupplements } from "./rootTypeEvidence";
 import { rootCrossSectionSupplements } from "./rootCrossSectionEvidence";
+import { stemHabitSupplements } from "./stemHabitEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -345,6 +346,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "ayt-iletim-doku": [...xylemFormationSupplements, ...phloemSupplements],
   "bitki-ortu-doku": [...leafEpidermisSupplements, ...leafSurfaceSupplements, ...surfacePassageSupplements],
   "bitki-kok-anatomisi": [...rootTypeSupplements, ...rootCrossSectionSupplements],
+  "ayt-govde-yapisi": stemHabitSupplements,
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
