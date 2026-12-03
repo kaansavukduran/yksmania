@@ -435,3 +435,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 105. sayfası, basıl
 Sürgü üç borunun aynı temas açısını değiştirir. Örnek, 20 °C suyu, 0,25, 0,50 ve 1,00 mm iç yarıçapları ve ortak yükseklik ölçeğini kullanır. İdeal 0° koşulunda yaklaşık 5,9, 3,0 ve 1,5 cm, 90°’de aynı kap seviyesi gösterilir. Bu değerler denge yüksekliğidir. [IAPWS yüzey gerilimi](https://iapws.org/technical-guidance/release/Surf-H2O) · [Jurin bağıntısıyla kılcal yükselme](https://doi.org/10.1016/j.ijmultiphaseflow.2020.103210)
 
 İki birim kontrolü ve bir gerçek tarayıcı akışı geçti. Ders ile Kopya Kağıdı’nda 0°, 60° ve 90° klavyeden seçildi. Üç kök basıncı adımı ve fotoğraf 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. İki uç durumun şekli ve fotoğraf incelendi. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/xylem-capillary685.spec.ts)
+
+## Yaprak terlemesinden kökte su girişine
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 106. sayfası, basılı 226, bir ağacın su yolunu yaprak, ksilem ve kök ayrıntılarıyla gösterir. Çizimde sıvı suyun yönü kökten yaprağa doğru kalır. Yaprak ayrıntısında mezofil su filmi ve dışarı yayılan buhar, ksilemde kohezyon ve çepere adhezyon, kökte de toprağın suyu ve emici tüy açılır. Buharlaşma sırasında su yüzeyinin eğriliğinin değişmesi, yüzey gerilimi katsayısının artmasından ayrılır. [Wheeler ve Stroock, 2008](https://doi.org/10.1038/nature07226)
+
+Bir birim kontrolü ve gerçek tarayıcı akışı geçti. Üç ayrıntı ve geri adımı ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. Yaprak etiketinin konumu iyileştirildikten sonra aynı akış yeniden geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/xylem-transpiration686.spec.ts)

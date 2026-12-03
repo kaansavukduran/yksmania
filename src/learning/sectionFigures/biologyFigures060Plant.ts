@@ -1,5 +1,5 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
-import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
+import { A, B, C, L, R, S, T, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { plantSystemsTitle, primaryTissuesTitle } from "../meristemGrowthEvidence";
 import { plantSystemsFigure, primaryTissuesFigure } from "./meristemGrowthEvidenceFigures";
 import { annualRingTitle, peridermTitle, woodGrowthTitle } from "../woodGrowthEvidence";
@@ -12,6 +12,8 @@ import { radialTransportTitle } from "../radialRootTransport";
 import { radialRootTransportFigure } from "./radialRootTransportFigure";
 import { capillaryRiseTitle, rootPressureStepsTitle } from "../xylemCapillaryEvidence";
 import { capillaryRiseFigure, rootPressureStepsFigure } from "./xylemCapillaryFigures";
+import { transpirationPathTitle } from "../xylemTranspirationEvidence";
+import { xylemTranspirationFigure } from "./xylemTranspirationFigure";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -280,26 +282,6 @@ const waterPot = mk({
   },
 });
 
-const cohesion = mk({
-  caption:
-    "Kohezyon–gerilim zinciri (nitel akış şeması): mezofil çeperindeki su filmi buharlaşır, buhar hava boşluğundan stomaya ve dışarı yayılır; film yenilenirken ksilemden su çekilir ve sütunda gerilim oluşur. Kohezyon çekimi köke iletir, kökten yeni su girer. Kılcallık tek başına uzun ağacı açıklamaz.",
-  alt: "Yukarıdan aşağı beş kutu: stomadan buhar çıkışı, mezofil su filmi buharlaşır, ksilem sütununda gerilim, kohezyon çekimi iletir, kökten su girişi. Yanlarda adhezyon ve kohezyon notları.",
-  h: 340,
-  draw: () => {
-    const c = chain(
-      [
-        { label: "Stomadan buhar çıkışı", tone: "muted" },
-        { label: "Su filmi buharlaşır", note: "mezofil çeperi", tone: "b" },
-        { label: "Ksilemde gerilim", note: "negatif basınç", tone: "a", bold: true },
-        { label: "Sütun çekimi iletir", note: "kohezyon: su–su" },
-        { label: "Kökten su girişi", note: "adhezyon: su–çeper", tone: "c" },
-      ],
-      { cx: 140, w: 252, gap: 22, arrowTone: () => "muted" },
-    );
-    return { els: c.els, readout: ["Oklar olayların sırasını gösterir; su ksilemde aşağıdan yukarı çekilir.", "Hava kabarcığı sütunu keserse o yolun iletkenliği azalabilir."] };
-  },
-});
-
 const bidir = mk({
   caption:
     "Çift yönlülüğü ayrı borulara yerleştir (nitel şema, ölçekli değil): kaynak yaprak üstündeki genç sürgüne ve altındaki köke organik madde gönderebilir. Bitkinin floem sisteminde iki yön görülür; ama aynı kalburlu boruda aynı anda iki zıt kütlesel akış çizilmez. Havuz kaynağın üstünde olsa da basınç farkıyla madde alabilir.",
@@ -435,7 +417,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
     [radialTransportTitle]: radialRootTransportFigure,
     [capillaryRiseTitle]: capillaryRiseFigure,
     [rootPressureStepsTitle]: rootPressureStepsFigure,
-    "Terleme çekimini buharlaşma yüzeyinde başlat": cohesion,
+    [transpirationPathTitle]: xylemTranspirationFigure,
     "Çift yönlülüğü ayrı borulara yerleştir": bidir,
   },
   "bitki-kok-anatomisi": {
