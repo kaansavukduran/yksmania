@@ -623,7 +623,8 @@
   "trap": "Ağırlık merkezinin kenar ortasına uzaklık oranını ters alıp yüksekliği yanlış hesaplamak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2021,
@@ -642,7 +643,8 @@
   "trap": "Orta noktanın koordinatlarına uzunluğun yarısını doğrudan ekleyip eğimi hesaba katmamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2021,
@@ -661,7 +663,8 @@
   "trap": "Eğim çarpımı koşulunu unutup eğimleri toplama göre keyfi seçmek ya da yüksekliği apsis almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2021,

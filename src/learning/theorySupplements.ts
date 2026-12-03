@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
@@ -2421,6 +2422,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çıkan hacim a · b · h. Köşeden tam boy kesimde kalan cismin yüzey kaybı 2ab, çıkan parçanın yüzeyi 2(ab + ah + bh).",
     appendSection: true,
     examples: [cornerCutExample],
+  }, {
+    title: steppedPrismTitle,
+    figureTitle: steppedPrismTitle,
+    paragraphs: [
+      "Yandan bakınca iki parçanın ince ve kalın basamakları görülür. İlk durumda bir ince ve bir kalın basamak üst üste gelir. Yeni prizmada üst üste gelen iki ince uç, dıştaki kalın uçlarla aynı yüksekliğe çıkar.",
+      "Yeni uzunluk, iki parçanın boyları toplamından ortak uzunluk çıkarılarak bulunur. Hacim aynı kalır. Dış alanı yeni prizmada görünen yüzlerden hesapla.",
+    ],
+    summary: "Kalın basamak iki ince basamak yüksekliğindedir. Ortak uzunluğu bir kez çıkar, yeni üç yüz çiftini topla.",
+    examples: [steppedPrismExample],
+    appendSection: true,
   }],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",

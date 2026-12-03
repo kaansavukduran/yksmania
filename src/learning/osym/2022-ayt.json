@@ -643,7 +643,8 @@
   "trap": "Eğimi denklemi y yalnız kalmadan okuyarak yanlış hesaplamak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2022,
@@ -662,7 +663,8 @@
   "trap": "Verilen noktayı merkez yerine karenin bir köşesi sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2022,
@@ -725,7 +727,8 @@
   "trap": "Merkezi eksen üzerinde sanmak ya da yalnız bir kökü toplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2022,
@@ -744,7 +747,8 @@
   "trap": "Simetride köşelerin sırasının değiştiğini unutup yanlış köşeyi orijine taşımak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2022,
@@ -763,7 +767,11 @@
   "trap": "Yüzey alanının da hacim gibi korunduğunu sanıp ilk prizmanın alanını vermek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 36,
+  "sharedTytTopics": [
+   "topic-tyt-geo-dik-prizmalar-032"
+  ]
  },
  {
   "y": 2022,

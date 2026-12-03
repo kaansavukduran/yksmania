@@ -37,7 +37,7 @@ it("keeps the verified AYT Geometry connections visible without changing TYT que
   const sharedRows = osymRows.filter((row) => row.subject === "ayt-geometri" && row.sharedTytTopics);
   expect(sharedRows.map(({ y, q }) => [y, q])).toEqual([
     [2018, 30], [2018, 32], [2018, 39],
-    [2021, 35], [2021, 36], [2021, 37], [2021, 40], [2022, 35], [2022, 36], [2022, 40],
+    [2021, 35], [2021, 36], [2021, 37], [2021, 40], [2022, 35], [2022, 36], [2022, 39], [2022, 40],
     [2024, 31], [2024, 32], [2024, 33], [2024, 34], [2024, 40],
     [2025, 32], [2025, 33], [2025, 34], [2025, 40],
     [2026, 29], [2026, 32], [2026, 33], [2026, 34], [2026, 40],

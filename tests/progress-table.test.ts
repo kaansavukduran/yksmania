@@ -172,7 +172,7 @@ function markdown(data: ReturnType<typeof compute>) {
     "| --- | ---: |",
     `| Tarihsel dal kaydı: okunan veya eşlenen PDF / eski envanter | ${tr(t.ogmPdfDone)} / ${tr(t.ogmPdfTotal)} |`,
     `| Tarihsel 99_ÖSYM kaydı: uygulama karşılığı olan / 20 Kasım envanteri | ${tr(t.osymPdfDone)} / ${tr(t.osymPdfTotal)} |`,
-    `| 99_ÖSYM: soru soru çözümlenen · figür ve taktikte atıf yapılan | ${tr(t.osymQuestions)} · ${t.osymCitedQuestions} |`,
+    `| 99_ÖSYM: dizindeki soru kaydı · figür ve taktikte atıf yapılan | ${tr(t.osymQuestions)} · ${t.osymCitedQuestions} |`,
     `| Kademeli çözüm paneli bulunan soru | ${frac(t.stepped, t.questions)} |`,
     "| Bağımsız pedagojik kabul, bütün soru bankası | Doğrulanmadı |",
     "| Öğretici laboratuvar kabulü, bütün konu envanteri | Doğrulanmadı |",
