@@ -453,3 +453,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 107. sayfası, basıl
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 108. sayfası, basılı 228, gözenek açıklığını, kapanmayı etkileyen koşulları ve gömülü stoma örneğini ele alır. Dört adımlı model, gözenek açıkken başlayan iyon çıkışını, ardından su kaybı ve turgor düşüşünü, en sonda da kapalı gözenek durumunu gösterir. Özet tablo, yaprağın yapısı ile ölçüm anındaki çevreyi ayırır. [Bekçi hücresi ve iyon taşınımı](https://doi.org/10.1038/nature06608)
 
 Zakkumun 400× gerçek enine kesitinde alt yüzeydeki çöküntü ve tüyler görülür. Özgün açıklamadaki 400× büyütme bilgisi korunur. Ders ve Kopya Kağıdı’nda dört adım, tablo, görseli klavyeyle açma ve odağı geri alma 320 pikselde çevrimdışı denendi. Yeni akış ve önceki stoma yapısı akışı geçti. Öğrenci kaydı değişmedi. [Berkshire Community College Bioscience Image Library, CC0](https://commons.wikimedia.org/wiki/File:Angiosperm_Leaf_Stomatal_Pits_in_Nerium_(24010130808).jpg) · [Tarayıcı denetimi](../tests/e2e/stoma-closure688.spec.ts)
+
+## Çevre koşullarının terlemeye etkisi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 109. sayfası, basılı 229, sıcaklık, rüzgâr, nem, ışık, dış CO₂, yaprak içi CO₂ ve toprak suyunu ayrı eğrilerle ele alır. Öğrenci her etkenin beş göreli basamağını seçip aynı eğri üzerinde izler. Eğriler birer nitel senaryodur. Her grafiğin yorumu, su durumu ve diğer koşullarla birlikte verilir.
+
+Dış CO₂ artarken açıklığın azalabildiği koşullar gösterilir. Dış hava, yaprağın hava boşlukları ve bekçi hücresi içi ayrı belirtilir. Nem artışı kendi başına gutasyon kanıtı sayılmaz. İki birim kontrolü ve mevcut altı bölüm şekli denetimi geçti. Yedi eğri, klavye sürgüsü ve tablonun 320 pikselde iki çevrimdışı öğrenci yüzeyi çalıştı. Öğrenci kaydı değişmedi. [Ainsworth ve Rogers, 2007](https://doi.org/10.1111/j.1365-3040.2007.01641.x) · [Tarayıcı denetimi](../tests/e2e/transpiration-conditions689.spec.ts)

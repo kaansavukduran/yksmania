@@ -8,6 +8,8 @@ import { hormoneExamplesFigure } from "./hormoneExamplesFigure";
 import { guardCellDetailTitle } from "../stomaFormEvidence";
 import { guardCellDetailFigure } from "./stomaFormFigure";
 import { stomaClosureTitle } from "../stomaClosureEvidence";
+import { transpirationConditionsTitle } from "../transpirationConditions";
+import { transpirationConditionsFigure } from "./transpirationConditionsFigure";
 import { stomaClosureFigure } from "./stomaClosureFigures";
 
 /*
@@ -328,6 +330,7 @@ export const biologyFigures061Plant: Record<string, Record<string, FigureDef>> =
     "İyon değişimi önce osmotik durumu etkiler": stoma,
     [guardCellDetailTitle]: guardCellDetailFigure,
     [stomaClosureTitle]: stomaClosureFigure,
+    [transpirationConditionsTitle]: transpirationConditionsFigure,
     "ABA bir sinyal zincirine katılır": aba,
     "Nodülde bitki ve bakterinin katkısını iki okla çiz": nodule,
     "Mikoriza tiplerini tek dış kılıfa indirgeme": myc,
