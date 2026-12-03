@@ -442,8 +442,8 @@ TYT;Türkçe;Paragrafta çoklu sorular;detail-280;paragrafta-coklu-sorular;440;1
 TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;konu-defterinin-daralan-cercevesi;3;3;0;1;0;0;0
 AYT;Biyoloji;Bitkisel Organlar - Gövde;detail-347;ayt-govde-yapisi;442;26;6;26;6;1;3;govde-haritasinin-dagilan-demeti;14;5;0;11;0;0;0
 AYT;Biyoloji;Bitkisel Organlar - Yaprak;detail-348;ayt-yaprak-yapisi;443;28;6;28;6;1;3;yapragin-uc-katli-isyeri;13;3;0;9;0;1;1
-AYT;Biyoloji;Bitkilerde Madde Taşınması;detail-349;bitki-madde-tasinmasi;444;28;6;28;6;1;7;ksilemin-yukaridan-ceken-ipi;7;5;0;6;0;3;3
-AYT;Biyoloji;Bitkilerde Stoma, Nodül ve Mikoriza;detail-350;stoma-nodul-mikoriza;445;22;6;22;6;1;3;uc-bitki-isaretinin-karmasasi;10;3;0;5;0;0;0
+AYT;Biyoloji;Bitkilerde Madde Taşınması;detail-349;bitki-madde-tasinmasi;444;29;8;29;8;1;7;ksilemin-yukaridan-ceken-ipi;10;8;6;9;6;3;3
+AYT;Biyoloji;Bitkilerde Stoma, Nodül ve Mikoriza;detail-350;stoma-nodul-mikoriza;445;26;6;26;6;1;3;uc-bitki-isaretinin-karmasasi;13;5;0;8;0;2;2
 AYT;Fizik;Bigbang teorisi ve atomaltı parçacıklar;detail-397;buyuk-patlama-atomalti;446;20;6;20;6;1;2;kirmizi-kayan-cizginin-eski-kaydi;5;3;0;1;0;0;0
 AYT;Fizik;Radyoaktivite;detail-398;radyoaktivite;447;18;6;18;6;1;4;yarilan-sayacin-kalan-muhru;2;2;0;1;0;0;0
 AYT;Matematik;Türev Alma Kuralları;detail-475;ayt-turev-alma-kurallari;448;19;11;19;11;1;5;zincirli-hiz-matkabinin-iki-kolu;2;2;1;1;1;1;1
@@ -454,7 +454,7 @@ AYT;Fizik;Fotoelektrik olay;detail-401;fotoelektrik-olay;452;19;8;19;8;1;4;foton
 AYT;Biyoloji;Bitkisel Hormonlar;detail-351;bitki-hormonlari;453;30;6;30;6;1;6;surgu-baskaninin-yan-dallari;14;5;0;11;0;3;3
 AYT;Biyoloji;Bitkilerde Hareket;detail-352;bitkilerde-hareket;454;31;6;31;6;1;7;surgu-yon-okunun-kayip-yari;15;6;0;14;0;4;4
 AYT;Biyoloji;Fotoperiyodizm;detail-353;bitki-fotoperiyodizm;455;22;6;22;6;1;2;bitkinin-bolunen-gece-fisi;11;6;0;6;0;1;1
-AYT;Biyoloji;Bitkilerde Üreme Çiçek Yapısı;detail-354;cicek-yapisi-ureme;456;20;6;20;6;1;3;cicegin-kayip-organ-takimi;6;3;0;1;0;0;0
+AYT;Biyoloji;Bitkilerde Üreme Çiçek Yapısı;detail-354;cicek-yapisi-ureme;456;26;6;26;6;1;3;cicegin-kayip-organ-takimi;13;5;0;9;0;1;1
 AYT;Biyoloji;Bitkilerde Üreme Tozlaşma;detail-355;bitki-tozlasma;457;18;6;18;6;1;4;polenin-varis-ve-birlesme-fisi;5;3;0;1;0;0;0
 TYT;Din Kültürü;Yahudilik ve hristiyanlık;detail-91;yahudilik-ve-hristiyanlik;458;26;6;26;6;1;2;kitapligin-dort-ince-cekmecesi;3;3;0;1;0;0;0
 TYT;Din Kültürü;İslam ve bilim;detail-92;islam-ve-bilim;459;25;6;25;6;1;0;mudavim-defterinin-kurum-tabelasi;4;4;0;1;0;0;0

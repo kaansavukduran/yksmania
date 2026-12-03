@@ -1,8 +1,8 @@
 {
-  "version": "0.687.0",
+  "version": "0.693.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çilek ve hardalın gece uzunluğunu karşılaştır. Suyun kökten yaprağa yolunu, üç cam boruda kılcallığı ve stomayı gerçek mikroskop görüntülerinden incele.",
-    "en": "Compare night length for strawberry and mustard. Follow water from roots to leaves, explore capillary rise in three glass tubes, and examine stomata in actual micrographs."
+    "tr": "Stomanın kapanmasını adım adım izle, yedi terleme grafiğini karşılaştır ve floemde şekerin yolunu takip et. Çiçek organlarını ve polen keselerini gerçek görüntülerle gör.",
+    "en": "Follow stomatal closure, compare seven transpiration graphs, and trace sugar through the phloem. Examine flower organs and pollen sacs in real images."
   }
 }

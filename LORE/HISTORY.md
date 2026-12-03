@@ -285,3 +285,7 @@ Derinleştirme 0.216.0 TYT Tarih son yedi ders (`depth235.ts`), TYT Felsefe son 
 ## 0.687.0 adayı · Aralık 2026
 
 MEBİ AYT Biyoloji Bölüm 2 fiziksel 102–107 kapsamı ders ve Kopya Kağıdı’nda birleştirildi. Gece uzunluğu, kökte su ve mineral alımı, mikoriza ile nodül, kılcallık, yapraktan köke açıklama sırası ve stoma gözlemi gerçek öğrenci ekranında doğrulandı. 0.664.0 tarayıcı denetiminin iki düzeltmesi bu adayın geçmişinde bulunur. Üretim kanıtı her yayın hedefinden ayrıca alınır. [Kaynak ve denetimler](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
+## 0.693.0 adayı · Aralık 2026
+
+MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 108–113. sayfalarındaki stoma kapanması, terleme grafikleri, floem basınç akışı ve iki deney, çiçek yapısı ile evciklilik ders ve Kopya Kağıdı’nda birleştirildi. Her ekin 320 piksel ve çevrimdışı öğrenci akışı kaynak notlarında yer alır. Uygulamadaki örnekler, okunan sayfalar ve dosyanın tam aktarımı ayrı kanıtlarla izlenir. [Kaynak ve denetimler](../docs/TTKB2026_AYT_BIYOLOJI.md)
