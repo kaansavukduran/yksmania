@@ -1,8 +1,8 @@
 {
-  "version": "0.677.0",
+  "version": "0.681.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yaprak dokularını gerçek kesitlerde incele. Oksin, giberellin ve etilen deneylerinde kontrol gruplarını fotoğraf ve tablolarla karşılaştır.",
-    "en": "Examine leaf tissues in real cross-sections. Use photographs and tables to compare the control groups in auxin, gibberellin and ethylene experiments."
+    "tr": "Bitki hareketlerini deney adımlarıyla incele. Koleoptil düzeneklerini karşılaştır, lalenin sıcaklık yanıtını ve küstüm otunun kapanmasını gör.",
+    "en": "Explore plant movement through experimental steps. Compare coleoptile setups and see how tulips respond to temperature and sensitive plants fold after touch."
   }
 }

@@ -1,5 +1,9 @@
 # Önceki Forge durumları
 
+## 0.681.0 · Koleoptil, yönelme ve nasti
+
+- MEBİ AYT Biyoloji fiziksel 98–101. sayfalardaki ışık ve karanlık düzenekleri, yerçekimi, kök yönelimi ve nasti modelleri. Çiçek açılması ve yaprak kapanması gerçek karelerle, deney koşulları ise semantik tablolarla karşılaştırılıyor. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
 ## 0.677.0 · Yaprak kesiti ve bitki hormonu deneyleri
 
 - MEBİ AYT Biyoloji fiziksel 94–97. sayfalardan yaprak kesiti, gerçek mikroskop görüntüleri, kontrollü hormon gözlemleri ve iki erişilebilir okuyucuda semantik karşılaştırma tabloları. Dört ayrı içerik denetimi, çevrimdışı tarayıcı ve dar ekran kontrolleri. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
