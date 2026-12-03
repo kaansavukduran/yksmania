@@ -701,7 +701,11 @@
   "trap": "Kenar uzunluğu çaptan büyük diye topun geçeceğini sanıp iç teğet çembere bakmamak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35,
+  "sharedTytTopics": [
+   "topic-tyt-geo-cokgenler-032"
+  ]
  },
  {
   "y": 2021,

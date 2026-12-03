@@ -701,7 +701,11 @@
   "trap": "Kordonun teğet kenarının kirişte değil çemberin en üst noktasında olduğunu gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 35,
+  "sharedTytTopics": [
+   "topic-tyt-geo-cember-aci-040"
+  ]
  },
  {
   "y": 2022,

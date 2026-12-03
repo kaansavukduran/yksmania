@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { apertureExample, apertureTitle, dialChordExample, dialChordTitle } from "./apertureAndDial";
 import { pairedConeVolumeExample, pairedConeVolumeTitle, sharpenedRodExample, sharpenedRodTitle } from "./coneVolumeTransfer";
 import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTitle } from "./circleIntersections";
 
@@ -2248,6 +2249,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce d’yi sabit tut. R+r ile R−r’yi ayrı hesapla ve d’nin hangi aralıkta kaldığını belirle.",
     appendSection: true,
     examples: [circleScaleExample],
+  }, {
+    title: dialChordTitle,
+    figureTitle: dialChordTitle,
+    paragraphs: [
+      "Bir kirişin iki ucunu merkeze bağla. Merkezden kirişe inen dikme, kirişi ve merkez açıyı iki eş parçaya ayırır.",
+      "Eş kirişler merkezin karşılıklı taraflarındaysa merkezden her birine uzaklık aralarındaki mesafenin yarısıdır. Dik üçgende bu uzaklık yarıçap ile yarım merkez açının kosinüsünün çarpımıdır.",
+    ],
+    summary: "Simetrik iki kiriş arası 2r · cos(merkez açının yarısı). Kadranın çapı 2r.",
+    examples: [dialChordExample],
+    appendSection: true,
   }],
   "karisim-problemleri": [{
     title: "Karışırken şeker ve su kütlesini ayrı topla",
@@ -2297,7 +2308,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [equalWireArcsExample],
   }],
-  "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement],
+  "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement, {
+    title: apertureTitle,
+    figureTitle: apertureTitle,
+    paragraphs: [
+      "Küresel bir topun en geniş kesiti bir dairedir. İnce bir açıklıktan kenarlara değmeden geçmesi için bu kesit açıklığa tümüyle sığmalıdır.",
+      "Karede açıklık sınırı kenar uzunluğudur. Eşkenar üçgende yükseklik ve ağırlık merkezi, eşkenar dörtgende ise paralel kenarlar arasındaki dik uzaklık iç teğet çemberin çapını verir.",
+    ],
+    summary: "Temassız geçiş için topun çapı iç teğet çemberin çapından küçük olmalı. Eşit çapta kenar teması olur.",
+    examples: [apertureExample],
+    appendSection: true,
+  }],
   "havuz-problemleri": [{
     title: "Gecikmiş açılış yeni evre başlatır",
     figureTitle: "Gecikmiş açılış yeni evre başlatır",

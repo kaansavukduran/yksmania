@@ -31,6 +31,8 @@ import { productGridTitle } from "../productGrid";
 import { unionProductGridFigure } from "./productGridFigures";
 import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
+import { apertureTitle, dialChordTitle } from "../apertureAndDial";
+import { apertureFigure, dialChordFigure } from "./apertureAndDialFigures";
 import { pairedConeVolumeTitle, sharpenedRodTitle } from "../coneVolumeTransfer";
 import { pairedConeVolumeFigure, sharpenedRodFigure } from "./coneVolumeTransferFigures";
 import { circleScaleTitle, visibleDiscTitle } from "../circleIntersections";
@@ -583,7 +585,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   shadowsAndFoldsFigures,
   bondsAndMembraneFigures,
   { "noktanin-analitigi": { [rangeTitle]: rangeFigure, [scaleTitle]: scaleFigure } },
-  { "tyt-geo-cokgenler-032": { [polygonTitle]: polygonFigure }, "tyt-geo-daire-040": { [sweepTitle]: sweepFigure } },
+  { "tyt-geo-cokgenler-032": { [polygonTitle]: polygonFigure, [apertureTitle]: apertureFigure }, "tyt-geo-daire-040": { [sweepTitle]: sweepFigure } },
   { "tyt-geo-dik-prizmalar-032": { [faceTitle]: faceFigure }, "tyt-geo-silindir-koni-kure-040": { [tankTitle]: tankFigure } },
   { "durgun-elektrik": { [chargeChainTitle]: chargeChainFigure } },
   { "isigin-kirilmasi": { [threeMediaTitle]: threeMediaFigure } },
@@ -605,7 +607,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },
-  { "tyt-geo-cember-aci-040": { [visibleDiscTitle]: visibleDiscFigure, [circleScaleTitle]: circleScaleFigure } },
+  { "tyt-geo-cember-aci-040": { [visibleDiscTitle]: visibleDiscFigure, [circleScaleTitle]: circleScaleFigure, [dialChordTitle]: dialChordFigure } },
   { "sayi-problemleri": {
     [beadRepeatTitle]: beadRepeatFigure,
     [corridorRoomSumsTitle]: corridorRoomSumsFigure,
