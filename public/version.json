@@ -1,8 +1,8 @@
 {
-  "version": "0.601.0",
+  "version": "0.602.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2024 TYT’nin eş dönüş ve ikizkenar açı soruları kendi dersinde listelenir. İki soru için kitapçık sayfasına ve görselli çözümlü örneğe aynı konudan ulaşabilirsin.",
-    "en": "Find both 2024 TYT angle questions in their lessons. Each lesson links to the verified booklet page and the existing illustrated worked example."
+    "tr": "Bir sesin eşleştirmeden önce ve sonra hangi tepkiyi oluşturduğunu karşılaştır. Dört gözlemi ders, Kopya Kağıdı ve Aion’un mevcut sinir sistemi hikâyesinde aç.",
+    "en": "Compare the response to the same sound before and after association in four illustrated observations across the lesson, study sheet, and Aion’s existing story."
   }
 }

@@ -164,3 +164,10 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2, fiziksel 63 ve basılı 183. Sayfan
 0.600.0 adayında aynı seçilebilir kesit, ders ve Kopya Kağıdı’nın çözümlü örneğinde açılır. Sonuç önce örtünün geçirdiği ışığı hesaplar, sonra lambanın katkısını ekler. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336)
 
 Gölge, ek aydınlatma ve sıfır gün ışığı durumu 320 piksel, %200 arayüz ve %150 yazıyla klavyeden açıldı. SVG yerleşimi ve çevrimdışı yeniden açılış sınandı. Modeli çalıştırmak öğrenci kaydına yazmadı. Paket 135 birim kontrolünü ve 22 tarayıcı regresyonunu geçti. Sera denetimi gerçek İleri düğmesine bağlanıp aynı derlemede yeniden çalıştırıldı ve geçti. [Tarayıcı denetimi](../tests/e2e/greenhouse-light600.spec.ts)
+
+
+## Refleks yayı ve öğrenilmiş tepki
+
+2018 AYT Fen Bilimleri 34, fiziksel 46 ve basılı 44. Kaynaktaki çizimler dört gözlemde ses, besin ve tepkinin sırasını verir. Aynı ses ikinci gözlemde tepki oluşturmaz. Son gözlemde yine besin yokken tepki oluşur. Kaynak bu karşılaştırmayla II ve III’e ulaşır. Fiziksel 50’de cevap D. 2026 TTKB fiziksel 215’teki omurilik ve refleks yayı, ayrı bir temel kazanım olarak dersin önceki bölümünde yer alır.
+
+0.602.0 adayında özgün dört durumlu çizim ders, Kopya Kağıdı ve Refleks Otobüsünün Kısa Durağı hikâyesinde aynı koşulları gösterir. 320 piksel, büyük yazı, klavye ve çevrimdışı akışta 32 birim kontrolü ve 6 tarayıcı testi geçti. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=sinir-sistemi-omurilik) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-289) · [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=50)

@@ -1,3 +1,4 @@
+import { conditioningTitle } from "./conditionedResponse";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyAytNervousSystem = [
@@ -119,6 +120,7 @@ export const academyAytNervousSystem = [
     ],
     method: "Diz refleksinin basit örneğinde kasın gerilmesi bir duyu nöronuyla omuriliğe iletilir. Omurilikte ilgili motor nöron uyarılabilir ve kas kasılır. Bu basit yol tek merkezî sinapsla gösterilebilir. Başka refleks yaylarında ara nöron bulunabilir.",
     activity: { figureTitle: "Tek sinapslı örnekte sayılanları açıkça tanımla", instructions: "Duyunun girişini, omurilikteki bağlantıyı ve motor çıkışı sırayla aç. Şemanın hangi merkezî bağlantıyı saydığını belirle." },
+    relatedActivity: { figureTitle: conditioningTitle, instructions: "Bu kez kısa yolun duraklarını sayma. Aynı sesin eşleştirmeden önceki ve sonraki gözleminde tepkinin nasıl değiştiğini bul." },
     example: { question: "Diz refleksinde kası hareket ettirecek çıkışı hangi nöron taşır?", steps: ["Sinyal omurilikten çevredeki kasa gidiyor.", "Merkezden efektöre motor nöron iletir."] },
     challenge: {
       title: "Aktarma Sırası",

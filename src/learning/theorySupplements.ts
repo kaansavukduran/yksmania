@@ -249,6 +249,7 @@ import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleArea
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
 import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle } from "./greenhouseLight";
 import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
+import { conditioningExample, conditioningTitle } from "./conditionedResponse";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
@@ -1216,6 +1217,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Dışarıdaki ışığın örtüden geçen kısmını bul. Yaprağa ulaşan ek ışığı bu değere ekle.",
     appendSection: true,
     examples: [greenhouseLightExample],
+  }],
+  "sinir-sistemi-omurilik": [{
+    title: conditioningTitle,
+    figureTitle: conditioningTitle,
+    paragraphs: [
+      "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
+      "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
+    ],
+    summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
+    appendSection: true,
+    examples: [conditioningExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",

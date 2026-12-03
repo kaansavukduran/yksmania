@@ -43,6 +43,8 @@ import { greenhouseLightTitle } from "../greenhouseLight";
 import { greenhouseLightFigure } from "./greenhouseLightFigure";
 import { carbonEnergyTitle } from "../carbonEnergyComparison";
 import { carbonEnergyFigure } from "./carbonEnergyFigure";
+import { conditioningTitle } from "../conditionedResponse";
+import { conditioningFigure } from "./conditionedResponseFigure";
 import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
 import { photosynthesisTemperatureFigure } from "./photosynthesisTemperatureFigure";
 import { spectrumObservationTitle } from "../engelmannObservation";
@@ -669,6 +671,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
   { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure, [greenhouseLightTitle]: greenhouseLightFigure } },
   { "kemosentez-enerji-karbon": { [carbonEnergyTitle]: carbonEnergyFigure } },
+  { "sinir-sistemi-omurilik": { [conditioningTitle]: conditioningFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },

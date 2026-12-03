@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.601.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.602.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -53,8 +53,8 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Geometri | 87 | 44 | 43 | 0 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
-| AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.699** | **136** | **10** | **857** |
+| AYT Biyoloji | 117 | 116 | 1 | 0 | 54 |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **857** |
 
 TYT Geometri dizinindeki 91 soru bir dersle eşleşir ve fiziksel soru sayfasını açar. 2024’ün 31 ve 32. soruları, ders dizini ile mevcut çözümlü örnekte aynı soru sayfasına bağlanır. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -107,7 +107,7 @@ Beş soru fiziksel sayfa ve Fen Bilimleri cevap sütunuyla karşılaştırıldı
 | --- | --- | --- |
 | 2018 · 16 | [42](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=42) · C | TYT Denklemli Miktar Geçişi. Verilen tepkimede tam tüketim, mol oranı ve ürün kütlesi. TTKB fiziksel 189 · 10.1.4.1. |
 | 2018 · 26 | [44](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=44) · C | TYT Proteinler. Amino asit, peptit bağı ve oluşan ürünün türü. TTKB fiziksel 208 · 9.1.2.1(c). |
-| 2018 · 34 | [46](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · D | Klasik koşullanmanın dört deneyli şekli tarihsel kitapçıkta. TTKB fiziksel 215’teki refleks yayı kazanımı bu deneyi ayrıca belirtmediğinden doğrudan ders bağı açık. |
+| 2018 · 34 | [46](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=46) · D | Klasik koşullanmanın dört deneyli şekli tarihsel kitapçıkta. Sinir Sistemi Omurilik dersi öğrenilmiş ve doğuştan gelen tepkileri karşılaştırır. Kapsam notu, 2026 TTKB fiziksel 215’teki temel refleks yayı çalışmasıyla farkı açıklar. |
 | 2021 · 30 | [45](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=45) · D | AYT Endokrin Sistem Hipotalamus. Hormonun taşınması, hedef hücredeki reseptör ve sinirsel yanıtla karşılaştırma. TTKB fiziksel 215 · 11.1.1.2. |
 | 2023 · 30 | [45](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=45) · A | TYT Proteinler ve Enzimler. Protein yapılı olabilme özelliği. 2026 AYT Endokrin kazanımı hormon yapısını kapsam dışında bırakır. TTKB fiziksel 208 ve 215. |
 
