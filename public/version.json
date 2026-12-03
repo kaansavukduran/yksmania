@@ -1,8 +1,8 @@
 {
-  "version": "0.629.0",
+  "version": "0.631.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kodon ve antikodonun okuma yönleri, polizomun ayrı protein zincirleri ve niyet kanıtı ders, Kopya Kağıdı ve ilişkili öğrenme akışlarında çizimlerle ele alındı.",
-    "en": "Reviews codon direction, separate polysome products, and evidence of intent through figures in lessons and their linked study activities."
+    "tr": "TYT Türkçe, TYT Matematik ve AYT Matematikte yirmi altı Kopya Kağıdı bölümüne ilgili dersin etkileşimli görselleri bağlandı. Mevcut anlatım, tablo ve çözümlü örnekler korundu.",
+    "en": "Adds the matching interactive lesson figures to twenty-six Turkish and mathematics quick-sheet sections. Existing lessons, tables and examples are preserved."
   }
 }
