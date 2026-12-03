@@ -459,3 +459,9 @@ Zakkumun 400× gerçek enine kesitinde alt yüzeydeki çöküntü ve tüyler gö
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 109. sayfası, basılı 229, sıcaklık, rüzgâr, nem, ışık, dış CO₂, yaprak içi CO₂ ve toprak suyunu ayrı eğrilerle ele alır. Öğrenci her etkenin beş göreli basamağını seçip aynı eğri üzerinde izler. Eğriler birer nitel senaryodur. Her grafiğin yorumu, su durumu ve diğer koşullarla birlikte verilir.
 
 Dış CO₂ artarken açıklığın azalabildiği koşullar gösterilir. Dış hava, yaprağın hava boşlukları ve bekçi hücresi içi ayrı belirtilir. Nem artışı kendi başına gutasyon kanıtı sayılmaz. İki birim kontrolü ve mevcut altı bölüm şekli denetimi geçti. Yedi eğri, klavye sürgüsü ve tablonun 320 pikselde iki çevrimdışı öğrenci yüzeyi çalıştı. Öğrenci kaydı değişmedi. [Ainsworth ve Rogers, 2007](https://doi.org/10.1111/j.1365-3040.2007.01641.x) · [Tarayıcı denetimi](../tests/e2e/transpiration-conditions689.spec.ts)
+
+## Floemde kaynak ve havuz arasındaki basınç farkı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 110. sayfası, basılı 230, kaynaktan şeker yükleme, ksilemden su girişi, kalburlu boruda toplu akış, havuzda boşaltma ve suyun dönüşünü gösterir. Beş adımdaki oklar aynı ksilem, floem, arkadaş hücresi, kaynak ve havuz çiziminde izlenir. Su dönüşü çizimdeki örneğe aittir. Canlı bitkide yol ve akış yönü kaynak ile havuzun yerine göre değişir. [Knoblauch ve ark., 2016](https://doi.org/10.7554/eLife.15341)
+
+İki birim kontrolü ve mevcut altı şekil testi geçti. Beş adım iki ders ve ilgili iki Kopya Kağıdı’nda 320 pikselde çevrimdışı açıldı. Basınç etiketleri floem uçlarına bağlandı. Yeni öğrenci kaydı oluşmadı. [Tarayıcı denetimi](../tests/e2e/phloem-pressure690.spec.ts)

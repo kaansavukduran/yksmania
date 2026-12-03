@@ -20,6 +20,7 @@ import { groundTissueSupplements } from "./groundTissueEvidence";
 import { supportCellSupplements } from "./supportCellEvidence";
 import { xylemFormationSupplements } from "./xylemFormationEvidence";
 import { phloemSupplements } from "./phloemEvidence";
+import { phloemPressureFigureSupplement, phloemPressureTransportSupplement } from "./phloemPressureStages";
 import { leafEpidermisSupplements } from "./leafEpidermisEvidence";
 import { leafSurfaceSupplements } from "./leafSurfaceObservations";
 import { surfacePassageSupplements } from "./surfacePassagesEvidence";
@@ -366,7 +367,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...annualRingSupplements,
   ],
   "ayt-temel-doku": [mesophyllSupplement, ...groundTissueSupplements, ...supportCellSupplements],
-  "ayt-iletim-doku": [...xylemFormationSupplements, ...phloemSupplements],
+  "ayt-iletim-doku": [...xylemFormationSupplements, ...phloemSupplements, phloemPressureFigureSupplement],
   "bitki-ortu-doku": [...leafEpidermisSupplements, ...leafSurfaceSupplements, ...surfacePassageSupplements],
   "bitki-kok-anatomisi": [...rootTypeSupplements, ...rootCrossSectionSupplements],
   "ayt-govde-yapisi": [...stemHabitSupplements, ...stemBudSupplements],
@@ -375,7 +376,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitkilerde-hareket": [...coleoptileSupplements, ...plantMovementSupplements, ...nastiObservationSupplements],
   "bitki-fotoperiyodizm": photoperiodObservationSupplements,
   "bitki-madde-tasinmasi": [
-    ...radialTransportSupplements, ...mineralFormSupplements, ...xylemCapillarySupplements, transpirationPathSupplement,
+    ...radialTransportSupplements, ...mineralFormSupplements, ...xylemCapillarySupplements, transpirationPathSupplement, phloemPressureTransportSupplement,
   ],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [

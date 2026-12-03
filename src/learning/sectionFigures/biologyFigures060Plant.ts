@@ -8,6 +8,8 @@ import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
 import { vesselFormationTitle } from "../xylemFormationEvidence";
 import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
 import { sieveDevelopmentTitle } from "../phloemEvidence";
+import { pressureFlowTitle } from "../phloemPressureStages";
+import { phloemPressureFigure } from "./phloemPressureFigure";
 import { radialTransportTitle } from "../radialRootTransport";
 import { radialRootTransportFigure } from "./radialRootTransportFigure";
 import { capillaryRiseTitle, rootPressureStepsTitle } from "../xylemCapillaryEvidence";
@@ -214,37 +216,6 @@ const sieve = mk({
   },
 });
 
-const PF = [
-  { name: "Yükleme", txt: "Kaynakta çözünmüş organik madde floeme yüklenir; su potansiyeli düşer." },
-  { name: "Su girişi", txt: "Ksilemden su girer, turgor basıncı yükselir." },
-  { name: "Basınç akışı", txt: "Kaynak–havuz basınç farkı kalburlu yol boyunca çözelti akışını yönlendirir." },
-  { name: "Havuzda boşaltma", txt: "Havuzda madde boşaltılır, su çıkar; basınç düşük kalır ve fark sürer." },
-];
-const pressureFlow = mk({
-  caption:
-    "Basınç akışı (nitel model, ölçekli değil): kaynakta yükleme su girişini, su girişi basıncı artırır; havuzda boşaltma ve su çıkışı daha düşük basınçla ilişkilidir. Basınç farkı çözeltiyi taşır. Tek bir sükroz molekülü her milimetrede ATP ile çekilmez; yükleme ve boşaltma basamakları enerji gerektirebilir.",
-  alt: "Solda yukarı akan ksilem borusu, sağda aşağı akan floem borusu. Üstte kaynak hücresi floeme şeker yüklüyor ve ksilemden floeme su giriyor; altta havuz hücresi floemden şeker alıyor ve su ksileme dönüyor. Adımlarla oklar sırayla beliriyor.",
-  h: 340,
-  steps: PF.map((p) => p.name),
-  draw: (_v, step) => {
-    const on = (i: number) => step >= i;
-    const els: El[] = [
-      R(110, 40, 150, 300, { tone: "c" }),
-      R(330, 40, 370, 300, { tone: "b", bold: true }),
-      T(130, 20, "ksilem", "c", { tone: "c", bold: true }),
-      T(350, 20, "floem", "c", { tone: "b", bold: true }),
-      ...B(456, 80, "Kaynak", { w: 110, tone: "a", fill: "a" }),
-      ...B(456, 260, "Havuz", { w: 110, tone: "warn", fill: "warn" }),
-      A(130, 280, 130, 60, "c", { thin: true }),
-    ];
-    if (on(0)) els.push(A(400, 80, 374, 80, "a", { bold: true }), T(456, 46, "yükleme", "c", { tone: "a" }));
-    if (on(1)) els.push(A(154, 100, 326, 100, "c", { bold: true }), T(240, 124, "su girer", "c", { tone: "c" }));
-    if (on(2)) els.push(A(350, 110, 350, 240, "b", { bold: true }), T(300, 170, "basınç farkı", "w", { tone: "b", bold: true }), T(456, 116, "yüksek P", "c", { tone: "b", bold: true }));
-    if (on(3)) els.push(A(374, 260, 400, 260, "warn", { bold: true }), A(326, 240, 154, 240, "c"), T(240, 216, "su döner", "c", { tone: "c" }), T(456, 224, "düşük P", "c", { tone: "b", bold: true }), T(456, 296, "boşaltma", "c", { tone: "warn" }));
-    return { els, readout: [`${step + 1}. ${PF[step].txt}`, "Akışa boru geometrisi ve çözelti direnci de etki eder."] };
-  },
-});
-
 const vascTable = tableFig({
   caption:
     "İletim sistemini oluşturan hücreleri karşılaştır (bölümdeki tablo): 'ana iletim elemanı' ile 'dokunun bütün bileşenleri' ayrı satırlarda tutulur. Olgun trakenin ölülüğü ile ksilem parankimasının canlılığı aynı dokuda bulunabilir; floemde çekirdeksiz kalburlu eleman ile çekirdekli arkadaş hücresi iş bölümü yapar.",
@@ -409,7 +380,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
     [vesselFormationTitle]: xylemFormationEvidenceFigure,
     "Trakeit ve trake: geçit ve delik": xylemCells,
     [sieveDevelopmentTitle]: sieve,
-    "Basınç akışı nasıl kurulur?": pressureFlow,
+    [pressureFlowTitle]: phloemPressureFigure,
     "İletim sistemini oluşturan hücreleri karşılaştır": vascTable,
   },
   "bitki-madde-tasinmasi": {
@@ -418,6 +389,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
     [capillaryRiseTitle]: capillaryRiseFigure,
     [rootPressureStepsTitle]: rootPressureStepsFigure,
     [transpirationPathTitle]: xylemTranspirationFigure,
+    [pressureFlowTitle]: phloemPressureFigure,
     "Çift yönlülüğü ayrı borulara yerleştir": bidir,
   },
   "bitki-kok-anatomisi": {
