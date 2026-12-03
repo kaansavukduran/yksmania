@@ -3,7 +3,7 @@ import type { El } from "./figureKit";
 
 export const leafAttachmentFigure = mk({
   alt: "İki aşamalı gövde ve yaprak şeması. İlk aşamada geniş yaprak ayası, dar bir sapla gövde düğümüne uzanır ve birleşim yerinde koltuk tomurcuğu bulunur. İkinci aşamada yaprak tabanı gövdeyi bir kın gibi sarar.",
-  caption: "Bir yaprak gövdeye sapla bağlanabilir veya tabanındaki kınla gövdeyi sarabilir. Örnekler ölçüsüzdür.",
+  caption: "Bir yaprak gövdeye sapla bağlanabilir veya tabanındaki kınla gövdeyi sarabilir. Çizimler ölçekli değildir.",
   h: 280,
   steps: ["Yaprak sapıyla bağlantı", "Yaprak kınıyla bağlantı"],
   draw: (_value, step) => {

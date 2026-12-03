@@ -3,7 +3,7 @@ import type { El } from "./figureKit";
 
 export const stemBudEvidenceFigure = mk({
   alt: "Dik duran bir dalın üç görünümü. Önce tepe ve yaprak koltuğu gösterilir. Sonra gövdeyi çevreleyen iki pul izi halkası işaretlenir. Son görünümde yaprak izi bir düğümde tek başına görünür.",
-  caption: "Tomurcuk izi ve yaprak izi iki ayrı yapı. Çizim, her yıl bir belirgin büyüme dönemi yaşayan örnek bir dalı büyüklük oranı vermeden gösterir.",
+  caption: "Tomurcuk izi ve yaprak izi iki ayrı yapı. Model, her yıl bir belirgin büyüme dönemi yaşayan örnek bir dalı gösterir. Çizim ölçekli değildir.",
   h: 300,
   steps: ["Tepe ve yaprak koltuğu", "İki pul izi arası", "Düğümde yaprak izi"],
   draw: (_value, step) => {
