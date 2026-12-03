@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.644–0.647 adayları
+
+- MEBİ fiziksel 90. sayfadaki yatay çubuğun tork bileşenleri ders ve Kopya Kağıdı’nda açılır. 2026 AYT Fen 6, 7 ve 8’in kaynak şekilleri ve anahtarları kontrol edildi. Özgün alıştırmada seri devre ve beş sembol kendi görsel rollerinde yer alıyor. Diğer iki konu, dik izdüşüm ve temas sınırını etkileşimli çizimle açıklıyor. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md)
+
 ## 3 Aralık 2026 · 0.643 adayı
 
 - MEBİ AYT Fizik’in fiziksel 90 ve 91. sayfalarından eğik çubuğun menteşesi ile iki sabit makaralı düzenek çizildi. Denge koşulları, değiştirilebilir kuvvetler ve iki çözümlü örnek ders ile Kopya Kağıdı’nda açılıyor. Yardım kaydı onaylanana kadar çözüm paneli kapalı kalır. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md) · [Klavye regresyonu](../tests/e2e/buoyancy-overflow-weight.spec.ts)

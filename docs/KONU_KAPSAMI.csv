@@ -267,7 +267,7 @@ AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;pankreasin-iki-sevk-etiketi;5;2;0;1;0;0;0
 AYT;Biyoloji;Dolaşım Sistemi Kalp;detail-311;dolasim-kalp;267;10;4;10;4;2;4;kalbin-tek-seri-bileti;4;4;0;1;0;0;0
 AYT;Biyoloji;Dolaşım Sistemi Damarlar ve Starling;detail-312;dolasim-damarlar-starling;268;10;4;10;4;1;3;damar-tabelasinin-oksijen-hatasi;4;3;0;1;0;0;0
-AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;12;6;12;6;2;4;kapi-kolunun-bos-uzantisi;6;6;2;3;2;0;0
+AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;13;7;13;7;2;4;kapi-kolunun-bos-uzantisi;7;7;3;4;3;0;0
 AYT;Kimya;Kinetik teori, ideal gaz denklemi, yoğunluk;detail-415;ayt-kinetik-yogunluk;270;12;4;12;4;1;7;gaz-terazisinin-ayni-hacmi;3;3;0;1;0;0;0
 AYT;Kimya;Kısmi basınç/gaz karışımları/gazların su üstünde toplanması;detail-416;ayt-kismi-basinci-suustu;271;12;4;12;4;1;6;islak-gaz-fisinin-su-payi;3;3;0;1;0;0;0
 AYT;Kimya;Gerçek gaz / ideal gaz / faz diyagramı / kritik sıcaklık;detail-417;ayt-gercek-gaz-faz;272;12;4;12;4;1;4;faz-haritasinin-biten-yolu;4;4;0;1;0;0;0
@@ -331,10 +331,10 @@ TYT;Felsefe;Varlık Felsefesi;detail-99;varlik-felsefesi;329;20;6;20;6;1;2;varli
 AYT;Biyoloji;Üreme Sistemi Embriyonik Gelişim;detail-325;ureme-embriyonik-gelisim;330;16;4;16;4;1;4;embriyo-arsivinin-kucuk-odalari;5;3;0;1;0;0;0
 AYT;Biyoloji;Komünite Ekolojisi;detail-326;ekoloji-komunite;331;19;4;19;4;3;4;komunitenin-iki-olcum-defteri;4;2;0;1;0;0;0
 AYT;Fizik;Manyetik kuvvet;detail-381;manyetik-kuvvet;332;12;4;12;4;1;4;kavis-alan-topun-surat-fisi;1;1;0;1;0;0;0
-AYT;Fizik;Elektromanyetik indüksiyon;detail-382;elektromanyetik-induksiyon;333;14;4;14;4;1;3;bobinin-inatci-yankisi;1;1;0;1;0;0;0
+AYT;Fizik;Elektromanyetik indüksiyon;detail-382;elektromanyetik-induksiyon;333;15;5;15;5;1;3;bobinin-inatci-yankisi;2;2;1;2;1;0;0
 AYT;Fizik;Alternatif akım;detail-383;alternatif-akim;334;14;7;14;7;1;4;akim-grafiginin-ortalama-tostu;8;7;3;3;3;3;3
 AYT;Fizik;Transformatör;detail-384;transformatorler;335;12;5;12;5;1;2;trafonun-degismeyen-nobeti;5;3;1;1;1;2;2
-AYT;Fizik;Çembersel hareket;detail-385;cembersel-hareket;336;16;4;16;4;3;4;donme-saatinin-iki-oku;1;1;0;1;0;0;0
+AYT;Fizik;Çembersel hareket;detail-385;cembersel-hareket;336;17;5;17;5;3;4;donme-saatinin-iki-oku;2;2;1;2;1;0;0
 AYT;Kimya;Zayıf asit bazlarda denge tampon çözeltiler tuzlarda asitlik bazlık;detail-432;ayt-zayif-asit-baz-tampon;337;12;4;12;4;1;4;tamponun-tepki-cekmecesi;3;3;0;1;0;0;0
 AYT;Kimya;Hidroliz;detail-433;ayt-hidroliz;338;12;4;12;4;1;3;asetat-rafina-gelen-proton;3;2;0;1;0;0;0
 AYT;Kimya;Nötralleşme tepkimeleri;detail-434;ayt-notrallesme;339;12;4;12;4;1;3;notrallesme-gisesinin-artan-fisi;3;3;0;1;0;0;0

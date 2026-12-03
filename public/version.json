@@ -1,8 +1,8 @@
 {
-  "version": "0.643.0",
+  "version": "0.647.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tork ve Denge dersinde eğik çubuğun menteşe tepkilerini ve iki sabit makaralı düzeneğin momentlerini çizimle incele. İki çözümlü örnek Kopya Kağıdı’nda da açılır.",
-    "en": "Explore hinge forces and the two-pulley torque balance with worked examples and shared diagrams in the lesson and study sheet."
+    "tr": "Manyetik akıyı, tümsekte temas sınırını ve eğik kuvvetin momentini etkileşimli çizimlerle incele. Seri devre alıştırmasında soru şekli ve beş devre sembolü kendi yerinde açılır.",
+    "en": "Explore magnetic flux, contact at a hill crest, and inclined-force torque. The original resonance exercise includes a circuit and five schematic choices."
   }
 }
