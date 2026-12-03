@@ -1,8 +1,8 @@
 {
-  "version": "0.607.0",
+  "version": "0.608.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Omurilik sorusunda duyu girişi ve motor yol ayrı çizildi. Tablolu ipucu ve üç görselli çözüm adımı çevrimdışı açılır; soru kimliği ve eski öğrenme kayıtları korunur.",
-    "en": "The spinal cord practice question now has a circuit, a separate hint table and three gated solution visuals. The question identity and saved learning records are preserved."
+    "tr": "Büyük İklim Tipleri ve Türkiye İklimi derslerinde Ankara ve Antalya’nın MGM normallerini aynı ölçeklerde karşılaştır. Kış yağışının yıllık payını Kopya Kağıdı ve Aion’un grafik mahkemesinde incele.",
+    "en": "Compare Ankara and Antalya climate normals on a shared scale, with monthly tables and a winter rainfall example in both geography lessons, the copy sheets and the existing Aion story."
   }
 }

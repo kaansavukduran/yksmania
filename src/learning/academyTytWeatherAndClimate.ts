@@ -1,3 +1,4 @@
+import { seasonalClimateTitle } from "./mgmClimateNormals334";
 import type { AcademyEpisode } from "./academyEpisodes";
 import { poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
@@ -160,6 +161,7 @@ export const academyTytWeatherAndClimate = [
     ],
     method: "Klimografta ayları, sıcaklığın birimini ve yağışın birimini belirle. Sıcaklık ve yağışın yüksek ya da düşük olduğu ayları kendi ölçeklerinde karşılaştır. Aynı yıllık toplam, farklı yağışlı ve kurak dönemlere dağılmış olabilir.",
     activity: { figureTitle: "Klimografın iki eksenini ayrı oku", instructions: "Sıcaklık çizgisi ile yağış sütunlarının bağlı olduğu eksenleri izle. En yağışlı ayı kendi ekseninde bul." },
+    relatedActivity: { figureTitle: seasonalClimateTitle, instructions: "Jürinin önünde bu kez iki il var. Ayı aynı tutup il değiştir. Kış yağışının toplam yağış içindeki payını karşılaştır." },
     example: { question: "Bir yerde yağış kışın en yüksek, yazın belirgin biçimde düşük. Tek başına yıllık toplam neden yeterli değildir?", steps: ["Toplam, yağışın hangi ayda geldiğini saklayabilir.", "Yaz kuraklığını aylık dağılış ortaya çıkarır."] },
     challenge: {
       title: "Jürinin İkinci Aylık Kaydı",

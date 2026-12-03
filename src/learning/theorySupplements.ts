@@ -87,7 +87,7 @@ import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDept
 import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
-import { kayseriClimateSupplement, mgmClimateSupplement } from "./mgmClimateNormals334";
+import { kayseriClimateSupplement, mgmClimateSupplement, seasonalClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
 import { quadrilateralReassemblySupplement } from "./quadrilateralReassembly";
 import { tileMotifSupplement } from "./tileMotif";
@@ -1114,7 +1114,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [fractionOfPieceExample],
   }],
   [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
-  "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement],
+  "buyuk-iklim-tipleri": [...depth234Supplements["buyuk-iklim-tipleri"], seasonalClimateSupplement],
+  "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement, seasonalClimateSupplement],
   "mendel-genetigi": [{
     title: "Punnett karesini ebeveynlerden kur",
     figureTitle: "Punnett karesini ebeveynlerden kur",
