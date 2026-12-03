@@ -1,8 +1,8 @@
 {
-  "version": "0.552.0",
+  "version": "0.553.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Polimer zincirlerini, yedi ürünün malzemesini ve geri dönüşümde toplama, ayırma, işleme adımlarını karşılaştır.",
-    "en": "Compare polymer chains, materials used in seven products, and the collection, sorting, and processing steps in recycling."
+    "tr": "Kozmetik etiketlerindeki bileşen görevlerini ve dört ilaç biçiminin işlevini çizimlerle karşılaştır. Saklama bilgisini ürünün kendi etiketinden okumayı öğren.",
+    "en": "Compare cosmetic ingredient roles and the purposes of four medicine forms with illustrations. Read storage information from each product label."
   }
 }

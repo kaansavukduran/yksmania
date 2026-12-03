@@ -214,6 +214,7 @@ import { acidRainEffectExample, acidRainEffectsTable, acidRainEffectsTitle, clea
 import { cleaningComparisonTable, cleaningComparisonTitle, cleaningExample, cleaningPhotoSupplements, dropletRinseTitle } from "./mebiCleaningSamples";
 import { personalCareExample, personalCareTable, personalCareTitle } from "./mebiPersonalCare";
 import { polymerPatternExample, polymerPatternsTable, polymerPatternsTitle, polymerProductUsesTable, polymerProductUsesTitle, polymerRecyclingTitle } from "./mebiPolymerPatterns";
+import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsTable, medicineFormsTitle, medicineLabelTable, medicineLabelTitle } from "./mebiCosmeticMedicine";
 
 interface TheorySupplement {
   title: string;
@@ -751,6 +752,25 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: polymerRecyclingTitle,
     paragraphs: ["Döngü şemasında toplama, ayırma ve yeniden işleme ayrı duraklardır. Uygun geri kazanım yeni hammadde ihtiyacını ve düzenli depolamaya giden miktarı azaltabilir. Ulaşılabilen fayda yerel toplama, işleme ve üründeki malzeme koşullarına bağlıdır."],
     summary: "Bir geri dönüşüm işaretini ürünün gerçekten işlendiği sonucuna çevirmek için toplama ve işleme kanıtı gerekir.",
+  }, {
+    title: "Kozmetikte amaç ve bileşen rolü",
+    figureTitle: cosmeticLabelTitle,
+    paragraphs: ["Koruyucu, renk verici ve koku bileşeni farklı görevler üstlenebilir. Risk yorumunda bileşenin kimliği, miktarı, maruziyet ve ilgili ürün koşulu birlikte değerlendirilir."],
+    summary: "Kozmetik ambalajı görülebilir. Bileşenin kimliği, görevi ve kullanım bilgisi etiketten okunur.",
+    table: cosmeticRolesTable,
+  }, {
+    title: "Farmasötik biçim neden değişir?",
+    figureTitle: medicineFormsTitle,
+    paragraphs: ["İlaç biçimi etkin maddeyi korumaya, ölçülü sunmaya, tadı maskelemeye, belirlenen yerde çözünmeye veya salım hızını düzenlemeye yardımcı olabilir. Her örnekte ürünün kendi talimatı esas alınır."],
+    summary: "Biçim kullanım yoluyla ilişkilidir. Etkin madde, salım ve miktar ayrı bilgilerdir.",
+    table: medicineFormsTable,
+    examples: [medicineExample],
+  }, {
+    title: medicineLabelTitle,
+    appendSection: true,
+    paragraphs: ["Kullanım bilgisi, saklama ve son kullanma tarihi ile birlikte okunur. Tableti bölmek veya başka biçimde almak için ürünün kendi talimatını ve sağlık uzmanının yönlendirmesini kontrol et."],
+    summary: "Kullanım yolu, saklama ve tarih ürünün kendi talimatından kontrol edilir.",
+    table: medicineLabelTable,
   }, ...depth225Supplements["polimer-kozmetik-ilac"]],
   ...depth226Supplements,
   ...depth227Supplements,

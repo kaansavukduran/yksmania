@@ -61,7 +61,7 @@
 | Asit ve bazların metallerle tepkimeleri<br>`detail-189` · `asit-baz-metaller` | 192 · 10.3.2.2 | Aktif, yarı soy, soy ve amfoter metal kavramları. Belirtilen aşındırma örneklerinde tepkime denklemi hariç. | Kabarcık neyin kanıtı? | Kabarcık neyin kanıtı? | 13/13 · 6/6 | 7/2 |
 | Hayatımızdaki asit ve bazlar<br>`detail-190` · `hayatimizda-asit-baz` | 192 · 10.3.3.1–2, 10.3.4.1 | Günlük etkiler, asit yağmuru, etiket/karıştırmama güvenliği, yaygın tuzlar. | Ürün adı bir formül değildir | Ürün adı bir formül değildir | 14/14 · 7/7 | 8/4 |
 | Sabun, Deterjan ve Temizlik Maddeleri<br>`detail-191` · `sabun-deterjan-temizlik` | 193 · 10.4.1.1 | Sabun ve deterjanın kiri uzaklaştırması, temizlik maddeleri ve hijyen. | Her kir aynı yolla uzaklaşmaz | Her kir aynı yolla uzaklaşmaz | 19/19 · 8/8 | 11/6 |
-| Polimerler, Kozmetik Ürünler ve İlaçlar<br>`detail-192` · `polimer-kozmetik-ilac` | 193 · 10.4.1.2–5 | Yaygın polimer, geri dönüşüm, kozmetik, ilaç biçimleri ve sorumlu kullanım. | Küçük öncül, tekrar birimi, büyük zincir | Küçük öncül, tekrar birimi, büyük zincir | 14/14 · 7/7 | 8/4 |
+| Polimerler, Kozmetik Ürünler ve İlaçlar<br>`detail-192` · `polimer-kozmetik-ilac` | 193 · 10.4.1.2–5 | Yaygın polimer, geri dönüşüm, kozmetik, ilaç biçimleri ve sorumlu kullanım. | Küçük öncül, tekrar birimi, büyük zincir | Küçük öncül, tekrar birimi, büyük zincir | 15/15 · 8/8 | 10/6 |
 | Polimer - hazır gıda - ilaç - yağ<br>`detail-193` · `polimer-gida-ilac-yag` | 193 · 10.4.1.2, 10.4.1.5, 10.4.2.1–2 | Polimer ve ilaç, hazır gıda etiketi, işlenme ve yenilebilir yağ çeşitleri. | Kabın kimyası, içindekinin kimyası | Kabın kimyası, içindekinin kimyası | 13/13 · 6/6 | 5/1 |
 
 ## Dört öncelikli bulgu
@@ -360,3 +360,9 @@ Beş çizim, etiket bilgileri ve ürün tablosu ders ve Kopya Kağıdı’nda do
 0.552.0 adayı MEBİ fiziksel 89, basılı 87. sayfadaki tek tür ve dönüşümlü zincirleri, aynı sayımla farklı diziliş gösteren bir blok örneğiyle karşılaştırır. Sekiz harfli üç çizim ile tablo aynı veriden üretilir. Dönüşümlü ve bloklu çizimlerin ikisinde de dört A ve dört B vardır. Çözümlü örnek ve Polimer Ustasının Tekrar Kalıbı aynı modeli açar. Etenin çift bağından polietilene geçiş çizimi kendi yerinde durur.
 
 Fiziksel 89–90, basılı 87–88. sayfalardaki yedi ürün örneğinin tanıma işlevi özgün çizimle karşılanır. Eldiven, film, koruyucu giysi, şişe, tava, tabak ve pencere profili seçilir. Her çizim bir malzeme ve kullanım örneğiyle açılır. Fiziksel 91, basılı 89. sayfadaki geri dönüşüm işareti, toplama, ayırma ve yeniden işleme basamaklarıyla açıklanır. Tarihi ve yöntemi verilmeyen miktar güncel istatistik olarak aktarılmaz. Ders, Kopya Kağıdı ve hikâye klavyeyle, 320 pikselde ve çevrimdışı sınandı. [EPA, geri dönüşüm basamakları](https://www.epa.gov/recycle/recycling-basics-and-benefits)
+
+## Kozmetik etiketi ve ilaç biçimi
+
+0.553.0 adayı MEBİ fiziksel 92, basılı 90. sayfadaki kozmetik ve ilaç görsellerinin tanıma işlevini özgün çizimlerle karşılar. Kozmetik örneğinde koruyucu, renk verici, koku bileşeni ve formül yardımcısının görevleri ayrı gösterilir. Bir risk değerlendirmesinde bileşen kimliği, maruziyet ve kullanım koşulu gerekir. [FDA, kozmetikte ftalatlar](https://www.fda.gov/cosmetics/cosmetic-ingredients/phthalates-cosmetics)
+
+Tablet ve kapsül, şurup, merhem ve enjektabl ürünlerin biçim örnekleri dört adımda açılır. Ürün biçimi, etkin madde ve salım bilgisini okumak için bir başlangıçtır. Saklama ve kullanım bilgisi talimat tablosunda, görünüş ile içerik ayrımı çözümlü örnekte bulunur. Şekiller, etiketler ve tablolar her iki okuyucuda 320 pikselde, klavyeyle ve çevrimdışı doğrulandı. [FDA, tablet bölme koşulları](https://www.fda.gov/drugs/ensuring-safe-use-medicine/tablet-splitting)

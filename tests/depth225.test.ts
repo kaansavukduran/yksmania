@@ -51,7 +51,7 @@ describe("TYT Kimya depth 0.225", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       const appended = id === "polimer-kozmetik-ilac"
-        ? ["Polimeri üründeki göreviyle eşleştir", added.title]
+        ? ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi", added.title]
         : [added.title];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
@@ -104,6 +104,9 @@ describe("TYT Kimya depth 0.225", () => {
       "Polimeri üründeki göreviyle eşleştir",
       "Zincir düzeni ve malzeme davranışı",
       "Malzeme kodu bir yaşam döngüsü değildir",
+      "Kozmetikte amaç ve bileşen rolü",
+      "Farmasötik biçim neden değişir?",
+      "İlacın kullanım ve saklama bilgisi",
       monomerSupplement225.title,
     ]);
     expect(theorySupplements["polimer-gida-ilac-yag"]).toEqual([resinSupplement225]);
