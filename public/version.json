@@ -1,8 +1,8 @@
 {
-  "version": "0.568.0",
+  "version": "0.569.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sekiz periyodik eğilimi yönleriyle karşılaştır. Üç ardışık iyonlaşma dizisindeki sıçramayı bul, beş oksidin asit ve baz davranışını incele.",
-    "en": "Compare eight periodic trends, find the jump in three successive ionization series, and distinguish acid–base behavior in five oxides."
+    "tr": "2022–2024 TYT’den sayma, olasılık ve fonksiyon sorularının doğrulanmış sayfalarına ilgili derslerin ÖSYM bölümünden ulaş.",
+    "en": "Find verified pages for counting, probability, and functions in the 2022–2024 TYT booklets from the related lessons."
   }
 }
