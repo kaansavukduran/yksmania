@@ -85,6 +85,7 @@
   width: min(1100px, calc(100vw - 24px));
   max-width: calc(100vw - 24px);
   max-height: calc(100dvh - 24px);
+  container-type: inline-size;
   padding: 1rem;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -118,6 +119,15 @@
   text-align: center;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
+}
+@container (max-width: 7em) {
+  .source-figure-dialog-controls {
+    grid-template-columns: repeat(2, minmax(44px, 1fr));
+  }
+  .source-figure-dialog-controls output {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
 }
 .source-figure-scroll {
   overflow: auto;

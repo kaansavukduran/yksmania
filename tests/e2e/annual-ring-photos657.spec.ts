@@ -32,7 +32,15 @@ test("compares the two scales of observed wood and the ring model offline", asyn
       await open.press("Enter");
       const viewer = page.getByRole("dialog", { name: title, exact: true });
       await viewer.getByRole("button", { name: "Görseli büyüt", exact: true }).press("Enter");
-      await expect(viewer.getByLabel("Görsel yakınlaştırması", { exact: true })).toHaveText("%150");
+      const zoom = viewer.getByLabel("Görsel yakınlaştırması", { exact: true });
+      await expect(zoom).toHaveText("%150");
+      await expect.poll(() => zoom.evaluate((element) => {
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        const text = range.getBoundingClientRect();
+        const box = element.getBoundingClientRect();
+        return text.left >= box.left - 1 && text.right <= box.right + 1;
+      })).toBe(true);
       if (surface === ".guide-section") await viewer.screenshot({ path: info.outputPath(`odun-${media}-320.png`) });
       await page.keyboard.press("Escape");
       await expect(open).toBeFocused();

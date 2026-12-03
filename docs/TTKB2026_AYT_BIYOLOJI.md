@@ -267,3 +267,5 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 80. sayfası, basıl�
 Ders ve Kopya Kağıdı mevcut çizimde bir ile beş büyüme dönemini seçtirir. Gerçek fotoğraflarda genişlik ve görünüm değişir. Yaş hesabı için örneğin yıllık düzeni, eksik veya yalancı halkalar ve kesitin yüksekliği bilinmelidir.
 
 0.657.0 adayında altı birim kontrolü ve üç çevrimdışı tarayıcı akışı geçti. Her iki fotoğrafın yakınlaştırma ve klavye odağı öğrenci kayıtlarını değiştirmedi. Ekran görüntüsü denetimi, 320 pikselde büyük yazıyla yakınlaştırma değerinin son rakamının örtüldüğünü gösterdi. [Tarayıcı denetimi](../tests/e2e/annual-ring-photos657.spec.ts)
+
+0.658.0 çalışmasında dar diyaloglarda yakınlaştırma yüzdesi kendi satırına alındı. Aynı tarayıcı denetimi, yazı büyüklüğünü koruyarak tüm rakamların ayrılan alana sığdığını doğruladı. Meristem ve yaş halkası görüntüleyicilerinin iki çevrimdışı tarayıcı akışı geçti.
