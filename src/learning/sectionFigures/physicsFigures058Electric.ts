@@ -1,5 +1,6 @@
 import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
+import { plateTransit, plateTransitGap, plateTransitLength, plateTransitSpeed } from "../plateTransitModel";
 import { plateDropTitle } from "../plateDropEvidence";
 import { plateDropFigure } from "./plateDropEvidenceFigure";
 import { plateTensionTitle } from "../plateTensionEvidence";
@@ -260,43 +261,72 @@ const linearV: FigureDef = {
 const weightField: FigureDef = {
   caption:
     "Örnek tanecik: m = 6 g (mg = 0,06 N), q = +3 μC; alan yukarı. Alanı değiştir: qE = 3×10⁻⁶·E. E = 20.000 N/C’de elektrik kuvveti 0,06 N olur ve ağırlığı dengeler: net 0. Elektrik kuvveti büyükse ivme yukarı, küçükse aşağıdır.",
-  alt: "Altta pozitif, üstte negatif levha ve yukarı alan okları; aradaki tanecikte yukarı elektrik kuvveti ve aşağı ağırlık okları; yanda net kuvvet oku.",
+  alt: "İki levha arasında pozitif tanecik. Ağırlık aşağı yönlüdür. Alan sıfırdan büyükken alan ve elektrik kuvveti yukarı yönlüdür. Net kuvvetin oku iki kuvvetin farkına göre değişir.",
   param: { label: "Alan E", min: 0, max: 40000, step: 5000, init: 20000, unit: " N/C", plain: true },
   draw: (E) => {
     const q = 3e-6, m = 0.006, S = 15, fe = q * E, w = m * 10, net = fe - w, a = net / m;
-    const els: El[] = [...plates(-1.4, 3.6, 2.6, -1.6, "b", "warn")];
-    for (const x of [-1.1, 2.7, 3.3]) els.push(vec(v(x, -1.5), v(x, 2.5), { tone: "c", thin: true }));
+    const topTone = E === 0 ? "muted" : "b";
+    const bottomTone = E === 0 ? "muted" : "warn";
+    const els: El[] = [...plates(-1.4, 3.6, 2.6, -1.6, topTone, bottomTone)];
+    if (E > 0) {
+      for (const x of [-1.1, 2.7, 3.3]) els.push(vec(v(x, -1.5), v(x, 2.5), { tone: "c", thin: true }));
+    } else {
+      els.push(txt(v(1.65, 1.6), "E = 0", "c", { tone: "muted", small: true }));
+    }
     els.push(...charge(v(0, 0.5), 1));
     if (fe > 1e-9) els.push(vec(v(-0.1, 0.75), v(-0.1, 0.75 + fe * S), { tone: "a", bold: true }), txt(v(0.05, 0.75 + fe * S + 0.12), `qE = ${nf(fe, 3)} N`, "ne", { tone: "a", small: true, bold: true }));
     els.push(vec(v(0.1, 0.25), v(0.1, 0.25 - w * S), { tone: "warn", bold: true }), txt(v(0.25, 0.25 - w * S), "mg = 0,06 N", "e", { tone: "warn", small: true, bold: true }));
     if (Math.abs(net) > 1e-9) els.push(vec(v(4.2, 0.5), v(4.2, 0.5 + net * S), { tone: "ink", bold: true }));
     els.push(txt(v(4.35, 0.5), Math.abs(net) < 1e-9 ? "net 0" : `a = ${nf(a, 1)} m/s²`, "e", { tone: "ink", small: true, bold: true }));
     els.push(...pad(-1.8, 3.0, 6.6, -2.0));
-    return { els, readout: [`qE = ${nf(fe, 3)} N, mg = 0,06 N ⇒ ay = qE/m − g = ${nf(a, 2)} m/s².`, "Denge kuvvetlerin yok olduğu anlamına gelmez; durgun bırakılırsa durur, hızı varsa sabit hızla gider."] };
+    return {
+      els,
+      readout: [
+        `qE = ${nf(fe, 3)} N, mg = 0,06 N ⇒ aᵧ = qE/m − g = ${nf(a, 2)} m/s².`,
+        Math.abs(net) < 1e-9
+          ? "Net kuvvet sıfır. Tanecik duruyorsa durur, hareket ediyorsa hızı değişmez."
+          : `Net kuvvet ${net < 0 ? "aşağı" : "yukarı"} yönlü.`,
+      ],
+    };
   },
 };
 
 const firstEvent: FigureDef = {
   caption:
-    "Örnek: levha boyu 0,8 m, aralık 0,2 m; tanecik ortadan 4 m/s yatay hızla giriyor, net ivme yukarı. İvmeyi değiştir: çıkış süresi 0,8/4 = 0,2 s; üst levhaya temas y = ½at² = 0,1 m koşulundan. a ≥ 5 m/s² ise tanecik levhaya önce çarpar; ilk olay hangisiyse yörünge orada biter.",
-  alt: "Yatay iki levha arasında soldan giren taneciğin parabol yörüngesi; yörünge ya sağ uçtan çıkışta ya da üst levhaya temas noktasında bitiyor, olay noktası işaretli.",
-  param: { label: "Yukarı ivme a", min: 0, max: 10, step: 1, init: 3, unit: " m/s²", plain: true },
+    "Tanecik 0,8 m boyundaki ve 0,2 m aralıklı levhaların ortasından 4 m/s yatay hızla giriyor. Düşey ivmeyi değiştir. |a| < 5 m/s² iken önce sağ uçtan çıkar. |a| = 5 m/s² iken sağ uçta levhaya değer. |a| > 5 m/s² iken sağ uca gelmeden levhaya değer.",
+  alt: "Yatay iki levha arasında soldan giren taneciğin çizgisi, ivmeye göre yukarı veya aşağı kıvrılır ya da düz gider. İşaret sağ uçta, üst levhada veya alt levhada ilk olayı gösterir.",
+  param: { label: "Düşey ivme a (yukarı artı)", min: -10, max: 10, step: 1, init: 3, unit: " m/s²", plain: true },
   draw: (a) => {
-    const K = 6, L = 0.8, d = 0.2, vx = 4;
-    const tExit = L / vx, tHit = a > 0 ? Math.sqrt(d / a) : Infinity, tEnd = Math.min(tExit, tHit);
-    const els: El[] = [...plates(0, L * K, (d / 2) * K, (-d / 2) * K, "b", "warn")];
+    const scale = 6;
+    const gap = plateTransitGap;
+    const length = plateTransitLength;
+    const speed = plateTransitSpeed;
+    const transit = plateTransit(a);
+    const els: El[] = [...plates(0, length * scale, gap * scale / 2, -gap * scale / 2, "b", "warn")];
     const path: V[] = [];
     for (let i = 0; i <= 40; i++) {
-      const t = (tEnd * i) / 40;
-      path.push(v(vx * t * K, 0.5 * a * t * t * K));
+      const time = transit.time * i / 40;
+      path.push(v(speed * time * scale, 0.5 * a * time ** 2 * scale));
     }
     els.push(seg(v(-0.6, 0), v(0, 0), { tone: "muted", dash: true, thin: true }), poly(path, { open: true, tone: "a", bold: true }));
-    const end = path[path.length - 1], hit = tHit < tExit - 1e-9, corner = Math.abs(tHit - tExit) < 1e-9;
-    els.push(ball(end, 0.09, hit ? "warn" : "a"));
-    els.push(txt(v(end[0] + 0.12, end[1] + (hit || corner ? 0.25 : 0)), hit ? `temas: x = ${nf(vx * tHit * 100, 1)} cm` : corner ? "köşe olayı" : `çıkış: y = ${nf(0.5 * a * tExit * tExit * 100, 1)} cm`, hit ? "n" : "e", { tone: hit ? "warn" : "a", small: true, bold: true }));
+    const end = v(transit.x * scale, transit.y * scale);
+    const exits = transit.event === "exit";
+    const eventName = transit.event === "corner" ? `${transit.boundary} köşe` : transit.event === "contact" ? `${transit.boundary} levha` : "çıkış";
+    els.push(ball(end, 0.09, exits ? "a" : "warn"));
+    els.push(txt(v(end[0] + 0.2, end[1]), eventName, "e", { tone: exits ? "a" : "warn", small: true, bold: true }));
     els.push(txt(v(-0.7, 0), "4 m/s", "w", { tone: "muted", small: true }));
-    els.push(...pad(-2.0, (d / 2) * K + 0.7, L * K + 2.8, (-d / 2) * K - 0.5));
-    return { els, readout: [hit ? `t_temas = √(0,2/${a}) = ${nf(tHit, 3)} s < 0,2 s: önce üst levhaya çarpar (x = ${nf(vx * tHit, 3)} m).` : corner ? "t_temas = t_çıkış = 0,2 s: köşe olayı." : `0,2 s’de çıkar; o anda y = ½·${a}·0,2² = ${nf(0.5 * a * tExit * tExit, 3)} m < 0,1 m.`, "Yalnız L/vx süresini kullanmak levhanın içinden geçen bir yörünge üretebilir."] };
+    els.push(...pad(-2.0, 1.22, length * scale + 2.6, -1.22));
+    return {
+      els,
+      readout: [
+        transit.event === "contact"
+          ? `İlk temas ${transit.boundary} levhada. t = ${nf(transit.time, 3)} s, x = ${nf(transit.x, 3)} m, y = ${nf(transit.y, 3)} m.`
+          : transit.event === "corner"
+            ? `Sağ uç ve ${transit.boundary} levha aynı anda: t = 0,2 s, y = ${nf(transit.y, 3)} m.`
+            : `Sağ uçtan çıkar: t = 0,2 s, y = ${nf(transit.y, 3)} m.`,
+        "Yörünge ilk olayda biter. Negatif y orta çizginin altını gösterir.",
+      ],
+    };
   },
 };
 

@@ -140,3 +140,9 @@ Aynı özgün çizim ders ve Kopya Kağıdı’nda yer alır. Ağırlık/elektri
 MEBİ AYT Fizik Konu Özetleri’nin fiziksel 112. sayfası (basılı 110), üretecin bağlı ve ayrılmış olduğu iki düzenekte levha aralığını karşılaştırır. Bağlı durumda gerilim sabittir ve aralık üç katına çıktığında alan ilk değerinin üçte biri olur. Bağlantı kesildikten sonra yük ve levha alanı sabit, kenar etkileri ihmal edilebilir kabul edilir. Bu koşullarda alan aynı kalır ve gerilim üç katına çıkar.
 
 Ders ve Kopya Kağıdı, aynı başlangıç değerlerini kullanan iki ayrı düzenek gösterir. Devre bağlantısı görünür biçimde değişir. Alan oklarının uzunluğu ve E/E₀ değeri aynı hesapla güncellenir. Aralık ve bağlantı klavyeyle, 320 pikselde büyük yazıyla ve çevrimdışı sınandı. [Tarayıcı denetimi](../tests/e2e/plate-connection-evidence641.spec.ts)
+
+## Sıfır elektrik alanı ve levhayla ilk temas
+
+MEBİ AYT Fizik Konu Özetleri’nin fiziksel 113. sayfasındaki (basılı 111) düşey kuvvet ve hareket çizimleri incelendi. Uygulamadaki özgün modelde alan sıfıra indiğinde elektrik alanı okları ile elektrik kuvveti kaybolur. Ağırlık kalır ve bileşke aşağı yönlüdür. Ağırlık ile elektrik kuvvetinin eşit olduğu durumda iki kuvvet görünür ve net kuvvet sıfırdır.
+
+Sınırlı levha boyuna sahip özgün örnekte ivme her iki yönde değiştirilebilir. Çıkış 0,2 s sürer. İvme büyüklüğü 5 m/s² olduğunda çıkış ve temas aynı noktada gerçekleşir. Daha büyük ivmede tanecik sağ uçtan önce ilgili levhaya değer. Çizgi ve olay metni tek fizik hesabını kullanır. Ders ile Kopya Kağıdı’nda 21 ivme değeri klavyeyle, büyük yazıyla ve çevrimdışı denendi. [Tarayıcı denetimi](../tests/e2e/plate-transit642.spec.ts)

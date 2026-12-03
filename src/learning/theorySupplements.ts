@@ -306,7 +306,23 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  [plateDropLessonId]: [plateDropSupplement, plateTensionSupplement, plateConnectionSupplement],
+  [plateDropLessonId]: [
+    plateDropSupplement,
+    plateTensionSupplement,
+    plateConnectionSupplement,
+    {
+      title: "Ağırlığı ekleyince net kuvveti çiz",
+      figureTitle: "Ağırlığı ekleyince net kuvveti çiz",
+      paragraphs: [],
+      summary: "Alan sıfırlandığında elektrik kuvveti sıfırlanır. Ağırlık aşağı etki etmeye devam eder.",
+    },
+    {
+      title: "İlk fiziksel olay hangisi?",
+      figureTitle: "İlk fiziksel olay hangisi?",
+      paragraphs: [],
+      summary: "Çıkış süresiyle üst veya alt levhaya varma süresini karşılaştır. Süreler eşitse tanecik levhanın köşesine değer.",
+    },
+  ],
   "ayt-kodon-antikodon": [{
     title: "Antikodon karşılıklı ve antiparaleldir",
     figureTitle: codonDirectionsTitle,
