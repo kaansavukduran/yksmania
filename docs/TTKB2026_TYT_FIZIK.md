@@ -97,3 +97,7 @@ Basınç Kopya Kâğıdı 1.0 fiziksel 8. sayfa Ö5 ve açık U borusu, iki çiz
 ## Sabit makara ve kumdaki izler
 
 Basınç Kopya Kâğıdı 1.0 fiziksel 13. sayfa M4 ve M6, MEBİ TYT Fizik Tarama Testi 7 fiziksel 52, basılı 50. sayfa ve 87. sayfadaki anahtarla karşılaştırıldı. Sabit makaralı sorunun görsel kökü ve E anahtarı iki ayrı zemin etkileşimine, kum deneyinin ölçüm ve seçenek tabloları ile B anahtarı kontrollü karşılaştırmaya dayanır. Özgün ders örneğinde 60 N gerilme, yükün basıncını 2000 Pa’ya ve öğrencinin zemine uyguladığı kuvveti 360 N’a indirir. Kum örneğinde tek değişkeni ayıran iki çift aynı eksende karşılaştırılır. Su Cetveli hikâyesi, fiziksel 3. sayfadaki üç kap karşılaştırmasını aynı derinlikte ve aynı su basıncıyla açar.
+
+## Pistonlarda iş, tankta yüzey kuvveti
+
+Basınç Kopya Kâğıdı 1.0 fiziksel 9. sayfa Ö6’da 5 ve 100 cm² pistonlar için 60 N, 20 cm, 1200 N, 1 cm ve her iki tarafta 12 J, aynı sıvı hacminden hesaplanır. Eşit basınç artışı ideal koşuldur. Yükseklik farkının etkisi hesaba katılırsa ek terim gerekir. Ö7’de 0,60 m su ve 0,20 m² taban, 1200 N düşey kuvvet verir. Düşey duvar 0,50 m geniş ve 0,30 m² ıslak alanlıdır. Basınç 0’dan 6000 Pa’ya doğrusal değiştiği için ortalama 3000 Pa ve kuvvet 900 N. Duvardaki oklar dağılımı, ders ve Kopya Kağıdı ise iki hesabın adımlarını gösterir.

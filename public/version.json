@@ -1,8 +1,8 @@
 {
-  "version": "0.495.0",
+  "version": "0.496.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sabit makarada yükle öğrencinin zemin kuvvetini ayrı takip et. Kum deneyinde tek değişken seç. Su Cetveli hikâyesinde aynı derinliği üç kapta karşılaştır.",
-    "en": "Trace the ground forces around a fixed pulley, hold one variable constant in a pressure experiment, and compare three water vessels in the story."
+    "tr": "Pistonlar hareket ederken aynı sıvı hacmini ve işi takip et. Su yüksekliği değiştikçe yatay tabana ve düşey duvara uygulanan kuvvetleri ayrı ölç.",
+    "en": "Follow the transferred volume and ideal work in a hydraulic lift, then compare forces on a tank’s base and wall."
   }
 }
