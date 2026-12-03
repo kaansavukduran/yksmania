@@ -16,7 +16,9 @@
   "trap": "Toplam satırında 1 ile 4'ü seçip bölüm satırı için gereken 1'i önceden harcamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25,
+  "sharedTytTopics": ["detail-194"]
  },
  {
   "y": 2020,
@@ -35,7 +37,9 @@
   "trap": "a ile c'nin rollerini karıştırıp toplam yerine çarpan farkını kullanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25,
+  "sharedTytTopics": ["detail-197"]
  },
  {
   "y": 2020,
@@ -54,7 +58,9 @@
   "trap": "Üslü sayıların farkını üslerin farkı gibi işleme sokmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25,
+  "sharedTytTopics": ["detail-206"]
  },
  {
   "y": 2020,
@@ -73,7 +79,9 @@
   "trap": "Çokgenlerin kenar sayısını yanlış sayıp çarpımdaki terim sayısını eksik almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25,
+  "sharedTytTopics": ["detail-194"]
  },
  {
   "y": 2020,
@@ -92,7 +100,9 @@
   "trap": "a ile c'nin toplamının işaretini belirli sanıp ikinci ifadeyi doğru kabul etmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-204"]
  },
  {
   "y": 2020,
@@ -111,7 +121,9 @@
   "trap": "Yalnız bir y değerini bulup diğer durumu atlamak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-205"]
  },
  {
   "y": 2020,
@@ -130,7 +142,9 @@
   "trap": "Kalanın bölenden küçük olma koşulunu ya da A1 sayısının basamak değerini gözden kaçırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-199", "detail-203"]
  },
  {
   "y": 2020,
@@ -149,7 +163,9 @@
   "trap": "Bir kümeye ait olduğu bilinmeyen elemanları da kesişime katmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-223"]
  },
  {
   "y": 2020,
@@ -168,7 +184,9 @@
   "trap": "Seçenekteki kümenin tanıma uyduğunu görüp birleşimin tamamlanıp tamamlanmadığını denetlememek.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-222"]
  },
  {
   "y": 2020,
@@ -225,7 +243,9 @@
   "trap": "Üst çizgi ile alt çizgi gösterimlerinin hangi tanıma karşılık geldiğini karıştırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27,
+  "sharedTytTopics": ["detail-206"]
  },
  {
   "y": 2020,
@@ -320,7 +340,9 @@
   "trap": "İkinci terimdeki 2 katsayısının kuvvetini almayı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 29,
+  "sharedTytTopics": ["topic-tyt-mat-binom-kaynak-035"]
  },
  {
   "y": 2020,
@@ -472,7 +494,9 @@
   "trap": "Gün sayısını ya da hafta sonu günlerini yanlış sayıp tümleyeni hatalı kurmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31,
+  "sharedTytTopics": ["topic-tyt-mat-kombinasyon-kaynak-034"]
  },
  {
   "y": 2020,
@@ -491,7 +515,9 @@
   "trap": "Bölüm başına en az iki koşulunu atlayıp toplam doğru sayısına bakmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31,
+  "sharedTytTopics": ["topic-tyt-mat-olasilik-kaynak-036"]
  },
  {
   "y": 2020,

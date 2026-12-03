@@ -63,6 +63,8 @@ import { primeRegionsTitle } from "../primeRegions";
 import { primeRegionsFigure } from "./primeRegionsFigure";
 import { oppositeSeatsTitle } from "../oppositeSeats";
 import { oppositeSeatsFigure } from "./oppositeSeatsFigure";
+import { polygonProductsTitle } from "../polygonProducts";
+import { polygonProductsFigure } from "./polygonProductsFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -639,7 +641,14 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "dunya-nufus-dagilisi": { [lifeExpectancyMapTitle]: lifeExpectancyMap } },
   { "doga-insan-cografya": { [geographyBranchesTitle]: geographyBranchesFigure } },
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
-  { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
+  {
+    "temel-kavramlar": {
+      [polygonRuleTitle]: polygonRuleFigure,
+      [fourOperationBoardTitle]: fourOperationBoardFigure,
+      [polygonProductsTitle]: polygonProductsFigure,
+    },
+    "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure },
+  },
   { "tyt-geo-trigonometrik-oranlar-040": { [archDiagonalTitle]: archDiagonalFigure }, "tyt-geo-daire-040": { [concentricSlicesTitle]: concentricSlicesFigure, [equalWireArcsTitle]: equalWireArcsFigure } },
   { "tyt-geo-eslik-benzerlik-031": { [triangleAreaBandsTitle]: triangleAreaBandsFigure } },
   { "tyt-geo-dik-ucgen-031": { [sensorRightTriangleTitle]: sensorRightTriangleFigure } },

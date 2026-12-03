@@ -58,6 +58,7 @@ import { priceStandExample, priceStandTitle } from "./priceStand";
 import { concentricStackExample, concentricStackTitle } from "./concentricStack";
 import { primeRegionsExample, primeRegionsTitle } from "./primeRegions";
 import { oppositeSeatsExample, oppositeSeatsTitle } from "./oppositeSeats";
+import { polygonProductsExample, polygonProductsTitle } from "./polygonProducts";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
@@ -1980,6 +1981,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Satırları tek tek çöz ve her seçimde kalan rakamları güncelle. Sonunda dört sonucu ve her rakamın bir kez kullanıldığını denetle.",
     appendSection: true,
     examples: [operationBoardExample],
+  }, {
+    title: polygonProductsTitle,
+    figureTitle: polygonProductsTitle,
+    paragraphs: [
+      "Bu sorularda kenar sayısı bir işlem kuralının parçası. Çokgeni çarpım listesine çevir. İlk çarpanın ve toplam çarpan sayısının nereden geldiğini ayrı kontrol et.",
+      "Pay ve paydada aynı sıfırdan farklı sayı varsa birer kez sadeleşir. Sonra kalan sayıları çarp. Sonucu gösteren çokgeni seçerken aynı kuralı seçeneklere de uygula.",
+    ],
+    summary: "Çokgeni çarpım listesine çevir. Her ortak çarpanı birer kez sil ve kalanları çarp.",
+    appendSection: true,
+    examples: [polygonProductsExample],
   }],
   "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
