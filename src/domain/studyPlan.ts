@@ -169,8 +169,8 @@ export const studyTopics = [
     order: workbookStudyTopics.length + i + 1,
   })),
 ];
-export const studyTopicById = (id: string) =>
-  studyTopics.find((t) => t.id === id);
+const studyTopicsById = new Map(studyTopics.map((topic) => [topic.id, topic]));
+export const studyTopicById = (id: string) => studyTopicsById.get(id);
 // Only reviewed one-to-one subject/topic associations; no fuzzy learning credit.
 export const lessonTopic: Record<string, string> = {
   "ayt-geo-ogm-oteleme-071": "detail-405",

@@ -1093,5 +1093,6 @@ export const lessons: Lesson[] = baseLessons.map((lesson) => {
       : (lessonGuides.get(expanded.id)?.minutes ?? expanded.minutes),
   };
 });
-export const lessonById = (id: string) => lessons.find((l) => l.id === id);
+const lessonsById = new Map(lessons.map((lesson) => [lesson.id, lesson]));
+export const lessonById = (id: string) => lessonsById.get(id);
 export const subjectById = (id: string) => subjects.find((s) => s.id === id);

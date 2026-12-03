@@ -1,8 +1,8 @@
 {
-  "version": "0.618.0",
+  "version": "0.619.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih’te melikin bölge yönetimi, para basma izni ve dış ilişkilerinin sınırı üç ayrı adımda gösteriliyor. Aynı çizim ders, Kopya Kağıdı ve Talas hikâyesinde açılıyor.",
-    "en": "The TYT History lesson now compares regional administration, permission to mint coins and limits on foreign relations in three interactive steps."
+    "tr": "Ders ve konu kimlikleri uygulama açılırken indeksleniyor. Kayıt, tekrar ve konu ekranları aynı içerik kimliklerine daha az aramayla ulaşıyor.",
+    "en": "Lesson and topic identifiers are indexed for lookups in saved practice, review and curriculum screens. Existing records retain their current identifiers."
   }
 }
