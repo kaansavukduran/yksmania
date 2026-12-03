@@ -33,6 +33,7 @@ import { bernoulliChannelQuestionFigures, bernoulliChannelQuestionId } from "./b
 import { archimedesQuestionFigures, archimedesQuestionId } from "./archimedesQuestion095";
 import { buoyancyFloatingQuestionFigures, buoyancyFloatingQuestionId } from "./buoyancyFloatingQuestion097";
 import { airBuoyancyQuestion, airBuoyancyQuestionFigures } from "./airBuoyancyQuestion098";
+import { dividedFloatsFigures, dividedFloatsQuestion } from "./buoyancyDividedFloatsQuestion";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
@@ -341,6 +342,15 @@ const balloonQuestion = {
   explanation: airBuoyancyQuestion.explanation.tr,
   guidance: airBuoyancyQuestion.guidance,
 };
+const floatsQuestion = {
+  id: dividedFloatsQuestion.id,
+  prompt: dividedFloatsQuestion.prompt.tr,
+  options: dividedFloatsQuestion.options.map(({ tr }) => tr),
+  answer: dividedFloatsQuestion.answer,
+  hint: dividedFloatsQuestion.hint.tr,
+  explanation: dividedFloatsQuestion.explanation.tr,
+  guidance: dividedFloatsQuestion.guidance,
+};
 const pulseQuestion = {
   id: springPulseQuestion.id,
   prompt: springPulseQuestion.prompt.tr,
@@ -603,6 +613,14 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 148. sayfa, basılı 146",
     itemLabel: "K ve L balonlarının ilk hareketi, özgün öğretim sorusu",
     figures: airBuoyancyQuestionFigures,
+  }],
+  [floatsQuestion.id, {
+    stemRevision: stemRevision(floatsQuestion),
+    helpRevision: helpRevision(floatsQuestion, floatsQuestion.guidance),
+    title: "MEBİ TYT Fizik Tarama Testi 7",
+    pageLabel: "Fiziksel 58. sayfa, basılı 56",
+    itemLabel: "28. sorudaki eş hacim bölmeleri, özgün çizim ve değerler",
+    figures: dividedFloatsFigures,
   }],
   [pulseQuestion.id, {
     stemRevision: stemRevision(pulseQuestion),

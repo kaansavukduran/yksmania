@@ -3,6 +3,7 @@ import { forceAccelerationQuestion } from "../learning/forceAccelerationPractice
 import { forceVelocityQuestion } from "../learning/forceVelocityOptions048";
 import { speedTableQuestion } from "../learning/speedTableQuestion";
 import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";
+import { dividedFloatsQuestion } from "../learning/buoyancyDividedFloatsQuestion";
 import { springPulseQuestion } from "../learning/springPulseQuestion107";
 import { waveDirectionsQuestion } from "../learning/waveDirectionsQuestion118";
 import { springOverlapQuestion } from "../learning/springOverlapQuestion128";
@@ -1039,7 +1040,7 @@ const baseLessons: Lesson[] = [
   ...forge012HistoryLessons,
   ...forge011MathLessons,
   ...forge011PhysicsLessons.map((lesson) => {
-    if (lesson.id === "sivilarin-kaldirma-kuvveti") return { ...lesson, questions: [...lesson.questions, airBuoyancyQuestion] };
+    if (lesson.id === "sivilarin-kaldirma-kuvveti") return { ...lesson, questions: [...lesson.questions, airBuoyancyQuestion, dividedFloatsQuestion] };
     if (lesson.id === "yay-dalgalari") return { ...lesson, questions: [...lesson.questions, springPulseQuestion, springDensityQuestion, springOverlapQuestion] };
     if (lesson.id === "dalgalara-giris") return { ...lesson, questions: [...lesson.questions, waveDirectionsQuestion] };
     return lesson;

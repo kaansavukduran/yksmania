@@ -30,6 +30,8 @@ export function beforeFoundation031Registration(source: string): string {
       "  ...forge012PhysicsLessons,\n",
     )
     .replace('import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";\n', "")
+    .replace('import { dividedFloatsQuestion } from "../learning/buoyancyDividedFloatsQuestion";\n', "")
+    .replace("airBuoyancyQuestion, dividedFloatsQuestion", "airBuoyancyQuestion")
     .replace('import { springPulseQuestion } from "../learning/springPulseQuestion107";\n', "")
     .replace('import { waveDirectionsQuestion } from "../learning/waveDirectionsQuestion118";\n', "")
     .replace('import { springOverlapQuestion } from "../learning/springOverlapQuestion128";\n', "")
