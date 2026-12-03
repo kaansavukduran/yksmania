@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.638–0.639 adayları
+
+- Tork sorusunun yeni kök ve yardım figürleri 320 pikselde gerçek yardım ve çevrimdışı kayıtla denendi. 2026 AYT Fen 5’in fiziksel 40. sayfası ve C anahtarı doğrulandı. Yağ damlası çizimi ders ve Kopya Kağıdı’nda açılır. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md)
+
 ## 3 Aralık 2026 · 0.636–0.637 adayları
 
 - AYT Fizik’te 36 ve AYT Kimya’da 42 bölüm, derslerindeki aynı figürü açar. 509 çalışma planı konusunun Kopya Kağıdı bölümünde figür var. Asal Sayılar’da üstteki Asal Eleği ayrı bir etkileşimli modeldir. Birleşik adayda 128 odaklı birim kontrolü ve 11 çevrimdışı tarayıcı akışı geçti. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [Fizik](../docs/TTKB2026_AYT_FIZIK.md) · [Kimya](../docs/TTKB2026_AYT_KIMYA.md)
