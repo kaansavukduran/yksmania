@@ -1,3 +1,4 @@
+import { paragraphAudienceFigure, paragraphAudienceTitle } from "../paragraphAudienceEvidence";
 import type { FigureDef } from "./figureKit";
 import { flowFig, ladderFig, rowsFig, tableFig, timelineFig, treeFig } from "./turkishFigures060Kit";
 
@@ -255,6 +256,7 @@ export const turkishFigures060Sentence: Record<string, Record<string, FigureDef>
     "Kişi önceliği: ben, sen ve o aynı grupta": personRank,
   },
   "paragrafa-giris": {
+    [paragraphAudienceTitle]: paragraphAudienceFigure,
     "Gelişme yargıyı ilerletir": paraFlow,
     "Konu ile ana düşünceyi ayır": topicLayers,
     "Gönderme sözü öncülünü arar": reference,

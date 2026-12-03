@@ -1,3 +1,4 @@
+import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
 import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
@@ -996,6 +997,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth226Supplements,
   "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
+  "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
   ...depth230Supplements,

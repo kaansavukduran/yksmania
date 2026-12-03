@@ -1,8 +1,8 @@
 {
-  "version": "0.623.0",
+  "version": "0.624.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Protein Sentezi çiziminde açılan DNA bölgesi polimerazla ilerliyor ve yeni RNA’nın uzayan ucu görülüyor. Aynı model çözümlü örnekte, Kopya Kağıdında ve Aion hikâyesinde açılıyor.",
-    "en": "Follow the moving DNA opening and the growing RNA end. The same model appears in the worked example, the cheat sheet and the Aion story."
+    "tr": "Paragrafa Giriş dersinde aynı kütüphane rafı için yazılmış iki metin karşılaştırılır. Öğrenci duyurusu ve görevli yönergesi ayrı okur, amaç ve metin kanıtı verir.",
+    "en": "Compare two original messages about the same book exchange. Each shows its audience, purpose and the wording that supports the interpretation."
   }
 }

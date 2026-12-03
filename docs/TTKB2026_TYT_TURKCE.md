@@ -60,3 +60,9 @@ Dönem şiiri, tiyatro tarihi, yazar/eser listesi, yazılı ürün üretimi ve s
 0.620.0 adayı 2026 TYT Türkçe 10. sorusundaki öge sırası becerisini iki özgün örnekle çalıştırır. Kitapçığın fiziksel 6. ve basılı 4. sayfası, fiziksel 45’teki B anahtarı ve TTKB’nin fiziksel 35–38. sayfaları incelendi. İlk örnekte yazılan sözlerin tamamı yüklem kutusunda. İkinci örnekte ayrı bir özne gelir ve aynı yüklem öbeği korunur. Her iki durumda da sıfat-fiilin nitelediği ad görülür. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=6)
 
 İki çizim adımı, tablo ve çözümlü örnek Cümlenin Ögeleri dersi ile ayrı Kopya Kağıdı’nda açılır. Aynı şekil Cümle Vincinin Tam Yükü hikâyesinin incelemesine bağlıdır. Üçü 320 pikselde, büyük yazı, klavye ve azaltılmış hareketle çevrimdışı denendi. Keşif öğrenme kayıtlarını değiştirmedi. İçerik kontrolü, 3.453 birim kontrolü ve iki tarayıcı akışı geçti.
+
+## Aynı konuya seslenen iki metin
+
+TTKB fiziksel 11’de A.4.3, metin ile konu, amaç ve hedef kitle arasındaki ilişkiyi kurmayı ister. 0.624.0, Paragrafa Giriş dersinde kitap takas rafı hakkında iki özgün metni karşılaştırır. Öğrenci duyurusu katılıma çağırır. Görevli metni rafı hazırlamak için yönerge verir. Her seçim aynı konuyu, farklı okur ve amacı, ayrıca metindeki dayanağı gösterir.
+
+Karşılaştırma tablosu ve çözümlü örnek ayrı Kopya Kağıdı’nda açılır. İki metin mevcut Paragraf Gemisine İlk Binilen Yer hikâyesine bağlıdır. 320 pikselde, büyük yazı ve klavyede çevrimdışı karşılaştırma geçti. Önceki paragraf yapısı çizimi, tablosu ve örnekleri ayrıca korundu. İçerik kontrolü, 22 birim kontrolü ve üç yüzeyi açan tarayıcı akışı geçti.
