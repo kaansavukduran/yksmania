@@ -275,3 +275,11 @@ Ders ve Kopya Kağıdı mevcut çizimde bir ile beş büyüme dönemini seçtiri
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 81. sayfası, basılı 201, palizat ve sünger parankimasını aynı yaprak kesitinde üst ve alt epidermis arasında gösterir. 0.659.0 çalışmasında özgün çizim önce iki epidermis arasındaki mezofili, sonra iki parankima tipindeki örnek kloroplastları, son olarak alt epidermisteki stomadan hücreler arasına uzanan hava yolunu gösterir. Kloroplast noktaları ölçüm veya hücre başına sayım verisi taşımaz.
 
 Ders, Kopya Kağıdı ve Aion’un Yaprak Desteğinin Esnek Direği bölümünde aynı çizim açılır. 320 pikselde %200 arayüz, %150 yazı ve hareket azaltma açıkken üç aşama klavyeden, çevrimdışı olarak denendi. Yerleşim kontrolü ve ekran görüntüsü incelemesi geçti. Öğrenme kaydı figür açılışından etkilenmedi. Yedi birim kontrolü ve iki tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/mesophyll659.spec.ts)
+
+## Depo parankiması ve kollenkimada iki çeper biçimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 82. sayfası, basılı 202, patatesin depo parankimasını ve iki kollenkima biçimini mikroskop görüntüleriyle gösterir. Ders ve Kopya Kağıdı dört depo örneğini karşılaştırır. Yerel fotoğraflarda patatesteki nişasta taneleri ve nane gövdesindeki köşe kollenkiması büyütülebilir. Üç adımlı şema köşe kalınlaşmasını, organ yüzeyine paralel levha kalınlaşmasından ayırır. [Patates, Aleromjar1403](https://commons.wikimedia.org/wiki/File:Potato_amyloplasts_stained_with_Lugol%E2%80%99s_solution.jpg) · [Nane, Spencer Llerandi](https://commons.wikimedia.org/wiki/File:Mentha_angular_collenchyma.jpg)
+
+Levha kollenkimasının gerçek mürver kesiti için Vigo Üniversitesinin atlas sayfası incelendi. Bu gözlem referansı çevrimiçi kaynaktadır. Uygulama içindeki çevrimdışı levha karşılığı özgün öğretim şemasıdır. [Üniversite atlası](https://mmegias.webs.uvigo.es/02-english/1-vegetal/v-imagenes-grandes/colenquima_laminar.php)
+
+0.660.0 çalışmasında üç birim kontrolü ve iki tarayıcı akışı geçti. Tablo, iki fotoğraf, şema, fotoğraf kapatınca klavye odağı ve çevrimdışı yeniden açılış 320 pikselde, %200 arayüz ve %150 yazıyla sınandı. [Tarayıcı denetimi](../tests/e2e/ground-tissue660.spec.ts)
