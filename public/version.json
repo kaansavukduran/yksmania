@@ -1,8 +1,8 @@
 {
-  "version": "0.514.0",
+  "version": "0.515.0",
   "channel": "alpha",
   "notes": {
-    "tr": "NaCl kristalinde merkezdeki iyonun altı komşusunu gör. Kenar, yüz ve köşe paylarını sayarak kübik hücredeki dört Na⁺ ve dört Cl⁻ katkısını bul.",
-    "en": "Explore the six neighbors and count the shared positions in the cubic sodium chloride cell."
+    "tr": "İyonları yüklerine göre oku ve değişken metalin Roma rakamını denetle. On iki formülün toplam yükünü ders ve ayrı Kopya Kağıdı’nda karşılaştır.",
+    "en": "Read ion names by charge and verify the net charge of twelve formulas in both offline readers."
   }
 }

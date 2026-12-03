@@ -394,6 +394,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "iyonik-bag-ve-guclu-etkilesimler") {
     return { ...guide, source: `${guide.source} MEBİ TYT Kimya Konu Özetleri fiziksel 38, basılı 36. sayfadaki Na’dan Cl’ye tek elektron aktarımı ve Lewis sembolleri aynı öğretim çiziminde karşılaştırıldı. Aynı sayfadaki NaCl örgüsü ve kübik hücre, komşu iyon konumları ve sınır paylaşımı hesabına bağlandı.` };
   }
+  if (guide?.id === "iyonik-bilesik-adlandirma") {
+    return { ...guide, source: `${guide.source} MEBİ TYT Kimya Konu Özetleri fiziksel 39–40, basılı 37–38. sayfalardaki iyon yükleri, değişken metal adları ve formül örnekleri yük dengesiyle denetlendi. Cıva(I) için Hg₂²⁺, alüminyum oksit için nötr Al₂O₃ gösterimi kullanıldı.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

@@ -127,4 +127,8 @@ Soru metni ve seçenekler önceki sürümle eş. Uyumlu eski kök aynı çizimi 
 
 0.514.0 adayı MEBİ fiziksel 38’in kristal ve birim hücre çizimlerini 27 konumlu üç boyutlu modelde karşılaştırır. Ortadaki Na⁺ için altı Cl⁻ komşu çizilir. Küpün sınırındaki köşe, yüz ve kenar payları ayrı tabloda okunur. Bir küpe 4 Na⁺ ve 4 Cl⁻ düşer. En sade 1:1 oran NaCl formül birimini verir. Bu hesap geleneksel küpü kullanır.
 
-Fiziksel 39 ve 40’taki yüklere göre iyon adları, değişken metal ve en küçük formül oranı sıradaki kaynak maddeleridir.
+## İyon adlarını ve on iki formülü yükle denetle
+
+0.515.0 adayı MEBİ fiziksel 39–40, basılı 37–38’deki iyon adlarını altı yük grubunda, değişken metalleri beş satırda gösterir. Cıva(I) için Hg₂²⁺ yazılır. Roma rakamı her Hg’nin yükseltgenme basamağıdır. Grupla ilgili toplam yük 2+.
+
+On iki örneğin formülü, adı ve toplam yükü aynı veriden hesaplanır. Ca²⁺ ve O²⁻ oranı sadeleşerek CaO olur, hidroksit grubunun üç kopyası Al(OH)₃ olarak yazılır. Kaynakta ters indisle gösterilen alüminyum oksidin doğru formülü Al₂O₃. İki alüminyumun +6 yükünü üç oksidin −6 yükü karşılar.

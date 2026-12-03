@@ -7,6 +7,10 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { depthFigures220 } from "../src/learning/sectionFigures/depthFigures220";
 import { PAULING_EN209 } from "../src/learning/depth209";
+import { ionicTransferSupplement } from "../src/learning/mebiIonicLewisTransfer";
+import { naclCellSupplement } from "../src/learning/mebiNaClCell";
+import { mebiIonicNameSupplements } from "../src/learning/mebiIonicNames";
+import type { WorkedExample } from "../src/learning/guides/types";
 import {
   LEWIS220, bondRows220, bondTypeExamples220, bondTypeSupplement220, covalentNameExamples220, covalentNameSupplement220, covalentSet220,
   hbondCountExamples220, hbondCountSupplement220, hbondRows220, interactions220, ionCharge220, nameGridExamples220, nameGridSupplement220,
@@ -20,6 +24,12 @@ const lessons220 = {
   "zayif-etkilesimler": [weakSupplement220, weakExamples220],
   "hidrojen-bagi": [hbondCountSupplement220, hbondCountExamples220],
 } as const;
+
+const laterSourceAdditions: Partial<Record<string, readonly { title: string; examples?: readonly WorkedExample[] }[]>> = {
+  "iyonik-bag-ve-guclu-etkilesimler": [ionicTransferSupplement, naclCellSupplement],
+  "iyonik-bilesik-adlandirma": mebiIonicNameSupplements,
+};
+const withoutTail = <T>(items: readonly T[], count: number) => items.slice(0, items.length - count);
 
 /* Bağımsız denetim için elle yazılmış değerler. */
 const Z: Record<string, number> = { H: 1, C: 6, N: 7, O: 8, F: 9, Na: 11, Mg: 12, Al: 13, P: 15, S: 16, Cl: 17, K: 19, Ca: 20 };
@@ -46,11 +56,18 @@ describe("TYT Kimya bağ ve etkileşim derinleştirmesi 0.220", () => {
       const raw = lessonGuides.get(id)!;
       expect(raw, id).toBeDefined();
       const shown = studyGuide(id)!;
+      const later = laterSourceAdditions[id] ?? [];
+      const laterTitles = later.map(({ title }) => title);
+      const laterExamples = later.flatMap(({ examples }) => examples ?? []);
+      expect(shown.sections.slice(shown.sections.length - later.length).map(({ title }) => title)).toEqual(laterTitles);
+      expect(shown.examples.slice(shown.examples.length - laterExamples.length)).toEqual(laterExamples);
+      const sections = withoutTail(shown.sections, later.length);
+      const shownExamples = withoutTail(shown.examples, laterExamples.length);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
-      expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      expect(sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
+      expect(sections.filter(({ table }) => table === added.table)).toHaveLength(1);
+      const last = sections.at(-1)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -59,22 +76,25 @@ describe("TYT Kimya bağ ve etkileşim derinleştirmesi 0.220", () => {
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shownExamples.slice(-2)).toEqual(examples);
       const revised = studyGuideWithSourceRevisions(id)!;
-      expect(shown.examples.slice(0, -2)).toEqual(revised.examples);
-      expect(shown.sections.slice(0, -1)).toEqual(revised.sections);
+      expect(shownExamples.slice(0, -2)).toEqual(revised.examples);
+      expect(sections.slice(0, -1)).toEqual(revised.sections);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(withoutTail(theorySupplements[id]!, later.length).at(-1)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      expect(sheet.sections.slice(sheet.sections.length - later.length).map(({ title }) => title)).toEqual(laterTitles);
+      expect(sheet.examples.slice(sheet.examples.length - laterExamples.length).map(({ title }) => title)).toEqual(laterExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(sheet.cautions.length - laterExamples.length)).toEqual(laterExamples.map(({ pitfall }) => pitfall));
+      const sheetSection = withoutTail(sheet.sections, later.length).at(-1)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(added.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(added.summary.length).toBeLessThan(330);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(withoutTail(sheet.examples, laterExamples.length).slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
+      expect(withoutTail(sheet.cautions, laterExamples.length).slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length, `${id} ${key}`).toBeGreaterThan(5);
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
