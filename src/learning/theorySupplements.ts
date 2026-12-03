@@ -18,6 +18,7 @@ import { annualRingSupplements, woodGrowthSupplements } from "./woodGrowthEviden
 import { mesophyllSupplement } from "./leafMesophyllEvidence";
 import { groundTissueSupplements } from "./groundTissueEvidence";
 import { supportCellSupplements } from "./supportCellEvidence";
+import { xylemFormationSupplements } from "./xylemFormationEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -335,6 +336,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...annualRingSupplements,
   ],
   "ayt-temel-doku": [mesophyllSupplement, ...groundTissueSupplements, ...supportCellSupplements],
+  "ayt-iletim-doku": xylemFormationSupplements,
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

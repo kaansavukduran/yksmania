@@ -5,6 +5,8 @@ import { plantSystemsFigure, primaryTissuesFigure } from "./meristemGrowthEviden
 import { annualRingTitle, peridermTitle, woodGrowthTitle } from "../woodGrowthEvidence";
 import { annualRingFigure } from "./biologyFigures060Plant2";
 import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
+import { vesselFormationTitle } from "../xylemFormationEvidence";
+import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -424,6 +426,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
     "İdeal soyu sayısallaştır": lineage,
   },
   "ayt-iletim-doku": {
+    [vesselFormationTitle]: xylemFormationEvidenceFigure,
     "Trakeit ve trake: geçit ve delik": xylemCells,
     "Floemin canlı iletim elemanı": sieve,
     "Basınç akışı nasıl kurulur?": pressureFlow,

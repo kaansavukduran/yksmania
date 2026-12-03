@@ -1,6 +1,7 @@
 import pearPhoto from "../../assets/pear-sclereids-cc0.webp";
 import sunflowerPhoto from "../../assets/sunflower-fiber-cap-cc0.webp";
 import { pearSclereidTitle, sunflowerFiberTitle } from "../supportCellEvidence";
+import { vascularBundlePhotoTitle } from "../xylemFormationEvidence";
 import type { SourceQuestionFigureSpec } from "../SourceQuestionFigure";
 
 const pear = {
@@ -25,6 +26,11 @@ const fibers = {
 
 const licence = { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" };
 const owner = "Berkshire Community College Bioscience Image Library";
+const sunflowerObservation = {
+  url: "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg",
+  credit: `${owner} · 400× özgün fotoğraf, 950 px WebP`,
+  licence,
+};
 
 export const supportCellPhotos = new Map([
   [pear.title, {
@@ -33,10 +39,14 @@ export const supportCellPhotos = new Map([
     credit: `${owner} · 100× özgün fotoğraf, 950 px WebP`,
     licence,
   }],
-  [fibers.title, {
-    figure: fibers,
-    url: "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg",
-    credit: `${owner} · 400× özgün fotoğraf, 950 px WebP`,
-    licence,
-  }],
+  [fibers.title, { figure: fibers, ...sunflowerObservation }],
 ]);
+
+export const vascularBundlePhotos = new Map([[vascularBundlePhotoTitle, {
+  ...sunflowerObservation,
+  figure: {
+    ...fibers,
+    title: vascularBundlePhotoTitle,
+    alt: "Ayçiçeği gövdesinde dış yüzey sağdadır. Öne çıkan demette soldaki geniş lümenli yapılar ksilemdir. Daha sağdaki küçük açık yeşil hücreler floemde, koyu kırmızı destek lifleri floemin dışında yer alır.",
+  },
+}]]);

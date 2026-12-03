@@ -16,7 +16,7 @@ import { mebiCleaningPhotos } from "./mebiCleaningPhotos";
 import { meristemMicroscopePhotos } from "./meristemMicroscopePhotos";
 import { annualRingPhotos } from "./annualRingPhotos";
 import { groundTissuePhotos } from "./groundTissuePhotos";
-import { supportCellPhotos } from "./supportCellPhotos";
+import { supportCellPhotos, vascularBundlePhotos } from "./supportCellPhotos";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
@@ -785,6 +785,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["sabun-deterjan-temizlik", mebiCleaningPhotos],
   ["ayt-meristem-doku", new Map([...meristemMicroscopePhotos, ...annualRingPhotos])],
   ["ayt-temel-doku", new Map([...groundTissuePhotos, ...supportCellPhotos])],
+  ["ayt-iletim-doku", vascularBundlePhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

@@ -289,3 +289,11 @@ Levha kollenkimasının gerçek mürver kesiti için Vigo Üniversitesinin atlas
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 83. sayfası, basılı 203, floem çevresindeki destek liflerini ve ayvada taş hücrelerini ayrı mikroskop kesitlerinde gösterir. Uygulamada aynı iki gözlem rolü, ayçiçeğinde floem lifleri ve armutta taş hücreleriyle işlenir. Ayçiçeği enine kesiti liflerin demetin dışındaki yerini, armut kesiti ise kalın çeperli hücre kümelerini gösterir. Lif uzunluğu için boyuna görünüm, hücre çeperi ve doku farkı için seçilebilir karşılaştırma tablosu kullanılır. [Ayçiçeği gözlemi](https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg) · [Armut gözlemi](https://commons.wikimedia.org/wiki/File:Sclereids_in_Pyrus_pear_(36452689110).jpg)
 
 0.661.0 çalışmasında dört birim kontrolü ve iki tarayıcı akışı geçti. Hem ders hem Kopya Kağıdı 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. İki fotoğrafın klavye odağı ve tablonun hücreleri doğrulandı. [Tarayıcı denetimi](../tests/e2e/support-cells661.spec.ts)
+
+## Açık ksilem damarı nasıl oluşur?
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 84. sayfası, basılı 204, iletim demetinin mikroskop görünümünü ve trake elemanlarının oluşumunu gösterir. Aynı ayçiçeği kesiti, iletim dokusunda ksilem ile floemi bulmak için yeniden kullanılır. Yeni üç adımlı çizim canlı öncülleri, ligninli yan çeperi ve uç açıklıklarını ayrı gösterir. [Ayçiçeği kesiti](https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg)
+
+Trake elemanlarının yan çeperleri destek için kalır. Uç açıklıkları damar lümenlerini birleştirir. Trakeitlerde su, hücreler arasındaki geçitlerden aktarılır. Yukarı akış oku yalnız kökten sürgüne su taşınan örneği gösterir. [OpenStax · Stems](https://openstax.org/books/biology-2e/pages/30-2-stems) · [Ksilem farklılaşması](https://pmc.ncbi.nlm.nih.gov/articles/PMC4622721/)
+
+0.662.0 çalışmasında üç birim kontrolü ve iki çevrimdışı tarayıcı akışı geçti. Ders, Kopya Kağıdı ve Aion hikâyesindeki üç adım, 320 pikselde %200 arayüz ve %150 yazıyla klavyeden açıldı. Üç çizim okunaklı ve öğrenci kaydı etkileşimden etkilenmedi. [Tarayıcı denetimi](../tests/e2e/xylem-formation662.spec.ts)

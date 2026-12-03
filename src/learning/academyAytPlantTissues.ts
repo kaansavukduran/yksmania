@@ -1,6 +1,7 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { mesophyllSectionTitle } from "./leafMesophyllEvidence";
 import { meristemRootPhotoTitle } from "./meristemMicroscopeEvidence";
+import { vesselFormationTitle } from "./xylemFormationEvidence";
 
 export const academyAytPlantTissues = [
   {
@@ -129,6 +130,10 @@ export const academyAytPlantTissues = [
     activity: {
       figureTitle: "İletim sistemini oluşturan hücreleri karşılaştır",
       instructions: "İki doku sütununu karşılaştır. Taşınan maddenin türü ile iletim elemanının özelliklerini ayrı kaydet."
+    },
+    relatedActivity: {
+      figureTitle: vesselFormationTitle,
+      instructions: "Su borusunun nasıl oluştuğunu üç adımda izle. Hangi duvarların kaldığını ve suyun hangi açıklıktan geçtiğini bul."
     },
     example: {
       question: "Olgun yapraktan gelişen meyveye şeker taşıyan doku hangisi?",
