@@ -18,6 +18,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "../src/learning/weeklyTime";
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, paintedRowExample, paintedRowTitle } from "../src/learning/constraintGroups";
 import { fourOperationBoardTitle, operationBoardExample, polygonRuleExample, polygonRuleTitle } from "../src/learning/numberPlacements";
+import { polygonProductsExample, polygonProductsTitle } from "../src/learning/polygonProducts";
 import {
   arithmeticExamples208, arithmeticRows208, arithmeticSupplement208, chainExamples208, chainMinTotal208, chainRows208,
   chainSupplement208, placeValueExamples208, placeValueRows208, placeValueSupplement208, repeatingExamples208,
@@ -49,6 +50,7 @@ const laterBasicSections = [
   { title: rulerMarginsTitle, examples: [rulerMarginsExample] },
   { title: polygonRuleTitle, examples: [polygonRuleExample] },
   { title: fourOperationBoardTitle, examples: [operationBoardExample] },
+  { title: polygonProductsTitle, examples: [polygonProductsExample] },
 ];
 
 /* Bağımsız kesin aritmetik: BigInt kesirler. */

@@ -3,6 +3,7 @@ import { divisionChoiceTitle, primePairTitle } from "../src/learning/numberCondi
 import { divisibilityFifteenTitle } from "../src/learning/divisibilityFifteen";
 import { circleRemainderTitle } from "../src/learning/circularRemainders";
 import { realCoordinateTitle } from "../src/learning/realCoordinateGeometry";
+import { polygonProductsTitle } from "../src/learning/polygonProducts";
 import { dualPieTitle } from "../src/learning/tytChartComparisons";
 import { beadRepeatTitle } from "../src/learning/beadRepeat";
 import { corridorRoomSumsTitle } from "../src/learning/corridorRoomSums";
@@ -48,7 +49,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       expect(sectionFigureGuideIds.has(g), g).toBe(true);
       const expectedCounts: Record<string, number> = {
         // 0.208.0: temel kavramlar, kesir ve sayı problemlerine birer tablo çizimi.
-        "temel-kavramlar": 11, // Coordinate plane, ruler and two shared-operation models.
+        "temel-kavramlar": 12, // Coordinate plane, ruler and three shared-operation models.
         "kesir-problemleri": 5,
         "sayi-problemleri": 16, // Seven timing and constraint models follow the original nine.
         "bilimsel-gosterim-katsayi": 5,
@@ -67,6 +68,7 @@ describe("Forge060 TYT Matematik bölüm figürleri", () => {
       expect(Object.keys(sectionFigures[g] ?? {}).length, g).toBe(expectedCounts[g] ?? 4);
     }
     expect(sectionFigures["temel-kavramlar"][realCoordinateTitle]).toBeDefined();
+    expect(sectionFigures["temel-kavramlar"][polygonProductsTitle]).toBeDefined();
     expect(sectionFigures["asal-sayilar"][primePairTitle]).toBeDefined();
     expect(sectionFigures["sayi-problemleri"][beadRepeatTitle]).toBeDefined();
     expect(sectionFigures["sayi-problemleri"][corridorRoomSumsTitle]).toBeDefined();

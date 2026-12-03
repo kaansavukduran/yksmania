@@ -3,7 +3,7 @@ import { A, B, mk } from "./biologyFigures060Kit";
 import { type El } from "./figureKit";
 
 export const carbonEnergyFigure = mk({
-  caption: "İlk koşulla sonraki üç koşulu karşılaştır. Her birinde ışık, kimyasal enerji veya CO₂ girdilerinden biri kesilir.",
+  caption: "İki üretim yolunun şemasında ilk koşulla sonraki üçünü karşılaştır. Sonraki her durumda ışık, kimyasal enerji veya CO₂ girdilerinden biri kesilir.",
   alt: "İki paralel yol. Solda fotosentezin girdileri ışık ve CO₂. Sağda kemosentezin girdileri kimyasal enerji ve CO₂. Her yol için koşula bağlı yeni karbon bağlama durumu altta gösterilir.",
   h: 314,
   steps: carbonEnergyCases.map(({ name }) => name),

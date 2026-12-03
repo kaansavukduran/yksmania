@@ -10,6 +10,9 @@ import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
 import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
 import { mirrorLetterTitle } from "../src/learning/mirrorLetterCount";
 import { parkingOrderTitle } from "../src/learning/parkingOrder";
+import { priceStandTitle } from "../src/learning/priceStand";
+import { concentricStackTitle } from "../src/learning/concentricStack";
+import { oppositeSeatsTitle } from "../src/learning/oppositeSeats";
 import { balancedPlantChoicesTitle } from "../src/learning/balancedPlantChoices";
 import { tetraMeetingTitle } from "../src/learning/tetrahedronMeeting";
 import { staircasePathsTitle } from "../src/learning/branchingPaths";
@@ -42,7 +45,7 @@ const SUPPLEMENTS: Record<string, readonly string[]> = {
   "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle, powersFadedTitle, powersMethodRoutesTitle, quotientPrimeTitle],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle, factorialMultipleTitle],
   "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleTitle],
-  "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
+  "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle, priceStandTitle, concentricStackTitle, oppositeSeatsTitle],
   "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],
   "tyt-mat-binom-kaynak-035": [staircasePathsTitle, binomialHistoryTitle],
   "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle, conditionalGridTitle, matchingGridTitle],
@@ -86,6 +89,9 @@ describe("Forge062 TYT Matematik kaynak dersleri bölüm figürleri", () => {
       "Birbirine karışabilen gruplara önce yer ayır",
       "Birbirinden ayrı kişilere ayrı boşluklar ver",
       parkingOrderTitle,
+      priceStandTitle,
+      concentricStackTitle,
+      oppositeSeatsTitle,
       "Altı kişiyle sıralı ve sırasız sayıyı yan yana oku",
     ]);
     expect(Object.keys(sectionFigures[repeat])).toEqual([
