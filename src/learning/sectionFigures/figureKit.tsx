@@ -152,6 +152,7 @@ export type El =
   | { k: "ticks"; a: V; b: V; n?: number; tone?: Tone }
   | { k: "par"; a: V; b: V; n?: number; tone?: Tone }
   | { k: "dim"; a: V; b: V; label: string; side?: 1 | -1 | V; tone?: Tone }
+  | { k: "image"; a: V; b: V; src: string; tone?: never }
   | {
       k: "text";
       p: V;
@@ -307,6 +308,7 @@ export interface FigureDef {
   caption: string;
   /** Text alternative describing the geometry for screen readers. */
   alt: string;
+  source?: { label: string; url: string };
   param?: {
     label: string;
     min: number;
@@ -374,6 +376,7 @@ function extendPoints(el: El): V[] {
     case "dim":
     case "ticks":
     case "par":
+    case "image":
       return [el.a, el.b];
     case "line": {
       const d = mul(unit(sub(el.b, el.a)), el.ext ?? 0.6);
@@ -688,6 +691,15 @@ function planLabels(
       case "poly":
         if (!el.bare) chain(el.ps.map(P), !el.open);
         break;
+      case "image": {
+        const [xA, yA] = P(el.a);
+        const [xB, yB] = P(el.b);
+        dots.push({
+          x0: Math.min(xA, xB), x1: Math.max(xA, xB),
+          y0: Math.min(yA, yB), y1: Math.max(yA, yB),
+        });
+        break;
+      }
       case "pt": {
         const [x, y] = P(el.p);
         dots.push({ x0: x - 6, x1: x + 6, y0: y - 6, y1: y + 6 });
@@ -1000,6 +1012,21 @@ function Render({
     const cls = (tone: Tone | undefined, extra = "") =>
       `sf-${tone ?? "ink"}${extra}`;
     switch (el.k) {
+      case "image": {
+        const [xA, yA] = P(el.a);
+        const [xB, yB] = P(el.b);
+        return (
+          <image
+            key={i}
+            href={el.src}
+            x={r2(Math.min(xA, xB))}
+            y={r2(Math.min(yA, yB))}
+            width={r2(Math.abs(xB - xA))}
+            height={r2(Math.abs(yB - yA))}
+            aria-hidden="true"
+          />
+        );
+      }
       case "seg":
       case "line":
       case "ray":
@@ -1518,7 +1545,15 @@ export function SectionFigureView({
           ))}
         </ul>
       )}
-      <figcaption>{def.caption}</figcaption>
+      <figcaption>
+        {def.caption}
+        {def.source && (
+          <>
+            {" "}
+            <a href={def.source.url} target="_blank" rel="noopener noreferrer">{def.source.label}</a>
+          </>
+        )}
+      </figcaption>
     </figure>
   );
 }

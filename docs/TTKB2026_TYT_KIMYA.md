@@ -408,3 +408,9 @@ Fiziksel 17, basılı 15. sayfadaki altın işaretleri Güneş, noktalı çember
 0.560.0 adayı MEBİ fiziksel 18, basılı 16. sayfadaki güvenli çalışma tablosunu hazırlık, çalışma, beklenmedik durum ve deney sonrası olarak dört adımda açar. Okulun yönergesi, koruyucu donanım, etiket, cam alet kontrolü ve atık davranışı ilgili adımda yer alır. Çözümlü örnek, çatlak cam ile kimliği doğrulanmamış maddenin iki ayrı riskini ele alır. [ACS, lise laboratuvar güvenliği](https://institute.acs.org/acs-center/lab-safety/education-training/high-school-labs.html) · [NIOSH, lens ve koruyucu gözlük](https://www.cdc.gov/niosh/publications/numbered/2005-139.html)
 
 Dört adım ders, Kopya Kağıdı ve Etiket Bekçisinin Tehlike İşareti hikâyesinde 320 pikselde, klavyeyle ve çevrimdışı açıldı. Çalışma kaydı değişmedi. Fiziksel 19–20. sayfalardaki işaret biçimleri ve tehlike sınıfları sonraki aktarımda ele alınır.
+
+## Dokuz GHS işareti
+
+0.561.0 adayı MEBİ fiziksel 19–20, basılı 17–18. sayfalardaki kimyasal uyarı görsellerini OSHA’nın kamu malı piktogramlarıyla karşılar. Öğrenci alev ve çember üzerindeki alevi ayrı açar, diğer işaretlerin içindeki biçimi ve temsil ettiği tehlikeyi okur. Ürünle ilgili belirli etki için etiket ve güvenlik bilgi formuna bakılır. Sucul çevre işareti bütün kimyasallara uygulanmaz. [OSHA piktogram dosyaları](https://www.osha.gov/hazcom/pictograms)
+
+Dokuz yerel dosyada siyah işaret, kırmızı çerçeve ve beyaz zemin korundu. İki okuyucuda çevrimdışı dosya özeti, renkler, klavye adımları, kaynak bağlantısı ve semantik tablo doğrulandı. Fiziksel 19. sayfanın koruyucu donanım ve çalışma alanı uyarıları sonraki aktarımda ele alınır.

@@ -222,6 +222,7 @@ import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } 
 import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTable, industryFieldsTitle, industryWaterExample } from "./industryFields";
 import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMatterTitle, pureWaterMassExample } from "./symbolHistoryAndMatter";
 import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./schoolLabSafety";
+import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplacePictograms";
 
 interface TheorySupplement {
   title: string;
@@ -1352,6 +1353,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Hazırlan, araç ve etiketi kontrol et, sorun olursa haber ver, atığı ve tezgâhı yönergeye göre toparla.",
     table: labSafetyStagesTable,
     examples: [labSafetyExample],
+    appendSection: true,
+  }, {
+    title: workplacePictogramsTitle,
+    figureTitle: workplacePictogramsTitle,
+    paragraphs: ["Aynı kırmızı çerçevedeki biçimleri ayır. Aleve bakarken altında çember olup olmadığını da kontrol et. Bir etiket birden çok işaret taşıyabilir. Tehlikenin üründeki ayrıntısı, etiketin yazılı ifadesi ve güvenlik bilgi formunda bulunur."],
+    summary: "Önce sembolün içindeki biçimi oku, sonra tehlike ifadesini ürün etiketinden doğrula. Koruyucu donanım işaretleri başka bir görev görür.",
+    table: workplacePictogramsTable,
     appendSection: true,
   }, {
     title: "İlk ve son büret okumasının farkını al",
