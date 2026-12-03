@@ -1321,7 +1321,8 @@
   "trap": "Kesri doğrudan aktarıp bölme sayısındaki değişimi hesaba katmamak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2025,
@@ -1340,7 +1341,8 @@
   "trap": "Taban 1 ya da üs 0 olan, her iki yazımda da aynı sonucu veren örneği seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2025,
@@ -1359,7 +1361,8 @@
   "trap": "Kök içindeki sayı yerine kökün değerini kullanıp çarpımı yanlış hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2025,
@@ -1378,7 +1381,8 @@
   "trap": "Sadeleştirmeyi unutup sadeleşmemiş kesri seçeneklerde aramak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2025,
@@ -1397,7 +1401,8 @@
   "trap": "Tanımdaki çarpma-toplama sırasını karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2025,
@@ -1416,7 +1421,8 @@
   "trap": "Bir şeritten çıkanı diğerine eklemeyi unutup tek yönlü hesaplamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2025,
@@ -1435,7 +1441,8 @@
   "trap": "Farkın çift olmak zorunda olduğunu fark etmeyip tüm değerleri olası saymak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2025,
@@ -1454,7 +1461,8 @@
   "trap": "Yalnız bir sayı örneği deneyip her zaman koşulunu kanıtlanmış saymak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2025,
@@ -1493,7 +1501,8 @@
   "trap": "Fark kümesindeki elemanın B'de olmaması koşulunu unutmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2025,
@@ -1512,7 +1521,8 @@
   "trap": "Dış koşullunun yanlış olması için iç önermelerin değerlerini ters kurmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2025,
@@ -1531,7 +1541,8 @@
   "trap": "1 ve 9 rakamlarını asal sanıp uygun sayıları elemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2025,
@@ -1571,7 +1582,8 @@
   "trap": "Rakamın sıfır olamayacağını ya da her değerinin sağladığını varsaymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2025,
@@ -1590,7 +1602,8 @@
   "trap": "Onluk geçişte rakam toplamının düştüğünü hesaba katmamak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2025,
@@ -1609,7 +1622,8 @@
   "trap": "Kesişimin B'den büyük olamayacağını görmeyip fazla bilinmeyenle uğraşmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2025,
@@ -1628,7 +1642,8 @@
   "trap": "Az ödenen farkı doğru tutardan çıkarmak yerine eklemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2025,
@@ -1647,7 +1662,8 @@
   "trap": "Son orana bakıp ara oranların en büyük değeri aşabileceğini gözden kaçırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2025,
@@ -1666,7 +1682,8 @@
   "trap": "Yazıcı yüzdesini toplam sayfaya göre sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2025,
@@ -1705,7 +1722,8 @@
   "trap": "Kardeşin okula başlama yaşını yazılış yılıyla ilişkilendirmeyi unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2025,
@@ -1724,7 +1742,8 @@
   "trap": "Orta nokta bilgisini aralığın tamamı gibi kullanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2025,
@@ -1743,7 +1762,8 @@
   "trap": "Paket oranını doğrudan top oranı sanmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2025,
@@ -1762,7 +1782,8 @@
   "trap": "Uç değerleri dışarıda bırakmak ya da tek tahmini kullanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2025,
@@ -1861,7 +1882,8 @@
   "trap": "Kısıtlı grupların iç sıralarını bölmeyi unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2025,

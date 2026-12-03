@@ -1321,7 +1321,8 @@
   "trap": "Büyüklük şartına bakıp payı paydasından büyük ya da eşit kesri basit saymak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2026,
@@ -1340,7 +1341,8 @@
   "trap": "Oranı iki nesil arası tek adım sayıp kökünü almayı unutmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2026,
@@ -1359,7 +1361,8 @@
   "trap": "Silinen sayının kendisini değil karekökünü toplamdan çıkarmayı unutmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2026,
@@ -1378,7 +1381,8 @@
   "trap": "Ortalamaya eşitlemeye çalışmak ya da en kısa parçayı da kesilmiş saymak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2026,
@@ -1397,7 +1401,8 @@
   "trap": "Doğru cevap ile bulunan cevabın farkında işaret ya da sırayı karıştırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2026,
@@ -1416,7 +1421,8 @@
   "trap": "Kısa kenar sıralamasını uzun kenarlara aynen taşımak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2026,
@@ -1435,7 +1441,8 @@
   "trap": "Mutlak değeri tüm ifadeye uygulayıp kısmi kapanışı denememek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2026,
@@ -1454,7 +1461,8 @@
   "trap": "Oranın doğal sayı olması koşulunu gözden kaçırıp çok sayıda aday denemek.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2026,
@@ -1473,7 +1481,8 @@
   "trap": "Tablo kenarı ile aralık uzunluğunu ayrı ayrı bulmaya çalışıp toplamlarını kullanmamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2026,
@@ -1492,7 +1501,8 @@
   "trap": "Fark işleminde elemanın ikinci kümede olmaması gerektiğini unutmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2026,
@@ -1511,7 +1521,8 @@
   "trap": "İç koşullunun yanlış olması için gereken değerleri ters kurmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2026,
@@ -1551,7 +1562,8 @@
   "trap": "Bölüm ile kalanın hangi sırayla yer değiştirdiğini karıştırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2026,
@@ -1590,7 +1602,8 @@
   "trap": "Eldeyi hesaba katmayıp tek sayıya ulaşılamayınca yanlış seçeneğe gitmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2026,
@@ -1609,7 +1622,8 @@
   "trap": "Tekrar eden üç değerin ortanca olmadığı durumu denemeden eleyememek.",
   "form": "öncül",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2026,
@@ -1628,7 +1642,8 @@
   "trap": "Satır ile sütunun kesiştiği sandalyeyi iki kez çıkarmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2026,
@@ -1647,7 +1662,8 @@
   "trap": "Kalan tuşların kesrini toplam üzerinden almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2026,
@@ -1666,7 +1682,8 @@
   "trap": "Kullanılan yüzdeyi kap hacmi üzerinden hesaplamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2026,
@@ -1685,7 +1702,8 @@
   "trap": "Katsayı ilişkisini bir kişiye uygulayıp diğer kişiye de aynı katı uygulamayı unutmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2026,
@@ -1704,7 +1722,8 @@
   "trap": "Konuşmadaki şimdiki yaşın kime ait olduğunu karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2026,
@@ -1723,7 +1742,8 @@
   "trap": "Bekleme süresini her geçişe eklemek ya da yön değişimini hesaba katmamak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2026,
@@ -1742,7 +1762,8 @@
   "trap": "Yüzme süresinin tamamını ikinci saate sığdırıp oranı kuramamak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2026,
@@ -1761,7 +1782,8 @@
   "trap": "Oran aralığını sürüş süresine değil dinlenme süresine uygulamak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2026,
@@ -1780,7 +1802,8 @@
   "trap": "İki günün aynı sayıda geldiğini varsayıp küçük farkla yetinmek.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2026,
@@ -1799,7 +1822,8 @@
   "trap": "Her satırın aynı harfle başladığını varsaymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2026,
@@ -1818,7 +1842,8 @@
   "trap": "Döngünün yönünü karıştırıp verilen ile alınan paketi değiştirmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2026,
@@ -2237,7 +2262,8 @@
   "trap": "Farklı atomlar bağlandığı için bağı iyonik sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2026,
@@ -2256,7 +2282,8 @@
   "trap": "Aynı atom numarasına sahip olanları izoton sanmak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2026,
@@ -2275,7 +2302,8 @@
   "trap": "Katyonun elektron verdikten sonra da nokta taşıdığını sanmak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2026,
@@ -2294,7 +2322,8 @@
   "trap": "Çok buharlaşan sıvının buhar basıncını küçük sanmak.",
   "form": "deney",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2026,
@@ -2313,7 +2342,8 @@
   "trap": "Ürünü fazla olan bileşene göre hesaplamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2026,
@@ -2332,7 +2362,8 @@
   "trap": "Yüzdeyi çözücü kütlesine bölerek hesaplamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2026,
@@ -2351,7 +2382,8 @@
   "trap": "Kuvvetli asitle tepkime vermeyen metali aktif saymak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2026,
@@ -2370,7 +2402,8 @@
   "trap": "Zararlı madde uzaklaştırıldığı için enerji harcayan bir taşıma sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 41
  },
  {
   "y": 2026,
@@ -2389,7 +2422,8 @@
   "trap": "Karbonhidratlara özgü bağ adını proteinlere uygulamak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2026,
@@ -2408,7 +2442,8 @@
   "trap": "Hücre duvarı ya da kamçı gibi prokaryotlarda da olan yapıları seçmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2026,
@@ -2427,7 +2462,8 @@
   "trap": "DNA miktarından kromozom sayısının okunabileceğini sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2026,
@@ -2446,7 +2482,8 @@
   "trap": "Kızdaki X'e bağlı çekinik durumda babanın da hasta olması gerektiğini unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2026,
@@ -2465,6 +2502,7 @@
   "trap": "Az ve fazla ifadelerini karıştırıp üretici ile tüketici karşılaştırmasını ters okumak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  }
 ]

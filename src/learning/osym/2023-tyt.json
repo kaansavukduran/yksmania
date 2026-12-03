@@ -1321,7 +1321,8 @@
   "trap": "Benzer görünen sembolleri (çengel sayısı) karıştırıp yanlış kesri almak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 23
  },
  {
   "y": 2023,
@@ -1340,7 +1341,8 @@
   "trap": "Aralık sayısını raf sayısına eşit almak ya da rafları yukarıdan saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 23
  },
  {
   "y": 2023,
@@ -1359,7 +1361,8 @@
   "trap": "Artış oranlarını toplayıp tek seferde uygulamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 23
  },
  {
   "y": 2023,
@@ -1378,7 +1381,8 @@
   "trap": "Yalnız en sade kök biçimini düşünüp diğer ayrıştırmaları atlamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2023,
@@ -1397,7 +1401,8 @@
   "trap": "Harflerin karedeki yerini karıştırıp toplama ve çarpma kalıplarını ters uygulamak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2023,
@@ -1416,7 +1421,8 @@
   "trap": "Negatif sayıya bölerken eşitsizlik yönünü değiştirmeyi unutmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2023,
@@ -1435,7 +1441,8 @@
   "trap": "Her çekişin sonraki duruma geçirdiğini unutup başlangıç durumunu saymamak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2023,
@@ -1454,7 +1461,8 @@
   "trap": "Aralık sayısını balon sayısına eşit almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2023,
@@ -1473,7 +1481,8 @@
   "trap": "Saat farkını yalnız ileri yönde alıp eksi yönlü olasılıkları atlamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2023,
@@ -1492,7 +1501,8 @@
   "trap": "Yalnız kesişimde bulunması gerekenlere bakıp fazladan ortak harf çıkmasını gözden kaçırmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2023,
@@ -1511,7 +1521,8 @@
   "trap": "Koşullu önermenin yanlış olması için iki tarafın da yanlış olması gerektiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2023,
@@ -1552,7 +1563,8 @@
   "trap": "Sağ taraftaki sayının farklı rakam sayısını yanlış sayıp denklemi hatalı kurmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2023,
@@ -1571,7 +1583,8 @@
   "trap": "Hangi sayının 11'e bölündüğünü denemeden varsayıp çelişkiye düşmek.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2023,
@@ -1590,7 +1603,8 @@
   "trap": "Rakamların farklı ve sıfırdan farklı olma koşulunu unutup fazla sayı saymak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2023,
@@ -1609,7 +1623,8 @@
   "trap": "Sıralamadan ortadaki değeri almak ya da çift sayıda veride iki değerin ortalamasını almamak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2023,
@@ -1628,7 +1643,8 @@
   "trap": "Hizalama çizgisinin nesnenin üstünü mü rafı mı gösterdiğini karıştırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2023,
@@ -1647,7 +1663,8 @@
   "trap": "Yalnız toplamı sağlayan değere bakıp üçüncü seferin üst sınırını aşmasını denetlememek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2023,
@@ -1666,7 +1683,8 @@
   "trap": "Bazı olası yüksekliklerde çalışan bardağı kesin çalışır saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2023,
@@ -1685,7 +1703,8 @@
   "trap": "Yeni oylarla toplamın da arttığını unutup yalnız payı güncellemek.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2023,
@@ -1704,7 +1723,8 @@
   "trap": "İkinci üründeki indirimi her iki ürüne uygulamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2023,
@@ -1723,7 +1743,8 @@
   "trap": "Yön okunu dikkate almadan A ile B arasındaki parça sayısını yanlış saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2023,
@@ -1742,7 +1763,8 @@
   "trap": "Yeni yapılan tabloları eklemeyi unutup yalnız kalanlarla ilerlemek.",
   "form": "hesap",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2023,
@@ -1761,7 +1783,8 @@
   "trap": "Gruplama sayılarını bilye sayısı sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2023,
@@ -1780,7 +1803,8 @@
   "trap": "Oranın korunması için diğer kıyafetlerin de azaldığını unutmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2023,
@@ -1799,7 +1823,8 @@
   "trap": "Hizmet yılını torunun yaşı sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2023,
@@ -1818,7 +1843,8 @@
   "trap": "Dörtlü düzeni ikili sanıp kalanı yanlış periyoda göre almak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2023,
@@ -1837,7 +1863,8 @@
   "trap": "Ücret eşitliğini kişi sayısı eşitliği gibi okumak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2023,
@@ -2236,7 +2263,8 @@
   "trap": "Kireç taşındaki karbonu üç bileşikte de var sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2023,
@@ -2255,7 +2283,8 @@
   "trap": "İzoton atomların kütle numaralarını da eşit sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2023,
@@ -2274,7 +2303,8 @@
   "trap": "Katının gaz olmasını madde değişimi sanıp kimyasal saymak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 37
  },
  {
   "y": 2023,
@@ -2293,7 +2323,8 @@
   "trap": "Erime ile kaynama noktası arasındaki her sıcaklıkta iki hâlin bir arada bulunduğunu sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2023,
@@ -2312,7 +2343,8 @@
   "trap": "Hidrojen molekülünün mol kütlesini 2 yerine 1 almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2023,
@@ -2331,7 +2363,8 @@
   "trap": "Zarla yapılan ayırmanın tanecik boyutu yerine çözünürlüğe dayandığını sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2023,
@@ -2350,7 +2383,8 @@
   "trap": "Amonyağın bazik olduğunu bilip turnusol renk değişiminin yönünü ters hatırlamak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 38
  },
  {
   "y": 2023,
@@ -2369,7 +2403,8 @@
   "trap": "Besin kofulunun sindirim enzimlerini kendisinin ürettiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2023,
@@ -2388,7 +2423,8 @@
   "trap": "Kitindeki azotu hepsine genellemek ya da hayvanda depolananı nişasta sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2023,
@@ -2407,7 +2443,8 @@
   "trap": "Bakterilerin hücre içine madde alabildiğini düşünüp fagositozu ortak saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2023,
@@ -2426,7 +2463,8 @@
   "trap": "Kromatitleri ayrı kromozom sayıp kromozom sayısını iki katı bulmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2023,
@@ -2445,7 +2483,8 @@
   "trap": "Renk körü kız çocuk olduğu için annenin de renk körü olması gerektiğini sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2023,
@@ -2464,6 +2503,7 @@
   "trap": "Üst düzeydeki canlıların iri olması nedeniyle biyokütlenin en fazla orada olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  }
 ]

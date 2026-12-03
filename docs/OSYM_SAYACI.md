@@ -35,16 +35,16 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.612.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.613.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 360 |
-| TYT Matematik | 269 | 260 | 0 | 9 | 89 |
+| TYT Matematik | 269 | 260 | 0 | 9 | 269 |
 | TYT Geometri | 91 | 91 | 0 | 0 | 91 |
 | TYT Fizik | 63 | 63 | 0 | 0 | 63 |
-| TYT Kimya | 63 | 63 | 0 | 0 | 21 |
-| TYT Biyoloji | 54 | 54 | 0 | 0 | 18 |
+| TYT Kimya | 63 | 63 | 0 | 0 | 63 |
+| TYT Biyoloji | 54 | 54 | 0 | 0 | 54 |
 | TYT Tarih | 45 | 45 | 0 | 0 | 45 |
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 45 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 90 |
@@ -54,7 +54,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | AYT Fizik | 126 | 126 | 0 | 0 | 126 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 117 |
 | AYT Biyoloji | 117 | 116 | 1 | 0 | 117 |
-| **Toplam** | **1.845** | **1.700** | **136** | **9** | **1.587** |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **1.845** |
 
 TYT Matematikte doğrudan ya da ortak bağı olmayan dokuz tarihsel kayıt ilgili AYT dersine bağlıdır. 0.606.0’da TYT Matematik → ÖSYM sıklık haritası bu dokuz kaydı kendi başlığı altında gösterir. Her satır resmî fiziksel soru sayfasına ve ilgili AYT dersine gider. Dersin içinde TYT’deki tarihsel görünüm açılır. Dokuz kaydın tümü 320 px ve çevrimdışı arşiv akışında bağlantılarıyla denendi. [Tarayıcı kabulü](../tests/e2e/tyt-math-historical-archive606.spec.ts)
 
@@ -88,6 +88,20 @@ Yedi kitapçıkta 175 soru başlangıcı, bunların yer aldığı 53 fiziksel sa
 | 2024 | [16–23](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=16) | [43](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=43) |
 | 2025 | [17–23](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=17) | [43](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=43) |
 | 2026 | [17–24](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) | [45](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45) |
+
+### 2020–2026 TYT Temel Matematik ve Fen Bilimleri soru sayfaları
+
+Yedi kitapçıkta 420 soru kaydı, 129 fiziksel sayfadaki numaralı soru girişleri ve yedi cevap anahtarıyla karşılaştırıldı. TYT Matematik’e 180, Kimya’ya 42, Biyoloji’ye 36 olmak üzere 258 yeni sayfa bağlantısı eklendi. Önceki sayfa bağları, cevaplar ve konu adresleri korundu. 2018–2026 YKS dizinindeki 1.845 kaydın tümü ilgili derse ve soru sayfasına gider. Bu sayı mevcut dizinin bağlantı kapsamını gösterir. [Öğrenci akışı](../tests/e2e/tyt-sayisal-pages613.spec.ts)
+
+| Yıl | Fiziksel Matematik başlangıçları | Fiziksel Fen başlangıçları | Cevap anahtarı |
+| --- | --- | --- | --- |
+| 2020 | [24–35](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=24) | [36–42](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=36) | [44](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf#page=44) |
+| 2021 | [26–37](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=26) | [38–43](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=38) | [45](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf#page=45) |
+| 2022 | [25–37](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=25) | [38–43](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=38) | [45](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf#page=45) |
+| 2023 | [23–34](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=23) | [35–40](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=35) | [42](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=42) |
+| 2024 | [24–36](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=24) | [37–41](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=37) | [43](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_tyt_2024_kitapcik_T24kt.pdf#page=43) |
+| 2025 | [24–35](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=24) | [36–41](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=36) | [43](https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=43) |
+| 2026 | [25–36](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=25) | [37–43](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=37) | [45](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45) |
 
 ### Zaman, takvim ve tarihsel fonksiyon bağlantıları
 

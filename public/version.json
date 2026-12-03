@@ -1,8 +1,8 @@
 {
-  "version": "0.612.0",
+  "version": "0.613.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Fizik, Kimya ve Biyoloji derslerinde 2018–2026 arasındaki 360 ÖSYM soru kaydı artık doğrulanmış kitapçık sayfasına açılıyor. Ders bağlantıları ve önceki cevaplar aynı.",
-    "en": "The 360 indexed AYT Physics, Chemistry and Biology questions now link to their verified physical booklet pages. Lesson assignments and answer keys remain intact."
+    "tr": "2018–2026 YKS dizinindeki 1.845 kaydın tamamı doğrulanmış resmî soru sayfasına açılıyor. TYT Matematik ve TYT Fen derslerine eksik 258 bağlantı eklendi.",
+    "en": "All 1,845 indexed 2018–2026 YKS records now link to verified booklet pages. This update adds the 258 missing TYT Mathematics and Science links."
   }
 }

@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.612.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.613.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -81,11 +81,11 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | Ders | Soru kaydı | Fiziksel adresi var | Şekil | Grafik | Tablo | Harita | Görsel biçimli, adresi açık |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 360 | 360 | 0 | 0 | 0 | 0 | 0 |
-| TYT Matematik | 268 | 88 | 31 | 9 | 8 | 0 | 71 |
+| TYT Matematik | 268 | 268 | 75 | 22 | 22 | 0 | 0 |
 | TYT Geometri | 91 | 91 | 76 | 0 | 0 | 0 | 0 |
 | TYT Fizik | 63 | 63 | 25 | 5 | 5 | 0 | 0 |
-| TYT Kimya | 63 | 21 | 0 | 0 | 4 | 0 | 11 |
-| TYT Biyoloji | 54 | 18 | 6 | 0 | 0 | 0 | 13 |
+| TYT Kimya | 63 | 63 | 7 | 0 | 8 | 0 | 0 |
+| TYT Biyoloji | 54 | 54 | 18 | 1 | 0 | 0 | 0 |
 | TYT Tarih | 45 | 45 | 0 | 0 | 0 | 1 | 0 |
 | TYT Coğrafya | 45 | 45 | 1 | 7 | 0 | 14 | 0 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 0 | 0 | 0 |
@@ -95,7 +95,7 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | AYT Fizik | 126 | 126 | 53 | 5 | 3 | 0 | 0 |
 | AYT Kimya | 117 | 117 | 11 | 5 | 5 | 0 | 0 |
 | AYT Biyoloji | 117 | 117 | 9 | 9 | 1 | 0 | 0 |
-| **Toplam** | 1844 | 1586 | 292 | 78 | 28 | 16 | 95 |
+| **Toplam** | 1844 | 1844 | 355 | 92 | 46 | 16 | 0 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 

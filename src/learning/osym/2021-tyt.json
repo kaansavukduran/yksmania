@@ -1321,7 +1321,8 @@
   "trap": "Kabın kendi ağırlığını çıkarmadan oranı kurmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2021,
@@ -1340,7 +1341,8 @@
   "trap": "Adetle çarpmayı unutup birim fiyatları doğrudan toplamak.",
   "form": "tablo",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2021,
@@ -1359,7 +1361,8 @@
   "trap": "Büyütme oranlarını çarpmak yerine toplamak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2021,
@@ -1378,7 +1381,8 @@
   "trap": "Bölümde payın karesini açarken orta terimi unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2021,
@@ -1397,7 +1401,8 @@
   "trap": "İki katlı ve yedi derslik çarpanını ayrı bırakıp ardışıklığı görmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2021,
@@ -1416,7 +1421,8 @@
   "trap": "Kesin ve eşit olabilen eşitsizlik işaretlerini karıştırmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2021,
@@ -1435,7 +1441,8 @@
   "trap": "Kat numaralarının kendisinin tek ya da çift olmasına bakmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2021,
@@ -1454,7 +1461,8 @@
   "trap": "Düşülen mesafeyi yerden yükseklik sanıp aralığı ters kurmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2021,
@@ -1473,7 +1481,8 @@
   "trap": "Eğim işaretini katsayının işaretiyle doğrudan aynı sanmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2021,
@@ -1492,7 +1501,8 @@
   "trap": "Bardaktaki katman sayısını yanlış sayıp denklemi bozmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2021,
@@ -1511,7 +1521,8 @@
   "trap": "Kümede yer kalıp kalmadığını saymadan yalnız ortak harflere bakmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2021,
@@ -1530,7 +1541,8 @@
   "trap": "Grafikten okunan noktaları yanlış doğruya eşleştirmek.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2021,
@@ -1549,7 +1561,8 @@
   "trap": "Her tablonun ters olmamasını gerekli sanmak; oysa yalnız hepsinin ters olmaması gerekir.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2021,
@@ -1568,7 +1581,8 @@
   "trap": "Yalnız bir bileşenin medyanını denetleyip diğerini atlamak.",
   "form": "tablo",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2021,
@@ -1587,7 +1601,8 @@
   "trap": "5 ile bölünmeyi yalnız sıfırla düşünüp diğer durumu atlamak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2021,
@@ -1606,7 +1621,8 @@
   "trap": "Yanlış ayrımı doğru polinomla karıştırıp orta terimi doğrudan eşitlemek.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2021,
@@ -1625,7 +1641,8 @@
   "trap": "Sondaki farklı rakamları sayıya katmayı unutmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2021,
@@ -1644,7 +1661,8 @@
   "trap": "Silinen kısmı tüm konu klasörü sanıp fazla çıkarmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2021,
@@ -1663,7 +1681,8 @@
   "trap": "Doğum yılını bulunma yılı yerine yapım yılıyla eşlemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2021,
@@ -1682,7 +1701,8 @@
   "trap": "Tek basamaklı toplamları da uygun sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 31
  },
  {
   "y": 2021,
@@ -1701,7 +1721,8 @@
   "trap": "Üçüncü geçişi üç tur sanıp başlangıç gecikmesini unutmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2021,
@@ -1720,7 +1741,8 @@
   "trap": "Asıl fiyatı bulup ödenen tutar yerine onu işaretlemek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2021,
@@ -1739,7 +1761,8 @@
   "trap": "Başında sıfır olan numaraların da geçerli olduğunu unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2021,
@@ -1758,7 +1781,8 @@
   "trap": "Hiç almayan kişileri hesaba katmadan birleşimi yüzde yüz sanmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2021,
@@ -1777,7 +1801,8 @@
   "trap": "Hatalı ortalamayı doğru listeyle ilişkilendirmeden günü tahmin etmek.",
   "form": "tablo",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2021,
@@ -1796,7 +1821,8 @@
   "trap": "Gidiş ve dönüş toplamlarını aynı grup sayısı sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2021,
@@ -1815,7 +1841,8 @@
   "trap": "İki ve üç günlük grupları tek grup gibi düşünmek.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2021,
@@ -1834,7 +1861,8 @@
   "trap": "Varış saatini çıkış saati yerine işaretlemek.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2021,
@@ -2233,7 +2261,8 @@
   "trap": "Azot içeren başka bir yaygın adlı maddeyle karıştırmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -2252,7 +2281,8 @@
   "trap": "Helyumu 8A grubunda diye sekiz değerlik elektronlu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -2271,7 +2301,8 @@
   "trap": "Tepkimeye girme eğilimini de bu modele bağlamak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2021,
@@ -2290,7 +2321,8 @@
   "trap": "Sıvı miktarı artınca buhar basıncının da arttığını sanmak.",
   "form": "deney",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -2309,7 +2341,8 @@
   "trap": "Fosforu sınırlayıcı sanıp ürün miktarını fazla bulmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -2328,7 +2361,8 @@
   "trap": "Mol sayıları eşit diye kaynama noktalarını eşit sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -2347,7 +2381,8 @@
   "trap": "Her asidin bakırla gaz oluşturduğunu sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2021,
@@ -2366,7 +2401,8 @@
   "trap": "Tüm maddelerin zardan proteinlerle geçtiğini sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -2385,7 +2421,8 @@
   "trap": "Tek bir su molekülü açığa çıktığını sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -2404,7 +2441,8 @@
   "trap": "Aynı cinsteki türlerin kromozom sayısının kesin aynı olduğunu sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -2423,7 +2461,8 @@
   "trap": "Anafaz II'de kardeş kromatit ayrılmasının sayıyı ikiye katladığını unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -2442,7 +2481,8 @@
   "trap": "Anne etkilenmiş diye özelliğin kesin X'e bağlı olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2021,
@@ -2461,6 +2501,7 @@
   "trap": "Denizanasının her zincirde aynı basamakta olduğunu sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  }
 ]

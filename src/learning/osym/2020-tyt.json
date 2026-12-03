@@ -1321,7 +1321,8 @@
   "trap": "Küçük çizgi sayısını yanlış sayıp her aralığı 0,1 ya da 0,5 kabul etmek.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2020,
@@ -1340,7 +1341,8 @@
   "trap": "Müdürleri saymayı unutup yalnız öğretmen sayısını hesaplamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2020,
@@ -1359,7 +1361,8 @@
   "trap": "Tam kare oluşturmayan eşleşmeler kurup tek çözümü kaçırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2020,
@@ -1378,7 +1381,8 @@
   "trap": "Birkaç yerleştirme deneyip ulaşılamayan değeri erken kabul etmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2020,
@@ -1397,7 +1401,8 @@
   "trap": "Ağacın binayı geçebileceği durumu düşünmeyip tek çözümle yetinmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2020,
@@ -1416,7 +1421,8 @@
   "trap": "Tutarı büyük olanın daha çok banknot gerektireceğini sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2020,
@@ -1435,7 +1441,8 @@
   "trap": "Hangi ifadenin çift olduğunu belirlemeden rastgele değer deneyip genellemek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2020,
@@ -1454,7 +1461,8 @@
   "trap": "Şekildeki konumları ölçerek kesin değer okumaya çalışmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2020,
@@ -1473,7 +1481,8 @@
   "trap": "Toplam ağırlıktan değil adetten eşit paylaşım yapmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2020,
@@ -1492,7 +1501,8 @@
   "trap": "Rakamların farklı olması koşulunu unutup en büyük değeri yanlış seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2020,
@@ -1511,7 +1521,8 @@
   "trap": "Basamak farkını onluk yerine birlik basamakta hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2020,
@@ -1530,7 +1541,8 @@
   "trap": "Tekrarlanan rakamları kümede iki kez saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2020,
@@ -1593,7 +1605,8 @@
   "trap": "Çıkarılan kişiden sonraki eleman sayısını bir azaltmayı unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2020,
@@ -1612,7 +1625,8 @@
   "trap": "Aralık uçlarının dahil olup olmadığını kontrol etmemek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2020,
@@ -1631,7 +1645,8 @@
   "trap": "Kesri ilk hesap toplamına uygulayıp yeni toplamı kurmamak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2020,
@@ -1650,7 +1665,8 @@
   "trap": "İkinci üründeki yarı fiyatı her iki ürüne birden uygulamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 28
  },
  {
   "y": 2020,
@@ -1669,7 +1685,8 @@
   "trap": "Sürelerin aritmetik ortalamasını almak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2020,
@@ -1688,7 +1705,8 @@
   "trap": "Tüm değişikliklerin aynı yönde olduğunu varsaymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2020,
@@ -1707,7 +1725,8 @@
   "trap": "Yüzdeyi yıkılan bina sayısı yerine tüm binalar üzerinden almak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2020,
@@ -1726,7 +1745,8 @@
   "trap": "Bir kişinin görünme sayısını toplam fotoğraf sayısı sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2020,
@@ -1745,7 +1765,8 @@
   "trap": "Grafikteki eksi değerleri toplamda artı almak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2020,
@@ -1764,7 +1785,8 @@
   "trap": "Üçte birlik eklemeyi parkura göre almak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2020,
@@ -1783,7 +1805,8 @@
   "trap": "Verilen değeri ilk kutuya atayıp kesirli sonuçları fark etmemek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 30
  },
  {
   "y": 2020,
@@ -1802,7 +1825,8 @@
   "trap": "Tüm parçaları tek tek bulmaya çalışıp yetersiz denklem nedeniyle takılmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2020,
@@ -1821,7 +1845,8 @@
   "trap": "Oranları rastgele kalemliklere atayıp tam sayı denetimi yapmamak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2020,
@@ -1840,7 +1865,8 @@
   "trap": "Ağacın yaşının beş yılda değiştiğini unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2020,
@@ -2239,7 +2265,8 @@
   "trap": "Alev simgesini yakıcı, yani oksitleyici madde işaretiyle karıştırmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -2258,7 +2285,8 @@
   "trap": "Katman sayısını grup numarası sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -2277,7 +2305,8 @@
   "trap": "Grafitin iletkenliğinden ötürü metalik bağ içerdiğini sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2020,
@@ -2296,7 +2325,8 @@
   "trap": "En düşük viskoziteli sıvıyı en güçlü çekime sahip sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -2315,7 +2345,8 @@
   "trap": "Her iki asitte de aynı sonucu verecek pH ölçümü ya da baz deneyini seçmek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -2334,7 +2365,8 @@
   "trap": "Asit-baz tepkimesinde hidrojen gazı çıkacağını sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -2353,7 +2385,8 @@
   "trap": "Eklenen tuzun tamamının çözündüğünü varsayıp en çok tuzlu karışımı en düşük saymak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2020,
@@ -2372,7 +2405,8 @@
   "trap": "Sitokinezin iki hücrede aynı biçimde gerçekleştiğini sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -2391,7 +2425,8 @@
   "trap": "Sadece sözcüğünün kurduğu daraltmayı fark etmemek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -2410,7 +2445,8 @@
   "trap": "Basamaklardaki tür sayısının eşit olduğu fikrini doğru sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2020,
@@ -2429,7 +2465,8 @@
   "trap": "Çevre koşulunu kalıtsal karakter farkının kaynağı sanmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 42
  },
  {
   "y": 2020,
@@ -2448,7 +2485,8 @@
   "trap": "Yalnız erkeklerde görülmesini Y'ye bağlı kalıtımın kanıtı saymak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2020,
@@ -2467,6 +2505,7 @@
   "trap": "Yer şekillerinin canlı çeşitliliğiyle ilgisiz olduğunu düşünmek.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  }
 ]

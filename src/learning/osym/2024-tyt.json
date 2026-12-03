@@ -1321,7 +1321,8 @@
   "trap": "Kesirleri sadeleştirmeden eşleştirmeye çalışıp yanlış ikili kurmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 24
  },
  {
   "y": 2024,
@@ -1340,7 +1341,8 @@
   "trap": "Dilimin görünen büyüklüğüne bakarak tahmin yürütmek.",
   "form": "grafik",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2024,
@@ -1359,7 +1361,8 @@
   "trap": "Yalnız son adımda eklenenleri alıp toplam farkı hesaplamamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 24
  },
  {
   "y": 2024,
@@ -1378,7 +1381,8 @@
   "trap": "Kök içindeki sayının bölmesini yeterli sanıp tam kare koşulunu atlamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2024,
@@ -1397,7 +1401,8 @@
   "trap": "Kök işareti gören her sayıyı irrasyonel sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2024,
@@ -1416,7 +1421,8 @@
   "trap": "Uzaklıkların birbirinden farklı olması koşulunu kontrol etmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2024,
@@ -1435,7 +1441,8 @@
   "trap": "Kasadaki elma sayısının tekliğini veri olmadan kesin saymak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2024,
@@ -1454,7 +1461,8 @@
   "trap": "Takım toplam maliyetini unutup yalnız buzdolabı maliyetiyle karşılaştırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2024,
@@ -1473,7 +1481,8 @@
   "trap": "Her çizgiyi 1 derece ya da 10 derece kabul etmek.",
   "form": "şekil",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2024,
@@ -1492,7 +1501,8 @@
   "trap": "Kalan elemanları kesişime yerleştirmeyi düşünmeden bölgelere eşit dağıtmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2024,
@@ -1511,7 +1521,8 @@
   "trap": "Ücret ödememiş anlamındaki önermenin değilini ters yorumlamak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2024,
@@ -1530,7 +1541,8 @@
   "trap": "Çarpım negatifken ortadaki fonksiyonu uçtaki sanmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2024,
@@ -1549,7 +1561,8 @@
   "trap": "Ters sayıların toplamının 11 katı olduğunu kullanmayıp gereksiz uğraşmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2024,
@@ -1568,7 +1581,8 @@
   "trap": "Rakamların farklı olması koşulunu unutup tekrarlı üçlüler denemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2024,
@@ -1587,7 +1601,8 @@
   "trap": "Örneklerden yalnız birine bakıp rakamların tek bir sırada yazıldığını sanmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2024,
@@ -1606,7 +1621,8 @@
   "trap": "Ardışıklığı yalnız bir yönde deneyip öteki durumu atlamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2024,
@@ -1625,7 +1641,8 @@
   "trap": "Azalmaya başladığı ilk günün değerini yanlış hesaplamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2024,
@@ -1644,7 +1661,8 @@
   "trap": "Kedilerin bulunduğu basamak sırasını en üst basamakla karıştırmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2024,
@@ -1663,7 +1681,8 @@
   "trap": "Yüzdeyi bilinen sayıların toplamı üzerinden hesaplamak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2024,
@@ -1682,7 +1701,8 @@
   "trap": "Yıl farkını yalnız bir şirketin süresine eklemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2024,
@@ -1701,7 +1721,8 @@
   "trap": "Üç puanın yalnız 3 puanlık soruyla alınabileceğini sanmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2024,
@@ -1720,7 +1741,8 @@
   "trap": "Yanlış yaş satırını seçmek ya da boyun karesini boy sanmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2024,
@@ -1739,7 +1761,8 @@
   "trap": "Dik açı işaretli dilimin payını gözden kaçırmak.",
   "form": "grafik",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2024,
@@ -1758,7 +1781,8 @@
   "trap": "Sorulan oranın tersini vermek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2024,
@@ -1797,7 +1821,8 @@
   "trap": "Yalnız komşu ters sıraları silmekle yetinip daha fazla dosya silmek.",
   "form": "tablo",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2024,
@@ -1816,7 +1841,8 @@
   "trap": "Sıralar dönüşümlü olduğu için sarı ve mavi sıra sayılarını eşit almak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2024,
@@ -1835,7 +1861,8 @@
   "trap": "Çarpımı tek türlü yazılabilen çifti de aday olarak saymak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2024,
@@ -2234,7 +2261,8 @@
   "trap": "Hacim ölçümünde beherglas ya da erlenmayeri yeterince duyarlı sanmak.",
   "form": "eşleştirme",
   "difficulty": 1,
-  "context": true
+  "context": true,
+  "physicalPage": 39
  },
  {
   "y": 2024,
@@ -2253,7 +2281,8 @@
   "trap": "Orbital kavramını o modele ait sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2024,
@@ -2272,7 +2301,8 @@
   "trap": "Apolar molekülü polar sanmak ya da soy gazı bağ yapan tür saymak.",
   "form": "eşleştirme",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2024,
@@ -2291,7 +2321,8 @@
   "trap": "Denge buhar basıncını kap hacmine bağlı sanmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 39
  },
  {
   "y": 2024,
@@ -2310,7 +2341,8 @@
   "trap": "Molekül molünü atom molü sanıp formüldeki indisi unutmak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2024,
@@ -2329,7 +2361,8 @@
   "trap": "Toplam tuz ve toplam kütleyle derişimi hesaplamak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2024,
@@ -2348,7 +2381,8 @@
   "trap": "Camı aşındırma özelliğini bazlara özgü sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2024,
@@ -2367,7 +2401,8 @@
   "trap": "Her ökaryot hücrenin yaşam boyu tek çekirdekli kaldığını sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2024,
@@ -2386,7 +2421,8 @@
   "trap": "Büyük molekül olduğu için yağı da polimer saymak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2024,
@@ -2405,7 +2441,8 @@
   "trap": "Alt basamakta birey sayısının azalmasını beklenmeyen değişim sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2024,
@@ -2424,7 +2461,8 @@
   "trap": "Arılardaki partenogenezi kraliçe arıya da genellemek.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2024,
@@ -2443,7 +2481,8 @@
   "trap": "Olasılığı yalnız erkek çocuklar üzerinden 1/2 hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2024,
@@ -2462,6 +2501,7 @@
   "trap": "Tepedeki türün ağdaki her canlıyla beslendiğini varsaymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  }
 ]

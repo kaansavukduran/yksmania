@@ -1321,7 +1321,8 @@
   "trap": "Oranı gizli bölgeye değil tüm tabloya göre hesaplamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2022,
@@ -1340,7 +1341,8 @@
   "trap": "Yalnız bir dolabın çekmece sınırına bakıp diğerini hesaba katmamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 25
  },
  {
   "y": 2022,
@@ -1359,7 +1361,8 @@
   "trap": "Bir sayının yalnız tek bir üslü yazılışını düşünüp diğerlerini atlamak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 25
  },
  {
   "y": 2022,
@@ -1378,7 +1381,8 @@
   "trap": "Aynı sayıyı iki kez kullanan eşitliği geçerli saymak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2022,
@@ -1397,7 +1401,8 @@
   "trap": "Kolay görünen bir eşlemeyle başlayıp tüm sayıların kullanılabilirliğini denetlememek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2022,
@@ -1416,7 +1421,8 @@
   "trap": "Biri doğru ikisi yanlış durumunu da kabul edip alt aralıktaki sayıyı seçmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 26
  },
  {
   "y": 2022,
@@ -1435,7 +1441,8 @@
   "trap": "Ortak çarpan tek olunca çarpımın her zaman tek olacağını düşünmek.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26
  },
  {
   "y": 2022,
@@ -1454,7 +1461,8 @@
   "trap": "Harfli delikler arasındaki aralık sayısını eşit sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2022,
@@ -1473,7 +1481,8 @@
   "trap": "Bozulma koşulunu aralığın içi gibi düşünmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2022,
@@ -1492,7 +1501,8 @@
   "trap": "Sıfır değerini ya da küçük değeri gözden kaçırmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 27
  },
  {
   "y": 2022,
@@ -1511,7 +1521,8 @@
   "trap": "İlk önermenin değilini almayı unutup soldaki yoldan başlamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 27
  },
  {
   "y": 2022,
@@ -1552,7 +1563,8 @@
   "trap": "Rakamları ardışık sayarken sıralama koşulunu yalnız yazılış sırasında aramak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2022,
@@ -1571,7 +1583,8 @@
   "trap": "Sayılardan birinin 0 ile bitebileceğini sanmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2022,
@@ -1590,7 +1603,8 @@
   "trap": "Onlar basamağı değişen geçişi düşünmeyip yalnız birler basamağına bakmak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 28
  },
  {
   "y": 2022,
@@ -1609,7 +1623,8 @@
   "trap": "Sıralı veride ortancayı iki ortadaki sayının ortalaması yerine tek değer almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 29
  },
  {
   "y": 2022,
@@ -1628,7 +1643,8 @@
   "trap": "Budamadan sonraki hafta sayısını toplam süreden çıkarmayı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2022,
@@ -1647,7 +1663,8 @@
   "trap": "Oynatma hızını gerçek süreyle çarpmak yerine bölmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 29
  },
  {
   "y": 2022,
@@ -1666,7 +1683,8 @@
   "trap": "Koltuğun kendisini de sağındaki koltuklara saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2022,
@@ -1685,7 +1703,8 @@
   "trap": "İkinci sayfadaki soruları sayarken birinci sayfayı eklememek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2022,
@@ -1704,7 +1723,8 @@
   "trap": "Bitişten geri sayarken saat hanesi değişimini yanlış yerden başlatmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2022,
@@ -1723,7 +1743,8 @@
   "trap": "Bugünkü yılı bilinmesi gereken bir veri sanıp çözüme başlamamak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30
  },
  {
   "y": 2022,
@@ -1742,7 +1763,8 @@
   "trap": "Kırılma sonrasındaki eğimi iki kişinin toplam hızı sanmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2022,
@@ -1761,7 +1783,8 @@
   "trap": "Ziyaret edilen müzeleri gidilmeyenlerden çıkarmayı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2022,
@@ -1780,7 +1803,8 @@
   "trap": "Artan şekeri kullanılmış saymak ya da oranı başlangıç miktarlarından kurmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 31
  },
  {
   "y": 2022,
@@ -1819,7 +1843,8 @@
   "trap": "Yalnız tek bir duraktaki inen-binen eşitliğine bakmak.",
   "form": "grafik",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2022,
@@ -2238,7 +2263,8 @@
   "trap": "Alevle ısıtma nedeniyle fizikokimyayı seçmek.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 40
  },
  {
   "y": 2022,
@@ -2257,7 +2283,8 @@
   "trap": "Değerlik elektron sayısını periyot numarası sanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -2276,7 +2303,8 @@
   "trap": "Nokta sayılarını doğrudan atom sayısı olarak formüle yazmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -2295,7 +2323,8 @@
   "trap": "Suyun hidrojen bağı nedeniyle en güçlü etkileşime sahip olduğunu sanmak.",
   "form": "deney",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -2314,7 +2343,8 @@
   "trap": "Kütleleri farklı olduğu için aynı orandaki iki bileşiği farklı bileşik saymak.",
   "form": "tablo",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 41
  },
  {
   "y": 2022,
@@ -2333,7 +2363,8 @@
   "trap": "Yüzde değerini doğrudan çözünen hacmi olarak almak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -2352,7 +2383,8 @@
   "trap": "İletkenliği yalnız asitlere ya da yalnız bazlara özgü sanmak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -2371,7 +2403,8 @@
   "trap": "Salgılama ya da enerjiyle madde alımını yalnız hayvan hücresine özgü sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -2390,7 +2423,8 @@
   "trap": "Genin kromozomdan daha büyük yapı olduğunu düşünmek.",
   "form": "sıralama",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -2409,7 +2443,8 @@
   "trap": "Hücre duvarını yalnız bitkilere özgü sanmak.",
   "form": "düz",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 42
  },
  {
   "y": 2022,
@@ -2428,7 +2463,8 @@
   "trap": "Ekvatora dizilmiş her evreyi mitoz metafazı saymak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -2447,7 +2483,8 @@
   "trap": "Oğuldaki X'e bağlı alelin babadan geldiğini düşünmek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  },
  {
   "y": 2022,
@@ -2466,6 +2503,7 @@
   "trap": "Kaynak kullanımında popülasyon büyüklüğünün gözetilmesini gereksiz bir kısıt saymak.",
   "form": "öncül",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 43
  }
 ]
