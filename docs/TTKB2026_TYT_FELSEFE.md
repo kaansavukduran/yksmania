@@ -53,3 +53,7 @@ Sayılar anlatım bölümü / anlatım örneği / kağıt bölümü / kağıt ö
 2023 TYT Sosyal 13, resmî 11–15 Felsefe aralığına göre Ahlak Felsefesi’ne bağlandı. B anahtarı ve özgün numara korundu. Soru bağlantısı 19. fiziksel sayfayı açar. [ÖSYM kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=19)
 
 Deneme planının sesli metni görseldeki Soru, Sav, Giriş, Gelişme ve Sonuç sırasını okur.
+
+## Felsefe Kopya Kağıdı görselleri
+
+Kopernik’le değişen merkez sorusu ve akılcılık, deneycilik ile Kant’ın bilgiye ilişkin yaklaşımları, aynı ders çizimleriyle ilgili kağıt bölümlerinde açılır. 320 px ve büyük arayüzde klavye etkileşimi ve çevrimdışı açılış doğrulandı. [Konu kapsamı](KONU_KAPSAMI.md)

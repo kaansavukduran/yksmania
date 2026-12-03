@@ -58,3 +58,7 @@
 ## İslam ve ibadet · eylem ile niyet kanıtı
 
 TTKB’nin fiziksel ve basılı 55. sayfasındaki 9.3.4, ibadetlerin temel ilkeleri içinde niyet ve ihlası ele alır. Aynı sahil temizliği eylemini anlatan iki özgün örnekten yalnız ikincisi amaç cümlesi içerir. Ders ve Kopya Kağıdı tablosu görülen eylemi, niyet bilgisini ve metinden çıkarımı ayrı sütunlarda gösterir. Çözümlü örnek ile Aion’un niyet hikâyesinde oklarla bağlanan üç kutunun değişimini klavyeyle izlemek mümkün. 320 px çevrimdışı akışta şekil keşfi öğrenme kaydı üretmedi. [TTKB 9.3.4](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=55)
+
+## On yedi Din Kültürü Kopya Kağıdı görseli
+
+İlgili ders bölümlerindeki kavram karşılaştırmaları, zaman çizelgeleri ve haritalar aynı başlıktaki Kopya Kağıdı bölümüne bağlandı. Seçim, adım veya kaydırıcı her modelin kendi verisini değiştirir. 17 bölümde 320 px ve büyük metinle çevrimdışı klavye denetimi yapıldı. Görseli açmak ve incelemek öğrenme kaydı üretmedi. [Konu kapsamı](KONU_KAPSAMI.md)

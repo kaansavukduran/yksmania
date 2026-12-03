@@ -90,3 +90,7 @@ Fiziksel 108–109’daki açıklar, `1.1` eğitim rotası ve `2.3(a)` Sevr hari
 ## Bölge görevi ve dış siyasetin sınırı
 
 0.618.0 adayında Büyük Selçuklu yönetiminin güç paylaşımı, TTKB fiziksel 82’deki 9.6.5(a) ile karşılaştırıldı. 2026 TYT Sosyal Bilimler 2, fiziksel 17 ve basılı 15. sayfada meliklerin bölgesel idaresini, hükümdardan gelen para basma iznini ve dış ilişkilerin bağlı olduğu siyaseti verir. Fiziksel 45’teki cevap E. Derste, ayrı Kopya Kağıdı’nda ve mevcut Talas hikâyesinin ek arşiv sahnesinde üç adım kendi kanıtına bağlandı. [TTKB fiziksel 82](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=82) · [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) · [Öğrenci akışı](../tests/e2e/regional-rule618.spec.ts)
+
+## Altı Tarih Kopya Kağıdı görseli
+
+İnsanlığın İlk Dönemleri, Orta Çağ, İlk Türk Dünyası, İslam Medeniyetinin Doğuşu, Selçuklu yerleşme ve devletleşmesi ve Dünya Gücü Osmanlı kağıtlarında eşleşen ders çizimleri açılır. Öğrenci zaman çizelgesini, sınıflamayı veya olayın hazırlık, gerçekleşme ve sonuç ilişkisini ilgili bölümde klavyeyle inceleyebilir. Altı şekil 320 px ve büyük arayüzde çevrimdışı denendi. [Konu kapsamı](KONU_KAPSAMI.md)

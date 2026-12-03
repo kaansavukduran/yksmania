@@ -1,5 +1,6 @@
 import { curriculumGuideEdits } from "./curriculumGuideEdits";
 import { mathStudySheetFigures } from "./mathStudySheetFigures";
+import { socialStudySheetFigures } from "./socialStudySheetFigures";
 import { theorySupplements } from "./theorySupplements";
 import { tytTurkishStudySheetFigures } from "./tytTurkishStudySheetFigures";
 import type { RecallEntry } from "./guides/types";
@@ -489,7 +490,8 @@ export const builtInCheatSheets = new Map<string, CheatSheet>(
 // Published additions are shown in the reader without changing the original
 // catalog snapshot used by the existing preservation checks.
 const reviewedSheetFigureTitles = new Map<string, string>(
-  [...tytTurkishStudySheetFigures, ...mathStudySheetFigures].map(([topicId, , title]) => [topicId, title]),
+  [...tytTurkishStudySheetFigures, ...mathStudySheetFigures, ...socialStudySheetFigures]
+    .map(([topicId, , title]) => [topicId, title]),
 );
 
 export function studyCheatSheet(topicId: string): CheatSheet | undefined {
