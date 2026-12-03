@@ -158,3 +158,9 @@ MEBİ AYT Fizik Konu Özetleri’nin fiziksel 90. sayfasındaki (basılı 88) ü
 MEBİ AYT Fizik Konu Özetleri fiziksel 91. (basılı 89.) sayfada ağırlığı ihmal edilen çubuğun makara düzenini ve serbest cisim şemasını ayrı gösterir. Sol uçtaki ip aşağı, sağ uçtaki ip yukarı çeker. Eksenin farklı yanlarında uygulandıkları için iki ip kuvvetinin O’ya göre torku aynı yönlüdür. Sağ uçta asılı yük ters yönde tork üretir.
 
 Uygulamada öğrenci makara çiziminden çubuk kuvvetlerine geçebilir. 40 N yükte her ip 30 N çeker ve destek 40 N yukarı iter. Beş yük değeri ders ve Kopya Kağıdı’nda klavyeyle çevrimdışı açıldı. [Tarayıcı denetimi](../tests/e2e/torque-pulley643.spec.ts)
+
+## Yatay çubuğu tutan eğik kuvvet
+
+MEBİ AYT Fizik Konu Özetleri fiziksel 90. (basılı 88.) sayfanın alt düzeni, yatay çubuğun sağ ucundaki eğik kuvveti iki bileşene ayırır. Yatay bileşenin etkime doğrusu O’dan geçer. Düşey bileşen 5d, çubuğun ağırlığı 2d moment koluna sahiptir. Bu yüzden Fᵧ = 2G/5 olur. Destek solda Fₓ’i ve yukarıda G − Fᵧ’yi dengeler.
+
+Uygulamadaki 40 N ağırlıklı örnekte, açı 15° ile 75° arasında değişirken Fᵧ = 16 N ve düşey tepki 24 N kalır. Yatay tepki ve eğik kuvvetin büyüklüğü aynı modelden hesaplanır. Ders ve Kopya Kağıdı’nda beş açı klavyeyle ve çevrimdışı denendi. [Tarayıcı denetimi](../tests/e2e/torque-incline644.spec.ts)
