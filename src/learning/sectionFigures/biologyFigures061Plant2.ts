@@ -6,6 +6,7 @@ import { rootStimuliTitle } from "../plantMovementObservations";
 import { rootStimuliFigure } from "./plantMovementObservationFigures";
 import { tulipThermonastyTitle } from "../nastiObservationEvidence";
 import { tulipThermonastyFigure } from "./nastiObservationFigures";
+import { describeNight, nightComparisonTitle, nightExamples } from "../photoperiodObservationEvidence";
 
 /*
  * AYT Biyoloji · Bitkilerde hareket ve fotoperiyodizm (Forge061). Sürgün,
@@ -180,6 +181,37 @@ const strip = (segs: [number, number, boolean][], y: number, o: { x0?: number; w
   return els;
 };
 
+const floweringNight = mk({
+  h: 345,
+  steps: nightExamples.map(example => example.name),
+  alt: "0 ile 24 saat arasında aydınlık ve karanlık şeridi. Üç adımda 8 saatlik gece, 14 saatlik gece ve 7 ile 6,5 saatlik iki gece parçası gösterilir. Her adımın altında örnek çilek ve hardalın uygun koşulu yazılı.",
+  caption: "Kritik kesintisiz gece süresi modelde 10 saat. Zaman şeridindeki genişlikler gerçek saat oranını gösterir. Çiçeklenme koşulları, ölçülmüş yetiştirme reçetesi değildir.",
+  draw: (_value, step) => {
+    const example = nightExamples[step];
+    const outcome = describeNight(example);
+    const label = (plant: string, suitable: boolean) => `${plant}\n${suitable ? "Uygun" : "Koşul sağlanmadı"}`;
+    return {
+      els: [
+        ...strip(example.segments, 94),
+        R(53, 47, 76, 64, { tone: "warn", fill: "warn" }),
+        T(88, 56, "Aydınlık", "e", { tone: "ink" }),
+        R(306, 47, 329, 64, { tone: "b", fill: "b" }),
+        T(341, 56, "Karanlık", "e", { tone: "ink" }),
+        T(266, 187, "Saat", "c", { tone: "muted" }),
+        ...B(139, 266, label("Çilek", outcome.strawberry), { w: 218, tone: outcome.strawberry ? "a" : "muted" }),
+        ...B(393, 266, label("Hardal", outcome.mustard), { w: 218, tone: outcome.mustard ? "a" : "muted" }),
+      ],
+      readout: [
+        outcome.lengthText,
+        `Karanlık bölümler: ${outcome.darkText} saat.`,
+        outcome.strawberry ? "Modelde çiçeklenme koşulu çilek için sağlanıyor."
+          : outcome.mustard ? "Modelde çiçeklenme koşulu hardal için sağlanıyor."
+            : "Gece süresi kritik değere eşit. Model bu durum için sonuç vermez.",
+      ],
+    };
+  },
+});
+
 const cycle = mk({
   caption:
     "Yirmi dört saatlik döngüyü önce tamamla (bölümdeki aritmetik): gece süresi 24 − gündüz süresidir; 9 saat gündüz 15 saat gece demektir. Işığın şiddeti, spektrumu ve bitkinin yaşı bu hesaptan ayrı verilerdir.",
@@ -308,6 +340,7 @@ export const biologyFigures061Plant2: Record<string, Record<string, FigureDef>> 
     "Uyaranı değiştirerek sınıflamayı sınayabilirsin": classes,
   },
   "bitki-fotoperiyodizm": {
+    [nightComparisonTitle]: floweringNight,
     "Yirmi dört saatlik döngüyü önce tamamla": cycle,
     "Kısa gün örneğini uzun gece koşuluyla kur": critical,
     "Toplam karanlık ile kesintisiz karanlığı ayır": pieces(14, 10),
