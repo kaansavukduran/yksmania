@@ -1,3 +1,4 @@
+import { gasMeasurementTable, pairedThermometerTitle, pistonCompressionExample, pistonCompressionTitle } from "../mebiGasMeasurements";
 import { feltTemperatureExample, feltTemperatureTable, feltTemperatureTitle } from "../mebiFeltTemperature";
 import { closedVaporExample, closedVaporSection } from "../mebiClosedVapor";
 import { boilingExternalPressureExample, boilingExternalPressureTable, boilingExternalPressureTitle, boilingKettleTitle } from "../mebiBoilingPressure";
@@ -502,6 +503,22 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
       }),
       examples: [...guide.examples, boilingExternalPressureExample, feltTemperatureExample],
       source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır. Fiziksel 51, basılı 49. sayfadaki 35 °C örneğinin ölçüm ve indeks değerleri MGM’nin tablosuyla karşılaştırıldı.`,
+    };
+  }
+  if (guide?.id === "gazlar-hal-degisim-plazma") {
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => {
+        if (section.title === pairedThermometerTitle) {
+          return { ...section, table: gasMeasurementTable, figureTitle: pairedThermometerTitle };
+        }
+        if (section.title === pistonCompressionTitle) {
+          return { ...section, figureTitle: pistonCompressionTitle };
+        }
+        return section;
+      }),
+      examples: [...guide.examples, pistonCompressionExample],
+      source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

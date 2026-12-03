@@ -1,3 +1,4 @@
+import { pistonCompressionExample } from "../src/learning/mebiGasMeasurements";
 import { feltTemperatureExample } from "../src/learning/mebiFeltTemperature";
 import { closedVaporExample } from "../src/learning/mebiClosedVapor";
 import { boilingExternalPressureExample } from "../src/learning/mebiBoilingPressure";
@@ -25,6 +26,12 @@ const lessons223 = {
   "kaynama-bagil-nem": [boilSupplement223, boilExamples223],
   "katilar-viskozite": [solidSupplement223, solidExamples223],
   "fiziksel-kimyasal-degisimler": [changeSupplement223, changeExamples223],
+} as const;
+
+const sourceExamplesByGuide = {
+  "buharlasma-buhar-basinci": [waterVaporPressureExample, closedVaporExample],
+  "kaynama-bagil-nem": [boilingExternalPressureExample, feltTemperatureExample],
+  "gazlar-hal-degisim-plazma": [pistonCompressionExample],
 } as const;
 
 // Bağımsız model: dersin değerleri ayrıca yazılır.
@@ -63,10 +70,9 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       expect(shownExamples.slice(0, -2)).toEqual(revised.examples);
       expect(sections.slice(0, -1)).toEqual(revised.sections);
       expect(revised.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      const sourceExamples = id === "buharlasma-buhar-basinci"
-        ? [waterVaporPressureExample, closedVaporExample]
-        : id === "kaynama-bagil-nem" ? [boilingExternalPressureExample, feltTemperatureExample] : [];
-      expect(revised.examples.slice(raw.examples.length)).toEqual(sourceExamples);
+      expect(revised.examples.slice(raw.examples.length)).toEqual(
+        sourceExamplesByGuide[id as keyof typeof sourceExamplesByGuide] ?? [],
+      );
       expect(new Set(revised.sections.map(({ title }) => title))).toEqual(new Set(raw.sections.map(({ title }) => title)));
       expect(theorySupplements[id]!.at(-1 - later.length)).toBe(added);
       // Kopya Kâğıdı: aynı tablo, kısa özet, figür başlığı, örnekler ve uyarılar.

@@ -1,3 +1,5 @@
+import { pairedThermometerTitle, pistonCompressionTitle } from "../mebiGasMeasurements";
+import { mebiGasCompressionFigure, mebiPairedThermometerFigure } from "./mebiGasMeasurementFigures";
 import { feltTemperatureTitle } from "../mebiFeltTemperature";
 import { mebiFeltTemperatureFigure } from "./mebiFeltTemperatureFigure";
 import { closedVaporTitle } from "../mebiClosedVapor";
@@ -627,6 +629,10 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
       [feltTemperatureTitle]: mebiFeltTemperatureFigure,
     },
     "buharlasma-buhar-basinci": { [closedVaporTitle]: mebiClosedVaporFigure },
+    "gazlar-hal-degisim-plazma": {
+      [pistonCompressionTitle]: mebiGasCompressionFigure,
+      [pairedThermometerTitle]: mebiPairedThermometerFigure,
+    },
     "maddenin-halleri": {
       [airDistillationTitle]: mebiAirDistillationFigure,
       [particleStatesTitle]: mebiPhysicalStatesFigure,

@@ -1,8 +1,8 @@
 {
-  "version": "0.531.0",
+  "version": "0.532.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Termometre 35 °C’de sabitken bağıl nemi değiştir. Tablodaki hissedilen sıcaklık indeksini ölçümle karşılaştır.",
-    "en": "Keep the air temperature at 35 °C, change the humidity and compare the measured temperature with the heat index."
+    "tr": "Piston inince aynı gaz taneciklerinin daha küçük hacme nasıl sığdığını izle. Celsius ve Kelvin ölçeklerini birlikte değiştir.",
+    "en": "Compress a sealed gas without removing particles and read the same temperature in Celsius and Kelvin."
   }
 }

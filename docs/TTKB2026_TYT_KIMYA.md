@@ -230,3 +230,9 @@ Altı doygunluk ölçümü, kaynama tablosu, gerçek fotoğraf ve kapalı şişe
 0.531.0 adayı MEBİ fiziksel 51, basılı 49. sayfadaki iki örneği MGM grafiğinin 35 °C satırıyla karşılaştırır. %5 nemde 32 °C, %50 nemde 41 °C indeks değeri görünür. Aynı dört veri hücresi, ölçümün 35 °C’de kaldığı yeni çizime ve semantik tabloya bağlandı. %40’ta 37 °C, %70’te 50 °C de okunabilir.
 
 MGM’nin günlük tahmin yöntemi %40’ın altında indeksi hesaplamaz. Bu yüzden %5 örneği ders tablosundan bir okuma olarak açıklanır. Termometre değeri ve indeks adım adım örnekte ayrılır. [MGM yöntem açıklaması](https://mgm.gov.tr/genel/sss.aspx?s=hissedilensicaklik) · [MGM tablo kaynağı](https://mgm.gov.tr/FILES/genel/sss/199-sicaklik_nem.gif)
+
+## Piston ve çift sıcaklık ölçeği
+
+0.532.0 adayı MEBİ fiziksel 52, basılı 50. sayfadaki 2V → V karşılaştırmasını iki silindirle çizer. Her durumda aynı 12 temsili tanecik bulunur. Sürgü sağdaki gaz hacmini küçültür. Sıcaklık ve madde miktarı sabitken, yarı hacimde tanecik yoğunluğu ve ideal gaz basıncı ilk değerin iki katıdır.
+
+Aynı sayfadaki Celsius ve Kelvin göstergeleri ortak yükseklikte hareket eder. 0 °C, 273,15 K’ye, 100 °C ise 373,15 K’ye karşılık gelir. Dört nicelik tablosu P, V, T ve n’yi aynı görsel bölümde birimleriyle açıklar. Molün tanımı ve basınç birimi dönüşümleri bağımsız kaynaklarla karşılaştırıldı. Ders ve ayrı Kopya Kağıdı 320 pikselde, klavyeyle çevrimdışı sınandı. [BIPM](https://www.bipm.org/en/si-base-units/mole) · [NIST SI](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-5-units-outside-si)
