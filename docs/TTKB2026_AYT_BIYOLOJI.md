@@ -465,3 +465,9 @@ Dış CO₂ artarken açıklığın azalabildiği koşullar gösterilir. Dış h
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 110. sayfası, basılı 230, kaynaktan şeker yükleme, ksilemden su girişi, kalburlu boruda toplu akış, havuzda boşaltma ve suyun dönüşünü gösterir. Beş adımdaki oklar aynı ksilem, floem, arkadaş hücresi, kaynak ve havuz çiziminde izlenir. Su dönüşü çizimdeki örneğe aittir. Canlı bitkide yol ve akış yönü kaynak ile havuzun yerine göre değişir. [Knoblauch ve ark., 2016](https://doi.org/10.7554/eLife.15341)
 
 İki birim kontrolü ve mevcut altı şekil testi geçti. Beş adım iki ders ve ilgili iki Kopya Kağıdı’nda 320 pikselde çevrimdışı açıldı. Basınç etiketleri floem uçlarına bağlandı. Yeni öğrenci kaydı oluşmadı. [Tarayıcı denetimi](../tests/e2e/phloem-pressure690.spec.ts)
+
+## Halka çıkarma deneyi ve karbonun izi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 111. sayfası, basılı 231, halka çıkarılan gövdeyi sağlam bitkiyle karşılaştırır. Üç adımda ksilem sağlamken süren su iletimi, kesilen floem yolu ve kök depoları azalırsa görülebilen geç etkiler ayrı gösterilir. Kaynaktaki gözlem süresi, bitkilerin tümü için ortak bir süre olarak kullanılmaz. [Högberg ve ark., 2001](https://doi.org/10.1038/35081058)
+
+Beş adımda işaretli karbon, yapraktaki CO₂’den organik maddeye, gövde floeminden kök nişastasına kadar izlenir. İki özgün çözümlü örneğin altı adımı, ilgili modelin o adımdaki görüntüsünü açar. Ders ve Kopya Kağıdı’nda iki akış 320 pikselde çevrimdışı doğrulandı. Öğrenci kaydı değişmedi. [Karbonun doku ve bileşikler arasında bölüşülmesi](https://doi.org/10.1071/PP97079) · [Tarayıcı denetimi](../tests/e2e/phloem-observations691.spec.ts)

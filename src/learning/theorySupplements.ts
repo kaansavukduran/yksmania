@@ -20,6 +20,7 @@ import { groundTissueSupplements } from "./groundTissueEvidence";
 import { supportCellSupplements } from "./supportCellEvidence";
 import { xylemFormationSupplements } from "./xylemFormationEvidence";
 import { phloemSupplements } from "./phloemEvidence";
+import { phloemExperimentSupplements } from "./phloemTeachingExperiments";
 import { phloemPressureFigureSupplement, phloemPressureTransportSupplement } from "./phloemPressureStages";
 import { leafEpidermisSupplements } from "./leafEpidermisEvidence";
 import { leafSurfaceSupplements } from "./leafSurfaceObservations";
@@ -377,6 +378,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-fotoperiyodizm": photoperiodObservationSupplements,
   "bitki-madde-tasinmasi": [
     ...radialTransportSupplements, ...mineralFormSupplements, ...xylemCapillarySupplements, transpirationPathSupplement, phloemPressureTransportSupplement,
+    ...phloemExperimentSupplements,
   ],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [

@@ -10,6 +10,8 @@ import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
 import { sieveDevelopmentTitle } from "../phloemEvidence";
 import { pressureFlowTitle } from "../phloemPressureStages";
 import { phloemPressureFigure } from "./phloemPressureFigure";
+import { carbonTracerTitle, girdlingExperimentTitle } from "../phloemTeachingExperiments";
+import { carbonTracerFigure, girdlingExperimentFigure, phloemExperimentExampleFigures } from "./phloemTeachingExperimentFigures";
 import { radialTransportTitle } from "../radialRootTransport";
 import { radialRootTransportFigure } from "./radialRootTransportFigure";
 import { capillaryRiseTitle, rootPressureStepsTitle } from "../xylemCapillaryEvidence";
@@ -390,6 +392,9 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
     [rootPressureStepsTitle]: rootPressureStepsFigure,
     [transpirationPathTitle]: xylemTranspirationFigure,
     [pressureFlowTitle]: phloemPressureFigure,
+    [girdlingExperimentTitle]: girdlingExperimentFigure,
+    [carbonTracerTitle]: carbonTracerFigure,
+    ...phloemExperimentExampleFigures,
     "Çift yönlülüğü ayrı borulara yerleştir": bidir,
   },
   "bitki-kok-anatomisi": {
