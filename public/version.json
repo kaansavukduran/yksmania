@@ -1,8 +1,8 @@
 {
-  "version": "0.596.0",
+  "version": "0.597.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2024 AYT’nin beş matematik sorusunu ilgili derslerden aç. Eş merkezli kartların hangisinin üstten görünmediğini iki çizimden incele.",
-    "en": "Open five 2024 AYT mathematics records from their related lessons. Compare top and side views to see which concentric card is hidden."
+    "tr": "2019 AYT’nin dokuz matematik sorusunu ilgili derslerden aç. Venn bölgelerini ve masadaki koltuk çiftlerini değiştirerek örnekleri çöz.",
+    "en": "Open nine 2019 AYT mathematics records from their related lessons and explore Venn regions and seat pairs."
   }
 }

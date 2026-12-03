@@ -59,6 +59,10 @@ import { priceStandTitle } from "../priceStand";
 import { priceStandFigure } from "./priceStandFigure";
 import { concentricStackTitle } from "../concentricStack";
 import { concentricStackFigure } from "./concentricStackFigure";
+import { primeRegionsTitle } from "../primeRegions";
+import { primeRegionsFigure } from "./primeRegionsFigure";
+import { oppositeSeatsTitle } from "../oppositeSeats";
+import { oppositeSeatsFigure } from "./oppositeSeatsFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -623,7 +627,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-dik-prizmalar-032": { [faceTitle]: faceFigure }, "tyt-geo-silindir-koni-kure-040": { [tankTitle]: tankFigure } },
   { "durgun-elektrik": { [chargeChainTitle]: chargeChainFigure } },
   { "isigin-kirilmasi": { [threeMediaTitle]: threeMediaFigure } },
-  { kumeler: { [lightGridTitle]: lightGridFigure } },
+  { kumeler: { [lightGridTitle]: lightGridFigure, [primeRegionsTitle]: primeRegionsFigure } },
   { "soy-agaclari": { [xLinkedTitle]: xLinkedFigure, [autosomalPedigreeTitle]: autosomalPedigreeFigure } },
   { "basit-harmonik-hareket": { [pendulumSpeedTitle]: pendulumSpeedFigure } },
   { "fotoelektrik-olay": { [photoelectricArrivalTitle]: photoelectricArrivalFigure } },
@@ -669,7 +673,12 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },
-  { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure, [priceStandTitle]: priceStandFigure, [concentricStackTitle]: concentricStackFigure } },
+  { "tyt-mat-permutasyon-kaynak-032": {
+    [parkingOrderTitle]: parkingOrderFigure,
+    [priceStandTitle]: priceStandFigure,
+    [concentricStackTitle]: concentricStackFigure,
+    [oppositeSeatsTitle]: oppositeSeatsFigure,
+  } },
   { "tyt-mat-kombinasyon-kaynak-034": { [balancedPlantChoicesTitle]: balancedPlantChoicesFigure } },
   { "hucre-zarinda-madde-alisverisleri": { [membraneCrossSectionTitle]: membraneCrossSectionFigure } },
   geometryFigures063Sheets,

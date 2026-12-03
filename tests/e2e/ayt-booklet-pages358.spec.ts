@@ -73,12 +73,16 @@ test("AYT temel matematik kayıtları Kümeler dersinde kendi sayfalarıyla aç�
   await page.goto("./#/topic?id=detail-222");
   await expect(page.getByRole("heading", { name: "Kümeler: elemandan Venn hesabına", exact: true, level: 1 })).toBeVisible();
   const ayt = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
-  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+  await expect(ayt.locator(".osym-place")).toHaveCount(4);
+  await ayt.getByRole("button", { name: "Tümünü göster (5)", exact: true }).press("Enter");
+  await expect(ayt.locator(".osym-place")).toHaveCount(5);
   const links = ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" });
   for (const [index, pageUrl] of [
     "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30",
     "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=28",
     "https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=28",
+    "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=26",
+    "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=30",
   ].entries()) {
     await expect(links.nth(index)).toHaveAttribute("href", pageUrl);
   }

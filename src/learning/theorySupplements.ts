@@ -56,6 +56,8 @@ import { triangleCornerFoldSupplement } from "./triangleCornerFold";
 import { parkingOrderSupplement } from "./parkingOrder";
 import { priceStandExample, priceStandTitle } from "./priceStand";
 import { concentricStackExample, concentricStackTitle } from "./concentricStack";
+import { primeRegionsExample, primeRegionsTitle } from "./primeRegions";
+import { oppositeSeatsExample, oppositeSeatsTitle } from "./oppositeSeats";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
@@ -2026,6 +2028,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Görünen kartlar küçükten büyüğe sıralanır. Gizlenecek kart ve hemen üstündeki daha büyük kart seçilince sıra belirlenir.",
     examples: [concentricStackExample],
     appendSection: true,
+  }, {
+    title: oppositeSeatsTitle,
+    figureTitle: oppositeSeatsTitle,
+    paragraphs: [
+      "Koltuk çifti için önce iki kişiyi unut. Aynı sıradaki ardışık koltuklar yan yana, ayrı sıralardaki aynı sütun karşı karşıya sayılır. Bu iki durum aynı çifte uygulanmaz.",
+      "Yasak çiftleri bütün sırasız çiftlerden çıkar. Uygun çiftin iki koltuğuna iki kişi ters sırayla da oturabilir. Son olarak kalan kişileri boş koltuklara sırala.",
+    ],
+    summary: "Bütün koltuk çiftlerinden yan yana ve karşı karşıya çiftleri çıkar. Kalan çiftleri iki kişi ve ardından diğer kişiler için sırala.",
+    examples: [oppositeSeatsExample],
+    appendSection: true,
   }],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
@@ -2809,7 +2821,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, digitSetsSupplement, lightGridSupplement],
+  }, digitSetsSupplement, lightGridSupplement, {
+    title: primeRegionsTitle,
+    figureTitle: primeRegionsTitle,
+    paragraphs: [
+      "Bir sayının asal sayıya bölümünden kalan sıfırsa o asalın katları kümesine girer. Venn şemasında her çember ayrı bir üyelik koşulu gösterir.",
+      "İki kümenin kesişimi, üçüncü kümeye de giren sayıları içerebilir. Üçüncü kümeyi farkla çıkarırsan şeklin yalnız o iki çemberde kalan parçasını alırsın.",
+    ],
+    summary: "Kesişimde iki bölünebilme koşulu birlikte sağlanır. Fark varsa çıkarılan kümenin çemberi dışında kal.",
+    examples: [primeRegionsExample],
+    appendSection: true,
+  }],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",

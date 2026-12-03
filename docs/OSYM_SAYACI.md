@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.596.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.597.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 68 | 22 | 171 |
+| AYT Matematik | 273 | 183 | 77 | 13 | 180 |
 | AYT Geometri | 87 | 44 | 43 | 0 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.697** | **114** | **34** | **835** |
+| **Toplam** | **1.845** | **1.697** | **123** | **25** | **844** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -458,3 +458,14 @@ Fiziksel 26–28 ile Matematik anahtarının bulunduğu fiziksel 50 karşılaşt
 | 14–16 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=29) / 27 | C, B, E | Permütasyon, olasılık ve binom |
 
 14. soruda üstten görünmeyen tam bir kart aranır. On farklı kartta küçük ve büyük yarıçap çiftini seçmenin 45 yolu vardır. Seçilen küçük kart büyük olanın hemen altına gelir. Görünen diğer kartlar küçükten büyüğe sıralanır. Uygulamadaki beş kartlı özgün model aynı sırayı yandan, görünen halkaları üstten gösterir. [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)
+
+### 2019 AYT ortak matematik · Venn bölgeleri ve koltuklar
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 2–4 | [26](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=26) / 24 | E, D, E | Temel Kavramlar, sayı basamakları, bölünebilme, kümeler ve asal sayılar |
+| 5–6 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=27) / 25 | A, B | Sayı basamakları ve mantık |
+| 11 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=28) / 26 | B | Mutlak değer |
+| 18–20 | [30](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=30) / 28 | E, B, A | Kümeler, permütasyon ve olasılık |
+
+4. soruda ortak asal 5, diğer asallar 7 ve 11. İki farklı asal çifti üçüncü kümenin dışındaki iki ayrı bölgede görünür. Özgün Venn çiziminde farklı asallar ve sayılar üzerinde her bölünebilme koşulu ayrı denetlenir. 19. soruda altı koltukta 15 sırasız çiftin 4’ü yan yana, 3’ü karşı karşıyadır. Kalan 8 çiftten 8 × 2 × 4! = 384 düzen çıkar. Etkileşimli masada sıra başına koltuk ve çift türü değiştirilebilir. [Kümeler](https://kaansavukduran.github.io/yksmania/#/lesson?id=kumeler) · [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49)

@@ -35,7 +35,9 @@
   "trap": "Çıkarılan sayıları toplamdan yalnız bir kez düşüp toplamlarını 24 bulmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-194"]
  },
  {
   "y": 2019,
@@ -54,7 +56,9 @@
   "trap": "Rakamların farklı olma koşulunu unutup C için ilk uyan değeri seçmek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-200", "detail-199"]
  },
  {
   "y": 2019,
@@ -73,7 +77,9 @@
   "trap": "Ortak çarpanı 5 yerine 2 seçmek ya da boyalı bölgede üçüncü kümenin dışlandığını gözden kaçırmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 26,
+  "sharedTytTopics": ["detail-222", "detail-197"]
  },
  {
   "y": 2019,
@@ -92,7 +98,9 @@
   "trap": "Periyodu 2 sanıp 75 tek olduğu için yalnız ilk adım sonucunu yazmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27,
+  "sharedTytTopics": ["detail-199"]
  },
  {
   "y": 2019,
@@ -111,7 +119,9 @@
   "trap": "Veya'nın değilini alırken De Morgan kuralını uygulamayıp q ya da r'yi doğru bırakmak.",
   "form": "öncül",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 27,
+  "sharedTytTopics": ["detail-224"]
  },
  {
   "y": 2019,
@@ -206,7 +216,9 @@
   "trap": "a'yı pozitif varsayıp b ile c'nin eşit çıktığı durumu fark etmemek.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 28,
+  "sharedTytTopics": ["detail-205"]
  },
  {
   "y": 2019,
@@ -339,7 +351,9 @@
   "trap": "Hiçbir kümede olmayan rakamları dışlamak ya da boş küme yasağını unutmak.",
   "form": "düz",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "physicalPage": 30,
+  "sharedTytTopics": ["detail-222"]
  },
  {
   "y": 2019,
@@ -358,7 +372,9 @@
   "trap": "Karşı karşıya olan çiftleri ya da kişilerin yer değiştirmesini saymamak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30,
+  "sharedTytTopics": ["topic-tyt-mat-permutasyon-kaynak-032"]
  },
  {
   "y": 2019,
@@ -377,7 +393,9 @@
   "trap": "Kartı geri konmuş sayıp olasılıkları 3/4 ve 1/4 ile sabit tutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 30,
+  "sharedTytTopics": ["topic-tyt-mat-olasilik-kaynak-036"]
  },
  {
   "y": 2019,
