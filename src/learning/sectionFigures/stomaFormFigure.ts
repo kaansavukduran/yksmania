@@ -18,29 +18,42 @@ function label(x: number, y: number, xLabel: number, yLabel: number, text: strin
   ];
 }
 
+export function guardCellPair(opening: number, highlightWalls: boolean): El[] {
+  const relaxedOutside = [xMid, 142, 123, 117, 126, 146, xMid];
+  const shift = (x: number, relaxedX: number) => relaxedX + (x - relaxedX) * opening;
+  const innerWall = inner.map(([x, y]): [number, number] => [shift(x, xMid), y]);
+  const outerWall = outer.map(([x, y], index): [number, number] => [shift(x, relaxedOutside[index]), y]);
+  const organelle = ([x, y]: [number, number]): [number, number] => [shift(x, Math.min(158, x + 43)), y];
+  const vacuoleShape = vacuum.map(organelle).map(([x, y]): [number, number] =>
+    [x, 161 + (y - 161) * (0.84 + 0.16 * opening)],
+  );
+  const els: El[] = [
+    S([[36, 45], [88, 30], [128, 51], [96, 77], [66, 115], [37, 113], [23, 78]], { tone: "muted", fill: "muted" }),
+    S([[220, 40], [267, 35], [298, 52], [303, 100], [268, 111], [228, 76]], { tone: "muted", fill: "muted" }),
+    S([[27, 218], [64, 209], [84, 239], [110, 252], [96, 285], [48, 291], [22, 266]], { tone: "muted", fill: "muted" }),
+    S([[241, 251], [265, 216], [293, 216], [308, 250], [287, 282], [247, 283]], { tone: "muted", fill: "muted" }),
+  ];
+  for (const direction of [1, -1] as const) {
+    els.push(S(mirror([...outerWall, ...innerWall.slice(1, -1)], direction), { tone: "a", fill: "a" }));
+    els.push(S(mirror(innerWall, direction), { tone: highlightWalls ? "warn" : "a", bold: true, open: true }));
+    els.push(S(mirror(outerWall, direction), { tone: highlightWalls ? "ink" : "a", thin: true, open: true }));
+    els.push(S(mirror(vacuoleShape, direction), { tone: "b", fill: "b" }));
+    const [cx, cy] = mirror([organelle([126, 180])], direction)[0];
+    els.push(C(cx, cy, 7, { tone: "ink", fill: "muted" }));
+    for (const [x, y] of mirror(([[110, 95], [77, 153], [104, 221], [143, 114], [142, 208]] as [number, number][]).map(organelle), direction)) {
+      els.push(C(x, y, 4, { tone: "c", fill: "c" }));
+    }
+  }
+  return els;
+}
+
 export const guardCellDetailFigure = mk({
-  caption: "Açık bir stomayı üç adımda incele. Gözenek, hücreleri çevreleyen çeper ve hücre içi yapılar büyütülerek çizilmiştir.",
+  caption: "Açık stomanın şeması. Gözenek, çeper ve hücre içi yapılar üç adımda gösterilir.",
   alt: "İki böbrek biçimli bekçi hücresinin arasında açık gözenek. Çizimde çevredeki epidermis hücreleri, gözenek yanındaki kalın çeper, dıştaki ince çeper, çekirdek, koful ve kloroplastlar ayrı adımlarda işaretleniyor.",
   h: 345,
   steps: guardCellDetailSteps.map(({ title }) => title),
   draw: (_v, step) => {
-    const els: El[] = [
-      S([[36, 45], [88, 30], [128, 51], [96, 77], [66, 115], [37, 113], [23, 78]], { tone: "muted", fill: "muted" }),
-      S([[220, 40], [267, 35], [298, 52], [303, 100], [268, 111], [228, 76]], { tone: "muted", fill: "muted" }),
-      S([[27, 218], [64, 209], [84, 239], [110, 252], [96, 285], [48, 291], [22, 266]], { tone: "muted", fill: "muted" }),
-      S([[241, 251], [265, 216], [293, 216], [308, 250], [287, 282], [247, 283]], { tone: "muted", fill: "muted" }),
-    ];
-    for (const direction of [1, -1] as const) {
-      els.push(S(mirror([...outer, ...inner.slice(1, -1)], direction), { tone: "a", fill: "a" }));
-      els.push(S(mirror(inner, direction), { tone: step === 1 ? "warn" : "a", bold: true, open: true }));
-      els.push(S(mirror(outer, direction), { tone: step === 1 ? "ink" : "a", thin: true, open: true }));
-      els.push(S(mirror(vacuum, direction), { tone: "b", fill: "b" }));
-      const [cx, cy] = mirror([[126, 180]], direction)[0];
-      els.push(C(cx, cy, 7, { tone: "ink", fill: "muted" }));
-      for (const [x, y] of mirror([[110, 95], [77, 153], [104, 221], [143, 114], [142, 208]], direction)) {
-        els.push(C(x, y, 4, { tone: "c", fill: "c" }));
-      }
-    }
+    const els = guardCellPair(1, step === 1);
     if (step === 0) {
       els.push(...label(270, 53, 327, 54, "Epidermis"));
       els.push(...label(233, 142, 327, 134, "Bekçi hücresi", "a"));
