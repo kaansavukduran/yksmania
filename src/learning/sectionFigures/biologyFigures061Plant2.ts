@@ -4,6 +4,8 @@ import { tr } from "./biologyFigures061Kit";
 import { lightSetupsTitle, lightTreatments, rootGravityTitle, wentSetupsTitle, wentTreatments } from "../coleoptileEvidence";
 import { rootStimuliTitle } from "../plantMovementObservations";
 import { rootStimuliFigure } from "./plantMovementObservationFigures";
+import { tulipThermonastyTitle } from "../nastiObservationEvidence";
+import { tulipThermonastyFigure } from "./nastiObservationFigures";
 
 /*
  * AYT Biyoloji · Bitkilerde hareket ve fotoperiyodizm (Forge061). Sürgün,
@@ -301,6 +303,7 @@ export const biologyFigures061Plant2: Record<string, Record<string, FigureDef>> 
     [wentSetupsTitle]: agar,
     [rootGravityTitle]: gravity,
     [rootStimuliTitle]: rootStimuliFigure,
+    [tulipThermonastyTitle]: tulipThermonastyFigure,
     [lightSetupsTitle]: setups,
     "Uyaranı değiştirerek sınıflamayı sınayabilirsin": classes,
   },
