@@ -3,6 +3,8 @@ import { A, B, C, L, R, S, T, chain, lead, mk, table, tableFig } from "./biology
 import { flowerAnatomyTitle } from "../flowerAntherEvidence";
 import { flowerDistributionTitle } from "../flowerDistribution";
 import { flowerDistributionFigure } from "./flowerDistributionFigure";
+import { embryoDevelopmentTitle, pollenDevelopmentTitle } from "../gametophyteDevelopment";
+import { embryoDevelopmentFigure, pollenDevelopmentFigure } from "./gametophyteDevelopmentFigures";
 import { bars } from "./biologyFigures061Kit";
 
 /*
@@ -279,6 +281,8 @@ export const biologyFigures061Flower: Record<string, Record<string, FigureDef>> 
   "cicek-yapisi-ureme": {
     [flowerAnatomyTitle]: anatomy,
     [flowerDistributionTitle]: flowerDistributionFigure,
+    [embryoDevelopmentTitle]: embryoDevelopmentFigure,
+    [pollenDevelopmentTitle]: pollenDevelopmentFigure,
     "Tamlık dört organ takımının varlığıdır": complete,
     "Bir mikrospor ana hücresi dört ürüne ayrılır": micro,
     "Sitokinez olmadan mitoz çekirdek sayısını artırır": nuclei,
