@@ -1,8 +1,8 @@
 {
-  "version": "0.642.0",
+  "version": "0.643.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Paralel levhalarda üretecin etkisini, elektrik alanı sıfırken ağırlığı ve taneciğin levhaya ilk temasını keşfet. İpe bağlı boncuk örneği, etkileşimli çizimler ve çözümler ders anlatımında ve Kopya Kağıdı’nda birlikte açılır.",
-    "en": "Explore plate separation, weight at zero electric field, the first boundary reached by a particle, and string tension. The lesson and study sheet use the same diagrams."
+    "tr": "Tork ve Denge dersinde eğik çubuğun menteşe tepkilerini ve iki sabit makaralı düzeneğin momentlerini çizimle incele. İki çözümlü örnek Kopya Kağıdı’nda da açılır.",
+    "en": "Explore hinge forces and the two-pulley torque balance with worked examples and shared diagrams in the lesson and study sheet."
   }
 }

@@ -267,7 +267,7 @@ AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;pankreasin-iki-sevk-etiketi;5;2;0;1;0;0;0
 AYT;Biyoloji;Dolaşım Sistemi Kalp;detail-311;dolasim-kalp;267;10;4;10;4;2;4;kalbin-tek-seri-bileti;4;4;0;1;0;0;0
 AYT;Biyoloji;Dolaşım Sistemi Damarlar ve Starling;detail-312;dolasim-damarlar-starling;268;10;4;10;4;1;3;damar-tabelasinin-oksijen-hatasi;4;3;0;1;0;0;0
-AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;10;4;10;4;2;4;kapi-kolunun-bos-uzantisi;4;4;0;1;0;0;0
+AYT;Fizik;Tork ve denge;detail-371;tork-denge;269;12;6;12;6;2;4;kapi-kolunun-bos-uzantisi;6;6;2;3;2;0;0
 AYT;Kimya;Kinetik teori, ideal gaz denklemi, yoğunluk;detail-415;ayt-kinetik-yogunluk;270;12;4;12;4;1;7;gaz-terazisinin-ayni-hacmi;3;3;0;1;0;0;0
 AYT;Kimya;Kısmi basınç/gaz karışımları/gazların su üstünde toplanması;detail-416;ayt-kismi-basinci-suustu;271;12;4;12;4;1;6;islak-gaz-fisinin-su-payi;3;3;0;1;0;0;0
 AYT;Kimya;Gerçek gaz / ideal gaz / faz diyagramı / kritik sıcaklık;detail-417;ayt-gercek-gaz-faz;272;12;4;12;4;1;4;faz-haritasinin-biten-yolu;4;4;0;1;0;0;0

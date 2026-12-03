@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.643 adayı
+
+- MEBİ AYT Fizik’in fiziksel 90 ve 91. sayfalarından eğik çubuğun menteşesi ile iki sabit makaralı düzenek çizildi. Denge koşulları, değiştirilebilir kuvvetler ve iki çözümlü örnek ders ile Kopya Kağıdı’nda açılıyor. Yardım kaydı onaylanana kadar çözüm paneli kapalı kalır. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md) · [Klavye regresyonu](../tests/e2e/buoyancy-overflow-weight.spec.ts)
+
 ## 3 Aralık 2026 · 0.640–0.642 adayları
 
 - MEBİ AYT Fizik’in fiziksel 112–114. sayfaları metin ve görüntüyle karşılaştırıldı. Bağlı ve ayrılmış levha, yatay alanda ip gerilmesi, sıfır alan ve iki levhayla ilk temas ayrı çizimlerde açılıyor. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md)
