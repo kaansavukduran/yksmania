@@ -1,8 +1,8 @@
 {
-  "version": "0.681.0",
+  "version": "0.687.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bitki hareketlerini deney adımlarıyla incele. Koleoptil düzeneklerini karşılaştır, lalenin sıcaklık yanıtını ve küstüm otunun kapanmasını gör.",
-    "en": "Explore plant movement through experimental steps. Compare coleoptile setups and see how tulips respond to temperature and sensitive plants fold after touch."
+    "tr": "Çilek ve hardalın gece uzunluğunu karşılaştır. Suyun kökten yaprağa yolunu, üç cam boruda kılcallığı ve stomayı gerçek mikroskop görüntülerinden incele.",
+    "en": "Compare night length for strawberry and mustard. Follow water from roots to leaves, explore capillary rise in three glass tubes, and examine stomata in actual micrographs."
   }
 }

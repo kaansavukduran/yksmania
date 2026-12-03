@@ -281,3 +281,7 @@ Derinleştirme 0.216.0 TYT Tarih son yedi ders (`depth235.ts`), TYT Felsefe son 
 0.217.0 Absürd Akademi’nin üç pilotunu ve eski hikâye yedeği arşivini yayımladı. Bölümler canlı Pages adresinde çevrimdışı tamamlandı ve klasik öğrenme alanları korundu. İlk GitHub denemesi Playwright bağımlılıklarının runner’da kurulamaması yüzünden durdu. Aynı SHA’nın ikinci CI denemesi ve otomatik Pages kabulü geçti. İçerik ve kayıt ayrıntıları [ACADEMY](ACADEMY.md) içinde. [PR 39](https://github.com/kaansavukduran/yksmania/pull/39) · [Main CI](https://github.com/kaansavukduran/yksmania/actions/runs/46361976976) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46370150004)
 
 30 Kasım 2026 · 0.218.0 GitHub Pages canlı. Main `a55ee4a0986fd2f0545a21a5e01fc4f80acfaada`. CI ve Pages başarılı. Üç yeni Temel İnşa görevi canlı adreste çevrimdışı çalıştı, öğrenci kayıtları korundu. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/46372369443) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46377963885)
+
+## 0.687.0 adayı · Aralık 2026
+
+MEBİ AYT Biyoloji Bölüm 2 fiziksel 102–107 kapsamı ders ve Kopya Kağıdı’nda birleştirildi. Gece uzunluğu, kökte su ve mineral alımı, mikoriza ile nodül, kılcallık, yapraktan köke açıklama sırası ve stoma gözlemi gerçek öğrenci ekranında doğrulandı. 0.664.0 tarayıcı denetiminin iki düzeltmesi bu adayın geçmişinde bulunur. Üretim kanıtı her yayın hedefinden ayrıca alınır. [Kaynak ve denetimler](../docs/TTKB2026_AYT_BIYOLOJI.md)
