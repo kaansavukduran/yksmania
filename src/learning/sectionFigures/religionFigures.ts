@@ -1,3 +1,4 @@
+import { interpretationCausesFigure, interpretationCausesTitle } from "../interpretationCauses";
 import { interpretationBranchesFigure, interpretationBranchesTitle } from "../islamicInterpretationBranches";
 import { poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 
@@ -67,5 +68,6 @@ export const religionFigures: Record<string, Record<string, FigureDef>> = {
   "islam-dusuncesinde-mezhepler": {
     "Birden çok etiket çelişki olmak zorunda değil": madhhabMap,
     [interpretationBranchesTitle]: interpretationBranchesFigure,
+    [interpretationCausesTitle]: interpretationCausesFigure,
   },
 };

@@ -35,6 +35,8 @@ export const academyTytReligionCulture = [
     scene: [
       { speaker: "Çekmececi", text: "Bir kartta iki etiket görünce birini sildim. Her kart tek çekmeceye girer." },
       { speaker: "Aion", text: "İki etiket aynı soruya mı cevap veriyor? İnançla uygulamayı ayrı kontrol et." },
+      { speaker: "Çekmececi", text: "Bir kartta şehir adı yazıyor. Coğrafya çekmecesine atıyorum." },
+      { speaker: "Aion", text: "İklim veya yer şekli uygulamayı nasıl etkilemiş? Önce kartta o bağlantıyı ara." },
     ],
     method: "DKAB dersinde itikadi yorumlar inanç konularına, amelî-fıkhi yorumlar uygulama ve davranış hükümlerine odaklanır. Bazı tarihî sınıflamalarda itikadi ve siyasi yorumlar aynı başlıkta anılır. Bir ekolü anlamak için hangi soruna nasıl yaklaştığına bakılır.",
     activity: { figureTitle: "Birden çok etiket çelişki olmak zorunda değil", instructions: "İleri ile inanç ve fıkıh dallarını aç. İki etiketin aynı kişide hangi farklı konuları anlatabildiğini incele." },

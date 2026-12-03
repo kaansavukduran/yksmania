@@ -1,3 +1,7 @@
+import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
+import { fullPredicateSupplement } from "./sentencePredicateEvidence";
+import { regionalRuleSupplement } from "./regionalRuleEvidence";
+import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
 import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
 import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
@@ -297,11 +301,42 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-protein-sentezi": [{
+    title: "RNA polimerazın yönlü çalışması",
+    figureTitle: "RNA polimerazın yönlü çalışması",
+    paragraphs: [],
+    examples: [{
+      title: "Açılan DNA bölgesini takip et",
+      prompt: "RNA polimeraz kısa bir DNA bölgesinde sağa ilerliyor ve yeni bir RNA oluşturuyor. DNA’nın hangi ipliği 3′→5′ izleniyor? Yeni RNA’nın hangi ucuna nükleotit eklenir?",
+      strategy: "Önce DNA ipliklerinin uçlarını bul. Sonra yeni zincirde eklemenin olduğu ucu izle.",
+      steps: [
+        {
+          label: "Açılan bölge",
+          explanation: "İki DNA ipliği enzimin çalıştığı kısa bölgede ayrılır. Enzim geçtikten sonra iki iplik yeniden eşleşir.",
+          figureTitle: "RNA polimerazın yönlü çalışması",
+        },
+        {
+          label: "Ürünün yönü",
+          explanation: "Alttaki kalıp iplik solda 3′, sağda 5′ uç taşır. Enzim bu kalıbı sağa doğru okur. Yeni RNA’nın sağdaki 3′ ucuna ekleme yapar.",
+          figureTitle: "RNA polimerazın yönlü çalışması",
+        },
+      ],
+      answer: "Alttaki kalıp 3′→5′ okunur. Yeni RNA 5′→3′ uzar.",
+      check: "Şekilde açılan bölüm ilerlerken RNA’nın sol 5′ ucu kalır, sağdaki 3′ ucu büyür.",
+      pitfall: "Kalıbın okunma yönüyle ürünün yazılma yönünü aynı sanmak.",
+    }],
+  }],
+  "turklerin-islamiyeti-kabulu": [regionalRuleSupplement],
   "islam-dusuncesinde-mezhepler": [{
     title: "İmamiye ve Zeydiye",
     figureTitle: interpretationBranchesTitle,
     paragraphs: [],
     workedStep: { title: interpretationBranchesExample, index: 1 },
+  }, {
+    title: "Yorum nedenleri birlikte çalışabilir",
+    figureTitle: interpretationCausesTitle,
+    paragraphs: [],
+    workedStep: { title: interpretationCausesExample, index: 1 },
   }],
   "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
   "tyt-mat-uslu-sayilar-kaynak-039": [...powersSourceSupplements, {
@@ -960,7 +995,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oilHandlingExample],
   }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
+  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
+  "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
   ...depth230Supplements,

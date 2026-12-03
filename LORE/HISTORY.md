@@ -2,6 +2,20 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+
+## 3 Aralık 2026 · 0.616–0.625 adayları
+
+| Aday | İçerik ve kabul |
+| --- | --- |
+| 0.616 | 7.064 birim kontrolü, 14 tarayıcı akışı. Yerel Pages yolunda 118 çevrimdışı akış ve 535 hikâye. Gerçek Linux paketinde süreç yeniden başlatma, önceki profil ve çevrimdışı akış geçti. |
+| 0.617–0.618 | Haritada ölçek ve taşkın ayrı modeller. Yorum farklılıklarının altı etkeni ve melikin bölgesel yetkisi ders, Kopya Kağıdı ve hikâye ile doğrulandı. |
+| 0.619 | Ders ve konu kimliği dizinleri. Üç tarayıcı akışında v1 geçişi, yarım çalışma ve çevrimdışı kayıt doğrulandı. |
+| 0.620–0.621 | Tam yüklem ve açık özne karşılaştırıldı. Mevcut dalga sorusunda kök, ipucu ve iki çözüm figürü çevrimdışı açıldı. |
+| 0.622–0.624 | Kasılmada Z ve A bantları, yerel DNA açılması, aynı konuya ilişkin okur ve amaç karşılaştırması. Her pakette öğrenci ekranı doğrulandı. |
+| 0.625 | Tek Ayarlar güncelleme eylemi ve gerçek servis çalışanı değişince yeniden açılış. 20 birim kontrolü ve dokuz tarayıcı akışı, kaydedilmiş not dahil geçti. |
+| 0.626 | Dalga sorusunun üç ve sarkomer sorusunun dört mevcut çözüm adımına görseller bağlandı. Ham eski soru kayıtları ve kaynak dosya özeti korundu. Çalışma planında konu kimliği dizini kullanılır. Yorum nedenleri ve okur karşılaştırması klavyeyle izlenen adımlar kullanır. |
+
+
 ## 3 Aralık 2026 · 0.604–0.615 adayları
 
 - Türevden kök sayımı, Coğrafya’da CBS katmanları ve Ankara–Antalya yağış karşılaştırması, Omurilik ve Nüfus Piramidi soru görselleri çevrimdışı öğrenci akışında denendi. AYT Kimya’da Zn/Pt alıştırmasının kök, ipucu ve iki çözüm görseli açılır. TYT Din Kültürü’nde Şia çatısı ve Caferilik ilişkisi, ders, Kopya Kağıdı ve hikâyede seçilebilir. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [Din Kültürü denetimi](../docs/TTKB2026_TYT_DIN_KULTURU.md)

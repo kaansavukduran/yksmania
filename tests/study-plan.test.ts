@@ -4,6 +4,7 @@ import {
   availableDayCount,
   studyPlan,
   studyTopics,
+  studyTopicById,
   workbookStudyTopics,
   setTopicCompletion,
   completionDate,
@@ -12,10 +13,18 @@ import {
 import { validateState } from "../src/domain/storage";
 import { addDays, isBlocked, xp } from "../src/domain/scheduler";
 import details from "../src/data/detail-topics.json";
-import { lessonById } from "../src/domain/content";
+import { lessonById, lessons } from "../src/domain/content";
 import { parseDateTR, dateTR } from "../src/components/DateInput";
 const today = "2026-11-14";
 describe("ordered YKS deadlines and independent study records", () => {
+  it("returns the original unique lesson and topic objects by their current IDs", () => {
+    expect(new Set(lessons.map(({ id }) => id)).size).toBe(lessons.length);
+    expect(new Set(studyTopics.map(({ id }) => id)).size).toBe(studyTopics.length);
+    for (const lesson of lessons) expect(lessonById(lesson.id)).toBe(lesson);
+    for (const topic of studyTopics) expect(studyTopicById(topic.id)).toBe(topic);
+    expect(lessonById("unknown-lesson")).toBeUndefined();
+    expect(studyTopicById("unknown-topic")).toBeUndefined();
+  });
   it("normalizes the old empty exam preference without changing a custom date or other records", () => {
     const old: any = initialState();
     old.settings.examDate = "";

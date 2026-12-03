@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.616.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.626.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -32,13 +32,13 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 
 | Ders | Konu | Anlatım figürü | Etkileşimli anlatım | Örnek adımında figür | Kağıt bölümünde figür | Kağıt çözümünde figür |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| TYT Türkçe | 33 | 33 | 33 | 1 | 16 | 1 |
+| TYT Türkçe | 33 | 33 | 33 | 3 | 16 | 3 |
 | TYT Matematik | 45 | 45 | 45 | 27 | 42 | 26 |
 | TYT Geometri | 19 | 19 | 19 | 16 | 19 | 16 |
 | TYT Fizik | 24 | 24 | 24 | 14 | 24 | 14 |
 | TYT Kimya | 55 | 55 | 55 | 28 | 55 | 28 |
 | TYT Biyoloji | 36 | 36 | 36 | 9 | 36 | 9 |
-| TYT Tarih | 24 | 24 | 24 | 1 | 17 | 1 |
+| TYT Tarih | 24 | 24 | 24 | 2 | 18 | 2 |
 | TYT Coğrafya | 40 | 40 | 40 | 8 | 14 | 8 |
 | TYT Felsefe | 17 | 17 | 17 | 2 | 15 | 2 |
 | TYT Din | 20 | 20 | 20 | 1 | 2 | 1 |
@@ -46,8 +46,8 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Geometri | 4 | 4 | 4 | 4 | 4 | 4 |
 | AYT Fizik | 46 | 46 | 46 | 8 | 10 | 8 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 13 | 10 |
-| AYT Biyoloji | 75 | 75 | 75 | 9 | 10 | 9 |
-| **Toplam** | 510 | 510 | 510 | 147 | 287 | 146 |
+| AYT Biyoloji | 75 | 75 | 75 | 10 | 11 | 10 |
+| **Toplam** | 510 | 510 | 510 | 151 | 289 | 150 |
 
 ## Soru ekranındaki görseller
 
@@ -58,7 +58,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | TYT Türkçe | 380 | 0 | 0 | 0 | 77 | 0 |
 | TYT Matematik | 913 | 9 | 0 | 9 | 150 | 9 |
 | TYT Geometri | 231 | 12 | 1 | 12 | 99 | 12 |
-| TYT Fizik | 322 | 26 | 2 | 27 | 101 | 27 |
+| TYT Fizik | 322 | 27 | 2 | 28 | 100 | 28 |
 | TYT Kimya | 536 | 4 | 1 | 5 | 142 | 5 |
 | TYT Biyoloji | 515 | 1 | 0 | 1 | 132 | 1 |
 | TYT Tarih | 390 | 0 | 0 | 0 | 65 | 0 |
@@ -69,8 +69,8 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | AYT Geometri | 45 | 6 | 0 | 6 | 19 | 6 |
 | AYT Fizik | 541 | 1 | 0 | 1 | 115 | 1 |
 | AYT Kimya | 680 | 2 | 0 | 2 | 85 | 2 |
-| AYT Biyoloji | 907 | 3 | 0 | 3 | 226 | 3 |
-| **Toplam** | 6674 | 69 | 4 | 71 | 1425 | 71 |
+| AYT Biyoloji | 907 | 4 | 0 | 4 | 225 | 4 |
+| **Toplam** | 6674 | 71 | 4 | 73 | 1423 | 73 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 

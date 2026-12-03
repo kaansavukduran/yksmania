@@ -66,11 +66,15 @@ function WorkerRegistration({
   onReady: (ready: boolean, apply?: () => void) => void;
   onError: () => void;
 }) {
+  const requestedUpdate = useRef(false);
   const {
     needRefresh: [ready],
     updateServiceWorker,
   } = useRegisterSW({
     onRegisterError: onError,
+    onNeedReload: () => {
+      if (!requestedUpdate.current) window.location.reload();
+    },
     // register() resolves before precaching finishes. If that first install
     // fails, the worker turns redundant without a register error, so report
     // it and let WebUpdates retry on the same page.
@@ -97,10 +101,20 @@ function WorkerRegistration({
   // an effect/setApply/render loop. Production still invokes the latest worker.
   const workerUpdater = useRef(updateServiceWorker);
   workerUpdater.current = updateServiceWorker;
+  useEffect(() => {
+    const reloadAfterUpdate = () => {
+      if (requestedUpdate.current) window.location.reload();
+    };
+    navigator.serviceWorker.addEventListener("controllerchange", reloadAfterUpdate);
+    return () => navigator.serviceWorker.removeEventListener("controllerchange", reloadAfterUpdate);
+  }, []);
   useEffect(
     () =>
       onReady(ready, () => {
-        void workerUpdater.current(true);
+        requestedUpdate.current = true;
+        void workerUpdater.current(true).catch(() => {
+          requestedUpdate.current = false;
+        });
       }),
     [ready, onReady],
   );
@@ -471,7 +485,7 @@ export default function App() {
             </button>
           </div>
         )}
-        {updateReady && (
+        {updateReady && path !== "/settings" && (
           <div className="update-banner">
             <span>{t("updateReady")}</span>
             <button
@@ -485,7 +499,7 @@ export default function App() {
             </button>
             <button
               className="text-button"
-              onClick={() => navigate("/settings")}
+              onClick={() => navigate("/settings?section=updates")}
             >
               {t("updates")}
             </button>
@@ -595,6 +609,7 @@ export default function App() {
           ) : path === "/settings" ? (
             <Settings
               updateReady={updateReady}
+              focusUpdates={new URLSearchParams(route.split("?")[1]).get("section") === "updates"}
               applyUpdate={() => {
                 if (status === "saved") apply();
                 else toast(t("restartPending"));

@@ -1,3 +1,4 @@
+import { paragraphAudienceTitle } from "./paragraphAudienceEvidence";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytParagraphCore = [
@@ -13,6 +14,7 @@ export const academyTytParagraphCore = [
     ],
     method: "Tek başına duran paragrafın girişi konuyu başlatabilir ve sonraki cümleye yer açar. ‘Bu nedenle’ ve ‘buna rağmen’ gibi sözler çoğu zaman önceki bir bilgiyi arar. Bir bağlaç gördüğünde önce bağlandığı öncülü bul.",
     activity: { figureTitle: "Gönderme sözü öncülünü arar", instructions: "İşaretli gönderme sözünü seç ve metinde bağlandığı önceki ifadeyi göster." },
+    relatedActivity: { figureTitle: paragraphAudienceTitle, instructions: "Gemideki kitap takas rafı için iki yazı hazırlandı. Metinleri seçip kimin hangi işi yapacağını söyle." },
     example: { question: "‘Buna rağmen fidanlar büyüdü.’ tek başına neden zayıf giriş olabilir?", steps: ["Buna rağmen bir engeli karşısına alır.", "Engel daha önce açıklanmadığı için okur hangi duruma rağmen olduğunu bilemez."] },
     challenge: {
       title: "İkinci Gemi Açılışı",

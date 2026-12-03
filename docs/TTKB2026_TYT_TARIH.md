@@ -86,3 +86,7 @@ Fiziksel 108–109’daki açıklar, `1.1` eğitim rotası ve `2.3(a)` Sevr hari
 ## Kıbrıs konum şeması
 
 0.346.0, OGM basılı 207 Harita 7.3 ve BM’nin Ocak 2026 haritasındaki dört şehrin göreli konumunu, ateşkes hatlarını ve tampon bölge ilişkisini öğretir. Şemada ateşkes hatları 16 Ağustos 1974 bağlamında açılır. Ölçeksiz çizgi ayrımı ve sabit yer noktaları kullanılır. OGM’deki tam alan katmanları ve dönem fotoğrafları ayrı iş olarak kalır. [OGM Harita 7.3](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite7/files/basic-html/page13.html) · [UNFICYP haritası, fiziksel s.32](https://digitallibrary.un.org/record/4103354/files/A_80_607-EN.pdf#page=32) · [BM tampon bölge kaydı](https://unficyp.unmissions.org/en/about-buffer-zone)
+
+## Bölge görevi ve dış siyasetin sınırı
+
+0.618.0 adayında Büyük Selçuklu yönetiminin güç paylaşımı, TTKB fiziksel 82’deki 9.6.5(a) ile karşılaştırıldı. 2026 TYT Sosyal Bilimler 2, fiziksel 17 ve basılı 15. sayfada meliklerin bölgesel idaresini, hükümdardan gelen para basma iznini ve dış ilişkilerin bağlı olduğu siyaseti verir. Fiziksel 45’teki cevap E. Derste, ayrı Kopya Kağıdı’nda ve mevcut Talas hikâyesinin ek arşiv sahnesinde üç adım kendi kanıtına bağlandı. [TTKB fiziksel 82](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=82) · [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) · [Öğrenci akışı](../tests/e2e/regional-rule618.spec.ts)

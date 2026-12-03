@@ -50,3 +50,7 @@
 ## Şia çatısı ve Caferilik bağı
 
 0.615.0 adayında fiziksel 62. sayfadaki 10.5.4 ve 10.5.5 için “İmamiye ve Zeydiye” ders bölümüne seçilebilir bir ilişki şeması eklendi. İmamiye ve Zeydiye, Şia başlığının altında ayrı seçilir. Kesik bağlantı İmamiye ile Caferilik arasındaki ilişkiyi ve fıkhi ekseni gösterir. Aynı şema Kopya Kağıdı’ndaki “Üst kategori alt ayrımı silmez” örneğinin ilgili adımında ve mevcut İki Eksenli Yorum Çekmecesi hikâyesinde açılır. Üç giriş 320 px, büyük yazı ve çevrimdışı kullanımda sınandı. [TTKB fiziksel 62](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=62) · [Öğrenci akışı](../tests/e2e/interpretation-branches615.spec.ts)
+
+## Yorum farklılığının altı nedeni
+
+0.617.0 adayında 10.5.2’deki insan unsuru, sosyal, kültürel, coğrafi, siyasi ve dinî metinle ilgili nedenler altı özgün örneğe bağlandı. Her seçim koşulu, doğrudan etkisini ve yorum sonucunu ayrı gösterir. Şehir adı tek başına coğrafi açıklama sağlamaz. Çevrenin uygulamayı nasıl etkilediği örnekte ayrıca gösterilir. 2026 TYT Sosyal Bilimler 20’nin fiziksel sayfası 23, basılı sayfası 21 ve fiziksel 45’teki anahtarı D. Model derste ve ayrı Kopya Kağıdı’nın çözümünde çevrimdışı doğrulandı. [TTKB fiziksel 62](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=62) · [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=23) · [Öğrenci akışı](../tests/e2e/interpretation-causes617.spec.ts)

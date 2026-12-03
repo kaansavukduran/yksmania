@@ -1,3 +1,4 @@
+import { fullPredicateFigure, fullPredicateTitle } from "../sentencePredicateEvidence";
 import { poly, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -59,5 +60,8 @@ const ogeler: FigureDef = {
 };
 
 export const turkishFiguresSentence: Record<string, Record<string, FigureDef>> = {
-  "cumlenin-ogeleri": { "Merkez önce: tam yüklemi bul": ogeler },
+  "cumlenin-ogeleri": {
+    "Merkez önce: tam yüklemi bul": ogeler,
+    [fullPredicateTitle]: fullPredicateFigure,
+  },
 };

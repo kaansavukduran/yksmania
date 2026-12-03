@@ -1,3 +1,4 @@
+import { fullPredicateTitle } from "./sentencePredicateEvidence";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytTurkishSentences = [
@@ -109,6 +110,7 @@ export const academyTytTurkishSentences = [
     ],
     method: "Önce cümledeki yargıyı taşıyan tam yüklemi belirle. Yükleme kim, ne, nereyi, nerede, ne zaman gibi uygun sorular sor. Bir tamlama tek ögeyse içindeki sözcükleri öge diye ayırma.",
     activity: { figureTitle: "Merkez önce: tam yüklemi bul", instructions: "Yüklemi ve ona sorulan soruyu seç. Yanıtın tam öbeğini vurgula." },
+    relatedActivity: { figureTitle: fullPredicateTitle, instructions: "Vincin önündeki iki cümleyi karşılaştır. İkinci fişte ayrı bir özne var. Yüklemin sınırı aynı kalıyor mu?" },
     example: { question: "‘Sarı defteri eline aldı.’ cümlesinde belirtili nesne ne?", steps: ["Yüklem aldı. ‘Neyi aldı?’ diye sor.", "Sarı defteri bir bütündür ve belirtili nesne görevindedir."] },
     challenge: {
       title: "İkinci Yük Fişi",
