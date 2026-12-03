@@ -402,3 +402,9 @@ Beş meslek şemasında eczacı, kimyager, kimya öğretmeni, kimya mühendisi v
 0.559.0 adayı MEBİ fiziksel 16, basılı 14. sayfadaki saf madde ve karışım ağacını dört seçilebilir örneğe bağlar. O₂, NaCl, tuzlu su ve su-yağ örneklerinin her biri için izlenen dal ile sınıflandırmanın nedeni birlikte görünür. Saf su örneğinde atom sayısı oranı 2:1, yaklaşık hidrojen ve oksijen kütlelerinin oranı 1:8 olarak adım adım hesaplanır. Moleküler bileşik ve iyonik örgü ayrımı tabloda korunur.
 
 Fiziksel 17, basılı 15. sayfadaki altın işaretleri Güneş, noktalı çember ve çember içindeki G olarak sırayla çizilir. Güncel Au ayrı adımda gösterilir. Dalton’un 1808 tarihli dördüncü levhasındaki G işareti görüldü. Harf Etiketinin Kapısı hikâyesi güncel sembole bağlanır. İki şema, tablolar, klavye ve çevrimdışı akış 320 pikselde sınandı. [Dalton’un dördüncü levhası, Science History Institute](https://digital.sciencehistory.org/works/0c483k09s/viewer/zw12z592q) · [Berzelius’un gösterim önerisi](https://webserver.lemoyne.edu/~giunta/berzelius.html)
+
+## Laboratuvarda güvenli çalışma sırası
+
+0.560.0 adayı MEBİ fiziksel 18, basılı 16. sayfadaki güvenli çalışma tablosunu hazırlık, çalışma, beklenmedik durum ve deney sonrası olarak dört adımda açar. Okulun yönergesi, koruyucu donanım, etiket, cam alet kontrolü ve atık davranışı ilgili adımda yer alır. Çözümlü örnek, çatlak cam ile kimliği doğrulanmamış maddenin iki ayrı riskini ele alır. [ACS, lise laboratuvar güvenliği](https://institute.acs.org/acs-center/lab-safety/education-training/high-school-labs.html) · [NIOSH, lens ve koruyucu gözlük](https://www.cdc.gov/niosh/publications/numbered/2005-139.html)
+
+Dört adım ders, Kopya Kağıdı ve Etiket Bekçisinin Tehlike İşareti hikâyesinde 320 pikselde, klavyeyle ve çevrimdışı açıldı. Çalışma kaydı değişmedi. Fiziksel 19–20. sayfalardaki işaret biçimleri ve tehlike sınıfları sonraki aktarımda ele alınır.

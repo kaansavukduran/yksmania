@@ -17,6 +17,8 @@ import { table } from "./biologyFigures059TytKit";
 import { nf } from "./physicsFigures058Kit";
 import { boardFig, stepsFig } from "./historyFigures059Kit";
 import { flowPickFig, pickRows } from "./historyFigures061TytKit";
+import { labSafetyStagesTitle } from "../schoolLabSafety";
+import { labSafetyStagesFigure } from "./schoolLabSafetyFigure";
 
 /*
  * TYT Kimya · Kimyada güvenlik, su ve hayat, doğa ve kimya, fiziksel ve
@@ -365,6 +367,7 @@ const identity = boardFig(
 
 export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>> = {
   "kimya-guvenlik": {
+    [labSafetyStagesTitle]: labSafetyStagesFigure,
     "Tehlike ve risk aynı bilgi değildir": risk,
     "Yanıcı ile oksitleyici farklıdır": flammable,
     "Diğer işaretleri etkileriyle ayır": otherSigns,

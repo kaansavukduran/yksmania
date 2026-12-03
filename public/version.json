@@ -1,8 +1,8 @@
 {
-  "version": "0.559.0",
+  "version": "0.560.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Saf madde ve karışımı dört örnekte karşılaştır. Altının tarihsel sembollerini izle ve suda atom sayısıyla kütle oranını ayır.",
-    "en": "Compare pure substances and mixtures in four examples. Trace historical symbols for gold and distinguish atomic counts from mass ratios in water."
+    "tr": "Laboratuvar öncesi hazırlığı, çalışma sırasındaki kontrolleri, beklenmedik durumları ve deney sonrasını dört adımda incele.",
+    "en": "Explore four laboratory safety stages: preparation, checks during work, unexpected incidents and safe cleanup after the activity."
   }
 }

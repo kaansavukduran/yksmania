@@ -221,6 +221,7 @@ import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
 import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTable, industryFieldsTitle, industryWaterExample } from "./industryFields";
 import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMatterTitle, pureWaterMassExample } from "./symbolHistoryAndMatter";
+import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./schoolLabSafety";
 
 interface TheorySupplement {
   title: string;
@@ -1345,6 +1346,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }],
   "kimya-guvenlik": [{
+    title: labSafetyStagesTitle,
+    figureTitle: labSafetyStagesTitle,
+    paragraphs: ["Deneye başlamadan yönergeyi, etiketi ve koruyucu donanımı kontrol et. Çalışma sırasında bir sorunla karşılaşırsan önce işlemi durdurup öğretmene haber ver. Laboratuvarın atık ve acil durum kuralları çalışma başlamadan açıklanır."],
+    summary: "Hazırlan, araç ve etiketi kontrol et, sorun olursa haber ver, atığı ve tezgâhı yönergeye göre toparla.",
+    table: labSafetyStagesTable,
+    examples: [labSafetyExample],
+    appendSection: true,
+  }, {
     title: "İlk ve son büret okumasının farkını al",
     figureTitle: "İlk ve son büret okumasının farkını al",
     paragraphs: [

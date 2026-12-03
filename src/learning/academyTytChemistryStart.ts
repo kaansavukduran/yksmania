@@ -2,6 +2,7 @@ import type { AcademyEpisode } from "./academyEpisodes";
 import { scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { goldSignTitle } from "./symbolHistoryAndMatter";
+import { labSafetyStagesTitle } from "./schoolLabSafety";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const atomCard: FigureDef = {
@@ -106,6 +107,7 @@ export const academyTytChemistryStart = [
     ],
     method: "Tehlike maddenin zarar verme potansiyelidir. Risk, bu zararla hangi koşullarda karşılaşabileceğine bağlıdır. Etiket tehlikeyi tanıtır. Gerçek uygulamada yetişkin gözetimi ve kurumun güvenlik talimatları izlenir.",
     activity: { figureTitle: "Tehlike ve risk aynı bilgi değildir", instructions: "Maruziyet koşulunu değiştir. Maddenin uyarı işaretiyle riskin neden ayrı bilgiler olduğunu açıkla." },
+    relatedActivity: { figureTitle: labSafetyStagesTitle, instructions: "Çatlak bir araç bulursan önce hangi adımı açacağını seç. Güvenlik sırasının başını ve sonunu oku." },
     example: { question: "Etiketli kabı kilitli dolaba almak hangi bilgiyi değiştirir?", steps: ["Maddenin özellikleri aynı kalır.", "Erişim ve maruziyet azaldığı için risk düşebilir."] },
     challenge: {
       title: "Gözetimli Raf",
