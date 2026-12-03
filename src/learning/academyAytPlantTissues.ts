@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { meristemRootPhotoTitle } from "./meristemMicroscopeEvidence";
 
 export const academyAytPlantTissues = [
   {
@@ -21,6 +22,10 @@ export const academyAytPlantTissues = [
     activity: {
       figureTitle: "Damar kambiyumunun iki yanı",
       instructions: "Kambiyumun iki yanında oluşan dokuları izle. Çaptaki artışı uçtan uzamayla karıştırma."
+    },
+    relatedActivity: {
+      figureTitle: meristemRootPhotoTitle,
+      instructions: "Kuklacının gerçek kök kesitinde uçtaki koruyucu şapkayı ve onun gerisindeki küçük hücreleri bul."
     },
     example: {
       question: "Genç bir sürgünün boyunun uzamasına katkı sağlayan uç doku hangisidir?",

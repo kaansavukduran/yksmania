@@ -13,6 +13,7 @@ import { waterBoraneTitle } from "../mebiWaterBoranePolarity";
 import { mebiWaterBoraneFigure } from "./mebiWaterBoraneFigure";
 import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
 import { mebiCleaningPhotos } from "./mebiCleaningPhotos";
+import { meristemMicroscopePhotos } from "./meristemMicroscopePhotos";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
@@ -779,6 +780,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
   ["katilar-viskozite", mebiCrystalPhotos],
   ["sabun-deterjan-temizlik", mebiCleaningPhotos],
+  ["ayt-meristem-doku", meristemMicroscopePhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

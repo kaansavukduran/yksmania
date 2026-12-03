@@ -146,6 +146,12 @@ MEBİ Bölüm 2 fiziksel 74–76 (basılı 194–196) metin ve görüntü olarak
 
 Kas–kan–karaciğer çizimi, laktatın uygun dokularda oksitlenmesiyle karaciğerde glikoz sentezine karbon sağlamasını ayırır. Çözümlü örnek iki laktatın altı karbonunu izler ve glikoz sentezinin enerji gerektirdiğini gösterir. Yerel derleme, 10 odaklı birim kontrolü ve iki Chromium akışı geçti. 320 pikselde ders, ayrı Kopya Kağıdı ve Aion hikâyesinde çevrimdışı erişim, klavye, SVG etiketleri ve öğrenme kaydının korunması sınandı. [Glikoz sentezi](https://www.ncbi.nlm.nih.gov/books/NBK541119/) · [Tarayıcı kabulü](../tests/e2e/fermentation-fates652.spec.ts)
 
+### Kök ve sürgün meristemi mikroskopta
+
+MEBİ Bölüm 2 fiziksel 77–78 (basılı 197–198) metin ve görüntü olarak incelendi. Fiziksel 78’deki iki mikroskop incelemesi için ayrı, lisanslı örnek kesitler kullanıldı. Soğan kökü boyuna kesitinde koruyucu kaliptra ve arkasındaki küçük hücreler incelenir. Süs ısırganı kesitinde fotoğrafın kendi E, F, G ve H işaretleri uç meristemi, yaprak taslaklarını ve koltuk tomurcuğunu gösterir. İki görüntü yalnız boyut ve WebP biçimi açısından uyarlandı. [Soğan kesiti ve CC0 kaydı](https://commons.wikimedia.org/wiki/File:Apical_Meristem_in_Allium_Root_Tip_(23581053848).jpg) · [Sürgün kesiti ve CC BY-SA 4.0 kaydı](https://commons.wikimedia.org/wiki/File:Coleus_stemtip_L.jpg)
+
+İki fotoğraf ders ve ayrı Kopya Kağıdı’nda, kök kesiti ayrıca Aion hikâyesinde açılır. Yerel derleme, sekiz odaklı birim kontrolü ve çevrimdışı Chromium akışı geçti. 320 pikselde görselin gerçek yüklenmesi, klavyeyle büyütme ve kapatma, odağın geri gelmesi, kaynak ve lisans bağlantıları sınandı. Fiziksel 77’deki bütün bitki şeması ile fiziksel 78’deki birincil doku farklılaşma şeması ayrı çalışma maddeleridir. [Meristem](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-meristem-doku) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-342) · [Tarayıcı kabulü](../tests/e2e/meristem-photographs653.spec.ts)
+
 ### Fotosentez sorularında kök, ipucu ve çözüm
 
 0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.
