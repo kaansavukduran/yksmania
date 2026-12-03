@@ -17,7 +17,7 @@ export const leafAttachmentFigure = mk({
           C(152, 140, 6, { tone: "b", fill: "b" }),
           ...lead(313, 99, 354, 127, "aya", "c", true),
           ...lead(183, 137, 223, 158, "sap", "ink", true),
-          ...lead(151, 140, 98, 116, "tomurcuk", "b", true),
+          ...lead(151, 140, 123, 114, "tomurcuk", "b", true),
           ...lead(135, 156, 97, 168, "düğüm", "ink"),
         ],
         readout: ["Dar sapı ayadan gövdeye kadar izle. Yaprak koltuğunda tomurcuk, bağlantıda düğüm bulunur."],
