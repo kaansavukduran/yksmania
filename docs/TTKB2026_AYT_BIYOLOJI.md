@@ -361,3 +361,11 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 94. sayfası, basıl�
 Kaynak tablosundaki 11 özellik seçilebilir tabloda yetişme koşullarıyla birlikte açıklanır. Küçük aya, kalın kütikula veya stomaların farklı saatlerde açılması bazı türlerde gözlenen uyumlardır. Bölümde kök tipinin ve stoma konumunun yalnız ortamdan çıkarılamayacağı da örneklenir.
 
 0.674.0 çalışmasında yedi birim kontrolü geçti. İlk tarayıcı denetimi tablonun satır başlıklarını erişilebilir olarak bildirmediğini gösterdi. Özellik hücreleri satır başlığına bağlandı. Yeniden yapılan denetimde hem ders hem Kopya Kağıdı’nda dört adım, iki fotoğraf ve on bir satırlı tablo 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/leaf-section674.spec.ts)
+
+## Hormon yanıtını bir deneyle ayırmak
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 95. sayfası, basılı 215, bitki hormonlarını ve oksin uygulanan örnekleri gösterir. Uygulamada beş adımlı model, her hormon için bir hedef dokuya ve ölçülen olaya odaklanır. Oksin, giberellin, sitokinin, absisik asit ve etilenin etkileri örnek organ ve koşulla birlikte okunur.
+
+An ve arkadaşlarının Biloxi yaban mersini deneyinde aynı çeşidin su verilen kontrolü ve IBA uygulanan çelikleri karşılaştırılır. Şekil 1a ve 1b ayrı büyütülür. Fotoğraflardaki 2 cm ve 5 mm ölçek çubukları korunur. Köklenen çeliklerin oranı ve çelik başına kök sayısı artmıştır. Ortalama kök uzunluğu için anlamlı fark gösterilememiştir. Bu üç sonuç ayrı ve ekran okuyucuyla ilişkilendirilmiş tablo satırlarında yer alır. [An ve ark., 2020, Şekil 1, CC BY 4.0](https://doi.org/10.1186/s12870-020-02398-0)
+
+0.675.0 çalışmasında iki ilgili birim kontrolü ve bir gerçek tarayıcı akışı geçti. İki fotoğraf, beş model adımı ve üç sonuç satırı, ders ve Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Kullanıcı kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/auxin-experiment675.spec.ts)

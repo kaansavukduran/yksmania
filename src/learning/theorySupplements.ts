@@ -29,6 +29,7 @@ import { stemHabitSupplements } from "./stemHabitEvidence";
 import { stemBudSupplements } from "./stemBudEvidence";
 import { leafOuterSupplements } from "./leafOuterEvidence";
 import { leafSectionSupplements } from "./leafSectionEvidence";
+import { auxinExperimentSupplements } from "./auxinExperimentEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -357,6 +358,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-kok-anatomisi": [...rootTypeSupplements, ...rootCrossSectionSupplements],
   "ayt-govde-yapisi": [...stemHabitSupplements, ...stemBudSupplements],
   "ayt-yaprak-yapisi": [...leafOuterSupplements, ...leafSectionSupplements],
+  "bitki-hormonlari": auxinExperimentSupplements,
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

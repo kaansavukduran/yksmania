@@ -1,5 +1,7 @@
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, PL, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
+import { hormoneExamplesTitle } from "../auxinExperimentEvidence";
+import { hormoneExamplesFigure } from "./hormoneExamplesFigure";
 
 /*
  * AYT Biyoloji · Stoma-nodül-mikoriza ve bitkisel hormonlar (Forge061).
@@ -323,6 +325,7 @@ export const biologyFigures061Plant: Record<string, Record<string, FigureDef>> =
     "Kanıttan ilişki çiz, ölçülmeyeni ekleme": exchange,
   },
   "bitki-hormonlari": {
+    [hormoneExamplesTitle]: hormoneExamplesFigure,
     "Doz–yanıt ilişkisini organla birlikte oku": dose,
     "Apikal baskınlıkta yeri ve uygulamayı izle": apical,
     "Asimetrik oksin dağılımı yönelme oluşturabilir": photo,
