@@ -239,9 +239,15 @@ import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quoti
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
+import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
+import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
+import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
+import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
+import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
+import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
 import { organicCarbonExample, organicCarbonTitle, phaseComparison, phaseComparisonTitle } from "./mebiPhotosynthesisPhases";
 import { matterExchangeExample, matterExchangeTitle, processComparison, processComparisonTitle } from "./mebiPhotosynthesisRespiration";
@@ -345,6 +351,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "İki kesişim için merkezin doğruya dik uzaklığı < yarıçap. Eşitlikte teğetlik oluşur.",
     appendSection: true,
     examples: [originSecantExample],
+  }, {
+    title: historicalEllipseTitle,
+    figureTitle: historicalEllipseTitle,
+    paragraphs: [
+      "Bir elipste her noktanın iki odağa olan uzaklıkları toplamı sabittir. Bu toplam uzun eksenin uzunluğudur. Bir odaktan geçen düşey doğru ile elipsin kesişim noktası verilirse bu uzaklıklar çizimden hesaplanır.",
+      "Düşey uzaklık doğrudan yüksekliktir. Öbür odağa uzaklık için yatayda iki odak aralığını, düşeyde aynı yüksekliği kullan ve Pisagor uygula. Toplamın yarısı uzun yarı eksendir. Odaklar birleşirse iki uzaklık eşit olur ve şekil çembere dönüşür.",
+    ],
+    summary: "Elipsin iki odak uzaklığını topla. Yarı uzun eksen, bu toplamın yarısıdır.",
+    appendSection: true,
+    examples: [historicalEllipseExample],
   }],
   "ayt-belirli-integral": [{
     title: integralBoundsTitle,
@@ -999,6 +1015,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     geometryConsistencySupplement,
     anglePairSourceSupplement,
     ...congruenceSourceRecallSupplements,
+    {
+      title: triangleAreaBandsTitle,
+      figureTitle: triangleAreaBandsTitle,
+      paragraphs: [
+        "Tabana paralel bir kesim, tepede bütün üçgene benzer bir küçük üçgen oluşturur. Küçük üçgenin alan payı, tepesinden kesime kadarki yüksekliğin toplam yüksekliğe oranının karesidir.",
+        "Bir şeridin alanı, iki ardışık kesime kadar biriken alanların farkıdır. Eşit yükseklik adımları aşağıya doğru büyüyen alanlar verir. Eşit alanda kesim yüksekliği, birikimli alan payının kareköküyle bulunur.",
+      ],
+      summary: "Tepeye kadar biriken alanı yükseklik oranının karesiyle hesapla. İki birikimli alanı çıkararak aradaki şeridi bul.",
+      appendSection: true,
+      examples: [triangleAreaBandsExample],
+    },
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,
@@ -1116,6 +1143,37 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: "Işık artışı ve doygunluk platosu",
     paragraphs: [],
     summary: "Önce aynı CO₂ eğrisinde iki ışık değerini karşılaştır. Ardından aynı ışıkta iki CO₂ düzeyine bak. Temsilî eğride hız artışı yavaşlayarak sürer.",
+  }, {
+    title: spectrumObservationTitle,
+    figureTitle: spectrumObservationTitle,
+    table: spectrumObservationTable,
+    paragraphs: [
+      "Engelmann, ışığı renk bantlarına ayırarak ipliksi algin farklı bölümlerini aydınlattı. Algin çevresindeki oksijenli solunum yapan bakterilerin dağılımını gözledi.",
+      "Bakteriler mavi-mor ile kırmızı bantlarda daha yoğun, yeşil bantta daha seyrek toplandı. Bu dağılım, aynı düzenekte algin hangi bölgelerinde daha fazla oksijen açığa çıktığına dolaylı bir işarettir.",
+    ],
+    summary: "Önce bakteri dağılımını oku. Sonra gözlem koşullarında göreli oksijen üretimine ulaş. Çizim nicel ölçüm vermez.",
+    appendSection: true,
+    examples: [spectrumObservationExample],
+  }, {
+    title: photosynthesisTemperatureTitle,
+    figureTitle: photosynthesisTemperatureTitle,
+    paragraphs: [
+      "Sıcaklık, fotosentezde görev alan enzimlerin çalışma hızını etkiler. Başka bir etken sınırlıyken sıcaklık değişiminin etkisi küçük kalabilir. Aynı sıcaklıkta iki ışık koşulunu, aynı ışıkta iki sıcaklığı karşılaştır.",
+      "Bu temsilî örnekte güçlü ışık eğrisi 30 °C’ye kadar daha hızlı yükselir. Daha sıcak uçta iki eğri de düşer. Uygun sıcaklık aralığı bitkiye ve koşullara göre değişir.",
+    ],
+    summary: "Bir eğride aynı ışık koşulundaki iki sıcaklığı seç. İki eğriyi karşılaştırırken sıcaklığı sabit tut.",
+    appendSection: true,
+    examples: [photosynthesisTemperatureExample],
+  }, {
+    title: carbonSupplyTitle,
+    figureTitle: carbonSupplyTitle,
+    paragraphs: [
+      "Fotosentez sırasında karbon, CO₂’den organik maddelere geçer. Diğer koşullar sabitken düşük CO₂ düzeyinde artan CO₂, fotosentez hızını artırabilir.",
+      "Modelde yükselen çizginin yataylaştığı yere kadar CO₂ artışı hızda değişim oluşturuyor. Yatay aralıkta başka bir etken sınırlıyor olabilir. Hangi etken olduğunu belirlemek için her seferinde tek koşulu değiştir.",
+    ],
+    summary: "Önce yükselen aralıktaki iki noktayı karşılaştır. Yatay aralıkta düşey değer aynı kalır. Eksenler örnek göreli değerler taşır.",
+    appendSection: true,
+    examples: [carbonSupplyExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",
@@ -1173,6 +1231,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTrianglePracticeSupplement,
     ladderSupplement,
     ...rightTriangleTransferSupplements,
+    {
+      title: sensorRightTriangleTitle,
+      figureTitle: sensorRightTriangleTitle,
+      paragraphs: [
+        "Bir araba düz bir hat üzerinde ilerlerken işarete olan eğik uzaklığı değişir. İşaretin ilerleme doğrusuna yatay uzaklığı iki konumda aynı kalır.",
+        "Son kalan x, ilerleme d ve ortak yatay kenar a olsun. İki eğik uzaklığın kareleri a² + (x + d)² ve a² + x² olur. Birini ötekinden çıkarınca ortak a² gider. Kalan 2xd + d² ile x bulunur.",
+      ],
+      summary: "İki eğik ölçünün karesini al. Aynı yanal uzaklığın karesi farkta gider. (x + d)² − x² = 2xd + d².",
+      appendSection: true,
+      examples: [sensorRightTriangleExample],
+    },
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
@@ -1997,7 +2066,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     title: matchingGridTitle,
     figureTitle: matchingGridTitle,
     paragraphs: [
-      "Kapı belirleyen boy aynı olsa da iki ayrı kap iki ayrı seçimdir. Dört ayrı kapak ile yedi ayrı kap, bir kapak ve bir kap seçilince 28 eş olası çift verir.",
+      "Kabın boyu aynı olsa da iki ayrı kap iki ayrı seçimdir. Dört ayrı kapak ile yedi ayrı kap, bir kapak ve bir kap seçilince 28 eş olası çift verir.",
       "Kap boyu kapak boyuna eşitse veya daha küçükse çift uyumludur. Tabloya her uygun seçimi işaretle. Aynı satırdaki işaret sayısı o kapağın kaç kaba uyduğunu gösterir.",
     ],
     summary: "Önce her somut kap ve kapaktan örnek uzayı kur. Uygun hücreleri say ve bütün hücrelerin sayısına böl.",

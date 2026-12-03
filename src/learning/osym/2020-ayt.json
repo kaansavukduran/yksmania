@@ -586,7 +586,9 @@
   "trap": "Geri gidilen yolu doğrudan ilk mesafeden çıkarıp eğik ölçümü dik uzaklık sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "sharedTytTopics": ["topic-tyt-geo-dik-ucgen-031"],
+  "context": true,
+  "physicalPage": 32
  },
  {
   "y": 2020,
@@ -605,7 +607,9 @@
   "trap": "Hipotenüsün orta noktasına ilişkin iki durumun aynı sonucu verdiğini görmemek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "sharedTytTopics": ["topic-tyt-geo-dik-ucgen-031", "topic-tyt-geo-ucgende-acilar-031"],
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2020,
@@ -616,7 +620,7 @@
   "a": "B",
   "c": "AYT-GEO-01",
   "c2": null,
-  "topic": null,
+  "topic": "detail-405",
   "topic2": null,
   "topicNote": "dönen dikdörtgende yükseklik",
   "pattern": "Bir köşe etrafında dönen dikdörtgen çerçevede iki köşe eşit yükseklikteyken asılma yüksekliğini bulma.",
@@ -624,7 +628,8 @@
   "trap": "Diğer köşegenin dik durduğunu varsayıp yüksekliği köşegen uzunluğu almak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "physicalPage": 33
  },
  {
   "y": 2020,
@@ -643,7 +648,9 @@
   "trap": "Altıgenin iç açısı yerine dış açısını kullanmak.",
   "form": "şekil",
   "difficulty": 1,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-cokgenler-032"],
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2020,
@@ -662,7 +669,9 @@
   "trap": "Ortak bölgeyi tam iki dairenin merceği gibi hesaplayıp köklü terim beklemek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-daire-040"],
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2020,
@@ -673,7 +682,7 @@
   "a": "E",
   "c": "AYT-GEO-04",
   "c2": null,
-  "topic": null,
+  "topic": "detail-405",
   "topic2": null,
   "topicNote": "dönme dolapta simetri",
   "pattern": "Dönme dolapta farklı anlarda binen iki kabinin ilk kez aynı yüksekliğe gelmesi için dönme açısını bulma.",
@@ -681,7 +690,8 @@
   "trap": "Kabinlerin aynı noktaya gelmesini beklemek ya da açı farkını ikiye bölmeyi unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2020,
@@ -700,7 +710,8 @@
   "trap": "Koordinat toplamı yerine kenar uzunluğunu ya da yalnız ordinatı vermek.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2020,
@@ -719,7 +730,8 @@
   "trap": "Dik eğimi alırken yalnız işareti ya da yalnız çarpmaya göre tersini almak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2020,
@@ -738,7 +750,8 @@
   "trap": "Dörtgeni dikdörtgen sanıp kenar uzunluklarını çarpmak.",
   "form": "hesap",
   "difficulty": 1,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2020,
@@ -757,7 +770,9 @@
   "trap": "Hacim oranını doğrudan yarıçap oranı almak ya da yükseklik yarısını unutmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": true
+  "sharedTytTopics": ["topic-tyt-geo-silindir-koni-kure-040"],
+  "context": true,
+  "physicalPage": 35
  },
  {
   "y": 2020,

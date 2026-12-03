@@ -129,3 +129,21 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2 fiziksel 57. sayfa, basılı 177, kl
 Fiziksel 58. sayfa, basılı 178, ışık bantlarını ve uyarılma enerjisinin pigmentlerden tepkime merkezine ulaşmasını gösterir. Var olan dalga boyu görseline eklenen üç adımlı özgün şema fotonu, uyarılma enerjisini ve ilk alıcıya geçen elektronu ayrı adımlarda gösterir. İki görünüm [Fotosentez Genel Kurallar](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-fotosentez-genel) dersinden ve [ilgili Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-334) üzerinden açılır.
 
 32 dosyada 3.599 birim kontrolü ve 12 tarayıcı akışı geçti. 320 pikselde çevrimdışı tablo başlıkları, ileri/geri erişimi ve şekil yazıları denendi. Görseli incelemek öğrenci ilerlemesine puan yazmadı.
+
+## Işığın dalga boyu · Engelmann gözlemi
+
+0.587.0 adayı MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 63. sayfasındaki, basılı 183, alg ve bakteri dağılımını özgün bir şemada gösterir. Mavi-mor, yeşil ve kırmızı bantlar klavyeyle sırayla açılır. Noktalar nitel dağılımı temsil eder. Tablo ve çözümlü örnek, gözlenen bakteri dağılımı ile oksijen üretimi hakkında yapılan dolaylı çıkarımı ayırır. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336)
+
+Her iki ekranda 320 piksel, %200 arayüz ve %150 yazıyla klavye, ekran okuyucu adı, etiket yerleşimi ve çevrimdışı açılış doğrulandı. Şema öğrenci ilerlemesine yazmadı. Aynı sayfadaki CO₂ grafiği ve yapay ışıklandırma örneği ile fiziksel 62. sayfadaki sıcaklık eğrilerinin kaynak eşlemesi açık. [Tarayıcı denetimi](../tests/e2e/engelmann-observation587.spec.ts)
+
+## Sıcaklık ve iki ışık koşulu
+
+0.588.0 adayı MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 62. sayfasındaki, basılı 182, iki eğriyi ayrı çizgi biçimleriyle gösterir. Aynı sıcaklıkta iki ışık koşulu okunur. Özgün örnekte 20–30 °C aralığında temsilî hız zayıf ışıkta 3, güçlü ışıkta 32 göreli birim artar. Eğriler kaynakta gösterilen nitel farkı izler. Tepe sıcaklığı ve örnek hızlar bitkiler için genel sabitler olarak kullanılmaz. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336)
+
+Grafik Aion’un Işığın Durmayan Platosu bölümünde de inceleme sırasında açılır. Ders, Kopya Kağıdı ve hikâye 320 pikselde, büyük arayüz ve yazıyla çevrimdışı klavyeden doğrulandı. Grafiğin kullanımı ilerleme kaydı üretmedi. [Hikâye](https://kaansavukduran.github.io/yksmania/#/academy?id=isigin-durmayan-platosu) · [Tarayıcı denetimi](../tests/e2e/photosynthesis-temperature588.spec.ts)
+
+## CO₂ artışı ve yatay aralık
+
+0.591.0 adayı MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 63. sayfasındaki, basılı 183, CO₂ grafiğini iki aralıkla öğretir. Temsilî ölçekte CO₂ 2/10’dan 4/10’a çıktığında fotosentez hızı 40’tan 80 birime yükselir. Aynı büyüklükteki artış 6/10 ile 8/10 arasında hızı değiştirmez. Model, kaynakta tanımlanmayan ölçüm birimini göreli ölçekle ifade eder. Etiketler, tablo ve örnek aynı değerleri kullanır.
+
+Ders ve Kopya Kağıdı’ndaki iki aralık 320 piksel, %200 arayüz, %150 yazı, klavye ve çevrimdışı yeniden açılışta denendi. Yardımcı grafik öğrenci ilerlemesine yazmadı. Etiketlerin sığması için grafik çerçevesi genişletildikten sonra 5 dosyada 3.432 birim kontrolü ve 7 tarayıcı akışı geçti. Aynı sayfadaki sera fotoğrafı ve kış aydınlatması örneği açık. [Konu anlatımı](https://kaansavukduran.github.io/yksmania/#/lesson?id=fotosentez-hiz-faktorleri) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-336) · [Tarayıcı denetimi](../tests/e2e/photosynthesis-carbon-supply591.spec.ts)

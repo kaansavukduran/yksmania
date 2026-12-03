@@ -1,8 +1,8 @@
 {
-  "version": "0.586.0",
+  "version": "0.592.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eski AYT Geometri sorularını ilgili dersten aç. Kiriş, prizma ve trigonometri modellerinde ölçüleri değiştir. Fotosentezi adımlı çizimlerle incele.",
-    "en": "Open past AYT Geometry questions from the related lessons. Change values in the chord, prism, and trigonometry models. Explore photosynthesis with step-by-step diagrams."
+    "tr": "87 AYT Geometri kaydından resmî soru sayfasını aç, elips ve dik üçgenleri ölçülerini değiştirerek incele. Fotosentezde ışığı, sıcaklığı ve CO₂’yi ayrı grafiklerle karşılaştır.",
+    "en": "Open the booklet pages for 87 AYT Geometry records, explore ellipses and right triangles, and compare light, temperature, and carbon dioxide in photosynthesis."
   }
 }

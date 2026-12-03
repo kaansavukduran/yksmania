@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 
 export const academyAytPhotosynthesis = [
   {
@@ -168,6 +169,10 @@ export const academyAytPhotosynthesis = [
     activity: {
       figureTitle: "Işık artışı ve doygunluk platosu",
       instructions: "Sürgüyü düşük, orta ve yüksek ışığa taşı. Eğim ve plato oluşumunu ayrı oku."
+    },
+    relatedActivity: {
+      figureTitle: photosynthesisTemperatureTitle,
+      instructions: "Kloro-Çiçek projektörü iki ayrı ayarda sabitledi. Her ayarda 20 ve 30 °C’yi karşılaştır. Artış hangisinde daha büyük?"
     },
     example: {
       question: "Işık iki aralıkta artırılıyor. İlk aralıkta hız artıyor, ikinci aralıkta değişmiyor. Işık sınırlaması nerede daha olası?",

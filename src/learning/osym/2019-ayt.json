@@ -586,7 +586,8 @@
   "trap": "Aralığı a için düşünüp üç katına çıkarmayı unutmak.",
   "form": "düz",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 33
  },
  {
   "y": 2019,
@@ -605,7 +606,8 @@
   "trap": "Sadeleştirmeyi görmeyip ikinci dereceden denklem kurmak ya da sinüsün tersini almayı unutmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2019,
@@ -624,7 +626,9 @@
   "trap": "Sarı bölgeyi büyük üçgenin tamamı alıp oranı kosekant kare bulmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-dik-ucgen-031", "topic-tyt-geo-trigonometrik-oranlar-040"],
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2019,
@@ -643,7 +647,8 @@
   "trap": "Üçüncü doğruyu (1,0) yerine orijinden geçiyor gibi yazmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 34
  },
  {
   "y": 2019,
@@ -662,7 +667,9 @@
   "trap": "Dış ölçülerden genişliği bir kez çıkarıp iç alanı fazla bulmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": true
+  "sharedTytTopics": ["topic-tyt-geo-yamuk-deltoid-032"],
+  "context": true,
+  "physicalPage": 34
  },
  {
   "y": 2019,
@@ -681,7 +688,9 @@
   "trap": "Bölgeleri tek tek üçgen sanıp eşit yarıları eşleştirememek.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-cokgenler-032"],
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -700,7 +709,8 @@
   "trap": "Yarıçapı merkezin x koordinatı alıp teğetlik eksenini karıştırmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -719,7 +729,9 @@
   "trap": "Daire içinde kalan üçgen parçasını bir tam daire sanmak.",
   "form": "şekil",
   "difficulty": 3,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-daire-040", "topic-tyt-geo-dik-ucgen-031"],
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -738,7 +750,8 @@
   "trap": "Saat yönünün tersine dönmede koordinat işaretlerini saat yönündeki gibi almak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "physicalPage": 35
  },
  {
   "y": 2019,
@@ -757,7 +770,9 @@
   "trap": "Yarıçapı ana doğru yerine taban yarıçapı sanmak.",
   "form": "şekil",
   "difficulty": 2,
-  "context": false
+  "sharedTytTopics": ["topic-tyt-geo-silindir-koni-kure-040"],
+  "context": false,
+  "physicalPage": 36
  },
  {
   "y": 2019,

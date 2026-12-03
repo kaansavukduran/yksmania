@@ -33,12 +33,24 @@ import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
 import { chordAngleTitle, curveAngleTitle } from "../trigCoordinateAngles";
 import { chordAngleFigure, curveAngleFigure } from "./trigCoordinateAnglesFigures";
+import { sensorRightTriangleTitle } from "../sensorRightTriangle";
+import { sensorRightTriangleFigure } from "./sensorRightTriangleFigure";
+import { triangleAreaBandsTitle } from "../triangleAreaBands";
+import { triangleAreaBandsFigure } from "./triangleAreaBandsFigure";
+import { carbonSupplyTitle } from "../photosynthesisCarbonSupply";
+import { carbonSupplyFigure } from "./photosynthesisCarbonSupplyFigure";
+import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
+import { photosynthesisTemperatureFigure } from "./photosynthesisTemperatureFigure";
+import { spectrumObservationTitle } from "../engelmannObservation";
+import { spectrumObservationFigure } from "./engelmannObservationFigure";
 import { pigmentTransferTitle } from "../photosystemTransfer";
 import { pigmentTransferFigure } from "./photosystemTransferFigure";
 import { steppedPrismTitle } from "../steppedPrism";
 import { steppedPrismFigure } from "./steppedPrismFigure";
 import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
 import { fixedMirrorFigure, originSecantFigure } from "./axisGeometryFigures";
+import { historicalEllipseTitle } from "../historicalEllipse";
+import { historicalEllipseFigure } from "./historicalEllipseFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -617,6 +629,8 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "mutlak-deger": { [roadDistancesTitle]: roadDistancesFigure } },
   { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
   { "tyt-geo-trigonometrik-oranlar-040": { [archDiagonalTitle]: archDiagonalFigure }, "tyt-geo-daire-040": { [concentricSlicesTitle]: concentricSlicesFigure, [equalWireArcsTitle]: equalWireArcsFigure } },
+  { "tyt-geo-eslik-benzerlik-031": { [triangleAreaBandsTitle]: triangleAreaBandsFigure } },
+  { "tyt-geo-dik-ucgen-031": { [sensorRightTriangleTitle]: sensorRightTriangleFigure } },
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
@@ -625,8 +639,9 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "ayt-toplam-fark-yarim-aci": { [curveAngleTitle]: curveAngleFigure } },
   { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
-  { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
+  { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure, [historicalEllipseTitle]: historicalEllipseFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
+  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },
