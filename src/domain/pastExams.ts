@@ -12,6 +12,7 @@ import booklets from "../data/official-booklets.json";
 import { source028Reference } from "../learning/factorizationSource028Official";
 import { source029Reference } from "../learning/setsSource029Official";
 import { lewis2026Reference } from "../learning/chemicalLewisChoices";
+import { plateDropReference } from "../learning/plateDropEvidence";
 export const officialBooklets = booklets;
 export interface PastExamReference {
   id: string;
@@ -34,6 +35,7 @@ export interface PastExamReference {
 // Question bodies/images stay in their official PDFs or the user's local copy.
 // Every association below was checked on the question page and answer source.
 export const pastExamReferences: PastExamReference[] = [
+  plateDropReference,
   {
     id: "2021-TYT-MAT-1",
     bookletId: "2021-tyt",

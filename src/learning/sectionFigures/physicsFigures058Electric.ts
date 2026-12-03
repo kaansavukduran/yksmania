@@ -1,5 +1,7 @@
 import { ball, circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
+import { plateDropTitle } from "../plateDropEvidence";
+import { plateDropFigure } from "./plateDropEvidenceFigure";
 
 /*
  * AYT Fizik (Forge058) · Elektrik alan, elektriksel potansiyel, düzgün alan
@@ -388,6 +390,7 @@ export const physicsFigures058Electric: Record<string, Record<string, FigureDef>
     "Sıfır V ile sıfır E aynı durum değildir": zeroVzeroE,
   },
   "duzgun-alan-paralel-levhalar": {
+    [plateDropTitle]: plateDropFigure,
     "Gerilimle uzaklık alanı birlikte belirler": fieldGap,
     "Potansiyel levhalar arasında nasıl değişir?": linearV,
     "Ağırlığı ekleyince net kuvveti çiz": weightField,
