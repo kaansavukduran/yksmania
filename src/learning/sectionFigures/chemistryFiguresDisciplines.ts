@@ -1,4 +1,6 @@
 import { ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { analyticalBranchesTitle, flameAnalysisTitle } from "../disciplineBranches";
+import { analyticalBranchesFigure } from "./analyticalBranchesFigure";
 
 /*
  * Kimya disiplinleri. A flame test (qualitative analysis: which element?)
@@ -10,34 +12,33 @@ import { ball, circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, typ
  */
 
 /* ---------- 1. Nitel ve nicel analiz ---------- */
-const FLAMES: { el: string; colour: string; tone: Tone }[] = [
-  { el: "Na", colour: "sarı", tone: "a" },
-  { el: "Cu", colour: "yeşil", tone: "c" },
-  { el: "Li", colour: "kırmızı", tone: "warn" },
-];
-const flame = (x: number, tone: Tone): El[] => {
+const FLAMES = [
+  { el: "Na", colour: "sarı", swatch: "#fbbb36" },
+  { el: "Cu", colour: "mavi-yeşil", swatch: "#5bc9a5" },
+  { el: "Li", colour: "kırmızı", swatch: "#d64065" },
+] as const;
+const flame = (x: number, swatch: (typeof FLAMES)[number]["swatch"]): El => {
   const ps: V[] = [];
   for (let i = 0; i <= 24; i++) {
     const t = (i / 24) * Math.PI * 2;
     const r = 0.45 * (1 - 0.55 * Math.max(0, Math.sin(t)));
     ps.push(v(x + r * Math.cos(t) * (1 - 0.4 * Math.max(0, Math.sin(t))), 1.55 + 1.1 * Math.sin(t) * (Math.sin(t) > 0 ? 1.4 : 0.6)));
   }
-  return [poly(ps, { tone, fill: tone, smooth: true })];
+  return poly(ps, { tone: "ink", swatch, thin: true });
 };
 const analysis: FigureDef = {
   caption:
-    "İleri ile iki analiz sorusunu ayır. Nitel analiz \"ne var?\" sorusudur: alev rengi elementi tanıtır (sodyum sarı, bakır yeşil, lityum kırmızı). Isıtma burada yalnız araçtır, amaç tür tanımaktır. Nicel analiz \"ne kadar var?\" sorusudur: 20 mL su numunesinde kaç mg demir bulunduğu ölçülür. İkisi de analitik kimyadır.",
-  alt: "Üç bek alevi ve alevlere tutulan tel halkalar; alevler sarı, yeşil ve kırmızı. Son adımda 20 mL'lik dereceli silindir ve yanında mg cinsinden sonuç kartı.",
+    "Nitel adımda temsili alev renklerini karşılaştır. Renk, hangi metal iyonunun bulunabileceğine ilişkin ipucu verir. Nicel adımda 20 mL su örneğindeki demir miktarının nasıl birimle yazıldığını oku.",
+  alt: "Temsili sodyum alevi sarı, bakır alevi mavi-yeşil, lityum alevi kırmızı. Son adımda 20 mL su örneği ve mg cinsinden demir ölçümü.",
   steps: ["Nitel: alev rengi", "Nicel: kaç mg?"],
   draw: (_v, step) => {
     const els: El[] = [];
     if (step === 0) FLAMES.forEach((f, i) => {
       const x = i * 2.2;
-      const on = true;
-      els.push(poly([v(x - 0.25, 0), v(x + 0.25, 0), v(x + 0.25, 1.0), v(x - 0.25, 1.0)], { tone: on ? "ink" : "muted", thin: !on }));
-      els.push(poly([v(x - 0.6, -0.15), v(x + 0.6, -0.15), v(x + 0.6, 0), v(x - 0.6, 0)], { tone: on ? "ink" : "muted", thin: !on }));
-      if (on) els.push(...flame(x, f.tone), seg(v(x + 0.9, 2.95), v(x + 0.15, 2.3), { tone: "ink" }), circle(v(x + 0.1, 2.25), 0.08, { tone: "ink" }));
-      els.push(txt(v(x, -0.3), on ? `${f.el}: ${f.colour}` : f.el, "s", { tone: on ? f.tone : "muted", small: true, bold: on }));
+      els.push(poly([v(x - 0.25, 0), v(x + 0.25, 0), v(x + 0.25, 1.0), v(x - 0.25, 1.0)], { tone: "ink" }));
+      els.push(poly([v(x - 0.6, -0.15), v(x + 0.6, -0.15), v(x + 0.6, 0), v(x - 0.6, 0)], { tone: "ink" }));
+      els.push(flame(x, f.swatch), seg(v(x + 0.9, 2.95), v(x + 0.15, 2.3), { tone: "ink" }), circle(v(x + 0.1, 2.25), 0.08, { tone: "ink" }));
+      els.push(txt(v(x, -0.3), `${f.el}: ${f.colour}`, "s", { tone: "ink", small: true, bold: true }));
     });
     if (step === 1) {
       const x0 = 1.6;
@@ -49,7 +50,7 @@ const analysis: FigureDef = {
     }
     els.push(txt(v(-1.4, 3.0), " ", "c"), txt(v(5.8, -0.9), " ", "c"));
     const rows: [string, string][] = [
-      ["Tür tanıma (nitel analiz): alevin rengi, numunede hangi elementin bulunduğunu söyler. 2022 TYT Fen 8 bu ayrımı sorar.", "Tuzak: ısıtma var diye fizikokimya seçmek. Sorulan, sıcaklığın etkisi değil türdür."],
+      ["Tür tanıma (nitel analiz): alev rengi, uygun örnekte metal iyonunun kimliğine ipucu verir. Karışımda belirgin sodyum rengi başka renkleri örtebilir.", "Isıtma deneyin aracı. Sorulan, sıcaklığın etkisi yerine numunedeki türdür. 2022 TYT Fen 8 bu ayrımı yoklar."],
       ["Miktar ölçme (nicel analiz): 20 mL örnekte kaç mg demir var? Yüzde de bir miktar ifadesidir: 200 g'da 20 g → %10.", "Kan örneğinde glikoz miktarı da analitiktir; enzimin hücredeki işleyişi ise biyokimya."],
     ];
     return { els, readout: rows[step] };
@@ -170,7 +171,8 @@ const plant: FigureDef = {
 
 export const chemistryFiguresDisciplines: Record<string, Record<string, FigureDef>> = {
   "kimya-disiplinleri": {
-    "Analitik kimya: ne var, ne kadar var?": analysis,
+    [flameAnalysisTitle]: analysis,
+    [analyticalBranchesTitle]: analyticalBranchesFigure,
     "Organik ve anorganik kimya": organic,
     "Fizikokimya, biyokimya ve polimer kimyası": polymer,
     "Endüstriyel kimya ve üretim ölçeği": plant,

@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { scienceEvidenceTitle } from "./mebiChemistryHistory";
+import { analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const atomCard: FigureDef = {
@@ -53,7 +54,8 @@ export const academyTytChemistryStart = [
       { speaker: "Aion", text: "Adını bulman türü gösterir. Miktar için ikinci bir ölçüm gerekir." },
     ],
     method: "Analitik kimya bir numunenin bileşenlerini ve miktarlarını belirler. Nitel analiz ‘hangi madde?’, nicel analiz ‘ne kadar?’ sorusuna karşılık gelir. Bir rapor ikisini birlikte içerebilir.",
-    activity: { figureTitle: "Analitik kimya: ne var, ne kadar var?", instructions: "Bir örnek seç. Madde adının mı, ölçülen miktarın mı verildiğini belirle." },
+    activity: { figureTitle: flameAnalysisTitle, instructions: "Bir örnek seç. Madde adının mı, ölçülen miktarın mı verildiğini belirle." },
+    relatedActivity: { figureTitle: analyticalBranchesTitle, instructions: "Su örneğini iki yoldan oku. Hangisinde bileşen adı, hangisinde sayı ve birim var?" },
     example: { question: "‘Numunede demir iyonu var.’ Bu ifade hangi bilgiyi verir?", steps: ["Bir türün varlığını söyler.", "Miktar veya derişim vermediğinden nitel bilgidir."] },
     challenge: {
       title: "Suyun Ölçüm Kartı",

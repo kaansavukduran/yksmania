@@ -1,8 +1,8 @@
 {
-  "version": "0.556.0",
+  "version": "0.557.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Simyadan kimyaya dersinde yedi tarihsel portreyi ve kaynaklarını incele. Her kişinin düşüncesini, kullandığı araçları veya deneysel kanıtını ayrı oku.",
-    "en": "Explore seven historical portraits and their sources in the alchemy lesson. Read each person's ideas, tools or experimental evidence alongside their portrait."
+    "tr": "Kimya disiplinlerini örnek araştırmalarla karşılaştır. Kalsiyum örneğinde nitel ve nicel analizi ayır, temsili alev renklerini etiketleriyle oku.",
+    "en": "Compare chemistry disciplines through example investigations. Distinguish qualitative and quantitative analysis and read the labelled flame colours."
   }
 }

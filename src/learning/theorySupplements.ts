@@ -218,6 +218,7 @@ import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsT
 import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oilAppearanceTitle, oilHandlingExample, oilHandlingTable, oilOxidationTitle } from "./mebiFoodAndOil";
 import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, historicalCraftsTitle, historicalTransitionTable, scienceEvidenceExample, scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
+import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 
 interface TheorySupplement {
   title: string;
@@ -1405,6 +1406,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }],
   "kimya-disiplinleri": [{
+    title: flameAnalysisTitle,
+    figureTitle: flameAnalysisTitle,
+    paragraphs: [],
+  }, {
     title: "Bir projede yapılan işi okuyup alanı seç",
     paragraphs: [
       "Aynı ilaç projesi birden çok kimya alanı içerebilir. Her aşamada yapılan işi ayrı oku. Maddenin adından çok incelenen hedef, ölçüm veya karara bak.",
@@ -1422,6 +1427,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
+    appendSection: true,
+  }, {
+    title: analyticalBranchesTitle,
+    figureTitle: analyticalBranchesTitle,
+    paragraphs: ["Bir su örneğinde önce hangi bileşenin bulunduğuna bak. Sonra o bileşenin derişimini ölç. ‘Kalsiyum var’ bir tür bildirir. ‘25 mg/L kalsiyum iyonu’ bir litre başına düşen kütleyi gösterir."],
+    summary: "Nitel analiz bileşenin kimliğini, nicel analiz miktarını veya derişimini belirler.",
+    table: analyticalBranchesTable,
     appendSection: true,
   }, disciplineSupplement210],
   "bilimsel-yontem": [{
