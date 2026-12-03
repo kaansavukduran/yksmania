@@ -72,3 +72,9 @@ Son C3 yerel `/yksmania/` turu **108/108** farklı modelin ilk çevrimdışı ku
 Tam tarayıcı listesi 55 dosyada 1.269 vakadır; dört shard 345/290/317/317 vakayla ayrık ve tamdır, eski 1.265 vakanın tam başlık kimlikleri korunur. Bu statik liste doğrulamasıdır; henüz yeni kaynağın tam uzak CI başarısı değildir. Eski 64 fixture ve 15 smoke modülü byte aynıdır. Gerçek temel sürümle tüm eski içerik ve sıralama ayrıca bağımsız karşılaştırıldı.
 
 Bu dal kanonik PDF kapanış sayısını değiştirmez. Tabanın güncel 8.936 PDF için 2 tam, 7 kısmi ve 8.927 belirsiz kaydı tarihsel olarak korunur; belirsiz, hiç işlenmemiş demek değildir. Yeni uygulama kaydı ve yerel öğretim kanıtı tek başına PDF'ye BITTI statüsü vermez. Son kayıt, kaynak sürümü ve gerçek runtime/UI kanıtlarıyla ana akışta ayrıca denetlenecektir. Bütün MEB/OGM/MEBİ veya ÖSYM arşivi bitmedi.
+
+## Kopya Kağıdı’nda 1–50 eleği
+
+TYT Asal Sayılar Kopya Kağıdı’nın 19 Kasım 2026 tarihli 1.2 sürümünde, fiziksel 3. sayfadaki elek asal sayıları sayısal ızgarada işaretler. 0.670.0 çalışması, dersteki aynı altı adımlı eleği “Bölen sınırı ve elek” bölümüne bağladı. 1 ayrı tutulur. Öğrenci 2, 3, 5 ve 7’nin katlarını sırayla eler ve 49’un ancak 7 adımında gittiğini görür. Son adımda 15 asal kalır.
+
+320 pikselde, %200 arayüz ve %150 yazıyla bütün adımlar klavyeden, çevrimdışı açıldı. Son adımda odak “Geri” düğmesine geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/prime-sheet-sieve670.spec.ts)
