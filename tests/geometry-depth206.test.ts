@@ -9,6 +9,11 @@ import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDi
 import { polygonSupplement } from "../src/learning/sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "../src/learning/solidMeasurements";
 import { prismScalePaperSupplement } from "../src/learning/prismScalePaper";
+import { apertureExample, apertureTitle, dialChordExample, dialChordTitle } from "../src/learning/apertureAndDial";
+import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTitle } from "../src/learning/circleIntersections";
+import { pairedConeVolumeExample, pairedConeVolumeTitle, sharpenedRodExample, sharpenedRodTitle } from "../src/learning/coneVolumeTransfer";
+import { cornerCutExample, cornerCutTitle } from "../src/learning/geometryConstraints";
+import { steppedPrismExample, steppedPrismTitle } from "../src/learning/steppedPrism";
 import {
   circleAngleRows206, circleAngleSupplement206, circleExamples206, fracValue206,
   polygonExamples206, polygonRows206, polygonSupplement206, powerExamples206, powerRows206, powerSignSupplement206,
@@ -50,11 +55,21 @@ const lessons206 = {
 } as const;
 const laterByLesson = new Map([
   ["tyt-geo-dik-prizmalar-032", {
-    sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title],
-    examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples],
+    sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title, cornerCutTitle, steppedPrismTitle],
+    examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples, cornerCutExample, steppedPrismExample],
   }],
-  ["tyt-geo-cokgenler-032", { sections: [polygonSupplement.title], examples: polygonSupplement.examples }],
-  ["tyt-geo-silindir-koni-kure-040", { sections: [tankSupplement.title], examples: tankSupplement.examples }],
+  ["tyt-geo-cokgenler-032", {
+    sections: [polygonSupplement.title, apertureTitle],
+    examples: [...polygonSupplement.examples, apertureExample],
+  }],
+  ["tyt-geo-cember-aci-040", {
+    sections: [visibleDiscTitle, circleScaleTitle, dialChordTitle],
+    examples: [visibleDiscExample, circleScaleExample, dialChordExample],
+  }],
+  ["tyt-geo-silindir-koni-kure-040", {
+    sections: [tankSupplement.title, pairedConeVolumeTitle, sharpenedRodTitle],
+    examples: [...tankSupplement.examples, pairedConeVolumeExample, sharpenedRodExample],
+  }],
 ]);
 
 describe("geometry and powers depth 0.206.0", () => {

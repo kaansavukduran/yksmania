@@ -4,6 +4,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { factorialMultipleTitle, quotientPrimeTitle } from "../src/learning/primeLedger";
+import { conditionalGridTitle, matchingGridTitle } from "../src/learning/conditionalGrid";
 import { ebobSpreadsheetTitle } from "../src/learning/ebobSpreadsheet";
 import { experimentalProbabilityTitle } from "../src/learning/experimentalProbability";
 import { mirrorLetterTitle } from "../src/learning/mirrorLetterCount";
@@ -37,12 +39,13 @@ const COUNTS: Record<string, number> = {
 };
 const ALL = Object.keys(COUNTS);
 const SUPPLEMENTS: Record<string, readonly string[]> = {
-  "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle, powersFadedTitle, powersMethodRoutesTitle],
-  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle],
+  "tyt-mat-uslu-sayilar-kaynak-039": [powersSourceAxisTitle, powersFadedTitle, powersMethodRoutesTitle, quotientPrimeTitle],
+  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetTitle, factorialMultipleTitle],
+  "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleTitle],
   "tyt-mat-permutasyon-kaynak-032": [mirrorLetterTitle, parkingOrderTitle],
   "tyt-mat-kombinasyon-kaynak-034": [balancedPlantChoicesTitle],
   "tyt-mat-binom-kaynak-035": [staircasePathsTitle, binomialHistoryTitle],
-  "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle],
+  "tyt-mat-olasilik-kaynak-036": [experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle, conditionalGridTitle, matchingGridTitle],
 };
 const fig = (guide: string, title: string) => {
   const def = sectionFigures[guide]?.[title];

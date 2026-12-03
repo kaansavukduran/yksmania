@@ -13,6 +13,7 @@ import { branchingOrderExample, branchingOrderTitle } from "../src/learning/bran
 import { roadDistancesSupplement, roadDistancesTitle } from "../src/learning/perpendicularRoadDistances";
 import { quadrilateralReassemblySupplement } from "../src/learning/quadrilateralReassembly";
 import { tileMotifSupplement } from "../src/learning/tileMotif";
+import { heightExample, reciprocalHeightsTitle } from "../src/learning/geometryConstraints";
 import {
   absExamples207, absRows207, absSpecs207, absSupplement207,
   equationExamples207, equationStart207, equationSteps207, equationSupplement207,
@@ -32,6 +33,7 @@ const added207 = {
 
 type AddedExample = (typeof absExamples207)[number];
 const laterSupplements: Record<string, { titles: readonly string[]; examples: readonly AddedExample[] }> = {
+  "tyt-geo-ucgen-esitsizligi-031": { titles: [reciprocalHeightsTitle], examples: [heightExample] },
   "mutlak-deger": { titles: [roadDistancesTitle], examples: roadDistancesSupplement.examples },
   "birinci-dereceden-denklemler": { titles: [transferBalanceTitle], examples: [transferBalanceExample] },
   "basit-esitsizlikler": { titles: [branchingOrderTitle], examples: [branchingOrderExample] },

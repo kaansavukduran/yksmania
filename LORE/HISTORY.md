@@ -2,6 +2,11 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.570.1 yayın denetimi
+
+- Kaynak `997e3270bfd64927e7f6c9e193fdf5f07767dc8f`. Yedi tarayıcı işi, Windows ve Linux paket kontrolleri tamamlandı. İki web adresinde derste ve Kopya Kağıdı’nda 118 element, çevrimdışı açılış ve eski not, taslak, ayar, oturum ve tekrar kayıtları doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47069519728) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47078249013) · [Cloudflare](https://yksmania.pages.dev/)
+- Yayımlanmış Linux AppImage eski profille çevrimdışı açıldı. Windows kurulum dosyaları CI’da doğrulandı. Kişisel Android deneme APK’sının imzası, paket kimliği ve 360 web dosyası doğrulandı. Fiziksel Windows ve Android cihaz denemeleri bekliyor. [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.570.1-alpha.1) · [Android deneme çalışması](https://github.com/kaansavukduran/yksmania/actions/runs/47078369432)
+
 ## 2 Aralık 2026 · 0.344–0.346 yayın denetimi
 
 - 0.344.0 Pages ve Windows/Linux yayımlandı. 535 hikâye, önceki notlar, ayarlar, yarım hikâye ve 3/7/21 tekrar tarihleri çevrimdışı denendi. İndirilen AppImage çevrimdışı yeniden açıldı. [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/46835983780) · [Masaüstü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.344.0-alpha.1)

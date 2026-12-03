@@ -1,5 +1,5 @@
 import { boxSizes, conditionalPairs, drawNumbers, matchingCount, matchingRows } from "../conditionalGrid";
-import { poly, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { circle, poly, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 
 function cell(x: number, y: number, tone: Tone) {
   return poly([v(x-0.29,y+0.29),v(x+0.29,y+0.29),v(x+0.29,y-0.29),v(x-0.29,y-0.29)],{tone,fill:tone,thin:true});
@@ -22,12 +22,12 @@ export const conditionalPairsFigure: FigureDef = {
     conditionalPairs.forEach(pair => {
       const tone = step === 0 ? "b" : !pair.eligible ? "muted" : step === 2 && pair.desired ? "c" : "b";
       els.push(cell(x(pair.second),y(pair.first),tone));
-      if (step === 2 && pair.eligible && pair.desired) els.push(txt(v(x(pair.second),y(pair.first)),"✓","c",{bold:true,small:true}));
+      if (step === 2 && pair.eligible && pair.desired) els.push(circle(v(x(pair.second), y(pair.first)), 0.095, { tone: "ink", fill: "ink" }));
     });
     els.push(txt(v(-0.14,6.02)," ","c"),txt(v(6.3,0.21)," ","c"));
     return { els, readout: [
       `Bütün fiş çiftleri ${conditionalPairs.length}.`,
-      ["Her fiş çifti bir kez gösterilir.",`3’ün en az bir katını içeren ${eligible.length} çift kaldı.`,`Koşulu sağlayan ${eligible.length} çiftte ${desired.length} sonuç isteniyor. Olasılık ${desired.length}/${eligible.length}.`][step],
+      ["Her fiş çifti bir kez gösterilir.",`3’ün katı olan en az bir fiş içeren ${eligible.length} çift kaldı.`,`Koşulu sağlayan ${eligible.length} çiftte ${desired.length} sonuç isteniyor. Olasılık ${desired.length}/${eligible.length}.`][step],
     ] };
   },
 };
@@ -45,7 +45,7 @@ export const matchingRowsFigure: FigureDef = {
       els.push(txt(v(0.39,y(index)),`K${adapter}`,"c",{bold:true,small:true}));
       fitting.forEach((fit,col) => {
         els.push(cell(x(col),y(index), step === 0 || fit ? "b" : "muted"));
-        if (step === 1 && fit) els.push(txt(v(x(col),y(index)),"✓","c",{bold:true,small:true}));
+        if (step === 1 && fit) els.push(circle(v(x(col), y(index)), 0.095, { tone: "ink", fill: "ink" }));
       });
       if (step === 1) els.push(txt(v(5.97,y(index)),String(fitting.filter(Boolean).length),"c",{bold:true,small:true}));
     });

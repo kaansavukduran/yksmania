@@ -2,7 +2,7 @@
   "version": "0.586.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Görünen daire parçasının kirişini ölç ve iki çemberin hangi katsayıda içten ya da dıştan teğet olduğunu dene. Üç AYT geometri sorusu ilgili derse bağlandı.",
-    "en": "Measure the chord of a visible circular segment and compare internal and external tangency as two radii scale. Three AYT Geometry questions link to related lessons."
+    "tr": "Eski AYT Geometri sorularını ilgili dersten aç. Kiriş, prizma ve trigonometri modellerinde ölçüleri değiştir. Fotosentezi adımlı çizimlerle incele.",
+    "en": "Open past AYT Geometry questions from the related lessons. Change values in the chord, prism, and trigonometry models. Explore photosynthesis with step-by-step diagrams."
   }
 }

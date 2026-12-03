@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { factorialMultipleExample, factorialMultipleTitle } from "../src/learning/primeLedger";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
 const lesson = "tyt-mat-ebob-ekok-kaynak-034";
@@ -9,9 +10,9 @@ const title = "Elektronik tabloda EBOB ve EKOK";
 
 describe("EBOB and EKOK spreadsheet", () => {
   it.each([
-    ["ebob-ekok", "detail-201"],
-    [lesson, topic],
-  ])("appends one shared model and example to %s", (lesson, topic) => {
+    ["ebob-ekok", "detail-201", false],
+    [lesson, topic, true],
+  ] as const)("keeps the shared spreadsheet model and example in %s", (lesson, topic, withFactorial) => {
     const baseGuide = lessonGuides.get(lesson)!;
     const baseSheet = builtInCheatSheets.get(topic)!;
     const guide = studyGuide(lesson)!;
@@ -21,20 +22,25 @@ describe("EBOB and EKOK spreadsheet", () => {
     expect(guide.examples.slice(0, baseGuide.examples.length)).toEqual(baseGuide.examples);
     expect(sheet.sections.slice(0, baseSheet.sections.length)).toEqual(baseSheet.sections);
     expect(sheet.examples.slice(0, baseSheet.examples.length)).toEqual(baseSheet.examples);
-    expect(guide.sections).toHaveLength(baseGuide.sections.length + 1);
-    expect(guide.examples).toHaveLength(baseGuide.examples.length + 1);
-    expect(sheet.sections).toHaveLength(baseSheet.sections.length + 1);
-    expect(sheet.examples).toHaveLength(baseSheet.examples.length + 1);
-    expect(guide.sections.at(-1)).toMatchObject({ title, figureTitle: title });
-    expect(sheet.sections.at(-1)).toMatchObject({ title, figureTitle: title });
-    expect(guide.examples.at(-1)?.steps[0].figureTitle).toBe(title);
-    expect(sheet.examples.at(-1)?.stepFigures?.[0]).toBe(title);
+    const addedTitles = withFactorial ? [title, factorialMultipleTitle] : [title];
+    expect(guide.sections.slice(baseGuide.sections.length).map(({ title }) => title)).toEqual(addedTitles);
+    expect(sheet.sections.slice(baseSheet.sections.length).map(({ title }) => title)).toEqual(addedTitles);
+    expect(guide.examples).toHaveLength(baseGuide.examples.length + addedTitles.length);
+    expect(sheet.examples).toHaveLength(baseSheet.examples.length + addedTitles.length);
+    expect(guide.sections[baseGuide.sections.length]).toMatchObject({ title, figureTitle: title });
+    expect(sheet.sections[baseSheet.sections.length]).toMatchObject({ title, figureTitle: title });
+    expect(guide.examples[baseGuide.examples.length]?.steps[0].figureTitle).toBe(title);
+    expect(sheet.examples[baseSheet.examples.length]?.stepFigures?.[0]).toBe(title);
+    if (withFactorial) {
+      expect(guide.examples.at(-1)).toBe(factorialMultipleExample);
+      expect(sheet.examples.at(-1)?.stepFigures?.[0]).toBe(factorialMultipleTitle);
+    }
     expect(sectionFigures[lesson][title]).toBe(sectionFigures["ebob-ekok"][title]);
   });
 
   it("uses Turkish Excel names with unchanged references and recalculated values", () => {
     const guide = studyGuide(lesson)!;
-    const table = guide.sections.at(-1)?.table;
+    const table = guide.sections.find((section) => section.title === title)?.table;
     expect(table?.layout).toBe("table");
     expect(table?.rows).toEqual([
       ["A2", "72", "84"],
@@ -42,7 +48,7 @@ describe("EBOB and EKOK spreadsheet", () => {
       ["C2 · =OBEB(A2:B2)", "24", "42"],
       ["D2 · =OKEK(A2:B2)", "360", "252"],
     ]);
-    expect(studyCheatSheet(topic)?.sections.at(-1)?.table).toEqual(table);
+    expect(studyCheatSheet(topic)?.sections.find((section) => section.title === title)?.table).toEqual(table);
 
     const figure = sectionFigures[lesson][title];
     expect(figure.steps).toEqual(["72 ve 120", "84 ve 126"]);

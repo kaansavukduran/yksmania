@@ -458,3 +458,9 @@ Tellür ve iyot iki ayrı ölçüte göre sıralanır. Bağıl atom ağırlığ�
 Üçüncü periyot örnekleri bazik Na₂O ve MgO, amfoter Al₂O₃, asidik SiO₂ ve P₄O₁₀ olarak karşılaştırılır. Oksitlerin suyla tepkime verme durumu ile asit–baz karakteri ayrı okunur. Eğilim, formül ve yükseltgenme basamağı dikkate alınarak kullanılır. [Royal Society of Chemistry, üçüncü periyot oksitleri](https://edu.rsc.org/download?ac=531990)
 
 Yönler, formüller, iyonlaşma çubukları ve katman seçimi 320 pikselde klavye ve çevrimdışı akışla sınandı. Yeni iyonlaşma örneği, ayrı Kopya Kağıdı ve Aion’un İyonlaşmanın Büyük Basamağı hikâyesiyle birlikte açılır.
+
+## Dar ekranda iki şeklin okunması
+
+0.551.0 tarayıcı denetiminde asit birikimi şemasındaki temas ve etki etiketleri, hidrür grafiğinde ise iki grup etiketi birbirine değiyordu. 0.551.1 adayında asit birikimi adımları dikey dizildi. Grafikte grup etiketleri, ilgili son noktaya bağlanan kısa çizgilerle ayrıldı. Aynı yerleşim denetimi 320 ve 375 pikselde geçti. [GitHub tarayıcı raporu](https://github.com/kaansavukduran/yksmania/actions/runs/47045428728)
+
+Lewis yapısı testinde çizimin görünürlük kontrolü ve ekran görüntüsü korundu. Yakalama, sayfa üzerindeki geçici koordinat yerine doğrudan çizim öğesini kullanır. Kaldırma kuvveti testi, on eski soru ile üç yeni sorudan oluşan bankayı 13 kart üzerinden doğrular. Dört ilgili öğrenci akışı ikişer kez çevrimdışı sınandı.

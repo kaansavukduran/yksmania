@@ -393,4 +393,4 @@ Kaynakta açıklıkların büyüklükleri ve saat işaretleri şekilden okunur. 
 | 2021 | 31 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=34) | 32 | Fiziksel 49, D |
 | 2022 | 31 | [34](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=34) | 32 | Fiziksel 50, E |
 
-0.586.0’da 2021 kaydı Yarım Açı Formülleri’ne, 2022 kaydı Trigonometrik Fonksiyonlar’a doğrudan bağlanıyor. Özgün modellerde kiriş uzunluklarından yarım açı oranı, ışınların eğimlerinden açı farkı bulunuyor. İki model de kendi dersinde ve Kopya Kağıdı’nda açılıyor. 33 dosyada 3.603 birim denetimi ve 13 tarayıcı akışı geçti. İki model 320 pikselde, klavyeyle ve çevrimdışı denendi.
+0.586.0’da 2021 kaydı Trigonometrik Fonksiyonlar ve Toplam, Fark ve Yarım Açı Formülleri’ne, 2022 kaydı Toplam, Fark ve Yarım Açı Formülleri’ne doğrudan bağlanıyor. Özgün modellerde kiriş uzunluklarından yarım açı oranı, ışınların eğimlerinden açı farkı bulunuyor. İki model de kendi dersinde ve Kopya Kağıdı’nda açılıyor. 33 dosyada 3.603 birim denetimi ve 13 tarayıcı akışı geçti. İki model 320 pikselde, klavyeyle ve çevrimdışı denendi.

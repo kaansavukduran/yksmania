@@ -2,7 +2,7 @@ import { organicCarbonPaths } from "../mebiPhotosynthesisPhases";
 import { chain, mk, T } from "./biologyFigures060Kit";
 
 export const organicCarbonFigure = mk({
-  caption: "Karbonun izlediği yolu seç. Şemadaki kutular ara tepkimeleri özetler.",
+  caption: "Karbonun izlediği yolu seç. Bu nitel şemadaki kutular ara tepkimeleri özetler.",
   alt: "Üç kutu yukarıdan aşağıya oklarla bağlı. İlk kutu her seçimde trioz fosfat. Sonraki kutular seçilen şeker, yağ veya azotlu yapı taşı yolunu gösterir.",
   steps: organicCarbonPaths.map(({ label }) => label),
   h: 326,
