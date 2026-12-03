@@ -1,5 +1,9 @@
 # Önceki Forge durumları
 
+## 0.672.0 · Gövde gözlemleri ve sürgün izleri
+
+- Fiziksel 91–92. sayfalardan gövde gözlemleri, sürgün pulu ve yaprak izi, gerçek kesitler. Asal sayılar eleği okuma ekranının ek içerik kaydına bağlandı. Tarihsel Kopya Kağıdı ve soru kayıtları korunur. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Asal sayılar](../docs/FORGE033.md)
+
 ## 0.670.0 · Kök tipleri, kök kesiti ve asal sayılar eleği
 
 - MEBİ AYT Biyoloji fiziksel 89–90. sayfaları, gerçek kök sistemi ve kesit fotoğrafları, kök sorusu, ipucu ve çözüm çizimleri. TYT Asal Sayılar Kopya Kağıdı’nda 1–50 eleği. Fiziksel Drive envanteri 3 Aralık’ta yeniden sayıldı. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Asal sayılar](../docs/FORGE033.md) · [Drive envanteri](../docs/ISLEME_SAYACI.md)
