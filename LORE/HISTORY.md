@@ -1,5 +1,9 @@
 # Önceki Forge durumları
 
+## 0.673.0 · Yaprak ayası, damar düzeni ve kın
+
+- Fiziksel 93. sayfadan gerçek yaprak ve kın fotoğrafları. İki adımlı sap ve kın çizimi. Uygulamanın ilerleme tabloları güncel figürlerden üretildi. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Konu kapsamı](../docs/KONU_KAPSAMI.md)
+
 ## 0.672.0 · Gövde gözlemleri ve sürgün izleri
 
 - Fiziksel 91–92. sayfalardan gövde gözlemleri, sürgün pulu ve yaprak izi, gerçek kesitler. Asal sayılar eleği okuma ekranının ek içerik kaydına bağlandı. Tarihsel Kopya Kağıdı ve soru kayıtları korunur. [Biyoloji](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Asal sayılar](../docs/FORGE033.md)

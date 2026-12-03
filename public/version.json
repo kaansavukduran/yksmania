@@ -1,8 +1,8 @@
 {
-  "version": "0.672.0",
+  "version": "0.673.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bitki gövdelerini ve köklerini fotoğraflarla büyütüp incele. Tomurcuk iziyle yaprak izini adım adım ayır. Asal sayılar eleğini Kopya Kağıdı’nda aç.",
-    "en": "Inspect stems and roots in zoomable photographs. Compare bud and leaf scars step by step. Open the prime sieve in its study sheet."
+    "tr": "Kök ve gövde kesitlerini fotoğraflarla karşılaştır. Yaprak damarlarını, sapı ve kını çizimle izle. Asal sayılar eleğini Kopya Kağıdı’nda aç.",
+    "en": "Compare root and stem sections with photographs. Follow leaf veins, petioles and sheaths in diagrams. Open the prime sieve in its study sheet."
   }
 }
