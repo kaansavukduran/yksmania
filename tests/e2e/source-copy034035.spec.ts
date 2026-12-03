@@ -527,7 +527,22 @@ test("corrected guidance and summary render through normal assisted study; past-
     .click();
   const sheet = page.locator(".cheat-reader");
   const sections = sheet.locator(".cheat-section");
-  await expect(sections).toHaveCount(13);
+  await expect(sections.getByRole("heading", { level: 2 })).toHaveText([
+    "Tanım ve bölme yönü",
+    "Asal üs ve iki sayılı çarpım",
+    "Aralarında asal ve sayı kurma",
+    "Öklid ve ortak bölen sayısı",
+    "Kaplama, ip ve işaret",
+    "Periyot, uçlar ve başlangıç",
+    "Aynı N, aynı kalan",
+    "Bilinmeyen bölen ve kalan sınırı",
+    "Üç sayı ve bilinmeyen x",
+    "Üç boyutta küp adedi",
+    "Karma prova ve koşul onarımı",
+    "Rakam, cebir ve kanıt sınırı",
+    "Elektronik tabloda EBOB ve EKOK",
+    "EKOK için önce ortak faktöriyeli dışarı al",
+  ]);
   const summary = sections.nth(11);
   await expect(summary.getByRole("heading", { name: "Rakam, cebir ve kanıt sınırı", exact: true })).toBeVisible();
   await expect(summary).toContainText(
@@ -537,6 +552,9 @@ test("corrected guidance and summary render through normal assisted study; past-
   const spreadsheet = sections.nth(12);
   await expect(spreadsheet.getByRole("heading", { name: "Elektronik tabloda EBOB ve EKOK", exact: true })).toBeVisible();
   await expect(spreadsheet.getByRole("img")).toBeVisible();
+  const commonFactorial = sections.nth(13);
+  await expect(commonFactorial.getByRole("img", { name: /^EKOK için önce ortak faktöriyeli dışarı al/ })).toBeVisible();
+  await expect(commonFactorial.getByRole("slider", { name: "Ortadaki faktöriyelin sayısı n" })).toBeEnabled();
   expect(await stored(page)).toEqual(beforeReading);
   await summary.screenshot({
     path: info.outputPath("corrected-separate-summary.png"),
