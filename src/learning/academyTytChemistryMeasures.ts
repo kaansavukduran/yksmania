@@ -1,5 +1,6 @@
 import { waterConservationTitle } from "./mebiWaterConservation";
 import { brownMotionTitle } from "./mebiBrownMotion";
+import { pollutionPreventionTitle } from "./mebiPollutionPrevention";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytChemistryMeasures = [
@@ -43,6 +44,10 @@ export const academyTytChemistryMeasures = [
     ],
     method: "Azot ve fosfor bileşiklerinin aşırı girişi alg artışına yol açabilir. Algler ölünce ayrıştırıcıların etkinliği çözünmüş oksijeni tüketebilir. Bu yüzden alg artışı, su canlıları için sürekli daha fazla oksijen anlamına gelmez.",
     activity: { figureTitle: "Suya besin fazlası ve oksijen dengesi", instructions: "Besin girişi, alg artışı ve ayrışmayı sırayla izle. Oksijenin hangi basamakta azaldığını bul." },
+    relatedActivity: {
+      figureTitle: pollutionPreventionTitle,
+      instructions: "Gözlemci göle ulaşan atığı azaltmak istiyor. Arıtma oranı aynıyken, atık daha oluşmadan azaltılırsa göle ulaşan miktar nasıl değişir?",
+    },
     example: { question: "Alg artışından sonra çok miktarda organik madde ayrışırsa çözünmüş oksijen nasıl etkilenebilir?", steps: ["Ayrıştırıcılar oksijen tüketebilir.", "Çözünmüş oksijen azalabilir. Sonuç gözlemle kontrol edilir."] },
     challenge: {
       title: "Oksijen Düşüşünü Açıkla",

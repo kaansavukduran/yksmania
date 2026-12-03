@@ -2,6 +2,8 @@ import { acidDepositionTitle } from "../mebiAcidDeposition";
 import { mebiAcidDepositionFigure } from "./mebiAcidDepositionFigure";
 import { landWaterPollutionTitle } from "../mebiLandWaterPollution";
 import { mebiLandWaterPollutionFigure } from "./mebiLandWaterPollutionFigure";
+import { pollutionPreventionTitle } from "../mebiPollutionPrevention";
+import { mebiPollutionPreventionFigure } from "./mebiPollutionPreventionFigure";
 import { waterHardnessTitle } from "../mebiWaterHardness";
 import { mebiWaterHardnessFigure } from "./mebiWaterHardnessFigure";
 import { waterConservationTitle } from "../mebiWaterConservation";
@@ -380,6 +382,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
   "doga-ve-kimya": {
     [acidDepositionTitle]: mebiAcidDepositionFigure,
     [landWaterPollutionTitle]: mebiLandWaterPollutionFigure,
+    [pollutionPreventionTitle]: mebiPollutionPreventionFigure,
     "Su döngüsü arıtmaya eşit değildir": waterCycle,
     "Suya besin fazlası ve oksijen dengesi": eutrophication,
     "Hava: sera etkisi ile ozonun konumu": atmosphere,

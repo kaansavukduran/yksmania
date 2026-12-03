@@ -1,5 +1,6 @@
 import { acidDepositionExample, acidDepositionTable, acidDepositionTitle } from "../mebiAcidDeposition";
 import { landWaterPollutionExample, landWaterPollutionTable, landWaterPollutionTitle } from "../mebiLandWaterPollution";
+import { atmosphereTitle, pollutionPreventionExample, pollutionPreventionTable, pollutionPreventionTitle } from "../mebiPollutionPrevention";
 import { waterHardnessExample, waterHardnessTable, waterHardnessTitle } from "../mebiWaterHardness";
 import { conservationExample, conservationTable, waterConservationTitle } from "../mebiWaterConservation";
 import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
@@ -595,10 +596,25 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
             "Atığı, taşınma yolunu ve ulaştığı ortamı eşleştir. Aynı derede görünür plastik parçaları ve çözünmüş fosfat bulunabilir. Örneğin bazı gübreler ve deterjanlar fosfat girdisine katkı yapar. Fosfatın kaynağı ve derişimi, plastik parça sayısından ayrı ölçülür.",
           ],
         };
+        if (section.title === atmosphereTitle) return {
+          ...section,
+          paragraphs: [...section.paragraphs,
+            "Havadaki oksijen birçok canlının solunumunda, karbon dioksit bitkilerin fotosentezinde kullanılır. Hava, sesin yayılabildiği ortamlardan biridir. Atmosfer gelen küçük gök cisimlerinin çoğunun yüzeye ulaşmadan parçalanmasına da yol açar.",
+            "Yere yakın ozon, azot oksitler ve uçucu organik bileşiklerin güneş ışığında katıldığı tepkimelerle oluşabilir. Karbon dioksit yeryüzünden çıkan kızılötesi ışınımla etkileşir. Kükürt dioksitten oluşabilen sülfat parçacıkları ise gelen güneş ışığını saçabilir. Maddenin kendisini, dönüşüm ürününü ve hangi ışınımla etkileştiğini ayrı yaz.",
+          ],
+        };
+        if (section.title === pollutionPreventionTitle) return {
+          ...section,
+          figureTitle: pollutionPreventionTitle,
+          table: pollutionPreventionTable,
+          paragraphs: [...section.paragraphs,
+            "Yedi önlemi atık oluşmadan önce, işleme sırasında veya ortamla buluşmadan önce etkili oldukları yere göre oku. Aynı işlem oranı, arıtmaya ulaşan yük azaldığında daha küçük bir çıkış yükü bırakır.",
+          ],
+        };
         return section;
       }),
-      examples: [...guide.examples, acidDepositionExample, landWaterPollutionExample],
-      source: `${guide.source} MEBİ fiziksel 58, basılı 56. sayfadaki SO₂ ve NOₓ yolları EPA’nın atmosferde dönüşüm, ıslak ve kuru birikim ayrımıyla karşılaştırıldı. Fiziksel 59, basılı 57. sayfadaki altı su ve toprak kirleticisi, örnek taşınma yollarına ve önleme bağlandı.`,
+      examples: [...guide.examples, acidDepositionExample, landWaterPollutionExample, pollutionPreventionExample],
+      source: `${guide.source} MEBİ fiziksel 58–60, basılı 56–58. sayfaların su, toprak ve hava yolları ile önleme basamakları karşılaştırıldı. Asit birikimi, ozon oluşumu ve atık önlemleri EPA, sülfat parçacıkları NASA kaynaklarıyla denetlendi.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {
