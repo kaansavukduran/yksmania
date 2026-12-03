@@ -4,6 +4,8 @@ import { seedStorageTitle } from "../seedAndFruitStructure";
 import { seedStructureComparisonFigure } from "./seedStructureComparisonFigure";
 import { germinationComparisonTitle } from "../germinationObservation";
 import { germinationComparisonFigure } from "./germinationComparisonFigure";
+import { dormancyComparisonTitle } from "../germinationConditions";
+import { dormancyComparisonFigure } from "./dormancyComparisonFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -206,6 +208,7 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
     "Tek lokusta ebeveyn katkısı": locus,
     [seedStorageTitle]: seedStructureComparisonFigure,
     [germinationComparisonTitle]: germinationComparisonFigure,
+    [dormancyComparisonTitle]: dormancyComparisonFigure,
     "Sıcaklık aralığı ve hız": temp,
     "Yaş kütle, kuru kütle ve kaynak akışı": mass,
   },
