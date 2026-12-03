@@ -95,6 +95,12 @@ Fiziksel 4. sayfadaki Na⁺, Mg²⁺, Cl⁻ ve S²⁻ karşılaştırması, nokt
 
 0.508.0 adayı, fiziksel 6. sayfadaki N₂, O₂, OH⁻ ve O₂²⁻ çizimlerini dört seçimle açar. Çizgi sayısını bağ mertebesi belirler. Nokta çiftleri, toplam bütçe ve her atomun çevresindeki elektron sayısı aynı modelden gelir. O₂’de 4 ortak ve 8 yalnız elektron, O₂²⁻’te 2 ortak ve 12 yalnız elektron okunur. Ayrı Kopya Kağıdı da peroksitin son adımında 2− yüklü çizimi gösterir.
 
-Fiziksel 7. sayfadaki BF₃ ve BeH₂’nin merkez çevresi karşılaştırması ile 9–11. sayfalardaki yöntem ve bağımsız prova açık.
+Fiziksel 9–11. sayfalardaki yöntem ve bağımsız prova açık.
 
 MEBİ TYT Kimya Konu Özetleri’nin 96 fiziksel sayfasından 37–40, basılı 35–38. sayfalar metin ve görüntüyle karşılaştırıldı. Fiziksel 38’de H, He, Li, O sembolleri ve Na → Cl elektron aktarım çizimi, fiziksel 40’ta HCl’deki bağ çifti ile F₂, O₂ ve N₂’nin çizimleri var. Bu işte HCl, O₂ ve N₂’nin bağ ve nokta sayıları yeniden çizilen örneklerle karşılaştırıldı. İyonik bağ, geçiş metali adları ve polarite tabloları kendi derslerine bağlanır.
+
+## Merkez atomun çevresindeki elektronları say
+
+0.509.0 adayı fiziksel 7. sayfadaki BF₃ ve gaz fazındaki tek BeH₂ molekülünü karşılaştırır. BF₃ çizimi 24 değerlik elektronunun altısını bağlarda, on sekizini yalnız çiftlerde gösterir. BeH₂’nin dört elektronu iki bağa gider. İki merkez çevresindeki değerler 6 ve 4’tür. Katı BeH₂ için aynı molekül çizimi kullanılmaz.
+
+MEBİ fiziksel 38’deki H, He, Li ve O sembolleri, dört ayrı çizim olarak aynı öğretim bölümünde sayılır. Ayrı Kopya Kağıdı, bu çizimleri ve OH•/OH⁻ karşılaştırmasını da açar. Radikal karşılaştırması kavram desteği olarak kalır.

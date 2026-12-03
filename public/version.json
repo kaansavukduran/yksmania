@@ -1,8 +1,8 @@
 {
-  "version": "0.508.0",
+  "version": "0.509.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dört Lewis çiziminde bağı, yalnız çiftleri ve toplam yükü karşılaştır. Peroksitin elektron bütçesini son çizim adımında ve ayrı Kopya Kağıdı’nda denetle.",
-    "en": "Compare bond order, lone pairs and charge in four Lewis structures, with an offline worked example for peroxide."
+    "tr": "BF₃ ve gaz fazındaki BeH₂’nin bağlarını karşılaştır. H, He, Li ve O’nun Lewis noktalarını say. Aynı çizimleri ayrı Kopya Kağıdı’nda aç.",
+    "en": "Compare octet exceptions and the four source Lewis symbols in the lesson and separate offline cheat sheet."
   }
 }

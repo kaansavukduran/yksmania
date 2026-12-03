@@ -1,6 +1,7 @@
 import { ball, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitle, waterLewisStep } from "../lewisBudgetMethods";
 import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep } from "../lewisDiatomic";
+import { berylliumLewisStep, mebiLewisSymbols, mebiLewisSymbolsTitle, octetBoundaryCount, octetBoundaryExamples, octetBoundsTitle } from "../lewisOctetBounds";
 
 /*
  * TYT Kimya · Kimyasal türler ve Lewis yapısı. Nokta = 1 değerlik elektronu,
@@ -167,22 +168,33 @@ const pairs: FigureDef = {
   },
 };
 
-// 5 · BF₃ eksik oktet.
-const bf3: FigureDef = {
-  caption:
-    "Oktet bir denetimdir, sınırsız bir yasa değildir. BF₃’te bütçe 3 + 3×7 = 24: üç B–F bağı 6, F’lerdeki dokuz yalnız çift 18 elektron kullanır ve bütçe biter. F’ler oktette, B çevresinde 6 elektron kalır (eksik oktet). “Sekize ulaşmadı” diye elektron eklemek başka bir tür üretir.",
-  alt: "Ortada B, üç yönde F atomları ve tek bağlar; her F’de üç yalnız çift; B yanında 6 elektron notu.",
-  draw: () => {
-    const B = v(0, 0), Fs = [90, 210, 330].map((a) => v(Math.cos(rad(a)) * 1.3, Math.sin(rad(a)) * 1.3));
-    const els: El[] = [atom(B, "B")];
-    Fs.forEach((F, i) => {
-      const a = [90, 210, 330][i];
-      els.push(atom(F, "F"), ...bond(B, F, 1), ...dots(F, a, 2), ...dots(F, a + 75, 2), ...dots(F, a - 75, 2));
-    });
-    els.push(txt(v(1.9, 0.9), "B çevresi: 6 e⁻", "e", { small: true, bold: true, tone: "warn" }), txt(v(1.9, 0.35), "kullanılan: 6 + 18 = 24 ✓", "e", { small: true, tone: "b" }));
-    els.push(txt(v(-2.1, 2.2), " ", "c"), txt(v(5.4, -1.4), " ", "c"));
-    return { els, readout: ["B üç bağla 6 elektrona sahip: elektronca eksik oktet.", "H duet yapar; B ve Be başlangıç modelinde eksik oktet örnekleridir."] };
-  },
+function octetBoundaryDrawing(index: number) {
+  const structure = octetBoundaryExamples[index];
+  const { species, center, ligand, count, ligandPairs } = structure;
+  const { budget, shared, lone } = octetBoundaryCount(structure);
+  const origin = v(0, 0);
+  const directions = count === 3 ? [90, 210, 330] : [0, 180];
+  const els: El[] = [atom(origin, center)];
+  for (const angle of directions) {
+    const position = v(1.35 * Math.cos(rad(angle)), 1.35 * Math.sin(rad(angle)));
+    els.push(atom(position, ligand), ...bond(origin, position, 1));
+    els.push(...[0, 75, -75].slice(0, ligandPairs).flatMap((offset) => dots(position, angle + offset, 2)));
+  }
+  els.push(txt(v(-2, 2.1), " ", "c"), txt(v(2, -1.45), " ", "c"));
+  return {
+    els,
+    readout: [
+      `${species}: ${shared} ortak + ${lone} yalnız = ${budget} değerlik elektronu.`,
+      `${center} çevresi ${shared}, her ${ligand} çevresi ${2 + 2 * ligandPairs} elektron.`,
+    ],
+  };
+}
+
+const octetBounds: FigureDef = {
+  caption: "Merkez atomun çevresindeki elektronları bütün molekülün bütçesinden ayrı say. BeH₂ burada gaz fazındaki tek molekül olarak çizilir.",
+  alt: "BF₃’te bor üç florla, gaz fazındaki BeH₂’de berilyum iki hidrojenle tek bağ yapar. Florlarda üçer yalnız çift bulunur.",
+  steps: ["BF₃", "Gaz fazında BeH₂"],
+  draw: (_value, step) => octetBoundaryDrawing(step),
 };
 
 // 6 · Radikal ve iyon.
@@ -292,13 +304,22 @@ const compareDiatomic: FigureDef = {
   },
 };
 
+const mebiSymbols: FigureDef = {
+  caption: "Nokta bir değerlik elektronunu gösterir. H ve Li’de birer nokta, He’de iki elektronluk bir çift, O’da iki çift ve iki tek nokta görünür.",
+  alt: "H ve Li bir nokta, He yan yana iki nokta, O ise iki çift ve iki tek noktayla gösterilir.",
+  draw: () => ({
+    els: mebiLewisSymbols.flatMap(({ symbol, dots: count }, index) =>
+      lewisSymbol(v(-1.1 + 2.2 * (index % 2), index < 2 ? 0.8 : -0.8), symbol, count)),
+  }),
+};
+
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
   "kimyasal-turler-lewis": {
     "Noktaları yerleştir; yönlere anlam yükleme": place,
     "Yüklü tek atomlu türde iki ayrı elektron hesabı": osym,
     "Molekül ve çok atomlu iyon için bütçeyi sabitle": co2,
     "Bağ çifti ile yalnız çifti ayır": pairs,
-    "Duet ve oktet bir denetimdir; sınırsız kural değildir": bf3,
+    [octetBoundsTitle]: octetBounds,
     "Radikal: yükten farklı bir soru": radical,
     [lewisStructureComparisonTitle]: countComparison,
     [waterLewisStep]: workedStructure(water),
@@ -310,5 +331,11 @@ export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = 
       alt: "Peroksit iyonunda tek O–O bağı, altı yalnız elektron çifti ve toplam iki eksi yük.",
       draw: () => diatomicLewis(3),
     },
+    [berylliumLewisStep]: {
+      caption: "İki Be–H bağı toplam dört elektron kullanır. Her H çevresinde iki elektron bulunur.",
+      alt: "Ortada Be, sağında ve solunda tek bağla bağlı H sembolleri.",
+      draw: () => octetBoundaryDrawing(1),
+    },
+    [mebiLewisSymbolsTitle]: mebiSymbols,
   },
 };

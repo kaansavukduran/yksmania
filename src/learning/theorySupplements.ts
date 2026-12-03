@@ -184,6 +184,7 @@ import { chartOrderExample, chartOrderTitle, dualPieExample, dualPieTitle } from
 import { fractionOfPieceExample, fractionOfPieceTitle, rootHeightExample, rootHeightTitle } from "./fractionAndRootComparison";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 import { lewisDiatomicSupplement } from "./lewisDiatomic";
+import { lewisOctetSupplements } from "./lewisOctetBounds";
 
 interface TheorySupplement {
   title: string;
@@ -203,7 +204,7 @@ interface TheorySupplement {
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  "kimyasal-turler-lewis": [lewisDiatomicSupplement],
+  "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements],
   "tyt-mat-uslu-sayilar-kaynak-039": powersSourceSupplements,
   "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{
