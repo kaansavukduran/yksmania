@@ -8,6 +8,8 @@ import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
 import { vesselFormationTitle } from "../xylemFormationEvidence";
 import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
 import { sieveDevelopmentTitle } from "../phloemEvidence";
+import { radialTransportTitle } from "../radialRootTransport";
+import { radialRootTransportFigure } from "./radialRootTransportFigure";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -276,30 +278,6 @@ const waterPot = mk({
   },
 });
 
-const radial = mk({
-  caption:
-    "Radyal yolda duvar ve sitoplazma (nitel şema, ölçekli değil): apoplast yol çeperler ve hücreler arası alanlardan, simplast yol plazmodezmlerle bağlı sitoplazmalardan geçer. Endodermisteki Kaspari şeridi çeper boyunca kesintisiz apoplast geçişini sınırlar; madde bir hücre zarından geçmeye zorlanır.",
-  alt: "Soldan sağa hücre sırası: epidermis, iki korteks hücresi, endodermis ve merkezî silindir. Üstte çeper boyunca ilerleyen kesik apoplast oku endodermisteki Kaspari şeridinde durup hücre içine giriyor. Ortada hücreler arasındaki plazmodezm noktalarından geçen simplast oku.",
-  h: 312,
-  draw: () => {
-    const names = ["epidermis", "korteks", "korteks", "endodermis", "silindir"];
-    const els: El[] = [];
-    names.forEach((n, i) => {
-      const x0 = 20 + i * 100;
-      els.push(R(x0, 70, x0 + 92, 190, { tone: i === 3 ? "a" : i === 4 ? "b" : "ink", fill: i === 4 ? "b" : undefined }));
-      els.push(T(x0 + 46, i % 2 ? 238 : 212, n, "c", { tone: i === 3 ? "a" : "muted", bold: i === 3 }));
-      if (i < 4) for (const y of [110, 150]) els.push(C(x0 + 96, y, 3, { tone: "c", fill: "c" }));
-    });
-    els.push(R(320, 62, 412, 70, { tone: "warn", fill: "warn" }), R(320, 190, 412, 198, { tone: "warn", fill: "warn" }));
-    els.push(L(14, 64, 314, 64, { dash: true, bold: true, tone: "warn" }), A(314, 64, 340, 96, "warn", { bold: true }));
-    els.push(A(30, 130, 500, 130, "c", { bold: true }));
-    els.push(T(160, 40, "apoplast: çeperden", "c", { tone: "warn", bold: true }), T(366, 40, "Kaspari şeridi", "c", { tone: "warn" }));
-    els.push(T(266, 268, "simplast: plazmodezmle sitoplazmadan", "c", { tone: "c", bold: true }));
-    els.push(T(266, 296, "şeritte zar geçişi zorunlu", "c", { tone: "a" }));
-    return { els, readout: ["Transmembran yolda komşu hücrelere geçerken zarlar tekrar tekrar aşılabilir.", "Şerit bütün suyu geçirmeyen bir kapak değildir; seçici zar geçişine zorlar."] };
-  },
-});
-
 const cohesion = mk({
   caption:
     "Kohezyon–gerilim zinciri (nitel akış şeması): mezofil çeperindeki su filmi buharlaşır, buhar hava boşluğundan stomaya ve dışarı yayılır; film yenilenirken ksilemden su çekilir ve sütunda gerilim oluşur. Kohezyon çekimi köke iletir, kökten yeni su girer. Kılcallık tek başına uzun ağacı açıklamaz.",
@@ -452,7 +430,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
   },
   "bitki-madde-tasinmasi": {
     "Su potansiyelinde işareti ve kapsamı yaz": waterPot,
-    "Radyal yolda duvar ve sitoplazmayı ayır": radial,
+    [radialTransportTitle]: radialRootTransportFigure,
     "Terleme çekimini buharlaşma yüzeyinde başlat": cohesion,
     "Çift yönlülüğü ayrı borulara yerleştir": bidir,
   },
