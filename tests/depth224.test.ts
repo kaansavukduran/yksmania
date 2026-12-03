@@ -2,6 +2,7 @@ import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
 import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "../src/learning/mebiAqueousParticles";
 import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "../src/learning/mebiComparedSolutions";
 import { brineThresholdTable, brineThresholdTitle, waterConductivityTable, waterConductivityTitle } from "../src/learning/mebiWaterComparisons";
+import { membraneSeparationExample, membraneSeparationTitle, metalMeltingTable, metalMeltingTitle, separationFamiliesTable, separationFamiliesTitle } from "../src/learning/mebiSeparationMethods";
 import { landWaterPollutionExample } from "../src/learning/mebiLandWaterPollution";
 import { pollutionPreventionExample } from "../src/learning/mebiPollutionPrevention";
 import { waterHardnessExample } from "../src/learning/mebiWaterHardness";
@@ -25,6 +26,7 @@ import {
 const sourceExamples: Partial<Record<string, readonly (typeof acidDepositionExample)[]>> = {
   "karisim-sinif-cozunme": [aqueousExample],
   "cozelti-derisimi": [comparedSolutionsExample],
+  "koligatif-ayirma": [membraneSeparationExample],
   "su-hayat-cevre": [waterStockExample, conservationExample, waterHardnessExample],
   "doga-ve-kimya": [acidDepositionExample, landWaterPollutionExample, pollutionPreventionExample],
 };
@@ -104,9 +106,13 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
           title: comparedSolutionsTitle, figureTitle: comparedSolutionsTitle, table: comparedSolutionsTable, examples: [comparedSolutionsExample],
         }), supplement]);
       } else if (id === "koligatif-ayirma") {
-        expect(theorySupplements[id]).toEqual([expect.objectContaining({
-          title: brineThresholdTitle, figureTitle: brineThresholdTitle, table: brineThresholdTable,
-        }), supplement]);
+        expect(theorySupplements[id]).toEqual([
+          expect.objectContaining({ title: brineThresholdTitle, figureTitle: brineThresholdTitle, table: brineThresholdTable }),
+          expect.objectContaining({ title: separationFamiliesTitle, figureTitle: separationFamiliesTitle, table: separationFamiliesTable }),
+          expect.objectContaining({ title: membraneSeparationTitle, figureTitle: membraneSeparationTitle, examples: [membraneSeparationExample] }),
+          expect.objectContaining({ title: metalMeltingTitle, figureTitle: metalMeltingTitle, table: metalMeltingTable }),
+          supplement,
+        ]);
       } else expect(theorySupplements[id]).toHaveLength(1);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);

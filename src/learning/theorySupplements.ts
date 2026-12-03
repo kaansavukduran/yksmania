@@ -207,6 +207,7 @@ import { etheneStructureTable, etheneStructureTitle, yieldCauses, yieldLossExamp
 import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "./mebiAqueousParticles";
 import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "./mebiComparedSolutions";
 import { brineThresholdTable, brineThresholdTitle, pureWaterPhaseEnergySupplement, waterConductivityTable, waterConductivityTitle } from "./mebiWaterComparisons";
+import { membraneSeparationExample, membraneSeparationTitle, metalMeltingTable, metalMeltingTitle, separationFamiliesTable, separationFamiliesTitle } from "./mebiSeparationMethods";
 
 interface TheorySupplement {
   title: string;
@@ -590,6 +591,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Deniz seviyesi örneğinde sabit 1 atm varsayılır. Uçucu olmayan tuz, saf suya göre ilk kaynama sıcaklığını yükseltir ve ilk donma sıcaklığını düşürür. Su fazdan ayrıldıkça kalan çözeltinin derişimi değişebilir."],
     summary: "İlk donma tuzlu suda 0 °C’nin altında, ilk kaynama 100 °C’nin üstünde görülebilir. Buradaki karşılaştırma sabit 1 atm ve uçucu olmayan tuz içindir.",
     table: brineThresholdTable,
+  }, {
+    title: separationFamiliesTitle,
+    figureTitle: separationFamiliesTitle,
+    paragraphs: ["MEBİ’nin yöntem listesini kullanmadan önce ayrılacak kısmı adlandır. Örneğin kum boyut farkıyla süzülürken tuzlu sudan suyu geri toplamak için faz değişiminden yararlanılır. Flotasyonda taneciğin kabarcığa tutunması da önemlidir."],
+    summary: "Karışımı ayırmak için önce hedef bileşeni ve ayırt edici özelliği seç. Altı satır yoğunluk, yüzey, alan, çözünürlük, boyut ve faz koşullarını ayrı gösterir.",
+    table: separationFamiliesTable,
+  }, {
+    title: membraneSeparationTitle,
+    figureTitle: membraneSeparationTitle,
+    appendSection: true,
+    paragraphs: ["Süzgeç iri katıları tutabilir. Çözünmüş iyonlar sıvıyla geçer. Diyaliz modelinde yarı geçirgen zar, geçebilen küçük türlerin iki taraf arasında taşınmasına izin verir. Üçer küçük tanecik bu çizimin örnek sayılarıdır. Geçen gerçek miktar zarın özelliğine ve derişim farkına bağlıdır."],
+    summary: "Süzme iri tanecikleri ayırabilir. Zardan geçiş, geçirgenlik ve iki tarafın derişimine bağlıdır.",
+    examples: [membraneSeparationExample],
+  }, {
+    title: metalMeltingTitle,
+    figureTitle: metalMeltingTitle,
+    appendSection: true,
+    paragraphs: ["Beş saf metal aynı sıcaklık eksenindedir. Okul kaynağındaki yuvarlanmış değer ile RSC referansı ayrı sütunlarda yazılır. Alaşımın erime davranışı bileşime bağlıdır. Bir soruda sıcaklık verilmişse o sayıyı kullan."],
+    summary: "RSC sıralaması cıva, galyum, çinko, altın, tungsten. Bu eşikler saf metallere aittir. Alaşımın erime aralığı ayrıca belirlenir.",
+    table: metalMeltingTable,
   }, ...depth224Supplements["koligatif-ayirma"]],
   "gazlar-hal-degisim-plazma": [...depth223Supplements["gazlar-hal-degisim-plazma"], pureWaterPhaseEnergySupplement],
   "karisim-sinif-cozunme": [{
