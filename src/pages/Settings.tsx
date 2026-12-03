@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Check,
   Download,
@@ -141,9 +141,11 @@ function Toggle({
 }
 export function Settings({
   updateReady,
+  focusUpdates = false,
   applyUpdate,
 }: {
   updateReady: boolean;
+  focusUpdates?: boolean;
   applyUpdate: () => void;
 }) {
   const { state, setSetting, t, update, commit, toast, status } = useApp();
@@ -155,6 +157,10 @@ export function Settings({
   const [checking, setChecking] = useState(false);
   const [updateMessage, setUpdateMessage] = useState("");
   const [newVersion, setNewVersion] = useState("");
+  const updatesHeading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (focusUpdates) updatesHeading.current?.focus();
+  }, [focusUpdates]);
   const native =
     Capacitor.isNativePlatform() ||
     !["http:", "https:"].includes(location.protocol);
@@ -481,8 +487,8 @@ export function Settings({
           </div>
           <ResetProgress />
         </section>
-        <section className="panel settings-panel">
-          <h2>{t("updates")}</h2>
+        <section className="panel settings-panel" aria-labelledby="settings-update-heading">
+          <h2 id="settings-update-heading" ref={updatesHeading} tabIndex={-1}>{t("updates")}</h2>
           <p className="small muted">ÖSYM Mania bir Fragaria Interactive projesidir.</p>
           <p className="version-row">
             <span>{t("version")}</span>
@@ -501,10 +507,10 @@ export function Settings({
             <RefreshCw size={17} className={checking ? "spin" : ""} />
             {t("checkUpdate")}
           </button>
-          {updateMessage && (
+          {(updateReady || updateMessage) && (
             <p role="status">
               {newVersion && `${newVersion} · `}
-              {updateMessage}
+              {updateReady ? t("updateReady") : updateMessage}
             </p>
           )}
           {updateReady && (
