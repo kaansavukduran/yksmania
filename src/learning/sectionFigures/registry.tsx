@@ -27,6 +27,7 @@ import { stemBudPhotos } from "./stemBudPhotos";
 import { leafOuterPhotos } from "./leafOuterPhotos";
 import { leafSectionPhotos } from "./leafSectionPhotos";
 import { auxinExperimentPhotos } from "./auxinExperimentPhotos";
+import { plantHormonePhotos } from "./plantHormonePhotos";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
@@ -800,7 +801,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["bitki-kok-anatomisi", new Map([...rootTypePhotos, ...rootCrossSectionPhotos])],
   ["ayt-govde-yapisi", new Map([...stemHabitPhotos, ...stemBudPhotos])],
   ["ayt-yaprak-yapisi", new Map([...leafOuterPhotos, ...leafSectionPhotos])],
-  ["bitki-hormonlari", auxinExperimentPhotos],
+  ["bitki-hormonlari", new Map([...auxinExperimentPhotos, ...plantHormonePhotos])],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

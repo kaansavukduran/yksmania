@@ -1,6 +1,7 @@
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, PL, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { hormoneExamplesTitle } from "../auxinExperimentEvidence";
+import { waterStressHormoneTitle } from "../plantHormoneEvidence";
 import { hormoneExamplesFigure } from "./hormoneExamplesFigure";
 
 /*
@@ -326,6 +327,7 @@ export const biologyFigures061Plant: Record<string, Record<string, FigureDef>> =
   },
   "bitki-hormonlari": {
     [hormoneExamplesTitle]: hormoneExamplesFigure,
+    [waterStressHormoneTitle]: aba,
     "Doz–yanıt ilişkisini organla birlikte oku": dose,
     "Apikal baskınlıkta yeri ve uygulamayı izle": apical,
     "Asimetrik oksin dağılımı yönelme oluşturabilir": photo,

@@ -369,3 +369,11 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 95. sayfası, basıl�
 An ve arkadaşlarının Biloxi yaban mersini deneyinde aynı çeşidin su verilen kontrolü ve IBA uygulanan çelikleri karşılaştırılır. Şekil 1a ve 1b ayrı büyütülür. Fotoğraflardaki 2 cm ve 5 mm ölçek çubukları korunur. Köklenen çeliklerin oranı ve çelik başına kök sayısı artmıştır. Ortalama kök uzunluğu için anlamlı fark gösterilememiştir. Bu üç sonuç ayrı ve ekran okuyucuyla ilişkilendirilmiş tablo satırlarında yer alır. [An ve ark., 2020, Şekil 1, CC BY 4.0](https://doi.org/10.1186/s12870-020-02398-0)
 
 0.675.0 çalışmasında iki ilgili birim kontrolü ve bir gerçek tarayıcı akışı geçti. İki fotoğraf, beş model adımı ve üç sonuç satırı, ders ve Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Kullanıcı kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/auxin-experiment675.spec.ts)
+
+## Giberellin, yanal tomurcuk ve su kısıtı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 96. sayfası, basılı 216, giberellin uygulanan bitkilerde uzamayı ve sitokininle ilişkili yan sürgün gelişimini görselleştirir. Leng ve arkadaşlarının tatlı mısır deneyinden, aynı mısır hattının dört grubunu ve 5 cm ölçeğini gösteren Şekil 4A kullanılır. Şekil 4B’de mesokotil uzunluğu ve çıkış oranı ayrı okunur. İki GA₃ grubunun mesokotili kontrolden daha uzun. Çıkış oranında kontrolle anlamlı fark yalnız 20 mg/L grubunda gösterildi. [Leng ve ark., 2023, Şekil 4, CC BY 4.0](https://doi.org/10.3390/cimb45010015)
+
+Gerçek Searsia fotoğrafında kapalı tomurcuk ve gelişen yan sürgün gözlenir. Fotoğraf üzerindeki bitkide sitokinin ölçümü yapılmış sayılmaz. ABA şeması su stresinde iyon ve su çıkışından stoma açıklığının daralmasına uzanan ilişkiyi gösterir. [JonRichfield, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Searsia_angustifolia_(Rhus_angustifolia)_axillary_bud,_also_shoot_in_axil_of_trifoliate_leaf_5584.jpg)
+
+0.676.0 çalışmasında iki birim kontrolü ve bir gerçek tarayıcı akışı geçti. İki fotoğraf, sonuç tablosu ve ABA şeması hem derste hem Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla, klavyeyle ve çevrimdışı denendi. Üç ekran görüntüsü incelendi. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/plant-hormone676.spec.ts)
