@@ -1,3 +1,4 @@
+import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
 import { interpretationCausesExample, interpretationCausesTitle } from "./interpretationCauses";
 import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
@@ -968,6 +969,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oilHandlingExample],
   }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
+  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
   ...depth229Supplements,
   ...depth228Supplements,

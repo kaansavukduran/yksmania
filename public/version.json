@@ -1,8 +1,8 @@
 {
-  "version": "0.619.0",
+  "version": "0.620.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ders ve konu kimlikleri uygulama açılırken indeksleniyor. Kayıt, tekrar ve konu ekranları aynı içerik kimliklerine daha az aramayla ulaşıyor.",
-    "en": "Lesson and topic identifiers are indexed for lookups in saved practice, review and curriculum screens. Existing records retain their current identifiers."
+    "tr": "TYT Türkçe Cümlenin Ögeleri dersinde uzun yüklemin sınırı iki cümleyle karşılaştırılır. Görsel ve çözümlü örnek Kopya Kağıdında ve ilgili Aion hikâyesinde de açılır.",
+    "en": "Compare the full predicate across two sentences in TYT Turkish. The visual and worked example also appear in the cheat sheet and the related Aion story."
   }
 }

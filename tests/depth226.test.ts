@@ -1,3 +1,4 @@
+import { fullPredicateSupplement } from "../src/learning/sentencePredicateEvidence";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -80,9 +81,12 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.slice(0, raw.sections.length)).toEqual(raw.sections);
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
+      const addedPredicate = id === "cumlenin-ogeleri" ? fullPredicateSupplement : undefined;
+      const appendedSections = addedPredicate ? [added.title, addedPredicate.title] : [added.title];
+      const appendedExamples = addedPredicate ? [...examples, ...addedPredicate.examples] : [...examples];
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appendedSections);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const lastSection = shown.sections.at(-1)!;
+      const lastSection = shown.sections[raw.sections.length]!;
       expect(lastSection.title).toBe(added.title);
       expect(lastSection.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -92,20 +96,19 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(lastSection.table!.rows.length).toBeLessThanOrEqual(8);
       expect(lastSection.table!.headers.length).toBeLessThanOrEqual(5);
       expect(lastSection.table!.rows.every((row) => row.length === lastSection.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples).toHaveLength(raw.examples.length + 2);
-      expect(theorySupplements[id]).toEqual([added]);
+      expect(shown.examples).toEqual([...raw.examples, ...appendedExamples]);
+      expect(theorySupplements[id]).toEqual(addedPredicate ? [added, addedPredicate] : [added]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      expect(sheet.sections.slice(-appendedSections.length).map(({ title }) => title)).toEqual(appendedSections);
+      const sheetSection = sheet.sections.at(-appendedSections.length)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(lastSection.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheetText(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-appendedExamples.length).map(({ title }) => title)).toEqual(appendedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-appendedExamples.length)).toEqual(appendedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const field of [example.title, example.prompt, example.strategy, example.answer, example.check, example.pitfall]) expect(field.trim().length).toBeGreaterThan(10);
