@@ -1,4 +1,6 @@
 import { poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { foodLabelComparisonTitle, foodProcessingTitle, oilAppearanceTitle, oilOxidationTitle } from "../mebiFoodAndOil";
+import { mebiFoodLabelComparisonFigure, mebiFoodProcessingFigure, mebiOilAppearanceFigure, mebiOilOxidationFigure } from "./mebiFoodAndOilFigures";
 
 /*
  * TYT Kimya · Polimer, hazır gıda, ilaç ve yağ. Etiket örnekleri özgündür,
@@ -99,6 +101,10 @@ const methods: FigureDef = {
 
 export const chemistryFiguresFoodLabels: Record<string, Record<string, FigureDef>> = {
   "polimer-gida-ilac-yag": {
+    [foodLabelComparisonTitle]: mebiFoodLabelComparisonFigure,
+    [foodProcessingTitle]: mebiFoodProcessingFigure,
+    [oilAppearanceTitle]: mebiOilAppearanceFigure,
+    [oilOxidationTitle]: mebiOilOxidationFigure,
     "Porsiyon hesabında önce referansı işaretle": portion,
     "100 mL, 100 g demek değildir": density,
     "Doymuşlukta sayılan bağ C=C’dir": saturation,

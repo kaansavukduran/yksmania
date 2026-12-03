@@ -215,6 +215,7 @@ import { cleaningComparisonTable, cleaningComparisonTitle, cleaningExample, clea
 import { personalCareExample, personalCareTable, personalCareTitle } from "./mebiPersonalCare";
 import { polymerPatternExample, polymerPatternsTable, polymerPatternsTitle, polymerProductUsesTable, polymerProductUsesTitle, polymerRecyclingTitle } from "./mebiPolymerPatterns";
 import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsTable, medicineFormsTitle, medicineLabelTable, medicineLabelTitle } from "./mebiCosmeticMedicine";
+import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oilAppearanceTitle, oilHandlingExample, oilHandlingTable, oilOxidationTitle } from "./mebiFoodAndOil";
 
 interface TheorySupplement {
   title: string;
@@ -772,6 +773,31 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kullanım yolu, saklama ve tarih ürünün kendi talimatından kontrol edilir.",
     table: medicineLabelTable,
   }, ...depth225Supplements["polimer-kozmetik-ilac"]],
+  "polimer-gida-ilac-yag": [{
+    title: "Etiketin dört ayrı sorusu",
+    figureTitle: foodLabelComparisonTitle,
+    paragraphs: ["Görsel, gıda veya kabı tanımaya yardım eder. İçerik, net miktar, besin değeri ve saklama farklı veri türleridir. Tazelik, işlenme ve besin içeriği değerlendirilirken her biri için kendi kanıtını kullan."],
+    summary: "Gıda ve ambalaj görünüşü etiketin yerini tutmaz. İçerik ve beslenme bilgilerini ayrı oku.",
+  }, {
+    title: "Katkı maddesinin adı değil görevi sorulur",
+    figureTitle: foodProcessingTitle,
+    paragraphs: ["Koruyucu, renklendirici, emülgatör ve tatlandırıcı ürün bileşeni olabilir. Pastörizasyon ve UHT, ürün üretimi sırasında uygulanan ısıl işlemlerdir. İki satır grubunun görevini ayrı karşılaştır."],
+    summary: "Koruyucu gibi bileşenler içerikte yer alır. Pastörizasyon ve UHT işlem bilgisidir.",
+    table: foodProcessingTable,
+  }, {
+    title: oilAppearanceTitle,
+    figureTitle: oilAppearanceTitle,
+    appendSection: true,
+    paragraphs: ["Tereyağı örneği ve sıvı zeytinyağı farklı hâllerde görülebilir. Hâl için sıcaklık ve bileşime, sızma, rafine, riviera ve vinterize gibi tanımlar için üretim sürecine bak."],
+    summary: "Yağın görünüşü sıcaklık ve bileşime bağlıdır. İşleme biçimi etiketten veya üretim bilgisinden okunur.",
+  }, {
+    title: "Hidrojenleme ile bozulmayı karıştırma",
+    figureTitle: oilOxidationTitle,
+    paragraphs: ["Işık, hava, yüksek sıcaklık ve ısıtma geçmişi yağın değişimini etkileyebilir. Bunlar tek başına belirli bir oksidasyon ürünü miktarı veya kullanım süresi vermez."],
+    summary: "Yağda ısı, oksijen, ışık ve ısıl geçmiş ayrı etkenlerdir. Aynı yağ türünde koşullar değiştirilerek nitel karşılaştırma yapılabilir.",
+    table: oilHandlingTable,
+    examples: [oilHandlingExample],
+  }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
   ...depth227Supplements,
   ...depth229Supplements,

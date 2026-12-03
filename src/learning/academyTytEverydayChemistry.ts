@@ -1,6 +1,7 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { personalCareTitle } from "./mebiPersonalCare";
 import { polymerPatternsTitle } from "./mebiPolymerPatterns";
+import { foodLabelComparisonTitle } from "./mebiFoodAndOil";
 
 export const academyTytEverydayChemistry = [
   {
@@ -71,6 +72,10 @@ export const academyTytEverydayChemistry = [
     ],
     method: "Etiket 100 g başına bir miktar veriyorsa alınan miktar = etiketteki değer × (yenilen gram ÷ 100 g). Porsiyon başına değer verilmişse referans tek porsiyondur. Mililitreyi grama çevirmek için yoğunluğu kullan.",
     activity: { figureTitle: "Porsiyon hesabında önce referansı işaretle", instructions: "Referansı ve gerçek porsiyonu ayrı bul. Porsiyon büyüdüğünde hesaplanan değeri izle." },
+    relatedActivity: {
+      figureTitle: foodLabelComparisonTitle,
+      instructions: "Baron’un yiyecek çizimine bak. İçerik, besin değeri ve saklama bilgisinden hangileri ayrıca etiketten okunur?",
+    },
     example: { question: "100 g üründe 20 g şeker var. 25 g yenirse kaç gram şeker alınır?", steps: ["25 g, referans 100 g’ın dörtte biri.", "20 × 25 ÷ 100 = 5 g şeker."] },
     challenge: {
       title: "İkinci Kantin Fişi",

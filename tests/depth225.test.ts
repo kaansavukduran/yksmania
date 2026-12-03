@@ -10,6 +10,7 @@ import {
   latinRoots225, mixedTotals225, monomerCounted225, monomerExamples225, monomerSupplement225, notationExamples225, notationSupplement225,
   parseFormula225, ppChain225, resinCodes225, resinExamples225, resinSupplement225, threePacks225,
 } from "../src/learning/depth225";
+import { oilAppearanceTitle } from "../src/learning/mebiFoodAndOil";
 
 const lessons225 = {
   "simyadan-kimyaya": [historySupplement225, historyExamples225],
@@ -52,7 +53,7 @@ describe("TYT Kimya depth 0.225", () => {
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       const appended = id === "polimer-kozmetik-ilac"
         ? ["Polimeri üründeki göreviyle eşleştir", "İlacın kullanım ve saklama bilgisi", added.title]
-        : [added.title];
+        : id === "polimer-gida-ilac-yag" ? [oilAppearanceTitle, added.title] : [added.title];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const last = shown.sections.at(-1)!;
@@ -109,7 +110,13 @@ describe("TYT Kimya depth 0.225", () => {
       "İlacın kullanım ve saklama bilgisi",
       monomerSupplement225.title,
     ]);
-    expect(theorySupplements["polimer-gida-ilac-yag"]).toEqual([resinSupplement225]);
+    expect(theorySupplements["polimer-gida-ilac-yag"]!.map(({ title }) => title)).toEqual([
+      "Etiketin dört ayrı sorusu",
+      "Katkı maddesinin adı değil görevi sorulur",
+      oilAppearanceTitle,
+      "Hidrojenleme ile bozulmayı karıştırma",
+      resinSupplement225.title,
+    ]);
   });
 
   it("lists the seven figures exactly as the lesson presents them, without dates", () => {

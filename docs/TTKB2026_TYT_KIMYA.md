@@ -62,7 +62,7 @@
 | Hayatımızdaki asit ve bazlar<br>`detail-190` · `hayatimizda-asit-baz` | 192 · 10.3.3.1–2, 10.3.4.1 | Günlük etkiler, asit yağmuru, etiket/karıştırmama güvenliği, yaygın tuzlar. | Ürün adı bir formül değildir | Ürün adı bir formül değildir | 14/14 · 7/7 | 8/4 |
 | Sabun, Deterjan ve Temizlik Maddeleri<br>`detail-191` · `sabun-deterjan-temizlik` | 193 · 10.4.1.1 | Sabun ve deterjanın kiri uzaklaştırması, temizlik maddeleri ve hijyen. | Her kir aynı yolla uzaklaşmaz | Her kir aynı yolla uzaklaşmaz | 19/19 · 8/8 | 11/6 |
 | Polimerler, Kozmetik Ürünler ve İlaçlar<br>`detail-192` · `polimer-kozmetik-ilac` | 193 · 10.4.1.2–5 | Yaygın polimer, geri dönüşüm, kozmetik, ilaç biçimleri ve sorumlu kullanım. | Küçük öncül, tekrar birimi, büyük zincir | Küçük öncül, tekrar birimi, büyük zincir | 15/15 · 8/8 | 10/6 |
-| Polimer - hazır gıda - ilaç - yağ<br>`detail-193` · `polimer-gida-ilac-yag` | 193 · 10.4.1.2, 10.4.1.5, 10.4.2.1–2 | Polimer ve ilaç, hazır gıda etiketi, işlenme ve yenilebilir yağ çeşitleri. | Kabın kimyası, içindekinin kimyası | Kabın kimyası, içindekinin kimyası | 13/13 · 6/6 | 5/1 |
+| Polimer - hazır gıda - ilaç - yağ<br>`detail-193` · `polimer-gida-ilac-yag` | 193 · 10.4.1.2, 10.4.1.5, 10.4.2.1–2 | Polimer ve ilaç, hazır gıda etiketi, işlenme ve yenilebilir yağ çeşitleri. | Kabın kimyası, içindekinin kimyası | Kabın kimyası, içindekinin kimyası | 14/14 · 7/7 | 9/5 |
 
 ## Dört öncelikli bulgu
 
@@ -366,3 +366,9 @@ Fiziksel 89–90, basılı 87–88. sayfalardaki yedi ürün örneğinin tanıma
 0.553.0 adayı MEBİ fiziksel 92, basılı 90. sayfadaki kozmetik ve ilaç görsellerinin tanıma işlevini özgün çizimlerle karşılar. Kozmetik örneğinde koruyucu, renk verici, koku bileşeni ve formül yardımcısının görevleri ayrı gösterilir. Bir risk değerlendirmesinde bileşen kimliği, maruziyet ve kullanım koşulu gerekir. [FDA, kozmetikte ftalatlar](https://www.fda.gov/cosmetics/cosmetic-ingredients/phthalates-cosmetics)
 
 Tablet ve kapsül, şurup, merhem ve enjektabl ürünlerin biçim örnekleri dört adımda açılır. Ürün biçimi, etkin madde ve salım bilgisini okumak için bir başlangıçtır. Saklama ve kullanım bilgisi talimat tablosunda, görünüş ile içerik ayrımı çözümlü örnekte bulunur. Şekiller, etiketler ve tablolar her iki okuyucuda 320 pikselde, klavyeyle ve çevrimdışı doğrulandı. [FDA, tablet bölme koşulları](https://www.fda.gov/drugs/ensuring-safe-use-medicine/tablet-splitting)
+
+## Gıda etiketi ve yağların bozunması
+
+0.554.0 adayı MEBİ fiziksel 93, basılı 91. sayfadaki taze gıda ve hazır gıda görsellerini özgün çizimlerle yeniden kurar. Öğrenci görünüşü ve etiketten öğrenilen veriyi karşılaştırır. Dört katkı görevi ile pastörizasyon ve UHT, altı seçilebilir adımda ve tabloda ayrı okunur. Katı tereyağı ve sıvı zeytinyağı örneği hâl ve işleme yöntemini ayırır. Etiket modeli Kantin Etiketinin Gizli Paydası hikâyesine bağlıdır. [EFSA, gıda katkıları](https://www.efsa.europa.eu/en/topics/topic/food-additives)
+
+Fiziksel 94, basılı 92. sayfadaki ısı etkisi örneği, saklama, aşırı ısıtma ve tekrar ısıtma koşullarına ayrılır. Çözümlü örnekte aynı yağ farklı ışık, hava ve sıcaklık koşullarında karşılaştırılır. Şekil ve metin, koşulları ve beklenen nitel etkiyi gösterir. Dört görsel ve çözüm, 320 pikselde, klavyeyle, çevrimdışı açılış ve değişmeyen ilerleme kaydıyla sınandı. Fiziksel 95 boş sayfa, 96 arka kapaktır. [Yenilebilir yağların oksidasyonu](https://doi.org/10.1016/j.fochx.2025.102541)

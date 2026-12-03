@@ -1,8 +1,8 @@
 {
-  "version": "0.553.0",
+  "version": "0.554.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kozmetik etiketlerindeki bileşen görevlerini ve dört ilaç biçiminin işlevini çizimlerle karşılaştır. Saklama bilgisini ürünün kendi etiketinden okumayı öğren.",
-    "en": "Compare cosmetic ingredient roles and the purposes of four medicine forms with illustrations. Read storage information from each product label."
+    "tr": "Kantinde gıda etiketini okumayı, katkı ve ısıl işlemi ayırmayı dene. Yağ örneklerini ve bozunmayı etkileyen saklama koşullarını karşılaştır.",
+    "en": "Read food labels and distinguish additives from heat treatment. Compare edible oils and storage conditions that affect oxidation."
   }
 }
