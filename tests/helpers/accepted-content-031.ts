@@ -32,6 +32,11 @@ export function beforeFoundation031Registration(source: string): string {
     .replace('import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";\n', "")
     .replace('import { dividedFloatsQuestion } from "../learning/buoyancyDividedFloatsQuestion";\n', "")
     .replace('import { overflowComparisonQuestion } from "../learning/buoyancyOverflowWeightQuestion";\n', "")
+    .replace('import { seriesCircuitChoiceQuestion } from "../learning/seriesCircuitChoices";\n', "")
+    .replace(
+      '  ...forge020PhysicsLessons.map((lesson) => lesson.id === "alternatif-akim"\n    ? { ...lesson, questions: [...lesson.questions, seriesCircuitChoiceQuestion] }\n    : lesson),\n',
+      "  ...forge020PhysicsLessons,\n",
+    )
     .replace("airBuoyancyQuestion, dividedFloatsQuestion, overflowComparisonQuestion", "airBuoyancyQuestion")
     .replace('import { springPulseQuestion } from "../learning/springPulseQuestion107";\n', "")
     .replace('import { waveDirectionsQuestion } from "../learning/waveDirectionsQuestion118";\n', "")

@@ -76,7 +76,7 @@ const daily = mk({
 });
 
 export const chemi: FigureDef = {
-  caption: "İki çizimde ATP sentazın hangi bölmeye baktığını karşılaştır.",
+  caption: "İki organelin şemasında ATP sentazın hangi bölmeye baktığını karşılaştır.",
   alt: "Mitokondri ve kloroplast arasında geçiş yapılır. Her çizimde protonların zar boyunca biriktiği yöne, ATP sentazdan geri dönüşüne ve ATP’nin üretildiği bölmeye ayrı oklar vardır.",
   steps: ["Mitokondri", "Kloroplast"],
   draw: (value, step, selection) => {

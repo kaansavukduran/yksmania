@@ -6,6 +6,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { LABEL_FS, SMALL_FS, textWidth } from "../src/learning/sectionFigures/labelPlacement";
 import { PW } from "../src/learning/sectionFigures/biologyFigures060Kit";
 import type { El, FigureDef } from "../src/learning/sectionFigures/figureKit";
+import { adaptiveBiologyFigures, expectAdaptiveLayout } from "./helpers/adaptive-biology-figures";
 
 // Forge061 AYT Biyoloji ve Fizik figürleri: AYT tarafında figürsüz ders kalmaz.
 // Her figür piksel ölçekli çerçeveye oturur (ölçek 1), etiketler çerçevenin
@@ -81,12 +82,16 @@ describe("Forge061 AYT Biyoloji ve Fizik bölüm figürleri", () => {
         expect(def.caption, `${g} / ${title}`).toMatch(/ölçekli|bölüm|model|şema/i);
   });
 
-  it("çizim ve etiketler çerçevenin içinde kalır (ölçek 1)", () => {
+  it("çizim ve etiketler kendi çerçevesinin içinde kalır", () => {
     const bad: string[] = [];
     for (const g of GUIDES)
       for (const [title, def] of Object.entries(sectionFigures[g]))
         for (const st of states(def)) {
           const els = def.draw(st.value, st.step, st.pick).els;
+          if (adaptiveBiologyFigures.has(def)) {
+            expectAdaptiveLayout(def, els, `${g} / ${title} [${st.step}]`);
+            continue;
+          }
           const fr = els.slice(-2);
           const h = fr[1].k === "text" ? -fr[1].p[1] : NaN;
           expect(Number.isFinite(h), title).toBe(true);

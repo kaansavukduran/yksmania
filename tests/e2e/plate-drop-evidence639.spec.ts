@@ -40,5 +40,17 @@ test("reuses the oil drop model offline in the lesson and quick sheet", async ({
   if (await expand.isVisible()) await expand.press("Enter");
   const official = region.locator(".osym-pattern").filter({ hasText: "2026 AYT · Fen Bilimleri · 5. soru" });
   await expect(official.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ })).toHaveAttribute("href", plateDropSourceUrl);
+  const original = page.locator(".past-exam-reference").filter({ has: page.getByRole("heading", { name: "Sabit hızla inen damlanın kuvvet dengesi", exact: true }) });
+  const setup = original.getByRole("img", { name: "Levhalar arasındaki boncuk" });
+  await expect(setup).toBeVisible();
+  await expect(setup).toHaveAccessibleDescription(/Pozitif üst levha/);
+  await expect(original.getByText("Net kuvvet", { exact: true })).toHaveCount(0);
+  await original.getByRole("button", { name: "Çözümü adım adım aç" }).press("Enter");
+  await expect(original.getByRole("cell", { name: "Elektrik kuvveti", exact: true })).toBeVisible();
+  const next = original.getByRole("button", { name: "Sonraki çözüm adımı" });
+  await next.press("Enter");
+  await expect(original.getByRole("cell", { name: "−mg/4", exact: true })).toBeVisible();
+  await next.press("Enter");
+  await expect(original).toContainText("İvme aşağı yönde g/4, hız ilk anda yukarı yönde.");
   expect(learning(await storage(page))).toEqual(initial);
 });

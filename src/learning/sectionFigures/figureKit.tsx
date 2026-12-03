@@ -947,6 +947,11 @@ function PickLabel({
   );
 }
 
+export function renderedFigureLayout(els: El[], maxHeight?: number, pickable = false) {
+  const { P, height, s } = layout(els, maxHeight);
+  return { P, height, s, width: W, plan: planLabels(els, P, s, height, pickable) };
+}
+
 function Render({
   els,
   title,
@@ -961,8 +966,7 @@ function Render({
   maxHeight?: number;
 }) {
   const tid = useId();
-  const { P, height, s: layoutScale } = layout(els, maxHeight);
-  const plan = planLabels(els, P, layoutScale, height, !!onPick);
+  const { P, height, plan } = renderedFigureLayout(els, maxHeight, Boolean(onPick));
   const plates: ReactNode[] = [];
   /** A planned label: plain text, or drawn last on a plate. */
   const label = (

@@ -14,7 +14,7 @@ const liverOutline = poly([
 ], { tone: "warn", fill: "warn", thin: true, smooth: true });
 
 export const lactateFatesFigure: FigureDef = {
-  caption: "Kandaki laktatı iki olası kullanım yolunda izle.",
+  caption: "Modelde kandaki laktatı iki olası kullanım yolunda izle.",
   alt: "İlk çizimde kas liflerinden kana laktat oku çıkar. Sonraki çizimler laktatın yeniden piruvata dönüp oksitlenmesini ve karaciğerde glikoz sentezine katılmasını gösterir.",
   steps: ["Kas ve kan", "Yeniden oksitlenme", "Karaciğerde glikoz"],
   draw: (_value, step) => {

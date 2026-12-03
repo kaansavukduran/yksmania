@@ -8,7 +8,7 @@ const anatomySteps = [
 ] as const;
 
 export const plantSystemsFigure: FigureDef = {
-  caption: "Bitkinin organlarını, sonra uzama ve kalınlaşma bölgelerini seç.",
+  caption: "Şemada bitkinin organlarını, sonra uzama ve kalınlaşma bölgelerini seç.",
   alt: "Bir çiçekli bitkinin toprak çizgisi üstünde gövde, yaprak, meyve ve çiçek; altında dallanan kökler bulunur. İkinci adım uçları, üçüncü adım gövdenin yan büyümesini gösterir.",
   steps: anatomySteps.map(({ label }) => label),
   draw: (_value, step) => {
@@ -68,7 +68,7 @@ const tissueRows = [
 ] as const satisfies readonly { source: string; tissue: string; tone: Tone }[];
 
 export const primaryTissuesFigure: FigureDef = {
-  caption: "Bölünme, büyüme ve farklılaşmayı adım adım izle.",
+  caption: "Şemada bölünme, büyüme ve farklılaşmayı adım adım izle.",
   alt: "Uç meristemde bir hücre bölünür; bir hücre meristemde kalır, diğer hücre büyüyüp birincil doku yollarına katılabilir. Son adımda üç ana doku yolu görülür.",
   steps: ["Bölünme", "Büyüme", "Farklılaşma"],
   draw: (_value, step) => {

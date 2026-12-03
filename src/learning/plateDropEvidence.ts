@@ -1,5 +1,7 @@
 import type { WorkedExample } from "./guides/types";
 import type { PastExamReference } from "../domain/pastExams";
+import type { ExamTeachingCase } from "./pastExamCases";
+import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 
 export const plateDropTitle = "Sabit hızla düşerken alan ve kuvvet";
 export const plateDropLessonId = "duzgun-alan-paralel-levhalar";
@@ -29,6 +31,44 @@ export function plateDropRelativeForces(voltageRatio: number) {
   const weight = -1;
   return { electric, weight, net: electric + weight };
 }
+
+const beadSetup: SourceQuestionFigureSpec = {
+  kind: "geometry",
+  title: "Levhalar arasındaki boncuk",
+  alt: "Pozitif üst levha ve negatif alt levha arasında bir boncuk var. Yukarı oku boncuğun ilk hızını gösteriyor.",
+  viewBox: [0, 0, 300, 170],
+  segments: [
+    { from: [30, 37], to: [270, 37] }, { from: [30, 132], to: [270, 132] },
+    { from: [145, 83], to: [145, 52], emphasis: true },
+    { from: [145, 52], to: [140, 59], emphasis: true },
+    { from: [145, 52], to: [150, 59], emphasis: true },
+  ],
+  circles: [{ center: [145, 94], radius: 9 }],
+  labels: [
+    { at: [150, 22], text: "Pozitif üst levha", anchor: "middle" },
+    { at: [150, 155], text: "Negatif alt levha", anchor: "middle" },
+    { at: [162, 63], text: "İlk hız" },
+  ],
+};
+
+export const plateDropTeachingCase: ExamTeachingCase = {
+  prompt: "Hava direncinin ihmal edildiği bir deneyde yüklü boncuk, şekildeki levhaların arasında yukarı doğru sabit hızla ilerliyor. Levha aralığı ve yük sabitken gerilim eski değerinin 3/4’üne düşürülüyor. Boncuğun yükünün işaretini, yeni ivmesini ve değişimden hemen sonraki hız yönünü bul.",
+  steps: [
+    "Sabit hızda net kuvvet sıfırdır. Üst levhadan alt levhaya doğru alan vardır. Aşağı yönlü ağırlığı yukarı yönlü elektrik kuvveti dengeler. Kuvvet alanın tersine olduğundan boncuk negatiftir.",
+    "Alan ve elektrik kuvveti eski büyüklüğünün 3/4’üne iner. Ağırlık mg kalır. Yukarı pozitifse net kuvvet 3mg/4 − mg = −mg/4 ve ivme −g/4 olur.",
+    "Gerilim değiştiği anda boncuğun hızı hâlâ yukarı yönlüdür. Aşağı yönlü ivme, yukarı giden boncuğu ilk anda yavaşlatır.",
+  ],
+  answer: "Yük negatif. İvme aşağı yönde g/4, hız ilk anda yukarı yönde.",
+  pitfall: "Yukarı hareket eden boncuğun ivmesini de yukarı sanmak, hız ile hızın değişimini karıştırır.",
+  illustrations: {
+    figures: [beadSetup],
+    steps: [
+      { kind: "table", title: "İlk durumda yönler", alt: "Alan ve ağırlık aşağı, elektrik kuvveti yukarı yönlü.", headers: ["Büyüklük", "Yön"], rows: [["Elektrik alanı", "Aşağı"], ["Ağırlık", "Aşağı"], ["Elektrik kuvveti", "Yukarı"]] },
+      { kind: "table", title: "Gerilim düştüğünde kuvvetler", alt: "Yukarı pozitif. Ağırlık eksi mg, elektrik kuvveti artı üç bölü dört mg ve net kuvvet eksi mg bölü dört.", headers: ["Kuvvet", "İşaretli değer"], rows: [["Ağırlık", "−mg"], ["Elektrik kuvveti", "+3mg/4"], ["Net kuvvet", "−mg/4"]] },
+      { kind: "table", title: "Aynı anda iki farklı yön", alt: "Değişimden hemen sonra hız yukarı, ivme aşağı yönlü.", headers: ["Büyüklük", "Yön"], rows: [["Hız", "Yukarı"], ["İvme", "Aşağı"]] },
+    ],
+  },
+};
 
 const example: WorkedExample = {
   title: "Damla aşağı giderken alanı artır",

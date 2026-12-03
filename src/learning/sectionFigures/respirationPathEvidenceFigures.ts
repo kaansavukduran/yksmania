@@ -25,7 +25,7 @@ const fuelRoutes = [
 ] as const;
 
 export const respirationInputsFigure: FigureDef = {
-  caption: "Son adımda karbon, elektron ve proton farkının sonuçlarını karşılaştır.",
+  caption: "Modelin son adımında karbonu, elektron aktarımını ve proton farkını karşılaştır.",
   alt: "Her adım besinin parçalarını ve solunuma katıldıkları noktaları oklarla eşleştirir. Son adım karbonun, elektronların ve proton farkının ayrı sonuçlarını gösterir.",
   steps: fuelRoutes.map(({ label }) => label),
   draw: (_value, step) => {

@@ -10,7 +10,7 @@ const steps = [
 const spongyCells = [[43, 160], [85, 184], [128, 157], [172, 184], [219, 157], [261, 188], [221, 218], [123, 224], [51, 222]];
 
 export const leafMesophyllEvidenceFigure = mk({
-  caption: "Aynı yaprak kesitinde mezofilin sınırını, kloroplastları ve stomadan gelen havanın yolunu sırayla incele.",
+  caption: "Aynı yaprak şemasında mezofilin sınırını, kloroplastları ve stomadan gelen havanın yolunu incele.",
   alt: "Üst epidermisin altında uzun palizat hücreleri vardır. Daha aşağıda, sünger hücrelerinin arasında geniş boşluklar görülür. Alt epidermisteki stoma bu boşluklara açılır.",
   h: 308,
   steps: steps.map(({ label }) => label),

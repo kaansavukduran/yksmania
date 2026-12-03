@@ -2,7 +2,7 @@ import { arrow, box, pad } from "./biologyFigures059Kit";
 import { ball, seg, txt, v, type FigureDef } from "./figureKit";
 
 export const anaerobicEnergyFigure: FigureDef = {
-  caption: "Doğrudan fosfat aktarımını zar üzerinden çalışan ATP üretimiyle karşılaştır.",
+  caption: "Modelde doğrudan fosfat aktarımını zar üzerinden çalışan ATP üretimiyle karşılaştır.",
   alt: "İlk adımda bir ara ürünün fosfatı ADP’ye verilir. İkinci adımda elektronların zincirden nitrata ve protonların zarın öteki tarafına gidişi gösterilir. Son adımda ATP sentazdan dönen protonlar gösterilir.",
   steps: ["Fosfat doğrudan aktarılır", "Zincir proton farkı kurar", "ATP sentaz çalışır"],
   draw: (_value, step) => {

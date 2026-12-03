@@ -1,7 +1,7 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef } from "./figureKit";
 
 export const respirationTransferFigure: FigureDef = {
-  caption: "Piruvatın girişi ile malat-aspartat mekiğini ayrı aç, sonra iki yolu karşılaştır.",
+  caption: "Ölçeksiz modelde piruvatın girişini ve malat-aspartat mekiğini sırayla karşılaştır.",
   alt: "Sol sitozol, sağ mitokondri matriksi. Çift çizgi mitokondri zarlarını gösterir. Piruvatın kendi molekülü taşınabilir. NADH’ın yerine malat üzerinden elektron eşdeğeri aktarımı gerçekleşir.",
   steps: ["Piruvatın girişi", "Elektron eşdeğerinin aktarımı", "İki yolu karşılaştır"],
   draw: (_value, step) => {

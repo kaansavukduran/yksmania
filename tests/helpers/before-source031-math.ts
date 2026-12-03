@@ -157,6 +157,7 @@ additions.add("yay-dalgalari-tepe-cukur-karsilasma-sekli");
 additions.add("su-dalgalari-duz-engel-cephe-acisi");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
 additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
+additions.add("alternatif-akim-seri-devre-gorselli-siklar");
 
 export function beforeSource031Questions<T extends { id: string }>(questions: readonly T[]) {
   return questions.filter(({ id }) => !additions.has(id));
@@ -233,7 +234,7 @@ export function beforeSource031Teaching(
   value: unknown,
 ): unknown {
   if (surface === "lessons" && value && [
-    "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis",
+    "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis", "alternatif-akim",
   ].includes(id)) {
     const lesson = value as Lesson;
     return { ...lesson, questions: beforeSource031Questions(lesson.questions) };

@@ -26,7 +26,7 @@ const stemFrames = [
 ] as const satisfies readonly { label: string; layers: readonly (readonly [number, Tone])[]; key: readonly string[]; radii: readonly number[]; readout: string }[];
 
 export const woodGrowthFigure: FigureDef = {
-  caption: "Gövdenin enine kesitini üç büyüme aşamasında karşılaştır.",
+  caption: "Gövdenin enine kesitini üç aşamada gösteren ölçekli olmayan şemayı incele.",
   alt: "İçten dışa odunsu gövde tabakaları ve adım karşılıkları. Genç gövdede dışta epidermis vardır. Son adımda dış koruyucu periderm, damar kambiyumundan ayrı gösterilir.",
   steps: stemFrames.map(({ label }) => label),
   draw: (_value, step) => {
@@ -58,7 +58,7 @@ const peridermFrames = [
 ] as const;
 
 export const peridermFigure: FigureDef = {
-  caption: "Mantar kambiyumunun iki tarafında gelişen dokuları izle.",
+  caption: "Şemada mantar kambiyumunun iki tarafında gelişen dokuları izle.",
   alt: "Yatay şeritte soldan sağa iç yön, felloderm, mantar kambiyumu, mantar ve dış yön. Seçilen adımda ok kambiyumdan ilgili dokuya gider.",
   steps: peridermFrames.map(({ label }) => label),
   draw: (_value, step) => {
