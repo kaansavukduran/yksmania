@@ -43,6 +43,7 @@ import { airBuoyancyQuestion, airBuoyancyQuestionFigures } from "./airBuoyancyQu
 import { dividedFloatsFigures, dividedFloatsQuestion } from "./buoyancyDividedFloatsQuestion";
 import { overflowComparisonFigures, overflowComparisonQuestion } from "./buoyancyOverflowWeightQuestion";
 import { lewisChoiceFigures, lewisChoiceQuestion } from "./chemicalLewisChoices";
+import { seriesCircuitBookletUrl, seriesCircuitChoiceFigures, seriesCircuitChoiceQuestion } from "./seriesCircuitChoices";
 import { carbonDioxideCardFigures, nitrogenMonoxideCardFigures } from "./lewisOriginalCardFigures";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
@@ -381,6 +382,15 @@ const lewisQuestion = {
   explanation: lewisChoiceQuestion.explanation.tr,
   guidance: lewisChoiceQuestion.guidance,
 };
+const seriesCircuitQuestion = {
+  id: seriesCircuitChoiceQuestion.id,
+  prompt: seriesCircuitChoiceQuestion.prompt.tr,
+  options: seriesCircuitChoiceQuestion.options.map(({ tr }) => tr),
+  answer: seriesCircuitChoiceQuestion.answer,
+  hint: seriesCircuitChoiceQuestion.hint.tr,
+  explanation: seriesCircuitChoiceQuestion.explanation.tr,
+  guidance: seriesCircuitChoiceQuestion.guidance,
+};
 const pulseQuestion = {
   id: springPulseQuestion.id,
   prompt: springPulseQuestion.prompt.tr,
@@ -667,6 +677,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 40. sayfa, basılı 38",
     itemLabel: "10. sorunun görselli şık yapısı, özgün türler ve çizimler",
     figures: lewisChoiceFigures,
+  }],
+  [seriesCircuitQuestion.id, {
+    stemRevision: stemRevision(seriesCircuitQuestion),
+    helpRevision: helpRevision(seriesCircuitQuestion, seriesCircuitQuestion.guidance),
+    title: "ÖSYM 2026 AYT Fen Bilimleri",
+    pageLabel: "Fiziksel 41. sayfa, basılı 39",
+    itemLabel: "7. sorunun seri devre ve sembollü şık yapısı, özgün elemanlar ve çizimler",
+    publicUrl: seriesCircuitBookletUrl,
+    figures: seriesCircuitChoiceFigures,
   }],
   ["chemical-species-5", {
     stemRevision: "0158171dd66823",

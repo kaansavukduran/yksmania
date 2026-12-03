@@ -164,3 +164,9 @@ Uygulamada öğrenci makara çiziminden çubuk kuvvetlerine geçebilir. 40 N yü
 MEBİ AYT Fizik Konu Özetleri fiziksel 90. (basılı 88.) sayfanın alt düzeni, yatay çubuğun sağ ucundaki eğik kuvveti iki bileşene ayırır. Yatay bileşenin etkime doğrusu O’dan geçer. Düşey bileşen 5d, çubuğun ağırlığı 2d moment koluna sahiptir. Bu yüzden Fᵧ = 2G/5 olur. Destek solda Fₓ’i ve yukarıda G − Fᵧ’yi dengeler.
 
 Uygulamadaki 40 N ağırlıklı örnekte, açı 15° ile 75° arasında değişirken Fᵧ = 16 N ve düşey tepki 24 N kalır. Yatay tepki ve eğik kuvvetin büyüklüğü aynı modelden hesaplanır. Ders ve Kopya Kağıdı’nda beş açı klavyeyle ve çevrimdışı denendi. [Tarayıcı denetimi](../tests/e2e/torque-incline644.spec.ts)
+
+## Seri devrede rezonans ve görselli şıklar
+
+2026 AYT Fen Bilimleri 7’nin fiziksel 41. (basılı 39.) sayfasında direnç, sığaç ve bilinmeyen eleman tek çevrimde çizilir. Şıklar ayrı devre sembollerinden oluşur. Sığacı dengeleyen bobin B seçeneğidir. Fiziksel 50. sayfadaki anahtar B’yi doğrular. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=41) · [Anahtar](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+Özgün alıştırmada verilen elemanlar direnç ile bobin, aranan eleman sığaçtır. Devre şekli kökte, beş sembol kendi şıkkındadır. Ayrı ipucu reaktansların işaretini düşünmeye çağırır. Çözüm, verilenleri, rezonans koşulunu ve şıkların davranışını sırayla gösterir. 320 pikselde büyük yazıyla etiket sınırları, klavye, çevrimdışı açılış ve yardım seviyesinin yeniden yüklemede korunması denendi. [Tarayıcı denetimi](../tests/e2e/series-circuit-choices645.spec.ts)

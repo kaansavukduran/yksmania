@@ -5,6 +5,7 @@ import { speedTableQuestion } from "../learning/speedTableQuestion";
 import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";
 import { dividedFloatsQuestion } from "../learning/buoyancyDividedFloatsQuestion";
 import { overflowComparisonQuestion } from "../learning/buoyancyOverflowWeightQuestion";
+import { seriesCircuitChoiceQuestion } from "../learning/seriesCircuitChoices";
 import { springPulseQuestion } from "../learning/springPulseQuestion107";
 import { waveDirectionsQuestion } from "../learning/waveDirectionsQuestion118";
 import { springOverlapQuestion } from "../learning/springOverlapQuestion128";
@@ -992,7 +993,9 @@ const baseLessons: Lesson[] = [
   ...forge021TurkishLessons,
   ...forge020BiologyLessons,
   ...forge020ChemistryLessons,
-  ...forge020PhysicsLessons,
+  ...forge020PhysicsLessons.map((lesson) => lesson.id === "alternatif-akim"
+    ? { ...lesson, questions: [...lesson.questions, seriesCircuitChoiceQuestion] }
+    : lesson),
   ...forge020GeographyLessons,
   ...forge020HumanitiesLessons,
   ...forge019BiologyLessons,
