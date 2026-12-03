@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.636–0.637 adayları
+
+- AYT Fizik’te 36 ve AYT Kimya’da 42 bölüm, derslerindeki aynı figürü açar. 509 çalışma planı konusunun Kopya Kağıdı bölümünde figür var. Asal Sayılar’da üstteki Asal Eleği ayrı bir etkileşimli modeldir. Birleşik adayda 128 odaklı birim kontrolü ve 11 çevrimdışı tarayıcı akışı geçti. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [Fizik](../docs/TTKB2026_AYT_FIZIK.md) · [Kimya](../docs/TTKB2026_AYT_KIMYA.md)
+
 ## 3 Aralık 2026 · 0.634–0.635 adayları
 
 - İnsan fizyolojisinde 39, kalıtım, enerji ve bitki biyolojisi dahil 24 bölüm çizimi Kopya Kağıtlarına bağlandı. Biyoloji’de 75 konunun tamamı bölüm içinde figür açar. İdeal DNA kopya sayımı grafiği log₂ sıfırdan başlar. Birleşik adayda 67 birim kontrolü ve yedi çevrimdışı tarayıcı akışı geçti. [Biyoloji kapsamı](../docs/TTKB2026_AYT_BIYOLOJI.md)

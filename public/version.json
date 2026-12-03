@@ -1,8 +1,8 @@
 {
-  "version": "0.635.0",
+  "version": "0.637.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Biyolojide 63 Kopya Kağıdı bölümü derslerindeki etkileşimli görsellerle açılır. İnsan fizyolojisi, enerji ve bitki biyolojisi dahil 75 konunun tümü en az bir bölüm figürü içerir.",
-    "en": "Adds matching lesson diagrams to 63 AYT biology quick-sheet sections. All 75 AYT biology topics now have at least one section diagram."
+    "tr": "AYT Fizik ve Kimyada 78 Kopya Kağıdı bölümüne derslerdeki çizimler bağlandı. Tork çizimi, elektromanyetik dalga ve karbondioksit faz şemasındaki açıklamalar düzeltildi.",
+    "en": "Adds 78 AYT physics and chemistry quick-sheet figures and clarifies the torque diagram, electromagnetic-wave energy flow, and carbon dioxide phase diagram."
   }
 }
