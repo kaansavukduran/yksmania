@@ -115,3 +115,7 @@ Fiziksel 1, 14 ve 15. sayfalardaki dokuz yöntem satırı ve dört geçerlilik k
 Ünitenin resmî açık erişimli MEBİ PDF’siyle Drive kopyasının dosya özeti eşleşti. Fiziksel 132–145, basılı 130–143. sayfaların metni ve görsel düzeni incelendi. [MEBİ TYT Fizik Konu Özetleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=132)
 
 0.500.0 adayının yerel derlemesi, iki ders okuyucusunda çevrimdışı klavye, 320–1280 px çizimler ve eski 0.487.0 kayıt konumu doğrulandı. Bu kaynak eşlemesi, bütün geçmiş yılların Basınç sorularının tarandığı anlamına gelmez. [Konu kapsamı](KONU_KAPSAMI.md) · [Yayın durumu](../LORE/STATUS.md)
+
+## Kaldırmada yüzen sistem ve gizli hacim
+
+Kaldırma Kuvveti Kopya Kâğıdı 1.0 fiziksel 4. sayfa, iki uygulamayla karşılaştırıldı. Kişi ve yeleğin 750 N toplam ağırlığı tatlı suda 75 L sıvı yer değiştirir. Yoğunluk 1250 kg/m³ iken aynı denge için 60 L gerekir. Ayrı 0,45 kg oyuncak örneği, 4,5 N ağırlık ve kaldırmayı ikinci adımda, 0,45 L batan hacmi son adımda açar. Ölçü kabı ve kuvvet okları verilerden türetilir. 0.501.0 adayı ders ve Kopya Kağıdı’nda klavye, çevrimdışı ve 320–1280 px sınandı. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sivilarin-kaldirma-kuvveti) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-126)

@@ -462,7 +462,7 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
         return [section];
       }),
       examples: [submergedBlockExample, overflowExample, buoyancyEquilibriumExample, airBuoyancyExample, ...guide.examples],
-      source: `${guide.source} MEBİ TYT Fizik Konu Özetleri fiziksel 146, basılı 144. sayfadaki üst, alt ve iki yan yüz kuvveti ile Arşimet bağıntısı karşılaştırıldı. Taşma oluğu ve üç denge örneği fiziksel 146–147, basılı 144–145. sayfalara dayanır. Fiziksel 147’nin altındaki A, B ve C’nin ilk hareketi ile denge konumları iki adım halinde gösterilir. Fiziksel 148, basılı 146. sayfadaki K ve L balonlarının ilk hareket yönleri yeniden çizildi. Çizimlerin sayısal değerleri özgün örnektir.`,
+      source: `${guide.source} MEBİ TYT Fizik Konu Özetleri fiziksel 146, basılı 144. sayfadaki üst, alt ve iki yan yüz kuvveti ile Arşimet bağıntısı karşılaştırıldı. Taşma oluğu ve üç denge örneği fiziksel 146–147, basılı 144–145. sayfalara dayanır. Fiziksel 147’nin altındaki A, B ve C’nin ilk hareketi ile denge konumları iki adım halinde gösterilir. Fiziksel 148, basılı 146. sayfadaki K ve L balonlarının ilk hareket yönleri yeniden çizildi. Çizimlerin sayısal değerleri özgün örnektir. Kaldırma Kuvveti Kopya Kâğıdı 1.0 fiziksel 4. sayfadaki 750 N yelek ve kişi sistemi ile 0,45 kg oyuncak, aynı denge ve hacim hesabıyla çizildi.`,
     };
   }
   if (guide?.id === "dalgalara-giris") {

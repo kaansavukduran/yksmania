@@ -1,8 +1,8 @@
 {
-  "version": "0.500.0",
+  "version": "0.501.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basıncı sekiz karışık prova ve dört hata onarımıyla çalış. İlk tahmini anlatımdan önce yap, çözümünü istediğinde aç.",
-    "en": "Practise pressure with eight mixed prompts and four repairs. Make a prediction before the lesson and reveal the explanation when ready."
+    "tr": "Can yeleği ve oyuncağın yüzerken yer değiştirdiği hacmi bul. Kuvvet dengesini çizimde oku ve oyuncağın hesabını adım adım aç.",
+    "en": "Compare displaced water for a floating person and toy. Read balanced forces in the diagram and reveal the calculation in steps."
   }
 }
