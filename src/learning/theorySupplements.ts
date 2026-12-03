@@ -226,6 +226,7 @@ import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplaceP
 import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
 import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healthContextTitle, sodiumAndSaltExample } from "./substanceContext";
 import { labApparatusComparisons, labApparatusComparisonsTitle, labApparatusTable, labApparatusTitle } from "./labApparatus";
+import { isotopeAxesTitle, isotopeChargesTitle, isotopeChargeTable } from "./mebiIsotopeAxes";
 
 interface TheorySupplement {
   title: string;
@@ -1294,6 +1295,25 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       rows: particleCoordinatesSource006.map(({name, p, e}) => [name, String(p), String(e), p > e ? `+${p - e}` : String(p - e).replace("-", "−")]),
       layout: "table",
     },
+  }],
+  "izotop-izoton-izobar": [{
+    title: isotopeAxesTitle,
+    figureTitle: isotopeAxesTitle,
+    paragraphs: [
+      "Önce eksen adlarını oku. Aynı klor çifti yatay A ekseninde 35 ve 37, yatay n ekseninde 18 ve 20 değerlerini alır. Düşeyde ikisinin de Z değeri 17 kalır. İki çizim de aynı izotop ilişkisini gösterir.",
+      "İzobarda yatay eksen A ise ortak A değeri dikey bir çizgi oluşturur. Yatay eksen n olunca aynı A değerini Z + n toplamıyla denetle. İzotonda yatay n değeri sabit kalır.",
+    ],
+    summary: "Yatay eksen A veya n olabilir. Düşey eksen her zaman Z’yi gösterir. İlişkiyi çizginin yönüyle birlikte eksenleri ve nokta değerlerini okuyarak bul.",
+    appendSection: true,
+  }, {
+    title: isotopeChargesTitle,
+    paragraphs: [
+      "İlk iki klor iyonunun proton ve elektron sayıları aynı. Nötron sayıları farklı olduğu için izotoplar. Kütleleri farklıdır. Benzer kimyasal davranış beklenir, ölçülebilen izotop etkileri oluşabilir.",
+      "İkinci ve üçüncü satırda aynı çekirdek bulunur. Üçüncü satır nötrdür: 17 proton ve 17 elektron. Nötron sayısı 20. Nötrlüğü proton ile elektron sayısı belirler. Bir iyonun yükü değiştiğinde çekirdek korunur, elektron sayısı değişir.",
+    ],
+    summary: "İzotop için Z aynı ve n farklı olmalı. Net yük q = Z − e. Nötr klor-37’de Z = e = 17 ve n = 20.",
+    table: isotopeChargeTable,
+    appendSection: true,
   }],
   "lipitler": [{
     title: "Fosfolipitte iki farklı uç",

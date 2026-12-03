@@ -438,3 +438,9 @@ Fiziksel 24, basılı 22. sayfadaki üç karşılaştırma yan yana çizilir. Ca
 0.565.0 adayı MEBİ fiziksel 25–26, basılı 23–24. sayfalardaki atom modellerini mevcut karşılaştırma çizimleriyle ilişkilendirir. Rutherford çiziminde alfa taneciği He²⁺ olarak etiketlenir. Sekiz temsili izden beşi düz geçer, ikisi büyük açıyla sapar, biri geri döner. Sayaç çizilen izlerden hesaplanır ve gerçek deneydeki oranı belirtmez. Rutherford’un saçılma makalesi 1911 tarihlidir. [Rutherford, 1911](https://www.tandfonline.com/doi/full/10.1080/14786440508637080)
 
 Ders ve ayrı Kopya Kağıdı’nda çizim, alternatif açıklama, klavye ile ilk ve son adım, sayaç ve kayıtların korunması 320 pikselde çevrimdışı doğrulandı. Laboratuvar araçlarının önceki çalışma akışı da geçti.
+
+## İzotop grafiklerinde eksenleri oku
+
+0.566.0 adayı MEBİ fiziksel 27–29, basılı 25–27. sayfalardaki çekirdek ilişkilerini beş grafik üzerinde karşılaştırır. Klor izotoplarının yatay ekseni değişir, proton sayıları aynı kalır. Sodyum ve magnezyum örneğinde nötron sayıları eşittir. Karbon-14 ve azot-14 için aynı kütle numarası, yatay eksen değiştiğinde farklı doğrultularla görünür. Çizimler ve nokta değerleri aynı veriden üretilir. [NIST, klor izotopları](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Cl)
+
+Yük tablosu iki klor izotopunu ve klor-37’nin nötr hâlini karşılaştırır. Nötrlüğü proton ve elektron sayısının eşitliği belirler. İzotopların benzer kimyasal davranışına rağmen ölçülebilen izotop etkileri olabilir. Beş grafik ders, Kopya Kağıdı ve İzotop İkizlerinin Kimliği hikâyesinde, tablo ise iki okuyucuda 320 pikselde klavye ve çevrimdışı açılışla sınandı.

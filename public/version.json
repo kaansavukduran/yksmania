@@ -1,8 +1,8 @@
 {
-  "version": "0.565.0",
+  "version": "0.566.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Rutherford’un saçılma çiziminde helyum çekirdeğinin yükünü ve sekiz örnek izi karşılaştır. Modelin yayımlandığı tarih ile deneysel bulgunun tarihini ayır.",
-    "en": "Inspect the alpha particle charge and eight example traces in Rutherford scattering. Distinguish experimental discoveries from the dates of the published models."
+    "tr": "Atom ve iyonları beş grafikte karşılaştır. Kütle numarası ile nötron sayısı eksenleri değiştiğinde aynı çekirdek ilişkisini nasıl okuyacağını gör.",
+    "en": "Compare nuclei across five graphs. Read isotope relationships as the horizontal axis changes between mass number and neutron count."
   }
 }

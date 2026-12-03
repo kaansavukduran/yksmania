@@ -1,5 +1,7 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { bohr, shellsOf } from "./chemistryFiguresShells";
+import { isotopeAxesTitle } from "../mebiIsotopeAxes";
+import { isotopeAxesFigure } from "./mebiIsotopeAxesFigure";
 
 /*
  * TYT Kimya · İzotop, izoton, izobar, izoelektronik. Z–n grafiği ve sayımlar
@@ -145,5 +147,6 @@ export const chemistryFiguresIsotopes: Record<string, Record<string, FigureDef>>
     "İzotonda kütle farkını bul": fen9,
     "İzoelektroniklikte elektron düzenini de kontrol et": isoe,
     "İzobarda proton ve nötron farkları ters yönlüdür": isobar,
+    [isotopeAxesTitle]: isotopeAxesFigure,
   },
 };

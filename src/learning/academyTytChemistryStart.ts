@@ -3,6 +3,7 @@ import { scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { goldSignTitle } from "./symbolHistoryAndMatter";
 import { labSafetyStagesTitle } from "./schoolLabSafety";
+import { isotopeAxesTitle } from "./mebiIsotopeAxes";
 import { txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const atomCard: FigureDef = {
@@ -181,6 +182,7 @@ export const academyTytChemistryStart = [
     ],
     method: "İzotopların atom numarası ve proton sayısı aynıdır, nötron sayısı farklıdır. İzotonlarda nötronlar eşit, izobarlarda kütle numarası eşittir. Her eşleşmede aynı kalan niceliği ayrı karşılaştır.",
     activity: { figureTitle: "Z–n grafiğinde çizgilerin anlamını kur", instructions: "Proton sayısı aynı noktaları bul. Nötron ve kütle sayılarının değişip değişmediğini oku." },
+    relatedActivity: { figureTitle: isotopeAxesTitle, instructions: "İki klor kartını kütle ve nötron eksenlerinde karşılaştır. İkisinde de hangi sayı yerinde kaldı?" },
     example: { question: "Z = 6 ve A = 12 ile Z = 6 ve A = 14 olan atomların ilişkisi?", steps: ["İkisinin de proton sayısı 6.", "Nötronları 6 ve 8. Aynı elementin izotopları."] },
     challenge: {
       title: "İki Klor Kartı",
