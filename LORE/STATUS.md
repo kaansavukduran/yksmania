@@ -1,5 +1,6 @@
 # Güncel durum
 
+- 0.585.0 adayı kloroplast yapısını tabloda, pigmentlerde enerji ve elektron aktarımını adımlı çizimde açar. [İki MEBİ sayfası](../docs/TTKB2026_AYT_BIYOLOJI.md#kloroplast-yapısı-ve-pigmentler-arasındaki-aktarım)
 - 0.584.0 adayı, 2021 ve 2022 AYT Geometri’deki 18 kaydın tümünü ders ve fiziksel sayfayla eşler. Basamaklı prizma ders ve Kopya Kağıdı’nda açılır. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-geometri-kitapçık-sayfaları)
 - 0.583.0 adayı iki mevcut AYT Biyoloji sorusuna kök, ipucu ve aşamalı çözüm çizimleri ekler. Büyük yazı, çevrimdışı yardım kaydı ve eski soru sürümleri doğrulandı. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#fotosentez-sorularında-kök-ipucu-ve-çözüm)
 - 0.582.0 adayı yansıma, çember kesişimi ve dönen ışınları gerçek koordinatlarla açar. Üç eski AYT sorusu doğrulandı. [Kaynak ve denetim](../docs/OSYM_SAYACI.md#2021-ve-2022-ayt-analitik-geometri-ve-dönüşüm)

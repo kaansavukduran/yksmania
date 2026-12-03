@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { rotatingRaysExample, rotatingRaysTitle } from "./rotatingRays";
@@ -2509,6 +2510,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Yüzde kayıp = ikinci uçtaki hacim farkı / başlangıç hacmi × 100.",
     examples: [sharpenedRodExample],
+    appendSection: true,
+  }],
+  "ayt-fotosentez-genel": [{
+    title: organelleMapTitle,
+    table: organelleMap,
+    paragraphs: [
+      "Tek kese tilakoit. Keselerin bir yığını granum, birden çok yığın grana. Bağlantı lamelleri tilakoit zar ağının parçalarıdır.",
+      "Bir çizimde kesenin dışındaki sıvıya stroma, kesenin içindeki bölmeye lümen denir. Klorofil tilakoit zarında ışık soğurur.",
+    ],
+    summary: "Işığa bağlı tepkimeleri tilakoit zarında, karbon bağlama tepkimelerini stromada izle.",
+    appendSection: true,
+  }, {
+    title: pigmentTransferTitle,
+    figureTitle: pigmentTransferTitle,
+    paragraphs: [
+      "Klorofiller ve yardımcı pigmentler farklı dalga boylarındaki ışığı soğurabilir. Bir yardımcı pigmentin aldığı uyarılma enerjisi, komşu pigmentler üzerinden tepkime merkezine ulaşabilir.",
+      "Tepkime merkezindeki klorofil yeterli uyarılma enerjisine sahip olduğunda bir elektronu ilk elektron alıcısına aktarabilir. Şemadaki iki ayrı ok, pigmentler arasındaki enerji aktarımıyla elektronun ilk alıcıya geçişini ayırt eder.",
+    ],
+    summary: "Uyarılma enerjisi tepkime merkezine toplanır. Elektron aktarımı tepkime merkezinden ilk alıcıya başlar.",
+    examples: [pigmentTransferExample],
     appendSection: true,
   }],
   "ayt-fotosentez-tepkimeler": [{

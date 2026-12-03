@@ -31,6 +31,8 @@ import { productGridTitle } from "../productGrid";
 import { unionProductGridFigure } from "./productGridFigures";
 import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
+import { pigmentTransferTitle } from "../photosystemTransfer";
+import { pigmentTransferFigure } from "./photosystemTransferFigure";
 import { steppedPrismTitle } from "../steppedPrism";
 import { steppedPrismFigure } from "./steppedPrismFigure";
 import { fixedMirrorTitle, originSecantTitle } from "../axisGeometry";
@@ -620,6 +622,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "donusum-oteleme-donme": { [rotatingRaysTitle]: rotatingRaysFigure } },
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure } },
+  { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },
   { "tyt-geo-silindir-koni-kure-040": { [pairedConeVolumeTitle]: pairedConeVolumeFigure, [sharpenedRodTitle]: sharpenedRodFigure } },
