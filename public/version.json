@@ -1,8 +1,8 @@
 {
-  "version": "0.637.0",
+  "version": "0.639.0",
   "channel": "alpha",
   "notes": {
-    "tr": "AYT Fizik ve Kimyada 78 Kopya Kağıdı bölümüne derslerdeki çizimler bağlandı. Tork çizimi, elektromanyetik dalga ve karbondioksit faz şemasındaki açıklamalar düzeltildi.",
-    "en": "Adds 78 AYT physics and chemistry quick-sheet figures and clarifies the torque diagram, electromagnetic-wave energy flow, and carbon dioxide phase diagram."
+    "tr": "İki destekli çubuk sorusu artık kuvvetleri, moment kollarını ve üç çözüm adımını görselleştirir. AYT Fizikte levhalar arasındaki damlanın hızını, kuvvetini ve ivmesini karşılaştır.",
+    "en": "The two-support beam question now shows force, moment arm, and solution diagrams. Compare velocity, force, and acceleration for an oil drop between charged plates."
   }
 }
