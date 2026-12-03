@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.595.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.596.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 63 | 27 | 171 |
+| AYT Matematik | 273 | 183 | 68 | 22 | 171 |
 | AYT Geometri | 87 | 44 | 43 | 0 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.697** | **109** | **39** | **835** |
+| **Toplam** | **1.845** | **1.697** | **114** | **34** | **835** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -448,3 +448,13 @@ Fiziksel 26–28 ile Matematik anahtarının bulunduğu fiziksel 50 karşılaşt
 | 13, 14 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=28) / 26 | B, B | Permütasyon ve olasılık |
 
 13. sorudaki iki sıra üç sütun ve sabit arka orta yerleşimi, farklı fiyatlarla etkileşimli tezgâh çiziminde çalışılır. Her ön orta seçimi için altı sol sütun çifti oluşur. Aion’un mevcut Sıralı Sahne Biletleri bölümünde aynı model inceleme sırasında açılır. [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032) · [Hikâye](https://kaansavukduran.github.io/yksmania/#/academy?id=sirali-sahne-biletleri) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
+
+### 2024 AYT ortak matematik ve eş merkezli kartlar
+
+| Sorular | Fiziksel / basılı sayfa | Anahtar | Ortak dersler |
+| --- | --- | --- | --- |
+| 8 | [27](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=27) / 25 | A | Kartezyen çarpım |
+| 9 | [28](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=28) / 26 | B | Mantık ve kümeler |
+| 14–16 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=29) / 27 | C, B, E | Permütasyon, olasılık ve binom |
+
+14. soruda üstten görünmeyen tam bir kart aranır. On farklı kartta küçük ve büyük yarıçap çiftini seçmenin 45 yolu vardır. Seçilen küçük kart büyük olanın hemen altına gelir. Görünen diğer kartlar küçükten büyüğe sıralanır. Uygulamadaki beş kartlı özgün model aynı sırayı yandan, görünen halkaları üstten gösterir. [Permütasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-mat-permutasyon-kaynak-032) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)

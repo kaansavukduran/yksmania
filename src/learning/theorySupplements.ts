@@ -55,6 +55,7 @@ import { compositionFromGraphSupplement } from "./compositionFromGraph";
 import { triangleCornerFoldSupplement } from "./triangleCornerFold";
 import { parkingOrderSupplement } from "./parkingOrder";
 import { priceStandExample, priceStandTitle } from "./priceStand";
+import { concentricStackExample, concentricStackTitle } from "./concentricStack";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
 import { serpentineCabinetSupplement } from "./serpentineCabinet";
@@ -2014,6 +2015,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "4 ön orta seçimi × 6 sol sütun çifti = 24 düzen. Fiyat sırası her sütunda tek yerleşime izin verir.",
     examples: [priceStandExample],
+    appendSection: true,
+  }, {
+    title: concentricStackTitle,
+    figureTitle: concentricStackTitle,
+    paragraphs: [
+      "Aynı merkezdeki kartlara üstten bak. Bir kart, üstündeki en geniş kartı aşıyorsa onun dışında bir halka olarak görünür.",
+      "Tam bir kartın gizlenmesi için görünenlerin sırası küçükten büyüğe olmalı. Gizlenen kartı, kendisinden büyük bir kartın hemen altına ekle. Seçilen her küçük ve büyük kart çifti bir yerleşim verir.",
+    ],
+    summary: "Görünen kartlar küçükten büyüğe sıralanır. Gizlenecek kart ve hemen üstündeki daha büyük kart seçilince sıra belirlenir.",
+    examples: [concentricStackExample],
     appendSection: true,
   }],
   "tyt-mat-tekrarli-permutasyon-kaynak-033": [{

@@ -161,7 +161,8 @@
   "trap": "Kartezyen çarpımların ortak elemanlarını çıkarmadan iki katı almak.",
   "form": "hesap",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "sharedTytTopics": ["detail-223"]
  },
  {
   "y": 2024,
@@ -181,7 +182,8 @@
   "trap": "Koşullu önermenin hangi durumda yanlış olduğunu karıştırıp eşitsizliği ters kurmak.",
   "form": "öncül",
   "difficulty": 3,
-  "context": false
+  "context": false,
+  "sharedTytTopics": ["detail-224", "detail-222"]
  },
  {
   "y": 2024,
@@ -281,7 +283,8 @@
   "trap": "Gizlenme koşulunu yalnız komşu kartonlar arasında düşünüp eksik durum saymak.",
   "form": "düz",
   "difficulty": 3,
-  "context": true
+  "context": true,
+  "sharedTytTopics": ["topic-tyt-mat-permutasyon-kaynak-032"]
  },
  {
   "y": 2024,
@@ -301,7 +304,8 @@
   "trap": "Dakika ile saniyeyi aynı birime çevirmeden karşılaştırma yapmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": true
+  "context": true,
+  "sharedTytTopics": ["topic-tyt-mat-olasilik-kaynak-036"]
  },
  {
   "y": 2024,
@@ -321,7 +325,8 @@
   "trap": "Genel terimdeki kombinasyon katsayısını atlayıp yalnız kuvvet katsayısına bakmak.",
   "form": "hesap",
   "difficulty": 2,
-  "context": false
+  "context": false,
+  "sharedTytTopics": ["topic-tyt-mat-binom-kaynak-035"]
  },
  {
   "y": 2024,

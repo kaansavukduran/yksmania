@@ -57,6 +57,8 @@ import { spaceProjectionTitle } from "../historicalSpaceProjection";
 import { spaceProjectionFigure } from "./historicalSpaceProjectionFigure";
 import { priceStandTitle } from "../priceStand";
 import { priceStandFigure } from "./priceStandFigure";
+import { concentricStackTitle } from "../concentricStack";
+import { concentricStackFigure } from "./concentricStackFigure";
 import { rotatingRaysTitle } from "../rotatingRays";
 import { rotatingRaysFigure } from "./rotatingRaysFigure";
 import { organicCarbonTitle } from "../mebiPhotosynthesisPhases";
@@ -667,7 +669,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   } },
   { "ayt-fonksiyonlar": { [compositionFromGraphTitle]: compositionFromGraphFigure } },
   { "tyt-geo-ucgende-acilar-031": { [triangleCornerFoldTitle]: triangleCornerFoldFigure } },
-  { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure, [priceStandTitle]: priceStandFigure } },
+  { "tyt-mat-permutasyon-kaynak-032": { [parkingOrderTitle]: parkingOrderFigure, [priceStandTitle]: priceStandFigure, [concentricStackTitle]: concentricStackFigure } },
   { "tyt-mat-kombinasyon-kaynak-034": { [balancedPlantChoicesTitle]: balancedPlantChoicesFigure } },
   { "hucre-zarinda-madde-alisverisleri": { [membraneCrossSectionTitle]: membraneCrossSectionFigure } },
   geometryFigures063Sheets,

@@ -73,11 +73,15 @@ test("AYT temel matematik kayıtları Kümeler dersinde kendi sayfalarıyla aç�
   await page.goto("./#/topic?id=detail-222");
   await expect(page.getByRole("heading", { name: "Kümeler: elemandan Venn hesabına", exact: true, level: 1 })).toBeVisible();
   const ayt = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
-  await expect(ayt.locator(".osym-place")).toHaveCount(2);
-  await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).first())
-    .toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30");
-  await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).last())
-    .toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=28");
+  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+  const links = ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" });
+  for (const [index, pageUrl] of [
+    "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=30",
+    "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=28",
+    "https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=28",
+  ].entries()) {
+    await expect(links.nth(index)).toHaveAttribute("href", pageUrl);
+  }
   const tyt = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?" });
   await expect(tyt.locator(".osym-place").first()).toContainText("TYT");
 });
