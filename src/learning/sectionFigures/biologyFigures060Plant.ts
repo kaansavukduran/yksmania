@@ -7,6 +7,7 @@ import { annualRingFigure } from "./biologyFigures060Plant2";
 import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
 import { vesselFormationTitle } from "../xylemFormationEvidence";
 import { xylemFormationEvidenceFigure } from "./xylemFormationEvidenceFigure";
+import { sieveDevelopmentTitle } from "../phloemEvidence";
 
 /*
  * AYT Biyoloji · Meristem, iletim doku, bitkide madde taşınması ve kök
@@ -167,26 +168,43 @@ const xylemCells = mk({
   },
 });
 
+const sieveStages = [
+  { label: "Canlı öncüller", readout: "Kalburlu boru elemanının öncülünde çekirdek vardır ve komşu hücreler uç çeperle ayrılır." },
+  { label: "Kalburlu plaka", readout: "Olgun kalburlu boru elemanı canlı kalır ve çekirdeğini yitirir. Uç çeperin gözenekleri eksen boyunca akışa olanak verir." },
+  { label: "Arkadaş hücresi", readout: "Çekirdekli arkadaş hücresi plazmodezmalarla kalburlu elemana bağlıdır. Bu bağlantılar metabolik destek ve madde alışverişinde görev alır." },
+] as const;
+
 const sieve = mk({
   caption:
-    "Floemin canlı iletim elemanı (nitel şema, ölçekli değil): kapalı tohumlularda kalburlu boru elemanları olgunlukta canlıdır ama çekirdeklerini ve bazı iç yapılarını kaybeder; uçtaki kalburlu plakalar akışı kolaylaştırır. Yanındaki çekirdekli arkadaş hücresi metabolik destek verir ve yükleme ile boşaltmaya katılır.",
-  alt: "Üst üste iki uzun kalburlu boru elemanı, aralarında delikli kalburlu plaka; içlerinde çekirdek yok. Sağlarında dar, çekirdekli arkadaş hücreleri.",
+    "Şemada kalburlu borunun uç gözenekleriyle arkadaş hücresine uzanan yan bağlantıları karşılaştır.",
+  alt: "Üst üste iki boru hücresi önce çekirdeklidir. Olgun elemanlar canlı kalır, çekirdeklerini yitirir ve delikli uç plakayla bağlanır. Yanlarında daha dar çekirdekli arkadaş hücreleri bulunur.",
   h: 330,
-  draw: () => {
+  steps: sieveStages.map(({ label }) => label),
+  draw: (_value, step) => {
+    const mature = step > 0;
+    const companion = step === 2;
+    const plateY = 161;
     const els: El[] = [];
-    for (let i = 0; i < 2; i++) {
-      const y0 = 20 + i * 150;
-      els.push(R(140, y0, 230, y0 + 144, { bold: true, tone: "b" }));
-      els.push(R(234, y0 + 10, 270, y0 + 134, { tone: "c" }), C(252, y0 + 72, 9, { tone: "c", fill: "c" }));
+    for (const y of [26, plateY]) {
+      els.push(L(100, y, 100, y + 135, { tone: "b", bold: true }), L(209, y, 209, y + 135, { tone: "b", bold: true }));
+      if (!mature) els.push(C(153, y + 66, 9, { tone: "b", fill: "b" }));
+      if (companion) {
+        els.push(R(230, y + 8, 273, y + 127, { tone: "c", fill: "c" }), C(252, y + 64, 8, { tone: "c", fill: "c" }));
+        for (const offset of [44, 61, 78]) els.push(L(209, y + offset, 230, y + offset, { tone: "warn", bold: true }));
+      }
     }
-    for (let x = 146; x < 228; x += 14) els.push(L(x, 167, x + 8, 167, { bold: true, tone: "b" }));
-    els.push(A(185, 60, 185, 290, "a", { bold: true }));
-    els.push(...lead(226, 167, 300, 170, "kalburlu plaka", "b"));
-    els.push(T(185, 316, "kalburlu boru: canlı, çekirdeksiz", "c", { tone: "b" }));
-    els.push(...lead(252, 92, 320, 60, "arkadaş hücresi:", "c", true));
-    els.push(T(336, 86, "çekirdekli", "e", { tone: "c" }));
-    els.push(T(60, 240, "akış", "c", { tone: "a" }));
-    return { els, readout: ["Canlı olmak ile bütün organelleri taşımak aynı koşul değildir.", "Arkadaş hücresi uzun eksenli borunun kendisi değildir ama taşımaya katılır."] };
+    if (mature) {
+      for (let x = 100; x < 209; x += 21) els.push(L(x, plateY, Math.min(x + 11, 209), plateY, { tone: "b", bold: true }));
+      els.push(A(158, 40, 158, 284, "a", { bold: true }), ...lead(193, plateY, 310, 157, "Kalburlu plaka", "b", true));
+    } else {
+      for (const y of [26, plateY, 296]) els.push(L(100, y, 209, y, { tone: "b", bold: true }));
+      els.push(...lead(153, 92, 310, 76, "Çekirdek", "b", true), ...lead(209, plateY, 310, 157, "Uç çeper", "b"));
+    }
+    if (companion) {
+      els.push(...lead(266, 75, 310, 55, "Arkadaş hücresi", "c", true), ...lead(218, 222, 310, 234, "Plazmodezma", "warn", true));
+    }
+    if (mature) els.push(T(96, 317, "Canlı, çekirdeksiz", "e", { tone: "b" }));
+    return { els, readout: [sieveStages[step].readout] };
   },
 });
 
@@ -428,7 +446,7 @@ export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> =
   "ayt-iletim-doku": {
     [vesselFormationTitle]: xylemFormationEvidenceFigure,
     "Trakeit ve trake: geçit ve delik": xylemCells,
-    "Floemin canlı iletim elemanı": sieve,
+    [sieveDevelopmentTitle]: sieve,
     "Basınç akışı nasıl kurulur?": pressureFlow,
     "İletim sistemini oluşturan hücreleri karşılaştır": vascTable,
   },

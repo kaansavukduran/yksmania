@@ -297,3 +297,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 84. sayfası, basıl�
 Trake elemanlarının yan çeperleri destek için kalır. Uç açıklıkları damar lümenlerini birleştirir. Trakeitlerde su, hücreler arasındaki geçitlerden aktarılır. Yukarı akış oku yalnız kökten sürgüne su taşınan örneği gösterir. [OpenStax · Stems](https://openstax.org/books/biology-2e/pages/30-2-stems) · [Ksilem farklılaşması](https://pmc.ncbi.nlm.nih.gov/articles/PMC4622721/)
 
 0.662.0 çalışmasında üç birim kontrolü ve iki çevrimdışı tarayıcı akışı geçti. Ders, Kopya Kağıdı ve Aion hikâyesindeki üç adım, 320 pikselde %200 arayüz ve %150 yazıyla klavyeden açıldı. Üç çizim okunaklı ve öğrenci kaydı etkileşimden etkilenmedi. [Tarayıcı denetimi](../tests/e2e/xylem-formation662.spec.ts)
+
+## Kalburlu plaka ve arkadaş hücresi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 85. sayfası, basılı 205, kalburlu borunun olgunlaşmasını ve iletim elemanlarının karşılaştırmasını gösterir. Üç adımlı çizimde önce çekirdekli öncüller, sonra uç plakadaki gözenekler, son olarak arkadaş hücresine uzanan yan plazmodezmalar görülür. Olgun boru elemanı canlı kalır ve çekirdeğini yitirir. Arkadaş hücresi metabolik destek sağlar. Ayrı tablo, ksilem ile floemi çeper, canlılık, bağlantı ve taşınan madde üzerinden karşılaştırır. [OpenStax · Transport of Water and Solutes in Plants](https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants)
+
+0.663.0 çalışmasında dört birim kontrolü ve iki tarayıcı akışı geçti. Ders ve Kopya Kağıdı 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. Klavyeyle açılan üç çizimde etiketler okunaklı kaldı ve öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/phloem-evidence663.spec.ts)

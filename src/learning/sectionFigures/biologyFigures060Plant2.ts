@@ -416,7 +416,7 @@ const collenchymaSteps = [
 
 const colTypes = mk({
   caption:
-    "Büyüyen bölgeyi destekleyen kollenkimada, iki hücre grubunun kalınlaşan çeperlerini karşılaştır.",
+    "Kollenkima şemasında iki hücre grubunun kalınlaşan çeperlerini karşılaştır.",
   alt: "Solda hücrelerin birleştiği köşeler kalındır. Sağda organ yüzeyine paralel üst ve alt çeperler kalındır. Her hücrede bir çekirdek vardır.",
   h: 276,
   steps: collenchymaSteps.map(({ label }) => label),
