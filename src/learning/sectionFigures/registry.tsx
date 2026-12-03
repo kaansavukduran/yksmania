@@ -1,3 +1,6 @@
+import { boilingExternalPressureTitle, boilingKettleLicence, boilingKettleSource } from "../mebiBoilingPressure";
+import { mebiBoilingKettlePhoto } from "./mebiBoilingKettlePhoto";
+import { boilingExternalPressureFigure } from "./mebiBoilingPressureFigure";
 import { waterBoraneTitle } from "../mebiWaterBoranePolarity";
 import { mebiWaterBoraneFigure } from "./mebiWaterBoraneFigure";
 import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
@@ -615,6 +618,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   depthFigures236,
   {
     "molekullerde-polarlik-apolarlik": { [waterBoraneTitle]: mebiWaterBoraneFigure },
+    "kaynama-bagil-nem": { [boilingExternalPressureTitle]: boilingExternalPressureFigure },
     "maddenin-halleri": {
       [airDistillationTitle]: mebiAirDistillationFigure,
       [particleStatesTitle]: mebiPhysicalStatesFigure,
@@ -641,6 +645,12 @@ type LessonPhoto = {
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
   ["katilar-viskozite", mebiCrystalPhotos],
+  ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
+    figure: mebiBoilingKettlePhoto,
+    url: boilingKettleSource,
+    credit: "Jakub T. Jankiewicz · Wikimedia Commons · 534 × 640 WebP",
+    licence: boilingKettleLicence,
+  }]])],
   ["maddenin-halleri", new Map([[mebiNitrogenDewarPhoto.title, {
     figure: mebiNitrogenDewarPhoto,
     url: nitrogenDewarSource,

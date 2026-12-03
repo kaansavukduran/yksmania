@@ -1,5 +1,6 @@
 import { txt, type Lesson, type Question } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
+import { boilingExternalPressureExample, boilingExternalPressureTable, boilingKettleTitle } from "./mebiBoilingPressure";
 import { waterVaporPressureExample, waterVaporPressureTable, waterVaporPressureTitle, waterVapourTable } from "./mebiWaterVaporPressure";
 
 export { waterVapourTable } from "./mebiWaterVaporPressure";
@@ -799,6 +800,7 @@ const unitData = [
     sections: [
       {
         title: "Kabarcık neden büyüyebilir?",
+        figureTitle: boilingKettleTitle,
         paragraphs: [
           "Buharlaşma yüzeyden olabilir; kaynamada sıvının içinde buhar kabarcıkları oluşup büyüyebilir. Saf sıvının buhar basıncı, sıvı üzerindeki dış basınca ulaştığında kaynama eşiği incelenir. Basit TYT modelinde P*(Tk)=Pdış yazılır. Derinlikten gelen küçük ek basınçlar veya çekirdeklenme ayrıntıları bu modelde ayrıca hesaplanmaz.",
           "Suyun 100 °C normal kaynama sıcaklığı yaklaşık 1 atm dış basınca aittir. Başka dış basınçta aynı su farklı sıcaklıkta kaynayabilir. Sıvı türünü değiştirmek P*(T) eğrisini, dış basıncı değiştirmek erişilmesi gereken eşiği değiştirir. Soruya başlamadan hangi değişkenin oynadığını iki ayrı sütuna yaz.",
@@ -806,9 +808,10 @@ const unitData = [
       },
       {
         title: "Alçak basınç ve düdüklü tencere",
+        table: boilingExternalPressureTable,
         paragraphs: [
           "Dış basınç azaldığında daha düşük P* yeterli olduğundan saf su daha düşük sıcaklıkta kaynayabilir. Yüksek yerlerde görülen yön budur. Düdüklü tencerede basıncın yükselmesi daha yüksek kaynama sıcaklığına izin verir; sıvı daha sıcak koşullarda pişirmeye katkı verir. Kap açıkken aynı yüksek basınç korunmaz.",
-          "Rakım ile sıcaklık arasında her ortam için tek bir doğrusal dönüşüm kullanma. Basınç hava koşullarına da bağlıdır. Kaynak tablolarındaki kaba yükseklik örneklerini hassas fizik yasası gibi ara değerlemek doğru değildir. Bu atölye doğrudan ölçülmüş P*(T) noktalarına eşit dış basınçları seçtirir; verilmemiş rakımdan kesin derece üretmez.",
+          "Rakım arttığında ortalama basınç genellikle düşer. Hava koşulları da basıncı değiştirir. Tabloda yalnız dış basınç bilindiğinde saf suyun kaynama sıcaklığı okunur. 720, 700 ve 660 mmHg için yaklaşık değerler NIST’in deney verilerine dayalı eğrisinden hesaplandı.",
         ],
       },
       {
@@ -955,6 +958,7 @@ const unitData = [
         check: "P×t her iki durumda 24000 J verir.",
         pitfall: "Güç artışını zorunlu kaynama noktası artışı sayma.",
       },
+      boilingExternalPressureExample,
     ],
     recall: [
       {

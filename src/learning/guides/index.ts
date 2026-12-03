@@ -438,6 +438,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "buharlasma-buhar-basinci") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki su dengesi tablosunun altı noktası grafiğe ve semantik tabloya aktarıldı. Tablo ile çizim aynı sayısal veriden gelir.` };
   }
+  if (guide?.id === "kaynama-bagil-nem") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],
