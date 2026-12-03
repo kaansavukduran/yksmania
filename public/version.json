@@ -1,8 +1,8 @@
 {
-  "version": "0.650.0",
+  "version": "0.654.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Piruvat ile NADH’ın yollarını, besinlerin solunuma girişini ve bezelye ölçümünü çizimle izle. Oksijensiz solunumda iki ATP üretim yolunu ders, Kopya Kağıdı ve Aion hikâyesinde karşılaştır.",
-    "en": "Trace pyruvate and NADH, compare fuel entry points and the pea respirometer, and explore two routes to ATP in anaerobic respiration."
+    "tr": "Fermantasyon ve ATP üretim yollarını karşılaştır. Kök ve sürgün ucunu mikroskop görüntülerinde incele, meristemin hangi dokuları oluşturduğunu adım adım gör.",
+    "en": "Compare fermentation and ATP pathways. Inspect real root and shoot micrographs and trace how meristems form primary tissues."
   }
 }

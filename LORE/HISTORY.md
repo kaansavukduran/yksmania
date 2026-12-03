@@ -2,6 +2,10 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.651–0.654 adayları
+
+- Fiziksel 73–78 metin ve görüntüyle incelendi. İki organelin ATP sentaz yönleri, etanol ve laktat yolları, kas–kan–karaciğer ilişkisi, kök ve sürgün kesitleri ve birincil doku oluşumu işlendi. Mikroskop kesitlerinin ayrı lisans ve sahiplik kayıtları ders içinde açılır. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
 ## 3 Aralık 2026 · 0.648–0.650 adayları
 
 - MEBİ AYT Biyoloji fiziksel 66–71 metin ve görsel olarak incelendi. Piruvatın taşınması ile NADH aktarımı, besinlerin girişleri, bezelye ölçümünde kontrol ve iki ATP yolu ders ile Kopya Kağıdı’nda açılır. İki model Aion’un mevcut hikâyelerine bağlandı. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
