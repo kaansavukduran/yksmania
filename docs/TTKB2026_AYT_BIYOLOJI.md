@@ -489,3 +489,9 @@ Modelde erkek ve dişi çiçeğin bir veya iki bireye bağlanışı değişir. E
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 114. sayfası, basılı 234, başçıkta polen gelişimi ile tohum taslağında embriyo kesesinin oluşumunu iki çizimle verir. İlk model, bir diploit ana hücrenin dört haploit mikrospora ayrılmasını ve polen tanesi sayısının mitozla değişmemesini gösterir. İkinci model, mayoz ürünlerinden birinin gelişmesini, çekirdeklerin aynı hücrede çoğalmasını ve tipik yedi hücreli, sekiz çekirdekli embriyo kesesini izler. İki polar çekirdek bir merkez hücre içinde sayılır. [Yadegari ve Drews, 2004](https://doi.org/10.1105/tpc.018192)
 
 İki birim kontrolü, önceki altı bölüm şekli denetimi ve gerçek tarayıcı akışı geçti. Dört polen ve yedi embriyo kesesi adımı ders ile Kopya Kağıdı’nda klavyeyle 320 pikselde çevrimdışı açıldı. Son çizimde mikropil açıklığı korunur. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/gametophyte-development694.spec.ts)
+
+## Tozlaşma, çift döllenme ve tohumun başlangıcı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 115. sayfası, basılı 235, tepeciğe ulaşan polenden tohum taslağına uzanan yolu ve çift döllenmenin iki ürününü gösterir. Beş adımlı çizim tepecik, dişicik borusu, yumurtalık, mikropil ve tohum katmanlarını sırayla açar. Tipik senaryoda yumurta ve bir sperm 2n zigotu, iki polar çekirdek ve diğer sperm 3n endosperm öncülünü oluşturur. [Dresselhaus ve ark., 2016](https://doi.org/10.1016/j.cub.2015.12.032)
+
+İki birim kontrolü ve önceki altı şekil testi geçti. Aynı beş adım iki ders ve ilgili iki Kopya Kağıdı’nda 320 pikselde çevrimdışı açıldı. Beş şeklin etiketleri ve mikropil yolu incelendi. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/pollination-to-seed695.spec.ts)

@@ -1,3 +1,5 @@
+import { pollinationToSeedTitle } from "../pollinationToSeed";
+import { pollinationToSeedFigure } from "./pollinationToSeedFigure";
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, table, tableFig } from "./biologyFigures060Kit";
 import { flowerAnatomyTitle } from "../flowerAntherEvidence";
@@ -290,6 +292,7 @@ export const biologyFigures061Flower: Record<string, Record<string, FigureDef>> 
     "İki üreme yolunu doğru ölçülerle karşılaştır": paths,
   },
   "bitki-tozlasma": {
+    [pollinationToSeedTitle]: pollinationToSeedFigure,
     "Önce taşınma olayının sınırını çiz": boundary,
     "Aynı bireyin başka çiçeği farklı birey değildir": individual,
     "Canlılık ve alıcılığı ayrı kontrollerle sınayabilirsin": gates,

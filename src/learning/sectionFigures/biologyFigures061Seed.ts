@@ -1,3 +1,5 @@
+import { pollinationToSeedTitle } from "../pollinationToSeed";
+import { pollinationToSeedFigure } from "./pollinationToSeedFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -208,6 +210,7 @@ const lineage = mk({
 
 export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = {
   "bitkilerde-dollenme-cimlenme": {
+    [pollinationToSeedTitle]: pollinationToSeedFigure,
     "Çift döllenmede ne çift?": double,
     "Tek lokusta ebeveyn katkısı": locus,
     "Basit, küme ve bileşik meyve": fruits,
