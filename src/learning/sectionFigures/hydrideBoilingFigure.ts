@@ -4,6 +4,7 @@ import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } fr
 const tones: Tone[] = ["a", "b", "c"];
 const x = (index: number) => 1 + index * 2.1;
 const y = (temperature: number) => temperature / 37;
+const labelLevels = { 15: -17, 16: 11, 17: -45 } as const;
 
 export const hydrideBoilingFigure: FigureDef = {
   caption: "Grupları birlikte gör veya tek gruba geçip molekül adlarını oku. Kaynama sıcaklıkları yaklaşık 1 atm içindir ve tam dereceye yuvarlatılmıştır.",
@@ -33,7 +34,9 @@ export const hydrideBoilingFigure: FigureDef = {
       });
       if (step === 0) {
         const last = series.points[3][1];
-        els.push(txt(v(x(3) + 0.27, y(last)), `${series.group}`, "e", { tone, small: true, bold: true }));
+        const level = y(labelLevels[series.group]);
+        els.push(seg(v(x(3) + 0.15, y(last)), v(x(3) + 0.62, level), { tone, thin: true }));
+        els.push(txt(v(x(3) + 0.83, level), `${series.group}`, "e", { tone, small: true, bold: true }));
       }
     }
     return {

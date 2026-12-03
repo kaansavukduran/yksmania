@@ -414,3 +414,9 @@ Dört adım ders, Kopya Kağıdı ve Etiket Bekçisinin Tehlike İşareti hikây
 0.561.0 adayı MEBİ fiziksel 19–20, basılı 17–18. sayfalardaki kimyasal uyarı görsellerini OSHA’nın kamu malı piktogramlarıyla karşılar. Öğrenci alev ve çember üzerindeki alevi ayrı açar, diğer işaretlerin içindeki biçimi ve temsil ettiği tehlikeyi okur. Ürünle ilgili belirli etki için etiket ve güvenlik bilgi formuna bakılır. Sucul çevre işareti bütün kimyasallara uygulanmaz. [OSHA piktogram dosyaları](https://www.osha.gov/hazcom/pictograms)
 
 Dokuz yerel dosyada siyah işaret, kırmızı çerçeve ve beyaz zemin korundu. İki okuyucuda çevrimdışı dosya özeti, renkler, klavye adımları, kaynak bağlantısı ve semantik tablo doğrulandı. Fiziksel 19. sayfanın koruyucu donanım ve çalışma alanı uyarıları sonraki aktarımda ele alınır.
+
+## Koruyucu donanım ve çalışma alanı işaretleri
+
+0.562.0 adayı MEBİ fiziksel 19, basılı 17. sayfadaki okul güvenliği örneklerini dokuz özgün çizimle tanıtır. Eldiven, gözlük ve önlük alınacak önlemi gösterir. Toksik madde, kesici araç, sıcak yüzey, cam, yangın ve elektrik uyarıları çalışma alanındaki riski belirtir. Üç kanatlı iyonlaştırıcı radyasyon işareti ayrı örnek olarak okunur. Okuldaki gerçek levha ve yönergeye uyulur.
+
+On çizim, başlıkları ve ilk davranışlarıyla birlikte ders ve Kopya Kağıdı’nda 320 pikselde klavyeyle, çevrimdışı sınandı. Dokuz resmî GHS görselinin dosyaları ve kaynak bağlantısı yeniden doğrulandı. Sırada fiziksel 21–22. sayfalardaki kimyasal tür, maruziyet ve çevre ilişkileri var.

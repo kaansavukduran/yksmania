@@ -1,8 +1,8 @@
 {
-  "version": "0.561.0",
+  "version": "0.562.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dokuz resmî kimyasal tehlike işaretini çevrimdışı incele. Biçimi tanı, alev ile çemberli alevi ayır ve etiketteki yazılı uyarıyı birlikte oku.",
-    "en": "Study nine official chemical hazard pictograms offline. Recognize their shapes, compare the two flame symbols and read their warning context."
+    "tr": "Laboratuvarda donanım, sıcak yüzey, cam ve diğer çalışma alanı uyarılarını çizimlerle tanı. Radyasyon işaretini kimyasal etiketten ayır.",
+    "en": "Recognize protective equipment and workplace warnings from their diagrams. Distinguish the radiation symbol from chemical labels."
   }
 }

@@ -21,6 +21,8 @@ import { labSafetyStagesTitle } from "../schoolLabSafety";
 import { labSafetyStagesFigure } from "./schoolLabSafetyFigure";
 import { workplacePictogramsTitle } from "../workplacePictograms";
 import { workplacePictogramFigure } from "./workplacePictogramFigure";
+import { labSignRolesTitle } from "../labSignRoles";
+import { labSignRolesFigure } from "./labSignRoleFigures";
 
 /*
  * TYT Kimya · Kimyada güvenlik, su ve hayat, doğa ve kimya, fiziksel ve
@@ -371,6 +373,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
   "kimya-guvenlik": {
     [labSafetyStagesTitle]: labSafetyStagesFigure,
     [workplacePictogramsTitle]: workplacePictogramFigure,
+    [labSignRolesTitle]: labSignRolesFigure,
     "Tehlike ve risk aynı bilgi değildir": risk,
     "Yanıcı ile oksitleyici farklıdır": flammable,
     "Diğer işaretleri etkileriyle ayır": otherSigns,

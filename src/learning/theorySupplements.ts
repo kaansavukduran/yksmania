@@ -223,6 +223,7 @@ import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTab
 import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMatterTitle, pureWaterMassExample } from "./symbolHistoryAndMatter";
 import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./schoolLabSafety";
 import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplacePictograms";
+import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
 
 interface TheorySupplement {
   title: string;
@@ -1360,6 +1361,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Aynı kırmızı çerçevedeki biçimleri ayır. Aleve bakarken altında çember olup olmadığını da kontrol et. Bir etiket birden çok işaret taşıyabilir. Tehlikenin üründeki ayrıntısı, etiketin yazılı ifadesi ve güvenlik bilgi formunda bulunur."],
     summary: "Önce sembolün içindeki biçimi oku, sonra tehlike ifadesini ürün etiketinden doğrula. Koruyucu donanım işaretleri başka bir görev görür.",
     table: workplacePictogramsTable,
+    appendSection: true,
+  }, {
+    title: labSignRolesTitle,
+    figureTitle: labSignRolesTitle,
+    paragraphs: ["Gözlük, eldiven ve önlük işaretleri kullanılacak donanımı gösterir. Isı, keskin parçalar ve elektrik gibi uyarılar çalışma ortamına ilişkin olabilir. Üç kanatlı radyasyon uyarısının anlamı ayrıdır. Çizimler okul güvenliği örneklerini tanımaya yardım eder. Yerindeki gerçek güvenlik levhasını ve okulun yönergesini izle."],
+    summary: "Koruyucu donanım, çalışma alanı uyarısı ve kimyasal etiket farklı durumlarda farklı bilgi verir.",
+    table: labSignRolesTable,
     appendSection: true,
   }, {
     title: "İlk ve son büret okumasının farkını al",
