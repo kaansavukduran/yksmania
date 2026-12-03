@@ -1,5 +1,7 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, PL, R, S, T, chain, lead, mk, table, tw } from "./biologyFigures060Kit";
+import { mesophyllSectionTitle } from "../leafMesophyllEvidence";
+import { leafMesophyllEvidenceFigure } from "./leafMesophyllEvidenceFigure";
 
 /*
  * AYT Biyoloji · Yaprak, gövde, örtü doku ve temel doku (Forge060). Kesit
@@ -533,6 +535,7 @@ export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> 
     "Üç geçidi aynı ölçütlerle karşılaştır": gates,
   },
   "ayt-temel-doku": {
+    [mesophyllSectionTitle]: leafMesophyllEvidenceFigure,
     "Kollenkima: büyüyen bölgeye esnek destek": colTypes,
     "Lif ile taş hücresini ayır": fiberSclereid,
     "Üç dokuyu karşılaştırma ölçütü": threeCells,

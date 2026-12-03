@@ -269,3 +269,9 @@ Ders ve Kopya Kağıdı mevcut çizimde bir ile beş büyüme dönemini seçtiri
 0.657.0 adayında altı birim kontrolü ve üç çevrimdışı tarayıcı akışı geçti. Her iki fotoğrafın yakınlaştırma ve klavye odağı öğrenci kayıtlarını değiştirmedi. Ekran görüntüsü denetimi, 320 pikselde büyük yazıyla yakınlaştırma değerinin son rakamının örtüldüğünü gösterdi. [Tarayıcı denetimi](../tests/e2e/annual-ring-photos657.spec.ts)
 
 0.658.0 çalışmasında dar diyaloglarda yakınlaştırma yüzdesi kendi satırına alındı. Aynı tarayıcı denetimi, yazı büyüklüğünü koruyarak tüm rakamların ayrılan alana sığdığını doğruladı. Meristem ve yaş halkası görüntüleyicilerinin iki çevrimdışı tarayıcı akışı geçti.
+
+## Yaprak kesitinde mezofil ve stoma
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 81. sayfası, basılı 201, palizat ve sünger parankimasını aynı yaprak kesitinde üst ve alt epidermis arasında gösterir. 0.659.0 çalışmasında özgün çizim önce iki epidermis arasındaki mezofili, sonra iki parankima tipindeki örnek kloroplastları, son olarak alt epidermisteki stomadan hücreler arasına uzanan hava yolunu gösterir. Kloroplast noktaları ölçüm veya hücre başına sayım verisi taşımaz.
+
+Ders, Kopya Kağıdı ve Aion’un Yaprak Desteğinin Esnek Direği bölümünde aynı çizim açılır. 320 pikselde %200 arayüz, %150 yazı ve hareket azaltma açıkken üç aşama klavyeden, çevrimdışı olarak denendi. Yerleşim kontrolü ve ekran görüntüsü incelemesi geçti. Öğrenme kaydı figür açılışından etkilenmedi. Yedi birim kontrolü ve iki tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/mesophyll659.spec.ts)

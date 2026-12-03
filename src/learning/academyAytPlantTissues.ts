@@ -1,4 +1,5 @@
 import type { AcademyEpisode } from "./academyEpisodes";
+import { mesophyllSectionTitle } from "./leafMesophyllEvidence";
 import { meristemRootPhotoTitle } from "./meristemMicroscopeEvidence";
 
 export const academyAytPlantTissues = [
@@ -75,6 +76,10 @@ export const academyAytPlantTissues = [
     activity: {
       figureTitle: "Kollenkima: büyüyen bölgeye esnek destek",
       instructions: "Canlı hücreyi ve hücre duvarının eşit olmayan kalınlaşmasını çizimde ayır."
+    },
+    relatedActivity: {
+      figureTitle: mesophyllSectionTitle,
+      instructions: "Kuklacının yaprak maketinde iki epidermisin arasını bul. Sonra stomadan hücrelere ulaşan havanın yolunu izle."
     },
     example: {
       question: "Esnek desteğin büyüyen bir sapa katkısı nedir?",
