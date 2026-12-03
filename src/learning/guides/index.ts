@@ -1,3 +1,4 @@
+import { waterStockExample, waterStockTable, waterStockTitle } from "../mebiWaterStock";
 import { brownMotionTitle, motionTable } from "../mebiBrownMotion";
 import { phaseTimeExample, phaseTimeTable, phaseTimeTitle } from "../mebiPhaseTime";
 import { gasMeasurementTable, pairedThermometerTitle, pistonCompressionExample, pistonCompressionTitle } from "../mebiGasMeasurements";
@@ -534,6 +535,21 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
       }),
       examples: [...guide.examples, pistonCompressionExample, phaseTimeExample],
       source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı. Fiziksel 53–54, basılı 51–52. sayfalardaki sıcaklık–zaman grafikleri sabit net güçle yeniden çizildi. Zaman iki yönde de artar. Fiziksel 55, basılı 53. sayfadaki gaz molekülü izi ve askı taneciğinin Brown hareketi IUPAC tanımıyla ayrıldı.`,
+    };
+  }
+  if (guide?.id === "su-hayat-cevre") {
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => section.title === waterStockTitle ? {
+        ...section,
+        figureTitle: waterStockTitle,
+        table: waterStockTable,
+        paragraphs: [...section.paragraphs,
+          "MEBİ dağılımı yaklaşık %97 tuzlu ve %3 tatlı suyla anlatır. USGS’nin hacim şemasında yaklaşık %97,5 ve %2,5 görülür. Tatlı suyu ikinci çubuğun paydası yapınca buz ve kalıcı kar bunun yaklaşık %68,7’sini kaplar. Yüzdeler tahmini küresel stok paylarıdır.",
+        ],
+      } : section),
+      examples: [...guide.examples, waterStockExample],
+      source: `${guide.source} MEBİ fiziksel 56, basılı 54. sayfadaki toplam su ve tatlı su farkı USGS hacim tahminiyle iki ölçekte yeniden kuruldu.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

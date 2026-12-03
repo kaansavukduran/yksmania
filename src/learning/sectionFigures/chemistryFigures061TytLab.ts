@@ -1,3 +1,5 @@
+import { waterStockTitle } from "../mebiWaterStock";
+import { mebiWaterStockFigure } from "./mebiWaterStockFigure";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { pad, rect } from "./biologyFigures059Kit";
 import { hbars } from "./chemistryFigures060Kit";
@@ -360,6 +362,7 @@ export const chemistryFigures061TytLab: Record<string, Record<string, FigureDef>
     "Araç seçimi: ne yapmak istiyorsun?": glassware,
   },
   "su-hayat-cevre": {
+    [waterStockTitle]: mebiWaterStockFigure,
     "Su bütçesi: hacmi debiden kur": budget,
     "Tasarruf yüzdesinin tabanı": saving,
     "Derişimi eşitle, sertlikte eksik veriyi ara": concentration,

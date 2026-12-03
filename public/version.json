@@ -1,8 +1,8 @@
 {
-  "version": "0.534.0",
+  "version": "0.535.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir gaz molekülünün çarpışma izini Brown hareketiyle karşılaştır. Şekli ders, Kopya Kağıdı ve Plazma Sahnesi’nde aç.",
-    "en": "Compare the path of a gas molecule with Brownian motion in the lesson, study sheet and Plasma Stage story."
+    "tr": "Dünya’daki tüm su ile yalnız tatlı su arasında geçiş yap. Buz, yer altı ve yüzey suyunun hangi toplamdan hesaplandığını gör.",
+    "en": "Switch between all water and freshwater, then read the different denominators for ice, groundwater, and surface water."
   }
 }

@@ -1,3 +1,4 @@
+import { waterStockExample } from "../src/learning/mebiWaterStock";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -67,6 +68,9 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       section.table!.rows.forEach((row) => expect(row).toHaveLength(section.table!.headers.length));
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      expect(shown.examples.slice(raw.examples.length, -2)).toEqual(
+        id === "su-hayat-cevre" ? [waterStockExample] : [],
+      );
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);

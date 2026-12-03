@@ -248,3 +248,9 @@ Net güç 100 W’den 200 W’ye çıktığında, soğutmadaki yoğuşma 2260 sa
 0.534.0 adayı MEBİ fiziksel 55, basılı 53. sayfadaki hareket terimini IUPAC tanımıyla karşılaştırır. Gaz molekülünün çarpışmalar arasındaki doğrusal kesitleri, akışkanda askıdaki daha büyük taneciğin eş süreli konumlarından ayrı okunur. Noktalar ve oklar şematik örnektir. İki durum aynı sürgüyle gezilir. [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/B00748)
 
 Çizim Plazma Sahnesinin Yük Sayacı bölümünde açılır. Kapalı şişe sayacı, Buhar Kabında İki Yön bölümünde. Düzeltilen basınç eğrisi, Zirvenin Kaynama Derecesi bölümünde. Üç bölüm aynı konu sırasından açıldı. Modelleri gezmek ilerleme veya puan üretmedi. Ders, ayrı Kopya Kağıdı, hikâye yolları ve önceki buhar dengesi akışı çevrimdışı sınandı.
+
+## Tüm su ve tatlı su paydaları
+
+0.535.0 adayı MEBİ fiziksel 56, basılı 54. sayfanın yaklaşık tuzlu ve tatlı su oranlarını USGS hacim dağılımıyla karşılaştırır. İlk çubuk, tüm suyun yaklaşık %97,5’inin tuzlu ve %2,5’inin tatlı olduğunu gösterir. İkinci çubuk yalnız tatlı suyu yüzde 100 alır ve %68,7 buz ve kalıcı kar, %30,1 tatlı yer altı suyu, %1,2 yüzey ve diğer tatlı su şeklinde böler. Su hacmi payı ile Dünya yüzey alanı payı ayrı niceliklerdir. [USGS dağılım şeması](https://www.usgs.gov/media/images/distribution-water-and-above-earth)
+
+Çözümlü örnek 1000 birimlik temsili toplamı önce 25 birim tatlı suya, sonra yaklaşık 17,18 birim buz ve kara indirger. İki görsel ve tablo aynı veriden gelir. Ders, ayrı Kopya Kağıdı ve önceki gaz hareketi sahneleri çevrimdışı sınandı.
