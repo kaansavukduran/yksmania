@@ -63,8 +63,8 @@ export function QuestionHelp({
   reviewed?: boolean;
   /** The step-by-step panel is open; only offered when the caller holds that state. */
   steps?: boolean;
-  /** Opens (true) or collapses (false) the step-by-step panel. */
-  onSteps?: (open: boolean) => void;
+  /** The panel opens once the requested level is available. */
+  onSteps?: (open: boolean, requiredLevel?: number) => void;
   /** The learner closed the full solution to try a similar item alone. */
   hidden?: boolean;
   onHidden?: (hidden: boolean) => void;
@@ -177,10 +177,10 @@ export function QuestionHelp({
       onSteps(false);
       return;
     }
-    onSteps(true);
     // Opening is help. A card without a guide has no steps: its existing
     // explanation is the whole panel. After the hint, open the next step.
     const target = !stepped ? total : level === 0 ? 1 : level === 1 ? 2 : level;
+    onSteps(true, target);
     if (target > level) onLevel(target);
   };
   const retry = onHidden && (
@@ -567,6 +567,7 @@ type GuidedState = {
   id: string;
   /** null: follow the recorded level; true/false: the learner's own choice. */
   open: boolean | null;
+  openAt: number;
   /** Level at which the learner collapsed the panel; a higher level reopens it. */
   closedAt: number;
   hidden: boolean;
@@ -583,7 +584,7 @@ export function GuidedQuestionHelp(
   props: Omit<ComponentProps<typeof QuestionHelp>, "steps" | "onSteps" | "hidden" | "onHidden" | "shown" | "onShown" | "playing" | "onPlay" | "polish">,
 ) {
   const id = props.question.id;
-  const fresh: GuidedState = { id, open: null, closedAt: 0, hidden: false, shown: undefined, playing: false };
+  const fresh: GuidedState = { id, open: null, openAt: 0, closedAt: 0, hidden: false, shown: undefined, playing: false };
   const [state, setState] = useState(fresh);
   const current = state.id === id ? state : fresh;
   const panels = helpPanels(clarifiedQuestionView(props.question));
@@ -591,7 +592,9 @@ export function GuidedQuestionHelp(
   const level = props.level;
   // A recorded level beyond the hint means the solution was opened: show it.
   const beyondHint = level > Math.min(1, panels.length);
-  const open = current.open === true || (current.open === null ? beyondHint : level > current.closedAt);
+  const open = current.open === true
+    ? level >= current.openAt
+    : current.open === null ? beyondHint : level > current.closedAt;
   const host = useRef<HTMLDivElement>(null);
   // Deadline for restoring focus after the learner's own action (the parent
   // may re-render a moment later, when the saved level arrives).
@@ -640,7 +643,10 @@ export function GuidedQuestionHelp(
         }}
         polish
         steps={open}
-        onSteps={(next) => (next ? set({ open: true, shown: undefined, hidden: false }) : set({ open: false, closedAt: level, playing: false }))}
+        onSteps={(next, requiredLevel = level) => {
+          if (next) set({ open: true, openAt: requiredLevel, shown: undefined, hidden: false });
+          else set({ open: false, closedAt: level, playing: false });
+        }}
         hidden={current.hidden}
         onHidden={(hidden) => set({ hidden, playing: false })}
         shown={current.shown}

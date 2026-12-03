@@ -2,6 +2,9 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · Çözüm panelinin açılışı
+
+- 0.626.0’ın GitHub tarayıcı denetiminde taşma sorusunun bir sonraki çözüm adımı açılmadı. Yardım kaydı beklerken açık görünen paneldeki düğme devre dışıydı. 0.627.0’da panel ve adım düğmeleri, istenen yardım seviyesi onaylanınca açılır. Regresyon senaryosu kayıt onayını bekletip klavyeyle üç çözüm adımını sınar. [0.626.0 CI](https://github.com/kaansavukduran/yksmania/actions/runs/47151659502) · [Tarayıcı senaryosu](../tests/e2e/buoyancy-overflow-weight.spec.ts)
 
 ## 3 Aralık 2026 · 0.627–0.629 adayları
 

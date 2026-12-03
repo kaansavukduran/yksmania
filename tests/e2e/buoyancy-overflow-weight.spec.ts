@@ -26,10 +26,36 @@ test("reads the overflow data in the question and opens the exact solution offli
   await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
   await expect(hint.getByRole("math")).toBeVisible();
-  await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
+  const solutionToggle = page.getByRole("button", { name: "Adım adım çözüm", exact: true });
+  const nextStep = page.getByRole("button", { name: "Sonraki adım", exact: true });
+  await page.evaluate(() => {
+    const original = IDBTransaction.prototype.addEventListener;
+    IDBTransaction.prototype.addEventListener = function (
+      this: IDBTransaction,
+      type: string,
+      listener: EventListenerOrEventListenerObject,
+      options?: boolean | AddEventListenerOptions,
+    ) {
+      if (type === "complete" && this.mode === "readwrite" && this.objectStoreNames.contains("state") && typeof listener === "function") {
+        IDBTransaction.prototype.addEventListener = original;
+        return original.call(this, type, (event: Event) => {
+          Reflect.set(window, "confirmFirstSolutionWrite", () => listener.call(this, event));
+        }, options);
+      }
+      return original.call(this, type, listener, options);
+    };
+  });
+  await solutionToggle.press("Enter");
+  await page.waitForFunction(() => typeof Reflect.get(window, "confirmFirstSolutionWrite") === "function");
+  await expect(solutionToggle).toHaveAttribute("aria-expanded", "false");
+  await expect(nextStep).toHaveCount(0);
+  await expect(hint).toBeVisible();
+  await page.evaluate(() => Reflect.get(window, "confirmFirstSolutionWrite")());
+  await expect(solutionToggle).toHaveAttribute("aria-expanded", "true");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(2);
   for (const level of [3, 4, 5]) {
     await expect(solution[level - 3]).toHaveCount(0);
-    await page.getByRole("button", { name: "Sonraki adım", exact: true }).press("Enter");
+    await nextStep.press("Enter");
     await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(level);
     await expect(solution[level - 3]).toBeVisible();
   }
