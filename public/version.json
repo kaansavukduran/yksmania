@@ -1,8 +1,8 @@
 {
-  "version": "0.501.0",
+  "version": "0.502.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Can yeleği ve oyuncağın yüzerken yer değiştirdiği hacmi bul. Kuvvet dengesini çizimde oku ve oyuncağın hesabını adım adım aç.",
-    "en": "Compare displaced water for a floating person and toy. Read balanced forces in the diagram and reveal the calculation in steps."
+    "tr": "Kaldırma kuvvetinde hangi yöntemin geçerli olduğunu seç. Üst ip, alt ip ve el kuvvetini aynı ölçekli oklarla karşılaştır.",
+    "en": "Choose a buoyancy method, then compare upward tension, downward tension and a push on the same force scale."
   }
 }

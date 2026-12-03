@@ -1,6 +1,7 @@
 import { sourcePressureFlowFigures } from "../sourcePressureFlow";
 import { pressureRatioFigure, pressureRatioTitle } from "../sourcePressureMethods";
 import { sourceBuoyancyTransferFigures } from "../sourceBuoyancyTransfer";
+import { forceDirectionsFigure, forceDirectionsTitle } from "../sourceBuoyancyMethods";
 import { sourcePressureGasFigures } from "../sourcePressureGas";
 import { pressureSurfaceWorkFigures } from "../sourcePressureSurfaceWork";
 import { pressureExperimentFigure, pressureExperimentTitle, pulleyContactFigure, pulleyContactTitle } from "../sourceSolidPressureExperiments";
@@ -213,6 +214,7 @@ const displacementVolume = 2;
 
 const kaldirma: Record<string, FigureDef> = {
   ...sourceBuoyancyTransferFigures,
+  [forceDirectionsTitle]: forceDirectionsFigure,
   ...mebiArchimedesPressureFigures,
   ...mebiArchimedesOverflowFigures,
   ...mebiBuoyancyEquilibriumFigures,

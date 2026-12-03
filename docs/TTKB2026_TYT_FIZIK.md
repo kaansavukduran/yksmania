@@ -119,3 +119,5 @@ Fiziksel 1, 14 ve 15. sayfalardaki dokuz yöntem satırı ve dört geçerlilik k
 ## Kaldırmada yüzen sistem ve gizli hacim
 
 Kaldırma Kuvveti Kopya Kâğıdı 1.0 fiziksel 4. sayfa, iki uygulamayla karşılaştırıldı. Kişi ve yeleğin 750 N toplam ağırlığı tatlı suda 75 L sıvı yer değiştirir. Yoğunluk 1250 kg/m³ iken aynı denge için 60 L gerekir. Ayrı 0,45 kg oyuncak örneği, 4,5 N ağırlık ve kaldırmayı ikinci adımda, 0,45 L batan hacmi son adımda açar. Ölçü kabı ve kuvvet okları verilerden türetilir. 0.501.0 adayı ders ve Kopya Kağıdı’nda klavye, çevrimdışı ve 320–1280 px sınandı. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=sivilarin-kaldirma-kuvveti) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-126)
+
+Fiziksel 5. sayfa M1–M4 için dört satırlı koşul karşılaştırması eklendi. M3’te kaynaktaki üç düşey denge aynı kuvvet ölçeğinde çizildi. Üst ip, alt ip ve aşağı kuvvet uygulayan el sırasıyla 8, 10 ve 9 N kaldırmayla dengelenir. Kalan satırlarda sabit ağırlık, sabit batan hacim ve sıvı özkütlesi ayrı sınanır. 0.502.0 adayı iki okuyucuda çevrimdışı klavye ve dört genişlikte geçti.
