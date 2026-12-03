@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.602.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.603.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,12 +49,12 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Coğrafya | 45 | 45 | 0 | 0 | 10 |
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
-| AYT Matematik | 273 | 183 | 90 | 0 | 193 |
+| AYT Matematik | 273 | 183 | 90 | 0 | 273 |
 | AYT Geometri | 87 | 44 | 43 | 0 | 87 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 116 | 1 | 0 | 54 |
-| **Toplam** | **1.845** | **1.700** | **136** | **9** | **857** |
+| **Toplam** | **1.845** | **1.700** | **136** | **9** | **937** |
 
 TYT Geometri dizinindeki 91 soru bir dersle eşleşir ve fiziksel soru sayfasını açar. 2024’ün 31 ve 32. soruları, ders dizini ile mevcut çözümlü örnekte aynı soru sayfasına bağlanır. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -481,3 +481,17 @@ Fiziksel 26–28 ile Matematik anahtarının bulunduğu fiziksel 50 karşılaşt
 | 25–26 | [31](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=31) / 29 | D, D | Kombinasyon ve Olasılık |
 
 4. soruda sekizgen ve altıgen iki çarpım listesine dönüşür. Ortak altı çarpan sadeleşince 5 × 12 = 60 kalır. Üç kenarlı, içinde 2 yazan seçenek 3 × 4 × 5 ile aynı sonucu verir. Özgün örnekte sekizgen ve altıgen farklı başlangıç değerleri kullanır. Çizimde kalan uçları bulup sonuçla aynı değerdeki üçgeni seçebilirsin. [Temel Kavramlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=temel-kavramlar) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-194) · [Matematik cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48)
+
+
+### 2019–2022 AYT Matematik soru adresleri
+
+Dört Matematik testi, fiziksel soru sayfaları ve Matematik cevap sütunları karşılaştırıldı. Dört kitapçıkta 160 kaydın cevap harfi ve önceden girilmiş 80 fiziksel adres doğruydu. Kalan 80 fiziksel adres eklendi. 2018–2026 AYT Matematik testi dizinindeki 360 kaydın (273 Matematik, 87 Geometri) tamamı fiziksel soru sayfası taşır.
+
+| Yıl | Fiziksel soru sayfaları | Basılı sayfa | Fiziksel anahtar | Yeni adres |
+| --- | --- | --- | --- | ---: |
+| 2019 | [26–36](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=26) | 24–34 | [49](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/ayt_yks_2019_web.pdf#page=49) | 21 |
+| 2020 | [25–35](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=25) | 23–33 | [48](https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf#page=48) | 17 |
+| 2021 | [26–36](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=26) | 24–34 | [49](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=49) | 21 |
+| 2022 | [26–37](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=26) | 24–35 | [50](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=50) | 21 |
+
+0.603.0 adayında fiziksel sayfa ve cevap eşleşmeleri 43 birim kontrolünün parçası olarak geçti. Her yıldan bir yeni bağlantı normal soru ekranında klavyeyle açıldı. Çevrimdışı ekran doğru kitapçık adresini verdi. Dış PDF bağlantısı internet gerektirir. Toplam 8 tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/ayt-math-physical603.spec.ts)

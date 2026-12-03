@@ -5,6 +5,10 @@ import { osymRows } from "../src/learning/osym";
 
 // Each entry gives the last question on successive physical pages of the named test.
 const sources = [
+  { year: 2019, test: "Matematik", first: 26, keyPage: 49, lastQuestions: [4, 8, 12, 16, 20, 24, 27, 31, 35, 39, 40], key: "AEDEABDEAEBACCDADEBABCACDBDBDCCEDBACBECC" },
+  { year: 2020, test: "Matematik", first: 25, keyPage: 48, lastQuestions: [4, 9, 13, 16, 20, 24, 28, 31, 33, 36, 40], key: "BBEDDBDAEBDBDCEAECEAECDEDDAADEDCBBCECAAC" },
+  { year: 2021, test: "Matematik", first: 26, keyPage: 49, lastQuestions: [4, 8, 12, 16, 20, 23, 26, 30, 33, 36, 40], key: "EDAAACCEDBACCDDCEAEEBBBCDEDCDEDDDBBACADB" },
+  { year: 2022, test: "Matematik", first: 26, keyPage: 50, lastQuestions: [4, 8, 12, 15, 19, 23, 26, 30, 33, 36, 39, 40], key: "CBCAEABDBDECCACAADDBEBDABBCCABEBADCEBCED" },
   { year: 2023, test: "Matematik", first: 25, keyPage: 50, lastQuestions: [4, 8, 12, 15, 19, 21, 26, 30, 33, 36, 39, 40], key: "EBAADEDCAEDABBDAEDDCCADBBDBCDBCAECBEAEBC" },
   { year: 2023, test: "Fen Bilimleri", first: 37, keyPage: 50, lastQuestions: [2, 5, 8, 12, 15, 19, 23, 27, 31, 34, 38, 40], key: "DCADCDEBDCCBDCCBDDBABEAABBAEDAEECCAACDDE" },
   { year: 2024, test: "Matematik", first: 26, keyPage: 49, lastQuestions: [4, 8, 12, 16, 20, 23, 26, 30, 33, 37, 40], key: "DCEDCBDABEDADCBEDCECDBAABEBACDBBDCEECABA" },
