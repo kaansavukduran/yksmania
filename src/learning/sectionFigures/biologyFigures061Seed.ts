@@ -1,5 +1,7 @@
 import { pollinationToSeedTitle } from "../pollinationToSeed";
 import { pollinationToSeedFigure } from "./pollinationToSeedFigure";
+import { seedStorageTitle } from "../seedAndFruitStructure";
+import { seedStructureComparisonFigure } from "./seedStructureComparisonFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -55,19 +57,6 @@ const locus = tableFig({
     ["Tohum kabuğu", "anne örtüsü", "Aa (anne)"],
   ],
   readout: ["Yumurtanın A taşıması kabuğu AA yapmaz; kabuk anne dokusudur.", "Endosperm: iki maternal, bir paternal takım."],
-});
-
-const fruits = tableFig({
-  caption:
-    "Basit, küme ve bileşik meyve (bölüm metninden): ölçüt çiçek ve yumurtalık sayısıdır; yenilen parçanın büyüklüğü ya da tohum sayısı değildir.",
-  alt: "Üç satırlı tablo: basit meyve bir çiçek, tek yumurtalık, kiraz; küme meyve bir çiçek, birden fazla ayrı yumurtalık, böğürtlen; bileşik meyve birçok çiçek, birlikte gelişen yumurtalıklar, ananas ve dut.",
-  headers: ["Tür", "Çiçek", "Yumurtalık", "Örnek"],
-  rows: [
-    ["Basit", "bir", "tek", "kiraz"],
-    ["Küme", "bir", "birden\nfazla ayrı", "böğürtlen"],
-    ["Bileşik", "birçok", "birlikte\ngelişen", "ananas, dut"],
-  ],
-  readout: ["Elma ve çilekte çiçek tablası gibi ek dokular da yenilen yapıya katılır.", "Partenokarpiyle döllenmesiz meyve gelişebilir."],
 });
 
 const temp = mk({
@@ -213,7 +202,7 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
     [pollinationToSeedTitle]: pollinationToSeedFigure,
     "Çift döllenmede ne çift?": double,
     "Tek lokusta ebeveyn katkısı": locus,
-    "Basit, küme ve bileşik meyve": fruits,
+    [seedStorageTitle]: seedStructureComparisonFigure,
     "Sıcaklık aralığı ve hız": temp,
     "Yaş kütle, kuru kütle ve kaynak akışı": mass,
   },
