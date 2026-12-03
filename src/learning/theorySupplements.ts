@@ -190,6 +190,7 @@ import { lewisSourceReview } from "./lewisSourceReview";
 import { ionicTransferSupplement } from "./mebiIonicLewisTransfer";
 import { naclCellSupplement } from "./mebiNaClCell";
 import { mebiIonicNameSupplements } from "./mebiIonicNames";
+import { hydrideBoilingSupplement } from "./mebiHydrideBoiling";
 
 interface TheorySupplement {
   title: string;
@@ -482,6 +483,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "iyonik-bag-ve-guclu-etkilesimler": [...depth220Supplements["iyonik-bag-ve-guclu-etkilesimler"], ionicTransferSupplement, naclCellSupplement],
   "iyonik-bilesik-adlandirma": [...depth220Supplements["iyonik-bilesik-adlandirma"], ...mebiIonicNameSupplements],
   "kovalent-adlandirma-metalik-bag": [...depth220Supplements["kovalent-adlandirma-metalik-bag"], covalentPrefixSupplement, mebiCovalentNamesSupplement],
+  "hidrojen-bagi": [...depth220Supplements["hidrojen-bagi"], hydrideBoilingSupplement],
   ...depth221Supplements,
   ...depth222Supplements,
   ...depth223Supplements,

@@ -405,6 +405,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
       source: `${guide.source} MEBİ fiziksel 41, basılı 39. sayfadaki on ön ek ve altı formül örneği yerel tablolara ve atom sayma çizimine bağlandı. Metal örgüsünün pozitif merkezleri ile yayılmış elektronları mevcut elektron denizi modelinde gösterilir.`,
     };
   }
+  if (guide?.id === "hidrojen-bagi") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 43, basılı 41. sayfadaki 15–17. grup grafiğinin periyot ekseni ve on iki veri noktası yeniden kuruldu. Tablodaki yaklaşık normal kaynama sıcaklıkları tam °C’ye yuvarlatıldı.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

@@ -144,3 +144,9 @@ On iki örneğin formülü, adı ve toplam yükü aynı veriden hesaplanır. Ca�
 0.517.0 adayı, MEBİ fiziksel 41, basılı 39. sayfadaki on sayı ön ekini ayrı bir tabloya taşır. CO, CO₂ ve N₂O önceki tabloda bulunur. N₂O₅, P₂O₃ ve NBr₃ için üç örnek daha yer alır. Aynı çizimde atom adedi, formül ve ön ek değişir. P₂O₃, fosfor(III) oksidin en basit oranıdır. Molekül formülü P₄O₆’dır. [Elektron kırınımıyla yapı ölçümü](https://doi.org/10.1021/ja01275a030)
 
 Pozitif metal merkezleri ve yayılmış elektronlar dersin mevcut çiziminde gösterilir. Aynı çizim ayrı Kopya Kağıdı’na bağlandı. İki okuyucuda klavye ve çevrimdışı geçiş sınandı.
+
+## Üç grupta kaynama sıcaklıkları
+
+0.518.0 adayı, MEBİ fiziksel 43, basılı 41. sayfadaki grafiğin 2–5. periyot eksenini ve üç gruba ait 12 noktayı yeniden kurar. Tablodaki yaklaşık normal kaynama sıcaklıkları °C’ye yuvarlatıldı. 16. grubun sayıları mevcut OGM çizimiyle karşılaştırıldı. Öğrenci grupları birlikte görür veya bir çizgi seçerek formülleri okur. [Benzer kaynak grafiği](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-1-intermolecular-forces) · [NH₃](https://pubchem.ncbi.nlm.nih.gov/compound/222) · [PH₃](https://pubchem.ncbi.nlm.nih.gov/compound/24404) · [AsH₃](https://pubchem.ncbi.nlm.nih.gov/compound/23969) · [SbH₃](https://pubchem.ncbi.nlm.nih.gov/compound/9359) · [HF](https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=210&toxid=38) · [HCl](https://pubchem.ncbi.nlm.nih.gov/compound/313) · [HBr](https://pubchem.ncbi.nlm.nih.gov/compound/260) · [HI](https://pubchem.ncbi.nlm.nih.gov/compound/24841)
+
+NH₃’ün −33 °C dolayındaki değeri PH₃’ten yüksek, SbH₃’ten düşüktür. Çözümlü örnekte önce sıcaklıklar sıralanır, sonra aynı grup içindeki sapma çizimde açılır. Ders ve ayrı Kopya Kağıdı’nda 320, 375, 430 ve 1280 pikselde grafik etiketleri ve klavye adımları çevrimdışı sınandı.

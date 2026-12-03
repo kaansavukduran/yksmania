@@ -1,3 +1,5 @@
+import { hydrideBoilingTitle } from "../mebiHydrideBoiling";
+import { hydrideBoilingFigure } from "./hydrideBoilingFigure";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -272,6 +274,7 @@ export const chemistryFiguresHbond: Record<string, Record<string, FigureDef>> = 
     "Kapalı formül yapının yerine geçmez": isomer,
     "Tek temas ile yaygın ağın etkisi": counting,
     "Kaynama grafiğinde koşullu sapmayı gör": boiling,
+    [hydrideBoilingTitle]: hydrideBoilingFigure,
     "Buzdan biyolojik yapılara aktar": density,
   },
 };

@@ -1,3 +1,4 @@
+import { hydrideBoilingSupplement } from "../src/learning/mebiHydrideBoiling";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -29,6 +30,7 @@ const laterSourceAdditions: Partial<Record<string, readonly { title: string; exa
   "iyonik-bag-ve-guclu-etkilesimler": [ionicTransferSupplement, naclCellSupplement],
   "iyonik-bilesik-adlandirma": mebiIonicNameSupplements,
   "kovalent-adlandirma-metalik-bag": [covalentPrefixSupplement, mebiCovalentNamesSupplement],
+  "hidrojen-bagi": [hydrideBoilingSupplement],
 };
 const withoutTail = <T>(items: readonly T[], count: number) => items.slice(0, items.length - count);
 
