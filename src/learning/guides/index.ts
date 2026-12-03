@@ -406,7 +406,7 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
     };
   }
   if (guide?.id === "hidrojen-bagi") {
-    return { ...guide, source: `${guide.source} MEBİ fiziksel 43, basılı 41. sayfadaki 15–17. grup grafiğinin periyot ekseni ve on iki veri noktası yeniden kuruldu. Tablodaki yaklaşık normal kaynama sıcaklıkları tam °C’ye yuvarlatıldı.` };
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 43, basılı 41. sayfadaki 15–17. grup grafiğinin periyot ekseni ve on iki veri noktası yeniden kuruldu. Tablodaki yaklaşık normal kaynama sıcaklıkları tam °C’ye yuvarlatıldı. Aynı sayfadaki NH₃–H₂O ve HF temasları, molekül içindeki bağlar ile komşu tanecik arasındaki temas ayrı çizilerek gösterilir.` };
   }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([

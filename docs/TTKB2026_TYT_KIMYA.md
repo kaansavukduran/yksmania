@@ -150,3 +150,9 @@ Pozitif metal merkezleri ve yayılmış elektronlar dersin mevcut çiziminde gö
 0.518.0 adayı, MEBİ fiziksel 43, basılı 41. sayfadaki grafiğin 2–5. periyot eksenini ve üç gruba ait 12 noktayı yeniden kurar. Tablodaki yaklaşık normal kaynama sıcaklıkları °C’ye yuvarlatıldı. 16. grubun sayıları mevcut OGM çizimiyle karşılaştırıldı. Öğrenci grupları birlikte görür veya bir çizgi seçerek formülleri okur. [Benzer kaynak grafiği](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-1-intermolecular-forces) · [NH₃](https://pubchem.ncbi.nlm.nih.gov/compound/222) · [PH₃](https://pubchem.ncbi.nlm.nih.gov/compound/24404) · [AsH₃](https://pubchem.ncbi.nlm.nih.gov/compound/23969) · [SbH₃](https://pubchem.ncbi.nlm.nih.gov/compound/9359) · [HF](https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=210&toxid=38) · [HCl](https://pubchem.ncbi.nlm.nih.gov/compound/313) · [HBr](https://pubchem.ncbi.nlm.nih.gov/compound/260) · [HI](https://pubchem.ncbi.nlm.nih.gov/compound/24841)
 
 NH₃’ün −33 °C dolayındaki değeri PH₃’ten yüksek, SbH₃’ten düşüktür. Çözümlü örnekte önce sıcaklıklar sıralanır, sonra aynı grup içindeki sapma çizimde açılır. Ders ve ayrı Kopya Kağıdı’nda 320, 375, 430 ve 1280 pikselde grafik etiketleri ve klavye adımları çevrimdışı sınandı.
+
+## Amonyak, su ve HF arasında noktalı temas
+
+0.519.0 adayı, MEBİ fiziksel 43, basılı 41. sayfadaki iki molekül çizimini üç adımda açar. NH₃ ve H₂O sırayla verici olur. HF çiftinde vericinin H’si kendi F’sine düz çizgiyle, komşunun F’sine noktalı çizgiyle bağlanır. İki olası NH₃–H₂O yönü ayrı şekillerdir. Çözümlü örneğin ikinci adımı rolleri değiştirir.
+
+Ders ve ayrı Kopya Kağıdı’nda üç yönlenme klavyeyle çevrimdışı açıldı. Her seçimin atom ve düz çizgi sayısı ayrıca denetlendi. Bir önceki kaynama grafiği yeniden sınandı.
