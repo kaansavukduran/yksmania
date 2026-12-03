@@ -176,3 +176,9 @@ Ders ve ayrı Kopya Kağıdı’nda üç yönlenme klavyeyle çevrimdışı aç�
 Sıvı azot için kullanılan bir Dewar kabının gerçek fotoğrafı derste ve Kopya Kağıdı’nda çevrimdışı büyütülebilir. MikeRun’un CC BY-SA 4.0 fotoğrafı, kadraj korunarak 600 × 400 WebP biçiminde paketlendi. Fotoğraftaki kırağı gözlenebilir. Azotun kaynama noktası ayrı veriden gelir. [Wikimedia Commons kaynak sürümü](https://commons.wikimedia.org/w/index.php?title=File:Filling-of-dewar-container-with-liquid-nitrogen.jpg&oldid=1252761847) · [Lisans](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Klavye, dar ekran, çevrimdışı görüntü ve fotoğraf odak dönüşü iki okuyucuda sınandı. Önceki bağ enerjisi çizimi ait olduğu ders bölümünün adıyla eşleştirildi.
+
+## Dört hâlde taneciklerin hareketi
+
+0.523.0 adayı MEBİ fiziksel 45, basılı 43. sayfanın tanecik çizimlerini ve dört hâl tablosunu aynı modelde açar. Katıda parçacıklar konumlarının çevresinde titreşir. Sıvıda yakın komşular yer değiştirir. Gaz kabın hacmine yayılır. Plazma örneğinde 12 argon çekirdeğinden dördü iyonlaşmış gösterilir. 8 nötr Ar, 4 Ar⁺ ve 4 e⁻ toplamda yüksüzdür. Lav ve magma sırf sıcak oldukları için plazma sayılmaz.
+
+Model zamanı klavyeyle değiştirilebilir. Azaltılmış hareket tercihinde otomatik oynatma kapalıdır. Artı ve eksi işaretleri her adımda ayrı okunabilir. Ders ve Kopya Kağıdı’nda çevrimdışı akış ve önceki Dewar görseli tekrar sınandı.

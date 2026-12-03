@@ -1,3 +1,5 @@
+import { particleStatesTitle } from "../mebiPhysicalStates";
+import { mebiPhysicalStatesFigure } from "./mebiPhysicalStatesFigure";
 import { airDistillationTitle, nitrogenDewarLicence, nitrogenDewarSource } from "../mebiAirDistillation";
 import { mebiAirDistillationFigure } from "./mebiAirDistillationFigure";
 import { mebiNitrogenDewarPhoto } from "./mebiNitrogenDewarPhoto";
@@ -641,7 +643,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
 
 const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
-  "maddenin-halleri": { [airDistillationTitle]: mebiAirDistillationFigure },
+  "maddenin-halleri": { [airDistillationTitle]: mebiAirDistillationFigure, [particleStatesTitle]: mebiPhysicalStatesFigure },
 };
 
 export function sectionFigureDefinition(guideId: string, title: string) {

@@ -1,8 +1,8 @@
 {
-  "version": "0.522.0",
+  "version": "0.523.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Azot ve oksijenin kaynama sınırlarını aynı sıcaklık çizgisinde karşılaştır. Sıvı azot kabının gerçek fotoğrafını çevrimdışı aç.",
-    "en": "Compare nitrogen and oxygen on a shared temperature line and open the authentic Dewar photo offline."
+    "tr": "Katıdan plazmaya aynı argon çekirdeklerini izle. Taneciklerin hareketini değiştir ve plazmadaki iyonlarla elektronları say.",
+    "en": "Trace the same argon nuclei through four states, then count the charged particles in plasma."
   }
 }
