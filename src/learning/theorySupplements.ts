@@ -238,6 +238,7 @@ import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
+import { circleScaleExample, circleScaleTitle, visibleDiscExample, visibleDiscTitle } from "./circleIntersections";
 
 interface TheorySupplement {
   title: string;
@@ -2226,7 +2227,27 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "r=13, d=5 için kiriş 24. OP=17 için teğet √120=2√30. Dik açı hipotenüsü belirler.",
     appendSection: true,
-  }, circleAngleSupplement206],
+  }, circleAngleSupplement206, {
+    title: visibleDiscTitle,
+    figureTitle: visibleDiscTitle,
+    paragraphs: [
+      "Dairenin tepesinden yatay kirişe kadar görünen yükseklik h ise merkezden aynı kirişe olan dik uzaklık r−h’dır. Bu çizimde yatay çizgi merkezin üstünde veya tam merkezden geçer.",
+      "Kirişin yarısı ve merkezden kirişe dik uzaklık bir dik üçgenin kenarlarıdır. Yarıçap hipotenüstür. Yarım kirişi bulduktan sonra ikiyle çarparak görünen genişliği hesapla.",
+    ],
+    summary: "Kiriş genişliği 2 · √(r² − (r−h)²). Görünen yükseklik yarıçapa eşit olduğunda kiriş çaptır.",
+    appendSection: true,
+    examples: [visibleDiscExample],
+  }, {
+    title: circleScaleTitle,
+    figureTitle: circleScaleTitle,
+    paragraphs: [
+      "İki çemberin merkezler arası uzaklığı d, büyük ve küçük yarıçapları R ve r olsun. Dıştan teğetlikte d=R+r. İçten teğetlikte d=R−r. Arada iki kesişim noktası bulunur.",
+      "Uzaklık toplamdan büyükse çemberler ayrı. Uzaklık farktan küçükse küçük çember büyüğünün içindedir. Aynı katsayı iki yarıçapı büyütür, merkezler arası uzaklığı değiştirmez.",
+    ],
+    summary: "Önce d’yi sabit tut. R+r ile R−r’yi ayrı hesapla ve d’nin hangi aralıkta kaldığını belirle.",
+    appendSection: true,
+    examples: [circleScaleExample],
+  }],
   "karisim-problemleri": [{
     title: "Karışırken şeker ve su kütlesini ayrı topla",
     figureTitle: "Karışırken şeker ve su kütlesini ayrı topla",

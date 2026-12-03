@@ -31,6 +31,8 @@ import { productGridTitle } from "../productGrid";
 import { unionProductGridFigure } from "./productGridFigures";
 import { conditionalGridTitle, matchingGridTitle } from "../conditionalGrid";
 import { conditionalPairsFigure, matchingRowsFigure } from "./conditionalGridFigures";
+import { circleScaleTitle, visibleDiscTitle } from "../circleIntersections";
+import { circleScaleFigure, visibleDiscFigure } from "./circleIntersectionFigures";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -600,6 +602,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
   { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "kartezyen-carpim": { [productGridTitle]: unionProductGridFigure }, "tyt-mat-olasilik-kaynak-036": { [conditionalGridTitle]: conditionalPairsFigure, [matchingGridTitle]: matchingRowsFigure } },
+  { "tyt-geo-cember-aci-040": { [visibleDiscTitle]: visibleDiscFigure, [circleScaleTitle]: circleScaleFigure } },
   { "sayi-problemleri": {
     [beadRepeatTitle]: beadRepeatFigure,
     [corridorRoomSumsTitle]: corridorRoomSumsFigure,

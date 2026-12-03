@@ -57,11 +57,15 @@ test("AYT sıklık haritası ortak çember konusuna götürür ve sınavların s
   const ayt = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
   await expect(tyt.locator(".osym-place").first()).toContainText("TYT");
   await expect(tyt.locator(".osym-place").filter({ hasText: " AYT " })).toHaveCount(0);
-  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+  await expect(ayt.locator(".osym-place")).toHaveCount(4);
+  const all = ayt.getByRole("button", { name: "Tümünü göster (5)", exact: true });
+  await all.press("Enter");
+  await expect(ayt.locator(".osym-place")).toHaveCount(5);
   await expect(ayt.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" }).first()).toHaveAttribute("href", /2026.*#page=36$/);
   await expect(ayt.getByRole("link", { name: /Ortak konuyu çalış · Çember/ })).toHaveCount(0);
   await page.goto("./#/topic?id=topic-tyt-geo-cember-aci-040&mode=questions");
-  await expect(ayt.locator(".osym-place")).toHaveCount(3);
+  if (await all.isVisible()) await all.press("Enter");
+  await expect(ayt.locator(".osym-place")).toHaveCount(5);
 });
 
 test("AYT temel matematik kayıtları Kümeler dersinde kendi sayfalarıyla açılır", async ({ page }) => {

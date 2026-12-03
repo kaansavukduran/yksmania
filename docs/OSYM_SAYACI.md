@@ -35,7 +35,7 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 
 ## Derslere göre soru yerleşimi
 
-0.577.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
+0.578.0 çalışma ağacındaki 2018–2026 YKS veri dizini. Bir satırın `topic` veya `topic2` alanı varsa doğrudan konu bağı sayıldı. Ortak ders bağı, AYT sorusunun ölçtüğü beceriyi mevcut TYT dersine bağlar. İki tür burada çakışmıyor. Tarihsel TYT sorusundan ilgili AYT dersine verilen yardımcı bağlantılar bu iki sütunun dışındadır. Fiziksel sayfa sütunu resmî PDF’de soru sayfası kaydedilen satırları sayar. Tablo uygulama dizinini ölçer. Drive PDF sayımı, çözümlü soru sayısı ve bütün soru görsellerinin denetimi ayrı kapsamlar. [Soru dizini](../src/learning/osym/) · [2023–2026 AYT doğrulaması](OSYM_2025_2026_AYT_KITAPCIKLARI.md)
 
 | Ders | Soru kaydı | Doğrudan konu bağı | Ortak ders bağı | Doğrudan veya ortak bağı olmayan | Fiziksel sayfa |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -50,11 +50,11 @@ Uygulamadaki figür ve taktiklerde atıf yapılan farklı geçmiş soru sayısı
 | TYT Felsefe | 90 | 90 | 0 | 0 | 21 |
 | TYT Din Kültürü | 45 | 45 | 0 | 0 | 10 |
 | AYT Matematik | 273 | 183 | 54 | 36 | 167 |
-| AYT Geometri | 87 | 37 | 17 | 33 | 51 |
+| AYT Geometri | 87 | 37 | 20 | 30 | 54 |
 | AYT Fizik | 126 | 126 | 0 | 0 | 56 |
 | AYT Kimya | 117 | 115 | 2 | 0 | 54 |
 | AYT Biyoloji | 117 | 115 | 1 | 1 | 54 |
-| **Toplam** | **1.845** | **1.690** | **74** | **81** | **795** |
+| **Toplam** | **1.845** | **1.690** | **77** | **78** | **798** |
 
 TYT Geometri’deki iki satırın çözümlü öğretim örneği ayrı geçmiş soru kaydında bulunur. Fiziksel sayfa sütunundaki sıfır, bu dizinde sayfa bilgisi bulunmadığını gösterir. [TYT Geometri kaynak eşleşmeleri](OSYM_TYT_GEOMETRI_SORU_SAYFALARI.md)
 
@@ -310,7 +310,7 @@ Her iki kitapçığın Matematik 1–4. soruları fiziksel 26 ve basılı 24. sa
 | 2022 / 3 | C | Faktöriyel kısaltma ve en küçük ortak kat |
 | 2022 / 4 | A | İki yeni asal çarpanın ortak ve ayrı etkileri |
 
-0.577.0 adayı asal kuvvetlerin farkını Üslü Sayılar’a, ortak faktöriyeli Faktöriyel ile EBOB ve EKOK’a bağlar. Özgün çizimler ilgili Kopya Kağıdı’nda da çalışır. 25 dosyada 3.555 birim kontrolü, 13 tarayıcı akışı ve 320 pikselde çevrimdışı kullanım doğrulandı.
+0.578.0 adayı asal kuvvetlerin farkını Üslü Sayılar’a, ortak faktöriyeli Faktöriyel ile EBOB ve EKOK’a bağlar. Özgün çizimler ilgili Kopya Kağıdı’nda da çalışır. 25 dosyada 3.555 birim kontrolü, 13 tarayıcı akışı ve 320 pikselde çevrimdışı kullanım doğrulandı.
 
 ### 2021 ve 2022 AYT kümeler, mantık ve sayma
 
@@ -330,3 +330,14 @@ Her iki kitapçığın Matematik 1–4. soruları fiziksel 26 ve basılı 24. sa
 | 2022 / 15 | [29](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=29) | 27 | 50 / C | Olasılık, nesneler arasındaki uyum tablosu |
 
 0.577.0 adayında 26 dosyada 3.570 birim kontrolü ve 16 tarayıcı akışı geçti. Nokta sayısı, koşullu çiftlerin paydası ve uygun kap eşleşmeleri aynı verilerden hesaplanır. Üç çizim ve on kaynak bağlantısı, ders ve ayrı Kopya Kağıdı akışlarında 320 pikselde çevrimdışı denendi.
+
+
+### 2021 ve 2022 AYT çember ve daire
+
+| Yıl / soru | Fiziksel sayfa | Basılı sayfa | Anahtar fiziksel sayfası / şık | Ortak ders |
+| --- | --- | --- | --- | --- |
+| 2021 / 35 | [35](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=35) | 33 | 49 / B | Daire, yarıçaptan görünen kirişe geçiş |
+| 2021 / 37 | [36](https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=36) | 34 | 49 / C | Çember, ortak merkez uzaklığında teğetlik |
+| 2022 / 35 | [35](https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf#page=35) | 33 | 50 / C | Çember, kiriş ve merkezden indirilen dikme |
+
+0.578.0 adayında 27 dosyada 3.577 birim kontrolü ve 17 tarayıcı akışı geçti. İki özgün çizim, ölçü değiştikçe kiriş ve teğetliği yeniden hesaplar. Ders ve ayrı Kopya Kağıdı aynı çizimi 320 pikselde çevrimdışı açar. Çizimle etkileşim öğrenci kaydına ilerleme yazmadı.

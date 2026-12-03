@@ -1,8 +1,8 @@
 {
-  "version": "0.577.0",
+  "version": "0.578.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kartezyen çarpımda ortak sütunları seç, verilen koşulla kalan çiftleri say ve kapların uyum tablosunu incele. On AYT sorusu ilgili ortak derste açılır.",
-    "en": "Select common columns in a Cartesian product, count eligible pairs, and check a compatibility table. Ten AYT questions link to their related courses."
+    "tr": "Görünen daire parçasının kirişini ölç ve iki çemberin hangi katsayıda içten ya da dıştan teğet olduğunu dene. Üç AYT geometri sorusu ilgili derse bağlandı.",
+    "en": "Measure the chord of a visible circular segment and compare internal and external tangency as two radii scale. Three AYT Geometry questions link to related lessons."
   }
 }

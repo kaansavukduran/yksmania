@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.577.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.578.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 33 | 33 | 33 | 1 | 16 | 1 |
 | TYT Matematik | 45 | 45 | 45 | 27 | 42 | 26 |
-| TYT Geometri | 19 | 19 | 19 | 16 | 19 | 15 |
+| TYT Geometri | 19 | 19 | 19 | 16 | 19 | 16 |
 | TYT Fizik | 24 | 24 | 24 | 14 | 24 | 14 |
 | TYT Kimya | 55 | 55 | 55 | 28 | 55 | 28 |
 | TYT Biyoloji | 36 | 36 | 36 | 9 | 36 | 9 |
@@ -47,7 +47,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 8 | 10 | 8 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 13 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 5 | 5 | 5 |
-| **Toplam** | 510 | 510 | 510 | 136 | 277 | 134 |
+| **Toplam** | 510 | 510 | 510 | 136 | 277 | 135 |
 
 ## Soru ekranındaki görseller
 
@@ -91,11 +91,11 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | TYT Felsefe | 90 | 21 | 0 | 0 | 0 | 0 | 0 |
 | TYT Din | 45 | 10 | 0 | 0 | 0 | 0 | 1 |
 | AYT Matematik | 273 | 167 | 14 | 19 | 1 | 0 | 32 |
-| AYT Geometri | 87 | 51 | 32 | 0 | 0 | 0 | 22 |
+| AYT Geometri | 87 | 54 | 34 | 0 | 0 | 0 | 20 |
 | AYT Fizik | 126 | 56 | 25 | 3 | 0 | 0 | 33 |
 | AYT Kimya | 117 | 54 | 3 | 2 | 1 | 0 | 15 |
 | AYT Biyoloji | 117 | 54 | 7 | 3 | 0 | 0 | 9 |
-| **Toplam** | 1844 | 794 | 220 | 42 | 19 | 4 | 224 |
+| **Toplam** | 1844 | 797 | 222 | 42 | 19 | 4 | 222 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 
