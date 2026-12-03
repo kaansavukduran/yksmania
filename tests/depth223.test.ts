@@ -1,3 +1,6 @@
+import { closedVaporExample } from "../src/learning/mebiClosedVapor";
+import { boilingExternalPressureExample } from "../src/learning/mebiBoilingPressure";
+import { waterVaporPressureExample } from "../src/learning/mebiWaterVaporPressure";
 import { crystalPhotoSupplements } from "../src/learning/mebiCrystalSamples";
 import { mebiChangeSupplements } from "../src/learning/mebiChangeExamples";
 import { describe, expect, it } from "vitest";
@@ -58,7 +61,11 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       const revised = studyGuideWithSourceRevisions(id)!;
       expect(shownExamples.slice(0, -2)).toEqual(revised.examples);
       expect(sections.slice(0, -1)).toEqual(revised.sections);
-      expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
+      expect(revised.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      const sourceExamples = id === "buharlasma-buhar-basinci"
+        ? [waterVaporPressureExample, closedVaporExample]
+        : id === "kaynama-bagil-nem" ? [boilingExternalPressureExample] : [];
+      expect(revised.examples.slice(raw.examples.length)).toEqual(sourceExamples);
       expect(new Set(revised.sections.map(({ title }) => title))).toEqual(new Set(raw.sections.map(({ title }) => title)));
       expect(theorySupplements[id]!.at(-1 - later.length)).toBe(added);
       // Kopya Kâğıdı: aynı tablo, kısa özet, figür başlığı, örnekler ve uyarılar.

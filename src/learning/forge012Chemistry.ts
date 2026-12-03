@@ -1,10 +1,14 @@
 import { txt, type Lesson, type Question } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
-import { boilingExternalPressureExample, boilingExternalPressureTable, boilingKettleTitle } from "./mebiBoilingPressure";
-import { waterVaporPressureExample, waterVaporPressureTable, waterVaporPressureTitle, waterVapourTable } from "./mebiWaterVaporPressure";
 
-export { waterVapourTable } from "./mebiWaterVaporPressure";
-
+export const waterVapourTable = [
+  { temperature: 0, pressure: 4.6 },
+  { temperature: 10, pressure: 9.2 },
+  { temperature: 25, pressure: 23.8 },
+  { temperature: 50, pressure: 92.5 },
+  { temperature: 70, pressure: 233.7 },
+  { temperature: 100, pressure: 760 },
+] as const;
 const bounded = (x: number, min: number, max: number) =>
   Number.isFinite(x) ? Math.max(min, Math.min(max, x)) : min;
 export const solidSamples = [
@@ -527,11 +531,9 @@ const unitData = [
         ],
       },
       {
-        title: waterVaporPressureTitle,
-        figureTitle: waterVaporPressureTitle,
-        table: waterVaporPressureTable,
+        title: "Gerçek tabloyu oran ezberine tercih et",
         paragraphs: [
-          "Aynı saf sıvının sıcaklığı arttıkça doygunluk basıncı artar. Tablodaki 0–25 °C ve 25–50 °C aralıkları aynı genişliktedir. Bu iki aralıkta basınç artışlarını karşılaştırarak değişimin doğrusal olup olmadığını incele.",
+          "MEBİ tablosunda su için 25 °C’de 23,8; 50 °C’de 92,5; 70 °C’de 233,7; 100 °C’de 760 mmHg bulunur. Aynı saf sıvının sıcaklığı arttıkça doygunluk basıncı artar. Ancak Celsius sıcaklığını ikiye katlamak buhar basıncını ikiye katlamak değildir; değerler doğrusal bir tablo oluşturmaz.",
           "Grafikte ölçüm noktalarını birleştiren çizgi yalnız okuma kılavuzu olabilir. Arada verilmemiş bir sıcaklığın kesin basıncını doğrusal aradeğerle hesaplamak için ayrıca böyle bir yaklaşımın istendiği belirtilmelidir. Sınavda önce eksenleri ve birimleri oku; mmHg ile atm karşılaştırılacaksa 760 mmHg=1 atm dönüşümünü yap.",
         ],
       },
@@ -656,7 +658,6 @@ const unitData = [
         check: "Sorunun iki farklı ölçülen büyüklüğü vardır.",
         pitfall: "Hız ile denge basıncını aynı sanma.",
       },
-      waterVaporPressureExample,
     ],
     recall: [
       {
@@ -800,7 +801,6 @@ const unitData = [
     sections: [
       {
         title: "Kabarcık neden büyüyebilir?",
-        figureTitle: boilingKettleTitle,
         paragraphs: [
           "Buharlaşma yüzeyden olabilir; kaynamada sıvının içinde buhar kabarcıkları oluşup büyüyebilir. Saf sıvının buhar basıncı, sıvı üzerindeki dış basınca ulaştığında kaynama eşiği incelenir. Basit TYT modelinde P*(Tk)=Pdış yazılır. Derinlikten gelen küçük ek basınçlar veya çekirdeklenme ayrıntıları bu modelde ayrıca hesaplanmaz.",
           "Suyun 100 °C normal kaynama sıcaklığı yaklaşık 1 atm dış basınca aittir. Başka dış basınçta aynı su farklı sıcaklıkta kaynayabilir. Sıvı türünü değiştirmek P*(T) eğrisini, dış basıncı değiştirmek erişilmesi gereken eşiği değiştirir. Soruya başlamadan hangi değişkenin oynadığını iki ayrı sütuna yaz.",
@@ -808,10 +808,9 @@ const unitData = [
       },
       {
         title: "Alçak basınç ve düdüklü tencere",
-        table: boilingExternalPressureTable,
         paragraphs: [
           "Dış basınç azaldığında daha düşük P* yeterli olduğundan saf su daha düşük sıcaklıkta kaynayabilir. Yüksek yerlerde görülen yön budur. Düdüklü tencerede basıncın yükselmesi daha yüksek kaynama sıcaklığına izin verir; sıvı daha sıcak koşullarda pişirmeye katkı verir. Kap açıkken aynı yüksek basınç korunmaz.",
-          "Rakım arttığında ortalama basınç genellikle düşer. Hava koşulları da basıncı değiştirir. Tabloda yalnız dış basınç bilindiğinde saf suyun kaynama sıcaklığı okunur. 720, 700 ve 660 mmHg için yaklaşık değerler NIST’in deney verilerine dayalı eğrisinden hesaplandı.",
+          "Rakım ile sıcaklık arasında her ortam için tek bir doğrusal dönüşüm kullanma. Basınç hava koşullarına da bağlıdır. Kaynak tablolarındaki kaba yükseklik örneklerini hassas fizik yasası gibi ara değerlemek doğru değildir. Bu atölye doğrudan ölçülmüş P*(T) noktalarına eşit dış basınçları seçtirir; verilmemiş rakımdan kesin derece üretmez.",
         ],
       },
       {
@@ -958,7 +957,6 @@ const unitData = [
         check: "P×t her iki durumda 24000 J verir.",
         pitfall: "Güç artışını zorunlu kaynama noktası artışı sayma.",
       },
-      boilingExternalPressureExample,
     ],
     recall: [
       {

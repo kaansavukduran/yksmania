@@ -1,3 +1,6 @@
+import { closedVaporExample, closedVaporSection } from "../mebiClosedVapor";
+import { boilingExternalPressureExample, boilingExternalPressureTable, boilingExternalPressureTitle, boilingKettleTitle } from "../mebiBoilingPressure";
+import { waterVaporPressureExample, waterVaporPressureTable, waterVaporPressureTitle } from "../mebiWaterVaporPressure";
 import { bondEnergySupplement } from "../mebiBondEnergy";
 import { theorySupplements } from "../theorySupplements";
 import { reverseTransformationExample, reverseTransformationSection, rotationFromCenterExample, rotationFromCenterSection, transformationMethods } from "../translationMethods072";
@@ -436,10 +439,58 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 40, basılı 38. sayfadaki su ve ideal tek BH₃ şekilleri ölçülmüş açılarıyla karşılaştırıldı. Bağ katkılarının yönleri toplandı. Merkezdeki yalnız çift sayısı tek başına karar ölçütü olarak kullanılmadı.` };
   }
   if (guide?.id === "buharlasma-buhar-basinci") {
-    return { ...guide, source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki su dengesi tablosunun altı noktası grafiğe ve semantik tabloya aktarıldı. Tablo ile çizim aynı sayısal veriden gelir.` };
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => {
+        if (section.title === "Kaynamadan buharlaşabilir") {
+          return {
+            ...section,
+            ...closedVaporSection,
+            paragraphs: [...section.paragraphs, ...closedVaporSection.paragraphs],
+          };
+        }
+        if (section.title === waterVaporPressureTitle) {
+          return {
+            ...section,
+            figureTitle: waterVaporPressureTitle,
+            table: waterVaporPressureTable,
+            paragraphs: [
+              "Aynı saf sıvının sıcaklığı arttıkça doygunluk basıncı artar. Tablodaki 0–25 °C ve 25–50 °C aralıkları aynı genişliktedir. İki aralıkta basınç artışlarını karşılaştır.",
+              ...section.paragraphs.slice(1),
+            ],
+          };
+        }
+        return section;
+      }),
+      examples: [...guide.examples, waterVaporPressureExample, closedVaporExample],
+      source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki su dengesi tablosunun altı noktası grafiğe ve semantik tabloya aktarıldı. Aynı sayfadaki kapalı şişeler, sıvı ve buhar arasında eş süreli tanecik geçişleriyle açıldı.`,
+    };
   }
   if (guide?.id === "kaynama-bagil-nem") {
-    return { ...guide, source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır.` };
+    return {
+      ...guide,
+      sections: guide.sections.map((section) => {
+        if (section.title === "Kabarcık neden büyüyebilir?") {
+          return { ...section, figureTitle: boilingKettleTitle };
+        }
+        if (section.title === "Alçak basınç ve düdüklü tencere") {
+          return {
+            ...section,
+            table: boilingExternalPressureTable,
+            paragraphs: [
+              section.paragraphs[0],
+              "Rakım arttığında ortalama basınç genellikle düşer. Hava koşulları da basıncı değiştirir. Tabloda yalnız dış basınç bilindiğinde saf suyun kaynama sıcaklığı okunur. 720, 700 ve 660 mmHg için yaklaşık değerler NIST’in deney verilerine dayalı eğrisinden hesaplandı.",
+            ],
+          };
+        }
+        if (section.title === boilingExternalPressureTitle) {
+          return { ...section, figureTitle: boilingExternalPressureTitle };
+        }
+        return section;
+      }),
+      examples: [...guide.examples, boilingExternalPressureExample],
+      source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır.`,
+    };
   }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([

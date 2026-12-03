@@ -1,8 +1,8 @@
 {
-  "version": "0.529.0",
+  "version": "0.530.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Saydam su ısıtıcısında kaynama kabarcıklarını incele. Dört dış basıncın saf suyun kaynama sıcaklığını nasıl değiştirdiğini karşılaştır.",
-    "en": "Look at boiling bubbles in a transparent kettle and compare how four pressures change the boiling point of pure water."
+    "tr": "Kapalı şişede buharlaşan ve yoğuşan tanecikleri say. Buhar miktarının hangi adımda ve neden sabitlendiğini çizimde gör.",
+    "en": "Count evaporation and condensation in a sealed flask and see when the amount of vapor stays constant."
   }
 }

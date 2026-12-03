@@ -218,3 +218,9 @@ Bağ yönleri ve bileşke aynı trigonometrik modelden çizilir. Ders ve ayrı K
 0.529.0 adayı MEBİ fiziksel 50, basılı 48. sayfadaki alt tablonun basınç örneklerini bağımsız olarak kontrol eder. 720, 700 ve 660 mmHg için kaynakta görünen 95, 85 ve 75 °C değerleri suyun doygunluk eğrisiyle uyuşmaz. NIST WebBook’ta yayımlanan Bridgeman–Aldrich verilerinin 344–373 K Antoine katsayılarıyla yaklaşık 98,5, 97,7 ve 96,1 °C hesaplandı. 760 mmHg için normal kaynama noktası yaklaşık 100 °C olarak ayrı gösterilir. Rakımdan tek başına kesin sıcaklık çıkarılmaz. [NIST WebBook](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4#ANTOINE)
 
 Çözümlü örnek 98 °C hedefiyle ısıtılan su için 700 ve 720 mmHg eşiklerini kıyaslar. Tablo ve adımlı grafik aynı değerleri kullanır. Saydam su ısıtıcısındaki gerçek fotoğraf, sıvının içinde oluşan kabarcıkları gösterir. Basınç ve sıcaklık fotoğraftan ölçülmez. Jakub T. Jankiewicz’in görseli kadraj korunarak 534 × 640 WebP biçiminde paketlendi. [Kaynak sürümü](https://commons.wikimedia.org/w/index.php?oldid=1300888545&title=File%3ABoiling_water_in_transparent_kettle.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Kapalı şişede iki yönlü geçiş
+
+0.530.0 adayı MEBİ fiziksel 50, basılı 48. sayfadaki kapalı şişeleri üç eş süreli adımda yeniden çizer. Kapta toplam 14 temsili tanecik vardır. Buhar sayısı 0 → 4 → 6 → 6 ilerler. Son aralıkta iki yönde de dörder tanecik geçer. Buhar miktarı sabitken iki süreç sürer. Sayılar okların ve sıvı seviyesinin aynı modelden çizilmesi için seçildi.
+
+Altı doygunluk ölçümü, kaynama tablosu, gerçek fotoğraf ve kapalı şişe çizimi uygulamanın ders görünümüne bağlandı. İlk arşiv rehberleri geçmiş sürümlerle bayt düzeyinde aynı kaldı.

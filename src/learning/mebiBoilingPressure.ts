@@ -1,6 +1,6 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 
-export const boilingExternalPressureTitle = "Kaynama eşiğini dış basınçtan bul";
+export const boilingExternalPressureTitle = "Birimden doğru yönteme";
 export const boilingKettleTitle = "Kaynamayı gösteren kabarcıklar";
 export const boilingKettleSource = "https://commons.wikimedia.org/w/index.php?oldid=1300888545&title=File%3ABoiling_water_in_transparent_kettle.jpg";
 export const boilingKettleLicence = "https://creativecommons.org/licenses/by-sa/4.0/";

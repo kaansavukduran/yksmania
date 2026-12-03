@@ -39,8 +39,8 @@ test("compares pressure thresholds and inspects the real kettle photo offline", 
     } else {
       await example.locator("summary").filter({ hasText: "Çözümü adım adım gör" }).press("Enter");
     }
-    const scope = `figure[data-section-figure="${boilingExternalPressureTitle}"]`;
-    const chart = page.locator(scope);
+    const scope = `.worked-example figure[data-section-figure="${boilingExternalPressureTitle}"]`;
+    const chart = example.locator(`figure[data-section-figure="${boilingExternalPressureTitle}"]`);
     await expect(chart).toContainText("760 mmHg’de saf su yaklaşık 100 °C’de kaynar.");
     await chart.getByRole("button", { name: "İleri", exact: true }).press("Enter");
     await expect(chart).toContainText("720 mmHg’de saf su yaklaşık 98,5 °C’de kaynar.");

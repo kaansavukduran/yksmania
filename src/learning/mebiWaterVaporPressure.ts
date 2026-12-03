@@ -1,16 +1,9 @@
+import { waterVapourTable } from "./forge012Chemistry";
 import type { GuideSection, WorkedExample } from "./guides/types";
 
+// MEBİ TYT Kimya Konu Özetleri, fiziksel 50, basılı 48. sayfa.
 export const waterVaporPressureTitle = "Gerçek tabloyu oran ezberine tercih et";
 
-// MEBİ TYT Kimya Konu Özetleri, fiziksel 50, basılı 48. sayfa.
-export const waterVapourTable = [
-  { temperature: 0, pressure: 4.6 },
-  { temperature: 10, pressure: 9.2 },
-  { temperature: 25, pressure: 23.8 },
-  { temperature: 50, pressure: 92.5 },
-  { temperature: 70, pressure: 233.7 },
-  { temperature: 100, pressure: 760 },
-] as const;
 export const mebiWaterVaporPressure = waterVapourTable.map(({ temperature, pressure }) => [temperature, pressure] as const);
 
 const pressureText = new Intl.NumberFormat("tr-TR", {
