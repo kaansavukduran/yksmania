@@ -32,11 +32,16 @@ test("gives independent visual evidence for two existing climate questions", asy
   await page.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
   const nextStep = page.getByRole("button", { name: "Sonraki adım", exact: true });
   await expect(sum).toHaveCount(0);
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(2);
+  await expect(nextStep).toBeEnabled();
   await nextStep.press("Enter");
   await expect(page.getByRole("figure", { name: "Üç ayın değerini yaz", exact: true })).toBeVisible();
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(3);
   await expect(sum).toHaveCount(0);
+  await expect(nextStep).toBeEnabled();
   await nextStep.press("Enter");
   await expect(sum.getByRole("math")).toHaveAccessibleName(/45 milimetre/);
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(4);
   expect(learning({ ...(await storage(page)), draft: before.draft })).toEqual(learning(before));
   await page.reload();
   await expect(sum).toBeVisible();
