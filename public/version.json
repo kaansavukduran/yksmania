@@ -1,8 +1,8 @@
 {
-  "version": "0.574.0",
+  "version": "0.575.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yarım çemberde köşegeni, eş merkezli dilimlerin alanını ve aynı telin iki yay biçimini görsellerle karşılaştır. Üç 2024 AYT geometri sorusu ilgili ortak dersi açar.",
-    "en": "Compare a semicircle diagonal, concentric sector areas, and two arcs of one wire. Three 2024 AYT Geometry questions link to the related courses."
+    "tr": "Üçgenin yüksekliklerinden hangi kenarların kapanacağını bul. Küpten bir parça çıkarırken hacim, kalan dış yüzey ve çıkan parçanın yüzeyini ayrı hesapla.",
+    "en": "Use triangle heights to determine whether the sides close, and compare the remaining volume and exposed area when a cube corner is removed."
   }
 }

@@ -116,3 +116,11 @@ Fiziksel 45. sayfada (basılı 43) çift bağın sağındaki karbon iki metil ta
 | 34 | Sabit uzunluktaki telin iki yay biçimi | [35](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=35) | 33 | C | Daire’de yarıçap, kiriş ve kiriş üstü yükselti |
 
 Ders ve Kopya Kağıdı üç farklı özgün veri kümesini kullanır. Değiştirilebilen açı ve yarıçap değerleri doğrudan çizime bağlanır. 0.574.0 adayında 23 dosyada 3.536 birim kontrolü ve on tarayıcı senaryosu geçti. Üç çizim 320 pikselde, klavyeyle ve çevrimdışı normal girişten doğrulandı. [Trigonometrik Oranlar](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-trigonometrik-oranlar-040) · [Daire](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-daire-040)
+
+## 2024 AYT üçgenin kuruluşu ve küpün dış yüzeyi
+
+Matematik 32’de üç yükseklikten ters orantılı kenarlar bulunur ve en uzun kenar öteki ikisinin toplamıyla karşılaştırılır. Özgün etkileşim kurulamayan adayları çubuklarla, kurulabilen adayı aynı kenar oranlarından çizilen üçgenle gösterir. Asıl soru basılı 32, fiziksel 34. sayfada. [Soru 32](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=34) · [Fiziksel 49, anahtar B](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49) · [Üçgen Eşitsizliği dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-ucgen-esitsizligi-031)
+
+Matematik 40’ta küpün köşesinden tabana kadar çıkan parça iki görünüşle verilir. Özgün modelde 8 cm’lik küpten eni ve derinliği değişebilen köşe ayrılır. Yeni iki yan yüz, azalan dış yüzey ve ayrılan parçanın yüzeyi ayrı okunur. Asıl soru basılı 34, fiziksel 36. sayfada. [Soru 40](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=36) · [Fiziksel 49, anahtar A](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49) · [Dik Prizmalar dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=tyt-geo-dik-prizmalar-032)
+
+0.575.0 adayının ilk denetiminde eski üçgen bölümünün içerik bağı ile çizim üzerindeki seçimler eksikti. İki kusur düzeltildi. Aynı kapsam 24 dosyada 3.542 birim kontrolü ve 11 Chromium akışıyla geçti. Ders ve ayrı Kopya Kağıdı’nda klavye, 320 piksel, çevrimdışı açılış ve çalışma kaydı denetlendi.

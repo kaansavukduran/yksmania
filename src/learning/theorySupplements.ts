@@ -234,6 +234,7 @@ import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOf
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, packageStockTable, paintedRowExample, paintedRowTitle, rowClueTable } from "./constraintGroups";
 import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operationBoardExample, operationBoardTable, polygonRuleExample, polygonRuleTitle } from "./numberPlacements";
 import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concentricSlicesTitle, equalWireArcsExample, equalWireArcsTitle } from "./circleMeasurements";
+import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle } from "./geometryConstraints";
 
 interface TheorySupplement {
   title: string;
@@ -1060,6 +1061,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
   ],
+  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], {
+    title: reciprocalHeightsTitle,
+    figureTitle: reciprocalHeightsTitle,
+    paragraphs: [
+      "Bir üçgenin alanı, hangi kenarı taban alırsan al aynıdır. Bu yüzden tabanla ona dik yüksekliğin çarpımı üç seçimde de aynıdır. Yükseklik iki katına çıkarsa karşılık gelen taban yarıya iner.",
+      "Yüksekliklerden kenar oranlarını üret. Örnekte her yükseklik için 60/h kullanılır. 60 seçimi sadece oranı görünür kılar. En uzun kenar öteki ikisinin toplamından küçükse üçgen oluşur.",
+    ],
+    summary: "Kenarları yüksekliklerin tersiyle oranla. En uzun kenarı, öteki iki kenarın toplamıyla karşılaştır.",
+    appendSection: true,
+    examples: [heightExample],
+  }],
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
@@ -2275,7 +2287,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: cubeCornerTable,
     examples: [cubeCornerExample],
-  }, faceSupplement, prismScalePaperSupplement],
+  }, faceSupplement, prismScalePaperSupplement, {
+    title: cornerCutTitle,
+    figureTitle: cornerCutTitle,
+    paragraphs: [
+      "Dikdörtgen tabanlı köşe tabana kadar kesildiğinde üstte ve altta iki dikdörtgen eksilir. Kaybolan iki yan dikdörtgenin boylarıyla aynı boylarda iki yeni dik yüz açılır. Böylece net dış yüzey kaybı yalnız iki yatay dikdörtgenin alanı kadardır.",
+      "Kesilen parçayı ayrı cisim olarak okuduğunda altı yüzün tamamı hesaba katılır. Hacim üç uzunluğun çarpımı, bir yüz ise o yüzün iki kenarının çarpımıdır.",
+    ],
+    summary: "Çıkan hacim a · b · h. Köşeden tam boy kesimde kalan cismin yüzey kaybı 2ab, çıkan parçanın yüzeyi 2(ab + ah + bh).",
+    appendSection: true,
+    examples: [cornerCutExample],
+  }],
   "grafik-problemleri": [{
     title: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
     figureTitle: "Çizgi grafiğinde değişim ile değişim hızı ayrıdır",
