@@ -1,5 +1,6 @@
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, table, tableFig } from "./biologyFigures060Kit";
+import { flowerAnatomyTitle } from "../flowerAntherEvidence";
 import { bars } from "./biologyFigures061Kit";
 
 /*
@@ -18,7 +19,8 @@ const anatomy = mk({
     "Sap, tabla ve dört organ takımı (nitel şema, ölçekli değil): çiçek sapı çiçeği taşır, tabla organların bağlandığı genişlemiş uçtur. Dıştan içe çanak yaprak, taç yaprak, erkek organ (sapçık, başçık) ve dişi organ (tepecik, dişicik borusu, yumurtalık). Sayı ve birleşme biçimleri türe göre değişir.",
   alt: "Boyuna kesit çiçek: altta sap ve tabla, tablanın kenarlarında yeşil çanak yapraklar, onların içinde taç yapraklar, ortada iki erkek organ ve tam ortada şişkin yumurtalıklı dişi organ. Yumurtalık içinde tohum taslakları.",
   h: 360,
-  draw: () => {
+  steps: ["Sap ve örtü", "Erkek organ", "Dişi organ"],
+  draw: (_value, step) => {
     const cx = 170;
     const els: El[] = [
       L(cx, 350, cx, 270, { bold: true, tone: "a" }),
@@ -38,17 +40,23 @@ const anatomy = mk({
       C(cx - 10, 222, 6, { tone: "ink", fill: "muted" }),
       C(cx + 10, 222, 6, { tone: "ink", fill: "muted" }),
     ];
-    els.push(...lead(cx, 72, 300, 30, "tepecik", "b", true));
-    els.push(...lead(cx + 6, 140, 300, 66, "dişicik borusu", "b"));
-    els.push(...lead(cx + 50, 110, 300, 102, "başçık", "c", true));
-    els.push(...lead(cx + 44, 180, 300, 138, "sapçık", "c"));
-    els.push(...lead(cx + 120, 140, 300, 174, "taç yaprak", "warn"));
-    els.push(...lead(cx + 24, 230, 300, 210, "yumurtalık", "b", true));
-    els.push(...lead(cx + 10, 222, 300, 240, "tohum taslağı", "muted"));
-    els.push(...lead(cx + 100, 228, 300, 274, "çanak yaprak", "a"));
-    els.push(...lead(cx + 40, 266, 300, 308, "tabla", "a"));
-    els.push(...lead(cx, 330, 300, 344, "sap", "a"));
-    return { els, readout: ["Destek yapıları (sap, tabla) polen üreten başçık ya da tohum taslağı içeren yumurtalık değildir.", "Mikropil tohum taslağının açıklığıdır; tepecik değildir."] };
+    if (step === 0) {
+      els.push(...lead(cx + 120, 140, 328, 133, "Taç yaprak", "warn"));
+      els.push(...lead(cx + 100, 228, 328, 211, "Çanak yaprak", "a"));
+      els.push(...lead(cx + 40, 266, 328, 270, "Çiçek tablası", "a", true));
+      els.push(...lead(cx, 330, 328, 326, "Çiçek sapı", "a"));
+      return { els, readout: ["Sap çiçeği taşır. Çiçek organları, sapın genişleyen uç bölgesi olan tablaya bağlanır."] };
+    }
+    if (step === 1) {
+      els.push(...lead(cx + 50, 108, 328, 77, "Başçık", "c", true));
+      els.push(...lead(cx + 41, 184, 328, 166, "Sapçık", "c"));
+      return { els, readout: ["Başçıkta polen keseleri bulunur. Sapçık başçığı taşır. Bir başçık ve onu taşıyan sapçık birlikte bir erkek organ oluşturur."] };
+    }
+    els.push(...lead(cx, 72, 328, 44, "Tepecik", "b", true));
+    els.push(...lead(cx + 6, 140, 328, 105, "Dişicik borusu", "b"));
+    els.push(...lead(cx + 25, 205, 328, 191, "Yumurtalık", "b", true));
+    els.push(...lead(cx + 10, 222, 328, 251, "Tohum taslağı", "muted"));
+    return { els, readout: ["Polen tepeciğe ulaşır. Yumurtalık tohum taslaklarını içerir. Mikropil, tohum taslağının açıklığıdır."] };
   },
 });
 
@@ -267,7 +275,7 @@ const bagging = tableFig({
 
 export const biologyFigures061Flower: Record<string, Record<string, FigureDef>> = {
   "cicek-yapisi-ureme": {
-    "Sap ve tabla organların bağlandığı ekseni kurar": anatomy,
+    [flowerAnatomyTitle]: anatomy,
     "Tamlık dört organ takımının varlığıdır": complete,
     "Bir mikrospor ana hücresi dört ürüne ayrılır": micro,
     "Sitokinez olmadan mitoz çekirdek sayısını artırır": nuclei,

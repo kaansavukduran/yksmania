@@ -471,3 +471,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 110. sayfası, basıl
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 111. sayfası, basılı 231, halka çıkarılan gövdeyi sağlam bitkiyle karşılaştırır. Üç adımda ksilem sağlamken süren su iletimi, kesilen floem yolu ve kök depoları azalırsa görülebilen geç etkiler ayrı gösterilir. Kaynaktaki gözlem süresi, bitkilerin tümü için ortak bir süre olarak kullanılmaz. [Högberg ve ark., 2001](https://doi.org/10.1038/35081058)
 
 Beş adımda işaretli karbon, yapraktaki CO₂’den organik maddeye, gövde floeminden kök nişastasına kadar izlenir. İki özgün çözümlü örneğin altı adımı, ilgili modelin o adımdaki görüntüsünü açar. Ders ve Kopya Kağıdı’nda iki akış 320 pikselde çevrimdışı doğrulandı. Öğrenci kaydı değişmedi. [Karbonun doku ve bileşikler arasında bölüşülmesi](https://doi.org/10.1071/PP97079) · [Tarayıcı denetimi](../tests/e2e/phloem-observations691.spec.ts)
+
+## Çiçek organları ve başçığın enine kesiti
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 112. sayfası, basılı 232, çiçek sapını ve tablayı, örtü yapraklarını ve erkek organı gösterir. Üç adımlı modelde destek ve örtü, erkek organ ile dişi organ etiketleri ayrı açılır. Zambak fotoğrafında çevredeki başçıklar ve ortadaki tepecik karşılaştırılır. Mikroskop kesitinde iki yanda ikişer polen kesesi ile içlerindeki taneler ayırt edilir. [Subhrajyoti07, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Closeup_of_Stamen_and_stigma_of_Lilium_%27Stargazer%27_(the_%27Stargazer_lily%27).jpg) · [Curtis Clark, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Lilium_mature_anther_XS.jpg)
+
+İki birim kontrolü, önceki altı bölüm şekli denetimi ve gerçek tarayıcı akışı geçti. Ders ile Kopya Kağıdı’nda üç anatomi adımı ve iki büyütülebilir görsel 320 pikselde çevrimdışı açıldı. Klavye odağı her görselden doğru düğmeye döndü. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/flower-anther692.spec.ts)

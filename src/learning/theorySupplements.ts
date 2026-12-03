@@ -43,6 +43,7 @@ import { mineralFormSupplements, rootAllySupplements } from "./rootMineralEviden
 import { xylemCapillarySupplements } from "./xylemCapillaryEvidence";
 import { transpirationPathSupplement } from "./xylemTranspirationEvidence";
 import { stomaFormSupplements } from "./stomaFormEvidence";
+import { flowerOrganSupplement } from "./flowerAntherEvidence";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
@@ -380,6 +381,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...radialTransportSupplements, ...mineralFormSupplements, ...xylemCapillarySupplements, transpirationPathSupplement, phloemPressureTransportSupplement,
     ...phloemExperimentSupplements,
   ],
+  "cicek-yapisi-ureme": flowerOrganSupplement,
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [
     plateDropSupplement,
