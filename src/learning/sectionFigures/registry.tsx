@@ -1,3 +1,5 @@
+import { waterBoraneTitle } from "../mebiWaterBoranePolarity";
+import { mebiWaterBoraneFigure } from "./mebiWaterBoraneFigure";
 import { mebiCrystalPhotos } from "./mebiCrystalPhotos";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
@@ -612,6 +614,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   depthFigures235,
   depthFigures236,
   {
+    "molekullerde-polarlik-apolarlik": { [waterBoraneTitle]: mebiWaterBoraneFigure },
     "maddenin-halleri": {
       [airDistillationTitle]: mebiAirDistillationFigure,
       [particleStatesTitle]: mebiPhysicalStatesFigure,

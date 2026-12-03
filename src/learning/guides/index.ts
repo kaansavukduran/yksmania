@@ -432,6 +432,9 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "kovalent-bag-polar-apolar") {
     return { ...guide, source: `${guide.source} MEBİ fiziksel 40, basılı 38. sayfadaki H ve Cl noktalarının ortaklaşması ile F₂, O₂ ve N₂’nin tek, çift ve üçlü bağ çizimleri ayrı adımlara bağlandı.` };
   }
+  if (guide?.id === "molekullerde-polarlik-apolarlik") {
+    return { ...guide, source: `${guide.source} MEBİ fiziksel 40, basılı 38. sayfadaki su ve ideal tek BH₃ şekilleri ölçülmüş açılarıyla karşılaştırıldı. Bağ katkılarının yönleri toplandı. Merkezdeki yalnız çift sayısı tek başına karar ölçütü olarak kullanılmadı.` };
+  }
   if (guide?.id === "kimyasal-turler-lewis") {
     const stepByExample = new Map([
       ["2 · Suyu elektronları kaybetmeden kur", { index: 2, figureTitle: waterLewisStep }],

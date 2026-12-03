@@ -200,3 +200,9 @@ Fotoğraflar kadrajları korunarak 560 piksel genişliğe ve WebP biçimine dön
 0.526.0 adayı MEBİ fiziksel 40, basılı 38. sayfada H ile Cl’nin ayrı noktalarından bağ oluşumuna geçer. HCl’de bir ortak çift ve Cl’de üç yalnız çift sayılır. F₂, O₂ ve N₂’nin bir, iki ve üç bağ çizgisi kendi elektron bütçesinden üretilir. F₂’de toplam 14, O₂’de 12, N₂’de 10 değerlik elektronu vardır.
 
 Tablo bağ çifti sayısıyla elektronların hangi uca çekildiğini ayrı gösterir. Ders ve Kopya Kağıdı’nda çizimler klavyeyle çevrimdışı değiştirildi. O₂–peroksit karşılaştırması ve Maddenin Hâlleri’nin önceki üç çizimi aynı tarayıcı çalışmasında yeniden sınandı. Üç hâl çizimi standart figür kaydında kendi bölüm ve çözüm başlıklarına bağlıdır.
+
+## Su ve BH₃’te bağ yönlerinin toplamı
+
+0.527.0 adayı MEBİ fiziksel 40, basılı 38. sayfadaki iki geometriyi yeniden çizer. H₂O’da yaklaşık 104,5° bağ açısı ve iki yalnız çift, ideal tek BH₃’te ise 120° arayla üç bağ gösterilir. Açısal suda net yön kalır. Düzlem üçgende üç eş katkı sıfırlanır. Çözümlü örnekte CH₃Cl, merkezde yalnız çift olmasa bile uçların eşdeğer olmayabileceğini gösterir. [OpenStax](https://openstax.org/books/chemistry/pages/7-6-molecular-structure-and-polarity) · [NIST JANAF](https://janaf.nist.gov/pdf/JANAF-FourthEd-1998-Boron.pdf#page=55)
+
+Bağ yönleri ve bileşke aynı trigonometrik modelden çizilir. Ders ve ayrı Kopya Kağıdı klavyeyle, çevrimdışı açıldı. Önceki HCl ve dört kovalent çizim tekrar sınandı.

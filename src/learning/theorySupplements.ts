@@ -198,6 +198,7 @@ import { phaseParticleSupplement } from "./mebiPhysicalStates";
 import { phaseApplicationsSupplement } from "./mebiPhaseApplications";
 import { crystalPhotoSupplements } from "./mebiCrystalSamples";
 import { covalentSourcePairsSupplement } from "./mebiCovalentPairs";
+import { waterBoraneSupplement } from "./mebiWaterBoranePolarity";
 
 interface TheorySupplement {
   title: string;
@@ -510,6 +511,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth234Supplements,
   ...depth235Supplements,
   ...depth236Supplements,
+  "molekullerde-polarlik-apolarlik": [waterBoraneSupplement],
   "kovalent-bag-polar-apolar": [{
     title: bondFamiliesTitle,
     figureTitle: bondFamiliesTitle,
