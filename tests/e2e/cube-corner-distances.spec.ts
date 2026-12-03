@@ -15,7 +15,17 @@ test("küp düzeni ve ayrıtı gerçek dersle Kopya Kağıdında değiştirilebi
   const source = page.getByRole("region", { name: "AYT’de bu ortak konu nasıl soruldu?" });
   const more = source.getByRole("button", { name: /Tümünü göster/ });
   if (await more.isVisible()) await more.click();
-  await expect(source.locator('a[href="https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=36"]')).toBeVisible();
+  for (const question of [39, 40]) {
+    const record = source.locator(".osym-pattern").filter({
+      hasText: `2018 AYT · Matematik · ${question}. soru`,
+    });
+    await expect(record).toHaveCount(1);
+    const booklet = record.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" });
+    await expect(booklet).toBeVisible();
+    await expect(booklet).toHaveAttribute(
+      "href", "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf#page=36",
+    );
+  }
   const contents = page.locator(".guide-contents details");
   if (await contents.getAttribute("open") === null) await contents.locator("summary").click();
   await contents.getByRole("button", { name: cubeCornerTitle, exact: true }).click();
