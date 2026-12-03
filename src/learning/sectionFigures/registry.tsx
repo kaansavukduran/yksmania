@@ -39,6 +39,8 @@ import { triangleAreaBandsTitle } from "../triangleAreaBands";
 import { triangleAreaBandsFigure } from "./triangleAreaBandsFigure";
 import { carbonSupplyTitle } from "../photosynthesisCarbonSupply";
 import { carbonSupplyFigure } from "./photosynthesisCarbonSupplyFigure";
+import { greenhouseLightTitle } from "../greenhouseLight";
+import { greenhouseLightFigure } from "./greenhouseLightFigure";
 import { carbonEnergyTitle } from "../carbonEnergyComparison";
 import { carbonEnergyFigure } from "./carbonEnergyFigure";
 import { photosynthesisTemperatureTitle } from "../photosynthesisTemperature";
@@ -665,7 +667,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "donusum-yansima-simetri": { [fixedMirrorTitle]: fixedMirrorFigure } },
   { "cemberin-analitigi": { [originSecantTitle]: originSecantFigure, [historicalEllipseTitle]: historicalEllipseFigure } },
   { "ayt-fotosentez-genel": { [pigmentTransferTitle]: pigmentTransferFigure } },
-  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure } },
+  { "fotosentez-hiz-faktorleri": { [spectrumObservationTitle]: spectrumObservationFigure, [photosynthesisTemperatureTitle]: photosynthesisTemperatureFigure, [carbonSupplyTitle]: carbonSupplyFigure, [greenhouseLightTitle]: greenhouseLightFigure } },
   { "kemosentez-enerji-karbon": { [carbonEnergyTitle]: carbonEnergyFigure } },
   { "ayt-fotosentez-tepkimeler": { [organicCarbonTitle]: organicCarbonFigure } },
   { "ayt-fotosentez-solunum": { [matterExchangeTitle]: matterExchangeFigure } },

@@ -1,8 +1,8 @@
 {
-  "version": "0.599.0",
+  "version": "0.600.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işık, kimyasal enerji ve CO₂ değişince fotosentez ile kemosentezin hangi koşullarda sürebildiğini iki akıştan izle.",
-    "en": "Change light, chemical energy, and carbon dioxide to see when photosynthesis and chemosynthesis can continue."
+    "tr": "Bir serada dışarıdaki gün ışığını, örtünün gölgesini ve ek aydınlatmayı değiştir. Yaprağa ulaşan toplamı ders ve Kopya Kağıdı’nda aynı çizimle karşılaştır.",
+    "en": "Change the daylight, shade and supplemental light in a greenhouse. Compare the total reaching a leaf in the lesson and its study sheet."
   }
 }

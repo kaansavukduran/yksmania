@@ -247,6 +247,7 @@ import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle 
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
+import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle } from "./greenhouseLight";
 import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
@@ -1204,6 +1205,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce yükselen aralıktaki iki noktayı karşılaştır. Yatay aralıkta düşey değer aynı kalır. Eksenler örnek göreli değerler taşır.",
     appendSection: true,
     examples: [carbonSupplyExample],
+  }, {
+    title: greenhouseLightTitle,
+    figureTitle: greenhouseLightTitle,
+    table: greenhouseLightTable,
+    paragraphs: [
+      "Kışın günler kısaldığında ve güneş ışınları daha eğik geldiğinde seranın aldığı ışık azalabilir. Bulut, gölge, bitki sıklığı ve örtünün ışık geçirgenliği yaprağın aldığı ışığı da etkiler.",
+      "Yaprağa ulaşan gün ışığını ve lambanın katkısını ayrı izle. Daha fazla ışığın fotosentez hızına etkisi, sıcaklık ve CO₂ gibi diğer koşullara da bağlıdır.",
+    ],
+    summary: "Dışarıdaki ışığın örtüden geçen kısmını bul. Yaprağa ulaşan ek ışığı bu değere ekle.",
+    appendSection: true,
+    examples: [greenhouseLightExample],
   }],
   "nefron-isleyisi": [{
     title: "Atılan miktar için üç işlem bilançosu",
