@@ -86,3 +86,9 @@ Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağı
 ## İki iklim sorusunda görsel yardım
 
 0.429.0 adayında Türkiye İklimi’nin iki özgün alıştırması verilenleri kendi kartında gösterir. Yağış sorusunda üç ayın sütunları, ipucunda hangi değerlerin okunacağı ve çözümde toplam işlemi yer alır. Yamaç sorusunda dağ kesiti ve rüzgâr yönü, çözüm adımlarında ilk karşılaşan yamaç ve havanın yükselmesi ayrı ayrı gösterilir. Şekiller soru ve yardım revizyonuna bağlanır. Dar ekranda büyük yazıyla ve çevrimdışı açılışta iki kart da doğrulandı. [TTKB s.113](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=113) · [2018 TYT’de grafik okuma](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=17)
+
+## Nüfus piramidinde dar yaş grubu
+
+0.610.0’da mevcut öğretim sorusu üç yaş grubunu aynı ölçekte gösterir. 2023 TYT Sosyal Bilimler 8’in fiziksel 17, basılı 15. sayfasındaki nüfus piramitlerinden tek kesitte hangi gözlemlerin yapılabildiği karşılaştırıldı. Uygulamanın çizimindeki değerler özgün sorunun örnek verileridir.
+
+İpucu aynı taraftaki komşu yaş gruplarına yönlendirir. Çözüm ortadaki çubuğu vurgular, aynı dağılımı oluşturabilecek iki senaryoyu gösterir ve kesin neden için hangi kayıtların gerektiğini açıklar. Yardım kademesi ve doğru cevap, çevrimdışı yenileme ve oturumu bitirme sonrasında yardımlı olarak kaydedildi. 320 px yerleşim, 3 birim ve 2 tarayıcı testi geçti. [ÖSYM’de ortak grafik becerisi](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=17) · [Tarayıcı kabulü](../tests/e2e/population-notch-figures610.spec.ts)

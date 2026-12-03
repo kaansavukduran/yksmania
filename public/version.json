@@ -1,8 +1,8 @@
 {
-  "version": "0.609.0",
+  "version": "0.610.0",
   "channel": "alpha",
   "notes": {
-    "tr": "2020–2026 TYT Türkçe’de 280 soru kendi resmî kitapçık sayfasını açar. 2018–2026 dizinindeki 360 Türkçe sorusunun ders bağı ve fiziksel adresi bulunur.",
-    "en": "Add verified physical booklet pages for 280 TYT Turkish questions from 2020–2026. All 360 indexed Turkish questions keep their existing lesson links."
+    "tr": "Nüfus piramidi sorusuna aynı ölçekle çizilmiş erkek ve kadın çubukları eklendi. İpucu üç yaş aralığını karşılaştırıyor, çözüm dar çubuğu ve yorumun sınırını adım adım gösteriyor.",
+    "en": "The population pyramid question now shows aligned age bands, a comparison hint and staged visuals that explain what can be inferred from a single graph."
   }
 }
