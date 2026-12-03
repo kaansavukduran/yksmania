@@ -1,3 +1,4 @@
+import { phaseTimeExample, phaseTimeTable, phaseTimeTitle } from "../mebiPhaseTime";
 import { gasMeasurementTable, pairedThermometerTitle, pistonCompressionExample, pistonCompressionTitle } from "../mebiGasMeasurements";
 import { feltTemperatureExample, feltTemperatureTable, feltTemperatureTitle } from "../mebiFeltTemperature";
 import { closedVaporExample, closedVaporSection } from "../mebiClosedVapor";
@@ -515,10 +516,20 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
         if (section.title === pistonCompressionTitle) {
           return { ...section, figureTitle: pistonCompressionTitle };
         }
+        if (section.title === phaseTimeTitle) {
+          return {
+            ...section,
+            figureTitle: phaseTimeTitle,
+            table: phaseTimeTable,
+            paragraphs: [...section.paragraphs,
+              "Bu grafiğin yatay ekseni geçen süredir. Net güç sabitken süreyi enerji farkından t = Q / P ile bul. 100 g saf su modelinde net güç 100 W’den 200 W’ye çıkınca süreler yarıya iner. 0 ve 100 °C eşikleri aynı kalır.",
+            ],
+          };
+        }
         return section;
       }),
-      examples: [...guide.examples, pistonCompressionExample],
-      source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı.`,
+      examples: [...guide.examples, pistonCompressionExample, phaseTimeExample],
+      source: `${guide.source} MEBİ fiziksel 52, basılı 50. sayfadaki dört nicelik, 2V → V pistonu ve eş seviyeli sıcaklık ölçekleri tekrar kuruldu. Pascal ve mol karşılıkları NIST ve BIPM ile doğrulandı. Fiziksel 53–54, basılı 51–52. sayfalardaki sıcaklık–zaman grafikleri sabit net güçle yeniden çizildi. Zaman iki yönde de artar.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

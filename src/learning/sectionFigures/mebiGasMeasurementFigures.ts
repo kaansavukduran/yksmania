@@ -23,7 +23,7 @@ function cylinder(x: number, relativeVolume: number): El[] {
 }
 
 export const mebiGasCompressionFigure: FigureDef = {
-  caption: "Sürgüyle sağ pistonun kapladığı hacmi değiştir. Sıcaklık sabit ve iki silindirde de aynı sayıda tanecik var.",
+  caption: "Sürgüyle sağ silindirdeki gazın hacmini değiştir. Sıcaklık sabit ve iki silindirde de aynı sayıda tanecik var.",
   alt: "İki kapalı silindirde eşit sayıda nokta var. Sağ pistonun yüksekliği seçilen hacimle orantılıdır. Piston indikçe aynı gaz tanecikleri daha küçük hacme sığar.",
   param: { label: "Hacim", min: 1, max: compressionModel.relativeStartVolume, step: 0.25, init: 1.5, unit: " V" },
   draw: (volume) => {

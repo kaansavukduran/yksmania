@@ -1,8 +1,8 @@
 {
-  "version": "0.532.0",
+  "version": "0.533.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Piston inince aynı gaz taneciklerinin daha küçük hacme nasıl sığdığını izle. Celsius ve Kelvin ölçeklerini birlikte değiştir.",
-    "en": "Compress a sealed gas without removing particles and read the same temperature in Celsius and Kelvin."
+    "tr": "Saf suyun ısıtma ve soğutma grafiklerini zaman ekseninde karşılaştır. Gücü değiştirip sürelerle sıcaklık eşiklerini ayrı oku.",
+    "en": "Compare heating and cooling on a time axis and see how power changes durations without shifting the phase temperatures."
   }
 }

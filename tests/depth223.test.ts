@@ -1,3 +1,4 @@
+import { phaseTimeExample } from "../src/learning/mebiPhaseTime";
 import { pistonCompressionExample } from "../src/learning/mebiGasMeasurements";
 import { feltTemperatureExample } from "../src/learning/mebiFeltTemperature";
 import { closedVaporExample } from "../src/learning/mebiClosedVapor";
@@ -31,7 +32,7 @@ const lessons223 = {
 const sourceExamplesByGuide = {
   "buharlasma-buhar-basinci": [waterVaporPressureExample, closedVaporExample],
   "kaynama-bagil-nem": [boilingExternalPressureExample, feltTemperatureExample],
-  "gazlar-hal-degisim-plazma": [pistonCompressionExample],
+  "gazlar-hal-degisim-plazma": [pistonCompressionExample, phaseTimeExample],
 } as const;
 
 // Bağımsız model: dersin değerleri ayrıca yazılır.

@@ -236,3 +236,9 @@ MGM’nin günlük tahmin yöntemi %40’ın altında indeksi hesaplamaz. Bu yü
 0.532.0 adayı MEBİ fiziksel 52, basılı 50. sayfadaki 2V → V karşılaştırmasını iki silindirle çizer. Her durumda aynı 12 temsili tanecik bulunur. Sürgü sağdaki gaz hacmini küçültür. Sıcaklık ve madde miktarı sabitken, yarı hacimde tanecik yoğunluğu ve ideal gaz basıncı ilk değerin iki katıdır.
 
 Aynı sayfadaki Celsius ve Kelvin göstergeleri ortak yükseklikte hareket eder. 0 °C, 273,15 K’ye, 100 °C ise 373,15 K’ye karşılık gelir. Dört nicelik tablosu P, V, T ve n’yi aynı görsel bölümde birimleriyle açıklar. Molün tanımı ve basınç birimi dönüşümleri bağımsız kaynaklarla karşılaştırıldı. Ders ve ayrı Kopya Kağıdı 320 pikselde, klavyeyle çevrimdışı sınandı. [BIPM](https://www.bipm.org/en/si-base-units/mole) · [NIST SI](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-5-units-outside-si)
+
+## Isıtma ve soğutmada geçen süre
+
+0.533.0 adayı MEBİ fiziksel 53–54, basılı 51–52. sayfalardaki iki sıcaklık–zaman grafiğini aynı 100 g saf su modeliyle üretir. İki yönde de zaman soldan sağa ilerler. Aynı enerji farklarından, sabit net güçle t = Q / P bağıntısı kullanılarak süre bulunur. Tablo beş bölgeyi olay adı ve süreyle gösterir. Kaynakta ikinci kez IV diye işaretlenen son ısıtma bölgesi grafikte V olarak okunur.
+
+Net güç 100 W’den 200 W’ye çıktığında, soğutmadaki yoğuşma 2260 saniyeden 1130 saniyeye, donma 334 saniyeden 167 saniyeye iner. Yaklaşık 100 °C ve 0 °C eşikleri aynı kalır. Bu değerler sabit 1 atm ve kayıpsız, sabit net güç modeline aittir. Önceki enerji ekseni ayrı görselde erişilebilir. İki okuyucuda 320 pikselde, klavyeyle çevrimdışı sınandı.

@@ -1,3 +1,5 @@
+import { phaseTimeTitle } from "../mebiPhaseTime";
+import { mebiPhaseTimeFigure } from "./mebiPhaseTimeFigure";
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -41,30 +43,6 @@ const fiveRegions: FigureDef = {
   },
 };
 
-// 2 · Soğutma: aynı eşikler, ters olaylar.
-const DIRS = [
-  { label: "Isıtma", plateaus: ["erime (katı + sıvı)", "kaynama (sıvı + gaz)"], note: "Isıtmada ilk plato erime, ikinci plato kaynamadır; platoda sistem enerji alır." },
-  { label: "Soğutma", plateaus: ["donma (sıvı + katı)", "yoğuşma (gaz + sıvı)"], note: "Soğutmada ilk plato yoğuşmadır (100 °C), sonra donma (0 °C); platoda sistem çevreye enerji verir." },
-];
-const cooling: FigureDef = {
-  caption:
-    "Isıtma ile soğutmayı ters yönde oku. Yöne tıkla: aynı saf su eğrisi soldan sağa (ısıtma) ya da sağdan sola (soğutma) okunur; ok yönü ve plato adları değişir. Yalnız “0 °C” bilgisi faz oranını vermez; geçişin başı, ortası ya da sonu olabilir. Dış basınç değişirse kaynama eşiği de değişir.",
-  alt: "Aynı ısıtma eğrisi; seçili yöne göre üzerinde ok ve iki platonun adı.",
-  picks: DIRS.map((d) => ({ label: d.label, title: d.label, detail: [d.note] })),
-  draw: (_v, _s, pick = -1) => {
-    const d = DIRS[pick >= 0 ? pick : 1], cool = d.label === "Soğutma";
-    const els: El[] = [vec(v(0, 0), v(8.2, 0), { thin: true }), vec(v(0, 0), v(0, ty(130)), { thin: true }), txt(v(0.15, ty(130)), "°C", "e", { small: true })];
-    els.push(txt(v(8.2, -0.35), cool ? "verilen ısı (azalan)" : "verilen ısı", "e", { small: true }));
-    [0, 100].forEach((t) => els.push(txt(v(-0.15, ty(t)), String(t), "w", { small: true, tone: "muted" })));
-    els.push(poly(CURVE.map(([x, t]) => v(x, ty(t))), { open: true, tone: "b", bold: true }));
-    els.push(cool ? vec(v(7.2, ty(130)), v(5.2, ty(130)), { tone: "a", bold: true }) : vec(v(1.2, ty(130)), v(3.2, ty(130)), { tone: "a", bold: true }));
-    els.push(txt(v(2.4, ty(0) - 0.36), d.plateaus[0], "c", { small: true, tone: "a" }), txt(v(4.9, ty(100) + 0.4), d.plateaus[1], "c", { small: true, tone: "a" }));
-    DIRS.forEach((dd, i) => els.push(txt(v(i * 2.6, -1.0), dd.label, "e", { small: true, bold: pick === i, tone: pick === i ? "a" : "ink", pick: i })));
-    els.push(txt(v(-0.8, 4.8), " ", "c"), txt(v(9.4, -1.3), " ", "c"));
-    return { els, readout: [d.note, "Sıcaklık ≠ ısı: platoda sıcaklık sabit kalırken enerji aktarımı sürer."] };
-  },
-};
-
 // 3 · Plazmanın yük taşıyıcıları.
 const plasma: FigureDef = {
   caption:
@@ -105,7 +83,7 @@ const threshold: FigureDef = {
 export const chemistryFiguresPhaseCurve: Record<string, Record<string, FigureDef>> = {
   "gazlar-hal-degisim-plazma": {
     "Enerji grafiğinde beş bölge": fiveRegions,
-    "Soğutma, saflık ve zaman ekseni": cooling,
+    [phaseTimeTitle]: mebiPhaseTimeFigure,
     "Plazmanın yük taşıyıcıları": plasma,
     "İlk hata denetim sırası": threshold,
   },
