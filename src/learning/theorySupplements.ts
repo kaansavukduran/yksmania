@@ -37,6 +37,7 @@ import { plantMovementSupplements } from "./plantMovementObservations";
 import { nastiObservationSupplements } from "./nastiObservationEvidence";
 import { photoperiodObservationSupplements } from "./photoperiodObservationEvidence";
 import { radialTransportSupplements } from "./radialRootTransport";
+import { mineralFormSupplements, rootAllySupplements } from "./rootMineralEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -368,7 +369,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-hormonlari": [...auxinExperimentSupplements, ...plantHormoneSupplements, ...ethyleneSupplements],
   "bitkilerde-hareket": [...coleoptileSupplements, ...plantMovementSupplements, ...nastiObservationSupplements],
   "bitki-fotoperiyodizm": photoperiodObservationSupplements,
-  "bitki-madde-tasinmasi": radialTransportSupplements,
+  "bitki-madde-tasinmasi": [...radialTransportSupplements, ...mineralFormSupplements],
+  "stoma-nodul-mikoriza": rootAllySupplements,
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,
