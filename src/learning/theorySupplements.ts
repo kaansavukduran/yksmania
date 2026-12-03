@@ -188,6 +188,7 @@ import { lewisOctetSupplements } from "./lewisOctetBounds";
 import { lewisSourceMethodSupplements } from "./lewisSourceMethods";
 import { lewisSourceReview } from "./lewisSourceReview";
 import { ionicTransferSupplement } from "./mebiIonicLewisTransfer";
+import { naclCellSupplement } from "./mebiNaClCell";
 
 interface TheorySupplement {
   title: string;
@@ -477,7 +478,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth218Supplements,
   ...depth219Supplements,
   ...depth220Supplements,
-  "iyonik-bag-ve-guclu-etkilesimler": [...depth220Supplements["iyonik-bag-ve-guclu-etkilesimler"], ionicTransferSupplement],
+  "iyonik-bag-ve-guclu-etkilesimler": [...depth220Supplements["iyonik-bag-ve-guclu-etkilesimler"], ionicTransferSupplement, naclCellSupplement],
   ...depth221Supplements,
   ...depth222Supplements,
   ...depth223Supplements,

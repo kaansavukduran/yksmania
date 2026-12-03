@@ -123,4 +123,8 @@ Soru metni ve seçenekler önceki sürümle eş. Uyumlu eski kök aynı çizimi 
 
 0.513.0 adayı MEBİ TYT Kimya Konu Özetleri fiziksel 38, basılı 36. sayfanın nokta aktarımını İyonik Bağ ve Güçlü Etkileşimler dersinde ve ayrı Kopya Kağıdı’nda açar. Na’nın bir, Cl’nin yedi noktasından başlanır. Hareket eden tek nokta Cl’nin dördüncü çiftini tamamlar. Son durumda Na⁺ 10, Cl⁻ 18 elektron taşır. Nötr atomların 11 ve 17 elektronuyla aynı 28 toplamı korunur. Zıt yüklerin çekimi iki karşılıklı okla gösterilir.
 
-Aynı kaynak sayfadaki genişleyen kristal ve geometrik birim hücrenin en sade formül oranıyla karşılaştırması açık.
+## Kübik NaCl hücresinde komşular ve paylar
+
+0.514.0 adayı MEBİ fiziksel 38’in kristal ve birim hücre çizimlerini 27 konumlu üç boyutlu modelde karşılaştırır. Ortadaki Na⁺ için altı Cl⁻ komşu çizilir. Küpün sınırındaki köşe, yüz ve kenar payları ayrı tabloda okunur. Bir küpe 4 Na⁺ ve 4 Cl⁻ düşer. En sade 1:1 oran NaCl formül birimini verir. Bu hesap geleneksel küpü kullanır.
+
+Fiziksel 39 ve 40’taki yüklere göre iyon adları, değişken metal ve en küçük formül oranı sıradaki kaynak maddeleridir.

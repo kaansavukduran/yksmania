@@ -3,6 +3,8 @@ import { ammoniumLewisStep, carbonDioxideLewisStep, lewisStructureComparisonTitl
 import { diatomicElectronBudget, diatomicStructures, lewisDiatomicTitle, peroxideLewisStep } from "../lewisDiatomic";
 import { berylliumLewisStep, mebiLewisSymbols, mebiLewisSymbolsTitle, octetBoundaryCount, octetBoundaryExamples, octetBoundsTitle } from "../lewisOctetBounds";
 import { ionicLewisFinalTitle, ionicLewisTransferTitle, ionicTransferCounts } from "../mebiIonicLewisTransfer";
+import { naclCellTitle, naclShareTitle } from "../mebiNaClCell";
+import { naclLatticeFigure, naclShareFigure } from "./naclLatticeFigure";
 
 /*
  * TYT Kimya · Kimyasal türler ve Lewis yapısı. Nokta = 1 değerlik elektronu,
@@ -352,6 +354,8 @@ const ionicTransfer: FigureDef = {
 export const chemistryFiguresLewis: Record<string, Record<string, FigureDef>> = {
   "iyonik-bag-ve-guclu-etkilesimler": {
     [ionicLewisTransferTitle]: ionicTransfer,
+    [naclCellTitle]: naclLatticeFigure,
+    [naclShareTitle]: naclShareFigure,
     [ionicLewisFinalTitle]: {
       caption: "Bir noktanın yer değiştirmesi iki iyon oluşturur. Proton sayıları ve bütün elektronların toplamı korunur.",
       alt: "Na bir artı yüklü ve Lewis noktası yok. Cl bir eksi yüklü ve dört nokta çifti taşıyor.",

@@ -1,8 +1,8 @@
 {
-  "version": "0.513.0",
+  "version": "0.514.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sodyumdan klora geçen elektronu adım adım izle. Lewis noktaları değişirken toplam 28 elektron korunur. Çizimi ayrı Kopya Kağıdı’nda da dene.",
-    "en": "Follow one electron from sodium to chlorine, and check the unchanged total in the offline lesson and cheat sheet."
+    "tr": "NaCl kristalinde merkezdeki iyonun altı komşusunu gör. Kenar, yüz ve köşe paylarını sayarak kübik hücredeki dört Na⁺ ve dört Cl⁻ katkısını bul.",
+    "en": "Explore the six neighbors and count the shared positions in the cubic sodium chloride cell."
   }
 }
