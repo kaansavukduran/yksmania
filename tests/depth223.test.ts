@@ -1,3 +1,4 @@
+import { feltTemperatureExample } from "../src/learning/mebiFeltTemperature";
 import { closedVaporExample } from "../src/learning/mebiClosedVapor";
 import { boilingExternalPressureExample } from "../src/learning/mebiBoilingPressure";
 import { waterVaporPressureExample } from "../src/learning/mebiWaterVaporPressure";
@@ -64,7 +65,7 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       expect(revised.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const sourceExamples = id === "buharlasma-buhar-basinci"
         ? [waterVaporPressureExample, closedVaporExample]
-        : id === "kaynama-bagil-nem" ? [boilingExternalPressureExample] : [];
+        : id === "kaynama-bagil-nem" ? [boilingExternalPressureExample, feltTemperatureExample] : [];
       expect(revised.examples.slice(raw.examples.length)).toEqual(sourceExamples);
       expect(new Set(revised.sections.map(({ title }) => title))).toEqual(new Set(raw.sections.map(({ title }) => title)));
       expect(theorySupplements[id]!.at(-1 - later.length)).toBe(added);

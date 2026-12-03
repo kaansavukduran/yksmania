@@ -1,3 +1,4 @@
+import { feltTemperatureExample, feltTemperatureTable, feltTemperatureTitle } from "../mebiFeltTemperature";
 import { closedVaporExample, closedVaporSection } from "../mebiClosedVapor";
 import { boilingExternalPressureExample, boilingExternalPressureTable, boilingExternalPressureTitle, boilingKettleTitle } from "../mebiBoilingPressure";
 import { waterVaporPressureExample, waterVaporPressureTable, waterVaporPressureTitle } from "../mebiWaterVaporPressure";
@@ -483,13 +484,24 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
             ],
           };
         }
+        if (section.title === feltTemperatureTitle) {
+          return {
+            ...section,
+            figureTitle: feltTemperatureTitle,
+            table: feltTemperatureTable,
+            paragraphs: [
+              section.paragraphs[0],
+              "MEBİ’nin 35 °C örneğini MGM tablosundan oku. %5 bağıl nem sütununda 32 °C, %50 sütununda 41 °C görülür. İki ortamda da termometre 35 °C gösterir. MGM günlük tahminde %40’ın altında bu indeksi yayımlamaz. Tablodaki sayıları kişiye özgü ölçüm gibi yorumlama.",
+            ],
+          };
+        }
         if (section.title === boilingExternalPressureTitle) {
           return { ...section, figureTitle: boilingExternalPressureTitle };
         }
         return section;
       }),
-      examples: [...guide.examples, boilingExternalPressureExample],
-      source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır.`,
+      examples: [...guide.examples, boilingExternalPressureExample, feltTemperatureExample],
+      source: `${guide.source} MEBİ fiziksel 50, basılı 48. sayfadaki kaynama örneği, NIST’in 344–373 K Antoine bağıntısıyla kontrol edildi. Üç dış basıncın düzeltilmiş kaynama sıcaklığı tablo ve çözüm grafiğinde bulunur. Kabarcık örneğinde lisanslı gerçek fotoğraf kullanılır. Fiziksel 51, basılı 49. sayfadaki 35 °C örneğinin ölçüm ve indeks değerleri MGM’nin tablosuyla karşılaştırıldı.`,
     };
   }
   if (guide?.id === "kimyasal-turler-lewis") {

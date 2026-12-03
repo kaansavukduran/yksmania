@@ -1,3 +1,5 @@
+import { feltTemperatureTitle } from "../mebiFeltTemperature";
+import { mebiFeltTemperatureFigure } from "./mebiFeltTemperatureFigure";
 import { closedVaporTitle } from "../mebiClosedVapor";
 import { mebiClosedVaporFigure } from "./mebiClosedVaporFigure";
 import { boilingExternalPressureTitle, boilingKettleLicence, boilingKettleSource } from "../mebiBoilingPressure";
@@ -620,7 +622,10 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   depthFigures236,
   {
     "molekullerde-polarlik-apolarlik": { [waterBoraneTitle]: mebiWaterBoraneFigure },
-    "kaynama-bagil-nem": { [boilingExternalPressureTitle]: boilingExternalPressureFigure },
+    "kaynama-bagil-nem": {
+      [boilingExternalPressureTitle]: boilingExternalPressureFigure,
+      [feltTemperatureTitle]: mebiFeltTemperatureFigure,
+    },
     "buharlasma-buhar-basinci": { [closedVaporTitle]: mebiClosedVaporFigure },
     "maddenin-halleri": {
       [airDistillationTitle]: mebiAirDistillationFigure,

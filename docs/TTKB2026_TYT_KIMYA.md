@@ -224,3 +224,9 @@ Bağ yönleri ve bileşke aynı trigonometrik modelden çizilir. Ders ve ayrı K
 0.530.0 adayı MEBİ fiziksel 50, basılı 48. sayfadaki kapalı şişeleri üç eş süreli adımda yeniden çizer. Kapta toplam 14 temsili tanecik vardır. Buhar sayısı 0 → 4 → 6 → 6 ilerler. Son aralıkta iki yönde de dörder tanecik geçer. Buhar miktarı sabitken iki süreç sürer. Sayılar okların ve sıvı seviyesinin aynı modelden çizilmesi için seçildi.
 
 Altı doygunluk ölçümü, kaynama tablosu, gerçek fotoğraf ve kapalı şişe çizimi uygulamanın ders görünümüne bağlandı. İlk arşiv rehberleri geçmiş sürümlerle bayt düzeyinde aynı kaldı.
+
+## Termometre ölçümü ve sıcaklık indeksi
+
+0.531.0 adayı MEBİ fiziksel 51, basılı 49. sayfadaki iki örneği MGM grafiğinin 35 °C satırıyla karşılaştırır. %5 nemde 32 °C, %50 nemde 41 °C indeks değeri görünür. Aynı dört veri hücresi, ölçümün 35 °C’de kaldığı yeni çizime ve semantik tabloya bağlandı. %40’ta 37 °C, %70’te 50 °C de okunabilir.
+
+MGM’nin günlük tahmin yöntemi %40’ın altında indeksi hesaplamaz. Bu yüzden %5 örneği ders tablosundan bir okuma olarak açıklanır. Termometre değeri ve indeks adım adım örnekte ayrılır. [MGM yöntem açıklaması](https://mgm.gov.tr/genel/sss.aspx?s=hissedilensicaklik) · [MGM tablo kaynağı](https://mgm.gov.tr/FILES/genel/sss/199-sicaklik_nem.gif)
