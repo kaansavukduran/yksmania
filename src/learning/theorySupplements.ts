@@ -235,6 +235,7 @@ import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoice
 import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operationBoardExample, operationBoardTable, polygonRuleExample, polygonRuleTitle } from "./numberPlacements";
 import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concentricSlicesTitle, equalWireArcsExample, equalWireArcsTitle } from "./circleMeasurements";
 import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle } from "./geometryConstraints";
+import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 
 interface TheorySupplement {
   title: string;
@@ -252,10 +253,32 @@ interface TheorySupplement {
 }
 
 const binomialExample035 = signedBinomial035(3, { multiplier: 1, exponent: 1 }, { multiplier: 2, exponent: 0 });
+const factorialMultipleSupplement: TheorySupplement = {
+  title: factorialMultipleTitle,
+  figureTitle: factorialMultipleTitle,
+  paragraphs: [
+    "Farklı faktöriyelleri toplarken ya da çıkarırken küçük faktöriyeli ortak çarpan yap. Örneğin n! = n · (n−1)! olduğundan n! + (n−1)! = (n+1) · (n−1)!.",
+    "EKOK alınacak iki sayıda aynı pozitif ortak çarpan varsa onu bir kez dışarı al. Kalan katsayıların ortak asal çarpanı yoksa onların EKOK’u çarpımlarıdır. Ardışık n ve n+1 aralarında asaldır. n ve n²’nin asal çarpanları aynı olduğundan n² ile n+1 de aralarında asaldır.",
+  ],
+  summary: "Her iki ifadeyi aynı faktöriyel çarpanıyla yaz. Katsayıların EKOK’unu al ve ortak faktöriyeli bir kez çarp.",
+  appendSection: true,
+  examples: [factorialMultipleExample],
+};
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
   "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
-  "tyt-mat-uslu-sayilar-kaynak-039": powersSourceSupplements,
+  "tyt-mat-uslu-sayilar-kaynak-039": [...powersSourceSupplements, {
+    title: quotientPrimeTitle,
+    figureTitle: quotientPrimeTitle,
+    paragraphs: [
+      "Bir kesrin payındaki ve paydasındaki çarpanları asal kuvvetler olarak yaz. Aynı asal taban için payın üssünden paydanın üssünü çıkar. Üs eksi çıkarsa o asal paydada kalır.",
+      "Kesrin tam sayı olması için ayrı ayrı bütün asal üslerin sıfır veya pozitif olması gerekir. 2’deki eksik kuvveti 3’teki fazla kuvvet karşılayamaz.",
+    ],
+    summary: "Her asalın üssünü ayrı çıkar. Bütün kalan üsler sıfır veya pozitifse sonuç tam sayıdır.",
+    table: primeBaseTable,
+    appendSection: true,
+    examples: [quotientPrimeExample],
+  }],
   "durgun-elektrik": [chargeChainSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
@@ -2318,7 +2341,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [chartOrderExample],
   }],
   "ebob-ekok": [ebobSpreadsheetSupplement],
-  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement],
+  "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement, factorialMultipleSupplement],
+  "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement],
   "carpanlara-ayirma": [{
     title: "x² yerine u yazarak dört kökü bul",
     figureTitle: "x² yerine u yazarak dört kökü bul",

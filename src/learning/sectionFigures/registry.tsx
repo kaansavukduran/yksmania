@@ -25,6 +25,8 @@ import { archDiagonalTitle, concentricSlicesTitle, equalWireArcsTitle } from "..
 import { archDiagonalFigure, concentricSlicesFigure, equalWireArcsFigure } from "./circleMeasurementFigures";
 import { cornerCutTitle, reciprocalHeightsTitle } from "../geometryConstraints";
 import { cornerCutFigure, reciprocalHeightsFigure } from "./geometryConstraintFigures";
+import { factorialMultipleTitle, quotientPrimeTitle } from "../primeLedger";
+import { factorialMultipleFigure, quotientPrimeFigure } from "./primeLedgerFigures";
 import { phaseApplicationsTitle } from "../mebiPhaseApplications";
 import { mebiPhaseApplicationsFigure } from "./mebiPhaseApplicationsFigure";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -592,6 +594,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   { "temel-kavramlar": { [polygonRuleTitle]: polygonRuleFigure, [fourOperationBoardTitle]: fourOperationBoardFigure }, "sayi-basamaklari": { [carryValuesTitle]: carryValuesFigure } },
   { "tyt-geo-trigonometrik-oranlar-040": { [archDiagonalTitle]: archDiagonalFigure }, "tyt-geo-daire-040": { [concentricSlicesTitle]: concentricSlicesFigure, [equalWireArcsTitle]: equalWireArcsFigure } },
   { "tyt-geo-ucgen-esitsizligi-031": { [reciprocalHeightsTitle]: reciprocalHeightsFigure }, "tyt-geo-dik-prizmalar-032": { [cornerCutTitle]: cornerCutFigure } },
+  { "tyt-mat-uslu-sayilar-kaynak-039": { [quotientPrimeTitle]: quotientPrimeFigure }, "tyt-mat-faktoriyel-kaynak-033": { [factorialMultipleTitle]: factorialMultipleFigure }, "tyt-mat-ebob-ekok-kaynak-034": { [factorialMultipleTitle]: factorialMultipleFigure } },
   { "sayi-problemleri": {
     [beadRepeatTitle]: beadRepeatFigure,
     [corridorRoomSumsTitle]: corridorRoomSumsFigure,

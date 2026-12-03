@@ -1,8 +1,8 @@
 {
-  "version": "0.575.0",
+  "version": "0.576.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üçgenin yüksekliklerinden hangi kenarların kapanacağını bul. Küpten bir parça çıkarırken hacim, kalan dış yüzey ve çıkan parçanın yüzeyini ayrı hesapla.",
-    "en": "Use triangle heights to determine whether the sides close, and compare the remaining volume and exposed area when a cube corner is removed."
+    "tr": "Asal çarpanların üslerini ve ortak faktöriyeli görsellerden takip et. 2021 ve 2022 AYT Matematik’ten sekiz doğrulanmış soru ilgili derste açılır.",
+    "en": "Follow prime exponents and common factorials in the lessons. Eight verified 2021 and 2022 AYT mathematics questions open in the related study topic."
   }
 }

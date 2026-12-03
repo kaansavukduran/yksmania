@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.575.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.576.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | Ders | Konu | Anlatım figürü | Etkileşimli anlatım | Örnek adımında figür | Kağıt bölümünde figür | Kağıt çözümünde figür |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | TYT Türkçe | 33 | 33 | 33 | 1 | 16 | 1 |
-| TYT Matematik | 45 | 45 | 45 | 24 | 41 | 23 |
+| TYT Matematik | 45 | 45 | 45 | 26 | 42 | 25 |
 | TYT Geometri | 19 | 19 | 19 | 16 | 19 | 15 |
 | TYT Fizik | 24 | 24 | 24 | 14 | 24 | 14 |
 | TYT Kimya | 55 | 55 | 55 | 28 | 55 | 28 |
@@ -47,7 +47,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 8 | 10 | 8 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 13 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 5 | 5 | 5 |
-| **Toplam** | 510 | 510 | 510 | 133 | 276 | 131 |
+| **Toplam** | 510 | 510 | 510 | 135 | 277 | 133 |
 
 ## Soru ekranındaki görseller
 
@@ -90,12 +90,12 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | TYT Coğrafya | 45 | 10 | 1 | 1 | 0 | 3 | 17 |
 | TYT Felsefe | 90 | 21 | 0 | 0 | 0 | 0 | 0 |
 | TYT Din | 45 | 10 | 0 | 0 | 0 | 0 | 1 |
-| AYT Matematik | 273 | 149 | 13 | 18 | 1 | 0 | 34 |
+| AYT Matematik | 273 | 157 | 13 | 18 | 1 | 0 | 34 |
 | AYT Geometri | 87 | 51 | 32 | 0 | 0 | 0 | 22 |
 | AYT Fizik | 126 | 56 | 25 | 3 | 0 | 0 | 33 |
 | AYT Kimya | 117 | 54 | 3 | 2 | 1 | 0 | 15 |
 | AYT Biyoloji | 117 | 54 | 7 | 3 | 0 | 0 | 9 |
-| **Toplam** | 1844 | 776 | 219 | 41 | 19 | 4 | 226 |
+| **Toplam** | 1844 | 784 | 219 | 41 | 19 | 4 | 226 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
 
