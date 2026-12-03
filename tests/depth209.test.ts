@@ -6,6 +6,7 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { depthFigures209 } from "../src/learning/sectionFigures/depthFigures209";
+import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "../src/learning/mebiIonization";
 import {
   CLASS_OF209, EV_TO_KJ_MOL209, IE1_KJ_MOL209, PAULING_EN209, SYMBOLS209,
   chain209, classExamples209, classRows209, classSupplement209, classTotals209, compareRadius209,
@@ -43,30 +44,41 @@ describe("TYT Kimya periyodik sistem derinleştirmesi 0.209.0", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const additionalSections = id === "iyonlasma-enerjisi" ? [ionizationSeriesTitle] : [];
+      const additionalExamples = id === "iyonlasma-enerjisi" ? [ionizationSourceExample] : [];
+      const legacySection = shown.sections.length - 1 - additionalSections.length;
+      const legacyExample = shown.examples.length - 2 - additionalExamples.length;
+      const last = shown.sections[legacySection];
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
       expect(last.paragraphs).toEqual(added.paragraphs);
       expect(last.table?.layout).toBe("table");
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(legacyExample)).toEqual([...examples, ...additionalExamples]);
       const revised = studyGuideWithSourceRevisions(id)!;
-      expect(shown.examples.slice(0, -2)).toEqual(revised.examples);
-      expect(shown.sections.slice(0, -1)).toEqual(revised.sections);
+      expect(shown.examples.slice(0, legacyExample)).toEqual(revised.examples);
+      expect(shown.sections.slice(0, legacySection)).toEqual(revised.sections);
+      expect(shown.sections.slice(legacySection + 1).map(({ title }) => title)).toEqual(additionalSections);
+      if (additionalSections.length) expect(shown.sections.at(-1)?.table).toBe(ionizationSourceTable);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(theorySupplements[id]![0]).toBe(added);
+      expect(theorySupplements[id]!.map(({ title }) => title)).toEqual([added.title, ...additionalSections]);
       // Kopya Kâğıdı: aynı tablo, kısa özet ve figür başlığı.
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      const sheetSectionIndex = sheet.sections.length - 1 - additionalSections.length;
+      const sheetSection = sheet.sections[sheetSectionIndex];
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(added.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
+      expect(sheet.sections.slice(sheetSectionIndex + 1).map(({ title }) => title)).toEqual(additionalSections);
+      if (additionalSections.length) expect(sheet.sections.at(-1)?.table).toBe(ionizationSourceTable);
       expect(added.summary.length).toBeLessThan(330);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      const expectedExamples = [...examples, ...additionalExamples];
+      expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length, `${id} ${key}`).toBeGreaterThan(5);
         expect(example.steps.length).toBeGreaterThanOrEqual(3);

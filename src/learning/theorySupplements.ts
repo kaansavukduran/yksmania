@@ -228,6 +228,8 @@ import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healt
 import { labApparatusComparisons, labApparatusComparisonsTitle, labApparatusTable, labApparatusTitle } from "./labApparatus";
 import { isotopeAxesTitle, isotopeChargesTitle, isotopeChargeTable } from "./mebiIsotopeAxes";
 import { groupNamesTitle, periodicFamilyTable, periodicMapTitle, periodicOrderTitle, periodicPeriodTable } from "./mebiPeriodicTable";
+import { oxideTrendTable, oxideTrendTitle, periodicTrendsTable, periodicTrendsTitle } from "./mebiPeriodicTrends";
+import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "./mebiIonization";
 
 interface TheorySupplement {
   title: string;
@@ -1343,7 +1345,39 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Atom ağırlığı sırası I → Te, atom numarası sırası Te → I. Modern tabloda Te önce gelir. Bağıl atom ağırlığı ile bir izotopun kütle numarası farklı verilerdir.",
     appendSection: true,
+  }, {
+    title: periodicTrendsTitle,
+    figureTitle: periodicTrendsTitle,
+    paragraphs: [
+      "Önce yolu seç. Periyotta sağa giderken benzer elektron katmanları, grupta aşağı giderken yeni katmanlar karşılaştırılır. Atom yarıçapı ve iyonlaşma enerjisi bu iki yönde genel olarak ters değişir.",
+      "Oklar genel eğilimleri verir. Elektronegatiflik ile elektron ilgisi ayrı ölçülerdir. İlk elektron alımında Cl, F’den daha çok enerji açığa çıkarır. Be ile B’nin ve N ile O’nun birinci iyonlaşma enerjisi genel sağa artışın istisnalarıdır.",
+    ],
+    summary: "Aynı periyotta sağa: yarıçap ve metalik özellik genelde azalır, İE₁ ve elektronegatiflik artar. Aynı grupta aşağı: çoğunda yön tersine döner. Karşılaştırmada verilen ölçütü ve istisnaları kullan.",
+    table: periodicTrendsTable,
+    appendSection: true,
+  }, {
+    title: oxideTrendTitle,
+    figureTitle: oxideTrendTitle,
+    paragraphs: [
+      "Üçüncü periyottan Na₂O ve MgO bazik, Al₂O₃ amfoter, SiO₂ ve P₄O₁₀ asidik örneklerdir. Amfoter, uygun koşullarda hem asitle hem bazla tepkime verebilme anlamına gelir.",
+      "Oksidin suyla tepkime vermesi ile asit–baz sınıfını ayır. SiO₂ suyla doğrudan asit oluşturmaz. Bazla uygun koşuldaki tepkimesi asidik davranışını gösterir. Formül ve yükseltgenme basamağı değişirse karşılaştırma yeniden yapılır.",
+    ],
+    summary: "Örnek sıra Na₂O ve MgO (bazik), Al₂O₃ (amfoter), SiO₂ ve P₄O₁₀ (asidik). Bileşikler arasında formülü ve koşulları karşılaştır.",
+    table: oxideTrendTable,
+    appendSection: true,
   }, ...depth210Supplements["periyodik-sistem"]],
+  "iyonlasma-enerjisi": [...depth209Supplements["iyonlasma-enerjisi"], {
+    title: ionizationSeriesTitle,
+    figureTitle: ionizationSeriesTitle,
+    paragraphs: [
+      "Birinci iyonlaşma enerjisi, gaz hâlindeki nötr atomdan elektron koparmak için gereken enerjidir. Ardışık adımlarda elektron giderek daha pozitif türden koparılır.",
+      "Bir ana grup atomunda değerlik elektronları bitince iç katmana geçilir. Bu örneklerde iç katmana geçiş, komşu enerjilerin en büyük oranını verir. Tek bir sabit oran sınırını tüm elementlere uygulama. Tabloda bulunmayan bir enerji sıfır sayılmaz.",
+    ],
+    summary: "X için İE₂/İE₁ ≈ 14,02, Y için İE₃/İE₂ ≈ 8,49, Z için İE₄/İE₃ ≈ 6,83. Sıçramadan önce sırasıyla 1, 2 ve 3 elektron kopmuştur.",
+    table: ionizationSourceTable,
+    examples: [ionizationSourceExample],
+    appendSection: true,
+  }],
   "lipitler": [{
     title: "Fosfolipitte iki farklı uç",
     figureTitle: "Fosfolipitte iki farklı uç",

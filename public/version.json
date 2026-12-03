@@ -1,8 +1,8 @@
 {
-  "version": "0.567.0",
+  "version": "0.568.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Periyodik tabloda 118 elementi incele, aileleri seç ve atom numarası ile atom ağırlığının tellür ve iyot sırasını nasıl değiştirdiğini karşılaştır.",
-    "en": "Explore all 118 elements and their families. Compare how atomic number and atomic weight change the order of tellurium and iodine."
+    "tr": "Sekiz periyodik eğilimi yönleriyle karşılaştır. Üç ardışık iyonlaşma dizisindeki sıçramayı bul, beş oksidin asit ve baz davranışını incele.",
+    "en": "Compare eight periodic trends, find the jump in three successive ionization series, and distinguish acid–base behavior in five oxides."
   }
 }

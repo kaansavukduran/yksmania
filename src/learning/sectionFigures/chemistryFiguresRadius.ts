@@ -40,22 +40,28 @@ const decide: FigureDef = {
 };
 
 // 2 · Aynı grup: Be, Mg, Ca.
-const GROUP = [{ z: 4 }, { z: 12 }, { z: 20 }];
+const radiusGroups = [
+  { label: "2A · Be, Mg, Ca", atoms: [4, 12, 20], order: "Be < Mg < Ca" },
+  { label: "1A · Li, Na, K", atoms: [3, 11, 19], order: "Li < Na < K" },
+];
 const group: FigureDef = {
   caption:
-    "2A grubunda periyodu değiştir: Be (2. periyot), Mg (3.), Ca (4.). Her yeni periyotta elektronlar yeni bir dış katmana yerleşir ve iç katmanlar dış elektronu perdeler; atom çapı büyür. Çemberler şematiktir.",
-  alt: "Seçilen 2A elementinin şematik katman diyagramı; yanında üç elementin büyüyen bulut çemberleri.",
+    "1A veya 2A grubunda periyodu değiştir. Her yeni periyotta elektronlar yeni bir dış katmana yerleşir ve iç katmanlar dış elektronu perdeler. Aynı grupta atom çapı genellikle büyür. Çemberler şematiktir.",
+  alt: "Seçilen 1A veya 2A elementinin katman diyagramı. Yanındaki üç büyüyen bulut çemberi aynı grupta 2, 3 ve 4. periyotlara aittir.",
+  picks: radiusGroups.map(({ label, order }) => ({ label, title: label, detail: [`Atom yarıçapı sırası: ${order}.`] })),
   param: { label: "Periyot", min: 2, max: 4, step: 1, init: 3, unit: "", plain: true },
-  draw: (p) => {
-    const g = GROUP[p - 2], sh = shellsOf(g.z);
-    const els: El[] = [...bohr(0, 0, g.z, sh, sh.length - 1)];
-    GROUP.forEach((gg, i) => {
+  draw: (p, _step, pick = -1) => {
+    const { atoms, order } = radiusGroups[pick < 0 ? 0 : pick];
+    const z = atoms[p - 2], sh = shellsOf(z);
+    const els: El[] = [...bohr(0, 0, z, sh, sh.length - 1)];
+    atoms.forEach((atom, i) => {
       const r = 0.35 + i * 0.3, x = 3.4 + i * 1.9, on = i === p - 2;
-      els.push(cloud(x, 0, r, on ? "a" : "muted"), txt(v(x, -1.5), SYM[gg.z], "c", { small: true, bold: on, tone: on ? "a" : "ink" }));
+      els.push(cloud(x, 0, r, on ? "a" : "muted"), txt(v(x, -1.5), SYM[atom], "c", { small: true, bold: on, tone: on ? "a" : "ink" }));
     });
     els.push(txt(v(5.3, 1.6), "şematik, ölçekli değil", "c", { small: true, tone: "muted" }));
-    els.push(txt(v(-2.4, 2.4), " ", "c"), txt(v(8.0, -2.4), " ", "c"));
-    return { els, readout: [`${SYM[g.z]}: ${sh.join(",")} → ${sh.length} katman.`, "Aynı grupta: Be < Mg < Ca. Kural yalnız aynı grup için güvenlidir."] };
+    els.push(txt(v(3.7, -2.2), "2A", "c", { bold: pick === 0, pick: 0 }), txt(v(6.9, -2.2), "1A", "c", { bold: pick === 1, pick: 1 }));
+    els.push(txt(v(-2.4, 2.4), " ", "c"), txt(v(8.0, -2.65), " ", "c"));
+    return { els, readout: [`${SYM[z]}: ${sh.join(",")} → ${sh.length} katman.`, `Aynı grupta: ${order}. Örnekler nötr atomlardır.`] };
   },
 };
 

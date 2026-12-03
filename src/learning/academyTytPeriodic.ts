@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { periodicMapTitle } from "./mebiPeriodicTable";
+import { ionizationSeriesTitle } from "./mebiIonization";
 import { poly, seg, txt, v, type FigureDef } from "./sectionFigures/figureKit";
 
 const energies = [600, 1200, 4800, 6500];
@@ -135,6 +136,7 @@ export const academyTytPeriodic = [
     ],
     method: "Ardışık iyonlaşma enerjileri gaz hâlindeki tanecikten elektronları sırayla koparmanın maliyetidir. Ana grup atomunda dış katman elektronları bitince iç katmandan koparmak belirgin biçimde daha çok enerji ister. Sıçramadan önceki elektron sayısı dış elektron sayısını gösterir.",
     activity: { figureTitle: "Büyük sıçramanın öncesini say", instructions: "En belirgin enerji artışını bul. Artışın başladığı adımı sayıya doğrudan eşitleme." },
+    relatedActivity: { figureTitle: ionizationSeriesTitle, instructions: "Üç karttaki en büyük oranı bul. İç katmana geçmeden önce kaç elektron çıktığını söyle." },
     example: { question: "Bir ana grup atomunda İE₁ küçük, İE₂ çok daha büyük. Dış elektron sayısı?", steps: ["İkinci koparma iç katmana geçtiğini düşündürür.", "Sıçramadan önce bir elektron çıkarıldı. Dış elektron sayısı 1."] },
     challenge: {
       title: "Dört Enerji Ölçümü",

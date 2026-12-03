@@ -1,6 +1,8 @@
 import { bondEnergyTitle } from "../mebiBondEnergy";
 import { periodicOrderTitle } from "../mebiPeriodicTable";
 import { periodicOrderFigure } from "./mebiPeriodicTableFigure";
+import { oxideTrendTitle, periodicTrendsTitle } from "../mebiPeriodicTrends";
+import { oxideTrendsFigure, periodicTrendsFigure } from "./mebiPeriodicTrendsFigure";
 import { mebiBondEnergyFigure } from "./mebiBondEnergyFigure";
 import { ball, circle, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { pad, rect } from "./biologyFigures059Kit";
@@ -443,6 +445,8 @@ const london: FigureDef = {
 export const chemistryFigures061TytAtoms: Record<string, Record<string, FigureDef>> = {
   "periyodik-sistem": {
     [periodicOrderTitle]: periodicOrderFigure,
+    [periodicTrendsTitle]: periodicTrendsFigure,
+    [oxideTrendTitle]: oxideTrendsFigure,
     "Tablo bir isim listesi değil, düzenli değişim haritasıdır": tableShape,
     "İlk 20 atomda periyot ve ana grup nasıl bulunur?": first20,
     "Atom yarıçapı: yeni katman ve çekim birlikte": isoelectronic,

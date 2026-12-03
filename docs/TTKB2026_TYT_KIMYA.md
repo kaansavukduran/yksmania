@@ -450,3 +450,11 @@ Yük tablosu iki klor izotopunu ve klor-37’nin nötr hâlini karşılaştırı
 0.567.0 adayı MEBİ fiziksel 30–33, basılı 28–31. sayfalardaki periyodik tablo, aile adları ve element yerleşimini işler. 118 atom numarası ve sembol NIH PubChem verisiyle karşılaştırıldı. 6. ve 7. periyodun ayrı yerleştirilen bölümleri ve kitaptaki Lu/Lr düzeni korundu. Sekiz aile ayrı seçilir. H birinci sütunda alkali metal örneği olmadan, Og ise 18. sütunda yer alır. Og’nin sütun konumu fiziksel hâlini kanıtlamaz. [NIH PubChem, periyodik tablo verisi](https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV) · [IUPAC periyodik tablo](https://iupac.org/what-we-do/periodic-table-of-elements/)
 
 Tellür ve iyot iki ayrı ölçüte göre sıralanır. Bağıl atom ağırlığında iyot önce gelir. Modern tabloda Z değerleri 52 ve 53 olduğu için tellür önce gelir. Ders, Kopya Kağıdı ve Periyodik Tablonun Adres Kartı hikâyesinde 118 hücre ve aile seçimi, dar ekran klavye kaydırması ve çevrimdışı açılış sınandı. Tarihsel sıralama çizimi iki okuyucuda doğrulandı. [Royal Society of Chemistry, tablonun gelişimi](https://periodic-table.rsc.org/history/about) · [NIST, Moseley](https://www.nist.gov/news-events/news/2024/02/henry-moseley-and-periodic-table-elements)
+
+## Periyodik eğilimlerin yönü ve sınırı
+
+0.568.0 adayı MEBİ fiziksel 34–36, basılı 32–34. sayfalardaki sekiz yön şemasını seçilebilir çizime bağlar. Atom yarıçapı için Li–Na–K grubunda katman sayısı değişir. Mevcut Be–Mg–Ca karşılaştırması aynı çizimde açılır. Kaynaktaki üç ardışık iyonlaşma dizisi ortak kJ/mol ölçeğinde gösterilir. X, Y ve Z için belirgin sıçrama sırasıyla birinci, ikinci ve üçüncü elektrondan sonra görülür. Ölçülmemiş basamaklar boş kalır.
+
+Üçüncü periyot örnekleri bazik Na₂O ve MgO, amfoter Al₂O₃, asidik SiO₂ ve P₄O₁₀ olarak karşılaştırılır. Oksitlerin suyla tepkime verme durumu ile asit–baz karakteri ayrı okunur. Eğilim, formül ve yükseltgenme basamağı dikkate alınarak kullanılır. [Royal Society of Chemistry, üçüncü periyot oksitleri](https://edu.rsc.org/download?ac=531990)
+
+Yönler, formüller, iyonlaşma çubukları ve katman seçimi 320 pikselde klavye ve çevrimdışı akışla sınandı. Yeni iyonlaşma örneği, ayrı Kopya Kağıdı ve Aion’un İyonlaşmanın Büyük Basamağı hikâyesiyle birlikte açılır.

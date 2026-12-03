@@ -1,4 +1,6 @@
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { ionizationSeriesTitle } from "../mebiIonization";
+import { ionizationSeriesFigure } from "./mebiIonizationFigure";
 
 /*
  * TYT Kimya · İyonlaşma enerjisi. Değerler kJ/mol; Al ardışık değerleri MEB
@@ -112,6 +114,7 @@ const trend: FigureDef = {
 
 export const chemistryFiguresIonization: Record<string, Record<string, FigureDef>> = {
   "iyonlasma-enerjisi": {
+    [ionizationSeriesTitle]: ionizationSeriesFigure,
     "Büyük sıçramanın öncesini say": jumps,
     "Dolu s ve yarı dolu p istisnaları": period2,
     "Veriyle tahmini karşılaştır": five,
