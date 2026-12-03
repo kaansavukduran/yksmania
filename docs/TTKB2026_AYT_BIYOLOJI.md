@@ -140,6 +140,12 @@ MEBİ Bölüm 2 fiziksel 73 (basılı 193) metin ve görüntü olarak incelendi.
 
 Yerel derleme, sekiz odaklı birim kontrolü ve 320 pikselde üç öğrenci yüzeyini açan çevrimdışı Chromium akışı geçti. Tablo sütunları, iki SVG, klavye, Aion hikâyesinde inceleme aşamasının yeniden açılması ve çalışma kaydına etkisi sınandı. [Tarayıcı kabulü](../tests/e2e/chemiosmosis-comparison651.spec.ts)
 
+### Fermantasyon, karbon çıkışı ve laktatın sonraki yolları
+
+MEBİ Bölüm 2 fiziksel 74–76 (basılı 194–196) metin ve görüntü olarak incelendi. Etanol ve laktat yolları, NAD⁺ döngüsü ve ATP’nin glikolizde oluşması ayrı çizimlerde açılır. Kaynak karşılaştırması gövdede seçilebilir HTML tablosu olarak yer alır. Asetaldehit ve piruvatın elektron alıcısı rolleri, CO₂ çıkışı ve organik ürünler ayrı satırlardadır. pH değişimi için ürün ve tampon koşulu açıklandı. [Fermantasyon](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-fermantasyon) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-340)
+
+Kas–kan–karaciğer çizimi, laktatın uygun dokularda oksitlenmesiyle karaciğerde glikoz sentezine karbon sağlamasını ayırır. Çözümlü örnek iki laktatın altı karbonunu izler ve glikoz sentezinin enerji gerektirdiğini gösterir. Yerel derleme, 10 odaklı birim kontrolü ve iki Chromium akışı geçti. 320 pikselde ders, ayrı Kopya Kağıdı ve Aion hikâyesinde çevrimdışı erişim, klavye, SVG etiketleri ve öğrenme kaydının korunması sınandı. [Glikoz sentezi](https://www.ncbi.nlm.nih.gov/books/NBK541119/) · [Tarayıcı kabulü](../tests/e2e/fermentation-fates652.spec.ts)
+
 ### Fotosentez sorularında kök, ipucu ve çözüm
 
 0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.

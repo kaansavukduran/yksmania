@@ -1,6 +1,8 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, mk, table, tableFig } from "./biologyFigures060Kit";
 import { fermentationProductsTitle } from "../energyCurriculumTeaching";
+import { lactateFatesTitle } from "../fermentationFatesEvidence";
+import { lactateFatesFigure } from "./lactateFatesEvidenceFigure";
 
 /*
  * AYT Biyoloji · Genetik çeşitlilik, biyoteknoloji, kalıtım molekülünün
@@ -452,20 +454,6 @@ const lactatePath = mk({
   draw: () => ({ els: pathway(false), readout: ["Karbon laktatta kalır: 2 × 3 = 2 × 3.", "Laktat son durak olmak zorunda değildir; başka yollar onu değerlendirebilir."] }),
 });
 
-const compare = tableFig({
-  caption:
-    "İki yolu aynı ölçütle karşılaştır (bölümdeki tablo, 1 mol serbest glikoz için): net ATP ve yenilenen NAD⁺ iki yolda eşittir; CO₂ ve son organik ürünün karbon sayısı farklıdır. 'CO₂ yok' yalnız homolaktik yol içindir.",
-  alt: "Dört satırlı tablo: ölçüt, etanol yolu ve homolaktik yol. Net ATP 2 ve 2 mol; organik ürün 2 mol etanol her biri 2 C ve 2 mol laktat her biri 3 C; CO₂ 2 ve 0 mol; yenilenen NAD⁺ 2 ve 2 mol.",
-  headers: ["Ölçüt\n(1 mol glikoz)", "Etanol yolu", "Homolaktik yol"],
-  rows: [
-    ["Net ATP", "2 mol", "2 mol"],
-    ["Organik ürün", "2 mol etanol,\nher biri 2 C", "2 mol laktat,\nher biri 3 C"],
-    ["CO₂", "2 mol", "0 mol"],
-    ["Yenilenen NAD⁺", "2 mol", "2 mol"],
-  ],
-  readout: ["Her satıra tek ölçüt yazmak ürün çeşidi ile enerji kazancını karıştırmayı önler.", "Farklı mikroplar başka fermantasyon ürünleri oluşturabilir."],
-});
-
 const foodProducts = [
   { label: "Ekmek hamuru", first: "Mayada fermantasyon", product: "Etanol ve karbondioksit", effect: "Karbondioksit kabarcıkları hamuru kabartır." },
   { label: "Yoğurt", first: "Laktik asit fermantasyonu", product: "Laktik asit", effect: "Laktik asit oluşur, ortamın asitliği artar." },
@@ -527,12 +515,12 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     "Chargaff bileşimi ölçer, diziyi doğrudan çözmez": chargaff,
   },
   "ayt-fermantasyon": {
+    [lactateFatesTitle]: lactateFatesFigure,
     [fermentationProductsTitle]: foodFermentation,
     "Glikoliz: iki üç karbonlu ürün": glycolysis,
     "NAD⁺ neden yeniden kazanılır?": nad,
     "Etanol yolunda karbonun ayrılması": ethanolPath,
     "Laktat yolunda karbon içeride kalır": lactatePath,
-    "İki yolu aynı ölçütle karşılaştır": compare,
     "Bütçeyi kur, ardından kontrol et": budget,
   },
 };

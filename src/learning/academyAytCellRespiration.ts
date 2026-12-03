@@ -2,6 +2,7 @@ import type { AcademyEpisode } from "./academyEpisodes";
 import { respirationTransferTitle } from "./respirationTransferEvidence";
 import { anaerobicEnergyTitle } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonTitle } from "./chemiosmosisComparisonEvidence";
+import { lactateFatesTitle } from "./fermentationFatesEvidence";
 
 export const academyAytCellRespiration = [
   {
@@ -130,6 +131,10 @@ export const academyAytCellRespiration = [
     activity: {
       figureTitle: "NAD⁺ neden yeniden kazanılır?",
       instructions: "Glikolizde kullanılan taşıyıcıyı ve geri dönen biçimi gözle. İki ok birbirinin devamıdır."
+    },
+    relatedActivity: {
+      figureTitle: lactateFatesTitle,
+      instructions: "Kasın laktat fişi kana çıktı. Oksijenli solunum ve karaciğerde glikoz yollarını ayrı takip et."
     },
     example: {
       question: "Fermantasyon glikolizin sürmesi için hangi taşıyıcı biçiminin yeniden oluşmasına yardımcı olur?",
