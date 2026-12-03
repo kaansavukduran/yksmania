@@ -9,6 +9,7 @@ import { hillContactSupplement } from "./hillContactEvidence";
 import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
 import { respirationTransferSupplement } from "./respirationTransferEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
+import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -317,6 +318,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
   "solunum-oksijenli-bilanco": [respirationTransferSupplement, ...respirationPathSupplements],
+  "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

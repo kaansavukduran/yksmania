@@ -1,5 +1,6 @@
 import type { AcademyEpisode } from "./academyEpisodes";
 import { respirationTransferTitle } from "./respirationTransferEvidence";
+import { anaerobicEnergyTitle } from "./anaerobicEnergyEvidence";
 
 export const academyAytCellRespiration = [
   {
@@ -75,6 +76,10 @@ export const academyAytCellRespiration = [
     activity: {
       figureTitle: "Verici, zincir ve son alıcıyı sırala",
       instructions: "Modelde ilk verici ile son alıcıyı ayır. Zincirin bulunup bulunmadığını gözle."
+    },
+    relatedActivity: {
+      figureTitle: anaerobicEnergyTitle,
+      instructions: "Baron bütün ATP’lere aynı damgayı vurmuş. Fosfatı veren ara ürünü ve ATP sentazı çalıştıran protonları iki ayrı adımda izle."
     },
     example: {
       question: "Bir modelde elektron taşıma zinciri var ama son alıcı oksijen değil. Modelin genel adı ne olabilir?",

@@ -1,6 +1,8 @@
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, L, T, chain, mk, tableFig } from "./biologyFigures060Kit";
 import { bars, tr } from "./biologyFigures061Kit";
+import { anaerobicEnergyTitle } from "../anaerobicEnergyEvidence";
+import { anaerobicEnergyFigure } from "./anaerobicEnergyEvidenceFigure";
 
 /*
  * AYT Biyoloji · Kemosentez ve oksijensiz solunum (Forge061). Akış şemaları
@@ -224,6 +226,7 @@ export const biologyFigures061Chemo: Record<string, Record<string, FigureDef>> =
     "Modelde atom miktarı korunur": nitrify,
   },
   "solunum-oksijensiz-alicilar": {
+    [anaerobicEnergyTitle]: anaerobicEnergyFigure,
     "Verici, zincir ve son alıcıyı sırala": sequence,
     "Sülfat indirgenince kükürt biçimi değişir": ladder,
     "Elektron hesabı için dört açık referans": coeffs,

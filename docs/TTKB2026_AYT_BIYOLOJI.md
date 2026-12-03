@@ -128,6 +128,12 @@ Fiziksel 70 (basılı 190) iki çizimle işlendi. İlkinde glikoz, gliserol, ya�
 
 Ders ve ayrı Kopya Kağıdı iki çizimi ve iki örneği paylaşır. Yerel derleme, 20 odaklı birim kontrolü ve iki Chromium akışı geçti. 320 pikselde her iki çizimin adımları, SVG etiketleri, klavyeyle geri dönüş, çevrimdışı yeniden açılış ve öğrenme kaydının korunması doğrulandı. [Tarayıcı kabulü](../tests/e2e/respiration-path649.spec.ts)
 
+### Oksijensiz solunumda iki ATP üretim yolu
+
+Fiziksel 71 (basılı 191) metin ve görüntü olarak incelendi. Kaynaktaki doğrudan fosfat aktarımı ve elektron taşıma zincirine bağlı ATP üretimi üç adımda gösterildi. Modelde nitrat elektron alır ve zincir proton farkının kurulmasına yardım eder. Protonların ATP sentazdan dönüşü ATP sentezini sağlar. Kaynak figüründeki glikoliz ve Krebs sıralaması bütün oksijensiz solunum yollarına genellenmedi. İlk adımın doğrudan fosfat aktarımı, örnek organizmanın solunum zincirindeki elektron akışından ayrı gösterilir. [Oksijensiz metabolizma](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen)
+
+Klasik ders, ayrı Kopya Kağıdı ve Aion hikâyesi aynı üç adımı açar. Yerel derleme, 22 odaklı birim kontrolü ve bu paketteki üç solunum akışının Chromium kabulü geçti. 320 pikselde büyük yazı, klavye, çevrimdışı yeniden açılış ve öğrenme kaydının korunması sınandı. [Oksijensiz Solunum](https://kaansavukduran.github.io/yksmania/#/lesson?id=solunum-oksijensiz-alicilar) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-339) · [Tarayıcı kabulü](../tests/e2e/anaerobic-energy650.spec.ts)
+
 ### Fotosentez sorularında kök, ipucu ve çözüm
 
 0.583.0 adayı, iki mevcut özgün alıştırmayı kendi görselleriyle açar. İlk soru tilakoit ve stroma arasındaki taşıyıcıları, ikinci soru amino asit için karbon iskeletine eklenen azot kaynağını sorgular. Kök ve ipucu verilenleri ve düşünme yolunu gösterir. ATP, NADPH ve kullanılabilir azotun görevleri ilgili çözüm adımlarında açılır. Soruların kimlikleri, seçenekleri ve doğru cevapları aynı kaldı.
