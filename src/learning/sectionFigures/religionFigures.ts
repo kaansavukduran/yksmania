@@ -1,3 +1,4 @@
+import { interpretationBranchesFigure, interpretationBranchesTitle } from "../islamicInterpretationBranches";
 import { poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -24,7 +25,7 @@ const LAW: Leaf[] = [
 const madhhabMap: FigureDef = {
   caption:
     "İleri ile iki ayrı sınıflamayı aç. İtikadi-siyasi yorumlar inanç ve liderlik (imamet) konularını, amelî-fıkhi ekoller ibadet ve günlük hukuku yorumlar. Önce sorunun konusunu etiketle: inanç mı, uygulama mı? Kurucular adımların altındaki okumada; kişi adı verilmişse bu eşleşmeyi kullan, Hanefi ile Hanbeli ses benzerliğine güvenme.",
-  alt: "Ağaç şeması: tepede Mezhepler, altında iki dal (İtikadi-siyasi ve Amelî-fıkhi); itikadi dalda Eşarilik, Matüridilik ve Şia, fıkhi dalda Hanefilik, Malikilik, Şafiilik, Hanbelilik ve Caferilik kurucularıyla.",
+  alt: "Ağaç şeması: tepede Mezhepler, altında iki dal (İtikadi-siyasi ve Amelî-fıkhi); itikadi dalda Eşarilik, Matüridilik ve Şia, fıkhi dalda Hanefilik, Malikilik, Şafiilik, Hanbelilik ve Caferilik. Kurucu adları seçili adımın metninde.",
   steps: ["İki eksen", "İnanç ekolleri", "Fıkıh ekolleri", "Aynı kişide iki etiket"],
   draw: (_v, step) => {
     const els: El[] = [];
@@ -63,5 +64,8 @@ const madhhabMap: FigureDef = {
 };
 
 export const religionFigures: Record<string, Record<string, FigureDef>> = {
-  "islam-dusuncesinde-mezhepler": { "Birden çok etiket çelişki olmak zorunda değil": madhhabMap },
+  "islam-dusuncesinde-mezhepler": {
+    "Birden çok etiket çelişki olmak zorunda değil": madhhabMap,
+    [interpretationBranchesTitle]: interpretationBranchesFigure,
+  },
 };

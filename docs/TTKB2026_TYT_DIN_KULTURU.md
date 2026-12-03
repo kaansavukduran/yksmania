@@ -46,3 +46,7 @@
 ## 0.334 düzeltmesi
 
 2023 TYT Sosyal 13, resmî 11–15 Felsefe aralığına göre Ahlak Felsefesi’ne bağlandı. B anahtarı ve özgün numara korundu. Soru bağlantısı 19. fiziksel sayfayı açar. [ÖSYM kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=19)
+
+## Şia çatısı ve Caferilik bağı
+
+0.615.0 adayında fiziksel 62. sayfadaki 10.5.4 ve 10.5.5 için “İmamiye ve Zeydiye” ders bölümüne seçilebilir bir ilişki şeması eklendi. İmamiye ve Zeydiye, Şia başlığının altında ayrı seçilir. Kesik bağlantı İmamiye ile Caferilik arasındaki ilişkiyi ve fıkhi ekseni gösterir. Aynı şema Kopya Kağıdı’ndaki “Üst kategori alt ayrımı silmez” örneğinin ilgili adımında ve mevcut İki Eksenli Yorum Çekmecesi hikâyesinde açılır. Üç giriş 320 px, büyük yazı ve çevrimdışı kullanımda sınandı. [TTKB fiziksel 62](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=62) · [Öğrenci akışı](../tests/e2e/interpretation-branches615.spec.ts)

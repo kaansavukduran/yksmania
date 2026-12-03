@@ -1,3 +1,4 @@
+import { interpretationBranchesExample, interpretationBranchesTitle } from "./islamicInterpretationBranches";
 import { floodMapExample, floodMapTable, floodMapTitle } from "./floodMapLayers";
 import { integralZeroCountExample, integralZeroCountTitle } from "./integralZeroCount";
 import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
@@ -296,6 +297,12 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "islam-dusuncesinde-mezhepler": [{
+    title: "İmamiye ve Zeydiye",
+    figureTitle: interpretationBranchesTitle,
+    paragraphs: [],
+    workedStep: { title: interpretationBranchesExample, index: 1 },
+  }],
   "kimyasal-turler-lewis": [lewisDiatomicSupplement, ...lewisOctetSupplements, ...lewisSourceMethodSupplements, lewisSourceReview],
   "tyt-mat-uslu-sayilar-kaynak-039": [...powersSourceSupplements, {
     title: quotientPrimeTitle,

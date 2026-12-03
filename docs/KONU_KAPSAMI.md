@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.614.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.615.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -41,13 +41,13 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | TYT Tarih | 24 | 24 | 24 | 1 | 17 | 1 |
 | TYT Coğrafya | 40 | 40 | 40 | 8 | 14 | 8 |
 | TYT Felsefe | 17 | 17 | 17 | 2 | 15 | 2 |
-| TYT Din | 20 | 20 | 20 | 0 | 1 | 0 |
+| TYT Din | 20 | 20 | 20 | 1 | 2 | 1 |
 | AYT Matematik | 17 | 17 | 17 | 9 | 10 | 9 |
 | AYT Geometri | 4 | 4 | 4 | 4 | 4 | 4 |
 | AYT Fizik | 46 | 46 | 46 | 8 | 10 | 8 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 13 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 9 | 10 | 9 |
-| **Toplam** | 510 | 510 | 510 | 146 | 286 | 145 |
+| **Toplam** | 510 | 510 | 510 | 147 | 287 | 146 |
 
 ## Soru ekranındaki görseller
 
