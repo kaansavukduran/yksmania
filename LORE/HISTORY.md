@@ -3,6 +3,10 @@
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
 
+## 3 Aralık 2026 · 0.640–0.642 adayları
+
+- MEBİ AYT Fizik’in fiziksel 112–114. sayfaları metin ve görüntüyle karşılaştırıldı. Bağlı ve ayrılmış levha, yatay alanda ip gerilmesi, sıfır alan ve iki levhayla ilk temas ayrı çizimlerde açılıyor. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md)
+
 ## 3 Aralık 2026 · 0.638–0.639 adayları
 
 - Tork sorusunun yeni kök ve yardım figürleri 320 pikselde gerçek yardım ve çevrimdışı kayıtla denendi. 2026 AYT Fen 5’in fiziksel 40. sayfası ve C anahtarı doğrulandı. Yağ damlası çizimi ders ve Kopya Kağıdı’nda açılır. [Fizik denetimi](../docs/TTKB2026_AYT_FIZIK.md)

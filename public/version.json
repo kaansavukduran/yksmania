@@ -1,8 +1,8 @@
 {
-  "version": "0.639.0",
+  "version": "0.642.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki destekli çubuk sorusu artık kuvvetleri, moment kollarını ve üç çözüm adımını görselleştirir. AYT Fizikte levhalar arasındaki damlanın hızını, kuvvetini ve ivmesini karşılaştır.",
-    "en": "The two-support beam question now shows force, moment arm, and solution diagrams. Compare velocity, force, and acceleration for an oil drop between charged plates."
+    "tr": "Paralel levhalarda üretecin etkisini, elektrik alanı sıfırken ağırlığı ve taneciğin levhaya ilk temasını keşfet. İpe bağlı boncuk örneği, etkileşimli çizimler ve çözümler ders anlatımında ve Kopya Kağıdı’nda birlikte açılır.",
+    "en": "Explore plate separation, weight at zero electric field, the first boundary reached by a particle, and string tension. The lesson and study sheet use the same diagrams."
   }
 }
