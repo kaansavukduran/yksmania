@@ -1,8 +1,8 @@
 {
-  "version": "0.497.0",
+  "version": "0.498.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su manometresinde iki kolu karşılaştır ve gaz basıncını doğru yönde hesapla. Aynı sıcaklıkta rijit kap ile serbest pistonu ayrı çizimlerde incele.",
-    "en": "Compare the two limbs of a water manometer and see how the same temperature changes pressure or volume under different constraints."
+    "tr": "Daralan boruda sürati ve basıncı sırayla hesapla. Az ipuçlu örnekte adımları kendin tamamla ve üç boru kesitinde aynı debiyi çizimden doğrula.",
+    "en": "Work out speed and pressure in stages, then compare three pipe sections carrying the same flow."
   }
 }

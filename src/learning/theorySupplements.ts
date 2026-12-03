@@ -1,3 +1,4 @@
+import { sourcePressureFlowSupplements } from "./sourcePressureFlow";
 import { sourcePressureGasSupplements } from "./sourcePressureGas";
 import { pressureSurfaceWorkSupplements } from "./sourcePressureSurfaceWork";
 import { pressureExperimentSupplements } from "./sourceSolidPressureExperiments";
@@ -633,7 +634,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],
     summary: "Seri devrede akım ortaktır. R₁ + R₂ artarsa akım azalır. İki gerilim düşümünün toplamı, ideal kaynağın gerilimidir.",
   }],
-  basinc: [...solidPressureContactSupplements, prismRearrangementSupplement, depthPressureSupplement, ...sourceOilWaterSupplements, ...pressureExperimentSupplements, ...pressureSurfaceWorkSupplements, ...sourcePressureGasSupplements],
+  basinc: [...solidPressureContactSupplements, prismRearrangementSupplement, depthPressureSupplement, ...sourceOilWaterSupplements, ...pressureExperimentSupplements, ...pressureSurfaceWorkSupplements, ...sourcePressureGasSupplements, ...sourcePressureFlowSupplements],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
     figureTitle: "Arşimet: yer değiştiren sıvının ağırlığı",
