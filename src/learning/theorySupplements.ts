@@ -16,6 +16,10 @@ import { meristemMicroscopeSupplements } from "./meristemMicroscopeEvidence";
 import { meristemGrowthSupplements } from "./meristemGrowthEvidence";
 import { annualRingSupplements, woodGrowthSupplements } from "./woodGrowthEvidence";
 import { mesophyllSupplement } from "./leafMesophyllEvidence";
+import { groundTissueSupplements } from "./groundTissueEvidence";
+import { supportCellSupplements } from "./supportCellEvidence";
+import { xylemFormationSupplements } from "./xylemFormationEvidence";
+import { phloemSupplements } from "./phloemEvidence";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
@@ -332,7 +336,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...woodGrowthSupplements,
     ...annualRingSupplements,
   ],
-  "ayt-temel-doku": [mesophyllSupplement],
+  "ayt-temel-doku": [mesophyllSupplement, ...groundTissueSupplements, ...supportCellSupplements],
+  "ayt-iletim-doku": [...xylemFormationSupplements, ...phloemSupplements],
   [plateDropLessonId]: [
     plateDropSupplement,
     plateTensionSupplement,

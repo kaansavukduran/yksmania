@@ -275,3 +275,31 @@ Ders ve Kopya Kağıdı mevcut çizimde bir ile beş büyüme dönemini seçtiri
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 81. sayfası, basılı 201, palizat ve sünger parankimasını aynı yaprak kesitinde üst ve alt epidermis arasında gösterir. 0.659.0 çalışmasında özgün çizim önce iki epidermis arasındaki mezofili, sonra iki parankima tipindeki örnek kloroplastları, son olarak alt epidermisteki stomadan hücreler arasına uzanan hava yolunu gösterir. Kloroplast noktaları ölçüm veya hücre başına sayım verisi taşımaz.
 
 Ders, Kopya Kağıdı ve Aion’un Yaprak Desteğinin Esnek Direği bölümünde aynı çizim açılır. 320 pikselde %200 arayüz, %150 yazı ve hareket azaltma açıkken üç aşama klavyeden, çevrimdışı olarak denendi. Yerleşim kontrolü ve ekran görüntüsü incelemesi geçti. Öğrenme kaydı figür açılışından etkilenmedi. Yedi birim kontrolü ve iki tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/mesophyll659.spec.ts)
+
+## Depo parankiması ve kollenkimada iki çeper biçimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 82. sayfası, basılı 202, patatesin depo parankimasını ve iki kollenkima biçimini mikroskop görüntüleriyle gösterir. Ders ve Kopya Kağıdı dört depo örneğini karşılaştırır. Yerel fotoğraflarda patatesteki nişasta taneleri ve nane gövdesindeki köşe kollenkiması büyütülebilir. Üç adımlı şema köşe kalınlaşmasını, organ yüzeyine paralel levha kalınlaşmasından ayırır. [Patates, Aleromjar1403](https://commons.wikimedia.org/wiki/File:Potato_amyloplasts_stained_with_Lugol%E2%80%99s_solution.jpg) · [Nane, Spencer Llerandi](https://commons.wikimedia.org/wiki/File:Mentha_angular_collenchyma.jpg)
+
+Levha kollenkimasının gerçek mürver kesiti için Vigo Üniversitesinin atlas sayfası incelendi. Bu gözlem referansı çevrimiçi kaynaktadır. Uygulama içindeki çevrimdışı levha karşılığı özgün öğretim şemasıdır. [Üniversite atlası](https://mmegias.webs.uvigo.es/02-english/1-vegetal/v-imagenes-grandes/colenquima_laminar.php)
+
+0.660.0 çalışmasında üç birim kontrolü ve iki tarayıcı akışı geçti. Tablo, iki fotoğraf, şema, fotoğraf kapatınca klavye odağı ve çevrimdışı yeniden açılış 320 pikselde, %200 arayüz ve %150 yazıyla sınandı. [Tarayıcı denetimi](../tests/e2e/ground-tissue660.spec.ts)
+
+## Destek lifleri ve taş hücreleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 83. sayfası, basılı 203, floem çevresindeki destek liflerini ve ayvada taş hücrelerini ayrı mikroskop kesitlerinde gösterir. Uygulamada aynı iki gözlem rolü, ayçiçeğinde floem lifleri ve armutta taş hücreleriyle işlenir. Ayçiçeği enine kesiti liflerin demetin dışındaki yerini, armut kesiti ise kalın çeperli hücre kümelerini gösterir. Lif uzunluğu için boyuna görünüm, hücre çeperi ve doku farkı için seçilebilir karşılaştırma tablosu kullanılır. [Ayçiçeği gözlemi](https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg) · [Armut gözlemi](https://commons.wikimedia.org/wiki/File:Sclereids_in_Pyrus_pear_(36452689110).jpg)
+
+0.661.0 çalışmasında dört birim kontrolü ve iki tarayıcı akışı geçti. Hem ders hem Kopya Kağıdı 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. İki fotoğrafın klavye odağı ve tablonun hücreleri doğrulandı. [Tarayıcı denetimi](../tests/e2e/support-cells661.spec.ts)
+
+## Açık ksilem damarı nasıl oluşur?
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 84. sayfası, basılı 204, iletim demetinin mikroskop görünümünü ve trake elemanlarının oluşumunu gösterir. Aynı ayçiçeği kesiti, iletim dokusunda ksilem ile floemi bulmak için yeniden kullanılır. Yeni üç adımlı çizim canlı öncülleri, ligninli yan çeperi ve uç açıklıklarını ayrı gösterir. [Ayçiçeği kesiti](https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Vascular_Bundle_in_Older_Helianthus_(35053073093).jpg)
+
+Trake elemanlarının yan çeperleri destek için kalır. Uç açıklıkları damar lümenlerini birleştirir. Trakeitlerde su, hücreler arasındaki geçitlerden aktarılır. Yukarı akış oku yalnız kökten sürgüne su taşınan örneği gösterir. [OpenStax · Stems](https://openstax.org/books/biology-2e/pages/30-2-stems) · [Ksilem farklılaşması](https://pmc.ncbi.nlm.nih.gov/articles/PMC4622721/)
+
+0.662.0 çalışmasında üç birim kontrolü ve iki çevrimdışı tarayıcı akışı geçti. Ders, Kopya Kağıdı ve Aion hikâyesindeki üç adım, 320 pikselde %200 arayüz ve %150 yazıyla klavyeden açıldı. Üç çizim okunaklı ve öğrenci kaydı etkileşimden etkilenmedi. [Tarayıcı denetimi](../tests/e2e/xylem-formation662.spec.ts)
+
+## Kalburlu plaka ve arkadaş hücresi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 85. sayfası, basılı 205, kalburlu borunun olgunlaşmasını ve iletim elemanlarının karşılaştırmasını gösterir. Üç adımlı çizimde önce çekirdekli öncüller, sonra uç plakadaki gözenekler, son olarak arkadaş hücresine uzanan yan plazmodezmalar görülür. Olgun boru elemanı canlı kalır ve çekirdeğini yitirir. Arkadaş hücresi metabolik destek sağlar. Ayrı tablo, ksilem ile floemi çeper, canlılık, bağlantı ve taşınan madde üzerinden karşılaştırır. [OpenStax · Transport of Water and Solutes in Plants](https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants)
+
+0.663.0 çalışmasında dört birim kontrolü ve iki tarayıcı akışı geçti. Ders ve Kopya Kağıdı 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı sınandı. Klavyeyle açılan üç çizimde etiketler okunaklı kaldı ve öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/phloem-evidence663.spec.ts)

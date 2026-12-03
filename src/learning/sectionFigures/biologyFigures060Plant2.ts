@@ -1,6 +1,7 @@
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, PL, R, S, T, chain, lead, mk, table, tw } from "./biologyFigures060Kit";
 import { mesophyllSectionTitle } from "../leafMesophyllEvidence";
+import { collenchymaTitle } from "../groundTissueEvidence";
 import { leafMesophyllEvidenceFigure } from "./leafMesophyllEvidenceFigure";
 
 /*
@@ -407,29 +408,40 @@ const gates = mk({
 
 /* ---------------- Temel doku ---------------- */
 
+const collenchymaSteps = [
+  { label: "İki doku", text: "Köşe ve levha kollenkimasının hücreleri canlıdır. Her ikisinde de birincil çeper eşit kalınlıkta değildir." },
+  { label: "Köşeler", text: "Köşe kollenkimasında hücrelerin birleştiği köşelerde çeper daha kalındır." },
+  { label: "Paralel yüzler", text: "Levha kollenkimasında organ yüzeyine paralel iç ve dış hücre çeperleri daha kalındır." },
+] as const;
+
 const colTypes = mk({
   caption:
-    "Kollenkima: büyüyen bölgeye esnek destek (nitel şema, ölçekli değil): olgunlukta canlı hücrelerden oluşur; birincil çeperde eşit olmayan kalınlaşmalar görülür. Köşe kollenkimasında kalınlaşma köşelerde, levha kollenkimasında karşılıklı yüzlerde belirgindir. Ligninli kalın ikincil çeper taşıyan sklerenkimadan ayrılır.",
-  alt: "İki grup hücre. Solda köşelerinde dolgun kalınlaşmalar olan altı hücre, sağda üst ve alt duvarları kalın altı hücre; her hücrede çekirdek.",
-  h: 260,
-  draw: () => {
+    "Kollenkima şemasında iki hücre grubunun kalınlaşan çeperlerini karşılaştır.",
+  alt: "Solda hücrelerin birleştiği köşeler kalındır. Sağda organ yüzeyine paralel üst ve alt çeperler kalındır. Her hücrede bir çekirdek vardır.",
+  h: 276,
+  steps: collenchymaSteps.map(({ label }) => label),
+  draw: (_value, step) => {
     const els: El[] = [];
     const grid = (x0: number, kind: "corner" | "plate") => {
+      const active = step === 0 || step === (kind === "corner" ? 1 : 2);
+      const wall = { tone: active ? "a" : "muted", fill: active ? "a" : "muted" } as const;
       for (let r = 0; r < 2; r++)
         for (let c = 0; c < 3; c++) {
           const x = x0 + c * 66;
           const y = 40 + r * 70;
           els.push(R(x, y, x + 66, y + 70, { tone: "ink" }), C(x + 33, y + 35, 6, { tone: "ink", fill: "ink" }));
           if (kind === "corner")
-            for (const [cx, cy, sx, sy] of [[x, y, 1, 1], [x + 66, y, -1, 1], [x, y + 70, 1, -1], [x + 66, y + 70, -1, -1]] as const) els.push(PL([[cx, cy], [cx + sx * 16, cy], [cx, cy + sy * 16]], { tone: "a", fill: "a" }));
-          else els.push(R(x + 2, y + 2, x + 64, y + 9, { tone: "a", fill: "a" }), R(x + 2, y + 61, x + 64, y + 68, { tone: "a", fill: "a" }));
+            for (const [cx, cy, sx, sy] of [[x, y, 1, 1], [x + 66, y, -1, 1], [x, y + 70, 1, -1], [x + 66, y + 70, -1, -1]] as const) els.push(PL([[cx, cy], [cx + sx * 16, cy], [cx, cy + sy * 16]], wall));
+          else els.push(R(x + 2, y + 2, x + 64, y + 9, wall), R(x + 2, y + 61, x + 64, y + 68, wall));
         }
     };
     grid(20, "corner");
     grid(314, "plate");
-    els.push(T(119, 210, "köşe kollenkiması", "c", { bold: true, tone: "a" }), T(413, 210, "levha kollenkiması", "c", { bold: true, tone: "a" }));
-    els.push(T(266, 244, "ikisinde de hücreler canlı, çeper birincil", "c", { tone: "muted" }));
-    return { els, readout: ["Temel tanı: canlılık + düzensiz birincil çeper kalınlaşması.", "Kollenkima büyümeyi durduran tek tip taş duvar değildir."] };
+    els.push(T(119, 211, "Köşe", "c", { bold: step === 1 }), T(413, 211, "Levha", "c", { bold: step === 2 }));
+    if (step === 2) {
+      els.push(L(318, 27, 507, 27, { tone: "a", dash: true }), T(414, 8, "Organ yüzeyi", "c", { tone: "a", bold: true }));
+    }
+    return { els, readout: [collenchymaSteps[step].text] };
   },
 });
 
@@ -536,7 +548,7 @@ export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> 
   },
   "ayt-temel-doku": {
     [mesophyllSectionTitle]: leafMesophyllEvidenceFigure,
-    "Kollenkima: büyüyen bölgeye esnek destek": colTypes,
+    [collenchymaTitle]: colTypes,
     "Lif ile taş hücresini ayır": fiberSclereid,
     "Üç dokuyu karşılaştırma ölçütü": threeCells,
     "Yüzdede hangi bütün?": percent,

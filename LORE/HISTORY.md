@@ -2,6 +2,10 @@
 
 Bu kayıtların sürüm ve tarih bilgisi ait oldukları çalışmayı gösterir.
 
+## 3 Aralık 2026 · 0.660–0.664 adayları
+
+- MEBİ AYT Biyoloji fiziksel 82–85’teki depo, destek ve iletim dokuları, fotoğraflar, karşılaştırma tabloları ve adımlı çizimlerle derse ve Kopya Kağıdı’na bağlandı. Paralel levhalarda 2026 AYT atfının altında şekilli özgün örnek açılır. Eski soru ve atıfların içerik ve sıra denetimleri korundu. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Levha sorusunun tarayıcı denetimi](../tests/e2e/plate-drop-evidence639.spec.ts)
+
 ## 3 Aralık 2026 · 0.655–0.659 adayları
 
 - MEBİ AYT Biyoloji fiziksel 79–81’deki periderm, büyüme halkaları ve yaprak kesiti ders ile Kopya Kağıdı’nda açılır. İki gerçek odun fotoğrafı lisans bilgisiyle görünür. Mezofil modeli mevcut Aion hikâyesinde de çalışır. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md)
