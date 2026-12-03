@@ -2,7 +2,8 @@ import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { plantSystemsTitle, primaryTissuesTitle } from "../meristemGrowthEvidence";
 import { plantSystemsFigure, primaryTissuesFigure } from "./meristemGrowthEvidenceFigures";
-import { peridermTitle, woodGrowthTitle } from "../woodGrowthEvidence";
+import { annualRingTitle, peridermTitle, woodGrowthTitle } from "../woodGrowthEvidence";
+import { annualRingFigure } from "./biologyFigures060Plant2";
 import { peridermFigure, woodGrowthFigure } from "./woodGrowthEvidenceFigures";
 
 /*
@@ -412,6 +413,7 @@ const dicotMono = mk({
 export const biologyFigures060Plant: Record<string, Record<string, FigureDef>> = {
   "ayt-meristem-doku": {
     [woodGrowthTitle]: woodGrowthFigure,
+    [annualRingTitle]: annualRingFigure,
     [peridermTitle]: peridermFigure,
     [plantSystemsTitle]: plantSystemsFigure,
     [primaryTissuesTitle]: primaryTissuesFigure,

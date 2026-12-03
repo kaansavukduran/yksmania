@@ -259,3 +259,11 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 79. sayfası, basıl�
 Çözümlü örnek, damar kambiyumundan içe doğru gelişen ikincil ksilemi ve dışa doğru gelişen ikincil floemi, daha dıştaki mantar kambiyumunun ürünlerinden ayırır. Şema odunsu gövdede tipik oluşumu gösterir. Bazı gövdelerde yeni mantar kambiyumları daha içte oluşabilir. Her bitki aynı dokuları aynı sırayla oluşturmaz.
 
 0.655.0 adayında iki yüzey 320 pikselde, %200 arayüz ve %150 yazıyla klavyeden ve çevrimdışı yeniden açılışta sınandı. Üç gövde evresi ve peridermin iki yönü açıldı. Figürle etkileşim öğrenci kaydını değiştirmedi. 11 birim kontrolü ve bir tarayıcı akışı geçti. [Tarayıcı denetimi](../tests/e2e/wood-growth655.spec.ts)
+
+## Yıllık halkaların hücre ve gövde ölçeği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 80. sayfası, basılı 200, mikroskop kesitindeki hücre farkını odunsu gövdedeki halkalarla ilişkilendirir. Uygulamada lisansları doğrulanmış iki ayrı gözlem örneği kullanılır. Sarıçam mikroskop fotoğrafı erken ve geç odun hücrelerini, bütün gövde fotoğrafı ise merkezden dışa doğru görülen bantları inceletir. [Taxelson, kamu malı](https://commons.wikimedia.org/wiki/File:Earlywood-latewood_PISY.jpg) · [Arnold Paul, CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Tree_rings.jpg)
+
+Ders ve Kopya Kağıdı mevcut çizimde bir ile beş büyüme dönemini seçtirir. Gerçek fotoğraflarda genişlik ve görünüm değişir. Yaş hesabı için örneğin yıllık düzeni, eksik veya yalancı halkalar ve kesitin yüksekliği bilinmelidir.
+
+0.657.0 adayında altı birim kontrolü ve üç çevrimdışı tarayıcı akışı geçti. Her iki fotoğrafın yakınlaştırma ve klavye odağı öğrenci kayıtlarını değiştirmedi. Ekran görüntüsü denetimi, 320 pikselde büyük yazıyla yakınlaştırma değerinin son rakamının örtüldüğünü gösterdi. [Tarayıcı denetimi](../tests/e2e/annual-ring-photos657.spec.ts)

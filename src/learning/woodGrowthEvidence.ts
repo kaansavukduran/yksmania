@@ -2,6 +2,9 @@ import type { WorkedExample } from "./guides/types";
 
 export const woodGrowthTitle = "Gövde kalınlaştıkça dış dokular nasıl değişir?";
 export const peridermTitle = "Mantar kambiyumu ve koruyucu dış yapı";
+export const annualRingTitle = "Yıllık halkada iki farklı odun";
+export const earlywoodPhotoTitle = "Erken ve geç odunun mikroskop kesiti";
+export const annualRingsPhotoTitle = "Gövde kesitinde büyüme halkaları";
 
 const woodExample: WorkedExample = {
   title: "İki kambiyumun ürünlerini ayır",
@@ -35,5 +38,29 @@ export const woodGrowthSupplements = [
     figureTitle: peridermTitle,
     paragraphs: [],
     summary: "Periderm dıştan içe mantar, mantar kambiyumu ve fellodermden oluşabilir. Mantar kambiyumunun iki yönü damar kambiyumunun ürünleriyle karıştırılmaz.",
+  },
+];
+
+export const annualRingSupplements = [
+  { title: annualRingTitle, figureTitle: annualRingTitle, paragraphs: [] },
+  {
+    title: earlywoodPhotoTitle,
+    figureTitle: earlywoodPhotoTitle,
+    paragraphs: [
+      "Sarıçam kesitinde açık bölgede daha geniş hücre boşlukları, koyu şeritte ise daha dar hücre boşlukları görülür. Açık bölge erken odun, koyu şerit geç odundur. Lümen, hücrenin çeperiyle çevrili iç boşluğudur.",
+      "Odunun bu fotoğrafında önce hücre boşluğuna, sonra çevresindeki çepere bak. Açık ve koyu bantlar arasındaki fark, hücrelerin bu iki özelliğiyle ilişkilidir.",
+    ],
+    summary: "Bu sarıçam kesitinde açık erken odunun hücre boşlukları, koyu geç odununkilerden daha geniştir.",
+    appendSection: true as const,
+  },
+  {
+    title: annualRingsPhotoTitle,
+    figureTitle: annualRingsPhotoTitle,
+    paragraphs: [
+      "Kesitin merkezinden kenara doğru iç içe büyüme bantlarını izle. Bir önceki mikroskop fotoğrafındaki hücre farkı, bu kez bütün kesitte açık ve koyu bantlar olarak görünür.",
+      "Halka genişliğini çevre koşulları etkileyebilir. Su, sıcaklık ve büyümeyi sınırlayan başka etkenler birlikte değişebilir. Bir halkadan tek başına kesin yağış miktarı çıkarılamaz. Kesitin gövdedeki yüksekliği ve halkaların yıllık düzeni bilinmeden ağaca kesin yaş vermek de mümkün değildir.",
+    ],
+    summary: "Yıllık düzeni doğrulanmış bir örnekte bir erken ve onu izleyen bir geç odun bandı birlikte bir büyüme dönemini gösterir.",
+    appendSection: true as const,
   },
 ];

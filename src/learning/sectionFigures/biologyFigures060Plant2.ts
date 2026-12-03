@@ -229,7 +229,7 @@ const growth = mk({
   },
 });
 
-const rings = mk({
+export const annualRingFigure = mk({
   caption:
     "Büyüme halkası (ders modeli: bir mevsim, bir halka kabulü; ölçekli değil): erken odun genellikle geniş lümenli ve ince çeperli, geç odun dar lümenli ve kalın çeperli elemanlar içerir; bir erken ve onu izleyen geç odun bir halkadır. Kuraklık yalancı halka oluşturabilir; kesitin yüksekliği verilmelidir.",
   alt: "İç içe halkalar: her yıl için geniş açık bir erken odun bandı ve dar koyu bir geç odun bandı. Sürgüyle yıl sayısı 1 ile 5 arasında değişir.",
@@ -522,7 +522,7 @@ export const biologyFigures060Plant2: Record<string, Record<string, FigureDef>> 
     "Tipik tek çenekli kesitte demetleri izle": monoStem,
     "Tipik çift çenekli kesitte halkayı kur": dicotStem,
     "Vasküler kambiyum iki yana ürün verir": growth,
-    "Bir büyüme halkasının nedenini açıkla": rings,
+    "Bir büyüme halkasının nedenini açıkla": annualRingFigure,
     "Halka çıkarma deneyinde zamanı ayrı satıra koy": girdling,
   },
   "bitki-ortu-doku": {
