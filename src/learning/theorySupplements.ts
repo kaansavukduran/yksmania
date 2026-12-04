@@ -1,3 +1,4 @@
+import { surfaceForceSupplement, surfaceObservationSupplements } from "./mebiSurfaceObservation";
 import { supportObservationSupplements, supportScalingSupplement } from "./mebiSupportScaling";
 import { densityMaterialSupplements, equalVolumeMetalsSupplement } from "./mebiDensityMaterials";
 import { densityObservationSupplements } from "./mebiDensityObservations";
@@ -2501,7 +2502,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5/10=%50 ve 0,8/1=%80. Ham miktarı daha az olanı seçmek yanlış sonuç verir. Karşılanan gereksinim en az olan X sınırlayıcıdır.",
     appendSection: true,
   }],
-  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, oilAndWaterSupplement, mixtureDensitySupplement, ...densityObservationSupplements, ...densityMaterialSupplements, equalVolumeMetalsSupplement, supportScalingSupplement, ...supportObservationSupplements, {
+  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, oilAndWaterSupplement, mixtureDensitySupplement, ...densityObservationSupplements, ...densityMaterialSupplements, equalVolumeMetalsSupplement, supportScalingSupplement, ...supportObservationSupplements, ...surfaceObservationSupplements, surfaceForceSupplement, {
     title: "Eksenler değişince eğimin birimi değişir",
     figureTitle: "Eksenler değişince eğimin birimi değişir",
     paragraphs: [

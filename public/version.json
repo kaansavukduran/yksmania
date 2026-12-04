@@ -1,8 +1,8 @@
 {
-  "version": "0.948.0",
+  "version": "0.949.0",
   "channel": "alpha",
   "notes": {
-    "tr": "X ve Y küplerinin kesitini ve hacmini karşılaştır. Kendi ağırlığına göre desteği hesapla ve iki gerçek gözlemi çevrimdışı incele.",
-    "en": "Compare cross-section and volume for cubes X and Y. Explore relative support and examine two real observations offline."
+    "tr": "Uzay istasyonundaki su damlasını ve su üstündeki ataşı incele. Ataşın iki temas kenarındaki düşey kuvveti çevrimdışı hesapla.",
+    "en": "Inspect a water droplet on the space station and a paperclip on water. Calculate the vertical force from the two contact edges offline."
   }
 }
