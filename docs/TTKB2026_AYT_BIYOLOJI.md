@@ -875,3 +875,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 91–92, basılı 89–90. 
 ## Lenf kanalları ve sağ kulakçığa dönüş
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93, basılı 91. Kaynağın ortak dönüş şeması üç başlangıç bölgesine ayrıldı. Bacak ve bağırsak yolu Peke sarnıcından geçer. Sol üst bölge göğüs kanalına, sağ üst bölge sağ lenf kanalına katılır. Venöz köşeden sonra kan ve lenf aynı dönüş yolunu izler. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/lymph-return-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
+
+## Arter duvarındaki plak ve akışı kesen pıhtı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93–94, basılı 91–92. Damarın açık, plakla daralmış ve pıhtıyla tıkanmış üç görünümü aynı çizimde karşılaştırılır. Ayrı semantik tablo arter duvarı, toplardamar kapağı, koroner dolaşım ve beyin dolaşımındaki değişimleri ilişkilendirir. İnmede tıkanma ve kanama ayrılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/artery-narrowing-roles.spec.ts) · [NHLBI, ateroskleroz](https://www.nhlbi.nih.gov/health/atherosclerosis)

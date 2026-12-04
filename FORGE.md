@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.855.0 adayı. Üç lenf yolu, göğüs veya sağ lenf kanalından aynı sağ kulakçığa kadar izlenir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#lenf-kanalları-ve-sağ-kulakçığa-dönüş)
+0.856.0 adayı. Arter duvarındaki plak, lümendeki pıhtı ve etkilenen doku ayrı gösterilir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#arter-duvarındaki-plak-ve-akışı-kesen-pıhtı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
@@ -1095,9 +1095,9 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Geometri | 4 / 4 | 4 · 63 | 45 / 45 · %100,00 | 1 / 4 · %25,00 | 87 soru · 9 kitapçık | 0 |
 | AYT Fizik | 46 / 46 | 46 · 196 | 542 / 542 · %100,00 | 7 / 46 · %15,22 | 126 soru · 9 kitapçık | 0 |
 | AYT Kimya | 55 / 55 | 55 · 157 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
-| AYT Biyoloji | 75 / 75 | 75 · 495 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
+| AYT Biyoloji | 75 / 75 | 75 · 496 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 3067** | **6.675 / 6.675 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 3068** | **6.675 / 6.675 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |
