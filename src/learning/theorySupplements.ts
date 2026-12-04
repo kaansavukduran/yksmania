@@ -43,6 +43,7 @@ import { gastricHealthSupplements, intestinalHealthSupplements } from "./digesti
 import { heartAnatomySupplements } from "./heartAnatomyEvidence";
 import { cardiacCycleSupplements } from "./cardiacCycleEvidence";
 import { wholeCirculationSupplements } from "./circulationBranchesEvidence";
+import { vesselWallSupplements } from "./vesselComparisonEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -495,6 +496,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { title: "Nükleazdan son parçalama basamaklarına", figureTitle: "Nükleazdan son parçalama basamaklarına", paragraphs: [] },
   ],
   "dolasim-kalp": [...heartAnatomySupplements, ...cardiacCycleSupplements, ...wholeCirculationSupplements],
+  "dolasim-damarlar-starling": vesselWallSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

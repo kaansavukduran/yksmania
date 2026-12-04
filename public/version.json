@@ -1,8 +1,8 @@
 {
-  "version": "0.844.0",
+  "version": "0.846.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kalbin elektriksel uyarısını ve hız düzenlemesini izle. Akciğer, baş, bağırsak, böbrek ve bacak dolaşımını adım adım aç.",
-    "en": "Trace cardiac conduction and rate regulation, then follow blood through the lungs, head, gut, kidneys, and legs."
+    "tr": "Atardamar, kılcal ve toplardamar duvarlarını karşılaştır. Dolaşım boyunca toplam kesit, kan hızı ve basıncı ayrı grafiklerde izle.",
+    "en": "Compare artery, capillary, and vein walls. Follow total cross-sectional area, blood speed, and pressure in separate graphs."
   }
 }

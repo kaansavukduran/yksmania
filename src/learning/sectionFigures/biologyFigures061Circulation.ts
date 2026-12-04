@@ -1,6 +1,8 @@
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { bars, tr } from "./biologyFigures061Kit";
+import { vesselProfilesTitle, vesselWallTitle } from "../vesselComparisonEvidence";
+import { vesselProfilesFigure, vesselWallFigure } from "./vesselComparisonFigures";
 
 /*
  * AYT Biyoloji · Damarlar ve Starling, kan doku, lenf sistemi (Forge061).
@@ -280,6 +282,8 @@ const organs = tableFig({
 export const biologyFigures061Circulation: Record<string, Record<string, FigureDef>> = {
   "dolasim-damarlar-starling": {
     "Damarın adı yönü anlatır": direction,
+    [vesselWallTitle]: vesselWallFigure,
+    [vesselProfilesTitle]: vesselProfilesFigure,
     "Tek damar alanı ve toplam alan farklıdır": area,
     "Klasik Starling modelinin iki karşı etkisi": starling,
     "Birikimi giriş ve çıkışla hesapla": balance,

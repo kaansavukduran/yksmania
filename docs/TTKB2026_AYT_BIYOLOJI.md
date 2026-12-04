@@ -841,3 +841,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 81–82, basılı 79–80. 
 ## Kalp ritmi, akciğer ve vücut dolaşımı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 83–84, basılı 81–82. SA ve AV düğümleri, His demeti ve Purkinje ağı mevcut elektriksel iletim şemasında açılır. Asetilkolin, sinirden salınan nörotransmitter örneğidir. İkinci şemada akciğer, baş, bağırsak ve karaciğer, böbrek ve bacak kılcalları sırayla seçilir. Bağırsaktan gelen kanın karaciğere kapı toplardamarıyla ulaşması ayrı gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/circulation-branches-roles.spec.ts)
+
+## Damar kesitleri, hız, toplam alan ve basınç
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 85–86, basılı 83–84. Atardamar, kılcal ve toplardamarın duvarı ayrı kesitlerde görünür. Kas ve elastik lif, dış bağ doku, iç endotel ve lümen işleviyle ilişkilendirilir. Modelde sabit debi 120 cm³/s iken hız, her düzeyin toplam alanından hesaplanır. Dolaşım boyunca ortalama basınç örnek değerlerle ayrı grafikte gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/vessel-comparison-roles.spec.ts)
