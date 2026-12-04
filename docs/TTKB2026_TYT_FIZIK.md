@@ -435,3 +435,9 @@ OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 64, basılı 62. sayfada 
 ## Elektroskopta eşit sığalı temas
 
 MEBİ fiziksel 94–95, basılı 92–93. sayfalardaki dokunma öncesi ve sonrası karşılaştırmaları ders ve ayrı Kopya Kâğıdı’nda aynı çizim ve tabloyla işlendi. Yalıtılmış, eşit sığalı iki iletken modelinde son yükler eşit, toplam yük korunur. Elektroskop +6 nC ile başlar. Cisim −6 nC ise iki iletken de 0 nC ile ayrılır, yapraklar kapanır. Cisim −18 nC ise elektroskop −6 nC olur. Yaprakların model açıklığı aynı kalırken son yükün işareti değişir. Açıklık çizgileri şematiktir. Temassız yaklaşma ayrı modelde kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=94)
+
+<a id="iki-iletken-kurede-etki"></a>
+
+## İki iletken kürede etki
+
+MEBİ fiziksel 92, basılı 90. sayfada ayrı yalıtkan ayaklardaki temas eden iki iletken küre incelendi. Negatif çubuk yakındayken elektronlar K’den L’ye gider. Küreler çubuk yerindeyken ayrılırsa K pozitif ve L negatif kalır. Çubuk önce uzaklaştırılırsa küreler temas üzerinden nötrleşir. Öğrenci pozitif çubukta elektron okunun ters yönünü de izleyebilir. Çizimdeki dört birim örnek aktarım miktarıdır. İki kürenin yük toplamı bütün adımlarda sıfırdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=92) · [OpenStax, iletkenler ve yalıtkanlar](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)

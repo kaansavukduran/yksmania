@@ -1,3 +1,4 @@
+import { twoSphereInductionFigures } from "./twoSphereInductionFigures";
 import { electroscopeContactFigures } from "./mebiElectroscopeContactFigures";
 import { groundingChargeText, groundingTransfer, groundingTransferTitle } from "../groundingTransfer074";
 import { electroscopeChargeText, electroscopeInduction, electroscopeTitle } from "../electroscopeInduction070";
@@ -258,6 +259,7 @@ export const physicsFiguresElectrostatics: Record<string, Record<string, FigureD
     "Elektroskopta hareketi, başlangıcı ve uzaklığı birlikte oku": scope,
     [electroscopeTitle]: electroscopeInductionFigure,
     ...electroscopeContactFigures,
+    ...twoSphereInductionFigures,
     [groundingTransferTitle]: groundingTransferFigure,
     "Kuvvet ile alanı aynı ok sanma": field,
   },

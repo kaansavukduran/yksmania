@@ -1,3 +1,4 @@
+import { twoSphereInductionSupplement } from "./twoSphereInduction";
 import { electroscopeContactSupplement } from "./mebiElectroscopeContact";
 import { frictionDirectionSupplement } from "./mebiFrictionDirection";
 import { seatForcePairSupplement } from "./mebiSeatForcePair";
@@ -725,7 +726,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [chargeChainSupplement, electroscopeContactSupplement],
+  "durgun-elektrik": [twoSphereInductionSupplement, chargeChainSupplement, electroscopeContactSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,

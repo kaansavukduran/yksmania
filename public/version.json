@@ -1,8 +1,8 @@
 {
-  "version": "0.970.0",
+  "version": "0.971.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dokunma öncesi ve sonrasında elektroskobun iki yaprağını karşılaştır. Eşit sığalı iki iletkenin yükleriyle deney yap, sonucu derste ve Kopya Kağıdı’nda çöz.",
-    "en": "Compare electroscope leaves before and after contact. Change the charge of the incoming conductor, then apply conservation of charge in the lesson and cheat sheet."
+    "tr": "Yüklü çubuğu iki iletken küreye yaklaştır ve ayırma sırasını değiştir. Elektron yönü ile kalan yükleri anlatım ve Kopya Kağıdı’nda aynı çizimle incele.",
+    "en": "Bring a charged rod near two conducting spheres and try both separation orders. Follow electron movement and the remaining signed charges in both readers."
   }
 }
