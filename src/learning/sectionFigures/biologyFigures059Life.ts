@@ -1,3 +1,5 @@
+import { communityRolesTitle } from "../communityRolesEvidence";
+import { communityRolesFigure } from "./communityRolesFigure";
 import { aquaticLightTitle } from "../aquaticLightEvidence";
 import { aquaticLightFigure } from "./aquaticLightFigure";
 import { prenatalEvidenceTitle } from "../prenatalEvidence";
@@ -445,6 +447,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
   },
   "ekoloji-komunite": {
     [aquaticLightTitle]: aquaticLightFigure,
+    [communityRolesTitle]: communityRolesFigure,
     "Rekabet dışlanması koşullarıyla geçerlidir": niche,
     "Av–avcı ilişkisini zaman içinde takip et": predPrey,
     "Yarar ve zararı kontrol grubuna göre tanımla": signTable,
