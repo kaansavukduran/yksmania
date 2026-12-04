@@ -259,3 +259,7 @@ MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yeri
 ## Su ve ışık aynı sınıra eğik girerse
 
 MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Kaynak sayfadaki kaşık, gökkuşağı ve serap örnekleri ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
+
+## Işığın kırılma yolu tersinir
+
+MEBİ fiziksel 188, basılı 186. sayfa. Şekilde iki ortam ve temas noktası sabit tutularak oklar ters çevrilir. Sayfadaki bölünmüş eşitlik ile hemen yanındaki çarpım yazımı birbiriyle uyuşmuyor. Uygulama çarpımın gerektirdiği doğru oranı kullanır. Açılar sıfırdan farklıysa sin i/sin r = n₂/n₁. Durağan sınırda dalga boyu değişse de frekans korunur. Ortam içindeki yeni dalga boyu, tek başına ışığın renk kimliğinin değiştiği anlamına gelmez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=188) · [Çevrimdışı denetim](../tests/e2e/snell-reverse-roles.spec.ts)

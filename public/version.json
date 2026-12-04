@@ -1,8 +1,8 @@
 {
-  "version": "0.923.0",
+  "version": "0.924.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su dalgası ve ışığın aynı hız farkında nasıl kırıldığını karşılaştır. Dik geçişte yönün kalıp dalga boyunun kısaldığını çizimde gör.",
-    "en": "Compare how water waves and light refract at the same speed ratio. At normal incidence, watch wavelength shorten while direction stays the same."
+    "tr": "Bir ışının hava ve su arasındaki aynı yolu nasıl ters yönde izlediğini gör. Bağıl indis oranını ve açıları iki yönde karşılaştır.",
+    "en": "Trace the same ray in reverse between air and water. Compare angles and relative refractive indices in both directions."
   }
 }

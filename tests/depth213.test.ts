@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { snellReverseExample, snellReverseSection } from "../src/learning/mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "../src/learning/mebiRefractionPair";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "../src/learning/mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "../src/learning/mebiMirrorScreen";
@@ -170,6 +171,11 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
           appendSection: true,
           examples: [refractionPairExample],
           summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+        }, {
+          ...snellReverseSection,
+          appendSection: true,
+          examples: [snellReverseExample],
+          summary: "Kırılma yolu tersten izlenebilir. Yön değişince i ile r ve n₁ ile n₂ yer değiştirir. Frekans sabitken ortam içindeki dalga boyu değişir.",
         }] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];
