@@ -1,8 +1,8 @@
 {
-  "version": "0.992.0",
+  "version": "0.993.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üreteç uçlarındaki voltmetreyi açık ve kapalı devrede karşılaştır. İç direnci değiştir, sabit örnekte neden 9 V yerine 8 V ölçüldüğünü devreyi izleyerek çöz.",
-    "en": "Compare open-circuit and loaded terminal voltage. Vary the internal resistance and follow the circuit in the existing 9 V worked example."
+    "tr": "Aynı yönlü ve ters bağlanan seri pilleri karşılaştır. Net gerilimi değiştir, akımın tersine döndüğü ya da sıfırlandığı anı bul ve açık seri yolu aynı çizimde incele.",
+    "en": "Compare aiding and opposing series cells, find when the circuit current stops or reverses, and inspect the effect of an open series path."
   }
 }

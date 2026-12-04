@@ -519,3 +519,7 @@ MEBİ fiziksel 117, basılı 115. sayfadaki üç kapasite–akım–süre satır
 ## Üretecin iç direnci ve uç gerilimi
 
 MEBİ fiziksel 117, basılı 115. sayfanın açık devre voltmetre ve iç direnç metni devrede karşılaştırıldı. Mevcut 9 V, 1 Ω iç direnç ve 8 Ω yük örneğine uç gerilimi adımında aynı çizim bağlandı. Açıkken 9 V, kapalıyken 1 A akım ve 8 V uç gerilimi. Öğrenci iç direnci 0 Ω seçerse kapalı devrede uç geriliminin yine 9 V olduğunu görür. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)
+
+## Seri pillerde kutup ve akım
+
+Fiziksel 117–118, basılı 115–116’daki bir ve birden çok seri pil ile ters bağlanan üçüncü pil özgün 6 Ω yükle karşılaştırıldı. İlk iki 1,5 V pil aynı yönde. Ters üçüncü pil 2, 3 veya 4 V olduğunda işaretli toplam +1, 0 veya −1 V. Oklar tek seri akımın yönünü izler. Açık yolda net EMK bulunabilir, akım geçmez. Lamba gücü sabit direnç modeliyle hesaplanır. [MEBİ seri pil karşılaştırması](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117) · [Ters üçüncü pil](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
