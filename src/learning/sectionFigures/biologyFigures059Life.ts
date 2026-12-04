@@ -1,3 +1,5 @@
+import { placentalCirculationTitle } from "../placentalCirculation";
+import { placentalCirculationFigure } from "./placentalCirculationFigure";
 import { embryonicMembranesTitle, gastrulationTitle } from "../gastrulationAndMembranes";
 import { embryonicMembranesFigure, gastrulationFigure } from "./gastrulationAndMembranesFigures";
 import { earlyDevelopmentTitle } from "../earlyDevelopmentTimeline";
@@ -8,7 +10,7 @@ import { oogenesisTimelineTitle } from "../oogenesisTimeline";
 import { fertilizationStepsTitle } from "../fertilizationSteps";
 import { fertilizationStepsFigure } from "./fertilizationStepsFigure";
 import { oogenesisTimelineFigure } from "./oogenesisTimelineFigure";
-import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { circle, fmt, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, pad, rect, vmark } from "./biologyFigures059Kit";
 import { populationSeriesTitle } from "../populationSeries";
 import { populationSeriesFigure } from "./populationSeriesFigure";
@@ -304,30 +306,6 @@ const germLayers: FigureDef = {
   },
 };
 
-const placenta: FigureDef = {
-  caption:
-    "Plasentada iki kan yolu karışmadan yaklaşır (özgün şema, ölçekli değil): fetal damarlar villusların içinde, anne kanı çevredeki aralıklarda. O₂ ve besinler fetüse, CO₂ ve birçok atık anneye geçer; IgG gibi bazı antikorlar anneden fetüse geçer. Plasenta her zararlı maddeyi durduran kusursuz bir duvar değildir.",
-  alt: "Alt kısımda anne kanı aralığı, içine sarkan parmak biçimli fetal villus; villusun içinde fetal kılcal damar. Anne kanından villusa O₂, besin ve IgG okları; villustan anne kanına CO₂ ve atık okları.",
-  draw: () => {
-    const villus: V[] = [v(-1.2, 2.6), v(-1.2, -0.4), v(-0.8, -1.4), v(0, -1.7), v(0.8, -1.4), v(1.2, -0.4), v(1.2, 2.6)];
-    const cap: V[] = [v(-0.5, 2.6), v(-0.5, -0.4), v(0, -0.9), v(0.5, -0.4), v(0.5, 2.6)];
-    const els: El[] = [
-      rect(-4.5, -2.6, 4.5, 1.6, { tone: "warn", fill: "warn", thin: true }),
-      poly(villus, { open: true, tone: "b", bold: true, smooth: true }),
-      poly(cap, { open: true, tone: "c", smooth: true }),
-      txt(v(-3.2, -2.0), "anne kanı", "c", { small: true, bold: true, tone: "warn" }),
-      txt(v(1.4, 2.4), "fetal villus", "e", { small: true, bold: true, tone: "b" }),
-      txt(v(0, 2.9), "fetal kılcal", "n", { small: true, tone: "c" }),
-      arrow(v(-3.6, 0.6), v(-1.4, 0.6), "a", { bold: true }),
-      txt(v(-3.7, 0.95), "O₂, besin, IgG", "n", { small: true, bold: true, tone: "a" }),
-      arrow(v(1.4, -0.2), v(3.6, -0.2), "ink", { bold: true }),
-      txt(v(3.0, 0.15), "CO₂, atık", "n", { small: true, bold: true }),
-      ...pad(v(-4.8, 3.4), v(4.8, -2.9)),
-    ];
-    return { els, readout: ["İki kan tek havuzda karışmaz; madde geçişi maddeye göre farklı yollarla olur.", "Bütün antikor türleri aynı ölçüde geçmez."] };
-  },
-};
-
 const twins: FigureDef = {
   caption:
     "İkizliği zigot sayısından başlayarak çöz (özgün şema, ölçekli değil). Çift yumurta: iki oosit iki ayrı spermle döllenir, iki zigot; genetik benzerlik kardeşler düzeyindedir. Tek yumurta: tek zigot erken gelişimde ayrılır; başlangıç genetik yapıları çok benzerdir. Zar ve plasenta paylaşımı ayrılma zamanına bağlıdır.",
@@ -474,7 +452,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
-    "Plasentada iki kan yolu birbirine karışmadan yaklaşır": placenta,
+    [placentalCirculationTitle]: placentalCirculationFigure,
     "İkizliği zigot sayısından başlayarak çöz": twins,
   },
   "ureme-gametogenez": {
