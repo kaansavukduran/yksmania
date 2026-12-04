@@ -1,3 +1,4 @@
+import { osmosisTubeSupplement } from "./osmosisTube";
 import { shortCircuitSupplement } from "./shortCircuitPaths";
 import { circuitSymbolSupplement } from "./circuitSymbolGuide";
 import { reservoirPotentialSupplement } from "./reservoirPotentialAnalogy";
@@ -1561,7 +1562,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Okun biçimine bakıp karar verme. Başlangıç ve varış derişimlerini karşılaştır. Kolaylaştırılmış difüzyon ve aktif pompa ortak olarak zar proteini kullanabilir.",
     appendSection: true,
     examples: [comparableTransportExample],
-  }, membraneCrossSectionSupplement],
+  }, membraneCrossSectionSupplement, osmosisTubeSupplement],
   "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,

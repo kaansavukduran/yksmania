@@ -7,6 +7,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { comparableTransportExample, comparableTransportTitle } from "../src/learning/bondsAndMembrane";
 import { membraneCrossSectionExample, membraneCrossSectionTitle } from "../src/learning/membraneCrossSection";
+import { osmosisTubeState, osmosisTubeSupplement, osmosisTubeTitle } from "../src/learning/osmosisTube";
 import {
   asexual212, asexualExamples212, asexualSupplement212, matchOrganelles212, meiosisExamples212, meiosisRows212,
   meiosisSupplement212, mitosisExamples212, mitosisRows212, mitosisSupplement212, offspring212, organelleExamples212,
@@ -50,9 +51,9 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       const hasNewTransport = id === "hucre-zarinda-madde-alisverisleri";
-      const expectedSections = hasNewTransport ? [added.title, comparableTransportTitle, membraneCrossSectionTitle] : [added.title];
+      const expectedSections = hasNewTransport ? [added.title, comparableTransportTitle, membraneCrossSectionTitle, osmosisTubeTitle] : [added.title];
       const addedSectionCount = expectedSections.length;
-      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample, membraneCrossSectionExample] : examples;
+      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample, membraneCrossSectionExample, ...osmosisTubeSupplement.examples] : examples;
       expect(shown.sections.slice(-addedSectionCount).map(({ title }) => title)).toEqual(expectedSections);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
@@ -99,6 +100,26 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
         expect(JSON.stringify(frame)).not.toMatch(/\bNaN\b|Infinity|null|undefined/);
         // Each step is the table row with the same name.
         expect(frame.readout!.join(" ")).toContain(added.table.rows[step][0]);
+      }
+    }
+  });
+
+  it("preserves total solution volume and each solute amount in the example time range", () => {
+    expect(osmosisTubeState(0, 10)).toEqual({
+      direction: 1, masses: [4, 10], volumes: [90, 110], concentrations: [400 / 90, 1000 / 110],
+    });
+    expect(osmosisTubeState(1, 10)).toEqual({
+      direction: -1, masses: [10, 4], volumes: [110, 90], concentrations: [1000 / 110, 400 / 90],
+    });
+    expect(osmosisTubeState(2, 10)).toEqual({
+      direction: 0, masses: [6, 6], volumes: [100, 100], concentrations: [6, 6],
+    });
+    for (const side of [0, 1, 2]) {
+      for (let amount = 0; amount <= 10; amount++) {
+        const { volumes, masses, concentrations } = osmosisTubeState(side, amount);
+        expect(volumes[0] + volumes[1]).toBe(200);
+        expect(concentrations[0] * volumes[0] / 100).toBeCloseTo(masses[0]);
+        expect(concentrations[1] * volumes[1] / 100).toBeCloseTo(masses[1]);
       }
     }
   });

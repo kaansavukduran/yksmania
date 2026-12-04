@@ -1,8 +1,8 @@
 {
-  "version": "0.980.0",
+  "version": "0.981.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Biyoloji’de mevcut plazmoliz sorusu başlangıç şekli, ayrı bir çeper ve zar ipucu, net su yönü ve açılan çözüm çizimleriyle okunabiliyor. Soru, seçenekler ve cevap sırası korundu.",
-    "en": "The existing TYT biology plasmolysis card gains an initial diagram, a membrane and wall hint, and diagrams in each relevant solution step."
+    "tr": "Hücre zarı anlatımında ve Kopya Kâğıdı’nda U borusu yeniden çizildi. Öğrenci derişimi ve örnek aktarım adımını değiştirip hacim, su yönü ve her kolda kalan şekeri birlikte okuyabiliyor.",
+    "en": "Explore osmosis in a U-tube with a water-permeable membrane, paired volume readings and a worked example in the lesson and cheat sheet."
   }
 }
