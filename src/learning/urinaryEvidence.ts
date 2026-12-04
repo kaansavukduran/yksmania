@@ -11,6 +11,7 @@ export const nephronProcessTitle = "Süzülmeden atıma dört yön";
 export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
 export const nephronThresholdTitle = "Süzülen yük ve taşıma maksimumu";
+export const dailyRenalBalanceTitle = "Günlük böbrek bilançosu";
 const distalRegulationTitle = "Distal bölgeyi erken ve geç olarak ayır";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
@@ -124,5 +125,12 @@ export const nephronSupplements = [
     paragraphs: [],
     table: distalRegulationTable,
     summary: "ADH su geçirgenliğini, aldosteron sodyum ve potasyum taşınmasını etkiler. Asit-baz düzeninde başka hücreler de rol oynar.",
+  },
+  {
+    title: dailyRenalBalanceTitle,
+    figureTitle: dailyRenalBalanceTitle,
+    appendSection: true as const,
+    paragraphs: ["Kaynağın yaklaşık günlük örneğinde böbreklerden 1.600 litre kan geçer, 180 litre ilk süzüntü oluşur ve 1,5 litre idrar çıkar. Aynı kan gün içinde defalarca dolaşır. İlk süzüntüden çıkan idrar hacmini ayırınca yaklaşık 178,5 litre suyun geri alındığı görülür. Günlük miktarlar kişiye ve koşullara göre değişir."],
+    summary: "Geri alınan suyu yaklaşık bulmak için ilk süzüntü hacminden idrar hacmini çıkar. Bu örnekte 180 − 1,5 = 178,5 litre.",
   },
 ];

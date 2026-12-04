@@ -985,3 +985,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 116, basılı 114. Proksima
 ## Eşik ve taşıma kapasitesi
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 117, basılı 115. Öğrenci süzülen yükü değiştirir ve kalan atılma miktarını aynı eksende görür. Kaynaktaki eşik üstünde geri emilimin durduğu ifadesi düzeltilmiştir. Modelde taşıyıcılar 100 mg/dakika kapasitesinde çalışmaya devam eder. Distal ve toplama bölgelerinde ADH, aldosteron ve asit-baz düzeni ayrı satırlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-threshold-roles.spec.ts)
+
+## Günlük böbrek bilançosu ve NK teması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 118, basılı 116. Kaynağın yaklaşık günlük kan akışı, ilk süzüntü ve idrar hacimleri ayrı aşamalarda okunur. İdrar hacmi değiştiğinde geri alınan suyun model değeri aynı veriden hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/daily-renal-balance-roles.spec.ts)
+
+Fiziksel 96, basılı 94, doğal öldürücü hücre ile hedefin temasını gösteren görsel. Yeniden kullanım için Stinchcombe ve arkadaşlarının yayımladığı özgün mikrograf kullanılır. Öğrenci alt sıradaki d panelinde iki hücrenin temas sınırını bulur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nk-contact-photo-roles.spec.ts) · [Stinchcombe ve ark., Şekil 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3149597/figure/F1/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)

@@ -1,8 +1,8 @@
 {
-  "version": "0.882.0",
+  "version": "0.883.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Süzülen yükü değiştirerek taşıyıcı kapasitesine ulaşınca ne olduğunu gör. Distal tüpte ADH ve aldosteronun etkilerini ayrı oku.",
-    "en": "Change filtered load to see when carriers reach capacity. Compare ADH and aldosterone in the distal nephron."
+    "tr": "Kanın böbrekten geçişini, ilk süzüntüyü ve günlük idrarı ayrı gör. Bağışıklık dersinde NK hücresinin hedefle temasına ait gerçek mikrografı aç.",
+    "en": "Compare daily kidney blood flow, filtrate, and urine. Open a real micrograph showing an NK cell contacting its target."
   }
 }
