@@ -61,6 +61,7 @@ import { menstrualCycleReadingSupplement } from "./menstrualCycleReading";
 import { ovarianFeedbackSupplements } from "./ovarianFeedback";
 import { fertilizationStepsSupplements } from "./fertilizationSteps";
 import { earlyDevelopmentSupplements } from "./earlyDevelopmentTimeline";
+import { gastrulationMembraneSupplements } from "./gastrulationAndMembranes";
 import { assistedReproductionSupplement, embryonicAssistedReproductionSupplement, hivCareSupplement } from "./assistedReproduction";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
@@ -405,7 +406,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "erkek-ureme-organlari": [...testisObservationSupplements, ...spermControlSupplements],
   "ureme-kadin-organlar": [...oviductAnatomySupplements, assistedReproductionSupplement, hivCareSupplement],
   "ureme-gametogenez": oogenesisTimelineSupplements,
-  "ureme-embriyonik-gelisim": [...fertilizationStepsSupplements, embryonicAssistedReproductionSupplement, ...earlyDevelopmentSupplements],
+  "ureme-embriyonik-gelisim": [...fertilizationStepsSupplements, embryonicAssistedReproductionSupplement, ...earlyDevelopmentSupplements, ...gastrulationMembraneSupplements],
   "ureme-menstrual-dongu": [menstrualCycleReadingSupplement, ...ovarianFeedbackSupplements],
   "cicek-yapisi-ureme": [...flowerOrganSupplement, ...flowerDistributionSupplements, ...gametophyteDevelopmentSupplements],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],

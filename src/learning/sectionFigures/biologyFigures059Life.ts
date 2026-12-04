@@ -1,3 +1,5 @@
+import { embryonicMembranesTitle, gastrulationTitle } from "../gastrulationAndMembranes";
+import { embryonicMembranesFigure, gastrulationFigure } from "./gastrulationAndMembranesFigures";
 import { earlyDevelopmentTitle } from "../earlyDevelopmentTimeline";
 import { earlyDevelopmentFigure } from "./earlyDevelopmentFigure";
 import { assistedReproductionTitle } from "../assistedReproduction";
@@ -466,6 +468,8 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
   "ureme-embriyonik-gelisim": {
     [fertilizationStepsTitle]: fertilizationStepsFigure,
     [earlyDevelopmentTitle]: earlyDevelopmentFigure,
+    [gastrulationTitle]: gastrulationFigure,
+    [embryonicMembranesTitle]: embryonicMembranesFigure,
     [assistedReproductionTitle]: assistedReproductionFigure,
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
