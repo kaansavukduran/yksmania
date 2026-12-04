@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { mitochondrionStructureTitle } from "../../src/learning/mitochondrionStructureEvidence";
-import { glycolysisCarbonTraceTitle } from "../../src/learning/respirationPathEvidence";
+import { glycolysisCarbonTraceTitle, krebsCarbonCycleTitle } from "../../src/learning/respirationPathEvidence";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -59,6 +59,35 @@ test("traces the mitochondrion and the two glycolysis branches in both offline r
     if (surface === ".guide-section") {
       await captureStudyDiagram(page, carbon.getByRole("img"), info.outputPath("glycolysis-carbon-320.png"));
     }
+
+    const cycleScope = `${surface} figure[data-section-figure="${krebsCarbonCycleTitle}"]`;
+    const cycle = page.locator(cycleScope);
+    await expect(cycle).toContainText("6 karbonlu sitrat oluşur");
+    const cycleNext = cycle.getByRole("button", { name: "İleri", exact: true });
+    await cycleNext.press("Enter");
+    await expect(cycle).toContainText("5 karbonlu ara ürün ve 1 NADH");
+    await cycleNext.press("Enter");
+    await expect(cycle).toContainText("4 karbonlu ara ürün ve bir NADH daha");
+    await cycleNext.press("Enter");
+    await expect(cycle).toContainText("4 karbonlu oksaloasetat yeniden hazırdır");
+    expect(await page.evaluate(svgLayoutAudit, { scope: cycleScope, figuresOnly: true })).toMatchObject({ issues: [] });
+    if (surface === ".guide-section") {
+      await captureStudyDiagram(page, cycle.getByRole("img"), info.outputPath("krebs-carbon-320.png"));
+    }
+
+    const ledger = page.locator(surface).filter({
+      has: page.getByRole("heading", { name: "İki turun defterini kapat", exact: true }),
+    }).getByRole("table");
+    await expect(ledger.getByRole("columnheader")).toHaveText(["Bir glikoz için evre", "CO₂", "NADH", "FADH₂", "Doğrudan net ATP eşdeğeri"]);
+    const totalRow = ledger.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Toplam", exact: true }) });
+    const totals = totalRow.getByRole("cell");
+    await expect(totals).toHaveCount(4);
+    for (const [index, value] of ["6", "10", "2", "4"].entries()) {
+      await expect(totals.nth(index)).toHaveAccessibleName(value);
+    }
+    const headers = (await totalRow.getByRole("cell", { name: "10", exact: true }).getAttribute("headers"))?.split(" ");
+    expect(headers).toContain(await totalRow.getByRole("rowheader", { name: "Toplam", exact: true }).getAttribute("id"));
+    expect(headers).toContain(await ledger.getByRole("columnheader", { name: "NADH", exact: true }).getAttribute("id"));
   }
   expect(learning(await storage(page))).toEqual(before);
 });

@@ -5,9 +5,10 @@ import { respirationTransferTitle } from "../respirationTransferEvidence";
 import { respirationTransferFigure } from "./respirationTransferEvidenceFigure";
 import { mitochondrionStructureTitle } from "../mitochondrionStructureEvidence";
 import { mitochondrionStructureFigure } from "./mitochondrionStructureFigure";
-import { glycolysisCarbonTraceTitle, respirationInputsTitle, respirationPeasTitle } from "../respirationPathEvidence";
+import { glycolysisCarbonTraceTitle, krebsCarbonCycleTitle, respirationInputsTitle, respirationPeasTitle } from "../respirationPathEvidence";
 import { respirationInputsFigure, respirationPeasFigure } from "./respirationPathEvidenceFigures";
 import { glycolysisCarbonTraceFigure } from "./glycolysisCarbonTraceFigure";
+import { krebsCarbonCycleFigure } from "./krebsCarbonCycleFigure";
 import { translationInitiationTitle } from "../translationInitiationEvidence";
 import { translationInitiationFigure } from "./translationInitiationFigure";
 import { lightCalvinLinkTitle, waterOxidationTitle } from "../photosynthesisWaterEvidence";
@@ -366,32 +367,6 @@ const glycolysis: FigureDef = {
   },
 };
 
-const LEDGER: [string, number, number, number, number][] = [
-  ["Glikoliz", 0, 2, 0, 2],
-  ["Bağlantı ×2", 2, 2, 0, 0],
-  ["Krebs ×2", 4, 6, 2, 2],
-  ["Toplam", 6, 10, 2, 4],
-];
-const krebsLedger: FigureDef = {
-  caption:
-    "Bir glikozun defteri (bölüm örneği): iki Krebs turu 4 CO₂, 6 NADH, 2 FADH₂, 2 ATP eşdeğeri; iki bağlantı basamağı 2 CO₂ ve 2 NADH; glikoliz 2 NADH ve net 2 ATP. Toplam 6 CO₂ (glikozun 6 karbonu), 10 NADH, 2 FADH₂ ve substrat düzeyinde 4 ATP. Bunlar üretilen miktarlardır, hücrede birikmiş havuz değildir.",
-  alt: "Dört satır ve dört sütunlu tablo: glikoliz, bağlantı, Krebs ve toplam satırları; CO₂, NADH, FADH₂ ve ATP sütunları. Toplam satırı 6, 10, 2, 4.",
-  draw: () => {
-    const cols = ["CO₂", "NADH", "FADH₂", "ATP"];
-    const els: El[] = [];
-    cols.forEach((c, j) => els.push(txt(v(3.6 + j * 1.7, 0.7), c, "c", { small: true, bold: true, tone: "muted" })));
-    LEDGER.forEach(([n, ...vals], i) => {
-      const y = -i * 0.9;
-      const tot = i === 3;
-      if (tot) els.push(seg(v(-0.2, y + 0.45), v(9.4, y + 0.45), { thin: true, tone: "muted" }));
-      els.push(txt(v(0, y), n, "e", { small: true, bold: tot, tone: tot ? "a" : "ink" }));
-      vals.forEach((x, j) => els.push(txt(v(3.6 + j * 1.7, y), String(x), "c", { small: true, bold: tot, tone: tot ? "a" : "ink" })));
-    });
-    els.push(...pad(v(-0.4, 1.2), v(9.6, -3.2)));
-    return { els, readout: ["CO₂: 0 + 2 + 4 = 6; NADH: 2 + 2 + 6 = 10; FADH₂ 2; ATP: 2 + 2 = 4.", "Glikolizde CO₂ oluşmaz; altı karbonun hepsi bağlantı ve Krebs'te çıkar."] };
-  },
-};
-
 export const mitoSynthase: FigureDef = {
   caption:
     "Mitokondride kemiosmoz (özgün şema, ölçekli değil): ETS etkinliği protonları matriksten zarlar arası boşluğa taşır; protonlar ATP sentazdan matrikse dönerken ATP oluşur. ATP sentazın ATP yapan başı matrikse bakar. Elektronun yolu ile protonun zarı geçiş yönü aynı çizgi değildir.",
@@ -456,7 +431,7 @@ export const biologyFigures059Molecular: Record<string, Record<string, FigureDef
     [respirationPeasTitle]: respirationPeasFigure,
     "Hangi evre hangi bölmede?": compartments,
     "Glikolizin geri ödemesi ve net kazancı": glycolysis,
-    "İki turun defterini kapat": krebsLedger,
+    [krebsCarbonCycleTitle]: krebsCarbonCycleFigure,
     "Protonlar dışa pompalanır, matrikse geri döner": mitoSynthase,
     "30 ve 32 yaklaşık öğretim hesaplarıdır": atpModels,
   },
