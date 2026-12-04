@@ -1,3 +1,5 @@
+import { plantHostExchangeTitle, successionStartTitle } from "../plantParasitismEvidence";
+import { plantHostFigure } from "./plantHostFigure";
 import { hostEffectsTitle } from "../communityHostEvidence";
 import { communityHostFigure } from "./communityHostFigure";
 import { symbiosisExchangeTitle } from "../communitySymbiosisEvidence";
@@ -477,7 +479,8 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     [mutualismEvidenceTitle]: communityMutualismFigure,
     [symbiosisExchangeTitle]: communitySymbiosisFigure,
     [hostEffectsTitle]: communityHostFigure,
-    "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
+    [plantHostExchangeTitle]: plantHostFigure,
+    [successionStartTitle]: succession,
   },
   "ureme-embriyonik-gelisim": {
     [fertilizationStepsTitle]: fertilizationStepsFigure,

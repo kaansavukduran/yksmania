@@ -1,3 +1,7 @@
+import mistletoe from "../../assets/ecology-mistletoe-apple-pd.webp";
+import dodder from "../../assets/ecology-dodder-cc-by-sa.webp";
+import matureForest from "../../assets/ecology-hoh-mature-forest-cc-by-sa.webp";
+import { dodderObservationTitle, matureForestTitle, mistletoeObservationTitle } from "../plantParasitismEvidence";
 import nurseShark from "../../assets/ecology-nurse-shark-remoras-cc-by-sa.webp";
 import { remoraObservationTitle } from "../communityHostEvidence";
 import anemone from "../../assets/ecology-clownfish-anemone-pd.webp";
@@ -68,5 +72,35 @@ export const communityMutualismPhotos = new Map<string, Photo>([
     url: "https://commons.wikimedia.org/wiki/File:Nurse_shark_with_remoras.jpg",
     credit: "Duncan Wright · Wikimedia Commons · 800 px WebP",
     licence: { label: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
+  }],
+  [mistletoeObservationTitle, {
+    figure: {
+      kind: "image", title: mistletoeObservationTitle, src: mistletoe, width: 950, height: 950,
+      assetSHA256: "75d67d8b6dababcaac605270573d7c03265e4db906de91e1e7a9666d3550c256",
+      alt: "Mavi gökyüzü önünde yapraksız elma ağacı dalları, dalların arasında yuvarlak, yeşil yapraklı bir ökse otu kümesi.",
+    },
+    url: "https://commons.wikimedia.org/wiki/File:Viscum_album_apple-tree_2011_G1.jpg",
+    credit: "George Chernilevsky · Wikimedia Commons · 950 px WebP",
+    licence: { label: "Kamu malı", url: "https://commons.wikimedia.org/wiki/File:Viscum_album_apple-tree_2011_G1.jpg#Licensing" },
+  }],
+  [dodderObservationTitle, {
+    figure: {
+      kind: "image", title: dodderObservationTitle, src: dodder, width: 1050, height: 700,
+      assetSHA256: "47862318d790dc3ebe37a5e2d675dd69812d5a4310ef38536c861a6a92a2a182",
+      alt: "Yeşil yaprak ve gövdelere sarılan ince, sarı ve açık yeşil renkli cinsaçı iplikleri.",
+    },
+    url: "https://commons.wikimedia.org/wiki/File:Tali_Putri_(Cuscuta).jpg",
+    credit: "Eka P. Amdela · Wikimedia Commons · 1.050 px WebP",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }],
+  [matureForestTitle, {
+    figure: {
+      kind: "image", title: matureForestTitle, src: matureForest, width: 712, height: 950,
+      assetSHA256: "28e6f449b4f3bdac8bd6cc965caf648545d0ed4daa56c54c38b83d39a3557551",
+      alt: "Hoh ormanında kalın gövdeler, yosunların sarktığı dallar ve tepede yeşil üst örtü.",
+    },
+    url: "https://commons.wikimedia.org/wiki/File:Moss_covered_tree,_Hall_of_Mosses_Trail,_Hoh_Rainforest.jpg",
+    credit: "Ron Clausen · Wikimedia Commons · 950 px WebP",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
   }],
 ]);
