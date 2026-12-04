@@ -313,3 +313,9 @@ MEBİ AYT Biyoloji Bölüm 2’den tarihsel DNA kanıtları, molekül yapıları
 ## 0.772.0 adayı · Aralık 2026
 
 MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 52–69. sayfaları için ATP, fotosentez, kemosentez ve hücresel solunum karşılıkları genişletildi. Fiziksel 70–76’nın mevcut modelleri çevrimdışı öğrenci akışlarında tekrar açıldı. Krebs döngüsü çizimi ile semantik evre tablosu iki okuyucuya yerleştirildi. [Kaynak ve doğrulama](../docs/TTKB2026_AYT_BIYOLOJI.md#atp-fotosentez-ve-hücresel-solunum)
+
+## 0.702.0 · Polen, tohum, çimlenme ve seçilim
+
+MEBİ AYT Biyoloji Bölüm 2 fiziksel 114–121. Polen ve döllenme, tohum ve meyve, çimlenme, varyasyon ve seçilim iki öğretim okuyucusuna işlendi. Dar ekranda döllenme çizimindeki sperm etiketi ve işareti ayrı okunur. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
+`6242edb3b9afc8d3cd9faf511b2488705a96095e` kaynaklı CI ve masaüstü yayınları geçti. GitHub’ın yayın sonrası kabulü 118 çevrimdışı model ve 535 hikâyeyi açtı. GitHub Pages ile Cloudflare’da sekizer çevrimdışı ders testi ve eski öğrenme verilerinin korunması doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47320900933) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47330051363) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.702.0-alpha.1)

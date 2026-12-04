@@ -51,7 +51,7 @@ import { lymphReturnSupplements } from "./lymphReturnEvidence";
 import { circulationMechanismSupplements } from "./circulationMechanismEvidence";
 import { innateDefenseSupplements } from "./innateDefenseEvidence";
 import { breathingChestSupplement, gasTransportSupplements, humanAirwaySupplements, respirationControlSupplements } from "./humanAirwayEvidence";
-import { nephronAnatomySupplements, urinaryTractSupplements } from "./urinaryEvidence";
+import { nephronSupplements, urinaryTractSupplements } from "./urinaryEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -1642,7 +1642,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [floodMapExample],
   }],
-  "nefron-isleyisi": [...nephronAnatomySupplements, {
+  "nefron-isleyisi": [...nephronSupplements, {
     title: "Atılan miktar için üç işlem bilançosu",
     figureTitle: "Atılan miktar için üç işlem bilançosu",
     paragraphs: [],

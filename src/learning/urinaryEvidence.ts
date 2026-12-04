@@ -7,6 +7,8 @@ export const nephronOutlineTitle = "Nefron iki komşu yolun çalışma birimidir
 export const glomerulusPathsTitle = "Glomerulusta kan ve süzüntü ayrılır";
 export const glomerularBarrierTitle = "Seçici filtrasyon bariyerini katman katman gör";
 export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
+export const nephronProcessTitle = "Süzülmeden atıma dört yön";
+export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
 const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
@@ -49,7 +51,7 @@ export const urinaryTractSupplements = [
   },
 ];
 
-export const nephronAnatomySupplements = [
+export const nephronSupplements = [
   {
     title: nephronOutlineTitle,
     figureTitle: nephronOutlineTitle,
@@ -75,5 +77,19 @@ export const nephronAnatomySupplements = [
     figureTitle: glomerularBarrierTitle,
     paragraphs: [],
     summary: "Pencereli endotel, bazal membran ve podosit ayakları birlikte seçici filtreyi kurar. Su ve pek çok küçük madde geçebilir. Kan hücreleri ve büyük proteinlerin çoğu damarda kalır.",
+  },
+  {
+    title: collectingAdhTitle,
+    figureTitle: collectingAdhTitle,
+    appendSection: true as const,
+    paragraphs: ["Toplama kanalı, farklı nefronlardan gelen tüp sıvısını alır. ADH bazı hücrelerde su geçirgenliğini artırabilir. Suyun çevre dokuya geçmesi için uygun derişim farkı gerekir. Üre ve sodyum taşınması ayrı süreçlerle düzenlenir."],
+    summary: "Toplama kanalında ADH etkisi su geçirgenliğini artırabilir. Suyun geri emilimi çevredeki derişim koşullarına bağlıdır.",
+  },
+  {
+    title: nephronProcessTitle,
+    figureTitle: nephronProcessTitle,
+    appendSection: true as const,
+    paragraphs: ["Dört adımı aç ve okun başladığı bölmeyi belirle. Süzülme ile salgılama tüp sıvısına madde ekler. Geri emilim kana döndürür. Tüpün sonunda kalan miktar idrarla atılır."],
+    summary: "Atılan madde = süzülen + salgılanan − geri emilen. Aynı madde ve aynı süre için tüm miktarlar aynı birimle hesaplanır.",
   },
 ];

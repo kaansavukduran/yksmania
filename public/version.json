@@ -1,8 +1,8 @@
 {
-  "version": "0.879.0",
+  "version": "0.880.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Glomerulusun üç süzme katmanını gör. Su ile küçük maddelerin ve kan hücreleri ile büyük proteinlerin yollarını karşılaştır.",
-    "en": "See the three glomerular filter layers and compare the paths of small solutes, blood cells, and large proteins."
+    "tr": "Süzülme, geri emilim, salgılama ve idrar atımının yönünü ayrı izle. Toplama kanalında ADH etkisini değiştirerek su geçişini karşılaştır.",
+    "en": "Follow filtration, reabsorption, secretion, and excretion. Compare water movement in the collecting duct with different levels of ADH effect."
   }
 }
