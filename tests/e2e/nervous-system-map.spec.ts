@@ -31,7 +31,7 @@ test("distinguishes central and peripheral nerves and their visual anatomy offli
 
     const layerScope = `${surface} figure[data-section-figure="${meningealLayersTitle}"]`;
     const layers = page.locator(layerScope);
-    await layers.getByRole("button", { name: "BOS", exact: true }).press("Enter");
+    await layers.getByRole("img").getByText("BOS ve damar", { exact: true }).click();
     await expect(layers).toContainText("Örümceksi zar ile ince zar arasındaki boşlukta");
     await expect(layers).toContainText("Damarın içi ile sıvının bulunduğu boşluk ayrıdır");
     expect(await page.evaluate(svgLayoutAudit, { scope: layerScope, figuresOnly: true })).toMatchObject({ issues: [] });
@@ -62,7 +62,7 @@ test("locates the brainstem and follows spinal roots and the reflex offline", as
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
     const profileScope = `${surface} figure[data-section-figure="${hindbrainProfileTitle}"]`;
     const profile = page.locator(profileScope);
-    await profile.getByRole("button", { name: "Pons", exact: true }).press("Enter");
+    await profile.getByRole("img").getByText("Pons", { exact: true }).click();
     await expect(profile).toContainText("Orta beyin ile omurilik soğanı arasındadır");
     await profile.getByRole("button", { name: "Beyincik", exact: true }).press("Enter");
     await expect(profile).toContainText("Beyin sapının arkasındaki yapı");
