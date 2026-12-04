@@ -5,6 +5,8 @@ import { motorUnitsTitle, neuromuscularTitle } from "../neuromuscularEvidence";
 import { motorUnitsFigure, neuromuscularFigure } from "./neuromuscularFigures";
 import { muscleEnergySharesTitle, phosphateTransferTitle, twitchTimingTitle } from "../muscleEnergyEvidence";
 import { muscleEnergySharesFigure, phosphateTransferFigure, twitchTimingFigure } from "./muscleEnergyFigures";
+import { elbowTendonTitle, tendonAttachmentTitle } from "../motionHealthEvidence";
+import { elbowTendonFigure, tendonAttachmentFigure } from "./elbowTendonFigures";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, box, hi, pad } from "./biologyFigures059Kit";
 
@@ -329,6 +331,8 @@ export const biologyFigures059Body: Record<string, Record<string, FigureDef>> = 
     [twitchTimingTitle]: twitchTimingFigure,
     [phosphateTransferTitle]: phosphateTransferFigure,
     [muscleEnergySharesTitle]: muscleEnergySharesFigure,
+    [elbowTendonTitle]: elbowTendonFigure,
+    [tendonAttachmentTitle]: tendonAttachmentFigure,
   },
   "uriner-organlar": {
     "Azotlu atığın kaynağını izle": wastes,

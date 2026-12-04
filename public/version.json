@@ -1,8 +1,8 @@
 {
-  "version": "0.820.0",
+  "version": "0.823.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kreatin fosfatın iki yöndeki aktarımını izle. Üç efor örneğinde ATP yollarını ve üç uyarı düzeninde kasılma eğrisini karşılaştır.",
-    "en": "Follow phosphate transfer during effort and recovery. Compare ATP paths across three effort examples and observe the mechanical response to different stimulation patterns."
+    "tr": "Dirsek bükülürken tendonların hareketini takip et. Kas-iskelet sağlığında örnek radyografiyi, yürüyüşü, koşuyu ve yüzmeyi incele.",
+    "en": "Follow tendon attachments as the elbow bends. Explore an example radiograph and compare walking, running and swimming."
   }
 }

@@ -33,6 +33,7 @@ import { cartilageJointSupplements } from "./cartilageJointEvidence";
 import { muscleStructureSupplements } from "./muscleStructureEvidence";
 import { muscleSignalSupplements } from "./neuromuscularEvidence";
 import { muscleEnergySupplements } from "./muscleEnergyEvidence";
+import { jointHealthSupplements, tendonMotionSupplements } from "./motionHealthEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -473,8 +474,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "duyu-organlari-kulak": earAnatomySupplements,
   "duyu-organlari-goz": [...eyeAccommodationSupplements, ...visualFieldSupplements, ...eyeConditionSupplements],
   "destek-hareket-kemik": [...boneObservationSupplements, ...skeletonRegionSupplements],
-  "destek-hareket-kikirdak-eklem": cartilageJointSupplements,
-  "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements],
+  "destek-hareket-kikirdak-eklem": [...cartilageJointSupplements, ...jointHealthSupplements],
+  "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements, ...tendonMotionSupplements],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
