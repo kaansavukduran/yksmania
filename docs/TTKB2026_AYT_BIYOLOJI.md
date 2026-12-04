@@ -977,3 +977,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114–115, basılı 112–1
 ## Nefronda dört yön ve toplama kanalı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 115, basılı 113. Kan ve tüp bölmelerinde süzülme, geri emilim, salgılama ve atım okları ayrı açılır. Atılan miktar, dersteki 100 + 20 − 90 = 30 mg/dakika öğretim örneğiyle gösterilir. Toplama kanalında ADH etkisi seçildiğinde su okları değişir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-process-roles.spec.ts)
+
+## Hacim azalınca derişim ne olur?
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 116, basılı 114. Proksimal tüp ve Henle’nin iki kolunda su ve çözünen miktarının değişimi aynı örnek üzerinden izlenir. Başlangıç değeri değiştiğinde kolonlar ve derişim işlemi aynı veriden hesaplanır. Modelin ölçüleri öğretim örneğidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-concentration-roles.spec.ts)

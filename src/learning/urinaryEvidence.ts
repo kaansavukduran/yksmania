@@ -9,6 +9,7 @@ export const glomerularBarrierTitle = "Seçici filtrasyon bariyerini katman katm
 export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
 export const nephronProcessTitle = "Süzülmeden atıma dört yön";
 export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
+export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
 const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
@@ -91,5 +92,12 @@ export const nephronSupplements = [
     appendSection: true as const,
     paragraphs: ["Dört adımı aç ve okun başladığı bölmeyi belirle. Süzülme ile salgılama tüp sıvısına madde ekler. Geri emilim kana döndürür. Tüpün sonunda kalan miktar idrarla atılır."],
     summary: "Atılan madde = süzülen + salgılanan − geri emilen. Aynı madde ve aynı süre için tüm miktarlar aynı birimle hesaplanır.",
+  },
+  {
+    title: tubularConcentrationTitle,
+    figureTitle: tubularConcentrationTitle,
+    appendSection: true as const,
+    paragraphs: ["Derişim, çözünen miktarının sıvı hacmine bölünmesiyle bulunur. Proksimal tüpte bazı çözünenlerle su birlikte geri alınır. İnen kolda su kaybı derişimi artırabilir. Çıkan kolda tuz geri alınırken tüp sıvısı seyrelir. Çizimdeki miktarlar bu ilişkileri görmeye yarayan öğretim değerleridir."],
+    summary: "Çözünen miktarını hacme böl. İkisi aynı oranda azalırsa derişim değişmez. Su azalırsa derişim artabilir, çözünen azalırsa düşebilir.",
   },
 ];

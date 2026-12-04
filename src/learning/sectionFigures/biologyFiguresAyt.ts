@@ -4,11 +4,12 @@ import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
 import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
 import { ovarianFeedbackTitle } from "../ovarianFeedback";
 import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
-import { collectingAdhTitle, glomerularBarrierTitle, glomerulusPathsTitle, nephronOutlineTitle, nephronProcessTitle, nephronTubuleTitle } from "../urinaryEvidence";
+import { collectingAdhTitle, glomerularBarrierTitle, glomerulusPathsTitle, nephronOutlineTitle, nephronProcessTitle, nephronTubuleTitle, tubularConcentrationTitle } from "../urinaryEvidence";
 import { glomerulusPathsFigure, nephronOutlineFigure, nephronTubuleFigure } from "./nephronAnatomyFigures";
 import { glomerularBarrierFigure } from "./glomerularBarrierFigure";
 import { collectingAdhFigure } from "./collectingAdhFigure";
 import { nephronProcessFigure } from "./nephronProcessFigure";
+import { tubularConcentrationFigure } from "./tubularConcentrationFigure";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -186,6 +187,7 @@ export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
     [glomerularBarrierTitle]: glomerularBarrierFigure,
     [nephronProcessTitle]: nephronProcessFigure,
     [collectingAdhTitle]: collectingAdhFigure,
+    [tubularConcentrationTitle]: tubularConcentrationFigure,
     "Atılan miktar için üç işlem bilançosu": nephronBalance,
   },
   "sinir-sistemi-aksiyon-potansiyeli": { "Depolarizasyon, repolarizasyon ve hiperpolarizasyon": actionPotential },

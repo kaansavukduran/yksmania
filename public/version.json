@@ -1,8 +1,8 @@
 {
-  "version": "0.880.0",
+  "version": "0.881.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Süzülme, geri emilim, salgılama ve idrar atımının yönünü ayrı izle. Toplama kanalında ADH etkisini değiştirerek su geçişini karşılaştır.",
-    "en": "Follow filtration, reabsorption, secretion, and excretion. Compare water movement in the collecting duct with different levels of ADH effect."
+    "tr": "Proksimal tüp ve Henle kollarında hacim ile çözünen miktarını ayrı izle. Başlangıç hacmini değiştirip her adımda derişimi hesapla.",
+    "en": "Track volume and solute separately through the proximal tubule and loop of Henle. Change the starting volume to calculate each concentration."
   }
 }
