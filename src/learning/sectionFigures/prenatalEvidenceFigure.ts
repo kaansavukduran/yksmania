@@ -2,7 +2,7 @@ import { prenatalEvidenceStages } from "../prenatalEvidence";
 import { A, B, T, mk } from "./biologyFigures060Kit";
 
 export const prenatalEvidenceFigure = mk({
-  caption: "Gebelik izlemi veri ve sonuç şeması. Her adımda bakılan bilgiyi ve o bilgiden yapılabilen çıkarımı eşleştir.",
+  caption: "Gebelik izlemi için örnek veri ve sonuç şeması. Her adımda bakılan bilgiyi ve o bilgiden yapılabilen çıkarımı eşleştir.",
   alt: "Basamak seçildiğinde üst kutu ölçüm veya örneği, alt kutu elde edilen bilgiyi gösterir. Anne sağlığı, ultrason, tarama ve tanı ayrı adımlardır.",
   h: 325,
   steps: prenatalEvidenceStages.map(stage => stage.name),
