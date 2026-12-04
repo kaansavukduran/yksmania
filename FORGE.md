@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.869.0 adayı. Solunum merkezleri ve CO₂ geri bildirimi iki modelle açılır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#co₂-geri-bildirimi-ve-solunumun-denetlenmesi)
+0.870.0 adayı. MEBİ Bölüm 1 fiziksel 106. sayfanın oksijen taşınma çizimi üç izlenebilir adımla ders ve Kopya Kağıdında. Yüzde tablosu kaynak örneğinin paydasını açıklar. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#Oksijenin kanda izlediği yol)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

@@ -140,3 +140,26 @@ export const respirationControlSupplements = [
     summary: "CO₂ artışı beyin omurilik sıvısının pH değerini düşürebilir. Solunum kaslarına giden sinyallerle artan havalandırma fazla CO₂’nin uzaklaşmasına yardım eder.",
   },
 ];
+
+export const oxygenTransportTitle = "Gaz geçişi yönü ve dolaşım devresi";
+
+export const oxygenTransportSupplements = [
+  {
+    title: "Gazı taşımak, kanı havayla doldurmak değildir",
+    paragraphs: [
+      "MEBİ örneğinde taşınan toplam oksijeni 100 birim kabul et. Yaklaşık 97 birim hemoglobine bağlı, 3 birim plazmada çözünmüş olarak gösterilir. Bu payda taşınan toplam oksijendir. Hemoglobinin doygunluğu, bağlanma yerlerinin doluluğunu ölçen ayrı bir orandır.",
+    ],
+    summary: "Kaynak örneğinde taşınan her 100 oksijen biriminin yaklaşık 97’si hemoglobine bağlı, 3’ü plazmada çözünmüştür. Doygunluk, bağlanma yerlerinin doluluk oranıdır.",
+    table: {
+      layout: "table" as const,
+      headers: ["Taşınma biçimi", "Her 100 oksijen biriminde"],
+      rows: [["Hemoglobine bağlı", "Yaklaşık 97"], ["Plazmada çözünmüş", "Yaklaşık 3"]],
+    },
+  },
+  {
+    title: oxygenTransportTitle,
+    figureTitle: oxygenTransportTitle,
+    paragraphs: [],
+    summary: "Oksijen alveolden plazmaya geçip hemoglobine bağlanabilir. Akciğer toplardamarı kanı sol kalbe getirir. Aorttan dokulara ulaşan oksijen hemoglobinden ayrılıp doku sıvısından hücreye geçebilir.",
+  },
+];

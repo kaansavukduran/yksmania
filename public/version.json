@@ -1,8 +1,8 @@
 {
-  "version": "0.869.0",
+  "version": "0.870.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pons ve omurilik soğanını bul. CO₂ değişiminin solunum kaslarına ve geri bildirime nasıl ulaştığını dört adımda izle.",
-    "en": "Locate the pons and medulla and follow four steps of carbon dioxide feedback and breathing control."
+    "tr": "Oksijeni alveolden sol kalbe ve dokuya kadar izle. Hemoglobine bağlanan ve plazmada çözünen kısımları karşılaştır.",
+    "en": "Follow oxygen from the alveoli through the left heart to tissue and compare bound and dissolved oxygen."
   }
 }
