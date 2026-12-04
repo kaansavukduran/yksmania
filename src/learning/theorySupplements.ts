@@ -168,6 +168,7 @@ import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
+import { forkResonanceExample, forkResonanceSection } from "./mebiTuningForkResonance";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1547,6 +1548,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [soundIntensityExample],
     summary: "Akustik şiddet güç/alan ve birimi W/m²’dir. Desibel referansa göre düzeydir. Düzey 10 dB artınca şiddet 10 kat olur.",
+  }, {
+    ...forkResonanceSection,
+    appendSection: true,
+    examples: [forkResonanceExample],
+    summary: "Gelen sesin frekansı ikinci diyapazonun doğal frekansına yaklaşınca yanıt büyüyebilir. İlk diyapazon sabitken ikinciyi değiştirerek karşılaştır.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

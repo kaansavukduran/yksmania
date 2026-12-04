@@ -167,3 +167,7 @@ MEBİ TYT Fizik Konu Özetleri fiziksel 164–165, basılı 162–163. İki sabi
 ## Ses şiddeti ve desibel düzeyi
 
 MEBİ TYT Fizik Konu Özetleri fiziksel 165, basılı 163. sayfanın desibel çizelgesi etkileşimli bir cetvele dönüştürüldü. Kaynak metin akustik şiddeti ve desibel düzeyini aynı birimle veriyor. Akustik şiddet birim alana düşen ortalama güç olarak W/m² ile, referansa göre şiddet düzeyi dB ile gösterildi. Ortam örnekleri yaklaşık karşılaştırma, 50 ve 70 dB arasındaki 100 kat ise aynı referansla yapılmış kesin öğretim hesabıdır. [MEBİ çizelgesi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=165) · [OpenStax tablo ve bağıntı](https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity) · [Cetvel ve hesap denetimi](../tests/e2e/sound-intensity-roles.spec.ts)
+
+## İki diyapazonla rezonans
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 166, basılı 164. sayfanın özdeş diyapazon anlatımı, iki ayrı doğal frekansın karşılaştırılabildiği bir çizime dönüştürüldü. Sürücü frekansı ve model sönümü sabit. Şeklin yüzdesi eşleşme noktasına göre model genliğidir. Köprü, ultrason, sonar ve akustik görselleri ayrı kaynak maddeleri olarak açık. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=166) · [OpenStax zorlanmış titreşim](https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations)

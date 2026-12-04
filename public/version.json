@@ -1,8 +1,8 @@
 {
-  "version": "0.899.0",
+  "version": "0.900.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Desibel cetvelinden ses şiddetini W/m² olarak oku. 0 dB’nin referans olduğunu ve 20 dB düzey farkının şiddeti neden 100 kat değiştirdiğini adım adım incele.",
-    "en": "Read the physical sound intensity from a decibel scale and verify why a 20 dB level difference means one hundred times the intensity."
+    "tr": "İki diyapazonun doğal frekansını karşılaştır. Aynı ses kaynağıyla rezonansın genliği nasıl değiştirdiğini ders ve Kopya Kağıdı’nda incele.",
+    "en": "Compare the natural frequencies of two tuning forks and explore resonance in the lesson and cheat sheet."
   }
 }
