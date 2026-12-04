@@ -487,3 +487,7 @@ MEBİ fiziksel 108, basılı 106. sayfadaki tel, açık ve kapalı anahtar, ampu
 ### Kısa devrede üç bağlantı
 
 MEBİ fiziksel 112, basılı 110. sayfadaki alttan ve üstten tel köprüleri ile ampermetre yan kolu yeniden çizildi. Aynı iki düğüme bağlanan lamba kollarının gerilimi birlikte sıfıra iner. İç direnci 1 Ω olan 6 V kaynak modelinde ideal şönt kapandığında kaynak akımı 6 A, her lamba akımı 0 A olur. Üçüncü çizimde ideal voltmetreyle seri lamba kolu iki durumda da akım taşımaz. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı devre hesabını kullanır. Sayfanın Ohm grafiği ve ölçüm tablosu bu maddeye dahil değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=112)
+
+### Gerilim ve akım değişirken tek direnç
+
+MEBİ fiziksel 113, basılı 111. sayfanın üstündeki gerilim–direnç ve akım–direnç çizimleri, 112. sayfadaki dört ölçümle aynı veriyi kullanıyor. 2, 4, 6 ve 8 V ile 0,5, 1, 1,5 ve 2 A çiftlerinin V/I oranı 4 Ω. Düşeyde gerilim veya akım seçilebilir. Yatay konumu aynı olan dört nokta, direncin sabit tutulduğunu gösterir. Ders, çözüm ve ayrı Kopya Kâğıdı aynı V–I ölçümlerini kullanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113)

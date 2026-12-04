@@ -1,3 +1,4 @@
+import { ohmFixedResistanceFigures } from "./ohmFixedResistanceFigures";
 import { shortCircuitFigures } from "./shortCircuitFigures";
 import { circuitSymbolFigures } from "./circuitSymbolFigures";
 import { reservoirPotentialFigures } from "./reservoirPotentialFigures";
@@ -390,6 +391,7 @@ const kaldirma: Record<string, FigureDef> = {
 
 const elektrik: Record<string, FigureDef> = {
   ...ohmSlopeFigure,
+  ...ohmFixedResistanceFigures,
   [meterConnectionsTitle]: {
     caption: "Aletin uçlarını takip et. Ayrı ölçü kolu paralel, tek akım yolu üzerinde duran alet seridir.",
     alt: "8 volt kaynak ve 4 ohm direnç. Başlangıçta ampermetre ana kolda, voltmetre direncin iki ucunda. Dört karşılaştırma adımı aletleri ayrı ayrı seri veya paralel bağlar. Seçili durum çizimin altında yazıyor.",

@@ -1,8 +1,8 @@
 {
-  "version": "0.984.0",
+  "version": "0.985.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Biyoloji’de üç mevcut zar geçişi sorusu derişim ve ATP tablolarıyla okunabiliyor. Çözümde oksijen, glikoz ve sodyum için net yön, taşıyıcı veya pompa ayrı çiziliyor.",
-    "en": "Three existing TYT Biology questions now separate concentration readings, the membrane route and ATP use, with visual steps for oxygen, glucose and sodium."
+    "tr": "Elektrik Akımı dersinde aynı dört ölçüm artık gerilim–direnç ve akım–direnç çizimleriyle karşılaştırılıyor. Öğrenci seçtiği V ve I noktasının neden aynı 4 Ω hizasında kaldığını görebiliyor.",
+    "en": "Explore how the same four voltage and current readings align at 4 ohms in a lesson chart and the corresponding cheat sheet."
   }
 }
