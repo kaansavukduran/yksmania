@@ -9,6 +9,9 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { threeMediaSupplement } from "../src/learning/threeMediaRefraction";
+import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
+import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
+import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
 import {
   illuminanceRows213, intensity213, lightExamples213, lightSupplement213, mirrorExamples213, mirrorRows213, mirrorSupplement213,
   obstacle213, refractionExamples213, refractionRows213, refractionSupplement213, refractiveIndex213, shadowCases213,
@@ -29,17 +32,47 @@ const tr = (x: number, d = 2) => {
 };
 const sind = (d: number) => Math.sin((d * Math.PI) / 180);
 const asind = (x: number) => (Math.asin(x) * 180) / Math.PI;
+const lightAdditions = [
+  {
+    title: "Açıyı yüzeyle değil normalle ölç",
+    figureTitle: "Açıyı yüzeyle değil normalle ölç",
+    paragraphs: [],
+    summary: "Küçük yüzeyde açı normalden ölçülür. Sürgüyle 90°’ye gelince demete dik izdüşüm ve aydınlanma sıfır olur.",
+  }, {
+    ...lampPhotometrySection,
+    appendSection: true,
+    examples: [lampPhotometryExample],
+    summary: "W elektrik gücünü, lm toplam ışık akısını verir. Aynı watt değerinde iki lamba farklı lümen değerlerine sahip olabilir.",
+  }, {
+    ...lightBeamDistanceSection,
+    appendSection: true,
+    examples: [lightBeamDistanceExample],
+    summary: "Noktasal kaynaktan açılan ışında uzaklık arttıkça aydınlanma düşer. Soğurulmayan düzgün paralel demette aynı yüzey yer değiştirince aydınlanma aynı kalır.",
+  }, {
+    ...crookesSection,
+    appendSection: true,
+    examples: [crookesExample],
+    summary: "Crookes radyometresinin seyrek gazla gözlenen dönmesinde sıcaklık farkından doğan gaz etkisi önemlidir. Işığın momentum taşıması ayrı bir ilkedir.",
+  }, {
+    ...crookesPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
+  },
+];
 
 describe("depth 0.213.0 TYT Fizik optik", () => {
-  it("appends one table section and two examples without touching the accepted guide", () => {
+  it("keeps the accepted guide, table sections, and ordered examples alongside later optics material", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
-      const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples)];
+      const later = id === "isik-bilgisi" ? lightAdditions :
+        id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
+      const appendedSections = later.filter(({ appendSection }) => appendSection);
+      const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples ?? [])];
       expect(raw.sections.map(({ title }) => title)).not.toContain(supplement.title);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1 + later.length);
+      expect(shown.sections).toHaveLength(raw.sections.length + 1 + appendedSections.length);
+      expect(shown.sections.slice(raw.sections.length + 1).map(({ title }) => title)).toEqual(appendedSections.map(({ title }) => title));
       const section = shown.sections[raw.sections.length]!;
       expect(section.title).toBe(supplement.title);
       expect(section.figureTitle).toBe(supplement.title);
