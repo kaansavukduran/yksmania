@@ -1,0 +1,13 @@
+.section-figure:is(
+  [data-section-figure="Eğrilik, renk ve model koşulları"],
+  [data-section-figure="Mor ve kırmızı odağın uzaklıkları"]
+) {
+  --sf-b: #d6b8ff;
+}
+
+:root:is([data-theme="light"], [data-theme="trans"]) .section-figure:is(
+  [data-section-figure="Eğrilik, renk ve model koşulları"],
+  [data-section-figure="Mor ve kırmızı odağın uzaklıkları"]
+) {
+  --sf-b: #633d97;
+}

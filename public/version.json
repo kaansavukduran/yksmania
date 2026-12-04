@@ -1,8 +1,8 @@
 {
-  "version": "0.929.0",
+  "version": "0.930.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mercek eğriliğini ve çevrenin indisini değiştir. Aynı camın ışığı topladığı, dağıttığı ve hiç yön değiştirmediği durumları karşılaştır.",
-    "en": "Change the lens curvature and surrounding refractive index. Compare when the same glass converges, diverges, or leaves parallel rays unchanged."
+    "tr": "Kırmızı ve mor ışığı aynı mercekten geçir. Mor ışığın neden daha yakında toplandığını gör, iki odak arasındaki uzaklığı ölç.",
+    "en": "Trace red and violet light through the same lens. Measure the difference between their focal lengths."
   }
 }

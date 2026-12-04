@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { lensColorsExample, lensColorsSection } from "./mebiLensColors";
 import { lensPowerExample, lensPowerSection } from "./mebiLensPower";
 import { opticalPlateExample, opticalPlateSection } from "./mebiOpticalPlate";
 import { apparentDistanceExample, apparentDistanceSection } from "./mebiApparentDistance";
@@ -1171,6 +1172,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...lensPowerSection,
     examples: [lensPowerExample],
     summary: "Merceğin gücü bağıl indis ve eğrilikten gelir. İndis eşitse optik güç sıfırdır. Çevre indisi merceğinkini geçince aynı mercek biçiminin davranışı tersine döner.",
+  }, {
+    ...lensColorsSection,
+    examples: [lensColorsExample],
+    summary: "Normal dağılımda aynı mercek mor ışığı kırmızıdan daha yakında toplar. Çizimdeki iki indis örnek değerlerdir.",
   }, ...depth214Supplements.mercekler],
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],

@@ -283,3 +283,7 @@ MEBİ fiziksel 190, basılı 188. sayfanın altındaki cam levha çiziminde geli
 ## Merceğin eğriliği ve bağıl indisi
 
 MEBİ fiziksel 191, basılı 189. sayfadaki ince ve kalın kenarlı iki biçim, iki odağın konumu ve çevre değişimi aynı odak hesabına bağlanır. Kırıcılık farkı kütle yoğunluğundan çıkarılmaz. Eğrilik merkezleri çakışan iki küresel yüzeyin mercek olamayacağı ifadesi genellenemez. Önceki cam küre, ışını iki gerçek temas noktasında kıran karşı örnektir. Bu bölüm f hesabında yalnız simetrik ince mercek yaklaşımını kullanır. Renge bağlı odaklar ayrı görselde ele alınır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=191) · [Çevrimdışı denetim](../tests/e2e/lens-power-roles.spec.ts)
+
+## Aynı mercekte kırmızı ve mor odak
+
+MEBİ fiziksel 191, basılı 189. sayfanın altındaki renk dağılımı seçilebilir iki ışın demetiyle gösterilir. Örnek indislerde kırmızı 12 cm, mor yaklaşık 10,71 cm’de odaklanır. İki uzaklık aynı yatay ölçekten okunur. Renkler arasındaki açıklık çizimin okunması için belirginleştirilmiş ve kullanılan indisler yazılmıştır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=191) · [Çevrimdışı denetim](../tests/e2e/lens-color-foci-roles.spec.ts)

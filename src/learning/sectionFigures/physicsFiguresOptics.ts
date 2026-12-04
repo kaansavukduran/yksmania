@@ -22,6 +22,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { lensColorsFigures } from "./mebiLensColorsFigures";
 import { lensPowerFigures } from "./mebiLensPowerFigures";
 import { opticalPlateFigures } from "./mebiOpticalPlateFigures";
 import { apparentDistanceFigures } from "./mebiApparentDistanceFigures";
@@ -686,22 +687,6 @@ const mercekler: Record<string, FigureDef> = {
     param: { label: "Cisim uzaklığı u", min: 1, max: 12, step: 0.5, init: 6 },
     draw: (u) => rayDiagram("lens", -4, u),
   },
-  "Eğrilik, renk ve model koşulları": {
-    caption:
-      "Olağan camda mor ışık kırmızıdan biraz daha fazla kırılır: mor odak merceğe daha yakındır. Bu fark renk sapmasıdır ve tek renkli modelde hesaplanmaz.",
-    alt: "Yakınsak mercek; paralel gelen beyaz ışın, mor ışınlar daha yakın, kırmızı ışınlar daha uzak bir odakta toplanıyor.",
-    draw: () => {
-      const els: El[] = [seg(v(-5, 0), v(8, 0), { tone: "muted", thin: true }), seg(v(0, -2), v(0, 2), { tone: "b", bold: true })];
-      for (const y of [-1.5, 1.5]) {
-        const P = v(0, y);
-        els.push(...ray(v(-5, y), P, "c"));
-        els.push(seg(P, add(P, mul(unit(sub(v(5, 0), P)), 7.2)), { tone: "warn" }));
-        els.push(seg(P, add(P, mul(unit(sub(v(4.4, 0), P)), 6.6)), { tone: "b" }));
-      }
-      els.push(pt(v(4.4, 0), "F mor", "s", "b"), pt(v(5, 0), "F kırmızı", "n", "warn"));
-      return { els };
-    },
-  },
   "Çizim ile hesabı birlikte denetle": {
     caption:
       "u = f olduğunda yakınsak mercekten çıkan ışınlar paraleldir; sonlu görüntü oku çizilmez. Bu, merceğin hiç kırmadığı indis eşleşmesi durumundan farklıdır.",
@@ -862,7 +847,7 @@ export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...convexImageFigures },
   "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
-  mercekler: { ...mercekler, ...lensPowerFigures },
+  mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures },
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };
 
