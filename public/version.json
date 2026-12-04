@@ -1,8 +1,8 @@
 {
-  "version": "0.989.0",
+  "version": "0.990.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İdeal pilin uç gerilimini ve devreye aktardığı enerjiyi karşılaştır. Anahtarı kapat, geçen yükü değiştir ve akım ile elektron yönlerini ayrı izle.",
-    "en": "Compare terminal voltage and transferred energy in a battery circuit. Close the switch, change the charge and read the current and electron arrows separately."
+    "tr": "Kuru pilin çinko gövdesini, elektroliti ve dış elektron yolunu kesitte gör. Akünün şarj ve deşarj durumlarında uç işaretleri sabitken akımın nasıl yön değiştirdiğini karşılaştır.",
+    "en": "Read the dry-cell cross section and compare charging and discharging in a rechargeable battery. The terminals keep their polarity as conventional current reverses."
   }
 }

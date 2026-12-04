@@ -507,3 +507,7 @@ MEBİ fiziksel 115, basılı 113. sayfadaki üç yatay direnç kolu, voltmetre u
 ## İdeal pil ve birim yük başına enerji
 
 MEBİ fiziksel 116, basılı 114. sayfadaki üreteç–lamba devresi, dış akım ve elektron hareketi ve 1,5 J/C örneği yeniden çizildi. İdeal pilde açık anahtarla uç gerilimi 1,5 V, dış devreye aktarılan enerji 0 J. Kapalı devrede 3 C için 4,5 J elde edilir. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı modeli kullanır. Kuru pil kesiti ve şarj çizimleri ayrı kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116)
+
+## Kuru pil kesiti ve akünün akım yönü
+
+MEBİ fiziksel 116, basılı 114’teki çinko-karbon kuru pil kesiti ve şarj edilebilir akü karşılaştırması ayrı çizildi. Kuru pilin kaynak görüntüsündeki anot ve katot işaretleri deşarj etiketiyle uyuşmuyor. Çinko gövdenin eksi anodu ve artı uca bağlı grafit çubuk OpenStax’la karşılaştırıldı. Akü çiziminde aynı kutuplar sabit, şarj ve deşarjda dış akım ters yönlü. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)
