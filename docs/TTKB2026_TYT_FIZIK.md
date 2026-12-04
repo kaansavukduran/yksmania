@@ -255,3 +255,7 @@ MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için kü
 ## Tümsek aynada görüntü arka odağa yaklaşır
 
 MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yerini ve yönünü boyundan ayırır. Tümsek ayna için aynı çerçevede gerçek ışınlar öne, kesikli uzantılar arkaya yerleşir. Cisim uzaklaştıkça arka taraftaki sanal görüntü küçülerek F’ye yaklaşır. Çok uzaktaki eksenel nokta ayrı durumdur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=186) · [Çevrimdışı denetim](../tests/e2e/convex-image-roles.spec.ts)
+
+## Su ve ışık aynı sınıra eğik girerse
+
+MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Kaynak sayfadaki kaşık, gökkuşağı ve serap örnekleri ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)

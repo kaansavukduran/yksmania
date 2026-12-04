@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { refractionPairExample, refractionPairSection } from "../src/learning/mebiRefractionPair";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "../src/learning/mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "../src/learning/mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
@@ -164,7 +165,12 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
         id === "golge-yari-golge" ? shadowAdditions :
         id === "duzlem-ayna" ? mirrorAdditions :
         id === "kuresel-aynalar" ? sphericalAdditions :
-        id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
+        id === "isigin-kirilmasi" ? [threeMediaSupplement, {
+          ...refractionPairSection,
+          appendSection: true,
+          examples: [refractionPairExample],
+          summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+        }] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];
       expect(raw.sections.map(({ title }) => title)).not.toContain(supplement.title);

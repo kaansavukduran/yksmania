@@ -1,8 +1,8 @@
 {
-  "version": "0.922.0",
+  "version": "0.923.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tümsek aynada cismi uzaklaştır, sanal görüntünün küçülüp arka odağa yaklaşmasını izle. Çukur aynanın beş konumunu da tek tabloda karşılaştır.",
-    "en": "Move an object away from a convex mirror and see its virtual image shrink toward the focus. Compare five concave-mirror positions in a table."
+    "tr": "Su dalgası ve ışığın aynı hız farkında nasıl kırıldığını karşılaştır. Dik geçişte yönün kalıp dalga boyunun kısaldığını çizimde gör.",
+    "en": "Compare how water waves and light refract at the same speed ratio. At normal incidence, watch wavelength shorten while direction stays the same."
   }
 }

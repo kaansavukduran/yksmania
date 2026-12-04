@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
@@ -1128,7 +1129,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
   }],
-  "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
+  "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement, {
+    ...refractionPairSection,
+    appendSection: true,
+    examples: [refractionPairExample],
+    summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+  }],
   ...depth214Supplements,
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],
