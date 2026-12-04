@@ -1,8 +1,8 @@
 {
-  "version": "0.846.0",
+  "version": "0.848.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Atardamar, kılcal ve toplardamar duvarlarını karşılaştır. Dolaşım boyunca toplam kesit, kan hızı ve basıncı ayrı grafiklerde izle.",
-    "en": "Compare artery, capillary, and vein walls. Follow total cross-sectional area, blood speed, and pressure in separate graphs."
+    "tr": "Kılcal damar boyunca konumu değiştir. İki basınç eğrisinin nerede birleştiğini ve sıvı geçişi eğiliminin nasıl yön değiştirdiğini gör.",
+    "en": "Move along a capillary to find where its two pressure lines meet and see the direction of net pressure change."
   }
 }

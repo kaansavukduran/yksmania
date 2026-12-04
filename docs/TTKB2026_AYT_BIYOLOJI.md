@@ -845,3 +845,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 83–84, basılı 81–82. 
 ## Damar kesitleri, hız, toplam alan ve basınç
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 85–86, basılı 83–84. Atardamar, kılcal ve toplardamarın duvarı ayrı kesitlerde görünür. Kas ve elastik lif, dış bağ doku, iç endotel ve lümen işleviyle ilişkilendirilir. Modelde sabit debi 120 cm³/s iken hız, her düzeyin toplam alanından hesaplanır. Dolaşım boyunca ortalama basınç örnek değerlerle ayrı grafikte gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/vessel-comparison-roles.spec.ts)
+
+## Kılcal boyunca Starling örneği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 87, basılı 85. 40 ve 15 mmHg arasındaki kılcal basınç çizgisi 25 mmHg’lik karşı etkiden ayrı gösterilir. Konum sürgüsü, %60’taki kesişmeyi ve iki uçtaki net basınç yönünü aynı sayılardan hesaplar. Ara değerler doğrusal öğretim varsayımına dayanır. Damar altındaki ok basınç yönünü anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/capillary-gradient-roles.spec.ts)
