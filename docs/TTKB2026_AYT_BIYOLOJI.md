@@ -759,3 +759,9 @@ Yatay ve dik doğrultudaki odaklar astigmatizm çiziminde ayrı izlenir. İkinci
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 46–48, basılı 44–46. Önceki sayfadaki odak çizimlerinin verileri karşılaştırma tablosunda okunur. Mercek saydamlığı, yakın uyum, optik sinir ve göz hizası ayrı işlevler olarak açıklanır. [Glokom, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma)
 
 Uzun kemiğin yetişkin ve büyüme kesitleri ayrı adımlarda açılır. Sık kemiğin osteon şeması, özgün enine kesit mikrografı ve süngerimsi dokunun ilik aralıklarını gösteren çizim aynı bölümde incelenir. Fotoğraf çevrimdışı pakette özgün JPEG olarak yer alır. [Echinaceapallida, Compact bone, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Compact_bone.jpg) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/bone-observation-roles.spec.ts)
+
+## İskelet bölgeleri ve kaburga bağlantıları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 49–51, basılı 47–49. Uzun kemik ve büyüme plağı önceki iki kesitle bağlantılıdır. Dört kemik sınıfı silüetleri ve boyut ilişkileriyle karşılaştırılır. Eksen ve üyeler iskeleti aynı önden görünüşte ayrı vurgulanır. İskelet sayısı tipik yetişkin sayımı olarak verilir.
+
+Dokuzuncu ve onuncu çiftlerin bağlantısı sekizinci çiftle aynı grupta görülür. Ön tarafta 7 doğrudan, 3 dolaylı ve 2 serbest çift seçilir. Kolun kürek kemiğiyle, bacağın kalça kemiğiyle eklem yaptığı bölge iki ayrı büyütmede işaretlidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/skeleton-regions-roles.spec.ts)

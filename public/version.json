@@ -1,8 +1,8 @@
 {
-  "version": "0.808.0",
+  "version": "0.811.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gözde odak ve görme işlevlerini karşılaştır. Uzun kemiğin iki kesitini, osteon mikrografını ve süngerimsi kemikte ilik aralıklarını incele.",
-    "en": "Compare focus and visual functions. Explore two long-bone views, an osteon micrograph, and marrow spaces in trabecular bone."
+    "tr": "Dört kemik biçimini, eksen ve üyeler iskeletini karşılaştır. Kaburgaların ön bağlantısını ve iki kemeri adım adım incele.",
+    "en": "Compare four bone shapes and the axial and appendicular skeleton. Follow rib attachments and the two limb girdles."
   }
 }

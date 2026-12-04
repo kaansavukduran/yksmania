@@ -5,6 +5,8 @@ import { tasteEpitheliumFigure } from "./epithelialTissueFigures";
 import { olfactoryPlateFigure } from "./olfactoryPlateFigure";
 import { trabecularSpaceTitle } from "../boneObservationEvidence";
 import { trabecularSpaceFigure } from "./trabecularSpaceFigure";
+import { boneShapeTitle, girdleTitle, ribAttachmentTitle, skeletonRegionsTitle } from "../skeletonRegionsEvidence";
+import { boneShapeFigure, girdleFigure, ribAttachmentFigure, skeletonRegionsFigure } from "./skeletonRegionsFigures";
 import { A, B, C, L, PL, R, S, T, bw, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
 /*
@@ -393,6 +395,10 @@ export const biologyFigures060Skeleton: Record<string, Record<string, FigureDef>
     "Sık kemik: osteonun içindeki yollar": osteon,
     "Uzun kemiği baştan gövdeye izle": longBone,
     [trabecularSpaceTitle]: trabecularSpaceFigure,
+    [boneShapeTitle]: boneShapeFigure,
+    [skeletonRegionsTitle]: skeletonRegionsFigure,
+    [ribAttachmentTitle]: ribAttachmentFigure,
+    [girdleTitle]: girdleFigure,
     "Tipik yetişkin sayımında eksen ve üyeler": boneCount,
   },
   "destek-hareket-kikirdak-eklem": {

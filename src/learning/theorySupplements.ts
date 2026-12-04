@@ -28,6 +28,7 @@ import { eyeAccommodationSupplements } from "./eyeAccommodationEvidence";
 import { visualFieldSupplements } from "./visualFieldEvidence";
 import { eyeConditionSupplements } from "./eyeConditionEvidence";
 import { boneObservationSupplements } from "./boneObservationEvidence";
+import { skeletonRegionSupplements } from "./skeletonRegionsEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -467,7 +468,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "duyu-organlari-dil-burun": [olfactoryPlateSupplement, tasteEpitheliumSupplement],
   "duyu-organlari-kulak": earAnatomySupplements,
   "duyu-organlari-goz": [...eyeAccommodationSupplements, ...visualFieldSupplements, ...eyeConditionSupplements],
-  "destek-hareket-kemik": boneObservationSupplements,
+  "destek-hareket-kemik": [...boneObservationSupplements, ...skeletonRegionSupplements],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
