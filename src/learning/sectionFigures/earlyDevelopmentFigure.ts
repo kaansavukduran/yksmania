@@ -35,7 +35,7 @@ function embryoOrFetus(step: number): El[] {
 }
 
 export const earlyDevelopmentFigure = mk({
-  caption: "Erken gelişimin sıra şeması. Üstte seçilen evrenin konumu, altta hücre veya doku görünüşü gösterilir. İlk bölünmelerde dış sınırın boyutu korunur. Sonraki evreler ortak ölçekte değildir.",
+  caption: "Erken gelişimin sıra şeması. Üstte seçilen evrenin konumu, altta hücre veya doku görünüşü gösterilir. İlk bölünmelerde dış sınırın boyutu korunur. Sonraki evrelerin görünüşü şematiktir ve ölçekli değildir.",
   alt: "Yumurta kanalından rahme uzanan bir yol ve altta seçilen evre. Zigot, ilk bölünmeler, morula, blastosist, yerleşme, embriyo ve fetüs sırasıyla görünür.",
   h: 418,
   steps: earlyDevelopmentStages.map(stage => stage.name),

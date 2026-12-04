@@ -602,6 +602,8 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 12. sayfası, basıl�
 
 16 birim denetimi geçti. İlk derleme, kaldırılan çizimden kalan kullanılmayan içe aktarımı yakaladı. Düzeltilen derleme ve tarayıcı kabulü yeniden çalıştırıldı. Üç ok adımı ve damar tablosu ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Üç ekran görüntüsü incelendi, önceki gastrulasyon ve mevcut beş üreme hikâyesi tekrar geçti. [Tarayıcı denetimi](../tests/e2e/placental-circulation712.spec.ts)
 
+Birleşik çizim denetimi, bazı üreme şemalarının ölçek açıklamasını ve yumurta kanalı etiketinin sağ kenarını yakaladı. Çizim açıklamalarına ölçü sınırları eklendi ve etiket içeri alındı. İki figür denetimindeki 18 kontrol yeniden geçti.
+
 ## Fetal gelişimde iki zaman sayımı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 13. sayfası, basılı 133, embriyonik dönemden fetal döneme geçişi, ilerleyen fetal görünüşleri, kordon kanını ve doğumu ele alır. Üç şemada yaklaşık klinik 10, 16 ve 24. haftalar, döllenmeden sonraki yaklaşık 8, 14 ve 22. haftalarla aynı ekranda eşleşir. Fetal idrar üretimi erken başlar ve daha sonra amniyon sıvısına önemli katkı verir. Erken doğum tanımı 37 tamamlanmış gebelik haftasından önceki canlı doğuma dayanır. Ayrı kordon kanı bölümünde kan yapıcı kök hücrelerin uygun nakillerdeki rolü açıklanır. [DSÖ, erken doğum](https://www.who.int/news-room/fact-sheets/detail/preterm-birth) · [NCBI, amniyon sıvısının gelişimi](https://www.ncbi.nlm.nih.gov/books/NBK541089/) · [FDA, kordon kanı](https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/cord-blood-banking-information-consumers)

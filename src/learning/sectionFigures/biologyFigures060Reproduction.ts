@@ -69,7 +69,7 @@ const ROUTE: { name: string; p: [number, number]; form: "single" | "cleavage" | 
 ];
 const route = mk({
   caption:
-    "Yumurtlama, tüpte döllenme ve ilk bölünmeler, ardından rahimde blastokistin yerleşmesi. Oosit ve gelişen embriyonun taşınmasına silli epitel ile düz kas hareketi katkı verir. Şekil zaman veya ölçü ölçeği kullanmaz.",
+    "Yumurtlama, tüpte döllenme ve ilk bölünmeler, ardından rahimde blastokistin yerleşmesi. Oosit ve gelişen embriyonun taşınmasına silli epitel ile düz kas hareketi katkı verir. Konumlar ve sıralama şemada gösterilir. Süreler ve mesafeler ölçekli değildir.",
   alt: "Solda yumurtalık, ortada yumurta kanalı, sağda rahim. Hücre işareti yumurtalıktan tüpe ilerler. İlk mitozlarda dört hücre çizilir. Son adımda rahim duvarına bitişik, boşluğu ve iç hücre kümesi olan blastokist görülür.",
   h: 330,
   steps: ROUTE.map((r) => r.name),

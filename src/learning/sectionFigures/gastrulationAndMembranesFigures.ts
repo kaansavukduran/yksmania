@@ -3,7 +3,7 @@ import { A, B, C, L, PL, S, T, mk } from "./biologyFigures060Kit";
 import type { El, Tone } from "./figureKit";
 
 export const gastrulationFigure = mk({
-  caption: "İnsan embriyosunda ilkel çizgi ve hücre göçü. İlk adım üstten görünüş, sonraki adımlar enine kesittir. Kesitler şematiktir.",
+  caption: "İnsan embriyosunda ilkel çizgi ve hücre göçü. İlk adım üstten görünüş, sonraki adımlar enine kesittir. Kesitler şematiktir ve ölçekli değildir.",
   alt: "İlk adımda embriyonik diskin arka yarısına uzanan ilkel çizgi. Sonraki iki adımda hücrelerin üst katmandan geçtiği ve endoderm, mezoderm ve ektoderm sıralarını oluşturduğu kesitler.",
   h: 350,
   steps: gastrulationStages.map(stage => stage.name),

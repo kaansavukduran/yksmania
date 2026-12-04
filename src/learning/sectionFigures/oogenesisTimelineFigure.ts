@@ -3,7 +3,7 @@ import { B, C, S, T, mk } from "./biologyFigures060Kit";
 import type { El } from "./figureKit";
 
 export const oogenesisTimelineFigure = mk({
-  caption: "Bu sıra şeması bir folikülün gelişimini ve içindeki oositin iki bekleme evresini aynı adımlarla gösterir.",
+  caption: "Sıra modeli, folikül gelişimini ve içindeki oositin iki bekleme evresini gösterir. Çizimler ölçekli değildir.",
   alt: "Sol sütunda folikül, yumurtlamadan sonra sarı cisim. Sağ sütunda birincil oosit, ikincil oosit, ovum ve zigot. Mayozdan ayrılan küçük kutup hücreleri büyük hücrenin yanında çizilir.",
   h: 306,
   steps: oogenesisStages.map(stage => stage.name),

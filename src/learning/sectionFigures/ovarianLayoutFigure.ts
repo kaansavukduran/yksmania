@@ -4,13 +4,13 @@ import type { El } from "./figureKit";
 
 const labelPositions = [
   { from: [309, 144], to: [365, 148], label: "Yumurtalık" },
-  { from: [271, 83], to: [360, 54], label: "Yumurta kanalı" },
+  { from: [271, 83], to: [340, 54], label: "Yumurta kanalı" },
   { from: [209, 175], to: [361, 186], label: "Endometriyum" },
   { from: [190, 233], to: [335, 230], label: "Serviks" },
 ] as const;
 
 export const ovarianLayoutFigure = mk({
-  caption: "İki yumurtalık, saçaklı kanal uçları ve rahim önden aynı çizimde izlenir. Sağdaki etiket seçilen yapıyı gösterir.",
+  caption: "Önden görünüş şemasında iki yumurtalık, kanal uçları ve rahim birlikte izlenir. Şema ölçekli değildir.",
   alt: "Ortada rahim. İki yandan kanallar yumurtalıklara doğru kıvrılır ve saçaklı açık uçla sonlanır. Rahmin iç tabakası kesik çizgilidir. Altta serviks ve vajina vardır.",
   h: 300,
   steps: ovarianRegions.map(region => region.title),

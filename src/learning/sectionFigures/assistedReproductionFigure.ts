@@ -17,7 +17,7 @@ function sperm(x: number, y: number): El[] {
 }
 
 export const assistedReproductionFigure = mk({
-  caption: "Klasik IVF ile ICSI kullanılan IVF’nin karşılaştırma şeması. Laboratuvar adımları, uygun embriyonun rahme aktarılması ve yerleşme ayrı gösterilir.",
+  caption: "Klasik IVF ile ICSI kullanılan IVF’nin karşılaştırma şeması. Laboratuvar adımları, uygun embriyonun rahme aktarılması ve yerleşme ayrı gösterilir. Çizim ölçekli değildir.",
   alt: "Dört adımlı çizim. Hazırlanan oosit ve sperm ilk adımda. İkinci adımda bir laboratuvar kabı ile tek spermi taşıyan ince araç yan yana. Sonra ilk bölünmeler, rahme aktarılma veya dondurularak saklanma.",
   h: 348,
   steps: assistedReproductionStages.map(stage => stage.name),

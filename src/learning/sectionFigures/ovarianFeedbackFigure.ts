@@ -3,7 +3,7 @@ import { A, B, L, T, mk } from "./biologyFigures060Kit";
 import type { El } from "./figureKit";
 
 export const ovarianFeedbackFigure = mk({
-  caption: "Yukarıdan aşağıya GnRH ve hipofiz hormonlarının yolunu izle. Büyüyen folikül veya korpus luteumun ürettiği hormon, sağdaki artı veya eksi işaretiyle kendi hedefine döner.",
+  caption: "Geri bildirim modelinde GnRH ve hipofiz hormonlarının yolunu yukarıdan aşağıya izle. Büyüyen folikül veya korpus luteumun ürettiği hormon, sağdaki artı veya eksi işaretiyle kendi hedefine döner.",
   alt: "Hipotalamustan ön hipofize, oradan yumurtalığa doğru bir hormon yolu. Sağdaki geri dönüş okları, seçilen hormonun hangi organa uyarı veya baskı gönderdiğini gösterir.",
   h: 380,
   steps: ovarianFeedbackStages.map(stage => stage.name),
