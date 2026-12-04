@@ -1,8 +1,8 @@
 {
-  "version": "0.959.0",
+  "version": "0.960.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yeşil dalga levhasıyla iki ışığın zaman aralığını karşılaştır. Hızı değiştirince her ışığa varış saniyesi aynı hareket hesabından yeniden çiziliyor.",
-    "en": "Compare the arrival times at two signals with their green windows in an adjustable green-wave model."
+    "tr": "Doğrusal Hareket sorularına bir yeşil dalga levhası alıştırması eklendi. İpucu ve çözümdeki şekiller yalnız ilgili yardım adımı açılınca görünüyor.",
+    "en": "An original green-wave timing exercise adds a sign, a hint table, and progressively revealed solution visuals."
   }
 }

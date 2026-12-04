@@ -1,6 +1,7 @@
 import { probabilityLesson036 } from "../learning/probabilitySource036";
 import { forceAccelerationQuestion } from "../learning/forceAccelerationPractice";
 import { forceVelocityQuestion } from "../learning/forceVelocityOptions048";
+import { greenWaveTimingQuestion } from "../learning/greenWaveTimingQuestion";
 import { speedTableQuestion } from "../learning/speedTableQuestion";
 import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";
 import { dividedFloatsQuestion } from "../learning/buoyancyDividedFloatsQuestion";
@@ -1089,7 +1090,7 @@ export const lessons: Lesson[] = baseLessons.map((lesson) => {
   return {
     ...expanded,
     questions: expanded.id === "dogrusal-hareket"
-      ? [...questions.slice(0, 1), speedTableQuestion, ...questions.slice(1)]
+      ? [...questions.slice(0, 1), speedTableQuestion, ...questions.slice(1), greenWaveTimingQuestion]
       : questions,
     minutes: legacy026TheoryIds.has(expanded.id)
       ? expanded.minutes

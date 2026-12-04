@@ -49,6 +49,7 @@ export type SourceQuestionFigureSpec = FigureDescription &
           at: Coordinate;
           text: string;
           anchor?: "start" | "middle" | "end";
+          size?: number;
         }[];
       }
   );
@@ -427,6 +428,7 @@ export function SourceQuestionFigure({
               x={label.at[0]}
               y={label.at[1]}
               textAnchor={label.anchor ?? "middle"}
+              style={label.size === undefined ? undefined : { fontSize: label.size }}
             >
               {label.text}
             </text>

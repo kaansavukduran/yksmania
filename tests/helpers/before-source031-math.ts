@@ -156,6 +156,7 @@ additions.add("yay-dalgalari-esit-kutle-yogunluk-cizimi");
 additions.add("yay-dalgalari-tepe-cukur-karsilasma-sekli");
 additions.add("su-dalgalari-duz-engel-cephe-acisi");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
+additions.add("dogrusal-hareket-yesil-dalga-varis-960");
 additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
 additions.add("alternatif-akim-seri-devre-gorselli-siklar");
 

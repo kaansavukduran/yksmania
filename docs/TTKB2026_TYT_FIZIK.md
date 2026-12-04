@@ -403,3 +403,7 @@ MEBİ fiziksel 31–33, basılı 29–31. sayfalardaki eş aralıklı konumlar, 
 ## Yeşil dalga ve varış aralığı
 
 MEBİ fiziksel 33, basılı 31. sayfadaki 70 levhası etiketleriyle yeniden çizildi. İdeal modelde 350 m arayla iki ışık bulunur. 70 km/sa ile 18 ve 36 s, 60 km/sa ile 21 ve 42 s hesaplanır. Model yeşilin başladığı anı dahil, bittiği anı dışarıda alır. 42 s üçüncü ışığın yeşil aralığının dışındadır. Görsel zamanlamayı karşılaştırır. İBB’de sinyal başlangıcı kaydırmaları trafik durumuna göre düzenlenebilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=33) · [İBB sinyalizasyon](https://uym.ibb.gov.tr/hizmetler/sinyalizasyon)
+
+## Yeşil dalga levhası ve kalan süre
+
+OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 47, basılı 45. sayfadaki 22. sorunun levhası ve sayfada verilen çözüm incelendi. Uygulamadaki özgün ek soruda 72 km/sa levhası, 800 m yol ve ilk yarı için 18 s kullanılır. Öğrenci kökte levhayı, ipucunda yol tablosunu, çözümün açılan adımlarında dönüşümü, toplam zamanı ve kalan 22 saniyeyi görür. [OGM sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/fizik/files/basic-html/page47.html)

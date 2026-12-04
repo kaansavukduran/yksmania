@@ -19,6 +19,7 @@ import { rightTriangleQuestionFigures, schematicTriangleOption } from "./rightTr
 import { symmetricDistanceFigures, twoPositionDistanceFigures } from "./absoluteValueQuestionFigures";
 import { forceAccelerationFigures, forceAccelerationQuestion } from "./forceAccelerationPractice";
 import { forceVelocityFigureData, forceVelocityQuestion } from "./forceVelocityOptions048";
+import { greenWavePracticeSource, greenWaveTimingFigures, greenWaveTimingQuestion } from "./greenWaveTimingQuestion";
 import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
@@ -329,6 +330,16 @@ const velocityQuestion = {
   hint: forceVelocityQuestion.hint.tr,
   explanation: forceVelocityQuestion.explanation.tr,
   guidance: forceVelocityQuestion.guidance,
+};
+
+const greenWaveQuestion = {
+  id: greenWaveTimingQuestion.id,
+  prompt: greenWaveTimingQuestion.prompt.tr,
+  options: greenWaveTimingQuestion.options.map(option => option.tr),
+  answer: greenWaveTimingQuestion.answer,
+  hint: greenWaveTimingQuestion.hint.tr,
+  explanation: greenWaveTimingQuestion.explanation.tr,
+  guidance: greenWaveTimingQuestion.guidance,
 };
 
 const travelSpeedQuestion = {
@@ -963,6 +974,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 42. sayfa, basılı 40. sayfa",
     itemLabel: "Sabit kuvvet, ivme ve hız–zaman grafiklerinin özgün uygulaması",
     figures: forceVelocityFigureData,
+  }],
+  [greenWaveQuestion.id, {
+    stemRevision: stemRevision(greenWaveQuestion),
+    helpRevision: helpRevision(greenWaveQuestion, greenWaveQuestion.guidance),
+    title: "OGM Dört Dörtlük Konu Pekiştirme · TYT Fizik",
+    pageLabel: "Dijital sayfa 47, basılı 45",
+    itemLabel: "22. sorudaki yeşil dalga levhasını okuma becerisi, özgün veriler",
+    publicUrl: greenWavePracticeSource,
+    figures: greenWaveTimingFigures,
   }],
   [travelSpeedQuestion.id, {
     stemRevision: stemRevision(travelSpeedQuestion),

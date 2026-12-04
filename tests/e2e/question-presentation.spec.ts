@@ -43,7 +43,7 @@ const cases = [
   {
     lessonId: "dogrusal-hareket",
     questionId: "ns-motion-4",
-    questionOrder: ["ns-motion-1", "dogrusal-hareket-yol-tablosu-surat", "ns-motion-2", "ns-motion-3", "ns-motion-4", "ns-motion-5"],
+    questionOrder: ["ns-motion-1", "dogrusal-hareket-yol-tablosu-surat", "ns-motion-2", "ns-motion-3", "ns-motion-4", "ns-motion-5", "dogrusal-hareket-yesil-dalga-varis-960"],
     prompt:
       "Doğrusal hareket yapan bir cismin hız–zaman ilişkisinin ilk bölümü boyunca hızı sıfır veya pozitif, ikinci bölümü boyunca sıfır veya negatiftir. İlk bölümdeki işaretli alan +12 m, ikinci bölümdeki işaretli alan −5 m’dir. Başka bölüm yoktur. Toplam yer değiştirme ve alınan yol nedir?",
     conditions: [
@@ -173,6 +173,10 @@ for (const item of cases) {
         optionFigureRevision: "181134403dc407",
         solutionFigureRevision: "1c598305c91a3c",
       } : {}),
+      ...(question.id === "dogrusal-hareket-yesil-dalga-varis-960" ? {
+        visibleFigureRevision: "0e599f3b8138d9",
+        solutionFigureRevision: "0c79faf51a1a56",
+      } : {}),
     }));
 
     await page.goto("/");
@@ -227,11 +231,11 @@ for (const item of cases) {
       page.getByRole("textbox", { name: "Notun", exact: true }),
     ).toHaveValue(note);
     expect((await stored(page)).draft).toEqual(checkedTarget);
-    await page
-      .getByRole("button", { name: "Sonraki soru", exact: true })
-      .click();
-    await expect(page.locator(".question-panel h2")).toHaveText(typeset(lesson.questions[targetIndex + 1].prompt.tr));
-    await checkStudyAnswer(page, selections[targetIndex + 1], true);
+    for (let index = targetIndex + 1; index < maxScore; index++) {
+      await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
+      await expect(page.locator(".question-panel h2")).toHaveText(typeset(lesson.questions[index].prompt.tr));
+      await checkStudyAnswer(page, selections[index], true);
+    }
     await page
       .getByRole("button", { name: "Çalışmayı kaydet", exact: true })
       .click();

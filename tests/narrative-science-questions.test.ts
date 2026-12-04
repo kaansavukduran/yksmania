@@ -83,7 +83,10 @@ it("publishes each reviewed science question set and its documented addition in 
     const lesson = lessons.find((candidate) => candidate.id === lessonId);
     expect(lesson, lessonId).toBeDefined();
     const expected = questions.map((question) => question.id);
-    if (lessonId === "dogrusal-hareket") expected.splice(1, 0, "dogrusal-hareket-yol-tablosu-surat");
+    if (lessonId === "dogrusal-hareket") {
+      expected.splice(1, 0, "dogrusal-hareket-yol-tablosu-surat");
+      expected.push("dogrusal-hareket-yesil-dalga-varis-960");
+    }
     expect(lesson!.questions.map((question) => question.id)).toEqual(expected);
   }
 });
