@@ -459,3 +459,9 @@ MEBİ fiziksel 97–98, basılı 95–96. sayfalardaki yalıtılmış metal boş
 ## Kapalı kabukta elektrostatik ekranlama
 
 MEBİ fiziksel 98, basılı 96. sayfanın Faraday kafesi çizimleri, yönü değiştirilebilen sabit alanla yeniden kuruldu. +5 veya −5 N/C uygulandığında boşlukta yüzey yüklerinin katkısı zıt işaretli ve toplam sıfırdır. Bu model kapalı, nötr ve iletken kabuğun yüksüz iç boşluğunu ele alır. Uçak, yapı ve anten fotoğrafları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=98) · [OpenStax, iletkenler ve elektrik alan](https://openstax.org/books/university-physics-volume-2/pages/5-7-conductors-and-electric-fields-in-static-equilibrium)
+
+<a id="coulomb-kuvvet-cifti"></a>
+
+## Coulomb kuvvet çifti
+
+MEBİ fiziksel 101–102, basılı 99–100. sayfalarda aynı ve zıt işaretli yükler için eşit büyüklükte, zıt yönlü kuvvet çiftleri incelendi. Ders ve ayrı Kopya Kâğıdı’nda +2 μC ve −1 μC için 20 cm’de her kuvvet 0,45 N, 40 cm’de 0,1125 N. Çizimde oklar ilgili iki farklı cisme ayrılır. İşareti değiştirmek kuvvet yönünü, uzaklığı değiştirmek iki kuvvetin büyüklüğünü değiştirir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=101)

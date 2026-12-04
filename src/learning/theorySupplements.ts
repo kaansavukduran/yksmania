@@ -1,3 +1,4 @@
+import { chargedPairSupplement } from "./chargedPairForces";
 import { electrostaticShieldSupplement } from "./electrostaticShield";
 import { conductingCavitySupplement } from "./chargedCavity";
 import { polarizedDielectricSupplement } from "./polarizedDielectric";
@@ -729,7 +730,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement, electrostaticShieldSupplement],
+  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement, electrostaticShieldSupplement, chargedPairSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,

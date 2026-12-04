@@ -1,3 +1,4 @@
+import { chargedPairFigures } from "./chargedPairFigures";
 import { electrostaticShieldFigures } from "./electrostaticShieldFigures";
 import { conductingCavityFigures } from "./chargedCavityFigures";
 import { polarizedDielectricFigures } from "./polarizedDielectricFigures";
@@ -266,6 +267,7 @@ export const physicsFiguresElectrostatics: Record<string, Record<string, FigureD
     ...polarizedDielectricFigures,
     ...conductingCavityFigures,
     ...electrostaticShieldFigures,
+    ...chargedPairFigures,
     [groundingTransferTitle]: groundingTransferFigure,
     "Kuvvet ile alanı aynı ok sanma": field,
   },
