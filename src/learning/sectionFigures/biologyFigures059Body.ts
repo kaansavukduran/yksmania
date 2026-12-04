@@ -7,7 +7,7 @@ import { muscleEnergySharesTitle, phosphateTransferTitle, twitchTimingTitle } fr
 import { muscleEnergySharesFigure, phosphateTransferFigure, twitchTimingFigure } from "./muscleEnergyFigures";
 import { elbowTendonTitle, tendonAttachmentTitle } from "../motionHealthEvidence";
 import { elbowTendonFigure, tendonAttachmentFigure } from "./elbowTendonFigures";
-import { urinaryTractTitle } from "../urinaryEvidence";
+import { kidneySectionTitle, urinaryTractTitle } from "../urinaryEvidence";
 import { urinaryTractFigure } from "./urinaryTractFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, box, hi, pad } from "./biologyFigures059Kit";
@@ -153,11 +153,14 @@ const KID = [
   { label: "Kaliks", title: "Küçük ve büyük kaliksler", detail: ["Papilladan gelen idrar önce küçük, sonra büyük kalikslere dökülür.", "Toplayıcı yolun başlangıcıdır.", "Kan damarı değildir."] },
   { label: "Pelvis", title: "Böbrek pelvisi", detail: ["Kalikslerin birleştiği toplayıcı boşluktur.", "Üretere devam eder.", "Korteks dokusuyla tek havuz değildir."] },
   { label: "Üreter", title: "Üreter", detail: ["İdrarı pelvisten mesaneye iletir.", "Peristaltik hareketle taşır.", "Kan damarı değildir."] },
+  { label: "Atardamar", title: "Böbrek atardamarı", detail: ["Aorttan ayrılıp böbreğe kan getirir.", "Ana damar çukur kenardan girip daha küçük damarlara dallanır."] },
+  { label: "Toplardamar", title: "Böbrek toplardamarı", detail: ["Kanı böbrekten ana toplardamara götürür.", "İdrar böbrekten üreterle çıkar."] },
+  { label: "Toplama kanalları", title: "Medulladaki toplama yolu", detail: ["Toplama kanalları piramit uçlarındaki papillalara doğru birleşir.", "Papilladan çıkan idrar önce kalikslere, sonra pelvise ulaşır."] },
 ];
 const kidneySection: FigureDef = {
   caption:
     "Böbrek kesiti (özgün şema, ölçekli değil): dışta korteks, içte piramitli medulla; papilladan çıkan idrar kalikslere, pelvise ve üretere geçer. Bir bölgenin adına tıkla: görevi ve sık karışan noktası açılır.",
-  alt: "Fasulye biçimli böbrek kesiti. Dış bantta korteks, içinde üç üçgen piramit (medulla), piramit uçlarında kaliksler, ortada pelvis ve pelvisten aşağı uzanan üreter.",
+  alt: "Böbrek kesitinin dışında korteks, içinde medulla piramitleri. Toplama yolları piramit uçlarına gider. Piramit uçlarında kaliksler, ortada pelvis, aşağıda üreter görülüyor. Atardamar çukur kenara giriyor, toplardamar aynı taraftan dışarı çıkıyor.",
   picks: KID,
   draw: (_v, _s, pick = -1) => {
     const bean: V[] = [v(-1.5, 2.6), v(-2.7, 1.6), v(-3.0, 0), v(-2.7, -1.6), v(-1.5, -2.6), v(0, -2.4), v(0.6, -1.2), v(0.4, 0), v(0.6, 1.2), v(0, 2.4)];
@@ -171,15 +174,23 @@ const kidneySection: FigureDef = {
     for (const p of [v(-0.65, 0.9), v(-0.85, 0), v(-0.65, -0.9)]) els.push(circle(p, 0.2, { tone: hi(pick === 2, "warn"), fill: hi(pick === 2, "warn") }));
     els.push(poly([v(-0.5, 1.0), v(0.1, 0.3), v(0.1, -0.3), v(-0.5, -1.0), v(-0.35, 0)], { tone: hi(pick === 3, "warn"), fill: hi(pick === 3, "warn"), smooth: true }));
     els.push(poly([v(0.1, -0.2), v(0.9, -0.8), v(1.1, -2.2), v(1.2, -3.2)], { open: true, smooth: true, bold: true, tone: hi(pick === 4, "warn") }));
+    els.push(arrow(v(2.0, 2.2), v(0.73, 0.92), hi(pick === 5, "warn"), { bold: pick === 5 }));
+    els.push(arrow(v(0.55, -0.55), v(2.0, -1.15), hi(pick === 6, "b"), { bold: pick === 6 }));
+    for (const [from, to] of [[v(-1.85, 1.61), v(-0.86, 1.06)], [v(-2.32, 0), v(-1.07, 0)], [v(-1.85, -1.61), v(-0.86, -1.06)]]) {
+      els.push(seg(from, to, { tone: hi(pick === 7, "a"), dash: true, bold: pick === 7 }));
+    }
     els.push(
       txt(v(-3.2, 2.0), "Korteks", "w", { small: true, bold: pick === 0, tone: hi(pick === 0, "ink"), pick: 0 }),
       txt(v(-3.3, -0.2), "Medulla", "w", { small: true, bold: pick === 1, tone: hi(pick === 1, "c"), pick: 1 }),
       txt(v(1.0, 1.4), "Kaliks", "e", { small: true, bold: pick === 2, tone: hi(pick === 2, "warn"), pick: 2 }),
       txt(v(1.0, 0.2), "Pelvis", "e", { small: true, bold: pick === 3, tone: hi(pick === 3, "warn"), pick: 3 }),
       txt(v(1.4, -2.6), "Üreter", "e", { small: true, bold: pick === 4, tone: hi(pick === 4, "warn"), pick: 4 }),
+      txt(v(2.15, 2.22), "Atardamar", "e", { small: true, bold: pick === 5, tone: hi(pick === 5, "warn"), pick: 5 }),
+      txt(v(2.15, -1.22), "Toplardamar", "e", { small: true, bold: pick === 6, tone: hi(pick === 6, "b"), pick: 6 }),
+      txt(v(-3.35, -2.75), "Toplama kanalları", "w", { small: true, bold: pick === 7, tone: hi(pick === 7, "a"), pick: 7 }),
       seg(v(0.9, 1.3), v(-0.5, 0.95), { thin: true, tone: "muted" }),
       seg(v(0.9, 0.2), v(0.05, 0.05), { thin: true, tone: "muted" }),
-      ...pad(v(-5.0, 3.0), v(3.4, -3.5)),
+      ...pad(v(-6.5, 3.0), v(4.55, -3.65)),
     );
     return { els, readout: [pick >= 0 ? KID[pick].detail[0] : "Bir bölgeye tıkla ya da aşağıdan seç.", "Yol: toplama kanalı → papilla → kaliksler → pelvis → üreter."] };
   },
@@ -339,7 +350,7 @@ export const biologyFigures059Body: Record<string, Record<string, FigureDef>> = 
   "uriner-organlar": {
     [urinaryTractTitle]: urinaryTractFigure,
     "Azotlu atığın kaynağını izle": wastes,
-    "Kesitte korteks, medulla ve toplayıcı yol": kidneySection,
+    [kidneySectionTitle]: kidneySection,
     "Kan yolu ile idrar yolu farklıdır": twoPaths,
     "Depo bilançosunda miktarı koru": bladderModel,
   },

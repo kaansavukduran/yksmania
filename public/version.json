@@ -1,8 +1,8 @@
 {
-  "version": "0.875.0",
+  "version": "0.876.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki böbrekten idrarın ve kanın izlediği yolları ayrı ayrı aç. Amonyak, üre ve ürik asidin su gereksinimini karşılaştır.",
-    "en": "Open two separate paths for urine and blood through the kidneys and compare how ammonia, urea, and uric acid are excreted."
+    "tr": "Böbreğin kesitinde korteksi, piramitleri ve havuzcuğu seç. Kan damarlarının ve toplama kanallarının yönlerini ayrı ayrı izle.",
+    "en": "Select the cortex, pyramids, and pelvis in a kidney section. Trace renal vessels and collecting ducts separately."
   }
 }

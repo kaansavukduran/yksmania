@@ -320,6 +320,7 @@ const signal = mk({
 });
 
 export const biologyFigures061Endocrine: Record<string, Record<string, FigureDef>> = {
+  "uriner-organlar": { [adrenalAnatomyTitle]: gland },
   "endokrin-hipofiz": {
     [pituitaryRoutesTitle]: pituitaryRoutesFigure,
     [pituitaryTargetsTitle]: pituitaryTargetsFigure,

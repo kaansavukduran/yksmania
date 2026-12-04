@@ -957,3 +957,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 110, basılı 108. Öğreti
 ## Üriner yol ve azotlu atıklar
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 111, basılı 109. İki böbreğin önden görünümünde idrar ve kan yolları ayrı açılır. Tablo amonyak, üre ve ürik asidin su ilişkisini tür örnekleriyle karşılaştırır. Ürik asidin insan vücudunda pürin yıkımından oluştuğu belirtilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/urinary-tract-roles.spec.ts) · [NIDDK, böbreğin işleyişi](https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work) · [OpenStax, azotlu atıklar](https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes)
+
+## Böbrek kesitinde damarlar ve toplama yolu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 112, basılı 110. Kesitteki korteks, medulla, kaliks, pelvis ve üreterin yanında giriş ve çıkış damarları ve toplama kanalları seçilebilir. Piramit uçlarındaki papilla, idrarın kalikslere geçişini gösterir. Böbreküstü bezinin ayrı konumu endokrin dersindeki aynı çizimden açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/kidney-section-roles.spec.ts)
