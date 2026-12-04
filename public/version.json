@@ -1,8 +1,8 @@
 {
-  "version": "0.945.0",
+  "version": "0.946.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yağ ve suyun iki katmanını incele. Homojen karışımda hacmi değiştir, özkütleyi sayı doğrusunda bul. Eşit kütleli örneği çevrimdışı çöz.",
-    "en": "Inspect the layers of oil and water. Change the proportion of a homogeneous mixture and find its density on a number line with an offline example."
+    "tr": "Ebru atölyesinin iki gerçek fotoğrafında deseni incele. El-Hâzinî’nin terazi çizimini ders ve Kopya Kağıdı’nda çevrimdışı büyüt.",
+    "en": "Inspect how marbling pigment forms a pattern in two photographs. Zoom in on the historical balance diagram in both offline readers."
   }
 }

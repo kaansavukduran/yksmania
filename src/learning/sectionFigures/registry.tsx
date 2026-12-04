@@ -1,3 +1,4 @@
+import { densityObservationPhotos } from "./mebiDensityObservationPhotos";
 import { floodMapTitle } from "../floodMapLayers";
 import { floodMapFigure } from "./floodMapLayersFigure";
 import { pairedThermometerTitle, pistonCompressionTitle } from "../mebiGasMeasurements";
@@ -868,6 +869,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
   ["isik-bilgisi", crookesPhotos],
   ["golge-yari-golge", opticalMaterialPhotos],
+  ["madde-ozkutle", densityObservationPhotos],
   ["duzlem-ayna", new Map([
     [reflectionWavefrontPhoto.figure.title, reflectionWavefrontPhoto],
     [ambulanceLetteringPhoto.figure.title, ambulanceLetteringPhoto],
