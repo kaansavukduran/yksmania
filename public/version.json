@@ -1,8 +1,8 @@
 {
-  "version": "0.823.0",
+  "version": "0.826.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dirsek bükülürken tendonların hareketini takip et. Kas-iskelet sağlığında örnek radyografiyi, yürüyüşü, koşuyu ve yüzmeyi incele.",
-    "en": "Follow tendon attachments as the elbow bends. Explore an example radiograph and compare walking, running and swimming."
+    "tr": "Besinin ağızdan çıkışa izlediği yolu, safra ve lipazın iki ayrı işini ve diş gruplarını incele.",
+    "en": "Trace the digestive route, compare emulsification and lipase action, and explore the arrangement of teeth."
   }
 }

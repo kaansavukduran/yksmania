@@ -1,3 +1,5 @@
+import { dentalArchTitle, digestionPathTitle, lipidDigestionTitle, mouthStructuresTitle } from "../digestionOverviewEvidence";
+import { dentalArchFigure, digestionPathFigure, lipidDigestionFigure, mouthStructuresFigure } from "./digestionOverviewFigures";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -11,27 +13,6 @@ import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures
  */
 
 /* ---------------- Ağız, yutak, yemek borusu ---------------- */
-
-const fourJobs = mk({
-  caption:
-    "Dört iş, dört farklı soru (nitel akış şeması): alma, sindirim, emilim ve hücrede kullanım ayrı basamaklardır. Sindirim kanalının lümeni hücre dışıdır; emilim ürünün epitel bariyerini aşmasıdır. Sindirilmeyen artığın anüsten çıkışı ile metabolik atığın böbrekten uzaklaştırılması aynı işlev değildir.",
-  alt: "Yukarıdan aşağı dört kutu: besinin alınması, lümende sindirim, epitelden emilim, hücrede kullanım. Sindirim kutusundan yana kesik bir ok sindirilmeyen artığın anüsten çıkışına gider; kullanım kutusundan metabolik atığın böbrek gibi yollarla uzaklaştırılmasına ayrı bir ok çıkar.",
-  h: 330,
-  draw: () => {
-    const c = chain(
-      [
-        { label: "Besinin alınması", note: "lümen hücre dışıdır" },
-        { label: "Sindirim", note: "büyük besin işlenir", tone: "c" },
-        { label: "Emilim", note: "epitel bariyeri aşılır", tone: "a" },
-        { label: "Hücrede kullanım", note: "ayrı basamak", tone: "b" },
-      ],
-      { cx: 112, w: 196 },
-    );
-    const els: El[] = [...c.els];
-    els.push(T(266, 314, "artık: anüs; metabolik atık: böbrek", "c", { tone: "warn" }));
-    return { els, readout: ["Su, iyon ve vitamin gibi küçük maddeler önce yapı taşına hidroliz edilmek zorunda değildir.", "Küçük olmak her zardan serbest geçişi garanti etmez: taşıyıcı ve çözünürlük önemlidir."] };
-  },
-});
 
 const HALF = [
   ["kesici", 2],
@@ -621,7 +602,10 @@ const neutral = mk({
 
 export const biologyFigures060Digestion: Record<string, Record<string, FigureDef>> = {
   "sindirim-agiz-yutak-yemek-borusu": {
-    "Dört iş, dört farklı soru": fourJobs,
+    [digestionPathTitle]: digestionPathFigure,
+    [lipidDigestionTitle]: lipidDigestionFigure,
+    [dentalArchTitle]: dentalArchFigure,
+    [mouthStructuresTitle]: mouthStructuresFigure,
     "Dişin görünen tacı ile canlı pulpasını ayır": tooth,
     "Hidroliz, zincir sayısı ve ürünün kimliği": hydrolysis,
     "Peristaltik dalgada arka daralır, ön açılır": peristalsis,
