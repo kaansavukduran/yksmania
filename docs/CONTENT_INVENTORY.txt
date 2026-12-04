@@ -1,4 +1,4 @@
-﻿YKSMania 0.728.0 — Sayısal konu kapsamı
+﻿YKSMania 0.751.0 — Sayısal konu kapsamı
 
 CSV, uygulamadaki 510 ayrıntılı rehberi gösterir. İlk 479 başlık Excel’in özgün sırasını ve kimliklerini korur. Sonradan eklenen 31 çalışma başlığı, ayrı kimliklerle 480–510 sırasındadır. Plan dışında kalan rehberlerin öğrenme sırası hücresi boş bırakılmıştır.
 

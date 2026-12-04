@@ -1,8 +1,8 @@
 {
-  "version": "0.728.0",
+  "version": "0.751.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Komünitede iki canlının birbirine ne sağladığını gerçek fotoğraflar ve şemalarla incele. Örnekleme karesini değiştir, hayatta kalma eğrilerini oku ve aynı ölçekte üç yaş piramidini karşılaştır.",
-    "en": "Use field photographs and diagrams to trace exchanges in a community. Move the sampling square, read survivorship curves and compare three population pyramids on the same scale."
+    "tr": "DNA eşlenmesinde iki kopyanın nasıl oluştuğunu izle. Protein sentezinde ilk tRNA’nın yerini bul. Genom projesinin dönüm noktalarını ve kök hücre soylarını ders ile Kopya Kağıdı’nda karşılaştır.",
+    "en": "Follow how two DNA copies form and locate the first tRNA during protein synthesis. Compare genome project milestones and stem-cell lineages in lessons and cheat sheets."
   }
 }
