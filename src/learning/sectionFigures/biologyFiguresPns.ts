@@ -1,4 +1,6 @@
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { myelinComparisonTitle } from "../myelinComparisonEvidence";
+import { myelinComparisonFigure } from "./myelinComparisonFigure";
 
 /*
  * AYT Biyoloji · Çevresel sinir sistemi ve hastalıklar. Şemalar özgün ve
@@ -140,5 +142,6 @@ export const biologyFiguresPns: Record<string, Record<string, FigureDef>> = {
     "Somatik yolun hedefi iskelet kasıdır; her yanıt istemli değildir": targets,
     "Otonom temel yolakta iki motor hücreyi izle": pathway,
     "Miyelin ve dopaminerjik ağ bozuklukları farklıdır": diseases,
+    [myelinComparisonTitle]: myelinComparisonFigure,
   },
 };

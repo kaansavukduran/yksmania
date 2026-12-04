@@ -33,6 +33,7 @@ import { plantMovementPhotos } from "./plantMovementObservationFigures";
 import { nastiObservationPhotos } from "./nastiObservationFigures";
 import { photoperiodObservationPhotos } from "./photoperiodObservationPhotos";
 import { greenhouseObservationPhotos } from "./greenhouseObservationPhotos";
+import { nervousSystemObservationPhotos } from "./nervousSystemObservationPhotos";
 import { rootAllyPhotos } from "./rootAllyPhotos";
 import { poreMicrographTitle } from "../stomaFormEvidence";
 import { poreMicrograph } from "./stomaFormFigure";
@@ -833,6 +834,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["bitkilerde-hareket", new Map([...plantMovementPhotos, ...nastiObservationPhotos])],
   ["bitki-fotoperiyodizm", photoperiodObservationPhotos],
   ["fotosentez-hiz-faktorleri", greenhouseObservationPhotos],
+  ["sinir-sistemi-css-hastaliklar", nervousSystemObservationPhotos],
   ["stoma-nodul-mikoriza", new Map([...rootAllyPhotos, [poreMicrographTitle, poreMicrograph], [sunkenPoreTitle, sunkenPorePhoto]])],
   ["bitki-madde-tasinmasi", new Map([[leafEdgeDropsTitle, leafEdgeDropsPhoto]])],
   ["cicek-yapisi-ureme", new Map([...flowerAntherPhotos, ...flowerDistributionPhotos])],
