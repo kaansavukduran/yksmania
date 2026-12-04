@@ -267,3 +267,7 @@ MEBİ fiziksel 188, basılı 186. sayfa. Şekilde iki ortam ve temas noktası sa
 ## Cam kürede giriş ve çıkış normalleri
 
 MEBİ fiziksel 189, basılı 187. sayfanın altındaki iki küresel cam çizimi ortak modelde karşılaştırılır. Işın cam kürenin merkezine doğrultulursa iki yüzeye dik ulaşır. Merkezden uzakta her temasın normali ilgili yarıçaptan çıkarılır ve cam içindeki ışın ikinci teması belirler. Sayfanın üstündeki düz yüzeyde tam yansıma durumları ayrı inceleme maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=189) · [Çevrimdışı denetim](../tests/e2e/glass-sphere-roles.spec.ts)
+
+## Camdan havaya dört açı
+
+MEBİ fiziksel 189, basılı 187. sayfanın üst kısmındaki dört geliş durumu aynı cam ve hava arayüzünde gösterilir. Normal geliş, eğik kırılma, tam olarak sınır açısı ve tam yansıma aynı indislerden hesaplanır. Sınırda 90° ışın yüzeyle çakışır. Sınırın üstündeki geri dönüş, camda normalle aynı açı yapar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=189) · [Çevrimdışı denetim](../tests/e2e/critical-four-roles.spec.ts)

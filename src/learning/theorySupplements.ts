@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { criticalFourExample, criticalFourSection } from "./mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
@@ -1146,6 +1147,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [sphereRefractionExample],
     summary: "Cam kürede giriş ve çıkış normalleri ayrı temas noktasından merkeze gider. Merkez doğrultusundaki ışın iki yüzeye dik gelir.",
+  }, {
+    ...criticalFourSection,
+    appendSection: true,
+    examples: [criticalFourExample],
+    summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
   }],
   ...depth214Supplements,
   ...depth215Supplements,

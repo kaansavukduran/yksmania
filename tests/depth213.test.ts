@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { criticalFourExample, criticalFourSection } from "../src/learning/mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "../src/learning/mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "../src/learning/mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "../src/learning/mebiRefractionPair";
@@ -182,6 +183,11 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
           appendSection: true,
           examples: [sphereRefractionExample],
           summary: "Cam kürede giriş ve çıkış normalleri ayrı temas noktasından merkeze gider. Merkez doğrultusundaki ışın iki yüzeye dik gelir.",
+        }, {
+          ...criticalFourSection,
+          appendSection: true,
+          examples: [criticalFourExample],
+          summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
         }] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];

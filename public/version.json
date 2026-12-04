@@ -1,8 +1,8 @@
 {
-  "version": "0.925.0",
+  "version": "0.926.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işını cam kürenin merkezinden geçir veya merkezden uzaklaştır. Giriş ve çıkışta iki farklı normali karşılaştır.",
-    "en": "Send a ray through the centre of a glass sphere or shift it sideways. Compare the two local normals where it enters and exits."
+    "tr": "Camdan havaya dört geliş açısını izle. Işının tam sınırda yüzey boyunca gittiğini, sınırı geçince camda yansıdığını gör.",
+    "en": "Compare four incidence angles from glass to air. See the ray at the critical angle and total internal reflection above it."
   }
 }
