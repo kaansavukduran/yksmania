@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.894.0 adayı. Popülasyon ve döllenme çizimlerinin dar ekran etiketleri. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#popülasyon-ve-döllenme-etiketleri)
+- 0.894.1 adayı. Nefron, DNA ve hareket içerikleri ile dar ekran biyoloji düzeltmelerinin doğrulanan bütünleşmesi. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#popülasyon-ve-döllenme-etiketleri)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
 - Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
 - Sırada kaynak ve tam tarayıcı kabulü, ardından MEBİ TYT Fizik fiziksel 151–152 rol denetimi. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)

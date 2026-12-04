@@ -1,8 +1,8 @@
 {
-  "version": "0.894.0",
+  "version": "0.894.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Dar ekranda popülasyon grafiği ile döllenme çizimindeki etiketler işaretlerden ayrıldı.",
-    "en": "Separate the population axis labels and fertilization annotations from their markers on narrow screens."
+    "tr": "Nefronun beş bölümünü çizimden seç. DNA’nın yeni çizimleri ve titreşim örnekleri çevrimdışı açılır. Önceki dalga dersi konumun korunur ve dar ekrandaki biyoloji etiketleri daha rahat okunur.",
+    "en": "Select all five nephron segments in the diagram. New DNA and vibration figures open offline, earlier wave reading positions are preserved, and narrow-screen biology labels are clearer."
   }
 }
