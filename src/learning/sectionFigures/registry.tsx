@@ -1,3 +1,4 @@
+import { walkwayPhoto, walkwayPhotoTitle } from "./mebiWalkwayPhoto";
 import { wettingPhotos } from "./mebiWettingPhotos";
 import { surfaceObservationPhotos } from "./mebiSurfaceObservationPhotos";
 import { supportScalingPhotos } from "./mebiSupportScalingPhotos";
@@ -873,6 +874,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
   ["isik-bilgisi", crookesPhotos],
   ["golge-yari-golge", opticalMaterialPhotos],
+  ["dogrusal-hareket", new Map([[walkwayPhotoTitle, walkwayPhoto]])],
   ["madde-ozkutle", new Map([...densityObservationPhotos, ...densityMaterialPhotos, ...supportScalingPhotos, ...surfaceObservationPhotos, ...wettingPhotos])],
   ["duzlem-ayna", new Map([
     [reflectionWavefrontPhoto.figure.title, reflectionWavefrontPhoto],

@@ -1,8 +1,8 @@
 {
-  "version": "0.953.0",
+  "version": "0.954.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doğrusal hareket anlatımı ve Kopya Kağıdı üç farklı güzergâhı karşılaştırıyor. Yürüyüş uzasa da başlangıç ve bitiş sabitken yer değiştirme oku değişmiyor.",
-    "en": "The linear motion lesson and cheat sheet compare three routes. The displacement arrow stays fixed as the walking distance changes."
+    "tr": "Bant üzerindeki yolcuların hareketini iki gözlemciye göre karşılaştır. Yürüyen platform fotoğrafı, zaman kontrollü çizim ve örnek çözüm çevrimdışı açılıyor.",
+    "en": "Compare riders with two observers through a time-controlled drawing, a real walkway photograph, and a worked solution."
   }
 }

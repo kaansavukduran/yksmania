@@ -379,3 +379,7 @@ MEBİ fiziksel 28, basılı 26. sayfadaki tren, dönme dolap ve gitar teli aynı
 ## Üç yol ve aynı yer değiştirme
 
 MEBİ fiziksel 29, basılı 27. sayfadaki üç yörünge ve konum vektörleri öğretim sayılarıyla yeniden çizildi. O’dan A ve B’ye kesik vektörler konumları, A’dan B’ye sabit Δx yer değiştirmeyi gösterir. Güzergâh 7, 9 ve 11 m olurken yer değiştirme 4 m doğu ve 3 m kuzey bileşenleriyle 5 m kalır. Kapalı pisti ve birim zamandaki yer değiştirme grafiğini ayrıca işlemek gerekir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=29)
+
+## Yürüyen platform ve gözlemci
+
+MEBİ fiziksel 28, basılı 26. sayfadaki yürüyen platform için gerçek Brüksel Havalimanı fotoğrafı ve iki referanslı model bulunur. Fotoğraf aynı tür ortamın lisanslı örneğidir. 0,8 m/s ve 2 m aralık öğretim verileridir. 5 s sonunda yere göre 4 m ilerleme var. Yolcuların birbirlerine göre konumu 2 m ve yer değiştirmesi 0 m kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=28) · [Trougnouf, hareketli bant, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Moving_walkway_through_the_A-gates_of_Brussels_Airport_(DSCF7310).jpg)

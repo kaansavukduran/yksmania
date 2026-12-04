@@ -1,3 +1,4 @@
+import { walkwayPhotoSupplement, walkwaySupplement } from "./mebiWalkway";
 import { motionPathsSupplement } from "./mebiMotionPaths";
 import { motionTypesSupplement } from "./mebiMotionTypes";
 import { wettingAngleSupplement, wettingObservationSupplements } from "./mebiWetting";
@@ -2459,7 +2460,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Ek pratik. Dönüş t=4 s. Yer değiştirme +8+4−1−4=+7 m. Yol 8+4+1+4=17 m. Ortalama için ikisini ayrı ayrı 7 saniyeye böl.",
     appendSection: true,
-  }, linearMotionGraphSupplement, motionTypesSupplement, motionPathsSupplement],
+  }, linearMotionGraphSupplement, motionTypesSupplement, walkwayPhotoSupplement, walkwaySupplement, motionPathsSupplement],
   "sembolik-dil": [{
     title: "Alt indis, parantez ve katsayının görevi",
     figureTitle: "Alt indis, parantez ve katsayının görevi",
