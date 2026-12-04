@@ -172,6 +172,7 @@ import { forkResonanceExample, forkResonanceSection } from "./mebiTuningForkReso
 import { sonarEchoExample, sonarEchoSection, ultrasoundEchoSection, ultrasoundPhotoSection } from "./mebiEchoApplications";
 import { tsunamiExample, tsunamiSection } from "./mebiTsunami";
 import { baseIsolationExample, baseIsolationPhotoSection, baseIsolationSection } from "./mebiBaseIsolation";
+import { earthquakeProtectionExample, earthquakeProtectionSection } from "./mebiEarthquakeProtection";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1583,6 +1584,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...baseIsolationPhotoSection,
     appendSection: true,
     summary: "Gerçek yapıda sismik izolatör, çelik plakalar arasında ve kolonun altında görülebilir.",
+  }, {
+    ...earthquakeProtectionSection,
+    appendSection: true,
+    examples: [earthquakeProtectionExample],
+    summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

@@ -1,8 +1,8 @@
 {
-  "version": "0.903.0",
+  "version": "0.904.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Temel ile yapının hareketini iki bağlantıda karşılaştır. Pasadena Belediye Binasındaki gerçek sismik izolatörü çevrimdışı incele.",
-    "en": "Compare the movement of a foundation and a building, then inspect a real base isolator from Pasadena City Hall offline."
+    "tr": "Deprem sırasında Çök, Kapan, Tutun hareketlerini üç ayrı çizimde incele. Sınıf örneğinde sarsıntı sürerken korunma ile sarsıntı sonrası tahliyeyi ayır.",
+    "en": "Explore the three earthquake protection actions and work through the classroom example."
   }
 }
