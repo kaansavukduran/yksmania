@@ -991,3 +991,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 117, basılı 115. Öğrenc
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 118, basılı 116. Kaynağın yaklaşık günlük kan akışı, ilk süzüntü ve idrar hacimleri ayrı aşamalarda okunur. İdrar hacmi değiştiğinde geri alınan suyun model değeri aynı veriden hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/daily-renal-balance-roles.spec.ts)
 
 Fiziksel 96, basılı 94, doğal öldürücü hücre ile hedefin temasını gösteren görsel. Yeniden kullanım için Stinchcombe ve arkadaşlarının yayımladığı özgün mikrograf kullanılır. Öğrenci alt sıradaki d panelinde iki hücrenin temas sınırını bulur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nk-contact-photo-roles.spec.ts) · [Stinchcombe ve ark., Şekil 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3149597/figure/F1/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+
+## ADH geri bildirimi ve bikarbonat tamponu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 119, basılı 117. Su kaybı başladığında iki durumlu model plazma derişimini, arka hipofizden ADH salınımını ve toplama kanalının su yanıtını birbirine bağlar. Tersinir denklemde kaynakta yer değiştiren etiketler düzeltilmiştir. H₂CO₃ karbonik asit, HCO₃⁻ bikarbonattır. İkinci adım akciğer ve böbrek katkılarını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-homeostasis-roles.spec.ts)

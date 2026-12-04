@@ -12,6 +12,8 @@ export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
 export const nephronThresholdTitle = "Süzülen yük ve taşıma maksimumu";
 export const dailyRenalBalanceTitle = "Günlük böbrek bilançosu";
+export const renalWaterFeedbackTitle = "Su kaybından sonra ADH geri bildirimi";
+export const renalBufferTitle = "Karbonik asit ve bikarbonatın görevleri";
 const distalRegulationTitle = "Distal bölgeyi erken ve geç olarak ayır";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
@@ -132,5 +134,19 @@ export const nephronSupplements = [
     appendSection: true as const,
     paragraphs: ["Kaynağın yaklaşık günlük örneğinde böbreklerden 1.600 litre kan geçer, 180 litre ilk süzüntü oluşur ve 1,5 litre idrar çıkar. Aynı kan gün içinde defalarca dolaşır. İlk süzüntüden çıkan idrar hacmini ayırınca yaklaşık 178,5 litre suyun geri alındığı görülür. Günlük miktarlar kişiye ve koşullara göre değişir."],
     summary: "Geri alınan suyu yaklaşık bulmak için ilk süzüntü hacminden idrar hacmini çıkar. Bu örnekte 180 − 1,5 = 178,5 litre.",
+  },
+  {
+    title: renalWaterFeedbackTitle,
+    figureTitle: renalWaterFeedbackTitle,
+    appendSection: true as const,
+    paragraphs: ["Su kaybında kan plazmasının derişimi artabilir. Hipotalamusta üretilen ADH arka hipofizden kana daha çok salınır. Toplama kanalının su geçirgenliği artar. Çevre dokunun derişimi uygunsa daha çok su geri alınır. Bu yanıt ilk derişim artışına karşı koyar."],
+    summary: "Su kaybı örneğinde plazma derişimi artar, ADH salınımı artar ve suyun geri alınması plazmanın seyrelmesine yardım eder.",
+  },
+  {
+    title: renalBufferTitle,
+    figureTitle: renalBufferTitle,
+    appendSection: true as const,
+    paragraphs: ["Solunumla CO₂ uzaklaştırılır. Böbrekler asit atımına ve bikarbonatın korunmasına katkı verir. Arteriyel kan pH’sı için ders referansı 7,35–7,45’tir. Altındaki durum asidemi, üstündeki alkalemidir. Asidoz ve alkaloz bu yönlerde etki eden süreçlerdir."],
+    summary: "H₂CO₃ karbonik asittir. HCO₃⁻ bikarbonattır. Solunum ve böbrekler dengenin farklı bileşenlerini düzenler.",
   },
 ];

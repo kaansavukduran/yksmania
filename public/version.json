@@ -1,8 +1,8 @@
 {
-  "version": "0.883.0",
+  "version": "0.884.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kanın böbrekten geçişini, ilk süzüntüyü ve günlük idrarı ayrı gör. Bağışıklık dersinde NK hücresinin hedefle temasına ait gerçek mikrografı aç.",
-    "en": "Compare daily kidney blood flow, filtrate, and urine. Open a real micrograph showing an NK cell contacting its target."
+    "tr": "Su kaybında ADH geri bildirimini izle. Karbonik asit ve bikarbonatı ayır, akciğer ve böbreğin kan pH’sındaki görevini karşılaştır.",
+    "en": "Follow ADH feedback after water loss. Distinguish carbonic acid from bicarbonate and compare how the lungs and kidneys support blood pH."
   }
 }
