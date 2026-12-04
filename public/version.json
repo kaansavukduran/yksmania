@@ -1,8 +1,8 @@
 {
-  "version": "0.889.0",
+  "version": "0.890.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki dalga sorusunda tepe aralığını grafik üstünde oku. Konum ve zaman eksenlerini ayır, ipucundan sonra ara hesabı aç.",
-    "en": "Read the spacing between crests directly on two question graphs. Distinguish position and time axes, then reveal each calculation step."
+    "tr": "Solunum maskesinin ve çocuk bakım ortamının çizimlerini gör. Akciğer şeması ile gerçek radyografiyi kendi bölümlerinde incele.",
+    "en": "Explore the respiratory mask and pediatric care context. Compare the lung diagram and the credited radiograph in their own sections."
   }
 }

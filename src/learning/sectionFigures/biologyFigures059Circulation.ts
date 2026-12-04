@@ -6,7 +6,7 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayDiseaseTitle, airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, carbonDioxideReturnTitle, oxygenPhTitle, oxygenTransportTitle, pneumoniaAlveolusTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayDiseaseTitle, airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, carbonDioxideReturnTitle, nebulizerContextTitle, oxygenPhTitle, oxygenTransportTitle, pediatricCareContextTitle, pneumoniaAlveolusTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { hindbrainProfileTitle } from "../hindbrainSpinalEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
@@ -21,6 +21,7 @@ import { oxygenPhFigure } from "./oxygenPhFigure";
 import { carbonDioxideReturnFigure } from "./carbonDioxideReturnFigure";
 import { airwayDiseaseFigure } from "./airwayDiseaseFigure";
 import { pneumoniaAlveolusFigure } from "./pneumoniaAlveolusFigure";
+import { nebulizerContextFigure, pediatricCareContextFigure } from "./respiratoryCareContext";
 import { hindbrainProfile } from "./hindbrainProfile";
 
 /*
@@ -609,7 +610,9 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
   },
   "solunum-organlar": {
     [airwayDiseaseTitle]: airwayDiseaseFigure,
+    [nebulizerContextTitle]: nebulizerContextFigure,
     [pneumoniaAlveolusTitle]: pneumoniaAlveolusFigure,
+    [pediatricCareContextTitle]: pediatricCareContextFigure,
     [airwayRouteTitle]: airwayRouteFigure,
     [swallowingPassageTitle]: swallowingPassageFigure,
     [vocalFoldTitle]: laryngealRoleFigure,

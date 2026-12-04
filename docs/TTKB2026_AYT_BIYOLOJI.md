@@ -1007,3 +1007,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 121, basılı 119. Metindek
 ## Üreme girişi, gametten zigota
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 122, basılı 120. Üreme girişinde döllenmeyi gösteren çizim, embriyo dersindeki dört adımlı modelle aynı veriden açılır. Testis kesiti, tüpçük ve sperm taşıma yolu Bölüm 2 fiziksel 1–2 ile kaynak kanıtını paylaşır. Tüpçük dokusu ve gerçek sperm mikrografı ayrı gözlem öğeleridir. [Üreme girişinin iki okuyucusu](../tests/e2e/reproductive-overview-roles.spec.ts) · [Tüpçük ve taşıma denetimi](../tests/e2e/testis-observation702.spec.ts) · [Embriyo dersindeki döllenme adımları](../tests/e2e/fertilization-steps708.spec.ts)
+
+## Solunum maskesi ve çocuk bakımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 109–110, basılı 107–108. Kaynak fotoğraflarındaki maske konumu ve çocuk bakım ortamı iki özgün öğretim çiziminde ele alınır. Bronşiyol daralması ve alveol sıvısı ilgili kesitlerinde incelenir. Çocuk göğüs radyografisi klinik bir örnek olarak kendi kaynak ve lisans bilgisiyle açılır. [İki okuyucuda çizim ve radyografi denetimi](../tests/e2e/respiratory-care-context-roles.spec.ts)
