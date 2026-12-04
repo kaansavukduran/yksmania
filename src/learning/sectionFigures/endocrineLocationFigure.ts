@@ -33,20 +33,22 @@ export const endocrineLocationFigure = mk({
       T(93, 246, "Karın", "w", { tone: "muted" }),
       T(93, 307, "Pelvis", "w", { tone: "muted" }),
     ];
+    const labelY = (index: number) => 32 + 34 * index;
     const gland = glands[pick];
     if (gland) {
       const behind = gland.label === "Paratiroit";
       const paired = gland.label === "Böbrek üstü" || gland.label === "Yumurtalık" || gland.label === "Testis";
       els.push(C(gland.x, gland.y, 8, { tone: "a", fill: behind ? undefined : "a", dash: behind, bold: true }));
       if (paired) els.push(C(380 - gland.x, gland.y, 8, { tone: "a", fill: "a", bold: true }));
-      els.push(L(gland.x + 12, gland.y, 316, gland.y, { tone: "a", thin: true, dash: behind }));
-      els.push(T(330, gland.y, gland.label, "e", { tone: "a", bold: true }));
+      const labelX = paired ? Math.max(gland.x, 380 - gland.x) : gland.x;
+      els.push(L(labelX + 12, gland.y, 313, labelY(pick), { tone: "a", thin: true, dash: behind }));
     }
+    glands.forEach(({ label }, index) => els.push(T(326, labelY(index), label, "e", { pick: index, bold: index === pick })));
     return {
       els,
       readout: [gland
         ? gland.detail[0]
-        : "Aşağıdan bir bez seç. Konumu ile yakındaki bir organ arasındaki ilişkiyi karşılaştır."],
+        : "Bir bez seç. Konumu ile yakındaki bir organ arasındaki ilişkiyi karşılaştır."],
     };
   },
 });

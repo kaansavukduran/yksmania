@@ -36,7 +36,8 @@ test("locates endocrine glands and follows both pituitary routes offline", async
       expect(await page.evaluate(svgLayoutAudit, { scope: locationScope, figuresOnly: true })).toMatchObject({ issues: [] });
     }
     if (surface === ".guide-section") {
-      await location.getByRole("button", { name: "Böbrek üstü", exact: true }).press("Enter");
+      await location.getByRole("img").getByText("Böbrek üstü", { exact: true }).click();
+      await expect(location).toContainText("Her böbreğin üst tarafında");
       await captureStudyDiagram(page, location.getByRole("img"), info.outputPath("endokrin-konum-320.png"));
     }
 
