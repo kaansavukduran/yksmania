@@ -1,3 +1,5 @@
+import { geneticEvidenceTitle } from "../geneticEvidenceTimeline";
+import { geneticEvidenceTimelineFigure } from "./geneticEvidenceTimelineFigure";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, mk, table, tableFig } from "./biologyFigures060Kit";
 import { fermentationProductsTitle } from "../energyCurriculumTeaching";
@@ -509,6 +511,7 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     "Dolly örneğinde çekirdek ve sitoplazma": dolly,
   },
   "kalitim-molekulu-kesfi": {
+    [geneticEvidenceTitle]: geneticEvidenceTimelineFigure,
     "Griffith’in iki bakteri tipini ve kontrol gruplarını tanı": griffith,
     "Avery, MacLeod ve McCarty etkeni seçici enzimlerle sınar": avery,
     "Karıştırma ve santrifüj sinyalin yerini anlamlı kılar": hershey,

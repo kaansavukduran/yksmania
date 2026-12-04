@@ -66,6 +66,7 @@ import { placentalCirculationSupplements } from "./placentalCirculation";
 import { fetalTimingSupplements } from "./fetalTiming";
 import { communityMutualismSupplements } from "./communityMutualismEvidence";
 import { plantParasitismSupplements } from "./plantParasitismEvidence";
+import { geneticEvidenceSupplement } from "./geneticEvidenceTimeline";
 import { communityHostSupplements } from "./communityHostEvidence";
 import { communitySymbiosisSupplements } from "./communitySymbiosisEvidence";
 import { hareLynxSupplements } from "./hareLynxEvidence";
@@ -423,6 +424,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "erkek-ureme-organlari": [...testisObservationSupplements, ...spermControlSupplements],
   "ureme-kadin-organlar": [...oviductAnatomySupplements, assistedReproductionSupplement, hivCareSupplement],
   "ureme-gametogenez": oogenesisTimelineSupplements,
+  "kalitim-molekulu-kesfi": [geneticEvidenceSupplement],
   "ekoloji-komunite": [...aquaticLightSupplements, communityRolesSupplement, ...communityInteractionsSupplements, ...gauseCompetitionSupplements, ...hareLynxSupplements, ...communityMutualismSupplements, ...communitySymbiosisSupplements, ...communityHostSupplements, ...plantParasitismSupplements],
   "ureme-embriyonik-gelisim": [...fertilizationStepsSupplements, embryonicAssistedReproductionSupplement, ...earlyDevelopmentSupplements, ...gastrulationMembraneSupplements, ...placentalCirculationSupplements, ...fetalTimingSupplements, ...prenatalEvidenceSupplements],
   "ureme-menstrual-dongu": [menstrualCycleReadingSupplement, ...ovarianFeedbackSupplements],
