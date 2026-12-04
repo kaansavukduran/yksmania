@@ -21,6 +21,7 @@ import { outdoorMovementSupplement } from "./outdoorMovementEvidence";
 import { alzheimerProteinLocationsSupplement, parkinsonMotorExamplesSupplement } from "./nervousSystemSignsEvidence";
 import { endocrineLocationSupplement, pituitaryRoutesSupplement, pituitaryTargetsSupplement } from "./endocrineLocationEvidence";
 import { adrenalAnatomyTitle, calcitoninTargetTitle, pthIntestinalTitle, thymusLocationSupplement, thyroidLocationSupplement } from "./thyroidLocationEvidence";
+import { epithelialTissueSupplements } from "./epithelialTissueEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -456,6 +457,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { title: "Aynı organın iki farklı çıkışı", figureTitle: "Aynı organın iki farklı çıkışı", paragraphs: [] },
     { title: "Karşıt hormonlar ve negatif geri bildirim", figureTitle: "Karşıt hormonlar ve negatif geri bildirim", paragraphs: [] },
   ],
+  "duyu-organlari-deri": epithelialTissueSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

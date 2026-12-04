@@ -721,3 +721,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1’in fiziksel 28–31. sayfaları, b
 ## Pankreas ve eşeysel bezler
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 32–33, basılı 30–31. Pankreas anlatımında kanal ve kan çıkışlarını karşılaştıran mevcut çizim ile insülin ve glukagonun geri bildirim modeli Kopya Kağıdı’na bağlandı. Kaynaktaki yumurtalık, yumurta kanalı ve rahim ilişkisi mevcut özgün ön görünümden okunur. Testis için özgün şema, skrotum sınırını, atardamarın geliş yönünü ve toplardamar ağının dönüşünü ayrı adımlarda açar. [Testis anatomisi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) · [İki okuyucu denetimi](../tests/e2e/pancreas-and-gonad-roles.spec.ts)
+
+## Epitel ve temel bağ dokusu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 34–35, basılı 32–33. Tat tomurcuğu şeması yüzey açıklığı ile dipteki duyu siniri bağlantısını adım adım açar. Salgı epiteli için normal kalın bağırsak bezleri, örtü epiteli için normal rahim iç yüzeyi kullanılır. Farklı örnek dokular, kaynakta karşılaştırılan iki gözlem rolünü gösterir. Mikrograflar özgün JPEG olarak paketlenir. [Bez kesiti, Taraali4, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Microscopic_Histological_Sample_of_the_Human_Colon.jpg) · [Yüzey epiteli, Mikael Häggström, CC0 1.0](https://commons.wikimedia.org/wiki/File:Histology_of_normal_simple_columnar_epithelium_of_the_endometrium.jpg)
+
+Gevşek bağ dokusu çiziminde seçilen etiket matriksi, lifleri, fibroblastı, makrofajı, yağ hücresini veya kılcal damarı gösterir. Ders ve Kopya Kağıdı’nda aynı iki mikrograf büyütülebilir. [İki okuyucu, klavye ve çevrimdışı denetimi](../tests/e2e/epithelial-tissue-roles.spec.ts)
