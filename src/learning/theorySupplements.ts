@@ -170,6 +170,7 @@ import { soundStringControlsSection, soundStringExample } from "./mebiSoundStrin
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
 import { forkResonanceExample, forkResonanceSection } from "./mebiTuningForkResonance";
 import { sonarEchoExample, sonarEchoSection, ultrasoundEchoSection, ultrasoundPhotoSection } from "./mebiEchoApplications";
+import { tsunamiExample, tsunamiSection } from "./mebiTsunami";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1567,6 +1568,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...ultrasoundPhotoSection,
     appendSection: true,
     summary: "Fotoğraf, ses yankılarından işlenmiş bir ultrason gözlemidir. Yanındaki şema görüntü oluşumunun fiziksel ilkesini gösterir.",
+  }, {
+    ...tsunamiSection,
+    appendSection: true,
+    examples: [tsunamiExample],
+    summary: "Deniz tabanı yer değiştirince bir tsunami dalga dizisi doğabilir. Kıyıya ilk ulaşan çukur suyu geri çekebilir, ilk ulaşan tepe suyu yükseltebilir.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

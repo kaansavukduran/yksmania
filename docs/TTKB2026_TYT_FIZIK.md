@@ -175,3 +175,7 @@ MEBİ TYT Fizik Konu Özetleri fiziksel 166, basılı 164. sayfanın özdeş diy
 ## Sonar ve ultrasonda yankı
 
 Fiziksel 166, basılı 164. sayfanın sonar çizimi değiştirilebilir taban derinliği, gidiş oku ve yansıyan dönüş oku ile yeniden kuruldu. Çizim, öğretim örneği için suda sabit 1.500 m/s kullanır. Ultrasonda dokuya giden ve yansıyan darbe için uygulamadaki AYT şeması, gözlem için lisanslı 4D ultrason görüntüsü tekrar kullanıldı. Gözlem görüntüsü bire bir MEBİ fotoğrafı değildir. İki okuyucuda sesin yolu, sayıların tutarlılığı ve fotoğrafın çevrimdışı erişimi sınanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=166) · [NOAA aktif sonar](https://oceanservice.noaa.gov/facts/sonar.html) · [Gerçek akış denetimi](../tests/e2e/sonar-ultrasound-roles.spec.ts)
+
+## Tsunami oluşumu ve kıyıya varış
+
+Fiziksel 167–168, basılı 165–166. sayfalardaki tsunami tanımı ve kıyı çizimi dört duruma dönüştürüldü. Önce taban ve su sütunu, sonra yayılma, ardından iki ayrı ilk varış gösterilir. Deniz suyu çekilmeden de tsunami gelebilir. Zamanlama, kıyı yüksekliği ve su seviyesi çizimde ölçeksizdir. [MEBİ tanımı](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=167) · [NOAA tsunami](https://oceanservice.noaa.gov/facts/tsunami.html) · [NWS doğal uyarılar](https://www.weather.gov/safety/tsunami-before)
