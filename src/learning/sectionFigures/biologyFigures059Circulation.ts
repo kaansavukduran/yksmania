@@ -6,8 +6,11 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
+import { laryngealRoleFigure } from "./laryngealRoleFigure";
+import { swallowingPassageFigure } from "./swallowingPassageFigures";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -569,6 +572,8 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
   },
   "solunum-organlar": {
     [airwayRouteTitle]: airwayRouteFigure,
+    [swallowingPassageTitle]: swallowingPassageFigure,
+    [vocalFoldTitle]: laryngealRoleFigure,
     "Bronş ve bronşiyolü duvarıyla ayır": bronchi,
     "Akciğer lobu ile alveol aynı ölçek değildir": lobes,
     "Alveolde en az üç farklı hücresel rol": alveolus,

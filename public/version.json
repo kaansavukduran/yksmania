@@ -1,8 +1,8 @@
 {
-  "version": "0.863.0",
+  "version": "0.864.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Havanın burundan iki akciğere ilerleyişini dört adımda izle. Bir NASA görev fotoğrafını ve bronşları gösteren NIAID çizimini incele.",
-    "en": "Trace inhaled air from the nose to both lungs in four steps, then inspect a NASA mission photo and an NIAID bronchial illustration."
+    "tr": "Burun havayı nasıl hazırlar, yutma sırasında hava yolu nasıl korunur ve ses kıvrımları ne zaman yaklaşır? Üç durumu aynı derste incele.",
+    "en": "Explore how the nose conditions air, how swallowing protects the airway, and how vocal folds move during sound production."
   }
 }

@@ -1,6 +1,22 @@
+import type { GuideSection } from "./guides/types";
+import { swallowingPassageTitle } from "./swallowingPassageEvidence";
+
 export const airwayRouteTitle = "Burundan akciğere hava yolu";
 export const sleepBreathingTitle = "Uyku sırasında soluk alışverişi";
 export const lungBranchingTitle = "Soluk borusunun iki ana dalı";
+export const nasalConditioningTitle = "Burun havayı hazırlar";
+export const vocalFoldTitle = "Ses kıvrımları ve hava geçişi";
+
+const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Yapı", "Katkısı"],
+  rows: [
+    ["Burun kılları", "Giren havadaki büyük parçacıkların bir bölümünü tutar."],
+    ["Mukus", "Küçük parçacıkların tutulmasına ve havanın nemlenmesine katkı verir."],
+    ["Kılcal damarlar", "Hava nemli doku yüzeyinden geçerken ısınır."],
+  ],
+};
 
 export const humanAirwaySupplements = [
   {
@@ -30,5 +46,26 @@ export const humanAirwaySupplements = [
       "Çizimde soluk borusunun devamında iki ana bronşu bul. Her ana bronş bir akciğere girer ve daha küçük dallara ayrılır.",
     ],
     summary: "Soluk borusunun iki ana dalı sağ ve sol akciğere ulaşır.",
+  },
+  {
+    title: nasalConditioningTitle,
+    paragraphs: [],
+    summary: "Burun, havanın ısınmasına ve nemlenmesine katkı verir. Kıllar ve mukus bazı parçacıkları tutar.",
+    table: nasalConditioningTable,
+  },
+  {
+    title: "Yutak ortak kavşak, gırtlak ayrı hava geçididir",
+    figureTitle: swallowingPassageTitle,
+    paragraphs: [],
+    summary: "Yutma sırasında birden fazla yapı birlikte çalışarak lokmayı yemek borusuna yönlendirir ve hava yolunu korur.",
+  },
+  {
+    title: vocalFoldTitle,
+    figureTitle: vocalFoldTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Gırtlak, yutak ile soluk borusu arasındadır. İki ses kıvrımı arasındaki açıklığı izle. Sakin soluk sırasında açıklık geniştir. Ses çıkarırken kıvrımlar yaklaşır ve çıkan havayla titreşebilir.",
+    ],
+    summary: "Ses kıvrımları ses çıkarmada birbirine yaklaşır. Sakin solukta açıklık daha geniştir.",
   },
 ];

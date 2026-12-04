@@ -9,7 +9,7 @@ const swallowingScenes = [
 ] as const;
 
 export const swallowingPassageFigure = mk({
-  caption: "Üç konumda burun, ağız ve yutak. Şema yandan görünür ve ölçeksizdir.",
+  caption: "Burun, ağız ve yutağın üç durumunu yandan gösteren nitel model.",
   alt: "Burun ve ağız yutakta birleşir. Ön tarafta soluk borusu, arka tarafta yemek borusu vardır. Hava yolu ilk ve son adımda açık. Ortada yumuşak damak yükselir, gırtlak kapağı kapanmaya katılır ve üst yemek borusu geçişi açılır.",
   h: 393,
   steps: swallowingScenes.map(({ label }) => label),
