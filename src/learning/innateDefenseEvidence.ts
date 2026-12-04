@@ -2,6 +2,7 @@ export const phagocytosisTitle = "Bir parçacığın fagosit içindeki yolunu iz
 export const nkCellImageTitle = "Doğal öldürücü hücrenin yüzeyi";
 export const inflammationTitle = "Yangı sırasında damardan dokuya geçiş";
 export const interferonSignalTitle = "İnterferon sinyalini komşu hücreye izle";
+export const adaptiveTCellTitle = "T hücresi için sunum ve hücresel hedef";
 
 export const innateDefenseSupplements = [
   {
@@ -45,5 +46,12 @@ export const innateDefenseSupplements = [
     ],
     summary:
       "Bir hücrenin dışarı verdiği interferon sinyali komşu hücrede savunma yanıtını destekler.",
+  },
+  {
+    title: adaptiveTCellTitle,
+    figureTitle: adaptiveTCellTitle,
+    paragraphs: [],
+    summary:
+      "Çizimde yardımcı T hücresinin sinyalini ve sitotoksik T hücresinin uygun hedefle temasını karşılaştır.",
   },
 ];

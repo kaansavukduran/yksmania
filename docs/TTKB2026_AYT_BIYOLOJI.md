@@ -891,3 +891,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 96, basılı 94. Beş adım
 ## Yerel yangı ve interferon sinyali
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 97, basılı 95. Yangı modelinde mast hücresinden çıkan haberci molekül, damar genişlemesi, sıvının dokuya geçişi ve fagosit göçü ayrı açılır. İkinci model interferon sinyalinin komşu hücreye ulaşmasını ve oradaki savunma yanıtını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/inflammation-signal-roles.spec.ts) · [OpenStax, doğal savunma ve yangı](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)
+
+## Yardımcı ve sitotoksik T hücreleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 98, basılı 96. Hücresel bağışıklık anlatımına özgün, iki adımlı bir çizim eklendi. Yardımcı T hücresi diğer bağışıklık hücrelerine düzenleyici sinyal gönderir. Sitotoksik T hücresi uygun antijen parçasını yüzeyinde sergileyen hedefle temas eder ve programlı hücre ölümünü destekleyebilir. Humoral yanıttaki B hücresi ve antikor çizimi aynı dersin önceki bölümünde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/adaptive-t-cell-roles.spec.ts) · [OpenStax, T lenfositleri](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types)

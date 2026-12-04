@@ -1,8 +1,8 @@
 {
-  "version": "0.859.0",
+  "version": "0.860.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yangıda damar genişlemesini, sıvının çıkışını ve fagosit göçünü ayrı adımlarda izle. İnterferonun komşu hücreye gönderdiği sinyali de incele.",
-    "en": "Follow local inflammation step by step, then see how an interferon signal reaches a neighbouring cell."
+    "tr": "Yardımcı T hücresinin düzenleyici sinyalini ve sitotoksik T hücresinin hedefle temasını iki görünümde karşılaştır.",
+    "en": "Compare a helper T cell’s regulatory signal with a cytotoxic T cell’s contact with its target."
   }
 }
