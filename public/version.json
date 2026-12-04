@@ -1,8 +1,8 @@
 {
-  "version": "0.701.0",
+  "version": "0.713.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Polen gelişiminden çimlenmeye kadar adım adım ilerle. Gerçek gözlemlerle varyasyonu, yapısal uyumu ve seçilimi karşılaştır.",
-    "en": "Follow pollen development through germination. Compare variation, structural adaptations, and selection with real observations."
+    "tr": "Üreme organlarını gerçek mikroskop kesitleriyle incele. Döllenme, hormonlar, plasenta ve fetal gelişimi adım adım takip et.",
+    "en": "Examine reproductive anatomy in real microscope images. Follow fertilization, hormones, placental circulation, and fetal development step by step."
   }
 }

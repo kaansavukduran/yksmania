@@ -293,3 +293,7 @@ MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 108–113. sayfalarındaki stoma kap
 ## 0.701.0 adayı · Aralık 2026
 
 MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 114–121. sayfaları, ders ve Kopya Kağıdı’nda polen ile embriyo kesesinin gelişimi, çift döllenme, tohum ve meyve, üç türde çimlenme, dormansi, varyasyon, uyum ve seçilim karşılıklarını açar. Fotoğrafların kaynakları ile özgün şemaların varsayımları, öğrenci akışlarıyla birlikte kaydedildi. PDF’nin ilk sayfaları için kaynak eşleme çalışması sürüyor. [Sayfa ve denetim kaydı](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
+## 0.713.0 adayı · Aralık 2026
+
+- MEBİ AYT Biyoloji fiziksel 1–13’ten üreme anatomisi, gamet oluşumu, hormon çizgileri, döllenme, erken gelişim ve plasenta. Ders ile Kopya Kağıdı’nda lisanslı mikrograflar, ultrason, adımlı şemalar ve seçilebilir tablolar. [Kaynak ve öğrenci denetimleri](../docs/TTKB2026_AYT_BIYOLOJI.md)

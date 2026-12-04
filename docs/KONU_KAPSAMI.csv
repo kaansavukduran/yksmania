@@ -306,7 +306,7 @@ AYT;Kimya;Kimyasal tepkimelerde hız;detail-425;ayt-tepkime-hizi;304;13;5;13;5;3
 AYT;Biyoloji;Solunum Sistemi Gazların Taşınması;detail-318;solunum-gaz-tasinmasi;305;12;4;12;4;1;4;karbondioksitin-uc-bavulu;4;1;0;1;0;0;0
 AYT;Biyoloji;Üriner Sistem Organlar;detail-319;uriner-organlar;306;13;4;13;4;1;3;idrar-yolunun-iki-benzer-tabelasi;4;3;0;1;0;0;0
 AYT;Biyoloji;Üriner Sistem Nefronun İşleyişi;detail-320;nefron-isleyisi;307;15;4;15;4;1;3;nefronun-uc-islemli-faturasi;1;1;0;1;0;0;0
-AYT;Biyoloji;Üreme Sistemi Erkek Üreme Organları;detail-321;erkek-ureme-organlari;308;14;4;14;4;1;4;spermin-iki-ayri-adresi;7;2;0;1;0;0;0
+AYT;Biyoloji;Üreme Sistemi Erkek Üreme Organları;detail-321;erkek-ureme-organlari;308;18;4;18;4;1;4;spermin-iki-ayri-adresi;9;2;0;8;0;2;2
 AYT;Kimya;Kimyasal tepkimelerde denge;detail-426;kimyasal-denge;309;20;9;20;9;1;4;denge-turnikesinin-iki-sayaci;1;1;0;1;0;1;1
 AYT;Kimya;Denge hesaplamaları;detail-427;ayt-denge-hesaplari;310;11;4;11;4;1;4;denge-sabitinin-kareli-karti;4;3;0;1;0;1;1
 AYT;Kimya;Dengeye etki eden faktörler/derişim etkisi;detail-428;ayt-denge-derisim;311;10;4;10;4;1;1;denge-bufesinin-eklenen-girdisi;3;3;0;1;0;1;1
@@ -317,9 +317,9 @@ AYT;Fizik;Sığaçlar-kondansatörler;detail-379;sigaclar-kondansatorler;315;12;
 TYT;Türkçe;Paragrafta ikiye bölme;detail-272;ikiye-bolme;316;16;6;16;6;1;1;iki-paragrafli-iskele-bolmesi;4;4;0;1;0;1;1
 TYT;Türkçe;Paragrafta akışı bozan cümleler;detail-273;akisi-bozan-cumle;317;16;6;16;6;1;1;kacak-cumlenin-iki-komsusu;4;4;0;1;0;1;1
 AYT;Fizik;Manyetik alan;detail-380;manyetik-alan-ayt;318;12;4;12;4;1;3;tel-cevresinin-ters-saati;5;5;0;1;0;0;0
-AYT;Biyoloji;Üreme Sistemi Kadın Üreme Organları;detail-322;ureme-kadin-organlar;319;11;4;11;4;1;3;yumurtalik-vesikalarinin-iki-gisesi;5;1;0;1;0;0;0
-AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;12;4;12;4;1;2;mayoz-sayacinin-bir-bolumu;4;2;0;1;0;0;0
-AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;321;12;4;12;4;1;2;dongunun-takvim-karsiti;1;1;0;1;0;0;0
+AYT;Biyoloji;Üreme Sistemi Kadın Üreme Organları;detail-322;ureme-kadin-organlar;319;14;4;14;4;1;3;yumurtalik-vesikalarinin-iki-gisesi;9;3;1;8;1;1;1
+AYT;Biyoloji;Üreme Sistemi Gametogenez;detail-323;ureme-gametogenez;320;13;4;13;4;1;2;mayoz-sayacinin-bir-bolumu;5;3;0;2;0;1;1
+AYT;Biyoloji;Üreme Sistemi Menstrual Döngü;detail-324;ureme-menstrual-dongu;321;14;4;14;4;1;2;dongunun-takvim-karsiti;2;2;0;2;0;2;2
 TYT;Coğrafya;Dünya'nın şekli ve hareketleri;detail-74;dunya-sekli-hareket;322;20;6;20;6;1;2;egik-masanin-golgesi;5;5;0;1;0;1;1
 TYT;Coğrafya;Coğrafi konum;detail-75;cografi-konum;323;16;6;16;6;1;2;bir-derecelik-cift-bilet;4;4;0;1;0;1;1
 TYT;Coğrafya;Harita bilgisi;detail-76;harita-bilgisi;324;22;7;22;7;1;3;harita-fotokopisinin-kucuk-daglari;5;5;1;2;1;2;2
@@ -328,7 +328,7 @@ AYT;Kimya;Sulu çözeltilerde denge/asit baz dengesi;detail-431;ayt-sulu-asit-ba
 TYT;Felsefe;Felsefeyi Tanıma;detail-97;felsefeyi-tanima;327;22;6;22;6;1;3;soru-makinesinin-iki-cekmecesi;5;5;0;2;0;1;1
 TYT;Felsefe;Felsefe ile Düşünme;detail-98;felsefe-ile-dusunme;328;17;6;17;6;1;3;mantik-koprusu-yanlis-tuglasi;5;5;0;1;0;1;1
 TYT;Felsefe;Varlık Felsefesi;detail-99;varlik-felsefesi;329;20;6;20;6;1;2;varlik-dolabi-temel-rafi;5;5;0;1;0;1;1
-AYT;Biyoloji;Üreme Sistemi Embriyonik Gelişim;detail-325;ureme-embriyonik-gelisim;330;16;4;16;4;1;4;embriyo-arsivinin-kucuk-odalari;5;3;0;1;0;0;0
+AYT;Biyoloji;Üreme Sistemi Embriyonik Gelişim;detail-325;ureme-embriyonik-gelisim;330;22;4;22;4;1;4;embriyo-arsivinin-kucuk-odalari;12;10;0;10;0;6;6
 AYT;Biyoloji;Komünite Ekolojisi;detail-326;ekoloji-komunite;331;19;4;19;4;3;4;komunitenin-iki-olcum-defteri;4;2;0;1;0;0;0
 AYT;Fizik;Manyetik kuvvet;detail-381;manyetik-kuvvet;332;12;4;12;4;1;4;kavis-alan-topun-surat-fisi;1;1;0;1;0;0;0
 AYT;Fizik;Elektromanyetik indüksiyon;detail-382;elektromanyetik-induksiyon;333;15;5;15;5;1;3;bobinin-inatci-yankisi;2;2;1;2;1;0;0
