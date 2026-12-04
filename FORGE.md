@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.888.0 adayı. MEBİ TYT Fizik fiziksel 149. sayfadaki üç titreşim modeli ders, örnek ve ayrı Kopya Kağıdında. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#cetvel-tel-ve-sarkaç)
+0.889.0 adayı. MEBİ TYT Fizik fiziksel 149–150. sayfadaki uzay ve zaman eksenleri mevcut iki sorunun köküne, ipucuna ve adım adım çözümüne bağlandı. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#soru-grafiğinde-konum-ve-zaman)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

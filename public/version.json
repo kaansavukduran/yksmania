@@ -1,8 +1,8 @@
 {
-  "version": "0.888.0",
+  "version": "0.889.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Cetvelin ucu, gitar telinin ortası ve sarkacın ağırlığı nasıl titreşir? Aynı konuma iki ayrı yönden dönmeyi çizimde karşılaştır.",
-    "en": "Compare the motion of a ruler, guitar string, and pendulum. See how an object can return to the same position with a different direction."
+    "tr": "İki dalga sorusunda tepe aralığını grafik üstünde oku. Konum ve zaman eksenlerini ayır, ipucundan sonra ara hesabı aç.",
+    "en": "Read the spacing between crests directly on two question graphs. Distinguish position and time axes, then reveal each calculation step."
   }
 }
