@@ -60,3 +60,7 @@
 ## Soy ağacında iki koşullu olasılık
 
 2019 TYT Fen Bilimleri 19’daki sağ ailede etkilenmiş oğul, annesinin çekinik X’i taşıdığını gösterir. Sağlıklı kız kardeşin taşıyıcı olma olasılığı 1/2’dir. 0.437.0 adayının ders ve Kopya Kağıdı örneği iki olası genotipi ayrı çizer. Etkilenen babayla taşıyıcı annenin çocuk olasılığı 1/2, taşıyıcı olmayan anneninki 0. Birleşik olasılık 1/4, resmî anahtar D. [Soru, fiziksel s.41](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=41) · [Anahtar, fiziksel s.43](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+### Bitki hücresinde çeper ve zar
+
+OGM Dört Dörtlük TYT Biyoloji’nin çevrimiçi ve basılı 95. sayfasında, 4. testin 3. sorusu bitki hücresinin ortama göre değişimini çizimle verir. Aynı testin 260. sayfadaki anahtarı 3. soruyu D olarak doğrular. Uygulamadaki mevcut özgün kartın sorusu ve cevap sırası korunur. Soru şekli başlangıç hâlini, ipucu iki ayrı sınırı gösterir. Çözümde ilk net su yönü, çeperle iç sınırın karşılaştırması ve gözlem tablosu sırayla açılır. [Kaynak çizim](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html) · [Anahtar](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page260.html)

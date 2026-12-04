@@ -1,3 +1,4 @@
+import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, plantPlasmolysisSource } from "./plantPlasmolysisQuestionFigures";
 import { balancedGraphsFigures, balancedGraphsQuestion, balancedGraphsSource } from "./balancedGraphsQuestion";
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
 import { rootTypeQuestionFigures, rootTypeQuestionId } from "./rootTypeQuestion";
@@ -881,6 +882,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Ortak beceri: eksen seçimi ve moment dengesi. İki destekli çubuk alıştırması özgün öğretim sorusudur.",
     publicUrl: torqueBeamSourceUrl,
     figures: torqueBeamQuestionFigures,
+  }],
+  [plantPlasmolysisQuestionId, {
+    stemRevision: "0b2361c3d4287e",
+    helpRevision: "0353e3b9db9821",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 95. sayfa",
+    itemLabel: "Test 4, soru 3’teki çeper ve zar ayrımı. Çizim mevcut özgün alıştırmaya uyarlandı.",
+    publicUrl: plantPlasmolysisSource,
+    figures: plantPlasmolysisQuestionFigures,
   }],
   [polysomeQuestionId, {
     stemRevision: stemRevision(polysomeQuestionSnapshot),

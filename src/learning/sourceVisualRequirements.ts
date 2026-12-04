@@ -20,6 +20,7 @@ const requirements = new Map<string, RequiredSourceVisuals>([
   ["yay-dalgalari-atma-uretme-suresi", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["dalgalara-giris-titresim-yonu-cizimleri", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["yay-dalgalari-tepe-cukur-karsilasma-sekli", { stem: true, hint: true, stepIndexes: [0, 1] }],
+  ["f093-membrane-6", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f021-bioa-ayt-protein-sentezi-7", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f023-bio-bitki-kok-anatomisi-2", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f018-tork-denge-6", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.979.0 adayı. MEBİ fiziksel 112’deki üç kısa devre çizimi, ortak düğüm gerilimi, lamba akımı ve kaynak akımıyla işlendi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#kısa-devrede-üç-bağlantı)
+0.980.0 adayı. Mevcut TYT Biyoloji plazmoliz sorusunun kökü, ipucu ve üç çözüm adımı OGM’deki çeper ve zar karşılaştırmasına bağlandı. [Kaynak ve denetim](docs/TTKB2026_TYT_BIYOLOJI.md#bitki-hücresinde-çeper-ve-zar)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

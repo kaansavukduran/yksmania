@@ -1,8 +1,8 @@
 {
-  "version": "0.979.0",
+  "version": "0.980.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı anlatımı ve Kopya Kâğıdı üç farklı kısa devreyi aynı hesapla gösteriyor. Öğrenci yan kolu açıp kapatarak kaynak akımı, lamba akımı ve ortak düğüm gerilimini ayrı ayrı karşılaştırabiliyor.",
-    "en": "Compare three short-circuit diagrams and track supply current, lamp current, and voltage across the two shared nodes in the lesson and the cheat sheet."
+    "tr": "TYT Biyoloji’de mevcut plazmoliz sorusu başlangıç şekli, ayrı bir çeper ve zar ipucu, net su yönü ve açılan çözüm çizimleriyle okunabiliyor. Soru, seçenekler ve cevap sırası korundu.",
+    "en": "The existing TYT biology plasmolysis card gains an initial diagram, a membrane and wall hint, and diagrams in each relevant solution step."
   }
 }
