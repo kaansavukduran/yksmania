@@ -41,6 +41,10 @@ test("üç kısa devre dalı çevrimdışı açılır ve kaynak ile lamba akım�
       }
       await back.press("Enter");
     }
+    await graphic.getByText("Altta tel", { exact: true }).click();
+    await expect(figure.getByRole("button", { name: "İki lambanın altında tel", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(figure.getByRole("listitem").filter({ hasText: "Kaynak akımı 2 A." })).toBeVisible();
+
     const section = page.locator(surface).filter({ has: page.getByRole("heading", { name: shortCircuitPathsTitle, exact: true }) });
     await expect(section.getByRole("row")).toHaveCount(4);
     expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).issues).toEqual([]);

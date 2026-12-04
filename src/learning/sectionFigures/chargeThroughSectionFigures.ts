@@ -1,7 +1,7 @@
 import { chargeFlowModes, chargeThroughSection, chargeThroughSectionExampleTitle, chargeThroughSectionTitle } from "../chargeThroughSection";
 import { ball, poly, seg, txt, v, vec, type FigureDef } from "./figureKit";
 
-function draw(mode: number, seconds: number) {
+function draw(mode: number, seconds: number, selectable = false) {
   const { rightCharge, leftCharge, netRightCharge, current } = chargeThroughSection(mode, seconds);
   return {
     els: [
@@ -16,6 +16,9 @@ function draw(mode: number, seconds: number) {
       ]),
       vec(v(-1.0, -1.51), v(1.0, -1.51), { tone: "a", bold: true }),
       txt(v(0, -2.02), `Akım sağa · ${current} μA`, "c", { small: true, bold: true }),
+      ...(selectable ? chargeFlowModes.map(({ label }, pick) =>
+        txt(v(pick === 0 ? -1.55 : 1.55, 2.37), label, "c", { small: true, bold: pick === mode, pick })
+      ) : []),
     ],
     readout: [
       `${seconds} saniyede sağa geçen yük ${rightCharge} μC. Sola geçen yük −${-leftCharge} μC.`,
@@ -30,7 +33,7 @@ export const chargeThroughSectionFigures = {
     alt: "İletkeni kesen düşey bir kesit. Negatif taşıyıcı sola, çözeltideki pozitif taşıyıcı sağa gider. Konvansiyonel akım sağa.",
     param: { label: "Geçen süre", unit: " s", min: 1, max: 5, init: 2, step: 1 },
     picks: chargeFlowModes.map(mode => ({ label: mode.label, title: mode.label, detail: [`Her saniye sağa ${mode.positiveToRight} μC, sola −${mode.negativeToLeft} μC.`] })),
-    draw: (seconds, _step, pick) => draw(pick === 0 ? 0 : 1, seconds),
+    draw: (seconds, _step, pick) => draw(pick === 0 ? 0 : 1, seconds, true),
   },
   [chargeThroughSectionExampleTitle]: {
     caption: "İki saniyede iki tür taşıyıcı 10 μC sağ yönlü net geçiş oluşturur.",

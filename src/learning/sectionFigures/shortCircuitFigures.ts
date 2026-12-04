@@ -43,7 +43,7 @@ function shuntBranch(y: number, closed: boolean, hasMeter: boolean): El[] {
   return branch;
 }
 
-function draw(index: number, closed: boolean) {
+function draw(index: number, closed: boolean, selectable = false) {
   const circuit = shortCircuitCases[index];
   const { emf, internalResistance, sourceCurrent, railVoltage, lampCurrent } = shortCircuitPaths(index, closed);
   const sourceY = index === 1 ? .64 : -1.56;
@@ -57,6 +57,9 @@ function draw(index: number, closed: boolean) {
       seg(v(right, -1.56), v(right, 2.28)),
       ...battery(v(-.17, sourceY), v(left, sourceY), `${emf} V`),
       ...resistor(v(-.17, sourceY), v(right, sourceY), `İç ${internalResistance} Ω`),
+      ...(selectable ? ["Altta tel", "Üstte tel", "A kolu"].map((label, pick) =>
+        txt(v((pick - 1) * 2.1, 3.69), label, "c", { small: true, bold: pick === index, pick })
+      ) : []),
       txt(v(left, 2.83), "1", "c", { bold: true }),
       txt(v(right, 2.83), "2", "c", { bold: true }),
       ...lampBranch(primaryY, lampCurrent > 0),
@@ -77,7 +80,7 @@ export const shortCircuitFigures = {
     alt: "İki düğüm arasında lamba ve şönt kolları. 6 V kaynak ile seri iç direnci bir yan kolda. Şönt kolu açık veya bağlı.",
     steps: ["Şönt kolu açık", "Şönt kolu bağlı"],
     picks: shortCircuitCases.map(({ name }) => ({ label: name, title: name, detail: ["İki düşey tel, ortak iki düğümü gösterir."] })),
-    draw: (_value, step, pick) => draw(Math.max(0, pick ?? 0), step === 1),
+    draw: (_value, step, pick) => draw(Math.max(0, pick ?? 0), step === 1, true),
   },
   [shortCircuitExampleTitle]: {
     caption: "İki lambanın uçları arasındaki gerilim, ideal tel bağlanınca sıfıra düşer.",

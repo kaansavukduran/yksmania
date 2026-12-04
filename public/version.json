@@ -1,8 +1,8 @@
 {
-  "version": "0.987.0",
+  "version": "0.988.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Reosta anlatımında öğrenci hangi tel ucunun bağlı olduğunu seçip sürgüyü hareket ettirebiliyor. Çizim yalnız etkin teli vurguluyor ve devre direnci ile akımı aynı anda güncelliyor.",
-    "en": "Move a rheostat slider and switch the connected wire end to see the active length, resistance and current in the lesson and cheat sheet."
+    "tr": "Paralel üç kolda gerilim ve akım birlikte çiziliyor. Üst kolun direnci değiştirilebiliyor ve kol açıldığında diğer iki kolun kalıcı gerilimi ayrı ölçümle izlenebiliyor.",
+    "en": "Follow current splitting in three parallel branches and compare unchanged branch voltages when the top branch opens."
   }
 }

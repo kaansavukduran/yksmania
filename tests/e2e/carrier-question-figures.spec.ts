@@ -15,9 +15,11 @@ for (const theme of ["light", "dark", "matrix"] as const) test(`${theme} temada 
   await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
   const before = await storage(page);
   const stem = page.getByRole("figure", { name: "Zarın iki yanındaki glikoz", exact: true });
-  const hint = page.getByRole("figure", { name: "Yön ve enerji bilgisini ayrı oku", exact: true });
+  const hint = page.getByRole("figure", { name: "Glikoz için yönü ve yolu ayrı düşün", exact: true });
+  const data = page.getByRole("figure", { name: "Glikoz için verilen koşullar", exact: true });
+  await expect(data.getByRole("cell", { name: "Glikoza uygun taşıyıcı", exact: true })).toBeVisible();
   const arrows = page.getByRole("figure", { name: "Glikozun gözlenen net yönü", exact: true });
-  const conclusion = page.getByRole("figure", { name: "Gözlemden çıkarılabilecek sonuç", exact: true });
+  const conclusion = page.getByRole("figure", { name: "Glikoz için gözlem ve yorum", exact: true });
   await expect(stem.locator("svg text")).toHaveText(["Dış · 6", "İç · 2", "Taşıyıcı"]);
   await expect(stem.locator("circle")).toHaveCount(8);
   await stem.getByRole("img").screenshot({ path: info.outputPath("glikoz-verilen.png") });
@@ -50,6 +52,7 @@ for (const theme of ["light", "dark", "matrix"] as const) test(`${theme} temada 
     await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(step);
     await next.press("Enter");
   }
+  await expect(conclusion.getByRole("cell", { name: "Başka bir gradyana eşlenme" })).toBeVisible();
   await expect(arrows.getByRole("img")).toHaveAccessibleDescription(/dıştaki 6 birimden içteki 2 birime/);
   await expect(conclusion.getByRole("table")).toContainText("Başka bir gradyana eşlenme");
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);

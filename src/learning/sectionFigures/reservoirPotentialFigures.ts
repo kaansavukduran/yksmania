@@ -9,10 +9,13 @@ function tank(center: number, name: string, height: number) {
   ];
 }
 
-function draw(seconds: number, mode: number) {
+function draw(seconds: number, mode: number, selectable = false) {
   const { left, right, difference, flow, pump } = reservoirLevels(seconds, mode);
   return {
     els: [
+      ...(selectable ? reservoirModes.map((label, pick) =>
+        txt(v((pick - 1) * 2.7, 4.64), label, "c", { small: true, bold: pick === mode, pick })
+      ) : []),
       ...tank(-1.87, "X", left),
       ...tank(1.87, "Y", right),
       poly([v(-1.87, 0), v(-1.87, -.76), v(1.87, -.76), v(1.87, 0)], { open: true, tone: "ink" }),
@@ -43,7 +46,7 @@ export const reservoirPotentialFigures = {
         "İki yöndeki debi dengelenir.",
       ][index]],
     })),
-    draw: (seconds, _step, pick) => draw(seconds, Math.max(0, pick ?? 0)),
+    draw: (seconds, _step, pick) => draw(seconds, Math.max(0, pick ?? 0), true),
   },
   [reservoirExampleTitle]: {
     caption: "Vana açık, pompa kapalı. Eş tabanlı iki tankta seviyeler 5 birime yaklaşır.",

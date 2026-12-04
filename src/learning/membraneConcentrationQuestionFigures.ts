@@ -1,3 +1,4 @@
+import { glucoseObservationDiagram, glucoseStemDiagram } from "./carrierQuestionFigures";
 import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 
 export const membraneConcentrationSource = "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page90.html";
@@ -98,20 +99,22 @@ export const oxygenQuestionFigures = {
   ],
 } satisfies { figure: Table; hintFigure: Table; stepFigures: readonly SourceQuestionFigureSpec[] };
 
+const glucoseConclusion = resultTable(glucose, "Kolaylaştırılmış difüzyonla uyumlu", "Dıştan içe, çoktan aza");
+
 export const glucoseQuestionFigures = {
-  figure: dataTable(glucose),
+  figure: {
+    kind: "group",
+    title: "Glikozun derişimi ve geçiş yolu",
+    alt: "Aynı glikoz gözlemi bir zar çizimi ve verilenler tablosuyla gösteriliyor.",
+    figures: [dataTable(glucose), glucoseStemDiagram],
+  },
   hintFigure: hintTable(glucose),
   stepFigures: [
-    {
-      kind: "table", title: "Glikozun gözlenen ilk yönü",
-      alt: "Glikoz dıştaki 6 birimden içteki 2 birime gidiyor.",
-      headers: ["Bölge", "Derişim birimi"],
-      rows: [["Başlangıç, hücre dışı", "6"], ["Varış, hücre içi", "2"]],
-    },
+    glucoseObservationDiagram,
     movement(glucose, "Glikoz taşıyıcıdan geçiyor", "Glikoz taşıyıcı üzerinden dışarıdan içeri geçer. Doğrudan ATP tüketilmiyor.", false, "Taşıyıcı"),
-    resultTable(glucose, "Kolaylaştırılmış difüzyonla uyumlu", "Dıştan içe, çoktan aza"),
+    { ...glucoseConclusion, rows: [...glucoseConclusion.rows, ["Bu veride sınanmadı", "Başka bir gradyana eşlenme"]] },
   ],
-} satisfies { figure: Table; hintFigure: Table; stepFigures: readonly SourceQuestionFigureSpec[] };
+} satisfies { figure: SourceQuestionFigureSpec; hintFigure: Table; stepFigures: readonly SourceQuestionFigureSpec[] };
 
 export const sodiumQuestionFigures = {
   figure: dataTable(sodium),

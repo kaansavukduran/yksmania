@@ -499,3 +499,7 @@ MEBİ fiziksel 113–114, basılı 111–112. sayfalardaki üç dirençli seri y
 ### Reostada sürgü ve bağlı uç
 
 MEBİ fiziksel 114, basılı 112. sayfadaki reosta devresinde sağ tel ucu bağlı. Sürgünün 1 yönünde ilerlemesi etkin teli kısaltır. Özgün 20 cm modelinde, 0,5 Ω/cm reosta teli ile 4 Ω seri direnç ve 12 V kaynak kullanılır. Sürgü soldan 4 cm yerine 16 cm’ye alındığında etkin tel 16’dan 4 cm’ye, devre direnci 12’den 6 Ω’a düşer ve akım 1’den 2 A’ya çıkar. Telin sol ucunu seçmek hareketin etkisini tersine çevirir. Ders, çözüm ve Kopya Kâğıdı aynı devreyi gösterir. Kaynakta bulunan aygıt fotoğrafı ayrı bir görsel kaydıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)
+
+### Paralel üç kolda ana akım
+
+MEBİ fiziksel 115, basılı 113. sayfadaki üç yatay direnç kolu, voltmetre uçları ve düğümlere ayrılan akım yeniden çizildi. Özgün 12 V örneğinde alttan üste 12, 6 ve 4 Ω kollar 1, 2 ve 3 A taşır. Kaynak akımı 6 A, eşdeğer 2 Ω. Üst kol açıldığında kalan iki kol aynı gerilimi paylaşır, kaynak akımı 3 A ve eşdeğer 4 Ω olur. Açılan anahtar ile yalnız sağ düğüme bağlı kalan direncin gerilimleri ayrılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=115)
