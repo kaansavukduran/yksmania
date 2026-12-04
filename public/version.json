@@ -1,8 +1,8 @@
 {
-  "version": "0.978.0",
+  "version": "0.979.0",
   "channel": "alpha",
   "notes": {
-    "tr": "On devre simgesini ders ve Kopya Kağıdı’nda karşılaştır. Açık ve kapalı anahtarın uçlarını, pilin kutuplarını ve ölçücülerin harflerini adım adım oku.",
-    "en": "Compare ten circuit symbols in the lesson and cheat sheet. Read the open and closed switch contacts, cell polarity and meter labels."
+    "tr": "Elektrik Akımı anlatımı ve Kopya Kâğıdı üç farklı kısa devreyi aynı hesapla gösteriyor. Öğrenci yan kolu açıp kapatarak kaynak akımı, lamba akımı ve ortak düğüm gerilimini ayrı ayrı karşılaştırabiliyor.",
+    "en": "Compare three short-circuit diagrams and track supply current, lamp current, and voltage across the two shared nodes in the lesson and the cheat sheet."
   }
 }

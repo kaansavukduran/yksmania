@@ -483,3 +483,7 @@ MEBİ fiziksel 107 ve 110–111, basılı 105 ve 108–109. sayfalardaki su tank
 ## On devre simgesi
 
 MEBİ fiziksel 108, basılı 106. sayfadaki tel, açık ve kapalı anahtar, ampul, pil, direnç, reosta, ampermetre, voltmetre ve batarya simgeleri seçilebilir çizim ve erişilebilir tabloya bağlıdır. Açık anahtar çizimindeki boşluk çözümlü örnekte devre yolunu izlemek için tekrar kullanılır. Çizgi uzunluğu pilin kutbunu, ölçücüdeki harf ise alet türünü gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=108)
+
+### Kısa devrede üç bağlantı
+
+MEBİ fiziksel 112, basılı 110. sayfadaki alttan ve üstten tel köprüleri ile ampermetre yan kolu yeniden çizildi. Aynı iki düğüme bağlanan lamba kollarının gerilimi birlikte sıfıra iner. İç direnci 1 Ω olan 6 V kaynak modelinde ideal şönt kapandığında kaynak akımı 6 A, her lamba akımı 0 A olur. Üçüncü çizimde ideal voltmetreyle seri lamba kolu iki durumda da akım taşımaz. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı devre hesabını kullanır. Sayfanın Ohm grafiği ve ölçüm tablosu bu maddeye dahil değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=112)
