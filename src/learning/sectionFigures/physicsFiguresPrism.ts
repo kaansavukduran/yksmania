@@ -2,6 +2,7 @@ import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } fr
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
+import { surfaceFigures } from "./physicsFiguresColorSurface";
 
 /*
  * Prizmalar ve renkler. Rays are traced with Snell's law at each face (normals
@@ -290,6 +291,7 @@ export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },
+    ...surfaceFigures,
     "Filtre bir bileşen yokken onu üretemez": chainFig,
   },
 };

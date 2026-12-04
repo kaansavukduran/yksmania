@@ -1,5 +1,6 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
+import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 
 /*
@@ -612,6 +613,11 @@ export const depth214Supplements = {
     summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",
     appendSection: true as const,
     examples: [paintColorMixExample],
+  }, {
+    ...colorSurfaceSection,
+    summary: "Opak bir yüzey yalnız gelen ışıkta bulunan ve kendi yansıtabildiği kanalları göze yollar. Beyaz ışıkta renkli yüzey kendi rengini gösterebilir. Mavi ışık altındaki ideal sarı kart koyu, camgöbeği ışık altındaki ideal yeşil kart yeşil görünür.",
+    appendSection: true as const,
+    examples: [colorSurfaceExample],
   }, filterSupplement214],
   "miknatislar-ve-manyetik-alan": [magnetSupplement214],
   genlesme: [expansionSupplement214],

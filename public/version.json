@@ -1,8 +1,8 @@
 {
-  "version": "0.934.0",
+  "version": "0.935.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üst üste düşen ışık lekelerinin ve boya katmanlarının ortak alanını gör. Her iki modelde üç ikili ve bir üçlü karışım, ilgili renk ve çözümlü örnekle ders ve Kopya Kağıdı’nda bulunur.",
-    "en": "See the overlap color in four light and four paint mixtures, with accessible readouts and a worked solution."
+    "tr": "Beyaz ve renkli ışık altında aynı yüzeyin neden değişik görünebildiğini on iki çizimle izle. Gelen ve yansıyan renk kanalları ayrı gösterilir. Sarı kart örneğinin çözüm çizimi eklendi.",
+    "en": "Trace incident and reflected color channels for twelve opaque-surface cases and a worked example."
   }
 }

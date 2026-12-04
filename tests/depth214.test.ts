@@ -13,6 +13,7 @@ import { lensColorsExample, lensColorsSection } from "../src/learning/mebiLensCo
 import { lensPowerExample, lensPowerSection } from "../src/learning/mebiLensPower";
 import { rightPrismExample, rightPrismSection } from "../src/learning/mebiRightPrism";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "../src/learning/mebiColorMix";
+import { colorSurfaceExample, colorSurfaceSection } from "../src/learning/mebiColorSurface";
 import {
   bimetalCool214, bimetalHeat214, complementCase214, divergingCase214, equalExpansionCase214, expansionCoefficients214,
   expansionExamples214, expansionSupplement214, filterExamples214, filterSupplement214, lensCases214, lensExamples214,
@@ -75,9 +76,10 @@ describe("depth 0.214.0 TYT Fizik", () => {
           { title: lightColorMixTitle, figureTitle: lightColorMixTitle },
           { ...rightPrismSection, examples: [rightPrismExample] },
           { ...paintColorMixSection, examples: [paintColorMixExample] },
+          { ...colorSurfaceSection, examples: [colorSurfaceExample] },
           supplement,
         ]);
-        expect(shown.examples.slice(raw.examples.length)).toEqual([rightPrismExample, paintColorMixExample, ...examples]);
+        expect(shown.examples.slice(raw.examples.length)).toEqual([rightPrismExample, paintColorMixExample, colorSurfaceExample, ...examples]);
       } else {
         expect(theorySupplements[id]).toHaveLength(1);
       }
