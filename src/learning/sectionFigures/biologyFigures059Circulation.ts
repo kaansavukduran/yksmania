@@ -4,6 +4,8 @@ import { heartChambersTitle, heartPositionTitle, heartValvesTitle } from "../hea
 import { heartChambersFigure, heartPositionFigure, heartValvesFigure } from "./heartAnatomyFigures";
 import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
+import { circulationBranchesTitle } from "../circulationBranchesEvidence";
+import { circulationBranchesFigure } from "./circulationBranchesFigure";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -550,6 +552,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     [heartChambersTitle]: heartChambersFigure,
     [heartValvesTitle]: heartValvesFigure,
     [cardiacCycleClockTitle]: cardiacCycleClockFigure,
+    [circulationBranchesTitle]: circulationBranchesFigure,
     "Ritmin başlangıcı ve iletim sırası": conduction,
     "Hacim sabit kasılmadan fırlatmaya": valveCycle,
     "Atım hacminden dakikalık debiye": strokeVolume,

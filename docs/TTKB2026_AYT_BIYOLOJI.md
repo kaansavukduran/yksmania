@@ -837,3 +837,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 79–80, basılı 77–78. 
 ## Kalp döngüsü ve kapakların kapanması
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 81–82, basılı 79–80. Üç örnek sürenin genişliği aynı ölçekle hesaplanır. S1 ve S2 işaretleri AV ile yarımay kapaklarının kapanma sırasını gösterir. Mevcut basınç modeli dört kapak kapalıyken de kasılma olabildiğini gösterir. Debi sürgüsü, atım hacmi sabitken dakikadaki atım sayısı ile çevrim süresi arasındaki ilişkiyi yeniden hesaplar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cardiac-cycle-roles.spec.ts)
+
+## Kalp ritmi, akciğer ve vücut dolaşımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 83–84, basılı 81–82. SA ve AV düğümleri, His demeti ve Purkinje ağı mevcut elektriksel iletim şemasında açılır. Asetilkolin, sinirden salınan nörotransmitter örneğidir. İkinci şemada akciğer, baş, bağırsak ve karaciğer, böbrek ve bacak kılcalları sırayla seçilir. Bağırsaktan gelen kanın karaciğere kapı toplardamarıyla ulaşması ayrı gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/circulation-branches-roles.spec.ts)

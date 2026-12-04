@@ -1,8 +1,8 @@
 {
-  "version": "0.842.0",
+  "version": "0.844.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kalp döngüsünün üç süresini karşılaştır. Kapak seslerini zaman çizelgesinde bul ve atım sayısı değiştiğinde debiyi hesapla.",
-    "en": "Compare the cardiac cycle phases, locate both valve closure sounds, and recalculate output as the beat rate changes."
+    "tr": "Kalbin elektriksel uyarısını ve hız düzenlemesini izle. Akciğer, baş, bağırsak, böbrek ve bacak dolaşımını adım adım aç.",
+    "en": "Trace cardiac conduction and rate regulation, then follow blood through the lungs, head, gut, kidneys, and legs."
   }
 }
