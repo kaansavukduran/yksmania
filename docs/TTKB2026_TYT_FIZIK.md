@@ -275,3 +275,7 @@ MEBİ fiziksel 189, basılı 187. sayfanın üst kısmındaki dört geliş durum
 ## Su ve havada görünen uzaklık
 
 MEBİ fiziksel 190, basılı 188. sayfadaki iki bakış yönü aynı 3 m gerçek uzaklıkla karşılaştırılır. Dike yakın bakış için 2,25 m ve 4 m elde edilir. Eğik ışında kesikli uzantının dik ışınla kesişimi modelde doğrudan hesaplanır. Kaynaktaki renk ayrımı camın/ortamın indisi seçilen dalga boyuna göre değiştiğinde geçerlidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=190) · [Çevrimdışı denetim](../tests/e2e/apparent-distance-roles.spec.ts)
+
+## Paralel levhada iki yolun dik uzaklığı
+
+MEBİ fiziksel 190, basılı 188. sayfanın altındaki cam levha çiziminde geliş açısı ve levha kalınlığı değiştirilebilir. Giriş ve çıkış açıları aynı, ışın yolları paraleldir. Kayma iki paralel yol arasındaki dik uzaklıkla ölçülür. Çıkış yüzeyindeki yatay fark ayrıca okunur. Normal gelişte iki değer de sıfırlanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=190) · [Çevrimdışı denetim](../tests/e2e/optical-plate-roles.spec.ts)

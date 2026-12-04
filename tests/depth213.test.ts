@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { opticalPlateExample, opticalPlateSection } from "../src/learning/mebiOpticalPlate";
 import { apparentDistanceExample, apparentDistanceSection } from "../src/learning/mebiApparentDistance";
 import { criticalFourExample, criticalFourSection } from "../src/learning/mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "../src/learning/mebiGlassSphere";
@@ -194,6 +195,11 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
           appendSection: true,
           examples: [apparentDistanceExample],
           summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
+        }, {
+          ...opticalPlateSection,
+          appendSection: true,
+          examples: [opticalPlateExample],
+          summary: "Paralel levhada ışın aynı açıyla çıkar. Kesikli ilk yol ile çıkan ışın arasındaki dik uzaklık, yana kaymadır.",
         }] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];

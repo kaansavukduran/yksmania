@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { opticalPlateExample, opticalPlateSection } from "./mebiOpticalPlate";
 import { apparentDistanceExample, apparentDistanceSection } from "./mebiApparentDistance";
 import { criticalFourExample, criticalFourSection } from "./mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSphere";
@@ -1158,6 +1159,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [apparentDistanceExample],
     summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
+  }, {
+    ...opticalPlateSection,
+    appendSection: true,
+    examples: [opticalPlateExample],
+    summary: "Paralel levhada ışın aynı açıyla çıkar. Kesikli ilk yol ile çıkan ışın arasındaki dik uzaklık, yana kaymadır.",
   }],
   ...depth214Supplements,
   ...depth215Supplements,

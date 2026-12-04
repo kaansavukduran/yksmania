@@ -1,8 +1,8 @@
 {
-  "version": "0.927.0",
+  "version": "0.928.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Suya yukarıdan ve havaya suyun içinden bak. Gerçek yer değişmeden görünen uzaklığın nasıl değiştiğini ışınlarla incele.",
-    "en": "Look into water and up at the air from below the surface. Trace why an object appears at a different distance without moving."
+    "tr": "Cam levhanın kalınlığını ve geliş açısını değiştir. Çıkan ışın paralel kalırken dik yana kaymayı ölç.",
+    "en": "Change a glass plate’s thickness and the angle of incidence. Measure the perpendicular shift as the emerging ray stays parallel."
   }
 }
