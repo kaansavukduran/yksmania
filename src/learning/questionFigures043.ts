@@ -1,3 +1,4 @@
+import { balancedGraphsFigures, balancedGraphsQuestion, balancedGraphsSource } from "./balancedGraphsQuestion";
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
 import { rootTypeQuestionFigures, rootTypeQuestionId } from "./rootTypeQuestion";
 import { torqueBeamQuestionFigures, torqueBeamQuestionSnapshot, torqueBeamSourceUrl } from "./torqueBeamQuestion";
@@ -330,6 +331,16 @@ const velocityQuestion = {
   hint: forceVelocityQuestion.hint.tr,
   explanation: forceVelocityQuestion.explanation.tr,
   guidance: forceVelocityQuestion.guidance,
+};
+
+const balanceQuestion = {
+  id: balancedGraphsQuestion.id,
+  prompt: balancedGraphsQuestion.prompt.tr,
+  options: balancedGraphsQuestion.options.map(option => option.tr),
+  answer: balancedGraphsQuestion.answer,
+  hint: balancedGraphsQuestion.hint.tr,
+  explanation: balancedGraphsQuestion.explanation.tr,
+  guidance: balancedGraphsQuestion.guidance,
 };
 
 const greenWaveQuestion = {
@@ -974,6 +985,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 42. sayfa, basılı 40. sayfa",
     itemLabel: "Sabit kuvvet, ivme ve hız–zaman grafiklerinin özgün uygulaması",
     figures: forceVelocityFigureData,
+  }],
+  [balanceQuestion.id, {
+    stemRevision: stemRevision(balanceQuestion),
+    helpRevision: helpRevision(balanceQuestion, balanceQuestion.guidance),
+    title: "OGM Dört Dörtlük Konu Pekiştirme · TYT Fizik",
+    pageLabel: "Dijital sayfa 64, basılı 62",
+    itemLabel: "12. sorudaki iki grafik ve denge becerisi, özgün çizimler",
+    publicUrl: balancedGraphsSource,
+    figures: balancedGraphsFigures,
   }],
   [greenWaveQuestion.id, {
     stemRevision: stemRevision(greenWaveQuestion),

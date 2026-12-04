@@ -18,7 +18,7 @@ it("derives the only graph with the required zero intercept and 2 m/s² slope", 
     first === 0 && (last - first) / 3 === 4 / 2 ? [index] : [],
   );
   expect(correct).toEqual([forceVelocityQuestion.answer]);
-  expect(lessons.find((lesson) => lesson.id === "newton")?.questions.at(-1)?.id).toBe(current.id);
+  expect(lessons.find((lesson) => lesson.id === "newton")?.questions.at(6)?.id).toBe(current.id);
   const presentation = sourceQuestionPresentation(current);
   expect(presentation?.optionFigures?.map((figure) => figure.title)).toEqual(current.options);
   expect(presentation?.optionFigures?.every((figure) => !/doğru|yanlış|yanıt/i.test(figure.alt))).toBe(true);
