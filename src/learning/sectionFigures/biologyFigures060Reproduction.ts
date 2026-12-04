@@ -1,7 +1,9 @@
+import { assistedReproductionLessonTitle, hivCareTitle } from "../assistedReproduction";
+import { assistedReproductionFigure, hivCareFigure } from "./assistedReproductionFigure";
 import { ovarianAnatomyTitle } from "../oviductAnatomy";
 import { ovarianLayoutFigure } from "./ovarianLayoutFigure";
 import { type El, type FigureDef, type Tone } from "./figureKit";
-import { A, B, C, L, R, S, T, chain, lead, mk, table, tableFig } from "./biologyFigures060Kit";
+import { A, B, C, L, R, S, T, chain, lead, mk, table } from "./biologyFigures060Kit";
 
 /*
  * AYT Biyoloji · Kadın ve erkek üreme organları (Forge060). Organ ve hücre
@@ -112,20 +114,6 @@ const openings = mk({
     const r = chain([{ label: "Rahim", tone: "b" }, { label: "Serviks", tone: "b" }, { label: "Vajina", tone: "b" }, { label: "Ayrı dış açıklık", tone: "b", fill: "b" }], { cx: 400, w: 220, y0: 40, gap: 20 });
     return { els: [...l.els, ...r.els, T(130, 16, "İdrar yolu", "c", { bold: true, tone: "c" }), T(400, 16, "Üreme kanalı", "c", { bold: true, tone: "b" })], readout: ["Aynı bölgede bulunmak organları tek sisteme dönüştürmez.", "İdrar rahim veya vajinadan geçmez."] };
   },
-});
-
-const ivf = tableFig({
-  caption:
-    "IVF hangi basamağı başka ortamda gerçekleştirir? (bölüm metninden) Oositler ve spermler laboratuvarda bir araya getirilir, uygun erken embriyo rahme aktarılır. Döllenme basamağı desteklenir; embriyonun gelişim ve yerleşme koşullarına hâlâ ihtiyacı vardır. Transfer hücre sayısı değişmez bir kural değildir.",
-  alt: "Dört satırlı tablo: basamak, doğal yol ve IVF sütunları. Oosit gelişimi iki yolda da yumurtalık; döllenme doğalda yumurta kanalı, IVF'de laboratuvar; ilk bölünmeler doğalda tüpte, IVF'de laboratuvar; yerleşme iki yolda da endometriyum.",
-  headers: ["Basamak", "Doğal yol", "IVF"],
-  rows: [
-    ["Oosit gelişimi", "yumurtalık", "yumurtalık"],
-    ["Döllenme", "yumurta kanalı", "laboratuvar"],
-    ["İlk bölünmeler", "tüpte taşınırken", "laboratuvar"],
-    ["Yerleşme", "endometriyum", "aktarım sonrası\nendometriyum"],
-  ],
-  readout: ["Tüp geçişinin aşılması rahmin görevini ortadan kaldırmaz.", "Mikroenjeksiyon tek bir spermin oosit içine verilmesini içeren yardımcı yöntemdir."],
 });
 
 /* ---------------- Erkek üreme organları ---------------- */
@@ -292,7 +280,8 @@ export const biologyFigures060Reproduction: Record<string, Record<string, Figure
     "Folikülde oosit ile destek hücrelerini ayır": follicle,
     "Döllenme ile ilk mitozların yeri": route,
     "Serviks, vajina ve üretranın ayrı açıklıkları": openings,
-    "IVF hangi basamağı başka ortamda gerçekleştirir?": ivf,
+    [assistedReproductionLessonTitle]: assistedReproductionFigure,
+    [hivCareTitle]: hivCareFigure,
   },
   "erkek-ureme-organlari": {
     "Seminifer tüpçükte hücrelerin düzeni": tubule,

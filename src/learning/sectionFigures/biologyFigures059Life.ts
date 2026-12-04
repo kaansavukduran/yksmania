@@ -1,3 +1,5 @@
+import { assistedReproductionTitle } from "../assistedReproduction";
+import { assistedReproductionFigure } from "./assistedReproductionFigure";
 import { oogenesisTimelineTitle } from "../oogenesisTimeline";
 import { fertilizationStepsTitle } from "../fertilizationSteps";
 import { fertilizationStepsFigure } from "./fertilizationStepsFigure";
@@ -461,6 +463,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
   },
   "ureme-embriyonik-gelisim": {
     [fertilizationStepsTitle]: fertilizationStepsFigure,
+    [assistedReproductionTitle]: assistedReproductionFigure,
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
