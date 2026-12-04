@@ -1,8 +1,8 @@
 {
-  "version": "0.975.1",
+  "version": "0.976.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Coulomb kuvvet oklarını uzakta da net oku. İki okun boyu aynı hesapla büyüyüp küçülürken ayrı yükleri gösteren bağlantıları izle.",
-    "en": "Electric force arrows remain readable at the far end of the range. Their lengths still follow the same calculation and each arrow points from its own charge."
+    "tr": "Tel ve iyonlu çözelti arasındaki akım farkını kesit çiziminde gör. Ortamı ve süreyi seç, iki taşıyıcının yönünü ve toplam akımını karşılaştır.",
+    "en": "Compare current across a section of a metal wire and an ionic solution. Change the medium and elapsed time to see how charge and current change."
   }
 }

@@ -465,3 +465,9 @@ MEBİ fiziksel 98, basılı 96. sayfanın Faraday kafesi çizimleri, yönü değ
 ## Coulomb kuvvet çifti
 
 MEBİ fiziksel 101–102, basılı 99–100. sayfalarda aynı ve zıt işaretli yükler için eşit büyüklükte, zıt yönlü kuvvet çiftleri incelendi. Ders ve ayrı Kopya Kâğıdı’nda +2 μC ve −1 μC için 20 cm’de her kuvvet 0,45 N, 40 cm’de 0,1125 N. Çizimde oklar ilgili iki farklı cisme ayrılır. İşareti değiştirmek kuvvet yönünü, uzaklığı değiştirmek iki kuvvetin büyüklüğünü değiştirir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=101)
+
+<a id="kesitten-iki-yuk-tasiyicisi"></a>
+
+## Kesitten geçen iki yük taşıyıcısı
+
+MEBİ fiziksel 105–106, basılı 103–104. sayfalardaki tel kesiti ve iyon çözeltisi çizimleri ayrı taşıyıcı hareketleriyle karşılaştırılır. Sağa +4 μC ve sola −6 μC bu örnekte 2 saniyede 10 μC sağ yönlü net geçiş, 5 μA sağa akım verir. Süre değişince toplam yük artar, saniye başına geçiş sabit kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=105)
