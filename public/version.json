@@ -1,8 +1,8 @@
 {
-  "version": "0.965.0",
+  "version": "0.966.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kuvvet ve Newton Yasaları’nda üç ayrı kutuyu eşit süre boyunca izle ve 2, 4, 6 N kuvvetleri karşılaştır. Kuvvet–ivme grafiğindeki eğimden kütleyi çözümlü örnekle bul.",
-    "en": "Compare three forces over the same time, then use the slope of a force–acceleration graph to calculate mass in the lesson and the reference sheet."
+    "tr": "Ekvatordan kutba aynı kutunun kütlesi sabit kalırken yaylı dinamometre okumasının nasıl değiştiğini karşılaştır. Newton ve kilogram farkını adım adım çözümde denetle.",
+    "en": "Compare a spring scale on the equator and at the pole. Work through the distinction between constant mass and changing weight in the lesson and reference sheet."
   }
 }

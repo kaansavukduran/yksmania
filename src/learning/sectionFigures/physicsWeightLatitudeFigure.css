@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Aynı kütle, üç farklı ağırlık okuması"],
+    [data-section-figure="Konum değişince dinamometreyi oku"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}

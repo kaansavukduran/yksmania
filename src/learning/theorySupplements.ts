@@ -1,3 +1,4 @@
+import { weightLatitudeSupplement } from "./mebiWeightLatitude";
 import { threeForcesSupplements } from "./mebiThreeForces";
 import { forceResultantSupplement } from "./mebiForceResultant";
 import { gravityPairSupplement } from "./mebiGravityPair";
@@ -2375,7 +2376,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     appendSection: true,
   }],
-  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, {
+  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
     paragraphs: [
