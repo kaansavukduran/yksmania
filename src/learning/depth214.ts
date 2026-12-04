@@ -1,6 +1,7 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
+import { spectralFilterExample, spectralFilterSection } from "./mebiSpectralFilter";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 
 /*
@@ -618,6 +619,11 @@ export const depth214Supplements = {
     summary: "Opak bir yüzey yalnız gelen ışıkta bulunan ve kendi yansıtabildiği kanalları göze yollar. Beyaz ışıkta renkli yüzey kendi rengini gösterebilir. Mavi ışık altındaki ideal sarı kart koyu, camgöbeği ışık altındaki ideal yeşil kart yeşil görünür.",
     appendSection: true as const,
     examples: [colorSurfaceExample],
+  }, {
+    ...spectralFilterSection,
+    summary: "Gerçek filtre örnekleri ışığı farklı şiddette geçirir. Kalın ok güçlü, ince ok zayıf geçişi gösterir. Soru yalnız güçlü geçişi istiyorsa zayıf şeritleri modelde ihmal et. Tayftaki sarı şeritle RGB karışımındaki iki kanalı ayrı yorumla.",
+    appendSection: true as const,
+    examples: [spectralFilterExample],
   }, filterSupplement214],
   "miknatislar-ve-manyetik-alan": [magnetSupplement214],
   genlesme: [expansionSupplement214],

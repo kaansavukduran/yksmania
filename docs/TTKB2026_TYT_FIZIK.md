@@ -307,3 +307,7 @@ MEBİ fiziksel 198–199, basılı 196–197. sayfaların karışım çizimleri 
 ## Beyaz ve renkli ışık altında opak yüzey
 
 MEBİ fiziksel 199, basılı 197. sayfadaki beyaz ışığa tutulan altı renkli yüzey ve altı renkli aydınlatma örneği, gelen ve dönen kanalların sayıldığı bir görsele bağlanır. Camgöbeği şeridin altındaki “Mavi” yazısı çizim ve paragrafla çelişir. Yeşil ve mavi kanalları yansıtan şerit camgöbeği olarak öğretilir. Renkli aydınlatma, malzeme değişmeden göze ulaşan ışığı değiştirebilir. Çizim ışınların görülebilirliğini öğretir. Gerçek pigmentin tayfsal eğrisini ya da yansıma açısını ölçmez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=199) · [Çevrimdışı denetim](../tests/e2e/color-surface-roles.spec.ts)
+
+## Tayfta güçlü ve zayıf filtre geçişi
+
+MEBİ fiziksel 200, basılı 198. sayfadaki altı tayf şeridi, dört filtre ve zayıf okların öğretim rolü birlikte korunur. Kırmızı filtreden turuncu, yeşil filtreden sarı ve mavi zayıf geçer. Kaynak sayısal geçirim ölçümü vermediğinden okların kalınlığı yalnız nitel farkı ifade eder. Tayfta seçilen sarı bantla ideal RGB modelinin kırmızı ve yeşil kanalları aynı tanım değildir. Görünüm, gelen ışık, filtre ve gözlem koşullarına bağlıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=200) · [Çevrimdışı denetim](../tests/e2e/spectral-filter-roles.spec.ts)

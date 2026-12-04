@@ -1,8 +1,8 @@
 {
-  "version": "0.935.0",
+  "version": "0.936.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Beyaz ve renkli ışık altında aynı yüzeyin neden değişik görünebildiğini on iki çizimle izle. Gelen ve yansıyan renk kanalları ayrı gösterilir. Sarı kart örneğinin çözüm çizimi eklendi.",
-    "en": "Trace incident and reflected color channels for twelve opaque-surface cases and a worked example."
+    "tr": "Dört renkli filtrede hangi tayf şeritlerinin güçlü, hangilerinin zayıf geçtiğini ayrı oklarla izle. Ayrım Kopya Kağıdı, tablo ve çizimli çözümde korunur.",
+    "en": "Compare strong and weak transmission in four spectral filter diagrams and a worked example."
   }
 }
