@@ -38,6 +38,7 @@ import { digestionOverviewSupplements } from "./digestionOverviewEvidence";
 import { swallowingPassageSupplements } from "./swallowingPassageEvidence";
 import { gastricWallSupplements, intestinalRegionSupplements } from "./digestiveWallEvidence";
 import { hepaticRouteSupplements, pancreaticRouteSupplements, salivaryGlandSupplements } from "./salivaryGlandEvidence";
+import { digestiveEnzymeSupplements, intestinalAbsorptionSupplements } from "./nutrientAbsorptionEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -482,9 +483,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements, ...tendonMotionSupplements],
   "sindirim-agiz-yutak-yemek-borusu": [...digestionOverviewSupplements, ...salivaryGlandSupplements, ...swallowingPassageSupplements],
   "sindirim-mide": gastricWallSupplements,
-  "sindirim-bagirsaklar": intestinalRegionSupplements,
+  "sindirim-bagirsaklar": [...intestinalRegionSupplements, ...intestinalAbsorptionSupplements],
+  "sindirim-enzimler-hormonlar": digestiveEnzymeSupplements,
   "sindirim-karaciger-safra": hepaticRouteSupplements,
-  "sindirim-pankreas": pancreaticRouteSupplements,
+  "sindirim-pankreas": [
+    ...pancreaticRouteSupplements,
+    { title: "Nükleazdan son parçalama basamaklarına", figureTitle: "Nükleazdan son parçalama basamaklarına", paragraphs: [] },
+  ],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

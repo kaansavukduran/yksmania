@@ -819,3 +819,9 @@ Duodenum, jejunum ve ileum yolu ile villus ve mikrovillus çizimleri ders ve Kop
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 72–73, basılı 70–71. Tükürük bezlerinin üç çifti önden sayılır, yandan kanalların ağızdaki açıklıkları incelenir. Amilaz, mukus, bikarbonat ve ağız savunması iki okuyucuda açıklanır. Pankreasın mevcut organ kesiti duodenum, Wirsung ve endokrin adacıkları ayrı tutar.
 
 Karaciğer, safra kesesi, pankreas ve duodenum aynı şemada görülür. Koledok ve Wirsung ayrı adımlarda vurgulanır. Ortak açıklık yaygın kanal düzenini gösterir. Yetişkinde eritropoietinin başlıca kaynağı böbrek, antikorları salgılayan hücreler plazma hücreleridir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/salivary-gland-roles.spec.ts)
+
+## Sindirim ürünlerinin kan ve lenf yolları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 74–76, basılı 72–74. Karbonhidrat ve protein hidrolizinde su, enzim, uygulama yeri ve ürün seçilebilir tablolarda eşleşir. Zimojen etkinleşmesi ile peptit bağının kesilmesi ayrı model ve tabloda görülür. Nükleazdan sonra baz, pentoz ve fosfat ayrımı pankreas dersinde açılır.
+
+Villusun kan ve lenf çıkışları iki adımda sağ kulakçığa kadar izlenir. Emici hücre şeması, miselin bulunduğu boşluğu ve şilomikronun hücre içinde paketlenip lenfe geçişini ayırır. Yağların emülsiyonu ve baskın lipaz ürünleri önceki sindirim görselinde korunur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nutrient-absorption-roles.spec.ts)

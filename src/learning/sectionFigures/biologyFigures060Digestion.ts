@@ -6,6 +6,8 @@ import { colonRegionsTitle, gastricWallDetailTitle } from "../digestiveWallEvide
 import { colonRegionsFigure, gastricWallDetailFigure } from "./digestiveWallFigures";
 import { hepatopancreaticJunctionTitle, salivaryGlandsTitle } from "../salivaryGlandEvidence";
 import { hepatopancreaticJunctionFigure, salivaryGlandFigure } from "./salivaryGlandFigure";
+import { absorptionVesselTitle, chylomicronAssemblyTitle } from "../nutrientAbsorptionEvidence";
+import { absorptionVesselFigure, chylomicronAssemblyFigure } from "./nutrientAbsorptionFigures";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -629,6 +631,8 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
   },
   "sindirim-bagirsaklar": {
     [colonRegionsTitle]: colonRegionsFigure,
+    [absorptionVesselTitle]: absorptionVesselFigure,
+    [chylomicronAssemblyTitle]: chylomicronAssemblyFigure,
     "Bir tüpün farklı görevli bölgeleri": gutPath,
     "Kıvrım, villus ve mikrovillus üç ayrı ölçektir": villus,
     "Emilimin iki kapısı: apikal giriş ve bazolateral çıkış": twoGates,

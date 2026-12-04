@@ -1,8 +1,8 @@
 {
-  "version": "0.833.0",
+  "version": "0.836.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç çift tükürük bezini önden ve yandan bul. Safra ve pankreas sıvısının onikiparmak bağırsağına hangi kanallardan ulaştığını karşılaştır.",
-    "en": "Locate the three pairs of salivary glands from the front and side, then trace the bile and pancreatic ducts into the duodenum."
+    "tr": "Karbonhidrat ve proteinlerin hangi enzimle parçalandığını karşılaştır. Bağırsak villusunda kan ve lenf yollarını ayrı ayrı izle.",
+    "en": "Compare the enzymes that digest carbohydrates and proteins. Follow the two routes from intestinal villi into blood and lymph."
   }
 }
