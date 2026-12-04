@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
@@ -1014,6 +1015,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "duzlem-ayna": [...depth213Supplements["duzlem-ayna"], {
+    ...reflectionWavefrontSection,
+    appendSection: true,
+    examples: [reflectionWavefrontExample],
+    summary: "Yansıma açısı normalden ölçülür. Düz su cephesinin hareket yönü cepheye diktir ve yansımada normalle aynı açı korunur.",
+  }, {
+    ...reflectionWavefrontPhotoSection,
+    appendSection: true,
+    summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+  }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
     ...opticalMaterialSection,
     appendSection: true,

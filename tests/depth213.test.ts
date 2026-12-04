@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "../src/learning/mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "../src/learning/mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "../src/learning/mebiShadowObservers";
 import { coaxialShadowExample, coaxialShadowSection } from "../src/learning/mebiCoaxialShadow";
@@ -64,6 +65,16 @@ const lightAdditions = [
     summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
   },
 ];
+const mirrorAdditions = [{
+  ...reflectionWavefrontSection,
+  appendSection: true,
+  examples: [reflectionWavefrontExample],
+  summary: "Yansıma açısı normalden ölçülür. Düz su cephesinin hareket yönü cepheye diktir ve yansımada normalle aynı açı korunur.",
+}, {
+  ...reflectionWavefrontPhotoSection,
+  appendSection: true,
+  summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+}];
 const shadowAdditions = [{
   ...opticalMaterialSection,
   appendSection: true,
@@ -98,6 +109,7 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
       const later: readonly { title: string; appendSection?: boolean; examples?: readonly WorkedExample[] }[] =
         id === "isik-bilgisi" ? lightAdditions :
         id === "golge-yari-golge" ? shadowAdditions :
+        id === "duzlem-ayna" ? mirrorAdditions :
         id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];

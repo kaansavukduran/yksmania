@@ -1,8 +1,8 @@
 {
-  "version": "0.913.0",
+  "version": "0.914.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Paralel ışığın yönünü değiştir. Bir topa yandan, ışıkla aynı taraftan ve karşıdan bakıldığında görünen aydınlık disk alanını karşılaştır.",
-    "en": "Change the direction of parallel light and compare the illuminated area you can see from the side, from the light, or from the opposite side."
+    "tr": "Aynı engelde ışık ışını ve su dalgası için gelme ile yansıma açısını birlikte değiştir. Gerçek göl fotoğrafındaki yansımayı ve dalga izlerini incele.",
+    "en": "Adjust the incidence angle for a light ray and a water wave at a flat barrier. Inspect reflections and wave patterns in a real lake photograph."
   }
 }

@@ -219,3 +219,7 @@ MEBİ fiziksel 174, basılı 172. sayfada ışık kaynağından küçük bir cis
 ## Paralel ışık altındaki küre
 
 MEBİ fiziksel 175, basılı 173. sayfa üstten ışık alan topu yandan bakışta yarı aydınlık gösterir. Uygulama aynı yandan bakış çizimini kurar. Işık yönü değiştikçe gözün gördüğü aydınlık disk alanı da değişir. Model uzaktan gözlemi ve tek paralel demeti kullanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=175) · [Çevrimdışı denetim](../tests/e2e/lit-sphere-roles.spec.ts)
+
+## Işık ve su dalgasının yansıması
+
+MEBİ fiziksel 176, basılı 174. sayfanın ışın ve doğrusal su dalgası şemaları aynı açıya bağlı karşılaştırıldı. Gelme ve yansıma açısının eşitliği, bir sonraki fiziksel 177. sayfadaki ifadeyle doğrulandı. Göl fotoğrafı su yüzeyindeki ağaç yansımalarını ve bir kuşun su dalgasını gözlemek için kullanılır. Çözümlü örnek, dalga cephesi ve ilerleme doğrultusunu ayrı ele alır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=176) · [Malcolm Campbell fotoğrafı](https://commons.wikimedia.org/wiki/File:Time_for_reflection,_Furzton_Lake_(geograph_2768969).jpg) · [Çevrimdışı denetim](../tests/e2e/reflection-wavefront-roles.spec.ts)
