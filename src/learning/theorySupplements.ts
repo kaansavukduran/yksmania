@@ -1,3 +1,4 @@
+import { vectorRelationsSection, vectorResultantExample, vectorResultantSection } from "./mebiVectorRelations";
 import { siDerivedSection, siForceExample, siReadingSection } from "./mebiSiMeasurement";
 import { physicsBranchesExample, physicsBranchesSection } from "./mebiPhysicsBranches";
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
@@ -2578,6 +2579,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kuvvet N = kg·m/s² ve enerji J = kg·m²/s². Alan m², hacim m³, hız m/s. Araçla doğrudan ölçülebilmek bir niceliği temel yapmaz.",
     appendSection: true,
     examples: [siForceExample],
+  }, {
+    ...vectorRelationsSection,
+    summary: "Serbest okların başlangıç yeri farklı olabilir. Eşitlik için yön, doğrultu ve büyüklük aynı olmalı. Aynı boydaki iki ok farklı yönlerdeyse yalnız büyüklükleri eşittir.",
+    appendSection: true,
+  }, {
+    ...vectorResultantSection,
+    summary: "Sağ pozitif seçilirse 3 birim sağ ve 5 birim sağ birlikte 8 birim sağa, 3 birim sağ ve 5 birim sol birlikte 2 birim sola bileşke verir. Sonucun işareti yönü gösterir.",
+    appendSection: true,
+    examples: [vectorResultantExample],
   }, {
     title: "Geri dönüşte yolu ve yer değiştirmeyi ayır",
     figureTitle: "Geri dönüşte yolu ve yer değiştirmeyi ayır",

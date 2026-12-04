@@ -1,8 +1,8 @@
 {
-  "version": "0.939.0",
+  "version": "0.940.0",
   "channel": "alpha",
   "notes": {
-    "tr": "SI temel büyüklüklerini birim ve ölçüm aracıyla birlikte incele. İki tablo, yedi etkileşimli ölçüm kartı ve kuvvet birimini açan adım adım çözüm eklendi.",
-    "en": "Compare SI quantities, units and instruments, with two reference tables and a worked force-unit example."
+    "tr": "Kareli düzlemde beş oku karşılaştır. Aynı büyüklükteki iki okun neden eşit olmayabileceğini ve bir eksende kuvvetlerin hangi yönde bileşke verdiğini incele.",
+    "en": "Read five vectors on a grid and compare same-direction, opposite, and zero resultants."
   }
 }

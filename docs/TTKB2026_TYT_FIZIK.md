@@ -323,3 +323,7 @@ MEBİ fiziksel 12, basılı 10. sayfadaki sekiz dallı şemadan seçilebilir bir
 ## SI birimleri ve ölçüm araçları
 
 MEBİ fiziksel 14–15, basılı 12–13. sayfalardaki yedi temel ve beş türetilmiş büyüklük iki ayrı semantik tabloya aktarıldı. Kelvinin birim sembolü K’dir. Enerji biriminin sembolü BIPM tablosuna göre J olarak düzeltildi. Bir büyüklüğün bir cihazla ölçülebilmesi temel veya türetilmiş olmasıyla belirlenmez. Ölçülen nicelik, nicelik sembolü, birim ve ölçüm yöntemi ayrı alanlarda gösterilir. Fiziksel 15. sayfanın eşit ve zıt vektör çizimleri ayrı inceleme maddesidir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=14) · [BIPM SI kılavuzu](https://www.bipm.org/en/publications/si-brochure)
+
+## Vektör karşılaştırması ve tek eksende bileşke
+
+MEBİ fiziksel 15, basılı 13. sayfadaki beş okun doğrultusu, yönü, boyu ve kareli zemindeki göreli yerleri yeniden çizildi. Eşit büyüklük farklı yönle birlikte gösterilir. Aynı doğrultuda 3 ve 5 birimlik oklar aynı ve zıt yönlerde karşılaştırılır. Sıfır bileşke durumu ayrı bir özgün örnektir. Kuvvetin uygulama noktası, döndürme etkisi incelenirken ayrıca önem taşır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=15)
