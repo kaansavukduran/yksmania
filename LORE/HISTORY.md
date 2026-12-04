@@ -3,6 +3,7 @@
 ## 0.681.0 · Koleoptil, yönelme ve nasti
 
 - MEBİ AYT Biyoloji fiziksel 98–101. sayfalardaki ışık ve karanlık düzenekleri, yerçekimi, kök yönelimi ve nasti modelleri. Çiçek açılması ve yaprak kapanması gerçek karelerle, deney koşulları ise semantik tablolarla karşılaştırılıyor. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- Kaynak `9bff467793b092aae0a68eff191658e1ed716668` ana dal denetimini geçti. Cloudflare’da üç ders akışı ve 0.677’den çevrimdışı kayıt geçişi doğrulandı. GitHub Pages’in derleme ve dağıtım adımları geçti. Yayımlanan Linux AppImage, eski not, taslak, tema ve tekrar tarihlerini açtı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47277889646) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47285271057) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.681.0-alpha.1)
 
 ## 0.677.0 · Yaprak kesiti ve bitki hormonu deneyleri
 
