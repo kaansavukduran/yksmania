@@ -1,8 +1,8 @@
 {
-  "version": "0.932.0",
+  "version": "0.933.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yakınsak ve ıraksak mercekte görüntü konumlarını karşılaştır. Kopya Kağıdı çözümünde ışının perdeye düştüğü yeri ve sanal geri uzantıları gör.",
-    "en": "Compare image positions in converging and diverging lenses. The worked solutions show where rays meet the screen and where virtual extensions cross."
+    "tr": "Dik ikizkenar prizmada ışınların üç yolunu karşılaştır. Tam yansıma sayısı, çıkış yönü ve demetteki sıra değişimi çizimde görülür. İki yansıma örneğinin kendi çözüm şekli var.",
+    "en": "Trace both rays through three glass prism arrangements. Compare exit direction, total internal reflections, and the order of the outgoing rays."
   }
 }

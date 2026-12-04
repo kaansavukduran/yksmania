@@ -1,4 +1,5 @@
-import { ang, ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
+import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 /*
  * Prizmalar ve renkler. Rays are traced with Snell's law at each face (normals
@@ -250,10 +251,69 @@ const chainFig: FigureDef = {
   },
 };
 
+const rightPrismScenes: { points: V[]; corner: number; starts: Ray[] }[] = [
+  {
+    points: [v(0, 0), v(0, 4), v(4, 0)],
+    corner: 0,
+    starts: [{ p: v(1.5, -2), d: v(0, 1) }, { p: v(2.4, -2), d: v(0, 1) }],
+  },
+  {
+    points: [v(-4, 0), v(4, 0), v(0, 4)],
+    corner: 2,
+    starts: [{ p: v(-2.4, -2), d: v(0, 1) }, { p: v(-1.5, -2), d: v(0, 1) }],
+  },
+  {
+    points: [v(-4, 0), v(4, 0), v(0, 4)],
+    corner: 2,
+    starts: [{ p: v(-6, 1.35), d: v(1, 0) }, { p: v(-6, 0.75), d: v(1, 0) }],
+  },
+];
+
+export function traceRightPrism(step: number) {
+  const scene = rightPrismScenes[step];
+  return { ...scene, rays: scene.starts.map(start => traceGlass(start, scene.points, 1.5, 2.2)) };
+}
+
+const drawRightPrism: FigureDef["draw"] = (_value, step) => {
+  const { points, corner, rays } = traceRightPrism(step);
+  const [first, second] = points.filter((_, index) => index !== corner);
+  const colors: Tone[] = ["warn", "b"];
+  const angles = rays[0].events.filter(event => event.kind === "tam yansıma").map(event => fmt(event.angle));
+  const els: El[] = [
+    poly(points, { fill: "b", tone: "muted" }),
+    right(points[corner], first, second, "muted"),
+    ...rays.flatMap(({ pts }, index) => pts.slice(1).map((end, i) => vec(pts[i], end, { tone: colors[index], bold: true }))),
+    ...rays.map(({ pts }, index) => txt(pts[0], String(index + 1), step === 2 ? "w" : "s", { tone: "ink", bold: true })),
+    ...rays.map(({ pts }, index) => txt(pts[pts.length - 1], String(index + 1), step === 0 ? "w" : step === 1 ? "s" : "e", { tone: "ink", bold: true })),
+  ];
+  return {
+    els,
+    readout: [
+      rightPrismReadings[step].observation,
+      `Her ışında ${angles.length} tam yansıma. Geliş açıları normalden ölçülür: ${angles.join("° ve ")}°.`,
+    ],
+  };
+};
+
+const rightPrismFigure: FigureDef = {
+  caption: "Numaralanan iki ışını üç düzende izle. Oklar ilerleme yönünü, dıştaki numaralar demetin sırasını gösterir. Camın kırılma indisi 1,50.",
+  alt: "Numaralı iki paralel ışın, dik ikizkenar cam prizmadan geçer. İlk düzende dik döner, ikincide geri çıkar, üçüncüde aynı yönde çıkar ve demetin sırası değişir.",
+  steps: rightPrismReadings.map(entry => entry.label),
+  draw: drawRightPrism,
+};
+
+const rightPrismSolution: FigureDef = {
+  caption: "Camın içindeki her 45° temas ışını çevirir. İki temas sonunda çıkış okları giriş oklarına ters yönlüdür.",
+  alt: "Alttan giren iki ışın, dik ikizkenar prizmanın iki iç yüzeyinde tam yansıyıp alttan geri çıkar.",
+  draw: value => drawRightPrism(value, 1),
+};
+
 export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
   "prizmalar-renkler": {
     "Prizma iki arayüzdür": prismFig,
     "Dik prizmada yansımayı açı belirler": tirFig,
+    [rightPrismTitle]: rightPrismFigure,
+    [rightPrismSolutionTitle]: rightPrismSolution,
     "Işık birleştirmesi toplamsaldır": additive,
     "Filtre bir bileşen yokken onu üretemez": chainFig,
   },

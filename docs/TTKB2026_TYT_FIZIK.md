@@ -295,3 +295,7 @@ MEBİ fiziksel 192–194, basılı 190–192. sayfalardaki özel ışınların a
 ## Mercek görüntüsü ve perde konumu
 
 MEBİ fiziksel 195–196, basılı 193–194. sayfalardaki yakınsak ve ıraksak konumlar mevcut görüntü tablosuyla eşleştirilir. Normal girişte sekiz satırın ışınları tekrar doğrulanır. Yakınsak mercekte 16 cm’deki cismin 48 cm’deki perdeye düşen görüntüsü, ıraksak mercekte 60 cm’deki cismin 15 cm’de görünen sanal görüntüsü ilgili çözüm adımında çizilir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=195) · [Çevrimdışı denetim](../tests/e2e/lens-image-roles.spec.ts)
+
+## Dik prizmada üç ışın yolu
+
+MEBİ fiziksel 197, basılı 195. sayfadaki üç çizim, camın her yüzeyinde gerçek kesişim ve Snell bağıntısı kullanılarak yeniden çizilir. Bir düzende ışın dik döner. İki tam yansımada geliş yönüne geri döner. Üçüncü düzende ışınlar aynı yönü korurken demetin alt ve üst ışını yer değiştirir. Üçüncü çizimde kaynak şeması yönü öğretir, uygulama cam indisi 1,50 için giriş ve çıkış eğimlerini hesaplar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Sayısal denetim](../tests/right-prism.test.ts) · [Çevrimdışı denetim](../tests/e2e/right-prism-roles.spec.ts)
