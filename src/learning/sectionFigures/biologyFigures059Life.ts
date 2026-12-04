@@ -1,3 +1,5 @@
+import { prenatalEvidenceTitle } from "../prenatalEvidence";
+import { prenatalEvidenceFigure } from "./prenatalEvidenceFigure";
 import { fetalTimingTitle } from "../fetalTiming";
 import { fetalTimingFigure } from "./fetalTimingFigure";
 import { placentalCirculationTitle } from "../placentalCirculation";
@@ -456,6 +458,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
     [placentalCirculationTitle]: placentalCirculationFigure,
     [fetalTimingTitle]: fetalTimingFigure,
+    [prenatalEvidenceTitle]: prenatalEvidenceFigure,
     "İkizliği zigot sayısından başlayarak çöz": twins,
   },
   "ureme-gametogenez": {
