@@ -8,6 +8,8 @@ import { hepatopancreaticJunctionTitle, salivaryGlandsTitle } from "../salivaryG
 import { hepatopancreaticJunctionFigure, salivaryGlandFigure } from "./salivaryGlandFigure";
 import { absorptionVesselTitle, chylomicronAssemblyTitle } from "../nutrientAbsorptionEvidence";
 import { absorptionVesselFigure, chylomicronAssemblyFigure } from "./nutrientAbsorptionFigures";
+import { analCushionLocationTitle, ulcerRepairTitle } from "../digestiveHealthEvidence";
+import { analCushionLocationFigure, ulcerRepairFigure } from "./digestiveHealthFigures";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -623,6 +625,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
   },
   "sindirim-mide": {
     [gastricWallDetailTitle]: gastricWallDetailFigure,
+    [ulcerRepairTitle]: ulcerRepairFigure,
     "İki geçit arasında değişen bir depo": stomach,
     "Duvarın her katmanı aynı işi yapmaz": wall,
     "Bir bez resmi, farklı hücre görevleri": gland,
@@ -631,6 +634,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
   },
   "sindirim-bagirsaklar": {
     [colonRegionsTitle]: colonRegionsFigure,
+    [analCushionLocationTitle]: analCushionLocationFigure,
     [absorptionVesselTitle]: absorptionVesselFigure,
     [chylomicronAssemblyTitle]: chylomicronAssemblyFigure,
     "Bir tüpün farklı görevli bölgeleri": gutPath,

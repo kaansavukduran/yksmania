@@ -26,7 +26,7 @@ const routes = [
       "Sağ kulakçık",
     ],
     readout:
-      "Şilomikronlar lenf kılcalına girer. Göğüs kanalından venöz kana katıldıktan sonra sağ kulakçığa ulaşırlar.",
+      "Şilomikronlar lenf kılcalına girer. Bağırsak lenfi göğüs kanalına Peke sarnıcı üzerinden ulaşabilir. Kanla birleşmeden sonra parçacıklar sağ kulakçığa taşınır.",
   },
 ] as const;
 

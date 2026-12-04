@@ -825,3 +825,7 @@ Karaciğer, safra kesesi, pankreas ve duodenum aynı şemada görülür. Koledok
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 74–76, basılı 72–74. Karbonhidrat ve protein hidrolizinde su, enzim, uygulama yeri ve ürün seçilebilir tablolarda eşleşir. Zimojen etkinleşmesi ile peptit bağının kesilmesi ayrı model ve tabloda görülür. Nükleazdan sonra baz, pentoz ve fosfat ayrımı pankreas dersinde açılır.
 
 Villusun kan ve lenf çıkışları iki adımda sağ kulakçığa kadar izlenir. Emici hücre şeması, miselin bulunduğu boşluğu ve şilomikronun hücre içinde paketlenip lenfe geçişini ayırır. Yağların emülsiyonu ve baskın lipaz ürünleri önceki sindirim görselinde korunur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nutrient-absorption-roles.spec.ts)
+
+## Sindirim sağlığında doku ve su dengesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 77–78, basılı 75–76. Lenfin göğüs kanalına dönüşü önceki emilim şemasına bağlı. Midedeki yaranın dört şematik görünümü kapanan yüzeyi karşılaştırır. Reflü, gastrit ve ülser birbirinden mekanizmayla ayrılır. Anal kanal çiziminde iç ve dış yastıkçıklar dişli çizginin iki yanında gösterilir. Kabızlık ve ishal tablosu emilim ile sıvı salgısını karşılaştırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestive-health-roles.spec.ts) · [NIDDK peptik ülser](https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes)

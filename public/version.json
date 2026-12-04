@@ -1,8 +1,8 @@
 {
-  "version": "0.836.0",
+  "version": "0.838.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Karbonhidrat ve proteinlerin hangi enzimle parçalandığını karşılaştır. Bağırsak villusunda kan ve lenf yollarını ayrı ayrı izle.",
-    "en": "Compare the enzymes that digest carbohydrates and proteins. Follow the two routes from intestinal villi into blood and lymph."
+    "tr": "Mide yarasının yüzeyde nasıl kapandığını incele. Anal kanal bölgelerini ve kabızlık ile ishalde su dengesini karşılaştır.",
+    "en": "Follow the stages of stomach ulcer repair. Locate the anal canal regions and compare water balance in constipation and diarrhea."
   }
 }

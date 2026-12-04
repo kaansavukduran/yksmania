@@ -39,6 +39,7 @@ import { swallowingPassageSupplements } from "./swallowingPassageEvidence";
 import { gastricWallSupplements, intestinalRegionSupplements } from "./digestiveWallEvidence";
 import { hepaticRouteSupplements, pancreaticRouteSupplements, salivaryGlandSupplements } from "./salivaryGlandEvidence";
 import { digestiveEnzymeSupplements, intestinalAbsorptionSupplements } from "./nutrientAbsorptionEvidence";
+import { gastricHealthSupplements, intestinalHealthSupplements } from "./digestiveHealthEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -482,8 +483,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "destek-hareket-kikirdak-eklem": [...cartilageJointSupplements, ...jointHealthSupplements],
   "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements, ...tendonMotionSupplements],
   "sindirim-agiz-yutak-yemek-borusu": [...digestionOverviewSupplements, ...salivaryGlandSupplements, ...swallowingPassageSupplements],
-  "sindirim-mide": gastricWallSupplements,
-  "sindirim-bagirsaklar": [...intestinalRegionSupplements, ...intestinalAbsorptionSupplements],
+  "sindirim-mide": [...gastricWallSupplements, ...gastricHealthSupplements],
+  "sindirim-bagirsaklar": [...intestinalRegionSupplements, ...intestinalAbsorptionSupplements, ...intestinalHealthSupplements],
   "sindirim-enzimler-hormonlar": digestiveEnzymeSupplements,
   "sindirim-karaciger-safra": hepaticRouteSupplements,
   "sindirim-pankreas": [
