@@ -1,8 +1,8 @@
 {
-  "version": "0.871.0",
+  "version": "0.872.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç çizgisini kaydırıp üç pH eğrisini aynı oksijen basıncında karşılaştır. Hemoglobinin doygunluğunu ders ve Kopya Kağıdında oku.",
-    "en": "Move the pressure slider to compare three pH curves at the same oxygen pressure. Read hemoglobin saturation in the lesson and cheat sheet."
+    "tr": "Karbondioksitin dokudan akciğere giderken izlediği yolu çizimde aç. Çözünmüş gazı, hemoglobine bağlanan gazı ve bikarbonat dönüşümünü ayrı izle.",
+    "en": "Trace carbon dioxide from tissue to the lungs and compare dissolved, hemoglobin-bound, and bicarbonate pathways."
   }
 }

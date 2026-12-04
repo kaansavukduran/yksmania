@@ -50,7 +50,7 @@ import { lymphEntrySupplements } from "./lymphEntryEvidence";
 import { lymphReturnSupplements } from "./lymphReturnEvidence";
 import { circulationMechanismSupplements } from "./circulationMechanismEvidence";
 import { innateDefenseSupplements } from "./innateDefenseEvidence";
-import { breathingChestSupplement, humanAirwaySupplements, oxygenTransportSupplements, respirationControlSupplements } from "./humanAirwayEvidence";
+import { breathingChestSupplement, gasTransportSupplements, humanAirwaySupplements, respirationControlSupplements } from "./humanAirwayEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -509,7 +509,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bagisiklik-sistemi": innateDefenseSupplements,
   "solunum-organlar": humanAirwaySupplements,
   "soluk-alisverisi": [breathingChestSupplement, ...respirationControlSupplements],
-  "solunum-gaz-tasinmasi": oxygenTransportSupplements,
+  "solunum-gaz-tasinmasi": gasTransportSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

@@ -941,3 +941,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 106, basılı 104. Üç ad�
 ## Üç pH eğrisinde aynı basınç
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107, basılı 105. Kaynak grafiğinin pH sırası ve eksenleri korunur. Öğrenci tek basınç çizgisini hareket ettirerek üç eğriyi aynı noktada okur. İşaretli yüzdeler uygulamadaki Hill modelinin 24, 28 ve 34 P₅₀ değerleriyle hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/oxygen-ph-roles.spec.ts)
+
+## Karbondioksitin akciğere dönüşü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107–108, basılı 105–106. Doku kılcalından sağ kalp ve akciğere giden dolaşım gösterilir. Alveole ulaşmadan önce çözünmüş CO₂, hemoglobine bağlı CO₂ ve bikarbonatın izlediği üç yol ayrı açılır. Bikarbonatın alyuvara dönüşü ve klorürün ters yönü aynı adımda izlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/carbon-dioxide-return-roles.spec.ts)

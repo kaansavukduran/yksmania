@@ -143,8 +143,9 @@ export const respirationControlSupplements = [
 
 export const oxygenTransportTitle = "Gaz geçişi yönü ve dolaşım devresi";
 export const oxygenPhTitle = "Tek O₂ basıncında üç pH eğrisi";
+export const carbonDioxideReturnTitle = "Akciğerde dönüşümün yönü değişir";
 
-export const oxygenTransportSupplements = [
+export const gasTransportSupplements = [
   {
     title: "Gazı taşımak, kanı havayla doldurmak değildir",
     paragraphs: [
@@ -172,5 +173,11 @@ export const oxygenTransportSupplements = [
       "Grafiğin yönü kaynakla uyumludur. Yüzdeler 34, 28 ve 24 model P₅₀ değerleriyle hesaplanır. P₅₀ doygunluğun yüzde 50 olduğu O₂ basıncıdır. Çıkan yüzdeler örnek modelin değerleridir.",
     ],
     summary: "O₂ basıncı sabit tutulduğunda pH düşerse doygunluk eğrisi aşağı ve sağa kayar. Aynı yüzde 50 doygunluğa ulaşmak için daha yüksek O₂ basıncı gerekir.",
+  },
+  {
+    title: carbonDioxideReturnTitle,
+    figureTitle: carbonDioxideReturnTitle,
+    paragraphs: [],
+    summary: "CO₂ taşıyan kan sağ kalpten akciğer kılcalına gider. Çözünmüş CO₂ doğrudan, bağlı CO₂ hemoglobinden ayrılarak alveole geçebilir. Bikarbonat yeniden alyuvara girip CO₂’ye dönüşürken klorür plazmaya çıkar.",
   },
 ];
