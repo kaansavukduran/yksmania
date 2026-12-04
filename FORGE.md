@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.776.0 adayı nöron gövdesinden kimyasal sinapsa kadar kaynak çizimlerinin öğretim işlevlerini ders ile Kopya Kağıdı’nda birleştirir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#nöron-gövdesi-miyelin-ve-kimyasal-sinaps)
+0.781.0 adayı merkezî ve çevresel sinir sistemini, beyin zarlarını, arka beyni ve omurilik köklerini ders ile Kopya Kağıdı’nda gösterir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#merkezî-ve-çevresel-sinir-sistemi-beyin-ve-omurilik)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

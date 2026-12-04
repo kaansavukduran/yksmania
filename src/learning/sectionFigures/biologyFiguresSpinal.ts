@@ -1,4 +1,5 @@
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { kneeReflexTitle, spinalSectionTitle } from "../hindbrainSpinalEvidence";
 
 /*
  * AYT Biyoloji · Omurilik. Şemalar ölçekli değildir. Kesitte arka (dorsal)
@@ -190,8 +191,8 @@ const lesion: FigureDef = {
 
 export const biologyFiguresSpinal: Record<string, Record<string, FigureDef>> = {
   "sinir-sistemi-omurilik": {
-    "Omurilik içindeki doku dağılımını oku": section,
-    "Tek sinapslı örnekte sayılanları açıkça tanımla": knee,
+    [spinalSectionTitle]: section,
+    [kneeReflexTitle]: knee,
     "Gecikmeyi parçalara ayırarak hesapla": delay,
     "Kesinti sorusunda üç ayrı sonucu sorgula": lesion,
   },

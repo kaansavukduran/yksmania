@@ -1,8 +1,8 @@
 {
-  "version": "0.776.0",
+  "version": "0.781.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nöron gövdesini ve beş glia hücresini incele. Zar pompasında iyonları say. Uyarıyı miyelinli akson boyunca, haberciyi de sinaptik aralıktan geçerken adım adım izle.",
-    "en": "Explore the neuron cell body and five kinds of glia. Count ions in the membrane pump and follow the signal along a myelinated axon and across a chemical synapse."
+    "tr": "Merkezî ve çevresel sinir sistemini ayır. Beyin zarları arasındaki sıvı ve damarı, pons ile beyinciğin konumunu ve omurilik köklerini ders ve Kopya Kağıdı’nda incele.",
+    "en": "Distinguish the central and peripheral nervous systems. Explore the meninges, the pons and cerebellum, and the spinal roots in lessons and cheat sheets."
   }
 }

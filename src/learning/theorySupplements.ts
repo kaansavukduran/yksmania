@@ -14,6 +14,7 @@ import { sodiumPotassiumPumpSupplement } from "./sodiumPotassiumPumpEvidence";
 import { chemicalSynapseSupplement } from "./chemicalSynapseEvidence";
 import { saltatoryConductionSupplement } from "./saltatoryConductionEvidence";
 import { cortexLobesTitle, meningealLayersTitle, nervousSystemMapSupplement } from "./nervousSystemMapEvidence";
+import { hindbrainProfileSupplement, kneeReflexTitle, spinalSectionTitle } from "./hindbrainSpinalEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -423,6 +424,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { title: meningealLayersTitle, figureTitle: meningealLayersTitle, paragraphs: [] },
     { title: cortexLobesTitle, figureTitle: cortexLobesTitle, paragraphs: [] },
   ],
+  "sinir-sistemi-orta-arka-beyin": [hindbrainProfileSupplement],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
@@ -1511,17 +1513,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [greenhouseLightExample],
   }],
-  "sinir-sistemi-omurilik": [{
-    title: conditioningTitle,
-    figureTitle: conditioningTitle,
-    paragraphs: [
-      "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
-      "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
-    ],
-    summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
-    appendSection: true,
-    examples: [conditioningExample],
-  }],
+  "sinir-sistemi-omurilik": [
+    { title: spinalSectionTitle, figureTitle: spinalSectionTitle, paragraphs: [] },
+    { title: kneeReflexTitle, figureTitle: kneeReflexTitle, paragraphs: [] },
+    {
+      title: conditioningTitle,
+      figureTitle: conditioningTitle,
+      paragraphs: [
+        "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
+        "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
+      ],
+      summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
+      appendSection: true,
+      examples: [conditioningExample],
+    },
+  ],
   "harita-bilgisi": [...depth231Supplements["harita-bilgisi"], {
     title: floodMapTitle,
     figureTitle: floodMapTitle,
