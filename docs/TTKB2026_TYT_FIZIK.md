@@ -375,3 +375,7 @@ MEBİ fiziksel 24, basılı 22. sayfadaki ahşap, musluk ve böcek damlaları ü
 ## Öteleme dönme ve titreşim
 
 MEBİ fiziksel 28, basılı 26. sayfadaki tren, dönme dolap ve gitar teli aynı zaman kontrolüyle karşılaştırılır. Tren gövdesi düz çizgide ötelenir. Dönme dolabın merkezi sabitken kabinlerin konumu açıyla değişir. Telin uçları sabit, orta kısmı denge çevresinde hareket eder. Örnek sayılar öğretim modeli içindir. Yürüyen platform ve gerçek bağlam fotoğrafları ayrı maddelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=28)
+
+## Üç yol ve aynı yer değiştirme
+
+MEBİ fiziksel 29, basılı 27. sayfadaki üç yörünge ve konum vektörleri öğretim sayılarıyla yeniden çizildi. O’dan A ve B’ye kesik vektörler konumları, A’dan B’ye sabit Δx yer değiştirmeyi gösterir. Güzergâh 7, 9 ve 11 m olurken yer değiştirme 4 m doğu ve 3 m kuzey bileşenleriyle 5 m kalır. Kapalı pisti ve birim zamandaki yer değiştirme grafiğini ayrıca işlemek gerekir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=29)

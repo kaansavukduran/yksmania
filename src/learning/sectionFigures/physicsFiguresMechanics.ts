@@ -1,3 +1,4 @@
+import { motionPathFigures } from "./physicsFiguresMotionPaths";
 import { motionTypeFigures } from "./physicsFiguresMotionTypes";
 import { linearMotionGraphTitle, linearMotionReading } from "../linearMotionGraphs";
 import {
@@ -538,7 +539,7 @@ const newton: Record<string, FigureDef> = {
 };
 
 export const physicsFiguresMechanics: Record<string, Record<string, FigureDef>> = {
-  "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures },
+  "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures, ...motionPathFigures },
   newton,
 };
 

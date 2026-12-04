@@ -1,8 +1,8 @@
 {
-  "version": "0.952.0",
+  "version": "0.953.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Trenin ötelemesini, dönme dolabın dönüşünü ve gitar telinin titreşimini aynı zaman kontrolüyle çevrimdışı karşılaştır.",
-    "en": "Compare translation, rotation and vibration with the same time control in both offline readers."
+    "tr": "Doğrusal hareket anlatımı ve Kopya Kağıdı üç farklı güzergâhı karşılaştırıyor. Yürüyüş uzasa da başlangıç ve bitiş sabitken yer değiştirme oku değişmiyor.",
+    "en": "The linear motion lesson and cheat sheet compare three routes. The displacement arrow stays fixed as the walking distance changes."
   }
 }
