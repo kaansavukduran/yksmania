@@ -1,8 +1,8 @@
 {
-  "version": "0.966.0",
+  "version": "0.967.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ekvatordan kutba aynı kutunun kütlesi sabit kalırken yaylı dinamometre okumasının nasıl değiştiğini karşılaştır. Newton ve kilogram farkını adım adım çözümde denetle.",
-    "en": "Compare a spring scale on the equator and at the pole. Work through the distinction between constant mass and changing weight in the lesson and reference sheet."
+    "tr": "Bir koltuk ve bir tekerlekli sandalye arasındaki avuç temasında kuvvetlerin kime etki ettiğini çizimle izle. Teması kaldırıp kuvvet çiftinin ne zaman sona erdiğini çöz.",
+    "en": "Compare an opposing contact-force pair on two people. The diagram and worked problem show why the forces apply to different targets."
   }
 }

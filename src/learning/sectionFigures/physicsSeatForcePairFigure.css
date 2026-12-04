@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Avuçlar itince hangi kuvvet kime etkir?"],
+    [data-section-figure="A’nın ve B’nin avucundaki kuvvetler"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}
