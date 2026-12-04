@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { sphericalApertureExample, sphericalApertureSection } from "../src/learning/mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "../src/learning/mebiAmbulanceLettering";
 import { mirrorViewFieldExample, mirrorViewFieldSection } from "../src/learning/mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "../src/learning/mebiMirrorSegment";
@@ -69,6 +70,12 @@ const lightAdditions = [
     summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
   },
 ];
+const sphericalAdditions = [{
+  ...sphericalApertureSection,
+  appendSection: true,
+  examples: [sphericalApertureExample],
+  summary: "T tepe, M eğrilik merkezi, F yaklaşık odaktır. Eksene yakın ışında TF yaklaşık R/2. Işın eksenden uzaklaşınca kesişim yeri değişebilir.",
+}];
 const mirrorAdditions = [{
   ...reflectionWavefrontSection,
   appendSection: true,
@@ -133,6 +140,7 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
         id === "isik-bilgisi" ? lightAdditions :
         id === "golge-yari-golge" ? shadowAdditions :
         id === "duzlem-ayna" ? mirrorAdditions :
+        id === "kuresel-aynalar" ? sphericalAdditions :
         id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];

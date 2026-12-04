@@ -239,3 +239,7 @@ MEBİ fiziksel 179, basılı 177. sayfadaki üç yol aynı ayna uçları ve ayn�
 ## Ambulans yazısının aynalı görünümü
 
 MEBİ fiziksel 179, basılı 177. sayfadaki ambulans yazısı için izinli bir gerçek fotoğraf ve aynı fotoğrafın yatay yansıması kullanılır. Düzlem ayna anlatımı harf dizisini ve E gibi asimetrik bir harfin şeklini ayrı açıklar. Görsel, özgün öğretim örneğinin ilgili çözüm adımında açılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=179) · [Fotoğraf ve CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Reversed_vs_horizontally_flipped_AMBULANCE.jpg) · [Çevrimdışı denetim](../tests/e2e/ambulance-lettering-roles.spec.ts)
+
+## Küresel yüzey ve yaklaşık odak
+
+MEBİ fiziksel 180, basılı 178. sayfadaki çukur ve tümsek aynada tepe, merkez, normal ve odak aynı çizimde karşılaştırılır. İki paralel ışın gerçek dairesel kesitte yerel normale göre yansır. Eksene yakın yaklaşık odak, daha uzaktaki ışınların ekseni tam olarak kestiği yerden ayrı gösterilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=180) · [Çevrimdışı denetim](../tests/e2e/spherical-aperture-roles.spec.ts)

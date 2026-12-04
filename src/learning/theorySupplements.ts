@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
 import { mirrorViewFieldExample, mirrorViewFieldSection } from "./mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
@@ -1019,6 +1020,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "kuresel-aynalar": [...depth213Supplements["kuresel-aynalar"], {
+    ...sphericalApertureSection,
+    appendSection: true,
+    examples: [sphericalApertureExample],
+    summary: "T tepe, M eğrilik merkezi, F yaklaşık odaktır. Eksene yakın ışında TF yaklaşık R/2. Işın eksenden uzaklaşınca kesişim yeri değişebilir.",
+  }],
   "duzlem-ayna": [...depth213Supplements["duzlem-ayna"], {
     ...reflectionWavefrontSection,
     appendSection: true,
