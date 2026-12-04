@@ -1,8 +1,8 @@
 {
-  "version": "0.896.0",
+  "version": "0.897.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su, tel, ses, ışık ve deprem örneklerini seçerek yayılma oku ile titreşim doğrultusunu karşılaştır. Aynı hareket çizimleri ders ve Kopya Kağıdında açılır.",
-    "en": "Select a wave example to compare propagation and oscillation in the same lesson and reference-sheet diagram."
+    "tr": "Şişeye üflediğinde ve cama vurduğunda su miktarı sesin frekansını ters yönlerde değiştirir. Aynı dolulukta iki titreşim düzenini çevrimdışı karşılaştır.",
+    "en": "Compare the opposite frequency changes when blowing across a bottle and striking it at the same water level."
   }
 }

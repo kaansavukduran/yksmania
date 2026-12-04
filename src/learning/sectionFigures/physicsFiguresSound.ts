@@ -1,6 +1,7 @@
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type FigureFrame, type Tone, type V } from "./figureKit";
 import { mebiSeismicFocusFigure } from "./mebiSeismicFocusFigure";
 import { bellJarCases, bellJarTitle } from "../mebiSoundMedium";
+import { mebiBottlePitchFigures } from "./mebiBottlePitchFigures";
 
 /*
  * Ses ve deprem dalgaları. The longitudinal wave moves real particle positions
@@ -292,6 +293,7 @@ const quake: FigureDef = {
 export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
   "ses-deprem-dalgalari": {
     ...mebiSeismicFocusFigure,
+    ...mebiBottlePitchFigures,
     "Ses bir ortam titreşimidir": longitudinal,
     [bellJarTitle]: bellJar,
     ...Object.fromEntries(bellJarCases.map(({ solutionTitle, detail }, step) => [

@@ -165,6 +165,7 @@ import { buoyancySourceReviewSupplement } from "./buoyancySourceReview";
 import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
+import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1528,6 +1529,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "İki komşu tepenin yatay konumunu çıkararak bir dalga boyu bulabilirsin. Aynı periyodik çizimde tepe çiftini değiştirince yatay fark aynı kalır.",
     ],
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
+  }],
+  "ses-deprem-dalgalari": [{
+    ...bottlePitchSection,
+    appendSection: true,
+    examples: [bottlePitchExample],
+    summary: "Üflemede kalan hava hacmine, vurmada camla birlikte hareket eden etkin kütleye bak. Su eklemek bu örnekte iki sesi ters yönde değiştirir.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

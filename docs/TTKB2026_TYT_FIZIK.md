@@ -155,3 +155,7 @@ MEBİ TYT Fizik Konu Özetleri fiziksel 149–150, basılı 147–148. İlki kom
 ## Dalga türünü yön çiziminden oku
 
 MEBİ TYT Fizik Konu Özetleri fiziksel 151–152, basılı 149–150. Su, tel, ses ve deprem örneklerini seçince sınıflandırma şemasının altında ilgili hareket açılır. Yayılma oku her çizimde sağa bakar. Tel ve S dalgasında düşey titreşim, ses ve P dalgasında yatay titreşim görünür. Su altında örnek parçacık izi iki bileşeni taşır. Işık örneği elektrik alanının doğrultusunu gösterir. [MEBİ kaynağı, fiziksel s. 151](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=151) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/mebi-wave-classification105.spec.ts)
+
+## Şişeye üflemek ve vurmak
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 164, basılı 162. sayfadaki iki şişe aynı dolulukla çizildi. Öğrenci su miktarını değiştirip hava hacmi ve etkin kütlenin ayrı etkilerini karşılaştırır. Çizim ve örnekteki Hz değerleri ideal öğretim değerleridir. Kaynakta sesin yönü nitel olarak karşılaştırılır. [MEBİ kaynağı, fiziksel s. 164](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Çevrimdışı karşılaştırma](../tests/e2e/bottle-pitch-roles.spec.ts)
