@@ -1,3 +1,5 @@
+import { gauseCompetitionTitle } from "../gauseCompetitionEvidence";
+import { gauseCompetitionFigure } from "./gauseCompetitionFigure";
 import { communityInteractionRows, communityInteractionTitle } from "../communityInteractionsEvidence";
 import { R, T, mk } from "./biologyFigures060Kit";
 import { communityRolesTitle } from "../communityRolesEvidence";
@@ -462,6 +464,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Rekabet dışlanması koşullarıyla geçerlidir": niche,
     "Av–avcı ilişkisini zaman içinde takip et": predPrey,
     [communityInteractionTitle]: signTable,
+    [gauseCompetitionTitle]: gauseCompetitionFigure,
     "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
   },
   "ureme-embriyonik-gelisim": {
