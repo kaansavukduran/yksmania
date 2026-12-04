@@ -352,7 +352,7 @@ import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle 
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
-import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle } from "./greenhouseLight";
+import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle, greenhousePhotoTitle } from "./greenhouseLight";
 import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
 import { conditioningExample, conditioningTitle } from "./conditionedResponse";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
@@ -1419,11 +1419,22 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
+    title: "Elektron akışı ATP ve indirgeme gücü sağlar",
+    figureTitle: "Elektron akışı ATP ve indirgeme gücü sağlar",
+    paragraphs: [],
+    summary: "Elektron aktarımı ATP üretimine bağlanır. CO₂’den organik madde oluşturmak için ayrıca indirgenmiş taşıyıcılar gerekir.",
+  }, {
+    title: "Modelde atom miktarı korunur",
+    figureTitle: "Modelde atom miktarı korunur",
+    paragraphs: [],
+    summary: "İki basamak boyunca bir mol azot korunur. Oksijen tüketimi basamaklar boyunca toplanır.",
+  }, {
     title: carbonEnergyTitle,
     figureTitle: carbonEnergyTitle,
     paragraphs: [
       "Oksijenli fotosentez örneğinde ışık enerji aktarımını başlatır. Kemosentez örneği, inorganik maddenin oksidasyonundan enerji sağlar. İkisinde de CO₂ organik ürünün karbon kaynağı olabilir.",
       "Işık, kimyasal enerji ve CO₂ üç ayrı koşuldur. Deney çiziminde her seferinde ilk koşulla karşılaştır ve yalnız değişen girdiyi bul. CO₂ kesildiğinde iki örnekte de sürekli yeni karbon bağlanamaz.",
+      "CO₂’nin karbonuyla açığa çıkan O₂’nin kökenini ayrı izle. Oksijenli fotosentezde O₂ sudan gelir. Kemosentezin oksijenli nitrifikasyon örneğinde ise O₂, elektron alan ve tüketilen maddedir.",
     ],
     summary: "Karbonun kaynağı iki örnekte CO₂. Sürekli üretim için fotosentezde ışık, kemosentezde uygun kimyasal enerji gerekir.",
     table: carbonEnergyTable,
@@ -1466,6 +1477,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce yükselen aralıktaki iki noktayı karşılaştır. Yatay aralıkta düşey değer aynı kalır. Eksenler örnek göreli değerler taşır.",
     appendSection: true,
     examples: [carbonSupplyExample],
+  }, {
+    title: greenhousePhotoTitle,
+    figureTitle: greenhousePhotoTitle,
+    paragraphs: [
+      "Québec’teki bu seranın fotoğrafında karanlık arka planla aydınlatılan yaprakları karşılaştır. Fotoğrafın kaynak kaydı, saksıların yetiştirme lambaları altında olduğunu belirtiyor. Seranın örtüsünden giren gün ışığı azaldığında bu lambalar yapraklara ek ışık sağlayabilir.",
+      "Bir lambanın katkısını ölçmek için gün ışığı koşulları benzerken lambanın kapalı ve açık olduğu iki durumda yaprak hizasındaki ışığı karşılaştır. Fotosentez hızını karşılaştırmak için ayrıca birim zamanda gerçekleşen CO₂ alımı veya O₂ çıkışı gibi bir ölçüm gerekir.",
+    ],
+    summary: "Fotoğraftaki ışık alan yaprakları bul. Sonraki modelde örtüden geçen gün ışığı ile yaprağa ulaşan ek ışığı ayrı izle.",
+    appendSection: true,
   }, {
     title: greenhouseLightTitle,
     figureTitle: greenhouseLightTitle,

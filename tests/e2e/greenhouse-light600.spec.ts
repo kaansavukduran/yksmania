@@ -1,8 +1,9 @@
 import { expect, test } from "@playwright/test";
+import { greenhousePhotoTitle } from "../../src/learning/greenhouseLight";
 import { learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
-test("adds light reaching the leaf in the lesson and cheat sheet offline", async ({ context, page }) => {
+test("observes real greenhouse lights and models light reaching the leaf offline", async ({ context, page }, info) => {
   await page.setViewportSize({ width: 320, height: 860 });
   await prepare(page, true);
   const before = learning(await storage(page));
@@ -14,6 +15,21 @@ test("adds light reaching the leaf in the lesson and cheat sheet offline", async
     ["./#/cheatsheets?topic=detail-336", ".cheat-section"],
   ] as const) {
     await page.goto(route);
+    const observation = page.locator(section).filter({
+      has: page.getByRole("heading", { name: greenhousePhotoTitle, exact: true }),
+    });
+    const photo = observation.getByRole("img", { name: /karanlık bir sera.*saksılar.*ışık alan yapraklar/i });
+    await expect(photo).toBeVisible();
+    await expect.poll(() => photo.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(960);
+    await expect(observation.getByRole("link", { name: /Wilfredor/ })).toBeVisible();
+    await expect(observation.getByRole("link", { name: "CC0 1.0", exact: true })).toBeVisible();
+    const zoom = observation.getByRole("button", { name: /görseli büyüt/ });
+    await zoom.press("Enter");
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(zoom).toBeFocused();
+    if (section === ".guide-section") await photo.screenshot({ path: info.outputPath("greenhouse-real-light.png") });
+
     const scope = `${section} figure[data-section-figure="Serada gün ışığını ve ek aydınlatmayı ayır"]`;
     const model = page.locator(scope);
     await expect(model.getByRole("img")).toHaveAccessibleName(/gelen gün ışığı oku örtüye/);

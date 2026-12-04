@@ -19,6 +19,7 @@ export const carbonEnergyTable = {
     ["Karbon kaynağı", "CO₂", "CO₂"],
     ["İlk enerji girdisi", "Pigmentlerin soğurduğu ışık", "İnorganik maddenin oksidasyonu"],
     ["Elektron aktarımı", "Işık enerjisiyle beslenen aktarım", "Kimyasal tepkimeyle beslenen aktarım"],
+    ["O₂’nin rolü", "Işığa bağlı tepkimelerde sudan O₂ açığa çıkar", "Oksijenli nitrifikasyon örneğinde O₂ tüketilir"],
     ["Ortak araçlar", "Enzimler ve ATP", "Enzimler ve ATP"],
     ["Karanlıkta sürekli üretim", "Işığa bağlı enerji girişi kesilir", "Kimyasal koşullar ve CO₂ uygunsa sürebilir"],
   ],

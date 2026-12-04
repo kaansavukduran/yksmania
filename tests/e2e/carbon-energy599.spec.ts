@@ -12,11 +12,25 @@ test("compares the two carbon pathways and their accessible table offline", asyn
 
   for (const [route, section] of [["./#/lesson?id=kemosentez-enerji-karbon", ".guide-section"], ["./#/cheatsheets?topic=detail-337", ".cheat-section"]]) {
     await page.goto(route);
+    const energyTransfer = page.locator(`${section} figure[data-section-figure="Elektron akışı ATP ve indirgeme gücü sağlar"]`);
+    const transferImage = energyTransfer.getByRole("img");
+    await expect(transferImage).toHaveAccessibleName(/inorganik verici oksitlenir.*ATP.*CO₂ özümlemesi/);
+
+    const nitrogen = page.locator(`${section} figure[data-section-figure="Modelde atom miktarı korunur"]`);
+    const advanceNitrogen = nitrogen.getByRole("button", { name: "İleri", exact: true });
+    await expect(nitrogen).toContainText("1 mol N amonyum (NH₄⁺) olarak.");
+    await advanceNitrogen.press("Enter");
+    await expect(nitrogen).toContainText("1 mol N nitrite, 1,5 mol O₂ tüketilir.");
+    await advanceNitrogen.press("Enter");
+    await expect(nitrogen).toContainText("toplam O₂ 1,5 + 0,5 = 2 mol.");
+    await expect(nitrogen).toContainText("Azot toplamı: 0 + 0 + 1 = 1 mol.");
+
     const scope = `${section} figure[data-section-figure="${carbonEnergyTitle}"]`;
     const model = page.locator(scope);
     const table = page.getByRole("region", { name: `${carbonEnergyTitle} tablosu`, exact: true });
     await expect(table.getByRole("columnheader")).toHaveText(["Özellik", "Oksijenli fotosentez örneği", "Kemosentez örneği"]);
     await expect(table.getByRole("row", { name: /Karbon kaynağı.*CO₂.*CO₂/ })).toBeVisible();
+    await expect(table.getByRole("row", { name: /O₂’nin rolü.*sudan O₂ açığa çıkar.*O₂ tüketilir/ })).toBeVisible();
     await expect(model.getByRole("img")).toHaveAccessibleName(/İki paralel yol/);
     const next = model.getByRole("button", { name: "İleri", exact: true });
     await expect(model).toContainText("Fotosentez yolu açık. Kemosentez yolu açık.");
