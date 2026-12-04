@@ -1,8 +1,8 @@
 {
-  "version": "0.963.0",
+  "version": "0.964.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kuvvet ve Newton bölümünde iki kütleyi birbirinden uzaklaştır. İki cismin kuvvet okları birlikte kısalırken büyüklüklerin neden eşit ve ivmelerin neden farklı kaldığını adım adım gör.",
-    "en": "Move two masses apart in the Newton lesson and compare their equal gravitational forces with their unequal accelerations. The same example is available in the reference sheet."
+    "tr": "Aynı kutuya uygulanan iki yatay kuvvetin yönünü değiştirip bileşkeyi çizimde izle. Eşit ve zıt kuvvetlerle ivme sıfırlanınca hareketli kutunun neden aynı hızla devam ettiğini çöz.",
+    "en": "Change the direction and size of forces acting on one box, then see why balanced forces preserve its velocity in the lesson and reference sheet."
   }
 }

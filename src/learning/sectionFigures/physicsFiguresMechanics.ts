@@ -1,3 +1,4 @@
+import { forceResultantFigures } from "./physicsForceResultantFigures";
 import { gravityPairFigures } from "./physicsGravityPairFigure";
 import { forceClassificationFigures } from "./physicsForceClassificationFigures";
 import { signedAccelerationFigures } from "./physicsFiguresSignedAcceleration";
@@ -549,6 +550,6 @@ const newton: Record<string, FigureDef> = {
 
 export const physicsFiguresMechanics: Record<string, Record<string, FigureDef>> = {
   "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures, ...walkwayFigures, ...motionPathFigures, ...closedTrackFigures, ...velocitySecantFigures, ...tripAveragesFigures, ...uniformMotionFigures, ...greenWaveFigures, ...signedAccelerationFigures },
-  newton: { ...newton, ...forceClassificationFigures, ...gravityPairFigures },
+  newton: { ...newton, ...forceClassificationFigures, ...gravityPairFigures, ...forceResultantFigures },
 };
 
