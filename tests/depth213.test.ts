@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { coaxialShadowExample, coaxialShadowSection } from "../src/learning/mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "../src/learning/mebiOpticalMaterials";
 import {
   illuminanceRows213, intensity213, lightExamples213, lightSupplement213, mirrorExamples213, mirrorRows213, mirrorSupplement213,
@@ -66,7 +67,12 @@ const shadowAdditions = [{
   appendSection: true,
   examples: [opticalMaterialExample],
   summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
-}, ...opticalMaterialPhotoSections];
+}, ...opticalMaterialPhotoSections, {
+  ...coaxialShadowSection,
+  appendSection: true,
+  examples: [coaxialShadowExample],
+  summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
+}];
 
 describe("depth 0.213.0 TYT Fizik optik", () => {
   it("keeps the accepted guide, table sections, and ordered examples alongside later optics material", () => {

@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
 import { depth214Supplements } from "./depth214";
 import { depth215Supplements } from "./depth215";
@@ -1016,7 +1017,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [opticalMaterialExample],
     summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
-  }, ...opticalMaterialPhotoSections],
+  }, ...opticalMaterialPhotoSections, {
+    ...coaxialShadowSection,
+    appendSection: true,
+    examples: [coaxialShadowExample],
+    summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
+  }],
   "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",

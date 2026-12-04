@@ -1,8 +1,8 @@
 {
-  "version": "0.910.0",
+  "version": "0.911.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Saydam camı, buzlu camı ve metal levhayı aynı ışıkla karşılaştır. Üç gerçek fotoğrafta ışığın geçmesiyle görüntünün seçilmesi arasındaki farkı incele.",
-    "en": "Compare clear glass, frosted glass, and opaque metal under the same light. Inspect three real examples of transmission and scattering."
+    "tr": "Aynı eksendeki iki noktasal kaynağı, opak diski ve perdeyi sırayla hareket ettir. Tam gölgeyle yarı gölgenin nasıl değiştiğini iki görünüşte izle.",
+    "en": "Move two aligned point lights, an opaque disc, and a screen one at a time. Compare the full shadow and penumbra in side and front views."
   }
 }

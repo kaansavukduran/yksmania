@@ -22,6 +22,7 @@ import {
   type FigureDef,
   type V,
 } from "./figureKit";
+import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
 import { mebiOpticalMaterialsFigures } from "./mebiOpticalMaterialsFigures";
 
 const deg2 = (d: number) => (d * Math.PI) / 180;
@@ -929,6 +930,6 @@ export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "kuresel-aynalar": kureselAynalar,
   "isigin-kirilmasi": kirilma,
   mercekler,
-  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures },
+  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures },
 };
 

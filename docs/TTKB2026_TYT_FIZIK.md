@@ -207,3 +207,7 @@ MEBİ fiziksel 171, basılı 169. sayfanın radyometre fotoğrafı gerçek bir a
 ## Saydam, buzlu ve opak levha
 
 MEBİ fiziksel 172, basılı 170. sayfadaki üç malzeme görseli benzer optik özellikleri gösteren lisanslı fotoğraflarla eşleştirildi. Aynı gelen ışınlar ve değiştirilebilir levha, görüntü ayrıntısının korunması ile ışığın geçmesini ayrı gösterir. Görünür ışığı geçirmeyen metal levhanın ön yüzünde yansıma bulunabilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172) · [Malzemelerde ışık](https://matse1.matse.illinois.edu/ceramics/prin.html) · [Çevrimdışı denetim](../tests/e2e/optical-materials-roles.spec.ts)
+
+## Aynı eksende iki noktasal kaynak
+
+MEBİ fiziksel 173, basılı 171. sayfanın üstteki aynı eksen düzeni dört konum değişimiyle işlendi. Perdenin önden görünüşü, yandan görünüşte çizilen kenar ışınlarından çıkan iki yarıçapı kullanır. Seçili adımda yalnız K, L, disk veya perde hareket eder. Özgün örnek 5/3 m ve 7/3 m yarıçaplardan tam gölgenin sınırını buldurur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173) · [Çevrimdışı denetim](../tests/e2e/coaxial-shadow-roles.spec.ts)
