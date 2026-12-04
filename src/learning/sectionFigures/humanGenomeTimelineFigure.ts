@@ -4,7 +4,7 @@ import { B, C, L, T, mk } from "./biologyFigures060Kit";
 export const humanGenomeTimelineFigure = {
   ...mk({
     h: 350,
-    caption: "İnsan genomu referansının beş dönüm noktası. Duraklar eşit aralıklı çizilmiştir. Geçen süreyi yıl etiketlerinden oku.",
+    caption: "Şema insan genomu referansının beş dönüm noktasını eşit aralıklarla gösterir. Geçen süreyi yıl etiketlerinden oku.",
     alt: "Sırayla 1990, 2000, 2003, 2022 ve 2023 durakları. Seçili durağın yılı ve bilimsel sonucu çizimin altında açıklanır.",
     steps: genomeMilestones.map(({ year }) => String(year)),
     draw: (_value, step) => {
