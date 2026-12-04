@@ -371,3 +371,7 @@ MEBİ fiziksel 26–27, basılı 24–25. sayfalardaki su ve cıva boruları ort
 ## Üç yüzeyde damla ve temas açısı
 
 MEBİ fiziksel 24, basılı 22. sayfadaki ahşap, musluk ve böcek damlaları üç belgeli gözlemle eşlendi. Temas açısı için 50°, 90° ve 130° durumlarında 12 mm³ hacimli küçük küresel başlıklar çizilir. Açı, suyun içinden teğet ve yüzey arasında ölçülür. Üç fotoğraf ölçüm verisi olarak kullanılmaz. Stent, kaplama ve ayrı teknoloji görselleri açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=24) · [OpenStax sıvı özellikleri](https://openstax.org/books/chemistry/pages/10-2-properties-of-liquids) · [Ahşap, Brossmjo, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Resiliance.jpg) · [Musluk, Shiva Theerthagiri, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Water_droplets_from_tap.jpg) · [Çiy, Richard Bartz, CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Snipe_fly_Rhagio_scolopaceus_with_dew.jpg)
+
+## Öteleme dönme ve titreşim
+
+MEBİ fiziksel 28, basılı 26. sayfadaki tren, dönme dolap ve gitar teli aynı zaman kontrolüyle karşılaştırılır. Tren gövdesi düz çizgide ötelenir. Dönme dolabın merkezi sabitken kabinlerin konumu açıyla değişir. Telin uçları sabit, orta kısmı denge çevresinde hareket eder. Örnek sayılar öğretim modeli içindir. Yürüyen platform ve gerçek bağlam fotoğrafları ayrı maddelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=28)

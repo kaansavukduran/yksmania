@@ -1,8 +1,8 @@
 {
-  "version": "0.951.0",
+  "version": "0.952.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ahşap, musluk ve böcek üzerindeki gerçek damlaları incele. Üç temas açısında aynı su hacminin nasıl yayıldığını çevrimdışı karşılaştır.",
-    "en": "Inspect real droplets on wood, a tap and an insect. Compare the same water volume at three contact angles offline."
+    "tr": "Trenin ötelemesini, dönme dolabın dönüşünü ve gitar telinin titreşimini aynı zaman kontrolüyle çevrimdışı karşılaştır.",
+    "en": "Compare translation, rotation and vibration with the same time control in both offline readers."
   }
 }
