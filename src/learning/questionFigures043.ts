@@ -49,6 +49,7 @@ import { seriesCircuitBookletUrl, seriesCircuitChoiceFigures, seriesCircuitChoic
 import { carbonDioxideCardFigures, nitrogenMonoxideCardFigures } from "./lewisOriginalCardFigures";
 import { springPulseQuestion, springPulseQuestionFigures } from "./springPulseQuestion107";
 import { waveDirectionsFigures, waveDirectionsQuestion } from "./waveDirectionsQuestion118";
+import { wavePositionQuestionFigures, waveTimeQuestionFigures } from "./waveAxisQuestionFigures";
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
 import { waterPassageFigures, waterPassageSnapshot } from "./waterPassageEvidence";
 import { waterReflectionQuestion, waterReflectionQuestionFigures } from "./waterReflectionQuestion136";
@@ -484,6 +485,22 @@ const rightTriangleRevisions = [
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
 const bindings = new Map<string, FigureBinding>([
+  ["dalgalara-giris-q3", {
+    stemRevision: "155fe0d18f0fcc",
+    helpRevision: "0e425408162ead",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 149. sayfa, basılı 147",
+    itemLabel: "Komşu tepelerin yatay aralığı, özgün veriler",
+    figures: wavePositionQuestionFigures,
+  }],
+  ["dalgalara-giris-q10", {
+    stemRevision: "13ed798ad90b85",
+    helpRevision: "0500c5b207e18c",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 150. sayfa, basılı 148",
+    itemLabel: "Uzanım–zaman grafiğinde periyot ve frekans, özgün veriler",
+    figures: waveTimeQuestionFigures,
+  }],
   ...starlingQuestionBindings.map(({ id, stemRevision, helpRevision, figures }): [string, FigureBinding] => [
     id,
     {

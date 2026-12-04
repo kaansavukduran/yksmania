@@ -4,6 +4,15 @@ import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
 import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
 import { ovarianFeedbackTitle } from "../ovarianFeedback";
 import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
+import { collectingAdhTitle, dailyRenalBalanceTitle, glomerularBarrierTitle, glomerulusPathsTitle, nephronOutlineTitle, nephronProcessTitle, nephronThresholdTitle, nephronTubuleTitle, renalBufferTitle, renalWaterFeedbackTitle, tubularConcentrationTitle } from "../urinaryEvidence";
+import { glomerulusPathsFigure, nephronOutlineFigure, nephronTubuleFigure } from "./nephronAnatomyFigures";
+import { glomerularBarrierFigure } from "./glomerularBarrierFigure";
+import { collectingAdhFigure } from "./collectingAdhFigure";
+import { nephronProcessFigure } from "./nephronProcessFigure";
+import { tubularConcentrationFigure } from "./tubularConcentrationFigure";
+import { nephronThresholdFigure } from "./nephronThresholdFigure";
+import { dailyRenalBalanceFigure } from "./dailyRenalBalanceFigure";
+import { renalBufferFigure, renalWaterFeedbackFigure } from "./renalHomeostasisFigure";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -174,6 +183,19 @@ export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
     "Okuma çerçevesi üçlüleri belirler": frame,
     [codonDirectionsTitle]: codonDirectionsFigure,
   },
-  "nefron-isleyisi": { "Atılan miktar için üç işlem bilançosu": nephronBalance },
+  "nefron-isleyisi": {
+    [nephronOutlineTitle]: nephronOutlineFigure,
+    [nephronTubuleTitle]: nephronTubuleFigure,
+    [glomerulusPathsTitle]: glomerulusPathsFigure,
+    [glomerularBarrierTitle]: glomerularBarrierFigure,
+    [nephronProcessTitle]: nephronProcessFigure,
+    [collectingAdhTitle]: collectingAdhFigure,
+    [tubularConcentrationTitle]: tubularConcentrationFigure,
+    [nephronThresholdTitle]: nephronThresholdFigure,
+    [dailyRenalBalanceTitle]: dailyRenalBalanceFigure,
+    [renalWaterFeedbackTitle]: renalWaterFeedbackFigure,
+    [renalBufferTitle]: renalBufferFigure,
+    "Atılan miktar için üç işlem bilançosu": nephronBalance,
+  },
   "sinir-sistemi-aksiyon-potansiyeli": { "Depolarizasyon, repolarizasyon ve hiperpolarizasyon": actionPotential },
 };

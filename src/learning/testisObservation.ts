@@ -1,7 +1,9 @@
 import type { GuideSection } from "./guides/types";
+import { fertilizationStepsTitle } from "./fertilizationSteps";
 
 export const testisTissueTitle = "Mikroskopta tüpçüğün içi ve arası";
 export const reproductiveGlandTableTitle = "Üç yardımcı bezin salgı yolu";
+export const reproductiveOverviewTitle = "Üreme, gamet ve zigot";
 
 const ducts: GuideSection["table"] = {
   layout: "table",
@@ -15,6 +17,16 @@ const ducts: GuideSection["table"] = {
 };
 
 export const testisObservationSupplements = [
+  {
+    title: reproductiveOverviewTitle,
+    figureTitle: fertilizationStepsTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Eşeysiz üremede gametler birleşmez. İnsanda eşeyli üreme vardır. Gamet denilen üreme hücreleri yetişkinin vücut hücrelerindeki iki kromozom takımından yalnız birini taşır.",
+      "Testis ve yumurtalık, gamet üreten organlardır. Döllenmede iki gametin birer kromozom takımı aynı hücreye gelir. İki takımlı ilk hücre zigot adını alır. Şekilde spermin oosite yaklaşmasını ve bu iki katkıyı sırayla aç.",
+    ],
+    summary: "Eşeysiz üremede gametler birleşmez. İnsanda gametler birer kromozom takımı taşır. Döllenmede iki haploit katkı birleşir ve iki takımlı zigot oluşur.",
+  },
   {
     title: "Seminifer tüpçükte hücrelerin düzeni",
     figureTitle: "Seminifer tüpçükte hücrelerin düzeni",

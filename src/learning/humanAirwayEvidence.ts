@@ -16,8 +16,10 @@ export const alveolarCellsTitle = "Alveolde en az üç farklı hücresel rol";
 export const breathingChestTitle = "Kaburgaların hareketi ve inspirasyon";
 export const respirationControlTitle = "CO₂ ve pH için kan ile BOS ayrımı";
 export const airwayDiseaseTitle = "Astım, amfizem ve enfeksiyonun farkı";
+export const nebulizerContextTitle = "Solunum maskesi ve cihaz";
 export const emphysemaMicroscopyTitle = "Amfizemde alveol duvarları";
 export const pneumoniaAlveolusTitle = "Alveolde sıvı birikince";
+export const pediatricCareContextTitle = "Çocukta solunum yakınmalarının değerlendirilmesi";
 export const pneumoniaRadiographTitle = "Zatürrede akciğer görüntüsü";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
@@ -128,6 +130,13 @@ export const humanAirwaySupplements = [
     summary: "Astımda daralma bronşiyolün iç açıklığını küçültebilir. Amfizemde bazı alveol bölmeleri yıkılır, boşluklar birleşir ve gaz değişim yüzeyi azalabilir.",
   },
   {
+    title: nebulizerContextTitle,
+    figureTitle: nebulizerContextTitle,
+    appendSection: true as const,
+    paragraphs: ["Çizimdeki yüz maskesi burun ve ağzı kaplar. Bazı cihazlar uygun ilacı çok küçük damlacıklar halinde solunum yoluna ulaştırabilir. Solunum yolunun bronşiyol düzeyinde nerede daraldığını önceki kesitte bul."],
+    summary: "Yüz maskesi, ağız ve burun üzerinden solunum yoluna açılır. Önceki kesitte bronşiyolün iç açıklığını karşılaştır.",
+  },
+  {
     title: emphysemaMicroscopyTitle,
     figureTitle: emphysemaMicroscopyTitle,
     appendSection: true as const,
@@ -145,6 +154,13 @@ export const humanAirwaySupplements = [
       "Zatürrede bazı alveollerde sıvı ve hücreler birikebilir. Havayla dolabilen alan küçüldüğünde oksijenin kılcal kana geçişi zorlaşabilir. Aynı çizimde açık alveol ile sıvı birikmiş alveolü karşılaştır.",
     ],
     summary: "Zatürrede iltihaplanma alveollerde sıvı ve hücre birikimine yol açabilir. Havalanma azalınca oksijen alışverişi güçleşebilir.",
+  },
+  {
+    title: pediatricCareContextTitle,
+    figureTitle: pediatricCareContextTitle,
+    appendSection: true as const,
+    paragraphs: ["Çocuk nefes almakta zorlandığında sağlık ekibi belirtileri öykü ve muayeneyle birlikte değerlendirir. Bakım sahnesi aile desteğini gösterir. Akciğerin içinde nelerin değişebildiğini alveol kesitinde ve ayrı radyografi örneğinde incele."],
+    summary: "Bakım ortamında çocuk ve ebeveyni gösteriliyor. Alveol düzeyindeki değişimi önceki kesitte, klinik örneği ayrı radyografide gör.",
   },
   {
     title: pneumoniaRadiographTitle,

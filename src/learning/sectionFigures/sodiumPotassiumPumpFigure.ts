@@ -26,7 +26,7 @@ export const sodiumPotassiumPumpFigure = mk({
         ? [[202, 132], [236, 111], [295, 111], [332, 130], [328, 195], [296, 201], [286, 166], [244, 166], [232, 201], [204, 195]]
         : [[202, 110], [232, 99], [246, 143], [284, 143], [298, 99], [332, 110], [329, 173], [302, 196], [233, 196], [204, 173]], { tone: "b", fill: "b", bold: true }),
     ];
-    const xs = current.sodium ? [220, 266, 312] : [242, 288];
+    const xs = current.sodium ? [202, 266, 330] : [234, 298];
     const symbol = current.potassium ? "K⁺" : "Na⁺";
     const tone = current.potassium ? "a" : "c";
     for (const x of xs) {

@@ -137,3 +137,11 @@ MEBİ Tarama Testi 7, 26. soru aynı fiziksel 58. sayfada, anahtar C fiziksel 87
 2026 TYT Fen Bilimleri 6’nın fiziksel 39. ve basılı 37. sayfasındaki çizim, derinleşen suda aynı kaynağın iki gözlem noktasını gösterir. Anahtar fiziksel 45’te D. 2026 TTKB fiziksel 165’te 10.3.3.3 derinliğin yayılma süratine etkisini ve dalga boyundaki değişimi nitel olarak inceler. Uygulamanın mevcut özgün sayısal ek pratiğinde verilenler ve cevap aynı kaldı. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=39)
 
 0.621.0’da kök çiziminde iki sürat ve bilinen 8 cm görünür. İpucu yalnız ortak frekansı gösterir. İlk çözüm adımı 5 Hz’i bulur. İkinci adım 8 ve 4 cm tepe aralıklarını tek ölçekte çizer. 320 pikselde klavyeyle her adım açıldı, çevrimdışı yeniden açılışta yardım kaydı korundu ve cevap yardımlı kaydedildi. Mevcut leğen anlatımı, Kopya Kağıdı ve yansıma sorusunun yanlış inceleme ve yazdırma akışı yeniden geçti. İçerik kontrolü, sekiz birim kontrolü ve dört tarayıcı akışı geçti.
+
+## Cetvel, tel ve sarkaç
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 149, basılı 147. sayfanın ilk bölümünde cetvelin ucu, gitar teli ve sarkacın denge çevresinde hareketi gösterilir. Üç model kendi periyodunun aynı payında karşılaştırılır. Denge çizgisi ve yön oku konum ile hareketin yönünü ayırır. Gitar telinin dengeye ilk dönüşü 0,08 s verilince örnek bir tam periyodu 0,16 s bulur. [MEBİ kaynağı, fiziksel s. 149](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=149) · [Ders, Kopya Kağıdı ve örnek denetimi](../tests/e2e/vibration-sources-roles.spec.ts)
+
+## Soru grafiğinde konum ve zaman
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 149–150, basılı 147–148. İlki komşu tepelerin konum farkını, ikincisi bir noktada tepe geçişlerinin zaman farkını gösterir. Mevcut iki öğretim sorusuna aynı eksen işlevinde özgün grafik bağlandı. Verilenler, yanıt sırası ve eski soru kimliği korunur. İpucu işlem yönünü, ayrı çözüm adımları sonucu ve birimi açar. [Soru ve yardım denetimi](../tests/e2e/wave-axis-question-roles.spec.ts)

@@ -957,3 +957,67 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 108–109, basılı 106–1
 ## Alveolde sıvı ve solunum sağlığı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 110, basılı 108. Öğretim kesiti havalanan alveol ile birikim olan alveolde oksijen yolunu karşılaştırır. Solunum sağlığı tablosu önlemleri hedefledikleri etkenle eşleştirir. Derse ek bir klinik örnek olarak James Heilman’ın anonim çocuk göğüs görüntüsü gösterilir. Hastane ortamı fotoğrafı için uygun bir kaynak aranıyor. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/pneumonia-alveolus-roles.spec.ts) · [CC BY-SA 4.0 radyografi](https://commons.wikimedia.org/wiki/File:RtPneuKidMark.png) · [NHLBI, zatürre](https://www.nhlbi.nih.gov/health/pneumonia)
+
+## Üriner yol ve azotlu atıklar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 111, basılı 109. İki böbreğin önden görünümünde idrar ve kan yolları ayrı açılır. Tablo amonyak, üre ve ürik asidin su ilişkisini tür örnekleriyle karşılaştırır. Ürik asidin insan vücudunda pürin yıkımından oluştuğu belirtilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/urinary-tract-roles.spec.ts) · [NIDDK, böbreğin işleyişi](https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work) · [OpenStax, azotlu atıklar](https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes)
+
+## Böbrek kesitinde damarlar ve toplama yolu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 112, basılı 110. Kesitteki korteks, medulla, kaliks, pelvis ve üreterin yanında giriş ve çıkış damarları ve toplama kanalları seçilebilir. Piramit uçlarındaki papilla, idrarın kalikslere geçişini gösterir. Böbreküstü bezinin ayrı konumu endokrin dersindeki aynı çizimden açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/kidney-section-roles.spec.ts)
+
+## Nefron ve böbrek cisimciği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 113, basılı 111. İlk çizimde nefronun korteks ve medulladaki bölümleri izlenir. İkinci çizimde getirici ve götürücü arteriyoller ile Bowman aralığından proksimal tüpe geçen süzüntü ayrı açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-anatomy-roles.spec.ts)
+
+## Nefronun beş tüp bölümü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114, basılı 112. Proksimal tüp, Henle kulpunun iki kolu ve distal tüpün iki bölümü aynı çizimde seçilir. Her seçimin açıklaması bölgedeki su ve tuz taşınmasını veya hormon etkisini ayırır. Ders metni çıkan kolun ince ve kalın kısımlarındaki tuz taşınmasını ayrı açıklar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-tubule-roles.spec.ts)
+
+## Glomerulusta üç süzme katmanı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114–115, basılı 112–113. Glomerulus endotelinin pencereleri, ortak bazal membran ve podosit ayakları aynı kesitte gösterilir. Su ve küçük maddelerin geçişi, kan hücreleri ve büyük proteinlerin tutulmasıyla karşılaştırılır. Süzülmeye kan basıncı katkı verir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/glomerular-barrier-roles.spec.ts)
+
+## Nefronda dört yön ve toplama kanalı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 115, basılı 113. Kan ve tüp bölmelerinde süzülme, geri emilim, salgılama ve atım okları ayrı açılır. Atılan miktar, dersteki 100 + 20 − 90 = 30 mg/dakika öğretim örneğiyle gösterilir. Toplama kanalında ADH etkisi seçildiğinde su okları değişir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-process-roles.spec.ts)
+
+## Hacim azalınca derişim ne olur?
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 116, basılı 114. Proksimal tüp ve Henle’nin iki kolunda su ve çözünen miktarının değişimi aynı örnek üzerinden izlenir. Başlangıç değeri değiştiğinde kolonlar ve derişim işlemi aynı veriden hesaplanır. Modelin ölçüleri öğretim örneğidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-concentration-roles.spec.ts)
+
+## Eşik ve taşıma kapasitesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 117, basılı 115. Öğrenci süzülen yükü değiştirir ve kalan atılma miktarını aynı eksende görür. Kaynaktaki eşik üstünde geri emilimin durduğu ifadesi düzeltilmiştir. Modelde taşıyıcılar 100 mg/dakika kapasitesinde çalışmaya devam eder. Distal ve toplama bölgelerinde ADH, aldosteron ve asit-baz düzeni ayrı satırlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-threshold-roles.spec.ts)
+
+## Günlük böbrek bilançosu ve NK teması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 118, basılı 116. Kaynağın yaklaşık günlük kan akışı, ilk süzüntü ve idrar hacimleri ayrı aşamalarda okunur. İdrar hacmi değiştiğinde geri alınan suyun model değeri aynı veriden hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/daily-renal-balance-roles.spec.ts)
+
+Fiziksel 96, basılı 94, doğal öldürücü hücre ile hedefin temasını gösteren görsel. Yeniden kullanım için Stinchcombe ve arkadaşlarının yayımladığı özgün mikrograf kullanılır. Öğrenci alt sıradaki d panelinde iki hücrenin temas sınırını bulur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nk-contact-photo-roles.spec.ts) · [Stinchcombe ve ark., Şekil 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3149597/figure/F1/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+
+## ADH geri bildirimi ve bikarbonat tamponu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 119, basılı 117. Su kaybı başladığında iki durumlu model plazma derişimini, arka hipofizden ADH salınımını ve toplama kanalının su yanıtını birbirine bağlar. Tersinir denklemde kaynakta yer değiştiren etiketler düzeltilmiştir. H₂CO₃ karbonik asit, HCO₃⁻ bikarbonattır. İkinci adım akciğer ve böbrek katkılarını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-homeostasis-roles.spec.ts)
+
+## Böbrek taşı ve idrar akışı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 120, basılı 118. Üriner organların önceki önden çizimiyle birlikte böbrek havuzcuğundan üretere açık ve daralmış akış karşılaştırılır. Tablo sistit ve üretritin yerini, akut hasar ve kronik hastalık tanımlarındaki süreyi açıklar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-disorder-roles.spec.ts) · [NIDDK, böbrek taşları](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones) · [KDIGO, kronik böbrek hastalığı](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
+
+## Diyaliz zarında iki taraf
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 121, basılı 119. Metindeki seçici geçiş, iki eşit hacimle kapalı öğretim modeline dönüştürüldü. Üre sayısı 8 ve 2 iken 5 ve 5 olur. Büyük proteinler kan tarafında kalır. Sağlık tablosu diyaliz ve naklin farklı görevlerini anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/dialysis-membrane-roles.spec.ts) · [NIDDK, hemodiyaliz](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis)
+
+## Üreme girişi, gametten zigota
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 122, basılı 120. Üreme girişinde döllenmeyi gösteren çizim, embriyo dersindeki dört adımlı modelle aynı veriden açılır. Testis kesiti, tüpçük ve sperm taşıma yolu Bölüm 2 fiziksel 1–2 ile kaynak kanıtını paylaşır. Tüpçük dokusu ve gerçek sperm mikrografı ayrı gözlem öğeleridir. [Üreme girişinin iki okuyucusu](../tests/e2e/reproductive-overview-roles.spec.ts) · [Tüpçük ve taşıma denetimi](../tests/e2e/testis-observation702.spec.ts) · [Embriyo dersindeki döllenme adımları](../tests/e2e/fertilization-steps708.spec.ts)
+
+## Solunum maskesi ve çocuk bakımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 109–110, basılı 107–108. Kaynak fotoğraflarındaki maske konumu ve çocuk bakım ortamı iki özgün öğretim çiziminde ele alınır. Bronşiyol daralması ve alveol sıvısı ilgili kesitlerinde incelenir. Çocuk göğüs radyografisi klinik bir örnek olarak kendi kaynak ve lisans bilgisiyle açılır. [İki okuyucuda çizim ve radyografi denetimi](../tests/e2e/respiratory-care-context-roles.spec.ts)
+
+## Dört biyoloji çiziminde mobil etiketler
+
+320 ve 375 pikselde geniş tarayıcı denetimi, glia şemasında miyelin etiketlerini, DNA paketlenmesinde Histon ve çekirdeği satırlarını, zar pompasında aynı sıradaki iyonları ve protein sentezinde büyük alt birimin dış çizgisini işaretledi. İlgili çizimlerde satır araları, iyon merkezleri ve alt birimin başlık boşluğu yeniden yerleştirildi. [Uzak geniş denetimin bulguları](https://github.com/kaansavukduran/yksmania/actions/runs/47335559843/job/145053790441) · [Genel SVG denetimi](../tests/e2e/figure-overlap-052.spec.ts)
+
+Aynı dört dersin tüm şekil durumları 320, 375 ve 1280 pikselde tekrar tarandı. İlk adayın iki dar ekran bulgusu yeniden üretildi. Düzeltmeden sonra üç genişlikte de bu dört derste etiket çakışması kalmadı. Tam tarayıcı denetimi ve iki canlı yayın ayrı izlenir.

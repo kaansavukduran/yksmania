@@ -2,6 +2,7 @@ import type { GuideSection } from "./guides/types";
 
 export const phagocytosisTitle = "Bir parçacığın fagosit içindeki yolunu izle";
 export const nkCellImageTitle = "Doğal öldürücü hücrenin yüzeyi";
+export const nkContactPhotoTitle = "Doğal öldürücü hücrenin hedefle teması";
 export const inflammationTitle = "Yangı sırasında damardan dokuya geçiş";
 export const interferonSignalTitle = "İnterferon sinyalini komşu hücreye izle";
 export const adaptiveTCellTitle = "T hücresi için sunum ve hücresel hedef";
@@ -53,6 +54,15 @@ export const innateDefenseSupplements = [
     ],
     summary:
       "Fotoğrafta bir insan NK hücresinin yüzeyi görünür. NK hücresi bazı hedef hücrelerle temas ederek apoptozu başlatabilir.",
+  },
+  {
+    title: nkContactPhotoTitle,
+    figureTitle: nkContactPhotoTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Alt sıradaki d panelinde NK etiketi doğal öldürücü hücreyi, target etiketi hedef hücreyi gösterir. İki hücrenin temas ettiği sınırı bul. Mikrograf temas anından bir kesit gösterir.",
+    ],
+    summary: "Gerçek mikrografta doğal öldürücü hücreyi ve temas ettiği hedefi kendi etiketlerinden bulabilirsin.",
   },
   {
     title: inflammationTitle,

@@ -1,8 +1,8 @@
 {
-  "version": "0.874.1",
+  "version": "0.891.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Havalanan alveolü ve sıvı biriken alveolü aynı modelde karşılaştır. Solunum, dolaşım ve bağışıklık çizimlerini ders ve Kopya Kağıdında incele.",
-    "en": "Compare air-filled and fluid-filled alveoli in the same model. Explore updated breathing, circulation, and immunity diagrams in lessons and cheat sheets."
+    "tr": "Telefon ekranında glia, DNA paketlenmesi, zar pompası ve protein sentezi çizimlerinin etiketleri birbirinden ayrıldı.",
+    "en": "Labels in the glial cell, DNA packaging, membrane pump, and protein synthesis diagrams have more room on phones."
   }
 }

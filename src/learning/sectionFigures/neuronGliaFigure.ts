@@ -19,8 +19,8 @@ const diagrams: readonly (() => El[])[] = [
     C(172, 158, 25, { tone: "a", fill: "a" }),
     S([[193, 150], [250, 144], [320, 124]], { tone: "a", open: true, bold: true }),
     S([[192, 166], [249, 169], [337, 192]], { tone: "a", open: true, bold: true }),
-    T(172, 254, "Bir hücre", "c", { tone: "a", bold: true }),
-    T(333, 254, "İki örnek miyelin bölgesi", "c", { tone: "c", bold: true }),
+    T(124, 254, "Bir hücre", "c", { tone: "a", bold: true }),
+    T(341, 254, "İki örnek miyelin bölgesi", "c", { tone: "c", bold: true }),
   ],
   () => [
     ...axon(163, 190, 330), C(263, 137, 14, { tone: "a", fill: "a" }),
