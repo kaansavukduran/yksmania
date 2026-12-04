@@ -1,6 +1,7 @@
 import { poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { cortexLobesTitle, meningealLayersTitle, nervousSystemMapTitle } from "../nervousSystemMapEvidence";
 import { nervousSystemMapFigure } from "./nervousSystemMapFigure";
+import { meningealCrossSection } from "./meningealCrossSection";
 
 /*
  * AYT Biyoloji · Ön beyin. Şemalar özgün ve ölçekli değildir. Lob eşleşmeleri
@@ -82,42 +83,6 @@ const lobes: FigureDef = {
   },
 };
 
-// 3 · Zarlar ve BOS (dıştan içe şerit).
-const LAYERS: { label: string; h: number; tone: Tone; title: string; detail: string[] }[] = [
-  { label: "Kafatası", h: 0.55, tone: "muted", title: "Kafatası kemiği", detail: ["Zarların dışındaki kemik koruma."] },
-  { label: "Sert zar", h: 0.45, tone: "c", title: "Sert zar", detail: ["En dıştaki, kalın ve dayanıklı zar."] },
-  { label: "Örümceksi zar", h: 0.45, tone: "b", title: "Örümceksi zar", detail: ["Ortadaki zar.", "Altındaki boşlukta BOS bulunur."] },
-  { label: "BOS", h: 0.5, tone: "a", title: "Beyin-omurilik sıvısı (BOS)", detail: ["Örümceksi zar ile ince zar arasındaki boşlukta.", "Ayrıca beyin karıncıklarında ve omurilik merkez kanalında bulunur.", "Mekanik koruma ve kimyasal ortama katkı; bir hücre türü değildir."] },
-  { label: "İnce zar", h: 0.4, tone: "c", title: "İnce zar", detail: ["Sinir dokusunun yüzeyini yakından izler."] },
-  { label: "Korteks (gri)", h: 0.6, tone: "warn", title: "Korteks", detail: ["Uç beyinde dış korteks gri maddedir.", "Altındaki yollar ağırlıkla ak madde; derinde gri çekirdekler de vardır.", "Omurilikte düzen terstir: gri içte, ak dışta."] },
-];
-
-const meninges: FigureDef = {
-  caption:
-    "Dıştan içe koruyucu katmanlar (kalınlıklar ölçekli değil). Bir katmana tıkla. Sıra: sert zar, örümceksi zar, ince zar; BOS örümceksi zar ile ince zar arasındadır.",
-  alt: "Yukarıdan aşağı yatay şeritler: kafatası, sert zar, örümceksi zar, BOS boşluğu, ince zar ve korteks.",
-  picks: LAYERS.map((l) => ({ label: l.label, title: l.title, detail: l.detail })),
-  draw: (_v, _s, pick = -1) => {
-    const els: El[] = [];
-    let y = 0;
-    LAYERS.forEach((l, i) => {
-      const yc = y - l.h / 2;
-      els.push(rect(0, 4.4, yc, l.h / 2, { fill: pick === i ? "a" : l.tone, tone: pick === i ? "a" : l.tone, thin: true }));
-      els.push(txt(v(4.7, yc), l.label, "e", { small: true, bold: pick === i, tone: pick === i ? "a" : "ink", pick: i }));
-      y -= l.h + 0.12;
-    });
-    els.push(vec(v(-0.4, 0), v(-0.4, y + 0.1), { thin: true, tone: "muted" }), txt(v(-0.6, -0.2), "dış", "w", { small: true, tone: "muted" }), txt(v(-0.6, y + 0.3), "iç", "w", { small: true, tone: "muted" }));
-    els.push(txt(v(-1.6, 0.4), " ", "c"), txt(v(8.4, y - 0.2), " ", "c"));
-    return {
-      els,
-      readout: [
-        pick >= 0 ? LAYERS[pick].detail[0] : "Bir katmana tıkla ya da aşağıdan seç.",
-        "BOS’u bir nöron ya da glia türü sayma; zar sırasını dıştan içe koru.",
-      ],
-    };
-  },
-};
-
 // 4 · Vaka: giriş → aktarım → yorum.
 const STAGES = [
   { name: "Dokunma", boxes: ["Deri reseptörü", "Talamus", "Parietal korteks"], skip: false, note: "Giriş, aktarım ve yorum üç basamak. Aktarma yapısı soruluyorsa talamus, yorum alanı soruluyorsa parietal." },
@@ -154,7 +119,7 @@ export const biologyFiguresForebrain: Record<string, Record<string, FigureDef>> 
   "sinir-sistemi-on-beyin": {
     [nervousSystemMapTitle]: nervousSystemMapFigure,
     "Ön beyin bir tek kutu değildir": tree,
-    [meningealLayersTitle]: meninges,
+    [meningealLayersTitle]: meningealCrossSection,
     [cortexLobesTitle]: lobes,
     "Bir vaka çözümünü giriş, işlem ve çıkışa ayır": caseFlow,
   },

@@ -28,9 +28,15 @@ test("distinguishes central and peripheral nerves and their visual anatomy offli
     await expect(map.getByRole("button", { name: "Geri", exact: true })).toBeFocused();
     if (surface === ".guide-section") await captureStudyDiagram(page, map.getByRole("img"), info.outputPath("motor-dallar-320.png"));
 
-    const layers = page.locator(`${surface} figure[data-section-figure="${meningealLayersTitle}"]`);
+    const layerScope = `${surface} figure[data-section-figure="${meningealLayersTitle}"]`;
+    const layers = page.locator(layerScope);
     await layers.getByRole("button", { name: "BOS", exact: true }).press("Enter");
     await expect(layers).toContainText("Örümceksi zar ile ince zar arasındaki boşlukta");
+    await expect(layers).toContainText("Damarın içi ile sıvının bulunduğu boşluk ayrıdır");
+    expect(await page.evaluate(svgLayoutAudit, { scope: layerScope, figuresOnly: true })).toMatchObject({ issues: [] });
+    if (surface === ".guide-section") await captureStudyDiagram(page, layers.getByRole("img"), info.outputPath("bos-damar-320.png"));
+    await layers.getByRole("button", { name: "İnce zar", exact: true }).press("Enter");
+    await expect(layers).toContainText("Şekilde oluğun içine kadar kıvrılır");
 
     const lobes = page.locator(`${surface} figure[data-section-figure="${cortexLobesTitle}"]`);
     await lobes.getByRole("button", { name: "Merkezî oluk", exact: true }).press("Enter");
