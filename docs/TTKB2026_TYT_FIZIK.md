@@ -515,3 +515,7 @@ MEBİ fiziksel 116, basılı 114’teki çinko-karbon kuru pil kesiti ve şarj e
 ## Pil kapasitesi ve sabit akımda süre
 
 MEBİ fiziksel 117, basılı 115. sayfadaki üç kapasite–akım–süre satırı semantik tabloya aktarıldı. 4.000/20 = 200, 6.000/100 = 60, 8.000/4.000 = 2 saat. Sayfa başındaki 8.000 mAh ve 800 mA örneğinde 10 saat bulunur. Kalan mAh ve geçen saat çizimde aynı hesaba bağlıdır. mAh yük kapasitesidir. Yaklaşık enerji için gerilim bilgisi gerekir. Süreler sabit akım ve tam kullanılabilir kapasite modeline aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)
+
+## Üretecin iç direnci ve uç gerilimi
+
+MEBİ fiziksel 117, basılı 115. sayfanın açık devre voltmetre ve iç direnç metni devrede karşılaştırıldı. Mevcut 9 V, 1 Ω iç direnç ve 8 Ω yük örneğine uç gerilimi adımında aynı çizim bağlandı. Açıkken 9 V, kapalıyken 1 A akım ve 8 V uç gerilimi. Öğrenci iç direnci 0 Ω seçerse kapalı devrede uç geriliminin yine 9 V olduğunu görür. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)

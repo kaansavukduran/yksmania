@@ -1,8 +1,8 @@
 {
-  "version": "0.991.0",
+  "version": "0.992.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pil kapasitesi tablosundaki üç cihazı karşılaştır. Sabit akımı, çalışma süresini ve pili kullanırken kalan yükü aynı modelle izle. Dördüncü örnekte 8.000 mAh ve 800 mA için süreyi hesapla.",
-    "en": "Compare three rows in the battery capacity table and track charge remaining at fixed current. Work through an 8,000 mAh, 800 mA example."
+    "tr": "Üreteç uçlarındaki voltmetreyi açık ve kapalı devrede karşılaştır. İç direnci değiştir, sabit örnekte neden 9 V yerine 8 V ölçüldüğünü devreyi izleyerek çöz.",
+    "en": "Compare open-circuit and loaded terminal voltage. Vary the internal resistance and follow the circuit in the existing 9 V worked example."
   }
 }
