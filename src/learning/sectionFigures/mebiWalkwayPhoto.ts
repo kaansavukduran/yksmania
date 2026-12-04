@@ -7,7 +7,7 @@ export { walkwayPhotoTitle };
 export const walkwayPhoto = {
   figure: {
     kind: "image", title: walkwayPhotoTitle, src: airportWalkway, width: 960, height: 635,
-    assetSHA256: "2f6b65046b27e4ef686cdd3b56b089d251f4b4959ffe3501ce1b7ff1a81fc338c",
+    assetSHA256: "2b6ab0c7b3d732f4139fc9944409a28d6441db0578d5bbc435211fcb7257d20c",
     alt: "Brüksel Havalimanı koridorunda iki paralel hareketli bant, cam korkuluklar ve yanlarındaki sabit yürüyüş yolu.",
   } satisfies Extract<SourceQuestionFigureSpec, { kind: "image" }>,
   url: "https://commons.wikimedia.org/wiki/File:Moving_walkway_through_the_A-gates_of_Brussels_Airport_(DSCF7310).jpg",

@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Aynı hareketin hız ve ivme grafikleri"],
+    [data-section-figure="Negatif yönde yavaşlama"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}
