@@ -1,8 +1,8 @@
 {
-  "version": "0.957.0",
+  "version": "0.958.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki parçalı rotanın süresini değiştir. Aynı şekil, ortalama süratin toplam yoldan ve ortalama hızın yer değiştirmeden geldiğini çözümde gösteriyor.",
-    "en": "Change the travel time on a two-leg route and compare average speed with the magnitude and direction of average velocity."
+    "tr": "Sabit hızın yönünü değiştirip eşit zamanlı konumları, konum-zaman eğimini ve hızın işaretli alanını aynı değerlerle karşılaştır. Kopya Kağıdı tabloyu da gösteriyor.",
+    "en": "Compare equally spaced time samples, position slope, and signed velocity area while changing a constant velocity."
   }
 }

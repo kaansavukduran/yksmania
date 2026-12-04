@@ -395,3 +395,7 @@ MEBİ fiziksel 30, basılı 28. sayfadaki A–B kirişi değişen bir konum eğr
 ## İki kollu rota ve iki ortalama
 
 MEBİ fiziksel 31, basılı 29. sayfadaki iki dik koşu parçası ile A–C yer değiştirme oku yeniden çizildi. Birinci ayağın süresi değişince ortalama hız ve sürat değişir. Mesafeler 4, 3 ve 5 m, ikinci ayak 3 s. İlk ayak 2 s iken 1,4 m/s sürat ve 1 m/s ortalama hız büyüklüğü elde edilir. Anlık sürat ve anlık hız büyüklüğü aynı anda eşittir. Düzgün hareketin eşit zamanlı araç pozları ayrı kaynak maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
+
+## Eşit zaman aralıkları ve işaretli hız
+
+MEBİ fiziksel 31–33, basılı 29–31. sayfalardaki eş aralıklı konumlar, konum ve hız tabloları, artı/eksi konum eğimleri ve işaretli hız alanı aynı sabit hızdan üretilir. Hız −2 ile +2 m/s arasında değişebilir. Dört saniyede −2 m/s için yer değiştirme −8 m ve yol 8 m. Yeşil dalga levhası ve uygulaması ayrı kaynak maddesidir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
