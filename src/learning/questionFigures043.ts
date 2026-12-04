@@ -1,3 +1,4 @@
+import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
 import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
 import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, ogmCellTransportQuestionPage } from "./plantPlasmolysisQuestionFigures";
 import { balancedGraphsFigures, balancedGraphsQuestion, balancedGraphsSource } from "./balancedGraphsQuestion";
@@ -892,6 +893,24 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Test 4, soru 2’deki kese ve yük yönü. Çizimler mevcut özgün alıştırmaya uyarlandı.",
     publicUrl: vesicleTransportSource,
     figures: vesicleTransportQuestionFigures,
+  }],
+  ["metin-tablo-gorsel-yorumlama-024-2", {
+    stemRevision: "0a92b4c9e95b3d",
+    helpRevision: "0582d50268eb39",
+    title: "OGM 10. Sınıf Türk Dili ve Edebiyatı Beceri Temelli Etkinlikler",
+    pageLabel: "Çevrimiçi 636, basılı 634",
+    itemLabel: "Etkinlik 310, yönerge 2. Görselden dönem ve ölçü okuma, özgün su verilerine uyarlandı.",
+    publicUrl: turkishInfographicSource,
+    figures: readingLineQuestionFigures,
+  }],
+  ["metin-tablo-gorsel-yorumlama-024-3", {
+    stemRevision: "01216995c8ba26",
+    helpRevision: "0cba9f96bb2d22",
+    title: "OGM 10. Sınıf Türk Dili ve Edebiyatı Beceri Temelli Etkinlikler",
+    pageLabel: "Çevrimiçi 635–636, basılı 633–634",
+    itemLabel: "Etkinlik 310. Ayrı nicelikleri doğru başlık altında okuma, özgün atölye verilerine uyarlandı.",
+    publicUrl: turkishReadingDataSource,
+    figures: readingCapacityQuestionFigures,
   }],
   [plantPlasmolysisQuestionId, {
     stemRevision: "0b2361c3d4287e",

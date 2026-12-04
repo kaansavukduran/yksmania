@@ -1,8 +1,8 @@
 {
-  "version": "0.982.0",
+  "version": "0.983.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Biyoloji’de mevcut veziküler taşıma sorusu artık iki hücrenin başlangıç şeklini, yükün yeri için ipucu tablosunu ve iki mekanizmanın açılan çözüm çizimlerini gösteriyor. Soru ve cevap sırası korundu.",
-    "en": "The existing vesicle transport question now pairs a starting diagram and cargo hint with separate uptake and secretion illustrations."
+    "tr": "TYT Türkçe’de iki mevcut görsel okuma sorusu, kökteki aylık su grafiği ve atölye tablosuyla tamamlandı. İpucu birimi ve paydayı, çözüm ise ara düşüşü ve doluluk oranını ayrı görsellerle açıklıyor.",
+    "en": "Two existing Turkish reading questions now show their data tables and charts in the stem, with separate visual clues and worked steps."
   }
 }
