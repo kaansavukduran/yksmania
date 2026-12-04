@@ -391,3 +391,7 @@ MEBİ fiziksel 29, basılı 27. sayfadaki kapalı pistte A başlangıcına dön�
 ## Konum-zaman kirişinde ortalama hız
 
 MEBİ fiziksel 30, basılı 28. sayfadaki A–B kirişi değişen bir konum eğrisi üzerinde yeniden kuruldu. A iki ve B dört farklı zamana yerleşebilir. İşaretli konum farkı geçen zamana bölündüğünde ortalama hız bulunur. 3 s’de 6 m ve 5 s’de 4 m ölçümlerinden −1 m/s çıkar. Eğri, eksenler, kiriş ve çözüm aynı modelden çizilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=30)
+
+## İki kollu rota ve iki ortalama
+
+MEBİ fiziksel 31, basılı 29. sayfadaki iki dik koşu parçası ile A–C yer değiştirme oku yeniden çizildi. Birinci ayağın süresi değişince ortalama hız ve sürat değişir. Mesafeler 4, 3 ve 5 m, ikinci ayak 3 s. İlk ayak 2 s iken 1,4 m/s sürat ve 1 m/s ortalama hız büyüklüğü elde edilir. Anlık sürat ve anlık hız büyüklüğü aynı anda eşittir. Düzgün hareketin eşit zamanlı araç pozları ayrı kaynak maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
