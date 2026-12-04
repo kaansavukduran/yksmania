@@ -2,6 +2,7 @@ import type { WorkedExample } from "./guides/types";
 
 export const respirationInputsTitle = "Başka besinler farklı noktalardan katılır";
 export const respirationPeasTitle = "Çimlenen tohum bir gaz ölçeri hareket ettirir";
+export const glycolysisCarbonTraceTitle = "Glikozun altı karbonunu iki kolda izle";
 
 const fuelExample: WorkedExample = {
   title: "Bir trigliserit, iki ayrı giriş yolu",
@@ -30,6 +31,13 @@ const peaExample: WorkedExample = {
 };
 
 export const respirationPathSupplements = [
+  {
+    title: "Glikoliz: yatırım ile başlar",
+    figureTitle: glycolysisCarbonTraceTitle,
+    paragraphs: [],
+    summary: "Bir glikoz iki adet üç karbonlu kola ayrılır. İki kolun toplamında 2 piruvat, 2 NADH ve 4 ATP oluşur. Başta harcanan 2 ATP çıkarıldığında net kazanç 2 ATP olur.",
+    workedStep: { title: "Üç glikozun glikoliz defteri", index: 0 },
+  },
   {
     title: respirationInputsTitle,
     figureTitle: respirationInputsTitle,

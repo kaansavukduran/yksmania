@@ -3,8 +3,11 @@ import { arrow, box, hi, pad, rect } from "./biologyFigures059Kit";
 import { A, B, T, mk } from "./biologyFigures060Kit";
 import { respirationTransferTitle } from "../respirationTransferEvidence";
 import { respirationTransferFigure } from "./respirationTransferEvidenceFigure";
-import { respirationInputsTitle, respirationPeasTitle } from "../respirationPathEvidence";
+import { mitochondrionStructureTitle } from "../mitochondrionStructureEvidence";
+import { mitochondrionStructureFigure } from "./mitochondrionStructureFigure";
+import { glycolysisCarbonTraceTitle, respirationInputsTitle, respirationPeasTitle } from "../respirationPathEvidence";
 import { respirationInputsFigure, respirationPeasFigure } from "./respirationPathEvidenceFigures";
+import { glycolysisCarbonTraceFigure } from "./glycolysisCarbonTraceFigure";
 import { translationInitiationTitle } from "../translationInitiationEvidence";
 import { translationInitiationFigure } from "./translationInitiationFigure";
 import { lightCalvinLinkTitle, waterOxidationTitle } from "../photosynthesisWaterEvidence";
@@ -446,6 +449,8 @@ export const biologyFigures059Molecular: Record<string, Record<string, FigureDef
     "Bir çıkış, beş yenileme": calvinRegen,
   },
   "solunum-oksijenli-bilanco": {
+    [mitochondrionStructureTitle]: mitochondrionStructureFigure,
+    [glycolysisCarbonTraceTitle]: glycolysisCarbonTraceFigure,
     [respirationTransferTitle]: respirationTransferFigure,
     [respirationInputsTitle]: respirationInputsFigure,
     [respirationPeasTitle]: respirationPeasFigure,
