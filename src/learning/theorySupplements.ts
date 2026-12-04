@@ -1,3 +1,4 @@
+import { physicsInstituteExample, physicsInstitutesSection } from "./mebiPhysicsInstitutes";
 import { vectorRelationsSection, vectorResultantExample, vectorResultantSection } from "./mebiVectorRelations";
 import { siDerivedSection, siForceExample, siReadingSection } from "./mebiSiMeasurement";
 import { physicsBranchesExample, physicsBranchesSection } from "./mebiPhysicsBranches";
@@ -2588,6 +2589,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Sağ pozitif seçilirse 3 birim sağ ve 5 birim sağ birlikte 8 birim sağa, 3 birim sağ ve 5 birim sol birlikte 2 birim sola bileşke verir. Sonucun işareti yönü gösterir.",
     appendSection: true,
     examples: [vectorResultantExample],
+  }, {
+    ...physicsInstitutesSection,
+    summary: "Bir araştırmayı kuruma bağlamak için ölçülen olayı ve kullanılan aracı birlikte oku. CERN parçacık deneylerine, NASA ile ESA uzay ve Dünya gözlemlerine örnektir. Altı kurumun örnek faaliyetleri tabloda yer alır.",
+    appendSection: true,
+    examples: [physicsInstituteExample],
   }, {
     title: "Geri dönüşte yolu ve yer değiştirmeyi ayır",
     figureTitle: "Geri dönüşte yolu ve yer değiştirmeyi ayır",

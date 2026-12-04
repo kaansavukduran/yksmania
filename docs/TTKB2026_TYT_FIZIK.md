@@ -327,3 +327,7 @@ MEBİ fiziksel 14–15, basılı 12–13. sayfalardaki yedi temel ve beş türet
 ## Vektör karşılaştırması ve tek eksende bileşke
 
 MEBİ fiziksel 15, basılı 13. sayfadaki beş okun doğrultusu, yönü, boyu ve kareli zemindeki göreli yerleri yeniden çizildi. Eşit büyüklük farklı yönle birlikte gösterilir. Aynı doğrultuda 3 ve 5 birimlik oklar aynı ve zıt yönlerde karşılaştırılır. Sıfır bileşke durumu ayrı bir özgün örnektir. Kuvvetin uygulama noktası, döndürme etkisi incelenirken ayrıca önem taşır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=15)
+
+## Bilim kurumları ve araştırma soruları
+
+MEBİ fiziksel 16, basılı 14. sayfanın altı kurum adı erişilebilir tablo ve seçilebilir faaliyet şemasında yer alır. Kurumun çalışma alanı ile tek bir fizik dalı eş anlamlı kabul edilmez. Uzay araştırması NASA ve ESA ile, parçacık etkileşiminin algılanması CERN ile örneklenir. Örnek araştırma soruları özgündür, kurumların logo dosyaları uygulamaya alınmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=16) · [TÜBİTAK](https://tubitak.gov.tr/tr/kurumsal/hakkimizda) · [TENMAK](https://www.tenmak.gov.tr/hakkimizda) · [CERN](https://home.cern/about) · [NASA](https://www.nasa.gov/about/) · [ESA](https://www.esa.int/About_Us/Corporate_news/What_is_ESA)

@@ -1,8 +1,8 @@
 {
-  "version": "0.940.0",
+  "version": "0.941.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kareli düzlemde beş oku karşılaştır. Aynı büyüklükteki iki okun neden eşit olmayabileceğini ve bir eksende kuvvetlerin hangi yönde bileşke verdiğini incele.",
-    "en": "Read five vectors on a grid and compare same-direction, opposite, and zero resultants."
+    "tr": "Altı bilim kurumunun neyi araştırdığını ve hangi araçları kullandığını karşılaştır. Seçilebilir şema, kısa bir tablo ve parçacık fiziğiyle ilgili çözümlü örnek eklendi.",
+    "en": "Compare six science institutions and their fields of work using an accessible table and a worked particle-research example."
   }
 }

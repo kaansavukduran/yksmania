@@ -1,3 +1,4 @@
+import { physicsInstituteFigures } from "./physicsFiguresInstitutes";
 import { vectorRelationFigures } from "./physicsFiguresVectorRelations";
 import { siMeasurementFigures } from "./physicsFiguresSi";
 import { physicsBranchesFigures } from "./physicsFiguresBranches";
@@ -262,6 +263,7 @@ export const physicsFiguresIntro: Record<string, Record<string, FigureDef>> = {
     ...physicsBranchesFigures,
     ...siMeasurementFigures,
     ...vectorRelationFigures,
+    ...physicsInstituteFigures,
     "Alanları sorudaki mekanizmaya göre ayır": device,
     "İki sınıflamayı çapraz kontrol et": grid,
     "SI ön eklerini kuvvetiyle dönüştür": powers,
