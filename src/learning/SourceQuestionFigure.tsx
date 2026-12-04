@@ -151,7 +151,6 @@ function ImageFigure({
   const [retry, setRetry] = useState(0);
   const [zoom, setZoom] = useState(1);
   const dialog = useRef<HTMLDialogElement>(null);
-  const opener = useRef<HTMLButtonElement>(null);
   const closer = useRef<HTMLButtonElement>(null);
   if (!validImageFigure(figure))
     return <p className="source-figure-fallback">{figure.alt}</p>;
@@ -174,13 +173,15 @@ function ImageFigure({
       ) : (
         <button
           type="button"
-          ref={opener}
           className="source-figure-open"
           aria-label={`${figure.title}: görseli büyüt`}
           aria-describedby={descriptionId}
-          onClick={() => {
+          onClick={(event) => {
+            // Native dialog restores the focus it captures on showModal.
+            event.currentTarget.focus({ preventScroll: true });
+            setZoom(1);
             dialog.current?.showModal();
-            closer.current?.focus();
+            closer.current?.focus({ preventScroll: true });
           }}
         >
           <img
@@ -201,10 +202,6 @@ function ImageFigure({
         ref={dialog}
         className="source-figure-dialog"
         aria-label={figure.title}
-        onClose={() => {
-          setZoom(1);
-          opener.current?.focus();
-        }}
         onClick={(event) => {
           const element = dialog.current;
           if (element && event.target === element) element.close();

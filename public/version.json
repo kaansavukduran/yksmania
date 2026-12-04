@@ -1,8 +1,8 @@
 {
-  "version": "0.909.0",
+  "version": "0.909.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Böbrek çizimindeki ölçüm sürgüsü büyük yazıda ekrana sığar. Dalga sorularında soru şekli ve çözümün sürümleri kayıtta doğrulanır. TYT Fizik’te ses, deprem ve ışık örnekleri eklendi.",
-    "en": "The kidney figure slider fits at large text sizes. Wave question and solution figure revisions are checked in saved work. Added illustrated TYT physics lessons on sound, earthquakes, and light."
+    "tr": "Fotoğrafı kapatınca klavye odağı doğru düğmeye döner ve bir sonraki fotoğraf açılabilir. Böbrek çizimindeki dar ekran düzeltmesi, dalga sorularındaki şekil denetimi ve yeni TYT Fizik örnekleri bu sürümde.",
+    "en": "Closing a photograph restores keyboard focus without interrupting the next photograph. This update includes the kidney layout fix, wave figure checks, and new illustrated TYT Physics examples."
   }
 }

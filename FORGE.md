@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.909.0 adayı. Tam tarayıcı denetimindeki nefron yerleşimi ve dalga kayıt beklentileri düzeltildi. Yelken, ses, deprem ve optik öğretim paketleri birleştirildi. [Kaynak ve denetim](LORE/HISTORY.md#forge-0909)
+0.909.1 adayı. c [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#d)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
