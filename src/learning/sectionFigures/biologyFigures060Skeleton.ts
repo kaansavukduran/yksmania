@@ -3,6 +3,8 @@ import { tasteEpitheliumTitle } from "../epithelialTissueEvidence";
 import { olfactoryPlateTitle } from "../sensePathEvidence";
 import { tasteEpitheliumFigure } from "./epithelialTissueFigures";
 import { olfactoryPlateFigure } from "./olfactoryPlateFigure";
+import { trabecularSpaceTitle } from "../boneObservationEvidence";
+import { trabecularSpaceFigure } from "./trabecularSpaceFigure";
 import { A, B, C, L, PL, R, S, T, bw, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
 /*
@@ -101,9 +103,11 @@ const osteon = mk({
 const longBone = mk({
   caption:
     "Uzun kemiği baştan gövdeye izle (tipik yetişkin şeması, ölçekli değil): uçlar epifiz, gövde diafizdir. Gövdede sık kemik belirgindir, ilik boşluğunda sarı ilik gösterilebilir; uçların içinde süngerimsi ağ ve kırmızı ilik alanları vardır. Periost yüzeyi sarar, eklem kıkırdağıyla kaplı yüzleri aynı biçimde örtmez. Epifiz plağı büyüme dönemine aittir.",
-  alt: "Yatay uzanan uzun kemik: iki ucu şişkin epifiz, ortası silindir biçimli diafiz. Diafizin içinde ilik boşluğu, uçlarda süngerimsi ağ çizgileri. Uçlardaki kıkırdak başlıkları, gövdeyi saran kesik periost çizgileri ve uçlara yakın kesik epifiz plağı çizgileri işaretli.",
+  alt: "Yatay uzanan uzun kemiğin uçları epifiz, orta bölümü diafizdir. Gövdede ilik boşluğu, uçlarda süngerimsi kemik ve eklem kıkırdağı gösterilir. İkinci adımda büyüme plağı uçlara yakın kesik çizgilerle belirtilir.",
   h: 330,
-  draw: () => {
+  steps: ["Yetişkin kesiti", "Büyüme dönemindeki epifiz plağı"],
+  draw: (_value, step) => {
+    const growing = step === 1;
     const out: [number, number][] = [[140, 150], [265, 152], [392, 150], [420, 128], [455, 118], [490, 135], [505, 180], [490, 225], [455, 242], [420, 232], [392, 210], [265, 208], [140, 210], [112, 232], [77, 242], [42, 225], [27, 180], [42, 135], [77, 118], [112, 128]];
     const els: El[] = [S(out, { bold: true })];
     els.push(R(150, 163, 382, 197, { tone: "warn", fill: "warn" }));
@@ -113,16 +117,21 @@ const longBone = mk({
     }
     els.push(S([[46, 126], [30, 150], [24, 180], [30, 210], [46, 234]], { open: true, bold: true, tone: "b" }));
     els.push(S([[486, 126], [502, 150], [508, 180], [502, 210], [486, 234]], { open: true, bold: true, tone: "b" }));
-    els.push(L(128, 134, 128, 226, { dash: true, tone: "a" }), L(404, 134, 404, 226, { dash: true, tone: "a" }));
+    if (growing) {
+      els.push(L(128, 134, 128, 226, { dash: true, tone: "a" }), L(404, 134, 404, 226, { dash: true, tone: "a" }));
+      els.push(...lead(404, 134, 380, 40, "epifiz plağı", "a"));
+    }
     els.push(L(112, 140, 420, 140, { dash: true, tone: "muted" }), L(112, 220, 420, 220, { dash: true, tone: "muted" }));
     els.push(T(82, 92, "Epifiz", "c", { bold: true }), T(450, 92, "Epifiz", "c", { bold: true }), T(266, 118, "Diafiz", "c", { bold: true }));
     els.push(...lead(26, 162, 26, 40, "eklem kıkırdağı", "b"));
-    els.push(...lead(404, 134, 380, 40, "epifiz plağı", "a"));
     els.push(...lead(330, 140, 300, 70, "periost", "muted"));
     els.push(...lead(70, 196, 70, 290, "süngerimsi kemik, kırmızı ilik", "c"));
-    els.push(...lead(266, 180, 266, 260, "ilik boşluğu: sarı ilik", "warn"));
+    els.push(...lead(266, 180, 266, 260, growing ? "ilik boşluğu" : "ilik boşluğu: sarı ilik", "warn"));
     els.push(...lead(360, 203, 380, 300, "sık kemik", "ink"));
-    return { els, readout: ["Kırmızı ilik kan hücresi yapımıyla, sarı ilik yağ depolamayla ilişkilidir.", "Bu dağılım bütün yaşlara ve bütün kemiklere aynen genellenmez."] };
+    const stage = growing
+      ? "Uçlara yakın kıkırdak plağı, büyüme döneminde kemiğin boyuna uzamasına katkı verir."
+      : "Yetişkin kesitinde büyüme plağı kapanmıştır. İlik dağılımı yaşa ve kemiğe göre değişebilir.";
+    return { els, readout: [stage, "Kırmızı ilik kan hücresi yapımıyla, sarı ilik yağ depolamayla ilişkilidir."] };
   },
 });
 
@@ -383,6 +392,7 @@ export const biologyFigures060Skeleton: Record<string, Record<string, FigureDef>
     "Yapan, yıkan ve sürdüren hücreler": cells,
     "Sık kemik: osteonun içindeki yollar": osteon,
     "Uzun kemiği baştan gövdeye izle": longBone,
+    [trabecularSpaceTitle]: trabecularSpaceFigure,
     "Tipik yetişkin sayımında eksen ve üyeler": boneCount,
   },
   "destek-hareket-kikirdak-eklem": {

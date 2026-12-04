@@ -753,3 +753,9 @@ Retina kesitinde çubuk ve koniler, bipolar ve gangliyon hücreleriyle birlikte 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 44–45, basılı 42–43. İki görme alanından gelen ışığın hangi yarı retinaya düştüğü ve burun tarafı liflerinin optik kiyazmada çaprazlanması ayrı seçilir. Kesik hat çaprazlanan lifi gösterir. Renk görmede koni duyarlılıkları ve farklılık türleri açıklanır. [Klinik sınıflama, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency)
 
 Yatay ve dik doğrultudaki odaklar astigmatizm çiziminde ayrı izlenir. İkinci adımda örnek yönsel düzeltme iki odağı retina düzlemine taşır. Miyopi ve hipermetropi için mevcut ışın karşılaştırması da Kopya Kağıdı’nda açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/visual-field-roles.spec.ts)
+
+## Görme işlevleri ve kemik kesiti
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 46–48, basılı 44–46. Önceki sayfadaki odak çizimlerinin verileri karşılaştırma tablosunda okunur. Mercek saydamlığı, yakın uyum, optik sinir ve göz hizası ayrı işlevler olarak açıklanır. [Glokom, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma)
+
+Uzun kemiğin yetişkin ve büyüme kesitleri ayrı adımlarda açılır. Sık kemiğin osteon şeması, özgün enine kesit mikrografı ve süngerimsi dokunun ilik aralıklarını gösteren çizim aynı bölümde incelenir. Fotoğraf çevrimdışı pakette özgün JPEG olarak yer alır. [Echinaceapallida, Compact bone, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Compact_bone.jpg) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/bone-observation-roles.spec.ts)

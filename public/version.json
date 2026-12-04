@@ -1,8 +1,8 @@
 {
-  "version": "0.805.0",
+  "version": "0.808.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki gözden gelen görme alanı bilgisini optik kiyazmadan kortekse izle. Astigmatizmde iki doğrultunun odaklarını karşılaştır.",
-    "en": "Trace both visual fields through the optic chiasm. Compare the two focal directions in astigmatism."
+    "tr": "Gözde odak ve görme işlevlerini karşılaştır. Uzun kemiğin iki kesitini, osteon mikrografını ve süngerimsi kemikte ilik aralıklarını incele.",
+    "en": "Compare focus and visual functions. Explore two long-bone views, an osteon micrograph, and marrow spaces in trabecular bone."
   }
 }
