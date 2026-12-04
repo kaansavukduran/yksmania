@@ -43,6 +43,19 @@ test("reads photosynthesis material paths, isotope evidence and photon numbers o
     await expect(photons.getByText(/788,9 THz.*3,26 eV/)).toBeVisible();
     await wavelength.press("End");
     await expect(photons.getByText(/399,7 THz.*1,65 eV/)).toBeVisible();
+
+    const example = page.locator(".worked-example").filter({ hasText: "İşaretli su" });
+    await example.locator(":scope > summary").press("Enter");
+    const exampleTrace = example.locator(`figure[data-section-figure="${photoOxygenEvidenceTitle}"]`);
+    await expect(exampleTrace).toBeHidden();
+    if (surface === ".guide-section") {
+      await example.getByRole("button", { name: "İlk adımı göster" }).press("Enter");
+      await expect(exampleTrace).toHaveCount(0);
+      await example.getByRole("button", { name: "Sonraki adım" }).press("Enter");
+    } else {
+      await example.getByText("Çözümü adım adım gör", { exact: true }).press("Enter");
+    }
+    await expect(exampleTrace.getByText(/oksijen gazında ¹⁸O saptanır/)).toBeVisible();
   }
   expect(learning(await storage(page))).toEqual(before);
 });
