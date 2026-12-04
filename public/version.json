@@ -1,8 +1,8 @@
 {
-  "version": "0.795.0",
+  "version": "0.797.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gerçek mikrograflarda salgı ve örtü epitelini incele. Tat tomurcuğu ve bağ dokusu çizimlerinde katmanları, lifleri ve hücreleri seç.",
-    "en": "Inspect secretory and lining epithelium in original micrographs. Explore taste bud structure, cells and fibres in connective tissue."
+    "tr": "Deri katmanlarında duyu uçlarını bul. Koku sinyalini mukustan koku soğancığına izle ve tat tomurcuğunun bağlantısını incele.",
+    "en": "Locate receptors in skin layers, follow smell signals from mucus to the olfactory bulb, and inspect a taste bud."
   }
 }

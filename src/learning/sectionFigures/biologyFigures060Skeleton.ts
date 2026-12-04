@@ -1,4 +1,8 @@
 import { type El, type FigureDef, type Tone } from "./figureKit";
+import { tasteEpitheliumTitle } from "../epithelialTissueEvidence";
+import { olfactoryPlateTitle } from "../sensePathEvidence";
+import { tasteEpitheliumFigure } from "./epithelialTissueFigures";
+import { olfactoryPlateFigure } from "./olfactoryPlateFigure";
 import { A, B, C, L, PL, R, S, T, bw, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
 /*
@@ -389,6 +393,8 @@ export const biologyFigures060Skeleton: Record<string, Record<string, FigureDef>
     "Karşılaştırmayı doku ve bölgeyle bitir": cartTable,
   },
   "duyu-organlari-dil-burun": {
+    [olfactoryPlateTitle]: olfactoryPlateFigure,
+    [tasteEpitheliumTitle]: tasteEpitheliumFigure,
     "Koku epiteli nerede, mukus ne işe yarar?": olfEpi,
     "Koku soğancığı ve ilk kortikal yol": twoPaths,
     "Papilla, tomurcuk ve hücre: üç ölçek": tasteScale,
