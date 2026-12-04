@@ -8,6 +8,7 @@ export const nasalConditioningTitle = "Burun havayı hazırlar";
 export const vocalFoldTitle = "Ses kıvrımları ve hava geçişi";
 export const trachealWallTitle = "Trakenin C biçimi ve mukosiliyer taşıma";
 export const tracheaMicroscopyTitle = "Soluk borusunun silli iç yüzeyi";
+export const thoraxPleuraTitle = "Plevra: iki yaprak, ince sıvı ve mekanik bağ";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -85,5 +86,11 @@ export const humanAirwaySupplements = [
       "Mikrograf hücrelerin konumunu gösterir. Mukusun hangi yöne taşındığını duvar modelindeki hareket okundan takip et.",
     ],
     summary: "C silli hücre, G goblet hücresi, B bazal hücre ve BM bazal zardır.",
+  },
+  {
+    title: thoraxPleuraTitle,
+    figureTitle: thoraxPleuraTitle,
+    paragraphs: [],
+    summary: "İç yaprak akciğeri, dış yaprak göğüs duvarını örter. İnce sıvı filmi sürtünmeyi azaltır ve yüzeylerin birlikte hareketine katkı verir.",
   },
 ];

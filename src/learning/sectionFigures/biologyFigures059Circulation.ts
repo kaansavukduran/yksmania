@@ -6,12 +6,13 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
 import { laryngealRoleFigure } from "./laryngealRoleFigure";
 import { swallowingPassageFigure } from "./swallowingPassageFigures";
 import { trachealWallFigure } from "./trachealWallFigure";
+import { thoraxPleuraFigure } from "./thoraxPleuraFigure";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -576,6 +577,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     [swallowingPassageTitle]: swallowingPassageFigure,
     [vocalFoldTitle]: laryngealRoleFigure,
     [trachealWallTitle]: trachealWallFigure,
+    [thoraxPleuraTitle]: thoraxPleuraFigure,
     "Bronş ve bronşiyolü duvarıyla ayır": bronchi,
     "Akciğer lobu ile alveol aynı ölçek değildir": lobes,
     "Alveolde en az üç farklı hücresel rol": alveolus,

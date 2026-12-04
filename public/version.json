@@ -1,8 +1,8 @@
 {
-  "version": "0.865.0",
+  "version": "0.866.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Soluk borusunun C biçimli kıkırdağını ve mukusun yutağa taşınmasını incele. Gerçek mikrografta silleri ve mukus salgılayan hücreleri bul.",
-    "en": "Inspect the C-shaped tracheal cartilage and the movement of mucus toward the pharynx. Locate cilia and mucus-producing cells in a genuine micrograph."
+    "tr": "Kalbin, akciğerlerin ve diyaframın yerini bul. Göğüs duvarı genişlerken plevra yapraklarının nasıl birlikte hareket ettiğini incele.",
+    "en": "Locate the heart, lungs, and diaphragm and see how the pleural layers move as the chest expands."
   }
 }
