@@ -783,3 +783,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 54–56, basılı 52–54. 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 57–58, basılı 55–56. İki motor nöronun bağlı olduğu lifler çizimde ayrı izlenir. Birim katılımı değişince etkin liflerin sayısı değişir. Motor uç plaktaki asetilkolin ile hücre içi depodan salınan kalsiyum ayrı bölmelerde ve adımlarda gösterilir. Son adımda kalsiyumun depoya yönü tersine döner.
 
 Sarkomerin Z, A, I ve H işaretleri ve ATP’ye bağlı çapraz köprü adımları mevcut modellerle iki okuyucuda açılır. A bandı kalın filamentin tüm boyunu kapsar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/neuromuscular-roles.spec.ts) · [Sarkomer soru çözümü denetimi](../tests/e2e/sarcomere-figures622.spec.ts)
+
+## Kasın enerji yolları ve kasılma grafiği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 59–60, basılı 57–58. Kreatin fosfat ile ATP arasındaki fosfat aktarımı efor ve toparlanmada iki yönüyle gösterilir. Üç efor örneğinde kaynak grafiğinden yaklaşık okunan çubuklar ortak yüzde ekseninde açılır. 10 saniye için yaklaşık 15 ve 85, 10 dakika için 80 ve 22, 60 dakika için 94 ve 6 okunur. Yaklaşık okuma, iki yolu tüm enerji üretiminin kesin bilançosu yapmaz.
+
+Tek seğirmede uyarı zamanı, gizli evre, yükselen kuvvet ve gevşeme ayrılır. Toplanma ve fizyolojik tetanus seçildiğinde uyarı işaretleri ve örnek kuvvet eğrisi aynı veriden yeniden üretilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/muscle-energy-roles.spec.ts)

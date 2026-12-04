@@ -1,8 +1,8 @@
 {
-  "version": "0.818.0",
+  "version": "0.820.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Motor birimlerin liflerini karşılaştır. Asetilkolinden başlayarak kas zarındaki uyarıyı, kalsiyumun salınmasını ve gevşemede geri taşınmasını izle.",
-    "en": "Compare the fibers of two motor units. Follow the signal from acetylcholine to the muscle membrane, calcium release and its return during relaxation."
+    "tr": "Kreatin fosfatın iki yöndeki aktarımını izle. Üç efor örneğinde ATP yollarını ve üç uyarı düzeninde kasılma eğrisini karşılaştır.",
+    "en": "Follow phosphate transfer during effort and recovery. Compare ATP paths across three effort examples and observe the mechanical response to different stimulation patterns."
   }
 }

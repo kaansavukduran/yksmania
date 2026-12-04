@@ -3,8 +3,10 @@ import { muscleOrganizationTitle, muscleTissueTitle } from "../muscleStructureEv
 import { muscleOrganizationFigure, muscleTissueFigure } from "./muscleStructureFigures";
 import { motorUnitsTitle, neuromuscularTitle } from "../neuromuscularEvidence";
 import { motorUnitsFigure, neuromuscularFigure } from "./neuromuscularFigures";
+import { muscleEnergySharesTitle, phosphateTransferTitle, twitchTimingTitle } from "../muscleEnergyEvidence";
+import { muscleEnergySharesFigure, phosphateTransferFigure, twitchTimingFigure } from "./muscleEnergyFigures";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
-import { arrow, axes, box, curve, hi, pad } from "./biologyFigures059Kit";
+import { arrow, box, hi, pad } from "./biologyFigures059Kit";
 
 /*
  * AYT Biyoloji · Kas doku, üriner organlar, sindirim enzimleri ve hormonlar
@@ -115,33 +117,6 @@ const crossBridge: FigureDef = {
     if (step === 3) els.push(txt(v(-1.2, 0.7), "ATP", "w", { small: true, bold: true, tone: "a" }));
     els.push(...pad(v(-3.8, 3.2), v(5.8, -0.8)));
     return { els, readout: [`${step + 1}. ${b.text}`, "Bütün başların aynı anda aynı evrede olması gerekmez."] };
-  },
-};
-
-const twitch: FigureDef = {
-  caption:
-    "Mekanik kuvvet kaydı (nitel grafik, ölçekli değil). Tek uyarıda gizli evre, kasılma ve gevşeme ayrılır. Uyarılar lif tam gevşemeden yinelenirse yanıtlar toplanır; yüksek frekansta tetanik kuvvet görülebilir. Bu grafik aksiyon potansiyelinin elektrik kaydı değildir.",
-  alt: "Zaman ekseninde kuvvet eğrisi. Birinci adımda tek bir seğirme tepesi; uyarı anı, gizli evre, kasılma ve gevşeme işaretli. İkinci adımda sık uyarılarla tepeler üst üste binip daha yüksek bir düzlüğe ulaşıyor.",
-  steps: ["Tek seğirme", "Sık uyarı: toplanma"],
-  draw: (_v, step) => {
-    const tw = (t: number) => (t <= 0.9 ? 0 : 1.6 * ((t - 0.9) / 1.2) * Math.exp(1 - (t - 0.9) / 1.2));
-    const els: El[] = [...axes(8.4, 3.6, "zaman", "kuvvet")];
-    if (step === 0) {
-      els.push(curve(tw, 0, 8, 80, { tone: "b", bold: true }));
-      els.push(seg(v(0.5, -0.1), v(0.5, -0.45), { tone: "a", bold: true }), txt(v(0.5, -0.5), "uyarı", "s", { small: true, tone: "a" }));
-      els.push(txt(v(0.7, 0.3), "gizli", "n", { small: true, tone: "muted" }), txt(v(1.2, 2.2), "kasılma", "c", { small: true, tone: "b" }), txt(v(4.0, 1.5), "gevşeme", "e", { small: true, tone: "b" }));
-    } else {
-      const sum = (t: number) => {
-        let s = 0;
-        for (let k = 0; k < 8; k++) s += tw(t - k * 0.55) * 0.55;
-        return Math.min(3.0, s);
-      };
-      els.push(curve(tw, 0, 8, 80, { tone: "muted", dash: true }), curve(sum, 0, 8, 160, { tone: "a", bold: true }));
-      for (let k = 0; k < 8; k++) els.push(seg(v(0.5 + k * 0.55, -0.1), v(0.5 + k * 0.55, -0.35), { tone: "a" }));
-      els.push(txt(v(6.2, 3.2), "toplanmış kuvvet", "c", { small: true, bold: true, tone: "a" }), txt(v(4.6, 0.65), "tek seğirme", "e", { small: true, tone: "muted" }));
-    }
-    els.push(...pad(v(-0.6, 3.9), v(8.8, -0.9)));
-    return { els, readout: [step ? "Tam gevşeme olmadan gelen uyarılar mekanik yanıtları toplar." : "Gizli evre → kasılma → gevşeme: elektriksel ve mekanik kayıtlar aynı nicelik değildir.", "Bütün kasın kuvveti motor birim sayısı ve uyarı sıklığıyla derecelenir."] };
   },
 };
 
@@ -351,7 +326,9 @@ export const biologyFigures059Body: Record<string, Record<string, FigureDef>> = 
     "Sarkomer haritası: Z, A, I ve H": sarcMap,
     "Kayan filamentte ne değişir, ne sabit kalır?": sliding,
     "Kalsiyum kilidi ve çapraz köprü döngüsü": crossBridge,
-    "Tek seğirme, frekans ve motor birim katılımı": twitch,
+    [twitchTimingTitle]: twitchTimingFigure,
+    [phosphateTransferTitle]: phosphateTransferFigure,
+    [muscleEnergySharesTitle]: muscleEnergySharesFigure,
   },
   "uriner-organlar": {
     "Azotlu atığın kaynağını izle": wastes,
