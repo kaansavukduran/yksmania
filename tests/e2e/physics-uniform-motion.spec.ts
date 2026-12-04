@@ -51,3 +51,32 @@ test("links equal time marks to two graphs and the signed displacement solution"
   }
   expect(learning(await storage(page))).toEqual(before);
 });
+
+for (const width of [320, 375, 1280]) {
+  test(`position markers stay clear at ${width}px for each speed`, async ({ page, context }) => {
+    test.setTimeout(90_000);
+    await page.setViewportSize({ width, height: 900 });
+    await prepare(page, true);
+    const before = learning(await storage(page));
+    await context.setOffline(true);
+    await page.goto("./#/lesson?id=dogrusal-hareket");
+    expect((await page.reload())?.fromServiceWorker()).toBe(true);
+    const scope = `.guide-section figure[data-section-figure="${uniformMotionTitle}"]`;
+    const figure = page.locator(scope);
+    const graphic = figure.getByRole("img");
+    const slider = figure.getByRole("slider", { name: /Sabit hız/ });
+    await slider.press("Home");
+    for (const [index, speed] of [-2, -1, 0, 1, 2].entries()) {
+      if (index > 0) await slider.press("ArrowRight");
+      await expect(slider).toHaveValue(String(speed));
+      await expect(graphic.getByText("0 s", { exact: true })).toBeVisible();
+      if (speed !== 0) {
+        await expect(graphic.getByText("4 s", { exact: true })).toBeVisible();
+        const signedPosition = speed < 0 ? `−${-4 * speed}` : String(4 * speed);
+        await expect(graphic.getByText(`${signedPosition} m`, { exact: true })).toBeVisible();
+      }
+      expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true })).issues, `speed ${speed}`).toEqual([]);
+    }
+    expect(learning(await storage(page))).toEqual(before);
+  });
+}

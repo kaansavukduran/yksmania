@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.961.0 adayı. Sabit ivmede konum örnekleri ve işaretli hız/ivme grafikleri [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#isaretli-ivme)
+0.961.1 adayı. Sabit hız konum işaretlerinde erişilebilir etiket yerleşimi [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#sabit-hiz-konum-isaretleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

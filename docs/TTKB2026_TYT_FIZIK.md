@@ -407,3 +407,10 @@ MEBİ fiziksel 33, basılı 31. sayfadaki 70 levhası etiketleriyle yeniden çiz
 ## Yeşil dalga levhası ve kalan süre
 
 OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 47, basılı 45. sayfadaki 22. sorunun levhası ve sayfada verilen çözüm incelendi. Uygulamadaki özgün ek soruda 72 km/sa levhası, 800 m yol ve ilk yarı için 18 s kullanılır. Öğrenci kökte levhayı, ipucunda yol tablosunu, çözümün açılan adımlarında dönüşümü, toplam zamanı ve kalan 22 saniyeyi görür. [OGM sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/fizik/files/basic-html/page47.html)
+
+<a id="isaretli-ivme"></a>
+<a id="sabit-hiz-konum-isaretleri"></a>
+
+## Sabit hız konum işaretleri
+
+MEBİ fiziksel 31–33, basılı 29–31. sayfalardaki eşit zaman aralıklarını temsil eden işaretler ortak konum ekseninde gösterilir. İki ayrı etiket yüksekliği ve kısa bağlantı çizgileri sayesinde saniye ve metre değerleri dar ekranda da kendi noktalarıyla eşlenir. Hız −2, −1, 0, +1 ve +2 m/s için aynı konum hesabı kullanılır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
