@@ -471,3 +471,9 @@ MEBİ fiziksel 101–102, basılı 99–100. sayfalarda aynı ve zıt işaretli 
 ## Kesitten geçen iki yük taşıyıcısı
 
 MEBİ fiziksel 105–106, basılı 103–104. sayfalardaki tel kesiti ve iyon çözeltisi çizimleri ayrı taşıyıcı hareketleriyle karşılaştırılır. Sağa +4 μC ve sola −6 μC bu örnekte 2 saniyede 10 μC sağ yönlü net geçiş, 5 μA sağa akım verir. Süre değişince toplam yük artar, saniye başına geçiş sabit kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=105)
+
+<a id="vana-ve-potansiyel-farki"></a>
+
+## Vana ve potansiyel farkı
+
+MEBİ fiziksel 107 ve 110–111, basılı 105 ve 108–109. sayfalardaki su tankı, vana ve pompa benzetmesi yeniden kuruldu. Vana kapalıyken seviye farkı durur, su akmaz. Vana açılınca eşit tabanlı tankların toplam seviyesi 10 kalırken seviyeler 5’e yaklaşır. Dönüş pompası aynı debide suyu geri taşıyan kararlı bir durum gösterir. Akışın basit modelinde debi seviye farkıyla orantılıdır. Su seviyesi gerilim birimiyle ölçülmez. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=107)

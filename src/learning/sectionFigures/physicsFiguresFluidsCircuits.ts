@@ -1,3 +1,4 @@
+import { reservoirPotentialFigures } from "./reservoirPotentialFigures";
 import { chargeThroughSectionFigures } from "./chargeThroughSectionFigures";
 import { sourcePressureFlowFigures } from "../sourcePressureFlow";
 import { pressureRatioFigure, pressureRatioTitle } from "../sourcePressureMethods";
@@ -484,5 +485,5 @@ const elektrik: Record<string, FigureDef> = {
 export const physicsFiguresFluidsCircuits: Record<string, Record<string, FigureDef>> = {
   basinc,
   "sivilarin-kaldirma-kuvveti": kaldirma,
-  "elektrik-akimi": { ...elektrik, ...chargeThroughSectionFigures },
+  "elektrik-akimi": { ...elektrik, ...chargeThroughSectionFigures, ...reservoirPotentialFigures },
 };

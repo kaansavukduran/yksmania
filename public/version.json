@@ -1,8 +1,8 @@
 {
-  "version": "0.976.0",
+  "version": "0.977.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tel ve iyonlu çözelti arasındaki akım farkını kesit çiziminde gör. Ortamı ve süreyi seç, iki taşıyıcının yönünü ve toplam akımını karşılaştır.",
-    "en": "Compare current across a section of a metal wire and an ionic solution. Change the medium and elapsed time to see how charge and current change."
+    "tr": "Su tanklarıyla potansiyel farkını keşfet. Vanayı aç, iki seviyenin yaklaşmasını izle ve pompanın farkı nasıl koruduğunu ders ile Kopya Kağıdı’nda karşılaştır.",
+    "en": "Explore a water-tank analogy for potential difference. Open the valve, follow the water levels, and see how a pump maintains the difference."
   }
 }
