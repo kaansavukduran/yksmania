@@ -66,6 +66,10 @@ import { placentalCirculationSupplements } from "./placentalCirculation";
 import { fetalTimingSupplements } from "./fetalTiming";
 import { communityMutualismSupplements } from "./communityMutualismEvidence";
 import { plantParasitismSupplements } from "./plantParasitismEvidence";
+import { chromatinPackagingSupplement } from "./chromatinPackagingEvidence";
+import { replicationForkSupplements } from "./dnaForkEvidence";
+import { inheritanceBandsSupplement } from "./dnaInheritanceBands";
+import { rnaStructureSupplements } from "./rnaStructureEvidence";
 import { nucleobaseStructureSupplement } from "./nucleobaseStructureTeaching";
 import { nucleotideStructureSupplements } from "./nucleotideEvidence";
 import { geneticEvidenceSupplement } from "./geneticEvidenceTimeline";
@@ -427,7 +431,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "ureme-kadin-organlar": [...oviductAnatomySupplements, assistedReproductionSupplement, hivCareSupplement],
   "ureme-gametogenez": oogenesisTimelineSupplements,
   "kalitim-molekulu-kesfi": [geneticEvidenceSupplement],
-  "nukleik-asitler-yapi": [nucleobaseStructureSupplement, ...nucleotideStructureSupplements],
+  "nukleik-asitler-yapi": [
+    nucleobaseStructureSupplement,
+    ...nucleotideStructureSupplements,
+    ...rnaStructureSupplements,
+    chromatinPackagingSupplement,
+  ],
+  "dna-eslenmesi": [inheritanceBandsSupplement, ...replicationForkSupplements],
   "ekoloji-komunite": [...aquaticLightSupplements, communityRolesSupplement, ...communityInteractionsSupplements, ...gauseCompetitionSupplements, ...hareLynxSupplements, ...communityMutualismSupplements, ...communitySymbiosisSupplements, ...communityHostSupplements, ...plantParasitismSupplements],
   "ureme-embriyonik-gelisim": [...fertilizationStepsSupplements, embryonicAssistedReproductionSupplement, ...earlyDevelopmentSupplements, ...gastrulationMembraneSupplements, ...placentalCirculationSupplements, ...fetalTimingSupplements, ...prenatalEvidenceSupplements],
   "ureme-menstrual-dongu": [menstrualCycleReadingSupplement, ...ovarianFeedbackSupplements],

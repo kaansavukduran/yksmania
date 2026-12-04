@@ -1,3 +1,11 @@
+import { circularOriginTitle, linearOriginsTitle, replicationForkTitle } from "../dnaForkEvidence";
+import { circularDnaOriginFigure } from "./circularDnaOriginFigure";
+import { chromatinPackagingTitle } from "../chromatinPackagingEvidence";
+import { inheritanceBandsTitle } from "../dnaInheritanceBands";
+import { trnaStructureTitle } from "../rnaStructureEvidence";
+import { chromatinPackagingFigure } from "./chromatinPackagingFigure";
+import { dnaInheritanceBandsFigure } from "./dnaInheritanceBandsFigure";
+import { trnaStructureFigure } from "./trnaStructureFigure";
 import { nucleobaseStructureTitle } from "../nucleobaseStructureTeaching";
 import { antiparallelTitle, doubleHelixTitle, nucleotideBuildTitle } from "../nucleotideEvidence";
 import { nucleobaseStructureFigure } from "./nucleobaseStructureFigure";
@@ -240,12 +248,12 @@ const fork: FigureDef = {
 
 /* --------------- Orijin, kabarcık, çatal --------------- */
 const origins: FigureDef = {
-  caption: "Oynat ile üç orijinden açılan kabarcıkları büyüt: her kabarcığın iki ucunda bir çatal ilerler; kabarcıklar birleşince tek uzun DNA'nın kopyalanması tamamlanır.",
-  alt: "Doğrusal DNA üzerinde üç orijin; zaman ilerledikçe her orijinden iki yöne genişleyen kabarcıklar ve uçlarında çatal işaretleri; sonunda kabarcıklar birleşir.",
+  caption: "Üç orijinle başlayan doğrusal model. Kabarcıklar birleşebilir ve DNA’nın uçlarında iki çatal kalabilir. Uçlar da tamamlandığında iki DNA molekülü görünür.",
+  alt: "Doğrusal DNA üzerinde üç orijin. İki yöne genişleyen kabarcıklar birleşir. Uçlardaki çatallar da sona ulaşınca iki ayrı çift çizgi iki DNA molekülünü gösterir.",
   param: { label: "Zaman", min: 0, max: 1, step: 0.01, init: 0.35, once: true, playMs: 6000 },
   draw: (t) => {
     const ori = [3, 8, 13];
-    const half = 2.5 * t;
+    const half = 3 * t;
     const els: El[] = [];
     const inBubble = (x: number) => ori.some((o) => Math.abs(x - o) < half);
     // Duplex outside bubbles; separated strands inside.
@@ -280,23 +288,35 @@ const origins: FigureDef = {
         dn.push(v(x, 1 - h));
       }
       els.push(poly(up, { open: true, tone: "b", bold: true }), poly(dn, { open: true, tone: "b", bold: true }));
-      if (a > 0.05) {
+      if (a > 0) {
         els.push(pt(v(a, 1), undefined, "n", "warn"));
         forks++;
       }
-      if (b < 15.95) {
+      if (b < 16) {
         els.push(pt(v(b, 1), undefined, "n", "warn"));
         forks++;
       }
     }
     ori.forEach((o, i) => els.push(seg(v(o, 0.2), v(o, 0.5), { tone: "a", bold: true }), txt(v(o, 0.15), i === 0 ? "orijin" : "orijin", "s", { tone: "a", small: true })));
     els.push(txt(v(0, 2), "tek uzun DNA molekülü", "e", { tone: "muted", small: true }));
-    const done = merged.length === 1 && merged[0][0] <= 0.05 && merged[0][1] >= 15.95;
+    const done = merged.length === 1 && merged[0][0] === 0 && merged[0][1] === 16;
+    if (done) {
+      return {
+        els: [
+          backbone(0, 16, 1.55, "b"),
+          backbone(0, 16, 1.3, "a"),
+          backbone(0, 16, 0.55, "a"),
+          backbone(0, 16, 0.3, "b"),
+          txt(v(8, 2.2), "İki tamamlanmış DNA molekülü", "n", { bold: true, small: true }),
+        ],
+        readout: ["Orijin: 3 · ilerleyen çatal: 0 · kabarcık: 0", "Uçlar da kopyalandı. Başlangıçtaki DNA’nın iki tamamlanmış kopyası var."],
+      };
+    }
     return {
       els,
       readout: [
         `Orijin: 3 · ilerleyen çatal: ${forks} · kabarcık: ${merged.filter(([a, b]) => b - a > 0.05).length}`,
-        done ? "Kabarcıklar birleşti: aynı DNA'nın bölgeleri iş bölümüyle kopyalandı, sonuçta 2 DNA molekülü var (3 değil, 6 değil)." : "Orijin sayısı molekül sayısını katlamaz; aynı DNA'nın farklı bölgeleri aynı anda kopyalanır.",
+        merged.length === 1 ? "Kabarcıklar birleşti. Uçlardaki iki çatal kopyalamayı sürdürüyor." : "Üç orijin, tek DNA’nın farklı bölgelerinde kopyalamayı başlatır.",
       ],
     };
   },
@@ -343,14 +363,18 @@ const membranes: FigureDef = {
 export const biologyFiguresNucleic: Record<string, Record<string, FigureDef>> = {
   "nukleik-asitler-yapi": {
     [nucleobaseStructureTitle]: nucleobaseStructureFigure,
+    [trnaStructureTitle]: trnaStructureFigure,
+    [chromatinPackagingTitle]: chromatinPackagingFigure,
     [nucleotideBuildTitle]: nucleotide,
     [antiparallelTitle]: direction,
     [doubleHelixTitle]: helix,
     "Hidrojen bağlarını baz çifti sayısıyla hesapla": hbond,
   },
   "dna-eslenmesi": {
-    "Neden biri kesintisiz, öteki parçalı?": fork,
-    "Orijin, kabarcık ve çatal: başlangıçla ilerleyen sınırı ayır": origins,
+    [inheritanceBandsTitle]: dnaInheritanceBandsFigure,
+    [replicationForkTitle]: fork,
+    [linearOriginsTitle]: origins,
+    [circularOriginTitle]: circularDnaOriginFigure,
   },
   "hucre-organelleri": {
     "Zar sayısı ile lipit katmanı sayısını karıştırma": membranes,
