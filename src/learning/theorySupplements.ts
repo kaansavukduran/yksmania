@@ -53,6 +53,7 @@ import { germinationConditionsSupplements } from "./germinationConditions";
 import { variationObservationSupplements } from "./variationObservations";
 import { adaptationObservationSupplements } from "./adaptationObservations";
 import { selectionObservationSupplements } from "./selectionObservations";
+import { testisObservationSupplements } from "./testisObservation";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
@@ -393,6 +394,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-tozlasma": [pollinationToSeedSupplement],
   "bitkilerde-dollenme-cimlenme": [pollinationToSeedSupplement, ...seedAndFruitSupplements, ...germinationObservationSupplements, ...germinationConditionsSupplements],
   "canlilar-ve-cevre": [...variationObservationSupplements, ...adaptationObservationSupplements, ...selectionObservationSupplements],
+  "erkek-ureme-organlari": testisObservationSupplements,
   "cicek-yapisi-ureme": [...flowerOrganSupplement, ...flowerDistributionSupplements, ...gametophyteDevelopmentSupplements],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [
