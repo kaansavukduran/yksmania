@@ -1,8 +1,8 @@
 {
-  "version": "0.693.0",
+  "version": "0.701.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Stomanın kapanmasını adım adım izle, yedi terleme grafiğini karşılaştır ve floemde şekerin yolunu takip et. Çiçek organlarını ve polen keselerini gerçek görüntülerle gör.",
-    "en": "Follow stomatal closure, compare seven transpiration graphs, and trace sugar through the phloem. Examine flower organs and pollen sacs in real images."
+    "tr": "Polen gelişiminden çimlenmeye kadar adım adım ilerle. Gerçek gözlemlerle varyasyonu, yapısal uyumu ve seçilimi karşılaştır.",
+    "en": "Follow pollen development through germination. Compare variation, structural adaptations, and selection with real observations."
   }
 }

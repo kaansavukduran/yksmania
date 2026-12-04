@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.693.0 adayı. Stoma kapanması, terlemeyi değiştiren yedi etken, floem deneyleri ve çiçek yapısı ders ve Kopya Kağıdı’na bağlandı. [Aday ve test geçmişi](HISTORY.md)
+- 0.701.0 adayı. Polen, çift döllenme, tohum, çimlenme, varyasyon, uyum ve seçilim ders ile Kopya Kağıdı’na bağlandı. [Kaynak ve denetimler](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Aday geçmişi](HISTORY.md)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
-- 0.664.0 Cloudflare’da ve masaüstü Release’te doğrulandı. GitHub Pages kabulü sürüyor. [GitHub Pages](https://kaansavukduran.github.io/yksmania/) · [Cloudflare](https://yksmania.pages.dev/) · [0.664.0 Pages çalışması](https://github.com/kaansavukduran/yksmania/actions/runs/47223252658)
-- MEBİ AYT Biyoloji Bölüm 2’de sırada fiziksel 114. sayfadaki polen gelişimi ve embriyo kesesinin hücreleri var. [Biyoloji denetimi](../docs/TTKB2026_AYT_BIYOLOJI.md) · [Yayın kapıları](OPS.md)
+- Son doğrulanmış ortak web yayını 0.664.0. 0.667.0 için ana dal CI 47229722251. [GitHub Pages](https://kaansavukduran.github.io/yksmania/) · [Cloudflare](https://yksmania.pages.dev/) · [Ana dal çalışması](https://github.com/kaansavukduran/yksmania/actions/runs/47229722251)
+- MEBİ AYT Biyoloji Bölüm 2’de sırada fiziksel 1. sayfadaki tüpçük kesiti, mayoz ve sperm taşıma yolunun mevcut dersle eşlemesi var. [Yayın kapıları](OPS.md)
