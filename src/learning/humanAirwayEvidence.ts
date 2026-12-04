@@ -15,6 +15,8 @@ export const alveolarBarrierTitle = "Hava ile kan arasında ince ama gerçek bir
 export const alveolarCellsTitle = "Alveolde en az üç farklı hücresel rol";
 export const breathingChestTitle = "Kaburgaların hareketi ve inspirasyon";
 export const respirationControlTitle = "CO₂ ve pH için kan ile BOS ayrımı";
+export const airwayDiseaseTitle = "Astım, amfizem ve enfeksiyonun farkı";
+export const emphysemaMicroscopyTitle = "Amfizemde alveol duvarları";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -116,6 +118,22 @@ export const humanAirwaySupplements = [
     figureTitle: alveolarCellsTitle,
     paragraphs: [],
     summary: "Tip I hücreler ince gaz değişimi yüzeyine, Tip II hücreler sürfaktan üretimine, makrofajlar ise parçacıkların temizlenmesine katkı verir.",
+  },
+  {
+    title: airwayDiseaseTitle,
+    figureTitle: airwayDiseaseTitle,
+    paragraphs: [],
+    summary: "Astımda daralma bronşiyolün iç açıklığını küçültebilir. Amfizemde bazı alveol bölmeleri yıkılır, boşluklar birleşir ve gaz değişim yüzeyi azalabilir.",
+  },
+  {
+    title: emphysemaMicroscopyTitle,
+    figureTitle: emphysemaMicroscopyTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Bu doku kesitinde geniş açık alanlar hava boşluklarıdır. Pembe çizgiler bu boşlukların arasındaki doku duvarlarını gösterir. Bazı duvarlar kesintiye uğradığından küçük boşluklar birleşerek daha geniş alanlar oluşturabilir.",
+      "Tütün dumanı KOAH gelişiminde önemli bir risk etkenidir. Görüntü doku yapısını gösterir. Bir kişinin maruz kaldığı etkenleri veya solunum kapasitesini bu mikrograftan belirleyemeyiz.",
+    ],
+    summary: "Mikrografta açık alanlar genişlemiş hava boşluklarını, pembe çizgiler alveol duvarlarından kalan dokuyu gösterir.",
   },
 ];
 

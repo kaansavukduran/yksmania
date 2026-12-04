@@ -6,7 +6,7 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, carbonDioxideReturnTitle, oxygenPhTitle, oxygenTransportTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayDiseaseTitle, airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, carbonDioxideReturnTitle, oxygenPhTitle, oxygenTransportTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { hindbrainProfileTitle } from "../hindbrainSpinalEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
@@ -19,6 +19,7 @@ import { respirationControlFigure } from "./respirationControlFigure";
 import { oxygenTransportFigure } from "./oxygenTransportFigure";
 import { oxygenPhFigure } from "./oxygenPhFigure";
 import { carbonDioxideReturnFigure } from "./carbonDioxideReturnFigure";
+import { airwayDiseaseFigure } from "./airwayDiseaseFigure";
 import { hindbrainProfile } from "./hindbrainProfile";
 
 /*
@@ -606,6 +607,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     "Aynı toplam, farklı etkin yeni hava": sameTotal,
   },
   "solunum-organlar": {
+    [airwayDiseaseTitle]: airwayDiseaseFigure,
     [airwayRouteTitle]: airwayRouteFigure,
     [swallowingPassageTitle]: swallowingPassageFigure,
     [vocalFoldTitle]: laryngealRoleFigure,

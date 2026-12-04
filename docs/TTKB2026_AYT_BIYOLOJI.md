@@ -945,3 +945,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107, basılı 105. Kaynak g
 ## Karbondioksitin akciğere dönüşü
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107–108, basılı 105–106. Doku kılcalından sağ kalp ve akciğere giden dolaşım gösterilir. Alveole ulaşmadan önce çözünmüş CO₂, hemoglobine bağlı CO₂ ve bikarbonatın izlediği üç yol ayrı açılır. Bikarbonatın alyuvara dönüşü ve klorürün ters yönü aynı adımda izlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/carbon-dioxide-return-roles.spec.ts)
+
+## Bronşiyol daralması ve alveol duvarı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 108–109, basılı 106–107. Nitel modelde açık ve daralmış bronşiyolün iç açıklığı karşılaştırılır. Başka bir adım normal alveol bölmelerini ve amfizemdeki duvar kaybını gösterir. Genişlemiş hava boşlukları Mikael Häggström’ün gerçek mikrografında da görülebilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/airway-disease-roles.spec.ts) · [CC0 1.0 mikrograf](https://commons.wikimedia.org/wiki/File:Histopathology_of_emphysema.jpg) · [NHLBI risk etkenleri](https://www.nhlbi.nih.gov/health/copd/causes)

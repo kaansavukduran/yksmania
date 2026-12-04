@@ -1,7 +1,8 @@
 import sleepingAstronaut from "../../assets/sleep-nasa-sts085-327-026.jpg";
 import humanLungs from "../../assets/lungs-nih-bioart-231.png";
 import humanTrachea from "../../assets/trachea-masson-cc-by-sa.jpg";
-import { lungBranchingTitle, sleepBreathingTitle, tracheaMicroscopyTitle } from "../humanAirwayEvidence";
+import lungEmphysema from "../../assets/lung-emphysema-histology-cc0.jpg";
+import { emphysemaMicroscopyTitle, lungBranchingTitle, sleepBreathingTitle, tracheaMicroscopyTitle } from "../humanAirwayEvidence";
 import type { SourceQuestionFigureSpec } from "../SourceQuestionFigure";
 
 const sleepFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
@@ -34,6 +35,16 @@ const tracheaFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
   alt: "Hava yolu üstte. İnce sarı sil tabakasının altında C silli hücre, G goblet hücresini işaretliyor. B altta bazal hücreyi, BM epitelin altındaki bazal zarı gösteriyor.",
 };
 
+const emphysemaFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
+  kind: "image",
+  title: emphysemaMicroscopyTitle,
+  src: lungEmphysema,
+  width: 1104,
+  height: 1136,
+  assetSHA256: "aacc6cf69d7a3ee7d4cea2cf7c75a147d831c0467a1a281f48a500fa8d49254a",
+  alt: "Akciğer doku kesitinde ince pembe duvarlar geniş, açık renkli hava boşluklarını çevreliyor. Bazı duvarlar kesintili, komşu hava boşlukları birleşiyor.",
+};
+
 export const humanAirwayImages = new Map([
   [sleepBreathingTitle, {
     figure: sleepFigure,
@@ -52,5 +63,11 @@ export const humanAirwayImages = new Map([
     url: "https://commons.wikimedia.org/wiki/File:Masson%27s_trichrome_staining_of_the_Human_trachea.jpg",
     credit: "John.devos · İnsan soluk borusu mikrografı",
     licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }],
+  [emphysemaMicroscopyTitle, {
+    figure: emphysemaFigure,
+    url: "https://commons.wikimedia.org/wiki/File:Histopathology_of_emphysema.jpg",
+    credit: "Mikael Häggström · Amfizem mikrografı",
+    licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
   }],
 ]);

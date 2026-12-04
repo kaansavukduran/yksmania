@@ -1,8 +1,8 @@
 {
-  "version": "0.872.0",
+  "version": "0.873.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Karbondioksitin dokudan akciğere giderken izlediği yolu çizimde aç. Çözünmüş gazı, hemoglobine bağlanan gazı ve bikarbonat dönüşümünü ayrı izle.",
-    "en": "Trace carbon dioxide from tissue to the lungs and compare dissolved, hemoglobin-bound, and bicarbonate pathways."
+    "tr": "Bronşiyol daralmasını ve alveol duvarı kaybını ayrı adımlarda incele. Amfizemde büyüyen hava boşluklarını gerçek mikrografta bul.",
+    "en": "Compare narrowed bronchioles and damaged alveolar walls. Inspect enlarged air spaces in a real emphysema micrograph."
   }
 }
