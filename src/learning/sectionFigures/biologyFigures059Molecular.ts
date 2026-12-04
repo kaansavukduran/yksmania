@@ -7,6 +7,8 @@ import { respirationInputsTitle, respirationPeasTitle } from "../respirationPath
 import { respirationInputsFigure, respirationPeasFigure } from "./respirationPathEvidenceFigures";
 import { translationInitiationTitle } from "../translationInitiationEvidence";
 import { translationInitiationFigure } from "./translationInitiationFigure";
+import { lightCalvinLinkTitle, waterOxidationTitle } from "../photosynthesisWaterEvidence";
+import { photosynthesisWaterOxidationFigure } from "./photosynthesisWaterOxidationFigure";
 
 /*
  * AYT Biyoloji · Protein sentezi, fotosentez tepkimeleri ve oksijenli solunum
@@ -425,7 +427,7 @@ const atpModels: FigureDef = {
 
 export const biologyFigures059Molecular: Record<string, Record<string, FigureDef>> = {
   "ayt-fotosentez-genel": {
-    "İki evre birbiriyle bağlantılıdır": twoStages,
+    [lightCalvinLinkTitle]: twoStages,
   },
   "ayt-protein-sentezi": {
     "RNA polimerazın yönlü çalışması": transcription,
@@ -436,7 +438,8 @@ export const biologyFigures059Molecular: Record<string, Record<string, FigureDef
     "Bir mRNA'da birden çok ribozom": polysome,
   },
   "ayt-fotosentez-tepkimeler": {
-    "İki evre birbiriyle bağlantılıdır": twoStages,
+    [lightCalvinLinkTitle]: twoStages,
+    [waterOxidationTitle]: photosynthesisWaterOxidationFigure,
     "ATP sentaz ve proton dönüşü": photoSynthase,
     "Calvin döngüsünde karbon bağlama": calvinFix,
     "PGA'dan trioz fosfata": calvinReduce,

@@ -359,6 +359,7 @@ import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
 import { photosynthesisSourceRoleSupplements } from "./photosynthesisEvidenceRoles";
+import { photosynthesisWaterSupplements } from "./photosynthesisWaterEvidence";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
@@ -3026,7 +3027,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [pigmentTransferExample],
     appendSection: true,
   }],
-  "ayt-fotosentez-tepkimeler": [{
+  "ayt-fotosentez-tepkimeler": [...photosynthesisWaterSupplements, {
     title: phaseComparisonTitle,
     table: phaseComparison,
     paragraphs: [
@@ -3040,7 +3041,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: organicCarbonTitle,
     paragraphs: [
       "Stromadan çıkan üç karbonlu şeker fosfata trioz fosfat denir. Bu molekül şeker yapımında kullanılabildiği gibi başka organik bileşiklere giden yolları da besler.",
-      "Şemada şeker ve yağın karbonunu izle. Amino asit ve nükleotit yolunda karbon iskeletine eklenen azot kaynağına da dikkat et.",
+      "Şemada şeker ve yağın karbonunu izle. Amino asit ve nükleotit yolunda karbon iskeletine eklenen azot kaynağına da dikkat et. Organik karbon bazı bitki hormonlarının da yapısına katılabilir.",
     ],
     summary: "Bağlanan karbon şeker, yağ ve azotlu organik maddelerin yapımında kullanılabilir.",
     examples: [organicCarbonExample],
