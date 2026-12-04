@@ -1,8 +1,8 @@
 {
-  "version": "0.917.0",
+  "version": "0.918.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Düzlem aynada duvarın görülen bölümünü üç yolla çiz. Gözün uzaklığını değiştirince sınırların ve duvarda görülen yüksekliğin nasıl değiştiğini karşılaştır.",
-    "en": "Find the visible part of a wall in a plane mirror using three constructions. Change the eye distance and compare the two boundary rays."
+    "tr": "Ambulansın ön yüzündeki yazıyı gerçek fotoğraf ve yatay yansımasıyla karşılaştır. Harf sırasının ve asimetrik harflerin biçiminin birlikte değiştiğini incele.",
+    "en": "Compare the lettering on an ambulance with a horizontally reflected photograph. See how the order and shape of asymmetric letters both change."
   }
 }

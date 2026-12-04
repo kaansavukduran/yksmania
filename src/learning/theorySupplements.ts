@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
 import { mirrorViewFieldExample, mirrorViewFieldSection } from "./mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
@@ -1041,6 +1042,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...mirrorViewFieldSection,
     examples: [mirrorViewFieldExample],
     summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
+  }, {
+    ...ambulanceLetteringSection,
+    appendSection: true,
+    examples: [ambulanceLetteringExample],
+    summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
   }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
     ...opticalMaterialSection,

@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { ambulanceLetteringExample, ambulanceLetteringSection } from "../src/learning/mebiAmbulanceLettering";
 import { mirrorViewFieldExample, mirrorViewFieldSection } from "../src/learning/mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "../src/learning/mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "../src/learning/mebiReflectedVisibility";
@@ -91,6 +92,11 @@ const mirrorAdditions = [{
   ...mirrorViewFieldSection,
   examples: [mirrorViewFieldExample],
   summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
+}, {
+  ...ambulanceLetteringSection,
+  appendSection: true,
+  examples: [ambulanceLetteringExample],
+  summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
 }];
 const shadowAdditions = [{
   ...opticalMaterialSection,

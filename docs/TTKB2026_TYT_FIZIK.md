@@ -235,3 +235,7 @@ MEBİ fiziksel 178, basılı 176. sayfada düzlem aynadaki tek nokta ve eğik ci
 ## Düzlem aynada duvarın görüş alanı
 
 MEBİ fiziksel 179, basılı 177. sayfadaki üç yol aynı ayna uçları ve aynı göz konumuyla çizilir. Duvardaki aralığın iki sınırı göz uzaklığıyla değişir. Yeterince yüksek duvar çizimi, modelin bütün aralığını kapsar. Kişinin kendi bedeninin görünmesi, ilgili ayrı bölümde ele alınır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=179) · [Çevrimdışı denetim](../tests/e2e/mirror-view-field-roles.spec.ts)
+
+## Ambulans yazısının aynalı görünümü
+
+MEBİ fiziksel 179, basılı 177. sayfadaki ambulans yazısı için izinli bir gerçek fotoğraf ve aynı fotoğrafın yatay yansıması kullanılır. Düzlem ayna anlatımı harf dizisini ve E gibi asimetrik bir harfin şeklini ayrı açıklar. Görsel, özgün öğretim örneğinin ilgili çözüm adımında açılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=179) · [Fotoğraf ve CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Reversed_vs_horizontally_flipped_AMBULANCE.jpg) · [Çevrimdışı denetim](../tests/e2e/ambulance-lettering-roles.spec.ts)
