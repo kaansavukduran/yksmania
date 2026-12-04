@@ -995,3 +995,7 @@ Fiziksel 96, basılı 94, doğal öldürücü hücre ile hedefin temasını gös
 ## ADH geri bildirimi ve bikarbonat tamponu
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 119, basılı 117. Su kaybı başladığında iki durumlu model plazma derişimini, arka hipofizden ADH salınımını ve toplama kanalının su yanıtını birbirine bağlar. Tersinir denklemde kaynakta yer değiştiren etiketler düzeltilmiştir. H₂CO₃ karbonik asit, HCO₃⁻ bikarbonattır. İkinci adım akciğer ve böbrek katkılarını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-homeostasis-roles.spec.ts)
+
+## Böbrek taşı ve idrar akışı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 120, basılı 118. Üriner organların önceki önden çizimiyle birlikte böbrek havuzcuğundan üretere açık ve daralmış akış karşılaştırılır. Tablo sistit ve üretritin yerini, akut hasar ve kronik hastalık tanımlarındaki süreyi açıklar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-disorder-roles.spec.ts) · [NIDDK, böbrek taşları](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones) · [KDIGO, kronik böbrek hastalığı](https://kdigo.org/guidelines/ckd-evaluation-and-management/)

@@ -14,8 +14,10 @@ export const nephronThresholdTitle = "Süzülen yük ve taşıma maksimumu";
 export const dailyRenalBalanceTitle = "Günlük böbrek bilançosu";
 export const renalWaterFeedbackTitle = "Su kaybından sonra ADH geri bildirimi";
 export const renalBufferTitle = "Karbonik asit ve bikarbonatın görevleri";
+export const kidneyStoneTitle = "Böbrek taşının yerini ve akışı izle";
 const distalRegulationTitle = "Distal bölgeyi erken ve geç olarak ayır";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
+const urinaryDisorderTitle = "İdrar yollarında yer ve süre";
 
 const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -36,6 +38,18 @@ const distalRegulationTable: NonNullable<GuideSection["table"]> = {
     ["ADH", "Uygun hücrelerde su geçirgenliğini artırır. Suyun geri emilimi çevre derişimine de bağlıdır."],
     ["Aldosteron", "Sodyum geri emilimini ve koşula bağlı olarak potasyum salgılanmasını destekler."],
     ["Asit-baz düzeni", "Bazı hücreler H⁺ salgılar ve bikarbonatın korunmasına katkı verir."],
+  ],
+};
+
+const urinaryDisorderTable: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Kavram", "Hangi yapı veya zaman?"],
+  rows: [
+    ["Sistit", "İdrarın depolandığı mesanenin iltihabı."],
+    ["Üretrit", "İdrarı mesaneden dışarı taşıyan üretranın iltihabı."],
+    ["Akut böbrek hasarı", "Böbrek işlevinin saatler veya günler içinde kötüleşmesi."],
+    ["Kronik böbrek hastalığı", "Böbrek yapısı veya işlevindeki sağlık açısından önemli değişikliğin en az üç ay sürmesi."],
   ],
 };
 
@@ -65,6 +79,20 @@ export const urinaryTractSupplements = [
     appendSection: true as const,
     paragraphs: ["Böbreğin üstündeki bez ayrı bir organdır. Şemada üstteki küçük bezi ve alttaki böbreği bul. Bez hormon salgılar, böbrek idrarı oluşturur."],
     summary: "Böbreküstü bezi böbreğin üstündeki ayrı bir endokrin organdır.",
+  },
+  {
+    title: kidneyStoneTitle,
+    figureTitle: kidneyStoneTitle,
+    appendSection: true as const,
+    paragraphs: ["Taşlar, idrardaki bazı maddeler kristalleşip biriktiğinde oluşabilir. Bileşimleri farklı olabilir. Küçük bir taş böbrekte durabilir ya da üretere geçebilir. Şemadaki ikinci örnekte taş geçişi daraltır ve idrarın böbrek tarafında birikmesine yol açabilir."],
+    summary: "Böbrek havuzcuğu idrarı toplar. Havuzcuktan çıkan üreter daralırsa akış güçleşebilir.",
+  },
+  {
+    title: urinaryDisorderTitle,
+    appendSection: true as const,
+    paragraphs: [],
+    table: urinaryDisorderTable,
+    summary: "Sistit ve üretrit yer bildirir. Akut ve kronik tanımları zaman ilişkisini açıklar.",
   },
 ];
 

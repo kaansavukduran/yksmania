@@ -1,8 +1,8 @@
 {
-  "version": "0.884.0",
+  "version": "0.885.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su kaybında ADH geri bildirimini izle. Karbonik asit ve bikarbonatı ayır, akciğer ve böbreğin kan pH’sındaki görevini karşılaştır.",
-    "en": "Follow ADH feedback after water loss. Distinguish carbonic acid from bicarbonate and compare how the lungs and kidneys support blood pH."
+    "tr": "Böbrek kesitinde idrar yolunu ve taşın akışı nasıl daraltabildiğini karşılaştır. Sistit, üretrit, akut ve kronik böbrek sorunlarını yapı ve süreye göre ayır.",
+    "en": "Compare urine flow through a kidney cross-section with flow restricted by a stone. Distinguish cystitis, urethritis, and acute and chronic kidney problems."
   }
 }
