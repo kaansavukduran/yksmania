@@ -1,8 +1,8 @@
 {
-  "version": "0.853.0",
+  "version": "0.854.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Anti-A’nın hangi alyuvarları birbirine bağladığını çizimden izle. ABO grubu aynı kalırken RhD işaretinin nasıl değişebildiğini karşılaştır.",
-    "en": "See which red cells anti-A can join together, then compare RhD markers while the ABO group stays the same."
+    "tr": "Doku sıvısının lenf kılcalına girdiği küçük geçidi aç ve kapa. Ardından toplayıcı lenf damarındaki geri akımı sınırlayan kapağı incele.",
+    "en": "Open and close the lymphatic capillary flap, then follow fluid to the one-way valve in a collecting vessel."
   }
 }

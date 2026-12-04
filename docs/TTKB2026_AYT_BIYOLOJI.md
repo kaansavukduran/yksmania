@@ -867,3 +867,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Kaynak tab
 ## Antikor köprüsü ve RhD
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Anti-A, aynı çizimde A yüzeylerini bağlar ve B yüzeyleri arasında köprü kurmaz. İkinci model A işaretini sabit tutup D işaretini değiştirir. Anti-D’nin bir karşılaşmadan sonra gelişebildiği ayrıca anlatılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-immune-binding-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)
+
+## Lenf kılcalının duvarı ve toplayıcı kapaklar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 91–92, basılı 89–90. Örtüşen hücre kenarları iki farklı basınç durumunda açık ya da kapalı görünür. Üçüncü adım, büyük damarın iç kapağını aynı öğretim modelinde ayrı gösterir. Sıvının, proteinlerin ve bağırsaktan taşınan yağların lenf yoluyla kana dönüşü ders ve Kopya Kağıdı’nda açıklanır. [Çevrimdışı denetim](../tests/e2e/lymph-entry-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)

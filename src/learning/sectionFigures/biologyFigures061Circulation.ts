@@ -9,6 +9,8 @@ import { clotFormationTitle, erythrocyteProfileTitle } from "../bloodObservation
 import { erythrocyteProfileFigure } from "./bloodObservationFigures";
 import { aboGroupObservationTitle, immuneBindingTitle, rhMarkerTitle } from "../bloodGroupEvidence";
 import { bloodGroupFigure } from "./bloodGroupFigure";
+import { lymphEntryTitle } from "../lymphEntryEvidence";
+import { lymphEntryFigure } from "./lymphEntryFigure";
 import { immuneBindingFigure, rhMarkerFigure } from "./bloodImmuneBindingFigure";
 import { clotFormationFigure } from "./clotFormationFigure";
 
@@ -295,6 +297,7 @@ export const biologyFigures061Circulation: Record<string, Record<string, FigureD
   },
   "lenf-sistemi": {
     "Başlangıç damarı ve tek yönlü kapılar": capillary,
+    [lymphEntryTitle]: lymphEntryFigure,
     "Sağ üst bölümün kısa büyük kanalı": ducts,
     "Düğüm lenfi, dalak kanı inceler": organs,
     "Bir zaman aralığında açık sıvı bilançosu": fluid,
