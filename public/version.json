@@ -1,8 +1,8 @@
 {
-  "version": "0.816.0",
+  "version": "0.818.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kas demetinden tek life ve sarkomere yaklaş. İskelet, düz ve kalp kasının hücrelerini biçim ve çekirdekleriyle karşılaştır.",
-    "en": "Zoom from a muscle fascicle to a single cell and a sarcomere. Compare the shapes and nuclei of skeletal, smooth and cardiac muscle cells."
+    "tr": "Motor birimlerin liflerini karşılaştır. Asetilkolinden başlayarak kas zarındaki uyarıyı, kalsiyumun salınmasını ve gevşemede geri taşınmasını izle.",
+    "en": "Compare the fibers of two motor units. Follow the signal from acetylcholine to the muscle membrane, calcium release and its return during relaxation."
   }
 }

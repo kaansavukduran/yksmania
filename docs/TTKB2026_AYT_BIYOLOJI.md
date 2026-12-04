@@ -777,3 +777,9 @@ Sütürde kemik uçlarının kenetlenmesi, omur gövdeleri arasında disk ve diz
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 54–56, basılı 52–54. Kas, demet, lif ve miyofibril ölçekleri dört adımda açılır. Tek lifin kesitinde zar, miyofibril, mitokondri ve kalsiyum deposu aynı anda görülebilir. Son adım üç Z çizgisi boyunca iki tekrar birimini gösterir.
 
 İskelet, düz ve kalp kası hücrelerinin biçimi, çekirdekleri, çizgilenmesi ve komşu hücreyle bağlantıları ayrı çizimlerde karşılaştırılır. Kas tipi görünümden tanınır ve ilgili sinirsel denetim metinde açıklanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/muscle-structure-roles.spec.ts)
+
+## Motor uç plak ve kalsiyum iletişimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 57–58, basılı 55–56. İki motor nöronun bağlı olduğu lifler çizimde ayrı izlenir. Birim katılımı değişince etkin liflerin sayısı değişir. Motor uç plaktaki asetilkolin ile hücre içi depodan salınan kalsiyum ayrı bölmelerde ve adımlarda gösterilir. Son adımda kalsiyumun depoya yönü tersine döner.
+
+Sarkomerin Z, A, I ve H işaretleri ve ATP’ye bağlı çapraz köprü adımları mevcut modellerle iki okuyucuda açılır. A bandı kalın filamentin tüm boyunu kapsar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/neuromuscular-roles.spec.ts) · [Sarkomer soru çözümü denetimi](../tests/e2e/sarcomere-figures622.spec.ts)

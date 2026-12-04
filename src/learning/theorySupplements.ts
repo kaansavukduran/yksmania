@@ -31,6 +31,7 @@ import { boneObservationSupplements } from "./boneObservationEvidence";
 import { skeletonRegionSupplements } from "./skeletonRegionsEvidence";
 import { cartilageJointSupplements } from "./cartilageJointEvidence";
 import { muscleStructureSupplements } from "./muscleStructureEvidence";
+import { muscleSignalSupplements } from "./neuromuscularEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -472,7 +473,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "duyu-organlari-goz": [...eyeAccommodationSupplements, ...visualFieldSupplements, ...eyeConditionSupplements],
   "destek-hareket-kemik": [...boneObservationSupplements, ...skeletonRegionSupplements],
   "destek-hareket-kikirdak-eklem": cartilageJointSupplements,
-  "kas-doku": muscleStructureSupplements,
+  "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
