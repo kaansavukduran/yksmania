@@ -1,8 +1,8 @@
 {
-  "version": "0.911.0",
+  "version": "0.912.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı eksendeki iki noktasal kaynağı, opak diski ve perdeyi sırayla hareket ettir. Tam gölgeyle yarı gölgenin nasıl değiştiğini iki görünüşte izle.",
-    "en": "Move two aligned point lights, an opaque disc, and a screen one at a time. Compare the full shadow and penumbra in side and front views."
+    "tr": "Perdeyi gölge konisinin üç farklı yerine taşı. K, L ve M’nin gözünden bir ışık kaynağının nerede tümüyle, kısmen veya halka biçiminde göründüğünü incele.",
+    "en": "Place a screen at three positions along a shadow cone. Compare when observers K, L, and M see none of the light source, part of it, or a ring."
   }
 }

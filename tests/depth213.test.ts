@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "../src/learning/mebiShadowObservers";
 import { coaxialShadowExample, coaxialShadowSection } from "../src/learning/mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "../src/learning/mebiOpticalMaterials";
 import {
@@ -72,6 +73,15 @@ const shadowAdditions = [{
   appendSection: true,
   examples: [coaxialShadowExample],
   summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
+}, {
+  ...shadowConeSection,
+  appendSection: true,
+  summary: "Perde koninin ucuna geldiğinde tam gölge bir noktaya iner. Koniyi geçince gölgeli bölgede en az bir bölümden ışık gelir.",
+}, {
+  ...shadowObserverSection,
+  appendSection: true,
+  examples: [shadowObserverExample],
+  summary: "K kaynağı göremez. L kaynağın bir bölümünü, M çevresini halka olarak görür.",
 }];
 
 describe("depth 0.213.0 TYT Fizik optik", () => {

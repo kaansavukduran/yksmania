@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
 import { depth214Supplements } from "./depth214";
@@ -1022,6 +1023,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [coaxialShadowExample],
     summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
+  }, {
+    ...shadowConeSection,
+    appendSection: true,
+    summary: "Perde koninin ucuna geldiğinde tam gölge bir noktaya iner. Koniyi geçince gölgeli bölgede en az bir bölümden ışık gelir.",
+  }, {
+    ...shadowObserverSection,
+    appendSection: true,
+    examples: [shadowObserverExample],
+    summary: "K kaynağı göremez. L kaynağın bir bölümünü, M çevresini halka olarak görür.",
   }],
   "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
     title: "Açıyı yüzeyle değil normalle ölç",

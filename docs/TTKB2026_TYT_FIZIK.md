@@ -211,3 +211,7 @@ MEBİ fiziksel 172, basılı 170. sayfadaki üç malzeme görseli benzer optik �
 ## Aynı eksende iki noktasal kaynak
 
 MEBİ fiziksel 173, basılı 171. sayfanın üstteki aynı eksen düzeni dört konum değişimiyle işlendi. Perdenin önden görünüşü, yandan görünüşte çizilen kenar ışınlarından çıkan iki yarıçapı kullanır. Seçili adımda yalnız K, L, disk veya perde hareket eder. Özgün örnek 5/3 m ve 7/3 m yarıçaplardan tam gölgenin sınırını buldurur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173) · [Çevrimdışı denetim](../tests/e2e/coaxial-shadow-roles.spec.ts)
+
+## Gölge konisi ve gözlemciler
+
+MEBİ fiziksel 174, basılı 172. sayfada ışık kaynağından küçük bir cismin gölge konisini ve üç ayrı gözlemcinin gördüğü kaynağı gösterir. Uygulama paralel disk modeliyle kenar doğrularından perde sınırlarını ve gözün gördüğü açıklığı aynı ölçülerle çizer. Koninin ucunda karanlık alan bir noktaya iner. Gözlemci ekranı tam örtülme, kısmi örtülme ve halka görünüşünü ayrı durumlarda gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=174) · [Çevrimdışı denetim](../tests/e2e/shadow-observer-roles.spec.ts)
