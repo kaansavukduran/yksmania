@@ -1,0 +1,39 @@
+import sleepingAstronaut from "../../assets/sleep-nasa-sts085-327-026.jpg";
+import humanLungs from "../../assets/lungs-nih-bioart-231.png";
+import { lungBranchingTitle, sleepBreathingTitle } from "../humanAirwayEvidence";
+import type { SourceQuestionFigureSpec } from "../SourceQuestionFigure";
+
+const sleepFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
+  kind: "image",
+  title: sleepBreathingTitle,
+  src: sleepingAstronaut,
+  width: 4340,
+  height: 2808,
+  assetSHA256: "ad08374f5bde4bebe87c64535ce429d2afb2be4c703e3d6fb5cfc005d30f5cc7",
+  alt: "Astronot Bjarni Tryggvason, Discovery mekiğinin içinde gözleri kapalı uyuyor. Gövdesini mavi bir kayış sarıyor.",
+};
+
+const lungsFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
+  kind: "image",
+  title: lungBranchingTitle,
+  src: humanLungs,
+  width: 1238,
+  height: 1645,
+  assetSHA256: "764e56aad92f3e7af76585ec95c6820a0f0a78a5c1fd57bf32f56eb5c1999be5",
+  alt: "Gırtlağın altında halkalı soluk borusu iki ana bronşa ayrılıyor. Dallar iki akciğerin içine doğru incelip çoğalıyor.",
+};
+
+export const humanAirwayImages = new Map([
+  [sleepBreathingTitle, {
+    figure: sleepFigure,
+    url: "https://commons.wikimedia.org/wiki/File:Payload_specialist_Bjarni_V._Tryggvason_sleeps_on_the_Space_Shuttle_Discovery%27s_mid-deck_floor.jpg",
+    credit: "NASA · STS085-327-026 görev fotoğrafı",
+    licence: { label: "Kamu malı", url: "https://www.nasa.gov/nasa-brand-center/images-and-media/" },
+  }],
+  [lungBranchingTitle, {
+    figure: lungsFigure,
+    url: "https://bioart.niaid.nih.gov/bioart/231",
+    credit: "NIAID · Ryan Kissinger, insan akciğerleri çizimi",
+    licence: { label: "Kamu malı", url: "https://commons.wikimedia.org/wiki/File:Human_Lungs_(NIH_BioArt_231_-_630892).png" },
+  }],
+]);

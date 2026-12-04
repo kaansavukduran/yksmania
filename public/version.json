@@ -1,8 +1,8 @@
 {
-  "version": "0.862.0",
+  "version": "0.863.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aktif ve pasif bağışıklığı yanıtın kaynağına göre karşılaştır. Alerji, otoimmünite ve bağışıklık yetersizliğini iki erişilebilir tabloda incele.",
-    "en": "Compare active and passive immunity, then distinguish allergy, autoimmunity and immunodeficiency in accessible tables."
+    "tr": "Havanın burundan iki akciğere ilerleyişini dört adımda izle. Bir NASA görev fotoğrafını ve bronşları gösteren NIAID çizimini incele.",
+    "en": "Trace inhaled air from the nose to both lungs in four steps, then inspect a NASA mission photo and an NIAID bronchial illustration."
   }
 }

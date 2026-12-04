@@ -6,6 +6,8 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
+import { airwayRouteTitle } from "../humanAirwayEvidence";
+import { airwayRouteFigure } from "./airwayRouteFigure";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -566,6 +568,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     "Aynı toplam, farklı etkin yeni hava": sameTotal,
   },
   "solunum-organlar": {
+    [airwayRouteTitle]: airwayRouteFigure,
     "Bronş ve bronşiyolü duvarıyla ayır": bronchi,
     "Akciğer lobu ile alveol aynı ölçek değildir": lobes,
     "Alveolde en az üç farklı hücresel rol": alveolus,
