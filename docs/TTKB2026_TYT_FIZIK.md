@@ -339,3 +339,7 @@ MEBİ fiziksel 17–18, basılı 15–16. sayfalardaki eşit kollu terazi, kütl
 ## Dört katıda hacim ve kesit
 
 MEBİ fiziksel 18 ve 23, basılı 16 ve 21. sayfalarda küp, dikdörtgenler prizması, küre ve silindir için ölçü çizimleri, hacim ve kesit tabloları verilmiştir. Uygulamada bir temel uzunluk seçilince cisim ve sayılar aynı boyutlardan hesaplanır. Kürenin kesiti merkezden geçen en büyük dairedir. Benzerlikte uzunluk 2, alan 4 ve hacim 8 katına çıkar. Dereceli kapla hacim ölçümü mevcut iki okuyucuda ayrı modeldir. [Hacim sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=18) · [Kesit sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=23)
+
+## Aynı kütleli cisimler ve üç özkütle grafiği
+
+MEBİ fiziksel 19–20, basılı 17–18. sayfalardaki iki terazi, üç grafik ve eğim üçgeni yeniden çizildi. Bakır ve tahta örneklerinde kütle 89,6 g, hacimler 10 ve 112 cm³. Tahta için kullanılan özkütle modele aittir ve tüm ahşaplara genellenmez. Kütle-hacim grafiğindeki eğim ile diğer iki grafikteki sabit düşey değer ayrılır. [İki terazi ve üç grafik](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=19) · [Eğim çizimi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=20)

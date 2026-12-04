@@ -1,3 +1,4 @@
+import { densityGraphFigures } from "./physicsFiguresDensityGraphs";
 import { solidMeasureFigures } from "./physicsFiguresSolidMeasures";
 import { particleStatesTitle } from "../mebiPhysicalStates";
 import { mebiPhysicalStatesFigure } from "./mebiPhysicalStatesFigure";
@@ -247,6 +248,7 @@ export const physicsFiguresMatter: Record<string, Record<string, FigureDef>> = {
   "madde-ozkutle": {
     ...massWeightFigures,
     ...solidMeasureFigures,
+    ...densityGraphFigures,
     [particleStatesTitle]: mebiPhysicalStatesFigure,
     "Hacim ölçerken boşluk ve batma koşuluna bak": mezur,
     "Dara içeren m–V grafiği": tare,

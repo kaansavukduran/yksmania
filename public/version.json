@@ -1,8 +1,8 @@
 {
-  "version": "0.943.0",
+  "version": "0.944.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Küp, prizma, küre ve silindirin boyutlarını değiştir. Hacim ve kesit aynı uzunluklardan hesaplanır. Ders ve Kopya Kağıdı’nda hacim dönüşüm tablosunu çevrimdışı aç.",
-    "en": "Resize a cube, cuboid, sphere and cylinder. The same dimensions drive the diagrams, volume and cross-sectional area. The volume conversion table is available offline."
+    "tr": "Eşit kütleli bakır ile tahtanın hacmini karşılaştır. Aynı ölçümleri üç özkütle grafiğiyle incele ve eğimi çevrimdışı çözümlü örnekte bul.",
+    "en": "Compare copper and wood at equal mass. Inspect the same measurements in three density graphs and find the slope in an offline worked example."
   }
 }
