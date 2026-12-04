@@ -6,14 +6,17 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
+import { hindbrainProfileTitle } from "../hindbrainSpinalEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
 import { laryngealRoleFigure } from "./laryngealRoleFigure";
 import { swallowingPassageFigure } from "./swallowingPassageFigures";
 import { trachealWallFigure } from "./trachealWallFigure";
 import { thoraxPleuraFigure } from "./thoraxPleuraFigure";
 import { breathingChestFigure } from "./breathingChestFigure";
+import { respirationControlFigure } from "./respirationControlFigure";
+import { hindbrainProfile } from "./hindbrainProfile";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -590,6 +593,8 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
   },
   "soluk-alisverisi": {
     [breathingChestTitle]: breathingChestFigure,
+    [respirationControlTitle]: respirationControlFigure,
+    [hindbrainProfileTitle]: hindbrainProfile,
     "Kas hareketinden hava akışına nedensel sıra": causal,
     "Diyafram kasılınca kubbe aşağı iner": diaphragm,
     "Son inspirasyonda neden akış durabilir?": volumeFlow,

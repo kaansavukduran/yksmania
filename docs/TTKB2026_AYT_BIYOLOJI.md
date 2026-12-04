@@ -929,3 +929,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 103, basılı 101. Akciğer
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 104, basılı 102. Üç adımlı model soluk alma, sonundaki basınç eşitliği ve sakin soluk vermeyi gösterir. Kaburgaların yeri, diyafram ve hava oku birlikte değişir. Basınç eşitliğinde göğüs geniş kalırken hava oku kalkar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/breathing-chest-roles.spec.ts) · [OpenStax, soluk alışverişi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
 Fiziksel 88–89’daki plazma ve serum tablosunda iki sıvının özellikleri birlikte okunur. Öğrenci birini seçtiğinde fibrinojenin sıvıda kalması veya fibrin ağına katılması açıklanır. Klavye seçimi öğrenme puanı üretmez. [Kan dokusunun çevrimdışı denetimi](../tests/e2e/blood-observation-roles.spec.ts)
+
+## CO₂ geri bildirimi ve solunumun denetlenmesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 105, basılı 103. Pons ve omurilik soğanı sinir sistemiyle paylaşılan yandan kesitte seçilir. Ayrı akış şemasında yerel pH değişimi, sinyalin merkeze gelişi, solunum kaslarına motor çıkış ve CO₂’nin uzaklaşması dört adımda açılır. Son adımın oku CO₂ artışına ters etkiyi gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/respiration-control-roles.spec.ts) · [OpenStax, solunumun kontrolü](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)

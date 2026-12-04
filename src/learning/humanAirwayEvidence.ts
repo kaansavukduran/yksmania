@@ -1,4 +1,5 @@
 import type { GuideSection } from "./guides/types";
+import { hindbrainProfileTitle } from "./hindbrainSpinalEvidence";
 import { swallowingPassageTitle } from "./swallowingPassageEvidence";
 
 export const airwayRouteTitle = "Burundan akciğere hava yolu";
@@ -13,6 +14,7 @@ export const alveolarZoomTitle = "Akciğer lobu ile alveol aynı ölçek değild
 export const alveolarBarrierTitle = "Hava ile kan arasında ince ama gerçek bir sınır var";
 export const alveolarCellsTitle = "Alveolde en az üç farklı hücresel rol";
 export const breathingChestTitle = "Kaburgaların hareketi ve inspirasyon";
+export const respirationControlTitle = "CO₂ ve pH için kan ile BOS ayrımı";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -123,3 +125,18 @@ export const breathingChestSupplement = {
   paragraphs: [],
   summary: "Soluk alırken kaburgalar yukarı ve dışa, diyafram aşağı hareket eder. Hacim en geniş olduğu anda basınçlar eşitse net akış sıfırdır. Sakin soluk vermede elastik geri çekilme hacmi azaltır.",
 };
+
+export const respirationControlSupplements = [
+  {
+    title: "Solunum ritmini düzenleyen merkezler",
+    figureTitle: hindbrainProfileTitle,
+    paragraphs: [],
+    summary: "Pons ve omurilik soğanı beyin sapındadır. Bu ağlara duyu bilgisi gelir, motor sinyaller diyafram ve kaburga kaslarına gider.",
+  },
+  {
+    title: respirationControlTitle,
+    figureTitle: respirationControlTitle,
+    paragraphs: [],
+    summary: "CO₂ artışı beyin omurilik sıvısının pH değerini düşürebilir. Solunum kaslarına giden sinyallerle artan havalandırma fazla CO₂’nin uzaklaşmasına yardım eder.",
+  },
+];

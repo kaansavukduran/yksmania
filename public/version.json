@@ -1,8 +1,8 @@
 {
-  "version": "0.868.0",
+  "version": "0.869.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Soluk alırken, akış durduğunda ve soluk verirken kaburgalarla diyaframın hareketine bak. Plazma ve serum tablosunda fibrinojenin ne olduğunu seçerek incele.",
-    "en": "Compare chest movement with airflow in three breathing phases and explore fibrinogen in the plasma and serum comparison."
+    "tr": "Pons ve omurilik soğanını bul. CO₂ değişiminin solunum kaslarına ve geri bildirime nasıl ulaştığını dört adımda izle.",
+    "en": "Locate the pons and medulla and follow four steps of carbon dioxide feedback and breathing control."
   }
 }
