@@ -73,6 +73,7 @@ import { humanGenomeSupplements } from "./humanGenomeEvidence";
 import { dnaProfileSupplement, stemCellPotentialSupplement } from "./stemCellEvidence";
 import { dollyContributionSupplement } from "./dollyEvidence";
 import { biotechnologyUsesSupplements } from "./biotechnologyUsesEvidence";
+import { adenosineCycleSupplements } from "./adenosineCycleEvidence";
 import { inheritanceBandsSupplement } from "./dnaInheritanceBands";
 import { rnaStructureSupplements } from "./rnaStructureEvidence";
 import { nucleobaseStructureSupplement } from "./nucleobaseStructureTeaching";
@@ -1637,7 +1638,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "D’nin iki farklı kökünde P=R. P(1)=4 ve P(2)=13, u+v=4 ve 2u+v=13 verir. Kalan 9x−5. Kalanın derecesi 1 ve böleninki 2.",
     appendSection: true,
   }],
-  "atp-metabolizma": [{
+  "atp-metabolizma": [...adenosineCycleSupplements, {
     title: "ATP’nin parçalarını say, besinle rolünü karıştırma",
     figureTitle: "ATP’nin parçalarını say, besinle rolünü karıştırma",
     paragraphs: [],
