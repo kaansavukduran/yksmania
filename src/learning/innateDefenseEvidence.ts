@@ -1,5 +1,7 @@
 export const phagocytosisTitle = "Bir parçacığın fagosit içindeki yolunu izle";
 export const nkCellImageTitle = "Doğal öldürücü hücrenin yüzeyi";
+export const inflammationTitle = "Yangı sırasında damardan dokuya geçiş";
+export const interferonSignalTitle = "İnterferon sinyalini komşu hücreye izle";
 
 export const innateDefenseSupplements = [
   {
@@ -22,5 +24,26 @@ export const innateDefenseSupplements = [
     ],
     summary:
       "Fotoğrafta bir insan NK hücresinin yüzeyi görünür. NK hücresi bazı hedef hücrelerle temas ederek apoptozu başlatabilir.",
+  },
+  {
+    title: inflammationTitle,
+    figureTitle: inflammationTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Doku zedelenince mast hücreleri histamin gibi haberci moleküller salabilir. Yerel damarlar genişler ve daha geçirgen olabilir. Bu ortamda sıvı doku aralığına geçer. Kızarıklık, ısı ve şişme bu olayların gözlenebilen sonuçlarıdır.",
+      "Bölgeye çağrılan fagositler kan damarından dokuya geçer. Bazı fagositler kalıntıları içeri alarak temizlemeye katkı verir. Bu hücre geçişini, damar duvarından sıvının çıkışıyla karıştırmamak için çizimde ikisini ayrı adımda izle.",
+    ],
+    summary:
+      "Yerel damar genişlemesi, sıvı geçişi ve fagosit göçü yangının ayrı adımlarıdır.",
+  },
+  {
+    title: interferonSignalTitle,
+    figureTitle: interferonSignalTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "İnterferonlar hücreler arasındaki bağışıklık haberleşmesine katılan proteinlerdir. Bazı etkilenen hücreler çevrelerine interferon salar. Komşu hücreler sinyali algıladığında kendi antiviral savunma yanıtlarını başlatabilir.",
+    ],
+    summary:
+      "Bir hücrenin dışarı verdiği interferon sinyali komşu hücrede savunma yanıtını destekler.",
   },
 ];

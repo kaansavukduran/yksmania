@@ -887,3 +887,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 94–95, basılı 92–93. 
 ## Fagositoz adımları ve doğal öldürücü hücre
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 96, basılı 94. Beş adımlı öğretim çiziminde parçacık önce zarla çevrilir, fagozoma alınır, lizozomla birleşir, sindirilir ve kalıntı dışarı bırakılır. NIAID’nin renklendirilmiş elektron mikrografı tek insan NK hücresinin yüzeyini gösterir. Hücreler arası temasın öğretim çizimi ayrıca ele alınır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/innate-observation-roles.spec.ts) · [NIAID, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Human_Natural_Killer_Cell_(29120480442).jpg)
+
+## Yerel yangı ve interferon sinyali
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 97, basılı 95. Yangı modelinde mast hücresinden çıkan haberci molekül, damar genişlemesi, sıvının dokuya geçişi ve fagosit göçü ayrı açılır. İkinci model interferon sinyalinin komşu hücreye ulaşmasını ve oradaki savunma yanıtını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/inflammation-signal-roles.spec.ts) · [OpenStax, doğal savunma ve yangı](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)

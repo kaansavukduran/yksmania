@@ -1,8 +1,8 @@
 {
-  "version": "0.858.0",
+  "version": "0.859.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir parçacığın fagosit içindeki yolunu beş adımda izle. Doğal öldürücü hücrenin yüzeyini gerçek bir elektron mikroskobu görüntüsünde incele.",
-    "en": "Follow a particle through five stages of phagocytosis and inspect a genuine electron micrograph of a natural killer cell."
+    "tr": "Yangıda damar genişlemesini, sıvının çıkışını ve fagosit göçünü ayrı adımlarda izle. İnterferonun komşu hücreye gönderdiği sinyali de incele.",
+    "en": "Follow local inflammation step by step, then see how an interferon signal reaches a neighbouring cell."
   }
 }
