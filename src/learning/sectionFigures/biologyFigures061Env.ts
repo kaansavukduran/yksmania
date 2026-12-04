@@ -1,3 +1,5 @@
+import { brassicaSelectionTitle, insectSelectionTitle } from "../selectionObservations";
+import { brassicaSelectionFigure, insectSelectionFigure } from "./selectionObservationFigures";
 import { type El, type FigureDef } from "./figureKit";
 import { L, mk, tableFig, T } from "./biologyFigures060Kit";
 import { bars, graph, tr } from "./biologyFigures061Kit";
@@ -105,6 +107,8 @@ const scale = tableFig({
 
 export const biologyFigures061Env: Record<string, Record<string, FigureDef>> = {
   "canlilar-ve-cevre": {
+    [insectSelectionTitle]: insectSelectionFigure,
+    [brassicaSelectionTitle]: brassicaSelectionFigure,
     "Genotip ile çevre etkileşimi": norm,
     "Yeni alel ile yeni birleşim": sources,
     "Hangi hücre soyu aktarır?": lineage,
