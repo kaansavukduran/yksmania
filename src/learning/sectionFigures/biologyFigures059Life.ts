@@ -1,3 +1,5 @@
+import { mutualismEvidenceTitle } from "../communityMutualismEvidence";
+import { communityMutualismFigure } from "./communityMutualismFigure";
 import { hareLynxTitle } from "../hareLynxEvidence";
 import { hareLynxFigure } from "./hareLynxFigure";
 import { gauseCompetitionTitle } from "../gauseCompetitionEvidence";
@@ -468,6 +470,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     [communityInteractionTitle]: signTable,
     [gauseCompetitionTitle]: gauseCompetitionFigure,
     [hareLynxTitle]: hareLynxFigure,
+    [mutualismEvidenceTitle]: communityMutualismFigure,
     "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
   },
   "ureme-embriyonik-gelisim": {

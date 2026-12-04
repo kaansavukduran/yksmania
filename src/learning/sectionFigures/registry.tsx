@@ -48,6 +48,7 @@ import { testisTissuePhoto } from "./testisTissuePhoto";
 import { testisTissueTitle } from "../testisObservation";
 import { spermMicrograph } from "./spermMicrograph";
 import { oviductPhotos } from "./oviductPhotos";
+import { communityMutualismPhotos } from "./communityMutualismPhotos";
 import { fetalUltrasoundPhotos } from "./fetalUltrasound";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
@@ -835,6 +836,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["canlilar-ve-cevre", new Map([...variationPhotos, ...adaptationPhotos, ...selectionPhotos])],
   ["erkek-ureme-organlari", new Map([[testisTissueTitle, testisTissuePhoto], [spermMicrographTitle, spermMicrograph]])],
   ["ureme-kadin-organlar", oviductPhotos],
+  ["ekoloji-komunite", communityMutualismPhotos],
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
