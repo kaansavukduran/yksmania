@@ -23,7 +23,7 @@ const types = [
 ] as const;
 
 export const cartilageTissueFigure = mk({
-  caption: "Üç kıkırdak türünün öğretim kesiti. Solda bulunduğu örnek bölge, sağda kondrosit ve matriksin büyütülmüş yapısı yer alır.",
+  caption: "Üç kıkırdak türünün şematik kesiti. Solda bulunduğu örnek bölge, sağda kondrosit ve matriksin büyütülmüş yapısı yer alır.",
   alt: "Soluk borusu halkası, kulak kepçesi ve omurlar arası disk ayrı adımlarda gösterilir. Sağ kesitlerde kondrosit ve lakünler sabit kalır. Liflerin gösterimi hiyalinde ince, elastikte dallanan, fibrözde paralel demetler biçimindedir.",
   h: 320,
   steps: types.map(({ label }) => label),
@@ -54,7 +54,7 @@ export const cartilageTissueFigure = mk({
     if (step === 1) {
       els.push(S([[233, 144], [253, 121], [287, 133], [311, 117], [327, 134], [353, 143], [376, 133], [402, 108], [475, 91]], { tone: tissue.tone, open: true, bold: true }));
       els.push(S([[311, 118], [324, 91], [318, 69]], { tone: tissue.tone, open: true }), S([[376, 135], [380, 164], [407, 188], [455, 203]], { tone: tissue.tone, open: true, bold: true }));
-      els.push(...lead(405, 108, 406, 257, "Elastik lif ağı", tissue.tone, true));
+      els.push(...lead(405, 108, 372, 248, "Elastik lif ağı", tissue.tone, true));
     }
     if (step === 2) {
       for (const y of [71, 79, 129, 137, 143, 191, 217]) {
@@ -62,7 +62,7 @@ export const cartilageTissueFigure = mk({
       }
       els.push(...lead(455, 140, 373, 260, "Kollajen demetleri", tissue.tone, true));
     }
-    els.push(...lead(431, 161, 323, 282, "Lakün ve kondrosit", "ink", true, "e"));
+    els.push(...lead(431, 161, 294, 291, "Lakün ve kondrosit", "ink", true, "e"));
     return { els, readout: [tissue.readout] };
   },
 });
@@ -86,7 +86,7 @@ const mobility = [
 ] as const;
 
 export const jointMobilityFigure = mk({
-  caption: "Hareket miktarına göre üç eklem örneği. Diz adımında bağ, kapsül, eklem kıkırdağı ve sıvı ayrı etiketlidir.",
+  caption: "Hareket miktarına göre üç eklem şeması. Diz adımında bağ, kapsül, eklem kıkırdağı ve sıvı ayrı etiketlidir.",
   alt: "İlk adımda iki kafatası kemiğinin birbirine geçen testere biçimli kenarları. İkinci adımda iki omur gövdesi ve aradaki disk. Üçüncü adımda iki kemik ucu, kıkırdak, sinoviyal boşluk, kapsül ve ligamentli diz şeması.",
   h: 340,
   steps: mobility.map(({ name }) => name),

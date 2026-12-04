@@ -2,7 +2,7 @@ import { A, C, L, R, S, T, lead, mk } from "./biologyFigures060Kit";
 import type { El } from "./figureKit";
 
 export const tasteEpitheliumFigure = mk({
-  caption: "Tat tomurcuğunun öğretim kesiti. Yüzeydeki tat açıklığını ve daha derindeki duyu siniri bağlantısını ayrı incele.",
+  caption: "Tat tomurcuğunun şematik kesiti. Yüzeydeki tat açıklığını ve daha derindeki duyu siniri bağlantısını ayrı incele.",
   alt: "Bir epitel tabakasının içinde oval tat tomurcuğu. İçindeki uzun hücreler üstteki küçük tat açıklığına yakınlaşır. Alt kısımda dallanan duyu siniri lifleri hücrelere temas eder.",
   h: 335,
   steps: ["Tat açıklığı", "Duyu siniri bağlantısı"],

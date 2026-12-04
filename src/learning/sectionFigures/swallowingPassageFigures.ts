@@ -9,7 +9,7 @@ const swallowingScenes = [
 ] as const;
 
 export const swallowingPassageFigure = mk({
-  caption: "Üç konumda burun, ağız ve yutak. Yöntemi öğrenmek için çizim yandan ve ölçeksizdir.",
+  caption: "Üç konumda burun, ağız ve yutak. Şema yandan görünür ve ölçeksizdir.",
   alt: "Burun ve ağız yutakta birleşir. Ön tarafta soluk borusu, arka tarafta yemek borusu vardır. Hava yolu ilk ve son adımda açık. Ortada yumuşak damak yükselir, gırtlak kapağı kapanmaya katılır ve üst yemek borusu geçişi açılır.",
   h: 393,
   steps: swallowingScenes.map(({ label }) => label),
@@ -26,7 +26,7 @@ export const swallowingPassageFigure = mk({
       L(254, 225, 254, 355, { tone: "b", bold: true }),
       L(284, 227, 284, 355, { tone: "b", bold: true }),
       C(bx, by, 10, { tone: "warn", fill: "warn", bold: true }),
-      ...lead(110, 88, 149, 39, "Burun boşluğu", "muted", true, "w"),
+      ...lead(110, 88, 177, 39, "Burun boşluğu", "muted", true, "w"),
       ...lead(244, 181, 335, 164, "Yutak", "a", true),
       ...lead(212, 300, 157, 328, "Soluk borusu", "c", true, "w"),
       ...lead(270, 309, 338, 330, "Yemek borusu", "b", true),
@@ -36,7 +36,7 @@ export const swallowingPassageFigure = mk({
     els.push(...lead(...palate, 316, 102, "Yumuşak damak", "a", true));
     const cover: [number, number] = model.airwayOpen ? [188, 202] : [229, 228];
     els.push(L(199, 227, ...cover, { tone: "a", bold: true }));
-    els.push(...lead(...cover, 155, 249, "Gırtlak kapağı", "a", true, "w"));
+    els.push(...lead(...cover, 173, 249, "Gırtlak kapağı", "a", true, "w"));
     if (model.airwayOpen) {
       els.push(A(83, 90, 165, 99, "c"));
       els.push(A(211, 273, 211, 313, "c"));
@@ -85,7 +85,7 @@ export const esophagusTransitFigure = mk({
     }
     els.push(...lead(247, 260, 329, 258, "Alt sfinkter", "c", true));
     if (!model.arrived) {
-      els.push(...lead(218 + wall(Math.max(34, wave - 31)), Math.max(34, wave - 31), 336, 125, "Arka duvar daralır", "b", true));
+      els.push(...lead(218 + wall(Math.max(34, wave - 31)), Math.max(34, wave - 31), 311, 125, "Arka duvar daralır", "b", true));
       els.push(...lead(218 + wall(Math.min(263, wave + 34)), Math.min(263, wave + 34), 336, 183, "Ön bölüm gevşer", "b", true));
     }
     return { els, readout: [

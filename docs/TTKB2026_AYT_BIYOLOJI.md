@@ -813,3 +813,9 @@ Dikey yemek borusunda lokmanın arkasındaki kasılma ile önündeki gevşeme ay
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 69–71, basılı 67–69. Mide giriş ve çıkışı önce mevcut organ kesitinde açılır. Duvar ayrıntısı kıvrımlı mukoza, mide bezi, iç eğik, orta halkasal ve dış boyuna lifler, bağ doku ve serozayı ayrı gösterir.
 
 Duodenum, jejunum ve ileum yolu ile villus ve mikrovillus çizimleri ders ve Kopya Kağıdı’nda birlikte açılır. Kolonda çekum ve apendiks, çıkan, yatay, inen ve sigmoid bölümler ile rektum ayrı seçilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestive-wall-roles.spec.ts)
+
+## Tükürük bezleri ve duodenuma açılan kanallar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 72–73, basılı 70–71. Tükürük bezlerinin üç çifti önden sayılır, yandan kanalların ağızdaki açıklıkları incelenir. Amilaz, mukus, bikarbonat ve ağız savunması iki okuyucuda açıklanır. Pankreasın mevcut organ kesiti duodenum, Wirsung ve endokrin adacıkları ayrı tutar.
+
+Karaciğer, safra kesesi, pankreas ve duodenum aynı şemada görülür. Koledok ve Wirsung ayrı adımlarda vurgulanır. Ortak açıklık yaygın kanal düzenini gösterir. Yetişkinde eritropoietinin başlıca kaynağı böbrek, antikorları salgılayan hücreler plazma hücreleridir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/salivary-gland-roles.spec.ts)

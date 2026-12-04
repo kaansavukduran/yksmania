@@ -28,7 +28,7 @@ export const testisLocationFigure = mk({
         S([[188, 144], [202, 121], [223, 104], [203, 82], [217, 56], [211, 30]], { open: true, tone: "b", thin: true }),
         S([[200, 142], [210, 125], [197, 101], [215, 78], [204, 54], [211, 30]], { open: true, tone: "b", thin: true }),
         A(211, 43, 211, 19, "b", { bold: true }),
-        ...lead(178, 112, 103, 117, "Atardamar", "warn", true, "w"),
+        ...lead(178, 112, 142, 117, "Atardamar", "warn", true, "w"),
         ...lead(215, 91, 309, 106, "Toplardamar ağı", "b", true),
       );
     }

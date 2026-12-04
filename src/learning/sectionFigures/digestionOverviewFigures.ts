@@ -41,20 +41,20 @@ export const digestionPathFigure = mk({
       S([[137, 246], [210, 256], [242, 271], [203, 283], [144, 277], [129, 295], [187, 304], [242, 304], [230, 324], [158, 324], [134, 345], [170, 356]], { tone: tone(2), open: true, bold: true }),
       S([[111, 359], [101, 329], [101, 279], [108, 230], [143, 224], [207, 236], [270, 230], [280, 263], [280, 320], [264, 350], [229, 350], [211, 369], [210, 407]], { tone: tone(3), open: true, bold: true }),
       S([[110, 359], [111, 374], [124, 384]], { tone: tone(3), open: true, thin: true }),
-      T(352, 34, digestionStages[step].label, "e", { tone: "a", bold: true }),
+      T(319, 34, digestionStages[step].label, "e", { tone: "a", bold: true }),
     ];
     if (step === 0) {
       els.push(...lead(148, 58, 345, 83, "Ağız", "a", true));
       els.push(...lead(166, 76, 343, 132, "Yutak", "a", true));
       els.push(...lead(181, 120, 344, 176, "Yemek borusu", "a", true));
       els.push(C(143, 71, 6, { tone: "b", fill: "b" }));
-      els.push(...lead(143, 72, 131, 105, "Tükürük bezi", "b", true, "w"));
+      els.push(...lead(143, 72, 164, 105, "Tükürük bezi", "b", true, "w"));
     } else if (step === 1) {
       els.push(A(150, 187, 182, 221, "b", { bold: true }));
       els.push(A(226, 228, 183, 224, "b", { bold: true }));
       els.push(...lead(250, 162, 346, 127, "Mide", "a", true));
       els.push(...lead(124, 162, 129, 89, "Karaciğer", "a", true, "w"));
-      els.push(...lead(145, 188, 140, 123, "Safra kesesi", "b", true, "w"));
+      els.push(...lead(145, 188, 158, 123, "Safra kesesi", "b", true, "w"));
       els.push(...lead(242, 230, 342, 215, "Pankreas", "a", true));
       els.push(...lead(184, 222, 343, 271, "Duodenum", "b", true));
     } else if (step === 2) {
@@ -62,8 +62,8 @@ export const digestionPathFigure = mk({
       els.push(A(235, 302, 315, 292, "c", { bold: true }), T(330, 292, "Kana", "e", { tone: "c", bold: true }));
       els.push(A(231, 325, 315, 351, "b", { bold: true }), T(330, 351, "Lenfe", "e", { tone: "b", bold: true }));
     } else {
-      els.push(...lead(109, 351, 90, 326, "Çekum", "a", true, "w"));
-      els.push(...lead(115, 375, 94, 390, "Apandis", "a", true, "w"));
+      els.push(...lead(109, 351, 103, 326, "Çekum", "a", true, "w"));
+      els.push(...lead(115, 375, 112, 390, "Apandis", "a", true, "w"));
       els.push(...lead(276, 295, 347, 255, "Kolon", "a", true));
       els.push(...lead(217, 368, 343, 346, "Rektum", "a", true));
       els.push(...lead(210, 408, 341, 401, "Anüs", "a", true));
@@ -111,7 +111,7 @@ const toothPositions = [[18, 71], [43, 74], [70, 87], [94, 108], [117, 140], [13
 const toothGroupForPosition = toothGroups.flatMap((group, index) => Array.from({ length: group.count }, () => index));
 
 export const dentalArchFigure = mk({
-  caption: "Üst çeneye ağız içinden bakış. Orta çizginin iki yanında aynı dört diş grubu görünür. Tam erişkin dizilim örneğidir.",
+  caption: "Üst çenenin ağız içinden görünümünü gösteren şema. Orta çizginin iki yanında aynı dört diş grubu görünür. Tam erişkin dizilim örneğidir.",
   alt: "At nalı biçiminde üst diş kemeri. Orta çizginin her yanında önden arkaya iki kesici, bir köpek dişi, iki küçük azı ve üç büyük azı yer alır.",
   h: 344,
   steps: toothGroups.map(({ name }) => name),

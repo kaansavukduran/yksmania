@@ -1,8 +1,8 @@
 {
-  "version": "0.831.0",
+  "version": "0.833.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mide duvarındaki bez ve kas yönlerini ayır. Villusta damarları incele ve kalın bağırsağın çekumdan rektuma kadar bölümlerini sırayla izle.",
-    "en": "Inspect gastric glands and muscle layers, identify blood and lymph vessels in a villus, and follow the colon from the cecum to the rectum."
+    "tr": "Üç çift tükürük bezini önden ve yandan bul. Safra ve pankreas sıvısının onikiparmak bağırsağına hangi kanallardan ulaştığını karşılaştır.",
+    "en": "Locate the three pairs of salivary glands from the front and side, then trace the bile and pancreatic ducts into the duodenum."
   }
 }

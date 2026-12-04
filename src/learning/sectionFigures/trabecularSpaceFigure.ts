@@ -28,7 +28,7 @@ export const trabecularSpaceFigure = mk({
       els.push(...lead(271, 156, 331, 161, "İlik aralığı", "muted", true));
     } else {
       els.push(...lead(266, 171, 333, 170, "Trabekül", "a", true));
-      els.push(T(171, 293, "Kirişler bağlantılı bir ağ oluşturur", "c", { tone: "a" }));
+      els.push(T(188, 293, "Kirişler bağlantılı bir ağ oluşturur", "c", { tone: "a" }));
     }
     return { els, readout: [marrow
       ? "Damar, kirişler arasındaki ilik bölgesindedir. Süngerimsi kemikte sık kemikteki tipik osteon düzeni bulunmayabilir."

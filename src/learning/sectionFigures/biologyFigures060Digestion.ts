@@ -4,6 +4,8 @@ import { esophagusTransitTitle, swallowingPassageTitle } from "../swallowingPass
 import { esophagusTransitFigure, swallowingPassageFigure } from "./swallowingPassageFigures";
 import { colonRegionsTitle, gastricWallDetailTitle } from "../digestiveWallEvidence";
 import { colonRegionsFigure, gastricWallDetailFigure } from "./digestiveWallFigures";
+import { hepatopancreaticJunctionTitle, salivaryGlandsTitle } from "../salivaryGlandEvidence";
+import { hepatopancreaticJunctionFigure, salivaryGlandFigure } from "./salivaryGlandFigure";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -610,6 +612,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
     [lipidDigestionTitle]: lipidDigestionFigure,
     [dentalArchTitle]: dentalArchFigure,
     [mouthStructuresTitle]: mouthStructuresFigure,
+    [salivaryGlandsTitle]: salivaryGlandFigure,
     [swallowingPassageTitle]: swallowingPassageFigure,
     [esophagusTransitTitle]: esophagusTransitFigure,
     "Dişin görünen tacı ile canlı pulpasını ayır": tooth,
@@ -633,6 +636,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
     "Bir bilanço kur, eksik bilgiyi üretme": balance,
   },
   "sindirim-karaciger-safra": {
+    [hepatopancreaticJunctionTitle]: hepatopancreaticJunctionFigure,
     "Sağ üst karında iki ayrı taşıma ağı": twoNets,
     "Hepatositten duodenuma safra akışı": bileFlow,
     "Kese üretmez; depolar ve yoğunlaştırır": sacStore,

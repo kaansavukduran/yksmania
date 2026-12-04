@@ -8,7 +8,7 @@ const stages = [
 ] as const;
 
 export const olfactoryPlateFigure = mk({
-  caption: "Burun boşluğunun üstündeki koku alanının yakın kesiti. Bir koku sinyalini epitel yüzeyinden koku soğancığına kadar izle.",
+  caption: "Burun boşluğunun üstündeki koku alanının şematik kesiti. Bir koku sinyalini epitel yüzeyinden koku soğancığına kadar izle.",
   alt: "Altta mukus, ortada koku epiteli ve üzerindeki bağ doku. Bir Bowman bezi salgısını ince bir kanalla mukusa verir. Reseptör silleri aşağıda, aksonu yukarıda. Akson kalburlu kemikteki bir açıklıktan koku soğancığına ulaşır.",
   h: 329,
   steps: stages.map(stage => stage.title),
@@ -31,7 +31,7 @@ export const olfactoryPlateFigure = mk({
     for (const x of [179, 197, 273]) els.push(C(x, 275, 3, { tone: "warn", fill: "warn" }));
     els.push(...lead(270, 51, 348, 48, "Koku soğancığı", step === 2 ? "a" : "ink", step === 2));
     els.push(...lead(312, 101, 348, 101, "Kalburlu kemik", step === 1 ? "a" : "ink", step === 1));
-    els.push(...lead(133, 153, 106, 145, "Bowman bezi", step === 0 ? "c" : "ink", step === 0, "w"));
+    els.push(...lead(133, 153, 20, 122, "Bowman bezi", step === 0 ? "c" : "ink", step === 0, "e"));
     els.push(...lead(237, 212, 349, 211, "Reseptör nöron", "a"));
     els.push(...lead(313, 275, 349, 276, "Mukus", "c", step === 0));
     return { els, readout: [stages[step].detail] };
