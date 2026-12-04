@@ -54,7 +54,7 @@ describe("section figures", () => {
           const html = renderToStaticMarkup(createElement(SectionFigure, { guideId, title }));
           expect(html).toContain("<img");
           expect(html).toContain(photo.figure.alt);
-          expect(html).toContain(photo.credit);
+          expect(html).toContain(photo.credit.replaceAll("&", "&amp;"));
           expect(html).toContain(photo.url.replaceAll("&", "&amp;"));
         });
       }

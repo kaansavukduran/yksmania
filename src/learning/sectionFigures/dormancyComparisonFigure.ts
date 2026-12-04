@@ -3,7 +3,7 @@ import { A, B, C, PL, T, mk } from "./biologyFigures060Kit";
 import type { El } from "./figureKit";
 
 export const dormancyComparisonFigure = mk({
-  caption: "İki canlı tohumda sıcaklık ile oksijen eşit. Su ve dormansi durumları üç adımda karşılaştırılır.",
+  caption: "Bu deney şemasında iki canlı tohum aynı sıcaklık ve oksijen koşulunda tutulur. Su ve dormansi durumları üç adımda gösterilir.",
   alt: "Solda dormanside olmayan tohum, sağda başlangıçta dormansideki tohum. Kuru ortamda iki kök de çıkmaz. Yeterli su verilince sol kök, dormansi sona erince sağ kök de çıkar.",
   h: 260,
   steps: dormancyRounds.map(round => round.name),

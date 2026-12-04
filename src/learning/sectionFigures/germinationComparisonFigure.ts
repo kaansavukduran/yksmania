@@ -6,7 +6,7 @@ const soilY = 146;
 const seedX = 145;
 
 export const germinationComparisonFigure = mk({
-  caption: "Fasulye, mısır ve bezelye fidelerinde sürgün yukarı büyür. Çeneğin toprak çizgisine göre konumu örneğe bağlıdır.",
+  caption: "Bu şema fasulye, mısır ve bezelyede çenek, kök ve sürgünün konumunu aynı toprak çizgisiyle karşılaştırır.",
   alt: "Yatay çizgi toprağın yüzeyi. Yeşil sürgün yukarıda ve kök aşağıda. Fasulyede çenekler çizginin üstünde, mısır ve bezelyede çizginin altında.",
   h: 286,
   steps: germinationExamples.map(entry => entry.name),
@@ -42,7 +42,7 @@ export const germinationComparisonFigure = mk({
       ...leaves,
       ...seed,
       ...lead(seedX + 19, 57, 310, 46, "Sürgün", "a", true),
-      ...lead(seedX + 13, storeY, 310, storeY, entry.storage, "warn", true),
+      ...lead(seedX + 13, storeY, 292, storeY, entry.storage, "warn", true),
       ...(index === 1 ? lead(seedX - 3, storeY + 3, 310, 204, "Tek çenek", "c") : []),
       ...lead(seedX - 15, 226, 307, 229, "Kök", "b"),
     ];
