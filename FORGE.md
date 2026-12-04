@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.950.0 adayı. İki kılcal boru, üç temas durumu ve kaynak revizyonları için çevrimdışı çizimler. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#kılcal-düzey-farkı-ve-iki-boru)
+0.950.1 adayı. Kılcal boru kesitinde batan menisküsün altında açık cam uçları. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#kılcal-düzey-farkı-ve-iki-boru)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

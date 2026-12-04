@@ -1,8 +1,8 @@
 {
-  "version": "0.950.0",
+  "version": "0.950.1",
   "channel": "alpha",
   "notes": {
-    "tr": "İki kılcal boruda su, 90° sınırı ve cıva düzeneklerini karşılaştır. Öğrenci çevrimdışı yükselmeyi, alçalmayı ve yarıçap etkisini aynı çizimden öğrenir.",
-    "en": "Compare water, the 90-degree boundary and mercury in two capillary tubes. Read the effect of radius in the same diagram offline."
+    "tr": "Su ve cıva borularını çevrimdışı karşılaştır. Cıva alçalırken borunun menisküsün altında açık kalması çizimde belirginleşti. Denge seviyeleri aynı hesapla gösterilir.",
+    "en": "Compare water and mercury capillary tubes offline. The glass walls now extend below the depressed meniscus while the tube stays open. The same calculation supplies the equilibrium levels."
   }
 }

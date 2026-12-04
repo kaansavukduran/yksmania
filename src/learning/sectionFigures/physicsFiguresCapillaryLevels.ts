@@ -24,7 +24,7 @@ function levelsFrame(mode: number) {
     const meniscus = [-1, -.75, -.5, 0, .5, .75, 1].map(offset => v(x + offset * half, level + bend * offset ** 2));
     els.push(poly([v(x - half, bottom), v(x + half, bottom), ...[...meniscus].reverse()], { tone: liquid.tone, fill: liquid.tone, bare: true }));
     els.push(poly(meniscus, { tone: liquid.tone, open: true, bold: true }));
-    els.push(seg(v(x - half, -.65), v(x - half, top), { tone: "ink", bold: true }), seg(v(x + half, -.65), v(x + half, top), { tone: "ink", bold: true }));
+    els.push(seg(v(x - half, -1.75), v(x - half, top), { tone: "ink", bold: true }), seg(v(x + half, -1.75), v(x + half, top), { tone: "ink", bold: true }));
     els.push(txt(v(x, -2.67), `r = ${fmt(capillaryRadii[index])} mm`, "c", { bold: true }));
     els.push(txt(v(x, -3.31), `h ≈ ${fmt(levels[index], 2)} mm`, "c", { tone: liquid.tone, small: true }));
   }
