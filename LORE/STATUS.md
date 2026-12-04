@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.891.0 adayı. 320 ve 375 pikselde dört biyoloji çiziminde görülen etiket çakışmaları düzeltildi. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#dört-biyoloji-çiziminde-mobil-etiketler)
+- 0.892.0 adayı. Nefronun beş tüpü çizimden ve klavyeli düğmelerden aynı anda seçilebilir. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#nefron-bölümlerini-çizimden-seç)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
 - Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
 - Sırada kaynak ve tam tarayıcı kabulü, ardından MEBİ TYT Fizik fiziksel 151–152 rol denetimi. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)

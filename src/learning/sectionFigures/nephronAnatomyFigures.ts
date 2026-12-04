@@ -2,12 +2,12 @@ import type { El } from "./figureKit";
 import { A, C, L, R, S, T, mk } from "./biologyFigures060Kit";
 
 const tubules = [
-  { label: "Proksimal tüp", title: "Süzüntünün ilk tüpü", detail: ["Süzülen su ve çözünmüş maddelerin önemli bölümü burada geri emilir. Mikrovilluslar emilim yüzeyini artırır."], points: [[151, 151], [166, 126], [181, 173], [204, 133], [218, 192]] },
-  { label: "İnen kol", title: "İnen ince kol", detail: ["Suya geçirgendir. Medulla çevresi daha yoğun olduğunda su tüpten dışarı geçebilir."], points: [[218, 192], [223, 333], [257, 378]] },
-  { label: "Çıkan kol", title: "Çıkan ince ve kalın kol", detail: ["Çıkan kolda su geçirgenliği düşüktür. Tuz geri alınır ve tüp sıvısı seyrelebilir."], points: [[257, 378], [292, 331], [297, 183], [318, 154]] },
-  { label: "Erken distal", title: "Distal tüpün ilk bölümü", detail: ["Tuz geri emilirken su geçirgenliği düşüktür. Tüp sıvısının seyrelmesine katkı verir."], points: [[318, 154], [336, 186], [354, 143]] },
-  { label: "Geç distal", title: "Distal tüpün son bölümü", detail: ["Aldosteron sodyum geri emilimini ve potasyum salgılanmasını destekleyebilir. Su geçirgenliği ve asit-baz düzeni hücreye ve hormona göre değişir."], points: [[354, 143], [378, 163], [420, 171]] },
-] satisfies Array<{ label: string; title: string; detail: string[]; points: [number, number][] }>;
+  { label: "Proksimal tüp", title: "Süzüntünün ilk tüpü", detail: ["Süzülen su ve çözünmüş maddelerin önemli bölümü burada geri emilir. Mikrovilluslar emilim yüzeyini artırır."], points: [[151, 151], [166, 126], [181, 173], [204, 133], [218, 192]], labelAt: [147, 95] },
+  { label: "İnen kol", title: "İnen ince kol", detail: ["Suya geçirgendir. Medulla çevresi daha yoğun olduğunda su tüpten dışarı geçebilir."], points: [[218, 192], [223, 333], [257, 378]], labelAt: [123, 328] },
+  { label: "Çıkan kol", title: "Çıkan ince ve kalın kol", detail: ["Çıkan kolda su geçirgenliği düşüktür. Tuz geri alınır ve tüp sıvısı seyrelebilir."], points: [[257, 378], [292, 331], [297, 183], [318, 154]], labelAt: [356, 321] },
+  { label: "Erken distal", title: "Distal tüpün ilk bölümü", detail: ["Tuz geri emilirken su geçirgenliği düşüktür. Tüp sıvısının seyrelmesine katkı verir."], points: [[318, 154], [336, 186], [354, 143]], labelAt: [332, 96] },
+  { label: "Geç distal", title: "Distal tüpün son bölümü", detail: ["Aldosteron sodyum geri emilimini ve potasyum salgılanmasını destekleyebilir. Su geçirgenliği ve asit-baz düzeni hücreye ve hormona göre değişir."], points: [[354, 143], [378, 163], [420, 171]], labelAt: [423, 50] },
+] satisfies Array<{ label: string; title: string; detail: string[]; points: [number, number][]; labelAt: [number, number] }>;
 
 const tubulePath = tubules.flatMap(({ points }, index) => index === 0 ? points : points.slice(1));
 
@@ -44,7 +44,7 @@ export const nephronOutlineFigure = mk({
 });
 
 export const nephronTubuleFigure = mk({
-  caption: "Aynı nefronda beş tüp bölgesini seç. Seçtiğin yer çizgide vurgulanır ve burada taşınan maddeler açıklanır.",
+  caption: "Beş tüp bölgesinden birinin adını seç. Seçtiğin bölüm çizgide vurgulanır ve burada taşınan maddeler açıklanır.",
   alt: "Solda Bowman kapsülü ve proksimal tüp. Ortada Henle kulpu medullaya inip geri döner. Sağda distal tüpün ilk ve son parçaları ile toplama kanalı görülür. Beş seçimle ilgili tüp parçası vurgulanır.",
   h: 449,
   picks: tubules,
@@ -61,7 +61,10 @@ export const nephronTubuleFigure = mk({
     for (const [index, segment] of tubules.entries()) {
       els.push(S(segment.points, { open: true, tone: index === pick ? "a" : "muted", bold: true }));
     }
-    if (tubules[pick]) els.push(T(266, 435, tubules[pick].label, "c", { tone: "a", bold: true }));
+    for (const [index, { label, labelAt: [x, y] }] of tubules.entries()) {
+      const selected = index === pick;
+      els.push(T(x, y, label, "c", { pick: index, tone: selected ? "a" : "ink", bold: selected }));
+    }
     return { els };
   },
 });

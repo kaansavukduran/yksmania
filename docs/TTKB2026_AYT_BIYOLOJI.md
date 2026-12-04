@@ -1021,3 +1021,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 109–110, basılı 107–1
 320 ve 375 pikselde geniş tarayıcı denetimi, glia şemasında miyelin etiketlerini, DNA paketlenmesinde Histon ve çekirdeği satırlarını, zar pompasında aynı sıradaki iyonları ve protein sentezinde büyük alt birimin dış çizgisini işaretledi. İlgili çizimlerde satır araları, iyon merkezleri ve alt birimin başlık boşluğu yeniden yerleştirildi. [Uzak geniş denetimin bulguları](https://github.com/kaansavukduran/yksmania/actions/runs/47335559843/job/145053790441) · [Genel SVG denetimi](../tests/e2e/figure-overlap-052.spec.ts)
 
 Aynı dört dersin tüm şekil durumları 320, 375 ve 1280 pikselde tekrar tarandı. İlk adayın iki dar ekran bulgusu yeniden üretildi. Düzeltmeden sonra üç genişlikte de bu dört derste etiket çakışması kalmadı. Tam tarayıcı denetimi ve iki canlı yayın ayrı izlenir.
+
+## Nefron bölümlerini çizimden seç
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114, basılı 112. Beş tüp bölgesinin adı çizimde ve klavyeli düğme grubunda seçilebilir. İki yoldan seçildiğinde aynı tüp parçası ve madde taşıma açıklaması gösterilir. Tam birim denetiminde eksik bulunan çizim üzerindeki bağlantı böyle tamamlandı. [Çizim ve klavye denetimi](../tests/e2e/nephron-tubule-roles.spec.ts) · [Seçimlerin genel denetimi](../tests/figure-picks.test.ts)

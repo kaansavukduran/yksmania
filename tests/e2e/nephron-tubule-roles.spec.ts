@@ -20,6 +20,8 @@ test("compares five nephron tubule segments offline", async ({ page, context }, 
     const model = page.locator(scope);
     const graph = model.getByRole("img");
     const controls = model.getByRole("group", { name: "Ayrıntısını açmak için bir öğe seç" });
+    await graph.getByText("Geç distal", { exact: true }).click();
+    await expect(controls.getByRole("button", { name: "Geç distal", exact: true })).toHaveAttribute("aria-pressed", "true");
     const highlightedPaths = new Set<string>();
     for (const [name, details] of [
       ["Proksimal tüp", /Mikrovilluslar emilim yüzeyini artırır/],

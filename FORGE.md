@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.891.0 adayı. 320 ve 375 pikselde dört biyoloji çiziminde görülen etiket çakışmaları düzeltildi. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#dört-biyoloji-çiziminde-mobil-etiketler)
+0.892.0 adayı. Nefronun beş tüpü çizimden ve klavyeli düğmelerden aynı anda seçilebilir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#nefron-bölümlerini-çizimden-seç)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
