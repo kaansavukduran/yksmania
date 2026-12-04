@@ -1,8 +1,8 @@
 {
-  "version": "0.890.0",
+  "version": "0.891.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Solunum maskesinin ve çocuk bakım ortamının çizimlerini gör. Akciğer şeması ile gerçek radyografiyi kendi bölümlerinde incele.",
-    "en": "Explore the respiratory mask and pediatric care context. Compare the lung diagram and the credited radiograph in their own sections."
+    "tr": "Telefon ekranında glia, DNA paketlenmesi, zar pompası ve protein sentezi çizimlerinin etiketleri birbirinden ayrıldı.",
+    "en": "Labels in the glial cell, DNA packaging, membrane pump, and protein synthesis diagrams have more room on phones."
   }
 }

@@ -23,8 +23,8 @@ export const chromatinPackagingFigure = mk({
       return { els: [
         C(266, 176, 62, { tone: "b", fill: "b" }),
         S([[70, 239], [139, 229], [206, 211], [225, 125], [291, 125], [325, 162], [306, 217], [233, 216], [214, 154], [250, 110], [320, 133], [361, 201], [462, 222]], { tone: "c", bold: true, open: true }),
-        T(266, 170, "Histon", "c", { bold: true }),
-        T(266, 197, "çekirdeği", "c", { bold: true }),
+        T(266, 157, "Histon", "c", { bold: true }),
+        T(266, 199, "çekirdeği", "c", { bold: true }),
         T(266, 62, "Nükleozom", "c", { bold: true }),
       ], readout: [detail] };
     }
