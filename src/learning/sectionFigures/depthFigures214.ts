@@ -1,6 +1,7 @@
 import {
   bimetalCool214, bimetalHeat214, channelNames214, colours214, expansionRows214, expansionSection214, fieldAt214,
-  filterRows214, filterSection214, heading214, lensRows214, lensSection214, lightNames214, lightText214, magnetCases214,
+  divergingCase214, filterRows214, filterSection214, heading214, lensRows214, lensScreenSolution214, lensSection214,
+  lensVirtualSolution214, lightNames214, lightText214, magnetCases214, screenCase214,
   magnetSection214, num214, rodDeltaT214, rodLength214, signedNum214, type Pole214, type Rgb214, type Vec214,
 } from "../depth214";
 import { add, circle, mid, mul, poly, pt, seg, sub, txt, unit, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
@@ -28,8 +29,7 @@ const lightRay = (a: V, b: V, tone: Tone): El[] => {
 /* ---------- Mercekler: tablonun her satırı için gerçek ışın çizimi ---------- */
 
 const LENS_H = 4;
-const lensFigure = (): FigureDef => {
-  const rows = lensRows214();
+const lensFigure = (rows = lensRows214(), showScreen = false): FigureDef => {
   return {
     caption: `Her adım tablonun bir satırıdır. Cismin ucundan çıkan paralel ışın (kırmızı) odaktan geçecek ya da uzantısı odaktan gelecek biçimde kırılır, merkezden geçen ışın (yeşil) doğrultusunu korur. Görüntü bu iki ışının (sanal görüntüde kesik uzantılarının) buluştuğu yerdedir; uzaklıklar cm, cisim boyu ${LENS_H} cm. Düşey ölçek okunabilirlik için büyütülmüştür; doğrular ve kesişimler aynı kalır.`,
     alt: `Asal eksen üzerinde ince mercek, iki yanda F ve 2F noktaları. ${rows.map(({ f, u, v: vv, m }) => `f = ${signedNum214(f)}, u = ${num214(u)}: ${vv === undefined ? "görüntü yok" : `görüntü v = ${num214(vv)} cm, boy ${num214(m! * LENS_H)} cm`}`).join("; ")}.`,
@@ -76,6 +76,9 @@ const lensFigure = (): FigureDef => {
       if (r.v < 0) {
         // Sanal görüntü: çıkış ışınlarının geri uzantıları kesik çizgiyle buluşur.
         els.push(seg(P, f > 0 ? I : v(f, 0), { tone: "warn", dash: true, thin: true }), seg(O, I, { tone: "c", dash: true, thin: true }));
+      }
+      if (showScreen) {
+        els.push(seg(v(r.v, -ymax), v(r.v, ymax), { tone: "muted", thin: true }));
       }
       els.push(vec(v(r.v, 0), I, { tone: "a", bold: r.v > 0, dash: r.v < 0 }), txt(I, "görüntü", hi > 0 ? "n" : "s", { small: true, tone: "a" }));
       return {
@@ -325,7 +328,21 @@ const expansionFigure = (): FigureDef => {
 };
 
 export const depthFigures214: Record<string, Record<string, FigureDef>> = {
-  mercekler: { [lensSection214.title]: lensFigure() },
+  mercekler: {
+    [lensSection214.title]: lensFigure(),
+    [lensScreenSolution214]: {
+      ...lensFigure(lensRows214([screenCase214]), true),
+      steps: undefined,
+      caption: "Cisim mercekten 16 cm önce. Gerçek ışınlar öbür taraftaki 48 cm uzaklıkta duran perdede birleşir.",
+      alt: "Yakınsak merceğin solunda cisim, sağında perde. Işınlar perdede cismin üç katı boyunda ters görüntü oluşturuyor.",
+    },
+    [lensVirtualSolution214]: {
+      ...lensFigure(lensRows214([divergingCase214])),
+      steps: undefined,
+      caption: "Cisim merceğin 60 cm önünde. Çıkan ışınların kesikli geri uzantıları aynı tarafta 15 cm’de birleşir.",
+      alt: "Iraksak mercekte çıkan ışınların geri uzantıları, cisim ile mercek arasındaki küçük düz sanal görüntüyü gösteriyor.",
+    },
+  },
   "prizmalar-renkler": { [filterSection214.title]: filterFigure() },
   "miknatislar-ve-manyetik-alan": { [magnetSection214.title]: magnetFigure() },
   genlesme: { [expansionSection214.title]: expansionFigure() },

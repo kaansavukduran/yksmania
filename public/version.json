@@ -1,8 +1,8 @@
 {
-  "version": "0.931.0",
+  "version": "0.932.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İnce ve kalın kenarlı merceklerde on bir ışın yolunu izle. Odağa ve 2F’ye yönelince gerçek ışını kesikli uzantısından ayır.",
-    "en": "Follow eleven ray paths through converging and diverging lenses. Distinguish actual rays from their extensions near the focus and 2F."
+    "tr": "Yakınsak ve ıraksak mercekte görüntü konumlarını karşılaştır. Kopya Kağıdı çözümünde ışının perdeye düştüğü yeri ve sanal geri uzantıları gör.",
+    "en": "Compare image positions in converging and diverging lenses. The worked solutions show where rays meet the screen and where virtual extensions cross."
   }
 }

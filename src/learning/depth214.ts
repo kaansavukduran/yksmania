@@ -123,6 +123,9 @@ const scK = -sc.m;
 const dcQ = 1 / dc.m;
 guard(Number.isInteger(scK) && Number.isInteger(dcQ) && close(sc.u, (sc.f * (scK + 1)) / scK) && close(dc.u, dc.f * (1 - dcQ)), "örnek büyütmeleri tam sayı adımlarla çözülmeli");
 
+export const lensScreenSolution214 = "Mercekte görüntünün düştüğü perde";
+export const lensVirtualSolution214 = "Iraksak mercekte görünen görüntü konumu";
+
 export const lensExamples214: WorkedExample[] = [
   {
     title: "Perdedeki büyütmeden cismin yerini bul",
@@ -131,7 +134,7 @@ export const lensExamples214: WorkedExample[] = [
     steps: [
       { label: "Büyütmeyi işaretle", expression: `m = ${num214(sc.m)} ⇒ v = ${scK}u`, explanation: `Ters görüntü m < 0 demektir; m = −v/u olduğundan v pozitif ve u’nun ${scK} katıdır.` },
       { label: "Bağıntıya koy", expression: `1/${num214(sc.f)} = 1/u + 1/(${scK}u) = ${scK + 1}/(${scK}u)`, explanation: "Paydaları eşitleyince tek bilinmeyen u kalır." },
-      { label: "u ve v", expression: `u = ${num214(sc.f)} · ${scK + 1}/${scK} = ${num214(sc.u)} cm, v = ${scK} · ${num214(sc.u)} = ${num214(sc.v)} cm`, explanation: "v pozitif çıktığı için görüntü gerçekten çıkış tarafındadır; perde oraya konur." },
+      { label: "u ve v", expression: `u = ${num214(sc.f)} · ${scK + 1}/${scK} = ${num214(sc.u)} cm, v = ${scK} · ${num214(sc.u)} = ${num214(sc.v)} cm`, explanation: "v pozitif çıktığı için görüntü gerçekten çıkış tarafındadır; perde oraya konur.", figureTitle: lensScreenSolution214 },
       { label: "Cisim–perde arası", expression: `u + v = ${num214(sc.u)} + ${num214(sc.v)} = ${num214(sc.u + sc.v)} cm`, explanation: "Cisim girişte, perde çıkışta olduğundan iki uzaklık toplanır." },
     ],
     answer: `Cisim mercekten ${num214(sc.u)} cm uzaktadır; cisim ile perde arası ${num214(sc.u + sc.v)} cm’dir.`,
@@ -145,7 +148,7 @@ export const lensExamples214: WorkedExample[] = [
     steps: [
       { label: "Büyütme", expression: `m = +1/${dcQ} ⇒ v = −u/${dcQ}`, explanation: "Düz ve küçük görüntüde 0 < m < 1’dir; v negatif çıkar." },
       { label: "Bağıntı", expression: `1/(${num214(dc.f)}) = 1/u − ${dcQ}/u = −${dcQ - 1}/u`, explanation: `1/v = −${dcQ}/u olduğundan iki terim aynı paydada birleşir.` },
-      { label: "Uzaklıklar", expression: `u = ${dcQ - 1} · ${num214(-dc.f)} = ${num214(dc.u)} cm, v = −${num214(dc.u)}/${dcQ} = ${num214(dc.v)} cm`, explanation: `Negatif v, görüntünün mercekten ${num214(-dc.v)} cm uzakta ve cismin tarafında olduğunu gösterir.` },
+      { label: "Uzaklıklar", expression: `u = ${dcQ - 1} · ${num214(-dc.f)} = ${num214(dc.u)} cm, v = −${num214(dc.u)}/${dcQ} = ${num214(dc.v)} cm`, explanation: `Negatif v, görüntünün mercekten ${num214(-dc.v)} cm uzakta ve cismin tarafında olduğunu gösterir.`, figureTitle: lensVirtualSolution214 },
       { label: "Cisim–görüntü arası", expression: `${num214(dc.u)} − ${num214(-dc.v)} = ${num214(dc.u + dc.v)} cm`, explanation: "İkisi de giriş tarafında olduğundan uzaklıklar çıkarılır." },
     ],
     answer: `Cisim ${num214(dc.u)} cm, görüntü ${num214(-dc.v)} cm uzaktadır (v = ${num214(dc.v)} cm); aralarında ${num214(dc.u + dc.v)} cm vardır.`,
