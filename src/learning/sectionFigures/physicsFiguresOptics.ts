@@ -22,6 +22,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { lensRaysFigures } from "./mebiLensRaysFigures";
 import { lensColorsFigures } from "./mebiLensColorsFigures";
 import { lensPowerFigures } from "./mebiLensPowerFigures";
 import { opticalPlateFigures } from "./mebiOpticalPlateFigures";
@@ -651,12 +652,6 @@ const mercekler: Record<string, FigureDef> = {
       return { els };
     },
   },
-  "İki odak ve üç temel ışın": {
-    caption:
-      "Yakınsak mercekte (f = 4, u = 10): paralel gelen ışın arkadaki odaktan geçer, merkezden geçen ışın sapmaz. İki ışının kesiştiği yer görüntünün ucudur.",
-    alt: "Yakınsak mercek ışın çizimi: 10 birim uzaktaki cisim, paralel ve merkezi ışınlar, arkada ters ve küçük gerçek görüntü.",
-    draw: () => rayDiagram("lens", 4, 10),
-  },
   "İşaret kuralını aynadan bilinçli ayır": {
     caption:
       "Mercekte ışık karşı tarafa geçer: gerçek görüntü çıkış tarafında (v > 0), sanal görüntü cismin tarafında (v < 0). Aynada ise gerçek görüntü cismin tarafındadır.",
@@ -847,7 +842,7 @@ export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...convexImageFigures },
   "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
-  mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures },
+  mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures, ...lensRaysFigures },
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };
 

@@ -287,3 +287,7 @@ MEBİ fiziksel 191, basılı 189. sayfadaki ince ve kalın kenarlı iki biçim, 
 ## Aynı mercekte kırmızı ve mor odak
 
 MEBİ fiziksel 191, basılı 189. sayfanın altındaki renk dağılımı seçilebilir iki ışın demetiyle gösterilir. Örnek indislerde kırmızı 12 cm, mor yaklaşık 10,71 cm’de odaklanır. İki uzaklık aynı yatay ölçekten okunur. Renkler arasındaki açıklık çizimin okunması için belirginleştirilmiş ve kullanılan indisler yazılmıştır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=191) · [Çevrimdışı denetim](../tests/e2e/lens-color-foci-roles.spec.ts)
+
+## İnce ve kalın kenarlı mercekte özel ışınlar
+
+MEBİ fiziksel 192–194, basılı 190–192. sayfalardaki özel ışınların altı ince, beş kalın kenarlı örneği küçük açı modeliyle çizilir. 2F’ye yönelen gelen ışın ile çıkışın geri uzantısı ayrı çizgi tipinde gösterilir. İşaretli eksen kesişimleri ışının eğiminden hesaplanır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=192) · [Çevrimdışı denetim](../tests/e2e/lens-ray-roles.spec.ts)

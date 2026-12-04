@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { lensRaysExample, lensRaysSection } from "../src/learning/mebiLensRays";
 import { lensColorsExample, lensColorsSection } from "../src/learning/mebiLensColors";
 import { lensPowerExample, lensPowerSection } from "../src/learning/mebiLensPower";
 import {
@@ -63,9 +64,10 @@ describe("depth 0.214.0 TYT Fizik", () => {
         expect(theorySupplements[id]).toMatchObject([
           { ...lensPowerSection, examples: [lensPowerExample] },
           { ...lensColorsSection, examples: [lensColorsExample] },
+          { ...lensRaysSection, examples: [lensRaysExample] },
           supplement,
         ]);
-        expect(shown.examples.slice(raw.examples.length)).toEqual([lensPowerExample, lensColorsExample, ...examples]);
+        expect(shown.examples.slice(raw.examples.length)).toEqual([lensPowerExample, lensColorsExample, lensRaysExample, ...examples]);
       } else {
         expect(theorySupplements[id]).toHaveLength(1);
       }

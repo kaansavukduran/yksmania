@@ -1,8 +1,8 @@
 {
-  "version": "0.930.0",
+  "version": "0.931.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kırmızı ve mor ışığı aynı mercekten geçir. Mor ışığın neden daha yakında toplandığını gör, iki odak arasındaki uzaklığı ölç.",
-    "en": "Trace red and violet light through the same lens. Measure the difference between their focal lengths."
+    "tr": "İnce ve kalın kenarlı merceklerde on bir ışın yolunu izle. Odağa ve 2F’ye yönelince gerçek ışını kesikli uzantısından ayır.",
+    "en": "Follow eleven ray paths through converging and diverging lenses. Distinguish actual rays from their extensions near the focus and 2F."
   }
 }

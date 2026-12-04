@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { lensRaysExample, lensRaysSection } from "./mebiLensRays";
 import { lensColorsExample, lensColorsSection } from "./mebiLensColors";
 import { lensPowerExample, lensPowerSection } from "./mebiLensPower";
 import { opticalPlateExample, opticalPlateSection } from "./mebiOpticalPlate";
@@ -1176,6 +1177,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...lensColorsSection,
     examples: [lensColorsExample],
     summary: "Normal dağılımda aynı mercek mor ışığı kırmızıdan daha yakında toplar. Çizimdeki iki indis örnek değerlerdir.",
+  }, {
+    ...lensRaysSection,
+    examples: [lensRaysExample],
+    summary: "İnce ve kalın kenarlı mercekte çıkış yolunu ve kesikli uzantıyı ayrı izle. Optik merkezden geçen ışın ince mercek modelinde sapmaz.",
   }, ...depth214Supplements.mercekler],
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],
