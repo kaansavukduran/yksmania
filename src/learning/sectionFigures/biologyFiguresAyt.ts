@@ -2,6 +2,8 @@ import { ball, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, 
 
 import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
 import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
+import { ovarianFeedbackTitle } from "../ovarianFeedback";
+import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -164,7 +166,10 @@ const nephronBalance: FigureDef = {
 
 export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "fotosentez-hiz-faktorleri": { "Işık artışı ve doygunluk platosu": light },
-  "ureme-menstrual-dongu": { "LH tepesi ve ovulasyon": menstrualCycleTimelineFigure },
+  "ureme-menstrual-dongu": {
+    "LH tepesi ve ovulasyon": menstrualCycleTimelineFigure,
+    [ovarianFeedbackTitle]: ovarianFeedbackFigure,
+  },
   "ayt-kodon-antikodon": {
     "Okuma çerçevesi üçlüleri belirler": frame,
     [codonDirectionsTitle]: codonDirectionsFigure,

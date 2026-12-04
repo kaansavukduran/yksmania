@@ -58,6 +58,7 @@ import { spermControlSupplements } from "./spermControlObservation";
 import { oviductAnatomySupplements } from "./oviductAnatomy";
 import { oogenesisTimelineSupplements } from "./oogenesisTimeline";
 import { menstrualCycleReadingSupplement } from "./menstrualCycleReading";
+import { ovarianFeedbackSupplements } from "./ovarianFeedback";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
@@ -401,7 +402,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "erkek-ureme-organlari": [...testisObservationSupplements, ...spermControlSupplements],
   "ureme-kadin-organlar": oviductAnatomySupplements,
   "ureme-gametogenez": oogenesisTimelineSupplements,
-  "ureme-menstrual-dongu": [menstrualCycleReadingSupplement],
+  "ureme-menstrual-dongu": [menstrualCycleReadingSupplement, ...ovarianFeedbackSupplements],
   "cicek-yapisi-ureme": [...flowerOrganSupplement, ...flowerDistributionSupplements, ...gametophyteDevelopmentSupplements],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [
