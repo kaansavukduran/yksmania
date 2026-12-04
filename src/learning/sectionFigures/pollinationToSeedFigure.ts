@@ -44,7 +44,7 @@ export const pollinationToSeedFigure = mk({
       els = [
         S([[150, 50], [214, 98], [232, 201], [210, 286], [166, 328], [139, 328], [87, 303], [65, 215], [68, 120], [93, 76]], { tone: "b", open: true, bold: true }),
         T(157, 26, "Embriyo kesesi", "c", { tone: "b", bold: true }),
-        T(64, 359, "Sperm (n)", "c", { tone: "warn", bold: true }),
+        T(54, 359, "Sperm (n)", "e", { tone: "warn", bold: true }),
         C(32, 358, 7, { tone: "warn", fill: "warn" }),
       ];
       fertilizationProducts.forEach((product, index) => {

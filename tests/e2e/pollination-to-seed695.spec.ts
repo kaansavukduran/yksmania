@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { pollinationToSeedStages, pollinationToSeedTitle } from "../../src/learning/pollinationToSeed";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
 
 test("follows the pollen tube, two fertilization products, and the seed diagram offline", async ({ page, context }, info) => {
   test.setTimeout(110_000);
@@ -17,13 +18,19 @@ test("follows the pollen tube, two fertilization products, and the seed diagram 
   ]) {
     await page.goto(`./#/${route}`);
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
-    const figure = page.locator(`${surface} figure[data-section-figure="${pollinationToSeedTitle}"]`);
+    const scope = `${surface} figure[data-section-figure="${pollinationToSeedTitle}"]`;
+    const figure = page.locator(scope);
     const svg = figure.getByRole("img");
     for (const [index, step] of pollinationToSeedStages.entries()) {
       await expect(figure.getByText(step.detail, { exact: true })).toBeVisible();
       if (index === 3) {
         await expect(svg.getByText("2n", { exact: true })).toBeVisible();
         await expect(svg.getByText("3n", { exact: true })).toBeVisible();
+        for (const width of [320, 375]) {
+          await page.setViewportSize({ width, height: 850 });
+          expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true })).toMatchObject({ issues: [] });
+        }
+        await page.setViewportSize({ width: 320, height: 850 });
       }
       if (route === "lesson?id=bitkilerde-dollenme-cimlenme") {
         await captureStudyDiagram(page, svg, info.outputPath(`tohum-${index}-320.png`));

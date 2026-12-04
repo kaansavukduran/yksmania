@@ -1,8 +1,8 @@
 {
-  "version": "0.701.0",
+  "version": "0.702.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Polen gelişiminden çimlenmeye kadar adım adım ilerle. Gerçek gözlemlerle varyasyonu, yapısal uyumu ve seçilimi karşılaştır.",
-    "en": "Follow pollen development through germination. Compare variation, structural adaptations, and selection with real observations."
+    "tr": "Polen gelişiminden çimlenmeye kadar adım adım ilerle. Gerçek gözlemlerle varyasyonu, yapısal uyumu ve seçilimi karşılaştır. Çift döllenme çiziminde sperm işareti ve etiketi dar ekranda ayrı okunur.",
+    "en": "Follow pollen development through germination. Compare variation, structural adaptations, and selection with real observations. The sperm symbol and label remain separate on narrow screens."
   }
 }
