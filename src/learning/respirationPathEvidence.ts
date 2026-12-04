@@ -2,6 +2,24 @@ import type { WorkedExample } from "./guides/types";
 
 export const respirationInputsTitle = "Başka besinler farklı noktalardan katılır";
 export const respirationPeasTitle = "Çimlenen tohum bir gaz ölçeri hareket ettirir";
+export const glycolysisCarbonTraceTitle = "Glikozun altı karbonunu iki kolda izle";
+export const krebsCarbonCycleTitle = "Krebs döngüsünde karbonun izini sür";
+
+const glucosePhaseTotals = [
+  ["Glikoliz", 0, 2, 0, 2],
+  ["Piruvat oksidasyonu ×2", 2, 2, 0, 0],
+  ["Krebs ×2", 4, 6, 2, 2],
+] as const;
+const totalColumns = [1, 2, 3, 4] as const;
+const glucoseLedger = {
+  headers: ["Bir glikoz için evre", "CO₂", "NADH", "FADH₂", "Doğrudan net ATP eşdeğeri"],
+  rows: [
+    ...glucosePhaseTotals.map((row) => row.map(String)),
+    ["Toplam", ...totalColumns.map((column) => String(glucosePhaseTotals.reduce((sum, row) => sum + row[column], 0)))],
+  ],
+  layout: "table" as const,
+  rowHeaders: true as const,
+};
 
 const fuelExample: WorkedExample = {
   title: "Bir trigliserit, iki ayrı giriş yolu",
@@ -30,6 +48,26 @@ const peaExample: WorkedExample = {
 };
 
 export const respirationPathSupplements = [
+  {
+    title: "Glikoliz: yatırım ile başlar",
+    figureTitle: glycolysisCarbonTraceTitle,
+    paragraphs: [],
+    summary: "Bir glikoz iki adet üç karbonlu kola ayrılır. İki kolun toplamında 2 piruvat, 2 NADH ve 4 ATP oluşur. Başta harcanan 2 ATP çıkarıldığında net kazanç 2 ATP olur.",
+    workedStep: { title: "Üç glikozun glikoliz defteri", index: 0 },
+  },
+  {
+    title: "Krebs döngüsünde kabul edici yenilenir",
+    figureTitle: krebsCarbonCycleTitle,
+    paragraphs: [],
+    summary: "2 karbonlu asetil katılır. Döngü boyunca 2 CO₂ çıkar ve 4 karbonlu oksaloasetat yenilenir.",
+    workedStep: { title: "İki glikoz, dört Krebs turu", index: 0 },
+  },
+  {
+    title: "İki turun defterini kapat",
+    paragraphs: [],
+    summary: "Son satırda tüm evrelerin miktarlarını topla. Son sütun doğrudan üretilen net ATP eşdeğeridir.",
+    table: glucoseLedger,
+  },
   {
     title: respirationInputsTitle,
     figureTitle: respirationInputsTitle,

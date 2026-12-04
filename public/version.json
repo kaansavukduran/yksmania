@@ -1,8 +1,8 @@
 {
-  "version": "0.702.0",
+  "version": "0.874.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Polen gelişiminden çimlenmeye kadar adım adım ilerle. Gerçek gözlemlerle varyasyonu, yapısal uyumu ve seçilimi karşılaştır. Çift döllenme çiziminde sperm işareti ve etiketi dar ekranda ayrı okunur.",
-    "en": "Follow pollen development through germination. Compare variation, structural adaptations, and selection with real observations. The sperm symbol and label remain separate on narrow screens."
+    "tr": "Alveolde sıvı biriktiğinde oksijenin yolunun nasıl değiştiğini incele. Çocuk zatürresine ait anonim görüntüyü ve koruyucu koşullar tablosunu aç.",
+    "en": "See how fluid in the alveoli affects oxygen transfer. Explore an anonymous pediatric chest image and compare protective conditions."
   }
 }

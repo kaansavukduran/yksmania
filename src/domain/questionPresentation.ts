@@ -394,6 +394,25 @@ export const questionPresentationRevisions: QuestionPresentationRevision[] = [
     prompt:
       "Sinüzoidal (harmonik) bir dalganın anlık y–x grafiğinde ardışık iki dalga tepesi x=0,3 m ve x=1,1 m konumundadır. Dalga boyu kaç m?",
   },
+  {
+    id: "f018-bio-dolasim-damarlar-starling-5",
+    revision: 1,
+    before: {
+      id: "f018-bio-dolasim-damarlar-starling-5",
+      prompt: "Aynı azaltılmış modelde Pc=15, onkotik karşı etki=25 mmHg ve diğer terimler sıfır. Sonuç?",
+      options: [
+        "+10 mmHg; dışa eğilim",
+        "40 mL; kesin birikim",
+        "25 cm/s; en hızlı akış",
+        "0; çünkü negatif basınç farkı hesaplanamaz",
+        "−10 mmHg; içe eğilim",
+      ],
+      answer: 4,
+      hint: "Negatif farkın yön anlamını kullan.",
+      explanation: "15−25=−10 mmHg. İşaret seçilen dışa pozitif tanımda içe eğilimi gösterir; negatif miktarda sıvı bulunduğu anlamına gelmez.",
+    },
+    hint: "Önce iki basıncın yönünü ayır. Hangi etkiyi hangisinden çıkarman gerekiyor?",
+  },
 ];
 const revisions = new Map(
   questionPresentationRevisions.map((r) => [

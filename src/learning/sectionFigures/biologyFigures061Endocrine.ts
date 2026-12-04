@@ -1,6 +1,10 @@
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { bars, clock, hh } from "./biologyFigures061Kit";
+import { pituitaryRoutesTitle, pituitaryTargetsTitle } from "../endocrineLocationEvidence";
+import { pituitaryRoutesFigure } from "./pituitaryRoutesFigure";
+import { pituitaryTargetsFigure } from "./pituitaryTargetsFigure";
+import { adrenalAnatomyTitle } from "../thyroidLocationEvidence";
 
 /*
  * AYT Biyoloji · Hipofiz, böbreküstü bezi ve epifiz (Forge061). Bez ve organ
@@ -317,13 +321,15 @@ const signal = mk({
 
 export const biologyFigures061Endocrine: Record<string, Record<string, FigureDef>> = {
   "endokrin-hipofiz": {
+    [pituitaryRoutesTitle]: pituitaryRoutesFigure,
+    [pituitaryTargetsTitle]: pituitaryTargetsFigure,
     "Küçük bez, farklı kökenli iki bölüm": lobes,
     "Tropik hormon, doğrudan etki ve geri dönüş": tropic,
     "Süt sentezi ile süt atımı aynı iş değildir": milk,
     "ADH ve oksitosini arka lobun kendi üretimi sanma": posterior,
   },
   "endokrin-bobrek-ustu": {
-    "Böbreğin üstünde ama böbrekle aynı organ değil": gland,
+    [adrenalAnatomyTitle]: gland,
     "Kortizol yolu: hipotalamus, ACTH ve geri baskı": hpa,
     "Aldosteron: sodyum, potasyum ve su ilişkisi": aldo,
     "Hedef reseptörü, süre ve geri bildirim birlikte": twoPoints,

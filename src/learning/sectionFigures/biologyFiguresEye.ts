@@ -1,4 +1,10 @@
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { accommodationTitle, eyeAnatomyTitle, retinalLayersTitle } from "../eyeAccommodationEvidence";
+import { eyeAccommodationFigure } from "./eyeAccommodationFigure";
+import { retinalLayersFigure } from "./retinalLayersFigure";
+import { astigmatismTitle, eyeRefractionTitle, visualFieldsTitle } from "../visualFieldEvidence";
+import { astigmatismFigure } from "./astigmatismFigure";
+import { visualFieldsFigure } from "./visualFieldsFigure";
 
 /*
  * The eye, schematic (not to scale). Light comes from the left: kornea → ön
@@ -26,6 +32,7 @@ const PARTS: Part[] = [
   { name: "Sarı benek", at: e(2.7, 0), label: v(6.5, 0.13), dir: "e", what: "Merkezindeki fovea koniden zengindir; en net ve renkli görme burada.", trap: "Kör noktayla karıştırma: sarı benekte alıcı en yoğun." },
   { name: "Kör nokta", at: e(2.5, -1.0), label: v(6.5, -1.66), dir: "e", what: "Optik sinirin çıktığı optik disk; fotoreseptör yoktur.", trap: "Sarı benek değildir; buraya düşen ışık algılanmaz." },
   { name: "Optik sinir", at: e(3.5, -1.5), label: v(6.5, -3.46), dir: "e", what: "Gangliyon hücrelerinin aksonları; sinirsel bilgiyi beyne taşır, kiyazmada kısmen çaprazlanır.", trap: "Optik sinirde ışık değil aksiyon potansiyeli ilerler." },
+  { name: "Retina damarları", at: e(3.3, -1.21), label: v(6.5, -5.42), dir: "e", what: "Retinanın merkezî damarları optik sinir içinden optik diske gelir. Damarlar retinanın iç katmanlarını beslemeye katkı verir.", trap: "Retinanın dış katmanları koroit damarlarının desteğinden de yararlanır." },
 ];
 
 const anatomy: FigureDef = {
@@ -52,6 +59,7 @@ const anatomy: FigureDef = {
     els.push(seg(e(-1.75, 1.05), e(-1.9, 2.25), { tone: tl, thin: pick !== 4 }), seg(e(-1.75, -1.05), e(-1.9, -2.25), { tone: tl, thin: pick !== 4 }));
     // Optic nerve.
     els.push(poly([e(2.45, -0.75), e(3.6, -1.2), e(3.75, -1.55), e(2.55, -1.25)], { tone: pick === 11 ? "a" : "muted", fill: pick === 11 ? "a" : undefined, thin: true }));
+    els.push(seg(e(2.52, -0.99), e(3.64, -1.38), { tone: pick === 12 ? "a" : "warn", thin: pick !== 12 }));
     // Light rays to the fovea.
     for (const y0 of [0.38, -0.38]) els.push(poly([e(-5.0, y0), e(-3.45, y0), e(-1.75, y0 * 0.75), e(2.66, 0)], { tone: "muted", open: true, thin: true, dash: true }));
     els.push(vec(e(-5.0, 0.38), e(-4.2, 0.38), { tone: "muted", thin: true }));
@@ -113,7 +121,11 @@ const refraction: FigureDef = {
 
 export const biologyFiguresEye: Record<string, Record<string, FigureDef>> = {
   "duyu-organlari-goz": {
-    "Dıştan içe üç örtü ve öndeki saydam pencere": anatomy,
-    "Kırılma kusurunda odak ile retinayı karşılaştır": refraction,
+    [eyeAnatomyTitle]: anatomy,
+    [accommodationTitle]: eyeAccommodationFigure,
+    [retinalLayersTitle]: retinalLayersFigure,
+    [eyeRefractionTitle]: refraction,
+    [visualFieldsTitle]: visualFieldsFigure,
+    [astigmatismTitle]: astigmatismFigure,
   },
 };

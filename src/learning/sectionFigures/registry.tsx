@@ -32,6 +32,8 @@ import { ethylenePhotos } from "./ethyleneEvidenceFigures";
 import { plantMovementPhotos } from "./plantMovementObservationFigures";
 import { nastiObservationPhotos } from "./nastiObservationFigures";
 import { photoperiodObservationPhotos } from "./photoperiodObservationPhotos";
+import { greenhouseObservationPhotos } from "./greenhouseObservationPhotos";
+import { nervousSystemObservationPhotos } from "./nervousSystemObservationPhotos";
 import { rootAllyPhotos } from "./rootAllyPhotos";
 import { poreMicrographTitle } from "../stomaFormEvidence";
 import { poreMicrograph } from "./stomaFormFigure";
@@ -44,6 +46,23 @@ import { germinationPhotos } from "./germinationPhotos";
 import { variationPhotos } from "./variationPhotos";
 import { adaptationPhotos } from "./adaptationPhotos";
 import { selectionPhotos } from "./selectionPhotos";
+import { testisTissuePhoto } from "./testisTissuePhoto";
+import { testisTissueTitle } from "../testisObservation";
+import { spermMicrograph } from "./spermMicrograph";
+import { oviductPhotos } from "./oviductPhotos";
+import { epithelialTissuePhotos } from "./epithelialTissuePhotos";
+import { compactBonePhotos } from "./compactBonePhotos";
+import { bloodMicroscopyPhotos } from "./bloodMicroscopyPhotos";
+import { innateDefensePhotos } from "./innateDefensePhotos";
+import { humanAirwayImages } from "./humanAirwayImages";
+import { PlasmaSerumTable } from "./bloodObservationFigures";
+import { plasmaSerumTitle } from "../bloodObservationEvidence";
+import { motionHealthPhotos } from "./motionHealthPhotos";
+import { populationFieldPhotos } from "./populationFieldPhotos";
+import { communityMutualismPhotos } from "./communityMutualismPhotos";
+import { biotechnologySafetyImages } from "./biotechnologySafetyImages";
+import { fetalUltrasoundPhotos } from "./fetalUltrasound";
+import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
 import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
@@ -822,11 +841,25 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["bitki-hormonlari", new Map([...auxinExperimentPhotos, ...plantHormonePhotos, ...ethylenePhotos])],
   ["bitkilerde-hareket", new Map([...plantMovementPhotos, ...nastiObservationPhotos])],
   ["bitki-fotoperiyodizm", photoperiodObservationPhotos],
+  ["fotosentez-hiz-faktorleri", greenhouseObservationPhotos],
+  ["sinir-sistemi-css-hastaliklar", nervousSystemObservationPhotos],
   ["stoma-nodul-mikoriza", new Map([...rootAllyPhotos, [poreMicrographTitle, poreMicrograph], [sunkenPoreTitle, sunkenPorePhoto]])],
   ["bitki-madde-tasinmasi", new Map([[leafEdgeDropsTitle, leafEdgeDropsPhoto]])],
   ["cicek-yapisi-ureme", new Map([...flowerAntherPhotos, ...flowerDistributionPhotos])],
   ["bitkilerde-dollenme-cimlenme", new Map([...fruitStructurePhotos, ...germinationPhotos])],
   ["canlilar-ve-cevre", new Map([...variationPhotos, ...adaptationPhotos, ...selectionPhotos])],
+  ["erkek-ureme-organlari", new Map([[testisTissueTitle, testisTissuePhoto], [spermMicrographTitle, spermMicrograph]])],
+  ["ureme-kadin-organlar", oviductPhotos],
+  ["duyu-organlari-deri", epithelialTissuePhotos],
+  ["destek-hareket-kemik", compactBonePhotos],
+  ["dolasim-kan-doku", bloodMicroscopyPhotos],
+  ["bagisiklik-sistemi", innateDefensePhotos],
+  ["solunum-organlar", humanAirwayImages],
+  ["destek-hareket-kikirdak-eklem", motionHealthPhotos],
+  ["ekoloji-komunite", communityMutualismPhotos],
+  ["ayt-biyoteknoloji", biotechnologySafetyImages],
+  ["ekoloji-populasyon", populationFieldPhotos],
+  ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,
@@ -854,6 +887,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
+  "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
 };
 
 export function sectionFigureDefinition(guideId: string, title: string) {

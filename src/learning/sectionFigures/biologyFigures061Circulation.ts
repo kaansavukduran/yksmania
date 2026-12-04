@@ -1,6 +1,23 @@
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { bars, tr } from "./biologyFigures061Kit";
+import { vesselProfilesTitle, vesselWallTitle } from "../vesselComparisonEvidence";
+import { vesselProfilesFigure, vesselWallFigure } from "./vesselComparisonFigures";
+import { capillaryGradientTitle } from "../capillaryGradientEvidence";
+import { capillaryGradientFigure } from "./capillaryGradientFigure";
+import { clotFormationTitle, erythrocyteProfileTitle } from "../bloodObservationEvidence";
+import { erythrocyteProfileFigure } from "./bloodObservationFigures";
+import { aboGroupObservationTitle, immuneBindingTitle, rhMarkerTitle } from "../bloodGroupEvidence";
+import { bloodGroupFigure } from "./bloodGroupFigure";
+import { lymphEntryTitle } from "../lymphEntryEvidence";
+import { lymphEntryFigure } from "./lymphEntryFigure";
+import { lymphReturnTitle } from "../lymphReturnEvidence";
+import { lymphReturnFigure } from "./lymphReturnFigure";
+import { arteryNarrowingTitle, venousValveTitle } from "../circulationMechanismEvidence";
+import { arteryNarrowingFigure } from "./arteryNarrowingFigure";
+import { venousValveFigure } from "./venousValveFigure";
+import { immuneBindingFigure, rhMarkerFigure } from "./bloodImmuneBindingFigure";
+import { clotFormationFigure } from "./clotFormationFigure";
 
 /*
  * AYT Biyoloji · Damarlar ve Starling, kan doku, lenf sistemi (Forge061).
@@ -128,20 +145,6 @@ const tube = mk({
     els.push(T(108, top, "10 mL", "w", { tone: "muted" }), T(108, bot, "0", "w", { tone: "muted" }));
     return { els, readout: [`Hematokrit = ${tr(rbc)} / 10 = %${tr(rbc * 10)}.`, "Hacim payı ile hücrelerin sayıca oranı aynı şey değildir."] };
   },
-});
-
-const abo = tableFig({
-  caption:
-    "ABO grubunu iki bölmede oku (bölümdeki temel erişkin öğretim tablosu): eritrositteki A/B belirleyicisi ve plazmadaki antikor örneği. Tablo gerçek nakil kararı değildir; çapraz karşılaştırma ve klinik koşullar gerekir.",
-  alt: "Dört satırlı tablo: A grubunda eritrositte A, plazmada anti-B; B grubunda B ve anti-A; AB'de A ve B, olağan tabloda antikor yok; 0'da belirleyici yok, anti-A ve anti-B var.",
-  headers: ["Grup", "Eritrositte", "Plazmada"],
-  rows: [
-    ["A", "A", "anti-B"],
-    ["B", "B", "anti-A"],
-    ["AB", "A ve B", "olağan tabloda\nyok"],
-    ["0", "A ve B yok", "anti-A ve\nanti-B"],
-  ],
-  readout: ["Eritrosit ürününde vericinin hücresi ile alıcının plazması düşünülür.", "Plazma ürününde bağışlanan antikorun yönü tersinden denetlenir."],
 });
 
 const HEMO = [
@@ -280,18 +283,29 @@ const organs = tableFig({
 export const biologyFigures061Circulation: Record<string, Record<string, FigureDef>> = {
   "dolasim-damarlar-starling": {
     "Damarın adı yönü anlatır": direction,
+    [vesselWallTitle]: vesselWallFigure,
+    [vesselProfilesTitle]: vesselProfilesFigure,
+    [capillaryGradientTitle]: capillaryGradientFigure,
     "Tek damar alanı ve toplam alan farklıdır": area,
     "Klasik Starling modelinin iki karşı etkisi": starling,
     "Birikimi giriş ve çıkışla hesapla": balance,
   },
   "dolasim-kan-doku": {
     "Plazma, serum ve hematokrit": tube,
+    [erythrocyteProfileTitle]: erythrocyteProfileFigure,
     "Kan yapımı, EPO ve geri dönüşüm": epo,
     "Pıhtılaşma zinciri ve fibrin ağı": hemostasis,
-    "A, B, AB ve 0 grubunu iki bölmede oku": abo,
+    [clotFormationTitle]: clotFormationFigure,
+    [aboGroupObservationTitle]: bloodGroupFigure,
+    [immuneBindingTitle]: immuneBindingFigure,
+    [rhMarkerTitle]: rhMarkerFigure,
   },
   "lenf-sistemi": {
     "Başlangıç damarı ve tek yönlü kapılar": capillary,
+    [lymphEntryTitle]: lymphEntryFigure,
+    [lymphReturnTitle]: lymphReturnFigure,
+    [arteryNarrowingTitle]: arteryNarrowingFigure,
+    [venousValveTitle]: venousValveFigure,
     "Sağ üst bölümün kısa büyük kanalı": ducts,
     "Düğüm lenfi, dalak kanı inceler": organs,
     "Bir zaman aralığında açık sıvı bilançosu": fluid,

@@ -1,4 +1,6 @@
 import { poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { hindbrainProfileTitle } from "../hindbrainSpinalEvidence";
+import { hindbrainProfile } from "./hindbrainProfile";
 
 /*
  * AYT Biyoloji · Orta ve arka beyin. Şemalar özgün ve ölçekli değildir.
@@ -150,6 +152,7 @@ const stack: FigureDef = {
 
 export const biologyFiguresHindbrain: Record<string, Record<string, FigureDef>> = {
   "sinir-sistemi-orta-arka-beyin": {
+    [hindbrainProfileTitle]: hindbrainProfile,
     "İki sınıflandırma aynı parçaları aynı biçimde gruplayamaz": venn,
     "Beyincik komutu kopyalamakla kalmaz, karşılaştırmaya katılır": loop,
     "Omurilik soğanı yaşamsal otomatik düzenlemeye katılır": stack,

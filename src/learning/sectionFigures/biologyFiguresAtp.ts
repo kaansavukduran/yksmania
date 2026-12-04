@@ -1,4 +1,6 @@
 import { circle, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
+import { atpCycleTitle, lightPhosphorylationTitle, phosphateNumberTitle, substratePhosphateTitle } from "../adenosineCycleEvidence";
+import { atpCycleFigure, phosphateNumberFigure, substratePhosphateFigure } from "./adenosineCycleFigures";
 
 /*
  * ATP, schematic (not to scale): adenin – riboz – α–β–γ fosfat with the bond
@@ -21,7 +23,7 @@ const PARTS: Part[] = [
 const atp: FigureDef = {
   caption:
     "ATP: adenin + riboz (= adenozin) + üç fosfat. Bir parçaya tıkla. Hidrolizde uç (γ) fosfat ayrılır ve ADP + Pi oluşur; enerji başka bir işe enzimle eşlenir. ATP kısa süreli taşıyıcıdır, uzun süreli depo değildir.",
-  alt: "Soldan sağa: altıgen ve beşgen halkalı adenin, beşgen riboz, ardından α, β, γ etiketli üç fosfat dairesi; aralarındaki bağların türleri yazılı; γ fosfatın ayrıldığı hidroliz oku.",
+  alt: "Solda adenin için altıgen simge, yanında riboz için beşgen simge. Sağda α, β ve γ yazan üç fosfat dairesi. Uçtaki γ fosfatın altında hidrolizde ayrıldığı yazıyor.",
   picks: PARTS.map((p) => ({ label: p.name, title: p.name, detail: [p.what, `Karıştırma: ${p.trap}`] })),
   draw: (_v, _s, pick = -1) => {
     const els: El[] = [];
@@ -129,6 +131,9 @@ export const biologyFiguresAtp: Record<string, Record<string, FigureDef>> = {
   "atp-metabolizma": {
     "ATP’nin parçalarını say, besinle rolünü karıştırma": atp,
     "ATP miktarını sentez ve hidrolizle hesapla": atpPool,
-    "Fotofosforilasyon: ilk enerji kaynağı ışık, ortak mekanizma kemiozmoz": kinds,
+    [lightPhosphorylationTitle]: kinds,
+    [phosphateNumberTitle]: phosphateNumberFigure,
+    [atpCycleTitle]: atpCycleFigure,
+    [substratePhosphateTitle]: substratePhosphateFigure,
   },
 };

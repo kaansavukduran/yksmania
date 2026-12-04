@@ -6,6 +6,11 @@ import { germinationComparisonTitle } from "../germinationObservation";
 import { germinationComparisonFigure } from "./germinationComparisonFigure";
 import { dormancyComparisonTitle } from "../germinationConditions";
 import { dormancyComparisonFigure } from "./dormancyComparisonFigure";
+import { adaptiveTCellTitle, inflammationTitle, interferonSignalTitle, memoryTitle, phagocytosisTitle } from "../innateDefenseEvidence";
+import { phagocytosisFigure } from "./phagocytosisFigure";
+import { inflammationFigure, interferonSignalFigure } from "./inflammationFigure";
+import { adaptiveTCellFigure } from "./adaptiveTCellFigure";
+import { antibodyMemoryFigure } from "./antibodyMemoryFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -131,37 +136,6 @@ const humoral = mk({
   },
 });
 
-const memory = mk({
-  caption:
-    "İlk karşılaşma ve antijene özgü bellek (nitel eğri, ölçekli değil): birincil yanıtta uygun klonların çoğalması zaman alır; aynı antijenle yeniden karşılaşmada bellek hücreleri daha hızlı ve güçlü yanıtı destekleyebilir. Her kişinin kesin hiç hastalanmayacağı anlamına gelmez.",
-  alt: "Yatay eksen zaman, düşey eksen yanıt. İki karşılaşma işareti; birincisinden sonra gecikmeli ve küçük tepe, ikincisinden sonra daha hızlı yükselen büyük tepe.",
-  h: 280,
-  draw: () => {
-    const g = graph({ x0: 76, yb: 230, w: 414, h: 170, xmax: 10, ymax: 1.05, xl: "zaman", yl: "yanıt" });
-    const bump = (x: number, at: number, h: number, lag: number, wid: number) => (x < at + lag ? 0 : h * ((x - at - lag) / wid) * Math.exp(1 - (x - at - lag) / wid));
-    const f = (x: number) => bump(x, 0.5, 0.3, 0.8, 0.9) + bump(x, 5.5, 0.9, 0.2, 0.8);
-    const els: El[] = [...g.els, PL(g.plot(f, 0, 10, 80), { open: true, bold: true, tone: "a" })];
-    els.push(A(g.X(0.5), 40, g.X(0.5), 70, "warn"), A(g.X(5.5), 40, g.X(5.5), 70, "warn"));
-    els.push(T(g.X(0.5) + 2, 28, "ilk karşılaşma", "e", { tone: "warn" }), T(g.X(5.5) + 2, 28, "aynı antijen", "e", { tone: "warn" }));
-    els.push(T(g.X(2.2), g.Y(0.3) - 24, "birincil", "c", { tone: "a" }), T(g.X(7.6), g.Y(0.9) + 4, "ikincil", "e", { tone: "a", bold: true }));
-    return { els, readout: ["A antijenine ait bellek, farklı B antijeni için otomatik bellek değildir.", "Zaman ekseni, antijen türü ve yanıt büyüklüğü birlikte okunur."] };
-  },
-});
-
-const activePassive = tableFig({
-  caption:
-    "Aktif kazanım ile hazır antikor desteği (bölüm metninden): ayrım ürünün adına değil, yanıtın kimde üretildiğine dayanır. Pasif destek daha hızlı başlayabilir ama alıcıda otomatik özgül bellek kurmaz; koruma süresi hedefe, ürüne ve kişiye göre değişir.",
-  alt: "Dört satırlı tablo: aktif bağışıklıkta yanıtı kişinin kendisi üretir, örnekler doğal karşılaşma ve aşı, bellek oluşabilir; pasif bağışıklıkta hazır antikor alınır, örnekler antiserum ve anneden geçen antikor, alıcıda otomatik bellek oluşmaz.",
-  headers: ["", "Aktif", "Pasif"],
-  rows: [
-    ["Yanıt", "kişinin\nkendisi", "hazır\nantikor"],
-    ["Örnek", "karşılaşma,\naşı", "antiserum,\nanneden IgG"],
-    ["Bellek", "oluşabilir", "otomatik\noluşmaz"],
-    ["Başlama", "zaman alır", "daha hızlı\nolabilir"],
-  ],
-  readout: ["Plasentayla geçen IgG ve sütteki salgısal IgA farklı yol ve bölgede görev yapar.", "Her aşı ömür boyu tam koruma demek değildir."],
-});
-
 const halfLife = mk({
   caption:
     "Özgüllük ve azalma hesabı ayrı koşullardır (bölümdeki model: hazır A antikoru 32 birim, yapay yarı ömür 4 gün): her 4 günde miktar yarıya iner, 8 günde 8 birim kalır. Miktar ne olursa olsun hedef B ise A antikoru B'ye bağlanmaz. Yarı ömür gerçek antikorların ortak ölçümü değildir.",
@@ -214,9 +188,12 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
   },
   "bagisiklik-sistemi": {
     "Savunma katmanları işbirliği yapar": layers,
+    [phagocytosisTitle]: phagocytosisFigure,
+    [inflammationTitle]: inflammationFigure,
+    [interferonSignalTitle]: interferonSignalFigure,
     "B hücresinden plazma hücresine humoral yanıt": humoral,
-    "İlk karşılaşma ve antijene özgü bellek": memory,
-    "Aktif kazanım ile hazır antikor desteği": activePassive,
+    [adaptiveTCellTitle]: adaptiveTCellFigure,
+    [memoryTitle]: antibodyMemoryFigure,
     "Kök hücreden olgun lenfosite ve karşılaşma yerine": lineage,
     "Özgüllük ve azalma hesabını karıştırma": halfLife,
   },

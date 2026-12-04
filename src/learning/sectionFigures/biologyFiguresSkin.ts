@@ -1,4 +1,8 @@
 import { ball, circle, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { connectiveMatrixTitle, tasteEpitheliumTitle } from "../epithelialTissueEvidence";
+import { connectiveMatrixFigure, tasteEpitheliumFigure } from "./epithelialTissueFigures";
+import { skinReceptorDepthTitle } from "../sensePathEvidence";
+import { skinReceptorDepthFigure } from "./skinReceptorDepthFigure";
 
 /*
  * Skin, schematic (not to scale): three bands — epidermis (avascular, keratin
@@ -103,6 +107,9 @@ const receptors: FigureDef = {
 
 export const biologyFiguresSkin: Record<string, Record<string, FigureDef>> = {
   "duyu-organlari-deri": {
+    [tasteEpitheliumTitle]: tasteEpitheliumFigure,
+    [connectiveMatrixTitle]: connectiveMatrixFigure,
+    [skinReceptorDepthTitle]: skinReceptorDepthFigure,
     "Şemayı nasıl okuyacaksın?": section,
     "Dokunma reseptörlerini görevle eşleştir": receptors,
   },

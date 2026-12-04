@@ -1,6 +1,7 @@
 import type { WorkedExample } from "./guides/types";
 
 export const greenhouseLightTitle = "Serada gün ışığını ve ek aydınlatmayı ayır";
+export const greenhousePhotoTitle = "Serada yapraklara ulaşan ışık";
 export const lightingCases = [
   { name: "Açık geçiş", transmission: 1, lamp: 0 },
   { name: "Yapısal gölge", transmission: 0.5, lamp: 0 },

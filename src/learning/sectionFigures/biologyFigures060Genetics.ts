@@ -1,8 +1,16 @@
+import { geneticEvidenceTitle } from "../geneticEvidenceTimeline";
+import { geneticEvidenceTimelineFigure } from "./geneticEvidenceTimelineFigure";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, mk, table, tableFig } from "./biologyFigures060Kit";
 import { fermentationProductsTitle } from "../energyCurriculumTeaching";
 import { lactateFatesTitle } from "../fermentationFatesEvidence";
 import { lactateFatesFigure } from "./lactateFatesEvidenceFigure";
+import { genomeProjectTitle } from "../humanGenomeEvidence";
+import { humanGenomeTimelineFigure } from "./humanGenomeTimelineFigure";
+import { dnaProfileTitle, stemCellPotentialTitle } from "../stemCellEvidence";
+import { stemCellLineagesFigure } from "./stemCellLineagesFigure";
+import { dollyContributionTitle } from "../dollyEvidence";
+import { dollyContributionsFigure } from "./dollyContributionsFigure";
 
 /*
  * AYT Biyoloji · Genetik çeşitlilik, biyoteknoloji, kalıtım molekülünün
@@ -250,32 +258,6 @@ const restriction = mk({
   },
 });
 
-const dolly = mk({
-  caption:
-    "Somatik hücre çekirdek transferi (bölümdeki Dolly örneği: doğum 1996, geniş duyuru 1997): vücut hücresinin çekirdeği çekirdeği çıkarılmış yumurtaya aktarılır, gelişen yapı taşıyıcıda ilerletilir. Çekirdek DNA'sı esas olarak çekirdek vericisinden, mitokondri DNA'sı büyük ölçüde yumurta vericisinden gelir; taşıyıcı DNA kaynağı değildir.",
-  alt: "Üstte iki kutu: çekirdek vericisinin vücut hücresi ve yumurta vericisinin çekirdeksiz yumurtası; ikisinden ortadaki çekirdek aktarılmış yumurta kutusuna oklar. Ondan taşıyıcıda gelişim ve klon kuzu kutularına inen oklar.",
-  h: 340,
-  draw: () => {
-    const els: El[] = [
-      ...B(122, 42, "Çekirdek vericisi:\nvücut hücresi", { w: 216, tone: "a", fill: "a" }),
-      ...B(410, 42, "Yumurta vericisi:\nçekirdeksiz yumurta", { w: 230, tone: "c", fill: "c" }),
-      A(122, 84, 220, 140, "a", { bold: true }),
-      A(410, 84, 312, 140, "c", { bold: true }),
-      T(100, 104, "çekirdek DNA", "c", { tone: "a" }),
-      T(440, 96, "sitoplazma,", "c", { tone: "c" }),
-      T(440, 126, "mitokondri DNA", "c", { tone: "c" }),
-      ...B(266, 166, "Çekirdek aktarılmış yumurta", { bold: true }),
-      A(266, 188, 266, 210, "ink"),
-      ...B(266, 232, "Taşıyıcıda gelişim", { tone: "b" }),
-      T(384, 216, "ortam", "e", { tone: "b" }),
-      T(384, 242, "DNA vermez", "e", { tone: "b" }),
-      A(266, 250, 266, 284, "ink"),
-      ...B(266, 306, "Klon kuzu", { bold: true }),
-    ];
-    return { els, readout: ["Hücre döngüsü düzenlemesi bütün genlerin aynı anda açılması demek değildir.", "Nükleer benzerlik bütün genetik ayrıntının ve fenotipin mutlak özdeşliği değildir."] };
-  },
-});
-
 /* ---------------- Kalıtım molekülünün keşfi ---------------- */
 
 const GRIFF = [
@@ -502,13 +484,16 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     "Döllenme iki ayrı örnek uzayını birleştirir": fertilization,
   },
   "ayt-biyoteknoloji": {
+    [genomeProjectTitle]: humanGenomeTimelineFigure,
     "PCR hedef DNA'yı çoğaltır": pcr,
     "Kontroller sonuçtan önce gelir": controls,
-    "Elektroforez ve DNA profili": gel,
+    [dnaProfileTitle]: gel,
+    [stemCellPotentialTitle]: stemCellLineagesFigure,
     "Rekombinant DNA'nın parçaları": restriction,
-    "Dolly örneğinde çekirdek ve sitoplazma": dolly,
+    [dollyContributionTitle]: dollyContributionsFigure,
   },
   "kalitim-molekulu-kesfi": {
+    [geneticEvidenceTitle]: geneticEvidenceTimelineFigure,
     "Griffith’in iki bakteri tipini ve kontrol gruplarını tanı": griffith,
     "Avery, MacLeod ve McCarty etkeni seçici enzimlerle sınar": avery,
     "Karıştırma ve santrifüj sinyalin yerini anlamlı kılar": hershey,

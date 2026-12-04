@@ -4,6 +4,7 @@ import { torqueBeamQuestionFigures, torqueBeamQuestionSnapshot, torqueBeamSource
 import { inertElectrodeQuestionFigures, inertElectrodeQuestionId } from "./inertElectrodeQuestionFigures";
 import { populationNotchFigures, populationNotchQuestionId } from "./populationNotchFigures";
 import { sarcomereQuestionFigures, sarcomereQuestionSnapshot } from "./sarcomerePassageEvidence";
+import { starlingQuestionBindings } from "./starlingQuestionFigures";
 import { spinalRootQuestionFigures, spinalRootQuestionId } from "./spinalRootQuestionFigures";
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
@@ -483,6 +484,15 @@ const rightTriangleRevisions = [
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
 const bindings = new Map<string, FigureBinding>([
+  ...starlingQuestionBindings.map(({ id, stemRevision, helpRevision, figures }): [string, FigureBinding] => [
+    id,
+    {
+      stemRevision, helpRevision, figures,
+      title: "MEBİ AYT Biyoloji Konu Özetleri · Bölüm 1",
+      pageLabel: "Fiziksel 87. sayfa, basılı 85",
+      itemLabel: "Kılcal damarda iki basınç, özgün öğretim uygulaması",
+    },
+  ]),
   [summerRainQuestionId, {
     stemRevision: "1df72f68c7784e",
     helpRevision: "05fabf041ff4ef",

@@ -1,4 +1,47 @@
-import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { agePyramidTitle } from "../populationAgeEvidence";
+import { carryingTimeTitle } from "../carryingCapacityTimeEvidence";
+import { exponentialComparisonTitle, survivalCohortTitle } from "../survivalCohortEvidence";
+import { populationAgeFigure } from "./populationAgeFigure";
+import { carryingCapacityTimeFigure } from "./carryingCapacityTimeFigure";
+import { survivalCohortFigure } from "./survivalCohortFigure";
+import { distributionSampleTitle } from "../populationDistributionEvidence";
+import { populationBalanceTitle } from "../populationFieldPatterns";
+import { populationDistributionFigure } from "./populationDistributionFigure";
+import { plantHostExchangeTitle, successionStartTitle } from "../plantParasitismEvidence";
+import { plantHostFigure } from "./plantHostFigure";
+import { hostEffectsTitle } from "../communityHostEvidence";
+import { communityHostFigure } from "./communityHostFigure";
+import { symbiosisExchangeTitle } from "../communitySymbiosisEvidence";
+import { communitySymbiosisFigure } from "./communitySymbiosisFigure";
+import { mutualismEvidenceTitle } from "../communityMutualismEvidence";
+import { communityMutualismFigure } from "./communityMutualismFigure";
+import { hareLynxTitle } from "../hareLynxEvidence";
+import { hareLynxFigure } from "./hareLynxFigure";
+import { gauseCompetitionTitle } from "../gauseCompetitionEvidence";
+import { gauseCompetitionFigure } from "./gauseCompetitionFigure";
+import { communityInteractionRows, communityInteractionTitle } from "../communityInteractionsEvidence";
+import { R, T, mk } from "./biologyFigures060Kit";
+import { communityRolesTitle } from "../communityRolesEvidence";
+import { communityRolesFigure } from "./communityRolesFigure";
+import { aquaticLightTitle } from "../aquaticLightEvidence";
+import { aquaticLightFigure } from "./aquaticLightFigure";
+import { prenatalEvidenceTitle } from "../prenatalEvidence";
+import { prenatalEvidenceFigure } from "./prenatalEvidenceFigure";
+import { fetalTimingTitle } from "../fetalTiming";
+import { fetalTimingFigure } from "./fetalTimingFigure";
+import { placentalCirculationTitle } from "../placentalCirculation";
+import { placentalCirculationFigure } from "./placentalCirculationFigure";
+import { embryonicMembranesTitle, gastrulationTitle } from "../gastrulationAndMembranes";
+import { embryonicMembranesFigure, gastrulationFigure } from "./gastrulationAndMembranesFigures";
+import { earlyDevelopmentTitle } from "../earlyDevelopmentTimeline";
+import { earlyDevelopmentFigure } from "./earlyDevelopmentFigure";
+import { assistedReproductionTitle } from "../assistedReproduction";
+import { assistedReproductionFigure } from "./assistedReproductionFigure";
+import { oogenesisTimelineTitle } from "../oogenesisTimeline";
+import { fertilizationStepsTitle } from "../fertilizationSteps";
+import { fertilizationStepsFigure } from "./fertilizationStepsFigure";
+import { oogenesisTimelineFigure } from "./oogenesisTimelineFigure";
+import { circle, fmt, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, pad, rect, vmark } from "./biologyFigures059Kit";
 import { populationSeriesTitle } from "../populationSeries";
 import { populationSeriesFigure } from "./populationSeriesFigure";
@@ -174,26 +217,35 @@ const predPrey: FigureDef = {
   },
 };
 
-const SIGNS: [string, string, string][] = [
-  ["+ / +", "mutualizm", "ikisi de yararlanır"],
-  ["+ / 0", "kommensalizm", "birinde net etki ölçülmedi"],
-  ["− / −", "rekabet", "ortak sınırlı kaynak"],
-  ["+ / −", "avcılık, parazitlik", "ayırmak için süre ve tüketim biçimi"],
-];
-const signTable: FigureDef = {
-  caption:
-    "İlişki işaretleri kontrol koşuluna göre tanımlanır (nitel özet tablo): her türün ilişkisiz kontroldeki üreme ya da yaşamasına göre değişimi +, − ya da 0 yazılır. 0, seçilen ölçütte belirgin net etki gözlenmedi demektir. +/− örüntüsü avcılıkta da parazitlikte de görülür.",
-  alt: "Dört satırlı tablo: + / + mutualizm, + / 0 kommensalizm, − / − rekabet, + / − avcılık ve parazitlik; her satırda kısa açıklama.",
+const signTable = mk({
+  caption: "Komünite ilişkilerinin nitel özeti. Her işaret, sütundaki canlının kendi kontrol koşuluna göre yazılır.",
+  alt: "İlişki ve iki canlı için işaret sütunları. Altı ilişkinin işaretleri şeklin altında da okunur.",
+  h: 347,
   draw: () => {
-    const els: El[] = [];
-    SIGNS.forEach(([s, n, d], i) => {
-      const y = -i * 1.4;
-      els.push(txt(v(0, y), s, "c", { bold: true, tone: i >= 2 ? "warn" : "c" }), txt(v(1.2, y + 0.25), n, "e", { small: true, bold: true }), txt(v(1.2, y - 0.3), d, "e", { small: true, tone: "muted" }));
-    });
-    els.push(...pad(v(-1.0, 0.8), v(8.6, -4.8)));
-    return { els, readout: ["Ölçüt: kontrol grubuna göre üreme, yaşama ya da uygun başka gösterge.", "Bir birey sayımı ilişkinin bütün mekanizmasını açığa çıkarmaz."] };
+    const els: El[] = [
+      T(30, 30, "İlişki", "e", { bold: true }),
+      T(328, 30, "İlk canlı", "c", { bold: true }),
+      T(455, 30, "İkinci canlı", "c", { bold: true }),
+    ];
+    for (const [index, [name, first, second]] of communityInteractionRows.entries()) {
+      const y = 73 + 46 * index;
+      const tone = (sign: string) => sign === "+" ? "c" : sign === "−" ? "warn" : "ink";
+      if (index % 2 === 0) els.push(R(20, y - 21, 512, y + 21, { tone: "muted", fill: "muted" }));
+      els.push(
+        T(30, y, name, "e"),
+        T(328, y, first, "c", { bold: true, tone: tone(first) }),
+        T(455, y, second, "c", { bold: true, tone: tone(second) }),
+      );
+    }
+    return {
+      els,
+      readout: [
+        communityInteractionRows.map(([name, first, second]) => `${name} ${first}/${second}`).join(" · "),
+        "0, seçilen ölçümde belirgin net fark görülmediğini söyler.",
+      ],
+    };
   },
-};
+});
 
 const succession: FigureDef = {
   caption:
@@ -291,30 +343,6 @@ const germLayers: FigureDef = {
     els.push(txt(v(-1.5, y - 0.1), "bağırsak: epitel ← endoderm,", "e", { small: true, bold: true, tone: "a" }), txt(v(-1.5, y - 0.65), "düz kas ← mezoderm", "e", { small: true, bold: true, tone: "a" }));
     els.push(...pad(v(-1.9, 0.6), v(8.9, y - 1.1)));
     return { els, readout: ["Ektoderm: epidermis ve sinir sistemi; endoderm: kanal epitelleri; mezoderm: geri kalan çoğu doku.", "Farklı görevler farklı gen ifadesiyle açıklanır, farklı kromozom sayısıyla değil."] };
-  },
-};
-
-const placenta: FigureDef = {
-  caption:
-    "Plasentada iki kan yolu karışmadan yaklaşır (özgün şema, ölçekli değil): fetal damarlar villusların içinde, anne kanı çevredeki aralıklarda. O₂ ve besinler fetüse, CO₂ ve birçok atık anneye geçer; IgG gibi bazı antikorlar anneden fetüse geçer. Plasenta her zararlı maddeyi durduran kusursuz bir duvar değildir.",
-  alt: "Alt kısımda anne kanı aralığı, içine sarkan parmak biçimli fetal villus; villusun içinde fetal kılcal damar. Anne kanından villusa O₂, besin ve IgG okları; villustan anne kanına CO₂ ve atık okları.",
-  draw: () => {
-    const villus: V[] = [v(-1.2, 2.6), v(-1.2, -0.4), v(-0.8, -1.4), v(0, -1.7), v(0.8, -1.4), v(1.2, -0.4), v(1.2, 2.6)];
-    const cap: V[] = [v(-0.5, 2.6), v(-0.5, -0.4), v(0, -0.9), v(0.5, -0.4), v(0.5, 2.6)];
-    const els: El[] = [
-      rect(-4.5, -2.6, 4.5, 1.6, { tone: "warn", fill: "warn", thin: true }),
-      poly(villus, { open: true, tone: "b", bold: true, smooth: true }),
-      poly(cap, { open: true, tone: "c", smooth: true }),
-      txt(v(-3.2, -2.0), "anne kanı", "c", { small: true, bold: true, tone: "warn" }),
-      txt(v(1.4, 2.4), "fetal villus", "e", { small: true, bold: true, tone: "b" }),
-      txt(v(0, 2.9), "fetal kılcal", "n", { small: true, tone: "c" }),
-      arrow(v(-3.6, 0.6), v(-1.4, 0.6), "a", { bold: true }),
-      txt(v(-3.7, 0.95), "O₂, besin, IgG", "n", { small: true, bold: true, tone: "a" }),
-      arrow(v(1.4, -0.2), v(3.6, -0.2), "ink", { bold: true }),
-      txt(v(3.0, 0.15), "CO₂, atık", "n", { small: true, bold: true }),
-      ...pad(v(-4.8, 3.4), v(4.8, -2.9)),
-    ];
-    return { els, readout: ["İki kan tek havuzda karışmaz; madde geçişi maddeye göre farklı yollarla olur.", "Bütün antikor türleri aynı ölçüde geçmez."] };
   },
 };
 
@@ -442,27 +470,47 @@ const gonadAxis: FigureDef = {
 
 export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = {
   "ekoloji-populasyon": {
-    "Birey bilançosunu dört akışla kur": balance,
+    [populationBalanceTitle]: balance,
+    [distributionSampleTitle]: populationDistributionFigure,
     "Doğal artış ile toplam artış aynı değildir": amountRate,
     "Hayatta kalma eğrisi bir doğum grubunu izler": survival,
-    "Üstel büyümede kişi başına hız ile toplam hız farklıdır": jVsS,
+    [exponentialComparisonTitle]: jVsS,
+    [survivalCohortTitle]: survivalCohortFigure,
+    [carryingTimeTitle]: carryingCapacityTimeFigure,
+    [agePyramidTitle]: populationAgeFigure,
     "Lojistik modelde S eğrisi ve en hızlı mutlak artış": logistic,
     [populationSeriesTitle]: populationSeriesFigure,
   },
   "ekoloji-komunite": {
+    [aquaticLightTitle]: aquaticLightFigure,
+    [communityRolesTitle]: communityRolesFigure,
     "Rekabet dışlanması koşullarıyla geçerlidir": niche,
     "Av–avcı ilişkisini zaman içinde takip et": predPrey,
-    "Yarar ve zararı kontrol grubuna göre tanımla": signTable,
-    "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
+    [communityInteractionTitle]: signTable,
+    [gauseCompetitionTitle]: gauseCompetitionFigure,
+    [hareLynxTitle]: hareLynxFigure,
+    [mutualismEvidenceTitle]: communityMutualismFigure,
+    [symbiosisExchangeTitle]: communitySymbiosisFigure,
+    [hostEffectsTitle]: communityHostFigure,
+    [plantHostExchangeTitle]: plantHostFigure,
+    [successionStartTitle]: succession,
   },
   "ureme-embriyonik-gelisim": {
+    [fertilizationStepsTitle]: fertilizationStepsFigure,
+    [earlyDevelopmentTitle]: earlyDevelopmentFigure,
+    [gastrulationTitle]: gastrulationFigure,
+    [embryonicMembranesTitle]: embryonicMembranesFigure,
+    [assistedReproductionTitle]: assistedReproductionFigure,
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
-    "Plasentada iki kan yolu birbirine karışmadan yaklaşır": placenta,
+    [placentalCirculationTitle]: placentalCirculationFigure,
+    [fetalTimingTitle]: fetalTimingFigure,
+    [prenatalEvidenceTitle]: prenatalEvidenceFigure,
     "İkizliği zigot sayısından başlayarak çöz": twins,
   },
   "ureme-gametogenez": {
+    [oogenesisTimelineTitle]: oogenesisTimelineFigure,
     "Önce üç sayacın ne saydığını bil": counters,
     "Sperm yolunda çoğalma ve mayoz basamakları": spermTree,
     "Kutup hücresi sayısını varsayımıyla söyle": polar,

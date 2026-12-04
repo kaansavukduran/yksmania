@@ -8,6 +8,49 @@ import { torqueInclineSupplement } from "./torqueInclineEvidence";
 import { hillContactSupplement } from "./hillContactEvidence";
 import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
 import { respirationTransferSupplement } from "./respirationTransferEvidence";
+import { mitochondrionStructureSupplement } from "./mitochondrionStructureEvidence";
+import { neuronGliaSupplement, neuronSomaSupplement } from "./neuronSomaEvidence";
+import { sodiumPotassiumPumpSupplement } from "./sodiumPotassiumPumpEvidence";
+import { chemicalSynapseSupplement } from "./chemicalSynapseEvidence";
+import { saltatoryConductionSupplement } from "./saltatoryConductionEvidence";
+import { cortexLobesTitle, meningealLayersTitle, nervousSystemMapSupplement } from "./nervousSystemMapEvidence";
+import { hindbrainProfileSupplement, kneeReflexTitle, spinalSectionTitle } from "./hindbrainSpinalEvidence";
+import { myelinComparisonSupplement } from "./myelinComparisonEvidence";
+import { alzheimerObservationSupplement } from "./alzheimerObservationEvidence";
+import { outdoorMovementSupplement } from "./outdoorMovementEvidence";
+import { alzheimerProteinLocationsSupplement, parkinsonMotorExamplesSupplement } from "./nervousSystemSignsEvidence";
+import { endocrineLocationSupplement, pituitaryRoutesSupplement, pituitaryTargetsSupplement } from "./endocrineLocationEvidence";
+import { adrenalAnatomyTitle, calcitoninTargetTitle, pthIntestinalTitle, thymusLocationSupplement, thyroidLocationSupplement } from "./thyroidLocationEvidence";
+import { epithelialTissueSupplements, tasteEpitheliumSupplement } from "./epithelialTissueEvidence";
+import { olfactoryPlateSupplement, skinReceptorDepthSupplement } from "./sensePathEvidence";
+import { earAnatomySupplements } from "./earAnatomyEvidence";
+import { eyeAccommodationSupplements } from "./eyeAccommodationEvidence";
+import { visualFieldSupplements } from "./visualFieldEvidence";
+import { eyeConditionSupplements } from "./eyeConditionEvidence";
+import { boneObservationSupplements } from "./boneObservationEvidence";
+import { skeletonRegionSupplements } from "./skeletonRegionsEvidence";
+import { cartilageJointSupplements } from "./cartilageJointEvidence";
+import { muscleStructureSupplements } from "./muscleStructureEvidence";
+import { muscleSignalSupplements } from "./neuromuscularEvidence";
+import { muscleEnergySupplements } from "./muscleEnergyEvidence";
+import { jointHealthSupplements, tendonMotionSupplements } from "./motionHealthEvidence";
+import { digestionOverviewSupplements } from "./digestionOverviewEvidence";
+import { swallowingPassageSupplements } from "./swallowingPassageEvidence";
+import { gastricWallSupplements, intestinalRegionSupplements } from "./digestiveWallEvidence";
+import { hepaticRouteSupplements, pancreaticRouteSupplements, salivaryGlandSupplements } from "./salivaryGlandEvidence";
+import { digestiveEnzymeSupplements, intestinalAbsorptionSupplements } from "./nutrientAbsorptionEvidence";
+import { gastricHealthSupplements, intestinalHealthSupplements } from "./digestiveHealthEvidence";
+import { heartAnatomySupplements } from "./heartAnatomyEvidence";
+import { cardiacCycleSupplements } from "./cardiacCycleEvidence";
+import { wholeCirculationSupplements } from "./circulationBranchesEvidence";
+import { vesselWallSupplements } from "./vesselComparisonEvidence";
+import { capillaryGradientSupplements } from "./capillaryGradientEvidence";
+import { bloodObservationSupplements } from "./bloodObservationEvidence";
+import { lymphEntrySupplements } from "./lymphEntryEvidence";
+import { lymphReturnSupplements } from "./lymphReturnEvidence";
+import { circulationMechanismSupplements } from "./circulationMechanismEvidence";
+import { innateDefenseSupplements } from "./innateDefenseEvidence";
+import { breathingChestSupplement, gasTransportSupplements, humanAirwaySupplements, respirationControlSupplements } from "./humanAirwayEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -53,6 +96,41 @@ import { germinationConditionsSupplements } from "./germinationConditions";
 import { variationObservationSupplements } from "./variationObservations";
 import { adaptationObservationSupplements } from "./adaptationObservations";
 import { selectionObservationSupplements } from "./selectionObservations";
+import { testisObservationSupplements } from "./testisObservation";
+import { spermControlSupplements } from "./spermControlObservation";
+import { oviductAnatomySupplements } from "./oviductAnatomy";
+import { oogenesisTimelineSupplements } from "./oogenesisTimeline";
+import { menstrualCycleReadingSupplement } from "./menstrualCycleReading";
+import { ovarianFeedbackSupplements } from "./ovarianFeedback";
+import { fertilizationStepsSupplements } from "./fertilizationSteps";
+import { earlyDevelopmentSupplements } from "./earlyDevelopmentTimeline";
+import { gastrulationMembraneSupplements } from "./gastrulationAndMembranes";
+import { placentalCirculationSupplements } from "./placentalCirculation";
+import { fetalTimingSupplements } from "./fetalTiming";
+import { communityMutualismSupplements } from "./communityMutualismEvidence";
+import { plantParasitismSupplements } from "./plantParasitismEvidence";
+import { chromatinPackagingSupplement } from "./chromatinPackagingEvidence";
+import { replicationForkSupplements } from "./dnaForkEvidence";
+import { proteinSynthesisVisualSupplements } from "./translationInitiationEvidence";
+import { humanGenomeSupplements } from "./humanGenomeEvidence";
+import { dnaProfileSupplement, stemCellPotentialSupplement } from "./stemCellEvidence";
+import { dollyContributionSupplement } from "./dollyEvidence";
+import { biotechnologyUsesSupplements } from "./biotechnologyUsesEvidence";
+import { adenosineCycleSupplements } from "./adenosineCycleEvidence";
+import { inheritanceBandsSupplement } from "./dnaInheritanceBands";
+import { rnaStructureSupplements } from "./rnaStructureEvidence";
+import { nucleobaseStructureSupplement } from "./nucleobaseStructureTeaching";
+import { nucleotideStructureSupplements } from "./nucleotideEvidence";
+import { geneticEvidenceSupplement } from "./geneticEvidenceTimeline";
+import { communityHostSupplements } from "./communityHostEvidence";
+import { communitySymbiosisSupplements } from "./communitySymbiosisEvidence";
+import { hareLynxSupplements } from "./hareLynxEvidence";
+import { gauseCompetitionSupplements } from "./gauseCompetitionEvidence";
+import { communityInteractionsSupplements } from "./communityInteractionsEvidence";
+import { communityRolesSupplement } from "./communityRolesEvidence";
+import { aquaticLightSupplements } from "./aquaticLightEvidence";
+import { prenatalEvidenceSupplements } from "./prenatalEvidence";
+import { assistedReproductionSupplement, embryonicAssistedReproductionSupplement, hivCareSupplement } from "./assistedReproduction";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
@@ -96,6 +174,11 @@ import { functionTransformationSupplement } from "./functionTransformationTeachi
 import { experimentalProbabilitySupplement } from "./experimentalProbabilityTeaching";
 import { derivativeSignSupplement } from "./derivativeSignTeaching";
 import { gardenAreaSupplement } from "./gardenAreaTeaching";
+import { populationDistributionSupplements } from "./populationDistributionEvidence";
+import { populationFieldSupplements } from "./populationFieldPatterns";
+import { agePyramidSupplement } from "./populationAgeEvidence";
+import { carryingTimeSupplement } from "./carryingCapacityTimeEvidence";
+import { survivalCohortSupplements } from "./survivalCohortEvidence";
 import { populationSeriesSupplement } from "./populationSeriesTeaching";
 import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
@@ -312,12 +395,14 @@ import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle 
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
 import { triangleAreaBandsExample, triangleAreaBandsTitle } from "./triangleAreaBands";
 import { carbonSupplyExample, carbonSupplyTitle } from "./photosynthesisCarbonSupply";
-import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle } from "./greenhouseLight";
+import { greenhouseLightExample, greenhouseLightTable, greenhouseLightTitle, greenhousePhotoTitle } from "./greenhouseLight";
 import { carbonEnergyExample, carbonEnergyTable, carbonEnergyTitle } from "./carbonEnergyComparison";
 import { conditioningExample, conditioningTitle } from "./conditionedResponse";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
+import { photosynthesisSourceRoleSupplements } from "./photosynthesisEvidenceRoles";
+import { photosynthesisWaterSupplements } from "./photosynthesisWaterEvidence";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
@@ -368,7 +453,64 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tork-denge": [torqueHingeSupplement, torqueInclineSupplement, torquePulleySupplement],
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
-  "solunum-oksijenli-bilanco": [respirationTransferSupplement, ...respirationPathSupplements],
+  "sinir-sistemi-noron-ve-glialar": [neuronSomaSupplement, neuronGliaSupplement],
+  "sinir-sistemi-aksiyon-potansiyeli": [sodiumPotassiumPumpSupplement, saltatoryConductionSupplement, chemicalSynapseSupplement],
+  "sinir-sistemi-on-beyin": [
+    nervousSystemMapSupplement,
+    { title: meningealLayersTitle, figureTitle: meningealLayersTitle, paragraphs: [] },
+    { title: cortexLobesTitle, figureTitle: cortexLobesTitle, paragraphs: [] },
+  ],
+  "sinir-sistemi-orta-arka-beyin": [hindbrainProfileSupplement],
+  "sinir-sistemi-css-hastaliklar": [
+    myelinComparisonSupplement,
+    parkinsonMotorExamplesSupplement,
+    alzheimerProteinLocationsSupplement,
+    alzheimerObservationSupplement,
+    outdoorMovementSupplement,
+  ],
+  "endokrin-hipotalamus": [endocrineLocationSupplement],
+  "endokrin-hipofiz": [pituitaryRoutesSupplement, pituitaryTargetsSupplement],
+  "endokrin-tiroit": [
+    thyroidLocationSupplement,
+    { title: calcitoninTargetTitle, figureTitle: calcitoninTargetTitle, paragraphs: [] },
+  ],
+  "endokrin-paratiroit": [
+    thyroidLocationSupplement,
+    thymusLocationSupplement,
+    { title: pthIntestinalTitle, figureTitle: pthIntestinalTitle, paragraphs: [] },
+  ],
+  "endokrin-bobrek-ustu": [
+    { title: adrenalAnatomyTitle, figureTitle: adrenalAnatomyTitle, paragraphs: [] },
+  ],
+  "endokrin-pankreas": [
+    { title: "Aynı organın iki farklı çıkışı", figureTitle: "Aynı organın iki farklı çıkışı", paragraphs: [] },
+    { title: "Karşıt hormonlar ve negatif geri bildirim", figureTitle: "Karşıt hormonlar ve negatif geri bildirim", paragraphs: [] },
+  ],
+  "duyu-organlari-deri": [...epithelialTissueSupplements, skinReceptorDepthSupplement],
+  "duyu-organlari-dil-burun": [olfactoryPlateSupplement, tasteEpitheliumSupplement],
+  "duyu-organlari-kulak": earAnatomySupplements,
+  "duyu-organlari-goz": [...eyeAccommodationSupplements, ...visualFieldSupplements, ...eyeConditionSupplements],
+  "destek-hareket-kemik": [...boneObservationSupplements, ...skeletonRegionSupplements],
+  "destek-hareket-kikirdak-eklem": [...cartilageJointSupplements, ...jointHealthSupplements],
+  "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements, ...tendonMotionSupplements],
+  "sindirim-agiz-yutak-yemek-borusu": [...digestionOverviewSupplements, ...salivaryGlandSupplements, ...swallowingPassageSupplements],
+  "sindirim-mide": [...gastricWallSupplements, ...gastricHealthSupplements],
+  "sindirim-bagirsaklar": [...intestinalRegionSupplements, ...intestinalAbsorptionSupplements, ...intestinalHealthSupplements],
+  "sindirim-enzimler-hormonlar": digestiveEnzymeSupplements,
+  "sindirim-karaciger-safra": hepaticRouteSupplements,
+  "sindirim-pankreas": [
+    ...pancreaticRouteSupplements,
+    { title: "Nükleazdan son parçalama basamaklarına", figureTitle: "Nükleazdan son parçalama basamaklarına", paragraphs: [] },
+  ],
+  "dolasim-kalp": [...heartAnatomySupplements, ...cardiacCycleSupplements, ...wholeCirculationSupplements],
+  "dolasim-damarlar-starling": [...vesselWallSupplements, ...capillaryGradientSupplements],
+  "dolasim-kan-doku": bloodObservationSupplements,
+  "lenf-sistemi": [...lymphEntrySupplements, ...lymphReturnSupplements, ...circulationMechanismSupplements],
+  "bagisiklik-sistemi": innateDefenseSupplements,
+  "solunum-organlar": humanAirwaySupplements,
+  "soluk-alisverisi": [breathingChestSupplement, ...respirationControlSupplements],
+  "solunum-gaz-tasinmasi": gasTransportSupplements,
+  "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
   "ayt-meristem-doku": [
@@ -393,6 +535,24 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-tozlasma": [pollinationToSeedSupplement],
   "bitkilerde-dollenme-cimlenme": [pollinationToSeedSupplement, ...seedAndFruitSupplements, ...germinationObservationSupplements, ...germinationConditionsSupplements],
   "canlilar-ve-cevre": [...variationObservationSupplements, ...adaptationObservationSupplements, ...selectionObservationSupplements],
+  "erkek-ureme-organlari": [
+    { title: "Testis ve skrotumun yeri", figureTitle: "Testis ve skrotumun yeri", paragraphs: [] },
+    ...testisObservationSupplements,
+    ...spermControlSupplements,
+  ],
+  "ureme-kadin-organlar": [...oviductAnatomySupplements, assistedReproductionSupplement, hivCareSupplement],
+  "ureme-gametogenez": oogenesisTimelineSupplements,
+  "kalitim-molekulu-kesfi": [geneticEvidenceSupplement],
+  "nukleik-asitler-yapi": [
+    nucleobaseStructureSupplement,
+    ...nucleotideStructureSupplements,
+    ...rnaStructureSupplements,
+    chromatinPackagingSupplement,
+  ],
+  "dna-eslenmesi": [inheritanceBandsSupplement, ...replicationForkSupplements],
+  "ekoloji-komunite": [...aquaticLightSupplements, communityRolesSupplement, ...communityInteractionsSupplements, ...gauseCompetitionSupplements, ...hareLynxSupplements, ...communityMutualismSupplements, ...communitySymbiosisSupplements, ...communityHostSupplements, ...plantParasitismSupplements],
+  "ureme-embriyonik-gelisim": [...fertilizationStepsSupplements, embryonicAssistedReproductionSupplement, ...earlyDevelopmentSupplements, ...gastrulationMembraneSupplements, ...placentalCirculationSupplements, ...fetalTimingSupplements, ...prenatalEvidenceSupplements],
+  "ureme-menstrual-dongu": [menstrualCycleReadingSupplement, ...ovarianFeedbackSupplements],
   "cicek-yapisi-ureme": [...flowerOrganSupplement, ...flowerDistributionSupplements, ...gametophyteDevelopmentSupplements],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [
@@ -419,7 +579,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5′AUG3′ karşısında 3′UAC5′ vardır. Antikodonun 5′ ucundan başlarsan aynı diziyi 5′CAU3′ okursun.",
     workedStep: { title: "Antikodonu iki yönde yaz", index: 1 },
   }],
-  "ayt-protein-sentezi": [{
+  "ayt-biyoteknoloji": [
+    ...humanGenomeSupplements,
+    dnaProfileSupplement,
+    stemCellPotentialSupplement,
+    dollyContributionSupplement,
+    ...biotechnologyUsesSupplements,
+  ],
+  "ayt-protein-sentezi": [...proteinSynthesisVisualSupplements, {
     title: "Bir mRNA'da birden çok ribozom",
     figureTitle: "Bir mRNA'da birden çok ribozom",
     paragraphs: [],
@@ -1356,11 +1523,22 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
+    title: "Elektron akışı ATP ve indirgeme gücü sağlar",
+    figureTitle: "Elektron akışı ATP ve indirgeme gücü sağlar",
+    paragraphs: [],
+    summary: "Elektron aktarımı ATP üretimine bağlanır. CO₂’den organik madde oluşturmak için ayrıca indirgenmiş taşıyıcılar gerekir.",
+  }, {
+    title: "Modelde atom miktarı korunur",
+    figureTitle: "Modelde atom miktarı korunur",
+    paragraphs: [],
+    summary: "İki basamak boyunca bir mol azot korunur. Oksijen tüketimi basamaklar boyunca toplanır.",
+  }, {
     title: carbonEnergyTitle,
     figureTitle: carbonEnergyTitle,
     paragraphs: [
       "Oksijenli fotosentez örneğinde ışık enerji aktarımını başlatır. Kemosentez örneği, inorganik maddenin oksidasyonundan enerji sağlar. İkisinde de CO₂ organik ürünün karbon kaynağı olabilir.",
       "Işık, kimyasal enerji ve CO₂ üç ayrı koşuldur. Deney çiziminde her seferinde ilk koşulla karşılaştır ve yalnız değişen girdiyi bul. CO₂ kesildiğinde iki örnekte de sürekli yeni karbon bağlanamaz.",
+      "CO₂’nin karbonuyla açığa çıkan O₂’nin kökenini ayrı izle. Oksijenli fotosentezde O₂ sudan gelir. Kemosentezin oksijenli nitrifikasyon örneğinde ise O₂, elektron alan ve tüketilen maddedir.",
     ],
     summary: "Karbonun kaynağı iki örnekte CO₂. Sürekli üretim için fotosentezde ışık, kemosentezde uygun kimyasal enerji gerekir.",
     table: carbonEnergyTable,
@@ -1404,6 +1582,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [carbonSupplyExample],
   }, {
+    title: greenhousePhotoTitle,
+    figureTitle: greenhousePhotoTitle,
+    paragraphs: [
+      "Québec’teki bu seranın fotoğrafında karanlık arka planla aydınlatılan yaprakları karşılaştır. Fotoğrafın kaynak kaydı, saksıların yetiştirme lambaları altında olduğunu belirtiyor. Seranın örtüsünden giren gün ışığı azaldığında bu lambalar yapraklara ek ışık sağlayabilir.",
+      "Bir lambanın katkısını ölçmek için gün ışığı koşulları benzerken lambanın kapalı ve açık olduğu iki durumda yaprak hizasındaki ışığı karşılaştır. Fotosentez hızını karşılaştırmak için ayrıca birim zamanda gerçekleşen CO₂ alımı veya O₂ çıkışı gibi bir ölçüm gerekir.",
+    ],
+    summary: "Fotoğraftaki ışık alan yaprakları bul. Sonraki modelde örtüden geçen gün ışığı ile yaprağa ulaşan ek ışığı ayrı izle.",
+    appendSection: true,
+  }, {
     title: greenhouseLightTitle,
     figureTitle: greenhouseLightTitle,
     table: greenhouseLightTable,
@@ -1415,17 +1602,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [greenhouseLightExample],
   }],
-  "sinir-sistemi-omurilik": [{
-    title: conditioningTitle,
-    figureTitle: conditioningTitle,
-    paragraphs: [
-      "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
-      "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
-    ],
-    summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
-    appendSection: true,
-    examples: [conditioningExample],
-  }],
+  "sinir-sistemi-omurilik": [
+    { title: spinalSectionTitle, figureTitle: spinalSectionTitle, paragraphs: [] },
+    { title: kneeReflexTitle, figureTitle: kneeReflexTitle, paragraphs: [] },
+    {
+      title: conditioningTitle,
+      figureTitle: conditioningTitle,
+      paragraphs: [
+        "Diz refleksi örneğinde kısa bir omurilik yolu görülür. Tarihsel koşullanma örneği başka bir soruya bakar. Bir tepkiyi ortaya çıkaran uyaran, deneyimle değişebilir mi?",
+        "İlk gözlemde besin bir tepki oluşturur. Aynı ses tek başına başlangıçta tepki oluşturmaz. Besinle eşleştirme sonrasında o ses, besin bulunmadan tepki oluşturabiliyorsa gözlem öğrenilmiş bir bağa işaret eder.",
+      ],
+      summary: "Sesin tek başına verildiği ikinci ve son gözlemi karşılaştır. Yeni bir tepki oluştuğunu aynı uyaran ve koşul üzerinden değerlendir.",
+      appendSection: true,
+      examples: [conditioningExample],
+    },
+  ],
   "harita-bilgisi": [...depth231Supplements["harita-bilgisi"], {
     title: floodMapTitle,
     figureTitle: floodMapTitle,
@@ -1577,7 +1768,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "D’nin iki farklı kökünde P=R. P(1)=4 ve P(2)=13, u+v=4 ve 2u+v=13 verir. Kalan 9x−5. Kalanın derecesi 1 ve böleninki 2.",
     appendSection: true,
   }],
-  "atp-metabolizma": [{
+  "atp-metabolizma": [...adenosineCycleSupplements, {
     title: "ATP’nin parçalarını say, besinle rolünü karıştırma",
     figureTitle: "ATP’nin parçalarını say, besinle rolünü karıştırma",
     paragraphs: [],
@@ -1690,7 +1881,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientTangentExample],
   }],
-  "ekoloji-populasyon": [populationSeriesSupplement],
+  "ekoloji-populasyon": [
+    populationSeriesSupplement,
+    ...populationDistributionSupplements,
+    ...populationFieldSupplements,
+    ...survivalCohortSupplements,
+    carryingTimeSupplement,
+    agePyramidSupplement,
+  ],
   "doga-insan-cografya": [{
     title: "Aynı akarsuyu üç farklı soruyla incele",
     figureTitle: "Aynı akarsuyu üç farklı soruyla incele",
@@ -2937,7 +3135,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [sharpenedRodExample],
     appendSection: true,
   }],
-  "ayt-fotosentez-genel": [{
+  "ayt-fotosentez-genel": [...photosynthesisSourceRoleSupplements, {
     title: organelleMapTitle,
     table: organelleMap,
     paragraphs: [
@@ -2957,7 +3155,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [pigmentTransferExample],
     appendSection: true,
   }],
-  "ayt-fotosentez-tepkimeler": [{
+  "ayt-fotosentez-tepkimeler": [...photosynthesisWaterSupplements, {
     title: phaseComparisonTitle,
     table: phaseComparison,
     paragraphs: [
@@ -2971,7 +3169,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: organicCarbonTitle,
     paragraphs: [
       "Stromadan çıkan üç karbonlu şeker fosfata trioz fosfat denir. Bu molekül şeker yapımında kullanılabildiği gibi başka organik bileşiklere giden yolları da besler.",
-      "Şemada şeker ve yağın karbonunu izle. Amino asit ve nükleotit yolunda karbon iskeletine eklenen azot kaynağına da dikkat et.",
+      "Şemada şeker ve yağın karbonunu izle. Amino asit ve nükleotit yolunda karbon iskeletine eklenen azot kaynağına da dikkat et. Organik karbon bazı bitki hormonlarının da yapısına katılabilir.",
     ],
     summary: "Bağlanan karbon şeker, yağ ve azotlu organik maddelerin yapımında kullanılabilir.",
     examples: [organicCarbonExample],

@@ -3,6 +3,18 @@ import { A, B, C, L, PL, R, S, T, chain, lead, mk, table } from "./biologyFigure
 import { bars, graph, tr } from "./biologyFigures061Kit";
 import { chemiosmosisComparisonTitle } from "../chemiosmosisComparisonEvidence";
 import { mitoSynthase, photoSynthase } from "./biologyFigures059Molecular";
+import {
+  chlorophyllAbsorptionTitle,
+  chloroplastCompartmentsTitle,
+  photoHistoryTitle,
+  photoOxygenEvidenceTitle,
+  photonProperties,
+  photosynthesisEquationTitle,
+  photosynthesisPhotonTitle,
+  plantMaterialPathsTitle,
+} from "../photosynthesisEvidenceRoles";
+import { photoOxygenTracerFigure } from "./photoOxygenTracerFigure";
+import { photosynthesisMaterialPathsFigure } from "./photosynthesisMaterialPathsFigure";
 
 /*
  * AYT Biyoloji · Fotosentez ve solunum, fotosentezin genel yapısı (Forge061).
@@ -173,7 +185,7 @@ const photon = mk({
     const X = (l: number) => 60 + ((l - 380) / 370) * 410;
     const els: El[] = [R(60, 36, 470, 66, { tone: "muted" }), L(X(lam), 30, X(lam), 72, { tone: "warn", bold: true })];
     els.push(T(60, 92, "380 nm", "c", { tone: "muted" }), T(470, 92, "750 nm", "c", { tone: "muted" }), T(X(lam), 14, `${lam} nm`, "c", { tone: "warn", bold: true }));
-    const k = 750 / lam;
+    const { frequencyThz, energyEv, ratioTo750Nm: k } = photonProperties(lam);
     const b = bars(
       [
         { label: "750 nm", value: 1, text: "1", tone: "muted" },
@@ -182,7 +194,11 @@ const photon = mk({
       { y0: 116, max: 2, rowH: 44 },
     );
     els.push(...b.els);
-    return { els, readout: [`E(${lam}) / E(750) = 750 / ${lam} = ${tr(k, 2)}.`, "Daha enerjik foton tek başına en yüksek fotosentez hızı demek değildir."] };
+    return { els, readout: [
+      `${tr(frequencyThz, 1)} THz · ${tr(energyEv, 2)} eV`,
+      `E(${lam}) / E(750) = 750 / ${lam} = ${tr(k, 2)}.`,
+      "Fotosentez hızı, foton başına enerji yanında ışığın soğurulması ve başka etkenlere de bağlıdır.",
+    ] };
   },
 });
 
@@ -230,10 +246,12 @@ export const biologyFigures061Photo: Record<string, Record<string, FigureDef>> =
     "Grafiği okuyarak düşün": daily,
   },
   "ayt-fotosentez-genel": {
-    "Brüt ve net denklemi oku": equation,
-    "Deneyler nasıl bilgi biriktirdi?": history,
-    "Kloroplastın zarfı ve iç bölmeleri": chloro,
-    "Işığın dalga boyu ve fotonu": photon,
-    "Klorofil neden yeşil görünür?": absorb,
+    [plantMaterialPathsTitle]: photosynthesisMaterialPathsFigure,
+    [photoOxygenEvidenceTitle]: photoOxygenTracerFigure,
+    [photosynthesisEquationTitle]: equation,
+    [photoHistoryTitle]: history,
+    [chloroplastCompartmentsTitle]: chloro,
+    [photosynthesisPhotonTitle]: photon,
+    [chlorophyllAbsorptionTitle]: absorb,
   },
 };

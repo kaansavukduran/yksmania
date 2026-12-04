@@ -1,6 +1,9 @@
 import { ball, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
+import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
+import { ovarianFeedbackTitle } from "../ovarianFeedback";
+import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -37,53 +40,6 @@ const light: FigureDef = {
         "Aynı CO₂ düzeyinde iki ışık değeri seçerek artışın nasıl yavaşladığını incele. Aynı ışıkta farklı CO₂ düzeylerini karşılaştırmak için iki noktayı oku.",
       ],
     };
-  },
-};
-
-/* ---------- 2. Adet döngüsü hormonları ---------- */
-const cycle: FigureDef = {
-  caption:
-    "Sürgüyle döngünün gününü değiştir (28 günlük örnek döngü; gün 1 kanamanın başladığı gün). FSH folikül büyümesini başlatır; büyüyen folikülün östrojeni yükselir. Yüksek östrojen bir süre sonra hipofize pozitif geri bildirim verir: LH tepesi ve yaklaşık 14. günde ovulasyon. Korpus luteum progesteron salgılar; gebelik yoksa geriler ve hormonlar düşer.",
-  alt: "28 günlük zaman ekseninde dört hormon eğrisi: FSH erken küçük yükselme, östrojen 12. gün çevresinde tepe, LH 14. günde keskin tepe, progesteron 21. gün çevresinde geniş tepe; sürgüyle hareket eden dikey gün çizgisi.",
-  param: { label: "Gün", min: 1, max: 28, step: 1, init: 14, unit: "" },
-  draw: (day) => {
-    const g = (d: number, c: number, w: number, h: number) => h * Math.exp(-(((d - c) / w) ** 2));
-    const H = {
-      FSH: (d: number) => 0.6 + g(d, 3, 3, 0.7) + g(d, 14, 1.2, 0.7),
-      LH: (d: number) => 0.5 + g(d, 14, 0.9, 3.4),
-      östrojen: (d: number) => 0.4 + g(d, 12.5, 2.2, 2.0) + g(d, 21, 3, 0.9),
-      progesteron: (d: number) => 0.2 + g(d, 21, 3.4, 2.1),
-    };
-    const X = (d: number) => (d - 1) * 0.3;
-    const Y = (h: number) => h * 0.9;
-    const tones: Record<keyof typeof H, Tone> = { FSH: "muted", LH: "warn", östrojen: "c", progesteron: "b" };
-    const els: El[] = [vec(v(0, 0), v(X(29.5), 0), { tone: "ink" }), vec(v(0, 0), v(0, Y(4.6)), { tone: "ink" })];
-    els.push(txt(v(X(29.5), 0), "gün", "se", { tone: "ink", small: true }), txt(v(0, Y(4.6)), "kandaki düzey", "n", { tone: "ink", small: true }));
-    (Object.keys(H) as (keyof typeof H)[]).forEach((k) => {
-      const ps: V[] = Array.from({ length: 109 }, (_, i) => {
-        const d = 1 + (27 * i) / 108;
-        return v(X(d), Y(H[k](d)));
-      });
-      els.push(poly(ps, { tone: tones[k], open: true, bold: k !== "FSH", smooth: true }));
-    });
-    els.push(txt(v(X(14), Y(H.LH(14))), "LH", "n", { tone: "warn", small: true, bold: true }));
-    els.push(txt(v(X(12.3), Y(H.östrojen(12.3))), "östrojen", "nw", { tone: "c", small: true, bold: true }));
-    els.push(txt(v(X(23.2), Y(H.progesteron(23.2))), "progesteron", "ne", { tone: "b", small: true, bold: true }));
-    els.push(txt(v(X(3), Y(H.FSH(3))), "FSH", "n", { tone: "muted", small: true, bold: true }));
-    for (const d of [1, 14, 28]) els.push(txt(v(X(d), 0), String(d), "s", { tone: "muted", small: true, soft: true }));
-    els.push(seg(v(X(day), 0), v(X(day), Y(4.2)), { tone: "ink", dash: true, thin: true }));
-    els.push(txt(v(-1.4, Y(5.4)), " ", "c"), txt(v(X(29.5) + 1.2, -0.9), " ", "c"));
-    const phase =
-      day <= 5
-        ? "Kanama (menstruasyon) ve folikül evresinin başı: endometriyum dökülür, FSH ile yeni folikül büyümeye başlar."
-        : day < 13
-          ? "Folikül evresi: baskın folikül büyür, östrojen yükselir, endometriyum kalınlaşır (östrojen önce negatif geri bildirim)."
-          : day <= 15
-            ? "Ovulasyon çevresi: yüksek östrojen pozitif geri bildirime döner, LH tepesi folikülü yırtar; sekonder oosit serbest kalır."
-            : day < 26
-              ? "Luteal evre: korpus luteum progesteron (ve östrojen) salgılar; endometriyum salgı yapar, FSH/LH baskılanır."
-              : "Gebelik yoksa korpus luteum geriler; progesteron düşer, endometriyum dökülmeye hazırlanır.";
-    return { els, readout: [`Gün ${day}`, phase] };
   },
 };
 
@@ -210,7 +166,10 @@ const nephronBalance: FigureDef = {
 
 export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
   "fotosentez-hiz-faktorleri": { "Işık artışı ve doygunluk platosu": light },
-  "ureme-menstrual-dongu": { "LH tepesi ve ovulasyon": cycle },
+  "ureme-menstrual-dongu": {
+    "LH tepesi ve ovulasyon": menstrualCycleTimelineFigure,
+    [ovarianFeedbackTitle]: ovarianFeedbackFigure,
+  },
   "ayt-kodon-antikodon": {
     "Okuma çerçevesi üçlüleri belirler": frame,
     [codonDirectionsTitle]: codonDirectionsFigure,

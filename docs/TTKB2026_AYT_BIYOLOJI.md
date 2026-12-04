@@ -537,3 +537,423 @@ Altı Brassica çizimi ile aynı veriyi kullanan tablo, seçilen organı işaret
 ### Çift döllenme çiziminin dar ekranda okunması
 
 İki döllenme yolunu gösteren çizimin sperm simgesi ve etiketi 320 ve 375 piksel genişliklerde ayrıldı. Fiziksel 114–121 arasındaki kaynak eşlemeleri ve öğrenme verileri korunur. Aynı dördüncü adım, iki ders ve iki Kopya Kağıdı girişinde çevrimdışı sınanır. [Regresyon denetimi](../tests/e2e/pollination-to-seed695.spec.ts)
+
+## Tüpçük kesiti, iki mayoz ve taşıma yolu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 1. sayfası, basılı 121, tüpçüklerin arasındaki Leydig hücrelerini, spermatogenezin iki mayozunu ve sperm taşıma yolunu anlatır. Yetişkin insana ait gerçek kesitte tüpçük duvarı, açık lümen ve aradaki doku karşılaştırılır. Tek tek hücrelerin kimliği mevcut şemadan okunur. Üç yardımcı bezin salgı yolları ayrıca seçilebilir tabloda izlenir. [OpenStax, testis ve spermatogenez](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) · [Dimitar Mitev, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Testis.jpg)
+
+Tarayıcı denetimi, tüpçük şemasının Kopya Kağıdı’nda eksik olduğunu gösterdi. Aynı tüpçük, mayoz ve kanal şemaları iki öğrenci yüzeyine bağlandı. Mikrografın çevrimdışı açılması, odak dönüşü ve bez tablosu 320 pikselde, %200 arayüz ve %150 yazıyla geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/testis-observation702.spec.ts)
+
+## Sperm yapısı ve hormon geri bildirimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 2. sayfası, basılı 122, sperm bölümlerini ve testisin hormonal denetimini iki şekille verir. Mikrografta oval baş ve uzun kuyruk görünür. Özgün 22 µm ölçek korunur. Akrozom, orta bölüm ve kuyruk ayrıntıları mevcut şemada işaretlidir. Farklılaşma tüpçükte, daha sonraki işlevsel olgunlaşma epididimiste anlatılır. [OpenStax, sperm yapısı ve hormon ekseni](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) · [Mikrograf, kamu malı](https://commons.wikimedia.org/wiki/File:Spermatozoa-human-1000x.jpg)
+
+Beş satırlı tablo GnRH, LH, FSH, testosteron ve inhibin B’nin farklı hedeflerini gösterir. Eksik açık şekil bağlantıları eklendi. 22 µm ölçekli görsel, şekiller, geri bildirim adımı ve tablo ders ile Kopya Kağıdı’nda klavyeyle çevrimdışı açıldı. İki birim kontrolü ve önceki mikrograf akışı geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/sperm-control703.spec.ts)
+
+## Yumurtalık, tüp, rahim ve yerleşme
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 3. sayfası, basılı 123, yumurtalık, saçaklı tüp ucu, rahim ve alt kanalların konumunu birlikte anlatır. Özgün dört adımlı önden görünüşte yumurtalıkları, tüpü, endometriyumu ve serviksi sırayla aç. İki gerçek mikrograf, enine kesitte kıvrımları ve dış kas duvarını, yakın görünümde silli epitel kenarını gösterir. [OpenStax, yumurtalık ve tüp anatomisi](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system) · [Yumurta kanalı kesiti, Ed Uthman, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Normal_Fallopian_Tube,_Human.jpg) · [Silli epitel, Mikael Häggström, CC0](https://commons.wikimedia.org/wiki/File:Histology_of_ciliated_columnar_epithelium_of_the_fallopian_tube.jpg)
+
+Önceki taşıma çiziminde yerleşme adımı dört hücreyle gösteriliyordu. Dört hücre ilk bölünme adımında kaldı. Yerleşme adımında boşluğu ve iç hücre kitlesi olan blastokist görünür. Düzeltilen yol, folikül ve ayrı açıklık çizimleri iki okuyucuya bağlandı. İki yeni birim kontrolü, önceki hormon kontrolü ve iki normal tarayıcı akışı geçti. Beş ekran görüntüsü incelendi. 320 pikselde çevrimdışı çalışma öğrenci kaydını değiştirmedi. [OpenStax, erken gelişim ve blastokist](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) · [Tarayıcı denetimi](../tests/e2e/oviduct-anatomy704.spec.ts)
+
+## Oosit ve folikülün aynı çizimdeki gelişimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 4. sayfası, basılı 124, folikül gelişimini, oogenez basamaklarını ve küçük kutup hücrelerini gösterir. Altı adımda sol sütun folikül dokusunu, sağ sütun gelişen hücreyi izler. Birincil oosit profaz I’de 2n ve 4C, yumurtlanan ikincil oosit metafaz II’de n ve 2C ile gösterilir. Mayoz II tamamlanınca yumurta hücresinin katkısı n ve 1C olur. İki takımın toplamı, zigotun ilk DNA eşlenmesinden önce 2n ve 2C’dir. Şema, birinci kutup hücresinin ayrıca bölünmediği örneği izler. [OpenStax, oosit ve folikül gelişimi](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system)
+
+İki yeni ve iki ilgili birim denetimi geçti. Çizimin altı adımı, geri dönüş ve kromozom tablosu ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Altı ekran görüntüsü incelendi, önceki yumurta kanalı akışı tekrar geçti ve öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/oogenesis-timeline705.spec.ts)
+
+## Hormon eğrileriyle yumurtalık ve rahmin ortak günü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 5. sayfası, basılı 125, iki hormon grafiğini, yumurtalığı ve endometriyumu aynı gün ekseninde gösterir. Uygulamadaki dört sıra aynı gün işaretini kullanır. FSH ve LH ilk sırada, östrojen ve progesteron ikinci sırada yer alır. Folikül büyümesi, oositin ayrılması, korpus luteum ve rahim iç tabakasının değişimi aşağıda ayrı çizilir. Hormon eğrileri şematiktir. Gün çizgisi ve ekrandaki hormon değerleri laboratuvarla aynı modelden gelir. [OpenStax, iki döngünün ilişkisi](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system)
+
+14 birim denetimi geçti. İlk denemede çizim noktasının koordinatına yanlış erişim ve seçilebilir açıklama alanının TypeScript türü testlerde düzeltildi. Son çizimde eksen ile doku etiketleri eklendi ve akışlar yeniden sınandı. 320 piksel, %200 arayüz ve %150 yazıda klavyeyle gün seçimi ve semantik tablo ders ile Kopya Kağıdı’nda çevrimdışı açıldı. Üç ekran görüntüsü incelendi. Mevcut beş üreme ve gelişim hikâyesinin normal akışı da geçti. Şekil keşfi öğrenci kaydını değiştirmedi. [Tarayıcı denetimi](../tests/e2e/menstrual-timeline706.spec.ts)
+
+## Östrojenin iki geri bildirimi ve sarı cismin devamı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 6–7. sayfaları, basılı 126–127, folikül, yumurtlama, luteal evre ve iki geri bildirim yolunu anlatır. Dört adımlı çizimde düşük östrojenin baskılayıcı etkisi, sürekli yüksek östrojenin LH artışına katkısı, luteal steroidlerin etkisi ve inhibinin ön hipofizdeki hedefi ayrı görünür. Artı ve eksi, düz ve kesikli oklarla da ayrılır. İkinci tabloda yerleşme sonrası hCG desteği ile korpus luteumun gerilemesi karşılaştırılır. [OpenStax, yumurtalık fizyolojisi](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system) · [Endotext, döngü ve ovulasyon](https://www.ncbi.nlm.nih.gov/books/NBK279054/)
+
+16 birim denetimi geçti. İlk denetim, vektör öğesinin yanlış test adını gösterdi. Aynı ok hedefleriyle tekrar çalıştırıldı. Dört adım, geri tuşu ve hCG tablosu ders ile Kopya Kağıdı’nda çevrimdışı çalıştı. Dört 320 piksel ekranı incelendi, önceki ortak gün grafiği ve beş mevcut üreme hikâyesi yeniden geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/ovarian-feedback707.spec.ts)
+
+## Döllenmede dış hücreler, örtü ve zar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 8. sayfası, basılı 128, spermin oosite yaklaşmasını, akrozom tepkimesini ve zar birleşmesini gösterir. Dört adımda folikül hücreleri, zona pellusida ve oosit zarı ayrı çizilir. Zar birleşmesinde kortikal granül içeriği örtüye doğru gösterilir. Son adım n ve n çekirdek katkısını aynı hücreye yerleştirir. İlk mitoz sonraki olaydır. [OpenStax, döllenme ve erken gelişim](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development)
+
+16 birim denetimi geçti. Dört çizim, geri dönüş ve seçilebilir katman tablosu ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı çalıştı. Dış hücrelerin aralığı kaynak rolüne göre düzenlenip uygulama tekrar sınandı. Önceki geri bildirim ve beş mevcut üreme hikâyesi de geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/fertilization-steps708.spec.ts)
+
+## Klasik IVF, ICSI ve aktarımın ayrıldığı yer
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 9. sayfası, basılı 129, IVF’de gametlerin hazırlanmasını, mikroenjeksiyonu ve embriyo aktarımını görsellerle anlatır. Dört adımlı çizimde klasik IVF’deki aynı kap ile ICSI’deki tek sperm karşılaştırılır. Erken bölünmelerin izlenmesi, rahme aktarım ve saklama ayrı gösterilir. Bir embriyonun aktarılması yerleşmenin gerçekleştiğini göstermez. Klasik ve ICSI kullanılan IVF, doğal yolla aynı tabloda karşılaştırılır. Kaynaktaki AIDS görselinin öğretim rolünü HIV enfeksiyonu, tedavi ve ilerleme ilişkisini açıklayan ayrı bir şema üstlenir. [HFEA, IVF](https://www.hfea.gov.uk/treatments/explore-all-treatments/in-vitro-fertilisation-ivf/) · [DSÖ, HIV ve AIDS](https://www.who.int/news-room/fact-sheets/detail/hiv-aids)
+
+16 birim denetimi geçti. İlk tarayıcı denemesinde gösterilen tabloyu yanlış iç seçici aradı. Aynı akış doğru bölüm üzerinden tekrar çalıştırıldı. İki ders ve iki Kopya Kağıdı, 320 pikselde ve %200 arayüz, %150 yazıyla dört adımı çevrimdışı açtı. Dört yöntem görüntüsü ve sağlık çizimi incelendi. Döllenme ve mevcut beş üreme hikâyesi akışları tekrar geçti. [Tarayıcı denetimi](../tests/e2e/assisted-reproduction709.spec.ts)
+
+## İlk bölünmelerden fetal döneme
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 10. sayfası, basılı 130, döllenme, segmentasyon, morula, blastosist, yerleşme, embriyo ve fetüsü tek yol üzerinde gösterir. Özgün yedi adımlı çizimde seçilen evre üstte konumuyla, altta hücre veya doku görünüşüyle gösterilir. İlk bölünmelerde dış sınır aynı kalır. Yerleşen gelişim evresi blastosisttir. [OpenStax, embriyonik gelişim](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development)
+
+Kaynağın ultrason gözlemi için yaklaşık 12. gebelik haftasına ait gerçek 4D görüntü kullanıldı. Hasta kimliği içermeyen görüntünün 409 × 407 kaynak pikselleri WebP dönüşümünde korundu. Döllenme sonrası yaş ile klinik gebelik yaşı farklı başlangıçlar kullanır. [Rizome, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Ecograf%C3%ADa_4D_-_Feto_12semanas_D.jpg)
+
+16 birim denetimi geçti. İlk derleme, lisans alanının opsiyonel türünü testte yakaladı. Aynı doğrulama yeniden çalıştırıldı. Yedi adım, seçilebilir tablo, görsel büyütme ve odak dönüşü 320 pikselde, %200 arayüz ve %150 yazıyla ders ve Kopya Kağıdı’nda çevrimdışı geçti. Sekiz görüntü incelendi. Önceki IVF akışı ile mevcut beş üreme hikâyesi de geçti. [Tarayıcı denetimi](../tests/e2e/early-development710.spec.ts)
+
+## Üç embriyonik tabaka ve dört embriyo dışı yapı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 11. sayfası, basılı 131, erken bölünmeleri, blastosisti ve dört embriyo dışı yapıyı gösterir. Fiziksel 12. sayfanın başındaki genel hayvan gastrulasyonu çizimiyle birlikte karşılaştırıldı. Uygulama insan embriyonik diskindeyken ilkel çizgiyi, hücrelerin geçişini ve üç tabakanın sırasını gösterir. Koryon, amniyon, yolk kesesi ve allantoyis aynı kesitte ayrı adımlarla ve seçilebilir görev tablosuyla okunur. Erken bölünme ve blastosist çizimleri iki okuyucuda mevcut bölümlerine bağlıdır. [OpenStax, embriyo dışı zarlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) · [İnsan embriyosunda ilkel çizgi ve hücre göçü](https://pmc.ncbi.nlm.nih.gov/articles/PMC7375473/)
+
+16 birim denetimi geçti. İlkel çizgi etiketi diskin dışına taşındı ve aynı öğrenci akışı tekrar çalıştırıldı. Üç tabaka ve dört yapı, 320 pikselde %200 arayüz, %150 yazı ve klavyeyle iki okuyucuda çevrimdışı açıldı. Yedi görüntü incelendi. Önceki ultrason ve mevcut beş üreme hikâyesi akışı tekrar geçti. [Tarayıcı denetimi](../tests/e2e/gastrulation-membranes711.spec.ts)
+
+## Plasentada anne ve fetüs kanının ayrı yolları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 12. sayfası, basılı 132, plasenta, villus ve göbek bağı damarlarını aynı çizimde gösterir. Üç adımda anne kanının villus çevresine girişi ve çıkışı, fetal kanın iki atardamar ve bir toplardamarla hareketi, ardından damar dışına geçebilen maddelerin yönü açılır. Damar sayısı ve oklar aynı örneği kullanır. Anne ve fetüs kanı normalde ayrı dolaşır. Oksijen, besin ve bazı IgG antikorları fetüse, karbondioksit ve birçok atık anneye geçebilir. [OpenStax, plasenta ve embriyonik gelişim](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development)
+
+16 birim denetimi geçti. İlk derleme, kaldırılan çizimden kalan kullanılmayan içe aktarımı yakaladı. Düzeltilen derleme ve tarayıcı kabulü yeniden çalıştırıldı. Üç ok adımı ve damar tablosu ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Üç ekran görüntüsü incelendi, önceki gastrulasyon ve mevcut beş üreme hikâyesi tekrar geçti. [Tarayıcı denetimi](../tests/e2e/placental-circulation712.spec.ts)
+
+Birleşik çizim denetimi, bazı üreme şemalarının ölçek açıklamasını ve yumurta kanalı etiketinin sağ kenarını yakaladı. Çizim açıklamalarına ölçü sınırları eklendi ve etiket içeri alındı. İki figür denetimindeki 18 kontrol yeniden geçti.
+
+## Fetal gelişimde iki zaman sayımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 13. sayfası, basılı 133, embriyonik dönemden fetal döneme geçişi, ilerleyen fetal görünüşleri, kordon kanını ve doğumu ele alır. Üç şemada yaklaşık klinik 10, 16 ve 24. haftalar, döllenmeden sonraki yaklaşık 8, 14 ve 22. haftalarla aynı ekranda eşleşir. Fetal idrar üretimi erken başlar ve daha sonra amniyon sıvısına önemli katkı verir. Erken doğum tanımı 37 tamamlanmış gebelik haftasından önceki canlı doğuma dayanır. Ayrı kordon kanı bölümünde kan yapıcı kök hücrelerin uygun nakillerdeki rolü açıklanır. [DSÖ, erken doğum](https://www.who.int/news-room/fact-sheets/detail/preterm-birth) · [NCBI, amniyon sıvısının gelişimi](https://www.ncbi.nlm.nih.gov/books/NBK541089/) · [FDA, kordon kanı](https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/cord-blood-banking-information-consumers)
+
+Üç zaman adımı ve seçilebilir tablo 320 pikselde, %200 arayüz ve %150 yazıyla ders ve Kopya Kağıdı’nda çevrimdışı denendi. 16 birim kontrolü, önceki plasenta akışı ve mevcut beş üreme hikâyesi geçti. Üç görsel incelendi. [Tarayıcı denetimi](../tests/e2e/fetal-timing713.spec.ts)
+
+## Gebelik izleminde gözlem, tarama ve tanı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 14. sayfası, basılı 134, gelişimi etkileyen çevre etmenlerini ve gebelikte izlem örneklerini ele alır. Dört adımlı şema anne ölçümlerini, ultrason gözlemini, tarama olasılığını ve tanısal örneğin verdiği bilgiyi ayırır. Besin öğeleri, maruziyetler ve destek için ayrı bir tablo vardır. Bir yaş sınırı veya tek tarama sonucu bütün gebeliklerde aynı işlemi gerektirmez. [NHS, gebelik izlemi](https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/) · [NHS, koryon villus örneklemesi](https://www.nhs.uk/tests-and-treatments/chorionic-villus-sampling-cvs/) · [ACOG, gebelikte tanısal görüntüleme](https://pubmed.ncbi.nlm.nih.gov/28937575/) · [CDC, folat ve nöral tüp](https://www.cdc.gov/birth-defects/about/neural-tube-defects.html)
+
+16 birim kontrolü ve üç Chromium akışı geçti. Dört çizim ve iki seçilebilir tablo, ders ile Kopya Kağıdı’nda 320 pikselde %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Dört çizim görüntüsü incelendi. Önceki fetal gelişim ve mevcut beş üreme hikâyesi tekrar sınandı. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/prenatal-evidence714.spec.ts)
+
+## Sucul komünitede ışık, derinlik ve bulanıklık
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 15. sayfası, basılı 135, komünite ile ekosistemi ayırır ve yaşam koşullarının tür dağılımına etkisini ele alır. Ders ve Kopya Kağıdı önce aynı suyun üç derinliğini, sonra iki suyun aynı derinliğini karşılaştırır. Çubukların ve seçilebilir tablonun yüzdeleri aynı örnek modelden gelir. Oksijen, besin ve canlı etkileşimleri de dağılıma katkı verdiğinden tür sayısı bu ışık modelinden hesaplanamaz. [NOAA, ışık ve su kolonunun özellikleri](https://www.ncei.noaa.gov/waf/data-atlas-waf/products/html/environmentalPlates/CMECS_PhoticQualityLayerGuidance.htm) · [EPA, ışığın derinlikle azalması](https://www.aoml.noaa.gov/themes/CoastalRegional/projects/FACE/EPA_NNC-Est-Coastal-waters_2001.pdf#page=271)
+
+22 birim kontrolü geçti. İlk tarayıcı koşusunda tablo satırı testte iç içe iki kez aranıyordu. Satır seçicisi düzeltilip uygulamanın aynı derlemesinde tekrar çalıştırıldı. İki adım, seçilebilir tablo ve klavyeyle geri dönüş 320 pikselde, %200 arayüz ve %150 yazıyla ders ve Kopya Kağıdı’nda çevrimdışı açıldı. İki çizim incelendi. Önceki gebelik izlemi ve biyoloji ekoloji hikâyeleri tekrar geçti. [Tarayıcı denetimi](../tests/e2e/aquatic-light715.spec.ts)
+
+## Niş, baskınlık, kilit rol ve istilacılık
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 16. sayfası, basılı 136, ekolojik niş, kızılçam, çayır köpekleri ve Akdeniz’de yayılan Caulerpa taxifolia örneklerini verir. Dört adımlı çizim aynı habitatta farklı beslenme yerlerini, bir ormanda iki ayrı baskınlık ölçütünü, çayır köpeği kolonisindeki besin ve barınak bağlarını ve bir istilada yayılma ile gözlenen örtü değişimini ayrı gösterir. Çayır köpeğinin etkisi ve Akdeniz’deki yer değiştirme alan ve koşulla birlikte yorumlanır. [USGS, çayır köpeklerinin kilit rolü](https://pubs.usgs.gov/publication/87264) · [Kanada, kara kuyruklu çayır köpeği saha değerlendirmesi](https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/black-tailed-prairie-dog-2024.html) · [Smithsonian, Akdeniz’de Caulerpa](https://invasions.si.edu/nemesis/species_region_summary/6974/med-ii)
+
+22 birim kontrolü geçti. Dört çizim, seçilebilir örnek tablosu ve klavyeyle geri dönüş ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Dört görüntü incelendi. Önceki ışık modeli ve mevcut ekoloji hikâyeleri tekrar geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/community-roles716.spec.ts)
+
+## Komünite ilişkilerinin iki işaret sütunu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 17. sayfası, basılı 137, altı ilişkiyi iki canlının etkisiyle karşılaştırır. Uygulamadaki mevcut şekil altı satırı tamamlar. Aynı veriler ders ve Kopya Kağıdı’nda satır ve sütun başlıkları olan seçilebilir tabloya da bağlanır. Avcılık ile parazitlik aynı +/− işaretini taşır ve tüketim biçimiyle ayrılır. Amensalizmin 0/− sırası ilk canlıdan ikinciye okunur. Geçiş alanı, gösterge tür ve sınırlı ışık örnekleri ölçüm bağlamıyla anlatılır. [OpenStax, komünite ekolojisi](https://openstax.org/books/biology-2e/pages/45-6-community-ecology)
+
+22 birim kontrolü geçti. İlk tarayıcı koşusu dar ekranda görünen hücre başlığını hücre değerine ekledi. Test, ekran okuyucu adını denetleyecek şekilde düzeltildi ve aynı derleme tekrar çalıştırıldı. İşaretler iki okuyucuda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Dört rol çizimi ve iki mevcut ekoloji hikâyesi tekrar geçti. [Tarayıcı denetimi](../tests/e2e/community-interactions717.spec.ts)
+
+## Gause deneyinde aynı gün ve aynı örnek hacmi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 18. sayfası, basılı 138, iki protistin ayrı ve karışık kültürlerdeki değişimini gösterir. Uygulama aynı karşılaştırmayı Gause’un özgün ortalama sayımlarıyla kurar. Gün ve kültür seçilebilir. Düşey eksen 0,5 cm³ örnek başına birey sayısıdır. Özgün tabloda 1. günün hücreleri boştur. 25. günde P. caudatum ayrı kültürde 180, karışık kültürde 20 olarak kaydedilmiştir. Bu seri azalmanın büyüklüğünü gösterir. Yok oluş için ayrıca sıfır ve izlemenin kapsamı gerekir. Kaynak paylaşımı ile karakter ayrışmasının kanıtı ayrı açıklanır. [Gause, 1934, Ek I Tablo 3, basılı 143–144](https://scispace.com/pdf/the-struggle-for-existence-by-g-f-gause-1hng05seuu.pdf#page=158) · [gauseR, Tablo 3 veri kaydı](https://search.r-project.org/CRAN/refmans/gauseR/html/gause_1934_book_app_t03.html)
+
+22 birim kontrolü geçti. Ölçümsüz gün, klavyeden gün seçimi ve iki kültürün sayımları ders ile Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Üç çizim incelendi. Önceki işaret tablosu ve mevcut ekoloji hikâyeleri tekrar geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/gause-competition718.spec.ts)
+
+## Tavşan ve vaşak serilerinde tepe yılları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 19. sayfası, basılı 139, zaman içindeki av ve avcı artışlarını çizgi grafiğinde karşılaştırır. Uygulama 1845–1935 arasındaki 91 gerçek ticaret kaydını aynı sayı ekseninde gösterir. Yıl seçilince iki serinin sayısı okunur. 1858–1870 aralığında tavşan kaydı 1863’te, vaşak kaydı 1867’de en yüksektir. 1881–1890 aralığında iki seri 1886’da tepe yapar. Gecikmenin değişebildiği ve ticaret kaydının vahşi popülasyon sayımı olmadığı metinde açıklanır. Savunma ve av çekme amaçlı taklit örnekleri ayrı verilir. [Hudson’s Bay Company kayıtlarının veri tanımı](https://tsibbledata.tidyverts.org/reference/pelt.html) · [Veri tablosu](https://vincentarelbundock.github.io/Rdatasets/csv/tsibbledata/pelt.csv)
+
+16 birim kontrolü geçti. İki çizgi, yılın klavyeyle seçimi ve iki aralığın tepe tablosu, ders ve Kopya Kağıdı’nda 320 pikselde %200 arayüz ve %150 yazıyla çevrimdışı açıldı. Grafik incelendi. Bir önceki Gause modeli ile mevcut ekoloji hikâyeleri tekrar geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/hare-lynx719.spec.ts)
+
+## Otlu alanda manda ve çiçekte bal arısı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 20. sayfası, basılı 140, amensalizm ile mutualizmi iki fotoğrafla anlatır. Otlu alandaki gerçek manda görüntüsü, toynakla basmanın etkisinin nasıl karşılaştırılacağını düşündürür. Laden çiçeğindeki işçi bal arısının arka bacağında polen yükü görülür. Üç adımlı şemada nektarın arıya geçmesi, polenin gövdeye tutunması ve uygun çiçeğin tepeciğine ulaşması ayrı gösterilir. Etki tablosu her örnekte iki tarafı ayırır. [Zeynel Cebeci, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bubalus_bubalis_-_Water_buffalo_06.jpg) · [François Mignard, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Apis_mellifera_and_pollen.JPG)
+
+16 birim kontrolü, fotoğraf dosyalarının özet kontrolü ve üç Chromium akışı geçti. İki fotoğraf ders ve Kopya Kağıdı’nda 320 pikselde, %200 arayüz ve %150 yazıyla çevrimdışı büyütüldü. Kapama odağı seçeneğe döndü. Üç çizim adımı, önceki vaşak grafiği ve mevcut ekoloji hikâyeleri tekrar geçti. Öğrenci kaydı değişmedi. [Tarayıcı denetimi](../tests/e2e/community-mutualism720.spec.ts)
+
+## Komünite ilişkileri ve popülasyon modelleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 2’nin fiziksel 21–23. sayfaları, basılı 141–143, nodül, liken, anemon, köpek balığı ve remora, ökse otu, cinsaçı ve olgun ormanı gözlem üzerinde anlatır. Lisansı doğrulanmış fotoğraflar ve aynı `Yonca kökünde nodülleri ayırt et` görüntüsü iki okuyucuda da çalışır. Karşılıklı faydanın yönü, iç ve dış parazitin konumu ve emeçten geçen maddeler üç ayrı modelde izlenir. Birincil ve ikincil süksesyon şeması Kopya Kağıdı’na da bağlandı. [Komünite dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=ekoloji-komunite) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-326)
+
+Fiziksel 24–25, basılı 144–145, dağılım ve popülasyon büyüklüğü ayrımını anlatır. Altı saha fotoğrafı ile üç dağılım modeli aynı dersi destekler. 16 birey ve 64 m² tüm dağılımlarda sabitken dört eşit karenin sayıları değişir. Kaynaktaki dışa göç işareti metindeki çıkışla çeliştiğinden dört akış modeli dışa göçü çıkarır. [Popülasyon dersi](https://kaansavukduran.github.io/yksmania/#/lesson?id=ekoloji-populasyon) · [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-327)
+
+Fiziksel 26–28, basılı 146–148, hayatta kalma, taşıma kapasitesi ve yaş ilişkilerini kapsar. Logaritmik eksen 1, 10, 100 ve 1.000 değerlerini gösterir. J eğrisi ile tek doğum grubunun kayıpları ayrı okunur. 120 bireylik örnek kapasiteye alttan ve üstten yaklaşım aynı denklemle gösterilir. Üç örnek yaş piramidi 1.000’er kişi ve ortak çubuk ölçeği kullanır. [Sayısal model denetimi](../tests/population-change728.test.ts)
+
+33 odaklı birim ve beş gerçek Chromium akışı geçti. 320 pikselde, %200 arayüz ve %150 yazıda fotoğraf açma/kapatma, klavye ile adımlama, örnekleme karesi ve yaş piramidi iki okuyucuda çevrimdışı denendi. Etkileşimler sırasında öğrenme verisi aynı kaldı. [Komünite tarayıcı denetimi](../tests/e2e/plant-parasitism723.spec.ts) · [Popülasyon tarayıcı denetimi](../tests/e2e/population-patterns724.spec.ts) · [Eğriler ve yaş piramitleri](../tests/e2e/population-change728.spec.ts)
+
+## Kalıtım kanıtları, DNA ve protein sentezi
+
+Fiziksel 29–31, basılı 149–151, DNA’nın kalıtsal roldeki kanıtlarını ayırır. Beş adımlı zaman çizelgesinde gözlem, çıkarım ve çalışmanın açık bıraktığı soru ayrı okunur. Fiziksel 32–35, basılı 152–155, beş bazın gerçek yapıları, riboz ile deoksiriboz ve 5′/3′ uçları için modeller içerir. Heliste üç A–T ve üç G–C çifti çizilir. Çizilen ve bildirilen hidrojen bağı sayısı aynı veriden hesaplanır. [Tarihsel kanıt denetimi](../tests/e2e/genetic-evidence-timeline729.spec.ts) · [Molekül modeli denetimi](../tests/e2e/nucleobase-structure732.spec.ts)
+
+Fiziksel 36–40, basılı 156–160, aynı tRNA’nın yonca ve katlanmış görünümlerini, kromatinin paketlenmesini ve üç DNA eşlenme öngörüsünü karşılaştırır. Halkasal ve doğrusal başlangıç modelleri son adımda iki ürünü gösterir. Fiziksel 42–44, basılı 162–164, RNA işlenmesi, başlatıcı tRNA’nın P’ye yerleşmesi, uzama ve ürünün serbest kalmasını ders ile Kopya Kağıdı’nda açar. [Ders ve kâğıt DNA denetimi](../tests/e2e/dna-organization738.spec.ts) · [Protein sentezi denetimi](../tests/e2e/protein-synthesis744.spec.ts)
+
+## Biyoteknoloji kanıtları ve görselleri
+
+Fiziksel 45–48, basılı 165–168, geleneksel uygulamalar, model organizmalar, İnsan Genom Projesi ve hücre farklılaşması için yeni karşılaştırma tabloları ve adımlı akışlar içerir. 1990–2003 İnsan Genom Projesi, 2022 CHM13 dizisi ve 2023’te başka bir örnekten tamamlanan Y kromozomu ayrı dönüm noktalarıdır. Kordon kanının kan yapıcı soyları, embriyonik hücrelerin üç tabakayla ilişkili örnekleri ve yetişkin bağırsak epiteli ayrı gösterilir. [NHGRI proje özeti](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) · [Y kromozomu](https://www.genome.gov/news/news-release/researchers-assemble-the-first-complete-sequence-of-a-human-y-chromosome) · [NIH kök hücre temelleri](https://stemcells.nih.gov/info/basics/stc-basics/)
+
+Fiziksel 49–51, basılı 169–171, Dolly’nin çekirdek, sitoplazma ve gebelik ortamı katkılarını ayırır. Ürün ve etik tabloları işlev, ölçüm ve rızayı karşılaştırır. Biyolojik tehlike işareti, hakları doğrulanan SVG olarak yerel pakete dahildir. [Roslin Enstitüsü](https://vet.ed.ac.uk/roslin/about/history/dolly/facts/life-of-dolly) · [Kamu malı sembol çizimi](https://commons.wikimedia.org/wiki/File:Biohazard_symbol.svg) · [İşaretin anlamı](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.145)
+
+Yedi gerçek Chromium akışı, 320 piksel genişlikte ve büyük yazı ayarıyla çevrimdışı çalıştı. Klavye adımları, sembolün büyütülmesi, odağın geri dönmesi ve öğrenme kayıtlarının korunması iki okuyucuda sınandı. [Genom ve model canlılar](../tests/e2e/genome-reference746.spec.ts) · [Kök hücre ve bantlar](../tests/e2e/stem-cell-evidence748.spec.ts) · [Biyoteknoloji görselleri](../tests/e2e/biotechnology-evidence751.spec.ts)
+
+## ATP, fotosentez ve hücresel solunum
+
+MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 52–54. sayfaları, basılı 172–174, adenin ile ribozu ve AMP, ADP, ATP arasındaki fosfat farkını gösterir. Yapıdaki fosfat sayısı ve fosfatlar arasındaki bağ sayısı birlikte değişir. İki yönlü çevrim maddeyi enerji aktarımından ayırır. [ATP modeli ve çözümlü örnek](../tests/e2e/atp-structure-cycle753.spec.ts)
+
+Fiziksel 55–61, basılı 175–181, bitkinin aldığı ve verdiği maddeleri, kloroplast yapısını ve ışığa bağlı tepkimeleri anlatır. Dalga boyu değişince frekans ile foton enerjisi aynı değerden hesaplanır. Oksijenin su kökeni izotop karşılaştırmasında okunur. Su modelinde üç O₂ için altı H₂O, on iki H⁺ ve on iki elektron birlikte sayılır. Atom ve yük korunumu iki okuyucuda ve açık çözümde gözlendi. [Su ve taşıyıcı dengesi](../tests/e2e/photosynthesis-water760.spec.ts)
+
+Fiziksel 62–65, basılı 182–185, ışık, sıcaklık ve CO₂ grafikleri, Engelmann gözlemi ve sera aydınlatmasını karşılaştırır. Québec’te çekilen özgür fotoğraf, karanlık sera içinde aydınlatılan saksıları gösterir. Ayrı modelde gün ışığının örtüden geçişi ile lambanın ek katkısı izlenir. Kemosentezde elektron akışı ve nitrifikasyon şekli Kopya Kağıdı’na bağlandı. Erişilebilir karşılaştırma tablosunda oksijenin sudan oluştuğu ve oksijenli nitrifikasyonda tüketildiği durumlar kendi sütunundadır. [Wilfredor, CC0](https://commons.wikimedia.org/wiki/File:Illuminated_plants_at_the_Quebec_Botanical_Garden_nursery.jpg) · [Sera denetimi](../tests/e2e/greenhouse-light600.spec.ts) · [Kemosentez denetimi](../tests/e2e/carbon-energy599.spec.ts)
+
+Fiziksel 66–69, basılı 186–189, mitokondrinin zarlarını, kristalarını, matriksini ve içindeki DNA ile ribozomları adımlara ayırır. Glikoz modeli altı karbonu iki üç karbonlu kolda izler. Krebs döngüsünde iki CO₂ çıkışı ve kabul edicinin yenilenmesi görülür. Evre tablosunun toplam satırı bir glikoz için 6 CO₂, 10 NADH, 2 FADH₂ ve doğrudan net 4 ATP eşdeğeri gösterir. Satır ve sütun başlıklarının hücre ilişkileri ekran okuyucu için korunur. [Kesit, karbon döngüsü ve tablo denetimi](../tests/e2e/mitochondrion-structure764.spec.ts)
+
+Fiziksel 70–76, basılı 190–196, mevcut besin girişleri, bezelye solunum düzeni, oksijensiz solunum, kemiosmoz ve fermantasyon karşılıklarıyla yeniden denetlendi. Küçük ekranda ders, Kopya Kağıdı ve ilgili Aion bölümü çevrimdışı açıldı. Klavye ile adımlama ve işlem sonrası öğrenme kayıtları doğrulandı. [Besin ve gaz göstergesi](../tests/e2e/respiration-path649.spec.ts) · [Oksijensiz solunum](../tests/e2e/anaerobic-energy650.spec.ts) · [İki organelde ATP sentaz](../tests/e2e/chemiosmosis-comparison651.spec.ts) · [Fermantasyon karşılaştırması](../tests/e2e/fermentation-fates652.spec.ts)
+
+## Nöron gövdesi, miyelin ve kimyasal sinaps
+
+MEBİ AYT Biyoloji Bölüm 1’in fiziksel 11–13. sayfaları, basılı 9–11, nöron gövdesi ve glia çizimleriyle iyon pompasının evrelerini gösterir. Özgün ders çiziminde gövdenin altı yapısı seçilebilir. Beş glia hücresi çizimi, yapı ile görevi aynı adımda açıklar. Pompa şemasında sodyum ve potasyum ayrı sayılır. Çözümlü örnek, bir çevrimdeki net yükü verilen iyon sayılarıyla bulur. [Nöron ve glia](https://www.ncbi.nlm.nih.gov/books/NBK28209/) · [Nöron gövdesindeki yapılar](https://pubmed.ncbi.nlm.nih.gov/14381429/)
+
+Fiziksel 14. sayfanın, basılı 12, hızlı kanal evreleri mevcut gerilim-zaman grafiğinde okunur. Fiziksel 15. sayfanın, basılı 13, iki kaynak işlevi ayrı çizimlerde canlandırılır. Miyelinli aksonda yerel akım ile etkin boğum izlenir. Kimyasal sinapsta kesecik, salınma, reseptöre bağlanma ve örnek geri alım görülür. Tek bir etkinin alıcı hücrede mutlaka impuls üretmediği ders metninde açıklanır. [Ders ve Kopya Kağıdı çevrimdışı denetimi](../tests/e2e/neuron-membrane-evidence.spec.ts)
+
+## Merkezî ve çevresel sinir sistemi, beyin ve omurilik
+
+Bölüm 1, fiziksel 16–18 ve basılı 14–16. Merkezî ve çevresel sinir sistemiyle duyu ve motor yönleri dört adımda izlenir. Koruyucu kesitte örümceksi zar bir oluğu köprüler, ince zar beyin yüzeyini izler. Beyin-omurilik sıvısının aralığı ile bu aralıkta bulunan damar ayrı gösterilir. Korteks çiziminde merkezî oluğun iki yanında motor ve somatik duyu alanlarına bakılır. [Ön beyin ve zarlar denetimi](../tests/e2e/nervous-system-map.spec.ts)
+
+Fiziksel 19–20, basılı 17–18. Yandan kesitte pons, orta beyin ile omurilik soğanının arasında, beyincik üçünün arkasında yer alır. Omurilik kesitinin arka kökü duyusal girişi, ön kökü motor çıkışı gösterir. Diz refleksinin doğrudan koluyla ara nöronlu yan kolu ayrı okunur. Önceden yalnız derste görülen ilgili omurilik ve refleks çizimleri Kopya Kağıdı’nda da açılır. [Arka beyin ve omurilik denetimi](../tests/e2e/nervous-system-map.spec.ts)
+
+## Sinir sistemi mekanizmaları ve gözlem
+
+Bölüm 1 fiziksel 22, basılı 20. Sağlam ve hasarlı miyelin şeması doğal boğum aralığı ile önceden örtülü alanın açılmasını ayırır. Özgün iki aşamalı hareket şeması dinlenme sırasında el titremesini ve kısa adımlı yürüyüşü gösterir. [Parkinson belirtileri, NINDS](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)
+
+Fiziksel 23, basılı 21. Amiloid oluşumu ve hücre içi tau ilişkisi zarın iki tarafına çizilmiştir. Ayrı fotoğraf, National Institute on Aging’in kamu malı doku kesitlerindeki gözlenebilir kıvrım ve boşluk farklarını gösterir. Fotoğrafın ölçeği ile molekül şemasının ölçeği ders ve Kopya Kağıdı’nda açıklanır. [NIA mekanizma açıklaması](https://www.nia.nih.gov/health/what-happens-brain-alzheimers-disease) · [NIH fotoğrafı](https://www.flickr.com/photos/nihgov/24239522109/) · [Kamu malı kaydı](https://commons.wikimedia.org/wiki/File:Healthy_Brain_and_Severe_AD_Brain_(24239522109).jpg)
+
+Fiziksel 24, basılı 22. Kamu malı Denali yürüyüş fotoğrafı, taşlık zeminde duyu bilgisinin ve somatik motor yolların hareketi ayarlamasını tartışmaya bağlanır. Otonom yolun hedefleri ayrı açıklanır. Her iki gerçek fotoğraf yerel paketten büyütülür ve Esc ile kapanır. [NPS fotoğrafı ve hakları](https://npgallery.nps.gov/AssetDetail/73f66596-92a4-4fed-a6db-c0499458f8b1) · [Çevrimdışı denetim](../tests/e2e/myelin-comparison.spec.ts)
+
+## Endokrin bezlerin konumu ve hipofizin hedefleri
+
+Bölüm 1 fiziksel 25, basılı 23. Gövdedeki bezlerin konumları seçilebilir. Baş, boyun, göğüs, karın ve pelvis ayrı etiketlenir. Tiroit ve paratiroit önden aynı bölgeye düşer, arka yüz ilişkisi ayrı metinle açılır. Hipofiz ve hipotalamusun göreli konumu ile böbrek üstü bezlerinin eşleşmesi ders ve Kopya Kağıdı’nda incelenir. [İki okuyucu denetimi](../tests/e2e/endocrine-location.spec.ts)
+
+Fiziksel 26–27, basılı 24–25. Hipotalamus ve iki lob bir yan kesitte görünür. Ön loba giden portal kan ile arka loba inen akson ayrı adımlardır. Hedef doku şeması GH, FSH, LH, prolaktin, TSH ve ACTH’yi görevleriyle eşler. MSH örneğinde melanosit ve ara bölge bağlantısı ayrıca belirtilir. ADH ile oksitosinin sentez ve salım yerleri önceki modelle birlikte okunur. [Hipofiz fizyolojisi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus) · [Çevrimdışı etkinlik denetimi](../tests/e2e/endocrine-location.spec.ts)
+
+## Tiroit, paratiroit, timüs ve böbrek üstü bezi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1’in fiziksel 28–31. sayfaları, basılı 26–29, boyun ve göğüs yerleşimi ile kalsiyum ve böbrek üstü bezi anlatımlarını içerir. Özgün tiroit çiziminin ön yüzünde gırtlak, soluk borusu ve iki lob görünür. Arka yüzde paratiroitlerin sık rastlanan yerleşimi açılır. Timüs çizimi göğüsteki konumu ve yaşla görülen nitel değişimi gösterir. Kalsitoninin kemik ve böbrek hedefleri, PTH’nin aktif D üzerinden bağırsakla ilişkisi ve böbrek üstü bezinin komşuluğu iki okuyucuda aynı modellerle incelenir. [Endokrin anatomi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland) · [Gerçek okuyucu denetimi](../tests/e2e/thyroid-and-adrenal-roles.spec.ts)
+
+## Pankreas ve eşeysel bezler
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 32–33, basılı 30–31. Pankreas anlatımında kanal ve kan çıkışlarını karşılaştıran mevcut çizim ile insülin ve glukagonun geri bildirim modeli Kopya Kağıdı’na bağlandı. Kaynaktaki yumurtalık, yumurta kanalı ve rahim ilişkisi mevcut özgün ön görünümden okunur. Testis için özgün şema, skrotum sınırını, atardamarın geliş yönünü ve toplardamar ağının dönüşünü ayrı adımlarda açar. [Testis anatomisi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) · [İki okuyucu denetimi](../tests/e2e/pancreas-and-gonad-roles.spec.ts)
+
+## Epitel ve temel bağ dokusu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 34–35, basılı 32–33. Tat tomurcuğu şeması yüzey açıklığı ile dipteki duyu siniri bağlantısını adım adım açar. Salgı epiteli için normal kalın bağırsak bezleri, örtü epiteli için normal rahim iç yüzeyi kullanılır. Farklı örnek dokular, kaynakta karşılaştırılan iki gözlem rolünü gösterir. Mikrograflar özgün JPEG olarak paketlenir. [Bez kesiti, Taraali4, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Microscopic_Histological_Sample_of_the_Human_Colon.jpg) · [Yüzey epiteli, Mikael Häggström, CC0 1.0](https://commons.wikimedia.org/wiki/File:Histology_of_normal_simple_columnar_epithelium_of_the_endometrium.jpg)
+
+Gevşek bağ dokusu çiziminde seçilen etiket matriksi, lifleri, fibroblastı, makrofajı, yağ hücresini veya kılcal damarı gösterir. Ders ve Kopya Kağıdı’nda aynı iki mikrograf büyütülebilir. [İki okuyucu, klavye ve çevrimdışı denetimi](../tests/e2e/epithelial-tissue-roles.spec.ts)
+
+## Deri, koku ve tat
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 36–37, basılı 34–35. Deri şemasında Merkel, Meissner, Krause, Ruffini, Pacini ve serbest sinir uçları konum ve uyaran bakımından karşılaştırılır. Krause için örnek konum ve dokunma işlevi belirtilir. Koku kesitinde Bowman bezi, mukus, siller, kalburlu kemik ve koku soğancığı aynı yol üzerinde üç adımda açılır. Tat bölümünde aynı tomurcuk kesiti yüzey açıklığını ve dokuya bakan sinir bağlantısını birlikte gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/skin-and-olfactory-roles.spec.ts)
+
+## Kulak, koklea ve Korti organı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 38–39, basılı 36–37. Kulak kesitinde ses yolu, oval ve yuvarlak pencere, denge kanalları ve Östaki borusu ayrı seçilir. Koklea kesitinde iki perilenfli bölüm ile endolenfli bölüm yerinde gösterilir. Yakın çizim temel zar, çatı zarı, tüylü hücre ve duyu nöronunu iki durumda karşılaştırır. 85 dBA için NIOSH’un sekiz saatlik işyeri maruziyet ölçütü kullanılır. [NIOSH gürültü ölçütü](https://www.cdc.gov/niosh/noise/about/noise.html) · [İki okuyucu ve çevrimdışı denetimi](../tests/e2e/ear-anatomy-roles.spec.ts)
+
+## İşitme yolu ve denge organları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 40–41, basılı 38–39. İşitmenin sekiz adımı kulak kesitinden Korti yakın görünümüne ve işitme korteksine ilerler. Sıvı basıncı, tüylü hücrenin dereceli yanıtı ve duyu sinirindeki aksiyon potansiyeli ayrı adımlardır. Sekizinci adım beyin sapını, talamusu ve işitme korteksini gösterir.
+
+Denge kesitleri, dönmeye başlama ve durmada kupulanın karşıt örnek hareketini, sabit hızda göreli hareketin azalmasını ve otolitli tabakanın doğrusal ivme veya baş eğimindeki etkisini gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/hearing-and-balance-roles.spec.ts)
+
+## Gözün katmanları, uyum ve retina
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 42–43, basılı 40–41. Göz kesitinde sklera, koroit, retina, sarı benek, optik disk, optik sinir ve merkezî retina damarları ayrı seçilir. Yakın ve uzak bakış çiziminde kirpiksi kas, asıcı bağ ve mercek aynı adımla değişir. İki adımda sağlıklı gözün odağı retinada kalır.
+
+Retina kesitinde çubuk ve koniler, bipolar ve gangliyon hücreleriyle birlikte görünür. Işığın göze giriş yönü ve bilginin optik sinire iletilme yönü ayrı adımlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/eye-accommodation-roles.spec.ts)
+
+## Görme alanları ve astigmatizm
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 44–45, basılı 42–43. İki görme alanından gelen ışığın hangi yarı retinaya düştüğü ve burun tarafı liflerinin optik kiyazmada çaprazlanması ayrı seçilir. Kesik hat çaprazlanan lifi gösterir. Renk görmede koni duyarlılıkları ve farklılık türleri açıklanır. [Klinik sınıflama, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency)
+
+Yatay ve dik doğrultudaki odaklar astigmatizm çiziminde ayrı izlenir. İkinci adımda örnek yönsel düzeltme iki odağı retina düzlemine taşır. Miyopi ve hipermetropi için mevcut ışın karşılaştırması da Kopya Kağıdı’nda açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/visual-field-roles.spec.ts)
+
+## Görme işlevleri ve kemik kesiti
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 46–48, basılı 44–46. Önceki sayfadaki odak çizimlerinin verileri karşılaştırma tablosunda okunur. Mercek saydamlığı, yakın uyum, optik sinir ve göz hizası ayrı işlevler olarak açıklanır. [Glokom, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma)
+
+Uzun kemiğin yetişkin ve büyüme kesitleri ayrı adımlarda açılır. Sık kemiğin osteon şeması, özgün enine kesit mikrografı ve süngerimsi dokunun ilik aralıklarını gösteren çizim aynı bölümde incelenir. Fotoğraf çevrimdışı pakette özgün JPEG olarak yer alır. [Echinaceapallida, Compact bone, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Compact_bone.jpg) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/bone-observation-roles.spec.ts)
+
+## İskelet bölgeleri ve kaburga bağlantıları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 49–51, basılı 47–49. Uzun kemik ve büyüme plağı önceki iki kesitle bağlantılıdır. Dört kemik sınıfı silüetleri ve boyut ilişkileriyle karşılaştırılır. Eksen ve üyeler iskeleti aynı önden görünüşte ayrı vurgulanır. İskelet sayısı tipik yetişkin sayımı olarak verilir.
+
+Dokuzuncu ve onuncu çiftlerin bağlantısı sekizinci çiftle aynı grupta görülür. Ön tarafta 7 doğrudan, 3 dolaylı ve 2 serbest çift seçilir. Kolun kürek kemiğiyle, bacağın kalça kemiğiyle eklem yaptığı bölge iki ayrı büyütmede işaretlidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/skeleton-regions-roles.spec.ts)
+
+## Kıkırdak lifleri ve eklem kesitleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 52–53, basılı 50–51. Soluk borusu, kulak kepçesi ve omurlar arası disk ile üç kıkırdak çizimi aynı adımda değişir. Hücre ve lakün büyütmede işaretlenir. Elastik ağ ve belirgin kollajen demetleri ayrı gösterilir. Diskin dış halkası, eklem yüzeyindeki kıkırdak ve menisküsten farklı bir anatomik konum örneğidir.
+
+Sütürde kemik uçlarının kenetlenmesi, omur gövdeleri arasında disk ve diz örneğinde oynar eklem ayrı açılır. Eklem kıkırdağı, sinoviyal sıvı, kapsül ve ligament etiketleri doğrudan ilgili yapıya gider. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cartilage-joint-roles.spec.ts)
+
+## Kasın örgütlenmesi ve üç kas tipi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 54–56, basılı 52–54. Kas, demet, lif ve miyofibril ölçekleri dört adımda açılır. Tek lifin kesitinde zar, miyofibril, mitokondri ve kalsiyum deposu aynı anda görülebilir. Son adım üç Z çizgisi boyunca iki tekrar birimini gösterir.
+
+İskelet, düz ve kalp kası hücrelerinin biçimi, çekirdekleri, çizgilenmesi ve komşu hücreyle bağlantıları ayrı çizimlerde karşılaştırılır. Kas tipi görünümden tanınır ve ilgili sinirsel denetim metinde açıklanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/muscle-structure-roles.spec.ts)
+
+## Motor uç plak ve kalsiyum iletişimi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 57–58, basılı 55–56. İki motor nöronun bağlı olduğu lifler çizimde ayrı izlenir. Birim katılımı değişince etkin liflerin sayısı değişir. Motor uç plaktaki asetilkolin ile hücre içi depodan salınan kalsiyum ayrı bölmelerde ve adımlarda gösterilir. Son adımda kalsiyumun depoya yönü tersine döner.
+
+Sarkomerin Z, A, I ve H işaretleri ve ATP’ye bağlı çapraz köprü adımları mevcut modellerle iki okuyucuda açılır. A bandı kalın filamentin tüm boyunu kapsar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/neuromuscular-roles.spec.ts) · [Sarkomer soru çözümü denetimi](../tests/e2e/sarcomere-figures622.spec.ts)
+
+## Kasın enerji yolları ve kasılma grafiği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 59–60, basılı 57–58. Kreatin fosfat ile ATP arasındaki fosfat aktarımı efor ve toparlanmada iki yönüyle gösterilir. Üç efor örneğinde kaynak grafiğinden yaklaşık okunan çubuklar ortak yüzde ekseninde açılır. 10 saniye için yaklaşık 15 ve 85, 10 dakika için 80 ve 22, 60 dakika için 94 ve 6 okunur. Yaklaşık okuma, iki yolu tüm enerji üretiminin kesin bilançosu yapmaz.
+
+Tek seğirmede uyarı zamanı, gizli evre, yükselen kuvvet ve gevşeme ayrılır. Toplanma ve fizyolojik tetanus seçildiğinde uyarı işaretleri ve örnek kuvvet eğrisi aynı veriden yeniden üretilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/muscle-energy-roles.spec.ts)
+
+## Tendon, hareket ve eklem sağlığı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 61–63, basılı 59–61. Dirsek açısı değişirken ön kol ve iki tendonun tutunma noktaları aynı geometriden hareket eder. Omuz ve topukta tendonun sonlandığı kemik ayrı gösterilir. Kırık, çıkık, bağ hasarı, menisküs, osteoartrit ve romatoid artrit etkilenen yapı üzerinden açıklanır. [Burkulma ve gerilme, MedlinePlus](https://medlineplus.gov/sprainsandstrains.html) · [Çıkık, MedlinePlus](https://medlineplus.gov/dislocations.html) · [Osteoartrit, MedlinePlus](https://medlineplus.gov/osteoarthritis.html) · [Romatoid artrit, MedlinePlus](https://medlineplus.gov/rheumatoidarthritis.html)
+
+Köprücük kemiğindeki süreksizlik lisanslı gerçek bir radyografide incelenir. Yürüyüş, koşu ve yüzme fotoğrafları ayak temasını, eklem yönünü ve uzuvların konumunu karşılaştırır. [Radyografi, Bentplate](https://commons.wikimedia.org/wiki/File:Clavicle_Pre-op.png) · [Yürüyüş, NPS](https://npgallery.nps.gov/AssetDetail/73f66596-92a4-4fed-a6db-c0499458f8b1) · [Koşu, Ed Yourdon](https://commons.wikimedia.org/wiki/File:Jogging_couple_-_legs.jpg) · [Yüzme, Mike Meares](https://commons.wikimedia.org/wiki/File:U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/motion-health-roles.spec.ts)
+
+## Sindirim yolu, yağ ve dişler
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 64–66, basılı 62–64. Sindirim yolu ağız, yutak, yemek borusu, mide, ince bağırsak, kolon ve çıkış boyunca açılır. Safra ve pankreas sıvısının lümene katılmasıyla emilimin kana veya lenfe ilerlemesi ayrı oklarla gösterilir.
+
+Yağ damlasının dağılması eşit hacimli küre örneğinde toplam yüzeyi artırır. Lipazın etkisi ayrı molekül aşamasında izlenir. Ağızda damak, küçük dil, dil ve yutak girişi görülebilir. Diş grupları üst çene kemerinde sayılır, mine, dentin ve pulpa mevcut kesitte açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestion-overview-roles.spec.ts)
+
+## Yutma ve yemek borusunda taşıma
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 67–68, basılı 65–66. Solunum yolu açıkken, yutak geçişinde ve lokma özofagustayken yumuşak damak, gırtlak kapağı ve üst sfinkter ayrı konumlarda gösterilir. Şekil mevcut yutma modelinin geçit durumlarını kullanır.
+
+Dikey yemek borusunda lokmanın arkasındaki kasılma ile önündeki gevşeme aynı konumdan hesaplanır. Modelde 4 cm/s hızla 20 cm yol 5 saniyede tamamlanır. Alt sfinkter açılır ve lokma mide çizimine geçer. Bu süre çizimde tanımlanan örnek değerler içindir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/swallowing-passage-roles.spec.ts)
+
+## Mide duvarı ve bağırsakların bölümleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 69–71, basılı 67–69. Mide giriş ve çıkışı önce mevcut organ kesitinde açılır. Duvar ayrıntısı kıvrımlı mukoza, mide bezi, iç eğik, orta halkasal ve dış boyuna lifler, bağ doku ve serozayı ayrı gösterir.
+
+Duodenum, jejunum ve ileum yolu ile villus ve mikrovillus çizimleri ders ve Kopya Kağıdı’nda birlikte açılır. Kolonda çekum ve apendiks, çıkan, yatay, inen ve sigmoid bölümler ile rektum ayrı seçilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestive-wall-roles.spec.ts)
+
+## Tükürük bezleri ve duodenuma açılan kanallar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 72–73, basılı 70–71. Tükürük bezlerinin üç çifti önden sayılır, yandan kanalların ağızdaki açıklıkları incelenir. Amilaz, mukus, bikarbonat ve ağız savunması iki okuyucuda açıklanır. Pankreasın mevcut organ kesiti duodenum, Wirsung ve endokrin adacıkları ayrı tutar.
+
+Karaciğer, safra kesesi, pankreas ve duodenum aynı şemada görülür. Koledok ve Wirsung ayrı adımlarda vurgulanır. Ortak açıklık yaygın kanal düzenini gösterir. Yetişkinde eritropoietinin başlıca kaynağı böbrek, antikorları salgılayan hücreler plazma hücreleridir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/salivary-gland-roles.spec.ts)
+
+## Sindirim ürünlerinin kan ve lenf yolları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 74–76, basılı 72–74. Karbonhidrat ve protein hidrolizinde su, enzim, uygulama yeri ve ürün seçilebilir tablolarda eşleşir. Zimojen etkinleşmesi ile peptit bağının kesilmesi ayrı model ve tabloda görülür. Nükleazdan sonra baz, pentoz ve fosfat ayrımı pankreas dersinde açılır.
+
+Villusun kan ve lenf çıkışları iki adımda sağ kulakçığa kadar izlenir. Emici hücre şeması, miselin bulunduğu boşluğu ve şilomikronun hücre içinde paketlenip lenfe geçişini ayırır. Yağların emülsiyonu ve baskın lipaz ürünleri önceki sindirim görselinde korunur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nutrient-absorption-roles.spec.ts)
+
+## Sindirim sağlığında doku ve su dengesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 77–78, basılı 75–76. Lenfin göğüs kanalına dönüşü önceki emilim şemasına bağlı. Midedeki yaranın dört şematik görünümü kapanan yüzeyi karşılaştırır. Reflü, gastrit ve ülser birbirinden mekanizmayla ayrılır. Anal kanal çiziminde iç ve dış yastıkçıklar dişli çizginin iki yanında gösterilir. Kabızlık ve ishal tablosu emilim ile sıvı salgısını karşılaştırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestive-health-roles.spec.ts) · [NIDDK peptik ülser](https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes)
+
+## Kalbin konumu, odacıkları ve dört kapağı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 79–80, basılı 77–78. Kalbin göğüsteki yeri ve duvar katları, önden odacık kesiti ve üstten kapak şeması ayrı gösterilir. Kalbin sağı önden bakanın solundadır. Odacık kesitinde kanın geliş ve çıkış damarları ile septum okunur. Üstten görünüm, AV kapakları ile yarımay kapaklarının yerini ve yaprakçık düzenini karşılaştırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/heart-anatomy-roles.spec.ts)
+
+## Kalp döngüsü ve kapakların kapanması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 81–82, basılı 79–80. Üç örnek sürenin genişliği aynı ölçekle hesaplanır. S1 ve S2 işaretleri AV ile yarımay kapaklarının kapanma sırasını gösterir. Mevcut basınç modeli dört kapak kapalıyken de kasılma olabildiğini gösterir. Debi sürgüsü, atım hacmi sabitken dakikadaki atım sayısı ile çevrim süresi arasındaki ilişkiyi yeniden hesaplar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cardiac-cycle-roles.spec.ts)
+
+## Kalp ritmi, akciğer ve vücut dolaşımı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 83–84, basılı 81–82. SA ve AV düğümleri, His demeti ve Purkinje ağı mevcut elektriksel iletim şemasında açılır. Asetilkolin, sinirden salınan nörotransmitter örneğidir. İkinci şemada akciğer, baş, bağırsak ve karaciğer, böbrek ve bacak kılcalları sırayla seçilir. Bağırsaktan gelen kanın karaciğere kapı toplardamarıyla ulaşması ayrı gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/circulation-branches-roles.spec.ts)
+
+## Damar kesitleri, hız, toplam alan ve basınç
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 85–86, basılı 83–84. Atardamar, kılcal ve toplardamarın duvarı ayrı kesitlerde görünür. Kas ve elastik lif, dış bağ doku, iç endotel ve lümen işleviyle ilişkilendirilir. Modelde sabit debi 120 cm³/s iken hız, her düzeyin toplam alanından hesaplanır. Dolaşım boyunca ortalama basınç örnek değerlerle ayrı grafikte gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/vessel-comparison-roles.spec.ts)
+
+## Kılcal boyunca Starling örneği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 87, basılı 85. 40 ve 15 mmHg arasındaki kılcal basınç çizgisi 25 mmHg’lik karşı etkiden ayrı gösterilir. Konum sürgüsü, %60’taki kesişmeyi ve iki uçtaki net basınç yönünü aynı sayılardan hesaplar. Ara değerler doğrusal öğretim varsayımına dayanır. Damar altındaki ok basınç yönünü anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/capillary-gradient-roles.spec.ts)
+
+Aynı sayfadaki karşıt yönler iki mevcut özgün sorunun köküne ayrı çizimlerle bağlandı. İlk çizim verilen basınçları ve yönlerini gösterir. İpucu işaretleri tabloyla hatırlatır. Son çözüm çizimi, ilgili adım açılınca 40 ve 15 mmHg için net yönün ters olduğunu gösterir. Şıklar ve cevaplar mevcut soru sürümlerine bağlıdır. [Çevrimdışı soru ve yardım denetimi](../tests/e2e/starling-question-roles.spec.ts)
+
+## Kan yayması ve alyuvar kesiti
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 88–89, basılı 86–87. İki gerçek kan yayması alyuvar, lenfosit ve nötrofil karşılaştırmasına eşlik eder. Alyuvarın üstten görünümü ve yandan kesiti aynı yapının iki öğretim çizimidir. Semantik tablo fibrinojenin plazma ile serum arasında nasıl ayrıldığını karşılaştırır. İki mikrograf uygulamayla paketlenir. [Çevrimdışı ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-observation-roles.spec.ts) · [CDC PHIL 18862](https://wwwn.cdc.gov/phil/Details.aspx?pid=18862) · [CDC PHIL 18910](https://wwwn.cdc.gov/phil/Details.aspx?pid=18910)
+
+## Damar zedelenmesi, trombosit tıkacı ve fibrin
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 89, basılı 87. Kaynaktaki damar kesiti dört adımda açılır. Önce kolajen ve trombositler, ardından protrombinden trombin ve fibrinojenden fibrin ağı gösterilir. Oklar hangi maddenin hangi basamakta değiştiğini belirtir. Alyuvarlar, tıkaç ve fibrin iplikleri farklı şekillerle işaretlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-clot-roles.spec.ts)
+
+## ABO antijenleri ve antikorları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Kaynak tablosundaki dört kan grubu hem seçilebilir tabloda hem etkileşimli çizimde aynı veriden üretilir. A antijeni yuvarlak, B antijeni baklava işaretiyle gösterilir. Şekil, hücre zarındaki antijeni ve sıvıdaki antikoru ayrı alanlarda açıkça adlandırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-group-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)
+
+## Antikor köprüsü ve RhD
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Anti-A, aynı çizimde A yüzeylerini bağlar ve B yüzeyleri arasında köprü kurmaz. İkinci model A işaretini sabit tutup D işaretini değiştirir. Anti-D’nin bir karşılaşmadan sonra gelişebildiği ayrıca anlatılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-immune-binding-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)
+
+## Lenf kılcalının duvarı ve toplayıcı kapaklar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 91–92, basılı 89–90. Örtüşen hücre kenarları iki farklı basınç durumunda açık ya da kapalı görünür. Üçüncü adım, büyük damarın iç kapağını aynı öğretim modelinde ayrı gösterir. Sıvının, proteinlerin ve bağırsaktan taşınan yağların lenf yoluyla kana dönüşü ders ve Kopya Kağıdı’nda açıklanır. [Çevrimdışı denetim](../tests/e2e/lymph-entry-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
+
+## Lenf kanalları ve sağ kulakçığa dönüş
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93, basılı 91. Kaynağın ortak dönüş şeması üç başlangıç bölgesine ayrıldı. Bacak ve bağırsak yolu Peke sarnıcından geçer. Sol üst bölge göğüs kanalına, sağ üst bölge sağ lenf kanalına katılır. Venöz köşeden sonra kan ve lenf aynı dönüş yolunu izler. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/lymph-return-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
+
+## Arter duvarındaki plak ve akışı kesen pıhtı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93–94, basılı 91–92. Damarın açık, plakla daralmış ve pıhtıyla tıkanmış üç görünümü aynı çizimde karşılaştırılır. Ayrı semantik tablo arter duvarı, toplardamar kapağı, koroner dolaşım ve beyin dolaşımındaki değişimleri ilişkilendirir. İnmede tıkanma ve kanama ayrılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/artery-narrowing-roles.spec.ts) · [NHLBI, ateroskleroz](https://www.nhlbi.nih.gov/health/atherosclerosis)
+
+## Toplardamar kapağı ve kan doku kavramları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 94–95, basılı 92–93. Kapak modelinde önce kalbe doğru akış, sonra geri akışı durduran sağlam kapak ve açık aralıktan geri kaçış izlenir. Semantik tabloda anemi ile talasemi hemoglobin, lösemi kan yapıcı hücre, kangren ise etkilenen doku üzerinden ayırt edilir. Akyuvar sayısı lösemi için tek başına belirleyici sayılmaz. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/venous-return-roles.spec.ts) · [NHLBI, varis](https://www.nhlbi.nih.gov/health/varicose-veins) · [NHLBI, talasemi](https://www.nhlbi.nih.gov/health/thalassemia)
+
+## Fagositoz adımları ve doğal öldürücü hücre
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 96, basılı 94. Beş adımlı öğretim çiziminde parçacık önce zarla çevrilir, fagozoma alınır, lizozomla birleşir, sindirilir ve kalıntı dışarı bırakılır. NIAID’nin renklendirilmiş elektron mikrografı tek insan NK hücresinin yüzeyini gösterir. Hücreler arası temasın öğretim çizimi ayrıca ele alınır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/innate-observation-roles.spec.ts) · [NIAID, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Human_Natural_Killer_Cell_(29120480442).jpg)
+
+## Yerel yangı ve interferon sinyali
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 97, basılı 95. Yangı modelinde mast hücresinden çıkan haberci molekül, damar genişlemesi, sıvının dokuya geçişi ve fagosit göçü ayrı açılır. İkinci model interferon sinyalinin komşu hücreye ulaşmasını ve oradaki savunma yanıtını gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/inflammation-signal-roles.spec.ts) · [OpenStax, doğal savunma ve yangı](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)
+
+## Yardımcı ve sitotoksik T hücreleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 98, basılı 96. Hücresel bağışıklık anlatımına özgün, iki adımlı bir çizim eklendi. Yardımcı T hücresi diğer bağışıklık hücrelerine düzenleyici sinyal gönderir. Sitotoksik T hücresi uygun antijen parçasını yüzeyinde sergileyen hedefle temas eder ve programlı hücre ölümünü destekleyebilir. Humoral yanıttaki B hücresi ve antikor çizimi aynı dersin önceki bölümünde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/adaptive-t-cell-roles.spec.ts) · [OpenStax, T lenfositleri](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types)
+
+## İlk ve ikinci antikor yanıtı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 99, basılı 97. Kaynağın zaman ve antikor yanıtı eksenleri korundu. İlk A eğrisi iki durumda aynı. İkinci karşılaşmada A seçildiğinde daha hızlı ve yüksek nitel A yanıtı gösterilir. B seçildiğinde ilk A yanıtından kalan eğri ve ayrı bir birincil B eğrisi görünür. Eğriler ölçüm veya kişiye özgü koruma tahmini içermez. Aynı model anlatımda, Kopya Kağıdı’nda ve Bağışıklık Arşivi hikâyesinde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/antibody-memory-roles.spec.ts) · [OpenStax, B lenfositleri ve antikorlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies)
+
+## Bağışıklığın kaynağı ve hedefi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 99, basılı 97. İlk tabloda aktif ve pasif bağışıklık yanıtın kaynağı, başlangıcı, örneği ve bellek oluşumuyla karşılaştırılır. İkinci tabloda alerji, otoimmünite ve bağışıklık yetersizliği yanıtın hedefi veya yeterliliğine göre ayırt edilir. Her iki tabloda hücreler seçilebilir ve satır ile sütun başlıkları ekran okuyucuya sunulur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/immunity-comparison-roles.spec.ts) · [OpenStax, bağışıklığın çalışma biçimini etkileyen durumlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses)
+
+## Burundan akciğere hava yolu
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 100, basılı 98. Özgün şema burun, yutak, gırtlak, soluk borusu, bronşlar ve diyaframı dört adımda tanıtır. NASA’nın STS085-327-026 fotoğrafı uyku durumunu gösterir. NIAID’nin Ryan Kissinger imzalı anatomi çizimi gırtlaktan iki akciğere ayrılan bronşların yapısını gösterir. Kaynaktaki kalbin akciğerlerle komşuluğu akciğer kesitiyle ayrıca incelenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/human-airway-observations.spec.ts) · [OpenStax, solunum organları](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system) · [NASA görev fotoğrafı](https://commons.wikimedia.org/wiki/File:Payload_specialist_Bjarni_V._Tryggvason_sleeps_on_the_Space_Shuttle_Discovery%27s_mid-deck_floor.jpg) · [NIAID BioArt](https://bioart.niaid.nih.gov/bioart/231)
+
+## Burun, yutak ve gırtlak
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 101, basılı 99. Burun kıllarının, mukusun ve kılcal damarların katkısı semantik tablodadır. Yutak bölümünde sindirim dersindeki aynı yandan görünüm açılır. Yumuşak damak, gırtlak kapağı ve yemek borusu girişinin ortak davranışı görülür. Gırtlağın ayrı, yukarıdan modeli sakin soluk ile ses çıkarma sırasında kıvrımların açıklığını karşılaştırır. [Çevrimdışı denetim](../tests/e2e/upper-airway-roles.spec.ts) · [OpenStax, solunum organları](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system)
+
+## Soluk borusunun kesiti ve silli yüzey
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Enine kesit, C biçimli kıkırdak, arka düz kas, epitel ile bağ dokunun konumunu gösterir. Boyuna görünümde mukus yutağa, soluk alma sırasında hava akciğere doğru ilerler. John.devos’un insan soluk borusu mikrografında C, G, B ve BM işaretleri Türkçe açıklanır. [Çevrimdışı denetim](../tests/e2e/tracheal-wall-roles.spec.ts) · [OpenStax, soluk borusu ve bronşlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system) · [John.devos, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Masson%27s_trichrome_staining_of_the_Human_trachea.jpg)
+
+## Akciğerlerin yerleşimi ve plevra
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Önden görünüm iki akciğeri, kalbi ve diyaframı birlikte gösterir. Büyütülmüş kesitte dış ve iç plevra yapraklarının arasında ince sıvı filmi izlenir. Son adımda göğüs duvarı dışa hareket ederken akciğer sınırının yeri de değişir. Model plevra aralığını okunabilmesi için büyütür. [Çevrimdışı denetim](../tests/e2e/thorax-pleura-roles.spec.ts) · [OpenStax, akciğerler](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)
+
+## Alveole yakınlaşma ve gaz yönleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 103, basılı 101. Akciğer lobları, hava yolunun dalları ve bronşiyol ucundaki alveoller aynı modelin üç aşamasıdır. Gaz değişimi kesitinde oksijenin ve karbondioksitin okları ayrı açılır. Hücre modelinde ince yüzeyi oluşturan Tip I ve sürfaktan salgılayan Tip II hücreler seçilebilir. Üç model ders ve Kopya Kağıdı’nda paylaşılır. [Çevrimdışı denetim](../tests/e2e/alveolar-exchange-roles.spec.ts) · [OpenStax, akciğer yapısı ve gaz değişimi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange)
+
+## Kaburga, diyafram ve hava akışı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 104, basılı 102. Üç adımlı model soluk alma, sonundaki basınç eşitliği ve sakin soluk vermeyi gösterir. Kaburgaların yeri, diyafram ve hava oku birlikte değişir. Basınç eşitliğinde göğüs geniş kalırken hava oku kalkar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/breathing-chest-roles.spec.ts) · [OpenStax, soluk alışverişi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
+
+Fiziksel 88–89’daki plazma ve serum tablosunda iki sıvının özellikleri birlikte okunur. Öğrenci birini seçtiğinde fibrinojenin sıvıda kalması veya fibrin ağına katılması açıklanır. Klavye seçimi öğrenme puanı üretmez. [Kan dokusunun çevrimdışı denetimi](../tests/e2e/blood-observation-roles.spec.ts)
+
+## CO₂ geri bildirimi ve solunumun denetlenmesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 105, basılı 103. Pons ve omurilik soğanı sinir sistemiyle paylaşılan yandan kesitte seçilir. Ayrı akış şemasında yerel pH değişimi, sinyalin merkeze gelişi, solunum kaslarına motor çıkış ve CO₂’nin uzaklaşması dört adımda açılır. Son adımın oku CO₂ artışına ters etkiyi gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/respiration-control-roles.spec.ts) · [OpenStax, solunumun kontrolü](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
+
+## Oksijenin kanda izlediği yol
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 106, basılı 104. Üç adım alveolde yüklenmeyi, sol kalpten dokuya ulaşmayı ve doku kılcalında bırakılmayı gösterir. Semantik tablo hemoglobine bağlı ve plazmada çözünmüş yaklaşık payları toplam taşınan oksijene göre verir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/oxygen-transport-roles.spec.ts)
+
+## Üç pH eğrisinde aynı basınç
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107, basılı 105. Kaynak grafiğinin pH sırası ve eksenleri korunur. Öğrenci tek basınç çizgisini hareket ettirerek üç eğriyi aynı noktada okur. İşaretli yüzdeler uygulamadaki Hill modelinin 24, 28 ve 34 P₅₀ değerleriyle hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/oxygen-ph-roles.spec.ts)
+
+## Karbondioksitin akciğere dönüşü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107–108, basılı 105–106. Doku kılcalından sağ kalp ve akciğere giden dolaşım gösterilir. Alveole ulaşmadan önce çözünmüş CO₂, hemoglobine bağlı CO₂ ve bikarbonatın izlediği üç yol ayrı açılır. Bikarbonatın alyuvara dönüşü ve klorürün ters yönü aynı adımda izlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/carbon-dioxide-return-roles.spec.ts)
+
+## Bronşiyol daralması ve alveol duvarı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 108–109, basılı 106–107. Nitel modelde açık ve daralmış bronşiyolün iç açıklığı karşılaştırılır. Başka bir adım normal alveol bölmelerini ve amfizemdeki duvar kaybını gösterir. Genişlemiş hava boşlukları Mikael Häggström’ün gerçek mikrografında da görülebilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/airway-disease-roles.spec.ts) · [CC0 1.0 mikrograf](https://commons.wikimedia.org/wiki/File:Histopathology_of_emphysema.jpg) · [NHLBI risk etkenleri](https://www.nhlbi.nih.gov/health/copd/causes)
+
+## Alveolde sıvı ve solunum sağlığı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 110, basılı 108. Öğretim kesiti havalanan alveol ile birikim olan alveolde oksijen yolunu karşılaştırır. Solunum sağlığı tablosu önlemleri hedefledikleri etkenle eşleştirir. Derse ek bir klinik örnek olarak James Heilman’ın anonim çocuk göğüs görüntüsü gösterilir. Hastane ortamı fotoğrafı için uygun bir kaynak aranıyor. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/pneumonia-alveolus-roles.spec.ts) · [CC BY-SA 4.0 radyografi](https://commons.wikimedia.org/wiki/File:RtPneuKidMark.png) · [NHLBI, zatürre](https://www.nhlbi.nih.gov/health/pneumonia)

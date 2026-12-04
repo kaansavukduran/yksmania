@@ -6392,7 +6392,7 @@
     "Kılcal basınç (Pc) sıvıyı dışa iter; onkotik basınç (protein etkisi) suyu içe çeker.",
     "Net basınç = Pc − onkotik etki; dışa pozitif seçildiği için negatif sonuç içe (damara geri) eğilim demektir."
    ],
-   "strategy": "Aynı formülü kullan; sonucun negatif çıkması bir hata değil yön bilgisidir.",
+   "strategy": "Dışa iten basınçtan içe çeken etkiyi çıkar. Sonra bulduğun işareti akış yönüyle eşleştir.",
    "steps": [
     "Dışa iten: 15 mmHg; içe çeken: 25 mmHg.",
     "Net: 15 − 25 = −10 mmHg.",
