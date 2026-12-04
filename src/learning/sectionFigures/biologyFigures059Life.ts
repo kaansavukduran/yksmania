@@ -1,3 +1,6 @@
+import { distributionSampleTitle } from "../populationDistributionEvidence";
+import { populationBalanceTitle } from "../populationFieldPatterns";
+import { populationDistributionFigure } from "./populationDistributionFigure";
 import { plantHostExchangeTitle, successionStartTitle } from "../plantParasitismEvidence";
 import { plantHostFigure } from "./plantHostFigure";
 import { hostEffectsTitle } from "../communityHostEvidence";
@@ -461,7 +464,8 @@ const gonadAxis: FigureDef = {
 
 export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = {
   "ekoloji-populasyon": {
-    "Birey bilançosunu dört akışla kur": balance,
+    [populationBalanceTitle]: balance,
+    [distributionSampleTitle]: populationDistributionFigure,
     "Doğal artış ile toplam artış aynı değildir": amountRate,
     "Hayatta kalma eğrisi bir doğum grubunu izler": survival,
     "Üstel büyümede kişi başına hız ile toplam hız farklıdır": jVsS,
