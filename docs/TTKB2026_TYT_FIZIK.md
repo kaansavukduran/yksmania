@@ -223,3 +223,7 @@ MEBİ fiziksel 175, basılı 173. sayfa üstten ışık alan topu yandan bakış
 ## Işık ve su dalgasının yansıması
 
 MEBİ fiziksel 176, basılı 174. sayfanın ışın ve doğrusal su dalgası şemaları aynı açıya bağlı karşılaştırıldı. Gelme ve yansıma açısının eşitliği, bir sonraki fiziksel 177. sayfadaki ifadeyle doğrulandı. Göl fotoğrafı su yüzeyindeki ağaç yansımalarını ve bir kuşun su dalgasını gözlemek için kullanılır. Çözümlü örnek, dalga cephesi ve ilerleme doğrultusunu ayrı ele alır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=176) · [Malcolm Campbell fotoğrafı](https://commons.wikimedia.org/wiki/File:Time_for_reflection,_Furzton_Lake_(geograph_2768969).jpg) · [Çevrimdışı denetim](../tests/e2e/reflection-wavefront-roles.spec.ts)
+
+## Cismin aydınlanması ve görünmesi
+
+MEBİ fiziksel 177, basılı 175. sayfadaki topun aydınlanmasına karşılık özgün model, lamba–top ve top–göz yollarını ayrı gösterir. Lambanın kapalı olduğu ve opak levhanın yalnız ikinci yolu kapattığı durumlar çizilir. Gerçek koyu yüzeylerin az miktarda ışık yansıtabilmesi ve ideal tam soğurma ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=177) · [Çevrimdışı denetim](../tests/e2e/reflected-visibility-roles.spec.ts)

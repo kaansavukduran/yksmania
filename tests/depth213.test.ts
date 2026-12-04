@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { reflectedVisibilityExample, reflectedVisibilitySection } from "../src/learning/mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "../src/learning/mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "../src/learning/mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "../src/learning/mebiShadowObservers";
@@ -74,6 +75,11 @@ const mirrorAdditions = [{
   ...reflectionWavefrontPhotoSection,
   appendSection: true,
   summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+}, {
+  ...reflectedVisibilitySection,
+  appendSection: true,
+  examples: [reflectedVisibilityExample],
+  summary: "Görmek için önce lamba–top yolunu, sonra top–göz yolunu denetle. Yansıyan ışık göze ulaşmalıdır.",
 }];
 const shadowAdditions = [{
   ...opticalMaterialSection,

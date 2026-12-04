@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
@@ -1024,6 +1025,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...reflectionWavefrontPhotoSection,
     appendSection: true,
     summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+  }, {
+    ...reflectedVisibilitySection,
+    appendSection: true,
+    examples: [reflectedVisibilityExample],
+    summary: "Görmek için önce lamba–top yolunu, sonra top–göz yolunu denetle. Yansıyan ışık göze ulaşmalıdır.",
   }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
     ...opticalMaterialSection,

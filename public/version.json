@@ -1,8 +1,8 @@
 {
-  "version": "0.914.0",
+  "version": "0.915.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı engelde ışık ışını ve su dalgası için gelme ile yansıma açısını birlikte değiştir. Gerçek göl fotoğrafındaki yansımayı ve dalga izlerini incele.",
-    "en": "Adjust the incidence angle for a light ray and a water wave at a flat barrier. Inspect reflections and wave patterns in a real lake photograph."
+    "tr": "Lambayı kapat veya top ile göz arasına opak levha koy. Bir cismin aydınlanmasıyla gözlemcinin onu görebilmesi arasındaki farkı iki ışık yoluyla incele.",
+    "en": "Turn off the lamp or put an opaque panel between the ball and the observer. Trace both paths to see when the lit object can be seen."
   }
 }
