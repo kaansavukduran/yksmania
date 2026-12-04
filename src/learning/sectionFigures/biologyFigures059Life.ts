@@ -1,3 +1,5 @@
+import { fetalTimingTitle } from "../fetalTiming";
+import { fetalTimingFigure } from "./fetalTimingFigure";
 import { placentalCirculationTitle } from "../placentalCirculation";
 import { placentalCirculationFigure } from "./placentalCirculationFigure";
 import { embryonicMembranesTitle, gastrulationTitle } from "../gastrulationAndMembranes";
@@ -453,6 +455,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
     [placentalCirculationTitle]: placentalCirculationFigure,
+    [fetalTimingTitle]: fetalTimingFigure,
     "İkizliği zigot sayısından başlayarak çöz": twins,
   },
   "ureme-gametogenez": {
