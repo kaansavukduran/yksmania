@@ -1,8 +1,8 @@
 {
-  "version": "0.988.0",
+  "version": "0.989.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Paralel üç kolda gerilim ve akım birlikte çiziliyor. Üst kolun direnci değiştirilebiliyor ve kol açıldığında diğer iki kolun kalıcı gerilimi ayrı ölçümle izlenebiliyor.",
-    "en": "Follow current splitting in three parallel branches and compare unchanged branch voltages when the top branch opens."
+    "tr": "İdeal pilin uç gerilimini ve devreye aktardığı enerjiyi karşılaştır. Anahtarı kapat, geçen yükü değiştir ve akım ile elektron yönlerini ayrı izle.",
+    "en": "Compare terminal voltage and transferred energy in a battery circuit. Close the switch, change the charge and read the current and electron arrows separately."
   }
 }

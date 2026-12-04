@@ -503,3 +503,7 @@ MEBİ fiziksel 114, basılı 112. sayfadaki reosta devresinde sağ tel ucu bağl
 ### Paralel üç kolda ana akım
 
 MEBİ fiziksel 115, basılı 113. sayfadaki üç yatay direnç kolu, voltmetre uçları ve düğümlere ayrılan akım yeniden çizildi. Özgün 12 V örneğinde alttan üste 12, 6 ve 4 Ω kollar 1, 2 ve 3 A taşır. Kaynak akımı 6 A, eşdeğer 2 Ω. Üst kol açıldığında kalan iki kol aynı gerilimi paylaşır, kaynak akımı 3 A ve eşdeğer 4 Ω olur. Açılan anahtar ile yalnız sağ düğüme bağlı kalan direncin gerilimleri ayrılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=115)
+
+## İdeal pil ve birim yük başına enerji
+
+MEBİ fiziksel 116, basılı 114. sayfadaki üreteç–lamba devresi, dış akım ve elektron hareketi ve 1,5 J/C örneği yeniden çizildi. İdeal pilde açık anahtarla uç gerilimi 1,5 V, dış devreye aktarılan enerji 0 J. Kapalı devrede 3 C için 4,5 J elde edilir. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı modeli kullanır. Kuru pil kesiti ve şarj çizimleri ayrı kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116)
