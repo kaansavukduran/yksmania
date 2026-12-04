@@ -1,8 +1,8 @@
 {
-  "version": "0.964.0",
+  "version": "0.965.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı kutuya uygulanan iki yatay kuvvetin yönünü değiştirip bileşkeyi çizimde izle. Eşit ve zıt kuvvetlerle ivme sıfırlanınca hareketli kutunun neden aynı hızla devam ettiğini çöz.",
-    "en": "Change the direction and size of forces acting on one box, then see why balanced forces preserve its velocity in the lesson and reference sheet."
+    "tr": "Kuvvet ve Newton Yasaları’nda üç ayrı kutuyu eşit süre boyunca izle ve 2, 4, 6 N kuvvetleri karşılaştır. Kuvvet–ivme grafiğindeki eğimden kütleyi çözümlü örnekle bul.",
+    "en": "Compare three forces over the same time, then use the slope of a force–acceleration graph to calculate mass in the lesson and the reference sheet."
   }
 }

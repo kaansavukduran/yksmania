@@ -1,0 +1,9 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Aynı kütleye üç farklı net kuvvet"],
+    [data-section-figure="Net kuvvet grafiğinin eğimi kütle"],
+    [data-section-figure="Aynı doğrudan kütleyi oku"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}
