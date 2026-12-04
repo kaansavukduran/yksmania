@@ -56,6 +56,7 @@ import { selectionObservationSupplements } from "./selectionObservations";
 import { testisObservationSupplements } from "./testisObservation";
 import { spermControlSupplements } from "./spermControlObservation";
 import { oviductAnatomySupplements } from "./oviductAnatomy";
+import { oogenesisTimelineSupplements } from "./oogenesisTimeline";
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
@@ -398,6 +399,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "canlilar-ve-cevre": [...variationObservationSupplements, ...adaptationObservationSupplements, ...selectionObservationSupplements],
   "erkek-ureme-organlari": [...testisObservationSupplements, ...spermControlSupplements],
   "ureme-kadin-organlar": oviductAnatomySupplements,
+  "ureme-gametogenez": oogenesisTimelineSupplements,
   "cicek-yapisi-ureme": [...flowerOrganSupplement, ...flowerDistributionSupplements, ...gametophyteDevelopmentSupplements],
   "stoma-nodul-mikoriza": [...rootAllySupplements, ...stomaFormSupplements, ...stomaClosureSupplements, transpirationConditionsSupplement],
   [plateDropLessonId]: [

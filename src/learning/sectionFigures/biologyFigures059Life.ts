@@ -1,3 +1,5 @@
+import { oogenesisTimelineTitle } from "../oogenesisTimeline";
+import { oogenesisTimelineFigure } from "./oogenesisTimelineFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, pad, rect, vmark } from "./biologyFigures059Kit";
 import { populationSeriesTitle } from "../populationSeries";
@@ -463,6 +465,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "İkizliği zigot sayısından başlayarak çöz": twins,
   },
   "ureme-gametogenez": {
+    [oogenesisTimelineTitle]: oogenesisTimelineFigure,
     "Önce üç sayacın ne saydığını bil": counters,
     "Sperm yolunda çoğalma ve mayoz basamakları": spermTree,
     "Kutup hücresi sayısını varsayımıyla söyle": polar,
