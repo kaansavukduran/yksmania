@@ -8,6 +8,7 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { lensPowerExample, lensPowerSection } from "../src/learning/mebiLensPower";
 import {
   bimetalCool214, bimetalHeat214, complementCase214, divergingCase214, equalExpansionCase214, expansionCoefficients214,
   expansionExamples214, expansionSupplement214, filterExamples214, filterSupplement214, lensCases214, lensExamples214,
@@ -57,7 +58,12 @@ describe("depth 0.214.0 TYT Fizik", () => {
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
         expect(JSON.stringify(example)).not.toMatch(/NaN|undefined|Infinity/);
       }
-      expect(theorySupplements[id]).toHaveLength(1);
+      if (id === "mercekler") {
+        expect(theorySupplements[id]).toMatchObject([{ ...lensPowerSection, examples: [lensPowerExample] }, supplement]);
+        expect(shown.examples.slice(raw.examples.length)).toEqual([lensPowerExample, ...examples]);
+      } else {
+        expect(theorySupplements[id]).toHaveLength(1);
+      }
       expect(theorySupplements[id]!.at(-1)).toBe(supplement);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);

@@ -1,8 +1,8 @@
 {
-  "version": "0.928.0",
+  "version": "0.929.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Cam levhanın kalınlığını ve geliş açısını değiştir. Çıkan ışın paralel kalırken dik yana kaymayı ölç.",
-    "en": "Change a glass plate’s thickness and the angle of incidence. Measure the perpendicular shift as the emerging ray stays parallel."
+    "tr": "Mercek eğriliğini ve çevrenin indisini değiştir. Aynı camın ışığı topladığı, dağıttığı ve hiç yön değiştirmediği durumları karşılaştır.",
+    "en": "Change the lens curvature and surrounding refractive index. Compare when the same glass converges, diverges, or leaves parallel rays unchanged."
   }
 }

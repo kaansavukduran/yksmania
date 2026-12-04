@@ -22,6 +22,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { lensPowerFigures } from "./mebiLensPowerFigures";
 import { opticalPlateFigures } from "./mebiOpticalPlateFigures";
 import { apparentDistanceFigures } from "./mebiApparentDistanceFigures";
 import { criticalFourFigures } from "./mebiCriticalFourFigures";
@@ -685,30 +686,6 @@ const mercekler: Record<string, FigureDef> = {
     param: { label: "Cisim uzaklığı u", min: 1, max: 12, step: 0.5, init: 6 },
     draw: (u) => rayDiagram("lens", -4, u),
   },
-  "Bağıl indis odağı gerçekten değiştirir": {
-    caption:
-      "n = 1,5, R = 10 cm bikonveks mercek havada f = 10 cm ile toplar. Aynı mercek n = 1,6 ortama alınınca f = −80 cm olur: biçim aynı, davranış ıraksak.",
-    alt: "İlk adımda havadaki bikonveks mercek paralel ışınları topluyor; ikinci adımda daha yüksek indisli ortamda aynı mercek ışınları dağıtıyor.",
-    steps: ["Havada: n_o = 1", "n_o = 1,6 ortamında"],
-    draw: (_, step) => {
-      const f = step === 0 ? 10 : -80;
-      const els: El[] = [
-        ...(step === 1 ? [poly([v(-8, -3), v(8, -3), v(8, 3), v(-8, 3)], { fill: "muted", thin: true, tone: "muted" })] : []),
-        seg(v(-8, 0), v(8, 0), { tone: "muted", thin: true }),
-      ];
-      const H = 2.2;
-      const pts: V[] = [];
-      for (let i = 0; i <= 20; i++) { const y = -H + (2 * H * i) / 20; pts.push(v(0.06 + 0.35 * (1 - (y / H) ** 2), y)); }
-      for (let i = 20; i >= 0; i--) { const y = -H + (2 * H * i) / 20; pts.push(v(-(0.06 + 0.35 * (1 - (y / H) ** 2)), y)); }
-      els.push(poly(pts, { fill: "b", tone: "b", thin: true }));
-      for (const y of [-1.4, 1.4]) {
-        const P = v(0, y);
-        const d = f > 0 ? unit(sub(v(f * 0.6, 0), P)) : unit(sub(P, v(f * 0.6, 0)));
-        els.push(...ray(v(-8, y), P, "a"), ...ray(P, add(P, mul(d, 7)), "a"));
-      }
-      return { els, readout: [step === 0 ? "1/f = (1,5/1 − 1)·2/10 → f = 10 cm" : "1/f = (1,5/1,6 − 1)·2/10 → f = −80 cm"] };
-    },
-  },
   "Eğrilik, renk ve model koşulları": {
     caption:
       "Olağan camda mor ışık kırmızıdan biraz daha fazla kırılır: mor odak merceğe daha yakındır. Bu fark renk sapmasıdır ve tek renkli modelde hesaplanmaz.",
@@ -885,7 +862,7 @@ export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...convexImageFigures },
   "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
-  mercekler,
+  mercekler: { ...mercekler, ...lensPowerFigures },
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };
 
