@@ -1,8 +1,8 @@
 {
-  "version": "0.985.0",
+  "version": "0.986.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı dersinde aynı dört ölçüm artık gerilim–direnç ve akım–direnç çizimleriyle karşılaştırılıyor. Öğrenci seçtiği V ve I noktasının neden aynı 4 Ω hizasında kaldığını görebiliyor.",
-    "en": "Explore how the same four voltage and current readings align at 4 ohms in a lesson chart and the corresponding cheat sheet."
+    "tr": "Elektrik Akımı anlatımı üç seri direnç, üç voltmetre ve tek eşdeğer çizimini aynı veriden oluşturuyor. Son direnç değişince akım ve üç gerilim birlikte yeniden hesaplanıyor.",
+    "en": "Connect three voltmeter readings to one equivalent resistance in an adjustable series circuit, in the lesson and cheat sheet."
   }
 }

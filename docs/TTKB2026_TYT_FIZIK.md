@@ -491,3 +491,7 @@ MEBİ fiziksel 112, basılı 110. sayfadaki alttan ve üstten tel köprüleri il
 ### Gerilim ve akım değişirken tek direnç
 
 MEBİ fiziksel 113, basılı 111. sayfanın üstündeki gerilim–direnç ve akım–direnç çizimleri, 112. sayfadaki dört ölçümle aynı veriyi kullanıyor. 2, 4, 6 ve 8 V ile 0,5, 1, 1,5 ve 2 A çiftlerinin V/I oranı 4 Ω. Düşeyde gerilim veya akım seçilebilir. Yatay konumu aynı olan dört nokta, direncin sabit tutulduğunu gösterir. Ders, çözüm ve ayrı Kopya Kâğıdı aynı V–I ölçümlerini kullanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113)
+
+### Üç voltmetre ve tek eşdeğer direnç
+
+MEBİ fiziksel 113–114, basılı 111–112. sayfalardaki üç dirençli seri yol, her direncin iki ucundaki voltmetreler ve eşdeğer gösterimi yeniden çizildi. Özgün 24 V örneğinde 2, 3 ve 7 Ω için ortak akım 2 A. İdeal voltmetreler 4, 6 ve 14 V, tek eşdeğer 12 Ω gösterir. Üçüncü direnç 1 Ω olunca ortak akım 4 A, düşümler 8, 12 ve 4 V olur. Öğrenci üç çizim arasında aynı hesabı ve aynı kaynağı izler. Reostanın fotoğrafı ve sürgü çizimi ayrı kaynak maddesidir. [MEBİ seri direnç çizimleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113) · [Eşdeğer çizimi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)
