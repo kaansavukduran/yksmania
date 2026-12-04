@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.860.0 adayı. Yardımcı ve sitotoksik T hücrelerinin görevleri iki görünümde karşılaştırılır. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#yardımcı-ve-sitotoksik-t-hücreleri)
+- 0.861.0 adayı. Antikor eğrisinde aynı antijenin tekrarını ve farklı antijenin ilk karşılaşmasını seç. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#ilk-ve-ikinci-antikor-yanıtı)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
 - Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
-- MEBİ AYT Biyoloji Bölüm 1’de sırada fiziksel 99’daki bağışıklık belleği grafiği var. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
+- MEBİ AYT Biyoloji Bölüm 1’de sırada fiziksel 99’daki aktif ve pasif kazanım ile alerji ve otoimmünite ayrımı var. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)

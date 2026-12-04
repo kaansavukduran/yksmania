@@ -895,3 +895,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 97, basılı 95. Yangı mod
 ## Yardımcı ve sitotoksik T hücreleri
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 98, basılı 96. Hücresel bağışıklık anlatımına özgün, iki adımlı bir çizim eklendi. Yardımcı T hücresi diğer bağışıklık hücrelerine düzenleyici sinyal gönderir. Sitotoksik T hücresi uygun antijen parçasını yüzeyinde sergileyen hedefle temas eder ve programlı hücre ölümünü destekleyebilir. Humoral yanıttaki B hücresi ve antikor çizimi aynı dersin önceki bölümünde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/adaptive-t-cell-roles.spec.ts) · [OpenStax, T lenfositleri](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types)
+
+## İlk ve ikinci antikor yanıtı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 99, basılı 97. Kaynağın zaman ve antikor yanıtı eksenleri korundu. İlk A eğrisi iki durumda aynı. İkinci karşılaşmada A seçildiğinde daha hızlı ve yüksek nitel A yanıtı gösterilir. B seçildiğinde ilk A yanıtından kalan eğri ve ayrı bir birincil B eğrisi görünür. Eğriler ölçüm veya kişiye özgü koruma tahmini içermez. Aynı model anlatımda, Kopya Kağıdı’nda ve Bağışıklık Arşivi hikâyesinde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/antibody-memory-roles.spec.ts) · [OpenStax, B lenfositleri ve antikorlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies)

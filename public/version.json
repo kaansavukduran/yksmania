@@ -1,8 +1,8 @@
 {
-  "version": "0.860.0",
+  "version": "0.861.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yardımcı T hücresinin düzenleyici sinyalini ve sitotoksik T hücresinin hedefle temasını iki görünümde karşılaştır.",
-    "en": "Compare a helper T cell’s regulatory signal with a cytotoxic T cell’s contact with its target."
+    "tr": "Aynı antijenle yeniden karşılaşmayı ve yeni bir antijenle ilk karşılaşmayı iki eğriyle karşılaştır. Çift döllenme çizimindeki sperm işareti dar ekranda ayrı okunur.",
+    "en": "Compare antibody responses to a repeat antigen and a new antigen on shared axes. The sperm symbol and its label remain separate on narrow screens."
   }
 }

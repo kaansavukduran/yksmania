@@ -3,6 +3,7 @@ export const nkCellImageTitle = "Doğal öldürücü hücrenin yüzeyi";
 export const inflammationTitle = "Yangı sırasında damardan dokuya geçiş";
 export const interferonSignalTitle = "İnterferon sinyalini komşu hücreye izle";
 export const adaptiveTCellTitle = "T hücresi için sunum ve hücresel hedef";
+export const memoryTitle = "İlk karşılaşma ve antijene özgü bellek";
 
 export const innateDefenseSupplements = [
   {
@@ -53,5 +54,12 @@ export const innateDefenseSupplements = [
     paragraphs: [],
     summary:
       "Çizimde yardımcı T hücresinin sinyalini ve sitotoksik T hücresinin uygun hedefle temasını karşılaştır.",
+  },
+  {
+    title: memoryTitle,
+    figureTitle: memoryTitle,
+    paragraphs: [],
+    summary:
+      "A’ya özgü bellek yeniden A görüldüğünde yanıtı hızlandırabilir. B ile ilk karşılaşmada B’ye özgü birincil yanıt gelişir.",
   },
 ];

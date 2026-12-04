@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.860.0 adayı. Yardımcı ve sitotoksik T hücrelerinin görevleri iki görünümde karşılaştırılır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#yardımcı-ve-sitotoksik-t-hücreleri)
+0.861.0 adayı. Antikor eğrisinde aynı antijenin tekrarını ve farklı antijenin ilk karşılaşmasını seç. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#ilk-ve-ikinci-antikor-yanıtı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
