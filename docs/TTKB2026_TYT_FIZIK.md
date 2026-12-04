@@ -251,3 +251,7 @@ MEBİ fiziksel 181–183, basılı 179–181. sayfalardaki merkez normali ve öz
 ## Küresel aynanın önünde perdeyi taşı
 
 MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. Kaynakta yer alan diş aynası, el aynası ve araç yan aynası görsellerinin bu bölümdeki karşılıkları ayrıca inceleniyor. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)
+
+## Tümsek aynada görüntü arka odağa yaklaşır
+
+MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yerini ve yönünü boyundan ayırır. Tümsek ayna için aynı çerçevede gerçek ışınlar öne, kesikli uzantılar arkaya yerleşir. Cisim uzaklaştıkça arka taraftaki sanal görüntü küçülerek F’ye yaklaşır. Çok uzaktaki eksenel nokta ayrı durumdur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=186) · [Çevrimdışı denetim](../tests/e2e/convex-image-roles.spec.ts)

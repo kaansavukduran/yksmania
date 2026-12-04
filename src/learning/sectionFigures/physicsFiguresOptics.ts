@@ -22,6 +22,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { convexImageFigures } from "./mebiConvexImageFigures";
 import { mirrorScreenFigures } from "./mebiMirrorScreenFigures";
 import { specialMirrorFigures } from "./mebiSpecialMirrorFigures";
 import { mebiSphericalApertureFigures } from "./mebiSphericalApertureFigures";
@@ -876,7 +877,7 @@ function twoSources(s: number) {
 
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
-  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures },
+  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...convexImageFigures },
   "isigin-kirilmasi": kirilma,
   mercekler,
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },

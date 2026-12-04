@@ -1,8 +1,8 @@
 {
-  "version": "0.921.0",
+  "version": "0.922.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çukur aynanın önündeki perdeyi kaydır. Altı cisim konumunda iki ışın izinin ne zaman birleştiğini incele.",
-    "en": "Move the screen in front of a concave mirror. Find out when two reflected rays meet across six object positions."
+    "tr": "Tümsek aynada cismi uzaklaştır, sanal görüntünün küçülüp arka odağa yaklaşmasını izle. Çukur aynanın beş konumunu da tek tabloda karşılaştır.",
+    "en": "Move an object away from a convex mirror and see its virtual image shrink toward the focus. Compare five concave-mirror positions in a table."
   }
 }

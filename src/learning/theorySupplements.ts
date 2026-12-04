@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
@@ -1038,6 +1039,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [mirrorScreenExample],
     summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
+  }, {
+    ...concaveDistanceTable,
+    appendSection: true,
+    summary: "Çukur aynada u = f iken sonlu görüntü oluşmaz. Tablodaki negatif uzaklık aynanın arkasını gösterir.",
+  }, {
+    ...convexImageSection,
+    appendSection: true,
+    examples: [convexImageExample],
+    summary: "Tümsek aynada uzaklaşan cismin sanal görüntüsü arkadaki F’ye yaklaşır ve küçülür. Çok uzak eksenel nokta F’de nokta görüntü verir.",
   }],
   "duzlem-ayna": [...depth213Supplements["duzlem-ayna"], {
     ...reflectionWavefrontSection,
