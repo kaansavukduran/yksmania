@@ -1,4 +1,9 @@
-import { aboGroupObservationTitle, aboGroupTable } from "./bloodGroupEvidence";
+import {
+  aboGroupObservationTitle,
+  aboGroupTable,
+  immuneBindingTitle,
+  rhMarkerTitle,
+} from "./bloodGroupEvidence";
 
 export const lymphocyteBloodSmearTitle =
   "Kan yaymasında alyuvar ve lenfositi ayır";
@@ -13,6 +18,28 @@ export const bloodObservationSupplements = [
     figureTitle: aboGroupObservationTitle,
     table: aboGroupTable,
     paragraphs: [],
+  },
+  {
+    title: immuneBindingTitle,
+    figureTitle: immuneBindingTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Antijen, bir antikorun tanıyabildiği bir yüzey özelliğidir. Anti-A antikoru A antijenine bağlanabilir. Bir antikor birden fazla alyuvarla bağ kurduğunda, hücreleri birbirine bağlayan köprüler oluşur. Bu yolla ortaya çıkan kümelenmeye aglütinasyon denir.",
+      "ABO antikorları plazmada dolaşır, A ve B antijenleri alyuvarın yüzeyindedir. Anti-A, B antijeni üzerinden aynı köprüyü kuramaz. Şekli değiştirerek hangi uçların bağlandığını kontrol et.",
+    ],
+    summary:
+      "Anti-A A işaretini tanır. Çok sayıda antikor köprüsü alyuvarları birbirine bağlayabilir.",
+  },
+  {
+    title: rhMarkerTitle,
+    figureTitle: rhMarkerTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "RhD, alyuvarın yüzeyindeki D antijenine göre adlandırılır. D varsa RhD pozitif, D yoksa RhD negatiftir. Kişinin ABO grubunu belirleyen A veya B işaretleri ayrı özelliklerdir.",
+      "D antijeni taşımayan bir kişinin bağışıklık sistemi bu antijenle karşılaşırsa anti-D geliştirebilir. Bu, ABO tablosundaki olağan anti-A ve anti-B dağılımıyla aynı durum değildir.",
+    ],
+    summary:
+      "Aynı A grubu, alyuvarın D antijenine göre RhD pozitif veya negatif olabilir.",
   },
   {
     title: "Plazma, serum ve hematokrit",

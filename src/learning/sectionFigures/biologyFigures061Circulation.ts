@@ -7,8 +7,9 @@ import { capillaryGradientTitle } from "../capillaryGradientEvidence";
 import { capillaryGradientFigure } from "./capillaryGradientFigure";
 import { clotFormationTitle, erythrocyteProfileTitle } from "../bloodObservationEvidence";
 import { erythrocyteProfileFigure } from "./bloodObservationFigures";
-import { aboGroupObservationTitle } from "../bloodGroupEvidence";
+import { aboGroupObservationTitle, immuneBindingTitle, rhMarkerTitle } from "../bloodGroupEvidence";
 import { bloodGroupFigure } from "./bloodGroupFigure";
+import { immuneBindingFigure, rhMarkerFigure } from "./bloodImmuneBindingFigure";
 import { clotFormationFigure } from "./clotFormationFigure";
 
 /*
@@ -289,6 +290,8 @@ export const biologyFigures061Circulation: Record<string, Record<string, FigureD
     "Pıhtılaşma zinciri ve fibrin ağı": hemostasis,
     [clotFormationTitle]: clotFormationFigure,
     [aboGroupObservationTitle]: bloodGroupFigure,
+    [immuneBindingTitle]: immuneBindingFigure,
+    [rhMarkerTitle]: rhMarkerFigure,
   },
   "lenf-sistemi": {
     "Başlangıç damarı ve tek yönlü kapılar": capillary,

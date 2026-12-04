@@ -1,6 +1,9 @@
 import type { GuideSection } from "./guides/types";
 
 export const aboGroupObservationTitle = "A, B, AB ve 0 grubunu iki bölmede oku";
+export const immuneBindingTitle =
+  "Antikorun hangi yüzey işaretine bağlandığını gör";
+export const rhMarkerTitle = "RhD işaretini ABO grubundan ayrı oku";
 
 export type Antigen = "A" | "B";
 export const aboGroups: readonly {

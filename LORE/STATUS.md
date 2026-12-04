@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.852.0 adayı. Dört ABO grubu ortak veriyle çizilir ve seçilebilir tabloda karşılaştırılır. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#abo-antijenleri-ve-antikorları)
+- 0.853.0 adayı. Antikorun hücreler arasındaki köprüsü ve RhD işareti ayrı çizimlerde açılır. [Kaynak ve denetim](../docs/TTKB2026_AYT_BIYOLOJI.md#antikor-köprüsü-ve-rhd)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
 - Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
-- MEBİ AYT Biyoloji Bölüm 1’de sırada fiziksel 90’daki ABO belirteçleri ve 91’deki Rh ayrımı var. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
+- MEBİ AYT Biyoloji Bölüm 1’de sırada fiziksel 91–92’deki lenf damarı geçişi ve damar ağı var. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)

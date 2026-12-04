@@ -1,8 +1,8 @@
 {
-  "version": "0.852.0",
+  "version": "0.853.0",
   "channel": "alpha",
   "notes": {
-    "tr": "A, B, AB ve 0 gruplarında alyuvar yüzeyindeki antijenleri ve plazmadaki antikorları çizimde seçerek incele. Dört grubun değerlerini aynı tabloda karşılaştır.",
-    "en": "Explore red-cell antigens and plasma antibodies in all four ABO groups, then compare the same values in the table."
+    "tr": "Anti-A’nın hangi alyuvarları birbirine bağladığını çizimden izle. ABO grubu aynı kalırken RhD işaretinin nasıl değişebildiğini karşılaştır.",
+    "en": "See which red cells anti-A can join together, then compare RhD markers while the ABO group stays the same."
   }
 }

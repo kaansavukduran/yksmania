@@ -863,3 +863,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 89, basılı 87. Kaynaktaki
 ## ABO antijenleri ve antikorları
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Kaynak tablosundaki dört kan grubu hem seçilebilir tabloda hem etkileşimli çizimde aynı veriden üretilir. A antijeni yuvarlak, B antijeni baklava işaretiyle gösterilir. Şekil, hücre zarındaki antijeni ve sıvıdaki antikoru ayrı alanlarda açıkça adlandırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-group-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)
+
+## Antikor köprüsü ve RhD
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Anti-A, aynı çizimde A yüzeylerini bağlar ve B yüzeyleri arasında köprü kurmaz. İkinci model A işaretini sabit tutup D işaretini değiştirir. Anti-D’nin bir karşılaşmadan sonra gelişebildiği ayrıca anlatılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-immune-binding-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)
