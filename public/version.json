@@ -1,8 +1,8 @@
 {
-  "version": "0.962.0",
+  "version": "0.963.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kuvvet ve Newton Yasaları’nda bir temas kuvvetinin ne zaman sona erdiğini ve mıknatısların arada boşluk varken nasıl çektiğini aynı çizimde karşılaştır. Dört temel etkileşimi tek tabloda oku.",
-    "en": "Compare contact and magnetic forces in a diagram and read the four fundamental interactions side by side in the Newton lesson and reference sheet."
+    "tr": "Kuvvet ve Newton bölümünde iki kütleyi birbirinden uzaklaştır. İki cismin kuvvet okları birlikte kısalırken büyüklüklerin neden eşit ve ivmelerin neden farklı kaldığını adım adım gör.",
+    "en": "Move two masses apart in the Newton lesson and compare their equal gravitational forces with their unequal accelerations. The same example is available in the reference sheet."
   }
 }

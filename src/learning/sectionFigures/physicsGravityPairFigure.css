@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Çekim kuvveti iki ayrı cisimde"],
+    [data-section-figure="Uzaklık iki kat, çekim dörtte bir"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}
