@@ -1,3 +1,4 @@
+import { wettingFigures } from "./physicsFiguresWetting";
 import { capillaryLevelFigures } from "./physicsFiguresCapillaryLevels";
 import { surfaceForceFigures } from "./physicsFiguresSurfaceForce";
 import { supportScalingFigures } from "./physicsFiguresSupportScaling";
@@ -259,6 +260,7 @@ export const physicsFiguresMatter: Record<string, Record<string, FigureDef>> = {
     ...supportScalingFigures,
     ...surfaceForceFigures,
     ...capillaryLevelFigures,
+    ...wettingFigures,
     [particleStatesTitle]: mebiPhysicalStatesFigure,
     "Hacim ölçerken boşluk ve batma koşuluna bak": mezur,
     "Dara içeren m–V grafiği": tare,

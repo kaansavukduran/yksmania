@@ -1,8 +1,8 @@
 {
-  "version": "0.950.1",
+  "version": "0.951.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su ve cıva borularını çevrimdışı karşılaştır. Cıva alçalırken borunun menisküsün altında açık kalması çizimde belirginleşti. Denge seviyeleri aynı hesapla gösterilir.",
-    "en": "Compare water and mercury capillary tubes offline. The glass walls now extend below the depressed meniscus while the tube stays open. The same calculation supplies the equilibrium levels."
+    "tr": "Ahşap, musluk ve böcek üzerindeki gerçek damlaları incele. Üç temas açısında aynı su hacminin nasıl yayıldığını çevrimdışı karşılaştır.",
+    "en": "Inspect real droplets on wood, a tap and an insect. Compare the same water volume at three contact angles offline."
   }
 }
