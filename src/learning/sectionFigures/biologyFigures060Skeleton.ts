@@ -7,6 +7,8 @@ import { trabecularSpaceTitle } from "../boneObservationEvidence";
 import { trabecularSpaceFigure } from "./trabecularSpaceFigure";
 import { boneShapeTitle, girdleTitle, ribAttachmentTitle, skeletonRegionsTitle } from "../skeletonRegionsEvidence";
 import { boneShapeFigure, girdleFigure, ribAttachmentFigure, skeletonRegionsFigure } from "./skeletonRegionsFigures";
+import { cartilageTissueTitle, jointMobilityTitle } from "../cartilageJointEvidence";
+import { cartilageTissueFigure, jointMobilityFigure } from "./cartilageJointFigures";
 import { A, B, C, L, PL, R, S, T, bw, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
 /*
@@ -402,6 +404,8 @@ export const biologyFigures060Skeleton: Record<string, Record<string, FigureDef>
     "Tipik yetişkin sayımında eksen ve üyeler": boneCount,
   },
   "destek-hareket-kikirdak-eklem": {
+    [cartilageTissueTitle]: cartilageTissueFigure,
+    [jointMobilityTitle]: jointMobilityFigure,
     "Damarsızlık, difüzyon ve onarım sınırı": avascular,
     "Eklem sınıflamasında hangi ölçüt?": jointClass,
     "Sinoviyal eklemde kasıtlı bir boşluk var": synovial,

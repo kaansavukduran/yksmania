@@ -765,3 +765,9 @@ Uzun kemiğin yetişkin ve büyüme kesitleri ayrı adımlarda açılır. Sık k
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 49–51, basılı 47–49. Uzun kemik ve büyüme plağı önceki iki kesitle bağlantılıdır. Dört kemik sınıfı silüetleri ve boyut ilişkileriyle karşılaştırılır. Eksen ve üyeler iskeleti aynı önden görünüşte ayrı vurgulanır. İskelet sayısı tipik yetişkin sayımı olarak verilir.
 
 Dokuzuncu ve onuncu çiftlerin bağlantısı sekizinci çiftle aynı grupta görülür. Ön tarafta 7 doğrudan, 3 dolaylı ve 2 serbest çift seçilir. Kolun kürek kemiğiyle, bacağın kalça kemiğiyle eklem yaptığı bölge iki ayrı büyütmede işaretlidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/skeleton-regions-roles.spec.ts)
+
+## Kıkırdak lifleri ve eklem kesitleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 52–53, basılı 50–51. Soluk borusu, kulak kepçesi ve omurlar arası disk ile üç kıkırdak çizimi aynı adımda değişir. Hücre ve lakün büyütmede işaretlenir. Elastik ağ ve belirgin kollajen demetleri ayrı gösterilir. Diskin dış halkası, eklem yüzeyindeki kıkırdak ve menisküsten farklı bir anatomik konum örneğidir.
+
+Sütürde kemik uçlarının kenetlenmesi, omur gövdeleri arasında disk ve diz örneğinde oynar eklem ayrı açılır. Eklem kıkırdağı, sinoviyal sıvı, kapsül ve ligament etiketleri doğrudan ilgili yapıya gider. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cartilage-joint-roles.spec.ts)
