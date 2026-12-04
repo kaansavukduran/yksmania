@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.983.0 adayı. TYT Türkçe’de iki mevcut veri yorumlama kartında eksen, zaman aralığı, kişi sayısı ve doluluk ayrımı çizildi. [Kaynak ve denetim](docs/TTKB2026_TYT_TURKCE.md#sayı-ve-oran-grafikleri-soruda)
+0.984.0 adayı. OGM derişim tablosuyla karşılaştırılan üç mevcut zar geçişi sorusu tablo, yön oku ve çözümle tamamlandı. [Kaynak ve denetim](docs/TTKB2026_TYT_BIYOLOJI.md#derişim-ile-zarın-yolunu-ayrı-oku)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

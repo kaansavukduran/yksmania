@@ -1,3 +1,4 @@
+import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
 import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
 import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
 import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, ogmCellTransportQuestionPage } from "./plantPlasmolysisQuestionFigures";
@@ -911,6 +912,33 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Etkinlik 310. Ayrı nicelikleri doğru başlık altında okuma, özgün atölye verilerine uyarlandı.",
     publicUrl: turkishReadingDataSource,
     figures: readingCapacityQuestionFigures,
+  }],
+  ["f093-membrane-1", {
+    stemRevision: "1194e46f206162",
+    helpRevision: "10853bb371c163",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: oxygenQuestionFigures,
+  }],
+  ["f093-membrane-2", {
+    stemRevision: "15164f1ccdb1e9",
+    helpRevision: "0bd2d4c2c4d3df",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: glucoseQuestionFigures,
+  }],
+  ["f093-membrane-3", {
+    stemRevision: "0a7382e067f327",
+    helpRevision: "10be6b6497e3ea",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: sodiumQuestionFigures,
   }],
   [plantPlasmolysisQuestionId, {
     stemRevision: "0b2361c3d4287e",

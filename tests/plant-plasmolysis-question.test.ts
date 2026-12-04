@@ -6,6 +6,9 @@ import { requiredSourceVisuals } from "../src/learning/sourceVisualRequirements"
 import { missingRequiredSourceVisuals } from "../src/learning/sourceVisualRevisions";
 
 it.each([
+  { index: 0, id: "f093-membrane-1", correct: "Dıştan içe basit difüzyon", hidden: /basit difüzyon/i },
+  { index: 1, id: "f093-membrane-2", correct: "Kolaylaştırılmış difüzyonla uyumludur", hidden: /kolaylaştırılmış difüzyon/i },
+  { index: 2, id: "f093-membrane-3", correct: "ATP kullanan, derişim gradyanına karşı taşıma vardır", hidden: /aktif taşıma/i },
   { index: 5, id: "f093-membrane-6", correct: "Protoplast su kaybeder; zar çeperden uzaklaşır", hidden: /su kaybı|uzaklaş/i },
   { index: 7, id: "f093-membrane-8", correct: "Fagositoz ve ekzositoz", hidden: /fagositoz|ekzositoz/i },
 ])("keeps $id and binds diagrams to its accepted stem and help snapshot", ({ index, id, correct, hidden }) => {

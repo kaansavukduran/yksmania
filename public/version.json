@@ -1,8 +1,8 @@
 {
-  "version": "0.983.0",
+  "version": "0.984.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Türkçe’de iki mevcut görsel okuma sorusu, kökteki aylık su grafiği ve atölye tablosuyla tamamlandı. İpucu birimi ve paydayı, çözüm ise ara düşüşü ve doluluk oranını ayrı görsellerle açıklıyor.",
-    "en": "Two existing Turkish reading questions now show their data tables and charts in the stem, with separate visual clues and worked steps."
+    "tr": "TYT Biyoloji’de üç mevcut zar geçişi sorusu derişim ve ATP tablolarıyla okunabiliyor. Çözümde oksijen, glikoz ve sodyum için net yön, taşıyıcı veya pompa ayrı çiziliyor.",
+    "en": "Three existing TYT Biology questions now separate concentration readings, the membrane route and ATP use, with visual steps for oxygen, glucose and sodium."
   }
 }
