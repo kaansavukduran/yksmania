@@ -1,8 +1,8 @@
 {
-  "version": "0.720.0",
+  "version": "0.728.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gebelik izlemini adımlarla öğren. Sualtı ışığını bir modelle, rekabeti ve av ilişkilerini gerçek kayıtlarla incele. Tozlaşmayı fotoğraflar ve çizimlerle takip et.",
-    "en": "Explore prenatal monitoring step by step. Model underwater light and compare real records of competition and predator–prey relationships. Follow pollination with photographs and diagrams."
+    "tr": "Komünitede iki canlının birbirine ne sağladığını gerçek fotoğraflar ve şemalarla incele. Örnekleme karesini değiştir, hayatta kalma eğrilerini oku ve aynı ölçekte üç yaş piramidini karşılaştır.",
+    "en": "Use field photographs and diagrams to trace exchanges in a community. Move the sampling square, read survivorship curves and compare three population pyramids on the same scale."
   }
 }

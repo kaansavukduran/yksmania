@@ -136,9 +136,7 @@ for (const subject of [
     context,
   }) => {
     test.setTimeout(120000);
-    await page.evaluate(async () => {
-      await navigator.serviceWorker.ready;
-    });
+    await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
     await context.setOffline(true);
     for (const pack of narrativePacks.filter((p) => p.subjectId === subject)) {
       await open(page, pack.id);
@@ -440,9 +438,7 @@ test("numeric discoveries handle zero, chain count, pH ratio, BCE and signed vel
     "Ortalama hız = 5/5 = 1 m/s",
   );
   await expect(page.locator(".model-data")).toContainText("-1");
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator(".model-result")).toContainText(
@@ -609,9 +605,7 @@ test("division, common periods, energy and word transformations explain changed 
   await expect(page.locator(".save-status")).toContainText(
     "Bu cihazda kaydedildi",
   );
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated");
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator(".language-result")).toContainText(

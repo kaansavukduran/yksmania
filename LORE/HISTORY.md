@@ -301,3 +301,7 @@ MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 114–121. sayfaları, ders ve Kopya
 ## 0.720.0 adayı · Aralık 2026
 
 MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 14–20. sayfalarındaki gebelik izlemi, derinlik ve ışık, komünite rolleri, altı etkileşim, Gause’un kültür sayımları, tavşan ve vaşak kayıtları ile tozlaşma ders ve Kopya Kağıdı’na bağlandı. Çizimler, seçilebilir tablolar ve iki lisanslı saha fotoğrafı dar ekranda ve çevrimdışı sınandı. [Sayfa ve denetim kaydı](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
+## 0.728.0 adayı · Aralık 2026
+
+MEBİ AYT Biyoloji Bölüm 2’de fiziksel 21–28. sayfalar için komünite ve popülasyon görselleri işlendi. On iki yeni fotoğraf ve yedi etkileşimli şema ders ve Kopya Kağıdı’na bağlandı. 33 odaklı birim ve beş gerçek çevrimdışı Chromium akışı geçti. Sabit fiziksel alan, logaritmik eksen ve yaş piramidi ölçeği her modelde açıklanır. [Kaynak eşlemesi](../docs/TTKB2026_AYT_BIYOLOJI.md#komünite-ilişkileri-ve-popülasyon-modelleri)
