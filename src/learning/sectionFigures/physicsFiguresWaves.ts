@@ -19,6 +19,8 @@ import {
 } from "./figureKit";
 import { wavelengthMarkers, wavelengthTitle, wavePeriodTitle, waveRopeTitle, waveTiming } from "../mebiWaveBasics";
 import { waveTravelAt, waveTravelFrequencyHz, waveTravelSpeedMps, waveTravelTitle, waveTravelWavelengthM } from "../mebiWaveTravel";
+import { vibrationSourceTitle } from "../mebiVibrationSources";
+import { vibrationSourceFigure } from "./vibrationSourceFigure";
 import { waterAmplitudeTitle, waveAmplitudeBounds, waveAmplitudeInitialCm, waveAmplitudeTitle } from "../mebiWaveAmplitude";
 import { waveClassificationExamples, waveClassificationTitle } from "../mebiWaveClassification";
 import { tuningForkSnapshot, tuningForkTitle } from "../mebiTuningFork";
@@ -398,6 +400,7 @@ const giris: Record<string, FigureDef> = {
       };
     },
   },
+  [vibrationSourceTitle]: vibrationSourceFigure,
   [waveTravelTitle]: {
     caption: "Zamanı değiştir ve dalga önünün kaynaktan uzaklaşmasını izle. Bir tam periyot sonunda kaynaktan dalga önüne kadar bir dalga boyu ölçülür.",
     alt: "Telin solunda kaynak, sağında sabit uç. Bozunumun önüne kadar dalga çizgisi, onun ötesinde düz tel var. Düşey işaret ve yatay ölçü, dalga önünün konumunu gösteriyor.",
