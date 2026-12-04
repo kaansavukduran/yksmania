@@ -1,8 +1,8 @@
 {
-  "version": "0.895.0",
+  "version": "0.896.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yelkenli teknenin yatay kuvvetlerini görselden oku. Basınç farkını değiştir, yelken ile suyun etkilerini karşılaştır ve aynı hesabı ders ile Kopya Kağıdında çöz.",
-    "en": "Read the horizontal forces on a sailboat from the diagram. Change its pressure difference and compare the same worked example in the lesson and sheet."
+    "tr": "Su, tel, ses, ışık ve deprem örneklerini seçerek yayılma oku ile titreşim doğrultusunu karşılaştır. Aynı hareket çizimleri ders ve Kopya Kağıdında açılır.",
+    "en": "Select a wave example to compare propagation and oscillation in the same lesson and reference-sheet diagram."
   }
 }

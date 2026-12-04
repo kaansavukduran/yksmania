@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.895.0 adayı. MEBİ fiziksel 148 yelken fotoğrafının öğretim rolü tekne şeması ve kuvvet bileşenlerine bağlandı. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#yelkenli-teknenin-yatay-kuvvetleri)
+0.896.0 adayı. Fiziksel 151–152 dalga sınıflandırmasının kaynak örnekleri seçilebilir yön çizimleriyle bir arada. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#dalga-türünü-yön-çiziminden-oku)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

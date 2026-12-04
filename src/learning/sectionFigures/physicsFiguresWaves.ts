@@ -88,6 +88,53 @@ function pulseLine(x0: number, x1: number, f: (x: number) => number, y0 = 0, n =
 const pulseOnly = (c: number, w: number, A: number, tone: Tone = "b", dash = false): El =>
   wave(pulseLine(c - w / 2, c + w / 2, (x) => bump(x, c, w, A), 0, 40), tone, dash);
 const base = (x0: number, x1: number, y = 0): El => seg(v(x0, y), v(x1, y), { dash: true, thin: true, tone: "muted" });
+
+function classificationMotion(example: (typeof waveClassificationExamples)[number]): El[] {
+  const y = -7.3;
+  const x = 5;
+  const shared = [
+    txt(v(5, -5.45), "Yayılma →", "c", { tone: "c", small: true, bold: true }),
+    base(0.2, 9.8, y),
+  ];
+  if (example.direction === "Boyuna") {
+    return [
+      ...shared,
+      ...Array.from({ length: 24 }, (_, i) => {
+        const home = 0.35 + i * 0.39;
+        const position = home + 0.19 * Math.sin(TAU * home / 3.2);
+        return circle(v(position, y), i === 11 ? 0.14 : 0.08, {
+          tone: i === 11 ? "a" : "ink", fill: i === 11 ? "a" : "ink",
+        });
+      }),
+      vec(v(4.8, -8.25), v(3.65, -8.25), { tone: "a" }),
+      vec(v(4.8, -8.25), v(5.95, -8.25), { tone: "a" }),
+      txt(v(4.8, -9.17), "Yatay titreşim", "c", { small: true, bold: true }),
+    ];
+  }
+  if (example.direction === "Yatay ve düşey bileşenler") {
+    const surface = sine(0.3, 9.7, 0.39, 3.6, 0, y + 0.48);
+    const localOrbit = Array.from({ length: 33 }, (_, i) =>
+      v(x + 0.72 * Math.cos(TAU * i / 32), y - 0.83 + 0.43 * Math.sin(TAU * i / 32)),
+    );
+    return [
+      ...shared,
+      wave(surface),
+      wave(localOrbit, "a", true),
+      circle(v(x + 0.72, y - 0.83), 0.14, { tone: "a", fill: "a" }),
+      txt(v(x, -9.35), "Yüzey altında örnek iz", "c", { small: true, bold: true }),
+    ];
+  }
+  const showsMedium = example.medium === "Mekanik";
+  return [
+    ...shared,
+    wave(sine(0.3, 9.7, 0.51, 3.1, x, y)),
+    ...(showsMedium ? [circle(v(x, y), 0.14, { tone: "a", fill: "a" })] : []),
+    vec(v(x, y + 0.25), v(x, y + 0.97), { tone: "a" }),
+    vec(v(x, y - 0.25), v(x, y - 0.97), { tone: "a" }),
+    txt(v(x, -9.17), showsMedium ? "Düşey titreşim" : "Elektrik alanı", "c", { small: true, bold: true }),
+  ];
+}
+
 const wall = (x: number, y0: number, y1: number): El[] => [
   seg(v(x, y0), v(x, y1), { tone: "ink", bold: true }),
   ...Array.from({ length: Math.floor((y1 - y0) / 0.4) }, (_, i) => seg(v(x, y0 + i * 0.4 + 0.4), v(x + 0.3, y0 + i * 0.4 + 0.1), { thin: true, tone: "muted" })),
@@ -469,8 +516,8 @@ const giris: Record<string, FigureDef> = {
     },
   },
   [waveClassificationTitle]: {
-    caption: "Üst dalda ortam gereksinimi, alt dalda titreşim doğrultusu okunur. Bir örnek seçtiğinde sonuçları çizgide ve kartta görürsün.",
-    alt: "Dalga türleri iki kola ayrılıyor. Ortam kolu mekanik ve elektromanyetiğe, titreşim yönü kolu enine ve boyunaya ayrılıyor.",
+    caption: "Üst dalda ortam gereksinimi, alt dalda titreşim doğrultusu okunur. Bir örnek seçince açılan çizimde yayılma oku ile titreşimi karşılaştır.",
+    alt: "Dalga türleri iki kola ayrılıyor. Ortam kolu mekanik ve elektromanyetiğe, titreşim yönü kolu enine ve boyunaya ayrılıyor. Seçili örneğin doğrultuları aşağıda çiziliyor.",
     picks: waveClassificationExamples.map((example) => ({
       label: example.name,
       title: `${example.medium} · ${example.direction.toLocaleLowerCase("tr-TR")}`,
@@ -504,6 +551,7 @@ const giris: Record<string, FigureDef> = {
             }),
           ]),
           ...figureChoices.map((label, index) => txt(v(0.7 + (index % 3) * 3.9, -3.45 - Math.floor(index / 3) * 0.9), label, "c", { pick: index, small: true, bold: index === pick })),
+          ...(selected ? classificationMotion(selected) : []),
         ],
       };
     },

@@ -151,3 +151,7 @@ Titreşim bölümü ve örneği mevcut bölümlerden sonra gelir. Böylece önce
 ## Soru grafiğinde konum ve zaman
 
 MEBİ TYT Fizik Konu Özetleri fiziksel 149–150, basılı 147–148. İlki komşu tepelerin konum farkını, ikincisi bir noktada tepe geçişlerinin zaman farkını gösterir. Mevcut iki öğretim sorusuna aynı eksen işlevinde özgün grafik bağlandı. Verilenler, yanıt sırası ve eski soru kimliği korunur. İpucu işlem yönünü, ayrı çözüm adımları sonucu ve birimi açar. [Soru ve yardım denetimi](../tests/e2e/wave-axis-question-roles.spec.ts)
+
+## Dalga türünü yön çiziminden oku
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 151–152, basılı 149–150. Su, tel, ses ve deprem örneklerini seçince sınıflandırma şemasının altında ilgili hareket açılır. Yayılma oku her çizimde sağa bakar. Tel ve S dalgasında düşey titreşim, ses ve P dalgasında yatay titreşim görünür. Su altında örnek parçacık izi iki bileşeni taşır. Işık örneği elektrik alanının doğrultusunu gösterir. [MEBİ kaynağı, fiziksel s. 151](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=151) · [Ders ve Kopya Kağıdı denetimi](../tests/e2e/mebi-wave-classification105.spec.ts)
