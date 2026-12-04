@@ -14,13 +14,14 @@ function draw(distanceCm: number, pair: number) {
     els: [
       seg(v(-halfGap, -.71), v(halfGap, -.71), { tone: "muted", thin: true, dash: true }),
       txt(v(0, -1.19), `${distanceCm} cm`, "c", { small: true, bold: true }),
-      ...marks.flatMap(({ name, x, charge, force }) => {
-        const start = x + Math.sign(force) * .17;
+      ...marks.flatMap(({ name, x, charge, force }, index) => {
+        const arrowY = index === 0 ? .94 : .52;
         return [
           ball(v(x, 0), .42, charge > 0 ? "warn" : "b", name),
           txt(v(x, -.48), chargeTextInMicro(charge), "s", { small: true }),
-          vec(v(start, .68), v(start + force * 1.75, .68), { tone: "a", bold: true }),
-          txt(v(x, 1.19), `${name} üzerindeki`, "c", { small: true }),
+          seg(v(x, .43), v(x, arrowY), { tone: "muted", thin: true }),
+          vec(v(x, arrowY), v(x + force * 4.2, arrowY), { tone: "a", bold: true }),
+          txt(v(x, 1.36), `${name} üzerindeki`, "c", { small: true }),
         ];
       }),
     ],

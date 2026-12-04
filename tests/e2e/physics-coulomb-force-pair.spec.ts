@@ -40,6 +40,11 @@ test("Coulomb kuvvetleri ayrı cisimlerde eşit büyüklükte ve zıt yönlüdü
     await slider.press("End");
     await expect(figure.getByRole("listitem").filter({ hasText: "K üzerindeki kuvvet 0,1125 N sağa. L üzerindeki kuvvet 0,1125 N sola." })).toBeVisible();
     expect(Math.abs((await arrows())[0])).toBeLessThan(Math.abs(attract[0]));
+    const bounds = await graphic.locator("g:has(> polyline.sf-head) > line").evaluateAll(lines =>
+      lines.map(element => element.getBoundingClientRect().width),
+    );
+    expect(bounds).toHaveLength(2);
+    for (const width of bounds) expect(width).toBeGreaterThan(10);
     expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).issues).toEqual([]);
     const example = page.locator(".worked-example").filter({ hasText: chargedPairExampleTitle });
     await example.locator(":scope > summary").press("Enter");

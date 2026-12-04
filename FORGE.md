@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.975.0 adayı. Farklı yüklerde Coulomb kuvvet çiftinin yönü ve büyüklüğü [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#coulomb-kuvvet-cifti)
+0.975.1 adayı. Coulomb çiziminde küçük kuvvetlerin okunurluğu [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#coulomb-kuvvet-cifti)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

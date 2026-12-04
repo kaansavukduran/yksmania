@@ -1,8 +1,8 @@
 {
-  "version": "0.975.0",
+  "version": "0.975.1",
   "channel": "alpha",
   "notes": {
-    "tr": "İki farklı elektrik yükünün kuvvet oklarını karşılaştır. İşaretler yönü, uzaklık iki okun büyüklüğünü değiştirir. Çözümlü örnekte iki kuvvetin neden eşit kaldığını gör.",
-    "en": "Compare the force arrows on two unequal electric charges. Vary their signs and distance, then check why the forces remain equal in magnitude."
+    "tr": "Coulomb kuvvet oklarını uzakta da net oku. İki okun boyu aynı hesapla büyüyüp küçülürken ayrı yükleri gösteren bağlantıları izle.",
+    "en": "Electric force arrows remain readable at the far end of the range. Their lengths still follow the same calculation and each arrow points from its own charge."
   }
 }
