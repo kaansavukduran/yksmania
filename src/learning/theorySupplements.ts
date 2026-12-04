@@ -1,3 +1,4 @@
+import { siDerivedSection, siForceExample, siReadingSection } from "./mebiSiMeasurement";
 import { physicsBranchesExample, physicsBranchesSection } from "./mebiPhysicsBranches";
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { plateDropLessonId, plateDropSupplement } from "./plateDropEvidence";
@@ -2568,6 +2569,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Alt alanı, soruda ölçülen veya açıklanan olay belirler. Mekanikte hareket ve denge, termodinamikte ısı aktarımı, optikte ışığın yolu incelenir. Sekiz dalı örnek sorularla karşılaştır.",
     appendSection: true,
     examples: [physicsBranchesExample],
+  }, {
+    ...siReadingSection,
+    summary: "Nicelik, birim ve ölçüm aracı ayrı kavramlardır. Zaman saniyeyle yazılır ve kronometreyle ölçülebilir. Tablodaki yedi temel büyüklüğün birimlerini ve sembollerini karşılaştır.",
+    appendSection: true,
+  }, {
+    ...siDerivedSection,
+    summary: "Kuvvet N = kg·m/s² ve enerji J = kg·m²/s². Alan m², hacim m³, hız m/s. Araçla doğrudan ölçülebilmek bir niceliği temel yapmaz.",
+    appendSection: true,
+    examples: [siForceExample],
   }, {
     title: "Geri dönüşte yolu ve yer değiştirmeyi ayır",
     figureTitle: "Geri dönüşte yolu ve yer değiştirmeyi ayır",

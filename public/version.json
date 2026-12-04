@@ -1,8 +1,8 @@
 {
-  "version": "0.938.0",
+  "version": "0.939.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fiziğin sekiz alt alanını seçilebilir bir şemada aç. Her dalın incelediği ilişkiyi, özgün bir araştırma sorusunu ve mekanik altındaki üç farklı yaklaşımı karşılaştır.",
-    "en": "Explore eight branches of physics, their research questions, and the distinctions within mechanics."
+    "tr": "SI temel büyüklüklerini birim ve ölçüm aracıyla birlikte incele. İki tablo, yedi etkileşimli ölçüm kartı ve kuvvet birimini açan adım adım çözüm eklendi.",
+    "en": "Compare SI quantities, units and instruments, with two reference tables and a worked force-unit example."
   }
 }
