@@ -343,3 +343,5 @@ Fotoğraf görüntüleyicisi açılırken tarayıcının doğal odak geçmişini
 ## 0.937.0 adayı · Mercek, prizma ve renk
 
 MEBİ TYT Fizik fiziksel 191–201. sayfalardaki kırmızı ve mor odak, özel ışınlar, gerçek ve sanal mercek görüntüleri, prizma yönleri, boya ve ışık renkleri, yansıma ve filtreler ders ile Kopya Kağıdı’na bağlandı. İlk ve son filtre çıkışları aynı hesapla çiziliyor. [Kaynak ve öğrenci akışları](../docs/TTKB2026_TYT_FIZIK.md#merceğin-eğriliği-ve-bağıl-indisi)
+
+0.937.1 optik adayında özel ayna ışınlarının yeni açıklaması öğrenci görünümüne taşındı. Onaylı ham dersin parmak izi ve bölüm sırası korunur. Ayrıntılı anlatım ve Kopya Kağıdı aynı revizyonu gösterir. [Kaynak kayıt denetimi](../tests/special-mirror-paths.test.ts)

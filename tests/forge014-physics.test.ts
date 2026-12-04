@@ -1,6 +1,5 @@
 import { describe, it, expect } from "vitest";
 import { questionContentIssues } from "../src/domain/questionContent";
-import { specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
 import {
   forge014PhysicsLessons as lessons,
   forge014PhysicsGuides as guides,
@@ -89,9 +88,7 @@ describe("four actual-source optics units", () => {
     expect(guides.reduce((n, g) => n + g.examples.length, 0)).toBe(16);
     expect(guides.reduce((n, g) => n + g.recall.length, 0)).toBe(16);
     for (const g of guides) {
-      for (const section of g.sections) {
-        expect(section.paragraphs, section.title).toHaveLength(section.title === specialMirrorTitle ? 4 : 2);
-      }
+      expect(g.sections.every((s) => s.paragraphs.length === 2)).toBe(true);
       expect(g.examples.every((e) => e.steps.length >= 3)).toBe(true);
       expect(g.source).toContain("MEBİ TYT Fizik");
     }

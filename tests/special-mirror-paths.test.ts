@@ -1,9 +1,23 @@
 import { describe, expect, it } from "vitest";
-import { calculateSpecialMirrorPath, specialMirrorPaths } from "../src/learning/mebiSpecialMirrorPaths";
+import { calculateSpecialMirrorPath, specialMirrorPaths, specialMirrorSection, specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
+import { lessonGuides, studyGuide } from "../src/learning/guides";
+import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 
 const paths = specialMirrorPaths.map(calculateSpecialMirrorPath);
 
 describe("reflection at the true spherical mirror surface", () => {
+  it("shows the revised description in place without rewriting the accepted guide", () => {
+    const raw = lessonGuides.get("kuresel-aynalar")!;
+    const index = raw.sections.findIndex(section => section.title === specialMirrorTitle);
+    expect(index).toBeGreaterThanOrEqual(0);
+    expect(raw.sections[index].paragraphs).toHaveLength(2);
+    expect(studyGuide(raw.id)!.sections[index]).toEqual(specialMirrorSection);
+    const sheet = studyCheatSheet("detail-134")!;
+    const section = sheet.sections.find(entry => entry.title === specialMirrorTitle);
+    expect(section?.figureTitle).toBe(specialMirrorTitle);
+    expect(section?.text[0]).toBe(specialMirrorSection.paragraphs[0]);
+  });
+
   it("keeps every impact on the sphere and every reflection symmetric about its normal", () => {
     for (const { impact, centerAt, normal, incoming, outgoing } of paths) {
       expect(Math.hypot(impact.x - centerAt, impact.y)).toBeCloseTo(10, 10);

@@ -1,7 +1,5 @@
 import { txt, type Lesson } from "../domain/model";
 import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
-import { specialMirrorSection } from "./mebiSpecialMirrorPaths";
-
 type Q = [string, string[], string, string];
 type Pack = {
   id: string;
@@ -62,7 +60,11 @@ const mirrors: Pack = {
       "Paralel ışınları önündeki gerçek odağa yönlendiren çukur ayna, cisim yerine göre küçük, eş boylu veya büyük görüntü verebilir. Ayna ile odak arasındaki gerçek cisim için sanal, düz ve büyük görüntü oluşur; yakın makyaj aynası buna örnektir. Cisim odaktan uzaktayken görüntü gerçek ve ters olabilir.",
       "Güneş fırını veya uzak kaynak için paralel demet odağa yakın toplanır. Gerçek bir ışığın odak çevresinde toplanması enerji yoğunluğunu artırabilir; bu özellik bir oyuncak güvenlik deneyi önerisi değildir. Görüş alanı veya büyütme amacıyla ayna seçerken yalnız ayna adına değil cisim konumuna ve istenen görüntüye bak.",
     ),
-    specialMirrorSection,
+    section(
+      "Özel ışınları yansıma yasasından türet",
+      "Çukur aynaya asal eksene paralel gelen paraksiyal ışın odaktan geçecek biçimde yansır. Odaktan gelen ışın paralel çıkar; tersinirlik bu iki çizimi bağlar. Merkez doğrultusunda gelen ışın yerel normale dik değil, normal boyunca geldiği için kendi yolundan geri döner. Tepeye gelen ışında asal eksen o noktadaki normaldir.",
+      "Tümsek aynada paralel gelen ışın, uzantısı aynanın arkasındaki odaktan geliyormuş gibi dağılır. Odak veya merkez arkasına yönelen gelen ışınla gerçek kaynağın o noktada bulunmasını karıştırma. En az iki farklı ışın seçmek görüntü noktasını buldurur; tek ışının üstünde sayısız aday nokta vardır. Bir düzlem aynadan çıkan ışın daha sonra küresel aynaya merkez doğrultusunda gelirse önce küresel yüzeyde kendi yoluna döner. Düzlem aynaya tekrar ulaştığında yansımanın tersinirliği eski giriş yolunu buldurur; her iki aynaya gerçekten değme koşulu ayrıca denetlenir.",
+    ),
     section(
       "Gerçek ile sanal, ışınla uzantı ayrımıdır",
       "Yansıyan ışınların kendileri bir noktada buluşuyorsa gerçek görüntü vardır. Geriye uzatılan kesik çizgiler buluşuyorsa sanal görüntü vardır; bu çizgiler aynanın arkasına giden gerçek ışık değildir. Gerçek görüntü uygun yerdeki perdeye düşürülebilir; sanal görüntü doğrudan kendi yerinde bir perdeyle yakalanmaz.",

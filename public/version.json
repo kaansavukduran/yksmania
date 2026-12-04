@@ -1,8 +1,8 @@
 {
-  "version": "0.937.0",
+  "version": "0.937.1",
   "channel": "alpha",
   "notes": {
-    "tr": "İki filtre arasındaki ışıkla sondaki ışığı ayrı gör. Dört düzenekte tayf şeritleri adım adım izlenebilir. Macenta ve mavi filtrelerin ortak çıkışı çözüm çiziminde gösterilir.",
-    "en": "Trace which spectral bands reach the space between two filters and their final exit in four guided examples."
+    "tr": "Küresel ayna rehberinin eski kaynak kaydı korundu. Yeni yansıma anlatımı ve özel ışın çizimleri mevcut ders ve Kopya Kağıdı’nda aynı yerde açılmaya devam eder.",
+    "en": "Retain the original mirror lesson source and present the revised reflection text and diagrams at the same reading position."
   }
 }

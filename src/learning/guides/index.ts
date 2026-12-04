@@ -28,6 +28,7 @@ import { baseForceSection, surfaceForceExample, surfaceForceSection } from "../m
 import { manometerReferenceExample, manometerReferenceSection } from "../mebiManometerReadings";
 import { atmosphereSection, barometerExample, barometerHeightTitle } from "../mebiBarometerReadings";
 import { rigidGasExample, rigidGasSection } from "../mebiRigidGasReadings";
+import { specialMirrorSection, specialMirrorTitle } from "../mebiSpecialMirrorPaths";
 import { heatedPistonExample, movingPistonSection } from "../mebiMovingPiston";
 import { compressedBalloonExample, elasticBalloonSection, gasMembraneSection, heatedMembraneExample } from "../mebiElasticGas";
 import { lowPressureBoilingExample, pressureMeltingSection, waterBoilingSection } from "../mebiPhasePressure";
@@ -406,6 +407,12 @@ for (const extension of forge020BiologyGuideExtensions) {
 
 export function studyGuideWithSourceRevisions(lessonId: string) {
   const guide = curriculumGuideView(clarifiedGuideView(lessonGuides.get(lessonId)));
+  if (guide?.id === "kuresel-aynalar") {
+    return {
+      ...guide,
+      sections: guide.sections.map(section => section.title === specialMirrorTitle ? specialMirrorSection : section),
+    };
+  }
   if (guide?.id === "iyonik-bag-ve-guclu-etkilesimler") {
     return { ...guide, source: `${guide.source} MEBİ TYT Kimya Konu Özetleri fiziksel 38, basılı 36. sayfadaki Na’dan Cl’ye tek elektron aktarımı ve Lewis sembolleri aynı öğretim çiziminde karşılaştırıldı. Aynı sayfadaki NaCl örgüsü ve kübik hücre, komşu iyon konumları ve sınır paylaşımı hesabına bağlandı.` };
   }

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.937.0 adayı. MEBİ TYT Fizik fiziksel 201. sayfadaki dört seri filtre düzeni. İlk ve son çıkışlar ortak hesapla çizilir. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#seri-filtrelerde-ara-ve-son-çıkış)
+0.937.1 adayı. Optik paketi. Onaylı ham ayna kaydı korunur ve ayrıntılı ışın açıklaması iki okuyucunun görünümünde yer alır. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#seri-filtrelerde-ara-ve-son-çıkış)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
