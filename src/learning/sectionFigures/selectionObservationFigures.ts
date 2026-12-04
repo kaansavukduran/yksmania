@@ -3,7 +3,7 @@ import { C, L, PL, S, T, lead, mk } from "./biologyFigures060Kit";
 import type { El, Tone } from "./figureKit";
 
 export const insectSelectionFigure = mk({
-  caption: "Sayarak ilerle. Elmas dirençli, yuvarlak duyarlı bireyi gösterir. Kesikli yuvarlak, artık canlı sayımına katılmayan bireydir.",
+  caption: "Varsayımsal seçilim modeli. Eşkenar dörtgen dirençli, yuvarlak duyarlı bireyi gösterir. Kesikli yuvarlak, canlı sayımına katılmayan bireydir.",
   alt: "Üç adımda ilk on birey, hayatta kalan dört birey ve yeni kuşaktaki sekiz birey karşılaştırılır. Canlı dirençli payı önce onda iki, sonra dörtte iki, yeni kuşakta sekizde dörttür.",
   h: 205,
   steps: insectSelectionRounds.map(round => round.title),
@@ -51,7 +51,7 @@ const organPositions = [
 ] as const;
 
 export const brassicaSelectionFigure = mk({
-  caption: "Altı Brassica oleracea biçiminin belirgin organı aynı toprak çizgisiyle karşılaştırılır. Etiket çizgisi seçilen organa bağlanır.",
+  caption: "Bu şema altı Brassica oleracea biçiminin belirgin organını aynı toprak çizgisiyle karşılaştırır. Etiket çizgisi seçilen organa bağlanır.",
   alt: "Karnabaharda sık çiçek taslakları, alabaşta toprak üstü kalın gövde, Brüksel lahanasında yan tomurcuklar, baş lahanada uç tomurcuk, brokolide çiçek tomurcukları ve sap, karalahanada geniş yapraklar.",
   h: 294,
   steps: brassicaForms.map(form => form.name),
