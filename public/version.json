@@ -1,8 +1,8 @@
 {
-  "version": "0.898.0",
+  "version": "0.899.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki telin boyunu, gerilimini ve kalınlığını birer birer karşılaştır. Uygulamadaki tel çizimi, dalga boyu ve temel frekans aynı hesapla birlikte değişir.",
-    "en": "Change string length, tension, and thickness one at a time. The diagram, wavelength, and fundamental frequency update together."
+    "tr": "Desibel cetvelinden ses şiddetini W/m² olarak oku. 0 dB’nin referans olduğunu ve 20 dB düzey farkının şiddeti neden 100 kat değiştirdiğini adım adım incele.",
+    "en": "Read the physical sound intensity from a decibel scale and verify why a 20 dB level difference means one hundred times the intensity."
   }
 }

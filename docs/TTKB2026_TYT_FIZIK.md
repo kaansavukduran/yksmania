@@ -163,3 +163,7 @@ MEBİ TYT Fizik Konu Özetleri fiziksel 164, basılı 162. sayfadaki iki şişe 
 ## İki telde boy, gerilim ve kalınlık
 
 MEBİ TYT Fizik Konu Özetleri fiziksel 164–165, basılı 162–163. İki sabit uçlu telde yalnız bir büyüklük değişir. Yarıçap artışı kesite ve birim uzunluk kütlesine, gerilim artışı sürate, boy kısalması temel dalga boyuna etki eder. Çizimin kesiti, yarım dalgası ve sonuç frekansı aynı sayısal örneğe bağlıdır. [MEBİ kaynak modeli](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Normal öğrenci ve Kopya Kağıdı denetimi](../tests/e2e/string-controls-roles.spec.ts)
+
+## Ses şiddeti ve desibel düzeyi
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 165, basılı 163. sayfanın desibel çizelgesi etkileşimli bir cetvele dönüştürüldü. Kaynak metin akustik şiddeti ve desibel düzeyini aynı birimle veriyor. Akustik şiddet birim alana düşen ortalama güç olarak W/m² ile, referansa göre şiddet düzeyi dB ile gösterildi. Ortam örnekleri yaklaşık karşılaştırma, 50 ve 70 dB arasındaki 100 kat ise aynı referansla yapılmış kesin öğretim hesabıdır. [MEBİ çizelgesi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=165) · [OpenStax tablo ve bağıntı](https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity) · [Cetvel ve hesap denetimi](../tests/e2e/sound-intensity-roles.spec.ts)

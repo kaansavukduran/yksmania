@@ -167,6 +167,7 @@ import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
+import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1541,6 +1542,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [soundStringExample],
     summary: "Temel frekans f = √(F/μ)/(2L). Gerilimi, titreşen boyu veya birim uzunluğun kütlesini ayrı değiştirerek sonucu karşılaştır.",
+  }, {
+    ...soundIntensitySection,
+    appendSection: true,
+    examples: [soundIntensityExample],
+    summary: "Akustik şiddet güç/alan ve birimi W/m²’dir. Desibel referansa göre düzeydir. Düzey 10 dB artınca şiddet 10 kat olur.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
