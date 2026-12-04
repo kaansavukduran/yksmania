@@ -1007,6 +1007,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
+    title: "Açıyı yüzeyle değil normalle ölç",
+    figureTitle: "Açıyı yüzeyle değil normalle ölç",
+    paragraphs: [],
+    summary: "Küçük yüzeyde açı normalden ölçülür. Sürgüyle 90°’ye gelince demete dik izdüşüm ve aydınlanma sıfır olur.",
+  }],
   "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
   ...depth215Supplements,

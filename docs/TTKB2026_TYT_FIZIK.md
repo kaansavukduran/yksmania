@@ -187,3 +187,7 @@ Fiziksel 168, basılı 166. sayfadaki izolatör fotoğrafının gözlem rolü i�
 ## Deprem sırasında korunma adımları
 
 MEBİ fiziksel 168, basılı 166. sayfadaki korunma çizimi, AFAD’ın iç mekân örneğindeki üç harekete göre ayrı çizildi. Sağlam masa yakınsa altında baş ve boyun korunur. Masa yoksa cam ve devrilebilecek eşyalardan uzak, bulunulan güvenli noktada korunma anlatılır. Yakındaki güvenli yeri seçmek ile sarsıntı bittikten sonra tahliye etmek ayrı işlemlerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=168) · [AFAD Güvenli Yaşam 1, fiziksel 43](https://cankiri.afad.gov.tr/kurumlar/cankiri.afad/dOKUMANLAR/Guvenli_Yasam_Klavuzu/gy_1_egitim_kitapcigi.pdf#page=43) · [Çevrimdışı denetim](../tests/e2e/earthquake-protection-roles.spec.ts)
+
+## Paralel demette eğilen yüzey
+
+MEBİ fiziksel 170, basılı 168. sayfanın üç yüzey konumu tek sürgüde birleştirildi. Işının yönü sabit kalır. Yüzeye ulaşan ışın çizgileri eğik yüzeyle gerçek kesişiminde biter. Yüzeyi 90 dereceye kadar eğince izdüşüm sıfıra iner ve 0 lx okunur. Model, 80 cd ve 2 m koşullarında küçük yüzey için 0 derecede 20 lx, 60 derecede 10 lx verir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [Gerçek akış denetimi](../tests/e2e/light-projected-surface.spec.ts)

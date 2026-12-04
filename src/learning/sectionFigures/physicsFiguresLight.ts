@@ -58,34 +58,43 @@ const inverse: FigureDef = {
 /* ---------- 2. Açı normalle ölçülür ---------- */
 const tilt: FigureDef = {
   caption:
-    "Sürgüyle yüzeyi eğ. Açı θ, ışın ile yüzeyin normali (kesik dik çizgi) arasındadır. E = (I/r²)·cos θ: I = 80 cd, r = 2 m için dik gelişte 20 lx, θ = 60°'de 10 lx. Soru yüzeyle yapılan açıyı veriyorsa önce 90°'den çıkar.",
-  alt: "Üstten aşağı inen paralel ışık demeti ve eğilebilen bir yüzey; yüzeye dik kesik normal çizgisi ve normal ile ışın arasında θ yayı; yüzey eğildikçe aynı demet daha uzun bir şeride yayılıyor.",
-  param: { label: "Normal ile açı θ", min: 0, max: 80, step: 5, init: 60, unit: "°" },
+    "Sürgüyle yüzeyi eğ. Açı θ, ışın ile yüzeyin normali (kesik dik çizgi) arasındadır. Alt işaret, yüzeyin demete dik izdüşümüdür. Dik gelişte aydınlanma en büyük, yüzeye paralel gelişte sıfırdır.",
+  alt: "Üstten gelen paralel ışınlar, eğilebilen yüzey ve yüzeye dik kesik normal. Yüzeye değen ışınlar yüzeyde durur. Diğer ışınlar düz geçer. Alt çizgi yüzeyin izdüşümünü gösterir.",
+  param: { label: "Normal ile açı θ", min: 0, max: 90, step: 5, init: 60, unit: "°" },
   draw: (deg) => {
-    const t = (deg * Math.PI) / 180;
+    const theta = (deg * Math.PI) / 180;
+    const cosine = deg === 90 ? 0 : Math.cos(theta);
+    const sine = Math.sin(theta);
+    const halfPlate = 3.55;
+    const halfProjection = halfPlate * cosine;
+    const origin = v(0, 0);
+    const normal = v(-sine, cosine);
+    const normalTip = v(normal[0] * 2.75, normal[1] * 2.75);
+    const plate = (s: number): V => v(s * cosine, s * sine);
     const els: El[] = [];
-    const half = 1.1; // half-width of the beam
-    const L = half / Math.max(Math.cos(t), 0.17); // half-length of lit strip
-    const u = v(Math.cos(t), Math.sin(t)); // along surface
-    const n = v(-Math.sin(t), Math.cos(t)); // surface normal (upwards)
-    const surf = (s: number): V => v(u[0] * s, u[1] * s);
-    els.push(seg(surf(-3.6), surf(3.6), { tone: "ink", bold: true }));
-    els.push(poly([surf(-L), surf(L), v(surf(L)[0], 4), v(surf(-L)[0], 4)], { tone: "a", fill: "a", bare: true }));
-    for (const x of [-half, -half / 2, 0, half / 2, half]) {
-      const s = x / Math.max(Math.cos(t), 1e-3);
-      const at = surf(Math.abs(s) > 3.6 ? Math.sign(s) * 3.6 : s);
-      els.push(vec(v(at[0], 4), at, { tone: "a", thin: x !== 0, bold: x === 0 }));
+    for (const x of [-3.2, -2.4, -1.6, -0.8, 0, 0.8, 1.6, 2.4, 3.2]) {
+      if (deg === 90 && x === 0) continue;
+      const hits = cosine > 0 && Math.abs(x) <= halfProjection;
+      const end = hits ? plate(x / cosine) : v(x, -3.85);
+      els.push(vec(v(x, 4.18), end, { tone: hits ? "a" : "muted", thin: true }));
     }
-    els.push(seg(v(0, 0), v(n[0] * 2.6, n[1] * 2.6), { tone: "muted", dash: true }), txt(v(n[0] * 2.6, n[1] * 2.6), "normal", n[0] < -0.3 ? "w" : "n", { tone: "muted", small: true }));
-    if (deg > 0) els.push(ang(v(0, 0), v(n[0], n[1]), v(0, 1), `θ = ${deg}°`, { tone: "warn", r: 48 }));
-    els.push(txt(v(-4.2, 4.6), " ", "c"), txt(v(4.2, -3.6), " ", "c"));
-    const E = 20 * Math.cos(t);
+    els.push(seg(plate(-halfPlate), plate(halfPlate), { tone: "ink", bold: true }));
+    els.push(seg(origin, normalTip, { tone: "muted", dash: true }), txt(normalTip, "normal", normal[0] < -0.3 ? "w" : "n", { tone: "muted", small: true }));
+    if (deg > 0) els.push(ang(origin, normal, v(0, 1), `θ = ${deg}°`, { tone: "warn", r: 48 }));
+    if (halfProjection > 0) {
+      els.push(seg(v(-halfProjection, -4.2), v(halfProjection, -4.2), { tone: "b", bold: true }));
+    } else {
+      els.push(circle(v(0, -4.2), 0.08, { tone: "b", fill: "b" }));
+    }
+    els.push(txt(v(0, -4.53), "İzdüşüm", "s", { tone: "b", small: true }));
+    els.push(txt(v(-4.45, 4.65), " ", "c"), txt(v(4.45, -5.23), " ", "c"));
+    const illuminance = 20 * cosine;
+    const effect = deg === 0 ? "Dik geliş. Demete görünen alan en büyük." :
+      deg === 90 ? "Yüzeye paralel geliş. İzdüşüm çizgiye kapanır ve yüzeyin aldığı akı sıfır olur." :
+        "Yüzey eğildikçe demete görünen alan küçülür ve aydınlanma azalır.";
     return {
       els,
-      readout: [
-        `θ = ${deg}° (yüzeyle ${90 - deg}°): E = (80 / 2²) × cos ${deg}° = 20 × ${fmt(Math.cos(t), 3)} = ${fmt(E)} lx`,
-        deg === 0 ? "Dik geliş: cos 0° = 1, aydınlanma en büyük." : "Aynı demet daha geniş şeride yayılır: birim alana düşen ışık azalır. θ = 90°'de (yüzeyi yalayan ışın) E = 0.",
-      ],
+      readout: [`θ = ${deg}° (yüzeyle ${90 - deg}°). 80 cd ve 2 m için E = 20 × cos ${deg}° = ${fmt(illuminance)} lx.`, effect],
     };
   },
 };

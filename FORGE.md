@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.904.0 adayı. MEBİ fiziksel 168 korunma görseli AFAD Güvenli Yaşam örneğiyle üç harekete bağlandı. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#deprem-sırasında-korunma-adımları)
+0.905.0 adayı. MEBİ fiziksel 170 eğilen yüzeyi gerçek ışın kesişimi ve sıfır aydınlanma ucuyla gösterir. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#paralel-demette-eğilen-yüzey)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
