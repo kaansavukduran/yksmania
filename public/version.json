@@ -1,8 +1,8 @@
 {
-  "version": "0.977.0",
+  "version": "0.978.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su tanklarıyla potansiyel farkını keşfet. Vanayı aç, iki seviyenin yaklaşmasını izle ve pompanın farkı nasıl koruduğunu ders ile Kopya Kağıdı’nda karşılaştır.",
-    "en": "Explore a water-tank analogy for potential difference. Open the valve, follow the water levels, and see how a pump maintains the difference."
+    "tr": "On devre simgesini ders ve Kopya Kağıdı’nda karşılaştır. Açık ve kapalı anahtarın uçlarını, pilin kutuplarını ve ölçücülerin harflerini adım adım oku.",
+    "en": "Compare ten circuit symbols in the lesson and cheat sheet. Read the open and closed switch contacts, cell polarity and meter labels."
   }
 }

@@ -477,3 +477,9 @@ MEBİ fiziksel 105–106, basılı 103–104. sayfalardaki tel kesiti ve iyon ç
 ## Vana ve potansiyel farkı
 
 MEBİ fiziksel 107 ve 110–111, basılı 105 ve 108–109. sayfalardaki su tankı, vana ve pompa benzetmesi yeniden kuruldu. Vana kapalıyken seviye farkı durur, su akmaz. Vana açılınca eşit tabanlı tankların toplam seviyesi 10 kalırken seviyeler 5’e yaklaşır. Dönüş pompası aynı debide suyu geri taşıyan kararlı bir durum gösterir. Akışın basit modelinde debi seviye farkıyla orantılıdır. Su seviyesi gerilim birimiyle ölçülmez. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=107)
+
+<a id="on-devre-simgesi"></a>
+
+## On devre simgesi
+
+MEBİ fiziksel 108, basılı 106. sayfadaki tel, açık ve kapalı anahtar, ampul, pil, direnç, reosta, ampermetre, voltmetre ve batarya simgeleri seçilebilir çizim ve erişilebilir tabloya bağlıdır. Açık anahtar çizimindeki boşluk çözümlü örnekte devre yolunu izlemek için tekrar kullanılır. Çizgi uzunluğu pilin kutbunu, ölçücüdeki harf ise alet türünü gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=108)
