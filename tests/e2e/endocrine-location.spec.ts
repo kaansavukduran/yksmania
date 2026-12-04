@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { endocrineLocationTitle, pituitaryRoutesTitle } from "../../src/learning/endocrineLocationEvidence";
+import { endocrineLocationTitle, pituitaryRoutesTitle, pituitaryTargetsTitle } from "../../src/learning/endocrineLocationEvidence";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -54,6 +54,18 @@ test("locates endocrine glands and follows both pituitary routes offline", async
     await expect(routes).toContainText("ADH ve oksitosin hipotalamusta üretilir");
     expect(await page.evaluate(svgLayoutAudit, { scope: routeScope, figuresOnly: true })).toMatchObject({ issues: [] });
     if (surface === ".guide-section") await captureStudyDiagram(page, routes.getByRole("img"), info.outputPath("hipofiz-akson-320.png"));
+
+    const targetsScope = `${surface} figure[data-section-figure="${pituitaryTargetsTitle}"]`;
+    const targets = page.locator(targetsScope);
+    await expect(targets.getByRole("img")).toContainText("Kemik ve kas");
+    const targetNext = targets.getByRole("button", { name: "İleri", exact: true });
+    for (const fact of ["folikül gelişimine", "yumurtlamayı tetikler", "süt üretimini", "tiroit bezini", "özellikle kortizol", "MSH, melanin yapımıyla"]) {
+      await targetNext.press("Enter");
+      await expect(targets).toContainText(fact);
+      expect(await page.evaluate(svgLayoutAudit, { scope: targetsScope, figuresOnly: true })).toMatchObject({ issues: [] });
+    }
+    await expect(targets.getByRole("img")).toContainText("Ara bölge");
+    if (surface === ".guide-section") await captureStudyDiagram(page, targets.getByRole("img"), info.outputPath("hipofiz-msh-320.png"));
   }
   expect(learning(await storage(page))).toEqual(before);
 });

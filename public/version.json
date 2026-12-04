@@ -1,8 +1,8 @@
 {
-  "version": "0.784.0",
+  "version": "0.787.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Miyelin hasarı ile doğal boğumu karşılaştır. Hareket örneklerini, hücre içi ve dışı protein birikimini ve iki gerçek fotoğrafı çevrimdışı incele.",
-    "en": "Compare damaged myelin and a normal node. Explore movement examples, protein deposits, and two documented photographs offline."
+    "tr": "Endokrin bezlerin yerini gövdede bul. Hipofize giden iki yolu izle ve hormonların hedef dokularını ders ile Kopya Kağıdı’nda karşılaştır.",
+    "en": "Locate the endocrine glands. Follow both routes to the pituitary and compare the target tissues of its hormones in lessons and cheat sheets."
   }
 }
