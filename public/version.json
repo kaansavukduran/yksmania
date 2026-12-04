@@ -1,8 +1,8 @@
 {
-  "version": "0.946.0",
+  "version": "0.947.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ebru atölyesinin iki gerçek fotoğrafında deseni incele. El-Hâzinî’nin terazi çizimini ders ve Kopya Kağıdı’nda çevrimdışı büyüt.",
-    "en": "Inspect how marbling pigment forms a pattern in two photographs. Zoom in on the historical balance diagram in both offline readers."
+    "tr": "Madeni para, alaşım jant ve uçak gövdesi fotoğraflarını incele. Eşit hacimli altın ve gümüşün kütlelerini ölçüyü değiştirerek karşılaştır.",
+    "en": "Inspect a coin, an alloy wheel and an aircraft photograph. Change the volume of gold and silver and compare their masses using the same scale."
   }
 }
