@@ -171,6 +171,7 @@ import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensi
 import { forkResonanceExample, forkResonanceSection } from "./mebiTuningForkResonance";
 import { sonarEchoExample, sonarEchoSection, ultrasoundEchoSection, ultrasoundPhotoSection } from "./mebiEchoApplications";
 import { tsunamiExample, tsunamiSection } from "./mebiTsunami";
+import { baseIsolationExample, baseIsolationPhotoSection, baseIsolationSection } from "./mebiBaseIsolation";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1573,6 +1574,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [tsunamiExample],
     summary: "Deniz tabanı yer değiştirince bir tsunami dalga dizisi doğabilir. Kıyıya ilk ulaşan çukur suyu geri çekebilir, ilk ulaşan tepe suyu yükseltebilir.",
+  }, {
+    ...baseIsolationSection,
+    appendSection: true,
+    examples: [baseIsolationExample],
+    summary: "İzolatör, temel ile üst yapı arasında göreli harekete izin vererek uygun tasarımda yapıya iletilen sarsıntıyı azaltabilir.",
+  }, {
+    ...baseIsolationPhotoSection,
+    appendSection: true,
+    summary: "Gerçek yapıda sismik izolatör, çelik plakalar arasında ve kolonun altında görülebilir.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

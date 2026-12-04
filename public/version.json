@@ -1,8 +1,8 @@
 {
-  "version": "0.902.0",
+  "version": "0.903.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tsunaminin deniz tabanından kıyıya ilerleyişini izle. İlk gelen dalga çukuru ile tepesini ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Follow a tsunami from the seafloor to the coast and compare trough-first and crest-first arrivals."
+    "tr": "Temel ile yapının hareketini iki bağlantıda karşılaştır. Pasadena Belediye Binasındaki gerçek sismik izolatörü çevrimdışı incele.",
+    "en": "Compare the movement of a foundation and a building, then inspect a real base isolator from Pasadena City Hall offline."
   }
 }

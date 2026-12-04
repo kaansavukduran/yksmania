@@ -62,6 +62,7 @@ import { populationFieldPhotos } from "./populationFieldPhotos";
 import { communityMutualismPhotos } from "./communityMutualismPhotos";
 import { biotechnologySafetyImages } from "./biotechnologySafetyImages";
 import { fetalUltrasoundPhotos } from "./fetalUltrasound";
+import { baseIsolationPhotos } from "./mebiBaseIsolationPhoto";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
 import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
@@ -860,7 +861,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ayt-biyoteknoloji", biotechnologySafetyImages],
   ["ekoloji-populasyon", populationFieldPhotos],
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
-  ["ses-deprem-dalgalari", fetalUltrasoundPhotos],
+  ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

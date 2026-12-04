@@ -179,3 +179,7 @@ Fiziksel 166, basılı 164. sayfanın sonar çizimi değiştirilebilir taban der
 ## Tsunami oluşumu ve kıyıya varış
 
 Fiziksel 167–168, basılı 165–166. sayfalardaki tsunami tanımı ve kıyı çizimi dört duruma dönüştürüldü. Önce taban ve su sütunu, sonra yayılma, ardından iki ayrı ilk varış gösterilir. Deniz suyu çekilmeden de tsunami gelebilir. Zamanlama, kıyı yüksekliği ve su seviyesi çizimde ölçeksizdir. [MEBİ tanımı](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=167) · [NOAA tsunami](https://oceanservice.noaa.gov/facts/tsunami.html) · [NWS doğal uyarılar](https://www.weather.gov/safety/tsunami-before)
+
+## Temel altında sismik yalıtım
+
+Fiziksel 168, basılı 166. sayfadaki izolatör fotoğrafının gözlem rolü için Keithalanporter’ın Pasadena Belediye Binasındaki gerçek bağlantı fotoğrafı kullanıldı. Uygulama aynı CC BY-SA 4.0 lisansı ile özgün JPEG sunar. Ayrı kesit, temel ile üst yapının hareketinin farklı olabildiğini nitel olarak gösterir. Konumlar örnektir ve bina tepkisi hesabı oluşturmaz. Kaynak metnindeki “deprem şiddetinin azalması” ifadesi üst yapıya iletilen sarsıntı olarak açıklandı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=168) · [Özgün fotoğraf ve lisans](https://commons.wikimedia.org/wiki/File:Base_isolator_beneath_the_Pasadena,_California,_City_Hall.jpg)
