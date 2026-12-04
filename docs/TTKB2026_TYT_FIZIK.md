@@ -191,3 +191,7 @@ MEBİ fiziksel 168, basılı 166. sayfadaki korunma çizimi, AFAD’ın iç mek�
 ## Paralel demette eğilen yüzey
 
 MEBİ fiziksel 170, basılı 168. sayfanın üç yüzey konumu tek sürgüde birleştirildi. Işının yönü sabit kalır. Yüzeye ulaşan ışın çizgileri eğik yüzeyle gerçek kesişiminde biter. Yüzeyi 90 dereceye kadar eğince izdüşüm sıfıra iner ve 0 lx okunur. Model, 80 cd ve 2 m koşullarında küçük yüzey için 0 derecede 20 lx, 60 derecede 10 lx verir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [Gerçek akış denetimi](../tests/e2e/light-projected-surface.spec.ts)
+
+## Watt ve lümen karşılaştırması
+
+Fiziksel 170, basılı 168. sayfanın iki lamba karşılaştırmasındaki elektrik gücü ve fotometrik büyüklük ayrı ölçeklere alındı. Öğretim örneğinde 6 W’lık iki lamba 360 ve 600 lm. İkinci durumda aynı 800 lm için 60 W akkor ile 8 W örnek LED karşılaştırılır. ABD Enerji Bakanlığının tablosunda 800 lm LED’ler için 5,9–10,5 W örnek aralığı verilir. Toplam ışık akısı ile yüzeydeki lüks arasındaki bağ ayrıca yön, uzaklık ve geometri gerektirir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [ABD Enerji Bakanlığı karşılaştırma tablosu](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-bulbs) · [Çevrimdışı denetim](../tests/e2e/lamp-watts-lumens-roles.spec.ts)

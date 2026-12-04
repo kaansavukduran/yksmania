@@ -277,6 +277,7 @@ import { depth217Supplements } from "./depth217";
 import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplement } from "./depth220";
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
+import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { depth214Supplements } from "./depth214";
 import { depth215Supplements } from "./depth215";
 import { depth216Supplements } from "./depth216";
@@ -1012,6 +1013,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     figureTitle: "Açıyı yüzeyle değil normalle ölç",
     paragraphs: [],
     summary: "Küçük yüzeyde açı normalden ölçülür. Sürgüyle 90°’ye gelince demete dik izdüşüm ve aydınlanma sıfır olur.",
+  }, {
+    ...lampPhotometrySection,
+    appendSection: true,
+    examples: [lampPhotometryExample],
+    summary: "W elektrik gücünü, lm toplam ışık akısını verir. Aynı watt değerinde iki lamba farklı lümen değerlerine sahip olabilir.",
   }],
   "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,

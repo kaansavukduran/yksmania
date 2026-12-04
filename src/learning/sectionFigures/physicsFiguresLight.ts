@@ -1,4 +1,5 @@
 import { ang, ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
+import { mebiLampPhotometryFigures } from "./mebiLampPhotometryFigures";
 
 /*
  * Işık bilgisi: I (cd), Φ (lm), E (lx). The inverse-square figure shows the
@@ -164,6 +165,7 @@ const seen: FigureDef = {
 
 export const physicsFiguresLight: Record<string, Record<string, FigureDef>> = {
   "isik-bilgisi": {
+    ...mebiLampPhotometryFigures,
     "Kaynak olanla görüneni ayır": seen,
     "Candela, lümen ve lüksü yerlerine koy": sphere,
     "Ters kareyi geometriden türet": inverse,

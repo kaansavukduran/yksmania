@@ -1,8 +1,8 @@
 {
-  "version": "0.905.0",
+  "version": "0.906.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işık demeti yüzeye dik, eğik ve paralel ulaşırken izdüşümü karşılaştır. Sürgüyle doksan dereceye ulaşıp aydınlanmanın neden sıfır olduğunu gör.",
-    "en": "Tilt a surface through ninety degrees and see how the projection and illumination change as the rays become parallel to the surface."
+    "tr": "İki lambanın watt ve lümen değerlerini ayrı ölçeklerle karşılaştır. Aynı güçte ışık akısının ve aynı akıda gücün nasıl değişebildiğini gör.",
+    "en": "Compare watts and lumens on separate scales to see when equal power produces different visible output and equal output uses different power."
   }
 }
