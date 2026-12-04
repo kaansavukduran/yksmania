@@ -215,3 +215,7 @@ MEBİ fiziksel 173, basılı 171. sayfanın üstteki aynı eksen düzeni dört k
 ## Gölge konisi ve gözlemciler
 
 MEBİ fiziksel 174, basılı 172. sayfada ışık kaynağından küçük bir cismin gölge konisini ve üç ayrı gözlemcinin gördüğü kaynağı gösterir. Uygulama paralel disk modeliyle kenar doğrularından perde sınırlarını ve gözün gördüğü açıklığı aynı ölçülerle çizer. Koninin ucunda karanlık alan bir noktaya iner. Gözlemci ekranı tam örtülme, kısmi örtülme ve halka görünüşünü ayrı durumlarda gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=174) · [Çevrimdışı denetim](../tests/e2e/shadow-observer-roles.spec.ts)
+
+## Paralel ışık altındaki küre
+
+MEBİ fiziksel 175, basılı 173. sayfa üstten ışık alan topu yandan bakışta yarı aydınlık gösterir. Uygulama aynı yandan bakış çizimini kurar. Işık yönü değiştikçe gözün gördüğü aydınlık disk alanı da değişir. Model uzaktan gözlemi ve tek paralel demeti kullanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=175) · [Çevrimdışı denetim](../tests/e2e/lit-sphere-roles.spec.ts)

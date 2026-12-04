@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
@@ -1032,6 +1033,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [shadowObserverExample],
     summary: "K kaynağı göremez. L kaynağın bir bölümünü, M çevresini halka olarak görür.",
+  }, {
+    ...litSphereSection,
+    appendSection: true,
+    examples: [litSphereExample],
+    summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
   }],
   "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
     title: "Açıyı yüzeyle değil normalle ölç",

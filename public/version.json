@@ -1,8 +1,8 @@
 {
-  "version": "0.912.0",
+  "version": "0.913.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Perdeyi gölge konisinin üç farklı yerine taşı. K, L ve M’nin gözünden bir ışık kaynağının nerede tümüyle, kısmen veya halka biçiminde göründüğünü incele.",
-    "en": "Place a screen at three positions along a shadow cone. Compare when observers K, L, and M see none of the light source, part of it, or a ring."
+    "tr": "Paralel ışığın yönünü değiştir. Bir topa yandan, ışıkla aynı taraftan ve karşıdan bakıldığında görünen aydınlık disk alanını karşılaştır.",
+    "en": "Change the direction of parallel light and compare the illuminated area you can see from the side, from the light, or from the opposite side."
   }
 }

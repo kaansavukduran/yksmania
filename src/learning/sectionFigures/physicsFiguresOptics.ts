@@ -23,6 +23,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { mebiLitSphereFigures } from "./mebiLitSphereFigures";
 import { mebiShadowObserverFigures } from "./mebiShadowObserverFigures";
 import { mebiOpticalMaterialsFigures } from "./mebiOpticalMaterialsFigures";
 
@@ -931,6 +932,6 @@ export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "kuresel-aynalar": kureselAynalar,
   "isigin-kirilmasi": kirilma,
   mercekler,
-  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures },
+  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };
 
