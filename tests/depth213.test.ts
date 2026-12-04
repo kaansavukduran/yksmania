@@ -9,6 +9,7 @@ import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuid
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { threeMediaSupplement } from "../src/learning/threeMediaRefraction";
+import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
@@ -65,7 +66,8 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const later = id === "isik-bilgisi" ? lightAdditions :
+      const later: readonly { title: string; appendSection?: boolean; examples?: readonly WorkedExample[] }[] =
+        id === "isik-bilgisi" ? lightAdditions :
         id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples ?? [])];
