@@ -1,3 +1,4 @@
+import { osmosisTubeFigures } from "./osmosisTubeFigures";
 import { enzymeEnergyExample, enzymeEnergyFigureTitle } from "../enzymeEnergyExample";
 import { circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { enzymeTemperatureFigure, enzymeTemperatureTitle } from "../enzymeTemperature333";
@@ -375,6 +376,7 @@ const dependency: FigureDef = {
 
 export const biologyFigures059TytCell: Record<string, Record<string, FigureDef>> = {
   "hucre-zarinda-madde-alisverisleri": {
+    ...osmosisTubeFigures,
     "Basit difüzyonda net hareket ile hareketi ayır": diffusion,
     "Kolaylaştırılmış difüzyon: protein var, ATP şart değil": saturation,
     "Aktif taşımada enerjiyi ve gradyanı izle": routes,

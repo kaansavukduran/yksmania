@@ -1,6 +1,7 @@
+import { ohmFixedResistanceExampleTitle, ohmFixedResistanceTitle } from "../../src/learning/ohmFixedResistance";
 import { expect, test } from "@playwright/test";
 import { meterConnectionsTitle, ohmMeasurementsTitle, ohmSlopeExample } from "../../src/learning/mebiOhmReadings";
-import { learning, openCourse, prepare, storage } from "./helpers/revisedCourse";
+import { captureStudyDiagram, learning, openCourse, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
 const entry = { lesson: "elektrik-akimi", search: "Elektrik akımı" };
@@ -93,4 +94,44 @@ test("özgün V–I sorusu 5 ohmu yalnız kaydedilmiş son adımda gösterir", a
   await expect(final).toBeVisible();
   await given.getByRole("img").screenshot({ path: info.outputPath("ohm078-soru.png") });
   expect((await page.evaluate(svgLayoutAudit, { scope: "figure.source-question-figure" })).issues).toEqual([]);
+});
+
+test("dört ölçüm ders ve Kopya Kağıdı’nda 4 Ω hizasında kalır", async ({ page, context }, info) => {
+  test.setTimeout(90_000);
+  await prepare(page, true);
+  await context.setOffline(true);
+  const before = learning(await storage(page));
+  for (const [container, route] of [
+    [".guide-section", "lesson?id=elektrik-akimi"],
+    [".cheat-section", "cheatsheets?topic=detail-123"],
+  ]) {
+    await page.goto(`./#/${route}`);
+    expect((await page.reload())?.fromServiceWorker()).toBe(true);
+    const selector = `${container} ${scope(ohmFixedResistanceTitle)}`;
+    const diagram = page.locator(selector);
+    const plot = diagram.getByRole("img");
+    const reading = diagram.getByRole("slider", { name: "Ölçüm sırası", exact: true });
+    await expect(diagram).toContainText("Ölçüm 1. 2 V ve 0,5 A.");
+    await expect(plot.getByText("V (V)", { exact: true })).toBeVisible();
+    await reading.press("End");
+    await expect(diagram).toContainText("Ölçüm 4. 8 V ve 2 A.");
+    await expect(plot.getByText("8 V", { exact: true })).toBeVisible();
+    await diagram.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+    await expect(plot.getByText("I (A)", { exact: true })).toBeVisible();
+    await expect(plot.getByText("2 A", { exact: true })).toBeVisible();
+    await expect(diagram).toContainText("Dört ölçümün yatay konumu R = 4 Ω.");
+    await reading.press("Home");
+    await expect(plot.getByText("0,5 A", { exact: true })).toBeVisible();
+    expect((await page.evaluate(svgLayoutAudit, { scope: selector, figuresOnly: true, explore: true })).issues).toEqual([]);
+    if (container === ".guide-section") await captureStudyDiagram(page, plot, info.outputPath("sabit-r-grafik.png"));
+
+    const example = page.locator(".worked-example").filter({ hasText: ohmFixedResistanceExampleTitle });
+    await example.locator(":scope > summary").press("Enter");
+    const solution = example.locator(scope(ohmFixedResistanceExampleTitle));
+    await expect(solution.getByRole("img")).toBeHidden();
+    if (container === ".cheat-section") await example.locator(".cheat-solution summary").press("Enter");
+    else await example.getByRole("button", { name: "Çözümün tamamını göster", exact: true }).press("Enter");
+    await expect(solution).toContainText("Ölçüm 4. 8 V ve 2 A.");
+  }
+  expect(learning(await storage(page))).toEqual(before);
 });

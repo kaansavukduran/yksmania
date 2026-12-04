@@ -1,3 +1,24 @@
+import { rheostatPathSupplement } from "./rheostatPath";
+import { threeSeriesSupplement } from "./threeSeriesMeasurements";
+import { ohmFixedResistanceSupplement } from "./ohmFixedResistance";
+import { osmosisTubeSupplement } from "./osmosisTube";
+import { shortCircuitSupplement } from "./shortCircuitPaths";
+import { circuitSymbolSupplement } from "./circuitSymbolGuide";
+import { reservoirPotentialSupplement } from "./reservoirPotentialAnalogy";
+import { chargeThroughSectionSupplement } from "./chargeThroughSection";
+import { chargedPairSupplement } from "./chargedPairForces";
+import { electrostaticShieldSupplement } from "./electrostaticShield";
+import { conductingCavitySupplement } from "./chargedCavity";
+import { polarizedDielectricSupplement } from "./polarizedDielectric";
+import { twoSphereInductionSupplement } from "./twoSphereInduction";
+import { electroscopeContactSupplement } from "./mebiElectroscopeContact";
+import { frictionDirectionSupplement } from "./mebiFrictionDirection";
+import { seatForcePairSupplement } from "./mebiSeatForcePair";
+import { weightLatitudeSupplement } from "./mebiWeightLatitude";
+import { threeForcesSupplements } from "./mebiThreeForces";
+import { forceResultantSupplement } from "./mebiForceResultant";
+import { gravityPairSupplement } from "./mebiGravityPair";
+import { forceClassificationSupplements } from "./mebiForceClassification";
 import { signedAccelerationSupplements } from "./mebiSignedAcceleration";
 import { greenWaveSupplement } from "./mebiGreenWave";
 import { uniformMotionSupplement } from "./mebiUniformMotion";
@@ -717,7 +738,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [chargeChainSupplement],
+  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement, electrostaticShieldSupplement, chargedPairSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,
@@ -1544,7 +1565,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Okun biçimine bakıp karar verme. Başlangıç ve varış derişimlerini karşılaştır. Kolaylaştırılmış difüzyon ve aktif pompa ortak olarak zar proteini kullanabilir.",
     appendSection: true,
     examples: [comparableTransportExample],
-  }, membraneCrossSectionSupplement],
+  }, membraneCrossSectionSupplement, osmosisTubeSupplement],
   "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,
@@ -1690,7 +1711,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çift bağ karbonlarının her birinde iki farklı grup ara. 2-metil-2-bütende sağ karbon iki metil taşır ve cis–trans oluşmaz.",
     workedStep: { title: "Geometrik çift mümkün mü?", index: 1 },
   }],
-  "elektrik-akimi": [{
+  "elektrik-akimi": [chargeThroughSectionSupplement, reservoirPotentialSupplement, circuitSymbolSupplement, shortCircuitSupplement, ohmFixedResistanceSupplement, threeSeriesSupplement, rheostatPathSupplement, {
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",
     paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],
@@ -2371,7 +2392,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     appendSection: true,
   }],
-  "newton": [{
+  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, frictionDirectionSupplement, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
     paragraphs: [

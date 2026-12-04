@@ -60,3 +60,19 @@
 ## Soy ağacında iki koşullu olasılık
 
 2019 TYT Fen Bilimleri 19’daki sağ ailede etkilenmiş oğul, annesinin çekinik X’i taşıdığını gösterir. Sağlıklı kız kardeşin taşıyıcı olma olasılığı 1/2’dir. 0.437.0 adayının ders ve Kopya Kağıdı örneği iki olası genotipi ayrı çizer. Etkilenen babayla taşıyıcı annenin çocuk olasılığı 1/2, taşıyıcı olmayan anneninki 0. Birleşik olasılık 1/4, resmî anahtar D. [Soru, fiziksel s.41](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=41) · [Anahtar, fiziksel s.43](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+### Bitki hücresinde çeper ve zar
+
+OGM Dört Dörtlük TYT Biyoloji’nin çevrimiçi ve basılı 95. sayfasında, 4. testin 3. sorusu bitki hücresinin ortama göre değişimini çizimle verir. Aynı testin 260. sayfadaki anahtarı 3. soruyu D olarak doğrular. Uygulamadaki mevcut özgün kartın sorusu ve cevap sırası korunur. Soru şekli başlangıç hâlini, ipucu iki ayrı sınırı gösterir. Çözümde ilk net su yönü, çeperle iç sınırın karşılaştırması ve gözlem tablosu sırayla açılır. [Kaynak çizim](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html) · [Anahtar](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page260.html)
+
+### U borusunda ozmoz ve hacim
+
+OGM Dört Dörtlük TYT Biyoloji’nin 95. sayfasında, 4. testin 1. sorusu U borusunun altındaki yarı geçirgen zarı ve eş başlangıç seviyelerini çizimle verir. 260. sayfadaki anahtar 1. soruyu A olarak doğrular. Özgün ders modeli suya geçirgen zarı, her kolda kalan şeker miktarını ve seviye farkını yeniden çizer. Örnekte 100’er mL’den başlayan kollar 10 mL örnek aktarımda 90 ve 110 mL olur. 4 ve 10 g, öğretim değerleridir. Eş derişimde örnek aktarım sıfır kalır. Artan basıncın karşı etkisi metinde yer alır. Hesap bir denge düzeyi tahmini yapmaz. Çizim ve çözüm ayrı Kopya Kâğıdı’nda da kullanılır. [Kaynak çizim](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html) · [Anahtar](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page260.html)
+
+### Zar kesesinin yükü ve yönü
+
+OGM Dört Dörtlük TYT Biyoloji’nin çevrimiçi ve basılı 95. sayfasındaki 4. testin 2. sorusu, zarda oluşan içe dönük kese ile zarla birleşerek dışarı açılan keseyi iki çizim dizisinde karşılaştırır. 260. sayfadaki anahtar 2. soruyu D olarak doğrular. Uygulamadaki mevcut kart, akyuvarın katı yük alması ile salgı kesesinin protein bırakmasını başlangıç çizimi, ipucu tablosu ve üç çözüm adımıyla gösterir. Özgün kartın A seçeneği ve kayıt kimliği korunur. [Kaynak çizim](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html) · [Anahtar](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page260.html)
+
+### Derişim ile zarın yolunu ayrı oku
+
+OGM Dört Dörtlük TYT Biyoloji’nin çevrimiçi ve basılı 90. sayfasındaki 1. testin 7. sorusu, glikoz, oksijen ve potasyum için dış derişimi ve hücrede gözlenen değişimi tablodan karşılaştırır. 260. sayfadaki anahtar C’yi doğrular. Uygulamadaki üç mevcut özgün kartın O₂, glikoz ve Na⁺ koşulları kendi tablolarında yer alır. Çözüm O₂’nin zardan net geçişini, glikozun taşıyıcıyla aynı derişim yönündeki geçişini ve Na⁺ pompasının ters okunu ayrı gösterir. Son kartta zar potansiyelinin ve ATP kesilince pompanın durduğunun verilen koşullar olduğu korunur. [Kaynak tablo](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page90.html) · [Anahtar](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page260.html)

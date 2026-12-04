@@ -1,3 +1,8 @@
+import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
+import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
+import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
+import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, ogmCellTransportQuestionPage } from "./plantPlasmolysisQuestionFigures";
+import { balancedGraphsFigures, balancedGraphsQuestion, balancedGraphsSource } from "./balancedGraphsQuestion";
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
 import { rootTypeQuestionFigures, rootTypeQuestionId } from "./rootTypeQuestion";
 import { torqueBeamQuestionFigures, torqueBeamQuestionSnapshot, torqueBeamSourceUrl } from "./torqueBeamQuestion";
@@ -330,6 +335,16 @@ const velocityQuestion = {
   hint: forceVelocityQuestion.hint.tr,
   explanation: forceVelocityQuestion.explanation.tr,
   guidance: forceVelocityQuestion.guidance,
+};
+
+const balanceQuestion = {
+  id: balancedGraphsQuestion.id,
+  prompt: balancedGraphsQuestion.prompt.tr,
+  options: balancedGraphsQuestion.options.map(option => option.tr),
+  answer: balancedGraphsQuestion.answer,
+  hint: balancedGraphsQuestion.hint.tr,
+  explanation: balancedGraphsQuestion.explanation.tr,
+  guidance: balancedGraphsQuestion.guidance,
 };
 
 const greenWaveQuestion = {
@@ -871,6 +886,69 @@ const bindings = new Map<string, FigureBinding>([
     publicUrl: torqueBeamSourceUrl,
     figures: torqueBeamQuestionFigures,
   }],
+  [vesicleTransportQuestionId, {
+    stemRevision: "107a374c1814bb",
+    helpRevision: "037c2f90abad18",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 95. sayfa",
+    itemLabel: "Test 4, soru 2’deki kese ve yük yönü. Çizimler mevcut özgün alıştırmaya uyarlandı.",
+    publicUrl: vesicleTransportSource,
+    figures: vesicleTransportQuestionFigures,
+  }],
+  ["metin-tablo-gorsel-yorumlama-024-2", {
+    stemRevision: "0a92b4c9e95b3d",
+    helpRevision: "0582d50268eb39",
+    title: "OGM 10. Sınıf Türk Dili ve Edebiyatı Beceri Temelli Etkinlikler",
+    pageLabel: "Çevrimiçi 636, basılı 634",
+    itemLabel: "Etkinlik 310, yönerge 2. Görselden dönem ve ölçü okuma, özgün su verilerine uyarlandı.",
+    publicUrl: turkishInfographicSource,
+    figures: readingLineQuestionFigures,
+  }],
+  ["metin-tablo-gorsel-yorumlama-024-3", {
+    stemRevision: "01216995c8ba26",
+    helpRevision: "0cba9f96bb2d22",
+    title: "OGM 10. Sınıf Türk Dili ve Edebiyatı Beceri Temelli Etkinlikler",
+    pageLabel: "Çevrimiçi 635–636, basılı 633–634",
+    itemLabel: "Etkinlik 310. Ayrı nicelikleri doğru başlık altında okuma, özgün atölye verilerine uyarlandı.",
+    publicUrl: turkishReadingDataSource,
+    figures: readingCapacityQuestionFigures,
+  }],
+  ["f093-membrane-1", {
+    stemRevision: "1194e46f206162",
+    helpRevision: "10853bb371c163",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: oxygenQuestionFigures,
+  }],
+  ["f093-membrane-2", {
+    stemRevision: "15164f1ccdb1e9",
+    helpRevision: "0bd2d4c2c4d3df",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: glucoseQuestionFigures,
+  }],
+  ["f093-membrane-3", {
+    stemRevision: "0a7382e067f327",
+    helpRevision: "10be6b6497e3ea",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 90. sayfa",
+    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    publicUrl: membraneConcentrationSource,
+    figures: sodiumQuestionFigures,
+  }],
+  [plantPlasmolysisQuestionId, {
+    stemRevision: "0b2361c3d4287e",
+    helpRevision: "0353e3b9db9821",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 95. sayfa",
+    itemLabel: "Test 4, soru 3’teki çeper ve zar ayrımı. Çizim mevcut özgün alıştırmaya uyarlandı.",
+    publicUrl: ogmCellTransportQuestionPage,
+    figures: plantPlasmolysisQuestionFigures,
+  }],
   [polysomeQuestionId, {
     stemRevision: stemRevision(polysomeQuestionSnapshot),
     helpRevision: "1b33f6eadd4c18",
@@ -974,6 +1052,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 42. sayfa, basılı 40. sayfa",
     itemLabel: "Sabit kuvvet, ivme ve hız–zaman grafiklerinin özgün uygulaması",
     figures: forceVelocityFigureData,
+  }],
+  [balanceQuestion.id, {
+    stemRevision: stemRevision(balanceQuestion),
+    helpRevision: helpRevision(balanceQuestion, balanceQuestion.guidance),
+    title: "OGM Dört Dörtlük Konu Pekiştirme · TYT Fizik",
+    pageLabel: "Dijital sayfa 64, basılı 62",
+    itemLabel: "12. sorudaki iki grafik ve denge becerisi, özgün çizimler",
+    publicUrl: balancedGraphsSource,
+    figures: balancedGraphsFigures,
   }],
   [greenWaveQuestion.id, {
     stemRevision: stemRevision(greenWaveQuestion),

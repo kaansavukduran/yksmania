@@ -414,3 +414,94 @@ OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 47, basılı 45. sayfadak
 ## Sabit hız konum işaretleri
 
 MEBİ fiziksel 31–33, basılı 29–31. sayfalardaki eşit zaman aralıklarını temsil eden işaretler ortak konum ekseninde gösterilir. İki ayrı etiket yüksekliği ve kısa bağlantı çizgileri sayesinde saniye ve metre değerleri dar ekranda da kendi noktalarıyla eşlenir. Hız −2, −1, 0, +1 ve +2 m/s için aynı konum hesabı kullanılır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
+
+
+## Hareket, dengelenen kuvvetler ve sürtünme
+
+MEBİ fiziksel 34–46, basılı 32–44 arasındaki şu çizim ve tablolar ders ve Kopya Kâğıdı ekranında karşılaştırıldı.
+
+- Fiziksel 34–37 incelendi. Ortalama ivme işaretleri, hızın büyüklüğü ile ivmenin yönü ve hız-zaman eğimi ayrı okundu.
+- Fiziksel 38’de temas eden cisim ile aralıklı mıknatıs çifti ayrı durumlar olarak çizildi. Dört temel etkileşimin tablo başlıkları korundu.
+- Fiziksel 39’da iki cisimde kütleçekim çiftinin eşit ve zıt okları ortak hesapla çizildi. Uzaklık iki katına çıkınca kuvvet dörtte bire iner. Eşit kuvvet, farklı kütlelerde farklı ivme doğurur.
+- Fiziksel 39–40’ta aynı cisme uygulanan kuvvetlerin toplamı değiştirildi. Net kuvvet sıfırken örnekte kutu sabit +3 m/s ile gider.
+- Fiziksel 41–42’de aynı 2 kg cisme eşit süreyle 2, 4 ve 6 N uygulanır. Hareket ve F–a grafiği aynı modelden gelir.
+- Fiziksel 43’te 4 kg için aynı kütlenin farklı çekim alanında farklı ağırlığı karşılaştırılır. Sayfanın iki kişinin karşılıklı itişi, kaynak fotoğrafı gözlem olarak kopyalanmadan ayrı hedefli oklarla yeniden çizildi.
+<a id="surtunme-yonu-ve-kayma"></a>
+
+- Fiziksel 46’da hareket her denemede sağa kalır. Kaymadan dönen çekişli ve frenli tekerlek, itiş adımı ve durma adımı karşılaştırılır. Görseldeki sürtünme oku aynı temas durumundan hesaplanır.
+
+Fiziksel 47’de işin işareti kavramı açı modeli ve kuvvet çizimli soru ile, fiziksel 48’de iş–güç ve sürtünmeyle ısıl enerji aktarımı aynı kutunun iki süreli örneğiyle mevcut anlatıma bağlıdır. Bu sayfalardaki diğer bağlam, soru ve görseller ayrıca denetlenir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=34)
+
+## İki grafikle yatay kuvvet dengesi
+
+OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 64, basılı 62. sayfada 12. sorunun grafikleri görüldü. Uygulamadaki özgün sayılarla yokuşsuz yolun çekiş ve sürat grafikleri farklı ölçüleri taşır. Kök iki grafiği içerir. İpucu sabit sürat aralığını seçtirir, açılan çözüm iki grafiği karşılaştırır. [OGM sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/fizik/files/basic-html/page64.html)
+
+<a id="elektroskopta-esit-sigali-temas"></a>
+
+## Elektroskopta eşit sığalı temas
+
+MEBİ fiziksel 94–95, basılı 92–93. sayfalardaki dokunma öncesi ve sonrası karşılaştırmaları ders ve ayrı Kopya Kâğıdı’nda aynı çizim ve tabloyla işlendi. Yalıtılmış, eşit sığalı iki iletken modelinde son yükler eşit, toplam yük korunur. Elektroskop +6 nC ile başlar. Cisim −6 nC ise iki iletken de 0 nC ile ayrılır, yapraklar kapanır. Cisim −18 nC ise elektroskop −6 nC olur. Yaprakların model açıklığı aynı kalırken son yükün işareti değişir. Açıklık çizgileri şematiktir. Temassız yaklaşma ayrı modelde kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=94)
+
+<a id="iki-iletken-kurede-etki"></a>
+
+## İki iletken kürede etki
+
+MEBİ fiziksel 92, basılı 90. sayfada ayrı yalıtkan ayaklardaki temas eden iki iletken küre incelendi. Negatif çubuk yakındayken elektronlar K’den L’ye gider. Küreler çubuk yerindeyken ayrılırsa K pozitif ve L negatif kalır. Çubuk önce uzaklaştırılırsa küreler temas üzerinden nötrleşir. Öğrenci pozitif çubukta elektron okunun ters yönünü de izleyebilir. Çizimdeki dört birim örnek aktarım miktarıdır. İki kürenin yük toplamı bütün adımlarda sıfırdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=92) · [OpenStax, iletkenler ve yalıtkanlar](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)
+
+<a id="notr-kagidin-kutuplanmasi"></a>
+
+## Nötr kâğıdın kutuplanması
+
+MEBİ fiziksel 93, basılı 91. sayfada tarağa yakın pozitif bölge ve uzağındaki negatif bölgenin zıt kuvvet okları karşılaştırıldı. Kâğıt bir kutup çiftiyle temsil edilir. 4 ve 6 cm’de 0,1125 ve 0,0500 mN, net 0,0625 mN çekim elde edilir. Ok boyları ve tablo aynı Coulomb hesabına bağlıdır. Sayılar kaynak fotoğrafından alınan ölçümler değildir. Balon örneği metinde ilişkilendirilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=93) · [OpenStax, kutuplanma](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)
+
+<a id="iletken-kabugun-yuzeyleri"></a>
+
+## İletken kabuğun yüzeyleri
+
+MEBİ fiziksel 97–98, basılı 95–96. sayfalardaki yalıtılmış metal boşluk ve iç yüzeye temas çizimleri karşılaştırıldı. İdeal kapalı kabuk örneğinde boşluğa değmeden konan +3 nC için iç yüzey −3 nC, dış yüzey +3 nC. Temastan sonra kabuktan ayrı yük kalmaz. Dış yüzey +3 nC ve iç yüzey nötr. Öğrenci negatif cisimle iki işareti tersine çevirebilir. Dış yüzeye temas ve kafesin elektromanyetik frekans sınırı başka kaynak maddeleridir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=97)
+
+<a id="kapali-kabukta-elektrostatik-ekranlama"></a>
+
+## Kapalı kabukta elektrostatik ekranlama
+
+MEBİ fiziksel 98, basılı 96. sayfanın Faraday kafesi çizimleri, yönü değiştirilebilen sabit alanla yeniden kuruldu. +5 veya −5 N/C uygulandığında boşlukta yüzey yüklerinin katkısı zıt işaretli ve toplam sıfırdır. Bu model kapalı, nötr ve iletken kabuğun yüksüz iç boşluğunu ele alır. Uçak, yapı ve anten fotoğrafları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=98) · [OpenStax, iletkenler ve elektrik alan](https://openstax.org/books/university-physics-volume-2/pages/5-7-conductors-and-electric-fields-in-static-equilibrium)
+
+<a id="coulomb-kuvvet-cifti"></a>
+
+## Coulomb kuvvet çifti
+
+MEBİ fiziksel 101–102, basılı 99–100. sayfalarda aynı ve zıt işaretli yükler için eşit büyüklükte, zıt yönlü kuvvet çiftleri incelendi. Ders ve ayrı Kopya Kâğıdı’nda +2 μC ve −1 μC için 20 cm’de her kuvvet 0,45 N, 40 cm’de 0,1125 N. Çizimde oklar ilgili iki farklı cisme ayrılır. İşareti değiştirmek kuvvet yönünü, uzaklığı değiştirmek iki kuvvetin büyüklüğünü değiştirir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=101)
+
+<a id="kesitten-iki-yuk-tasiyicisi"></a>
+
+## Kesitten geçen iki yük taşıyıcısı
+
+MEBİ fiziksel 105–106, basılı 103–104. sayfalardaki tel kesiti ve iyon çözeltisi çizimleri ayrı taşıyıcı hareketleriyle karşılaştırılır. Sağa +4 μC ve sola −6 μC bu örnekte 2 saniyede 10 μC sağ yönlü net geçiş, 5 μA sağa akım verir. Süre değişince toplam yük artar, saniye başına geçiş sabit kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=105)
+
+<a id="vana-ve-potansiyel-farki"></a>
+
+## Vana ve potansiyel farkı
+
+MEBİ fiziksel 107 ve 110–111, basılı 105 ve 108–109. sayfalardaki su tankı, vana ve pompa benzetmesi yeniden kuruldu. Vana kapalıyken seviye farkı durur, su akmaz. Vana açılınca eşit tabanlı tankların toplam seviyesi 10 kalırken seviyeler 5’e yaklaşır. Dönüş pompası aynı debide suyu geri taşıyan kararlı bir durum gösterir. Akışın basit modelinde debi seviye farkıyla orantılıdır. Su seviyesi gerilim birimiyle ölçülmez. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=107)
+
+<a id="on-devre-simgesi"></a>
+
+## On devre simgesi
+
+MEBİ fiziksel 108, basılı 106. sayfadaki tel, açık ve kapalı anahtar, ampul, pil, direnç, reosta, ampermetre, voltmetre ve batarya simgeleri seçilebilir çizim ve erişilebilir tabloya bağlıdır. Açık anahtar çizimindeki boşluk çözümlü örnekte devre yolunu izlemek için tekrar kullanılır. Çizgi uzunluğu pilin kutbunu, ölçücüdeki harf ise alet türünü gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=108)
+
+### Kısa devrede üç bağlantı
+
+MEBİ fiziksel 112, basılı 110. sayfadaki alttan ve üstten tel köprüleri ile ampermetre yan kolu yeniden çizildi. Aynı iki düğüme bağlanan lamba kollarının gerilimi birlikte sıfıra iner. İç direnci 1 Ω olan 6 V kaynak modelinde ideal şönt kapandığında kaynak akımı 6 A, her lamba akımı 0 A olur. Üçüncü çizimde ideal voltmetreyle seri lamba kolu iki durumda da akım taşımaz. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı devre hesabını kullanır. Sayfanın Ohm grafiği ve ölçüm tablosu bu maddeye dahil değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=112)
+
+### Gerilim ve akım değişirken tek direnç
+
+MEBİ fiziksel 113, basılı 111. sayfanın üstündeki gerilim–direnç ve akım–direnç çizimleri, 112. sayfadaki dört ölçümle aynı veriyi kullanıyor. 2, 4, 6 ve 8 V ile 0,5, 1, 1,5 ve 2 A çiftlerinin V/I oranı 4 Ω. Düşeyde gerilim veya akım seçilebilir. Yatay konumu aynı olan dört nokta, direncin sabit tutulduğunu gösterir. Ders, çözüm ve ayrı Kopya Kâğıdı aynı V–I ölçümlerini kullanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113)
+
+### Üç voltmetre ve tek eşdeğer direnç
+
+MEBİ fiziksel 113–114, basılı 111–112. sayfalardaki üç dirençli seri yol, her direncin iki ucundaki voltmetreler ve eşdeğer gösterimi yeniden çizildi. Özgün 24 V örneğinde 2, 3 ve 7 Ω için ortak akım 2 A. İdeal voltmetreler 4, 6 ve 14 V, tek eşdeğer 12 Ω gösterir. Üçüncü direnç 1 Ω olunca ortak akım 4 A, düşümler 8, 12 ve 4 V olur. Öğrenci üç çizim arasında aynı hesabı ve aynı kaynağı izler. Reostanın fotoğrafı ve sürgü çizimi ayrı kaynak maddesidir. [MEBİ seri direnç çizimleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113) · [Eşdeğer çizimi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)
+
+### Reostada sürgü ve bağlı uç
+
+MEBİ fiziksel 114, basılı 112. sayfadaki reosta devresinde sağ tel ucu bağlı. Sürgünün 1 yönünde ilerlemesi etkin teli kısaltır. Özgün 20 cm modelinde, 0,5 Ω/cm reosta teli ile 4 Ω seri direnç ve 12 V kaynak kullanılır. Sürgü soldan 4 cm yerine 16 cm’ye alındığında etkin tel 16’dan 4 cm’ye, devre direnci 12’den 6 Ω’a düşer ve akım 1’den 2 A’ya çıkar. Telin sol ucunu seçmek hareketin etkisini tersine çevirir. Ders, çözüm ve Kopya Kâğıdı aynı devreyi gösterir. Kaynakta bulunan aygıt fotoğrafı ayrı bir görsel kaydıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)

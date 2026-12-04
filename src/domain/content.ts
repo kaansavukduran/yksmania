@@ -1,3 +1,4 @@
+import { balancedGraphsQuestion } from "../learning/balancedGraphsQuestion";
 import { probabilityLesson036 } from "../learning/probabilitySource036";
 import { forceAccelerationQuestion } from "../learning/forceAccelerationPractice";
 import { forceVelocityQuestion } from "../learning/forceVelocityOptions048";
@@ -786,6 +787,7 @@ const baseLessons: Lesson[] = [
       ),
       forceAccelerationQuestion,
       forceVelocityQuestion,
+      balancedGraphsQuestion,
     ],
   },
   {

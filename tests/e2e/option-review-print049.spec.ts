@@ -10,15 +10,15 @@ test("yanlış incelemesi ve yazdırma yalnız kaydedilen grafik sürümünü ku
   await context.setOffline(true);
   await openCourse(page, { lesson: "newton", search: "Kuvvet ve Newton" });
   await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
-  for (let step = 0; step < 7; step++) {
-    await page.locator(".answer-options .answer").first().click();
+  for (let step = 0; step < 8; step++) {
+    await page.locator(".answer-options .answer").nth(step === 7 ? 1 : 0).click();
     await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
-    await page.getByRole("button", { name: step < 6 ? "Sonraki soru" : "Çalışmayı kaydet", exact: true }).click();
+    await page.getByRole("button", { name: step < 7 ? "Sonraki soru" : "Çalışmayı kaydet", exact: true }).click();
   }
   await expect(page.locator(".result-page")).toBeVisible();
   const saved = await storage(page);
   const session = saved.sessions.at(-1)!;
-  const response = session.responses.at(-1)!;
+  const response = session.responses.find(value => value.questionId === forceVelocityQuestion.id)!;
   expect(response).toMatchObject({ questionId: forceVelocityQuestion.id, selected: 0, correct: false, assisted: false });
   expect(response.optionFigureRevision).toMatch(/^[a-f0-9]{14}$/);
 
@@ -59,7 +59,7 @@ test("yanlış incelemesi ve yazdırma yalnız kaydedilen grafik sürümünü ku
     ...previous
   } = response;
   const older = { ...saved, sessions: saved.sessions.map((item) =>
-    item.id === session.id ? { ...item, responses: [...item.responses.slice(0, -1), previous] } : item),
+    item.id === session.id ? { ...item, responses: item.responses.map(value => value === response ? previous : value) } : item),
   };
   await page.evaluate((copy) => new Promise<void>((resolve, reject) => {
     const request = indexedDB.open("yksmania", 2);

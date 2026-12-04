@@ -1,3 +1,10 @@
+import { rheostatPathFigures } from "./rheostatPathFigures";
+import { threeSeriesMeasurementFigures } from "./threeSeriesMeasurementFigures";
+import { ohmFixedResistanceFigures } from "./ohmFixedResistanceFigures";
+import { shortCircuitFigures } from "./shortCircuitFigures";
+import { circuitSymbolFigures } from "./circuitSymbolFigures";
+import { reservoirPotentialFigures } from "./reservoirPotentialFigures";
+import { chargeThroughSectionFigures } from "./chargeThroughSectionFigures";
 import { sourcePressureFlowFigures } from "../sourcePressureFlow";
 import { pressureRatioFigure, pressureRatioTitle } from "../sourcePressureMethods";
 import { fixedDepthVolumeFigure, fixedDepthVolumeTitle, preservedPressureDifferenceFigure, preservedPressureDifferenceTitle } from "../sourcePressureConditions";
@@ -386,6 +393,9 @@ const kaldirma: Record<string, FigureDef> = {
 
 const elektrik: Record<string, FigureDef> = {
   ...ohmSlopeFigure,
+  ...ohmFixedResistanceFigures,
+  ...threeSeriesMeasurementFigures,
+  ...rheostatPathFigures,
   [meterConnectionsTitle]: {
     caption: "Aletin uçlarını takip et. Ayrı ölçü kolu paralel, tek akım yolu üzerinde duran alet seridir.",
     alt: "8 volt kaynak ve 4 ohm direnç. Başlangıçta ampermetre ana kolda, voltmetre direncin iki ucunda. Dört karşılaştırma adımı aletleri ayrı ayrı seri veya paralel bağlar. Seçili durum çizimin altında yazıyor.",
@@ -483,5 +493,5 @@ const elektrik: Record<string, FigureDef> = {
 export const physicsFiguresFluidsCircuits: Record<string, Record<string, FigureDef>> = {
   basinc,
   "sivilarin-kaldirma-kuvveti": kaldirma,
-  "elektrik-akimi": elektrik,
+  "elektrik-akimi": { ...elektrik, ...chargeThroughSectionFigures, ...reservoirPotentialFigures, ...circuitSymbolFigures, ...shortCircuitFigures },
 };

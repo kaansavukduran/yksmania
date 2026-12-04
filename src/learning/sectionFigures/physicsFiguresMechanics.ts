@@ -1,3 +1,10 @@
+import { frictionDirectionFigures } from "./physicsFrictionDirectionFigures";
+import { seatForcePairFigures } from "./physicsSeatForcePairFigure";
+import { weightLatitudeFigures } from "./physicsWeightLatitudeFigure";
+import { threeForcesFigures } from "./physicsThreeForcesFigure";
+import { forceResultantFigures } from "./physicsForceResultantFigures";
+import { gravityPairFigures } from "./physicsGravityPairFigure";
+import { forceClassificationFigures } from "./physicsForceClassificationFigures";
 import { signedAccelerationFigures } from "./physicsFiguresSignedAcceleration";
 import { greenWaveFigures } from "./physicsFiguresGreenWave";
 import { uniformMotionFigures } from "./physicsFiguresUniformMotion";
@@ -547,6 +554,6 @@ const newton: Record<string, FigureDef> = {
 
 export const physicsFiguresMechanics: Record<string, Record<string, FigureDef>> = {
   "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures, ...walkwayFigures, ...motionPathFigures, ...closedTrackFigures, ...velocitySecantFigures, ...tripAveragesFigures, ...uniformMotionFigures, ...greenWaveFigures, ...signedAccelerationFigures },
-  newton,
+  newton: { ...newton, ...forceClassificationFigures, ...gravityPairFigures, ...forceResultantFigures, ...threeForcesFigures, ...weightLatitudeFigures, ...seatForcePairFigures, ...frictionDirectionFigures },
 };
 

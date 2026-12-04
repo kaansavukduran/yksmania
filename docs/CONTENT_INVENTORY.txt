@@ -1,8 +1,8 @@
-﻿YKSMania 0.772.0 — Sayısal konu kapsamı
+﻿YKSMania 0.973.0 — Sayısal konu kapsamı
 
 CSV, uygulamadaki 510 ayrıntılı rehberi gösterir. İlk 479 başlık Excel’in özgün sırasını ve kimliklerini korur. Sonradan eklenen 31 çalışma başlığı, ayrı kimliklerle 480–510 sırasındadır. Plan dışında kalan rehberlerin öğrenme sırası hücresi boş bırakılmıştır.
 
-36 ek soru seti, aynı konuya ait doğrulanmış bağıyla ilgili rehberin sayısına eklenmiştir. Her soru yalnız bir kez sayılır. Toplam 6675 yerleşik soru vardır: 6669 özgün öğretim sorusu ve 6 asıl kaynak sorusu. 6675 soruda ayrıntılı, 0 soruda kısmi yardım bulunur. Eski kısmi yardım kartları da bu sayıma dahildir; her rehberin güncel yardım sayıları CSV’de ayrı gösterilir. Asıl kaynak soruları, uygulama için hazırlanmış alıştırmalardan kaynak etiketiyle ayrılır.
+36 ek soru seti, aynı konuya ait doğrulanmış bağıyla ilgili rehberin sayısına eklenmiştir. Her soru yalnız bir kez sayılır. Toplam 6677 yerleşik soru vardır: 6671 özgün öğretim sorusu ve 6 asıl kaynak sorusu. 6677 soruda ayrıntılı, 0 soruda kısmi yardım bulunur. Eski kısmi yardım kartları da bu sayıma dahildir; her rehberin güncel yardım sayıları CSV’de ayrı gösterilir. Asıl kaynak soruları, uygulama için hazırlanmış alıştırmalardan kaynak etiketiyle ayrılır.
 
 “Ayrıntılı Yardım”, uygulamanın tam çözüm rehberini bulabildiği soruları; “Kısmi Yardım”, daha sınırlı ipucu ve açıklamayla kalan soruları sayar. Sayılar öğrenci başarısı veya içerik kalitesi ölçüsü değildir. Bölüm, örnek ve hatırlama sayıları yapısal sayımlardır. Tahmini dakika bir planlama tahminidir.
 

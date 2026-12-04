@@ -1,3 +1,9 @@
+import { chargedPairFigures } from "./chargedPairFigures";
+import { electrostaticShieldFigures } from "./electrostaticShieldFigures";
+import { conductingCavityFigures } from "./chargedCavityFigures";
+import { polarizedDielectricFigures } from "./polarizedDielectricFigures";
+import { twoSphereInductionFigures } from "./twoSphereInductionFigures";
+import { electroscopeContactFigures } from "./mebiElectroscopeContactFigures";
 import { groundingChargeText, groundingTransfer, groundingTransferTitle } from "../groundingTransfer074";
 import { electroscopeChargeText, electroscopeInduction, electroscopeTitle } from "../electroscopeInduction070";
 import { ball, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
@@ -256,6 +262,12 @@ export const physicsFiguresElectrostatics: Record<string, Record<string, FigureD
     "Toprak Dünya’yı da hesap sınırına ekler": induction,
     "Elektroskopta hareketi, başlangıcı ve uzaklığı birlikte oku": scope,
     [electroscopeTitle]: electroscopeInductionFigure,
+    ...electroscopeContactFigures,
+    ...twoSphereInductionFigures,
+    ...polarizedDielectricFigures,
+    ...conductingCavityFigures,
+    ...electrostaticShieldFigures,
+    ...chargedPairFigures,
     [groundingTransferTitle]: groundingTransferFigure,
     "Kuvvet ile alanı aynı ok sanma": field,
   },

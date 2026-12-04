@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="İki kuvvetten tek bileşkeye"],
+    [data-section-figure="Eşit ve zıt kuvvetlerde bileşke"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}
