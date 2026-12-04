@@ -1,8 +1,8 @@
 {
-  "version": "0.787.0",
+  "version": "0.791.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Endokrin bezlerin yerini gövdede bul. Hipofize giden iki yolu izle ve hormonların hedef dokularını ders ile Kopya Kağıdı’nda karşılaştır.",
-    "en": "Locate the endocrine glands. Follow both routes to the pituitary and compare the target tissues of its hormones in lessons and cheat sheets."
+    "tr": "Tiroit ile paratiroidi önden ve arkadan incele. Timüsün yerini, kalsiyum düzenlemesini ve böbrek üstü bezlerini ders ile Kopya Kağıdı’nda keşfet.",
+    "en": "Compare front and back views of the thyroid and parathyroids. Explore the thymus, calcium regulation and adrenal glands in lessons and cheat sheets."
   }
 }

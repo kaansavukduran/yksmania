@@ -4,6 +4,7 @@ import { bars, clock, hh } from "./biologyFigures061Kit";
 import { pituitaryRoutesTitle, pituitaryTargetsTitle } from "../endocrineLocationEvidence";
 import { pituitaryRoutesFigure } from "./pituitaryRoutesFigure";
 import { pituitaryTargetsFigure } from "./pituitaryTargetsFigure";
+import { adrenalAnatomyTitle } from "../thyroidLocationEvidence";
 
 /*
  * AYT Biyoloji · Hipofiz, böbreküstü bezi ve epifiz (Forge061). Bez ve organ
@@ -328,7 +329,7 @@ export const biologyFigures061Endocrine: Record<string, Record<string, FigureDef
     "ADH ve oksitosini arka lobun kendi üretimi sanma": posterior,
   },
   "endokrin-bobrek-ustu": {
-    "Böbreğin üstünde ama böbrekle aynı organ değil": gland,
+    [adrenalAnatomyTitle]: gland,
     "Kortizol yolu: hipotalamus, ACTH ve geri baskı": hpa,
     "Aldosteron: sodyum, potasyum ve su ilişkisi": aldo,
     "Hedef reseptörü, süre ve geri bildirim birlikte": twoPoints,

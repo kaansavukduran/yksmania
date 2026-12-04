@@ -20,6 +20,7 @@ import { alzheimerObservationSupplement } from "./alzheimerObservationEvidence";
 import { outdoorMovementSupplement } from "./outdoorMovementEvidence";
 import { alzheimerProteinLocationsSupplement, parkinsonMotorExamplesSupplement } from "./nervousSystemSignsEvidence";
 import { endocrineLocationSupplement, pituitaryRoutesSupplement, pituitaryTargetsSupplement } from "./endocrineLocationEvidence";
+import { adrenalAnatomyTitle, calcitoninTargetTitle, pthIntestinalTitle, thymusLocationSupplement, thyroidLocationSupplement } from "./thyroidLocationEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -439,6 +440,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ],
   "endokrin-hipotalamus": [endocrineLocationSupplement],
   "endokrin-hipofiz": [pituitaryRoutesSupplement, pituitaryTargetsSupplement],
+  "endokrin-tiroit": [
+    thyroidLocationSupplement,
+    { title: calcitoninTargetTitle, figureTitle: calcitoninTargetTitle, paragraphs: [] },
+  ],
+  "endokrin-paratiroit": [
+    thyroidLocationSupplement,
+    thymusLocationSupplement,
+    { title: pthIntestinalTitle, figureTitle: pthIntestinalTitle, paragraphs: [] },
+  ],
+  "endokrin-bobrek-ustu": [
+    { title: adrenalAnatomyTitle, figureTitle: adrenalAnatomyTitle, paragraphs: [] },
+  ],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

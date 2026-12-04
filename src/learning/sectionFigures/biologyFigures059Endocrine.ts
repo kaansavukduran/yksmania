@@ -2,6 +2,9 @@ import { fmt, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKi
 import { arrow, box, pad, rect } from "./biologyFigures059Kit";
 import { endocrineLocationTitle } from "../endocrineLocationEvidence";
 import { endocrineLocationFigure } from "./endocrineLocationFigure";
+import { calcitoninTargetTitle, pthIntestinalTitle, thymusLocationTitle, thyroidLocationTitle } from "../thyroidLocationEvidence";
+import { thyroidLocationFigure } from "./thyroidLocationFigure";
+import { thymusLocationFigure } from "./thymusLocationFigure";
 
 /*
  * AYT Biyoloji · Tiroit, paratiroit, hipotalamus ve endokrin pankreas
@@ -398,16 +401,19 @@ const unitChain: FigureDef = {
 
 export const biologyFigures059Endocrine: Record<string, Record<string, FigureDef>> = {
   "endokrin-tiroit": {
+    [thyroidLocationTitle]: thyroidLocationFigure,
     "Boyundaki bezin iki farklı hormon yolu": twoRoutes,
     "Üç merkezli HPT ekseni": hpt,
     "Çıktı düşükken uyarı neden yüksek olabilir?": lowOutput,
     "Çıktı yüksekken uyarı neden azalabilir?": highOutput,
-    "Kalsitoninin böbrek ve kemik oklarını birlikte gör": calcitonin,
+    [calcitoninTargetTitle]: calcitonin,
   },
   "endokrin-paratiroit": {
+    [thyroidLocationTitle]: thyroidLocationFigure,
+    [thymusLocationTitle]: thymusLocationFigure,
     "Kanda azalma, PTH’de artış ve geri dönüş": pthLoop,
     "Böbrekte kalsiyum korunur, fosfat atımı artabilir": kidneyCa,
-    "Bağırsak oku neden aktif D basamağından geçer?": activeD,
+    [pthIntestinalTitle]: activeD,
     "Miktar bilançosu ile derişim ölçümünü ayır": caBalance,
   },
   "endokrin-hipotalamus": {
