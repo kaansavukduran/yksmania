@@ -1,8 +1,8 @@
 {
-  "version": "0.751.0",
+  "version": "0.772.0",
   "channel": "alpha",
   "notes": {
-    "tr": "DNA eşlenmesinde iki kopyanın nasıl oluştuğunu izle. Protein sentezinde ilk tRNA’nın yerini bul. Genom projesinin dönüm noktalarını ve kök hücre soylarını ders ile Kopya Kağıdı’nda karşılaştır.",
-    "en": "Follow how two DNA copies form and locate the first tRNA during protein synthesis. Compare genome project milestones and stem-cell lineages in lessons and cheat sheets."
+    "tr": "ATP’nin hangi bağları taşıdığını gör. Fotosentezde suyun izini ve serada ışığın katkısını takip et. Solunumda mitokondriyi, glikozun iki kola ayrılmasını ve Krebs döngüsünü ders ile Kopya Kağıdı’nda aç.",
+    "en": "Inspect the bonds in ATP, follow water in photosynthesis, and explore supplemental greenhouse light. Trace the mitochondrion, the two branches of glycolysis, and the Krebs cycle in lessons and cheat sheets."
   }
 }

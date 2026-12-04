@@ -309,3 +309,7 @@ MEBİ AYT Biyoloji Bölüm 2’de fiziksel 21–28. sayfalar için komünite ve 
 ## 0.751.0 adayı · Aralık 2026
 
 MEBİ AYT Biyoloji Bölüm 2’den tarihsel DNA kanıtları, molekül yapıları, RNA ve kromatin, DNA eşlenmesi, protein sentezi, genom projesi ve biyoteknoloji görselleri iki okuyucuda işlendi. Yedi çevrimdışı tarayıcı akışı geçti. Uzak Pages doğrulamasının süresi 25 dakikaya çıkarıldı. Önceki 15 dakikalık koşu 118 akışın 117’sini tamamlayabilmişti. [Kaynak ve doğrulama](../docs/TTKB2026_AYT_BIYOLOJI.md#kalıtım-kanıtları-dna-ve-protein-sentezi)
+
+## 0.772.0 adayı · Aralık 2026
+
+MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 52–69. sayfaları için ATP, fotosentez, kemosentez ve hücresel solunum karşılıkları genişletildi. Fiziksel 70–76’nın mevcut modelleri çevrimdışı öğrenci akışlarında tekrar açıldı. Krebs döngüsü çizimi ile semantik evre tablosu iki okuyucuya yerleştirildi. [Kaynak ve doğrulama](../docs/TTKB2026_AYT_BIYOLOJI.md#atp-fotosentez-ve-hücresel-solunum)
