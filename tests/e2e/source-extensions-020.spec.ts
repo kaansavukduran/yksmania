@@ -4,7 +4,9 @@ import { test, expect, type Page } from "@playwright/test";
 import type { AppState } from "../../src/domain/model";
 import oldGuides from "../fixtures/source-stage-019-extended-guides.json" with { type: "json" };
 import { forge020BiologyGuideExtensions, forge020BiologyLessons } from "../../src/learning/forge020Biology";
-import { expectGuideSections } from "./helpers/guidePages";
+import { circularOriginTitle } from "../../src/learning/dnaForkEvidence";
+import { inheritanceBandsTitle } from "../../src/learning/dnaInheritanceBands";
+import { expectGuideSections, openGuidePage, openWorkedExamples } from "./helpers/guidePages";
 
 test.describe.configure({ mode: "parallel" });
 test.use({ locale: "tr-TR", hasTouch: true });
@@ -61,6 +63,8 @@ for (const extension of extensions)
         advanced = newLessons.find((l) => l.id === advancedIds[extension.id])!,
         topic = { title: lesson.topicTitle },
         old = oldGuides[extension.id as keyof typeof oldGuides];
+      const evidenceTitles = [inheritanceBandsTitle, circularOriginTitle];
+      const sectionCount = old.sections.length + extension.sections.length + evidenceTitles.length;
       const errors: string[] = [];
       page.on("pageerror", (e) => errors.push(String(e)));
       await page.goto("/");
@@ -101,13 +105,23 @@ for (const extension of extensions)
         .filter({ hasText: lesson.title.tr })
         .click();
       await expect(page.locator(".study-title h1")).toHaveText(lesson.title.tr);
-      await expectGuideSections(page, old.sections.length + extension.sections.length);
+      await expectGuideSections(page, sectionCount);
+      await openGuidePage(page, typeset(old.sections[0].title));
       await expect(page.locator(".guide-section").first()).toContainText(
         typeset(old.sections[0].paragraphs[0]),
       );
-      const added = page.locator(".guide-section").nth(old.sections.length);
+      await openGuidePage(page, typeset(extension.sections[0].title));
+      const added = page.locator(".guide-section").filter({
+        has: page.getByRole("heading", { name: typeset(extension.sections[0].title), exact: true }),
+      });
       for (const paragraph of extension.sections[0].paragraphs)
         await expect(added).toContainText(typeset(paragraph));
+      for (const title of evidenceTitles) {
+        await openGuidePage(page, typeset(title));
+        await expect(page.locator(".guide-section").getByRole("heading", { name: typeset(title), exact: true })).toBeVisible();
+        await expect(page.locator(`figure[data-section-figure="${title}"]`).getByRole("img")).toBeVisible();
+      }
+      await openWorkedExamples(page);
       const example = page.locator(".worked-example").nth(old.examples.length),
         authored = extension.examples[0];
       await example.locator("summary").click();
@@ -142,13 +156,17 @@ for (const extension of extensions)
         .filter({ hasText: topic.title })
         .click();
       await expect(page.locator(".cheat-section")).toHaveCount(
-        old.sections.length + extension.sections.length,
+        sectionCount,
       );
       const sheetAdded = page
         .locator(".cheat-section")
         .nth(old.sections.length);
       for (const paragraph of extension.sections[0].paragraphs)
         await expect(sheetAdded).toContainText(typeset(paragraph));
+      for (const title of evidenceTitles) {
+        await expect(page.locator(".cheat-section").getByRole("heading", { name: typeset(title), exact: true })).toBeVisible();
+        await expect(page.locator(`.cheat-section figure[data-section-figure="${title}"]`).getByRole("img")).toBeVisible();
+      }
       await expect(page.locator('input[type="file"]')).toHaveCount(0);
       await nav(page, "Sorular");
       await page.getByRole("button", { name: exam, exact: true }).click();

@@ -717,10 +717,11 @@ export function studyGuideWithSourceRevisions(lessonId: string) {
   if (guide?.id === "dalgalara-giris") {
     return {
       ...guide,
+      // Saved reading positions use section indices. Append new source material.
       sections: [...guide.sections.map((section) => section.title === wavelengthTitle
         ? { ...section, figureTitle: wavelengthTitle }
-        : section), vibrationSourceSection, waveRopeSection, waveTravelSection, waveAmplitudeSection, waterAmplitudeSection, waveClassificationSection, tuningForkSection, radioWaveSection, microwaveOvenSection, thermographySection, visibleMirrorSection, ultravioletBoundarySection, xRayDetectorSection, handRadiographSection, gammaPhotonSection],
-      examples: [...guide.examples, vibrationSourceExample, wavePeriodExample, waveTravelExample, waveAmplitudeExample, waveClassificationExample, tuningForkExample, radioWaveExample, microwaveOvenExample, thermographyExample, visibleMirrorExample, ultravioletBoundaryExample, xRayDetectorExample, handRadiographExample, gammaPhotonExample],
+        : section), waveRopeSection, waveTravelSection, waveAmplitudeSection, waterAmplitudeSection, waveClassificationSection, tuningForkSection, radioWaveSection, microwaveOvenSection, thermographySection, visibleMirrorSection, ultravioletBoundarySection, xRayDetectorSection, handRadiographSection, gammaPhotonSection, vibrationSourceSection],
+      examples: [...guide.examples, wavePeriodExample, waveTravelExample, waveAmplitudeExample, waveClassificationExample, tuningForkExample, radioWaveExample, microwaveOvenExample, thermographyExample, visibleMirrorExample, ultravioletBoundaryExample, xRayDetectorExample, handRadiographExample, gammaPhotonExample, vibrationSourceExample],
       source: `${guide.source} MEBİ TYT Fizik Konu Özetleri fiziksel 149, basılı 147. sayfasındaki tepe ve çukur çiftlerinin dalga boyu ile kaynak ve sabit uç arasındaki bir tam tel deseni yeniden çizildi. Fiziksel 150, basılı 148. sayfadaki yayılma, zaman grafiğinde uzanım, su yüzeyinde genlik ve iki ölçütlü sınıflandırma çizimleri yeniden oluşturuldu. Sınıflandırmada mekanik ve elektromanyetik dalgalar ortam gereksinimine göre ayrılır. Fiziksel 151, basılı 149. sayfadaki tokmak ve diyapazon, havanın ileri geri salınımı ve sıkışma bölgeleriyle gösterildi. Radyo vericisinin çevresindeki dalga cepheleri frekansa bağlı aralıklarla yeniden çizildi. Kızılötesi için MartinThoma’nın CC0 termal ekran fotoğrafından alınan ayrı bir gözlem örneği kullanıldı. Dalga modellerindeki sayısal değerler özgün örnektir.`,
     };
   }

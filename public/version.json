@@ -1,8 +1,8 @@
 {
-  "version": "0.892.0",
+  "version": "0.893.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefron bölümünü çizimdeki adıyla seç. Seçilen tüp ve açıklaması ders ile Kopya Kağıdında birlikte görünür.",
-    "en": "Select a nephron segment directly from its labeled diagram. The matching tube and explanation appear in both readers."
+    "tr": "DNA eşlenmesinde iki kaynak çizimini çevrimdışı aç. Titreşim örnekleri eklenirken Dalgalara Giriş dersinin kayıtlı sayfası korunur.",
+    "en": "Open two DNA replication diagrams offline. The vibration examples preserve the saved reading position in the waves guide."
   }
 }
