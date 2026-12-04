@@ -860,6 +860,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ayt-biyoteknoloji", biotechnologySafetyImages],
   ["ekoloji-populasyon", populationFieldPhotos],
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
+  ["ses-deprem-dalgalari", fetalUltrasoundPhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

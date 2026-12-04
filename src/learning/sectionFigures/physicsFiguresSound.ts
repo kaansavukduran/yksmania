@@ -5,6 +5,9 @@ import { mebiBottlePitchFigures } from "./mebiBottlePitchFigures";
 import { mebiSoundStringControlsFigures } from "./mebiSoundStringControlsFigures";
 import { mebiSoundIntensityFigures } from "./mebiSoundIntensityFigures";
 import { mebiTuningForkResonanceFigures } from "./mebiTuningForkResonanceFigures";
+import { mebiSonarEchoFigures } from "./mebiSonarEchoFigures";
+import { ultrasoundEchoTitle } from "../mebiEchoApplications";
+import { ultrasoundEchoFigure } from "./physicsFigures061Modern";
 
 /*
  * Ses ve deprem dalgaları. The longitudinal wave moves real particle positions
@@ -300,6 +303,8 @@ export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
     ...mebiSoundStringControlsFigures,
     ...mebiSoundIntensityFigures,
     ...mebiTuningForkResonanceFigures,
+    ...mebiSonarEchoFigures,
+    [ultrasoundEchoTitle]: ultrasoundEchoFigure,
     "Ses bir ortam titreşimidir": longitudinal,
     [bellJarTitle]: bellJar,
     ...Object.fromEntries(bellJarCases.map(({ solutionTitle, detail }, step) => [

@@ -169,6 +169,7 @@ import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
 import { forkResonanceExample, forkResonanceSection } from "./mebiTuningForkResonance";
+import { sonarEchoExample, sonarEchoSection, ultrasoundEchoSection, ultrasoundPhotoSection } from "./mebiEchoApplications";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1553,6 +1554,19 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [forkResonanceExample],
     summary: "Gelen sesin frekansı ikinci diyapazonun doğal frekansına yaklaşınca yanıt büyüyebilir. İlk diyapazon sabitken ikinciyi değiştirerek karşılaştır.",
+  }, {
+    ...sonarEchoSection,
+    appendSection: true,
+    examples: [sonarEchoExample],
+    summary: "Sonar sudaki gidiş ve dönüşün toplam süresini ölçer. Aynı yoldan yansıyan yankıda uzaklık d = v·t/2.",
+  }, {
+    ...ultrasoundEchoSection,
+    appendSection: true,
+    summary: "Ultrason probu doku sınırlarından dönen yüksek frekanslı ses yankılarını algılar. Görüntü için yankının süresi ve şiddeti gibi verileri kullanır.",
+  }, {
+    ...ultrasoundPhotoSection,
+    appendSection: true,
+    summary: "Fotoğraf, ses yankılarından işlenmiş bir ultrason gözlemidir. Yanındaki şema görüntü oluşumunun fiziksel ilkesini gösterir.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

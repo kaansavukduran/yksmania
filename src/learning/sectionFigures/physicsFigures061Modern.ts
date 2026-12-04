@@ -214,7 +214,7 @@ const beer = mk({
   },
 });
 
-const echo = mk({
+export const ultrasoundEchoFigure = mk({
   caption:
     "Ultrason: sesin yankısı (nitel şema, ölçekli değil): darbe doku sınırına gider, yansır ve geri döner; ölçülen gidiş-dönüş süresi t ve varsayılan ses hızı v ile derinlik d = vt/2 olur. 2, sesin iki yol katetmesinden gelir; ses hızı yanlış varsayılırsa mesafe değişir.",
   alt: "Solda prob, sağda düşey doku sınırı. Probdan sınıra giden ok ve sınırdan geri dönen ok; aralarında d uzaklığı.",
@@ -321,7 +321,7 @@ export const physicsFigures061Modern: Record<string, Record<string, FigureDef>> 
   "modern-fizik-teknoloji": {
     [solarLampTitle]: solarLampFigure,
     "Beer-Lambert ile yol toplamı": beer,
-    "Ultrason: sesin yankısı": echo,
+    "Ultrason: sesin yankısı": ultrasoundEchoFigure,
     "PN eklemi ve diyot": pn,
     "Nano ölçek: yüzey ve hacim": nano,
     "Lazerin enerji mekanizması": laser,

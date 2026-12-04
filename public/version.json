@@ -1,8 +1,8 @@
 {
-  "version": "0.900.0",
+  "version": "0.901.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki diyapazonun doğal frekansını karşılaştır. Aynı ses kaynağıyla rezonansın genliği nasıl değiştirdiğini ders ve Kopya Kağıdı’nda incele.",
-    "en": "Compare the natural frequencies of two tuning forks and explore resonance in the lesson and cheat sheet."
+    "tr": "Sonarda derinliği değiştir ve darbenin gidiş dönüşünü izle. Ultrasonda yankının gerçek bir görüntüye nasıl dönüştüğünü ders ve Kopya Kağıdı’nda incele.",
+    "en": "Explore the outgoing and returning sonar pulse, and open a real ultrasound image in the lesson and cheat sheet."
   }
 }
