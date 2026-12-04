@@ -1,3 +1,6 @@
+import { nucleobaseStructureTitle } from "../nucleobaseStructureTeaching";
+import { antiparallelTitle, doubleHelixTitle, nucleotideBuildTitle } from "../nucleotideEvidence";
+import { nucleobaseStructureFigure } from "./nucleobaseStructureFigure";
 import { circle, poly, pt, seg, span, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 /*
@@ -127,6 +130,9 @@ const direction: FigureDef = {
 
 /* --------------- Çift sarmal --------------- */
 const helixSeq = ["A", "T", "G", "C", "G", "A"];
+const helixAT = helixSeq.filter(base => hBonds(base) === 2).length;
+const helixGC = helixSeq.length - helixAT;
+const helixBondCount = helixSeq.reduce((sum, base) => sum + hBonds(base), 0);
 const helix: FigureDef = {
   caption:
     "İleri ile çift sarmalı oku: omurgalar dışta, bazlar içte; pürin (A, G turuncu, uzun) her zaman pirimidinle (T, C mavi, kısa) karşılaşır, bu yüzden her basamak aynı genişliktedir. Kırmızı çizgiler hidrojen bağlarıdır.",
@@ -144,7 +150,7 @@ const helix: FigureDef = {
       const readout = [
         ["Bazlar içe, şeker–fosfat omurgaları dışa dönüktür."],
         ["Her basamakta bir pürin (A, G) bir pirimidinle (T, C) karşılaşır: sarmalın genişliği yaklaşık sabit kalır."],
-        ["Bu parçada 4 A–T, 2 G–C çifti: hidrojen bağı = 2·4 + 3·2 = 14."],
+        [`Bu parçada ${helixAT} A–T, ${helixGC} G–C çifti. Hidrojen bağı sayısı 2 × ${helixAT} + 3 × ${helixGC} = ${helixBondCount}.`],
       ][step];
       return { els, readout };
     }
@@ -336,9 +342,10 @@ const membranes: FigureDef = {
 
 export const biologyFiguresNucleic: Record<string, Record<string, FigureDef>> = {
   "nukleik-asitler-yapi": {
-    "Bir nükleotidi üç parçayla kur": nucleotide,
-    "Zincirin yönü şekerin karbon numaralarından gelir": direction,
-    "Çift sarmalda pürin ile pirimidin karşılaşır": helix,
+    [nucleobaseStructureTitle]: nucleobaseStructureFigure,
+    [nucleotideBuildTitle]: nucleotide,
+    [antiparallelTitle]: direction,
+    [doubleHelixTitle]: helix,
     "Hidrojen bağlarını baz çifti sayısıyla hesapla": hbond,
   },
   "dna-eslenmesi": {
