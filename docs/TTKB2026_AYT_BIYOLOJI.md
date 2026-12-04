@@ -879,3 +879,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93, basılı 91. Kaynağın
 ## Arter duvarındaki plak ve akışı kesen pıhtı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93–94, basılı 91–92. Damarın açık, plakla daralmış ve pıhtıyla tıkanmış üç görünümü aynı çizimde karşılaştırılır. Ayrı semantik tablo arter duvarı, toplardamar kapağı, koroner dolaşım ve beyin dolaşımındaki değişimleri ilişkilendirir. İnmede tıkanma ve kanama ayrılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/artery-narrowing-roles.spec.ts) · [NHLBI, ateroskleroz](https://www.nhlbi.nih.gov/health/atherosclerosis)
+
+## Toplardamar kapağı ve kan doku kavramları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 94–95, basılı 92–93. Kapak modelinde önce kalbe doğru akış, sonra geri akışı durduran sağlam kapak ve açık aralıktan geri kaçış izlenir. Semantik tabloda anemi ile talasemi hemoglobin, lösemi kan yapıcı hücre, kangren ise etkilenen doku üzerinden ayırt edilir. Akyuvar sayısı lösemi için tek başına belirleyici sayılmaz. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/venous-return-roles.spec.ts) · [NHLBI, varis](https://www.nhlbi.nih.gov/health/varicose-veins) · [NHLBI, talasemi](https://www.nhlbi.nih.gov/health/thalassemia)

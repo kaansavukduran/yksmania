@@ -13,8 +13,9 @@ import { lymphEntryTitle } from "../lymphEntryEvidence";
 import { lymphEntryFigure } from "./lymphEntryFigure";
 import { lymphReturnTitle } from "../lymphReturnEvidence";
 import { lymphReturnFigure } from "./lymphReturnFigure";
-import { arteryNarrowingTitle } from "../circulationMechanismEvidence";
+import { arteryNarrowingTitle, venousValveTitle } from "../circulationMechanismEvidence";
 import { arteryNarrowingFigure } from "./arteryNarrowingFigure";
+import { venousValveFigure } from "./venousValveFigure";
 import { immuneBindingFigure, rhMarkerFigure } from "./bloodImmuneBindingFigure";
 import { clotFormationFigure } from "./clotFormationFigure";
 
@@ -304,6 +305,7 @@ export const biologyFigures061Circulation: Record<string, Record<string, FigureD
     [lymphEntryTitle]: lymphEntryFigure,
     [lymphReturnTitle]: lymphReturnFigure,
     [arteryNarrowingTitle]: arteryNarrowingFigure,
+    [venousValveTitle]: venousValveFigure,
     "Sağ üst bölümün kısa büyük kanalı": ducts,
     "Düğüm lenfi, dalak kanı inceler": organs,
     "Bir zaman aralığında açık sıvı bilançosu": fluid,
