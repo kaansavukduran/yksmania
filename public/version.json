@@ -1,8 +1,8 @@
 {
-  "version": "0.958.0",
+  "version": "0.959.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sabit hızın yönünü değiştirip eşit zamanlı konumları, konum-zaman eğimini ve hızın işaretli alanını aynı değerlerle karşılaştır. Kopya Kağıdı tabloyu da gösteriyor.",
-    "en": "Compare equally spaced time samples, position slope, and signed velocity area while changing a constant velocity."
+    "tr": "Yeşil dalga levhasıyla iki ışığın zaman aralığını karşılaştır. Hızı değiştirince her ışığa varış saniyesi aynı hareket hesabından yeniden çiziliyor.",
+    "en": "Compare the arrival times at two signals with their green windows in an adjustable green-wave model."
   }
 }

@@ -399,3 +399,7 @@ MEBİ fiziksel 31, basılı 29. sayfadaki iki dik koşu parçası ile A–C yer 
 ## Eşit zaman aralıkları ve işaretli hız
 
 MEBİ fiziksel 31–33, basılı 29–31. sayfalardaki eş aralıklı konumlar, konum ve hız tabloları, artı/eksi konum eğimleri ve işaretli hız alanı aynı sabit hızdan üretilir. Hız −2 ile +2 m/s arasında değişebilir. Dört saniyede −2 m/s için yer değiştirme −8 m ve yol 8 m. Yeşil dalga levhası ve uygulaması ayrı kaynak maddesidir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=31)
+
+## Yeşil dalga ve varış aralığı
+
+MEBİ fiziksel 33, basılı 31. sayfadaki 70 levhası etiketleriyle yeniden çizildi. İdeal modelde 350 m arayla iki ışık bulunur. 70 km/sa ile 18 ve 36 s, 60 km/sa ile 21 ve 42 s hesaplanır. Model yeşilin başladığı anı dahil, bittiği anı dışarıda alır. 42 s üçüncü ışığın yeşil aralığının dışındadır. Görsel zamanlamayı karşılaştırır. İBB’de sinyal başlangıcı kaydırmaları trafik durumuna göre düzenlenebilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=33) · [İBB sinyalizasyon](https://uym.ibb.gov.tr/hizmetler/sinyalizasyon)
