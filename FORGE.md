@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.772.0 adayı ATP, fotosentez ve hücresel solunumun kaynak çizimlerini ders ile Kopya Kağıdı’na bağlar. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#atp-fotosentez-ve-hücresel-solunum)
+0.776.0 adayı nöron gövdesinden kimyasal sinapsa kadar kaynak çizimlerinin öğretim işlevlerini ders ile Kopya Kağıdı’nda birleştirir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#nöron-gövdesi-miyelin-ve-kimyasal-sinaps)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

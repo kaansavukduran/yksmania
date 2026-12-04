@@ -1,6 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { neuronGliaTitle, neuronSomaTitle } from "../../src/learning/neuronSomaEvidence";
 import { sodiumPotassiumPumpTitle } from "../../src/learning/sodiumPotassiumPumpEvidence";
+import { chemicalSynapseTitle } from "../../src/learning/chemicalSynapseEvidence";
+import { saltatoryConductionTitle } from "../../src/learning/saltatoryConductionEvidence";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -54,6 +56,28 @@ test("inspects the neuron body, glia and membrane pump in both offline readers",
     await expect(pump).toContainText("İki K⁺ hücre içine bırakılır");
     expect(await page.evaluate(svgLayoutAudit, { scope: pumpScope, figuresOnly: true })).toMatchObject({ issues: [] });
     if (surface === ".guide-section") await captureStudyDiagram(page, pump.getByRole("img"), info.outputPath("pompa-320.png"));
+
+    const nodeScope = `${surface} figure[data-section-figure="${saltatoryConductionTitle}"]`;
+    const conduction = page.locator(nodeScope);
+    await expect(conduction).toContainText("aksonun içinden 2. boğuma");
+    await conduction.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+    await expect(conduction).toContainText("aksonun içinden 3. boğuma");
+    expect(await page.evaluate(svgLayoutAudit, { scope: nodeScope, figuresOnly: true })).toMatchObject({ issues: [] });
+    if (surface === ".guide-section") await captureStudyDiagram(page, conduction.getByRole("img"), info.outputPath("miyelin-320.png"));
+    await conduction.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+    await expect(conduction).toContainText("3. boğumda aksiyon potansiyeli oluşur");
+    await expect(conduction.getByRole("button", { name: "Geri", exact: true })).toBeFocused();
+
+    const synapseScope = `${surface} figure[data-section-figure="${chemicalSynapseTitle}"]`;
+    const synapse = page.locator(synapseScope);
+    await expect(synapse).toContainText("kesecikler haberci molekülleri taşır");
+    const synapseNext = synapse.getByRole("button", { name: "İleri", exact: true });
+    for (const expected of ["difüzyonla yayılır", "uygun reseptöre bağlanır", "gönderen uca geri alınır"]) {
+      await synapseNext.press("Enter");
+      await expect(synapse).toContainText(expected);
+      expect(await page.evaluate(svgLayoutAudit, { scope: synapseScope, figuresOnly: true })).toMatchObject({ issues: [] });
+    }
+    if (surface === ".guide-section") await captureStudyDiagram(page, synapse.getByRole("img"), info.outputPath("sinaps-320.png"));
 
     const example = page.locator(".worked-example").filter({ hasText: "Pompa çalışınca hangi yöne daha çok yük gider?" });
     await example.locator(":scope > summary").press("Enter");

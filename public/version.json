@@ -1,8 +1,8 @@
 {
-  "version": "0.772.0",
+  "version": "0.776.0",
   "channel": "alpha",
   "notes": {
-    "tr": "ATP’nin hangi bağları taşıdığını gör. Fotosentezde suyun izini ve serada ışığın katkısını takip et. Solunumda mitokondriyi, glikozun iki kola ayrılmasını ve Krebs döngüsünü ders ile Kopya Kağıdı’nda aç.",
-    "en": "Inspect the bonds in ATP, follow water in photosynthesis, and explore supplemental greenhouse light. Trace the mitochondrion, the two branches of glycolysis, and the Krebs cycle in lessons and cheat sheets."
+    "tr": "Nöron gövdesini ve beş glia hücresini incele. Zar pompasında iyonları say. Uyarıyı miyelinli akson boyunca, haberciyi de sinaptik aralıktan geçerken adım adım izle.",
+    "en": "Explore the neuron cell body and five kinds of glia. Count ions in the membrane pump and follow the signal along a myelinated axon and across a chemical synapse."
   }
 }

@@ -11,6 +11,8 @@ import { respirationTransferSupplement } from "./respirationTransferEvidence";
 import { mitochondrionStructureSupplement } from "./mitochondrionStructureEvidence";
 import { neuronGliaSupplement, neuronSomaSupplement } from "./neuronSomaEvidence";
 import { sodiumPotassiumPumpSupplement } from "./sodiumPotassiumPumpEvidence";
+import { chemicalSynapseSupplement } from "./chemicalSynapseEvidence";
+import { saltatoryConductionSupplement } from "./saltatoryConductionEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -414,7 +416,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
   "sinir-sistemi-noron-ve-glialar": [neuronSomaSupplement, neuronGliaSupplement],
-  "sinir-sistemi-aksiyon-potansiyeli": [sodiumPotassiumPumpSupplement],
+  "sinir-sistemi-aksiyon-potansiyeli": [sodiumPotassiumPumpSupplement, saltatoryConductionSupplement, chemicalSynapseSupplement],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
