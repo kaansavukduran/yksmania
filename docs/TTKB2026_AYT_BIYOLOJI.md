@@ -981,3 +981,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 115, basılı 113. Kan ve t
 ## Hacim azalınca derişim ne olur?
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 116, basılı 114. Proksimal tüp ve Henle’nin iki kolunda su ve çözünen miktarının değişimi aynı örnek üzerinden izlenir. Başlangıç değeri değiştiğinde kolonlar ve derişim işlemi aynı veriden hesaplanır. Modelin ölçüleri öğretim örneğidir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-concentration-roles.spec.ts)
+
+## Eşik ve taşıma kapasitesi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 117, basılı 115. Öğrenci süzülen yükü değiştirir ve kalan atılma miktarını aynı eksende görür. Kaynaktaki eşik üstünde geri emilimin durduğu ifadesi düzeltilmiştir. Modelde taşıyıcılar 100 mg/dakika kapasitesinde çalışmaya devam eder. Distal ve toplama bölgelerinde ADH, aldosteron ve asit-baz düzeni ayrı satırlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-threshold-roles.spec.ts)

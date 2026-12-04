@@ -1,8 +1,8 @@
 {
-  "version": "0.881.0",
+  "version": "0.882.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Proksimal tüp ve Henle kollarında hacim ile çözünen miktarını ayrı izle. Başlangıç hacmini değiştirip her adımda derişimi hesapla.",
-    "en": "Track volume and solute separately through the proximal tubule and loop of Henle. Change the starting volume to calculate each concentration."
+    "tr": "Süzülen yükü değiştirerek taşıyıcı kapasitesine ulaşınca ne olduğunu gör. Distal tüpte ADH ve aldosteronun etkilerini ayrı oku.",
+    "en": "Change filtered load to see when carriers reach capacity. Compare ADH and aldosterone in the distal nephron."
   }
 }

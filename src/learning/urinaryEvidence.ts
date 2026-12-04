@@ -10,6 +10,8 @@ export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
 export const nephronProcessTitle = "Süzülmeden atıma dört yön";
 export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
+export const nephronThresholdTitle = "Süzülen yük ve taşıma maksimumu";
+const distalRegulationTitle = "Distal bölgeyi erken ve geç olarak ayır";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
 const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
@@ -20,6 +22,17 @@ const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
     ["Amonyak", "Uzaklaştırılması çoğu örnekte bol su gerektirir. Birçok sucul hayvanda başlıca azotlu atıktır."],
     ["Üre", "Amonyağa göre daha az suyla atılabilir. İnsanda başlıca azotlu atıktır ve önemli bölümü karaciğerde oluşur."],
     ["Ürik asit", "Suda az çözünür. Kuşlar ve birçok sürüngen, az su kaybederek uzaklaştırabilir. İnsanda pürin yıkımından oluşur."],
+  ],
+};
+
+const distalRegulationTable: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Düzenleyici", "Geç distal ve toplama bölgesindeki etki"],
+  rows: [
+    ["ADH", "Uygun hücrelerde su geçirgenliğini artırır. Suyun geri emilimi çevre derişimine de bağlıdır."],
+    ["Aldosteron", "Sodyum geri emilimini ve koşula bağlı olarak potasyum salgılanmasını destekler."],
+    ["Asit-baz düzeni", "Bazı hücreler H⁺ salgılar ve bikarbonatın korunmasına katkı verir."],
   ],
 };
 
@@ -99,5 +112,17 @@ export const nephronSupplements = [
     appendSection: true as const,
     paragraphs: ["Derişim, çözünen miktarının sıvı hacmine bölünmesiyle bulunur. Proksimal tüpte bazı çözünenlerle su birlikte geri alınır. İnen kolda su kaybı derişimi artırabilir. Çıkan kolda tuz geri alınırken tüp sıvısı seyrelir. Çizimdeki miktarlar bu ilişkileri görmeye yarayan öğretim değerleridir."],
     summary: "Çözünen miktarını hacme böl. İkisi aynı oranda azalırsa derişim değişmez. Su azalırsa derişim artabilir, çözünen azalırsa düşebilir.",
+  },
+  {
+    title: nephronThresholdTitle,
+    figureTitle: nephronThresholdTitle,
+    paragraphs: ["Örnekte taşıma kapasitesi 100 mg/dakikadır. Yük 150 mg/dakikaya çıktığında taşıyıcılar 100 mg/dakika geri emmeye devam eder. Fazla 50 mg/dakika tüpte kalıp atılır. Bu değerler yalnız verilen modelin koşulları içindir."],
+    summary: "Yük kapasiteyi aşınca geri emilim kapasite düzeyinde sürer. Modelde 150 süzülür, 100 geri emilir ve 50 mg/dakika atılır.",
+  },
+  {
+    title: distalRegulationTitle,
+    paragraphs: [],
+    table: distalRegulationTable,
+    summary: "ADH su geçirgenliğini, aldosteron sodyum ve potasyum taşınmasını etkiler. Asit-baz düzeninde başka hücreler de rol oynar.",
   },
 ];
