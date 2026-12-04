@@ -7,6 +7,8 @@ import { lactateFatesTitle } from "../fermentationFatesEvidence";
 import { lactateFatesFigure } from "./lactateFatesEvidenceFigure";
 import { genomeProjectTitle } from "../humanGenomeEvidence";
 import { humanGenomeTimelineFigure } from "./humanGenomeTimelineFigure";
+import { dnaProfileTitle, stemCellPotentialTitle } from "../stemCellEvidence";
+import { stemCellLineagesFigure } from "./stemCellLineagesFigure";
 
 /*
  * AYT Biyoloji · Genetik çeşitlilik, biyoteknoloji, kalıtım molekülünün
@@ -509,7 +511,8 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     [genomeProjectTitle]: humanGenomeTimelineFigure,
     "PCR hedef DNA'yı çoğaltır": pcr,
     "Kontroller sonuçtan önce gelir": controls,
-    "Elektroforez ve DNA profili": gel,
+    [dnaProfileTitle]: gel,
+    [stemCellPotentialTitle]: stemCellLineagesFigure,
     "Rekombinant DNA'nın parçaları": restriction,
     "Dolly örneğinde çekirdek ve sitoplazma": dolly,
   },
