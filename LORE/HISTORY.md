@@ -1,5 +1,10 @@
 # Önceki Forge durumları
 
+## Forge 0909
+
+- 0.894.1’in uzak denetimi dalga sorularındaki kayıt beklentisinin yeni figür kimlikleriyle uyumsuz olduğunu ve nefron sürgüsünün 320 px genişlikte taşabildiğini gösterdi. Figür sürümleri ayrı ve kesin olarak sınanır. Sürgü değeri dar ekranda satır değiştirebilir. [Uzak denetim](https://github.com/kaansavukduran/yksmania/actions/runs/47349006509) · [Dalga soruları](../tests/e2e/guidance-030.spec.ts) · [Nefron yerleşimi](../tests/e2e/source-systems-019.spec.ts)
+- TYT Fizik kaynaklarında yelken kuvveti, dalga türleri, rezonans, yankı, deprem ve optik konuları ders ile Kopya Kağıdı’nda eşleştirildi. [Kaynak sayfaları ve ders akışları](../docs/TTKB2026_TYT_FIZIK.md)
+
 ## 0.693.0 · Stomanın kapanması, floem ve çiçekler
 
 - MEBİ AYT Biyoloji Bölüm 2 fiziksel 108–113. Stoma kapanması, terlemeyi etkileyen koşullar, floem taşınımı, çiçek yapısı ve çiçeklerin bitki üzerindeki dağılımı altı çevrimdışı ders akışında doğrulandı. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)

@@ -1,8 +1,8 @@
 {
-  "version": "0.908.0",
+  "version": "0.909.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gerçek Crookes radyometresini çevrimdışı büyüt. İki gaz koşulunu karşılaştırıp ışık altında kanatların niçin dönebildiğini adım adım incele.",
-    "en": "Open a real Crookes radiometer offline, compare two gas conditions, and see why its vanes can turn in light."
+    "tr": "Böbrek çizimindeki ölçüm sürgüsü büyük yazıda ekrana sığar. Dalga sorularında soru şekli ve çözümün sürümleri kayıtta doğrulanır. TYT Fizik’te ses, deprem ve ışık örnekleri eklendi.",
+    "en": "The kidney figure slider fits at large text sizes. Wave question and solution figure revisions are checked in saved work. Added illustrated TYT physics lessons on sound, earthquakes, and light."
   }
 }

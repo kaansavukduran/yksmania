@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.908.0 adayı. MEBİ fiziksel 171 radyometre gözlemi özgün fotoğraf ve iki gaz koşuluyla çalışıyor. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#crookes-radyometresinin-gözlenmesi)
+0.909.0 adayı. Tam tarayıcı denetimindeki nefron yerleşimi ve dalga kayıt beklentileri düzeltildi. Yelken, ses, deprem ve optik öğretim paketleri birleştirildi. [Kaynak ve denetim](LORE/HISTORY.md#forge-0909)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

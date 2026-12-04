@@ -96,24 +96,29 @@
 }
 .sf-range {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.35rem;
   flex: 1 1 15rem;
   min-width: 0;
 }
 .sf-range > span {
   display: flex;
+  min-inline-size: 0;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.2rem 0.75rem;
 }
 .sf-range output {
   margin-inline-start: auto;
+  max-inline-size: 100%;
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-  white-space: nowrap;
+  text-align: end;
+  overflow-wrap: anywhere;
 }
 .sf-range input {
   width: 100%;
+  min-width: 0;
   min-height: 2.75rem;
   margin: 0;
   accent-color: var(--accent);

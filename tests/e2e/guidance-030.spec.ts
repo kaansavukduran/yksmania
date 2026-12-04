@@ -622,6 +622,11 @@ async function settleRead(page: Page) {
   );
 }
 
+const waveFigureRevisions = new Map([
+  ["dalgalara-giris-q3", { visibleFigureRevision: "08eabf724b000f", solutionFigureRevision: "00e87b922843cb" }],
+  ["dalgalara-giris-q10", { visibleFigureRevision: "037504f5d0082b", solutionFigureRevision: "1ecbc2108ace00" }],
+]);
+
 for (const target of guardedCases) {
   test(`${target.id}: ordinary question route retains guarded units/grammar, real answers and full help offline`, async ({
     page,
@@ -667,6 +672,7 @@ for (const target of guardedCases) {
         correct: true,
         assisted: false,
         confidence: "medium",
+        ...waveFigureRevisions.get(previous.id),
       });
       await expect
         .poll(async () => (await stored(page)).draft?.responses)
@@ -747,6 +753,7 @@ for (const target of guardedCases) {
       confidence: "medium",
       helpLevel: 6,
       helpPanelCount: 5,
+      ...waveFigureRevisions.get(target.id),
     });
     await expect
       .poll(async () => (await stored(page)).draft?.responses)
