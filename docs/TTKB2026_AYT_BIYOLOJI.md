@@ -1003,3 +1003,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 120, basılı 118. Üriner 
 ## Diyaliz zarında iki taraf
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 121, basılı 119. Metindeki seçici geçiş, iki eşit hacimle kapalı öğretim modeline dönüştürüldü. Üre sayısı 8 ve 2 iken 5 ve 5 olur. Büyük proteinler kan tarafında kalır. Sağlık tablosu diyaliz ve naklin farklı görevlerini anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/dialysis-membrane-roles.spec.ts) · [NIDDK, hemodiyaliz](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis)
+
+## Üreme girişi, gametten zigota
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 122, basılı 120. Üreme girişinde döllenmeyi gösteren çizim, embriyo dersindeki dört adımlı modelle aynı veriden açılır. Testis kesiti, tüpçük ve sperm taşıma yolu Bölüm 2 fiziksel 1–2 ile kaynak kanıtını paylaşır. Tüpçük dokusu ve gerçek sperm mikrografı ayrı gözlem öğeleridir. [Üreme girişinin iki okuyucusu](../tests/e2e/reproductive-overview-roles.spec.ts) · [Tüpçük ve taşıma denetimi](../tests/e2e/testis-observation702.spec.ts) · [Embriyo dersindeki döllenme adımları](../tests/e2e/fertilization-steps708.spec.ts)
