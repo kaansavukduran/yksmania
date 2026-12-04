@@ -1,3 +1,5 @@
+import { hareLynxTitle } from "../hareLynxEvidence";
+import { hareLynxFigure } from "./hareLynxFigure";
 import { gauseCompetitionTitle } from "../gauseCompetitionEvidence";
 import { gauseCompetitionFigure } from "./gauseCompetitionFigure";
 import { communityInteractionRows, communityInteractionTitle } from "../communityInteractionsEvidence";
@@ -465,6 +467,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Av–avcı ilişkisini zaman içinde takip et": predPrey,
     [communityInteractionTitle]: signTable,
     [gauseCompetitionTitle]: gauseCompetitionFigure,
+    [hareLynxTitle]: hareLynxFigure,
     "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
   },
   "ureme-embriyonik-gelisim": {
