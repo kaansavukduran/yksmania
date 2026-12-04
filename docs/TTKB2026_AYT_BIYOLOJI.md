@@ -741,3 +741,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 38–39, basılı 36–37. 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 40–41, basılı 38–39. İşitmenin sekiz adımı kulak kesitinden Korti yakın görünümüne ve işitme korteksine ilerler. Sıvı basıncı, tüylü hücrenin dereceli yanıtı ve duyu sinirindeki aksiyon potansiyeli ayrı adımlardır. Sekizinci adım beyin sapını, talamusu ve işitme korteksini gösterir.
 
 Denge kesitleri, dönmeye başlama ve durmada kupulanın karşıt örnek hareketini, sabit hızda göreli hareketin azalmasını ve otolitli tabakanın doğrusal ivme veya baş eğimindeki etkisini gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/hearing-and-balance-roles.spec.ts)
+
+## Gözün katmanları, uyum ve retina
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 42–43, basılı 40–41. Göz kesitinde sklera, koroit, retina, sarı benek, optik disk, optik sinir ve merkezî retina damarları ayrı seçilir. Yakın ve uzak bakış çiziminde kirpiksi kas, asıcı bağ ve mercek aynı adımla değişir. İki adımda sağlıklı gözün odağı retinada kalır.
+
+Retina kesitinde çubuk ve koniler, bipolar ve gangliyon hücreleriyle birlikte görünür. Işığın göze giriş yönü ve bilginin optik sinire iletilme yönü ayrı adımlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/eye-accommodation-roles.spec.ts)

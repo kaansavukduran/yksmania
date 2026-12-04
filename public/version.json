@@ -1,8 +1,8 @@
 {
-  "version": "0.801.0",
+  "version": "0.803.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İşitmeyi sekiz adımda takip et. Dönme, doğrusal ivme ve baş eğiminde kupula ile otolitlerin etkisini karşılaştır.",
-    "en": "Follow hearing in eight steps. Compare the roles of the cupula and otoliths during rotation, linear acceleration and head tilt."
+    "tr": "Göz katmanlarını, sarı benek ve kör noktayı incele. Yakın ve uzak bakışta merceği, retinada ışık ile sinirsel bilginin yönlerini karşılaştır.",
+    "en": "Explore the eye layers, fovea and blind spot. Compare near and far focus and track light and neural signals in the retina."
   }
 }
