@@ -1,4 +1,5 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
+import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 
 /*
@@ -598,10 +599,19 @@ export const expansionSupplement214 = {
 export const depth214Supplements = {
   mercekler: [lensSupplement214],
   "prizmalar-renkler": [{
+    title: lightColorMixTitle,
+    figureTitle: lightColorMixTitle,
+    paragraphs: [],
+  }, {
     ...rightPrismSection,
     summary: "Dik ikizkenar prizmanın cam–hava sınırında 45° geliş tam yansımaya yol açar (n = 1,50). Üç düzeni oklarla karşılaştır. Bir dönüş çıkışı dik yapar. İki 45° yansıma geri döndürür. Üçüncü düzen demetin sırasını değiştirir.",
     appendSection: true as const,
     examples: [rightPrismExample],
+  }, {
+    ...paintColorMixSection,
+    summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",
+    appendSection: true as const,
+    examples: [paintColorMixExample],
   }, filterSupplement214],
   "miknatislar-ve-manyetik-alan": [magnetSupplement214],
   genlesme: [expansionSupplement214],

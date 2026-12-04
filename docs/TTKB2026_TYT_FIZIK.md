@@ -299,3 +299,7 @@ MEBİ fiziksel 195–196, basılı 193–194. sayfalardaki yakınsak ve ıraksak
 ## Dik prizmada üç ışın yolu
 
 MEBİ fiziksel 197, basılı 195. sayfadaki üç çizim, camın her yüzeyinde gerçek kesişim ve Snell bağıntısı kullanılarak yeniden çizilir. Bir düzende ışın dik döner. İki tam yansımada geliş yönüne geri döner. Üçüncü düzende ışınlar aynı yönü korurken demetin alt ve üst ışını yer değiştirir. Üçüncü çizimde kaynak şeması yönü öğretir, uygulama cam indisi 1,50 için giriş ve çıkış eğimlerini hesaplar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Sayısal denetim](../tests/right-prism.test.ts) · [Çevrimdışı denetim](../tests/e2e/right-prism-roles.spec.ts)
+
+## Işık ve boya karışımının örtüşen alanları
+
+MEBİ fiziksel 198–199, basılı 196–197. sayfaların karışım çizimleri yeniden çizilir. Üç renkli alanın örtüşmeleri ekranda gerçekten sonuç rengini alır. Kaynaktaki renk adları RGB ve CMY öğretim modeliyle ele alınır. Üç RGB kanalı dengeli eklendiğinde beyaz, üç ideal boya katmanı beyaz ışığın üç kanalını da soğurduğunda siyah elde edilir. Bu basitleştirilmiş model, gerçek ışık kaynaklarının tek dalga boylu olduğunu veya pigmentlerin eksiksiz soğurduğunu varsaymaz. Renkli aydınlatılan yüzeyler ayrı inceleme maddesidir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=198) · [Çevrimdışı denetim](../tests/e2e/color-mix-roles.spec.ts)

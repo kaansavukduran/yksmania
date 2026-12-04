@@ -1,8 +1,8 @@
 {
-  "version": "0.933.0",
+  "version": "0.934.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik ikizkenar prizmada ışınların üç yolunu karşılaştır. Tam yansıma sayısı, çıkış yönü ve demetteki sıra değişimi çizimde görülür. İki yansıma örneğinin kendi çözüm şekli var.",
-    "en": "Trace both rays through three glass prism arrangements. Compare exit direction, total internal reflections, and the order of the outgoing rays."
+    "tr": "Üst üste düşen ışık lekelerinin ve boya katmanlarının ortak alanını gör. Her iki modelde üç ikili ve bir üçlü karışım, ilgili renk ve çözümlü örnekle ders ve Kopya Kağıdı’nda bulunur.",
+    "en": "See the overlap color in four light and four paint mixtures, with accessible readouts and a worked solution."
   }
 }

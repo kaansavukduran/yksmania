@@ -1,5 +1,7 @@
+import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } from "../mebiColorMix";
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 
 /*
  * Prizmalar ve renkler. Rays are traced with Snell's law at each face (normals
@@ -169,36 +171,7 @@ const tirFig: FigureDef = {
   },
 };
 
-/* ---------- 3. Işık ekleme ---------- */
-const additive: FigureDef = {
-  caption:
-    "İleri ile kırmızı, yeşil ve mavi ışık lekelerini üst üste düşür. Işıklar toplanır: kırmızı + yeşil = sarı, yeşil + mavi = camgöbeği, kırmızı + mavi = macenta, üçü uygun dengede beyaz.",
-  alt: "Karanlık zeminde üst üste binen üç renkli ışık dairesi: kırmızı, yeşil ve mavi; ikili kesişimlerde sarı, camgöbeği, macenta, ortada beyaz yazıyor.",
-  steps: ["Kırmızı + yeşil", "+ mavi", "Adlar"],
-  draw: (_v, step) => {
-    const R = 1.7;
-    const cR = v(-0.9, 0.55);
-    const cG = v(0.9, 0.55);
-    const cB = v(0, -1.0);
-    const els: El[] = [circle(cR, R, { tone: "warn", fill: "warn" }), circle(cG, R, { tone: "c", fill: "c" })];
-    if (step >= 1) els.push(circle(cB, R, { tone: "b", fill: "b" }));
-    els.push(txt(v(-2, 1.4), "kırmızı", "c", { tone: "warn", small: true, bold: true }), txt(v(2, 1.4), "yeşil", "c", { tone: "c", small: true, bold: true }));
-    if (step >= 1) els.push(txt(v(0, -2.2), "mavi", "c", { tone: "b", small: true, bold: true }));
-    els.push(txt(v(0, 1.25), "sarı", "c", { tone: "ink", small: true, bold: true }));
-    if (step >= 2) {
-      els.push(txt(v(1.1, -0.5), "camgöbeği", "c", { tone: "ink", small: true, bold: true }), txt(v(-1.1, -0.5), "macenta", "c", { tone: "ink", small: true, bold: true }), txt(v(0, 0.1), "beyaz", "c", { tone: "ink", small: true, bold: true }));
-    }
-    els.push(txt(v(-3.2, 2.6), " ", "c"), txt(v(3.2, -3.1), " ", "c"));
-    const rows: [string, string][] = [
-      ["Kırmızı + yeşil ışık → sarı algısı.", "Işıklarda bileşenler birleşir (toplama). Boyada aynı adlar başka sonuç verir."],
-      ["Üç bileşen uygun dengede üst üste düşünce beyaz görünür.", "Yeşil + mavi = camgöbeği; kırmızı + mavi = macenta."],
-      ["Sarı = K + Y · Camgöbeği = Y + M · Macenta = K + M · Beyaz = K + Y + M.", "Bu ideal üç bileşen modelidir; gerçek kaynakların tayfı daha geniştir."],
-    ];
-    return { els, readout: rows[step] };
-  },
-};
-
-/* ---------- 4. Filtre ve yüzey: ortak bileşen ---------- */
+/* ---------- 3. Filtre ve yüzey: ortak bileşen ---------- */
 type Set3 = [boolean, boolean, boolean];
 const TONES: Tone[] = ["warn", "c", "b"];
 const NAMES = ["K", "Y", "M"];
@@ -314,7 +287,9 @@ export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
     "Dik prizmada yansımayı açı belirler": tirFig,
     [rightPrismTitle]: rightPrismFigure,
     [rightPrismSolutionTitle]: rightPrismSolution,
-    "Işık birleştirmesi toplamsaldır": additive,
+    [lightColorMixTitle]: additiveColorMix,
+    [paintColorMixTitle]: subtractiveColorMix,
+    [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },
     "Filtre bir bileşen yokken onu üretemez": chainFig,
   },
 };
