@@ -1,8 +1,8 @@
 {
-  "version": "0.857.0",
+  "version": "0.858.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Toplardamar kapağı açıkken, kapanınca ve geri kaçırınca kanın yönüne bak. Hemoglobin, kan hücresi ve doku değişimlerini tabloda karşılaştır.",
-    "en": "Follow forward and reverse flow at a venous valve, then compare changes in blood cells, haemoglobin and tissue."
+    "tr": "Bir parçacığın fagosit içindeki yolunu beş adımda izle. Doğal öldürücü hücrenin yüzeyini gerçek bir elektron mikroskobu görüntüsünde incele.",
+    "en": "Follow a particle through five stages of phagocytosis and inspect a genuine electron micrograph of a natural killer cell."
   }
 }

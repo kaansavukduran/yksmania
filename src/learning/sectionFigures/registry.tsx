@@ -53,6 +53,7 @@ import { oviductPhotos } from "./oviductPhotos";
 import { epithelialTissuePhotos } from "./epithelialTissuePhotos";
 import { compactBonePhotos } from "./compactBonePhotos";
 import { bloodMicroscopyPhotos } from "./bloodMicroscopyPhotos";
+import { innateDefensePhotos } from "./innateDefensePhotos";
 import { PlasmaSerumTable } from "./bloodObservationFigures";
 import { plasmaSerumTitle } from "../bloodObservationEvidence";
 import { motionHealthPhotos } from "./motionHealthPhotos";
@@ -851,6 +852,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["duyu-organlari-deri", epithelialTissuePhotos],
   ["destek-hareket-kemik", compactBonePhotos],
   ["dolasim-kan-doku", bloodMicroscopyPhotos],
+  ["bagisiklik-sistemi", innateDefensePhotos],
   ["destek-hareket-kikirdak-eklem", motionHealthPhotos],
   ["ekoloji-komunite", communityMutualismPhotos],
   ["ayt-biyoteknoloji", biotechnologySafetyImages],

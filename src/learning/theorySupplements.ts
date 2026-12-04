@@ -49,6 +49,7 @@ import { bloodObservationSupplements } from "./bloodObservationEvidence";
 import { lymphEntrySupplements } from "./lymphEntryEvidence";
 import { lymphReturnSupplements } from "./lymphReturnEvidence";
 import { circulationMechanismSupplements } from "./circulationMechanismEvidence";
+import { innateDefenseSupplements } from "./innateDefenseEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -504,6 +505,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "dolasim-damarlar-starling": [...vesselWallSupplements, ...capillaryGradientSupplements],
   "dolasim-kan-doku": bloodObservationSupplements,
   "lenf-sistemi": [...lymphEntrySupplements, ...lymphReturnSupplements, ...circulationMechanismSupplements],
+  "bagisiklik-sistemi": innateDefenseSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

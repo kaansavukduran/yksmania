@@ -883,3 +883,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93–94, basılı 91–92. 
 ## Toplardamar kapağı ve kan doku kavramları
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 94–95, basılı 92–93. Kapak modelinde önce kalbe doğru akış, sonra geri akışı durduran sağlam kapak ve açık aralıktan geri kaçış izlenir. Semantik tabloda anemi ile talasemi hemoglobin, lösemi kan yapıcı hücre, kangren ise etkilenen doku üzerinden ayırt edilir. Akyuvar sayısı lösemi için tek başına belirleyici sayılmaz. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/venous-return-roles.spec.ts) · [NHLBI, varis](https://www.nhlbi.nih.gov/health/varicose-veins) · [NHLBI, talasemi](https://www.nhlbi.nih.gov/health/thalassemia)
+
+## Fagositoz adımları ve doğal öldürücü hücre
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 96, basılı 94. Beş adımlı öğretim çiziminde parçacık önce zarla çevrilir, fagozoma alınır, lizozomla birleşir, sindirilir ve kalıntı dışarı bırakılır. NIAID’nin renklendirilmiş elektron mikrografı tek insan NK hücresinin yüzeyini gösterir. Hücreler arası temasın öğretim çizimi ayrıca ele alınır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/innate-observation-roles.spec.ts) · [NIAID, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Human_Natural_Killer_Cell_(29120480442).jpg)

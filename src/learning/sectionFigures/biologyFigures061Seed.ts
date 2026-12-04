@@ -6,6 +6,8 @@ import { germinationComparisonTitle } from "../germinationObservation";
 import { germinationComparisonFigure } from "./germinationComparisonFigure";
 import { dormancyComparisonTitle } from "../germinationConditions";
 import { dormancyComparisonFigure } from "./dormancyComparisonFigure";
+import { phagocytosisTitle } from "../innateDefenseEvidence";
+import { phagocytosisFigure } from "./phagocytosisFigure";
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, PL, T, mk, tableFig } from "./biologyFigures060Kit";
 import { graph } from "./biologyFigures061Kit";
@@ -214,6 +216,7 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
   },
   "bagisiklik-sistemi": {
     "Savunma katmanları işbirliği yapar": layers,
+    [phagocytosisTitle]: phagocytosisFigure,
     "B hücresinden plazma hücresine humoral yanıt": humoral,
     "İlk karşılaşma ve antijene özgü bellek": memory,
     "Aktif kazanım ile hazır antikor desteği": activePassive,
