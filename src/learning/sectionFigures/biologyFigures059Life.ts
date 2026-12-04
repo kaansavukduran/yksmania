@@ -1,4 +1,6 @@
 import { oogenesisTimelineTitle } from "../oogenesisTimeline";
+import { fertilizationStepsTitle } from "../fertilizationSteps";
+import { fertilizationStepsFigure } from "./fertilizationStepsFigure";
 import { oogenesisTimelineFigure } from "./oogenesisTimelineFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, pad, rect, vmark } from "./biologyFigures059Kit";
@@ -458,6 +460,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
   },
   "ureme-embriyonik-gelisim": {
+    [fertilizationStepsTitle]: fertilizationStepsFigure,
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
     "Ektoderm, mezoderm ve endodermi organ katkılarıyla öğren": germLayers,
