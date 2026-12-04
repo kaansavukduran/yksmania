@@ -13,6 +13,7 @@ import { neuronGliaSupplement, neuronSomaSupplement } from "./neuronSomaEvidence
 import { sodiumPotassiumPumpSupplement } from "./sodiumPotassiumPumpEvidence";
 import { chemicalSynapseSupplement } from "./chemicalSynapseEvidence";
 import { saltatoryConductionSupplement } from "./saltatoryConductionEvidence";
+import { cortexLobesTitle, meningealLayersTitle, nervousSystemMapSupplement } from "./nervousSystemMapEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -417,6 +418,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
   "sinir-sistemi-noron-ve-glialar": [neuronSomaSupplement, neuronGliaSupplement],
   "sinir-sistemi-aksiyon-potansiyeli": [sodiumPotassiumPumpSupplement, saltatoryConductionSupplement, chemicalSynapseSupplement],
+  "sinir-sistemi-on-beyin": [
+    nervousSystemMapSupplement,
+    { title: meningealLayersTitle, figureTitle: meningealLayersTitle, paragraphs: [] },
+    { title: cortexLobesTitle, figureTitle: cortexLobesTitle, paragraphs: [] },
+  ],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

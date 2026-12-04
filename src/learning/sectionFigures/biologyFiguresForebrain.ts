@@ -1,4 +1,6 @@
 import { poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
+import { cortexLobesTitle, meningealLayersTitle, nervousSystemMapTitle } from "../nervousSystemMapEvidence";
+import { nervousSystemMapFigure } from "./nervousSystemMapFigure";
 
 /*
  * AYT Biyoloji · Ön beyin. Şemalar özgün ve ölçekli değildir. Lob eşleşmeleri
@@ -150,9 +152,10 @@ const caseFlow: FigureDef = {
 
 export const biologyFiguresForebrain: Record<string, Record<string, FigureDef>> = {
   "sinir-sistemi-on-beyin": {
+    [nervousSystemMapTitle]: nervousSystemMapFigure,
     "Ön beyin bir tek kutu değildir": tree,
-    "Koruyucu yapılar ve beyin-omurilik sıvısı": meninges,
-    "Korteksin lobları görev ağlarına katılır": lobes,
+    [meningealLayersTitle]: meninges,
+    [cortexLobesTitle]: lobes,
     "Bir vaka çözümünü giriş, işlem ve çıkışa ayır": caseFlow,
   },
 };
