@@ -1,8 +1,8 @@
 {
-  "version": "0.894.1",
+  "version": "0.895.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefronun beş bölümünü çizimden seç. DNA’nın yeni çizimleri ve titreşim örnekleri çevrimdışı açılır. Önceki dalga dersi konumun korunur ve dar ekrandaki biyoloji etiketleri daha rahat okunur.",
-    "en": "Select all five nephron segments in the diagram. New DNA and vibration figures open offline, earlier wave reading positions are preserved, and narrow-screen biology labels are clearer."
+    "tr": "Yelkenli teknenin yatay kuvvetlerini görselden oku. Basınç farkını değiştir, yelken ile suyun etkilerini karşılaştır ve aynı hesabı ders ile Kopya Kağıdında çöz.",
+    "en": "Read the horizontal forces on a sailboat from the diagram. Change its pressure difference and compare the same worked example in the lesson and sheet."
   }
 }

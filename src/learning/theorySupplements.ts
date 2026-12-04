@@ -164,6 +164,7 @@ import { buoyancyForceSourceSupplements } from "./buoyancySourceForceExamples";
 import { buoyancySourceReviewSupplement } from "./buoyancySourceReview";
 import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
+import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1513,7 +1514,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "Ek pratik. Tam batık 2 L cisim için g = 10 m/s² alınırsa suda 20 N, özkütlesi 800 kg/m³ olan yağda 16 N bulunur.",
     ],
     summary: "Fk, yer değiştiren sıvının ağırlığıdır. Batan hacim arttıkça kuvvet büyür. Aynı hacimde daha yoğun sıvı daha büyük kuvvet uygular.",
-  }, buoyancyConditionsSupplement, ...liquidLayersSupplements, boatCargoSupplement, ...buoyancyForceSourceSupplements, buoyancySourceReviewSupplement, ...sourceBuoyancyTransferSupplements, buoyancyMethodExceptions],
+  }, buoyancyConditionsSupplement, ...liquidLayersSupplements, boatCargoSupplement, ...buoyancyForceSourceSupplements, buoyancySourceReviewSupplement, ...sourceBuoyancyTransferSupplements, buoyancyMethodExceptions, {
+    ...sailPressureSection,
+    appendSection: true,
+    examples: [sailPressureExample],
+    summary: "Yelkenin ileri bileşeninden suyun sürüklemesini çıkar. Bu modelde suyun yanal etkisi yelkenin enine bileşenini dengeler.",
+  }],
   "dalgalara-giris": [{
     title: "Genlik ile tepeden çukura uzaklık farklıdır",
     figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır",

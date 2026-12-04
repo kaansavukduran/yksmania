@@ -52,6 +52,7 @@ import { mebiArchimedesPressureFigures } from "./mebiArchimedesPressureFigures";
 import { mebiArchimedesOverflowFigures } from "./mebiArchimedesOverflowFigures";
 import { mebiBuoyancyEquilibriumFigures } from "./mebiBuoyancyEquilibriumFigures";
 import { mebiAirBuoyancyFigures } from "./mebiAirBuoyancyFigures";
+import { mebiSailPressureFigures } from "./mebiSailPressureFigures";
 import { mebiAtomizerFigures } from "./mebiAtomizerFigures";
 import { buoyancyConditions, buoyancySourceConditionsTitle, sourceBuoyancyState } from "../buoyancySourceConditions";
 import { liquidLayersFigure, liquidLayersTitle, liquidSlopeFigure, liquidSlopeTitle } from "../buoyancyImmiscibleLayers";
@@ -222,6 +223,7 @@ const kaldirma: Record<string, FigureDef> = {
   ...mebiArchimedesOverflowFigures,
   ...mebiBuoyancyEquilibriumFigures,
   ...mebiAirBuoyancyFigures,
+  ...mebiSailPressureFigures,
   [liquidSlopeTitle]: liquidSlopeFigure,
   [liquidLayersTitle]: liquidLayersFigure,
   [boatCargoTitle]: boatCargoFigure,
