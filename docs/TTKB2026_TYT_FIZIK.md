@@ -495,3 +495,7 @@ MEBİ fiziksel 113, basılı 111. sayfanın üstündeki gerilim–direnç ve ak�
 ### Üç voltmetre ve tek eşdeğer direnç
 
 MEBİ fiziksel 113–114, basılı 111–112. sayfalardaki üç dirençli seri yol, her direncin iki ucundaki voltmetreler ve eşdeğer gösterimi yeniden çizildi. Özgün 24 V örneğinde 2, 3 ve 7 Ω için ortak akım 2 A. İdeal voltmetreler 4, 6 ve 14 V, tek eşdeğer 12 Ω gösterir. Üçüncü direnç 1 Ω olunca ortak akım 4 A, düşümler 8, 12 ve 4 V olur. Öğrenci üç çizim arasında aynı hesabı ve aynı kaynağı izler. Reostanın fotoğrafı ve sürgü çizimi ayrı kaynak maddesidir. [MEBİ seri direnç çizimleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=113) · [Eşdeğer çizimi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)
+
+### Reostada sürgü ve bağlı uç
+
+MEBİ fiziksel 114, basılı 112. sayfadaki reosta devresinde sağ tel ucu bağlı. Sürgünün 1 yönünde ilerlemesi etkin teli kısaltır. Özgün 20 cm modelinde, 0,5 Ω/cm reosta teli ile 4 Ω seri direnç ve 12 V kaynak kullanılır. Sürgü soldan 4 cm yerine 16 cm’ye alındığında etkin tel 16’dan 4 cm’ye, devre direnci 12’den 6 Ω’a düşer ve akım 1’den 2 A’ya çıkar. Telin sol ucunu seçmek hareketin etkisini tersine çevirir. Ders, çözüm ve Kopya Kâğıdı aynı devreyi gösterir. Kaynakta bulunan aygıt fotoğrafı ayrı bir görsel kaydıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)

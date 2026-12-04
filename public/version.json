@@ -1,8 +1,8 @@
 {
-  "version": "0.986.0",
+  "version": "0.987.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı anlatımı üç seri direnç, üç voltmetre ve tek eşdeğer çizimini aynı veriden oluşturuyor. Son direnç değişince akım ve üç gerilim birlikte yeniden hesaplanıyor.",
-    "en": "Connect three voltmeter readings to one equivalent resistance in an adjustable series circuit, in the lesson and cheat sheet."
+    "tr": "Reosta anlatımında öğrenci hangi tel ucunun bağlı olduğunu seçip sürgüyü hareket ettirebiliyor. Çizim yalnız etkin teli vurguluyor ve devre direnci ile akımı aynı anda güncelliyor.",
+    "en": "Move a rheostat slider and switch the connected wire end to see the active length, resistance and current in the lesson and cheat sheet."
   }
 }
