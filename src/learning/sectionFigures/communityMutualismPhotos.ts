@@ -1,3 +1,5 @@
+import nurseShark from "../../assets/ecology-nurse-shark-remoras-cc-by-sa.webp";
+import { remoraObservationTitle } from "../communityHostEvidence";
 import anemone from "../../assets/ecology-clownfish-anemone-pd.webp";
 import lichen from "../../assets/ecology-yellow-lichen-cc-by-sa.webp";
 import { anemoneObservationTitle, lichenObservationTitle } from "../communitySymbiosisEvidence";
@@ -56,5 +58,15 @@ export const communityMutualismPhotos = new Map<string, Photo>([
     url: "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg",
     credit: "Jan Derk · Wikimedia Commons · 1.050 px WebP",
     licence: { label: "Kamu malı", url: "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg#Licensing" },
+  }],
+  [remoraObservationTitle, {
+    figure: {
+      kind: "image", title: remoraObservationTitle, src: nurseShark, width: 800, height: 553,
+      assetSHA256: "f670937851ce32e0c952a0a8d58c53b0b13d0368bed039a21ef93d5ea546fb3b",
+      alt: "Kumlu deniz tabanına yakın duran geniş, gri köpek balığının sırtı boyunca daha küçük, ince remoralar görülüyor.",
+    },
+    url: "https://commons.wikimedia.org/wiki/File:Nurse_shark_with_remoras.jpg",
+    credit: "Duncan Wright · Wikimedia Commons · 800 px WebP",
+    licence: { label: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
   }],
 ]);
