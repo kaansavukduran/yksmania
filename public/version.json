@@ -1,8 +1,8 @@
 {
-  "version": "0.971.0",
+  "version": "0.972.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yüklü çubuğu iki iletken küreye yaklaştır ve ayırma sırasını değiştir. Elektron yönü ile kalan yükleri anlatım ve Kopya Kağıdı’nda aynı çizimle incele.",
-    "en": "Bring a charged rod near two conducting spheres and try both separation orders. Follow electron movement and the remaining signed charges in both readers."
+    "tr": "Bir kâğıt parçasının net yükü sıfırken tarağa nasıl çekildiğini araştır. Uzaklığı değiştir ve çekim, itme ile net kuvvet oklarını aynı hesapla karşılaştır.",
+    "en": "Explore why a neutral paper fragment is attracted to a charged comb. Change its distance to compare attraction, repulsion and the resulting force."
   }
 }

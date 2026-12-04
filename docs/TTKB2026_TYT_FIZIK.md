@@ -441,3 +441,9 @@ MEBİ fiziksel 94–95, basılı 92–93. sayfalardaki dokunma öncesi ve sonras
 ## İki iletken kürede etki
 
 MEBİ fiziksel 92, basılı 90. sayfada ayrı yalıtkan ayaklardaki temas eden iki iletken küre incelendi. Negatif çubuk yakındayken elektronlar K’den L’ye gider. Küreler çubuk yerindeyken ayrılırsa K pozitif ve L negatif kalır. Çubuk önce uzaklaştırılırsa küreler temas üzerinden nötrleşir. Öğrenci pozitif çubukta elektron okunun ters yönünü de izleyebilir. Çizimdeki dört birim örnek aktarım miktarıdır. İki kürenin yük toplamı bütün adımlarda sıfırdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=92) · [OpenStax, iletkenler ve yalıtkanlar](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)
+
+<a id="notr-kagidin-kutuplanmasi"></a>
+
+## Nötr kâğıdın kutuplanması
+
+MEBİ fiziksel 93, basılı 91. sayfada tarağa yakın pozitif bölge ve uzağındaki negatif bölgenin zıt kuvvet okları karşılaştırıldı. Kâğıt bir kutup çiftiyle temsil edilir. 4 ve 6 cm’de 0,1125 ve 0,0500 mN, net 0,0625 mN çekim elde edilir. Ok boyları ve tablo aynı Coulomb hesabına bağlıdır. Sayılar kaynak fotoğrafından alınan ölçümler değildir. Balon örneği metinde ilişkilendirilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=93) · [OpenStax, kutuplanma](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)
