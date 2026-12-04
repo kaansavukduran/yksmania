@@ -407,3 +407,31 @@ MEBİ fiziksel 33, basılı 31. sayfadaki 70 levhası etiketleriyle yeniden çiz
 ## Yeşil dalga levhası ve kalan süre
 
 OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 47, basılı 45. sayfadaki 22. sorunun levhası ve sayfada verilen çözüm incelendi. Uygulamadaki özgün ek soruda 72 km/sa levhası, 800 m yol ve ilk yarı için 18 s kullanılır. Öğrenci kökte levhayı, ipucunda yol tablosunu, çözümün açılan adımlarında dönüşümü, toplam zamanı ve kalan 22 saniyeyi görür. [OGM sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/fizik/files/basic-html/page47.html)
+
+<a id="isaretli-ivme"></a>
+
+## Hareket, dengelenen kuvvetler ve sürtünme
+
+MEBİ fiziksel 34–46, basılı 32–44 arasındaki şu çizim ve tablolar ders ve Kopya Kâğıdı ekranında karşılaştırıldı.
+
+- Fiziksel 34–37 incelendi. Ortalama ivme işaretleri, hızın büyüklüğü ile ivmenin yönü ve hız-zaman eğimi ayrı okundu.
+- Fiziksel 38’de temas eden cisim ile aralıklı mıknatıs çifti ayrı durumlar olarak çizildi. Dört temel etkileşimin tablo başlıkları korundu.
+- Fiziksel 39’da iki cisimde kütleçekim çiftinin eşit ve zıt okları ortak hesapla çizildi. Uzaklık iki katına çıkınca kuvvet dörtte bire iner. Eşit kuvvet, farklı kütlelerde farklı ivme doğurur.
+- Fiziksel 39–40’ta aynı cisme uygulanan kuvvetlerin toplamı değiştirildi. Net kuvvet sıfırken örnekte kutu sabit +3 m/s ile gider.
+- Fiziksel 41–42’de aynı 2 kg cisme eşit süreyle 2, 4 ve 6 N uygulanır. Hareket ve F–a grafiği aynı modelden gelir.
+- Fiziksel 43’te 4 kg için aynı kütlenin farklı çekim alanında farklı ağırlığı karşılaştırılır. Sayfanın iki kişinin karşılıklı itişi, kaynak fotoğrafı gözlem olarak kopyalanmadan ayrı hedefli oklarla yeniden çizildi.
+<a id="surtunme-yonu-ve-kayma"></a>
+
+- Fiziksel 46’da hareket her denemede sağa kalır. Kaymadan dönen çekişli ve frenli tekerlek, itiş adımı ve durma adımı karşılaştırılır. Görseldeki sürtünme oku aynı temas durumundan hesaplanır.
+
+Fiziksel 47’de işin işareti kavramı açı modeli ve kuvvet çizimli soru ile, fiziksel 48’de iş–güç ve sürtünmeyle ısıl enerji aktarımı aynı kutunun iki süreli örneğiyle mevcut anlatıma bağlıdır. Bu sayfalardaki diğer bağlam, soru ve görseller ayrıca denetlenir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=34)
+
+## İki grafikle yatay kuvvet dengesi
+
+OGM Dört Dörtlük Konu Pekiştirme TYT Fizik dijital 64, basılı 62. sayfada 12. sorunun grafikleri görüldü. Uygulamadaki özgün sayılarla yokuşsuz yolun çekiş ve sürat grafikleri farklı ölçüleri taşır. Kök iki grafiği içerir. İpucu sabit sürat aralığını seçtirir, açılan çözüm iki grafiği karşılaştırır. [OGM sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/fizik/files/basic-html/page64.html)
+
+<a id="elektroskopta-esit-sigali-temas"></a>
+
+## Elektroskopta eşit sığalı temas
+
+MEBİ fiziksel 94–95, basılı 92–93. sayfalardaki dokunma öncesi ve sonrası karşılaştırmaları ders ve ayrı Kopya Kâğıdı’nda aynı çizim ve tabloyla işlendi. Yalıtılmış, eşit sığalı iki iletken modelinde son yükler eşit, toplam yük korunur. Elektroskop +6 nC ile başlar. Cisim −6 nC ise iki iletken de 0 nC ile ayrılır, yapraklar kapanır. Cisim −18 nC ise elektroskop −6 nC olur. Yaprakların model açıklığı aynı kalırken son yükün işareti değişir. Açıklık çizgileri şematiktir. Temassız yaklaşma ayrı modelde kalır. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=94)

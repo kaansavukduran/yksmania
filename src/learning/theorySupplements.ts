@@ -1,3 +1,4 @@
+import { electroscopeContactSupplement } from "./mebiElectroscopeContact";
 import { frictionDirectionSupplement } from "./mebiFrictionDirection";
 import { seatForcePairSupplement } from "./mebiSeatForcePair";
 import { weightLatitudeSupplement } from "./mebiWeightLatitude";
@@ -724,7 +725,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [chargeChainSupplement],
+  "durgun-elektrik": [chargeChainSupplement, electroscopeContactSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,
