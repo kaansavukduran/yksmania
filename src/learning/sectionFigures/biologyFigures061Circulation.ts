@@ -5,8 +5,9 @@ import { vesselProfilesTitle, vesselWallTitle } from "../vesselComparisonEvidenc
 import { vesselProfilesFigure, vesselWallFigure } from "./vesselComparisonFigures";
 import { capillaryGradientTitle } from "../capillaryGradientEvidence";
 import { capillaryGradientFigure } from "./capillaryGradientFigure";
-import { erythrocyteProfileTitle } from "../bloodObservationEvidence";
+import { clotFormationTitle, erythrocyteProfileTitle } from "../bloodObservationEvidence";
 import { erythrocyteProfileFigure } from "./bloodObservationFigures";
+import { clotFormationFigure } from "./clotFormationFigure";
 
 /*
  * AYT Biyoloji · Damarlar ve Starling, kan doku, lenf sistemi (Forge061).
@@ -298,6 +299,7 @@ export const biologyFigures061Circulation: Record<string, Record<string, FigureD
     [erythrocyteProfileTitle]: erythrocyteProfileFigure,
     "Kan yapımı, EPO ve geri dönüşüm": epo,
     "Pıhtılaşma zinciri ve fibrin ağı": hemostasis,
+    [clotFormationTitle]: clotFormationFigure,
     "A, B, AB ve 0 grubunu iki bölmede oku": abo,
   },
   "lenf-sistemi": {

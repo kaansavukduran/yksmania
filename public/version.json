@@ -1,8 +1,8 @@
 {
-  "version": "0.850.0",
+  "version": "0.851.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gerçek kan yaymalarında alyuvarı, lenfositi ve nötrofili incele. Alyuvara iki yönden bak ve serumla plazmayı karşılaştır.",
-    "en": "Explore red cells, a lymphocyte and a neutrophil in actual blood smears, then compare plasma and serum."
+    "tr": "Zedelenen damarda önce trombosit tıkacını, sonra trombin oluşumunu ve fibrin ağını adım adım incele. Aynı çizim Kopya Kağıdı’nda da açılır.",
+    "en": "Step through a vessel injury to see how the platelet plug forms and how fibrin reinforces it."
   }
 }

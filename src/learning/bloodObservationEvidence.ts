@@ -3,6 +3,7 @@ export const lymphocyteBloodSmearTitle =
 export const neutrophilBloodSmearTitle = "Nötrofilin loblu çekirdeğini gör";
 export const erythrocyteProfileTitle = "Alyuvarın iki yüzündeki çöküklüğü bul";
 export const plasmaSerumTitle = "Plazma ile serumu ayır";
+export const clotFormationTitle = "Hasarlı damarda tıkaçtan fibrin ağına";
 
 export const bloodObservationSupplements = [
   {
@@ -55,5 +56,16 @@ export const bloodObservationSupplements = [
     title: "Pıhtılaşma zinciri ve fibrin ağı",
     figureTitle: "Pıhtılaşma zinciri ve fibrin ağı",
     paragraphs: [],
+  },
+  {
+    title: clotFormationTitle,
+    figureTitle: clotFormationTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Damarın iç yüzeyi zedelenince alttaki kolajen açığa çıkar. Kemik iliğinde megakaryositlerden ayrılan çekirdeksiz trombositler bölgeye tutunup kümelenir. İlk tıkaç kan kaybını sınırlamaya yardımcı olur.",
+      "Sonraki aşamada pıhtılaşma proteinleri trombin oluşmasını sağlar. Trombin plazmadaki çözünür fibrinojeni fibrine çevirir. Fibrin iplikleri ilk tıkacı çevreleyen bir ağ kurar. Hemofili A’da faktör VIII, hemofili B’de faktör IX eksikliği bu protein zincirini etkiler.",
+    ],
+    summary:
+      "Önce trombosit tıkacı kurulur. Ardından trombin, fibrin ağının oluşmasını sağlar.",
   },
 ];

@@ -855,3 +855,7 @@ Aynı sayfadaki karşıt yönler iki mevcut özgün sorunun köküne ayrı çizi
 ## Kan yayması ve alyuvar kesiti
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 88–89, basılı 86–87. İki gerçek kan yayması alyuvar, lenfosit ve nötrofil karşılaştırmasına eşlik eder. Alyuvarın üstten görünümü ve yandan kesiti aynı yapının iki öğretim çizimidir. Semantik tablo fibrinojenin plazma ile serum arasında nasıl ayrıldığını karşılaştırır. İki mikrograf uygulamayla paketlenir. [Çevrimdışı ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-observation-roles.spec.ts) · [CDC PHIL 18862](https://wwwn.cdc.gov/phil/Details.aspx?pid=18862) · [CDC PHIL 18910](https://wwwn.cdc.gov/phil/Details.aspx?pid=18910)
+
+## Damar zedelenmesi, trombosit tıkacı ve fibrin
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 89, basılı 87. Kaynaktaki damar kesiti dört adımda açılır. Önce kolajen ve trombositler, ardından protrombinden trombin ve fibrinojenden fibrin ağı gösterilir. Oklar hangi maddenin hangi basamakta değiştiğini belirtir. Alyuvarlar, tıkaç ve fibrin iplikleri farklı şekillerle işaretlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-clot-roles.spec.ts)
