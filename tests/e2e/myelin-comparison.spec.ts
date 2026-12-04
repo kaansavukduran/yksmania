@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import { alzheimerObservationTitle } from "../../src/learning/alzheimerObservationEvidence";
 import { myelinComparisonTitle } from "../../src/learning/myelinComparisonEvidence";
 import { outdoorMovementTitle } from "../../src/learning/outdoorMovementEvidence";
+import { alzheimerProteinLocationsTitle, parkinsonMotorExamplesTitle } from "../../src/learning/nervousSystemSignsEvidence";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -28,6 +29,23 @@ test("distinguishes damaged myelin and inspects a documented brain photo offline
     await expect(figure.getByRole("img")).toContainText("Açıkta kalan bölüm");
     expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true })).toMatchObject({ issues: [] });
     if (surface === ".guide-section") await captureStudyDiagram(page, figure.getByRole("img"), info.outputPath("miyelin-karsilastirma-320.png"));
+
+    const movementScope = `${surface} figure[data-section-figure="${parkinsonMotorExamplesTitle}"]`;
+    const movement = page.locator(movementScope);
+    await expect(movement.getByRole("img")).toContainText("El titremesi");
+    await movement.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+    await expect(movement.getByRole("img")).toContainText("Kısa adımlar");
+    expect(await page.evaluate(svgLayoutAudit, { scope: movementScope, figuresOnly: true })).toMatchObject({ issues: [] });
+
+    const proteinScope = `${surface} figure[data-section-figure="${alzheimerProteinLocationsTitle}"]`;
+    const proteins = page.locator(proteinScope);
+    await expect(proteins.getByRole("img")).toContainText("APP");
+    const next = proteins.getByRole("button", { name: "İleri", exact: true });
+    await next.press("Enter");
+    await expect(proteins).toContainText("hücreler arasında kümelenebilir");
+    await next.press("Enter");
+    await expect(proteins).toContainText("Tau yumakları hücre içindedir");
+    expect(await page.evaluate(svgLayoutAudit, { scope: proteinScope, figuresOnly: true })).toMatchObject({ issues: [] });
 
     const photo = page.locator(surface).filter({ has: page.getByRole("heading", { name: alzheimerObservationTitle, exact: true }) });
     const zoom = photo.getByRole("button", { name: `${alzheimerObservationTitle}: görseli büyüt`, exact: true });

@@ -1,6 +1,8 @@
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { myelinComparisonTitle } from "../myelinComparisonEvidence";
 import { myelinComparisonFigure } from "./myelinComparisonFigure";
+import { alzheimerProteinLocationsTitle, parkinsonMotorExamplesTitle } from "../nervousSystemSignsEvidence";
+import { alzheimerProteinLocationsFigure, parkinsonMotorExamplesFigure } from "./nervousSystemSignsFigures";
 
 /*
  * AYT Biyoloji · Çevresel sinir sistemi ve hastalıklar. Şemalar özgün ve
@@ -143,5 +145,7 @@ export const biologyFiguresPns: Record<string, Record<string, FigureDef>> = {
     "Otonom temel yolakta iki motor hücreyi izle": pathway,
     "Miyelin ve dopaminerjik ağ bozuklukları farklıdır": diseases,
     [myelinComparisonTitle]: myelinComparisonFigure,
+    [parkinsonMotorExamplesTitle]: parkinsonMotorExamplesFigure,
+    [alzheimerProteinLocationsTitle]: alzheimerProteinLocationsFigure,
   },
 };

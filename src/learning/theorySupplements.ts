@@ -18,6 +18,7 @@ import { hindbrainProfileSupplement, kneeReflexTitle, spinalSectionTitle } from 
 import { myelinComparisonSupplement } from "./myelinComparisonEvidence";
 import { alzheimerObservationSupplement } from "./alzheimerObservationEvidence";
 import { outdoorMovementSupplement } from "./outdoorMovementEvidence";
+import { alzheimerProteinLocationsSupplement, parkinsonMotorExamplesSupplement } from "./nervousSystemSignsEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -428,7 +429,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { title: cortexLobesTitle, figureTitle: cortexLobesTitle, paragraphs: [] },
   ],
   "sinir-sistemi-orta-arka-beyin": [hindbrainProfileSupplement],
-  "sinir-sistemi-css-hastaliklar": [myelinComparisonSupplement, alzheimerObservationSupplement, outdoorMovementSupplement],
+  "sinir-sistemi-css-hastaliklar": [
+    myelinComparisonSupplement,
+    parkinsonMotorExamplesSupplement,
+    alzheimerProteinLocationsSupplement,
+    alzheimerObservationSupplement,
+    outdoorMovementSupplement,
+  ],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

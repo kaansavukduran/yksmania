@@ -699,3 +699,11 @@ Fiziksel 14. sayfanın, basılı 12, hızlı kanal evreleri mevcut gerilim-zaman
 Bölüm 1, fiziksel 16–18 ve basılı 14–16. Merkezî ve çevresel sinir sistemiyle duyu ve motor yönleri dört adımda izlenir. Koruyucu kesitte örümceksi zar bir oluğu köprüler, ince zar beyin yüzeyini izler. Beyin-omurilik sıvısının aralığı ile bu aralıkta bulunan damar ayrı gösterilir. Korteks çiziminde merkezî oluğun iki yanında motor ve somatik duyu alanlarına bakılır. [Ön beyin ve zarlar denetimi](../tests/e2e/nervous-system-map.spec.ts)
 
 Fiziksel 19–20, basılı 17–18. Yandan kesitte pons, orta beyin ile omurilik soğanının arasında, beyincik üçünün arkasında yer alır. Omurilik kesitinin arka kökü duyusal girişi, ön kökü motor çıkışı gösterir. Diz refleksinin doğrudan koluyla ara nöronlu yan kolu ayrı okunur. Önceden yalnız derste görülen ilgili omurilik ve refleks çizimleri Kopya Kağıdı’nda da açılır. [Arka beyin ve omurilik denetimi](../tests/e2e/nervous-system-map.spec.ts)
+
+## Sinir sistemi mekanizmaları ve gözlem
+
+Bölüm 1 fiziksel 22, basılı 20. Sağlam ve hasarlı miyelin şeması doğal boğum aralığı ile önceden örtülü alanın açılmasını ayırır. Özgün iki aşamalı hareket şeması dinlenme sırasında el titremesini ve kısa adımlı yürüyüşü gösterir. [Parkinson belirtileri, NINDS](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)
+
+Fiziksel 23, basılı 21. Amiloid oluşumu ve hücre içi tau ilişkisi zarın iki tarafına çizilmiştir. Ayrı fotoğraf, National Institute on Aging’in kamu malı doku kesitlerindeki gözlenebilir kıvrım ve boşluk farklarını gösterir. Fotoğrafın ölçeği ile molekül şemasının ölçeği ders ve Kopya Kağıdı’nda açıklanır. [NIA mekanizma açıklaması](https://www.nia.nih.gov/health/what-happens-brain-alzheimers-disease) · [NIH fotoğrafı](https://www.flickr.com/photos/nihgov/24239522109/) · [Kamu malı kaydı](https://commons.wikimedia.org/wiki/File:Healthy_Brain_and_Severe_AD_Brain_(24239522109).jpg)
+
+Fiziksel 24, basılı 22. Kamu malı Denali yürüyüş fotoğrafı, taşlık zeminde duyu bilgisinin ve somatik motor yolların hareketi ayarlamasını tartışmaya bağlanır. Otonom yolun hedefleri ayrı açıklanır. Her iki gerçek fotoğraf yerel paketten büyütülür ve Esc ile kapanır. [NPS fotoğrafı ve hakları](https://npgallery.nps.gov/AssetDetail/73f66596-92a4-4fed-a6db-c0499458f8b1) · [Çevrimdışı denetim](../tests/e2e/myelin-comparison.spec.ts)
