@@ -999,3 +999,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 119, basılı 117. Su kayb�
 ## Böbrek taşı ve idrar akışı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 120, basılı 118. Üriner organların önceki önden çizimiyle birlikte böbrek havuzcuğundan üretere açık ve daralmış akış karşılaştırılır. Tablo sistit ve üretritin yerini, akut hasar ve kronik hastalık tanımlarındaki süreyi açıklar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/renal-disorder-roles.spec.ts) · [NIDDK, böbrek taşları](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones) · [KDIGO, kronik böbrek hastalığı](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
+
+## Diyaliz zarında iki taraf
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 121, basılı 119. Metindeki seçici geçiş, iki eşit hacimle kapalı öğretim modeline dönüştürüldü. Üre sayısı 8 ve 2 iken 5 ve 5 olur. Büyük proteinler kan tarafında kalır. Sağlık tablosu diyaliz ve naklin farklı görevlerini anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/dialysis-membrane-roles.spec.ts) · [NIDDK, hemodiyaliz](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis)

@@ -1,8 +1,8 @@
 {
-  "version": "0.885.0",
+  "version": "0.886.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Böbrek kesitinde idrar yolunu ve taşın akışı nasıl daraltabildiğini karşılaştır. Sistit, üretrit, akut ve kronik böbrek sorunlarını yapı ve süreye göre ayır.",
-    "en": "Compare urine flow through a kidney cross-section with flow restricted by a stone. Distinguish cystitis, urethritis, and acute and chronic kidney problems."
+    "tr": "İki bölmeli diyaliz modelinde üre ve proteini izle. Diyaliz ve naklin hangi görevlere destek verdiğini karşılaştır.",
+    "en": "Follow urea and protein in a two-compartment dialysis model. Compare the roles of dialysis and a kidney transplant."
   }
 }

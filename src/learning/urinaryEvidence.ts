@@ -15,9 +15,11 @@ export const dailyRenalBalanceTitle = "Günlük böbrek bilançosu";
 export const renalWaterFeedbackTitle = "Su kaybından sonra ADH geri bildirimi";
 export const renalBufferTitle = "Karbonik asit ve bikarbonatın görevleri";
 export const kidneyStoneTitle = "Böbrek taşının yerini ve akışı izle";
+export const dialysisMembraneTitle = "Diyaliz zarında iki taraf";
 const distalRegulationTitle = "Distal bölgeyi erken ve geç olarak ayır";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 const urinaryDisorderTitle = "İdrar yollarında yer ve süre";
+const kidneySupportTitle = "Diyaliz, nakil ve böbrek sağlığı";
 
 const nitrogenWasteTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -50,6 +52,17 @@ const urinaryDisorderTable: NonNullable<GuideSection["table"]> = {
     ["Üretrit", "İdrarı mesaneden dışarı taşıyan üretranın iltihabı."],
     ["Akut böbrek hasarı", "Böbrek işlevinin saatler veya günler içinde kötüleşmesi."],
     ["Kronik böbrek hastalığı", "Böbrek yapısı veya işlevindeki sağlık açısından önemli değişikliğin en az üç ay sürmesi."],
+  ],
+};
+
+const kidneySupportTable: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Kavram", "Temel ilişki"],
+  rows: [
+    ["Diyaliz", "Bazı çözünmüş atıkların ve fazla suyun uzaklaştırılmasına yardım eder. Böbreğin hormon üretimi gibi başka görevleri vardır."],
+    ["Böbrek nakli", "Çalışan bir böbrekle böbrek işlevini karşılamayı amaçlar. Uygunluk ve düzenli izlem gerektirir."],
+    ["Böbrek sağlığı", "Kan basıncı ve kan şekerinin kontrolü, tütünden uzak durmak ve ilaçları sağlık uzmanına danışarak kullanmak böbrekleri korumaya yardımcı olur."],
   ],
 };
 
@@ -93,6 +106,20 @@ export const urinaryTractSupplements = [
     paragraphs: [],
     table: urinaryDisorderTable,
     summary: "Sistit ve üretrit yer bildirir. Akut ve kronik tanımları zaman ilişkisini açıklar.",
+  },
+  {
+    title: dialysisMembraneTitle,
+    figureTitle: dialysisMembraneTitle,
+    appendSection: true as const,
+    paragraphs: ["Modelde iki eşit hacim seçici bir zarla ayrılır. Geçebilen üre, yüksek derişimli taraftan düşük derişimli tarafa net yayılır. Büyük protein model zarı geçemez. Bu kapalı model yayılmayı gösterir. Gerçek hemodiyalizde sıvılar akar ve fazla suyun uzaklaştırılması ayrıca düzenlenir."],
+    summary: "Geçebilen üre için derişim farkı yayılmayı yönlendirir. Büyük proteinler kan tarafında kalır.",
+  },
+  {
+    title: kidneySupportTitle,
+    appendSection: true as const,
+    paragraphs: [],
+    table: kidneySupportTable,
+    summary: "Seçici zar bazı atıkları uzaklaştırmaya yardım eder. İşlev gören bir nakil böbreği birden fazla böbrek görevini yerine getirebilir.",
   },
 ];
 
