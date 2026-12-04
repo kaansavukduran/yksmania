@@ -5,7 +5,7 @@ const hinge = { x: 195, y: 230 };
 const limbLength = 148;
 
 export const elbowTendonFigure = mk({
-  caption: "Dirsek menteşesinde kas ve tendon bağlantıları. Açıyı değiştirince ön kol ile tutunma noktaları birlikte döner. Şema kas kuvvetini ölçmez.",
+  caption: "Dirsek menteşesi modelinde kas ve tendon bağlantıları. Açıyı değiştirince ön kol ile tutunma noktaları birlikte döner. Şema kas kuvvetini ölçmez.",
   alt: "Dikey üst kol ile dirsekte dönebilen ön kol. Ön taraftaki biseps ve arka taraftaki triseps, ayrı tendonlarla ön kolun farklı noktalarına bağlanır.",
   h: 414,
   param: { label: "Dirsek bükülme açısı", min: 15, max: 120, step: 5, init: 65, unit: "°" },

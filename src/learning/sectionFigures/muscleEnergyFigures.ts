@@ -17,7 +17,7 @@ const phosphateSteps = [
 ] as const;
 
 export const phosphateTransferFigure = mk({
-  caption: "Fosfat aktarımını iki yönde izle. İşaretli bileşenlerin dışında proton ve yük hesabı çizime alınmamıştır.",
+  caption: "Fosfat aktarımının iki yönünü model üzerinde izle. İşaretli bileşenlerin dışında proton ve yük hesabı çizime alınmamıştır.",
   alt: "Üst kutuda giren, alt kutuda oluşan maddeler bulunur. Efor adımında kreatin fosfat ve ADP’den kreatin ve ATP oluşur. Toparlanma adımında ATP fosfat vererek kreatin fosfatı yeniler.",
   h: 275,
   steps: phosphateSteps.map(({ label }) => label),

@@ -1,5 +1,7 @@
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, hi, pad, rect, vmark } from "./biologyFigures059Kit";
+import { heartChambersTitle, heartPositionTitle, heartValvesTitle } from "../heartAnatomyEvidence";
+import { heartChambersFigure, heartPositionFigure, heartValvesFigure } from "./heartAnatomyFigures";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -542,6 +544,9 @@ const anhydrase: FigureDef = {
 export const biologyFigures059Circulation: Record<string, Record<string, FigureDef>> = {
   "dolasim-kalp": {
     "İki dolaşım, tek seri akış": circuits,
+    [heartPositionTitle]: heartPositionFigure,
+    [heartChambersTitle]: heartChambersFigure,
+    [heartValvesTitle]: heartValvesFigure,
     "Ritmin başlangıcı ve iletim sırası": conduction,
     "Hacim sabit kasılmadan fırlatmaya": valveCycle,
     "Atım hacminden dakikalık debiye": strokeVolume,

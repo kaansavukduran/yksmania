@@ -30,7 +30,7 @@ const junctionStages = [
 ] as const;
 
 export const neuromuscularFigure = mk({
-  caption: "Motor nörondan kas lifine uyarı ve gevşeme. Asetilkolin aralıkta, kalsiyum kas lifinin içinde gösterilir.",
+  caption: "Motor nörondan kas lifine uyarı ve gevşemenin nitel modeli. Asetilkolin aralıkta, kalsiyum kas lifinin içinde gösterilir.",
   alt: "Üstte motor nöron ucu ve içinde kesecikler, altında kas zarındaki reseptörler, en altta kalsiyum deposu ile ince filament görülür. Beş adımda asetilkolin aralığa çıkar, zarı uyarır, kalsiyum depodan çıkar ve son adımda depoya geri taşınır.",
   h: 372,
   steps: junctionStages.map(({ title }) => title),
@@ -75,7 +75,7 @@ export const neuromuscularFigure = mk({
 });
 
 export const motorUnitsFigure = mk({
-  caption: "İki motor birimin lif dağılımı. Bir motor birim, bir motor nöronun bağlandığı bütün kas liflerinden oluşur.",
+  caption: "Nitel çizimde iki motor birimin lif dağılımı gösterilir. Bir motor birim, bir motor nöronun bağlandığı bütün kas liflerinden oluşur.",
   alt: "Yukarıdaki iki motor nöron ayrı dallarla aşağıdaki şeritlere bağlanır. A nöronu birinci ve üçüncü life, B nöronu ikinci, dördüncü ve beşinci life gider. İki adım hangi liflerin birlikte etkinleştiğini gösterir.",
   h: 309,
   steps: ["Yalnız A uyarılır", "A ve B uyarılır"],

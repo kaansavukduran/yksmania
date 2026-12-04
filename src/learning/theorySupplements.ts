@@ -40,6 +40,7 @@ import { gastricWallSupplements, intestinalRegionSupplements } from "./digestive
 import { hepaticRouteSupplements, pancreaticRouteSupplements, salivaryGlandSupplements } from "./salivaryGlandEvidence";
 import { digestiveEnzymeSupplements, intestinalAbsorptionSupplements } from "./nutrientAbsorptionEvidence";
 import { gastricHealthSupplements, intestinalHealthSupplements } from "./digestiveHealthEvidence";
+import { heartAnatomySupplements } from "./heartAnatomyEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -491,6 +492,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...pancreaticRouteSupplements,
     { title: "Nükleazdan son parçalama basamaklarına", figureTitle: "Nükleazdan son parçalama basamaklarına", paragraphs: [] },
   ],
+  "dolasim-kalp": heartAnatomySupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

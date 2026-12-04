@@ -22,7 +22,7 @@ const scales = [
 const column = [125, 176, 227];
 
 export const muscleOrganizationFigure = mk({
-  caption: "İskelet kası ölçekleri. Her adım önceki kesitteki bir yapıyı büyütür. Çizimler aynı ölçekte değildir.",
+  caption: "İskelet kasının farklı büyütmelerdeki modeli. Her adım önceki kesitte görülen bir yapıyı büyütür.",
   alt: "İlk adım kas içindeki demetleri, ikinci adım demetteki lif kesitlerini gösterir. Üçüncüde tek lif zarı, miyofibriller, mitokondri ve kalsiyum deposu etiketlenir. Son adımda miyofibril boyunca yan yana iki sarkomer görülür.",
   h: 328,
   steps: scales.map(({ label }) => label),
@@ -91,7 +91,7 @@ const muscles = [
 ] as const;
 
 export const muscleTissueFigure = mk({
-  caption: "Kas hücrelerinin biçimini, çekirdeğin yerini ve bantlaşmayı aynı şemada karşılaştır.",
+  caption: "Kas hücresi modellerinde biçimi, çekirdeğin yerini ve bantlaşmayı karşılaştır. Hücreler aynı ölçekte çizilmez.",
   alt: "Birinci adımda paralel çizgili, kenarlarında çok çekirdekli iskelet lifleri. İkinci adımda çizgisiz, ortasında tek çekirdekli mekik hücreler. Üçüncüde dallanmış ve ara diskle bağlanan çizgili kalp kası hücreleri.",
   h: 340,
   steps: muscles.map(({ name }) => name),
