@@ -1,3 +1,4 @@
+import { supportScalingPhotos } from "./mebiSupportScalingPhotos";
 import { densityMaterialPhotos } from "./mebiDensityMaterialPhotos";
 import { densityObservationPhotos } from "./mebiDensityObservationPhotos";
 import { floodMapTitle } from "../floodMapLayers";
@@ -870,7 +871,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
   ["isik-bilgisi", crookesPhotos],
   ["golge-yari-golge", opticalMaterialPhotos],
-  ["madde-ozkutle", new Map([...densityObservationPhotos, ...densityMaterialPhotos])],
+  ["madde-ozkutle", new Map([...densityObservationPhotos, ...densityMaterialPhotos, ...supportScalingPhotos])],
   ["duzlem-ayna", new Map([
     [reflectionWavefrontPhoto.figure.title, reflectionWavefrontPhoto],
     [ambulanceLetteringPhoto.figure.title, ambulanceLetteringPhoto],

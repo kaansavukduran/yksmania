@@ -1,8 +1,8 @@
 {
-  "version": "0.947.0",
+  "version": "0.948.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Madeni para, alaşım jant ve uçak gövdesi fotoğraflarını incele. Eşit hacimli altın ve gümüşün kütlelerini ölçüyü değiştirerek karşılaştır.",
-    "en": "Inspect a coin, an alloy wheel and an aircraft photograph. Change the volume of gold and silver and compare their masses using the same scale."
+    "tr": "X ve Y küplerinin kesitini ve hacmini karşılaştır. Kendi ağırlığına göre desteği hesapla ve iki gerçek gözlemi çevrimdışı incele.",
+    "en": "Compare cross-section and volume for cubes X and Y. Explore relative support and examine two real observations offline."
   }
 }
