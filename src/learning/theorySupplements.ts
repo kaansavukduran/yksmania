@@ -358,6 +358,7 @@ import { conditioningExample, conditioningTitle } from "./conditionedResponse";
 import { photosynthesisTemperatureExample, photosynthesisTemperatureTitle } from "./photosynthesisTemperature";
 import { spectrumObservationExample, spectrumObservationTable, spectrumObservationTitle } from "./engelmannObservation";
 import { organelleMap, organelleMapTitle, pigmentTransferExample, pigmentTransferTitle } from "./photosystemTransfer";
+import { photosynthesisSourceRoleSupplements } from "./photosynthesisEvidenceRoles";
 import { steppedPrismExample, steppedPrismTitle } from "./steppedPrism";
 import { fixedMirrorExample, fixedMirrorTitle, originSecantExample, originSecantTitle } from "./axisGeometry";
 import { historicalEllipseExample, historicalEllipseTitle } from "./historicalEllipse";
@@ -3005,7 +3006,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [sharpenedRodExample],
     appendSection: true,
   }],
-  "ayt-fotosentez-genel": [{
+  "ayt-fotosentez-genel": [...photosynthesisSourceRoleSupplements, {
     title: organelleMapTitle,
     table: organelleMap,
     paragraphs: [
