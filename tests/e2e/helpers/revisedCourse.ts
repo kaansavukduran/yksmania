@@ -56,7 +56,7 @@ export async function openCourse(page: Page, entry: { lesson: string; search: st
 
 export async function prepare(page: Page, largeText = false) {
   await page.clock.setFixedTime(new Date("2026-11-23T12:00:00Z"));
-  await page.goto("/#/settings");
+  await page.goto("./#/settings");
   await setThemePreference(page, largeText ? "light" : "dark");
   if (largeText) {
     await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");

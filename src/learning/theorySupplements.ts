@@ -25,6 +25,7 @@ import { epithelialTissueSupplements, tasteEpitheliumSupplement } from "./epithe
 import { olfactoryPlateSupplement, skinReceptorDepthSupplement } from "./sensePathEvidence";
 import { earAnatomySupplements } from "./earAnatomyEvidence";
 import { eyeAccommodationSupplements } from "./eyeAccommodationEvidence";
+import { visualFieldSupplements } from "./visualFieldEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -463,7 +464,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "duyu-organlari-deri": [...epithelialTissueSupplements, skinReceptorDepthSupplement],
   "duyu-organlari-dil-burun": [olfactoryPlateSupplement, tasteEpitheliumSupplement],
   "duyu-organlari-kulak": earAnatomySupplements,
-  "duyu-organlari-goz": eyeAccommodationSupplements,
+  "duyu-organlari-goz": [...eyeAccommodationSupplements, ...visualFieldSupplements],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

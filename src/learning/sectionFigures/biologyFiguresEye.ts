@@ -2,6 +2,9 @@ import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Ton
 import { accommodationTitle, eyeAnatomyTitle, retinalLayersTitle } from "../eyeAccommodationEvidence";
 import { eyeAccommodationFigure } from "./eyeAccommodationFigure";
 import { retinalLayersFigure } from "./retinalLayersFigure";
+import { astigmatismTitle, eyeRefractionTitle, visualFieldsTitle } from "../visualFieldEvidence";
+import { astigmatismFigure } from "./astigmatismFigure";
+import { visualFieldsFigure } from "./visualFieldsFigure";
 
 /*
  * The eye, schematic (not to scale). Light comes from the left: kornea → ön
@@ -121,6 +124,8 @@ export const biologyFiguresEye: Record<string, Record<string, FigureDef>> = {
     [eyeAnatomyTitle]: anatomy,
     [accommodationTitle]: eyeAccommodationFigure,
     [retinalLayersTitle]: retinalLayersFigure,
-    "Kırılma kusurunda odak ile retinayı karşılaştır": refraction,
+    [eyeRefractionTitle]: refraction,
+    [visualFieldsTitle]: visualFieldsFigure,
+    [astigmatismTitle]: astigmatismFigure,
   },
 };

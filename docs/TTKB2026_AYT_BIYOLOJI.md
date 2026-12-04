@@ -747,3 +747,9 @@ Denge kesitleri, dönmeye başlama ve durmada kupulanın karşıt örnek hareket
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 42–43, basılı 40–41. Göz kesitinde sklera, koroit, retina, sarı benek, optik disk, optik sinir ve merkezî retina damarları ayrı seçilir. Yakın ve uzak bakış çiziminde kirpiksi kas, asıcı bağ ve mercek aynı adımla değişir. İki adımda sağlıklı gözün odağı retinada kalır.
 
 Retina kesitinde çubuk ve koniler, bipolar ve gangliyon hücreleriyle birlikte görünür. Işığın göze giriş yönü ve bilginin optik sinire iletilme yönü ayrı adımlarda gösterilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/eye-accommodation-roles.spec.ts)
+
+## Görme alanları ve astigmatizm
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 44–45, basılı 42–43. İki görme alanından gelen ışığın hangi yarı retinaya düştüğü ve burun tarafı liflerinin optik kiyazmada çaprazlanması ayrı seçilir. Kesik hat çaprazlanan lifi gösterir. Renk görmede koni duyarlılıkları ve farklılık türleri açıklanır. [Klinik sınıflama, NEI](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency)
+
+Yatay ve dik doğrultudaki odaklar astigmatizm çiziminde ayrı izlenir. İkinci adımda örnek yönsel düzeltme iki odağı retina düzlemine taşır. Miyopi ve hipermetropi için mevcut ışın karşılaştırması da Kopya Kağıdı’nda açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/visual-field-roles.spec.ts)
