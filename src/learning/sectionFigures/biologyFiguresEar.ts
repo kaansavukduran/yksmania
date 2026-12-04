@@ -1,7 +1,9 @@
 import { ball, poly, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
-import { cochlearSectionTitle, earOverviewTitle } from "../earAnatomyEvidence";
+import { cochlearSectionTitle, earOverviewTitle, hearingSequenceTitle, vestibularMechanismsTitle } from "../earAnatomyEvidence";
 import { cochlearSectionFigure } from "./cochlearSectionFigure";
 import { earOverviewFigure } from "./earOverviewFigure";
+import { hearingSequenceFigure } from "./hearingSequenceFigure";
+import { vestibularMechanismsFigure } from "./vestibularMechanismsFigure";
 
 /*
  * Hearing path and side structures as a selectable list, not an anatomical
@@ -108,6 +110,8 @@ export const biologyFiguresEar: Record<string, Record<string, FigureDef>> = {
   "duyu-organlari-kulak": {
     [earOverviewTitle]: earOverviewFigure,
     [cochlearSectionTitle]: cochlearSectionFigure,
+    [hearingSequenceTitle]: hearingSequenceFigure,
+    [vestibularMechanismsTitle]: vestibularMechanismsFigure,
     "Zardan oval pencereye mekanik aktarım": pathGrid,
     "Yarım daire kanalları dönmedeki değişimi bildirir": balance,
   },

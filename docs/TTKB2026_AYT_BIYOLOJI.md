@@ -735,3 +735,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 36–37, basılı 34–35. 
 ## Kulak, koklea ve Korti organı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 38–39, basılı 36–37. Kulak kesitinde ses yolu, oval ve yuvarlak pencere, denge kanalları ve Östaki borusu ayrı seçilir. Koklea kesitinde iki perilenfli bölüm ile endolenfli bölüm yerinde gösterilir. Yakın çizim temel zar, çatı zarı, tüylü hücre ve duyu nöronunu iki durumda karşılaştırır. 85 dBA için NIOSH’un sekiz saatlik işyeri maruziyet ölçütü kullanılır. [NIOSH gürültü ölçütü](https://www.cdc.gov/niosh/noise/about/noise.html) · [İki okuyucu ve çevrimdışı denetimi](../tests/e2e/ear-anatomy-roles.spec.ts)
+
+## İşitme yolu ve denge organları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 40–41, basılı 38–39. İşitmenin sekiz adımı kulak kesitinden Korti yakın görünümüne ve işitme korteksine ilerler. Sıvı basıncı, tüylü hücrenin dereceli yanıtı ve duyu sinirindeki aksiyon potansiyeli ayrı adımlardır. Sekizinci adım beyin sapını, talamusu ve işitme korteksini gösterir.
+
+Denge kesitleri, dönmeye başlama ve durmada kupulanın karşıt örnek hareketini, sabit hızda göreli hareketin azalmasını ve otolitli tabakanın doğrusal ivme veya baş eğimindeki etkisini gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/hearing-and-balance-roles.spec.ts)
