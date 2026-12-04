@@ -243,3 +243,7 @@ MEBİ fiziksel 179, basılı 177. sayfadaki ambulans yazısı için izinli bir g
 ## Küresel yüzey ve yaklaşık odak
 
 MEBİ fiziksel 180, basılı 178. sayfadaki çukur ve tümsek aynada tepe, merkez, normal ve odak aynı çizimde karşılaştırılır. İki paralel ışın gerçek dairesel kesitte yerel normale göre yansır. Eksene yakın yaklaşık odak, daha uzaktaki ışınların ekseni tam olarak kestiği yerden ayrı gösterilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=180) · [Çevrimdışı denetim](../tests/e2e/spherical-aperture-roles.spec.ts)
+
+## Küresel aynada on ışın yolu
+
+MEBİ fiziksel 181–183, basılı 179–181. sayfalardaki merkez normali ve özel ışınlar çukur aynada altı, tümsek aynada dört durumda çizilir. Gelen ışın dairesel yüzeye gerçekten değer. Yansıma doğrultusu temas noktasındaki normalden hesaplanır. Özgün örnek, tepeye 45° ile gelen ışında normalin asal eksen olduğunu gösterir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=181) · [Çevrimdışı denetim](../tests/e2e/special-mirror-paths.spec.ts)

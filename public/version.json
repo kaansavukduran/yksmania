@@ -1,8 +1,8 @@
 {
-  "version": "0.919.0",
+  "version": "0.920.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çukur ve tümsek aynaya paralel ışınlar gönder. Işınların eksen kesişimini ve küçük açı modelindeki yaklaşık odağını aynı çizimde karşılaştır.",
-    "en": "Send parallel rays to concave and convex mirrors. Compare where the rays or their extensions cross the axis with the approximate small-angle focus."
+    "tr": "Çukur ve tümsek aynada on ışın yolunu incele. Tepeye, odağa ve merkeze göre ışığın nasıl yansıdığını adım adım gör.",
+    "en": "Trace ten ray paths on concave and convex mirrors. See how rays reflect at the vertex and when aimed at the focus or centre."
   }
 }

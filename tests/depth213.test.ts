@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { specialMirrorExample, specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "../src/learning/mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "../src/learning/mebiAmbulanceLettering";
 import { mirrorViewFieldExample, mirrorViewFieldSection } from "../src/learning/mebiMirrorViewField";
@@ -75,6 +76,12 @@ const sphericalAdditions = [{
   appendSection: true,
   examples: [sphericalApertureExample],
   summary: "T tepe, M eğrilik merkezi, F yaklaşık odaktır. Eksene yakın ışında TF yaklaşık R/2. Işın eksenden uzaklaşınca kesişim yeri değişebilir.",
+}, {
+  title: specialMirrorTitle,
+  figureTitle: specialMirrorTitle,
+  paragraphs: [],
+  examples: [specialMirrorExample],
+  summary: "Gelme ve yansıma açısı M ile temas noktasından geçen normalden ölçülür. Tepede bu doğru asal eksen olur. Tümsek aynada odak ve merkez arkadadır.",
 }];
 const mirrorAdditions = [{
   ...reflectionWavefrontSection,

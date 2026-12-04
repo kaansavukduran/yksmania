@@ -10,7 +10,6 @@ import {
   pol,
   poly,
   pt,
-  right,
   seg,
   sub,
   ticks,
@@ -23,6 +22,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { specialMirrorFigures } from "./mebiSpecialMirrorFigures";
 import { mebiSphericalApertureFigures } from "./mebiSphericalApertureFigures";
 import { mebiMirrorViewFieldFigures } from "./mebiMirrorViewFieldFigures";
 import { mebiMirrorSegmentFigures } from "./mebiMirrorSegmentFigures";
@@ -392,34 +392,6 @@ const kureselAynalar: Record<string, FigureDef> = {
     alt: "Çukur ayna için ışın çizimi: cisim oku, paralel gelip odaktan geçen ışın, tepeye gelip simetrik yansıyan ışın ve oluşan görüntü oku.",
     param: { label: "Cisim uzaklığı u", min: 1, max: 12, step: 0.5, init: 10 },
     draw: (u) => rayDiagram("mirror", 4, u),
-  },
-  "Özel ışınları yansıma yasasından türet": {
-    caption:
-      "Üç özel ışın: asal eksene paralel gelen odaktan geçer; odaktan gelen paralel döner; merkezden gelen normal boyunca geldiği için kendi yolundan geri döner.",
-    alt: "Çukur ayna; adıma göre paralel–odak, odak–paralel ve merkez–geri dönüş ışınlarından biri çizili.",
-    steps: ["Paralel → odaktan geçer", "Odaktan → paralel çıkar", "Merkezden → geri döner"],
-    draw: (_, step) => {
-      const f = 3;
-      const els: El[] = [
-        seg(v(-8, 0), v(1, 0), { tone: "muted", thin: true }),
-        poly(Array.from({ length: 21 }, (_, i) => { const y = -3 + (6 * i) / 20; return v(-0.03 * y * y, y); }), { open: true, bold: true }),
-        pt(v(-f, 0), "F", "s", "a"),
-        pt(v(-2 * f, 0), "M", "s"),
-      ];
-      const h = 2;
-      if (step === 0) els.push(...ray(v(-8, h), v(0, h), "a"), ...ray(v(0, h), add(v(-f, 0), mul(unit(v(-f, -h)), 2.5)), "a"));
-      if (step === 1) {
-        const P = v(0, h);
-        const S = add(v(-f, 0), mul(unit(sub(v(-f, 0), P)), 2));
-        els.push(...ray(S, P, "c"), ...ray(P, v(-8, h), "c"));
-      }
-      if (step === 2) {
-        const P = v(0, 1.5);
-        const S = add(v(-2 * f, 0), mul(unit(sub(v(-2 * f, 0), P)), 1.5));
-        els.push(...ray(S, P, "b"), seg(P, S, { tone: "b", dash: true, thin: true }), right(P, v(0, 3), S, "muted"));
-      }
-      return { els };
-    },
   },
   "Gerçek ile sanal, ışınla uzantı ayrımıdır": {
     caption:
@@ -903,7 +875,7 @@ function twoSources(s: number) {
 
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
-  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures },
+  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures },
   "isigin-kirilmasi": kirilma,
   mercekler,
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
