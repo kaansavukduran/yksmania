@@ -247,3 +247,7 @@ MEBİ fiziksel 180, basılı 178. sayfadaki çukur ve tümsek aynada tepe, merke
 ## Küresel aynada on ışın yolu
 
 MEBİ fiziksel 181–183, basılı 179–181. sayfalardaki merkez normali ve özel ışınlar çukur aynada altı, tümsek aynada dört durumda çizilir. Gelen ışın dairesel yüzeye gerçekten değer. Yansıma doğrultusu temas noktasındaki normalden hesaplanır. Özgün örnek, tepeye 45° ile gelen ışında normalin asal eksen olduğunu gösterir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=181) · [Çevrimdışı denetim](../tests/e2e/special-mirror-paths.spec.ts)
+
+## Küresel aynanın önünde perdeyi taşı
+
+MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. Kaynakta yer alan diş aynası, el aynası ve araç yan aynası görsellerinin bu bölümdeki karşılıkları ayrıca inceleniyor. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)

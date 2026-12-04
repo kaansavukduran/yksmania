@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
@@ -1032,6 +1033,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: [],
     examples: [specialMirrorExample],
     summary: "Gelme ve yansıma açısı M ile temas noktasından geçen normalden ölçülür. Tepede bu doğru asal eksen olur. Tümsek aynada odak ve merkez arkadadır.",
+  }, {
+    ...mirrorScreenSection,
+    appendSection: true,
+    examples: [mirrorScreenExample],
+    summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
   }],
   "duzlem-ayna": [...depth213Supplements["duzlem-ayna"], {
     ...reflectionWavefrontSection,

@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { mirrorScreenExample, mirrorScreenSection } from "../src/learning/mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "../src/learning/mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "../src/learning/mebiAmbulanceLettering";
@@ -82,6 +83,11 @@ const sphericalAdditions = [{
   paragraphs: [],
   examples: [specialMirrorExample],
   summary: "Gelme ve yansıma açısı M ile temas noktasından geçen normalden ölçülür. Tepede bu doğru asal eksen olur. Tümsek aynada odak ve merkez arkadadır.",
+}, {
+  ...mirrorScreenSection,
+  appendSection: true,
+  examples: [mirrorScreenExample],
+  summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
 }];
 const mirrorAdditions = [{
   ...reflectionWavefrontSection,

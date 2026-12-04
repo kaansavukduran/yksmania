@@ -1,8 +1,8 @@
 {
-  "version": "0.920.0",
+  "version": "0.921.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çukur ve tümsek aynada on ışın yolunu incele. Tepeye, odağa ve merkeze göre ışığın nasıl yansıdığını adım adım gör.",
-    "en": "Trace ten ray paths on concave and convex mirrors. See how rays reflect at the vertex and when aimed at the focus or centre."
+    "tr": "Çukur aynanın önündeki perdeyi kaydır. Altı cisim konumunda iki ışın izinin ne zaman birleştiğini incele.",
+    "en": "Move the screen in front of a concave mirror. Find out when two reflected rays meet across six object positions."
   }
 }
