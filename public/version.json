@@ -1,8 +1,8 @@
 {
-  "version": "0.907.0",
+  "version": "0.908.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ölçüm yüzeyini hareket ettir ve noktasal kaynakla paralel demetin ışınlarını karşılaştır. Aynı uzaklık artışı iki durumda farklı sonuç verir.",
-    "en": "Move the sensor and compare spreading and parallel rays. See why increasing the distance changes only one reading in the model."
+    "tr": "Gerçek Crookes radyometresini çevrimdışı büyüt. İki gaz koşulunu karşılaştırıp ışık altında kanatların niçin dönebildiğini adım adım incele.",
+    "en": "Open a real Crookes radiometer offline, compare two gas conditions, and see why its vanes can turn in light."
   }
 }

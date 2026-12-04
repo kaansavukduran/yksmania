@@ -199,3 +199,7 @@ Fiziksel 170, basılı 168. sayfanın iki lamba karşılaştırmasındaki elektr
 ## Noktasal kaynak ve paralel demet
 
 Fiziksel 171, basılı 169. sayfadaki iki panel daha uzakta ve aynı açıyla yapılan ölçümleri karşılaştırır. Uzaklık aynı sürgüyle değiştirilir. Noktasal kaynak ışınları açılır ve 144 cd örneğinde 2 m’de 36 lx, 4 m’de 9 lx okunur. Soğurulmayan düzgün paralel örnekte iki yerde 36 lx kalır. Düşey çizgiler sırayla kullanılan iki konumu gösterir. [MEBİ çizimleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=171) · [Çevrimdışı denetim](../tests/e2e/light-beam-distance-roles.spec.ts)
+
+## Crookes radyometresinin gözlenmesi
+
+MEBİ fiziksel 171, basılı 169. sayfanın radyometre fotoğrafı gerçek bir aygıtı gösterir. Aynı gözlem rolünde Timeline’ın özgün fotoğrafı kullanıldı. Etkileşimli çizim iki gaz koşulunu karşılaştırır. Bu aygıtta dönmeye büyük ölçüde seyrek gazın ısıl etkisi katkı verir. Işığın momentum aktarması ile bu gözlemin doğrudan basınç ölçümü olup olmadığı ayrı anlatılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=171) · [ASU fizik gösterimi](https://pirt.asu.edu/node/5971) · [Özgün fotoğraf ve lisans](https://commons.wikimedia.org/wiki/File:Crookes_radiometer.jpg) · [Çevrimdışı denetim](../tests/e2e/crookes-radiometer-roles.spec.ts)

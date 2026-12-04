@@ -279,6 +279,7 @@ import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, p
 import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
+import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
 import { depth214Supplements } from "./depth214";
 import { depth215Supplements } from "./depth215";
 import { depth216Supplements } from "./depth216";
@@ -1024,6 +1025,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [lightBeamDistanceExample],
     summary: "Noktasal kaynaktan açılan ışında uzaklık arttıkça aydınlanma düşer. Soğurulmayan düzgün paralel demette aynı yüzey yer değiştirince aydınlanma aynı kalır.",
+  }, {
+    ...crookesSection,
+    appendSection: true,
+    examples: [crookesExample],
+    summary: "Crookes radyometresinin seyrek gazla gözlenen dönmesinde sıcaklık farkından doğan gaz etkisi önemlidir. Işığın momentum taşıması ayrı bir ilkedir.",
+  }, {
+    ...crookesPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
   }],
   "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
