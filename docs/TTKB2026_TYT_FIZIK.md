@@ -331,3 +331,7 @@ MEBİ fiziksel 15, basılı 13. sayfadaki beş okun doğrultusu, yönü, boyu ve
 ## Bilim kurumları ve araştırma soruları
 
 MEBİ fiziksel 16, basılı 14. sayfanın altı kurum adı erişilebilir tablo ve seçilebilir faaliyet şemasında yer alır. Kurumun çalışma alanı ile tek bir fizik dalı eş anlamlı kabul edilmez. Uzay araştırması NASA ve ESA ile, parçacık etkileşiminin algılanması CERN ile örneklenir. Örnek araştırma soruları özgündür, kurumların logo dosyaları uygulamaya alınmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=16) · [TÜBİTAK](https://tubitak.gov.tr/tr/kurumsal/hakkimizda) · [TENMAK](https://www.tenmak.gov.tr/hakkimizda) · [CERN](https://home.cern/about) · [NASA](https://www.nasa.gov/about/) · [ESA](https://www.esa.int/About_Us/Corporate_news/What_is_ESA)
+
+## Eşit kollu terazi ve ağırlık
+
+MEBİ fiziksel 17–18, basılı 15–16. sayfalardaki eşit kollu terazi, kütle birimleri ve kütle–ağırlık ilişkisi iki etkileşimli görünüm ve semantik tabloyla ders ve Kopya Kağıdı’na bağlandı. Aynı 2 kg Dünya ve Ay’da dengede kalırken dinamometre yaklaşık 19,6 N ve 3,2 N gösterir. Dört hâlin görseli, önceki tanecik modelini fizik dersinde de kullanır. Farklı maddeler için genel bir sıcaklık sırası verilmez. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=17)

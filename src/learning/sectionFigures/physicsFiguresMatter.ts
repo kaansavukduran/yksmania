@@ -1,3 +1,6 @@
+import { particleStatesTitle } from "../mebiPhysicalStates";
+import { mebiPhysicalStatesFigure } from "./mebiPhysicalStatesFigure";
+import { massWeightFigures } from "./physicsFiguresMassWeight";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 
 /*
@@ -241,6 +244,8 @@ const swappedDensity: FigureDef = {
 
 export const physicsFiguresMatter: Record<string, Record<string, FigureDef>> = {
   "madde-ozkutle": {
+    ...massWeightFigures,
+    [particleStatesTitle]: mebiPhysicalStatesFigure,
     "Hacim ölçerken boşluk ve batma koşuluna bak": mezur,
     "Dara içeren m–V grafiği": tare,
     "Eksenler değişince eğimin birimi değişir": swappedDensity,
