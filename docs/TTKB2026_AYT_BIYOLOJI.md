@@ -859,3 +859,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 88–89, basılı 86–87. 
 ## Damar zedelenmesi, trombosit tıkacı ve fibrin
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 89, basılı 87. Kaynaktaki damar kesiti dört adımda açılır. Önce kolajen ve trombositler, ardından protrombinden trombin ve fibrinojenden fibrin ağı gösterilir. Oklar hangi maddenin hangi basamakta değiştiğini belirtir. Alyuvarlar, tıkaç ve fibrin iplikleri farklı şekillerle işaretlenir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-clot-roles.spec.ts)
+
+## ABO antijenleri ve antikorları
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Kaynak tablosundaki dört kan grubu hem seçilebilir tabloda hem etkileşimli çizimde aynı veriden üretilir. A antijeni yuvarlak, B antijeni baklava işaretiyle gösterilir. Şekil, hücre zarındaki antijeni ve sıvıdaki antikoru ayrı alanlarda açıkça adlandırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/blood-group-roles.spec.ts) · [OpenStax, ABO ve Rh](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing)

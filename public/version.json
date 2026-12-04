@@ -1,8 +1,8 @@
 {
-  "version": "0.851.0",
+  "version": "0.852.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Zedelenen damarda önce trombosit tıkacını, sonra trombin oluşumunu ve fibrin ağını adım adım incele. Aynı çizim Kopya Kağıdı’nda da açılır.",
-    "en": "Step through a vessel injury to see how the platelet plug forms and how fibrin reinforces it."
+    "tr": "A, B, AB ve 0 gruplarında alyuvar yüzeyindeki antijenleri ve plazmadaki antikorları çizimde seçerek incele. Dört grubun değerlerini aynı tabloda karşılaştır.",
+    "en": "Explore red-cell antigens and plasma antibodies in all four ABO groups, then compare the same values in the table."
   }
 }

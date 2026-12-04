@@ -7,6 +7,8 @@ import { capillaryGradientTitle } from "../capillaryGradientEvidence";
 import { capillaryGradientFigure } from "./capillaryGradientFigure";
 import { clotFormationTitle, erythrocyteProfileTitle } from "../bloodObservationEvidence";
 import { erythrocyteProfileFigure } from "./bloodObservationFigures";
+import { aboGroupObservationTitle } from "../bloodGroupEvidence";
+import { bloodGroupFigure } from "./bloodGroupFigure";
 import { clotFormationFigure } from "./clotFormationFigure";
 
 /*
@@ -135,20 +137,6 @@ const tube = mk({
     els.push(T(108, top, "10 mL", "w", { tone: "muted" }), T(108, bot, "0", "w", { tone: "muted" }));
     return { els, readout: [`Hematokrit = ${tr(rbc)} / 10 = %${tr(rbc * 10)}.`, "Hacim payı ile hücrelerin sayıca oranı aynı şey değildir."] };
   },
-});
-
-const abo = tableFig({
-  caption:
-    "ABO grubunu iki bölmede oku (bölümdeki temel erişkin öğretim tablosu): eritrositteki A/B belirleyicisi ve plazmadaki antikor örneği. Tablo gerçek nakil kararı değildir; çapraz karşılaştırma ve klinik koşullar gerekir.",
-  alt: "Dört satırlı tablo: A grubunda eritrositte A, plazmada anti-B; B grubunda B ve anti-A; AB'de A ve B, olağan tabloda antikor yok; 0'da belirleyici yok, anti-A ve anti-B var.",
-  headers: ["Grup", "Eritrositte", "Plazmada"],
-  rows: [
-    ["A", "A", "anti-B"],
-    ["B", "B", "anti-A"],
-    ["AB", "A ve B", "olağan tabloda\nyok"],
-    ["0", "A ve B yok", "anti-A ve\nanti-B"],
-  ],
-  readout: ["Eritrosit ürününde vericinin hücresi ile alıcının plazması düşünülür.", "Plazma ürününde bağışlanan antikorun yönü tersinden denetlenir."],
 });
 
 const HEMO = [
@@ -300,7 +288,7 @@ export const biologyFigures061Circulation: Record<string, Record<string, FigureD
     "Kan yapımı, EPO ve geri dönüşüm": epo,
     "Pıhtılaşma zinciri ve fibrin ağı": hemostasis,
     [clotFormationTitle]: clotFormationFigure,
-    "A, B, AB ve 0 grubunu iki bölmede oku": abo,
+    [aboGroupObservationTitle]: bloodGroupFigure,
   },
   "lenf-sistemi": {
     "Başlangıç damarı ve tek yönlü kapılar": capillary,

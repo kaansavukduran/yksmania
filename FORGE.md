@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.851.0 adayı. Yaralanan damarda trombosit tıkacı, trombin ve fibrin ağı aynı kesitte adım adım açılır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#damar-zedelenmesi-trombosit-tıkacı-ve-fibrin)
+0.852.0 adayı. Dört ABO grubu ortak veriyle çizilir ve seçilebilir tabloda karşılaştırılır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#abo-antijenleri-ve-antikorları)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

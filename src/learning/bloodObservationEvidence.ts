@@ -1,3 +1,5 @@
+import { aboGroupObservationTitle, aboGroupTable } from "./bloodGroupEvidence";
+
 export const lymphocyteBloodSmearTitle =
   "Kan yaymasında alyuvar ve lenfositi ayır";
 export const neutrophilBloodSmearTitle = "Nötrofilin loblu çekirdeğini gör";
@@ -6,6 +8,12 @@ export const plasmaSerumTitle = "Plazma ile serumu ayır";
 export const clotFormationTitle = "Hasarlı damarda tıkaçtan fibrin ağına";
 
 export const bloodObservationSupplements = [
+  {
+    title: aboGroupObservationTitle,
+    figureTitle: aboGroupObservationTitle,
+    table: aboGroupTable,
+    paragraphs: [],
+  },
   {
     title: "Plazma, serum ve hematokrit",
     figureTitle: "Plazma, serum ve hematokrit",
