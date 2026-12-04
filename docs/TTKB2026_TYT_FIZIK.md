@@ -231,3 +231,7 @@ MEBİ fiziksel 177, basılı 175. sayfadaki topun aydınlanmasına karşılık �
 ## Eğik cismin aynadaki görüntüsü
 
 MEBİ fiziksel 178, basılı 176. sayfada düzlem aynadaki tek nokta ve eğik cismin iki ucu ayrı çizilir. Uygulama mevcut nokta modelini, iki uç için sırayla ışın ve kesikli uzantı gösteren bir modelle tamamlar. Özgün örnek yatay ve düşey farklardan iki tarafta aynı 2,5 m uzunluğu buldurur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=178) · [Çevrimdışı denetim](../tests/e2e/mirror-segment-roles.spec.ts)
+
+## Düzlem aynada duvarın görüş alanı
+
+MEBİ fiziksel 179, basılı 177. sayfadaki üç yol aynı ayna uçları ve aynı göz konumuyla çizilir. Duvardaki aralığın iki sınırı göz uzaklığıyla değişir. Yeterince yüksek duvar çizimi, modelin bütün aralığını kapsar. Kişinin kendi bedeninin görünmesi, ilgili ayrı bölümde ele alınır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=179) · [Çevrimdışı denetim](../tests/e2e/mirror-view-field-roles.spec.ts)

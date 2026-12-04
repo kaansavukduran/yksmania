@@ -1,8 +1,8 @@
 {
-  "version": "0.916.0",
+  "version": "0.917.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eğik cismin iki ucunu düzlem aynada sırayla yansıt. Aynanın arkasındaki kesikli uzantıları takip et ve görüntü parçasının uzunluğunu denetle.",
-    "en": "Reflect the endpoints of a slanted object in a plane mirror. Follow the dashed ray extensions and check the length of the virtual image."
+    "tr": "Düzlem aynada duvarın görülen bölümünü üç yolla çiz. Gözün uzaklığını değiştirince sınırların ve duvarda görülen yüksekliğin nasıl değiştiğini karşılaştır.",
+    "en": "Find the visible part of a wall in a plane mirror using three constructions. Change the eye distance and compare the two boundary rays."
   }
 }

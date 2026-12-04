@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { mirrorViewFieldExample, mirrorViewFieldSection } from "../src/learning/mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "../src/learning/mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "../src/learning/mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "../src/learning/mebiReflectionWavefront";
@@ -86,6 +87,10 @@ const mirrorAdditions = [{
   appendSection: true,
   examples: [mirrorSegmentExample],
   summary: "A ve B uçlarının sanal görüntülerini iki kesikli ışın uzantısıyla ayrı bul. Görüntü parçasının uzunluğu cisimle aynıdır.",
+}, {
+  ...mirrorViewFieldSection,
+  examples: [mirrorViewFieldExample],
+  summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
 }];
 const shadowAdditions = [{
   ...opticalMaterialSection,

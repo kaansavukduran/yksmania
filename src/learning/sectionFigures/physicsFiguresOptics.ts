@@ -23,6 +23,7 @@ import {
   type V,
 } from "./figureKit";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
+import { mebiMirrorViewFieldFigures } from "./mebiMirrorViewFieldFigures";
 import { mebiMirrorSegmentFigures } from "./mebiMirrorSegmentFigures";
 import { mebiReflectedVisibilityFigures } from "./mebiReflectedVisibilityFigures";
 import { mebiReflectionWavefrontFigures } from "./mebiReflectionWavefrontFigures";
@@ -322,37 +323,6 @@ const duzlemAyna: Record<string, FigureDef> = {
           pt(hi, "165", "e", "b"),
         ],
         readout: ["Ayna boyu 165 − 80 = 85 cm = 170/2"],
-      };
-    },
-  },
-  "Görüş alanı sorusunda neyin sabit olduğunu söyle": {
-    caption:
-      "Gözü aynaya yaklaştır: gözün aynadaki görüntüsünden aynanın iki ucuna çizilen sınır doğruları açılır ve arkadaki duvarda görülen aralık genişler.",
-    alt: "Düşey küçük ayna, önünde göz, aynanın arkasında gözün görüntüsü; görüntüden aynanın uçlarından geçip öndeki duvara uzanan iki sınır doğrusu.",
-    param: { label: "Gözün aynaya uzaklığı", min: 0.5, max: 3, step: 0.25, init: 1.5 },
-    draw: (d) => {
-      const E = v(-d, 0);
-      const E2 = v(d, 0);
-      const top = v(0, 0.6);
-      const bot = v(0, -0.6);
-      const wall = -5;
-      const hit = (q: V) => add(E2, mul(sub(q, E2), (wall - E2[0]) / (q[0] - E2[0])));
-      const T = hit(top);
-      const B = hit(bot);
-      return {
-        els: [
-          seg(bot, top, { bold: true }),
-          seg(v(wall, -4), v(wall, 4), { tone: "muted", bold: true }),
-          seg(E2, T, { dash: true, thin: true, tone: "muted" }),
-          seg(E2, B, { dash: true, thin: true, tone: "muted" }),
-          seg(top, T, { tone: "a" }),
-          seg(bot, B, { tone: "a" }),
-          seg(T, B, { tone: "a", bold: true }),
-          pt(E, "göz", "s"),
-          pt(E2, "gözün görüntüsü", "e", "muted", true),
-          txt(v(wall, 4), "duvar", "n", { small: true, tone: "muted" }),
-        ],
-        readout: [`Duvarda görülen aralık ≈ ${fmt(Math.abs(T[1] - B[1]), 2)} birim`],
       };
     },
   },
@@ -931,7 +901,7 @@ function twoSources(s: number) {
 }
 
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
-  "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures },
+  "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": kureselAynalar,
   "isigin-kirilmasi": kirilma,
   mercekler,

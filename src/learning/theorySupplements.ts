@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { mirrorViewFieldExample, mirrorViewFieldSection } from "./mebiMirrorViewField";
 import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
@@ -1036,6 +1037,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [mirrorSegmentExample],
     summary: "A ve B uçlarının sanal görüntülerini iki kesikli ışın uzantısıyla ayrı bul. Görüntü parçasının uzunluğu cisimle aynıdır.",
+  }, {
+    ...mirrorViewFieldSection,
+    examples: [mirrorViewFieldExample],
+    summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
   }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
     ...opticalMaterialSection,
