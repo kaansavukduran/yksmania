@@ -17,6 +17,8 @@ export const breathingChestTitle = "Kaburgaların hareketi ve inspirasyon";
 export const respirationControlTitle = "CO₂ ve pH için kan ile BOS ayrımı";
 export const airwayDiseaseTitle = "Astım, amfizem ve enfeksiyonun farkı";
 export const emphysemaMicroscopyTitle = "Amfizemde alveol duvarları";
+export const pneumoniaAlveolusTitle = "Alveolde sıvı birikince";
+export const pneumoniaRadiographTitle = "Zatürrede akciğer görüntüsü";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -134,6 +136,41 @@ export const humanAirwaySupplements = [
       "Tütün dumanı KOAH gelişiminde önemli bir risk etkenidir. Görüntü doku yapısını gösterir. Bir kişinin maruz kaldığı etkenleri veya solunum kapasitesini bu mikrograftan belirleyemeyiz.",
     ],
     summary: "Mikrografta açık alanlar genişlemiş hava boşluklarını, pembe çizgiler alveol duvarlarından kalan dokuyu gösterir.",
+  },
+  {
+    title: pneumoniaAlveolusTitle,
+    figureTitle: pneumoniaAlveolusTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Zatürrede bazı alveollerde sıvı ve hücreler birikebilir. Havayla dolabilen alan küçüldüğünde oksijenin kılcal kana geçişi zorlaşabilir. Aynı çizimde açık alveol ile sıvı birikmiş alveolü karşılaştır.",
+    ],
+    summary: "Zatürrede iltihaplanma alveollerde sıvı ve hücre birikimine yol açabilir. Havalanma azalınca oksijen alışverişi güçleşebilir.",
+  },
+  {
+    title: pneumoniaRadiographTitle,
+    figureTitle: pneumoniaRadiographTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Gerçek çocuk göğüs görüntüsünde kaynak yazarının oku sağ akciğerin orta lobundaki daha açık renkli alanı gösterir. Alveollerin tek tek yapısı bu görüntüde seçilemez. Sıvının gaz geçişini nasıl etkilediğini şemada incele.",
+    ],
+    summary: "Anonim göğüs görüntüsündeki ok yazarın işaretlediği akciğer bölgesini gösterir. Alveol düzeyindeki değişikliği şemada takip et.",
+  },
+  {
+    title: "Temizleme yükü ve sağlığı koruyan koşullar",
+    paragraphs: [],
+    summary: "Koruyucu önlemi hedeflediği maruziyetle eşleştir. Duman, parçacık, alerjen ve enfeksiyon aynı nedene dayanmaz.",
+    table: {
+      layout: "table" as const,
+      rowHeaders: true as const,
+      headers: ["Koşul", "Solunum sistemiyle ilişkisi"],
+      rows: [
+        ["Dumansız ortam", "Duman kaynaklı tahriş edici maddelerin solunmasını azaltır."],
+        ["Havalandırma", "Kapalı ortam havasındaki birikimi seyreltmeye yardım eder."],
+        ["Uygun işyeri koruması", "Maruz kalınan parçacığın türüne uygun filtre ve çalışma koşulları solunan yükü azaltabilir."],
+        ["El hijyeni ve uygun aşılama", "Enfeksiyon riskini farklı yollardan azaltmaya katkı verir."],
+        ["Alerjen maruziyetini azaltma", "Kişide duyarlılık varsa tetikleyiciyle teması azaltır."],
+      ],
+    },
   },
 ];
 

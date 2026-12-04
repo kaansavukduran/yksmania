@@ -949,3 +949,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107–108, basılı 105–1
 ## Bronşiyol daralması ve alveol duvarı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 108–109, basılı 106–107. Nitel modelde açık ve daralmış bronşiyolün iç açıklığı karşılaştırılır. Başka bir adım normal alveol bölmelerini ve amfizemdeki duvar kaybını gösterir. Genişlemiş hava boşlukları Mikael Häggström’ün gerçek mikrografında da görülebilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/airway-disease-roles.spec.ts) · [CC0 1.0 mikrograf](https://commons.wikimedia.org/wiki/File:Histopathology_of_emphysema.jpg) · [NHLBI risk etkenleri](https://www.nhlbi.nih.gov/health/copd/causes)
+
+## Alveolde sıvı ve solunum sağlığı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 110, basılı 108. Öğretim kesiti havalanan alveol ile birikim olan alveolde oksijen yolunu karşılaştırır. Solunum sağlığı tablosu önlemleri hedefledikleri etkenle eşleştirir. Derse ek bir klinik örnek olarak James Heilman’ın anonim çocuk göğüs görüntüsü gösterilir. Hastane ortamı fotoğrafı için uygun bir kaynak aranıyor. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/pneumonia-alveolus-roles.spec.ts) · [CC BY-SA 4.0 radyografi](https://commons.wikimedia.org/wiki/File:RtPneuKidMark.png) · [NHLBI, zatürre](https://www.nhlbi.nih.gov/health/pneumonia)

@@ -2,7 +2,8 @@ import sleepingAstronaut from "../../assets/sleep-nasa-sts085-327-026.jpg";
 import humanLungs from "../../assets/lungs-nih-bioart-231.png";
 import humanTrachea from "../../assets/trachea-masson-cc-by-sa.jpg";
 import lungEmphysema from "../../assets/lung-emphysema-histology-cc0.jpg";
-import { emphysemaMicroscopyTitle, lungBranchingTitle, sleepBreathingTitle, tracheaMicroscopyTitle } from "../humanAirwayEvidence";
+import pneumoniaRadiograph from "../../assets/pneumonia-child-radiograph-cc-by-sa.png";
+import { emphysemaMicroscopyTitle, lungBranchingTitle, pneumoniaRadiographTitle, sleepBreathingTitle, tracheaMicroscopyTitle } from "../humanAirwayEvidence";
 import type { SourceQuestionFigureSpec } from "../SourceQuestionFigure";
 
 const sleepFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
@@ -45,6 +46,16 @@ const emphysemaFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
   alt: "Akciğer doku kesitinde ince pembe duvarlar geniş, açık renkli hava boşluklarını çevreliyor. Bazı duvarlar kesintili, komşu hava boşlukları birleşiyor.",
 };
 
+const pneumoniaFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
+  kind: "image",
+  title: pneumoniaRadiographTitle,
+  src: pneumoniaRadiograph,
+  width: 875,
+  height: 859,
+  assetSHA256: "a3533480f3428c8d3928c60269db04aac2a35dca0ee3bb35b6a6a8b446461f3a",
+  alt: "Önden siyah beyaz göğüs görüntüsü. Görüntünün solundaki kırmızı ok, hastanın sağ akciğerinin orta bölümünde daha açık renkli bir alanı gösteriyor.",
+};
+
 export const humanAirwayImages = new Map([
   [sleepBreathingTitle, {
     figure: sleepFigure,
@@ -69,5 +80,11 @@ export const humanAirwayImages = new Map([
     url: "https://commons.wikimedia.org/wiki/File:Histopathology_of_emphysema.jpg",
     credit: "Mikael Häggström · Amfizem mikrografı",
     licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
+  }],
+  [pneumoniaRadiographTitle, {
+    figure: pneumoniaFigure,
+    url: "https://commons.wikimedia.org/wiki/File:RtPneuKidMark.png",
+    credit: "James Heilman · Anonim çocuk göğüs görüntüsü",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
   }],
 ]);
