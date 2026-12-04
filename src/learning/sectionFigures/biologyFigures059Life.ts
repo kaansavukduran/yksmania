@@ -1,3 +1,5 @@
+import { communityInteractionRows, communityInteractionTitle } from "../communityInteractionsEvidence";
+import { R, T, mk } from "./biologyFigures060Kit";
 import { communityRolesTitle } from "../communityRolesEvidence";
 import { communityRolesFigure } from "./communityRolesFigure";
 import { aquaticLightTitle } from "../aquaticLightEvidence";
@@ -194,26 +196,35 @@ const predPrey: FigureDef = {
   },
 };
 
-const SIGNS: [string, string, string][] = [
-  ["+ / +", "mutualizm", "ikisi de yararlanır"],
-  ["+ / 0", "kommensalizm", "birinde net etki ölçülmedi"],
-  ["− / −", "rekabet", "ortak sınırlı kaynak"],
-  ["+ / −", "avcılık, parazitlik", "ayırmak için süre ve tüketim biçimi"],
-];
-const signTable: FigureDef = {
-  caption:
-    "İlişki işaretleri kontrol koşuluna göre tanımlanır (nitel özet tablo): her türün ilişkisiz kontroldeki üreme ya da yaşamasına göre değişimi +, − ya da 0 yazılır. 0, seçilen ölçütte belirgin net etki gözlenmedi demektir. +/− örüntüsü avcılıkta da parazitlikte de görülür.",
-  alt: "Dört satırlı tablo: + / + mutualizm, + / 0 kommensalizm, − / − rekabet, + / − avcılık ve parazitlik; her satırda kısa açıklama.",
+const signTable = mk({
+  caption: "Komünite ilişkilerinin nitel özeti. Her işaret, sütundaki canlının kendi kontrol koşuluna göre yazılır.",
+  alt: "İlişki ve iki canlı için işaret sütunları. Altı ilişkinin işaretleri şeklin altında da okunur.",
+  h: 347,
   draw: () => {
-    const els: El[] = [];
-    SIGNS.forEach(([s, n, d], i) => {
-      const y = -i * 1.4;
-      els.push(txt(v(0, y), s, "c", { bold: true, tone: i >= 2 ? "warn" : "c" }), txt(v(1.2, y + 0.25), n, "e", { small: true, bold: true }), txt(v(1.2, y - 0.3), d, "e", { small: true, tone: "muted" }));
-    });
-    els.push(...pad(v(-1.0, 0.8), v(8.6, -4.8)));
-    return { els, readout: ["Ölçüt: kontrol grubuna göre üreme, yaşama ya da uygun başka gösterge.", "Bir birey sayımı ilişkinin bütün mekanizmasını açığa çıkarmaz."] };
+    const els: El[] = [
+      T(30, 30, "İlişki", "e", { bold: true }),
+      T(328, 30, "İlk canlı", "c", { bold: true }),
+      T(455, 30, "İkinci canlı", "c", { bold: true }),
+    ];
+    for (const [index, [name, first, second]] of communityInteractionRows.entries()) {
+      const y = 73 + 46 * index;
+      const tone = (sign: string) => sign === "+" ? "c" : sign === "−" ? "warn" : "ink";
+      if (index % 2 === 0) els.push(R(20, y - 21, 512, y + 21, { tone: "muted", fill: "muted" }));
+      els.push(
+        T(30, y, name, "e"),
+        T(328, y, first, "c", { bold: true, tone: tone(first) }),
+        T(455, y, second, "c", { bold: true, tone: tone(second) }),
+      );
+    }
+    return {
+      els,
+      readout: [
+        communityInteractionRows.map(([name, first, second]) => `${name} ${first}/${second}`).join(" · "),
+        "0, seçilen ölçümde belirgin net fark görülmediğini söyler.",
+      ],
+    };
   },
-};
+});
 
 const succession: FigureDef = {
   caption:
@@ -450,7 +461,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     [communityRolesTitle]: communityRolesFigure,
     "Rekabet dışlanması koşullarıyla geçerlidir": niche,
     "Av–avcı ilişkisini zaman içinde takip et": predPrey,
-    "Yarar ve zararı kontrol grubuna göre tanımla": signTable,
+    [communityInteractionTitle]: signTable,
     "Birincil ve ikincil süksesyonu başlangıçtan ayır": succession,
   },
   "ureme-embriyonik-gelisim": {
