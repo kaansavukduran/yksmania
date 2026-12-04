@@ -4,8 +4,8 @@ import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
 import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
 import { ovarianFeedbackTitle } from "../ovarianFeedback";
 import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
-import { glomerulusPathsTitle, nephronOutlineTitle } from "../urinaryEvidence";
-import { glomerulusPathsFigure, nephronOutlineFigure } from "./nephronAnatomyFigures";
+import { glomerulusPathsTitle, nephronOutlineTitle, nephronTubuleTitle } from "../urinaryEvidence";
+import { glomerulusPathsFigure, nephronOutlineFigure, nephronTubuleFigure } from "./nephronAnatomyFigures";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -178,6 +178,7 @@ export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
   },
   "nefron-isleyisi": {
     [nephronOutlineTitle]: nephronOutlineFigure,
+    [nephronTubuleTitle]: nephronTubuleFigure,
     [glomerulusPathsTitle]: glomerulusPathsFigure,
     "Atılan miktar için üç işlem bilançosu": nephronBalance,
   },

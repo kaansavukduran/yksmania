@@ -965,3 +965,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 112, basılı 110. Kesittek
 ## Nefron ve böbrek cisimciği
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 113, basılı 111. İlk çizimde nefronun korteks ve medulladaki bölümleri izlenir. İkinci çizimde getirici ve götürücü arteriyoller ile Bowman aralığından proksimal tüpe geçen süzüntü ayrı açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-anatomy-roles.spec.ts)
+
+## Nefronun beş tüp bölümü
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114, basılı 112. Proksimal tüp, Henle kulpunun iki kolu ve distal tüpün iki bölümü aynı çizimde seçilir. Her seçimin açıklaması bölgedeki su ve tuz taşınmasını veya hormon etkisini ayırır. Ders metni çıkan kolun ince ve kalın kısımlarındaki tuz taşınmasını ayrı açıklar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-tubule-roles.spec.ts)

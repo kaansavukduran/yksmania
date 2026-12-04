@@ -1,8 +1,8 @@
 {
-  "version": "0.877.0",
+  "version": "0.878.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefronu korteksten medullaya doğru izle. Ayrı çizimde getirici ve götürücü damarları seçip Bowman aralığındaki süzüntünün yolunu karşılaştır.",
-    "en": "Follow the nephron from the cortex into the medulla. Compare its vessels and the filtrate route out of Bowman’s space."
+    "tr": "Nefron şemasında proksimal tüpü, Henle kollarını ve distal tüpü ayrı ayrı seç. Suyun, tuzun ve hormonların etkisini karşılaştır.",
+    "en": "Select the proximal tubule, loop limbs, and distal sections on the same nephron to compare water, salt, and hormonal effects."
   }
 }
