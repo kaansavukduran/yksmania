@@ -1,3 +1,5 @@
+import { ovarianAnatomyTitle } from "../oviductAnatomy";
+import { ovarianLayoutFigure } from "./ovarianLayoutFigure";
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, table, tableFig } from "./biologyFigures060Kit";
 
@@ -56,17 +58,17 @@ const follicle = mk({
   },
 });
 
-const ROUTE: { name: string; p: [number, number]; n: number; txt: string }[] = [
-  { name: "Ovulasyon", p: [96, 196], n: 1, txt: "Oosit yumurtalıktan serbestleşir; yumurtalık ile tüp arasında kapalı boru yoktur." },
-  { name: "Saçaklarla yakalama", p: [122, 146], n: 1, txt: "Huni biçimli uçtaki saçaklar oositi tüpe alır." },
-  { name: "Tüpte döllenme", p: [214, 92], n: 1, txt: "Sperm ikincil oosite ulaşırsa döllenme başlar; haploit katkılar diploit zigotu kurar." },
-  { name: "Taşınırken ilk mitozlar", p: [288, 132], n: 4, txt: "Zigot silli epitel ve düz kas hareketleriyle rahme taşınırken bölünür." },
-  { name: "Endometriyuma yerleşme", p: [446, 176], n: 4, txt: "Erken embriyo rahmin iç yüzeyine yerleşir; bu döllenmeden sonraki ayrı olaydır." },
+const ROUTE: { name: string; p: [number, number]; form: "single" | "cleavage" | "blastocyst"; txt: string }[] = [
+  { name: "Ovulasyon", p: [96, 196], form: "single", txt: "Oosit yumurtalıktan serbestleşir. Yumurtalık ile tüp arasında kapalı bir boru yoktur." },
+  { name: "Saçaklarla yakalama", p: [122, 146], form: "single", txt: "Huni biçimli uçtaki saçaklar oositi tüpe alır." },
+  { name: "Tüpte döllenme", p: [214, 92], form: "single", txt: "Sperm ikincil oosite ulaşırsa döllenme başlayabilir. Haploit katkılar diploit zigotu oluşturur." },
+  { name: "Taşınırken ilk mitozlar", p: [288, 132], form: "cleavage", txt: "İlk hücre bölünmeleri tüpte başlar. Dört hücreli evre, taşınma sırasında görülebilen bir örnektir." },
+  { name: "Endometriyuma yerleşme", p: [446, 176], form: "blastocyst", txt: "İlerleyen bölünmelerle boşluğu ve iç hücre kitlesi olan blastokist gelişir. Blastokist rahmin iç tabakasına yerleşir." },
 ];
 const route = mk({
   caption:
-    "Döllenme ile ilk mitozların yeri (sıra göstergesi, süre veya hız ölçümü değil; ölçekli değil): ovulasyon, saçaklarla yakalama, tüpte döllenme, taşınırken ilk bölünmeler ve en son endometriyuma yerleşme. Oosit kamçısıyla yüzmez; silli epitel ve düz kas taşımaya katkı verir.",
-  alt: "Solda yumurtalık, ondan yukarı kıvrılan yumurta kanalı ve sağda rahim; rahmin iç yüzeyi kesik çizgiyle endometriyum. Adımlarda bir hücre işareti yumurtalıktan tüpe, tüpün ortasında zigota, rahme yakın dört hücreye ve en son rahim duvarına ilerliyor.",
+    "Yumurtlama, tüpte döllenme ve ilk bölünmeler, ardından rahimde blastokistin yerleşmesi. Oosit ve gelişen embriyonun taşınmasına silli epitel ile düz kas hareketi katkı verir. Şekil zaman veya ölçü ölçeği kullanmaz.",
+  alt: "Solda yumurtalık, ortada yumurta kanalı, sağda rahim. Hücre işareti yumurtalıktan tüpe ilerler. İlk mitozlarda dört hücre çizilir. Son adımda rahim duvarına bitişik, boşluğu ve iç hücre kümesi olan blastokist görülür.",
   h: 330,
   steps: ROUTE.map((r) => r.name),
   draw: (_v, step) => {
@@ -80,8 +82,20 @@ const route = mk({
       L(406, 282, 406, 318, { bold: true }),
     ];
     const [x, y] = r.p;
-    if (r.n === 1) els.push(C(x, y, 9, { tone: "warn", fill: "warn", bold: step >= 2 }));
-    else for (const [dx, dy] of [[-5, -5], [5, -5], [-5, 5], [5, 5]]) els.push(C(x + dx, y + dy, 5, { tone: "warn", fill: "warn" }));
+    if (r.form === "single") {
+      els.push(C(x, y, 9, { tone: "warn", fill: "warn", bold: step >= 2 }));
+    } else if (r.form === "cleavage") {
+      for (const [dx, dy] of [[-5, -5], [5, -5], [-5, 5], [5, 5]]) {
+        els.push(C(x + dx, y + dy, 5, { tone: "warn", fill: "warn" }));
+      }
+    } else {
+      els.push(C(x, y, 27, { tone: "warn", bold: true }));
+      for (const [dx, dy] of [[-12, 5], [-8, 13], [0, 16], [8, 11], [-2, 7]]) {
+        els.push(C(x + dx, y + dy, 4, { tone: "warn", fill: "warn" }));
+      }
+      els.push(...lead(x - 13, y + 11, 325, 236, "İç hücre kitlesi", "warn", false, "w"));
+      els.push(...lead(x, y - 8, 329, 202, "Blastokist boşluğu", "warn", false, "w"));
+    }
     els.push(T(70, 254, "yumurtalık", "c", { tone: "a" }), T(214, 50, "yumurta kanalı", "c", { tone: "c" }), T(406, 104, "rahim", "c", { tone: "b" }), T(416, 304, "serviks", "e", { tone: "muted" }));
     els.push(T(330, 300, "endometriyum", "w", { tone: "b" }));
     return { els, readout: [`${step + 1}. ${r.name}: ${r.txt}`, "Önce döllenme, sonra ilk bölünmeler, daha sonra yerleşme: sırayı tersine çeviren seçenek yanlış olabilir."] };
@@ -273,6 +287,7 @@ const countModel = mk({
 
 export const biologyFigures060Reproduction: Record<string, Record<string, FigureDef>> = {
   "ureme-kadin-organlar": {
+    [ovarianAnatomyTitle]: ovarianLayoutFigure,
     "Önce görevleri yerlerine yerleştir": femaleMap,
     "Folikülde oosit ile destek hücrelerini ayır": follicle,
     "Döllenme ile ilk mitozların yeri": route,

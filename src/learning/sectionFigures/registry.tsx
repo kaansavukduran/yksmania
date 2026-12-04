@@ -47,6 +47,7 @@ import { selectionPhotos } from "./selectionPhotos";
 import { testisTissuePhoto } from "./testisTissuePhoto";
 import { testisTissueTitle } from "../testisObservation";
 import { spermMicrograph } from "./spermMicrograph";
+import { oviductPhotos } from "./oviductPhotos";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
 import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
@@ -832,6 +833,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["bitkilerde-dollenme-cimlenme", new Map([...fruitStructurePhotos, ...germinationPhotos])],
   ["canlilar-ve-cevre", new Map([...variationPhotos, ...adaptationPhotos, ...selectionPhotos])],
   ["erkek-ureme-organlari", new Map([[testisTissueTitle, testisTissuePhoto], [spermMicrographTitle, spermMicrograph]])],
+  ["ureme-kadin-organlar", oviductPhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,
