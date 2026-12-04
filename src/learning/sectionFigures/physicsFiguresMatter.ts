@@ -1,3 +1,4 @@
+import { capillaryLevelFigures } from "./physicsFiguresCapillaryLevels";
 import { surfaceForceFigures } from "./physicsFiguresSurfaceForce";
 import { supportScalingFigures } from "./physicsFiguresSupportScaling";
 import { densityMaterialFigures } from "./physicsFiguresDensityMaterials";
@@ -257,6 +258,7 @@ export const physicsFiguresMatter: Record<string, Record<string, FigureDef>> = {
     ...densityMaterialFigures,
     ...supportScalingFigures,
     ...surfaceForceFigures,
+    ...capillaryLevelFigures,
     [particleStatesTitle]: mebiPhysicalStatesFigure,
     "Hacim ölçerken boşluk ve batma koşuluna bak": mezur,
     "Dara içeren m–V grafiği": tare,

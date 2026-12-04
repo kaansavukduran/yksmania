@@ -1,8 +1,8 @@
 {
-  "version": "0.949.0",
+  "version": "0.950.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Uzay istasyonundaki su damlasını ve su üstündeki ataşı incele. Ataşın iki temas kenarındaki düşey kuvveti çevrimdışı hesapla.",
-    "en": "Inspect a water droplet on the space station and a paperclip on water. Calculate the vertical force from the two contact edges offline."
+    "tr": "İki kılcal boruda su, 90° sınırı ve cıva düzeneklerini karşılaştır. Öğrenci çevrimdışı yükselmeyi, alçalmayı ve yarıçap etkisini aynı çizimden öğrenir.",
+    "en": "Compare water, the 90-degree boundary and mercury in two capillary tubes. Read the effect of radius in the same diagram offline."
   }
 }

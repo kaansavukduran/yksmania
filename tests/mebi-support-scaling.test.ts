@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { supportScale } from "../src/learning/mebiSupportScaling";
+import { similarity026 } from "../src/learning/forge026Physics";
 
 it.each([
   [1, 1, 1, 1],
@@ -7,7 +7,7 @@ it.each([
   [2, 4, 8, .5],
   [3, 9, 27, 1 / 3],
 ])("keeps the relative supporting section correct for scale %s", (scale, area, volume, support) => {
-  const result = supportScale(scale);
-  expect(result).toMatchObject({ area, volume });
-  expect(result.relativeSupport).toBeCloseTo(support, 12);
+  const result = similarity026(scale);
+  expect(result).toMatchObject({ areaFactor: area, volumeFactor: volume });
+  expect(result.relativeSupportFactor).toBeCloseTo(support, 12);
 });

@@ -5,12 +5,6 @@ export const supportScaledSolutionTitle = "İki kat uzunluk, yarım destek oran�
 export const antLoadTitle = "Yaprak taşıyan karınca";
 export const heightObservationTitle = "Boy ölçümü ve ölçek karşılaştırması";
 
-export function supportScale(lengthScale: number) {
-  const area = lengthScale ** 2;
-  const volume = lengthScale ** 3;
-  return { area, volume, relativeSupport: area / volume };
-}
-
 const supportScalingExample: WorkedExample = {
   title: "X ve Y küpleri kendi ağırlıklarını taşır",
   prompt: "Aynı tür malzemeden X küpünün kenarı 2 cm, Y küpünün kenarı 4 cm. Kesit ve hacim oranları nedir? Kesit/hacim oranı hangisinde daha büyüktür?",

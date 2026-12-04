@@ -1,4 +1,5 @@
-import { supportScale, supportScaledSolutionTitle, supportScalingTitle } from "../mebiSupportScaling";
+import { similarity026 } from "../forge026Physics";
+import { supportScaledSolutionTitle, supportScalingTitle } from "../mebiSupportScaling";
 import { fmt, poly, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 
 function cube(x: number, size: number, title: string, label: string, tone: Tone): El[] {
@@ -16,12 +17,12 @@ function cube(x: number, size: number, title: string, label: string, tone: Tone)
 }
 
 function supportFrame(scale: number) {
-  const { area, volume, relativeSupport } = supportScale(scale);
+  const { areaFactor, volumeFactor, relativeSupportFactor } = similarity026(scale);
   return {
     els: [...cube(-2.45, 1.05, "X", "Kenar a", "b"), ...cube(1.26, 1.05 * scale, "Y", `Kenar ${fmt(scale)}a`, "warn")],
     readout: [
-      `Y’nin kesit alanı X’in ${fmt(area)} katı, hacmi ve ağırlığı ${fmt(volume)} katı.`,
-      `Y’nin kesit/hacim oranı X’in ${fmt(relativeSupport, 3)} katı.`,
+      `Y’nin kesit alanı X’in ${fmt(areaFactor)} katı, hacmi ve ağırlığı ${fmt(volumeFactor)} katı.`,
+      `Y’nin kesit/hacim oranı X’in ${fmt(relativeSupportFactor, 3)} katı.`,
     ],
   };
 }
