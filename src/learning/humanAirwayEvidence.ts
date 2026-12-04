@@ -6,6 +6,8 @@ export const sleepBreathingTitle = "Uyku sırasında soluk alışverişi";
 export const lungBranchingTitle = "Soluk borusunun iki ana dalı";
 export const nasalConditioningTitle = "Burun havayı hazırlar";
 export const vocalFoldTitle = "Ses kıvrımları ve hava geçişi";
+export const trachealWallTitle = "Trakenin C biçimi ve mukosiliyer taşıma";
+export const tracheaMicroscopyTitle = "Soluk borusunun silli iç yüzeyi";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -67,5 +69,21 @@ export const humanAirwaySupplements = [
       "Gırtlak, yutak ile soluk borusu arasındadır. İki ses kıvrımı arasındaki açıklığı izle. Sakin soluk sırasında açıklık geniştir. Ses çıkarırken kıvrımlar yaklaşır ve çıkan havayla titreşebilir.",
     ],
     summary: "Ses kıvrımları ses çıkarmada birbirine yaklaşır. Sakin solukta açıklık daha geniştir.",
+  },
+  {
+    title: trachealWallTitle,
+    figureTitle: trachealWallTitle,
+    paragraphs: [],
+    summary: "C biçimli kıkırdak hava yolunu destekler. Düz kas kıkırdağın arkadaki uçlarını birleştirir. Siller mukusu yutağa taşır.",
+  },
+  {
+    title: tracheaMicroscopyTitle,
+    figureTitle: tracheaMicroscopyTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "İnsan soluk borusunun mikrografında hava yoluna bakan üst kenarda ince bir sil tabakası görülür. C işaretli hücreler silli, G işaretli goblet hücreleri mukus salgılayan hücrelerdir. B bazal hücreyi, BM epitelin altındaki bazal zarı gösterir.",
+      "Mikrograf hücrelerin konumunu gösterir. Mukusun hangi yöne taşındığını duvar modelindeki hareket okundan takip et.",
+    ],
+    summary: "C silli hücre, G goblet hücresi, B bazal hücre ve BM bazal zardır.",
   },
 ];

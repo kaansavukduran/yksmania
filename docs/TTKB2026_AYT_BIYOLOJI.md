@@ -911,3 +911,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 100, basılı 98. Özgün �
 ## Burun, yutak ve gırtlak
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 101, basılı 99. Burun kıllarının, mukusun ve kılcal damarların katkısı semantik tablodadır. Yutak bölümünde sindirim dersindeki aynı yandan görünüm açılır. Yumuşak damak, gırtlak kapağı ve yemek borusu girişinin ortak davranışı görülür. Gırtlağın ayrı, yukarıdan modeli sakin soluk ile ses çıkarma sırasında kıvrımların açıklığını karşılaştırır. [Çevrimdışı denetim](../tests/e2e/upper-airway-roles.spec.ts) · [OpenStax, solunum organları](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system)
+
+## Soluk borusunun kesiti ve silli yüzey
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Enine kesit, C biçimli kıkırdak, arka düz kas, epitel ile bağ dokunun konumunu gösterir. Boyuna görünümde mukus yutağa, soluk alma sırasında hava akciğere doğru ilerler. John.devos’un insan soluk borusu mikrografında C, G, B ve BM işaretleri Türkçe açıklanır. [Çevrimdışı denetim](../tests/e2e/tracheal-wall-roles.spec.ts) · [OpenStax, soluk borusu ve bronşlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system) · [John.devos, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Masson%27s_trichrome_staining_of_the_Human_trachea.jpg)

@@ -1,8 +1,8 @@
 {
-  "version": "0.864.0",
+  "version": "0.865.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Burun havayı nasıl hazırlar, yutma sırasında hava yolu nasıl korunur ve ses kıvrımları ne zaman yaklaşır? Üç durumu aynı derste incele.",
-    "en": "Explore how the nose conditions air, how swallowing protects the airway, and how vocal folds move during sound production."
+    "tr": "Soluk borusunun C biçimli kıkırdağını ve mukusun yutağa taşınmasını incele. Gerçek mikrografta silleri ve mukus salgılayan hücreleri bul.",
+    "en": "Inspect the C-shaped tracheal cartilage and the movement of mucus toward the pharynx. Locate cilia and mucus-producing cells in a genuine micrograph."
   }
 }

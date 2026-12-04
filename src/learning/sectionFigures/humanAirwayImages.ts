@@ -1,6 +1,7 @@
 import sleepingAstronaut from "../../assets/sleep-nasa-sts085-327-026.jpg";
 import humanLungs from "../../assets/lungs-nih-bioart-231.png";
-import { lungBranchingTitle, sleepBreathingTitle } from "../humanAirwayEvidence";
+import humanTrachea from "../../assets/trachea-masson-cc-by-sa.jpg";
+import { lungBranchingTitle, sleepBreathingTitle, tracheaMicroscopyTitle } from "../humanAirwayEvidence";
 import type { SourceQuestionFigureSpec } from "../SourceQuestionFigure";
 
 const sleepFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
@@ -23,6 +24,16 @@ const lungsFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
   alt: "Gırtlağın altında halkalı soluk borusu iki ana bronşa ayrılıyor. Dallar iki akciğerin içine doğru incelip çoğalıyor.",
 };
 
+const tracheaFigure: Extract<SourceQuestionFigureSpec, { kind: "image" }> = {
+  kind: "image",
+  title: tracheaMicroscopyTitle,
+  src: humanTrachea,
+  width: 1114,
+  height: 700,
+  assetSHA256: "3a0e3bf7566b2aaf93ec800580d888fda4f9e6706b28ee523d2f49c41dae6cef",
+  alt: "Hava yolu üstte. İnce sarı sil tabakasının altında C silli hücre, G goblet hücresini işaretliyor. B altta bazal hücreyi, BM epitelin altındaki bazal zarı gösteriyor.",
+};
+
 export const humanAirwayImages = new Map([
   [sleepBreathingTitle, {
     figure: sleepFigure,
@@ -35,5 +46,11 @@ export const humanAirwayImages = new Map([
     url: "https://bioart.niaid.nih.gov/bioart/231",
     credit: "NIAID · Ryan Kissinger, insan akciğerleri çizimi",
     licence: { label: "Kamu malı", url: "https://commons.wikimedia.org/wiki/File:Human_Lungs_(NIH_BioArt_231_-_630892).png" },
+  }],
+  [tracheaMicroscopyTitle, {
+    figure: tracheaFigure,
+    url: "https://commons.wikimedia.org/wiki/File:Masson%27s_trichrome_staining_of_the_Human_trachea.jpg",
+    credit: "John.devos · İnsan soluk borusu mikrografı",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
   }],
 ]);
