@@ -6,12 +6,15 @@ const duration = uniformTimes.at(-1) ?? 4;
 
 function equalTimeMarks(speed: number): El[] {
   const times = speed === 0 ? [0] : uniformTimes;
-  const marks = times.flatMap(time => {
+  const marks = times.flatMap((time, index) => {
     const { position } = uniformMotionAt(speed, time);
+    const labelOffset = index % 2 === 0 ? .32 : 1.45;
     return [
+      seg(v(position, .18), v(position, labelOffset - .06), { tone: "muted", thin: true }),
+      seg(v(position, -.18), v(position, -labelOffset + .06), { tone: "muted", thin: true }),
       ball(v(position, 0), .14, "b"),
-      txt(v(position, .15), `${time} s`, "n", { tone: "ink", small: true }),
-      txt(v(position, -.16), `${signed(position)} m`, "s", { tone: "b", small: true }),
+      txt(v(position, labelOffset), `${time} s`, "n", { tone: "ink", small: true }),
+      txt(v(position, -labelOffset), `${signed(position)} m`, "s", { tone: "b", small: true }),
     ];
   });
   return [
