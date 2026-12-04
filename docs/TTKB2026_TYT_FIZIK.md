@@ -159,3 +159,7 @@ MEBİ TYT Fizik Konu Özetleri fiziksel 151–152, basılı 149–150. Su, tel, 
 ## Şişeye üflemek ve vurmak
 
 MEBİ TYT Fizik Konu Özetleri fiziksel 164, basılı 162. sayfadaki iki şişe aynı dolulukla çizildi. Öğrenci su miktarını değiştirip hava hacmi ve etkin kütlenin ayrı etkilerini karşılaştırır. Çizim ve örnekteki Hz değerleri ideal öğretim değerleridir. Kaynakta sesin yönü nitel olarak karşılaştırılır. [MEBİ kaynağı, fiziksel s. 164](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Çevrimdışı karşılaştırma](../tests/e2e/bottle-pitch-roles.spec.ts)
+
+## İki telde boy, gerilim ve kalınlık
+
+MEBİ TYT Fizik Konu Özetleri fiziksel 164–165, basılı 162–163. İki sabit uçlu telde yalnız bir büyüklük değişir. Yarıçap artışı kesite ve birim uzunluk kütlesine, gerilim artışı sürate, boy kısalması temel dalga boyuna etki eder. Çizimin kesiti, yarım dalgası ve sonuç frekansı aynı sayısal örneğe bağlıdır. [MEBİ kaynak modeli](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Normal öğrenci ve Kopya Kağıdı denetimi](../tests/e2e/string-controls-roles.spec.ts)

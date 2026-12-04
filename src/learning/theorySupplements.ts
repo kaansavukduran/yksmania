@@ -166,6 +166,7 @@ import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
+import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { turbineSupplement } from "./deltoidTurbine";
 import { powersSourceSupplements } from "./powersSourceSupplements";
 import { photoelectricReview } from "./photoelectricReview";
@@ -1535,6 +1536,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [bottlePitchExample],
     summary: "Üflemede kalan hava hacmine, vurmada camla birlikte hareket eden etkin kütleye bak. Su eklemek bu örnekte iki sesi ters yönde değiştirir.",
+  }, {
+    ...soundStringControlsSection,
+    appendSection: true,
+    examples: [soundStringExample],
+    summary: "Temel frekans f = √(F/μ)/(2L). Gerilimi, titreşen boyu veya birim uzunluğun kütlesini ayrı değiştirerek sonucu karşılaştır.",
   }],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{

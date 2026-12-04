@@ -1,8 +1,8 @@
 {
-  "version": "0.897.0",
+  "version": "0.898.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Şişeye üflediğinde ve cama vurduğunda su miktarı sesin frekansını ters yönlerde değiştirir. Aynı dolulukta iki titreşim düzenini çevrimdışı karşılaştır.",
-    "en": "Compare the opposite frequency changes when blowing across a bottle and striking it at the same water level."
+    "tr": "İki telin boyunu, gerilimini ve kalınlığını birer birer karşılaştır. Uygulamadaki tel çizimi, dalga boyu ve temel frekans aynı hesapla birlikte değişir.",
+    "en": "Change string length, tension, and thickness one at a time. The diagram, wavelength, and fundamental frequency update together."
   }
 }
