@@ -1026,6 +1026,10 @@ Aynı dört dersin tüm şekil durumları 320, 375 ve 1280 pikselde tekrar taran
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 114, basılı 112. Beş tüp bölgesinin adı çizimde ve klavyeli düğme grubunda seçilebilir. İki yoldan seçildiğinde aynı tüp parçası ve madde taşıma açıklaması gösterilir. Tam birim denetiminde eksik bulunan çizim üzerindeki bağlantı böyle tamamlandı. [Çizim ve klavye denetimi](../tests/e2e/nephron-tubule-roles.spec.ts) · [Seçimlerin genel denetimi](../tests/figure-picks.test.ts)
 
+## Popülasyon ve döllenme etiketleri
+
+320 pikselde hayatta kalma grafiğinin 1.000 etiketi, yaş sıfır seçildiğinde aynı konumdaki üç işarete değiyordu. Eksen etiketleri sola alındı. Döllenme çiziminin üçüncü adımında granül açıklaması ve oku ayrıştı. Aynı çizim hem üreme girişinde hem erkek üreme organları dersinde açılır. Bu üç ders ve önceki beş biyoloji çizim dersi 320, 375 ve 1280 pikselde aynı yerleşim koşullarıyla yeniden geçti. [Genel yerleşim denetimi](../tests/e2e/figure-overlap-052.spec.ts) · [Döllenme akışı](../tests/e2e/fertilization-steps708.spec.ts)
+
 ## DNA dersinde önceki ve yeni bölümler
 
 Eski tarayıcı denetimi 17 sayfa beklerken DNA eşlenmesinde 19 anlatım bölümü açıldı. Yoğunluk bantları ve halkasal köken olmak üzere eklenen iki bölümün çizimleri, önceki bağımsız alıştırma ve önceki çözüm örnekleriyle birlikte dersin normal içindekiler listesinden ve Kopya Kağıdından çevrimdışı açılır. Masaüstü ve 320 piksel büyük yazı akışında bunların tamamı ayrı denetlenir. [Tarayıcı denetimi](../tests/e2e/source-extensions-020.spec.ts) · [İlk uzak denetim](https://github.com/kaansavukduran/yksmania/actions/runs/47335559843/job/145053790335)

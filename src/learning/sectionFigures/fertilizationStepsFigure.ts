@@ -57,8 +57,8 @@ export const fertilizationStepsFigure = mk({
         els.push(L(132, 251, 179, 213, { tone: "a", thin: true }));
       }
       if (step === 2) {
-        els.push(T(48, 277, "Granül içeriği", "e", { tone: "warn" }));
-        els.push(A(164, 268, 185, 248, "warn"));
+        els.push(T(85, 325, "Granül içeriği", "c", { tone: "warn" }));
+        els.push(A(128, 304, 189, 250, "warn"));
       }
     } else {
       els.push(C(267, 221, 16, { tone: "a", fill: "a", bold: true }));

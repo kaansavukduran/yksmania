@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.893.0 adayı. DNA’nın iki yeni görseli ve Dalgalara Giriş’in kayıtlı sayfa sırası birlikte doğrulanır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#dna-dersinde-önceki-ve-yeni-bölümler)
+0.894.0 adayı. Popülasyon ve döllenme çizimlerinin dar ekran etiketleri. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#popülasyon-ve-döllenme-etiketleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

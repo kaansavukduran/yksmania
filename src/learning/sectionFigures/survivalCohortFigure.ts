@@ -16,7 +16,7 @@ export const survivalCohortFigure = mk({
     return {
       els: [
         T(266, 29, "Hayatta kalan birey sayısı", "c", { bold: true }),
-        ...ticks.flatMap(count => [L(110, y(count), 480, y(count), { tone: "muted", thin: true }), T(77, y(count), displaySurvival.format(count), "c")]),
+        ...ticks.flatMap(count => [L(110, y(count), 480, y(count), { tone: "muted", thin: true }), T(64, y(count), displaySurvival.format(count), "c")]),
         L(110, 61, 110, 330),
         L(110, 330, 480, 330),
         L(x(selected), 60, x(selected), 330, { tone: "muted", dash: true }),
