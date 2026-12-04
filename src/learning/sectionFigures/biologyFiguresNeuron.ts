@@ -1,4 +1,9 @@
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
+import { neuronGliaTitle, neuronSomaTitle } from "../neuronSomaEvidence";
+import { sodiumPotassiumPumpTitle } from "../sodiumPotassiumPumpEvidence";
+import { neuronGliaFigure } from "./neuronGliaFigure";
+import { neuronSomaFigure } from "./neuronSomaFigure";
+import { sodiumPotassiumPumpFigure } from "./sodiumPotassiumPumpFigure";
 
 /*
  * AYT Biyoloji · Nöron ve glialar. Şemalar ölçekli değildir; tipik çok kutuplu
@@ -175,8 +180,13 @@ const compare: FigureDef = {
 export const biologyFiguresNeuron: Record<string, Record<string, FigureDef>> = {
   "sinir-sistemi-noron-ve-glialar": {
     "Dendrit, soma ve akson aynı parça değildir": anatomy,
+    [neuronSomaTitle]: neuronSomaFigure,
     "Duyu, ara ve motor birer görev tanımıdır": pathway,
     "Glia yalnız boşluk dolduran destek değildir": gliaBoard,
+    [neuronGliaTitle]: neuronGliaFigure,
     "Karşılaştırmada sabit koşulu ara": compare,
+  },
+  "sinir-sistemi-aksiyon-potansiyeli": {
+    [sodiumPotassiumPumpTitle]: sodiumPotassiumPumpFigure,
   },
 };

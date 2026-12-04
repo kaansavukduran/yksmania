@@ -9,6 +9,8 @@ import { hillContactSupplement } from "./hillContactEvidence";
 import { fluxProjectionSupplement } from "./fluxProjectionEvidence";
 import { respirationTransferSupplement } from "./respirationTransferEvidence";
 import { mitochondrionStructureSupplement } from "./mitochondrionStructureEvidence";
+import { neuronGliaSupplement, neuronSomaSupplement } from "./neuronSomaEvidence";
+import { sodiumPotassiumPumpSupplement } from "./sodiumPotassiumPumpEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -411,6 +413,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tork-denge": [torqueHingeSupplement, torqueInclineSupplement, torquePulleySupplement],
   "cembersel-hareket": [hillContactSupplement],
   "elektromanyetik-induksiyon": [fluxProjectionSupplement],
+  "sinir-sistemi-noron-ve-glialar": [neuronSomaSupplement, neuronGliaSupplement],
+  "sinir-sistemi-aksiyon-potansiyeli": [sodiumPotassiumPumpSupplement],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
