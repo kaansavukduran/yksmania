@@ -335,3 +335,7 @@ MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 52–69. sayfaları için ATP, fotos
 MEBİ AYT Biyoloji Bölüm 2 fiziksel 114–121. Polen ve döllenme, tohum ve meyve, çimlenme, varyasyon ve seçilim iki öğretim okuyucusuna işlendi. Dar ekranda döllenme çizimindeki sperm etiketi ve işareti ayrı okunur. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
 
 `6242edb3b9afc8d3cd9faf511b2488705a96095e` kaynaklı CI ve masaüstü yayınları geçti. GitHub’ın yayın sonrası kabulü 118 çevrimdışı model ve 535 hikâyeyi açtı. GitHub Pages ile Cloudflare’da sekizer çevrimdışı ders testi ve eski öğrenme verilerinin korunması doğrulandı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47320900933) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47330051363) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.702.0-alpha.1)
+
+## Forge 0.909.1
+
+Fotoğraf görüntüleyicisi açılırken tarayıcının doğal odak geçmişini kullanır. Kapatma olayı sonraki fotoğraf düğmesinin odağını değiştirmez. Aynı fotoğraf yeniden açıldığında yakınlaştırma %100’e döner. Önceki adayda uzak işlev testinde ilk fotoğrafın yeniden açıldığı saptandı. [GitHub Actions](https://github.com/kaansavukduran/yksmania/actions/runs/47365925372) · [Tarayıcı testi](../tests/e2e/auxin-experiment675.spec.ts)

@@ -45,3 +45,39 @@ test("compares real auxin treated and control specimens without treating rooting
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
   expect(learning(await storage(page))).toEqual(before);
 });
+
+test("closing one photograph leaves keyboard focus on the next photograph", async ({ page, context }) => {
+  await prepare(page, true);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=bitki-hormonlari");
+  const first = page.getByRole("button", { name: `${blueberryControlTitle}: görseli büyüt`, exact: true });
+  const next = page.getByRole("button", { name: `${blueberryAuxinTitle}: görseli büyüt`, exact: true });
+  await first.press("Enter");
+  const firstDialog = page.getByRole("dialog", { name: blueberryControlTitle, exact: true });
+  await expect(firstDialog.getByRole("button", { name: "Kapat", exact: true })).toBeFocused();
+
+  const nextRetainedFocus = await next.evaluate((button, previousTitle) => {
+    const dialog = [...document.querySelectorAll<HTMLDialogElement>("dialog[open]")]
+      .find((element) => element.getAttribute("aria-label") === previousTitle);
+    if (!dialog) throw new Error("The first photograph is not open");
+    return new Promise<boolean>((resolve) => {
+      dialog.addEventListener("close", () => {
+        queueMicrotask(() => resolve(document.activeElement === button));
+      }, { once: true });
+      dialog.close();
+      (button as HTMLButtonElement).focus({ preventScroll: true });
+    });
+  }, blueberryControlTitle);
+  expect(nextRetainedFocus).toBe(true);
+
+  await page.keyboard.press("Enter");
+  const secondDialog = page.getByRole("dialog", { name: blueberryAuxinTitle, exact: true });
+  await expect(secondDialog.getByRole("button", { name: "Kapat", exact: true })).toBeFocused();
+  await expect(firstDialog).toHaveCount(0);
+  await secondDialog.getByRole("button", { name: "Görseli büyüt", exact: true }).press("Enter");
+  await expect(secondDialog.getByLabel("Görsel yakınlaştırması")).toHaveText("%150");
+  await page.keyboard.press("Escape");
+  await expect(next).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(secondDialog.getByLabel("Görsel yakınlaştırması")).toHaveText("%100");
+});
