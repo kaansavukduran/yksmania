@@ -1,6 +1,8 @@
 import { type El, type FigureDef } from "./figureKit";
 import { A, B, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 import { bars, clock, hh } from "./biologyFigures061Kit";
+import { pituitaryRoutesTitle } from "../endocrineLocationEvidence";
+import { pituitaryRoutesFigure } from "./pituitaryRoutesFigure";
 
 /*
  * AYT Biyoloji · Hipofiz, böbreküstü bezi ve epifiz (Forge061). Bez ve organ
@@ -317,6 +319,7 @@ const signal = mk({
 
 export const biologyFigures061Endocrine: Record<string, Record<string, FigureDef>> = {
   "endokrin-hipofiz": {
+    [pituitaryRoutesTitle]: pituitaryRoutesFigure,
     "Küçük bez, farklı kökenli iki bölüm": lobes,
     "Tropik hormon, doğrudan etki ve geri dönüş": tropic,
     "Süt sentezi ile süt atımı aynı iş değildir": milk,

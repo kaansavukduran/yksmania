@@ -19,6 +19,7 @@ import { myelinComparisonSupplement } from "./myelinComparisonEvidence";
 import { alzheimerObservationSupplement } from "./alzheimerObservationEvidence";
 import { outdoorMovementSupplement } from "./outdoorMovementEvidence";
 import { alzheimerProteinLocationsSupplement, parkinsonMotorExamplesSupplement } from "./nervousSystemSignsEvidence";
+import { endocrineLocationSupplement, pituitaryRoutesSupplement } from "./endocrineLocationEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -436,6 +437,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     alzheimerObservationSupplement,
     outdoorMovementSupplement,
   ],
+  "endokrin-hipotalamus": [endocrineLocationSupplement],
+  "endokrin-hipofiz": [pituitaryRoutesSupplement],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

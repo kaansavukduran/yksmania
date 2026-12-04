@@ -1,5 +1,7 @@
 import { fmt, seg, txt, v, type El, type FigureDef, type Tone } from "./figureKit";
 import { arrow, box, pad, rect } from "./biologyFigures059Kit";
+import { endocrineLocationTitle } from "../endocrineLocationEvidence";
+import { endocrineLocationFigure } from "./endocrineLocationFigure";
 
 /*
  * AYT Biyoloji · Tiroit, paratiroit, hipotalamus ve endokrin pankreas
@@ -409,6 +411,7 @@ export const biologyFigures059Endocrine: Record<string, Record<string, FigureDef
     "Miktar bilançosu ile derişim ölçümünü ayır": caBalance,
   },
   "endokrin-hipotalamus": {
+    [endocrineLocationTitle]: endocrineLocationFigure,
     "Ön hipofize giden yol: portal kan": portal,
     "Arka hipofize giden yol: akson ve sinir ucu": axonal,
     "ADH su yaratmaz, böbrekte suyu korumaya katkı verir": adh,
