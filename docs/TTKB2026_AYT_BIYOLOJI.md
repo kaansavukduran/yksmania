@@ -899,3 +899,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 98, basılı 96. Hücresel 
 ## İlk ve ikinci antikor yanıtı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 99, basılı 97. Kaynağın zaman ve antikor yanıtı eksenleri korundu. İlk A eğrisi iki durumda aynı. İkinci karşılaşmada A seçildiğinde daha hızlı ve yüksek nitel A yanıtı gösterilir. B seçildiğinde ilk A yanıtından kalan eğri ve ayrı bir birincil B eğrisi görünür. Eğriler ölçüm veya kişiye özgü koruma tahmini içermez. Aynı model anlatımda, Kopya Kağıdı’nda ve Bağışıklık Arşivi hikâyesinde açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/antibody-memory-roles.spec.ts) · [OpenStax, B lenfositleri ve antikorlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies)
+
+## Bağışıklığın kaynağı ve hedefi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 99, basılı 97. İlk tabloda aktif ve pasif bağışıklık yanıtın kaynağı, başlangıcı, örneği ve bellek oluşumuyla karşılaştırılır. İkinci tabloda alerji, otoimmünite ve bağışıklık yetersizliği yanıtın hedefi veya yeterliliğine göre ayırt edilir. Her iki tabloda hücreler seçilebilir ve satır ile sütun başlıkları ekran okuyucuya sunulur. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/immunity-comparison-roles.spec.ts) · [OpenStax, bağışıklığın çalışma biçimini etkileyen durumlar](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses)

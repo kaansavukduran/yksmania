@@ -1,9 +1,36 @@
+import type { GuideSection } from "./guides/types";
+
 export const phagocytosisTitle = "Bir parçacığın fagosit içindeki yolunu izle";
 export const nkCellImageTitle = "Doğal öldürücü hücrenin yüzeyi";
 export const inflammationTitle = "Yangı sırasında damardan dokuya geçiş";
 export const interferonSignalTitle = "İnterferon sinyalini komşu hücreye izle";
 export const adaptiveTCellTitle = "T hücresi için sunum ve hücresel hedef";
 export const memoryTitle = "İlk karşılaşma ve antijene özgü bellek";
+export const activePassiveTitle = "Aktif kazanım ile hazır antikor desteği";
+export const immuneResponseTargetTitle = "Alerji, otoimmünite ve bağışıklık yetersizliği";
+
+const protectionTypes: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Özellik", "Aktif", "Pasif"],
+  rows: [
+    ["Yanıtın kaynağı", "Kişinin kendi bağışıklık yanıtı", "Hazır antikor"],
+    ["Örnek", "Aşı veya doğal karşılaşma", "Anneden geçen IgG"],
+    ["Başlangıç", "Yanıtın gelişmesi zaman alır", "Daha hızlı başlayabilir"],
+    ["Bellek", "Özgül bellek oluşabilir", "Aktarım kendi başına bellek oluşturmaz"],
+  ],
+};
+
+const responseTargets: NonNullable<GuideSection["table"]> = {
+  layout: "table",
+  rowHeaders: true,
+  headers: ["Durum", "Yanıtta ne değişir?"],
+  rows: [
+    ["Alerji", "Polen gibi genelde zararsız bir dış etkene uygunsuz bir yanıt gelişir."],
+    ["Otoimmünite", "Yanıt vücudun kendi yapılarından birini hedefler."],
+    ["Bağışıklık yetersizliği", "Koruyucu yanıtın bir veya birkaç bileşeni yetersiz çalışır."],
+  ],
+};
 
 export const innateDefenseSupplements = [
   {
@@ -61,5 +88,17 @@ export const innateDefenseSupplements = [
     paragraphs: [],
     summary:
       "A’ya özgü bellek yeniden A görüldüğünde yanıtı hızlandırabilir. B ile ilk karşılaşmada B’ye özgü birincil yanıt gelişir.",
+  },
+  {
+    title: activePassiveTitle,
+    paragraphs: [],
+    summary: "Hazır antikor kısa sürede destek verebilir. Özgül belleğin oluşması kişinin kendi bağışıklık yanıtıyla ilişkilidir.",
+    table: protectionTypes,
+  },
+  {
+    title: immuneResponseTargetTitle,
+    paragraphs: [],
+    summary: "Bir soruda önce yanıtın neyi hedeflediğini ve savunmanın yeterli çalışıp çalışmadığını belirle.",
+    table: responseTargets,
   },
 ];

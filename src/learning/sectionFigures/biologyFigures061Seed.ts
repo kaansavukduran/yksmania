@@ -136,20 +136,6 @@ const humoral = mk({
   },
 });
 
-const activePassive = tableFig({
-  caption:
-    "Aktif kazanım ile hazır antikor desteği (bölüm metninden): ayrım ürünün adına değil, yanıtın kimde üretildiğine dayanır. Pasif destek daha hızlı başlayabilir ama alıcıda otomatik özgül bellek kurmaz; koruma süresi hedefe, ürüne ve kişiye göre değişir.",
-  alt: "Dört satırlı tablo: aktif bağışıklıkta yanıtı kişinin kendisi üretir, örnekler doğal karşılaşma ve aşı, bellek oluşabilir; pasif bağışıklıkta hazır antikor alınır, örnekler antiserum ve anneden geçen antikor, alıcıda otomatik bellek oluşmaz.",
-  headers: ["", "Aktif", "Pasif"],
-  rows: [
-    ["Yanıt", "kişinin\nkendisi", "hazır\nantikor"],
-    ["Örnek", "karşılaşma,\naşı", "antiserum,\nanneden IgG"],
-    ["Bellek", "oluşabilir", "otomatik\noluşmaz"],
-    ["Başlama", "zaman alır", "daha hızlı\nolabilir"],
-  ],
-  readout: ["Plasentayla geçen IgG ve sütteki salgısal IgA farklı yol ve bölgede görev yapar.", "Her aşı ömür boyu tam koruma demek değildir."],
-});
-
 const halfLife = mk({
   caption:
     "Özgüllük ve azalma hesabı ayrı koşullardır (bölümdeki model: hazır A antikoru 32 birim, yapay yarı ömür 4 gün): her 4 günde miktar yarıya iner, 8 günde 8 birim kalır. Miktar ne olursa olsun hedef B ise A antikoru B'ye bağlanmaz. Yarı ömür gerçek antikorların ortak ölçümü değildir.",
@@ -208,7 +194,6 @@ export const biologyFigures061Seed: Record<string, Record<string, FigureDef>> = 
     "B hücresinden plazma hücresine humoral yanıt": humoral,
     [adaptiveTCellTitle]: adaptiveTCellFigure,
     [memoryTitle]: antibodyMemoryFigure,
-    "Aktif kazanım ile hazır antikor desteği": activePassive,
     "Kök hücreden olgun lenfosite ve karşılaşma yerine": lineage,
     "Özgüllük ve azalma hesabını karıştırma": halfLife,
   },

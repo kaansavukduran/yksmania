@@ -1,8 +1,8 @@
 {
-  "version": "0.861.0",
+  "version": "0.862.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı antijenle yeniden karşılaşmayı ve yeni bir antijenle ilk karşılaşmayı iki eğriyle karşılaştır. Çift döllenme çizimindeki sperm işareti dar ekranda ayrı okunur.",
-    "en": "Compare antibody responses to a repeat antigen and a new antigen on shared axes. The sperm symbol and its label remain separate on narrow screens."
+    "tr": "Aktif ve pasif bağışıklığı yanıtın kaynağına göre karşılaştır. Alerji, otoimmünite ve bağışıklık yetersizliğini iki erişilebilir tabloda incele.",
+    "en": "Compare active and passive immunity, then distinguish allergy, autoimmunity and immunodeficiency in accessible tables."
   }
 }
