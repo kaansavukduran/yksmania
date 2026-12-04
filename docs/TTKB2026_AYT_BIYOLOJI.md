@@ -801,3 +801,9 @@ Köprücük kemiğindeki süreksizlik lisanslı gerçek bir radyografide incelen
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 64–66, basılı 62–64. Sindirim yolu ağız, yutak, yemek borusu, mide, ince bağırsak, kolon ve çıkış boyunca açılır. Safra ve pankreas sıvısının lümene katılmasıyla emilimin kana veya lenfe ilerlemesi ayrı oklarla gösterilir.
 
 Yağ damlasının dağılması eşit hacimli küre örneğinde toplam yüzeyi artırır. Lipazın etkisi ayrı molekül aşamasında izlenir. Ağızda damak, küçük dil, dil ve yutak girişi görülebilir. Diş grupları üst çene kemerinde sayılır, mine, dentin ve pulpa mevcut kesitte açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestion-overview-roles.spec.ts)
+
+## Yutma ve yemek borusunda taşıma
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 67–68, basılı 65–66. Solunum yolu açıkken, yutak geçişinde ve lokma özofagustayken yumuşak damak, gırtlak kapağı ve üst sfinkter ayrı konumlarda gösterilir. Şekil mevcut yutma modelinin geçit durumlarını kullanır.
+
+Dikey yemek borusunda lokmanın arkasındaki kasılma ile önündeki gevşeme aynı konumdan hesaplanır. Modelde 4 cm/s hızla 20 cm yol 5 saniyede tamamlanır. Alt sfinkter açılır ve lokma mide çizimine geçer. Bu süre çizimde tanımlanan örnek değerler içindir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/swallowing-passage-roles.spec.ts)

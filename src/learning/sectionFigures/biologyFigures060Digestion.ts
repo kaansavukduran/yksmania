@@ -1,5 +1,7 @@
 import { dentalArchTitle, digestionPathTitle, lipidDigestionTitle, mouthStructuresTitle } from "../digestionOverviewEvidence";
 import { dentalArchFigure, digestionPathFigure, lipidDigestionFigure, mouthStructuresFigure } from "./digestionOverviewFigures";
+import { esophagusTransitTitle, swallowingPassageTitle } from "../swallowingPassageEvidence";
+import { esophagusTransitFigure, swallowingPassageFigure } from "./swallowingPassageFigures";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -606,6 +608,8 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
     [lipidDigestionTitle]: lipidDigestionFigure,
     [dentalArchTitle]: dentalArchFigure,
     [mouthStructuresTitle]: mouthStructuresFigure,
+    [swallowingPassageTitle]: swallowingPassageFigure,
+    [esophagusTransitTitle]: esophagusTransitFigure,
     "Dişin görünen tacı ile canlı pulpasını ayır": tooth,
     "Hidroliz, zincir sayısı ve ürünün kimliği": hydrolysis,
     "Peristaltik dalgada arka daralır, ön açılır": peristalsis,

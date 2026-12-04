@@ -1,8 +1,8 @@
 {
-  "version": "0.826.0",
+  "version": "0.828.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Besinin ağızdan çıkışa izlediği yolu izle. Safra ile lipazın farklı işlerini karşılaştır. Diş gruplarını say ve mine, dentin ile pulpayı kesitte incele.",
-    "en": "Trace the digestive route, compare emulsification and lipase action, and explore the arrangement of teeth."
+    "tr": "Yutma sırasında yumuşak damak, gırtlak ve üst sfinkterin sırasını izle. Zamanı değiştirerek yemek borusundaki kasılma dalgasını ve mideye geçişi incele.",
+    "en": "Follow the soft palate, larynx and upper sphincter as you swallow. Change time to see the contraction wave and the opening into the stomach."
   }
 }
