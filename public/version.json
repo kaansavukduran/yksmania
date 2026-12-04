@@ -1,8 +1,8 @@
 {
-  "version": "0.840.0",
+  "version": "0.842.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kalbin göğüsteki yerini ve duvar katlarını incele. Dört odacığın kan akışını izle ve kapakların yerlerini karşılaştır.",
-    "en": "Locate the heart in the chest, examine its wall layers, and trace blood through the four chambers and their valves."
+    "tr": "Kalp döngüsünün üç süresini karşılaştır. Kapak seslerini zaman çizelgesinde bul ve atım sayısı değiştiğinde debiyi hesapla.",
+    "en": "Compare the cardiac cycle phases, locate both valve closure sounds, and recalculate output as the beat rate changes."
   }
 }

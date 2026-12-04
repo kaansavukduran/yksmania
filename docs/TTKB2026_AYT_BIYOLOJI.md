@@ -833,3 +833,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 77–78, basılı 75–76. 
 ## Kalbin konumu, odacıkları ve dört kapağı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 79–80, basılı 77–78. Kalbin göğüsteki yeri ve duvar katları, önden odacık kesiti ve üstten kapak şeması ayrı gösterilir. Kalbin sağı önden bakanın solundadır. Odacık kesitinde kanın geliş ve çıkış damarları ile septum okunur. Üstten görünüm, AV kapakları ile yarımay kapaklarının yerini ve yaprakçık düzenini karşılaştırır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/heart-anatomy-roles.spec.ts)
+
+## Kalp döngüsü ve kapakların kapanması
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 81–82, basılı 79–80. Üç örnek sürenin genişliği aynı ölçekle hesaplanır. S1 ve S2 işaretleri AV ile yarımay kapaklarının kapanma sırasını gösterir. Mevcut basınç modeli dört kapak kapalıyken de kasılma olabildiğini gösterir. Debi sürgüsü, atım hacmi sabitken dakikadaki atım sayısı ile çevrim süresi arasındaki ilişkiyi yeniden hesaplar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cardiac-cycle-roles.spec.ts)
