@@ -807,3 +807,9 @@ Yağ damlasının dağılması eşit hacimli küre örneğinde toplam yüzeyi ar
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 67–68, basılı 65–66. Solunum yolu açıkken, yutak geçişinde ve lokma özofagustayken yumuşak damak, gırtlak kapağı ve üst sfinkter ayrı konumlarda gösterilir. Şekil mevcut yutma modelinin geçit durumlarını kullanır.
 
 Dikey yemek borusunda lokmanın arkasındaki kasılma ile önündeki gevşeme aynı konumdan hesaplanır. Modelde 4 cm/s hızla 20 cm yol 5 saniyede tamamlanır. Alt sfinkter açılır ve lokma mide çizimine geçer. Bu süre çizimde tanımlanan örnek değerler içindir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/swallowing-passage-roles.spec.ts)
+
+## Mide duvarı ve bağırsakların bölümleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 69–71, basılı 67–69. Mide giriş ve çıkışı önce mevcut organ kesitinde açılır. Duvar ayrıntısı kıvrımlı mukoza, mide bezi, iç eğik, orta halkasal ve dış boyuna lifler, bağ doku ve serozayı ayrı gösterir.
+
+Duodenum, jejunum ve ileum yolu ile villus ve mikrovillus çizimleri ders ve Kopya Kağıdı’nda birlikte açılır. Kolonda çekum ve apendiks, çıkan, yatay, inen ve sigmoid bölümler ile rektum ayrı seçilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/digestive-wall-roles.spec.ts)

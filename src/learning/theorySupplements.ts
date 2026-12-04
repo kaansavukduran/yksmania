@@ -36,6 +36,7 @@ import { muscleEnergySupplements } from "./muscleEnergyEvidence";
 import { jointHealthSupplements, tendonMotionSupplements } from "./motionHealthEvidence";
 import { digestionOverviewSupplements } from "./digestionOverviewEvidence";
 import { swallowingPassageSupplements } from "./swallowingPassageEvidence";
+import { gastricWallSupplements, intestinalRegionSupplements } from "./digestiveWallEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -479,6 +480,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "destek-hareket-kikirdak-eklem": [...cartilageJointSupplements, ...jointHealthSupplements],
   "kas-doku": [...muscleStructureSupplements, ...muscleSignalSupplements, ...muscleEnergySupplements, ...tendonMotionSupplements],
   "sindirim-agiz-yutak-yemek-borusu": [...digestionOverviewSupplements, ...swallowingPassageSupplements],
+  "sindirim-mide": gastricWallSupplements,
+  "sindirim-bagirsaklar": intestinalRegionSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

@@ -2,6 +2,8 @@ import { dentalArchTitle, digestionPathTitle, lipidDigestionTitle, mouthStructur
 import { dentalArchFigure, digestionPathFigure, lipidDigestionFigure, mouthStructuresFigure } from "./digestionOverviewFigures";
 import { esophagusTransitTitle, swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { esophagusTransitFigure, swallowingPassageFigure } from "./swallowingPassageFigures";
+import { colonRegionsTitle, gastricWallDetailTitle } from "../digestiveWallEvidence";
+import { colonRegionsFigure, gastricWallDetailFigure } from "./digestiveWallFigures";
 import { fmt, type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, tableFig } from "./biologyFigures060Kit";
 
@@ -615,6 +617,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
     "Peristaltik dalgada arka daralır, ön açılır": peristalsis,
   },
   "sindirim-mide": {
+    [gastricWallDetailTitle]: gastricWallDetailFigure,
     "İki geçit arasında değişen bir depo": stomach,
     "Duvarın her katmanı aynı işi yapmaz": wall,
     "Bir bez resmi, farklı hücre görevleri": gland,
@@ -622,6 +625,7 @@ export const biologyFigures060Digestion: Record<string, Record<string, FigureDef
     "Sinirsel önceleme ve gastrinin kan yolu": threeStarts,
   },
   "sindirim-bagirsaklar": {
+    [colonRegionsTitle]: colonRegionsFigure,
     "Bir tüpün farklı görevli bölgeleri": gutPath,
     "Kıvrım, villus ve mikrovillus üç ayrı ölçektir": villus,
     "Emilimin iki kapısı: apikal giriş ve bazolateral çıkış": twoGates,
