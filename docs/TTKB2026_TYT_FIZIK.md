@@ -227,3 +227,7 @@ MEBİ fiziksel 176, basılı 174. sayfanın ışın ve doğrusal su dalgası şe
 ## Cismin aydınlanması ve görünmesi
 
 MEBİ fiziksel 177, basılı 175. sayfadaki topun aydınlanmasına karşılık özgün model, lamba–top ve top–göz yollarını ayrı gösterir. Lambanın kapalı olduğu ve opak levhanın yalnız ikinci yolu kapattığı durumlar çizilir. Gerçek koyu yüzeylerin az miktarda ışık yansıtabilmesi ve ideal tam soğurma ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=177) · [Çevrimdışı denetim](../tests/e2e/reflected-visibility-roles.spec.ts)
+
+## Eğik cismin aynadaki görüntüsü
+
+MEBİ fiziksel 178, basılı 176. sayfada düzlem aynadaki tek nokta ve eğik cismin iki ucu ayrı çizilir. Uygulama mevcut nokta modelini, iki uç için sırayla ışın ve kesikli uzantı gösteren bir modelle tamamlar. Özgün örnek yatay ve düşey farklardan iki tarafta aynı 2,5 m uzunluğu buldurur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=178) · [Çevrimdışı denetim](../tests/e2e/mirror-segment-roles.spec.ts)

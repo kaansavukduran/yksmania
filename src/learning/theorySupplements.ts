@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
@@ -1030,6 +1031,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [reflectedVisibilityExample],
     summary: "Görmek için önce lamba–top yolunu, sonra top–göz yolunu denetle. Yansıyan ışık göze ulaşmalıdır.",
+  }, {
+    ...mirrorSegmentSection,
+    appendSection: true,
+    examples: [mirrorSegmentExample],
+    summary: "A ve B uçlarının sanal görüntülerini iki kesikli ışın uzantısıyla ayrı bul. Görüntü parçasının uzunluğu cisimle aynıdır.",
   }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
     ...opticalMaterialSection,
