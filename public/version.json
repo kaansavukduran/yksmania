@@ -1,8 +1,8 @@
 {
-  "version": "0.954.0",
+  "version": "0.955.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bant üzerindeki yolcuların hareketini iki gözlemciye göre karşılaştır. Yürüyen platform fotoğrafı, zaman kontrollü çizim ve örnek çözüm çevrimdışı açılıyor.",
-    "en": "Compare riders with two observers through a time-controlled drawing, a real walkway photograph, and a worked solution."
+    "tr": "Kapalı pistte koşucunun bir tur boyunca aldığı yolu ve yer değiştirmesini izle. Aynı çizim, Doğrusal Hareket anlatımı ve Kopya Kağıdı’nda çevrimdışı açılıyor.",
+    "en": "Follow a runner around a closed track and compare travelled distance with displacement in the lesson and cheat sheet."
   }
 }

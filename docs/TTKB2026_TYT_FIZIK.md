@@ -383,3 +383,7 @@ MEBİ fiziksel 29, basılı 27. sayfadaki üç yörünge ve konum vektörleri ö
 ## Yürüyen platform ve gözlemci
 
 MEBİ fiziksel 28, basılı 26. sayfadaki yürüyen platform için gerçek Brüksel Havalimanı fotoğrafı ve iki referanslı model bulunur. Fotoğraf aynı tür ortamın lisanslı örneğidir. 0,8 m/s ve 2 m aralık öğretim verileridir. 5 s sonunda yere göre 4 m ilerleme var. Yolcuların birbirlerine göre konumu 2 m ve yer değiştirmesi 0 m kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=28) · [Trougnouf, hareketli bant, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Moving_walkway_through_the_A-gates_of_Brussels_Airport_(DSCF7310).jpg)
+
+## Kapalı pist ve tam tur
+
+MEBİ fiziksel 29, basılı 27. sayfadaki kapalı pistte A başlangıcına dönülür. İki 6 m doğru parçası, iki 2 m yarıçaplı yarım çember ve ölçülebilen tur payı öğretim modelidir. Yarım turda ok 4 m, tam turda yol 12 + 4π m ve yer değiştirme sıfırdır. Konum her karede aynı yol uzunluğu verisinden bulunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=29)
