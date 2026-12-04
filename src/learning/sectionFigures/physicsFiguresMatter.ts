@@ -1,3 +1,4 @@
+import { densityMixingFigures } from "./physicsFiguresDensityMixing";
 import { densityGraphFigures } from "./physicsFiguresDensityGraphs";
 import { solidMeasureFigures } from "./physicsFiguresSolidMeasures";
 import { particleStatesTitle } from "../mebiPhysicalStates";
@@ -249,6 +250,7 @@ export const physicsFiguresMatter: Record<string, Record<string, FigureDef>> = {
     ...massWeightFigures,
     ...solidMeasureFigures,
     ...densityGraphFigures,
+    ...densityMixingFigures,
     [particleStatesTitle]: mebiPhysicalStatesFigure,
     "Hacim ölçerken boşluk ve batma koşuluna bak": mezur,
     "Dara içeren m–V grafiği": tare,

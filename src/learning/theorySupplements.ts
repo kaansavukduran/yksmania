@@ -1,3 +1,4 @@
+import { mixtureDensitySupplement, oilAndWaterSupplement } from "./mebiDensityMixing";
 import { densityGraphsSupplement, equalMassDensitySupplement } from "./mebiDensityGraphs";
 import { solidMeasuresSupplement, volumeUnitSupplement } from "./mebiSolidMeasures";
 import { massBalanceSupplement } from "./mebiMassWeight";
@@ -2497,7 +2498,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5/10=%50 ve 0,8/1=%80. Ham miktarı daha az olanı seçmek yanlış sonuç verir. Karşılanan gereksinim en az olan X sınırlayıcıdır.",
     appendSection: true,
   }],
-  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, {
+  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, oilAndWaterSupplement, mixtureDensitySupplement, {
     title: "Eksenler değişince eğimin birimi değişir",
     figureTitle: "Eksenler değişince eğimin birimi değişir",
     paragraphs: [

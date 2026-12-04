@@ -1,8 +1,8 @@
 {
-  "version": "0.944.0",
+  "version": "0.945.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Eşit kütleli bakır ile tahtanın hacmini karşılaştır. Aynı ölçümleri üç özkütle grafiğiyle incele ve eğimi çevrimdışı çözümlü örnekte bul.",
-    "en": "Compare copper and wood at equal mass. Inspect the same measurements in three density graphs and find the slope in an offline worked example."
+    "tr": "Yağ ve suyun iki katmanını incele. Homojen karışımda hacmi değiştir, özkütleyi sayı doğrusunda bul. Eşit kütleli örneği çevrimdışı çöz.",
+    "en": "Inspect the layers of oil and water. Change the proportion of a homogeneous mixture and find its density on a number line with an offline example."
   }
 }

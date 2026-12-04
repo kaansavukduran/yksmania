@@ -343,3 +343,7 @@ MEBİ fiziksel 18 ve 23, basılı 16 ve 21. sayfalarda küp, dikdörtgenler priz
 ## Aynı kütleli cisimler ve üç özkütle grafiği
 
 MEBİ fiziksel 19–20, basılı 17–18. sayfalardaki iki terazi, üç grafik ve eğim üçgeni yeniden çizildi. Bakır ve tahta örneklerinde kütle 89,6 g, hacimler 10 ve 112 cm³. Tahta için kullanılan özkütle modele aittir ve tüm ahşaplara genellenmez. Kütle-hacim grafiğindeki eğim ile diğer iki grafikteki sabit düşey değer ayrılır. [İki terazi ve üç grafik](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=19) · [Eğim çizimi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=20)
+
+## Katmanlar ve homojen karışımın özkütlesi
+
+Fiziksel 20, basılı 18. sayfadaki zeytinyağı ve su katmanları ayrı şemada. Homojen karışımın sayı doğrusu, katkı hacmini ve toplam kütleyi aynı veriden hesaplar. Eşit hacim, eşit kütle ve hacimce bir bileşenin üstünlüğü ayrı durumlar. Hacimlerin toplandığı kabulü öğrenciye gösterilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=20)
