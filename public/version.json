@@ -1,8 +1,8 @@
 {
-  "version": "0.968.0",
+  "version": "0.969.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kuvvet ve Newton Yasaları sorularına iki grafiği karşılaştıran alıştırma eklendi. İpucunda eğimleri ayır, kayıtlı çözüm adımlarında net kuvvetin sıfır olduğu aralıkları gör.",
-    "en": "A new Newton practice question reads two graph types, then reveals the stored hint and solution diagrams in order."
+    "tr": "Tekerlek çekiş yaparken ve frenlerken sürtünmenin yönünü karşılaştır. Yürüme ve durma adımlarında hareket oku aynı kalırken sürtünme okunun neden yön değiştirdiğini çöz.",
+    "en": "Compare friction on a driven or braking wheel and on a push-off or braking step. The lesson and reference sheet include both the diagram and a worked problem."
   }
 }

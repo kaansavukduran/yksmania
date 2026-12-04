@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Tekerlek ve ayakta sürtünmenin yönü"],
+    [data-section-figure="Sağa giden frenli tekerlekte sürtünme sola"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}

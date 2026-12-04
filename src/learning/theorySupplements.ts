@@ -1,3 +1,4 @@
+import { frictionDirectionSupplement } from "./mebiFrictionDirection";
 import { seatForcePairSupplement } from "./mebiSeatForcePair";
 import { weightLatitudeSupplement } from "./mebiWeightLatitude";
 import { threeForcesSupplements } from "./mebiThreeForces";
@@ -2377,7 +2378,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     appendSection: true,
   }],
-  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, {
+  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, frictionDirectionSupplement, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
     paragraphs: [
