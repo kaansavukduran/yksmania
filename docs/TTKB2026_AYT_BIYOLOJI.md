@@ -961,3 +961,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 111, basılı 109. İki bö
 ## Böbrek kesitinde damarlar ve toplama yolu
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 112, basılı 110. Kesitteki korteks, medulla, kaliks, pelvis ve üreterin yanında giriş ve çıkış damarları ve toplama kanalları seçilebilir. Piramit uçlarındaki papilla, idrarın kalikslere geçişini gösterir. Böbreküstü bezinin ayrı konumu endokrin dersindeki aynı çizimden açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/kidney-section-roles.spec.ts)
+
+## Nefron ve böbrek cisimciği
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 113, basılı 111. İlk çizimde nefronun korteks ve medulladaki bölümleri izlenir. İkinci çizimde getirici ve götürücü arteriyoller ile Bowman aralığından proksimal tüpe geçen süzüntü ayrı açılır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/nephron-anatomy-roles.spec.ts)

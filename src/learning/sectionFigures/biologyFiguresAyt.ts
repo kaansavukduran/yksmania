@@ -4,6 +4,8 @@ import { codonDirectionsFigure, codonDirectionsTitle } from "./codonDirections";
 import { menstrualCycleTimelineFigure } from "./menstrualCycleTimelineFigure";
 import { ovarianFeedbackTitle } from "../ovarianFeedback";
 import { ovarianFeedbackFigure } from "./ovarianFeedbackFigure";
+import { glomerulusPathsTitle, nephronOutlineTitle } from "../urinaryEvidence";
+import { glomerulusPathsFigure, nephronOutlineFigure } from "./nephronAnatomyFigures";
 
 /*
  * AYT Biyoloji. Photosynthesis rate against light at two CO₂ levels (the
@@ -174,6 +176,10 @@ export const biologyFiguresAyt: Record<string, Record<string, FigureDef>> = {
     "Okuma çerçevesi üçlüleri belirler": frame,
     [codonDirectionsTitle]: codonDirectionsFigure,
   },
-  "nefron-isleyisi": { "Atılan miktar için üç işlem bilançosu": nephronBalance },
+  "nefron-isleyisi": {
+    [nephronOutlineTitle]: nephronOutlineFigure,
+    [glomerulusPathsTitle]: glomerulusPathsFigure,
+    "Atılan miktar için üç işlem bilançosu": nephronBalance,
+  },
   "sinir-sistemi-aksiyon-potansiyeli": { "Depolarizasyon, repolarizasyon ve hiperpolarizasyon": actionPotential },
 };

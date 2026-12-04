@@ -1,8 +1,8 @@
 {
-  "version": "0.876.0",
+  "version": "0.877.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Böbreğin kesitinde korteksi, piramitleri ve havuzcuğu seç. Kan damarlarının ve toplama kanallarının yönlerini ayrı ayrı izle.",
-    "en": "Select the cortex, pyramids, and pelvis in a kidney section. Trace renal vessels and collecting ducts separately."
+    "tr": "Nefronu korteksten medullaya doğru izle. Ayrı çizimde getirici ve götürücü damarları seçip Bowman aralığındaki süzüntünün yolunu karşılaştır.",
+    "en": "Follow the nephron from the cortex into the medulla. Compare its vessels and the filtrate route out of Bowman’s space."
   }
 }
