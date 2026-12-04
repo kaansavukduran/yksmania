@@ -1,8 +1,8 @@
 {
-  "version": "0.854.0",
+  "version": "0.855.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doku sıvısının lenf kılcalına girdiği küçük geçidi aç ve kapa. Ardından toplayıcı lenf damarındaki geri akımı sınırlayan kapağı incele.",
-    "en": "Open and close the lymphatic capillary flap, then follow fluid to the one-way valve in a collecting vessel."
+    "tr": "Bacak, sol üst bölge ve sağ üst bölgeden gelen lenfin yolunu ayrı ayrı izle. Üç akışın nereden kana ve sağ kulakçığa ulaştığını gör.",
+    "en": "Compare three lymph drainage paths and follow each one past its venous junction to the right atrium."
   }
 }

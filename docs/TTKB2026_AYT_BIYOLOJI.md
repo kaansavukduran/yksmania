@@ -871,3 +871,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 90, basılı 88. Anti-A, ay
 ## Lenf kılcalının duvarı ve toplayıcı kapaklar
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 91–92, basılı 89–90. Örtüşen hücre kenarları iki farklı basınç durumunda açık ya da kapalı görünür. Üçüncü adım, büyük damarın iç kapağını aynı öğretim modelinde ayrı gösterir. Sıvının, proteinlerin ve bağırsaktan taşınan yağların lenf yoluyla kana dönüşü ders ve Kopya Kağıdı’nda açıklanır. [Çevrimdışı denetim](../tests/e2e/lymph-entry-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
+
+## Lenf kanalları ve sağ kulakçığa dönüş
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 93, basılı 91. Kaynağın ortak dönüş şeması üç başlangıç bölgesine ayrıldı. Bacak ve bağırsak yolu Peke sarnıcından geçer. Sol üst bölge göğüs kanalına, sağ üst bölge sağ lenf kanalına katılır. Venöz köşeden sonra kan ve lenf aynı dönüş yolunu izler. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/lymph-return-roles.spec.ts) · [OpenStax, lenf sistemi](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
