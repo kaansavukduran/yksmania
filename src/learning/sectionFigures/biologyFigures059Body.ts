@@ -1,4 +1,6 @@
 import { sarcomereBookletPage } from "../sarcomerePassageEvidence";
+import { muscleOrganizationTitle, muscleTissueTitle } from "../muscleStructureEvidence";
+import { muscleOrganizationFigure, muscleTissueFigure } from "./muscleStructureFigures";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, axes, box, curve, hi, pad } from "./biologyFigures059Kit";
 
@@ -339,6 +341,8 @@ const cck = hormoneFig(2, "CCK yolu (özgün şema, ölçekli değil): yağ ve p
 
 export const biologyFigures059Body: Record<string, Record<string, FigureDef>> = {
   "kas-doku": {
+    [muscleOrganizationTitle]: muscleOrganizationFigure,
+    [muscleTissueTitle]: muscleTissueFigure,
     "Organ, demet, hücre ve molekülü aynı çizgi sanma": ladder,
     "Sarkomer haritası: Z, A, I ve H": sarcMap,
     "Kayan filamentte ne değişir, ne sabit kalır?": sliding,

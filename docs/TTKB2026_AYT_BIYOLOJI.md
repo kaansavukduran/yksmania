@@ -771,3 +771,9 @@ Dokuzuncu ve onuncu çiftlerin bağlantısı sekizinci çiftle aynı grupta gör
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 52–53, basılı 50–51. Soluk borusu, kulak kepçesi ve omurlar arası disk ile üç kıkırdak çizimi aynı adımda değişir. Hücre ve lakün büyütmede işaretlenir. Elastik ağ ve belirgin kollajen demetleri ayrı gösterilir. Diskin dış halkası, eklem yüzeyindeki kıkırdak ve menisküsten farklı bir anatomik konum örneğidir.
 
 Sütürde kemik uçlarının kenetlenmesi, omur gövdeleri arasında disk ve diz örneğinde oynar eklem ayrı açılır. Eklem kıkırdağı, sinoviyal sıvı, kapsül ve ligament etiketleri doğrudan ilgili yapıya gider. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/cartilage-joint-roles.spec.ts)
+
+## Kasın örgütlenmesi ve üç kas tipi
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 54–56, basılı 52–54. Kas, demet, lif ve miyofibril ölçekleri dört adımda açılır. Tek lifin kesitinde zar, miyofibril, mitokondri ve kalsiyum deposu aynı anda görülebilir. Son adım üç Z çizgisi boyunca iki tekrar birimini gösterir.
+
+İskelet, düz ve kalp kası hücrelerinin biçimi, çekirdekleri, çizgilenmesi ve komşu hücreyle bağlantıları ayrı çizimlerde karşılaştırılır. Kas tipi görünümden tanınır ve ilgili sinirsel denetim metinde açıklanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/muscle-structure-roles.spec.ts)
