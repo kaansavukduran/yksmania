@@ -5,6 +5,8 @@ import { A, B, C, L, R, S, T, chain, mk, table, tableFig } from "./biologyFigure
 import { fermentationProductsTitle } from "../energyCurriculumTeaching";
 import { lactateFatesTitle } from "../fermentationFatesEvidence";
 import { lactateFatesFigure } from "./lactateFatesEvidenceFigure";
+import { genomeProjectTitle } from "../humanGenomeEvidence";
+import { humanGenomeTimelineFigure } from "./humanGenomeTimelineFigure";
 
 /*
  * AYT Biyoloji · Genetik çeşitlilik, biyoteknoloji, kalıtım molekülünün
@@ -504,6 +506,7 @@ export const biologyFigures060Genetics: Record<string, Record<string, FigureDef>
     "Döllenme iki ayrı örnek uzayını birleştirir": fertilization,
   },
   "ayt-biyoteknoloji": {
+    [genomeProjectTitle]: humanGenomeTimelineFigure,
     "PCR hedef DNA'yı çoğaltır": pcr,
     "Kontroller sonuçtan önce gelir": controls,
     "Elektroforez ve DNA profili": gel,
