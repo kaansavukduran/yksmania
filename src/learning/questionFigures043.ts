@@ -1,4 +1,5 @@
-import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, plantPlasmolysisSource } from "./plantPlasmolysisQuestionFigures";
+import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
+import { plantPlasmolysisQuestionFigures, plantPlasmolysisQuestionId, ogmCellTransportQuestionPage } from "./plantPlasmolysisQuestionFigures";
 import { balancedGraphsFigures, balancedGraphsQuestion, balancedGraphsSource } from "./balancedGraphsQuestion";
 import { polysomeQuestionFigures, polysomeQuestionId, polysomeQuestionSnapshot } from "./polysomeQuestion";
 import { rootTypeQuestionFigures, rootTypeQuestionId } from "./rootTypeQuestion";
@@ -883,13 +884,22 @@ const bindings = new Map<string, FigureBinding>([
     publicUrl: torqueBeamSourceUrl,
     figures: torqueBeamQuestionFigures,
   }],
+  [vesicleTransportQuestionId, {
+    stemRevision: "107a374c1814bb",
+    helpRevision: "037c2f90abad18",
+    title: "OGM Dört Dörtlük TYT Biyoloji",
+    pageLabel: "Çevrimiçi ve basılı 95. sayfa",
+    itemLabel: "Test 4, soru 2’deki kese ve yük yönü. Çizimler mevcut özgün alıştırmaya uyarlandı.",
+    publicUrl: vesicleTransportSource,
+    figures: vesicleTransportQuestionFigures,
+  }],
   [plantPlasmolysisQuestionId, {
     stemRevision: "0b2361c3d4287e",
     helpRevision: "0353e3b9db9821",
     title: "OGM Dört Dörtlük TYT Biyoloji",
     pageLabel: "Çevrimiçi ve basılı 95. sayfa",
     itemLabel: "Test 4, soru 3’teki çeper ve zar ayrımı. Çizim mevcut özgün alıştırmaya uyarlandı.",
-    publicUrl: plantPlasmolysisSource,
+    publicUrl: ogmCellTransportQuestionPage,
     figures: plantPlasmolysisQuestionFigures,
   }],
   [polysomeQuestionId, {

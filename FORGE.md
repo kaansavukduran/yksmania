@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.981.0 adayı. OGM TYT Biyoloji’deki ozmoz borusu, değişebilen iki kol ve hacim hesabıyla anlatım ve Kopya Kâğıdı’na bağlı. [Kaynak ve denetim](docs/TTKB2026_TYT_BIYOLOJI.md#u-borusunda-ozmoz-ve-hacim)
+0.982.0 adayı. TYT Biyoloji’deki mevcut vezikül taşınması kartı, OGM’deki iki zarlı kesenin yönünü soru ve çözüm çizimlerine bağlıyor. [Kaynak ve denetim](docs/TTKB2026_TYT_BIYOLOJI.md#zar-kesesinin-yükü-ve-yönü)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

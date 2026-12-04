@@ -5,10 +5,13 @@ import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
 import { requiredSourceVisuals } from "../src/learning/sourceVisualRequirements";
 import { missingRequiredSourceVisuals } from "../src/learning/sourceVisualRevisions";
 
-it("keeps the accepted biology question and binds diagrams to the right stem and help snapshot", () => {
-  const card = lessonById("hucre-zarinda-madde-alisverisleri")!.questions[5];
-  expect(card.id).toBe("f093-membrane-6");
-  expect(card.options[card.answer].tr).toBe("Protoplast su kaybeder; zar çeperden uzaklaşır");
+it.each([
+  { index: 5, id: "f093-membrane-6", correct: "Protoplast su kaybeder; zar çeperden uzaklaşır", hidden: /su kaybı|uzaklaş/i },
+  { index: 7, id: "f093-membrane-8", correct: "Fagositoz ve ekzositoz", hidden: /fagositoz|ekzositoz/i },
+])("keeps $id and binds diagrams to its accepted stem and help snapshot", ({ index, id, correct, hidden }) => {
+  const card = lessonById("hucre-zarinda-madde-alisverisleri")!.questions[index];
+  expect(card.id).toBe(id);
+  expect(card.options[card.answer].tr).toBe(correct);
   const base = {
     id: card.id,
     prompt: card.prompt.tr,
@@ -21,9 +24,9 @@ it("keeps the accepted biology question and binds diagrams to the right stem and
   const visual = sourceQuestionPresentation(snapshot);
   expect(visual?.source.title).toBe("OGM Dört Dörtlük TYT Biyoloji");
   expect(missingRequiredSourceVisuals(requiredSourceVisuals.get(card.id), visual)).toEqual([]);
-  expect(visual?.figure?.alt).not.toMatch(/su kaybı|uzaklaş/i);
-  expect(visual?.hintFigure?.alt).not.toMatch(/su kaybı|uzaklaş/i);
-  expect(sourceQuestionPresentation({ ...snapshot, answer: 0 })).toBeUndefined();
+  expect(visual?.figure?.alt).not.toMatch(hidden);
+  expect(visual?.hintFigure?.alt).not.toMatch(hidden);
+  expect(sourceQuestionPresentation({ ...snapshot, answer: 4 })).toBeUndefined();
   expect(sourceQuestionPresentation({ ...snapshot, explanation: "Eski açıklama." })?.figure).toBeDefined();
   expect(sourceQuestionPresentation({ ...snapshot, explanation: "Eski açıklama." })?.stepFigures).toBeUndefined();
 });

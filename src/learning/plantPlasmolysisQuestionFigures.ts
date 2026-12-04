@@ -1,7 +1,7 @@
 import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 
 export const plantPlasmolysisQuestionId = "f093-membrane-6";
-export const plantPlasmolysisSource = "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html";
+export const ogmCellTransportQuestionPage = "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/biyoloji/files/basic-html/page95.html";
 
 type Geometry = Extract<SourceQuestionFigureSpec, { kind: "geometry" }>;
 type Point = readonly [number, number];

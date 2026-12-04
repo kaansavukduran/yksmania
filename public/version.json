@@ -1,8 +1,8 @@
 {
-  "version": "0.981.0",
+  "version": "0.982.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Hücre zarı anlatımında ve Kopya Kâğıdı’nda U borusu yeniden çizildi. Öğrenci derişimi ve örnek aktarım adımını değiştirip hacim, su yönü ve her kolda kalan şekeri birlikte okuyabiliyor.",
-    "en": "Explore osmosis in a U-tube with a water-permeable membrane, paired volume readings and a worked example in the lesson and cheat sheet."
+    "tr": "TYT Biyoloji’de mevcut veziküler taşıma sorusu artık iki hücrenin başlangıç şeklini, yükün yeri için ipucu tablosunu ve iki mekanizmanın açılan çözüm çizimlerini gösteriyor. Soru ve cevap sırası korundu.",
+    "en": "The existing vesicle transport question now pairs a starting diagram and cargo hint with separate uptake and secretion illustrations."
   }
 }
