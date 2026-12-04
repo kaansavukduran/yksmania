@@ -1,8 +1,8 @@
 {
-  "version": "0.870.0",
+  "version": "0.871.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Oksijeni alveolden sol kalbe ve dokuya kadar izle. Hemoglobine bağlanan ve plazmada çözünen kısımları karşılaştır.",
-    "en": "Follow oxygen from the alveoli through the left heart to tissue and compare bound and dissolved oxygen."
+    "tr": "Basınç çizgisini kaydırıp üç pH eğrisini aynı oksijen basıncında karşılaştır. Hemoglobinin doygunluğunu ders ve Kopya Kağıdında oku.",
+    "en": "Move the pressure slider to compare three pH curves at the same oxygen pressure. Read hemoglobin saturation in the lesson and cheat sheet."
   }
 }

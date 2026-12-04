@@ -142,6 +142,7 @@ export const respirationControlSupplements = [
 ];
 
 export const oxygenTransportTitle = "Gaz geçişi yönü ve dolaşım devresi";
+export const oxygenPhTitle = "Tek O₂ basıncında üç pH eğrisi";
 
 export const oxygenTransportSupplements = [
   {
@@ -161,5 +162,15 @@ export const oxygenTransportSupplements = [
     figureTitle: oxygenTransportTitle,
     paragraphs: [],
     summary: "Oksijen alveolden plazmaya geçip hemoglobine bağlanabilir. Akciğer toplardamarı kanı sol kalbe getirir. Aorttan dokulara ulaşan oksijen hemoglobinden ayrılıp doku sıvısından hücreye geçebilir.",
+  },
+  {
+    title: oxygenPhTitle,
+    figureTitle: oxygenPhTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Kaynak grafiğinde pH 7,2, 7,4 ve 7,6 için üç eğri karşılaştırılır. Yatay eksende bir O₂ basıncı seç ve aynı dik çizginin üç eğriyle kesiştiği yükseklikleri bul. Aynı basınçta düşük pH eğrisinin daha aşağıda olması, hemoglobinin oksijene ilgisinin azaldığını gösterir.",
+      "Grafiğin yönü kaynakla uyumludur. Yüzdeler 34, 28 ve 24 model P₅₀ değerleriyle hesaplanır. P₅₀ doygunluğun yüzde 50 olduğu O₂ basıncıdır. Çıkan yüzdeler örnek modelin değerleridir.",
+    ],
+    summary: "O₂ basıncı sabit tutulduğunda pH düşerse doygunluk eğrisi aşağı ve sağa kayar. Aynı yüzde 50 doygunluğa ulaşmak için daha yüksek O₂ basıncı gerekir.",
   },
 ];

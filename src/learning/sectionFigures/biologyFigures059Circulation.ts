@@ -6,7 +6,7 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, oxygenTransportTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, oxygenPhTitle, oxygenTransportTitle, respirationControlTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { hindbrainProfileTitle } from "../hindbrainSpinalEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
@@ -17,6 +17,7 @@ import { thoraxPleuraFigure } from "./thoraxPleuraFigure";
 import { breathingChestFigure } from "./breathingChestFigure";
 import { respirationControlFigure } from "./respirationControlFigure";
 import { oxygenTransportFigure } from "./oxygenTransportFigure";
+import { oxygenPhFigure } from "./oxygenPhFigure";
 import { hindbrainProfile } from "./hindbrainProfile";
 
 /*
@@ -617,6 +618,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
   },
   "solunum-gaz-tasinmasi": {
     [oxygenTransportTitle]: oxygenTransportFigure,
+    [oxygenPhTitle]: oxygenPhFigure,
     "Oksijen ayrışma eğrisini oku": dissociation,
     "Bohr etkisi: aynı basınçta iki ortam": bohr,
     "CO₂ üç temel biçimde taşınır": co2Forms,

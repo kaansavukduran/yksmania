@@ -933,3 +933,11 @@ Fiziksel 88–89’daki plazma ve serum tablosunda iki sıvının özellikleri b
 ## CO₂ geri bildirimi ve solunumun denetlenmesi
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 105, basılı 103. Pons ve omurilik soğanı sinir sistemiyle paylaşılan yandan kesitte seçilir. Ayrı akış şemasında yerel pH değişimi, sinyalin merkeze gelişi, solunum kaslarına motor çıkış ve CO₂’nin uzaklaşması dört adımda açılır. Son adımın oku CO₂ artışına ters etkiyi gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/respiration-control-roles.spec.ts) · [OpenStax, solunumun kontrolü](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
+
+## Oksijenin kanda izlediği yol
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 106, basılı 104. Üç adım alveolde yüklenmeyi, sol kalpten dokuya ulaşmayı ve doku kılcalında bırakılmayı gösterir. Semantik tablo hemoglobine bağlı ve plazmada çözünmüş yaklaşık payları toplam taşınan oksijene göre verir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/oxygen-transport-roles.spec.ts)
+
+## Üç pH eğrisinde aynı basınç
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 107, basılı 105. Kaynak grafiğinin pH sırası ve eksenleri korunur. Öğrenci tek basınç çizgisini hareket ettirerek üç eğriyi aynı noktada okur. İşaretli yüzdeler uygulamadaki Hill modelinin 24, 28 ve 34 P₅₀ değerleriyle hesaplanır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/oxygen-ph-roles.spec.ts)
