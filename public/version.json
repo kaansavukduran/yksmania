@@ -1,8 +1,8 @@
 {
-  "version": "0.955.0",
+  "version": "0.956.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kapalı pistte koşucunun bir tur boyunca aldığı yolu ve yer değiştirmesini izle. Aynı çizim, Doğrusal Hareket anlatımı ve Kopya Kağıdı’nda çevrimdışı açılıyor.",
-    "en": "Follow a runner around a closed track and compare travelled distance with displacement in the lesson and cheat sheet."
+    "tr": "Konum-zaman eğrisinde iki uç noktayı değiştirerek kiriş eğimini oku. Ders, Kopya Kağıdı ve örnek çözüm ortalama hızın işaretini aynı grafikten gösteriyor.",
+    "en": "Choose two endpoints on a position–time graph and follow the signed secant slope in the lesson, cheat sheet, and worked solution."
   }
 }

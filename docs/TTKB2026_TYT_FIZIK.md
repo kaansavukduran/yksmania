@@ -387,3 +387,7 @@ MEBİ fiziksel 28, basılı 26. sayfadaki yürüyen platform için gerçek Brük
 ## Kapalı pist ve tam tur
 
 MEBİ fiziksel 29, basılı 27. sayfadaki kapalı pistte A başlangıcına dönülür. İki 6 m doğru parçası, iki 2 m yarıçaplı yarım çember ve ölçülebilen tur payı öğretim modelidir. Yarım turda ok 4 m, tam turda yol 12 + 4π m ve yer değiştirme sıfırdır. Konum her karede aynı yol uzunluğu verisinden bulunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=29)
+
+## Konum-zaman kirişinde ortalama hız
+
+MEBİ fiziksel 30, basılı 28. sayfadaki A–B kirişi değişen bir konum eğrisi üzerinde yeniden kuruldu. A iki ve B dört farklı zamana yerleşebilir. İşaretli konum farkı geçen zamana bölündüğünde ortalama hız bulunur. 3 s’de 6 m ve 5 s’de 4 m ölçümlerinden −1 m/s çıkar. Eğri, eksenler, kiriş ve çözüm aynı modelden çizilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=30)

@@ -1,3 +1,4 @@
+import { velocitySecantFigures } from "./physicsFiguresVelocitySecant";
 import { closedTrackFigures } from "./physicsFiguresClosedTrack";
 import { walkwayFigures } from "./physicsFiguresWalkway";
 import { motionPathFigures } from "./physicsFiguresMotionPaths";
@@ -541,7 +542,7 @@ const newton: Record<string, FigureDef> = {
 };
 
 export const physicsFiguresMechanics: Record<string, Record<string, FigureDef>> = {
-  "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures, ...walkwayFigures, ...motionPathFigures, ...closedTrackFigures },
+  "dogrusal-hareket": { ...dogrusalHareket, ...motionTypeFigures, ...walkwayFigures, ...motionPathFigures, ...closedTrackFigures, ...velocitySecantFigures },
   newton,
 };
 
