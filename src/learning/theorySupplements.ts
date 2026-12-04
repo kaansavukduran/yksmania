@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
 import { depth214Supplements } from "./depth214";
 import { depth215Supplements } from "./depth215";
 import { depth216Supplements } from "./depth216";
@@ -1010,6 +1011,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth211Supplements,
   ...depth212Supplements,
   ...depth213Supplements,
+  "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
+    ...opticalMaterialSection,
+    appendSection: true,
+    examples: [opticalMaterialExample],
+    summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
+  }, ...opticalMaterialPhotoSections],
   "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",

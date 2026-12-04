@@ -64,6 +64,7 @@ import { biotechnologySafetyImages } from "./biotechnologySafetyImages";
 import { fetalUltrasoundPhotos } from "./fetalUltrasound";
 import { baseIsolationPhotos } from "./mebiBaseIsolationPhoto";
 import { crookesPhotos } from "./mebiCrookesRadiometerPhoto";
+import { opticalMaterialPhotos } from "./mebiOpticalMaterialPhotos";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
 import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
@@ -864,6 +865,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
   ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
   ["isik-bilgisi", crookesPhotos],
+  ["golge-yari-golge", opticalMaterialPhotos],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],
   ["kaynama-bagil-nem", new Map([[mebiBoilingKettlePhoto.title, {
     figure: mebiBoilingKettlePhoto,

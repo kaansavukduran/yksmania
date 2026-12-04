@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "../src/learning/mebiOpticalMaterials";
 import {
   illuminanceRows213, intensity213, lightExamples213, lightSupplement213, mirrorExamples213, mirrorRows213, mirrorSupplement213,
   obstacle213, refractionExamples213, refractionRows213, refractionSupplement213, refractiveIndex213, shadowCases213,
@@ -60,6 +61,12 @@ const lightAdditions = [
     summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
   },
 ];
+const shadowAdditions = [{
+  ...opticalMaterialSection,
+  appendSection: true,
+  examples: [opticalMaterialExample],
+  summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
+}, ...opticalMaterialPhotoSections];
 
 describe("depth 0.213.0 TYT Fizik optik", () => {
   it("keeps the accepted guide, table sections, and ordered examples alongside later optics material", () => {
@@ -68,9 +75,10 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
       const shown = studyGuide(id)!;
       const later: readonly { title: string; appendSection?: boolean; examples?: readonly WorkedExample[] }[] =
         id === "isik-bilgisi" ? lightAdditions :
+        id === "golge-yari-golge" ? shadowAdditions :
         id === "isigin-kirilmasi" ? [threeMediaSupplement] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
-      const appendedExamples = [...examples, ...later.flatMap(({ examples }) => examples ?? [])];
+      const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];
       expect(raw.sections.map(({ title }) => title)).not.toContain(supplement.title);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections).toHaveLength(raw.sections.length + 1 + appendedSections.length);

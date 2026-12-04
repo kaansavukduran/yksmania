@@ -203,3 +203,7 @@ Fiziksel 171, basılı 169. sayfadaki iki panel daha uzakta ve aynı açıyla ya
 ## Crookes radyometresinin gözlenmesi
 
 MEBİ fiziksel 171, basılı 169. sayfanın radyometre fotoğrafı gerçek bir aygıtı gösterir. Aynı gözlem rolünde Timeline’ın özgün fotoğrafı kullanıldı. Etkileşimli çizim iki gaz koşulunu karşılaştırır. Bu aygıtta dönmeye büyük ölçüde seyrek gazın ısıl etkisi katkı verir. Işığın momentum aktarması ile bu gözlemin doğrudan basınç ölçümü olup olmadığı ayrı anlatılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=171) · [ASU fizik gösterimi](https://pirt.asu.edu/node/5971) · [Özgün fotoğraf ve lisans](https://commons.wikimedia.org/wiki/File:Crookes_radiometer.jpg) · [Çevrimdışı denetim](../tests/e2e/crookes-radiometer-roles.spec.ts)
+
+## Saydam, buzlu ve opak levha
+
+MEBİ fiziksel 172, basılı 170. sayfadaki üç malzeme görseli benzer optik özellikleri gösteren lisanslı fotoğraflarla eşleştirildi. Aynı gelen ışınlar ve değiştirilebilir levha, görüntü ayrıntısının korunması ile ışığın geçmesini ayrı gösterir. Görünür ışığı geçirmeyen metal levhanın ön yüzünde yansıma bulunabilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172) · [Malzemelerde ışık](https://matse1.matse.illinois.edu/ceramics/prin.html) · [Çevrimdışı denetim](../tests/e2e/optical-materials-roles.spec.ts)
