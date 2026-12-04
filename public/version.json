@@ -1,8 +1,8 @@
 {
-  "version": "0.713.0",
+  "version": "0.720.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üreme organlarını gerçek mikroskop kesitleriyle incele. Döllenme, hormonlar, plasenta ve fetal gelişimi adım adım takip et.",
-    "en": "Examine reproductive anatomy in real microscope images. Follow fertilization, hormones, placental circulation, and fetal development step by step."
+    "tr": "Gebelik izlemini adımlarla öğren. Sualtı ışığını bir modelle, rekabeti ve av ilişkilerini gerçek kayıtlarla incele. Tozlaşmayı fotoğraflar ve çizimlerle takip et.",
+    "en": "Explore prenatal monitoring step by step. Model underwater light and compare real records of competition and predator–prey relationships. Follow pollination with photographs and diagrams."
   }
 }

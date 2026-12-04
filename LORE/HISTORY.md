@@ -297,3 +297,7 @@ MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 114–121. sayfaları, ders ve Kopya
 ## 0.713.0 adayı · Aralık 2026
 
 - MEBİ AYT Biyoloji fiziksel 1–13’ten üreme anatomisi, gamet oluşumu, hormon çizgileri, döllenme, erken gelişim ve plasenta. Ders ile Kopya Kağıdı’nda lisanslı mikrograflar, ultrason, adımlı şemalar ve seçilebilir tablolar. [Kaynak ve öğrenci denetimleri](../docs/TTKB2026_AYT_BIYOLOJI.md)
+
+## 0.720.0 adayı · Aralık 2026
+
+MEBİ AYT Biyoloji Bölüm 2’nin fiziksel 14–20. sayfalarındaki gebelik izlemi, derinlik ve ışık, komünite rolleri, altı etkileşim, Gause’un kültür sayımları, tavşan ve vaşak kayıtları ile tozlaşma ders ve Kopya Kağıdı’na bağlandı. Çizimler, seçilebilir tablolar ve iki lisanslı saha fotoğrafı dar ekranda ve çevrimdışı sınandı. [Sayfa ve denetim kaydı](../docs/TTKB2026_AYT_BIYOLOJI.md)
