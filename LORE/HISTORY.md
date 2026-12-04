@@ -1,5 +1,10 @@
 # Önceki Forge durumları
 
+## 0.693.0 · Stomanın kapanması, floem ve çiçekler
+
+- MEBİ AYT Biyoloji Bölüm 2 fiziksel 108–113. Stoma kapanması, terlemeyi etkileyen koşullar, floem taşınımı, çiçek yapısı ve çiçeklerin bitki üzerindeki dağılımı altı çevrimdışı ders akışında doğrulandı. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- Ana dal kaynağı `987b808b282bfb2ddb74848c1f153fe70f549f4e` yedi tarayıcı grubunu, Windows ve Linux paket denetimlerini geçti. GitHub Pages yayın sonrası denetiminde 118 model ve 535 hikâye açıldı. İki canlı web adresinde ve yayımlanan Linux paketinde 0.687 sonrası not, taslak, tema ve 3/7/21 tekrar tarihleri korundu. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47299926695) · [Pages kabulü](https://github.com/kaansavukduran/yksmania/actions/runs/47308902819) · [Cloudflare](https://yksmania.pages.dev/) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.693.0-alpha.1)
+
 ## 0.687.0 · Kökten yaprağa ve stoma açıklığı
 
 - MEBİ AYT Biyoloji Bölüm 2 fiziksel 102–107. Fotoperiyot, kökte mineral ve su geçişi, ksilemde kılcallık ve terleme, bekçi hücresinin biçimi ve stoma açıklığı için altı ders akışı iki canlı adreste çevrimdışı doğrulandı. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
