@@ -1,8 +1,8 @@
 {
-  "version": "0.973.0",
+  "version": "0.974.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yüklü bir cismi iletken kabuğun iç boşluğuna yerleştir. Temas öncesi ve sonrasında iç ve dış yüzey yüklerini aynı çizimde takip et.",
-    "en": "Place a charged object inside a conducting shell. See how the charge on each surface changes between the separated and touching configurations."
+    "tr": "Faraday ekranlamasında dış elektrik alanın yönünü değiştir. Kapalı metal kabuğun yüzey yükleri ile boşluktaki iki alanın net sonucunu adım adım incele.",
+    "en": "Change the direction of the external electric field. See how the surface charges on a closed metal shell cancel the field in its empty cavity."
   }
 }

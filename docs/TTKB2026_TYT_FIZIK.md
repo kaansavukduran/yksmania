@@ -453,3 +453,9 @@ MEBİ fiziksel 93, basılı 91. sayfada tarağa yakın pozitif bölge ve uzağı
 ## İletken kabuğun yüzeyleri
 
 MEBİ fiziksel 97–98, basılı 95–96. sayfalardaki yalıtılmış metal boşluk ve iç yüzeye temas çizimleri karşılaştırıldı. İdeal kapalı kabuk örneğinde boşluğa değmeden konan +3 nC için iç yüzey −3 nC, dış yüzey +3 nC. Temastan sonra kabuktan ayrı yük kalmaz. Dış yüzey +3 nC ve iç yüzey nötr. Öğrenci negatif cisimle iki işareti tersine çevirebilir. Dış yüzeye temas ve kafesin elektromanyetik frekans sınırı başka kaynak maddeleridir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=97)
+
+<a id="kapali-kabukta-elektrostatik-ekranlama"></a>
+
+## Kapalı kabukta elektrostatik ekranlama
+
+MEBİ fiziksel 98, basılı 96. sayfanın Faraday kafesi çizimleri, yönü değiştirilebilen sabit alanla yeniden kuruldu. +5 veya −5 N/C uygulandığında boşlukta yüzey yüklerinin katkısı zıt işaretli ve toplam sıfırdır. Bu model kapalı, nötr ve iletken kabuğun yüksüz iç boşluğunu ele alır. Uçak, yapı ve anten fotoğrafları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=98) · [OpenStax, iletkenler ve elektrik alan](https://openstax.org/books/university-physics-volume-2/pages/5-7-conductors-and-electric-fields-in-static-equilibrium)
