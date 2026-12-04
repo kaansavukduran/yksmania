@@ -5,6 +5,7 @@ export const urinaryTractTitle = "İki böbreğin karın arka duvarındaki yeri"
 export const kidneySectionTitle = "Kesitte korteks, medulla ve toplayıcı yol";
 export const nephronOutlineTitle = "Nefron iki komşu yolun çalışma birimidir";
 export const glomerulusPathsTitle = "Glomerulusta kan ve süzüntü ayrılır";
+export const glomerularBarrierTitle = "Seçici filtrasyon bariyerini katman katman gör";
 export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
 const nitrogenWasteTitle = "Azotlu atığın kaynağını izle";
 
@@ -68,5 +69,11 @@ export const nephronAnatomySupplements = [
     appendSection: true as const,
     paragraphs: ["Süzüntü, birbirinden farklı tüp bölümlerinden geçer. Dönüşte Henle’nin hangi kolunun suya geçirgen olduğunu çizimde aç. Ardından distal tüpün iki bölümünü karşılaştır."],
     summary: "Proksimal tüpte geniş geri emilim olur. Henle’nin inen kolu suya geçirgendir, çıkan kol tuz geri alır. Distal tüpün ilk ve son bölümleri farklı işlevler taşır.",
+  },
+  {
+    title: glomerularBarrierTitle,
+    figureTitle: glomerularBarrierTitle,
+    paragraphs: [],
+    summary: "Pencereli endotel, bazal membran ve podosit ayakları birlikte seçici filtreyi kurar. Su ve pek çok küçük madde geçebilir. Kan hücreleri ve büyük proteinlerin çoğu damarda kalır.",
   },
 ];

@@ -24,7 +24,7 @@ const routes = [
 ];
 
 export const carbonDioxideReturnFigure = mk({
-  caption: "Doku kılcalından akciğere giden kanı ve CO₂’nin üç taşınma biçiminden alveole ulaşmasını izle.",
+  caption: "Nitel modelde doku kılcalından akciğere giden kanı ve CO₂’nin üç taşınma biçiminden alveole ulaşmasını izle.",
   alt: "Dört seçim kanın sağ kalpten akciğere yolunu, çözünmüş CO₂’nin geçişini, hemoglobinden ayrılmayı ve bikarbonatın tepkime sırasını gösterir. Oklar belirtilen ortamda izlenen net yönü gösterir.",
   h: 456,
   steps: routes.map(({ title }) => title),

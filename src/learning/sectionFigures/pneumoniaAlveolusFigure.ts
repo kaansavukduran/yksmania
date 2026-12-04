@@ -2,7 +2,7 @@ import type { El } from "./figureKit";
 import { A, B, L, S, T, mk } from "./biologyFigures060Kit";
 
 export const pneumoniaAlveolusFigure = mk({
-  caption: "Havalanan alveol ile içinde sıvı biriken alveolü karşılaştır. Oklar oksijenin geçiş yönünü ve zorlaşan geçişi gösterir.",
+  caption: "Havalanan ve sıvı biriken alveolü aynı modelde karşılaştır. Oklar oksijen geçişinin yönünü ve nasıl zorlaştığını nitel olarak gösterir.",
   alt: "Üstte alveol, altta kılcal damar. İlk durumda alveol havasından kılcala üç oksijen oku var. İkinci durumda alveolün tabanında bir sıvı tabakası ve kılcala doğru bir oksijen oku var.",
   h: 408,
   steps: ["Havalanan alveol", "Alveolde sıvı birikimi"],

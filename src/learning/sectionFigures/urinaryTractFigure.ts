@@ -6,7 +6,7 @@ const kidneyShape = (cx: number, cy: number, inward: 1 | -1) =>
     .map(([x, y]): [number, number] => [cx + inward * x, cy + y]);
 
 export const urinaryTractFigure = mk({
-  caption: "Önden görünüme göre sağ böbrek çizimin solunda ve biraz aşağıda. Kan ve idrar yolunu ayrı aç.",
+  caption: "Önden görünümdeki nitel modelde sağ böbrek çizimin solunda ve biraz aşağıda. Kan ve idrar yolunu ayrı aç.",
   alt: "İki böbrek ortadaki damarlara ve ayrı üreterlere bağlanıyor. Üreterler aşağıdaki mesanede birleşiyor. Üretra mesaneden dışarı uzanıyor.",
   h: 476,
   steps: ["İdrar yolu", "Kan yolu"],

@@ -1,8 +1,8 @@
 {
-  "version": "0.878.0",
+  "version": "0.879.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefron şemasında proksimal tüpü, Henle kollarını ve distal tüpü ayrı ayrı seç. Suyun, tuzun ve hormonların etkisini karşılaştır.",
-    "en": "Select the proximal tubule, loop limbs, and distal sections on the same nephron to compare water, salt, and hormonal effects."
+    "tr": "Glomerulusun üç süzme katmanını gör. Su ile küçük maddelerin ve kan hücreleri ile büyük proteinlerin yollarını karşılaştır.",
+    "en": "See the three glomerular filter layers and compare the paths of small solutes, blood cells, and large proteins."
   }
 }
