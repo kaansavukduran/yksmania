@@ -1,8 +1,8 @@
 {
-  "version": "0.961.0",
+  "version": "0.962.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Doğrusal Hareket bölümünde hızlanma ve yavaşlamayı, aynı saniyedeki işaretli hız ve ivme grafikleriyle karşılaştır. Kopya Kağıtları’nda grafik alanından hız değişimini hesaplayan örneği aç.",
-    "en": "Compare speeding up and slowing down with signed velocity and acceleration plots at the same time, then use the worked example in the reference sheet to find the velocity change."
+    "tr": "Kuvvet ve Newton Yasaları’nda bir temas kuvvetinin ne zaman sona erdiğini ve mıknatısların arada boşluk varken nasıl çektiğini aynı çizimde karşılaştır. Dört temel etkileşimi tek tabloda oku.",
+    "en": "Compare contact and magnetic forces in a diagram and read the four fundamental interactions side by side in the Newton lesson and reference sheet."
   }
 }

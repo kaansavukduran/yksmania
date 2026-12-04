@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .section-figure:is(
+    [data-section-figure="Temas kesilirse kuvvet ne olur?"],
+    [data-section-figure="Boşluk varken hangi kuvvet kalır?"]
+  ) .sf-label {
+    font-size: 34px;
+  }
+}

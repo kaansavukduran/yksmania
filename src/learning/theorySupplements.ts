@@ -1,3 +1,4 @@
+import { forceClassificationSupplements } from "./mebiForceClassification";
 import { signedAccelerationSupplements } from "./mebiSignedAcceleration";
 import { greenWaveSupplement } from "./mebiGreenWave";
 import { uniformMotionSupplement } from "./mebiUniformMotion";
@@ -2371,7 +2372,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     appendSection: true,
   }],
-  "newton": [{
+  "newton": [...forceClassificationSupplements, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
     paragraphs: [
