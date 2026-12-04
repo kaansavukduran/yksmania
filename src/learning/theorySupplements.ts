@@ -120,6 +120,9 @@ import { derivativeSignSupplement } from "./derivativeSignTeaching";
 import { gardenAreaSupplement } from "./gardenAreaTeaching";
 import { populationDistributionSupplements } from "./populationDistributionEvidence";
 import { populationFieldSupplements } from "./populationFieldPatterns";
+import { agePyramidSupplement } from "./populationAgeEvidence";
+import { carryingTimeSupplement } from "./carryingCapacityTimeEvidence";
+import { survivalCohortSupplements } from "./survivalCohortEvidence";
 import { populationSeriesSupplement } from "./populationSeriesTeaching";
 import { digitSetsSupplement } from "./digitSetsTeaching";
 import { travelComparisonSupplement } from "./travelComparison";
@@ -1720,7 +1723,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientTangentExample],
   }],
-  "ekoloji-populasyon": [populationSeriesSupplement, ...populationDistributionSupplements, ...populationFieldSupplements],
+  "ekoloji-populasyon": [
+    populationSeriesSupplement,
+    ...populationDistributionSupplements,
+    ...populationFieldSupplements,
+    ...survivalCohortSupplements,
+    carryingTimeSupplement,
+    agePyramidSupplement,
+  ],
   "doga-insan-cografya": [{
     title: "Aynı akarsuyu üç farklı soruyla incele",
     figureTitle: "Aynı akarsuyu üç farklı soruyla incele",

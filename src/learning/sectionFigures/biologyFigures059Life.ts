@@ -1,3 +1,9 @@
+import { agePyramidTitle } from "../populationAgeEvidence";
+import { carryingTimeTitle } from "../carryingCapacityTimeEvidence";
+import { exponentialComparisonTitle, survivalCohortTitle } from "../survivalCohortEvidence";
+import { populationAgeFigure } from "./populationAgeFigure";
+import { carryingCapacityTimeFigure } from "./carryingCapacityTimeFigure";
+import { survivalCohortFigure } from "./survivalCohortFigure";
 import { distributionSampleTitle } from "../populationDistributionEvidence";
 import { populationBalanceTitle } from "../populationFieldPatterns";
 import { populationDistributionFigure } from "./populationDistributionFigure";
@@ -468,7 +474,10 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
     [distributionSampleTitle]: populationDistributionFigure,
     "Doğal artış ile toplam artış aynı değildir": amountRate,
     "Hayatta kalma eğrisi bir doğum grubunu izler": survival,
-    "Üstel büyümede kişi başına hız ile toplam hız farklıdır": jVsS,
+    [exponentialComparisonTitle]: jVsS,
+    [survivalCohortTitle]: survivalCohortFigure,
+    [carryingTimeTitle]: carryingCapacityTimeFigure,
+    [agePyramidTitle]: populationAgeFigure,
     "Lojistik modelde S eğrisi ve en hızlı mutlak artış": logistic,
     [populationSeriesTitle]: populationSeriesFigure,
   },

@@ -21,16 +21,16 @@ test("samples equal areas and compares six population observations offline", asy
       await expect.poll(() => opener.getByRole("img").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
     }
     const figure = page.locator(`${surface} figure[data-section-figure="${distributionSampleTitle}"]`);
-    const sample = figure.getByRole("spinbutton", { name: "Örnekleme karesi, sayıyla", exact: true });
+    const sample = figure.getByRole("slider", { name: "Örnekleme karesi", exact: true });
     const next = figure.getByRole("button", { name: "İleri", exact: true });
     await expect(figure.getByText(/Yerel yoğunluk 0,5625 birey\/m²/)).toBeVisible();
-    await sample.fill("2");
+    await sample.press("ArrowRight");
     await expect(figure.getByText(/Yerel yoğunluk 0 birey\/m²/)).toBeVisible();
     if (surface === ".guide-section") await captureStudyDiagram(page, figure.getByRole("img"), info.outputPath("population-sample.png"));
     await next.press("Enter");
     await expect(figure.getByText(/Yerel yoğunluk 0,25 birey\/m²/)).toBeVisible();
     await next.press("Enter");
-    await sample.fill("4");
+    await sample.press("End");
     await expect(figure.getByText(/Yerel yoğunluk 0,3125 birey\/m²/)).toBeVisible();
   }
   expect(learning(await storage(page))).toEqual(before);
