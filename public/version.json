@@ -1,8 +1,8 @@
 {
-  "version": "0.924.0",
+  "version": "0.925.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir ışının hava ve su arasındaki aynı yolu nasıl ters yönde izlediğini gör. Bağıl indis oranını ve açıları iki yönde karşılaştır.",
-    "en": "Trace the same ray in reverse between air and water. Compare angles and relative refractive indices in both directions."
+    "tr": "Işını cam kürenin merkezinden geçir veya merkezden uzaklaştır. Giriş ve çıkışta iki farklı normali karşılaştır.",
+    "en": "Send a ray through the centre of a glass sphere or shift it sideways. Compare the two local normals where it enters and exits."
   }
 }

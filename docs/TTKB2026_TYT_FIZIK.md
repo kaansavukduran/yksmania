@@ -263,3 +263,7 @@ MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekil
 ## Işığın kırılma yolu tersinir
 
 MEBİ fiziksel 188, basılı 186. sayfa. Şekilde iki ortam ve temas noktası sabit tutularak oklar ters çevrilir. Sayfadaki bölünmüş eşitlik ile hemen yanındaki çarpım yazımı birbiriyle uyuşmuyor. Uygulama çarpımın gerektirdiği doğru oranı kullanır. Açılar sıfırdan farklıysa sin i/sin r = n₂/n₁. Durağan sınırda dalga boyu değişse de frekans korunur. Ortam içindeki yeni dalga boyu, tek başına ışığın renk kimliğinin değiştiği anlamına gelmez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=188) · [Çevrimdışı denetim](../tests/e2e/snell-reverse-roles.spec.ts)
+
+## Cam kürede giriş ve çıkış normalleri
+
+MEBİ fiziksel 189, basılı 187. sayfanın altındaki iki küresel cam çizimi ortak modelde karşılaştırılır. Işın cam kürenin merkezine doğrultulursa iki yüzeye dik ulaşır. Merkezden uzakta her temasın normali ilgili yarıçaptan çıkarılır ve cam içindeki ışın ikinci teması belirler. Sayfanın üstündeki düz yüzeyde tam yansıma durumları ayrı inceleme maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=189) · [Çevrimdışı denetim](../tests/e2e/glass-sphere-roles.spec.ts)
