@@ -1,3 +1,4 @@
+import { solidMeasuresSupplement, volumeUnitSupplement } from "./mebiSolidMeasures";
 import { massBalanceSupplement } from "./mebiMassWeight";
 import { physicsInstituteExample, physicsInstitutesSection } from "./mebiPhysicsInstitutes";
 import { vectorRelationsSection, vectorResultantExample, vectorResultantSection } from "./mebiVectorRelations";
@@ -2495,7 +2496,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5/10=%50 ve 0,8/1=%80. Ham miktarı daha az olanı seçmek yanlış sonuç verir. Karşılanan gereksinim en az olan X sınırlayıcıdır.",
     appendSection: true,
   }],
-  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, {
+  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, {
     title: "Eksenler değişince eğimin birimi değişir",
     figureTitle: "Eksenler değişince eğimin birimi değişir",
     paragraphs: [

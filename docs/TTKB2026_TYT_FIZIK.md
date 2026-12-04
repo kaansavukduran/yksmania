@@ -335,3 +335,7 @@ MEBİ fiziksel 16, basılı 14. sayfanın altı kurum adı erişilebilir tablo v
 ## Eşit kollu terazi ve ağırlık
 
 MEBİ fiziksel 17–18, basılı 15–16. sayfalardaki eşit kollu terazi, kütle birimleri ve kütle–ağırlık ilişkisi iki etkileşimli görünüm ve semantik tabloyla ders ve Kopya Kağıdı’na bağlandı. Aynı 2 kg Dünya ve Ay’da dengede kalırken dinamometre yaklaşık 19,6 N ve 3,2 N gösterir. Dört hâlin görseli, önceki tanecik modelini fizik dersinde de kullanır. Farklı maddeler için genel bir sıcaklık sırası verilmez. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=17)
+
+## Dört katıda hacim ve kesit
+
+MEBİ fiziksel 18 ve 23, basılı 16 ve 21. sayfalarda küp, dikdörtgenler prizması, küre ve silindir için ölçü çizimleri, hacim ve kesit tabloları verilmiştir. Uygulamada bir temel uzunluk seçilince cisim ve sayılar aynı boyutlardan hesaplanır. Kürenin kesiti merkezden geçen en büyük dairedir. Benzerlikte uzunluk 2, alan 4 ve hacim 8 katına çıkar. Dereceli kapla hacim ölçümü mevcut iki okuyucuda ayrı modeldir. [Hacim sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=18) · [Kesit sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=23)

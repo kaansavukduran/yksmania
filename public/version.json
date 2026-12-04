@@ -1,8 +1,8 @@
 {
-  "version": "0.942.0",
+  "version": "0.943.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fizik dersinde ve Kopya Kağıdı’nda eşit kollu terazi ile dinamometreyi Dünya ve Ay’da karşılaştır. Kütle birimleri tablosunu ve dört madde hâlinin tanecik modelini de çevrimdışı aç.",
-    "en": "Compare an equal-arm balance and a spring scale on Earth and the Moon. The physics lesson and cheat sheet also include a mass unit table and an offline particle model for the four states of matter."
+    "tr": "Küp, prizma, küre ve silindirin boyutlarını değiştir. Hacim ve kesit aynı uzunluklardan hesaplanır. Ders ve Kopya Kağıdı’nda hacim dönüşüm tablosunu çevrimdışı aç.",
+    "en": "Resize a cube, cuboid, sphere and cylinder. The same dimensions drive the diagrams, volume and cross-sectional area. The volume conversion table is available offline."
   }
 }
