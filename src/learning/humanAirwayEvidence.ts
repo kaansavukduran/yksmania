@@ -12,6 +12,7 @@ export const thoraxPleuraTitle = "Plevra: iki yaprak, ince sıvı ve mekanik ba�
 export const alveolarZoomTitle = "Akciğer lobu ile alveol aynı ölçek değildir";
 export const alveolarBarrierTitle = "Hava ile kan arasında ince ama gerçek bir sınır var";
 export const alveolarCellsTitle = "Alveolde en az üç farklı hücresel rol";
+export const breathingChestTitle = "Kaburgaların hareketi ve inspirasyon";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -115,3 +116,10 @@ export const humanAirwaySupplements = [
     summary: "Tip I hücreler ince gaz değişimi yüzeyine, Tip II hücreler sürfaktan üretimine, makrofajlar ise parçacıkların temizlenmesine katkı verir.",
   },
 ];
+
+export const breathingChestSupplement = {
+  title: breathingChestTitle,
+  figureTitle: breathingChestTitle,
+  paragraphs: [],
+  summary: "Soluk alırken kaburgalar yukarı ve dışa, diyafram aşağı hareket eder. Hacim en geniş olduğu anda basınçlar eşitse net akış sıfırdır. Sakin soluk vermede elastik geri çekilme hacmi azaltır.",
+};

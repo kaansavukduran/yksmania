@@ -6,13 +6,14 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, breathingChestTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
 import { laryngealRoleFigure } from "./laryngealRoleFigure";
 import { swallowingPassageFigure } from "./swallowingPassageFigures";
 import { trachealWallFigure } from "./trachealWallFigure";
 import { thoraxPleuraFigure } from "./thoraxPleuraFigure";
+import { breathingChestFigure } from "./breathingChestFigure";
 
 /*
  * AYT Biyoloji · Kalp, soluk alışverişi, solunum organları ve gaz taşınması
@@ -588,6 +589,7 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     "Atım hacminden dakikalık debiye": strokeVolume,
   },
   "soluk-alisverisi": {
+    [breathingChestTitle]: breathingChestFigure,
     "Kas hareketinden hava akışına nedensel sıra": causal,
     "Diyafram kasılınca kubbe aşağı iner": diaphragm,
     "Son inspirasyonda neden akış durabilir?": volumeFlow,

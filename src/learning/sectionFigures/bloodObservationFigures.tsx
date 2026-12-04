@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { plasmaSerumTitle } from "../bloodObservationEvidence";
 import {
   SourceQuestionFigure,
@@ -5,20 +6,55 @@ import {
 } from "../SourceQuestionFigure";
 import { A, C, S, T, mk } from "./biologyFigures060Kit";
 
+const bloodFractions = [
+  {
+    name: "Plazma",
+    process: "Pıhtı oluşması önlenen kan ayrılır.",
+    fibrinogen: "Var",
+    explanation: "Örnekte pıhtılaşma önlendiğinde fibrinojen sıvı plazmada kalır.",
+  },
+  {
+    name: "Serum",
+    process: "Kan pıhtılaştıktan sonra sıvı alınır.",
+    fibrinogen: "Yok",
+    explanation: "Pıhtılaşma sırasında fibrinojen fibrine dönüşür. Pıhtı ayrılınca serumda fibrinojen kalmaz.",
+  },
+];
+
 const plasmaSerum: SourceQuestionFigureSpec = {
   kind: "table",
   title: plasmaSerumTitle,
   alt: "Plazma ve serumun elde edilme biçimi ve fibrinojen içeriği karşılaştırılıyor.",
   caption: null,
   headers: ["Sıvı", "Elde edilme biçimi", "Fibrinojen"],
-  rows: [
-    ["Plazma", "Pıhtı oluşması önlenen kan ayrılır.", "Var"],
-    ["Serum", "Kan pıhtılaştıktan sonra sıvı alınır.", "Yok"],
-  ],
+  rows: bloodFractions.map(({ name, process, fibrinogen }) => [name, process, fibrinogen]),
 };
 
 export function PlasmaSerumTable() {
-  return <SourceQuestionFigure figure={plasmaSerum} />;
+  const [selection, setSelection] = useState<string | null>(null);
+  const explanation = bloodFractions.find(({ name }) => name === selection)?.explanation;
+
+  return (
+    <div>
+      <SourceQuestionFigure figure={plasmaSerum} />
+      <div className="sf-picks" role="group" aria-label="Fibrinojenin nerede kaldığını incele">
+        {bloodFractions.map(({ name }) => (
+          <button
+            key={name}
+            type="button"
+            className={`secondary sf-pick${selection === name ? " is-on" : ""}`}
+            aria-pressed={selection === name}
+            onClick={() => setSelection(selection === name ? null : name)}
+          >
+            {name}
+          </button>
+        ))}
+      </div>
+      <div aria-live="polite">
+        {explanation && <p className="sf-pick-card">{explanation}</p>}
+      </div>
+    </div>
+  );
 }
 
 export const erythrocyteProfileFigure = mk({

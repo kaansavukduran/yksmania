@@ -923,3 +923,9 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Önden g
 ## Alveole yakınlaşma ve gaz yönleri
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 103, basılı 101. Akciğer lobları, hava yolunun dalları ve bronşiyol ucundaki alveoller aynı modelin üç aşamasıdır. Gaz değişimi kesitinde oksijenin ve karbondioksitin okları ayrı açılır. Hücre modelinde ince yüzeyi oluşturan Tip I ve sürfaktan salgılayan Tip II hücreler seçilebilir. Üç model ders ve Kopya Kağıdı’nda paylaşılır. [Çevrimdışı denetim](../tests/e2e/alveolar-exchange-roles.spec.ts) · [OpenStax, akciğer yapısı ve gaz değişimi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange)
+
+## Kaburga, diyafram ve hava akışı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 104, basılı 102. Üç adımlı model soluk alma, sonundaki basınç eşitliği ve sakin soluk vermeyi gösterir. Kaburgaların yeri, diyafram ve hava oku birlikte değişir. Basınç eşitliğinde göğüs geniş kalırken hava oku kalkar. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/breathing-chest-roles.spec.ts) · [OpenStax, soluk alışverişi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
+
+Fiziksel 88–89’daki plazma ve serum tablosunda iki sıvının özellikleri birlikte okunur. Öğrenci birini seçtiğinde fibrinojenin sıvıda kalması veya fibrin ağına katılması açıklanır. Klavye seçimi öğrenme puanı üretmez. [Kan dokusunun çevrimdışı denetimi](../tests/e2e/blood-observation-roles.spec.ts)

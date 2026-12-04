@@ -1,8 +1,8 @@
 {
-  "version": "0.867.0",
+  "version": "0.868.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Hava yolunun dallarından alveole yaklaş. Oksijenin ve karbondioksitin gaz değişimi yönlerini aynı kesitte ayrı seç.",
-    "en": "Follow the airways into the alveoli and select the direction of oxygen or carbon dioxide across the same interface."
+    "tr": "Soluk alırken, akış durduğunda ve soluk verirken kaburgalarla diyaframın hareketine bak. Plazma ve serum tablosunda fibrinojenin ne olduğunu seçerek incele.",
+    "en": "Compare chest movement with airflow in three breathing phases and explore fibrinogen in the plasma and serum comparison."
   }
 }

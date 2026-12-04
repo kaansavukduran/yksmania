@@ -45,6 +45,19 @@ test("reads blood smear evidence and compares both red-cell views offline", asyn
         exact: true,
       }),
     ).toBeVisible();
+    const fractions = page.locator(reader).getByRole("group", {
+      name: "Fibrinojenin nerede kaldığını incele",
+    });
+    const plasma = fractions.getByRole("button", { name: "Plazma", exact: true });
+    const serum = fractions.getByRole("button", { name: "Serum", exact: true });
+    await expect(plasma).toHaveAttribute("aria-pressed", "false");
+    await plasma.press("Enter");
+    await expect(plasma).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByText("Örnekte pıhtılaşma önlendiğinde fibrinojen sıvı plazmada kalır.", { exact: true })).toBeVisible();
+    await serum.press("Enter");
+    await expect(plasma).toHaveAttribute("aria-pressed", "false");
+    await expect(serum).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByText(/Pıhtı ayrılınca serumda fibrinojen kalmaz/)).toBeVisible();
 
     for (const [title, sourceID] of [
       [lymphocyteBloodSmearTitle, "18862"],
