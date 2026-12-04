@@ -2,6 +2,7 @@ import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
 import { spectralFilterExample, spectralFilterSection } from "./mebiSpectralFilter";
+import { serialFilterExample, serialFilterSection } from "./mebiSerialFilter";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 
 /*
@@ -624,6 +625,11 @@ export const depth214Supplements = {
     summary: "Gerçek filtre örnekleri ışığı farklı şiddette geçirir. Kalın ok güçlü, ince ok zayıf geçişi gösterir. Soru yalnız güçlü geçişi istiyorsa zayıf şeritleri modelde ihmal et. Tayftaki sarı şeritle RGB karışımındaki iki kanalı ayrı yorumla.",
     appendSection: true as const,
     examples: [spectralFilterExample],
+  }, {
+    ...serialFilterSection,
+    summary: "İlk filtrenin bıraktığı şeritleri ikinci filtrenin girişine yaz. Macenta → mavi düzeneğinde son çıkış mavi, sarı → macenta düzeneğinde kırmızıdır. İkinci filtreye gelmeyen şerit tekrar oluşmaz.",
+    appendSection: true as const,
+    examples: [serialFilterExample],
   }, filterSupplement214],
   "miknatislar-ve-manyetik-alan": [magnetSupplement214],
   genlesme: [expansionSupplement214],

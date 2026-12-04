@@ -1,8 +1,8 @@
 {
-  "version": "0.936.0",
+  "version": "0.937.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dört renkli filtrede hangi tayf şeritlerinin güçlü, hangilerinin zayıf geçtiğini ayrı oklarla izle. Ayrım Kopya Kağıdı, tablo ve çizimli çözümde korunur.",
-    "en": "Compare strong and weak transmission in four spectral filter diagrams and a worked example."
+    "tr": "İki filtre arasındaki ışıkla sondaki ışığı ayrı gör. Dört düzenekte tayf şeritleri adım adım izlenebilir. Macenta ve mavi filtrelerin ortak çıkışı çözüm çiziminde gösterilir.",
+    "en": "Trace which spectral bands reach the space between two filters and their final exit in four guided examples."
   }
 }

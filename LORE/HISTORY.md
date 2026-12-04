@@ -339,3 +339,7 @@ MEBİ AYT Biyoloji Bölüm 2 fiziksel 114–121. Polen ve döllenme, tohum ve me
 ## Forge 0.909.1
 
 Fotoğraf görüntüleyicisi açılırken tarayıcının doğal odak geçmişini kullanır. Kapatma olayı sonraki fotoğraf düğmesinin odağını değiştirmez. Aynı fotoğraf yeniden açıldığında yakınlaştırma %100’e döner. Önceki adayda uzak işlev testinde ilk fotoğrafın yeniden açıldığı saptandı. [GitHub Actions](https://github.com/kaansavukduran/yksmania/actions/runs/47365925372) · [Tarayıcı testi](../tests/e2e/auxin-experiment675.spec.ts)
+
+## 0.937.0 adayı · Mercek, prizma ve renk
+
+MEBİ TYT Fizik fiziksel 191–201. sayfalardaki kırmızı ve mor odak, özel ışınlar, gerçek ve sanal mercek görüntüleri, prizma yönleri, boya ve ışık renkleri, yansıma ve filtreler ders ile Kopya Kağıdı’na bağlandı. İlk ve son filtre çıkışları aynı hesapla çiziliyor. [Kaynak ve öğrenci akışları](../docs/TTKB2026_TYT_FIZIK.md#merceğin-eğriliği-ve-bağıl-indisi)

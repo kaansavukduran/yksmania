@@ -311,3 +311,7 @@ MEBİ fiziksel 199, basılı 197. sayfadaki beyaz ışığa tutulan altı renkli
 ## Tayfta güçlü ve zayıf filtre geçişi
 
 MEBİ fiziksel 200, basılı 198. sayfadaki altı tayf şeridi, dört filtre ve zayıf okların öğretim rolü birlikte korunur. Kırmızı filtreden turuncu, yeşil filtreden sarı ve mavi zayıf geçer. Kaynak sayısal geçirim ölçümü vermediğinden okların kalınlığı yalnız nitel farkı ifade eder. Tayfta seçilen sarı bantla ideal RGB modelinin kırmızı ve yeşil kanalları aynı tanım değildir. Görünüm, gelen ışık, filtre ve gözlem koşullarına bağlıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=200) · [Çevrimdışı denetim](../tests/e2e/spectral-filter-roles.spec.ts)
+
+## Seri filtrelerde ara ve son çıkış
+
+MEBİ fiziksel 201, basılı 199. sayfadaki bir kırmızı, bir macenta, macenta → mavi ve sarı → macenta düzenekleri altı tayf şeridinden başlar. Macenta ile mavi filtre arasında kırmızı ve mavi, sonrasında yalnız mavi bulunur. Sarı ile macenta arasındaki kırmızı, sarı ve yeşil şeritlerden yalnız kırmızı son çıkışa ulaşır. Aynı model okları ve semantik tabloyu üretir. Zayıf geçişe ayrı olarak fiziksel 200. sayfanın örneklerinde yer verilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=201) · [Çevrimdışı denetim](../tests/e2e/serial-filter-roles.spec.ts)
