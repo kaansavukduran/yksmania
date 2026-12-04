@@ -195,3 +195,7 @@ MEBİ fiziksel 170, basılı 168. sayfanın üç yüzey konumu tek sürgüde bir
 ## Watt ve lümen karşılaştırması
 
 Fiziksel 170, basılı 168. sayfanın iki lamba karşılaştırmasındaki elektrik gücü ve fotometrik büyüklük ayrı ölçeklere alındı. Öğretim örneğinde 6 W’lık iki lamba 360 ve 600 lm. İkinci durumda aynı 800 lm için 60 W akkor ile 8 W örnek LED karşılaştırılır. ABD Enerji Bakanlığının tablosunda 800 lm LED’ler için 5,9–10,5 W örnek aralığı verilir. Toplam ışık akısı ile yüzeydeki lüks arasındaki bağ ayrıca yön, uzaklık ve geometri gerektirir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [ABD Enerji Bakanlığı karşılaştırma tablosu](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-bulbs) · [Çevrimdışı denetim](../tests/e2e/lamp-watts-lumens-roles.spec.ts)
+
+## Noktasal kaynak ve paralel demet
+
+Fiziksel 171, basılı 169. sayfadaki iki panel daha uzakta ve aynı açıyla yapılan ölçümleri karşılaştırır. Uzaklık aynı sürgüyle değiştirilir. Noktasal kaynak ışınları açılır ve 144 cd örneğinde 2 m’de 36 lx, 4 m’de 9 lx okunur. Soğurulmayan düzgün paralel örnekte iki yerde 36 lx kalır. Düşey çizgiler sırayla kullanılan iki konumu gösterir. [MEBİ çizimleri](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=171) · [Çevrimdışı denetim](../tests/e2e/light-beam-distance-roles.spec.ts)

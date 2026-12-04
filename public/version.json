@@ -1,8 +1,8 @@
 {
-  "version": "0.906.0",
+  "version": "0.907.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki lambanın watt ve lümen değerlerini ayrı ölçeklerle karşılaştır. Aynı güçte ışık akısının ve aynı akıda gücün nasıl değişebildiğini gör.",
-    "en": "Compare watts and lumens on separate scales to see when equal power produces different visible output and equal output uses different power."
+    "tr": "Ölçüm yüzeyini hareket ettir ve noktasal kaynakla paralel demetin ışınlarını karşılaştır. Aynı uzaklık artışı iki durumda farklı sonuç verir.",
+    "en": "Move the sensor and compare spreading and parallel rays. See why increasing the distance changes only one reading in the model."
   }
 }

@@ -278,6 +278,7 @@ import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplem
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
+import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { depth214Supplements } from "./depth214";
 import { depth215Supplements } from "./depth215";
 import { depth216Supplements } from "./depth216";
@@ -1018,6 +1019,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [lampPhotometryExample],
     summary: "W elektrik gücünü, lm toplam ışık akısını verir. Aynı watt değerinde iki lamba farklı lümen değerlerine sahip olabilir.",
+  }, {
+    ...lightBeamDistanceSection,
+    appendSection: true,
+    examples: [lightBeamDistanceExample],
+    summary: "Noktasal kaynaktan açılan ışında uzaklık arttıkça aydınlanma düşer. Soğurulmayan düzgün paralel demette aynı yüzey yer değiştirince aydınlanma aynı kalır.",
   }],
   "isigin-kirilmasi": [...depth213Supplements["isigin-kirilmasi"], threeMediaSupplement],
   ...depth214Supplements,
