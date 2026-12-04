@@ -68,6 +68,7 @@ import { communityMutualismSupplements } from "./communityMutualismEvidence";
 import { plantParasitismSupplements } from "./plantParasitismEvidence";
 import { chromatinPackagingSupplement } from "./chromatinPackagingEvidence";
 import { replicationForkSupplements } from "./dnaForkEvidence";
+import { proteinSynthesisVisualSupplements } from "./translationInitiationEvidence";
 import { inheritanceBandsSupplement } from "./dnaInheritanceBands";
 import { rnaStructureSupplements } from "./rnaStructureEvidence";
 import { nucleobaseStructureSupplement } from "./nucleobaseStructureTeaching";
@@ -467,7 +468,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5′AUG3′ karşısında 3′UAC5′ vardır. Antikodonun 5′ ucundan başlarsan aynı diziyi 5′CAU3′ okursun.",
     workedStep: { title: "Antikodonu iki yönde yaz", index: 1 },
   }],
-  "ayt-protein-sentezi": [{
+  "ayt-protein-sentezi": [...proteinSynthesisVisualSupplements, {
     title: "Bir mRNA'da birden çok ribozom",
     figureTitle: "Bir mRNA'da birden çok ribozom",
     paragraphs: [],

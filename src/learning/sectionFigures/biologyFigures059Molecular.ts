@@ -5,6 +5,8 @@ import { respirationTransferTitle } from "../respirationTransferEvidence";
 import { respirationTransferFigure } from "./respirationTransferEvidenceFigure";
 import { respirationInputsTitle, respirationPeasTitle } from "../respirationPathEvidence";
 import { respirationInputsFigure, respirationPeasFigure } from "./respirationPathEvidenceFigures";
+import { translationInitiationTitle } from "../translationInitiationEvidence";
+import { translationInitiationFigure } from "./translationInitiationFigure";
 
 /*
  * AYT Biyoloji · Protein sentezi, fotosentez tepkimeleri ve oksijenli solunum
@@ -428,6 +430,7 @@ export const biologyFigures059Molecular: Record<string, Record<string, FigureDef
   "ayt-protein-sentezi": {
     "RNA polimerazın yönlü çalışması": transcription,
     "Öncül RNA ile olgun mRNA": splicing,
+    [translationInitiationTitle]: translationInitiationFigure,
     "A, P ve E bölgeleri": apeSites,
     "Sonlanma ve ürünün serbest kalması": termination,
     "Bir mRNA'da birden çok ribozom": polysome,
