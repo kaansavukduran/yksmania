@@ -23,6 +23,7 @@ import { endocrineLocationSupplement, pituitaryRoutesSupplement, pituitaryTarget
 import { adrenalAnatomyTitle, calcitoninTargetTitle, pthIntestinalTitle, thymusLocationSupplement, thyroidLocationSupplement } from "./thyroidLocationEvidence";
 import { epithelialTissueSupplements, tasteEpitheliumSupplement } from "./epithelialTissueEvidence";
 import { olfactoryPlateSupplement, skinReceptorDepthSupplement } from "./sensePathEvidence";
+import { earAnatomySupplements } from "./earAnatomyEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -460,6 +461,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ],
   "duyu-organlari-deri": [...epithelialTissueSupplements, skinReceptorDepthSupplement],
   "duyu-organlari-dil-burun": [olfactoryPlateSupplement, tasteEpitheliumSupplement],
+  "duyu-organlari-kulak": earAnatomySupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

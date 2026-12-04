@@ -731,3 +731,7 @@ Gevşek bağ dokusu çiziminde seçilen etiket matriksi, lifleri, fibroblastı, 
 ## Deri, koku ve tat
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 36–37, basılı 34–35. Deri şemasında Merkel, Meissner, Krause, Ruffini, Pacini ve serbest sinir uçları konum ve uyaran bakımından karşılaştırılır. Krause için örnek konum ve dokunma işlevi belirtilir. Koku kesitinde Bowman bezi, mukus, siller, kalburlu kemik ve koku soğancığı aynı yol üzerinde üç adımda açılır. Tat bölümünde aynı tomurcuk kesiti yüzey açıklığını ve dokuya bakan sinir bağlantısını birlikte gösterir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/skin-and-olfactory-roles.spec.ts)
+
+## Kulak, koklea ve Korti organı
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 38–39, basılı 36–37. Kulak kesitinde ses yolu, oval ve yuvarlak pencere, denge kanalları ve Östaki borusu ayrı seçilir. Koklea kesitinde iki perilenfli bölüm ile endolenfli bölüm yerinde gösterilir. Yakın çizim temel zar, çatı zarı, tüylü hücre ve duyu nöronunu iki durumda karşılaştırır. 85 dBA için NIOSH’un sekiz saatlik işyeri maruziyet ölçütü kullanılır. [NIOSH gürültü ölçütü](https://www.cdc.gov/niosh/noise/about/noise.html) · [İki okuyucu ve çevrimdışı denetimi](../tests/e2e/ear-anatomy-roles.spec.ts)
