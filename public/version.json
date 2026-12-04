@@ -1,8 +1,8 @@
 {
-  "version": "0.874.0",
+  "version": "0.874.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Alveolde sıvı biriktiğinde oksijenin yolunun nasıl değiştiğini incele. Çocuk zatürresine ait anonim görüntüyü ve koruyucu koşullar tablosunu aç.",
-    "en": "See how fluid in the alveoli affects oxygen transfer. Explore an anonymous pediatric chest image and compare protective conditions."
+    "tr": "Havalanan alveolü ve sıvı biriken alveolü aynı modelde karşılaştır. Solunum, dolaşım ve bağışıklık çizimlerini ders ve Kopya Kağıdında incele.",
+    "en": "Compare air-filled and fluid-filled alveoli in the same model. Explore updated breathing, circulation, and immunity diagrams in lessons and cheat sheets."
   }
 }

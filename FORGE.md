@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.874.0 adayı. MEBİ Bölüm 1 fiziksel 110. sayfadaki gaz geçişi, anonim pediatrik radyografi ve solunum sağlığı karşılaştırması ders ve Kopya Kağıdında. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#alveolde-sıvı-ve-solunum-sağlığı)
+0.874.1 adayı. Solunum modelinde okların nitel anlamı açıklandı. Önceki konu ve Kopya Kağıdı karşılıkları aynı kaynak sürümüne bağlı. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#alveolde-sıvı-ve-solunum-sağlığı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
