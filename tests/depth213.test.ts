@@ -13,6 +13,7 @@ import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "../src/learning/mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "../src/learning/mebiCrookesRadiometer";
+import { apparentDistanceExample, apparentDistanceSection } from "../src/learning/mebiApparentDistance";
 import { criticalFourExample, criticalFourSection } from "../src/learning/mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "../src/learning/mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "../src/learning/mebiSnellReverse";
@@ -188,6 +189,11 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
           appendSection: true,
           examples: [criticalFourExample],
           summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
+        }, {
+          ...apparentDistanceSection,
+          appendSection: true,
+          examples: [apparentDistanceExample],
+          summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
         }] : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];

@@ -280,6 +280,7 @@ import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
+import { apparentDistanceExample, apparentDistanceSection } from "./mebiApparentDistance";
 import { criticalFourExample, criticalFourSection } from "./mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
@@ -1152,6 +1153,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [criticalFourExample],
     summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
+  }, {
+    ...apparentDistanceSection,
+    appendSection: true,
+    examples: [apparentDistanceExample],
+    summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
   }],
   ...depth214Supplements,
   ...depth215Supplements,

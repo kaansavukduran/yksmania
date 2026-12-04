@@ -1,8 +1,8 @@
 {
-  "version": "0.926.0",
+  "version": "0.927.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Camdan havaya dört geliş açısını izle. Işının tam sınırda yüzey boyunca gittiğini, sınırı geçince camda yansıdığını gör.",
-    "en": "Compare four incidence angles from glass to air. See the ray at the critical angle and total internal reflection above it."
+    "tr": "Suya yukarıdan ve havaya suyun içinden bak. Gerçek yer değişmeden görünen uzaklığın nasıl değiştiğini ışınlarla incele.",
+    "en": "Look into water and up at the air from below the surface. Trace why an object appears at a different distance without moving."
   }
 }

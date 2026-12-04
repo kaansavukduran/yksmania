@@ -271,3 +271,7 @@ MEBİ fiziksel 189, basılı 187. sayfanın altındaki iki küresel cam çizimi 
 ## Camdan havaya dört açı
 
 MEBİ fiziksel 189, basılı 187. sayfanın üst kısmındaki dört geliş durumu aynı cam ve hava arayüzünde gösterilir. Normal geliş, eğik kırılma, tam olarak sınır açısı ve tam yansıma aynı indislerden hesaplanır. Sınırda 90° ışın yüzeyle çakışır. Sınırın üstündeki geri dönüş, camda normalle aynı açı yapar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=189) · [Çevrimdışı denetim](../tests/e2e/critical-four-roles.spec.ts)
+
+## Su ve havada görünen uzaklık
+
+MEBİ fiziksel 190, basılı 188. sayfadaki iki bakış yönü aynı 3 m gerçek uzaklıkla karşılaştırılır. Dike yakın bakış için 2,25 m ve 4 m elde edilir. Eğik ışında kesikli uzantının dik ışınla kesişimi modelde doğrudan hesaplanır. Kaynaktaki renk ayrımı camın/ortamın indisi seçilen dalga boyuna göre değiştiğinde geçerlidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=190) · [Çevrimdışı denetim](../tests/e2e/apparent-distance-roles.spec.ts)
