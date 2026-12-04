@@ -447,3 +447,9 @@ MEBİ fiziksel 92, basılı 90. sayfada ayrı yalıtkan ayaklardaki temas eden i
 ## Nötr kâğıdın kutuplanması
 
 MEBİ fiziksel 93, basılı 91. sayfada tarağa yakın pozitif bölge ve uzağındaki negatif bölgenin zıt kuvvet okları karşılaştırıldı. Kâğıt bir kutup çiftiyle temsil edilir. 4 ve 6 cm’de 0,1125 ve 0,0500 mN, net 0,0625 mN çekim elde edilir. Ok boyları ve tablo aynı Coulomb hesabına bağlıdır. Sayılar kaynak fotoğrafından alınan ölçümler değildir. Balon örneği metinde ilişkilendirilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=93) · [OpenStax, kutuplanma](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators)
+
+<a id="iletken-kabugun-yuzeyleri"></a>
+
+## İletken kabuğun yüzeyleri
+
+MEBİ fiziksel 97–98, basılı 95–96. sayfalardaki yalıtılmış metal boşluk ve iç yüzeye temas çizimleri karşılaştırıldı. İdeal kapalı kabuk örneğinde boşluğa değmeden konan +3 nC için iç yüzey −3 nC, dış yüzey +3 nC. Temastan sonra kabuktan ayrı yük kalmaz. Dış yüzey +3 nC ve iç yüzey nötr. Öğrenci negatif cisimle iki işareti tersine çevirebilir. Dış yüzeye temas ve kafesin elektromanyetik frekans sınırı başka kaynak maddeleridir. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=97)

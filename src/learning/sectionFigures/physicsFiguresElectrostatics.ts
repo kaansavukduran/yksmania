@@ -1,3 +1,4 @@
+import { conductingCavityFigures } from "./chargedCavityFigures";
 import { polarizedDielectricFigures } from "./polarizedDielectricFigures";
 import { twoSphereInductionFigures } from "./twoSphereInductionFigures";
 import { electroscopeContactFigures } from "./mebiElectroscopeContactFigures";
@@ -262,6 +263,7 @@ export const physicsFiguresElectrostatics: Record<string, Record<string, FigureD
     ...electroscopeContactFigures,
     ...twoSphereInductionFigures,
     ...polarizedDielectricFigures,
+    ...conductingCavityFigures,
     [groundingTransferTitle]: groundingTransferFigure,
     "Kuvvet ile alanı aynı ok sanma": field,
   },

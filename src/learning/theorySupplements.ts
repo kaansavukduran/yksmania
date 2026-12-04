@@ -1,3 +1,4 @@
+import { conductingCavitySupplement } from "./chargedCavity";
 import { polarizedDielectricSupplement } from "./polarizedDielectric";
 import { twoSphereInductionSupplement } from "./twoSphereInduction";
 import { electroscopeContactSupplement } from "./mebiElectroscopeContact";
@@ -727,7 +728,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement],
+  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,

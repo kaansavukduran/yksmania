@@ -1,8 +1,8 @@
 {
-  "version": "0.972.0",
+  "version": "0.973.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir kâğıt parçasının net yükü sıfırken tarağa nasıl çekildiğini araştır. Uzaklığı değiştir ve çekim, itme ile net kuvvet oklarını aynı hesapla karşılaştır.",
-    "en": "Explore why a neutral paper fragment is attracted to a charged comb. Change its distance to compare attraction, repulsion and the resulting force."
+    "tr": "Yüklü bir cismi iletken kabuğun iç boşluğuna yerleştir. Temas öncesi ve sonrasında iç ve dış yüzey yüklerini aynı çizimde takip et.",
+    "en": "Place a charged object inside a conducting shell. See how the charge on each surface changes between the separated and touching configurations."
   }
 }
