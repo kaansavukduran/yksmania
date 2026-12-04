@@ -1,3 +1,4 @@
+import { cellCapacitySupplement } from "./cellCapacity";
 import { dryCellSupplement, rechargeableCellSupplement } from "./cellChargeDirection";
 import { sourceEnergySupplement } from "./sourceEnergyPerCharge";
 import { threeParallelSupplement } from "./threeParallelMeasurements";
@@ -1714,7 +1715,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çift bağ karbonlarının her birinde iki farklı grup ara. 2-metil-2-bütende sağ karbon iki metil taşır ve cis–trans oluşmaz.",
     workedStep: { title: "Geometrik çift mümkün mü?", index: 1 },
   }],
-  "elektrik-akimi": [chargeThroughSectionSupplement, reservoirPotentialSupplement, circuitSymbolSupplement, shortCircuitSupplement, ohmFixedResistanceSupplement, threeSeriesSupplement, rheostatPathSupplement, threeParallelSupplement, sourceEnergySupplement, dryCellSupplement, rechargeableCellSupplement, {
+  "elektrik-akimi": [chargeThroughSectionSupplement, reservoirPotentialSupplement, circuitSymbolSupplement, shortCircuitSupplement, ohmFixedResistanceSupplement, threeSeriesSupplement, rheostatPathSupplement, threeParallelSupplement, sourceEnergySupplement, dryCellSupplement, rechargeableCellSupplement, cellCapacitySupplement, {
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",
     paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],

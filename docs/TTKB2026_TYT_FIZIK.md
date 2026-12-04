@@ -511,3 +511,7 @@ MEBİ fiziksel 116, basılı 114. sayfadaki üreteç–lamba devresi, dış akı
 ## Kuru pil kesiti ve akünün akım yönü
 
 MEBİ fiziksel 116, basılı 114’teki çinko-karbon kuru pil kesiti ve şarj edilebilir akü karşılaştırması ayrı çizildi. Kuru pilin kaynak görüntüsündeki anot ve katot işaretleri deşarj etiketiyle uyuşmuyor. Çinko gövdenin eksi anodu ve artı uca bağlı grafit çubuk OpenStax’la karşılaştırıldı. Akü çiziminde aynı kutuplar sabit, şarj ve deşarjda dış akım ters yönlü. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)
+
+## Pil kapasitesi ve sabit akımda süre
+
+MEBİ fiziksel 117, basılı 115. sayfadaki üç kapasite–akım–süre satırı semantik tabloya aktarıldı. 4.000/20 = 200, 6.000/100 = 60, 8.000/4.000 = 2 saat. Sayfa başındaki 8.000 mAh ve 800 mA örneğinde 10 saat bulunur. Kalan mAh ve geçen saat çizimde aynı hesaba bağlıdır. mAh yük kapasitesidir. Yaklaşık enerji için gerilim bilgisi gerekir. Süreler sabit akım ve tam kullanılabilir kapasite modeline aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)

@@ -1,8 +1,8 @@
 {
-  "version": "0.990.0",
+  "version": "0.991.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kuru pilin çinko gövdesini, elektroliti ve dış elektron yolunu kesitte gör. Akünün şarj ve deşarj durumlarında uç işaretleri sabitken akımın nasıl yön değiştirdiğini karşılaştır.",
-    "en": "Read the dry-cell cross section and compare charging and discharging in a rechargeable battery. The terminals keep their polarity as conventional current reverses."
+    "tr": "Pil kapasitesi tablosundaki üç cihazı karşılaştır. Sabit akımı, çalışma süresini ve pili kullanırken kalan yükü aynı modelle izle. Dördüncü örnekte 8.000 mAh ve 800 mA için süreyi hesapla.",
+    "en": "Compare three rows in the battery capacity table and track charge remaining at fixed current. Work through an 8,000 mAh, 800 mA example."
   }
 }
