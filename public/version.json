@@ -1,8 +1,8 @@
 {
-  "version": "0.937.1",
+  "version": "0.938.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Küresel ayna rehberinin eski kaynak kaydı korundu. Yeni yansıma anlatımı ve özel ışın çizimleri mevcut ders ve Kopya Kağıdı’nda aynı yerde açılmaya devam eder.",
-    "en": "Retain the original mirror lesson source and present the revised reflection text and diagrams at the same reading position."
+    "tr": "Fiziğin sekiz alt alanını seçilebilir bir şemada aç. Her dalın incelediği ilişkiyi, özgün bir araştırma sorusunu ve mekanik altındaki üç farklı yaklaşımı karşılaştır.",
+    "en": "Explore eight branches of physics, their research questions, and the distinctions within mechanics."
   }
 }

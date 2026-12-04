@@ -1,3 +1,4 @@
+import { physicsBranchesFigures } from "./physicsFiguresBranches";
 import { ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 /*
@@ -256,6 +257,7 @@ const outwardAndReturn: FigureDef = {
 
 export const physicsFiguresIntro: Record<string, Record<string, FigureDef>> = {
   "fizik-bilimine-giris": {
+    ...physicsBranchesFigures,
     "Alanları sorudaki mekanizmaya göre ayır": device,
     "İki sınıflamayı çapraz kontrol et": grid,
     "SI ön eklerini kuvvetiyle dönüştür": powers,

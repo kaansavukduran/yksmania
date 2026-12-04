@@ -1,3 +1,4 @@
+import { physicsBranchesExample, physicsBranchesSection } from "./mebiPhysicsBranches";
 import { paragraphAudienceSupplement } from "./paragraphAudienceEvidence";
 import { plateDropLessonId, plateDropSupplement } from "./plateDropEvidence";
 import { plateTensionSupplement } from "./plateTensionEvidence";
@@ -2563,6 +2564,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }],
   "fizik-bilimine-giris": [{
+    ...physicsBranchesSection,
+    summary: "Alt alanı, soruda ölçülen veya açıklanan olay belirler. Mekanikte hareket ve denge, termodinamikte ısı aktarımı, optikte ışığın yolu incelenir. Sekiz dalı örnek sorularla karşılaştır.",
+    appendSection: true,
+    examples: [physicsBranchesExample],
+  }, {
     title: "Geri dönüşte yolu ve yer değiştirmeyi ayır",
     figureTitle: "Geri dönüşte yolu ve yer değiştirmeyi ayır",
     paragraphs: [

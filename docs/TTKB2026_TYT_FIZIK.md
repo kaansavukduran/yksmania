@@ -315,3 +315,7 @@ MEBİ fiziksel 200, basılı 198. sayfadaki altı tayf şeridi, dört filtre ve 
 ## Seri filtrelerde ara ve son çıkış
 
 MEBİ fiziksel 201, basılı 199. sayfadaki bir kırmızı, bir macenta, macenta → mavi ve sarı → macenta düzenekleri altı tayf şeridinden başlar. Macenta ile mavi filtre arasında kırmızı ve mavi, sonrasında yalnız mavi bulunur. Sarı ile macenta arasındaki kırmızı, sarı ve yeşil şeritlerden yalnız kırmızı son çıkışa ulaşır. Aynı model okları ve semantik tabloyu üretir. Zayıf geçişe ayrı olarak fiziksel 200. sayfanın örneklerinde yer verilir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=201) · [Çevrimdışı denetim](../tests/e2e/serial-filter-roles.spec.ts)
+
+## Fizik alt alanlarını ayır
+
+MEBİ fiziksel 12, basılı 10. sayfadaki sekiz dallı şemadan seçilebilir bir ağaç ve semantik karşılaştırma tablosu oluşturuldu. Dal adları korunur, araştırma soruları özgündür. Mekaniğin statik, dinamik ve kinematik ayrımı incelenen sürece göre açıklanır. Fiziksel 11–16 örnek fotoğrafları, SI tabloları, vektör ilişkileri ve kurum örnekleri ayrı inceleme maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=12)
