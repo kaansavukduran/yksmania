@@ -45,6 +45,7 @@ import { cardiacCycleSupplements } from "./cardiacCycleEvidence";
 import { wholeCirculationSupplements } from "./circulationBranchesEvidence";
 import { vesselWallSupplements } from "./vesselComparisonEvidence";
 import { capillaryGradientSupplements } from "./capillaryGradientEvidence";
+import { bloodObservationSupplements } from "./bloodObservationEvidence";
 import { respirationPathSupplements } from "./respirationPathEvidence";
 import { anaerobicEnergySupplement } from "./anaerobicEnergyEvidence";
 import { chemiosmosisComparisonSupplement } from "./chemiosmosisComparisonEvidence";
@@ -498,6 +499,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ],
   "dolasim-kalp": [...heartAnatomySupplements, ...cardiacCycleSupplements, ...wholeCirculationSupplements],
   "dolasim-damarlar-starling": [...vesselWallSupplements, ...capillaryGradientSupplements],
+  "dolasim-kan-doku": bloodObservationSupplements,
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,

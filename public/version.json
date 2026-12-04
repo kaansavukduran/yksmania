@@ -1,8 +1,8 @@
 {
-  "version": "0.849.0",
+  "version": "0.850.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki kılcal basınç sorusunda verilenleri çizimden oku. İpucunda okların yönünü, çözümde işlemi ve net yönü ayrı gör.",
-    "en": "Read the two pressures in each capillary question, then use the optional hint and solution to check the net direction."
+    "tr": "Gerçek kan yaymalarında alyuvarı, lenfositi ve nötrofili incele. Alyuvara iki yönden bak ve serumla plazmayı karşılaştır.",
+    "en": "Explore red cells, a lymphocyte and a neutrophil in actual blood smears, then compare plasma and serum."
   }
 }

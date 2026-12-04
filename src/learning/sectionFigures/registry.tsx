@@ -52,6 +52,9 @@ import { spermMicrograph } from "./spermMicrograph";
 import { oviductPhotos } from "./oviductPhotos";
 import { epithelialTissuePhotos } from "./epithelialTissuePhotos";
 import { compactBonePhotos } from "./compactBonePhotos";
+import { bloodMicroscopyPhotos } from "./bloodMicroscopyPhotos";
+import { PlasmaSerumTable } from "./bloodObservationFigures";
+import { plasmaSerumTitle } from "../bloodObservationEvidence";
 import { motionHealthPhotos } from "./motionHealthPhotos";
 import { populationFieldPhotos } from "./populationFieldPhotos";
 import { communityMutualismPhotos } from "./communityMutualismPhotos";
@@ -847,6 +850,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ureme-kadin-organlar", oviductPhotos],
   ["duyu-organlari-deri", epithelialTissuePhotos],
   ["destek-hareket-kemik", compactBonePhotos],
+  ["dolasim-kan-doku", bloodMicroscopyPhotos],
   ["destek-hareket-kikirdak-eklem", motionHealthPhotos],
   ["ekoloji-komunite", communityMutualismPhotos],
   ["ayt-biyoteknoloji", biotechnologySafetyImages],
@@ -879,6 +883,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
+  "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
 };
 
 export function sectionFigureDefinition(guideId: string, title: string) {

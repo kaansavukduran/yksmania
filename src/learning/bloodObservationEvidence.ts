@@ -1,0 +1,59 @@
+export const lymphocyteBloodSmearTitle =
+  "Kan yaymasında alyuvar ve lenfositi ayır";
+export const neutrophilBloodSmearTitle = "Nötrofilin loblu çekirdeğini gör";
+export const erythrocyteProfileTitle = "Alyuvarın iki yüzündeki çöküklüğü bul";
+export const plasmaSerumTitle = "Plazma ile serumu ayır";
+
+export const bloodObservationSupplements = [
+  {
+    title: "Plazma, serum ve hematokrit",
+    figureTitle: "Plazma, serum ve hematokrit",
+    paragraphs: [],
+  },
+  {
+    title: plasmaSerumTitle,
+    figureTitle: plasmaSerumTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Kanın yarıdan biraz fazlası örnekte sıvı plazmadır. Plazmanın büyük bölümü sudur. Suda iyonlar, glikoz, hormonlar, atıklar ve albümin, antikor ya da fibrinojen gibi proteinler bulunabilir.",
+      "Pıhtı oluşması önlenen kan ayrıldığında sıvı bölüm plazmadır. Kan pıhtılaştıktan sonra geride kalan sıvı serumdur. Fibrinojen pıhtıda fibrin ağına katıldığı için serumda bulunmaz.",
+    ],
+    summary:
+      "Plazmada fibrinojen bulunur. Serum, pıhtı oluştuktan sonra kalan sıvıdır.",
+  },
+  {
+    title: lymphocyteBloodSmearTitle,
+    figureTitle: lymphocyteBloodSmearTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Kan yaymasının ortasındaki koyu, yuvarlak çekirdekli hücre bir lenfosittir. Çevresindeki daha açık halkalar alyuvarlardır. Olgun alyuvarlarda çekirdek bulunmaz. Alyuvarın orta bölümünün ince olması, bu boyalı örnekte açık bir merkez olarak görülür.",
+    ],
+    summary:
+      "Lenfositte koyu çekirdek, alyuvarda açık merkez seçilir. Görüntü tek bir yayma alanına aittir.",
+  },
+  {
+    title: erythrocyteProfileTitle,
+    figureTitle: erythrocyteProfileTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Alyuvarın iki yüzü merkeze doğru çöker. Ortanın ince, kenarın daha kalın olduğunu yandan kesitte görebilirsin. Hemoglobin, alyuvarda oksijenin büyük kısmını taşır. Mitokondrisi olmayan olgun alyuvar ATP üretiminde glikolize dayanır.",
+    ],
+    summary:
+      "İki yüzü içe çöken disk biçimi, merkezde ince bir bölge oluşturur.",
+  },
+  {
+    title: neutrophilBloodSmearTitle,
+    figureTitle: neutrophilBloodSmearTitle,
+    appendSection: true as const,
+    paragraphs: [
+      "Bu boyalı kan yaymasında mavi ok, çekirdeği birkaç loba ayrılan bir nötrofili gösterir. Nötrofil bir akyuvar türüdür ve doğuştan gelen savunmada fagositoza katılır. Lenfosit fotoğrafındaki daha yuvarlak çekirdek ile biçimini karşılaştır.",
+    ],
+    summary:
+      "Nötrofilin loblu çekirdeği lenfositin yuvarlak çekirdeğinden ayrılır.",
+  },
+  {
+    title: "Pıhtılaşma zinciri ve fibrin ağı",
+    figureTitle: "Pıhtılaşma zinciri ve fibrin ağı",
+    paragraphs: [],
+  },
+];
