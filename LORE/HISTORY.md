@@ -1,8 +1,14 @@
 # Önceki Forge durumları
 
+## 0.687.0 · Kökten yaprağa ve stoma açıklığı
+
+- MEBİ AYT Biyoloji Bölüm 2 fiziksel 102–107. Fotoperiyot, kökte mineral ve su geçişi, ksilemde kılcallık ve terleme, bekçi hücresinin biçimi ve stoma açıklığı için altı ders akışı iki canlı adreste çevrimdışı doğrulandı. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- Kaynak `6f20e22a294053d0f9ceed604c0907c3b9a3f4a6` ana dal denetimini geçti. GitHub Pages yayın sonrası denetiminde 118 model ve 535 hikâye açıldı. Kurulu web uygulaması iki adreste, yayımlanan Linux AppImage ise masaüstünde 0.681’den sonra not, taslak, tema ve 3/7/21 tekrar tarihlerini açtı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47288311857) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47296944322) · [Cloudflare](https://yksmania.pages.dev/) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.687.0-alpha.1)
+
 ## 0.681.0 · Koleoptil, yönelme ve nasti
 
 - MEBİ AYT Biyoloji fiziksel 98–101. sayfalardaki ışık ve karanlık düzenekleri, yerçekimi, kök yönelimi ve nasti modelleri. Çiçek açılması ve yaprak kapanması gerçek karelerle, deney koşulları ise semantik tablolarla karşılaştırılıyor. [Kaynak ile uygulama eşleşmesi](../docs/TTKB2026_AYT_BIYOLOJI.md)
+- Kaynak `9bff467793b092aae0a68eff191658e1ed716668` ana dal denetimini geçti. İki canlı adreste üç ders akışı ve 0.677’den çevrimdışı kayıt geçişi doğrulandı. GitHub Pages yayın sonrası denetiminde 118 model ve 535 hikâye geçti. Yayımlanan Linux AppImage, eski not, taslak, tema ve tekrar tarihlerini açtı. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47277889646) · [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47285271057) · [Masaüstü sürümü](https://github.com/kaansavukduran/yksmania/releases/tag/v0.681.0-alpha.1)
 
 ## 0.677.0 · Yaprak kesiti ve bitki hormonu deneyleri
 
