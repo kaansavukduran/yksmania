@@ -1,8 +1,8 @@
 {
-  "version": "0.874.0",
+  "version": "0.875.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Alveolde sıvı biriktiğinde oksijenin yolunun nasıl değiştiğini incele. Çocuk zatürresine ait anonim görüntüyü ve koruyucu koşullar tablosunu aç.",
-    "en": "See how fluid in the alveoli affects oxygen transfer. Explore an anonymous pediatric chest image and compare protective conditions."
+    "tr": "İki böbrekten idrarın ve kanın izlediği yolları ayrı ayrı aç. Amonyak, üre ve ürik asidin su gereksinimini karşılaştır.",
+    "en": "Open two separate paths for urine and blood through the kidneys and compare how ammonia, urea, and uric acid are excreted."
   }
 }

@@ -953,3 +953,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 108–109, basılı 106–1
 ## Alveolde sıvı ve solunum sağlığı
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 110, basılı 108. Öğretim kesiti havalanan alveol ile birikim olan alveolde oksijen yolunu karşılaştırır. Solunum sağlığı tablosu önlemleri hedefledikleri etkenle eşleştirir. Derse ek bir klinik örnek olarak James Heilman’ın anonim çocuk göğüs görüntüsü gösterilir. Hastane ortamı fotoğrafı için uygun bir kaynak aranıyor. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/pneumonia-alveolus-roles.spec.ts) · [CC BY-SA 4.0 radyografi](https://commons.wikimedia.org/wiki/File:RtPneuKidMark.png) · [NHLBI, zatürre](https://www.nhlbi.nih.gov/health/pneumonia)
+
+## Üriner yol ve azotlu atıklar
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 111, basılı 109. İki böbreğin önden görünümünde idrar ve kan yolları ayrı açılır. Tablo amonyak, üre ve ürik asidin su ilişkisini tür örnekleriyle karşılaştırır. Ürik asidin insan vücudunda pürin yıkımından oluştuğu belirtilir. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/urinary-tract-roles.spec.ts) · [NIDDK, böbreğin işleyişi](https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work) · [OpenStax, azotlu atıklar](https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes)

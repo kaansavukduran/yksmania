@@ -7,6 +7,8 @@ import { muscleEnergySharesTitle, phosphateTransferTitle, twitchTimingTitle } fr
 import { muscleEnergySharesFigure, phosphateTransferFigure, twitchTimingFigure } from "./muscleEnergyFigures";
 import { elbowTendonTitle, tendonAttachmentTitle } from "../motionHealthEvidence";
 import { elbowTendonFigure, tendonAttachmentFigure } from "./elbowTendonFigures";
+import { urinaryTractTitle } from "../urinaryEvidence";
+import { urinaryTractFigure } from "./urinaryTractFigure";
 import { circle, fmt, poly, seg, txt, v, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { arrow, box, hi, pad } from "./biologyFigures059Kit";
 
@@ -335,6 +337,7 @@ export const biologyFigures059Body: Record<string, Record<string, FigureDef>> = 
     [tendonAttachmentTitle]: tendonAttachmentFigure,
   },
   "uriner-organlar": {
+    [urinaryTractTitle]: urinaryTractFigure,
     "Azotlu atığın kaynağını izle": wastes,
     "Kesitte korteks, medulla ve toplayıcı yol": kidneySection,
     "Kan yolu ile idrar yolu farklıdır": twoPaths,
