@@ -1,3 +1,5 @@
+import { earlyDevelopmentTitle } from "../earlyDevelopmentTimeline";
+import { earlyDevelopmentFigure } from "./earlyDevelopmentFigure";
 import { assistedReproductionTitle } from "../assistedReproduction";
 import { assistedReproductionFigure } from "./assistedReproductionFigure";
 import { oogenesisTimelineTitle } from "../oogenesisTimeline";
@@ -463,6 +465,7 @@ export const biologyFigures059Life: Record<string, Record<string, FigureDef>> = 
   },
   "ureme-embriyonik-gelisim": {
     [fertilizationStepsTitle]: fertilizationStepsFigure,
+    [earlyDevelopmentTitle]: earlyDevelopmentFigure,
     [assistedReproductionTitle]: assistedReproductionFigure,
     "Segmentasyon: daha çok hücre, başlangıçta daha büyük olmayan bütün": cleavage,
     "Moruladan iç boşluğu olan blastosiste": blastocyst,
