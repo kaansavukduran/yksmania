@@ -38,6 +38,9 @@ test("ozmoz borusu iki okuyucuda suyu aktarır, şekeri ve toplam hacmi korur", 
     await figure.getByRole("button", { name: "Başlangıç derişimleri eşit", exact: true }).press("Enter");
     await expect(figure.getByText("Kollar arasında net su geçişi sıfır.", { exact: true })).toBeVisible();
     await expect(figure.getByText("Sol 100 mL, sağ 100 mL. Toplam 200 mL.", { exact: true })).toBeVisible();
+    await graphic.getByText("Sol derişik", { exact: true }).click();
+    await expect(figure.getByRole("button", { name: "Sol daha derişik", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(figure.getByText("Net su yönü sağdan sola.", { exact: true })).toBeVisible();
     expect((await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).issues).toEqual([]);
 
     const section = page.locator(surface).filter({ has: page.getByRole("heading", { name: osmosisTubeTitle, exact: true }) });

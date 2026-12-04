@@ -20,11 +20,14 @@ function ringCharges(charge: number, radius: number) {
   );
 }
 
-function draw(charge: number, stage: number) {
+function draw(charge: number, stage: number, selectable = false) {
   const { body, innerSurface, outerSurface } = conductorCavity(charge, stage);
   const center = stage === 0 ? v(-2.75, .10) : stage === 1 ? origin : v(0, .10 - innerRadius + .31);
   return {
     els: [
+      ...(selectable ? ["+3 nC cisim", "−3 nC cisim"].map((label, pick) =>
+        txt(v(pick === 0 ? -1.62 : 1.62, 3.43), label, "c", { small: true, bold: (pick === 0) === (charge > 0), pick })
+      ) : []),
       circle(origin, innerRadius, { tone: "ink" }),
       circle(origin, outerRadius, { tone: "ink" }),
       ...ringCharges(innerSurface, 1.02),
@@ -51,7 +54,7 @@ export const conductingCavityFigures = {
       { label: "+3 nC cisim", title: "Pozitif cisim", detail: ["Modeldeki cismin yükü +3 nC."] },
       { label: "−3 nC cisim", title: "Negatif cisim", detail: ["Cismin işareti değişince yüzey yüklerinin işaretini yeniden oku."] },
     ],
-    draw: (_value, stage, charge) => draw(charge === 1 ? -sampleCavityCharge : sampleCavityCharge, stage),
+    draw: (_value, stage, charge) => draw(charge === 1 ? -sampleCavityCharge : sampleCavityCharge, stage, true),
   },
   [conductingCavityExampleTitle]: {
     caption: "Pozitif cisim iç yüzeye değmiştir. Toplam +3 nC dış yüzeydedir.",

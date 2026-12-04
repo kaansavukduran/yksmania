@@ -1,7 +1,7 @@
 import { modelCharge, twoSphereInduction, twoSphereInductionExampleTitle, twoSphereInductionTitle, twoSphereStages } from "../twoSphereInduction";
 import { ball, seg, txt, v, vec, type FigureDef } from "./figureKit";
 
-function draw(rodSign: number, stage: number) {
+function draw(rodSign: number, stage: number, selectable = false) {
   const state = twoSphereInduction(rodSign, stage);
   const nearCenter = state.separated ? -1.44 : -0.72;
   const farCenter = state.separated ? 1.44 : 0.95;
@@ -12,6 +12,9 @@ function draw(rodSign: number, stage: number) {
 
   return {
     els: [
+      ...(selectable ? ["Negatif çubuk", "Pozitif çubuk"].map((label, pick) =>
+        txt(v(pick === 0 ? -1.62 : 1.62, 2.80), label, "c", { small: true, bold: (pick === 0) === (rodSign < 0), pick })
+      ) : []),
       seg(v(-2.65, -1.54), v(2.65, -1.54), { tone: "ink" }),
       seg(v(nearCenter, -0.55), v(nearCenter, -1.54), { tone: "muted", bold: true }),
       seg(v(farCenter, -0.8), v(farCenter, -1.54), { tone: "muted", bold: true }),
@@ -45,7 +48,7 @@ export const twoSphereInductionFigures = {
       { label: "Negatif çubuk", title: "Negatif çubuk", detail: ["Elektronları K’den L’ye iter."] },
       { label: "Pozitif çubuk", title: "Pozitif çubuk", detail: ["Elektronları L’den K’ye çeker."] },
     ],
-    draw: (_value, stage, sign) => draw(sign === 1 ? 1 : -1, stage),
+    draw: (_value, stage, sign) => draw(sign === 1 ? 1 : -1, stage, true),
   },
   [twoSphereInductionExampleTitle]: {
     caption: "Çubuk önce uzaklaşır. Daha sonra ayrılan iki kürede net yük sıfır kalır.",

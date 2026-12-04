@@ -18,7 +18,7 @@ type AngleArc = {
   degrees: number;
 };
 type FigureDescription = { title: string; alt: string; caption?: string | null };
-export type SourceQuestionFigureSpec = FigureDescription &
+type SingleSourceQuestionFigureSpec = FigureDescription &
   (
     | { kind: "image"; src: string; width: number; height: number; assetSHA256?: string }
     | { kind: "math"; expression: SourceMathNode }
@@ -53,6 +53,9 @@ export type SourceQuestionFigureSpec = FigureDescription &
         }[];
       }
   );
+
+export type SourceQuestionFigureSpec = SingleSourceQuestionFigureSpec |
+  (FigureDescription & { kind: "group"; figures: readonly [SingleSourceQuestionFigureSpec, SingleSourceQuestionFigureSpec] });
 
 function MathExpression({ node }: { node: SourceMathNode }): ReactNode {
   switch (node.kind) {
@@ -314,6 +317,15 @@ export function SourceQuestionFigure({
 }) {
   const uid = useId().replaceAll(":", "");
   if (!figure.alt.trim()) return null;
+  if (figure.kind === "group") {
+    return (
+      <div role="group" aria-label={figure.title}>
+        {figure.figures.map((part) => (
+          <SourceQuestionFigure key={part.title} figure={part} staticImage={staticImage} />
+        ))}
+      </div>
+    );
+  }
   return (
     <figure className="source-question-figure" aria-label={figure.title}>
       {figure.kind === "image" ? (

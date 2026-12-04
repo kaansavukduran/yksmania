@@ -5,7 +5,7 @@ const outer = 2.85;
 const inner = 1.29;
 const center = (outer + inner) / 2;
 
-function draw(caseIndex: number, amount: number) {
+function draw(caseIndex: number, amount: number, selectable = false) {
   const { direction, masses, volumes, concentrations } = osmosisTubeState(caseIndex, amount);
   const waterY = (volume: number) => volume / 52;
   const els: El[] = [];
@@ -36,6 +36,11 @@ function draw(caseIndex: number, amount: number) {
     seg(v(0, -.52), v(0, .03), { tone: "a", bold: true, dash: true }),
     txt(v(0, -1.14), "Suya geçirgen zar", "c", { small: true, bold: true }),
   );
+  if (selectable) {
+    ["Sağ derişik", "Sol derişik", "Eşit"].forEach((label, pick) => {
+      els.push(txt(v((pick - 1) * 2.16, 4.48), label, "c", { small: true, bold: pick === caseIndex, pick }));
+    });
+  }
   if (direction !== 0) {
     els.push(vec(v(-.58 * direction, -.25), v(.58 * direction, -.25), { tone: "ink", bold: true }));
   }
@@ -58,7 +63,7 @@ export const osmosisTubeFigures = {
     picks: osmosisTubeCases.map(({ name }) => ({
       label: name, title: name, detail: ["Hacimleri ve her kolda kalan şeker miktarını oku."],
     })),
-    draw: (amount, _step, pick) => draw(Math.max(0, pick ?? 0), amount),
+    draw: (amount, _step, pick) => draw(Math.max(0, pick ?? 0), amount, true),
   },
   [osmosisTubeExampleTitle]: {
     caption: "Sağ kol 10 mL su alırken iki koldaki şeker kendi tarafında kalır.",

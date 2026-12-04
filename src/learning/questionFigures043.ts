@@ -28,7 +28,7 @@ import { greenWavePracticeSource, greenWaveTimingFigures, greenWaveTimingQuestio
 import { speedTableFigureData, speedTableQuestion } from "./speedTableQuestion";
 import { cardSumFigureData, cardSumQuestion } from "./cardSumProbability";
 import { freezingQuestionFigures, freezingQuestionId } from "./freezingQuestionFigures";
-import { carrierQuestionFigures, carrierQuestionId } from "./carrierQuestionFigures";
+import { carrierQuestionId } from "./carrierQuestionFigures";
 import { springSpeedQuestionFigures, springSpeedQuestionId } from "./springSpeedQuestionFigures";
 import { reactionPathQuestionFigures, reactionPathQuestionId } from "./reactionPathQuestionFigures";
 import { signedWorkFigures, signedWorkQuestionId } from "./signedWork055";
@@ -585,14 +585,6 @@ const bindings = new Map<string, FigureBinding>([
       figures: { ...rightTriangleQuestionFigures[index], optionFigures: index === 1 ? rightTriangleOptionFigures : undefined },
     },
   ]),
-  [carrierQuestionId, {
-    stemRevision: "15164f1ccdb1e9",
-    helpRevision: "0bd2d4c2c4d3df",
-    title: "2025 TYT Fen Bilimleri · zar proteini",
-    pageLabel: "Fiziksel 40. sayfa, 15. soru",
-    itemLabel: "Ortak beceri: taşıyıcı proteini tanıma. Glikoz derişimleri özgün örneğe ait.",
-    figures: carrierQuestionFigures,
-  }],
   [springSpeedQuestionId, {
     stemRevision: "0256a02372d631",
     helpRevision: "1853d0a3996ad7",
@@ -922,12 +914,12 @@ const bindings = new Map<string, FigureBinding>([
     publicUrl: membraneConcentrationSource,
     figures: oxygenQuestionFigures,
   }],
-  ["f093-membrane-2", {
+  [carrierQuestionId, {
     stemRevision: "15164f1ccdb1e9",
     helpRevision: "0bd2d4c2c4d3df",
     title: "OGM Dört Dörtlük TYT Biyoloji",
     pageLabel: "Çevrimiçi ve basılı 90. sayfa",
-    itemLabel: "Test 1, soru 7’deki derişim tablosu. Mevcut özgün alıştırmanın verileriyle karşılaştırıldı.",
+    itemLabel: "Test 1, soru 7’deki tablo yapısı. Özgün glikoz verileri ve 2025 TYT Fen 15’teki taşıyıcı ayırımı birlikte gösterilir.",
     publicUrl: membraneConcentrationSource,
     figures: glucoseQuestionFigures,
   }],

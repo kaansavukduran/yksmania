@@ -12,15 +12,26 @@ it("binds glucose dimensions and help diagrams only to the matching question rev
   };
   const guidance = resolvedGuidance(question);
   const visuals = sourceQuestionPresentation({ ...question, guidance });
-  expect(visuals?.figure?.kind).toBe("geometry");
-  if (visuals?.figure?.kind === "geometry") {
-    expect(visuals.figure.circles).toHaveLength(8);
-    expect(visuals.figure.labels?.map(({ text }) => text)).toEqual(["Dış · 6", "İç · 2", "Taşıyıcı"]);
+  expect(visuals?.figure?.kind).toBe("group");
+  if (visuals?.figure?.kind === "group") {
+    const [data, diagram] = visuals.figure.figures;
+    expect(data).toMatchObject({
+      kind: "table", rows: [["Dış derişim", "6"], ["İç derişim", "2"], ["Geçiş yolu", "Glikoza uygun taşıyıcı"], ["Doğrudan ATP", "Yok"]],
+    });
+    expect(diagram.kind).toBe("geometry");
+    if (diagram.kind === "geometry") {
+      expect(diagram.circles).toHaveLength(8);
+      expect(diagram.labels?.map(({ text }) => text)).toEqual(["Dış · 6", "İç · 2", "Taşıyıcı"]);
+    }
   }
   expect(visuals?.hintFigure?.alt).not.toContain("Kolaylaştırılmış difüzyon");
-  expect(visuals?.stepFigures?.map(({ kind }) => kind)).toEqual(["geometry", "table", "table"]);
+  expect(visuals?.stepFigures?.map(({ kind }) => kind)).toEqual(["geometry", "geometry", "table"]);
+  expect(visuals?.stepFigures?.[0].alt).toContain("dıştaki 6 birimden içteki 2 birime");
+  expect(visuals?.stepFigures?.[2]).toMatchObject({
+    rows: expect.arrayContaining([["Bu veride sınanmadı", "Başka bir gradyana eşlenme"]]),
+  });
   expect(sourceQuestionPresentation({ ...question, guidance, options: [...question.options].reverse() })).toBeUndefined();
   expect(sourceQuestionPresentation({ ...question, guidance, hint: "Önceki ipucu" })).toMatchObject({
-    figure: { kind: "geometry" }, hintFigure: undefined, stepFigures: undefined,
+    figure: { kind: "group" }, hintFigure: undefined, stepFigures: undefined,
   });
 });

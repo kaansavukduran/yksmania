@@ -10,7 +10,7 @@ const membraneSegments = [
   { from: [105, 90], to: [156, 90], emphasis: true },
   { from: [105, 115], to: [156, 115], emphasis: true },
 ] as const;
-const figure: Extract<SourceQuestionFigureSpec, { kind: "geometry" }> = {
+export const glucoseStemDiagram: Extract<SourceQuestionFigureSpec, { kind: "geometry" }> = {
   kind: "geometry",
   title: "Zarın iki yanındaki glikoz",
   alt: `Zarın solunda hücre dışı glikoz ${outside} birim, sağında hücre içi glikoz ${inside} birim. Ortada taşıyıcı protein gösteriliyor.`,
@@ -28,43 +28,14 @@ const figure: Extract<SourceQuestionFigureSpec, { kind: "geometry" }> = {
   ],
 };
 
-const hintFigure: SourceQuestionFigureSpec = {
-  kind: "table",
-  title: "Yön ve enerji bilgisini ayrı oku",
-  alt: "Önce derişimleri karşılaştır, sonra taşıyıcı ve enerji bilgisini ayrı değerlendir.",
-  headers: ["Bilgi", "Kontrol et"],
-  rows: [
-    ["Derişim ve net yön", "Başlangıç ve varış taraflarını karşılaştır."],
-    ["Taşıyıcı ve enerji", "Proteinin varlığını ve ATP gözlemini ayrı oku."],
+export const glucoseObservationDiagram: typeof glucoseStemDiagram = {
+  ...glucoseStemDiagram,
+  title: "Glikozun gözlenen net yönü",
+  alt: `Net ok dıştaki ${outside} birimden içteki ${inside} birime gidiyor.`,
+  segments: [
+    ...membraneSegments,
+    { from: [83, 103], to: [181, 103], emphasis: true },
+    { from: [181, 103], to: [170, 96], emphasis: true },
+    { from: [181, 103], to: [170, 110], emphasis: true },
   ],
 };
-
-const stepFigures: readonly SourceQuestionFigureSpec[] = [
-  {
-    ...figure,
-    title: "Glikozun gözlenen net yönü",
-    alt: `Net ok dıştaki ${outside} birimden içteki ${inside} birime gidiyor.`,
-    segments: [
-      ...membraneSegments,
-      { from: [83, 103], to: [181, 103], emphasis: true },
-      { from: [181, 103], to: [170, 96], emphasis: true },
-      { from: [181, 103], to: [170, 110], emphasis: true },
-    ],
-  },
-  {
-    kind: "table",
-    title: "Proteinli pasif geçişin koşulları",
-    alt: "Derişim yönü çoktan aza. Uygun taşıyıcı var. Doğrudan ATP tüketimi gözlenmiyor.",
-    headers: ["Koşul", "Gözlem"],
-    rows: [["Derişim yönü", `${outside} → ${inside}`], ["Taşıyıcı", "Var"], ["Doğrudan ATP tüketimi", "Yok"]],
-  },
-  {
-    kind: "table",
-    title: "Gözlemden çıkarılabilecek sonuç",
-    alt: "Gözlem kolaylaştırılmış difüzyonla uyumludur. Başka bir gradyana eşlenme bu bilgilerle sınanmadı.",
-    headers: ["Gözleme uygun", "Bu veride sınanmadı"],
-    rows: [["Kolaylaştırılmış difüzyon", "Başka bir gradyana eşlenme"]],
-  },
-];
-
-export const carrierQuestionFigures = { figure, hintFigure, stepFigures };
