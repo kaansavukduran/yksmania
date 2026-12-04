@@ -919,3 +919,7 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Enine ke
 ## Akciğerlerin yerleşimi ve plevra
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 102, basılı 100. Önden görünüm iki akciğeri, kalbi ve diyaframı birlikte gösterir. Büyütülmüş kesitte dış ve iç plevra yapraklarının arasında ince sıvı filmi izlenir. Son adımda göğüs duvarı dışa hareket ederken akciğer sınırının yeri de değişir. Model plevra aralığını okunabilmesi için büyütür. [Çevrimdışı denetim](../tests/e2e/thorax-pleura-roles.spec.ts) · [OpenStax, akciğerler](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)
+
+## Alveole yakınlaşma ve gaz yönleri
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 103, basılı 101. Akciğer lobları, hava yolunun dalları ve bronşiyol ucundaki alveoller aynı modelin üç aşamasıdır. Gaz değişimi kesitinde oksijenin ve karbondioksitin okları ayrı açılır. Hücre modelinde ince yüzeyi oluşturan Tip I ve sürfaktan salgılayan Tip II hücreler seçilebilir. Üç model ders ve Kopya Kağıdı’nda paylaşılır. [Çevrimdışı denetim](../tests/e2e/alveolar-exchange-roles.spec.ts) · [OpenStax, akciğer yapısı ve gaz değişimi](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange)

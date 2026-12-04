@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.866.0 adayı. Akciğerlerin yerleşimi ve iki plevra yaprağının birlikte hareketi üç adımda açılır. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#akciğerlerin-yerleşimi-ve-plevra)
+0.867.0 adayı. Akciğerden alveole yakınlaş ve oksijen ile karbondioksitin yönlerini ayrı seç. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#alveole-yakınlaşma-ve-gaz-yönleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

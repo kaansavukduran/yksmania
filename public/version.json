@@ -1,8 +1,8 @@
 {
-  "version": "0.866.0",
+  "version": "0.867.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kalbin, akciğerlerin ve diyaframın yerini bul. Göğüs duvarı genişlerken plevra yapraklarının nasıl birlikte hareket ettiğini incele.",
-    "en": "Locate the heart, lungs, and diaphragm and see how the pleural layers move as the chest expands."
+    "tr": "Hava yolunun dallarından alveole yaklaş. Oksijenin ve karbondioksitin gaz değişimi yönlerini aynı kesitte ayrı seç.",
+    "en": "Follow the airways into the alveoli and select the direction of oxygen or carbon dioxide across the same interface."
   }
 }

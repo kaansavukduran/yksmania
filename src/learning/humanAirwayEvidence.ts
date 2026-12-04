@@ -9,6 +9,9 @@ export const vocalFoldTitle = "Ses kıvrımları ve hava geçişi";
 export const trachealWallTitle = "Trakenin C biçimi ve mukosiliyer taşıma";
 export const tracheaMicroscopyTitle = "Soluk borusunun silli iç yüzeyi";
 export const thoraxPleuraTitle = "Plevra: iki yaprak, ince sıvı ve mekanik bağ";
+export const alveolarZoomTitle = "Akciğer lobu ile alveol aynı ölçek değildir";
+export const alveolarBarrierTitle = "Hava ile kan arasında ince ama gerçek bir sınır var";
+export const alveolarCellsTitle = "Alveolde en az üç farklı hücresel rol";
 
 const nasalConditioningTable: NonNullable<GuideSection["table"]> = {
   layout: "table",
@@ -92,5 +95,23 @@ export const humanAirwaySupplements = [
     figureTitle: thoraxPleuraTitle,
     paragraphs: [],
     summary: "İç yaprak akciğeri, dış yaprak göğüs duvarını örter. İnce sıvı filmi sürtünmeyi azaltır ve yüzeylerin birlikte hareketine katkı verir.",
+  },
+  {
+    title: alveolarZoomTitle,
+    figureTitle: alveolarZoomTitle,
+    paragraphs: [],
+    summary: "Bir lobun içindeki bronşlar dallanır. Küçük bronşiyollerin solunum bölümleri alveollere açılır.",
+  },
+  {
+    title: alveolarBarrierTitle,
+    figureTitle: alveolarBarrierTitle,
+    paragraphs: [],
+    summary: "Alveol ve kılcal damar arasındaki ince sınırdan oksijen kana, karbondioksit alveol havasına geçer. İki gazı ayrı seçerek net geçiş yönlerini izle.",
+  },
+  {
+    title: alveolarCellsTitle,
+    figureTitle: alveolarCellsTitle,
+    paragraphs: [],
+    summary: "Tip I hücreler ince gaz değişimi yüzeyine, Tip II hücreler sürfaktan üretimine, makrofajlar ise parçacıkların temizlenmesine katkı verir.",
   },
 ];

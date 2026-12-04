@@ -6,7 +6,7 @@ import { cardiacCycleClockTitle } from "../cardiacCycleEvidence";
 import { cardiacCycleClockFigure } from "./cardiacCycleFigure";
 import { circulationBranchesTitle } from "../circulationBranchesEvidence";
 import { circulationBranchesFigure } from "./circulationBranchesFigure";
-import { airwayRouteTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
+import { airwayRouteTitle, alveolarBarrierTitle, alveolarCellsTitle, alveolarZoomTitle, thoraxPleuraTitle, trachealWallTitle, vocalFoldTitle } from "../humanAirwayEvidence";
 import { swallowingPassageTitle } from "../swallowingPassageEvidence";
 import { airwayRouteFigure } from "./airwayRouteFigure";
 import { laryngealRoleFigure } from "./laryngealRoleFigure";
@@ -339,8 +339,8 @@ const bronchi: FigureDef = {
 const lobes: FigureDef = {
   caption:
     "Lob bir organ bölgesidir, alveol ise bronşiyol uçlarındaki küçük hava kesesidir: iki ayrı ölçek (özgün şema, ölçekli değil). Temel düzende sağ akciğer üç, sol akciğer iki lobludur; kalbin komşuluğu sol akciğerin biçimini etkiler.",
-  alt: "Birinci adımda iki akciğer silueti: sağdakinde iki ayırıcı çizgiyle üç lob, soldakinde bir çizgiyle iki lob ve kalp çentiği. İkinci adımda bir bronşiyolün ucunda üzüm salkımı biçiminde alveoller.",
-  steps: ["Organ ölçeği: lob", "Doku ölçeği: alveol"],
+  alt: "Önden görünümde kişinin sağ akciğeri solda, üç lobuyla görünür. Kişinin sol akciğeri iki lob ve kalp çentiğiyle sağdadır. Sonraki görünümler hava yolunun dallarını ve bronşiyolün ucundaki küçük alveolleri gösterir.",
+  steps: ["Organ ölçeği: lob", "Hava yolunun dalları", "Doku ölçeği: alveol"],
   draw: (_v, step) => {
     const els: El[] = [];
     if (step === 0) {
@@ -358,13 +358,31 @@ const lobes: FigureDef = {
         seg(v(1.3, -1.8), v(0.9, -0.9), { thin: true, tone: "muted" }),
         ...pad(v(-3.4, 4.0), v(3.4, -2.6)),
       );
+    } else if (step === 1) {
+      els.push(
+        seg(v(0, 2.55), v(0, 1.4), { tone: "ink", bold: true }),
+        seg(v(0, 1.4), v(-1.4, 0.6), { tone: "b", bold: true }),
+        seg(v(0, 1.4), v(1.4, 0.6), { tone: "b", bold: true }),
+        seg(v(-1.4, 0.6), v(-2.6, 0.1), { tone: "c" }),
+        seg(v(-1.4, 0.6), v(-2.1, -0.6), { tone: "c" }),
+        seg(v(1.4, 0.6), v(2.6, 0.1), { tone: "c" }),
+        seg(v(1.4, 0.6), v(2.1, -0.6), { tone: "c" }),
+        txt(v(0.18, 2.35), "soluk borusu", "e", { small: true }),
+        txt(v(0, 0.7), "bronşlar", "c", { small: true, tone: "b" }),
+        txt(v(0, -1.25), "daha ince bronşiyoller", "c", { small: true, tone: "c" }),
+        ...pad(v(-3.4, 4.0), v(3.4, -2.6)),
+      );
     } else {
       els.push(seg(v(-3, 0), v(-0.4, 0), { tone: "ink", bold: true }), txt(v(-1.7, 0.3), "bronşiyol", "n", { small: true }));
       const C: V[] = [v(0.2, 0.6), v(0.3, -0.6), v(1.0, 1.0), v(1.1, 0), v(1.0, -1.0), v(1.8, 0.55), v(1.8, -0.55)];
       for (const c of C) els.push(circle(c, 0.42, { tone: "c", fill: "c" }));
       els.push(txt(v(2.5, 0), "alveoller", "e", { small: true, bold: true, tone: "c" }), ...pad(v(-3.3, 1.8), v(5.0, -1.8)));
     }
-    return { els, readout: [step ? "Çok sayıda küçük alveol toplam değişim yüzeyini büyütür; sayılar kişiye ve ölçüme göre değişir." : "Sağ akciğer üç, sol akciğer iki lob; diyafram göğsü karından ayırır.", "Lob tek bir hava kesesi ya da tek bir hücre değildir."] };
+    return { els, readout: [[
+      "Sağ akciğer üç, sol akciğer iki lob içerir. Diyafram göğsü karından ayırır.",
+      "Soluk borusu iki ana bronşa ayrılır. Akciğer içindeki hava yolları tekrar dallandıkça daha ince bronşiyollere ulaşır.",
+      "Bronşiyollerin solunum bölgeleri alveollere açılır. Çok sayıda küçük alveol toplam değişim yüzeyini büyütür.",
+    ][step]] };
   },
 };
 
@@ -402,8 +420,9 @@ const LAYERS = ["Alveol havası", "Epitel (Tip I)", "Bazal zar", "Kılcal endote
 const barrier: FigureDef = {
   caption:
     "Hava ile kan arasında ince ama gerçek bir sınır vardır (özgün şema, ölçekli değil): alveol havası, epitel, bazal zar, kılcal endoteli, plazma. O₂ uygun kısmi basınç farkıyla kana, CO₂ akciğerde ters yönde geçer. Kan alveolün içine dökülmez.",
-  alt: "Yukarıdan aşağı beş yatay katman: alveol havası, epitel, bazal zar, kılcal endoteli, plazma ve eritrosit. Aşağı inen O₂ oku ve yukarı çıkan CO₂ oku katmanları kesiyor.",
-  draw: () => {
+  alt: "Yukarıdan aşağı beş yatay katman: alveol havası, epitel, bazal zar, kılcal endoteli, plazma ve eritrosit. Seçime göre oksijenin kana, karbondioksitin alveol havasına yönü gösterilir.",
+  steps: ["İki gaz", "Oksijenin yönü", "Karbondioksitin yönü"],
+  draw: (_value, step) => {
     const els: El[] = [];
     const H = [1.0, 0.75, 0.75, 0.75, 1.0];
     const T: Tone[] = ["b", "c", "muted", "c", "warn"];
@@ -412,10 +431,14 @@ const barrier: FigureDef = {
       els.push(rect(0, y - H[i], 4, y, { tone: T[i], fill: T[i], thin: true }), txt(v(-0.2, y - H[i] / 2), l, "w", { small: true, bold: i === 0 || i === 4 }));
       y -= H[i];
     });
-    els.push(arrow(v(1.3, -0.2), v(1.3, -4.0), "a", { bold: true }), txt(v(1.1, -0.45), "O₂", "w", { small: true, bold: true, tone: "a" }));
-    els.push(arrow(v(2.8, -4.0), v(2.8, -0.2), "ink", { bold: true }), txt(v(3.0, -0.45), "CO₂", "e", { small: true, bold: true }));
+    if (step !== 2) els.push(arrow(v(1.3, -0.2), v(1.3, -4.0), "a", { bold: true }), txt(v(1.1, -0.45), "O₂", "w", { small: true, bold: true, tone: "a" }));
+    if (step !== 1) els.push(arrow(v(2.8, -4.0), v(2.8, -0.2), "ink", { bold: true }), txt(v(3.0, -0.45), "CO₂", "e", { small: true, bold: true }));
     els.push(...pad(v(-5.4, 0.4), v(4.6, -4.5)));
-    return { els, readout: ["İnce ve nemli yüzey, geniş alan ve kısmi basınç farkı değişimi destekler.", "Bariyerin kalınlaşması ile etkin alanın azalması farklı parametrelerdir."] };
+    return { els, readout: [[
+      "Oksijen alveolden kana, karbondioksit kandan alveole geçer. Her gaz kendi kısmi basınç farkı boyunca yayılır.",
+      "Tipik bir akciğer kılcalının girişinde alveoldeki oksijenin kısmi basıncı gelen kandan yüksektir. Oksijen ince sınırı geçip kana ulaşır.",
+      "Tipik bir akciğer kılcalının girişinde kandaki karbondioksitin kısmi basıncı alveol havasından yüksektir. Karbondioksit alveole doğru yayılır.",
+    ][step], "İnce ve nemli yüzey ile geniş alan gaz değişimini destekler."] };
   },
 };
 
@@ -579,9 +602,9 @@ export const biologyFigures059Circulation: Record<string, Record<string, FigureD
     [trachealWallTitle]: trachealWallFigure,
     [thoraxPleuraTitle]: thoraxPleuraFigure,
     "Bronş ve bronşiyolü duvarıyla ayır": bronchi,
-    "Akciğer lobu ile alveol aynı ölçek değildir": lobes,
-    "Alveolde en az üç farklı hücresel rol": alveolus,
-    "Hava ile kan arasında ince ama gerçek bir sınır var": barrier,
+    [alveolarZoomTitle]: lobes,
+    [alveolarCellsTitle]: alveolus,
+    [alveolarBarrierTitle]: barrier,
     "Difüzyon modelinde işaret ve birimi koru": diffusion,
   },
   "solunum-gaz-tasinmasi": {
