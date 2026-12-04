@@ -2,6 +2,7 @@ import { assistedReproductionLessonTitle, hivCareTitle } from "../assistedReprod
 import { assistedReproductionFigure, hivCareFigure } from "./assistedReproductionFigure";
 import { ovarianAnatomyTitle } from "../oviductAnatomy";
 import { ovarianLayoutFigure } from "./ovarianLayoutFigure";
+import { testisLocationFigure, testisLocationTitle } from "./testisLocationFigure";
 import { type El, type FigureDef, type Tone } from "./figureKit";
 import { A, B, C, L, R, S, T, chain, lead, mk, table } from "./biologyFigures060Kit";
 
@@ -284,6 +285,7 @@ export const biologyFigures060Reproduction: Record<string, Record<string, Figure
     [hivCareTitle]: hivCareFigure,
   },
   "erkek-ureme-organlari": {
+    [testisLocationTitle]: testisLocationFigure,
     "Seminifer tüpçükte hücrelerin düzeni": tubule,
     "Mayoz I ve II sonunda dört hücre": meiosisTree,
     "Spermin baş, orta bölüm ve kuyruğu": sperm,

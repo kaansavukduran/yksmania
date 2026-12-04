@@ -452,6 +452,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "endokrin-bobrek-ustu": [
     { title: adrenalAnatomyTitle, figureTitle: adrenalAnatomyTitle, paragraphs: [] },
   ],
+  "endokrin-pankreas": [
+    { title: "Aynı organın iki farklı çıkışı", figureTitle: "Aynı organın iki farklı çıkışı", paragraphs: [] },
+    { title: "Karşıt hormonlar ve negatif geri bildirim", figureTitle: "Karşıt hormonlar ve negatif geri bildirim", paragraphs: [] },
+  ],
   "solunum-oksijenli-bilanco": [mitochondrionStructureSupplement, respirationTransferSupplement, ...respirationPathSupplements],
   "solunum-oksijensiz-alicilar": [anaerobicEnergySupplement],
   "ayt-fermantasyon": fermentationFatesSupplements,
@@ -477,7 +481,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "bitki-tozlasma": [pollinationToSeedSupplement],
   "bitkilerde-dollenme-cimlenme": [pollinationToSeedSupplement, ...seedAndFruitSupplements, ...germinationObservationSupplements, ...germinationConditionsSupplements],
   "canlilar-ve-cevre": [...variationObservationSupplements, ...adaptationObservationSupplements, ...selectionObservationSupplements],
-  "erkek-ureme-organlari": [...testisObservationSupplements, ...spermControlSupplements],
+  "erkek-ureme-organlari": [
+    { title: "Testis ve skrotumun yeri", figureTitle: "Testis ve skrotumun yeri", paragraphs: [] },
+    ...testisObservationSupplements,
+    ...spermControlSupplements,
+  ],
   "ureme-kadin-organlar": [...oviductAnatomySupplements, assistedReproductionSupplement, hivCareSupplement],
   "ureme-gametogenez": oogenesisTimelineSupplements,
   "kalitim-molekulu-kesfi": [geneticEvidenceSupplement],

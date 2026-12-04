@@ -717,3 +717,7 @@ Fiziksel 26–27, basılı 24–25. Hipotalamus ve iki lob bir yan kesitte gör�
 ## Tiroit, paratiroit, timüs ve böbrek üstü bezi
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1’in fiziksel 28–31. sayfaları, basılı 26–29, boyun ve göğüs yerleşimi ile kalsiyum ve böbrek üstü bezi anlatımlarını içerir. Özgün tiroit çiziminin ön yüzünde gırtlak, soluk borusu ve iki lob görünür. Arka yüzde paratiroitlerin sık rastlanan yerleşimi açılır. Timüs çizimi göğüsteki konumu ve yaşla görülen nitel değişimi gösterir. Kalsitoninin kemik ve böbrek hedefleri, PTH’nin aktif D üzerinden bağırsakla ilişkisi ve böbrek üstü bezinin komşuluğu iki okuyucuda aynı modellerle incelenir. [Endokrin anatomi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland) · [Gerçek okuyucu denetimi](../tests/e2e/thyroid-and-adrenal-roles.spec.ts)
+
+## Pankreas ve eşeysel bezler
+
+MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 32–33, basılı 30–31. Pankreas anlatımında kanal ve kan çıkışlarını karşılaştıran mevcut çizim ile insülin ve glukagonun geri bildirim modeli Kopya Kağıdı’na bağlandı. Kaynaktaki yumurtalık, yumurta kanalı ve rahim ilişkisi mevcut özgün ön görünümden okunur. Testis için özgün şema, skrotum sınırını, atardamarın geliş yönünü ve toplardamar ağının dönüşünü ayrı adımlarda açar. [Testis anatomisi, OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) · [İki okuyucu denetimi](../tests/e2e/pancreas-and-gonad-roles.spec.ts)
