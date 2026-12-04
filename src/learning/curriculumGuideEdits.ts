@@ -8,6 +8,7 @@ import { transformerExtraScope, transformerNumericalExamples, transformerObserva
 import { circuitElementsExample } from "./circuitElements";
 import { resonanceObservationExample } from "./resonanceObservation";
 import { rationalizationScope } from "./limitConditions";
+import { mitochondrionStructureTitle } from "./mitochondrionStructureEvidence";
 
 // Reviewed display changes keyed to the preserved lesson catalogue.
 export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit | undefined>> = {
@@ -270,6 +271,7 @@ export const curriculumGuideEdits: Readonly<Record<string, CurriculumGuideEdit |
   "solunum-oksijenli-bilanco": {
     "sections": {
       "updates": {
+        "Mitokondriyi dört bölme üzerinden tanı": { title: mitochondrionStructureTitle },
         "Sitozolik NADH’ın kendisi iç zarı geçmez": {
           "paragraphs": [
             "Glikolizin NADH’ı sitozolde oluşur. Bu molekül mitokondrinin iç zarından doğrudan geçemez. Malat-aspartat mekiği elektron eşdeğerini malat üzerinden aktarır ve matrikste ayrı bir NADH oluşur. Gliserol fosfat mekiği elektronları zincire farklı bir noktadan verir.",

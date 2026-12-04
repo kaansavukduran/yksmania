@@ -17,6 +17,7 @@ test("traces the mitochondrion and the two glycolysis branches in both offline r
   ]) {
     await page.goto(`./#/${route}`);
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
+    await expect(page.locator(surface).getByRole("heading", { name: mitochondrionStructureTitle, exact: true })).toBeVisible();
     const scope = `${surface} figure[data-section-figure="${mitochondrionStructureTitle}"]`;
     const figure = page.locator(scope);
     const diagram = figure.getByRole("img");

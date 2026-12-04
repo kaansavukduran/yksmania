@@ -1,6 +1,5 @@
 import { txt, type Lesson, type Question } from "../domain/model";
 import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
-import { mitochondrionStructureTitle } from "./mitochondrionStructureEvidence";
 
 const bounded021 = (v: number, max: number) =>
   Number.isFinite(v) && v >= 0 && v <= max;
@@ -1644,7 +1643,7 @@ const data: Unit021[] = [
         ],
       },
       {
-        title: mitochondrionStructureTitle,
+        title: "Mitokondriyi dört bölme üzerinden tanı",
         paragraphs: [
           "Mitokondrinin dış zarı organeli çevreler; iç zarı matriksi sınırlar ve krista denen kıvrımlar yapar. İki zar arasındaki dar alan zarlar arası boşluktur. İçteki matrikste piruvat oksidasyonu ve Krebs döngüsünün birçok enzimi bulunur. İç zar üzerinde ETS elemanları ve ATP sentaz yer alır; kıvrımlar işlevsel yüzeye katkı verir.",
           "Mitokondrinin kendi DNA’sı, RNA’sı ve ribozomları vardır; ancak bütün proteinlerini bağımsız üretmez, çekirdek kodlu birçok protein dışarıdan gelir. Hücrenin gereksinimine göre mitokondri miktarı, biçimi ve ağ yapısı değişebilir. Enerji gereksinimi yüksek doku örneği önemli bir ilişkidir; tek bir şekilden bütün hücrelerde aynı sayı ve biçim olduğu çıkarılmaz.",
