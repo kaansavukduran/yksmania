@@ -47,8 +47,7 @@ const unescape = (s: string) =>
     .replaceAll("&#x27;", "'");
 describe("030 self-contained scientific question conditions", () => {
   it("appends exactly seven prompt-only views and reverses to the accepted029 helper byte for byte", () => {
-    expect(questionPresentationRevisions).toHaveLength(19);
-    expect(questionPresentationRevisions.slice(12)).toEqual(expected);
+    expect(questionPresentationRevisions.slice(12, 19)).toEqual(expected);
     const text = readFileSync(
       new URL("../src/domain/questionPresentation.ts", import.meta.url),
       "utf8",

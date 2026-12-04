@@ -1,8 +1,8 @@
 {
-  "version": "0.848.0",
+  "version": "0.849.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kılcal damar boyunca konumu değiştir. İki basınç eğrisinin nerede birleştiğini ve sıvı geçişi eğiliminin nasıl yön değiştirdiğini gör.",
-    "en": "Move along a capillary to find where its two pressure lines meet and see the direction of net pressure change."
+    "tr": "İki kılcal basınç sorusunda verilenleri çizimden oku. İpucunda okların yönünü, çözümde işlemi ve net yönü ayrı gör.",
+    "en": "Read the two pressures in each capillary question, then use the optional hint and solution to check the net direction."
   }
 }

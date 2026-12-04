@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.848.0 adayı. Klasik Starling grafiğinde konum değiştikçe basınç farkı ve sıvının yönü birlikte değişir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#kılcal-boyunca-starling-örneği)
+0.849.0 adayı. İki kılcal basınç sorusunda verilenler şekilden okunur. İpucu ve çözüm, net yönü ayrı aşamalarda gösterir. [Kaynak ve denetim](docs/TTKB2026_AYT_BIYOLOJI.md#kılcal-boyunca-starling-örneği)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

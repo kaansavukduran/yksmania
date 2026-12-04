@@ -849,3 +849,5 @@ MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 85–86, basılı 83–84. 
 ## Kılcal boyunca Starling örneği
 
 MEBİ AYT Biyoloji Konu Özetleri Bölüm 1 fiziksel 87, basılı 85. 40 ve 15 mmHg arasındaki kılcal basınç çizgisi 25 mmHg’lik karşı etkiden ayrı gösterilir. Konum sürgüsü, %60’taki kesişmeyi ve iki uçtaki net basınç yönünü aynı sayılardan hesaplar. Ara değerler doğrusal öğretim varsayımına dayanır. Damar altındaki ok basınç yönünü anlatır. [Ders ve Kopya Kağıdı denetimi](../tests/e2e/capillary-gradient-roles.spec.ts)
+
+Aynı sayfadaki karşıt yönler iki mevcut özgün sorunun köküne ayrı çizimlerle bağlandı. İlk çizim verilen basınçları ve yönlerini gösterir. İpucu işaretleri tabloyla hatırlatır. Son çözüm çizimi, ilgili adım açılınca 40 ve 15 mmHg için net yönün ters olduğunu gösterir. Şıklar ve cevaplar mevcut soru sürümlerine bağlıdır. [Çevrimdışı soru ve yardım denetimi](../tests/e2e/starling-question-roles.spec.ts)
