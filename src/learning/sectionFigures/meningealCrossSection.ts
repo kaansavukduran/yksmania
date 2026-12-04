@@ -30,12 +30,12 @@ export const meningealCrossSection = mk({
       C(273, 134, 7, { tone: tone(3, "a"), fill: tone(3, "a") }),
       L(286, 134, 347, 134, { tone: tone(3, "a"), thin: true }),
       L(331, 169, 347, 169, { tone: tone(4, "ink"), thin: true }),
-      T(362, 43, "Kafatası", "e", { bold: pick === 0 }),
-      T(362, 73, "Sert zar", "e", { bold: pick === 1 }),
-      T(362, 103, "Örümceksi zar", "e", { bold: pick === 2 }),
-      T(362, 134, "BOS ve damar", "e", { bold: pick === 3 }),
-      T(362, 169, "İnce zar", "e", { bold: pick === 4 }),
-      T(111, 225, "Beyin dokusu", "c", { bold: true, tone: tone(5, "ink") }),
+      T(362, 43, "Kafatası", "e", { pick: 0, bold: pick === 0 }),
+      T(362, 73, "Sert zar", "e", { pick: 1, bold: pick === 1 }),
+      T(362, 103, "Örümceksi zar", "e", { pick: 2, bold: pick === 2 }),
+      T(362, 134, "BOS ve damar", "e", { pick: 3, bold: pick === 3 }),
+      T(362, 169, "İnce zar", "e", { pick: 4, bold: pick === 4 }),
+      T(111, 225, "Beyin dokusu", "c", { pick: 5, bold: true, tone: tone(5, "ink") }),
     ];
     return { els, readout: ["BOS, beyin-omurilik sıvısıdır. İnce zar, beyin yüzeyindeki kıvrımı izler."] };
   },

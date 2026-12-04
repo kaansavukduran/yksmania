@@ -24,7 +24,7 @@ test("distinguishes damaged myelin and inspects a documented brain photo offline
     const figure = page.locator(scope);
     await figure.getByRole("button", { name: "Normal boğum", exact: true }).press("Enter");
     await expect(figure).toContainText("küçük aralık aynı yerdedir");
-    await figure.getByRole("button", { name: "Miyelin hasarı", exact: true }).press("Enter");
+    await figure.getByRole("img").getByText("Miyelin hasarı", { exact: true }).click();
     await expect(figure).toContainText("önceden örtülü alanın bir bölümü açığa çıkmış");
     await expect(figure.getByRole("img")).toContainText("Açıkta kalan bölüm");
     expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true })).toMatchObject({ issues: [] });
