@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1000.0 adayı. Elektrik Akımı dersi ve Kopya Kağıdı için üç lamba bağlantısı. Akım ve güç değişimini devre, tablo ve çözüm adımı gösteriyor. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#özdeş-lambalarda-bağlantı-ve-parlaklık)
+0.1001.0 adayı. Elektrik Akımı dersi ve Kopya Kağıdı’nda akım yolu, kabloda ısınma ve iki koruma davranışı için dört açıklamalı çizim. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#elektrik-tehlikeleri-ve-koruma)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

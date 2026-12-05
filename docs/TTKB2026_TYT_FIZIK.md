@@ -547,3 +547,7 @@ MEBİ fiziksel 122, basılı 120. sayfadaki yedi elektrikli aletin güç, çalı
 ## Özdeş lambalarda bağlantı ve parlaklık
 
 MEBİ fiziksel 122, basılı 120. sayfanın üç devresi ve Şekil I–II tablosu, 6 Ω özdeş lamba ve ideal kaynağın açıkça belirtildiği modelde yeniden çizildi. K ve L paralel, M seri ise birleşen akım M’den geçer ve M her paralel lambanın dört katı güç harcar. Şekil I’de K, L, M aynı gerilimi alır. Şekil II’de K tam gerilimde kalır, L ve M gerilimi paylaşır. 18 V örneğinde K 54 W, L ve M 13,5 W. Öğrenci kaynak değerini değiştirebilir. Bu oransal karşılaştırma özdeş ve sabit direnç modeli içindir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=122)
+
+## Elektrik tehlikeleri ve koruma
+
+MEBİ fiziksel 123, basılı 121. sayfadaki dört açıklayıcı görselin işlevi çarpılma akım yolu, aşırı ısınma, koruma iletkeni ve koruma cihazı şemalarıyla karşılandı. Kablo ısısı sabit dirençte I²R ile karşılaştırılır. Sigorta aşırı akıma, kaçak akım koruması giden ve dönen akım farkına tepki verir. Topraklama arıza akımı için koruyucu yol sağlar ve tasarlanan kesme düzenine yardım eder. Arıza şemaları tesisat kurma işlemi içermez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=123) · [HSE kaçak akım koruması](https://www.hse.gov.uk/electricity/faq.htm#q10)
