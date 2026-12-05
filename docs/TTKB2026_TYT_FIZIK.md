@@ -747,3 +747,7 @@ MEBİ fiziksel 187, basılı 185. sayfadaki serap örneği Yuri Khristich’in C
 ### Dört yüzeyin döndürdüğü renk kanalları
 
 MEBİ fiziksel 198, basılı 196. sayfanın üstündeki beyaz ve siyah yüzey, yaprak ve elma örnekleri aynı üç kanallı güç modeline bağlanır. Yüzde ve güç değerleri öğretim için seçilmiştir. Yüzeyin geri verdiği pay kanal bazında çarpılır. Yaprak ve elma örnekleri için biyoloji dersindeki iki lisanslı fotoğraf yeniden kullanılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=198) · [Yaprak, UdenVH, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Vitis_vinifera_Rondo_leaf.jpg) · [Elma, Chen ve arkadaşları, CC BY 4.0](https://link.springer.com/article/10.1186/s12870-019-2018-1/figures/1) · [Çevrimdışı test](../tests/e2e/material-color-roles.spec.ts)
+
+### Köşe prizmasında ışığın dönüşü
+
+MEBİ fiziksel 197, basılı 195. sayfada anlatılan bisiklet ve yol reflektörlerine karşılık üç dik yüzlü özgün köşe prizması modeli. Giriş yüzü `x + y + z = 1`. Örnek cam indisi 1,50. İçeride her bacağın geliş açısı 54,7°, sınır açısı 41,8°. Üç yüzün her biri yalnız kendi normalindeki yön bileşenini çevirir. Çizim, birim köşenin düzleme izdüşümüdür. Aynı model ders, Kopya Kağıdı ve çözümde çalışır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Geometri denetimi](../tests/corner-reflector.test.ts) · [Çevrimdışı test](../tests/e2e/corner-reflector-roles.spec.ts)

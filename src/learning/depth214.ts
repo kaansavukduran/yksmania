@@ -9,6 +9,7 @@ import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 import { prismPeriscopeExample, prismPeriscopeSection } from "./mebiPrismPeriscope";
 import { prismCameraExample, prismCameraSection } from "./mebiPrismCamera";
 import { porroPrismExample, porroPrismSection } from "./mebiPorroPrisms";
+import { cornerReflectorExample, cornerReflectorSection } from "./mebiCornerReflector";
 
 /*
  * TYT Fizik optik, manyetizma ve genleşme derinleştirmesi (0.214.0). Kabul
@@ -630,6 +631,11 @@ export const depth214Supplements = {
     appendSection: true as const,
     summary: "İki Porro prizması birbirine dik düzlemlerde birer bileşeni ters çevirir. Toplam dört tam yansımadan sonra ışık ilk giriş yönüne paralel ve aynı yönde ilerler.",
     examples: [porroPrismExample],
+  }, {
+    ...cornerReflectorSection,
+    appendSection: true as const,
+    summary: "Köşe prizmasında üç dik yüz ışının üç yön bileşenini sırayla ters çevirir. Çıkış ışını girişe paralel ve ters yönlüdür.",
+    examples: [cornerReflectorExample],
   }, {
     ...paintColorMixSection,
     summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",

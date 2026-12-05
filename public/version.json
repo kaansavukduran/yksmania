@@ -1,8 +1,8 @@
 {
-  "version": "0.1051.0",
+  "version": "0.1052.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Noktasal ışık kaynağı, opak disk ve perdeyi yandan ve önden incele. Diski kaynağa yaklaştırınca perdedeki daire çapının nasıl değiştiğini ölç.",
-    "en": "Follow a point source, opaque disc, and screen from the side and front. Move the disc to measure how the shadow diameter changes."
+    "tr": "Reflektörde ışığın üç dik yüzeyden geçip geliş yönüne doğru dönmesini izle. Yaprak, elma ve kartların farklı ışıklara nasıl tepki verdiğini karşılaştır.",
+    "en": "Follow three reflections that send light back toward the source. Compare how leaves, apples, and cards reflect different colors of light."
   }
 }
