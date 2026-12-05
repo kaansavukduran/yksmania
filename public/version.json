@@ -1,8 +1,8 @@
 {
-  "version": "0.1023.0",
+  "version": "0.1024.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Sağ duvarı mafsalından döndür ve aynı su miktarıyla üç taban kuvvetini karşılaştır. Ders ve Kopya Kağıdı’nda çevrimdışı incele.",
-    "en": "Rotate the hinged wall and compare the force on the same base with a fixed amount of water. Explore it offline in the lesson and cheat sheet."
+    "tr": "Esnek balonu iki örnek açık hava basıncında karşılaştır. Çap ve hacmin farklı oranda değiştiğini ders ve Kopya Kağıdı çiziminde gör.",
+    "en": "Compare a flexible balloon at two example air pressures. Read the change in diameter and volume in the lesson and cheat sheet."
   }
 }

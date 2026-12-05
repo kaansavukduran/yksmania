@@ -635,3 +635,7 @@ MEBİ fiziksel 137, basılı 135. sayfadaki araç lifti, makaslı platform, fork
 ## Aynı kapta dönen sağ duvar
 
 MEBİ fiziksel 138, basılı 136. sayfadaki K tabanı ve L yan yüzeyi, tek mafsallı kaptaki üç konum olarak yeniden çizildi. Taban alanı 4 m², sıvı 6 m³ ve suyun ağırlığı 60 kN sabit. Dik, dışa ve içe konumların taban kuvveti sırasıyla 60, yaklaşık 51,66 ve 80 kN. Sağ duvarın gerçek uzunluğu ve su hacmi konumlar arasında korunur. Aynı sayfadaki 2S, S ve 3S kuvvetleri mevcut yüzey çiziminde kalır. Basınca ait özgün taban sorusunun verilenleri ve çözümü korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=138)
+
+## Dış basınç ve yükselen esnek balon
+
+MEBİ fiziksel 139, basılı 137. sayfanın esnek balon gözlemi, 760 ve 650 mmHg örnek ölçümlerine bağlanan iki aşamalı bir çizimle açıklandı. Gaz miktarı ve sıcaklık sabit, zarın ek basıncı ihmal edilen küresel modelde 3 L yaklaşık 3,51 L olur. Çap, hacim oranının küp köküyle değişir. Başka hava koşullarına sabit yükseklik-basınç değeri atanmaz. Hava tanecikleri ile Torriçelli sütunları ayrı modellerde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=139)
