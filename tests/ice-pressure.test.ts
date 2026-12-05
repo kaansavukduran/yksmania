@@ -1,7 +1,8 @@
 import { expect, it } from "vitest";
+import { ductPressureTitle } from "../src/learning/ductPressure";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { studyGuide } from "../src/learning/guides";
-import { iceMeltingChange, icePressureExampleTitle, icePressureScaleTitle } from "../src/learning/icePressureObservations";
+import { iceMeltingChange, icePressureExampleTitle, icePressureScaleTitle, snowyMountainPhotoTitle, snowFootprintPhotoTitle } from "../src/learning/icePressureObservations";
 import { icePressureScaleFigure } from "../src/learning/sectionFigures/icePressureScaleFigure";
 
 it("uses the local IAPWS slope for small added pressures near ordinary ice equilibrium", () => {
@@ -13,11 +14,15 @@ it("uses the local IAPWS slope for small added pressures near ordinary ice equil
 it("wires the pressure example to the same decreasing graph in both readers", () => {
   const guide = studyGuide("basinc")!;
   const sheet = studyCheatSheet("detail-125")!;
-  expect(guide.sections.at(-3)?.figureTitle).toBe(icePressureScaleTitle);
-  expect(sheet.sections.at(-3)?.figureTitle).toBe(icePressureScaleTitle);
-  expect(guide.examples.at(-1)).toMatchObject({ title: icePressureExampleTitle });
-  expect(guide.examples.at(-1)?.steps[1].figureTitle).toBe(icePressureScaleTitle);
-  expect(sheet.examples.at(-1)).toMatchObject({ title: icePressureExampleTitle });
-  expect(sheet.examples.at(-1)?.stepFigures?.[1]).toBe(icePressureScaleTitle);
+  for (const reader of [guide, sheet]) {
+    expect(reader.sections.slice(-4).map(({ figureTitle }) => figureTitle)).toEqual([
+      icePressureScaleTitle,
+      snowyMountainPhotoTitle,
+      snowFootprintPhotoTitle,
+      ductPressureTitle,
+    ]);
+  }
+  expect(guide.examples.find(({ title }) => title === icePressureExampleTitle)?.steps[1].figureTitle).toBe(icePressureScaleTitle);
+  expect(sheet.examples.find(({ title }) => title === icePressureExampleTitle)?.stepFigures?.[1]).toBe(icePressureScaleTitle);
   expect(icePressureScaleFigure.draw(100).readout[0]).toContain("−0,0074 °C");
 });

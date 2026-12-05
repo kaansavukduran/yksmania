@@ -683,3 +683,7 @@ MEBİ fiziksel 160, basılı 158. sayfanın parabolik engel notu, ideal yansıma
 ## Eş sürede pes ve tiz ses
 
 MEBİ fiziksel 164, basılı 162. sayfadaki aslan ve kanarya örnekleri lisanslı gerçek fotoğraflarla işlendi. İki genliği eşit ve zaman ölçeği 20 ms olan grafik, 200 ve 400 Hz örneklerinde 4 ve 8 tam titreşim gösterir. Frekans değiştirilince periyot aynı hesapla güncellenir. Sayısal frekanslar özgün model değerleridir. Şişe ve tel modelleri kendi bölümlerindedir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Aslan](https://commons.wikimedia.org/w/index.php?title=File:Male_Lion.jpg&oldid=1175398789) · [Kanarya](https://commons.wikimedia.org/w/index.php?title=File:A_yellow_domestic_canary_on_a_stick.jpg&oldid=779149706)
+
+## Desibel cetvelinde akustik şiddet
+
+MEBİ fiziksel 165, basılı 163. sayfadaki cetvel 0–140 dB aralığında 15 işareti gösterir. Ders ve Kopya Kağıdı aynı değerleri kullanır. Bir işaret seçildiğinde yaklaşık çevre örneği, W/m² birimindeki şiddet ve referansa oran görünür. Örnek düzeyleri uzaklık ve ölçüm koşulları etkiler. Çözümlü 50–70 dB örneği iki 10 dB adımı ve 100 kat şiddet farkını aynı ölçekte gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=165)

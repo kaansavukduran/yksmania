@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1035.0 adayı. Sesin frekansı, eş genlikli iki grafik ve iki gözlem fotoğrafı. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#eş-sürede-pes-ve-tiz-ses)
+0.1036.0 adayı. 0–140 dB cetveli ve akustik şiddet örnekleri. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#desibel-cetvelinde-akustik-şiddet)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
