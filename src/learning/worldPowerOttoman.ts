@@ -1,4 +1,5 @@
 import { portEvidenceQuestion } from "./ottomanPortEvidence";
+import { fleetAndArmyQuestion } from "./ottomanFleetAndArmyEvidence";
 import { txt, type Lesson } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
 
@@ -673,5 +674,6 @@ export const worldPowerOttomanLesson: Lesson = {
       "çok-nedenli-süreç",
     ),
     portEvidenceQuestion,
+    fleetAndArmyQuestion,
   ],
 };

@@ -23,10 +23,11 @@ vi.mock("../src/learning/questionHelpCatalogue.json", async () => ({
   default: (await import("../src/learning/guidance028Humanities.json")).default,
 }));
 const lessonIds = ["dunya-gucu-osmanli", "ses-bilgisi", "sozcukte-yapi"];
+const laterOttomanQuestions = new Set(["dgo-venedik-viyana-fotograf-kaniti", "dgo-deniz-kara-ikmal-kaniti"]);
 const oldLessons = lessonIds.map((id) => {
   const lesson = lessons.find((entry) => entry.id === id)!;
   return id === "dunya-gucu-osmanli"
-    ? { ...lesson, questions: lesson.questions.filter((question) => question.id !== "dgo-venedik-viyana-fotograf-kaniti") }
+    ? { ...lesson, questions: lesson.questions.filter(({ id }) => !laterOttomanQuestions.has(id)) }
     : lesson;
 });
 const raw = oldLessons.flatMap((l) => l.questions);
