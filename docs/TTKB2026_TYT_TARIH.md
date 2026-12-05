@@ -214,3 +214,7 @@ Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2/1.2 ve OGM üni
 ## Ferman ve berat
 
 Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 4/2.2 ve 5/3.3. Ders ve Kopya Kağıdı aynı üç kurmaca kayıttan emri, görevlendirmeyi ve eksik kanıtı sırayla açıyor. Tuğra iki belge türünde de görülebildiği için türü tek başına belirlemiyor. [TDV Ferman](https://islamansiklopedisi.org.tr/ferman) · [TDV Berat](https://islamansiklopedisi.org.tr/berat--belge)
+
+## Kurum ve görev kanıtları
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 5/3.1–3.2, OGM ünite özeti fiziksel 2. Altı kişi veya kurumun işlevi ve kanıt sınırı iki okuyucuda. Aion’un mevcut “İlmiyenin Üç İmza Köşesi” hikâyesinde aynı şema ek inceleme olarak açılıyor. Hikâyedeki görev ve doğru cevap korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)

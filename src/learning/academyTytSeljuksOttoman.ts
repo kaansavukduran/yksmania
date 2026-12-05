@@ -1,3 +1,4 @@
+import { ottomanRoleCluesTitle } from "./ottomanRoleClues";
 import { regionalRuleTitle } from "./regionalRuleEvidence";
 import { rumeliCrossingTitle } from "./rumeliCrossingEvidence";
 import { ottomanConditionsTitle } from "./ottomanConditions";
@@ -143,9 +144,12 @@ export const academyTytSeljuksOttoman = [
     scene: [
       { speaker: "Kâtip", text: "Medresedeki dersi kadı hükmü diye arşivledim. Hepsi aynı imzayı kullanır." },
       { speaker: "Aion", text: "İlmiye içinde farklı görevler var. Hangi kişi hangi işi yaptı?" },
+      { speaker: "Kâtip", text: "Arşiv kedisi bir minderi işgal etmiş. Ayak izleriyle orayı medrese ilan etmiş." },
+      { speaker: "Aion", text: "Bir minderle yalnız barınmayı biliyoruz. Tasavvufi sohbet ya da düzenli ders kaydı varsa onu da oku." },
     ],
     method: "Klasik Osmanlı kurumsal modelinde müderris medresede eğitim verir. Kadı yargı görevi yürütür. Müftü dinî-hukukî konularda görüş bildirir. Görevi soran maddede eylemi tanımla.",
     activity: { figureTitle: "İlmiye: ders, hüküm ve görüşü ayır", instructions: "Ders, hüküm ve görüş kartlarını aç. Bu işlere karşılık gelen görevleri birbirinden ayır." },
+    relatedActivity: { figureTitle: ottomanRoleCluesTitle, instructions: "Minderin yanındaki kaydı aç. Sohbetle düzenli dersin gösterdiği kurumları, hükümle görüşün gösterdiği görevleri karşılaştır." },
     example: { question: "Bir kişi medresede öğrencilere ders veriyor. Bu eylem hangi görevi işaret eder?", steps: ["Verilen iş eğitimdir.", "Medrese eğitiminde müderris görevlidir."] },
     challenge: {
       title: "İkinci İmza Kaydı",

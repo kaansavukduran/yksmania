@@ -1,8 +1,8 @@
 {
-  "version": "0.1086.0",
+  "version": "0.1087.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç Osmanlı kaydını karşılaştır. Emri, göreve atamayı ve tek başına yeterli olmayan tuğrayı ayır. Her kararın gerekçesini ders ve Kopya Kağıdı’nda sırayla aç.",
-    "en": "Compare three Ottoman records. Distinguish an order, an appointment and a seal without enough evidence. Reveal each explanation in both study readers."
+    "tr": "Aion’la Osmanlı arşivindeki altı görevi ve kurumu ayır. Ders ve Kopya Kağıdı’nda her işin dayanağını, hikâyede ise tek bir ipucunun sınırını gör.",
+    "en": "Compare six Ottoman institutions and roles with Aion. Read their evidence in the lesson and study sheet, then test the clues inside the existing story."
   }
 }
