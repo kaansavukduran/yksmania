@@ -19,9 +19,14 @@ test("opens the verified TYT Mathematics, Chemistry and Biology booklet pages fr
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
   for (const [year, section, topic, question, physicalPage, file] of bookletPages) {
     await page.goto(`./#/topic?id=${topic}&mode=questions`);
-    const panel = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?", exact: true });
+    const panel = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?", exact: true })
+      .and(page.locator(`[aria-labelledby="osym-TYT-${topic}"]`));
+    await expect(panel).toBeVisible();
     const more = panel.getByRole("button", { name: /^Tümünü göster/ });
-    if (await more.isVisible()) await more.press("Enter");
+    if (await more.isVisible()) {
+      await more.press("Enter");
+      await expect(panel.getByRole("button", { name: "Daha az göster", exact: true })).toHaveAttribute("aria-expanded", "true");
+    }
     const record = panel.locator(".osym-pattern").filter({ hasText: `${year} TYT · ${section} · ${question}. soru` });
     await expect(record).toHaveCount(1);
     await expect(record.getByRole("link", { name: "ÖSYM’de soru sayfasını aç (internet)" })).toHaveAttribute(
