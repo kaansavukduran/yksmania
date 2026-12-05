@@ -89,6 +89,8 @@ import { baseIsolationPhotos } from "./mebiBaseIsolationPhoto";
 import { crookesPhotos } from "./mebiCrookesRadiometerPhoto";
 import { ambulanceLetteringPhoto } from "./mebiAmbulanceLetteringPhoto";
 import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
+import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
+import { waterGlintPhotoTitle } from "../mebiWaterGlint";
 import { opticalMaterialPhotos } from "./mebiOpticalMaterialPhotos";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
@@ -1010,8 +1012,22 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["golge-yari-golge", opticalMaterialPhotos],
   ["dogrusal-hareket", new Map([[walkwayPhotoTitle, walkwayPhoto]])],
   ["madde-ozkutle", new Map([...densityObservationPhotos, ...densityMaterialPhotos, ...supportScalingPhotos, ...surfaceObservationPhotos, ...wettingPhotos])],
-  ["duzlem-ayna", new Map([
+  ["duzlem-ayna", new Map<string, LessonPhoto>([
     [reflectionWavefrontPhoto.figure.title, reflectionWavefrontPhoto],
+    [waterGlintPhotoTitle, {
+      figure: {
+        kind: "image",
+        title: waterGlintPhotoTitle,
+        alt: "Gün batımında kıyıdaki dalgalı suda altın renkli parlak şeritler ve koyu aralıklar. Açık renkli köpük suyun kıyıya ulaştığı çizgide.",
+        src: waterGlintImage,
+        width: 960,
+        height: 541,
+        assetSHA256: "4b32c605f0dddc6bfb71717802122263dd298ad86e92a79f96e05e98146d5bb7",
+      },
+      url: "https://commons.wikimedia.org/w/index.php?oldid=1094844187&title=File:Sunset_rolling_waves.jpg",
+      credit: "Mingiki · Wikimedia Commons · 960 px sürüm",
+      licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
+    }],
     [ambulanceLetteringPhoto.figure.title, ambulanceLetteringPhoto],
   ])],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],

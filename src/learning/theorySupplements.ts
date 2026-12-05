@@ -389,6 +389,7 @@ import { mirrorViewFieldExample, mirrorViewFieldSection } from "./mebiMirrorView
 import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
+import { waterGlintExample, waterGlintPhotoSection, waterGlintSection } from "./mebiWaterGlint";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
 import { pointShadowSolutionTitle } from "./mebiPointShadow";
@@ -1188,6 +1189,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...reflectionWavefrontPhotoSection,
     appendSection: true,
     summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+  }, {
+    ...waterGlintPhotoSection,
+    appendSection: true,
+    summary: "Gerçek kıyı fotoğrafında denizin aydınlık çizgilerini ve aralarındaki koyu suyu ayırt et.",
+  }, {
+    ...waterGlintSection,
+    appendSection: true,
+    examples: [waterGlintExample],
+    summary: "Dalgalı yüzeyin normalleri farklı yönlere bakar. Her temas kendi normaline göre eşit açılarla yansıtır.",
   }, {
     ...reflectedVisibilitySection,
     appendSection: true,

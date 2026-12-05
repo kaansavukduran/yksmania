@@ -1,8 +1,8 @@
 {
-  "version": "0.1055.0",
+  "version": "0.1056.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir kavşağın ne kadarını görebildiğini düz ve tümsek aynada karşılaştır. Aynanın eğrilik yarıçapını değiştirerek yol sınırlarını izle.",
-    "en": "Compare the same road scene in flat and convex mirrors. Adjust the radius of curvature to see how the visible boundary moves."
+    "tr": "Durgun ve dalgalı suya gelen ışınların nasıl yansıdığını karşılaştır. Dalga genliğini değiştirerek her temasın normalini ve ışın yönünü izle.",
+    "en": "Compare light reflected from flat and rippled water. Change the wave amplitude to follow the surface normals and reflected rays."
   }
 }
