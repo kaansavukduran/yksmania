@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { frontierEvidenceSection } from "./frontierCoalitionEvidence";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
 import { settlementPolicyExample, settlementPolicyTitle } from "./settlementEvidence";
@@ -1664,6 +1665,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth229Supplements,
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
+    ...frontierEvidenceSection,
+    appendSection: true,
+  }, {
     ...bayezidPaintingSection,
     summary: "Chlebowski’nin 1878 tablosu 1402’den sonraki esaretin geç tarihli bir tasviridir. Olayın tarihini ve sonuçlarını dönem kaynaklarıyla birlikte öğren.",
     appendSection: true,

@@ -3780,6 +3780,7 @@ progress::-moz-progress-bar {
   }
   .guide-table :is(td, th[scope="row"]) {
     padding: 0.6rem min(0.6rem, 6px);
+    overflow-wrap: anywhere;
   }
   .guide-table tr td:last-child {
     border-bottom: 0;

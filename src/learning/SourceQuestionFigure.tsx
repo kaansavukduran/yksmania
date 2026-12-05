@@ -1,4 +1,5 @@
 import { useId, useRef, useState, type ReactNode } from "react";
+import { GuideTable } from "./GuideTable";
 import "./sourceQuestionFigure.css";
 
 export type SourceMathNode =
@@ -335,27 +336,14 @@ export function SourceQuestionFigure({
           ) : <p className="source-figure-fallback">{figure.alt}</p>
         ) : <ImageFigure key={figure.src} figure={figure} />
       ) : figure.kind === "table" ? (
-        <div
-          className="source-figure-table-scroll"
-          role="region"
-          aria-label={figure.title}
-          tabIndex={staticImage ? undefined : 0}
-        >
-          <table className="source-figure-table">
-            <caption>{figure.alt}</caption>
-            <thead>
-              <tr>{figure.headers.map((header) => <th key={header} scope="col">{header}</th>)}</tr>
-            </thead>
-            <tbody>
-              {figure.rows.map(([label, ...values]) => (
-                <tr key={label}>
-                  <th scope="row">{label}</th>
-                  {values.map((value, i) => <td key={i}>{value}</td>)}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <GuideTable
+          title={figure.title}
+          regionLabel={figure.title}
+          caption={figure.alt}
+          table={{ headers: figure.headers, rows: figure.rows, rowHeaders: true }}
+          focusable={!staticImage}
+          formatText={(text) => text}
+        />
       ) : figure.kind === "math" ? (
         <div
           className="source-math-layout"

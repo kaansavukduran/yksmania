@@ -1,3 +1,4 @@
+import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
 import { settlementEvidenceFigures, settlementEvidenceQuestion, settlementPolicySource } from "./settlementEvidence";
 import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
@@ -458,6 +459,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const frontierQuestion = {
+  id: frontierEvidenceQuestion.id,
+  prompt: frontierEvidenceQuestion.prompt.tr,
+  options: frontierEvidenceQuestion.options.map((option) => option.tr),
+  answer: frontierEvidenceQuestion.answer,
+  hint: frontierEvidenceQuestion.hint.tr,
+  explanation: frontierEvidenceQuestion.explanation.tr,
+  guidance: frontierEvidenceQuestion.guidance,
 };
 
 const settlementQuestion = {
@@ -955,6 +966,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
+  }],
+  [frontierQuestion.id, {
+    stemRevision: stemRevision(frontierQuestion),
+    helpRevision: helpRevision(frontierQuestion, frontierQuestion.guidance),
+    title: "2026 AYT TDE–SB1 · Osmanlı Beyliği’nde farklı aktörler",
+    pageLabel: "Fiziksel 11. sayfa, basılı 9, 29. soru",
+    itemLabel: "Ortak beceri: yerel iş birliği ve farklı insan kaynaklarından çıkarım. Kayıt tablosu, alıştırma ve seçenekler özgün.",
+    publicUrl: frontierEvidenceSource,
+    figures: frontierEvidenceFigures,
   }],
   [settlementQuestion.id, {
     stemRevision: stemRevision(settlementQuestion),

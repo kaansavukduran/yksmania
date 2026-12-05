@@ -1,4 +1,5 @@
 import { ottomanStraitMapQuestion } from "../ottomanStraitMap";
+import { frontierEvidenceQuestion } from "../frontierCoalitionEvidence";
 import { settlementEvidenceQuestion } from "../settlementEvidence";
 import { txt, type Question } from "../../domain/model";
 import { node as n, type NarrativePack } from "./types";
@@ -681,6 +682,7 @@ export const ottomanQuestions: Record<string, Question[]> = {
     ),
     settlementEvidenceQuestion,
     ottomanStraitMapQuestion,
+    frontierEvidenceQuestion,
   ],
   "osmanli-askeri-teskilat": [
     question(

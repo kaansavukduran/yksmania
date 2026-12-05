@@ -1,26 +1,38 @@
 import { useId } from "react";
 import { typeset } from "../domain/typeset";
-import type { GuideSection } from "./guides/types";
 
 export function GuideTable({
   title,
   table,
   idPrefix,
+  caption,
+  regionLabel,
+  focusable = true,
+  formatText = typeset,
 }: {
   title: string;
-  table: NonNullable<GuideSection["table"]>;
+  table: {
+    headers: readonly string[];
+    rows: readonly (readonly string[])[];
+    rowHeaders?: true;
+  };
   idPrefix?: string;
+  caption?: string;
+  regionLabel?: string;
+  focusable?: boolean;
+  formatText?: (text: string) => string;
 }) {
   const localId = useId();
   const prefix = idPrefix ?? localId;
   return (
-    <div className="guide-table" role="region" tabIndex={0} aria-label={`${typeset(title)} tablosu`}>
+    <div className="guide-table" role="region" tabIndex={focusable ? 0 : undefined} aria-label={regionLabel ?? `${typeset(title)} tablosu`}>
       <table role="table">
+        {caption && <caption>{formatText(caption)}</caption>}
         <thead role="rowgroup">
           <tr role="row">
             {table.headers.map((header, index) => (
               <th scope="col" role="columnheader" id={`${prefix}-col-${index}`} key={index}>
-                {typeset(header)}
+                {formatText(header)}
               </th>
             ))}
           </tr>
@@ -35,14 +47,14 @@ export function GuideTable({
                   if (rowHeader && index === 0) {
                     return (
                       <th scope="row" role="rowheader" id={rowHeader} headers={column} key={index}>
-                        {typeset(cell)}
+                        {formatText(cell)}
                       </th>
                     );
                   }
                   return (
                     <td role="cell" headers={rowHeader ? `${column} ${rowHeader}` : column} key={index}>
-                      <span className="guide-table-cell-label" aria-hidden="true">{typeset(table.headers[index])}</span>
-                      <span className="guide-table-cell-value">{typeset(cell)}</span>
+                      <span className="guide-table-cell-label" aria-hidden="true">{formatText(table.headers[index])}</span>
+                      <span className="guide-table-cell-value">{formatText(cell)}</span>
                     </td>
                   );
                 })}

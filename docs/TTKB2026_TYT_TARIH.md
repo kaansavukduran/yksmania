@@ -116,3 +116,7 @@ OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel 
 ## Fetret Devri’nde yönetim merkezleri
 
 OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski’nin 1878 tarihli yağlıboya tablosu. Aynı eser, 1.600 × 980 kamu malı çoğaltmasıyla ders ve Kopya Kağıdı’nda çevrimdışı açılır. Eserin 1402’deki olaydan 476 yıl sonra yapıldığı gösterilir. Fiziksel 68–69 anlatımından hareketle üç adımda Ankara yenilgisi, Edirne, Bursa, Tokat–Amasya örnek merkezleri ve 1413’teki toparlanma karşılaştırılır. [OGM sayfası ve Görsel 2.30](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Eser ve kamu malı kaydı](https://commons.wikimedia.org/w/index.php?title=File:Chlebowski-Bajazyt_w_niewoli.jpg&oldid=1199521933)
+
+## Sınırda üç farklı iş birliği
+
+2026 AYT TDE–SB1 29. sorusu sınır önderleri, Bizanslı bazı yerel yöneticiler ve Karesi’den gelen komutanlar üzerinden üç iddiayı ayrı ayrı sınar. Soru fiziksel 11, basılı 9. Fiziksel 50’deki resmî cevap E. Uygulamadaki özgün üç kayıt tablosu aynı kanıt okuma becerisini başka örnekle çalıştırır. Anlatımdaki çözümlü örnek bir kayıt eksildiğinde hangi sonucun açık kaldığını gösterir. Kopya Kağıdı’nda, soru kökünde, ipucunda ve üç çözüm adımında gerekli veri tablosu bulunur. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
