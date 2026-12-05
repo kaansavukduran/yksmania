@@ -1,3 +1,4 @@
+import { lampBrightnessFigures } from "./lampBrightnessFigures";
 import { applianceEnergyFigures } from "./applianceEnergyFigures";
 import { electricalEnergyTimeFigures } from "./electricalEnergyTimeFigures";
 import { parallelCellRuntimeFigures } from "./parallelCellRuntimeFigures";
@@ -416,6 +417,7 @@ const elektrik: Record<string, FigureDef> = {
   ...parallelCellRuntimeFigures,
   ...electricalEnergyTimeFigures,
   ...applianceEnergyFigures,
+  ...lampBrightnessFigures,
   [meterConnectionsTitle]: {
     caption: "Aletin uçlarını takip et. Ayrı ölçü kolu paralel, tek akım yolu üzerinde duran alet seridir.",
     alt: "8 volt kaynak ve 4 ohm direnç. Başlangıçta ampermetre ana kolda, voltmetre direncin iki ucunda. Dört karşılaştırma adımı aletleri ayrı ayrı seri veya paralel bağlar. Seçili durum çizimin altında yazıyor.",

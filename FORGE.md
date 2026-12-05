@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.999.0 adayı. Elektrikli aletlerin yedi ölçüm satırı ders ve Kopya Kağıdı’nda. Aynı eksenlerde buzdolabının ve fırının enerji alanlarını karşılaştır. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#elektrikli-aletlerde-tüketim-tablosu)
+0.1000.0 adayı. Elektrik Akımı dersi ve Kopya Kağıdı için üç lamba bağlantısı. Akım ve güç değişimini devre, tablo ve çözüm adımı gösteriyor. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#özdeş-lambalarda-bağlantı-ve-parlaklık)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

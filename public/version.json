@@ -1,8 +1,8 @@
 {
-  "version": "0.999.0",
+  "version": "0.1000.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı dersi ve Kopya Kağıdı’nda yedi aletin güç, süre ve enerji tablosunu incele. Buzdolabı ve fırını aynı ölçekle sırayla karşılaştır.",
-    "en": "Compare seven appliances by power, time, and energy in the Electricity lesson and cheat sheet. Toggle between a fridge and an oven on the same graph scale."
+    "tr": "Elektrik Akımı dersi ve Kopya Kağıdı’nda üç lamba bağlantısını değiştir. Hangi lambanın gerilimi ve gücü değişiyor, devreyle birlikte incele.",
+    "en": "Switch between three lamp connections in the Electricity lesson and cheat sheet. Follow how voltage and power change alongside the circuit diagram."
   }
 }

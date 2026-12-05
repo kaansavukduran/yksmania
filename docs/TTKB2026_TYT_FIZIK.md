@@ -543,3 +543,7 @@ MEBİ fiziksel 120–121, basılı 118–119. sayfalardaki yük, gerilim, enerji
 ## Elektrikli aletlerde tüketim tablosu
 
 MEBİ fiziksel 122, basılı 120. sayfadaki yedi elektrikli aletin güç, çalışma süresi ve enerji değerleri seçilebilir tablo ve bağlı grafiğe aktarıldı. Buzdolabı 0,3 kW × 24 saat = 7,2 kWh, fırın 2 kW × 1 saat = 2 kWh. Süre payı sıfır olunca alan sıfır olur. Aynı ölçekli iki ayrı çözüm çizimi alanları karşılaştırır. Bunlar sabit güç varsayımıyla alıştırma değerleridir. Alt yarıdaki lamba devreleri ayrı iş. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=122)
+
+## Özdeş lambalarda bağlantı ve parlaklık
+
+MEBİ fiziksel 122, basılı 120. sayfanın üç devresi ve Şekil I–II tablosu, 6 Ω özdeş lamba ve ideal kaynağın açıkça belirtildiği modelde yeniden çizildi. K ve L paralel, M seri ise birleşen akım M’den geçer ve M her paralel lambanın dört katı güç harcar. Şekil I’de K, L, M aynı gerilimi alır. Şekil II’de K tam gerilimde kalır, L ve M gerilimi paylaşır. 18 V örneğinde K 54 W, L ve M 13,5 W. Öğrenci kaynak değerini değiştirebilir. Bu oransal karşılaştırma özdeş ve sabit direnç modeli içindir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=122)
