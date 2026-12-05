@@ -1,8 +1,8 @@
 {
-  "version": "0.1004.0",
+  "version": "0.1005.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki mıknatıs sorusunda karşılıklı kutupları ve asılı cismin iki gözlemini çizimle gör. İpucundan sonra kuvvet okları ve mıknatıslanma adımlarını aç.",
-    "en": "See the facing poles and both suspended-object observations in two magnetism questions. Open hints and follow the force and magnetization diagrams."
+    "tr": "İki Mıknatıslar sorusunda verilen çubuk ve B vektörünü çizimle gör. Çözümü açınca alan çizgisinin dönüşünü ve pusulanın N ucunu incele.",
+    "en": "See the given bar magnet and B vector in two questions. Open the solution to follow the closing field line and the compass orientation."
   }
 }

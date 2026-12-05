@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1004.0 adayı. İki mevcut Mıknatıslar sorusunun verilenlerini ve çözümünü, karşılıklı kutuplar ve çekilme şekilleri gösteriyor. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#karşılıklı-kutupların-ve-çekilmenin-soru-şekilleri)
+0.1005.0 adayı. Mevcut iki Mıknatıslar sorusunda verilen yerel alan ile çubuğun iç ve dış çizgileri, yön okları da ilgili çözüm adımında. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#alan-çizgisinde-yön-ve-pusula-soruları)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

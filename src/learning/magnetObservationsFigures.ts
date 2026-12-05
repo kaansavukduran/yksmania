@@ -11,7 +11,7 @@ function bar(left: number, top: number, right: number, bottom: number) {
   return corner.map((from, index) => ({ from, to: corner[(index + 1) % corner.length] }));
 }
 
-function horizontalArrow(fromX: number, toX: number, y: number) {
+export function horizontalMagnetArrow(fromX: number, toX: number, y: number) {
   const corner = toX + (toX < fromX ? 12 : -12);
   return [
     { from: [fromX, y] as Point, to: [toX, y] as Point, emphasis: true },
@@ -31,7 +31,7 @@ function facingPoles(showForce: boolean, markFacing: boolean): Geometry {
     segments: [
       ...bar(26, 64, 136, 102), ...bar(200, 64, 310, 102),
       { from: [82, 64], to: [82, 102] }, { from: [254, 64], to: [254, 102] },
-      ...(showForce ? [...horizontalArrow(108, 39, 40), ...horizontalArrow(228, 297, 40)] : []),
+      ...(showForce ? [...horizontalMagnetArrow(108, 39, 40), ...horizontalMagnetArrow(228, 297, 40)] : []),
     ],
     points: markFacing && !showForce ? [{ at: [136, 115], emphasis: true }, { at: [200, 115], emphasis: true }] : [],
     labels: [

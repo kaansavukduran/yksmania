@@ -1,3 +1,4 @@
+import { barFieldDirectionFigures, barFieldDirectionQuestion, compassDirectionFigures, compassDirectionQuestion } from "./magnetDirectionQuestionFigures";
 import { facingPolesFigures, facingPolesQuestion, unknownMagnetismFigures, unknownMagnetismQuestion } from "./magnetObservationsFigures";
 import { northNoonFigures, northNoonQuestionId, polarNoonFigures, polarNoonQuestionId } from "./solarNoonCompanionFigures";
 import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
@@ -634,6 +635,24 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 112. sayfa · 9.1.4",
     itemLabel: "Yerel öğlede Güneş yüksekliği, özgün uygulama sorusu",
     figures: solarNoonFigures,
+  }],
+  [barFieldDirectionQuestion, {
+    stemRevision: "017da9e30bf0eb",
+    helpRevision: "008757e8315d2c",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 125. sayfa, basılı 123",
+    itemLabel: "Çubuk mıknatısın alan çizgisi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125",
+    figures: barFieldDirectionFigures,
+  }],
+  [compassDirectionQuestion, {
+    stemRevision: "1e00bc546371ed",
+    helpRevision: "07069bd05c246c",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 125. sayfa, basılı 123",
+    itemLabel: "Verilen yerel alanda pusulanın N ucu, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125",
+    figures: compassDirectionFigures,
   }],
   [facingPolesQuestion, {
     stemRevision: "11814736e843bb",

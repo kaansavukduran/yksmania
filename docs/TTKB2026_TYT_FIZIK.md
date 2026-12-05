@@ -563,3 +563,7 @@ MEBİ fiziksel 124–125, basılı 122–123’teki U mıknatıs ve asılı çub
 ## Karşılıklı kutupların ve çekilmenin soru şekilleri
 
 MEBİ fiziksel 126, basılı 124. sayfadaki N–N düzeni ve her iki kutba çekilen asılı cisim, mevcut iki özgün sorunun verilenlerine bağlandı. Kök N uçlarını veya X cisminin iki gözlemini gösterir. İpucu verilenleri ayırır. İtme okları ve indüklenmiş kutup modeli yalnız ilgili çözüm adımında açılır. İki sorunun metni, cevap anahtarı ve seçeneği yerinde kalır. Demir tozu karşılaştırması ve ok işaretlenmeyen K/L çıkarımı ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)
+
+## Alan çizgisinde yön ve pusula soruları
+
+MEBİ fiziksel 125, basılı 123. sayfadaki dış/iç alan yolu ve teğet pusula çizimi mevcut iki özgün karta bağlandı. Kökün dış yayı yönsüz. Yönler ve dönüş oku çözüm basamaklarında gösterilir. Diğer kökte verilen sağa B oku bulunur. Pusula iğnesi, önceki yardım adımları açıldıktan sonra görünür. Kaynak sayfası ve soru kimlikleri farklı, özgün kartın cevabı ve geçmişi korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125)
