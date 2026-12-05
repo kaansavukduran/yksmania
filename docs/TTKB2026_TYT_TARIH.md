@@ -132,3 +132,7 @@ OGM Tarih 10 fiziksel ve basılı 61–62’de iskân ve istimâlet, 68–69’d
 ## Bitinya’da kıyı ve iç kesim
 
 OGM Tarih 10 fiziksel ve basılı 53, Harita 2.2. Üç adımda Marmara, Karadeniz ve iç kesim ile Söğüt–Domaniç çevresine ait 12 seçili konum incelenir. Yaklaşık ölçek ve kuzey oku anlatımda, Kopya Kağıdı’nda ve örnek çözümünde birlikte kullanılır. Kıyılar Natural Earth 1:50m. İznik Gölü © OpenStreetMap katılımcıları, WGS84 konumları sadeleştirildi. Tarihî sınırlar dönemlere göre değişir. [OGM Harita 2.2](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=53) · [Natural Earth verisi](https://www.naturalearthdata.com/about/terms-of-use/) · [İznik Gölü](https://www.openstreetmap.org/relation/1319095) · [OpenStreetMap lisansı](https://www.openstreetmap.org/copyright)
+
+## Kayı damgası hangi bilgiyi verir?
+
+OGM Tarih 10 fiziksel ve basılı 53’teki Görsel 2.6’da II. Murad’ın ok ucundaki Kayı damgası yer alır. Amasya Müzesi kataloğunun dijital 454. sayfası bazı mangırlarda aynı işaretin görüldüğünü aktarır. Ders ve Kopya Kağıdı, ok ucu çiziminde damganın yerini, iki ok ile yayın biçimini ve bakır para üzerindeki kullanımını açar. Çözümlü örnekte kullanım kanıtı ile hanedanın soy geçmişini araştırmak için gereken kayıtlar karşılaştırılır. Nesne çizimleri şematiktir. [OGM Görsel 2.6](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=53) · [Amasya Müzesi kataloğu](https://amasya.bel.tr/uploads/e-kitap/kitap/amasya-muzesi/files/basic-html/page454.html)

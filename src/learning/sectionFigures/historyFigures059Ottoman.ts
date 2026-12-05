@@ -1,3 +1,4 @@
+import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
 import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
 import { originInterpretationsFigure, originInterpretationsTitle } from "../ottomanOriginInterpretations";
 import { ottomanStraitSectionFigure, ottomanStraitSectionTitle } from "../ottomanStraitMap";
@@ -291,6 +292,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
   },
   "osmanli-kurulus-siyaseti": {
     [bithyniaStudyMapTitle]: bithyniaStudyMap,
+    [kayiMarkTitle]: kayiMarkFigure,
     [originInterpretationsTitle]: originInterpretationsFigure,
     [ottomanStraitSectionTitle]: ottomanStraitSectionFigure,
     [fetretCentresTitle]: fetretCentresFigure,
