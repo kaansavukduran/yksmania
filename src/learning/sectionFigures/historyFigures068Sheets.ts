@@ -215,7 +215,7 @@ const LATE: YEv[] = [
   { y: 1566, s: "Zigetvar", cat: 0, what: "Kale alındı; Kanuni sefer sırasında öldü. Haber ordu dönene kadar saklandı." },
   { y: 1568, s: "Edirne Antlaşması", cat: 2, what: "Habsburglarla barış; Avusturya'nın yıllık ödemesi sürdü." },
   { y: 1569, s: "Don–Volga kanalı", cat: 1, what: "Rus ilerleyişine karşı Hazar'a su yolu açma girişimi; kanal tamamlanamadı." },
-  { y: 1569, s: "Fransa ahitnamesi", cat: 2, what: "Fransa'ya verilen ticari ayrıcalıklar yazılı ahitnameyle yenilendi; Habsburg dengesine yönelik bir araçtır." },
+  { y: 1569, s: "Fransa ahitnamesi", cat: 2, what: "Fransa’ya Venedik örneğine göre yeni ticari imtiyaz tanındı. Düzenleme Habsburg karşısındaki denge siyasetinin parçasıydı." },
   { y: 1571, s: "Kıbrıs", cat: 0, what: "1570'te başlayan sefer 1571'de tamamlandı; ada Venedik'ten alındı, Doğu Akdeniz yolu güvenceye girdi." },
   { y: 1571, s: "İnebahtı", cat: 1, what: "Haçlı donanması Osmanlı donanmasını yendi; kayıp ağırdı ama donanma ertesi yıl yeniden kuruldu." },
   { y: 1574, s: "Tunus", cat: 0, what: "Tunus İspanya'dan kesin olarak alındı; Kuzey Afrika kıyısında denetim sürdü." },

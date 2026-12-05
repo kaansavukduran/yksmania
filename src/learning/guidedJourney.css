@@ -74,6 +74,17 @@
 .exam-teaching-case .source-question-figure {
   max-inline-size: 22rem;
 }
+@media screen and (max-width: 700px) {
+  .exam-teaching-case {
+    border-inline-start: 0;
+    border-block-start: 3px solid var(--accent);
+    padding-inline: 0;
+  }
+  .exam-teaching-case ol {
+    padding-inline-start: 0;
+    list-style-position: inside;
+  }
+}
 
 /* Numbered pages in the single reading mode. */
 .guide-section,

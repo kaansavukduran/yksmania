@@ -411,6 +411,16 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { anatolianTeachersSection } from "./anatolianTeachers";
+import { ottomanCivilizationOverviewSection } from "./ottomanCivilizationAreas";
+import { vakfiyeEvidenceSection } from "./ottomanVakfiyeEvidence";
+import { ottomanDocumentSection } from "./ottomanDocumentEvidence";
+import { ottomanRoleCluesSection } from "./ottomanRoleClues";
+import { ottomanCityServicesSection } from "./ottomanCityServices";
+import { vakfiyeConditionSection } from "./vakfiyeConditionEvidence";
+import { ottomanTransferPracticeSection } from "./ottomanTransferPractice";
+import { ottomanTradePrivilegeSupplement } from "./ottomanTradePrivilege";
+import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
 import { earlyOttomanForcesSection } from "./earlyOttomanForces";
@@ -1676,6 +1686,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "dunya-gucu-osmanli": [ottomanTradePrivilegeSupplement],
+  "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection, ottomanCityServicesSection, vakfiyeConditionSection, ottomanTransferPracticeSection, ...depth228Supplements["osmanli-medeniyeti"]],
   "osmanli-askeri-teskilat": [
     earlyOttomanForcesSection,
     { ...ottomanAuthoritySection, appendSection: true },
@@ -1683,6 +1695,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     timarServiceSection,
     { ...timarRecordCompletionSection, appendSection: true },
     { ...ottomanConditionsSection, appendSection: true },
+    { ...ottomanMisconceptionsSection, appendSection: true },
     ...depth228Supplements["osmanli-askeri-teskilat"],
   ],
   "osmanli-kurulus-siyaseti": [{

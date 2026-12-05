@@ -160,6 +160,7 @@ export type El =
       at?: Dir;
       tone?: Tone;
       small?: boolean;
+      large?: boolean;
       bold?: boolean;
       /** Secondary label (axis numbers): hidden when it would collide. */
       soft?: boolean;
@@ -288,6 +289,7 @@ export const txt = (
   opts: {
     tone?: Tone;
     small?: boolean;
+    large?: boolean;
     bold?: boolean;
     soft?: boolean;
     pick?: number;
@@ -345,6 +347,9 @@ export interface FigureDef {
 const W = 640;
 const PAD = 34;
 const MAX_H = 480;
+const LARGE_LABEL_FS = 30;
+const textFontSize = (label: Extract<El, { k: "text" }>) =>
+  label.large ? LARGE_LABEL_FS : label.small ? SMALL_FS : LABEL_FS;
 const DIRS: Record<Dir, [number, number]> = {
   n: [0, -1],
   ne: [0.72, -0.72],
@@ -442,8 +447,10 @@ function layout(els: El[], maxH = MAX_H) {
       dy = DIRS[at][1] * off;
       anchor = anchorFor(at);
       shift = baselineShift(at);
-      if (el.k === "text" && el.small) fs = SMALL_FS;
-      if (el.k === "text") weight = el.small ? 500 : el.bold ? 700 : 600;
+      if (el.k === "text") {
+        fs = textFontSize(el);
+        weight = el.small ? 500 : el.bold ? 700 : 600;
+      }
       // A pickable capsule reaches 7 units beyond its text.
       if (el.k === "text" && el.pick !== undefined) pad = 7;
       anchorPoint = el.p;
@@ -788,7 +795,7 @@ function planLabels(
         anchor: anchorFor(at),
         dy: baselineShift(at),
       };
-      const fs = el.small ? SMALL_FS : LABEL_FS;
+      const fs = textFontSize(el);
       const weight = el.small ? 500 : el.bold ? 700 : 600;
       if (el.pick !== undefined && pickable) {
         reqs.push({ key: i, text: el.s, fs, weight, spots: [base], fixed: true, plate: true });
@@ -1261,6 +1268,9 @@ function Render({
       case "text": {
         const [x, y] = P(el.p);
         const d = DIRS[el.at ?? "c"];
+        const labelClass = `${cls(el.tone)} sf-label${el.small ? " sf-small" : ""}${el.large ? " sf-label-large" : ""}${el.bold ? " sf-strong" : ""}`;
+        const fontSize = el.large ? LARGE_LABEL_FS : el.small ? 17 : 21;
+        const weight = el.small ? 500 : el.bold ? 700 : 600;
         if (el.pick !== undefined && onPick) {
           const pick = el.pick;
           return (
@@ -1271,9 +1281,9 @@ function Render({
               anchor={anchorFor(el.at ?? "c")}
               dy={baselineShift(el.at ?? "c")}
               tone={cls(el.tone)}
-              className={`${cls(el.tone)} sf-label${el.small ? " sf-small" : ""}${el.bold ? " sf-strong" : ""} sf-pickable`}
-              estimate={textWidth(el.s, el.small ? 17 : 21, el.small ? 500 : el.bold ? 700 : 600)}
-              size={el.small ? 17 : 21}
+              className={`${labelClass} sf-pickable`}
+              estimate={textWidth(el.s, fontSize, weight)}
+              size={fontSize}
               onPick={() => onPick(pick)}
             >
               {el.s}
@@ -1285,10 +1295,10 @@ function Render({
         return label(
           i,
           el.s,
-          `${cls(el.tone)} sf-label${el.small ? " sf-small" : ""}${el.bold ? " sf-strong" : ""}`,
+          labelClass,
           cls(el.tone),
-          el.small ? 17 : 21,
-          el.small ? 500 : el.bold ? 700 : 600,
+          fontSize,
+          weight,
         );
       }
     }

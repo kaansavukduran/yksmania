@@ -1,3 +1,11 @@
+import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
+import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
+import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
+import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
+import {
+  ottomanCavalryQuestionFigures, ottomanCavalryQuestionId,
+  ottomanSharedCluesQuestionFigures, ottomanSharedCluesQuestionId,
+} from "./ottomanCavalryQuestionFigures";
 import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
 import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
@@ -1312,6 +1320,60 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  ...ottomanCampaignQuestionFigures.map(({ id, page, ...binding }): [string, FigureBinding] => [
+    id,
+    {
+      ...binding,
+      title: "OGM Tarih 10 · Dünya Gücü Osmanlı",
+      pageLabel: `Fiziksel ve basılı ${page}. sayfa`,
+      publicUrl: `https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=${page}`,
+    },
+  ]),
+  ...ottomanOfficeQuestionFigures.map(({ id, ...binding }): [string, FigureBinding] => [
+    id,
+    {
+      ...binding,
+      title: "OGM Tarih 10 · Beylikten Devlete Osmanlı Medeniyeti",
+      pageLabel: "Fiziksel 2. sayfa",
+      publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2",
+    },
+  ]),
+  [ottomanUrbanQuestionId, {
+    stemRevision: "069fa80985852c",
+    helpRevision: "03d7d8826b50f2",
+    title: "OGM Tarih 10 · Beylikten Devlete Osmanlı Medeniyeti",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "İmar ile önceki mahallelerin kullanımını ayrı okuyabilme. Özgün soru ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3",
+    figures: ottomanUrbanQuestionFigures,
+  }],
+  [ottomanHierarchyQuestionId, {
+    stemRevision: "05625ecfd462e5",
+    helpRevision: "17f73ef4d111af",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "Kapıkulu, piyade ve süvari kolları. Özgün öğretim sorusu ve özgün şema.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3",
+    figures: ottomanHierarchyQuestionFigures,
+  }],
+  [ottomanSharedCluesQuestionId, {
+    stemRevision: "03b1d79cb2a81d",
+    helpRevision: "0aaa11a6bc0cb5",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "Kapıkulu süvarileri ve ayırt edici görev. Özgün öğretim sorusu ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3",
+    figures: ottomanSharedCluesQuestionFigures,
+  }],
+  [ottomanCavalryQuestionId, {
+    stemRevision: "196121d4a879e0",
+    helpRevision: "0885f0a2fc8cb1",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 2. sayfa",
+    itemLabel: "Bağlılık, ulufe ve dirlik gelirini ayırma. Özgün öğretim sorusu ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2",
+    figures: ottomanCavalryQuestionFigures,
   }],
   [cardPairQuestion.id, {
     stemRevision: stemRevision(cardPairQuestion),

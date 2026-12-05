@@ -122,6 +122,7 @@ export const worldPowerOttomanGuide: LessonGuide = {
     },
     {
       title: "Olay listesinden gerekçeli yoruma geç",
+      figureTitle: "Olay listesinden gerekçeli yoruma geç",
       paragraphs: [
         "Kronoloji bir başlangıç aracıdır: 1453 İstanbul; 1514 Çaldıran; 1516–1517 Mercidabık–Ridaniye; 1521 Belgrad; 1526 Mohaç; 1529 Viyana; 1538 Preveze; 1555 Amasya; 1571 Kıbrıs ve İnebahtı; 1590 Ferhat Paşa. Sonra her birini işlevine bağla: fetih, meydan savaşı, kuşatma, deniz savaşı veya antlaşma. Aynı çizgide yan yana bulunmaları, her olayın hemen sonraki olayın tek nedeni olduğu anlamına gelmez. Tarih şeridi sıra gösterir; nedensellik ayrıca açıklama ve kanıt ister.",
         "Soru çözerken önce kökün ‘ulaşılabilir’ mi ‘ulaşılamaz’ mı olduğunu belirle. Sonra kanıtı, iddiayı ve iddianın sınırını karşılaştır. ‘Bütün, tamamen, hiç’ gibi kapsam bildiren sözcükler tek başına yanlışlık işareti değildir; fakat tüm kapsamı destekleyen kanıt gerekir. Bir zaferden rakipsizlik, bir kuşatmadan fetih, bir antlaşmadan sonsuz barış sonucu çıkarmak için eldeki bilgi yetmez. Son kontrolde aynı yüzyıldan yakın bir karşı örnek düşün: Preveze sonrası İnebahtı; Çaldıran sonrası Safevilerle Amasya Antlaşması, aşırı genellemeleri sınırlar.",

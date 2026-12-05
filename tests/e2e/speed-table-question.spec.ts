@@ -15,7 +15,9 @@ test("yol tablosundan beş görselli şık çevrimdışı okunur ve çözüm sı
   const table = page.getByRole("figure", { name: "Yol ölçümleri", exact: true }).getByRole("table");
   await expect(table.getByRole("columnheader")).toHaveText(["Zaman (s)", "Toplam yol (m)"]);
   await expect(table.getByRole("row").last().getByRole("rowheader")).toHaveText("6");
-  await expect(table.getByRole("row").last().getByRole("cell")).toHaveText("24");
+  const total = table.getByRole("row").last().getByRole("cell", { name: "24", exact: true });
+  await expect(total.getByText("Toplam yol (m)", { exact: true })).toBeVisible();
+  await expect(total.getByText("24", { exact: true })).toBeVisible();
   const options = page.locator(".answer-row.has-option-figure");
   await expect(options).toHaveCount(5);
   const second = options.nth(1);

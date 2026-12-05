@@ -61,7 +61,7 @@ export function timelineFig(o: {
 
 export type Card = { name: string; tag: string; what: string; tone: Tone };
 /** Seçilebilir kart panosu: ad kalın, kısa etiket (" · " ile satırlara bölünür) altında. */
-export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9): FigureDef {
+export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9, titleGap = 0.85): FigureDef {
   return {
     caption,
     alt,
@@ -69,7 +69,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
     draw: (_v, _s, pick = -1) => {
       const els: El[] = [];
       const maxLines = Math.max(...cards.map((c) => c.tag.split(" · ").length));
-      const H = 1.6 + 0.85 * maxLines;
+      const H = 0.75 + titleGap + 0.85 * maxLines;
       const rows = Math.ceil(cards.length / cols);
       cards.forEach((c, i) => {
         const x = (i % cols) * (w + 0.3);
@@ -77,7 +77,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
         const on = pick === i;
         els.push(rectEl(x, y, x + w, y + H, { tone: on ? "a" : c.tone, fill: on ? "a" : c.tone, thin: !on, bold: on }));
         els.push(txt(v(x + w / 2, y + H - 0.6), c.name, "c", { bold: true, tone: "ink", pick: i }));
-        c.tag.split(" · ").forEach((l, k) => els.push(txt(v(x + w / 2, y + H - 1.45 - k * 0.85), l, "c", { small: true, tone: on ? "ink" : "muted" })));
+        c.tag.split(" · ").forEach((l, k) => els.push(txt(v(x + w / 2, y + H - 0.6 - titleGap - k * 0.85), l, "c", { small: true, tone: on ? "ink" : "muted" })));
       });
       els.push(txt(v(-0.2, rows * (H + 0.3) + 0.1), " ", "c"), txt(v(cols * (w + 0.3), -0.3), " ", "c"));
       const sel = pick >= 0 ? cards[pick] : undefined;
@@ -90,7 +90,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
  * Düşey adım zinciri: her adım bir kutu; adım düğmesi ilerledikçe kutular
  * etkinleşir. Yıl ve ad kutuda, açıklama okuma satırında.
  */
-export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[]; caption: string; alt: string; foot: string; w?: number }): FigureDef {
+export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[]; caption: string; alt: string; foot: string; w?: number; largeLabels?: boolean }): FigureDef {
   const w = o.w ?? 6.4;
   return {
     caption: o.caption,
@@ -105,7 +105,7 @@ export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[];
         const cur = i === step;
         const tone = it.tone ?? "c";
         els.push(rectEl(2, y - 0.38, 2 + w, y + 0.38, { tone: cur ? "a" : on ? tone : "muted", fill: on ? (cur ? "a" : tone) : undefined, thin: !cur, bold: cur, dash: !on }));
-        els.push(txt(v(2 + w / 2, y), it.s, "c", { small: true, bold: on, tone: on ? "ink" : "muted" }));
+        els.push(txt(v(2 + w / 2, y), it.s, "c", { small: !o.largeLabels, large: o.largeLabels, bold: on, tone: on ? "ink" : "muted" }));
         if (i < n - 1) els.push(vec(v(2 + w / 2, y - 0.42), v(2 + w / 2, y - 0.73), { thin: true, tone: i < step ? "ink" : "muted" }));
       });
       els.push(txt(v(0, (n - 1) * 1.15 + 0.6), " ", "c"), txt(v(4 + w, -0.6), " ", "c"));

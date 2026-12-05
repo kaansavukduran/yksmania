@@ -1,3 +1,11 @@
+import { anatolianTeachersFigure, anatolianTeachersTitle } from "../anatolianTeachers";
+import { ottomanCivilizationOverviewFigure, ottomanCivilizationOverviewTitle } from "../ottomanCivilizationAreas";
+import { vakfiyeEvidenceFigure, vakfiyeEvidenceTitle } from "../ottomanVakfiyeEvidence";
+import { ottomanDocumentFigure, ottomanDocumentTitle } from "../ottomanDocumentEvidence";
+import { ottomanRoleCluesFigure, ottomanRoleCluesTitle } from "../ottomanRoleClues";
+import { ottomanCityServicesFigure, ottomanCityServicesTitle } from "../ottomanCityServices";
+import { vakfiyeConditionFigure, vakfiyeConditionTitle } from "../vakfiyeConditionEvidence";
+import { ottomanTransferPracticeFigure, ottomanTransferPracticeTitle } from "../ottomanTransferPractice";
 import { regionalRuleFigure, regionalRuleTitle } from "../regionalRuleEvidence";
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { boardFig, rectEl, stepsFig, timelineFig } from "./historyFigures059Kit";
@@ -345,6 +353,14 @@ const regions: FigureDef = {
 
 export const historyFigures061TytEarly: Record<string, Record<string, FigureDef>> = {
   "osmanli-medeniyeti": {
+    [ottomanCivilizationOverviewTitle]: ottomanCivilizationOverviewFigure,
+    [anatolianTeachersTitle]: anatolianTeachersFigure,
+    [vakfiyeEvidenceTitle]: vakfiyeEvidenceFigure,
+    [ottomanDocumentTitle]: ottomanDocumentFigure,
+    [ottomanRoleCluesTitle]: ottomanRoleCluesFigure,
+    [ottomanCityServicesTitle]: ottomanCityServicesFigure,
+    [vakfiyeConditionTitle]: vakfiyeConditionFigure,
+    [ottomanTransferPracticeTitle]: ottomanTransferPracticeFigure,
     "Askerî sınıf sözü yalnız savaşçıyı anlatmaz": classes,
     "İlmiye: ders, hüküm ve görüşü ayır": ilmiye,
     "Kurum sorusunu ad değil eylem çözer": arts,

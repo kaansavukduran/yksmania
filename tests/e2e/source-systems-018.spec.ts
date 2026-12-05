@@ -260,7 +260,7 @@ for (const lesson of units) {
     page,
     context,
   }) => {
-    await page.goto("/");
+    await page.goto("./");
     await expect(
       page.getByRole("heading", { name: "Bugün", exact: true }),
     ).toBeVisible();
@@ -336,7 +336,7 @@ for (const lesson of units) {
       )
         errors.push(message.text());
     });
-    await page.goto("/");
+    await page.goto("./");
     await nav(page, "Ayarlar");
     await setThemePreference(page, "light");
     await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");

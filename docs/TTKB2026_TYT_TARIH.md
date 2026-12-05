@@ -182,3 +182,73 @@ Kopya Kağıdı V5 fiziksel 6, bölüm 3.6 ve OGM Tarih 10 ünite özeti fizikse
 ## Hikâyede iki atlı kaydı ayırma
 
 Kopya Kağıdı V5 fiziksel 8, farklı görünen kayıtlarda ayırıcı koşul ve OGM Tarih 10 ünite özeti fiziksel 2. Mevcut Ocak ve Tımarın Ayrı Defterleri bölümünde Aion ve Kâtip iki atlı kaydı gelir türü ve görev üzerinden karşılaştırır. İnceleme sırasında ders ve Kopya Kağıdı ile paylaşılan kayıt şeması açılır. Bölümün kimliği, bağımsız görev ve cevap anahtarı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Soruda iki atlı profili karşılaştırma
+
+Kopya Kağıdı V5 fiziksel 8, “Üçlü karşılaştırma”, fiziksel 9, uygulama 1 ve 4; OGM Tarih 10 ünite özeti fiziksel 2. İleri Tarih setinde mevcut iki atlı profil sorusunun verilenleri semantik tabloda gösterilir. İpucu cevabı vermeden ortak ve eksik kanıtı aratır. Üç çözüm tablosu, ortak özellikten gelir ayrımına ve sonuç kontrolüne sırayla geçer. Soru kimliği, metni, seçenekleri, doğru cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Kapıkulu sorusunda bütün ve birimler
+
+Kopya Kağıdı V5 fiziksel 3, bölüm 1.3 ve OGM Tarih 10 ünite özeti fiziksel 3. İleri Tarih setinde mevcut soru gövdesindeki piyade ve süvari ayrımı SVG şemasına taşınır. Soru dört birimi gösterir. İpucu yalnız şemanın katlarına bakmayı hatırlatır. Çözüm üst başlığı, kolları ve her birimin yerini ayrı adımda açar. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## İki süvari kaydında eksik kanıt
+
+Kopya Kağıdı V5 fiziksel 8–9 ve OGM Tarih 10 ünite özeti fiziksel 3. Mevcut İleri Tarih sorusundaki A, B ve belge satırları ayrı görünür. İpuçları iki ortak bilgiyi kontrol ettirir. Çözümde eksik görev kaydı okunur ve aday listesinin neden açık kaldığı açıklanır. Soru kimliği, seçenek sırası, cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Sekiz yanlış çıkarımı düzeltme
+
+Kopya Kağıdı V5 fiziksel 5, bölüm 2 ve OGM Tarih 10 ünite özeti fiziksel 1–3. Kaynak tablosunun sekiz hata satırı, seçilebilir başlıklarda ve semantik karşılaştırma tablosunda gösterilir. Her durumda öğrencinin önce sorgulayacağı ayrıntı ile düzeltme ayrı verilir. Görsel, ders ve Kopya Kağıdı okuyucusunda kayıt veya puan yazmadan açılır. [OGM ilk birlikler](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1) · [OGM tımar ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Kapıkulu](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Osmanlı medeniyetinin dört alanı
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2’deki idare, bilgi, toplum ve kültür kutuları, dersin ve Kopya Kağıdı’nın girişinde seçilebilir hâle geldi. Tablo, örnekleri ait oldukları alan ve bir başlangıç sorusuyla birleştiriyor. Osmanlı şehrinde medrese ile vakıf arasındaki hizmet bağı, alanların neden birlikte değerlendirildiğini gösteriyor. [OGM Tarih 10 ünite özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf)
+
+## 2026 TYT vakıf sorusu
+
+2026 TYT Sosyal Bilimler 3. soru fiziksel 17, basılı 15. sayfada. Cevap A, anahtar fiziksel 45. sayfada. Aynı arşiv kaydı Osmanlı Medeniyeti ve Klasik Çağda Osmanlı Toplum Düzeni konularından açılıyor. Ders ve Kopya Kağıdı’ndaki beş satır, vakıf kaydının hangi çıkarımları desteklediğini gösteriyor. Üç dükkânın aşevine gelir sağladığı ayrı uygulama örneği kurmacadır. [ÖSYM kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
+
+## Anadolu’nun kandilleri
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2/1.2 ve OGM ünite özeti fiziksel 1. Altı kişi için aynı kaynakla bağlı seçilebilir çizim ve semantik tablo. Öğretim örneğinde dayanışma ortak ipucu, zanaatkârların meslek etrafında örgütlenmesi Ahî Evran’a bağlanan ayırıcı kanıt. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=1)
+
+## Ferman ve berat
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 4/2.2 ve 5/3.3. Ders ve Kopya Kağıdı aynı üç kurmaca kayıttan emri, görevlendirmeyi ve eksik kanıtı sırayla açıyor. Tuğra iki belge türünde de görülebildiği için türü tek başına belirlemiyor. [TDV Ferman](https://islamansiklopedisi.org.tr/ferman) · [TDV Berat](https://islamansiklopedisi.org.tr/berat--belge)
+
+## Kurum ve görev kanıtları
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 5/3.1–3.2, OGM ünite özeti fiziksel 2. Altı kişi veya kurumun işlevi ve kanıt sınırı iki okuyucuda. Aion’un mevcut “İlmiyenin Üç İmza Köşesi” hikâyesinde aynı şema ek inceleme olarak açılıyor. Hikâyedeki görev ve doğru cevap korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)
+
+## Mahalle ve beş hizmet
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 5/3.2, OGM ünite özeti fiziksel 3. Mahalle şeması cami, medrese, imaret, çarşı ve hamamın işlevlerini gösterir. Özgün örnekte imarete ayrılan kira ayrı belge kanıtıyla izlenir. Yapıların bir arada anılması ortak kuruluş tarihi veya finansman anlamına gelmez. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)
+
+## Aynı çıkarıma iki yol
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 7/5.3, 8/6.4. Ayrıntılı inceleme ve kısa yol, aynı kurmaca vakıf kaydındaki süreye birlikte bakar. Öğrenci üç kayıt arasında geçerek dayanak bulunmaması, açık karşı kanıt ve açık destek durumlarını ayrı görür. Özgün örnek ve tablo ders ile Kopya Kağıdı’nda açılır.
+
+## Şehirleşme sorusunda üç kayıt
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 8/6.1, OGM ünitesinin fiziksel 3. sayfasındaki şehir dönüşümü. Var olan şehirleşme sorusunun kayıt, ipucu ve üç çözüm adımı tabloları. Soru metni, seçenek sırası ve cevap anahtarı korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)
+
+## Görev, statü ve belge sorularında kayıt
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 8/6.1–6.3, OGM Tarih 10 özetinin fiziksel 2. sayfası. İlk üç özgün soruda ilmiye görevi ve tarihsel statü, kalemiye içindeki iki işlev ve fetvanın kanıt sınırı ayrı tablolarla okunur. İpucu soruları düşünme alanını gösterir. Çözüm tabloları ilgili adım açıldığında görünür. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)
+
+## Beş aşamada yeni kayıtla çalış
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 9/6.5–6.6. Ders ve Kopya Kağıdı aynı beş aşama ve kontrol tablosunu açar. Öğrenci kurmaca bir mahalle kaydında dükkân kirasından kitap bakımına giden bağı ve hamam gelirine dair eksik bilgiyi ayrı gösterir. Bu çalışma şekli oturum veya ustalık kaydı açmaz. Açılan OGM kitap sayfaları kurum işlerini ve şehir bağlamını gösterir. [OGM kurumlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=103) · [OGM şehir bağlamı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=113)
+
+## 1571’de iki ayrı olay
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 2/1.1 ve 4/1.6. OGM Tarih 10 fiziksel ve basılı 140’taki çizelgede Kıbrıs ve İnebahtı ayrı satırlarda, aynı yıldadır. Ders ve Kopya Kağıdı bunları ayrı seçimler ve sonuçlarla açar. [OGM çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)
+
+2023 AYT Türk Dili ve Edebiyatı–Sosyal Bilimler-1 tarih sorusu 29, fiziksel 11, basılı 9. Cevap A, fiziksel 50. Dünya Gücü Osmanlı’nın seçili doğrulanmış kaynak bağı, ayrı özgün sergi kartı, ipucu ve üç çözüm tablosuyla açılır. [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
+
+## Sefer sonuçlarını karşılaştır
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.3, 4/1.6 ve 9. Mevcut iki özgün soruda ilk tablo Çaldıran ile Ridaniye’nin yılını ve yerini, ikincisi Kıbrıs, İnebahtı, donanmanın yeniden kurulması ve Tunus kayıtlarını gösterir. İpucu hangi kanıtın aranacağını belirtir. Çözüm, rakip devletin devamını veya deniz siyasetinin sürmesini adım adım açar. [OGM sefer haritası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=135) · [OGM olay çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)
+
+## Kapitülasyon kayıtlarını ayır
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.5 ve OGM Tarih 10 fiziksel ve basılı 148–149. Ders ve Kopya Kağıdı’nda 1517 yenilemesi, 1535 imzasız taslağı ve 1569’da tanınan yeni imtiyaz ayrı adımlarla açılır. Özgün arşiv örneği, görüşme ile yürürlüğe giren imtiyazı belgeyle ayırır. [OGM amaçlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=148) · [OGM belge ayrımı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=149)

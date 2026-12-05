@@ -63,6 +63,21 @@ describe("processed ÖSYM booklets", () => {
     }
   });
 
+  it("links the verified 2026 vakfiye question to both history topics without duplicating it", () => {
+    const fromBooklet = ({ y, e, test, q }: (typeof osymRows)[number]) =>
+      y === 2026 && e === "TYT" && test === "Sosyal Bilimler" && q === 3;
+    const original = osymRows.filter(fromBooklet);
+    expect(original).toHaveLength(1);
+    const record = original[0];
+    expect(record).toMatchObject({ a: "A", physicalPage: 17, form: "paragraf", topic: "detail-238", topic2: "detail-235" });
+    for (const id of ["detail-235", "detail-238"]) {
+      expect(rowsForTopic(osymRows, id).filter(fromBooklet)).toEqual([record]);
+      expect(pastExamReferencesForTopic(id)).toContainEqual(expect.objectContaining({
+        bookletId: "2026-tyt", test: "Sosyal Bilimler", question: 3, page: 17, answerPage: 45, answer: "A",
+      }));
+    }
+  });
+
   it("serves verified right-triangle topics with the physical question page from each booklet", () => {
     const topic = "topic-tyt-geo-dik-ucgen-031";
     const rows = rowsForTopic(osymRows, topic);
