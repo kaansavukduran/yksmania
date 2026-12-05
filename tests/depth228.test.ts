@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "../src/learning/ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rumeliCrossingEvidence";
+import { timurManuscriptExample, timurManuscriptTitle } from "../src/learning/timurManuscriptEvidence";
+import { ottomanTwoFrontsExample, ottomanTwoFrontsTitle } from "../src/learning/ottomanTwoFronts";
+import { kayiMarkExample, kayiMarkTitle } from "../src/learning/kayiMarkEvidence";
+import { bithyniaStudyExample, bithyniaStudyMapTitle } from "../src/learning/bithyniaStudyMap";
+import { banyaBashiTitle, rumeliContinuityExample, rumeliContinuityTitle } from "../src/learning/rumeliSettlementContinuity";
+import { originInterpretationsExample, originInterpretationsTitle } from "../src/learning/ottomanOriginInterpretations";
+import { frontierEvidenceExample, frontierEvidenceTitle } from "../src/learning/frontierCoalitionEvidence";
 import { settlementPolicyExample, settlementPolicyTitle } from "../src/learning/settlementEvidence";
 import { bayezidPaintingTitle, fetretCentresExample, fetretCentresTitle } from "../src/learning/fetretPoliticalCentres";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -60,10 +67,18 @@ describe("TYT Tarih depth 0.228", () => {
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 4 : 0;
+      const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 11 : 0;
       expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional);
       if (straitAdditional) {
-        expect(shown.examples.slice(raw.examples.length, -2)).toEqual([fetretCentresExample, settlementPolicyExample, rumeliCrossingExample, ottomanStraitWorkedExample]);
+        expect(shown.examples.slice(raw.examples.length, -2)).toEqual([bithyniaStudyExample, ottomanTwoFrontsExample, timurManuscriptExample, kayiMarkExample, rumeliContinuityExample, originInterpretationsExample, frontierEvidenceExample, fetretCentresExample, settlementPolicyExample, rumeliCrossingExample, ottomanStraitWorkedExample]);
+        expect(shown.sections.at(-14)?.figureTitle).toBe(bithyniaStudyMapTitle);
+        expect(shown.sections.at(-13)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(shown.sections.at(-12)?.figureTitle).toBe(timurManuscriptTitle);
+        expect(shown.sections.at(-11)?.figureTitle).toBe(kayiMarkTitle);
+        expect(shown.sections.at(-10)?.figureTitle).toBe(banyaBashiTitle);
+        expect(shown.sections.at(-9)?.title).toBe(rumeliContinuityTitle);
+        expect(shown.sections.at(-8)?.figureTitle).toBe(originInterpretationsTitle);
+        expect(shown.sections.at(-7)?.title).toBe(frontierEvidenceTitle);
         expect(shown.sections.at(-6)?.figureTitle).toBe(bayezidPaintingTitle);
         expect(shown.sections.at(-5)?.figureTitle).toBe(fetretCentresTitle);
         expect(shown.sections.at(-4)?.title).toBe(settlementPolicyTitle);
@@ -71,7 +86,7 @@ describe("TYT Tarih depth 0.228", () => {
         expect(shown.sections.at(-2)?.figureTitle).toBe(ottomanStraitSectionTitle);
       }
       expect(theorySupplements[id]!.at(-1)).toEqual(added);
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 1 : 0));
+      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -80,6 +95,14 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       if (straitAdditional) {
+        expect(sheet.sections.at(-14)?.figureTitle).toBe(bithyniaStudyMapTitle);
+        expect(sheet.sections.at(-13)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(sheet.sections.at(-12)?.figureTitle).toBe(timurManuscriptTitle);
+        expect(sheet.sections.at(-11)?.figureTitle).toBe(kayiMarkTitle);
+        expect(sheet.sections.at(-10)?.figureTitle).toBe(banyaBashiTitle);
+        expect(sheet.sections.at(-9)?.title).toBe(rumeliContinuityTitle);
+        expect(sheet.sections.at(-8)?.figureTitle).toBe(originInterpretationsTitle);
+        expect(sheet.sections.at(-7)?.title).toBe(frontierEvidenceTitle);
         expect(sheet.sections.at(-6)?.figureTitle).toBe(bayezidPaintingTitle);
         expect(sheet.sections.at(-5)?.figureTitle).toBe(fetretCentresTitle);
         expect(sheet.sections.at(-4)?.title).toBe(settlementPolicyTitle);

@@ -91,6 +91,8 @@ import { ambulanceLetteringPhoto } from "./mebiAmbulanceLetteringPhoto";
 import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
 import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
 import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
+import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
+import { timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord, timurOpenAccess } from "../timurManuscriptEvidence";
 import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
 import { waterGlintPhotoTitle } from "../mebiWaterGlint";
 import { opticalMaterialPhotos } from "./mebiOpticalMaterialPhotos";
@@ -901,7 +903,17 @@ prismLessonPhotos.set(microscopePhotoTitle, {
   licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
 });
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
-  ["osmanli-kurulus-siyaseti", new Map([[bayezidPaintingTitle, {
+  ["osmanli-kurulus-siyaseti", new Map([[banyaBashiTitle, {
+    figure: banyaBashiPhoto,
+    url: banyaBashiPhotoSource,
+    credit: "Fotoğrafçı bilinmiyor · İsveç Ulusal Miras Kurulu · 19. yüzyılın sonları · 960 px",
+    licence: { label: "CC0 1.0", url: banyaBashiPhotoLicence },
+  }], [timurManuscriptTitle, {
+    figure: timurManuscriptImage,
+    url: timurMuseumRecord,
+    credit: "Metropolitan Museum of Art · 55.121.16 · Rogers Fund, 1955 · 1436",
+    licence: { label: "Kamu malı", url: timurOpenAccess },
+  }], [bayezidPaintingTitle, {
     figure: {
       kind: "image",
       title: bayezidPaintingTitle,

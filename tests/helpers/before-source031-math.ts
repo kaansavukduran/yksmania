@@ -158,6 +158,8 @@ additions.add("su-dalgalari-duz-engel-cephe-acisi");
 additions.add("duzlem-ayna-iki-yansima-geri-donus");
 additions.add("osmanli-kurulus-harita-sehirden-use");
 additions.add("osmanli-kurulus-iskan-yerlesme-kaniti");
+additions.add("osmanli-kurulus-uc-aktoru-kanitlari");
+additions.add("osmanli-kurulus-rumeli-kalicilik-kaniti");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
 additions.add("dogrusal-hareket-yesil-dalga-varis-960");
 additions.add("tyt-olasilik-iki-kartta-ayni-toplam");

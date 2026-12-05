@@ -1,3 +1,7 @@
+import { ottomanTwoFrontsFigure, ottomanTwoFrontsTitle } from "../ottomanTwoFronts";
+import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
+import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
+import { originInterpretationsFigure, originInterpretationsTitle } from "../ottomanOriginInterpretations";
 import { ottomanStraitSectionFigure, ottomanStraitSectionTitle } from "../ottomanStraitMap";
 import { fetretCentresFigure, fetretCentresTitle } from "../fetretPoliticalCentres";
 import { rumeliCrossingFigure, rumeliCrossingTitle } from "../rumeliCrossingEvidence";
@@ -288,6 +292,10 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Kalemiye: parayı ve kaydın içeriğini izle": duties,
   },
   "osmanli-kurulus-siyaseti": {
+    [bithyniaStudyMapTitle]: bithyniaStudyMap,
+    [kayiMarkTitle]: kayiMarkFigure,
+    [ottomanTwoFrontsTitle]: ottomanTwoFrontsFigure,
+    [originInterpretationsTitle]: originInterpretationsFigure,
     [ottomanStraitSectionTitle]: ottomanStraitSectionFigure,
     [fetretCentresTitle]: fetretCentresFigure,
     [rumeliCrossingTitle]: rumeliCrossingFigure,

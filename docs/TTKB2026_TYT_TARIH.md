@@ -111,8 +111,36 @@ OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve de
 
 ## İskân ve istimâlette kanıtın sınırı
 
-OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
+OGM Tarih 10 fiziksel ve basılı 61–62’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
 
 ## Fetret Devri’nde yönetim merkezleri
 
 OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski’nin 1878 tarihli yağlıboya tablosu. Aynı eser, 1.600 × 980 kamu malı çoğaltmasıyla ders ve Kopya Kağıdı’nda çevrimdışı açılır. Eserin 1402’deki olaydan 476 yıl sonra yapıldığı gösterilir. Fiziksel 68–69 anlatımından hareketle üç adımda Ankara yenilgisi, Edirne, Bursa, Tokat–Amasya örnek merkezleri ve 1413’teki toparlanma karşılaştırılır. [OGM sayfası ve Görsel 2.30](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Eser ve kamu malı kaydı](https://commons.wikimedia.org/w/index.php?title=File:Chlebowski-Bajazyt_w_niewoli.jpg&oldid=1199521933)
+
+## Sınırda üç farklı iş birliği
+
+2026 AYT TDE–SB1 29. sorusu sınır önderleri, Bizanslı bazı yerel yöneticiler ve Karesi’den gelen komutanlar üzerinden üç iddiayı ayrı ayrı sınar. Soru fiziksel 11, basılı 9. Fiziksel 50’deki resmî cevap E. Uygulamadaki özgün üç kayıt tablosu aynı kanıt okuma becerisini başka örnekle çalıştırır. Anlatımdaki çözümlü örnek bir kayıt eksildiğinde hangi sonucun açık kaldığını gösterir. Kopya Kağıdı’nda, soru kökünde, ipucunda ve üç çözüm adımında gerekli veri tablosu bulunur. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+## Kuruluşta olay, belge ve tarihçi yorumu
+
+OGM Tarih 10 fiziksel ve basılı 53–54’te kuruluşla ilgili kaynakların sınırı ve üç tarihçinin yaklaşımları yer alır. Kopya Kağıdı ve anlatımda aynı tabloda Wittek’in gaza vurgusu, Köprülü’nün Anadolu kurumları ve İnalcık’ın uç toplumu, göç ve nüfus hareketleri bir arada görülür. Özgün şemada 1302 Koyunhisar Savaşı sabit, seçilen tarihçinin yorumu değişir. Çözümlü örnek temsili bir kitabedeki unvanla bundan türetilen iddiayı ayırır. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54) · [TDV Gazâ maddesi](https://islamansiklopedisi.org.tr/gaza)
+
+## Fetret’te Rumeli’de kalıcılığın kanıtı
+
+OGM Tarih 10 fiziksel ve basılı 61–62’de iskân ve istimâlet, 68–69’da Fetret sırasında bazı Rumeli merkezlerinde yönetimin sürmesi anlatılır. Görsel 2.20’deki Sofya Banyabaşı Camisi, İsveç Ulusal Miras Kurulu’nun başka açıdan çekilmiş 19. yüzyıl sonu fotoğrafıyla açılır. Sofya Belediyesi yapımı 1566–1567’ye tarihler. Öğrenci olayın, yapının ve fotoğrafın tarihini ayrı okur. Özgün soruda kaynak fotoğrafı, kayıt tablosu, ayrı ipucu ve üç çözüm tablosu vardır. [OGM yerleşim](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61) · [Fetret](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Sofya Belediyesi](https://www.sofia.bg/en/web/sofia-municipality/w/banya-bashi-mosque) · [Fotoğraf ve CC0 1.0](https://commons.wikimedia.org/w/index.php?oldid=1201357343&title=File:Banya_Bashi_Mosque_and_minaret,_Sofia,_Bulgaria.jpg)
+
+## Bitinya’da kıyı ve iç kesim
+
+OGM Tarih 10 fiziksel ve basılı 53, Harita 2.2. Üç adımda Marmara, Karadeniz ve iç kesim ile Söğüt–Domaniç çevresine ait 12 seçili konum incelenir. Yaklaşık ölçek ve kuzey oku anlatımda, Kopya Kağıdı’nda ve örnek çözümünde birlikte kullanılır. Kıyılar Natural Earth 1:50m. İznik Gölü © OpenStreetMap katılımcıları, WGS84 konumları sadeleştirildi. Tarihî sınırlar dönemlere göre değişir. [OGM Harita 2.2](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=53) · [Natural Earth verisi](https://www.naturalearthdata.com/about/terms-of-use/) · [İznik Gölü](https://www.openstreetmap.org/relation/1319095) · [OpenStreetMap lisansı](https://www.openstreetmap.org/copyright)
+
+## Kayı damgası hangi bilgiyi verir?
+
+OGM Tarih 10 fiziksel ve basılı 53’teki Görsel 2.6’da II. Murad’ın ok ucundaki Kayı damgası yer alır. Amasya Müzesi kataloğunun dijital 454. sayfası bazı mangırlarda aynı işaretin görüldüğünü aktarır. Ders ve Kopya Kağıdı, ok ucu çiziminde damganın yerini, iki ok ile yayın biçimini ve bakır para üzerindeki kullanımını açar. Çözümlü örnekte kullanım kanıtı ile hanedanın soy geçmişini araştırmak için gereken kayıtlar karşılaştırılır. Nesne çizimleri şematiktir. [OGM Görsel 2.6](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=53) · [Amasya Müzesi kataloğu](https://amasya.bel.tr/uploads/e-kitap/kitap/amasya-muzesi/files/basic-html/page454.html)
+
+## Batıda ve doğuda değişen gelişmeler
+
+Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 5, bölüm 3.4. OGM Tarih 10 fiziksel 63 ve 67–68. 1396 Niğbolu, 1400 Sivas ve 1402 Ankara, Rumeli ve Anadolu satırlarında aynı yıl ölçeğine yerleştirildi. Seçilen olayın doğrudan sonucu görünür. Örnek, bir bölgedeki başarının diğer bölgede güvenliği sağladığı çıkarımını üç kayıtla sınar. Görsel 2.29 kaynak düzeltmesi aşağıda. Görsel 2.28’in yeniden kullanım kaynağı açık. [OGM Niğbolu](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=63) · [OGM Ankara Savaşı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [TDV Niğbolu Savaşı](https://islamansiklopedisi.org.tr/nigbolu-savasi)
+
+## Timur minyatürünün yeri ve tarihi
+
+OGM Tarih 10 fiziksel ve basılı 67’deki Görsel 2.29, Met koleksiyonu 55.121.16’nın kırpımıyla eşleşir. At, sancak, tepeler ve miğferler aynı konumdadır. OGM başlığı Anadolu’ya gelişi anlatır. Müze, yaprağın arkasındaki tarih kaydından sahneyi Gürcistan’daki Gortin Kalesi, 3 Ağustos 1403 olarak tanımlar. Yazmanın tarihi 1436’dır. Aynı yaprak Met’in kamu malı taramasından tam sayfa olarak yerel pakete alınır. Çözümlü örnek ve seçilebilir tablo, 1402 Ankara Savaşı, 1403 sahne ve 1436 yazma tarihlerini karşılaştırır. [OGM Görsel 2.29](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [Met koleksiyon kaydı](https://www.metmuseum.org/art/collection/search/451303) · [Met açık erişim](https://www.metmuseum.org/policies/image-resources)

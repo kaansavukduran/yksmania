@@ -1,4 +1,5 @@
 import { regionalRuleTitle } from "./regionalRuleEvidence";
+import { rumeliCrossingTitle } from "./rumeliCrossingEvidence";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytSeljuksOttoman = [
@@ -80,13 +81,16 @@ export const academyTytSeljuksOttoman = [
     lessonId: "osmanli-kurulus-siyaseti",
     title: "Söğüt Arşivinin İki Kayıtçısı",
     place: "Tarih Arşivi beylik masası",
-    hook: "Siyasi gelişmeyi yalnız tek bir yöntemle açıklama.",
+    hook: "Kurye bütün belgelere aynı mührü basmadan her kaydın neyi gösterdiğini bul.",
     scene: [
-      { speaker: "Ferman Kuryesi", text: "Bütün Osmanlı mülk kayıtları aynı yöntemle tutulmuş olmalı." },
-      { speaker: "Aion", text: "Bazı kayıtlar satın alma veya evlilik bağı gösteriyor. Olayın kendi belgesini oku." },
+      { speaker: "Ferman Kuryesi", text: "Mühür takıldı. Ne koysam üstüne ‘savaş’ yazıyor. Satış makbuzu da sırada." },
+      { speaker: "Aion", text: "Makbuzu kurtar. Bedel yazıyorsa satın alma, hanedan evliliğiyle çeyiz verildiyse başka bir yol var." },
+      { speaker: "Ferman Kuryesi", text: "Karesi dosyasına ‘Rumeli işini bitirdik’ damgasını vurayım mı?" },
+      { speaker: "Aion", text: "Önce komutanları, denizcilik kaydını ve karşı kıyıdaki üssü ayrı yerlerine koy." },
     ],
-    method: "Osmanlı’nın Anadolu’daki siyasi genişlemesi tek yolla açıklanmaz. Savaş, satın alma ve evlilik gibi farklı yöntemler tarihsel örneklerde görülebilir. Bir olayın hangi yöntemle gerçekleştiğini verilen kanıttan seç.",
-    activity: { figureTitle: "Anadolu’da birliği yalnız savaşla arama", instructions: "Bir örnek aç ve toprak aktarımının belgede hangi yöntemle anlatıldığını oku." },
+    method: "Anadolu’da siyasi genişlemenin yolu belgeye göre değişir. Savaş, satın alma, çeyiz ve vasiyeti olayın kendi kaydından ayır. Karesi ile Rumeli arasında da toprak devri, denizcilik imkânı ve üs edinme farklı kanıtlar ister.",
+    activity: { figureTitle: "Anadolu’da birliği yalnız savaşla arama", instructions: "Dört kayıttan birini aç. Toprak aktarımının hangi yolla gerçekleştiğini söyle." },
+    relatedActivity: { figureTitle: rumeliCrossingTitle, instructions: "Kuryenin Karesi dosyasını aç. Sonraki belgeleri ekle ve hangisinin karşı kıyıdaki üssü gösterdiğini bul." },
     example: { question: "Bir kayıt bölgenin bedel karşılığında devredildiğini söylüyor. En doğrudan hangi yöntem?", steps: ["Bedel ödendiği belirtilmiş.", "Bu kanıt satın alma yöntemini destekler."] },
     challenge: {
       title: "İkinci Beylik Kaydı",
@@ -97,7 +101,7 @@ export const academyTytSeljuksOttoman = [
         { label: "Bedel karşılığında satın alma", feedback: "Satın alma için bedel veya satış belirtilmeliydi. Burada çeyiz var." },
       ],
     },
-    ending: "Kurye defteri genişlemenin tek yolunu yazan ilk sayfadan yeniden açtı.",
+    ending: "Kurye makbuzu geri aldı. Arşivde artık her mühür kendi belgesinin yanında."
   },
   {
     id: "ocak-ve-timarin-ayri-defterleri",

@@ -18,10 +18,17 @@ type FigureRevisions = {
   solutionFigureRevision?: string;
 };
 
-function figureIdentity(figure?: SourceQuestionFigureSpec) {
-  if (!figure || figure.kind !== "image") return figure;
+function singleFigureIdentity(figure: Exclude<SourceQuestionFigureSpec, { kind: "group" }>) {
+  if (figure.kind !== "image") return figure;
   const { src: _src, ...identity } = figure;
   return /^[0-9a-f]{64}$/.test(identity.assetSHA256 ?? "") ? identity : undefined;
+}
+
+function figureIdentity(figure?: SourceQuestionFigureSpec) {
+  if (!figure) return undefined;
+  if (figure.kind !== "group") return singleFigureIdentity(figure);
+  const [first, second] = figure.figures.map(singleFigureIdentity);
+  return first && second ? { ...figure, figures: [first, second] } : undefined;
 }
 
 export function missingRequiredSourceVisuals(requirements: RequiredSourceVisuals | undefined, visuals: SourceVisuals | undefined) {

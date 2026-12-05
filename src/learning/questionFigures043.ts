@@ -1,3 +1,5 @@
+import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
+import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
 import { settlementEvidenceFigures, settlementEvidenceQuestion, settlementPolicySource } from "./settlementEvidence";
 import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
@@ -458,6 +460,26 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const rumeliEvidenceQuestion = {
+  id: rumeliContinuityQuestion.id,
+  prompt: rumeliContinuityQuestion.prompt.tr,
+  options: rumeliContinuityQuestion.options.map((option) => option.tr),
+  answer: rumeliContinuityQuestion.answer,
+  hint: rumeliContinuityQuestion.hint.tr,
+  explanation: rumeliContinuityQuestion.explanation.tr,
+  guidance: rumeliContinuityQuestion.guidance,
+};
+
+const frontierQuestion = {
+  id: frontierEvidenceQuestion.id,
+  prompt: frontierEvidenceQuestion.prompt.tr,
+  options: frontierEvidenceQuestion.options.map((option) => option.tr),
+  answer: frontierEvidenceQuestion.answer,
+  hint: frontierEvidenceQuestion.hint.tr,
+  explanation: frontierEvidenceQuestion.explanation.tr,
+  guidance: frontierEvidenceQuestion.guidance,
 };
 
 const settlementQuestion = {
@@ -956,11 +978,29 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
   }],
+  [rumeliEvidenceQuestion.id, {
+    stemRevision: stemRevision(rumeliEvidenceQuestion),
+    helpRevision: helpRevision(rumeliEvidenceQuestion, rumeliEvidenceQuestion.guidance),
+    title: "OGM Tarih 10 · Rumeli’de yerleşim ve Fetret Devri",
+    pageLabel: "Fiziksel ve basılı 61–62, 68–69",
+    itemLabel: "Özgün öğretim sorusu. Rumeli’de siyasi süreklilik ve sonradan kalan mimari izi tarihli verilerle karşılaştır.",
+    publicUrl: rumeliContinuitySource,
+    figures: rumeliContinuityFigures,
+  }],
+  [frontierQuestion.id, {
+    stemRevision: stemRevision(frontierQuestion),
+    helpRevision: helpRevision(frontierQuestion, frontierQuestion.guidance),
+    title: "2026 AYT TDE–SB1 · Osmanlı Beyliği’nde farklı aktörler",
+    pageLabel: "Fiziksel 11. sayfa, basılı 9, 29. soru",
+    itemLabel: "Ortak beceri: yerel iş birliği ve farklı insan kaynaklarından çıkarım. Kayıt tablosu, alıştırma ve seçenekler özgün.",
+    publicUrl: frontierEvidenceSource,
+    figures: frontierEvidenceFigures,
+  }],
   [settlementQuestion.id, {
     stemRevision: stemRevision(settlementQuestion),
     helpRevision: helpRevision(settlementQuestion, settlementQuestion.guidance),
     title: "OGM Tarih 10 · Rumeli’de iskân ve istimâlet",
-    pageLabel: "Fiziksel ve basılı 61. sayfa",
+    pageLabel: "Fiziksel ve basılı 61–62. sayfalar",
     itemLabel: "Ortak kavram: yerel halkla ilişki ve nüfus yerleştirme. Sicil örnekleri ve soru özgün.",
     publicUrl: settlementPolicySource,
     figures: settlementEvidenceFigures,
