@@ -26,7 +26,7 @@ const late = table(
   "Önce 1571’in olayları, sonra yeni donanma ve Tunus.",
   ["Kayıt", "Olay"],
   [
-    ["1571 · Kıbrıs", "Venedik’ten alındı."],
+    ["1571 · Kıbrıs", "Venedik adayı kaybetti."],
     ["1571 · İnebahtı", "Donanma ağır yenilgi aldı."],
     ["1571 sonrası", "Donanma yeniden kuruldu."],
     ["1574 · Tunus", "Tunus alındı."],

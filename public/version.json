@@ -1,8 +1,8 @@
 {
-  "version": "0.1095.2",
+  "version": "0.1095.3",
   "channel": "alpha",
   "notes": {
-    "tr": "Kapitülasyon örneği ve Tarih kaynak tabloları dar ekranda büyük yazıyla okunur. Görselli sorularda açılan kök ve çözüm çiziminin sürümü, öğrenci çevrimdışı döndüğünde de korunur.",
-    "en": "The capitulations exercise and historical source tables remain readable with enlarged text on narrow screens. Visual question and solution revisions persist when a learner returns offline."
+    "tr": "Kaynak tabloları küçük ekran ve büyük yazıda okunur. Kıbrıs ve İnebahtı karşılaştırmasındaki metinler kısa satırlarda sunulur. Tarih kartlarında soru ve çözüm çizimleri kayıtla doğru eşleşir.",
+    "en": "Source tables stay readable on small screens with large text. The Cyprus and Lepanto comparison uses short lines. History questions retain the correct stem and solution illustrations when reopened."
   }
 }
