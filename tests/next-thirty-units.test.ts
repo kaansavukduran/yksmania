@@ -56,7 +56,8 @@ it("makes workbook headings 109 through 138 reachable as independent theory, vis
     const expandedPractice = [
       "faiz-problemleri", "karisim-problemleri", "isci-problemleri", "havuz-problemleri", "hiz-problemleri",
     ].includes(lesson.id);
-    const questionCount = lesson.id === "su-dalgalari" ? 11 : expandedPractice ? 16 : 10;
+    const oneAdded = ["su-dalgalari", "duzlem-ayna"].includes(lesson.id);
+    const questionCount = oneAdded ? 11 : expandedPractice ? 16 : 10;
     expect(lesson.questions, topic.title).toHaveLength(questionCount);
     for (const q of lesson.questions) {
       expect(q.options).toHaveLength(5);

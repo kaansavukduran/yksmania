@@ -239,6 +239,7 @@ export function beforeSource031Teaching(
 ): unknown {
   if (surface === "lessons" && value && [
     "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis", "alternatif-akim",
+    "duzlem-ayna", "osmanli-kurulus-siyaseti",
   ].includes(id)) {
     const lesson = value as Lesson;
     return { ...lesson, questions: beforeSource031Questions(lesson.questions) };

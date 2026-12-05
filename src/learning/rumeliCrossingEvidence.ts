@@ -56,6 +56,15 @@ export const rumeliCrossingFigure: FigureDef = {
   draw: (_value, _step, pick = -1) => {
     const actual = rumeliCrossingCases[pick] ?? rumeliCrossingCases[0];
     const els: El[] = [...shores, ...waterBand];
+    for (const [index, marker] of [
+      { x: 9.23, label: "Arazi" },
+      { x: 5.3, label: "Denizcilik" },
+      { x: 1.35, label: "Üs" },
+    ].entries()) {
+      els.push(txt(v(marker.x, 3.65), marker.label, "c", {
+        pick: index, bold: actual === rumeliCrossingCases[index],
+      }));
+    }
     if (actual.evidence === "land") {
       els.push(circle(v(9.23, 1.05), 0.3, { tone: "a", fill: "a" }));
     } else {
