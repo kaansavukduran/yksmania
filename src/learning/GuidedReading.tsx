@@ -17,8 +17,9 @@ import type { LessonGuide, WorkedExample } from "./guides/types";
 import { resolveGuideStep } from "./guides/position";
 import { geometryFoundation031Ids } from "../data/supplementalTopics031";
 import { recallChecksFor } from "./recallChecks";
-import { RecallCheckCard } from "./RecallCheckCard";
+import { RecallCheckCard, revealIn } from "./RecallCheckCard";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
+import { animate, duration, easing } from "../motion/motion";
 
 const visualFirstLessonIds = new Set<string>([
   "tyt-mat-mutlak-deger-kaynak-038",
@@ -62,8 +63,38 @@ function moveToSection(id: string) {
   heading?.scrollIntoView({ behavior: "instant", block: "start" });
 }
 
+/**
+ * A turned page arrives from the direction of travel: from below for the next
+ * page, from above for the previous one. Vertical on purpose, so a narrow
+ * screen never gains horizontal overflow. Web Animations without fill: the
+ * page ends in its normal static box.
+ */
+function animatePageTurn(id: string, direction: 1 | -1) {
+  return animate(
+    document.getElementById(id),
+    [
+      { opacity: 0, transform: `translateY(${direction * 12}px)` },
+      { opacity: 1, transform: "none" },
+    ],
+    { duration: duration.base, easing: easing.out },
+  );
+}
+
 function Example({ example, guideId }: { example: WorkedExample; guideId: string }) {
   const [count, setCount] = useState(0);
+  const stepsRef = useRef<HTMLOListElement>(null);
+  const shownCount = useRef(count);
+  useEffect(() => {
+    const before = shownCount.current;
+    shownCount.current = count;
+    if (count <= before) return;
+    const items = stepsRef.current?.children;
+    if (!items) return;
+    // Only the newly revealed steps move; “Çözümün tamamını göster” lets
+    // them arrive one after another.
+    for (let i = before; i < count && i < items.length; i++)
+      revealIn(items[i], Math.min(i - before, 6) * 45);
+  }, [count]);
   return (
     <details className="worked-example">
       <summary>{typeset(example.title)}</summary>
@@ -72,7 +103,7 @@ function Example({ example, guideId }: { example: WorkedExample; guideId: string
       <p>
         <strong>Nasıl başlayalım?</strong> {example.strategy}
       </p>
-      <ol className="worked-steps">
+      <ol className="worked-steps" ref={stepsRef}>
         {example.steps.slice(0, count).map((step, i) => (
           <li key={i}>
             <strong>{step.label}</strong>
@@ -176,7 +207,15 @@ export function GuidedReading({
       : i === guide.sections.length
         ? `${prefix}-examples`
         : `${prefix}-recall`;
-  const [current, setCurrent] = useState(step);
+  // The page position belongs to one guide. Theory remounts this reader per
+  // lesson; the id check also keeps a reused instance from carrying one
+  // lesson's page number into another.
+  const [position, setPosition] = useState({ id: guide.id, page: step });
+  const current = position.id === guide.id ? position.page : step;
+  const setCurrent = (page: number) =>
+    setPosition((cur) =>
+      cur.id === guide.id && cur.page === page ? cur : { id: guide.id, page },
+    );
   const [mode, setModeState] = useState<"all" | "page">(readGuideMode);
   const paged = mode === "page";
   const checks = recallChecksFor(guide.id);
@@ -198,15 +237,28 @@ export function GuidedReading({
   }
   function goTo(i: number) {
     if (i < 0 || i > stages - 1) return;
+    const direction = i >= current ? 1 : -1;
     setJourney({ step: i });
     setCurrent(i);
     pinned.current = i;
-    if (paged) requestAnimationFrame(() => moveToSection(pageId(i)));
+    if (paged)
+      requestAnimationFrame(() => {
+        const id = pageId(i);
+        moveToSection(id);
+        if (i === current) return;
+        // Align again once the page has settled, so the top of the new page
+        // is in view even if a lazy figure resized the page mid-animation.
+        void animatePageTurn(id, direction)?.finished.then(() => {
+          if (pinned.current === i)
+            document.getElementById(id)?.scrollIntoView({ block: "start" });
+        }, () => undefined);
+      });
     else moveToSection(pageId(i));
   }
   // Reopen the last turned page without moving keyboard focus, and keep the
   // pinned page aligned while content above it finishes loading.
   useEffect(() => {
+    pinned.current = step > 0 ? step : null;
     const align = () => {
       if (pinned.current === null) return;
       document.getElementById(pageId(pinned.current))?.scrollIntoView({ block: "start" });
@@ -448,7 +500,13 @@ export function GuidedReading({
             oluşturmaz.
           </p>
           <RecallGroups items={guide.recall} renderItem={(item) => (
-            <details key={item.prompt}>
+            <details
+              key={item.prompt}
+              onToggle={(event) => {
+                if (event.currentTarget.open)
+                  revealIn(event.currentTarget.querySelector(":scope > p"));
+              }}
+            >
               <summary>{typeset(item.prompt)}</summary>
               <p>{typeset(item.answer)}</p>
             </details>

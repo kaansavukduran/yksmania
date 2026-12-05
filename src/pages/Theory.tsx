@@ -1,6 +1,6 @@
 import { buildEssayNote, essayLessonId, essaySectionTitle, lessonNoteLimit } from "../learning/essayNote";
 import { academyEpisodeForLesson } from "../learning/academyEpisodes";
-import { lazy, Suspense, useRef } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { narrativeById } from "../learning/narratives";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
@@ -14,6 +14,7 @@ import { studyGuide } from "../learning/guides";
 import { TheoryReviewAction } from "../components/LearningReviews";
 import { TopicCompletion } from "../components/StudyPlanning";
 import { lessonTopic, topicLessons } from "../domain/studyPlan";
+import { animate, duration, easing } from "../motion/motion";
 import { OsymTopicPanel } from "../components/OsymPatterns";
 import { OriginalExerciseReader } from "../learning/OriginalExerciseReader";
 const NarrativeRecall = lazy(() =>
@@ -21,6 +22,74 @@ const NarrativeRecall = lazy(() =>
     default: module.NarrativeRecall,
   })),
 );
+/**
+ * The moment “Konuyu çalıştım” is saved: the review dates the completion card
+ * already lists arrive one after another and a polite live region reads them.
+ * It only watches the rendered completion button; it reads and writes no
+ * state, and undo works through the same button as before.
+ */
+function useCompletionMoment(lessonId: string) {
+  const box = useRef<HTMLDivElement>(null);
+  const [message, setMessage] = useState({ lessonId, text: "" });
+  const currentLesson = useRef(lessonId);
+  currentLesson.current = lessonId;
+  useEffect(() => {
+    const root = box.current;
+    if (!root || typeof MutationObserver === "undefined") return;
+    const pressed = () =>
+      root.querySelector(".topic-completion > button")?.getAttribute("aria-pressed") === "true";
+    // Opening a lesson that is already completed is not a new moment.
+    let done = pressed();
+    const observer = new MutationObserver(() => {
+      if (currentLesson.current !== lessonId) return;
+      const now = pressed();
+      if (now === done) return;
+      done = now;
+      if (!now) {
+        setMessage({ lessonId, text: "Çalışma kaydı geri alındı. Tekrar tarihleri kaldırıldı." });
+        return;
+      }
+      const targets = root.querySelector(".topic-repeat-targets");
+      const dates = targets?.textContent?.replace(/\s+/g, " ").trim();
+      setMessage({
+        lessonId,
+        text: dates
+          ? `Konu çalışıldı olarak kaydedildi. ${dates}`
+          : "Konu çalışıldı olarak kaydedildi.",
+      });
+      animate(
+        root.querySelector(".completed-topic"),
+        {
+          boxShadow: [
+            "0 0 0 0 color-mix(in srgb, var(--mint) 55%, transparent)",
+            "0 0 0 8px color-mix(in srgb, var(--mint) 0%, transparent)",
+          ],
+        },
+        { duration: duration.scene, easing: easing.out },
+      );
+      // First the line, then 3., 7. and 21. gün in reading order.
+      root.querySelectorAll(".topic-repeat-targets, .topic-repeat-targets span").forEach((el, i) =>
+        animate(
+          el,
+          [
+            { opacity: 0, transform: "translateY(6px)" },
+            { opacity: 1, transform: "none" },
+          ],
+          { duration: duration.slow, easing: easing.out, delay: i * duration.fast, fill: "backwards" },
+        ),
+      );
+    });
+    observer.observe(root, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ["aria-pressed"],
+    });
+    return () => observer.disconnect();
+  }, [lessonId]);
+  return { box, announcement: message.lessonId === lessonId ? message.text : "" };
+}
 const VideoRecommendations031 = lazy(() =>
   import("../learning/VideoRecommendations031").then((module) => ({
     default: module.VideoRecommendations031,
@@ -40,6 +109,7 @@ export function Theory({
   const { state, t, l, update, commit } = useApp();
   const noteInput = useRef<HTMLTextAreaElement>(null);
   const lesson = lessonById(id);
+  const completion = useCompletionMoment(id);
   if (!lesson)
     return (
       <section className="panel empty">
@@ -116,6 +186,7 @@ export function Theory({
           </ul>
           {guide ? (
             <GuidedReading
+              key={guide.id}
               guide={guide}
               sectionActivity={essay ? {
                 title: essaySectionTitle,
@@ -181,9 +252,14 @@ export function Theory({
             />
           ) : (
             lessonTopic[lesson.id] && (
-              <TopicCompletion id={lessonTopic[lesson.id]} mode="theory" />
+              <div ref={completion.box} className="topic-completion-moment">
+                <TopicCompletion id={lessonTopic[lesson.id]} mode="theory" />
+              </div>
             )
           )}
+          <p className="sr-only" aria-live="polite">
+            {completion.announcement}
+          </p>
           {lesson.questions.length > 0 ? (
             <div className="lesson-question-actions">
               <button className="primary" onClick={() => practice(lesson)}>

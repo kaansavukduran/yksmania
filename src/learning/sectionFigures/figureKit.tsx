@@ -18,6 +18,7 @@ import {
   type Seg,
   type Spot,
 } from "./labelPlacement";
+import { animate, duration, easing, useMotionAllowed } from "../../motion/motion";
 
 /*
  * Section figures: one static or lightly interactive diagram for a single
@@ -1341,13 +1342,6 @@ function Render({
   );
 }
 
-function prefersReducedMotion() {
-  return (
-    typeof matchMedia === "function" &&
-    matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
-}
-
 export function SectionFigureView({
   def,
   title,
@@ -1361,6 +1355,11 @@ export function SectionFigureView({
   const [playing, setPlaying] = useState(false);
   const [pick, setPick] = useState(-1);
   const raf = useRef<number | undefined>(undefined);
+  // Playback follows both gates: the in-app motion setting (<html
+  // data-motion="off">) and the system reduced-motion preference.
+  const motionOk = useMotionAllowed();
+  const figureRef = useRef<HTMLElement>(null);
+  const shownFrame = useRef({ step, pick });
   // A step button that becomes disabled at either end would drop keyboard
   // focus to the page; hand it to the other step button instead.
   const backRef = useRef<HTMLButtonElement>(null);
@@ -1372,6 +1371,29 @@ export function SectionFigureView({
     if (target === "back") backRef.current?.focus();
     else if (target === "next") nextRef.current?.focus();
   }, [step]);
+  // A step or pick change redraws the whole frame. Without stable element
+  // ids nothing can be tweened per element, so the new frame fades in over
+  // the old position and the changed caption or card gets a short emphasis.
+  // Opacity only: the figure's boxes never move.
+  useEffect(() => {
+    const before = shownFrame.current;
+    shownFrame.current = { step, pick };
+    if (before.step === step && before.pick === pick) return;
+    const root = figureRef.current;
+    if (!root) return;
+    animate(root.querySelector(":scope > svg"), { opacity: [0.35, 1] }, {
+      duration: duration.base,
+      easing: easing.out,
+    });
+    if (before.step !== step)
+      animate(root.querySelector(".sf-step-label"), { opacity: [0.2, 1] }, {
+        duration: duration.base,
+      });
+    if (before.pick !== pick && pick >= 0)
+      animate(root.querySelector(".sf-pick-card"), { opacity: [0, 1] }, {
+        duration: duration.base,
+      });
+  }, [step, pick]);
   const frame = def.draw(value, step, pick);
   const sources = def.source ? [def.source, ...(def.source.related ?? [])] : [];
   const togglePick = (i: number) => {
@@ -1381,7 +1403,10 @@ export function SectionFigureView({
   const p = def.param;
   const fractionDigits = p ? Math.max(decimalPlaces(p.min), decimalPlaces(p.step)) : 0;
   useEffect(() => {
-    if (!playing || !p) return;
+    if (!motionOk) setPlaying(false);
+  }, [motionOk]);
+  useEffect(() => {
+    if (!playing || !p || !motionOk) return;
     const start = performance.now();
     const span = p.max - p.min;
     const dur = p.playMs ?? 6000;
@@ -1423,9 +1448,9 @@ export function SectionFigureView({
     };
     // value intentionally read once when play starts
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playing, p, fractionDigits]);
+  }, [playing, p, fractionDigits, motionOk]);
   return (
-    <figure className="section-figure" data-section-figure={title}>
+    <figure ref={figureRef} className="section-figure" data-section-figure={title}>
       <Render
         els={frame.els}
         title={`${title}: şekil`}
@@ -1503,7 +1528,7 @@ export function SectionFigureView({
               />
             </label>
           )}
-          {p && !prefersReducedMotion() && (
+          {p && motionOk && (
             <button
               type="button"
               className="secondary sf-play"
