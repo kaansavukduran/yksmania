@@ -544,6 +544,10 @@ export function studyCheatSheet(topicId: string): CheatSheet | undefined {
             }
           : section);
       if (workedStep && figureTitle) {
+        if (!examples.some((example) => example.title === workedStep.title)) {
+          const studyExample = guide?.examples.find((example) => example.title === workedStep.title);
+          if (studyExample) examples = [...examples, cheatExample(studyExample)];
+        }
         examples = examples.map((example) => example.title === workedStep.title
           ? { ...example, stepFigures: example.steps.map((_, index) => index === workedStep.index
             ? figureTitle

@@ -1,3 +1,15 @@
+import { electricalProtectionFigures } from "./electricalProtectionFigures";
+import { lampBrightnessFigures } from "./lampBrightnessFigures";
+import { applianceEnergyFigures } from "./applianceEnergyFigures";
+import { electricalEnergyTimeFigures } from "./electricalEnergyTimeFigures";
+import { parallelCellRuntimeFigures } from "./parallelCellRuntimeFigures";
+import { parallelSourceSharingFigures } from "./parallelSourceSharingFigures";
+import { seriesCellPolarityFigures } from "./seriesCellPolarityFigures";
+import { internalSourceFigures } from "./internalSourceFigures";
+import { cellCapacityFigures } from "./cellCapacityFigures";
+import { cellChargeDirectionFigures } from "./cellChargeDirectionFigures";
+import { sourceEnergyFigures } from "./sourceEnergyFigures";
+import { threeParallelMeasurementFigures } from "./threeParallelMeasurementFigures";
 import { rheostatPathFigures } from "./rheostatPathFigures";
 import { threeSeriesMeasurementFigures } from "./threeSeriesMeasurementFigures";
 import { ohmFixedResistanceFigures } from "./ohmFixedResistanceFigures";
@@ -396,6 +408,18 @@ const elektrik: Record<string, FigureDef> = {
   ...ohmFixedResistanceFigures,
   ...threeSeriesMeasurementFigures,
   ...rheostatPathFigures,
+  ...threeParallelMeasurementFigures,
+  ...sourceEnergyFigures,
+  ...cellChargeDirectionFigures,
+  ...cellCapacityFigures,
+  ...internalSourceFigures,
+  ...seriesCellPolarityFigures,
+  ...parallelSourceSharingFigures,
+  ...parallelCellRuntimeFigures,
+  ...electricalEnergyTimeFigures,
+  ...applianceEnergyFigures,
+  ...lampBrightnessFigures,
+  ...electricalProtectionFigures,
   [meterConnectionsTitle]: {
     caption: "Aletin uçlarını takip et. Ayrı ölçü kolu paralel, tek akım yolu üzerinde duran alet seridir.",
     alt: "8 volt kaynak ve 4 ohm direnç. Başlangıçta ampermetre ana kolda, voltmetre direncin iki ucunda. Dört karşılaştırma adımı aletleri ayrı ayrı seri veya paralel bağlar. Seçili durum çizimin altında yazıyor.",

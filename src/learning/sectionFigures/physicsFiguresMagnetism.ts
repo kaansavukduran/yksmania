@@ -1,3 +1,13 @@
+import { magneticAnimalEvidenceTitle } from "../magneticAnimals";
+import { magneticAnimalEvidenceFigure } from "./magneticAnimalEvidenceFigure";
+import { compassBearingFigures } from "./compassBearingFigures";
+import { earthFieldFigures } from "./earthFieldFigures";
+import { electromagnetUseFigures } from "./electromagnetUseFigures";
+import { solenoidDensityFigures } from "./solenoidDensityFigures";
+import { opposedMagnetFigures } from "./opposedMagnetFigures";
+import { horseshoeFigures } from "./horseshoeFigures";
+import { magnetKindsFigures } from "./magnetKindsFigures";
+import { magnetWorkedFigures } from "./foundationPhysicsWorkedFigures";
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
 /*
@@ -218,6 +228,15 @@ const wire: FigureDef = {
 
 export const physicsFiguresMagnetism: Record<string, Record<string, FigureDef>> = {
   "miknatislar-ve-manyetik-alan": {
+    ...magnetWorkedFigures,
+    ...magnetKindsFigures,
+    ...horseshoeFigures,
+    ...opposedMagnetFigures,
+    ...solenoidDensityFigures,
+    ...electromagnetUseFigures,
+    ...earthFieldFigures,
+    ...compassBearingFigures,
+    [magneticAnimalEvidenceTitle]: magneticAnimalEvidenceFigure,
     "B yönlüdür; çizgiler gerçek ip değildir": fieldLines,
     "Kutupları ayırmak, kutbu tek başına üretmek değildir": cut,
     "Çekimden daha ayırt edici gözlem itmedir": rope,

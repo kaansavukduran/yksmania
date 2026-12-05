@@ -63,12 +63,7 @@ jobs:
               ;;
             *)
               export BASE_URL="$PUBLISHED_URL"
-              layout_tests='(figure-overlap-052|lab-overlap-054)\.spec\.ts'
-              if [[ "$BROWSER_GROUP" == layout-* ]]; then
-                npm run test:e2e -- "$layout_tests" --workers=2 --shard="${BROWSER_GROUP#layout-}/3" --trace retain-on-failure
-              else
-                npm run test:e2e -- --grep-invert "$layout_tests" --workers=2 --shard="${BROWSER_GROUP#functional-}/4" --trace retain-on-failure
-              fi
+              bash scripts/test-browser-group.sh "$BROWSER_GROUP" --trace retain-on-failure
               ;;
           esac
         env:

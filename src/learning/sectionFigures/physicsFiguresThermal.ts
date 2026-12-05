@@ -1,3 +1,4 @@
+import { expansionWorkedFigures } from "./foundationPhysicsWorkedFigures";
 import { phasePlasmaTitle } from "../phasePlasma068";
 import { phasePlasmaFigure } from "./phasePlasmaFigure068";
 import { weightedBalanceTitle } from "../weightedThermalBalance067";
@@ -297,6 +298,7 @@ const isi: Record<string, FigureDef> = {
 };
 
 const genlesme: Record<string, FigureDef> = {
+  ...expansionWorkedFigures,
   "Isınan taneciği değil, tanecikler arası düzeni büyüt": {
     caption:
       "Soğuk ve sıcak örnekte aynı 16 tanecik: taneciklerin boyutu değişmez, ortalama aralıkları artar. Kütle ve tanecik sayısı aynı kalır; aralıklar abartılı çizilmiştir.",

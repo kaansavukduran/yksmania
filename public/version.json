@@ -1,8 +1,8 @@
 {
-  "version": "0.987.1",
+  "version": "0.1014.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Biyoloji sorularında zarın dış ve iç derişimlerini tablodan oku. Fizikte kısa devre, seri direnç ve reosta düzenlerini ders ve Kopya Kağıdı’nda karşılaştır.",
-    "en": "Read membrane concentrations from the Biology question tables. Compare short circuits, series resistors, and rheostat connections in the Physics lesson and cheat sheet."
+    "tr": "Devrelerde akım, gerilim ve güç ilişkilerini çizimde izle. Manyetizma sorularının görsel ipucu ve çözüm adımlarını aç, pusula ve kutup ışıklarını çevrimdışı incele. Coğrafya’da Güneş’in öğle konumunu gör.",
+    "en": "Trace current, voltage and power in circuit diagrams. Open illustrated magnetism hints and solutions, study compass bearings and auroras offline, and see solar-noon geometry in Geography."
   }
 }

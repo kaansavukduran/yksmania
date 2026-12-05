@@ -505,3 +505,103 @@ MEBİ fiziksel 113–114, basılı 111–112. sayfalardaki üç dirençli seri y
 ### Reostada sürgü ve bağlı uç
 
 MEBİ fiziksel 114, basılı 112. sayfadaki reosta devresinde sağ tel ucu bağlı. Sürgünün 1 yönünde ilerlemesi etkin teli kısaltır. Özgün 20 cm modelinde, 0,5 Ω/cm reosta teli ile 4 Ω seri direnç ve 12 V kaynak kullanılır. Sürgü soldan 4 cm yerine 16 cm’ye alındığında etkin tel 16’dan 4 cm’ye, devre direnci 12’den 6 Ω’a düşer ve akım 1’den 2 A’ya çıkar. Telin sol ucunu seçmek hareketin etkisini tersine çevirir. Ders, çözüm ve Kopya Kâğıdı aynı devreyi gösterir. Kaynakta bulunan aygıt fotoğrafı ayrı bir görsel kaydıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=114)
+
+### Paralel üç kolda ana akım
+
+MEBİ fiziksel 115, basılı 113. sayfadaki üç yatay direnç kolu, voltmetre uçları ve düğümlere ayrılan akım yeniden çizildi. Özgün 12 V örneğinde alttan üste 12, 6 ve 4 Ω kollar 1, 2 ve 3 A taşır. Kaynak akımı 6 A, eşdeğer 2 Ω. Üst kol açıldığında kalan iki kol aynı gerilimi paylaşır, kaynak akımı 3 A ve eşdeğer 4 Ω olur. Açılan anahtar ile yalnız sağ düğüme bağlı kalan direncin gerilimleri ayrılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=115)
+
+## İdeal pil ve birim yük başına enerji
+
+MEBİ fiziksel 116, basılı 114. sayfadaki üreteç–lamba devresi, dış akım ve elektron hareketi ve 1,5 J/C örneği yeniden çizildi. İdeal pilde açık anahtarla uç gerilimi 1,5 V, dış devreye aktarılan enerji 0 J. Kapalı devrede 3 C için 4,5 J elde edilir. Ders, çözümlü örnek ve ayrı Kopya Kâğıdı aynı modeli kullanır. Kuru pil kesiti ve şarj çizimleri ayrı kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116)
+
+## Kuru pil kesiti ve akünün akım yönü
+
+MEBİ fiziksel 116, basılı 114’teki çinko-karbon kuru pil kesiti ve şarj edilebilir akü karşılaştırması ayrı çizildi. Kuru pilin kaynak görüntüsündeki anot ve katot işaretleri deşarj etiketiyle uyuşmuyor. Çinko gövdenin eksi anodu ve artı uca bağlı grafit çubuk OpenStax’la karşılaştırıldı. Akü çiziminde aynı kutuplar sabit, şarj ve deşarjda dış akım ters yönlü. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=116) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)
+
+## Pil kapasitesi ve sabit akımda süre
+
+MEBİ fiziksel 117, basılı 115. sayfadaki üç kapasite–akım–süre satırı semantik tabloya aktarıldı. 4.000/20 = 200, 6.000/100 = 60, 8.000/4.000 = 2 saat. Sayfa başındaki 8.000 mAh ve 800 mA örneğinde 10 saat bulunur. Kalan mAh ve geçen saat çizimde aynı hesaba bağlıdır. mAh yük kapasitesidir. Yaklaşık enerji için gerilim bilgisi gerekir. Süreler sabit akım ve tam kullanılabilir kapasite modeline aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)
+
+## Üretecin iç direnci ve uç gerilimi
+
+MEBİ fiziksel 117, basılı 115. sayfanın açık devre voltmetre ve iç direnç metni devrede karşılaştırıldı. Mevcut 9 V, 1 Ω iç direnç ve 8 Ω yük örneğine uç gerilimi adımında aynı çizim bağlandı. Açıkken 9 V, kapalıyken 1 A akım ve 8 V uç gerilimi. Öğrenci iç direnci 0 Ω seçerse kapalı devrede uç geriliminin yine 9 V olduğunu görür. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117)
+
+## Seri pillerde kutup ve akım
+
+Fiziksel 117–118, basılı 115–116’daki bir ve birden çok seri pil ile ters bağlanan üçüncü pil özgün 6 Ω yükle karşılaştırıldı. İlk iki 1,5 V pil aynı yönde. Ters üçüncü pil 2, 3 veya 4 V olduğunda işaretli toplam +1, 0 veya −1 V. Oklar tek seri akımın yönünü izler. Açık yolda net EMK bulunabilir, akım geçmez. Lamba gücü sabit direnç modeliyle hesaplanır. [MEBİ seri pil karşılaştırması](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117) · [Ters üçüncü pil](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
+
+## Özdeş paralel üreteçlerin akım payları
+
+MEBİ fiziksel 118, basılı 116’daki üç kaynak kolu, ana ampermetre ve ortak voltmetre yeniden çizildi. Aynı 12 V EMK, pil başına 3 Ω ve dışarıda 3 Ω ile üç kol 1 A, ana akım 3 A, ortak uç gerilimi 9 V verir. Eşit paylaşım özdeş iç dirence sahip kolların simetrisidir. İç direnç ihmal edildiğinde ortak uç gerilimi EMK’ye yaklaşır. Gerçek piller için şema bir bağlantı yönergesi değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
+
+## Paralel pilde açık kol ve çalışma süresi
+
+MEBİ fiziksel 119, basılı 117’deki üç ve dört pil kolu, ortak gerilim ve kol payları özgün yükle yeniden çizildi. 12 V ve 4 Ω yükte 3 A kalır. Dört çalışan kolun her biri 0,75 A, üç çalışan kolun her biri 1 A taşır. Açık kolun akımı sıfırdır. Özdeş küçük iç dirençlerin gerilim düşümü ihmal edildi. 1,5 Ah için ideal süre dört pilde 2 saat, başlangıçta bir kol açıkken 1,5 saat. Kaynaktaki yükseltgenme açıklaması, deşarjda anotta elektron verilmesiyle karşılaştırılarak düzeltildi. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=119) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)
+
+## Genleşme ve mıknatıslarda çözüm çizimleri
+
+MEBİ fiziksel 85, basılı 83’teki ilk boy ve uzama ayrımı, mevcut 2,5 m çubuk örneğinin son adımına bağlandı. Gerçek uzama 2 mm ve son boy 2,502 m. Şemada uzunluk farkı büyütülerek işaretlenir. Fiziksel 127, basılı 125’teki iki ayrı cisme etkiyen eşit ve zıt kuvvetler, mevcut X ve Y mıknatıs örneğindeki S–S kutuplarıyla çizildi. İki örnek de kendi çözüm adımında ders ve Kopya Kağıdı’nda açılır. [Genleşme sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=85) · [Mıknatıslar sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=127)
+
+## Elektrik enerjisi, güç ve süre
+
+MEBİ fiziksel 120–121, basılı 118–119. sayfalardaki yük, gerilim, enerji ve güç bağıntıları ideal 12 V kaynak, 3 ve 6 Ω sabit dirençler ve 1–6 saniye ile yeniden çizildi. Akım ve elektron yönleri ayrı gösterilir. P = VI, E = VIt = I²Rt ve q = It aynı veriden hesaplanır. Enerji–zaman eğiminin birimi J/s, yani watt. Dört saniye ve 6 Ω için çözümlü örnek 8 C, 96 J ve 24 W verir. Ders ve Kopya Kağıdı aynı etkileşimi ve çözüm çizimini açar. [MEBİ elektrik enerjisi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=120) · [MEBİ güç](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=121)
+
+## Elektrikli aletlerde tüketim tablosu
+
+MEBİ fiziksel 122, basılı 120. sayfadaki yedi elektrikli aletin güç, çalışma süresi ve enerji değerleri seçilebilir tablo ve bağlı grafiğe aktarıldı. Buzdolabı 0,3 kW × 24 saat = 7,2 kWh, fırın 2 kW × 1 saat = 2 kWh. Süre payı sıfır olunca alan sıfır olur. Aynı ölçekli iki ayrı çözüm çizimi alanları karşılaştırır. Bunlar sabit güç varsayımıyla alıştırma değerleridir. Alt yarıdaki lamba devreleri ayrı iş. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=122)
+
+## Özdeş lambalarda bağlantı ve parlaklık
+
+MEBİ fiziksel 122, basılı 120. sayfanın üç devresi ve Şekil I–II tablosu, 6 Ω özdeş lamba ve ideal kaynağın açıkça belirtildiği modelde yeniden çizildi. K ve L paralel, M seri ise birleşen akım M’den geçer ve M her paralel lambanın dört katı güç harcar. Şekil I’de K, L, M aynı gerilimi alır. Şekil II’de K tam gerilimde kalır, L ve M gerilimi paylaşır. 18 V örneğinde K 54 W, L ve M 13,5 W. Öğrenci kaynak değerini değiştirebilir. Bu oransal karşılaştırma özdeş ve sabit direnç modeli içindir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=122)
+
+## Elektrik tehlikeleri ve koruma
+
+MEBİ fiziksel 123, basılı 121. sayfadaki dört açıklayıcı görselin işlevi çarpılma akım yolu, aşırı ısınma, koruma iletkeni ve koruma cihazı şemalarıyla karşılandı. Kablo ısısı sabit dirençte I²R ile karşılaştırılır. Sigorta aşırı akıma, kaçak akım koruması giden ve dönen akım farkına tepki verir. Topraklama arıza akımı için koruyucu yol sağlar ve tasarlanan kesme düzenine yardım eder. Arıza şemaları tesisat kurma işlemi içermez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=123) · [HSE kaçak akım koruması](https://www.hse.gov.uk/electricity/faq.htm#q10)
+
+## Magnetit, kalıcı mıknatıs ve akımlı bobin
+
+MEBİ fiziksel 124, basılı 122. sayfanın üst üç görseli doğal mıknatıs taşı, yapay kalıcı mıknatıs ve elektromıknatıs ayrımını öğretir. Aynı fotoğrafı taşımadan Rob Lavinsky / iRocks.com’un lisanslı özgün magnetit fotoğrafı ve çizimlerle karşılandı. Çubuk, U ve disk şekilleri, akım ters dönünce kutupları değişen demir çekirdekli ideal bobinden ayrılır. Alt bölgedeki çubuk alanı ve pusula modeli mevcut, U mıknatısın alanı ayrıca işlenecek. Bir fotoğraf mıknatıslanma derecesini veya çekme kuvvetini ölçmez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=124) · [Fotoğraf ve yazar](https://commons.wikimedia.org/w/index.php?title=File:Magnetite-118736.jpg&oldid=1032752401) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+## U mıknatıs ve manyetik sapma
+
+MEBİ fiziksel 124–125, basılı 122–123’teki U mıknatıs ve asılı çubuk karşılaştırıldı. U aralığının orta düzlemindeki alan oku iki ideal kutuptan türetilir. Aynı uzaklıkta kutupları çevirmek yönü ters çevirir, büyüklüğü korur. Şemada U çekirdeğindeki dönüş oku da gösterilir. Asılı mıknatısta N ucu yerel yatay B’ye bakar. Coğrafi kuzeye göre örnek sapma −30° ile +30° arasında değişir. Cam ve kartonda tozun farklı toplanması tek başına B’nin değişimini göstermez. Yüzey ve ölçüm koşulları ayrıca denetlenmelidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125)
+
+## Karşılıklı kutupların ve çekilmenin soru şekilleri
+
+MEBİ fiziksel 126, basılı 124. sayfadaki N–N düzeni ve her iki kutba çekilen asılı cisim, mevcut iki özgün sorunun verilenlerine bağlandı. Kök N uçlarını veya X cisminin iki gözlemini gösterir. İpucu verilenleri ayırır. İtme okları ve indüklenmiş kutup modeli yalnız ilgili çözüm adımında açılır. İki sorunun metni, cevap anahtarı ve seçeneği yerinde kalır. Demir tozu karşılaştırması ve ok işaretlenmeyen K/L çıkarımı ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)
+
+## Alan çizgisinde yön ve pusula soruları
+
+MEBİ fiziksel 125, basılı 123. sayfadaki dış/iç alan yolu ve teğet pusula çizimi mevcut iki özgün karta bağlandı. Kökün dış yayı yönsüz. Yönler ve dönüş oku çözüm basamaklarında gösterilir. Diğer kökte verilen sağa B oku bulunur. Pusula iğnesi, önceki yardım adımları açıldıktan sonra görünür. Kaynak sayfası ve soru kimlikleri farklı, özgün kartın cevabı ve geçmişi korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125)
+
+## Karşılıklı kutuplarda toplam alan
+
+MEBİ fiziksel 126, basılı 124. sayfada yönsüz K/L çizgileri ve N/N, S/S, N/S düzenleri görülür. Her iki çubuk için iki ideal kutup katkısı toplanır. Ortadaki P’de simetri nedeniyle toplam B sıfır olabilir. Kuvvet okları iki ayrı mıknatıs üzerindedir ve aynı noktada toplanıp yok olmaz. Demir tozu görseli için yönsüz örüntü gösterilir, oklar belirlenmiş kutup durumunda eklenir. Model öğrenciye ölçülmemiş mutlak değer vermez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)
+
+## Akımlı tel sorularında yön, birim ve oran
+
+MEBİ fiziksel 128, basılı 126. sayfadaki düz tel kesiti, dolanımın teğeti, I ve r ile değişim mevcut üç özgün karta bağlandı. q6’da dışarı akım noktayla verilir, saat yönünün tersi ve P’de yukarı teğet ayrı adımlarda. q7’de kesit akım yönü varsaymaz. 6 A, 3 cm, 0,03 m, 4 × 10⁻⁵ T ve 40 μT dönüşümü adım adım. q8 aynı ölçekli I ve 2I, r ve r/2 çizimleri ile her çarpanı ayrı gösterir. Kaynak MEBİ, kartlar özgün öğretim sorularıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128)
+
+## Uzun bobinde sarım yoğunluğu
+
+MEBİ fiziksel 129, basılı 127. sayfanın altındaki uzun bobinde eksen boyunca yaklaşık düzgün alan, 250 veya 500 sarım, 0,20 veya 0,40 m ve 0–3 A hava çekirdekli modelle karşılaştırılır. Aynı yoğunluk 1.250 sarım/m ve 2 A için yaklaşık 3,14 mT. Ders, ayrı Kopya Kağıdı, mevcut soru kökü ve adımları bağlandı. AYT’nin önceki grafiğiyle aynı formül kullanılır. Sayfa üstündeki sağlık iddiaları bağımsız kanıtla karşılaştırılacak. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129) · [OpenStax uzun bobin](https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids)
+
+## İletim hattı, trafo ve alan kanıtı
+
+MEBİ fiziksel 129, basılı 127. sayfanın üst iki fotoğrafının rolü, incelenen iki ayrı CC0 1.0 kaynak fotoğrafla karşılandı. Öğrenci taşıyıcı direk ile trafo merkezindeki farklı parçaları inceleyebilir. Fotoğraf ölçüm noktası ya da maruziyet değeri vermez. Kaynak metindeki beyin tümörü ve bağışıklık sistemi hakkındaki geniş genellemeler doğrulanmış neden olarak taşınmadı. Düşük frekanslı manyetik alan üzerine bazı nüfus çalışmalarındaki çocukluk çağı lösemisi ilişkisi, kanıtlanmış nedensellikten ayrıldı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129) · [WHO](https://www.who.int/news-room/questions-and-answers/item/radiation-electromagnetic-fields) · [ARPANSA](https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/electricity) · [IARC araştırma özeti](https://www.iarc.who.int/reference/exposure-to-extremely-low-frequency-magnetic-fields-and-the-risk-of-childhood-cancer-update-of-the-epidemiological-evidence/) · [İletim hattı fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Electric_transmission_power_tower.jpg&oldid=1227292171) · [Trafo fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Transformer_at_substation.jpg&oldid=957454383)
+
+## Elektromıknatıs uygulamaları
+
+MEBİ fiziksel 130, basılı 128. sayfanın üstündeki altı düzenek, ders ve ayrı Kopya Kağıdı'nda giriş–çıkış tablosu ile özgün çalışma şemalarına bağlandı. Fotoğraftaki dijital ölçü aletinin iç yapısı bilinmediği için ölçmeye ayrı bir hareketli bobinli ibre örneği verildi. Maglev'in seçili elektromanyetik askı örneği denetlenen çekim modelidir. Zilde seri kontak, bobin akımı ve kol birlikte değişir. Hoparlör ve dinamik mikrofonun aktarım yönleri değiştirilebilir. Fiziksel 130'un altındaki Dünya alanı ayrı kaynak maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=130) · [OpenStax ölçü aleti ve motor](https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters) · [OpenStax jeneratör](https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators) · [ABD Enerji Bakanlığı Maglev](https://www.energy.gov/articles/how-maglev-works) · [CERN hızlandırıcı](https://home.cern/science/accelerators/how-accelerator-works)
+
+## Dünya alanı ve kutup ışıkları
+
+MEBİ fiziksel 130 alt ve 131 üst, basılı 128–129. sayfalardaki Dünya alanı, güneş rüzgârı, atmosfer ve kutup ışığı görselleri ders ve ayrı Kopya Kağıdı'nda işlendi. Katı iç çekirdek ile iletken sıvı dış çekirdek şemada ayrıldı. Gündüz ve gece manyetosfer geometrisi, atmosferin ışık yayması ve ozonun morötesi ışığı soğurması için farklı çizimler kullanıldı. 4 Ocak 2025, ISS072-E-451060 gerçek aurora fotoğrafının 960 px eğitim kopyası yerel pakette. Hayvan yön bulma örnekleri ve pusula düzeltmesi ayrı sırada. [MEBİ 130](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=130) · [MEBİ 131](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131) · [NASA çekirdek](https://science.nasa.gov/earth/facts/) · [NASA manyetosfer](https://science.nasa.gov/science-research/planetary-science/earths-magnetosphere/) · [NOAA aurora](https://www.spaceweather.gov/phenomena/aurora) · [NASA ozon](https://science.nasa.gov/earth/earth-observatory/ozone/) · [NASA fotoğrafı](https://images.nasa.gov/details/iss072e451060)
+
+## Pusulada yerel sapma ve doğu
+
+MEBİ fiziksel 131, basılı 129. sayfanın altındaki pusula görselinin yön bulma işlevi, iğne/kapsül/harita doğrultuları olan etkileşimle karşılandı. Yerel manyetik sapma, her konum ve zaman için tek bir eksen farkı varsayımından ayrıldı. 12° doğu sapmasında kapsüldeki 90° haritada 102°'ye, haritadaki coğrafi doğu pusulada 78°'ye karşılık gelir. Var olan 10. özgün kutup sorusuna nötr kök, ipucu ve üç çözüm görseli bağlandı. Sayfanın hayvan davranışı örnekleri ayrı kaynak paketi. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131) · [NOAA yerel sapma tanımı](https://www.ngdc.noaa.gov/geomag/declination.shtml) · [World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+
+## Hayvanlarda yön bulma kanıtları
+
+MEBİ fiziksel 131, basılı 129. sayfanın tür tanıtan altı fotoğrafı, özgün ve lisanslı gözlem fotoğraflarıyla karşılandı. Kızılgerdan, iribaş deniz kaplumbağası, bal arısı, kral kelebeği, kaya güvercini ve ak leylek ayrı tür adıyla, fotoğraf sahibine ve lisansına bağlantıyla açılır. Ders ve ayrı Kopya Kağıdı'nda fotoğraf, GPS rota kaydı ve kontrol edilen alan koşulu farklı kanıt türleri olarak incelenir. Ak leylek rotası çalışmasından manyetik algı sonucu çıkarılmaz. Dikenli ıstakoz ve Alp semenderi ayrı deneylerle desteklendi. Kar kazı için kaynak listesi deney yöntemi veya sonuç vermiyor. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131) · [Kızılgerdan](https://europepmc.org/article/MED/22933375) · [Kaplumbağa](https://europepmc.org/article/MED/39939776) · [Bal arısı](https://europepmc.org/article/MED/2665751) · [Kral kelebeği](https://europepmc.org/article/MED/24960099) · [Güvercin](https://europepmc.org/article/MED/24039812) · [Leylek](https://europepmc.org/article/MED/35725653) · [Istakoz](https://europepmc.org/article/MED/12511953) · [Alp semenderi](https://europepmc.org/article/MED/34114002)

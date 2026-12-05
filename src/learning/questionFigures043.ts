@@ -1,3 +1,10 @@
+import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
+import { solenoidDensityQuestion } from "./solenoidDensity";
+import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
+import { straightWireDirectionFigures, straightWireDirectionQuestion, straightWireRatioFigures, straightWireRatioQuestion, straightWireStrengthFigures, straightWireStrengthQuestion } from "./straightWireQuestionFigures";
+import { barFieldDirectionFigures, barFieldDirectionQuestion, compassDirectionFigures, compassDirectionQuestion } from "./magnetDirectionQuestionFigures";
+import { facingPolesFigures, facingPolesQuestion, unknownMagnetismFigures, unknownMagnetismQuestion } from "./magnetObservationsFigures";
+import { northNoonFigures, northNoonQuestionId, polarNoonFigures, polarNoonQuestionId } from "./solarNoonCompanionFigures";
 import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
 import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
 import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
@@ -632,6 +639,103 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 112. sayfa · 9.1.4",
     itemLabel: "Yerel öğlede Güneş yüksekliği, özgün uygulama sorusu",
     figures: solarNoonFigures,
+  }],
+  [barFieldDirectionQuestion, {
+    stemRevision: "017da9e30bf0eb",
+    helpRevision: "008757e8315d2c",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 125. sayfa, basılı 123",
+    itemLabel: "Çubuk mıknatısın alan çizgisi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125",
+    figures: barFieldDirectionFigures,
+  }],
+  [compassDirectionQuestion, {
+    stemRevision: "1e00bc546371ed",
+    helpRevision: "07069bd05c246c",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 125. sayfa, basılı 123",
+    itemLabel: "Verilen yerel alanda pusulanın N ucu, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125",
+    figures: compassDirectionFigures,
+  }],
+  [straightWireDirectionQuestion, {
+    stemRevision: "18339783da51a0",
+    helpRevision: "062e64ef73b7aa",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "Düz telde sağ tarafın alan yönü, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireDirectionFigures,
+  }],
+  [straightWireStrengthQuestion, {
+    stemRevision: "0eb7314a12516b",
+    helpRevision: "067c6f9e8d8eb6",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "6 A ve 3 cm için alan büyüklüğü, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireStrengthFigures,
+  }],
+  [straightWireRatioQuestion, {
+    stemRevision: "165dbe84362659",
+    helpRevision: "158d3f0e4211a8",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "Akım ve tele dik uzaklığın birlikte değişimi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireRatioFigures,
+  }],
+  [solenoidDensityQuestion, {
+    stemRevision: "17846c14549f8f",
+    helpRevision: "1226046a331605",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 129. sayfa, basılı 127",
+    itemLabel: "Bobinde iki kat sarım ve uzunluk, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129",
+    figures: solenoidDensityQuestionFigures,
+  }],
+  [earthCompassQuestionId, {
+    stemRevision: "0732769aadcf37",
+    helpRevision: "0005a7568a8633",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 131. sayfa, basılı 129",
+    itemLabel: "Coğrafi kuzey yakını ve pusula, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131",
+    figures: earthCompassQuestionFigures,
+  }],
+  [facingPolesQuestion, {
+    stemRevision: "11814736e843bb",
+    helpRevision: "0f4dd3d28074c4",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 126. sayfa, basılı 124",
+    itemLabel: "Karşılıklı N kutupları, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126",
+    figures: facingPolesFigures,
+  }],
+  [unknownMagnetismQuestion, {
+    stemRevision: "05aaeb59750cff",
+    helpRevision: "002be6c8f98220",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 126. sayfa, basılı 124",
+    itemLabel: "İki kutuptan da çekilme gözlemi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126",
+    figures: unknownMagnetismFigures,
+  }],
+  [northNoonQuestionId, {
+    stemRevision: "13744be45ce9e9",
+    helpRevision: "01de9caf109563",
+    title: "TTKB 2026 YKS Coğrafya kazanımları",
+    pageLabel: "Fiziksel 112. sayfa · 9.1.4",
+    itemLabel: "İdeal öğlede aynı yarım kürede yön ve yükseklik, özgün uygulama sorusu.",
+    figures: northNoonFigures,
+  }],
+  [polarNoonQuestionId, {
+    stemRevision: "094d8febe6aeb4",
+    helpRevision: "160486b9a00c30",
+    title: "TTKB 2026 YKS Coğrafya kazanımları",
+    pageLabel: "Fiziksel 112. sayfa · 9.1.4",
+    itemLabel: "Ufuk altı öğle Güneşi, özgün uygulama sorusu.",
+    figures: polarNoonFigures,
   }],
   ogmTranslationBinding(inverseTranslationQuestion, 12, "Görüntünün grafiğinden başlangıç noktası", inverseTranslationFigures),
   ogmTranslationBinding(triangleTranslationQuestion, 13, "ABC üçgeninin üç köşesinin ötelenmesi", triangleTranslationFigures),

@@ -1,6 +1,6 @@
 # TYT ve AYT Sayısal konu kapsamı
 
-Uygulama sürümü 0.987.1. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.1014.0. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -35,7 +35,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | TYT Türkçe | 33 | 33 | 33 | 3 | 33 | 3 |
 | TYT Matematik | 45 | 45 | 45 | 27 | 45 | 26 |
 | TYT Geometri | 19 | 19 | 19 | 16 | 19 | 16 |
-| TYT Fizik | 24 | 24 | 24 | 22 | 24 | 22 |
+| TYT Fizik | 24 | 24 | 24 | 24 | 24 | 24 |
 | TYT Kimya | 55 | 55 | 55 | 28 | 55 | 28 |
 | TYT Biyoloji | 36 | 36 | 36 | 9 | 36 | 9 |
 | TYT Tarih | 24 | 24 | 24 | 2 | 24 | 2 |
@@ -47,7 +47,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 12 | 46 | 12 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 55 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 18 | 75 | 18 |
-| **Toplam** | 510 | 510 | 510 | 172 | 510 | 171 |
+| **Toplam** | 510 | 510 | 510 | 174 | 510 | 173 |
 
 ## Soru ekranındaki görseller
 
@@ -58,11 +58,11 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | TYT Türkçe | 380 | 2 | 0 | 2 | 77 | 2 |
 | TYT Matematik | 913 | 9 | 0 | 9 | 150 | 9 |
 | TYT Geometri | 231 | 12 | 1 | 12 | 99 | 12 |
-| TYT Fizik | 324 | 31 | 2 | 32 | 99 | 32 |
+| TYT Fizik | 324 | 40 | 2 | 41 | 98 | 41 |
 | TYT Kimya | 536 | 4 | 1 | 5 | 142 | 5 |
 | TYT Biyoloji | 515 | 5 | 0 | 5 | 131 | 5 |
 | TYT Tarih | 390 | 0 | 0 | 0 | 65 | 0 |
-| TYT Coğrafya | 400 | 4 | 0 | 4 | 123 | 4 |
+| TYT Coğrafya | 400 | 6 | 0 | 6 | 122 | 6 |
 | TYT Felsefe | 190 | 0 | 0 | 0 | 26 | 0 |
 | TYT Din | 371 | 0 | 0 | 0 | 54 | 0 |
 | AYT Matematik | 253 | 1 | 0 | 1 | 11 | 1 |
@@ -70,7 +70,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | AYT Fizik | 542 | 3 | 1 | 3 | 114 | 3 |
 | AYT Kimya | 680 | 2 | 0 | 2 | 85 | 2 |
 | AYT Biyoloji | 907 | 8 | 0 | 8 | 248 | 8 |
-| **Toplam** | 6677 | 87 | 5 | 89 | 1443 | 89 |
+| **Toplam** | 6677 | 98 | 5 | 100 | 1441 | 100 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 

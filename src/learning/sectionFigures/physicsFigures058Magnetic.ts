@@ -1,3 +1,4 @@
+import { longSolenoidField, vacuumPermeability as MU0 } from "../solenoidDensity";
 import { ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { axes, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit";
 
@@ -17,7 +18,6 @@ import { resonanceObservationFigure } from "./resonanceObservationFigure";
  */
 
 const TAU = Math.PI * 2;
-const MU0 = 4 * Math.PI * 1e-7;
 
 /** Sayfaya dik akım/alan simgesi: ⊙ dışarı (nokta), ⊗ içeri (çarpı). */
 function perp(p: V, out: boolean, r: number, tone: Tone): El[] {
@@ -125,7 +125,7 @@ const solenoid: FigureDef = {
   alt: "Yatay bobin: seçilen uzunluk boyunca dizilmiş sarım halkaları ve içinde sağa yönlü paralel alan okları; altında alan değeri.",
   param: { label: "Uzunluk L", min: 0.1, max: 0.5, step: 0.1, init: 0.2, unit: " m" },
   draw: (L) => {
-    const K = 10, W = L * K, n = 12, B = (MU0 * (500 / L) * 2) / 1e-3;
+    const K = 10, W = L * K, n = 12, B = longSolenoidField(500, L, 2) / 1e-3;
     const els: El[] = [];
     for (let i = 0; i < n; i++) {
       const cx = (W * (i + 0.5)) / n;
