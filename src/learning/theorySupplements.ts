@@ -419,6 +419,7 @@ import { ottomanRoleCluesSection } from "./ottomanRoleClues";
 import { ottomanCityServicesSection } from "./ottomanCityServices";
 import { vakfiyeConditionSection } from "./vakfiyeConditionEvidence";
 import { ottomanTransferPracticeSection } from "./ottomanTransferPractice";
+import { ottomanTradePrivilegeSupplement } from "./ottomanTradePrivilege";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1685,6 +1686,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "dunya-gucu-osmanli": [ottomanTradePrivilegeSupplement],
   "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection, ottomanCityServicesSection, vakfiyeConditionSection, ottomanTransferPracticeSection, ...depth228Supplements["osmanli-medeniyeti"]],
   "osmanli-askeri-teskilat": [
     earlyOttomanForcesSection,

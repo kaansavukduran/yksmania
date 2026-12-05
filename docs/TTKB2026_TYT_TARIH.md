@@ -248,3 +248,7 @@ Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 2/1.1 ve 4/1.6. OGM Tarih 10 fiz
 ## Sefer sonuçlarını karşılaştır
 
 Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.3, 4/1.6 ve 9. Mevcut iki özgün soruda ilk tablo Çaldıran ile Ridaniye’nin yılını ve yerini, ikincisi Kıbrıs, İnebahtı, donanmanın yeniden kurulması ve Tunus kayıtlarını gösterir. İpucu hangi kanıtın aranacağını belirtir. Çözüm, rakip devletin devamını veya deniz siyasetinin sürmesini adım adım açar. [OGM sefer haritası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=135) · [OGM olay çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)
+
+## Kapitülasyon kayıtlarını ayır
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.5 ve OGM Tarih 10 fiziksel ve basılı 148–149. Ders ve Kopya Kağıdı’nda 1517 yenilemesi, 1535 imzasız taslağı ve 1569’da tanınan yeni imtiyaz ayrı adımlarla açılır. Özgün arşiv örneği, görüşme ile yürürlüğe giren imtiyazı belgeyle ayırır. [OGM amaçlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=148) · [OGM belge ayrımı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=149)

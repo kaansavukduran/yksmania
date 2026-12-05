@@ -1,8 +1,8 @@
 {
-  "version": "0.1094.0",
+  "version": "0.1095.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çaldıran ile Ridaniye’yi, Kıbrıs ile İnebahtı’yı karşılaştır. İki mevcut tarih sorusunda verilen bilgileri, ipucunu ve adım adım çözümü tabloda aç.",
-    "en": "Compare Chaldiran with Ridaniya and Cyprus with Lepanto. Read the evidence, hints and worked steps for two existing history questions in accessible tables."
+    "tr": "Kapitülasyonlarda eski hakların yenilenmesini, imzasız taslağı ve yeni imtiyazı ayrı adımlarda incele. Kurmaca arşiv örneği ders ve Kopya Kağıdı’nda açılır.",
+    "en": "Read the renewal, unsigned draft and new trade privilege in separate steps. The archive example opens in the lesson and the cheat sheet."
   }
 }

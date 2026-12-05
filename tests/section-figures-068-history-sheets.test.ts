@@ -93,6 +93,7 @@ describe("Forge068 TYT Tarih kopya kâğıdı figürleri", () => {
     const late = fig("dunya-gucu-osmanli", "1566–1595: büyük gücü sürdürmenin koşulları");
     expect(late.param).toMatchObject({ min: 1566, max: 1595, plain: true });
     expect(read(late, 1566)).toContain("1566 yılına kadar: 1 kazanım, 0 maliyet, 0 diplomasi");
+    expect(read(late, 1569)).toContain("Fransa’ya Venedik örneğine göre yeni ticari imtiyaz tanındı.");
     expect(read(late, 1571)).toContain("2 kazanım, 2 maliyet, 2 diplomasi");
     expect(read(late, 1571)).toContain("Son olay 1571 İnebahtı");
     expect(read(late, 1595)).toContain("3 kazanım, 4 maliyet, 3 diplomasi");
