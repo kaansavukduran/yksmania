@@ -1,8 +1,8 @@
 {
-  "version": "0.1006.0",
+  "version": "0.1007.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Karşılıklı mıknatıslarda kutupları değiştir ve P noktasını hareket ettir. Çözümde orta noktadaki alanı iki mıknatısa etkiyen kuvvetlerden ayır.",
-    "en": "Switch facing magnet poles and move point P. In the worked example, compare the zero field at the midpoint with forces on the two magnets."
+    "tr": "Üç düz tel sorusunda verilen akımı ve dik uzaklığı çizimde gör. Çözümde alan yönünü, santimetre dönüşümünü ve iki değişkenin etkisini ayrı aç.",
+    "en": "See current and perpendicular distance in three existing straight-wire questions. Open the field direction, unit conversion, and two-factor solution in stages."
   }
 }

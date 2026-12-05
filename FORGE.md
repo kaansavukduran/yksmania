@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1006.0 adayı. Mıknatıslar dersi ve Kopya Kağıdı’nda karşılıklı kutupları değiştirerek çizgi yönü, orta noktadaki toplam alan ve kuvvet ayrımını incele. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#karşılıklı-kutuplarda-toplam-alan)
+0.1007.0 adayı. Düz telin çevresindeki alanı soran üç mevcut kartta verilen kesit, çözümde teğet, birim ve oran adımları. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#akımlı-tel-sorularında-yön-birim-ve-oran)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

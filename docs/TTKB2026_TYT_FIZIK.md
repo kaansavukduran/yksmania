@@ -571,3 +571,7 @@ MEBİ fiziksel 125, basılı 123. sayfadaki dış/iç alan yolu ve teğet pusula
 ## Karşılıklı kutuplarda toplam alan
 
 MEBİ fiziksel 126, basılı 124. sayfada yönsüz K/L çizgileri ve N/N, S/S, N/S düzenleri görülür. Her iki çubuk için iki ideal kutup katkısı toplanır. Ortadaki P’de simetri nedeniyle toplam B sıfır olabilir. Kuvvet okları iki ayrı mıknatıs üzerindedir ve aynı noktada toplanıp yok olmaz. Demir tozu görseli için yönsüz örüntü gösterilir, oklar belirlenmiş kutup durumunda eklenir. Model öğrenciye ölçülmemiş mutlak değer vermez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)
+
+## Akımlı tel sorularında yön, birim ve oran
+
+MEBİ fiziksel 128, basılı 126. sayfadaki düz tel kesiti, dolanımın teğeti, I ve r ile değişim mevcut üç özgün karta bağlandı. q6’da dışarı akım noktayla verilir, saat yönünün tersi ve P’de yukarı teğet ayrı adımlarda. q7’de kesit akım yönü varsaymaz. 6 A, 3 cm, 0,03 m, 4 × 10⁻⁵ T ve 40 μT dönüşümü adım adım. q8 aynı ölçekli I ve 2I, r ve r/2 çizimleri ile her çarpanı ayrı gösterir. Kaynak MEBİ, kartlar özgün öğretim sorularıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128)

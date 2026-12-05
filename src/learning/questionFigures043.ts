@@ -1,3 +1,4 @@
+import { straightWireDirectionFigures, straightWireDirectionQuestion, straightWireRatioFigures, straightWireRatioQuestion, straightWireStrengthFigures, straightWireStrengthQuestion } from "./straightWireQuestionFigures";
 import { barFieldDirectionFigures, barFieldDirectionQuestion, compassDirectionFigures, compassDirectionQuestion } from "./magnetDirectionQuestionFigures";
 import { facingPolesFigures, facingPolesQuestion, unknownMagnetismFigures, unknownMagnetismQuestion } from "./magnetObservationsFigures";
 import { northNoonFigures, northNoonQuestionId, polarNoonFigures, polarNoonQuestionId } from "./solarNoonCompanionFigures";
@@ -653,6 +654,33 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Verilen yerel alanda pusulanın N ucu, özgün öğretim sorusu",
     publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125",
     figures: compassDirectionFigures,
+  }],
+  [straightWireDirectionQuestion, {
+    stemRevision: "18339783da51a0",
+    helpRevision: "062e64ef73b7aa",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "Düz telde sağ tarafın alan yönü, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireDirectionFigures,
+  }],
+  [straightWireStrengthQuestion, {
+    stemRevision: "0eb7314a12516b",
+    helpRevision: "067c6f9e8d8eb6",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "6 A ve 3 cm için alan büyüklüğü, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireStrengthFigures,
+  }],
+  [straightWireRatioQuestion, {
+    stemRevision: "165dbe84362659",
+    helpRevision: "158d3f0e4211a8",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 128. sayfa, basılı 126",
+    itemLabel: "Akım ve tele dik uzaklığın birlikte değişimi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
+    figures: straightWireRatioFigures,
   }],
   [facingPolesQuestion, {
     stemRevision: "11814736e843bb",
