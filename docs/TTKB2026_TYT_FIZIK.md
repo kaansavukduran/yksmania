@@ -627,3 +627,7 @@ MEBİ fiziksel 137, basılı 135. sayfanın iki farklı alanlı piston ve M musl
 ## Şırınga ve disk fren
 
 MEBİ fiziksel 137, basılı 135. sayfanın şırınga ve disk fren çizimleri kursun dersine, Kopya Kağıdı’na ve frenin kuvvet hesabına bağlandı. Açık uçta pistonun süpürdüğü hacim ile çıkan sıvı eşit. Kapalı fren hattında 200 N, 4 cm² ana pistonda 500 kPa artış oluşturur. İki 25 cm² pistonun her biri diske dik 1250 N aktarır. Tekerleği yavaşlatan sürtünme disk yüzeyine paraleldir. Ölçüler örnek modelindir. Kaldırma ve damper görselleri sıradaki kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Dört hidrolik makinenin hareketi
+
+MEBİ fiziksel 137, basılı 135. sayfadaki araç lifti, makaslı platform, forklift ve damper, özgün mekanizma çizimleriyle işlendi. Makas kolu sabit uzunlukta kalır. Açısı 30°'den 60°'ye çıkınca tek katta 1 m'den yaklaşık 1,73 m'ye yükselir. Forkliftin yükü kılavuz boyunca kalkar. Damper arka mafsalının çevresinde döner ve piston uzunluğu bağlantı noktalarından hesaplanır. Çizim ölçüleri sadeleştirilmiş modelindir. Fotoğraflardan makine ölçüsü veya kapasitesi çıkarılmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)

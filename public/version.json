@@ -1,8 +1,8 @@
 {
-  "version": "0.1021.0",
+  "version": "0.1022.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Şırıngada çıkan hacmi ve disk frende her balatanın dik kuvvetini hesapla. İki çizim ders ve Kopya Kağıdı’nda çevrimdışı açılır.",
-    "en": "Explore liquid displacement in an open syringe and the force applied by each brake pad in a hydraulic disc brake."
+    "tr": "Motosiklet lifti, makaslı platform, forklift ve damperin hareketini değiştir. Pistonun düzeneğe nasıl bağlandığını dört çizimde karşılaştır.",
+    "en": "Move the motorcycle lift, scissor platform, forklift and dump bed. Compare how a hydraulic piston moves four different mechanisms."
   }
 }

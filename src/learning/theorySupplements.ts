@@ -1,3 +1,4 @@
+import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
 import { hydraulicApplicationSupplements } from "./mebiHydraulicApplications";
 import { hydraulicValveSupplement } from "./mebiHydraulicValve";
 import { pascalBoundarySupplement } from "./mebiPascalBoundary";
@@ -1767,6 +1768,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     pascalBoundarySupplement,
     hydraulicValveSupplement,
     ...hydraulicApplicationSupplements,
+    hydraulicMachinesSupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
