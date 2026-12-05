@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import { examItemsByIds } from "../src/domain/exams";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { bottomForceQuestionId } from "../src/learning/bottomForceQuestion082";
-import { baseAndWeight, baseForceTitle, surfaceForce, surfaceForceExample, surfaceForceTitle } from "../src/learning/mebiHydrostaticForces";
+import { baseAndWeight, baseForceTitle, hingedTank, surfaceForce, surfaceForceExample, surfaceForceTitle } from "../src/learning/mebiHydrostaticForces";
 import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
 
 it("finds mean pressure at each planar centroid before multiplying the real area", () => {
@@ -27,6 +27,17 @@ it("uses the same water volume in all vessels and conserves weight", () => {
   const sheet = studyCheatSheet("detail-125");
   expect(sheet?.sections.find(({ title }) => title === baseForceTitle)?.figureTitle).toBe(baseForceTitle);
   expect(sheet?.examples.find(({ title }) => title === surfaceForceExample.title)?.stepFigures?.[0]).toBe(surfaceForceTitle);
+});
+
+it("rotates one rigid wall around a fixed base and keeps the exact water volume", () => {
+  const tanks = [0, 1, 2].map(hingedTank);
+  expect(tanks.map(({ bottomWidth }) => bottomWidth)).toEqual([2, 2, 2]);
+  expect(tanks.map(({ waterX }) => Math.sign(waterX - 2))).toEqual([0, 1, -1]);
+  for (const { bottomWidth, wallX, wallTop, wallLength, waterX, depth, widthAlongHinge, volume } of tanks) {
+    expect(Math.hypot(wallX - bottomWidth, wallTop)).toBeCloseTo(wallLength, 12);
+    expect((bottomWidth + waterX) * depth * widthAlongHinge / 2).toBeCloseTo(volume, 12);
+    expect(wallTop).toBeGreaterThan(depth);
+  }
 });
 
 it("supports the original pressure question without supplying a solved force in the stem or hint", () => {

@@ -32,12 +32,21 @@ test("durgun suyun yüzey kuvvetleri ve eş hacimli taban yükü çevrimdışı 
   expect((await page.evaluate(svgLayoutAudit, { scope: figure(surfaceForceTitle), figuresOnly: true, explore: true })).issues).toEqual([]);
   await toc.getByRole("button", { name: baseForceTitle, exact: true }).press("Enter");
   const base = page.locator(figure(baseForceTitle));
-  for (const forces of ["60", "51,66", "80"]) {
+  for (const [forces, hinged] of [
+    ["60", "Sağ duvar dik."],
+    ["51,66", "Sağ duvar mafsaldan dışa döndü."],
+    ["80", "Sağ duvar mafsaldan içe döndü."],
+  ]) {
     await expect(base).toContainText("Su 6 m³, ağırlığı 60 kN.");
     await expect(base).toContainText(`Taban kuvveti ${forces} kN.`);
+    await expect(base).toContainText(hinged);
+    await expect(base.getByRole("img").getByText("Sağ mafsal", { exact: true })).toBeVisible();
     const next = base.getByRole("button", { name: "İleri", exact: true });
     if (await next.isEnabled()) await next.press("Enter");
   }
+  const hingedDiagram = base.getByRole("img");
+  await hingedDiagram.evaluate((node) => node.scrollIntoView({ block: "center" }));
+  await hingedDiagram.screenshot({ path: info.outputPath("mafsalli-sag-duvar.png") });
   expect((await page.evaluate(svgLayoutAudit, { scope: figure(baseForceTitle), figuresOnly: true, explore: true })).issues).toEqual([]);
   expect(learning(await storage(page))).toEqual(before);
 });
@@ -53,6 +62,11 @@ test("Kopya Kağıdı yüzey tablosunu ve çözüm çizimini taşır", async ({ 
   await expect(table.locator(".guide-table-cell-value")).toHaveText([
     "Dik duvar", "h", "2S", "2 · ρghS", "Yatay taban", "2h", "S", "2 · ρghS", "Eğik duvar", "h", "3S", "3 · ρghS",
   ]);
+  const base = page.locator(".cheat-section").locator(figure(baseForceTitle));
+  await expect(base).toContainText("Sağ duvar dik.");
+  await base.getByRole("button", { name: "İleri", exact: true }).press("Enter");
+  await expect(base).toContainText("Sağ duvar mafsaldan dışa döndü.");
+  await expect(base).toContainText("Taban kuvveti 51,66 kN.");
   const example = page.locator(".cheat-examples .worked-example").filter({ hasText: surfaceForceExample.title });
   await example.locator(":scope > summary").press("Enter");
   const solution = example.locator(".cheat-solution");

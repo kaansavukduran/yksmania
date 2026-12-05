@@ -1,3 +1,11 @@
+import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
+import { hydraulicApplicationSupplements } from "./mebiHydraulicApplications";
+import { hydraulicValveSupplement } from "./mebiHydraulicValve";
+import { pascalBoundarySupplement } from "./mebiPascalBoundary";
+import { liquidPatchSupplement } from "./liquidPatchPressure";
+import { pressureSupportSupplements } from "./pressureSupportAndCut";
+import { pressureAreaSupplements } from "./areaPressure";
+import { footPressureSupplements } from "./footPressure";
 import { magneticAnimalSupplements } from "./magneticAnimals";
 import { compassBearingSupplement } from "./compassBearing";
 import { earthFieldSupplements } from "./earthFieldEvidence";
@@ -1743,6 +1751,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }],
   basinc: [
     ...solidPressureContactSupplements,
+    ...footPressureSupplements,
+    ...pressureAreaSupplements,
+    ...pressureSupportSupplements,
+    liquidPatchSupplement,
     prismRearrangementSupplement,
     depthPressureSupplement,
     ...sourceOilWaterSupplements,
@@ -1753,6 +1765,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { ...pressureMethodLimits, appendSection: true, summary: pressureMethodLimits.paragraphs[0], recall: pressureRecall },
     fixedDepthVolumeSupplement,
     preservedPressureDifferenceSupplement,
+    pascalBoundarySupplement,
+    hydraulicValveSupplement,
+    ...hydraulicApplicationSupplements,
+    hydraulicMachinesSupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",

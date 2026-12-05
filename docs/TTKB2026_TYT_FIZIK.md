@@ -605,3 +605,39 @@ MEBİ fiziksel 131, basılı 129. sayfanın altındaki pusula görselinin yön b
 ## Hayvanlarda yön bulma kanıtları
 
 MEBİ fiziksel 131, basılı 129. sayfanın tür tanıtan altı fotoğrafı, özgün ve lisanslı gözlem fotoğraflarıyla karşılandı. Kızılgerdan, iribaş deniz kaplumbağası, bal arısı, kral kelebeği, kaya güvercini ve ak leylek ayrı tür adıyla, fotoğraf sahibine ve lisansına bağlantıyla açılır. Ders ve ayrı Kopya Kağıdı'nda fotoğraf, GPS rota kaydı ve kontrol edilen alan koşulu farklı kanıt türleri olarak incelenir. Ak leylek rotası çalışmasından manyetik algı sonucu çıkarılmaz. Dikenli ıstakoz ve Alp semenderi ayrı deneylerle desteklendi. Kar kazı için kaynak listesi deney yöntemi veya sonuç vermiyor. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131) · [Kızılgerdan](https://europepmc.org/article/MED/22933375) · [Kaplumbağa](https://europepmc.org/article/MED/39939776) · [Bal arısı](https://europepmc.org/article/MED/2665751) · [Kral kelebeği](https://europepmc.org/article/MED/24960099) · [Güvercin](https://europepmc.org/article/MED/24039812) · [Leylek](https://europepmc.org/article/MED/35725653) · [Istakoz](https://europepmc.org/article/MED/12511953) · [Alp semenderi](https://europepmc.org/article/MED/34114002)
+
+## Ayak temas alanı ve basınç
+
+MEBİ fiziksel 132, basılı 130. sayfanın tek ve çift ayak çizimi, toplam yükü koruyan etkileşimli modelle karşılandı. Bir taban 120 cm² ve ağırlık 600 N iken iki ayakta 25.000 Pa, tek ayakta 50.000 Pa. Ördek ile tavuğun temas biçimleri için gerçek örnek fotoğraflar kredi ve lisansıyla çevrimdışı açılır. Görüntüden eşit ağırlık veya kalibre edilmiş iz derinliği çıkarılmaz. Aynı sayfadaki tuğla yerleşimi, daha önce denetlenen tuğla ve temas alanı modelinde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=132) · [Ördek fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Anas_platyrhynchos_male_female_quadrat.jpg&oldid=1163590537) · [Tavuk fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Chicken_foot.jpg&oldid=855994465)
+
+## Desteğin genişliği, kar ayakkabısı ve basınç
+
+MEBİ fiziksel 133, basılı 131. sayfanın çivi ve ekmek bıçağındaki küçük temas, geniş kar ayakkabısı, kamyon tekeri ve palet örnekleri özgün ölçü şemaları ve lisanslı fotoğraflarla işlendi. Kar ayakkabısı modelinde aynı 500 N, 0,025 ve 0,1 m² alanda 20.000 ve 5.000 Pa. Araç örneğinde 10.000 N yük, 0,20 ve 0,50 m² alanda 50.000 ve 20.000 Pa. Model verilen koşullar için ortalama basınç hesaplar. Kumdaki tuğla karşılaştırması önceki temas çizimine bağlandı. Araç fotoğrafındaki boyutlardan gerçek basınç ölçümü çıkarılmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=133) · [Kar ayakkabısı](https://commons.wikimedia.org/w/index.php?title=File:Atlas_snowshoes.jpg&oldid=806683779) · [Yük kamyonu](https://commons.wikimedia.org/w/index.php?title=File:Liebherr_t282_1.jpg&oldid=1084555762) · [Paletli kar aracı](https://commons.wikimedia.org/w/index.php?title=File:LMC1500.jpg&oldid=1145795623)
+
+## Taban desteği, içi boş silindir ve yükseklik
+
+MEBİ fiziksel 134, basılı 132. sayfada L tuğlası üç duruştayken K'nin tabanı aynı kalır. Eğik durum için yükü K'ye aktaran küçük bir dayanak çizildi. Toplam 60 N ve 0,02 m² her durumda 3.000 Pa. Düşey kesitte çıkarılan çekirdek ile kalan halka, aynı malzeme ve yükseklikle aynı ortalama basıncı yapar. Halka yalnız kendi halka biçimli tabanından destek alır. Aynı malzemede sağ prizmanın yüksekliği 0,25 m'den 0,50 m'ye çıkınca 6.000 Pa iki katına çıkar. Ders, Kopya Kağıdı ve çözümlü örnekte görsel karşılıkları var. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=134)
+
+## Sıvının K, L ve M noktalarındaki basıncı
+
+MEBİ fiziksel 135, basılı 133. sayfadaki üç derinlik, aynı yüzey referansıyla çizildi. Su için 0,20, 0,50 ve 0,80 m'de 2, 5 ve 8 kPa hesaplanır. Yana ve aşağı bakan oklar, 0,01 m²'lik küçük yüzeylere dik kuvveti temsil eder. Nokta basıncı yönlü bir büyüklük diye sunulmaz. İkinci model aynı derinlikte karşılıklı eş alanlara eşit büyüklükte zıt kuvveti gösterir. Aynı derinlikte üç farklı kap ve dolarken basınç grafiği mevcut ayrı modellerde sürer. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=135)
+
+## Dört yüzeye ve araba pistonuna basınç iletimi
+
+MEBİ fiziksel 136, basılı 134. sayfada yandaki piston K, L, M ve N'ye aynı ΔP artışını verir. Yükün doğrultusu çizilir ve basınç artışları ayrı etiketlenir. İkinci sahnede 10.000 N araba ağırlığı, 0,20 m² pistonla 50 kPa ekler. Su katkıları piston seviyesinden hesaplanınca duvarda 4 kPa ve tabanda 6 kPa, araba ile 54 ve 56 kPa olur. Ölçüler özgün örneğe ait. Araba çizimi çözümün ilgili adımında doğrudan açılır. Aynı sayfadaki üç dolum grafiği, h ve P eksenlerini aynı veriyle gösteren mevcut kap modelinde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=136)
+
+## M musluğu ile bağlanan pistonlar
+
+MEBİ fiziksel 137, basılı 135. sayfanın iki farklı alanlı piston ve M musluğu, üç adımlı çizime bağlandı. Kolların başlangıç yükleri 150 ve 1200 N olduğunda eş seviyedeki iki taban basıncı 23 kPa. Sol yük 200 N olursa açılışta 28 ve 23 kPa görülen kollarda su ilk anda sağa gider. İdeal son denge aynı taban basıncı ve hacim korunumu ile hesaplanır. Piston alanları ve yükler özgün örnek değerleri. Aynı sayfanın 2h K katmanlı mevcut modeli korunur. Makine uygulamaları sıradaki görsel kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Şırınga ve disk fren
+
+MEBİ fiziksel 137, basılı 135. sayfanın şırınga ve disk fren çizimleri kursun dersine, Kopya Kağıdı’na ve frenin kuvvet hesabına bağlandı. Açık uçta pistonun süpürdüğü hacim ile çıkan sıvı eşit. Kapalı fren hattında 200 N, 4 cm² ana pistonda 500 kPa artış oluşturur. İki 25 cm² pistonun her biri diske dik 1250 N aktarır. Tekerleği yavaşlatan sürtünme disk yüzeyine paraleldir. Ölçüler örnek modelindir. Kaldırma ve damper görselleri sıradaki kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Dört hidrolik makinenin hareketi
+
+MEBİ fiziksel 137, basılı 135. sayfadaki araç lifti, makaslı platform, forklift ve damper, özgün mekanizma çizimleriyle işlendi. Makas kolu sabit uzunlukta kalır. Açısı 30°'den 60°'ye çıkınca tek katta 1 m'den yaklaşık 1,73 m'ye yükselir. Forkliftin yükü kılavuz boyunca kalkar. Damper arka mafsalının çevresinde döner ve piston uzunluğu bağlantı noktalarından hesaplanır. Çizim ölçüleri sadeleştirilmiş modelindir. Fotoğraflardan makine ölçüsü veya kapasitesi çıkarılmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Aynı kapta dönen sağ duvar
+
+MEBİ fiziksel 138, basılı 136. sayfadaki K tabanı ve L yan yüzeyi, tek mafsallı kaptaki üç konum olarak yeniden çizildi. Taban alanı 4 m², sıvı 6 m³ ve suyun ağırlığı 60 kN sabit. Dik, dışa ve içe konumların taban kuvveti sırasıyla 60, yaklaşık 51,66 ve 80 kN. Sağ duvarın gerçek uzunluğu ve su hacmi konumlar arasında korunur. Aynı sayfadaki 2S, S ve 3S kuvvetleri mevcut yüzey çiziminde kalır. Basınca ait özgün taban sorusunun verilenleri ve çözümü korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=138)

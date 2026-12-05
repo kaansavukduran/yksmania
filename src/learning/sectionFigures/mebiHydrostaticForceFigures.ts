@@ -1,7 +1,6 @@
 import { fillingBaseArea, fillingShapes } from "../mebiHydrostaticFilling";
-import { baseAndWeight, baseForceTitle, loadedSurfaces, surfaceForce, surfaceForceTitle } from "../mebiHydrostaticForces";
-import { fillingVessel } from "./mebiHydrostaticFillingFigures";
-import { add, mul, poly, txt, unit, v, vec, type FigureDef, type V } from "./figureKit";
+import { baseForceTitle, hingedTank, loadedSurfaces, surfaceForce, surfaceForceTitle } from "../mebiHydrostaticForces";
+import { add, circle, mul, poly, seg, txt, unit, v, vec, type FigureDef, type V } from "./figureKit";
 
 const number = new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 3 });
 const format = (value: number) => number.format(value);
@@ -36,21 +35,29 @@ export const mebiHydrostaticForceFigures: Record<string, FigureDef> = {
     },
   },
   [baseForceTitle]: {
-    caption: "Üç durumda da su miktarı ve kap tabanı aynı. Kenar eğilince su yüksekliği ve taban kuvveti değişir.",
-    alt: "Tabanı aynı olan dik, genişleyen ve daralan kaplar eşit hacimde su içeriyor. Yüzey yüksekliği ve tabana doğru kuvvet oku kap değiştikçe değişiyor.",
+    caption: "Sağ duvar tabandaki mafsaldan dönüyor. Su miktarı ve taban alanı sabitken yüksekliği ve taban kuvvetini karşılaştır.",
+    alt: "Sol duvar ve taban sabit. Sağ duvar alt mafsaldan sağa ya da sola döner. Su yüzeyi yatay kalır ve aşağı ok taban kuvvetini gösterir.",
     steps: fillingShapes.map(({ label }) => label),
     draw: (_, step) => {
-      const { depth, volume, pressure, weight, baseForce } = baseAndWeight(step);
+      const { depth, volume, pressure, weight, baseForce, bottomWidth, wallLength, wallTop, wallX, waterX, slope } = hingedTank(step);
+      const floorRight = v(bottomWidth, 0);
+      const forceY = -baseForce / weight;
       return {
         els: [
-          ...fillingVessel(0, fillingShapes[step].change, depth, 0.9),
-          vec(v(0, 0), v(0, -baseForce / weight), { tone: "a", bold: true }),
-          txt(v(0, -baseForce / weight - 0.1), "Taban kuvveti", "s", { small: true }),
-          txt(v(0, 3.8), `h = ${format(depth)} m`, "n", { small: true }),
+          poly([v(0, 0), floorRight, v(waterX, depth), v(0, depth)], { tone: "b", fill: "b" }),
+          poly([v(0, wallLength), v(0, 0), floorRight, v(wallX, wallTop)], { tone: "ink", open: true, bold: true }),
+          ...(slope === 0 ? [] : [seg(floorRight, v(bottomWidth, wallLength), { tone: "muted", dash: true })]),
+          seg(v(0, depth), v(waterX, depth), { tone: "b", bold: true }),
+          circle(floorRight, .075, { tone: "ink", fill: "c" }),
+          txt(v(bottomWidth + .16, -.23), "Sağ mafsal", "e", { small: true }),
+          vec(v(bottomWidth / 2, 0), v(bottomWidth / 2, forceY), { tone: "a", bold: true }),
+          txt(v(bottomWidth / 2, forceY - .16), "Taban kuvveti", "s", { small: true }),
+          txt(v(waterX / 2, depth - .28), `h = ${format(depth)} m`, "c", { small: true }),
         ],
         readout: [
           `Su ${format(volume)} m³, ağırlığı ${format(weight / 1000)} kN. Taban alanı ${fillingBaseArea} m².`,
           `Taban basıncı ${format(pressure)} kPa. Taban kuvveti ${format(baseForce / 1000)} kN.`,
+          slope === 0 ? "Sağ duvar dik." : slope > 0 ? "Sağ duvar mafsaldan dışa döndü." : "Sağ duvar mafsaldan içe döndü.",
         ],
       };
     },

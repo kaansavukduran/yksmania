@@ -1,8 +1,8 @@
 {
-  "version": "0.1014.0",
+  "version": "0.1023.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Devrelerde akım, gerilim ve güç ilişkilerini çizimde izle. Manyetizma sorularının görsel ipucu ve çözüm adımlarını aç, pusula ve kutup ışıklarını çevrimdışı incele. Coğrafya’da Güneş’in öğle konumunu gör.",
-    "en": "Trace current, voltage and power in circuit diagrams. Open illustrated magnetism hints and solutions, study compass bearings and auroras offline, and see solar-noon geometry in Geography."
+    "tr": "Basınç dersinde tek ve çift ayak desteğini, sıvı derinliğini, su cenderesini ve dört hidrolik makineyi hareketli çizimlerle incele. Bir kabın sağ duvarını döndürerek taban kuvvetini karşılaştır.",
+    "en": "Explore pressure through contact areas, liquid depth, the hydraulic valve and four moving machines. Rotate the hinged wall to compare forces on the same base."
   }
 }

@@ -1,3 +1,13 @@
+import { hydraulicMachineFigures } from "./hydraulicMachineFigures";
+import { hydraulicApplicationFigures } from "./hydraulicApplicationFigures";
+import { hydraulicValveTitle } from "../mebiHydraulicValve";
+import { hydraulicValveFigure } from "./hydraulicValveFigure";
+import { pascalBoundaryFigures } from "./pascalBoundaryFigure";
+import { liquidPatchTitle } from "../liquidPatchPressure";
+import { liquidPatchFigure } from "./liquidPatchFigure";
+import { pressureSupportFigures } from "./pressureSupportFigures";
+import { areaPressureFigures } from "./areaPressureFigures";
+import { footPressureFigures } from "./footPressureFigures";
 import { electricalProtectionFigures } from "./electricalProtectionFigures";
 import { lampBrightnessFigures } from "./lampBrightnessFigures";
 import { applianceEnergyFigures } from "./applianceEnergyFigures";
@@ -119,8 +129,16 @@ const basinc: Record<string, FigureDef> = {
   ...mebiBarometerFigures,
   [manometerReferenceTitle]: mebiManometerFigure,
   ...mebiSolidPressureFigures,
+  ...footPressureFigures,
+  ...areaPressureFigures,
+  ...pressureSupportFigures,
+  [liquidPatchTitle]: liquidPatchFigure,
   ...mebiHydrostaticFillingFigures,
   ...mebiPascalLayersFigures,
+  ...pascalBoundaryFigures,
+  [hydraulicValveTitle]: hydraulicValveFigure,
+  ...hydraulicApplicationFigures,
+  ...hydraulicMachineFigures,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:
