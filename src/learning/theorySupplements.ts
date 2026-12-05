@@ -385,6 +385,7 @@ import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiRe
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
+import { equalShadowSupplement } from "./mebiShadowObservers";
 import { verticalShadowSupplement } from "./mebiVerticalSourceShadow";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
@@ -1173,7 +1174,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [ambulanceLetteringExample],
     summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
   }],
-  "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], verticalShadowSupplement, {
+  "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], verticalShadowSupplement, equalShadowSupplement, {
     ...opticalMaterialSection,
     appendSection: true,
     examples: [opticalMaterialExample],

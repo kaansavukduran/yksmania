@@ -1,8 +1,8 @@
 {
-  "version": "0.1040.0",
+  "version": "0.1041.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üst üste duran iki ışık kaynağını ayır. Perdeye önden bakarak iki dairenin örtüşmesini, teğet olmasını ve tam gölgenin kaybolmasını incele.",
-    "en": "Separate two vertically aligned point sources and look at the screen head-on to compare overlapping, tangent, and separated shadow discs."
+    "tr": "Işıklı ve opak disk aynı büyüklükteyken perdeyi hareket ettir. Tam gölgenin yarıçapı sabit kalırken yarı gölgenin dış sınırının nasıl ilerlediğini gör.",
+    "en": "Move a screen behind equal-sized luminous and opaque discs. Watch the outer edge of the penumbra move while the radius of the umbra stays constant."
   }
 }

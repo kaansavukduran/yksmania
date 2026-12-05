@@ -714,32 +714,6 @@ const golge: Record<string, FigureDef> = {
   },
   "İki kaynakta her gölgeyi ayrı çiz": verticalShadowReadingFigure,
   "Örtüşme var mı, önce onu sor": verticalShadowControlFigure,
-  "Geniş kaynakta görünür kısmı düşün": {
-    caption:
-      "Kaynak engelden büyükse tam gölge koniye benzer ve belirli uzaklıkta biter. Daha uzaktaki perde noktaları kaynağın kenarlarını görür: yalnız yarı gölge kalır.",
-    alt: "Solda büyük kaynak, ortada daha küçük engel; kaynağın uçlarından engelin uçlarına çizilen ışınlar engelin arkasında kesişip daralan bir tam gölge bölgesi oluşturuyor.",
-    draw: () => {
-      const S1 = v(0, 1.5);
-      const S2 = v(0, -1.5);
-      const E1 = v(3, 0.6);
-      const E2 = v(3, -0.6);
-      const apex = v(3 + (0.6 * 3) / 0.9, 0);
-      const far = (a: V, b: V) => add(b, mul(unit(sub(b, a)), 6));
-      return {
-        els: [
-          seg(S1, S2, { tone: "a", bold: true }),
-          seg(E1, E2, { bold: true }),
-          poly([E1, E2, apex], { fill: "muted", tone: "muted", thin: true }),
-          seg(S1, far(S1, E1), { tone: "a", thin: true }),
-          seg(S2, far(S2, E2), { tone: "a", thin: true }),
-          seg(S1, far(S1, E2), { tone: "c", thin: true, dash: true }),
-          seg(S2, far(S2, E1), { tone: "c", thin: true, dash: true }),
-          txt(apex, "tam gölge burada biter", "s", { small: true }),
-          txt(v(0, 1.7), "geniş kaynak", "n", { small: true, tone: "a" }),
-        ],
-      };
-    },
-  },
   "Gözlemci ve perde aynı kanıtı paylaşır": {
     caption:
       "Perde noktasından kaynağa geri bak: engel kaynağın tamamını örtüyorsa tam gölge, bir kısmını örtüyorsa yarı gölge, hiç örtmüyorsa aydınlık.",
