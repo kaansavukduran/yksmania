@@ -836,7 +836,7 @@ async function useLexend(page: Page, scale: number, textSize: number) {
   await page
     .getByLabel("Yalnızca yazı boyutu %", { exact: true })
     .fill(String(textSize));
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await expect
     .poll(async () => {
       const state = await stored(page);

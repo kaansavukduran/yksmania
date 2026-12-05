@@ -1648,6 +1648,32 @@ progress::-moz-progress-bar {
 }
 .section-tabs {
   margin-bottom: 1.5rem;
+  display: flex;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  width: fit-content;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+.section-tabs button {
+  flex: 0 0 auto;
+  min-width: 2.75rem;
+  white-space: nowrap;
+}
+.section-tabs button:focus-visible {
+  outline-offset: -2px;
+}
+@media (max-width: 480px) {
+  .section-tabs button {
+    padding-inline: 0.7rem;
+  }
+}
+/* Sekmeler sığmadığında sağda kalan sekme olduğunu belli eden hafif solma. */
+@media (max-width: 416px) {
+  .section-tabs {
+    mask-image: linear-gradient(to right, #000 calc(100% - 1rem), transparent);
+  }
 }
 .mistake-list {
   display: grid;

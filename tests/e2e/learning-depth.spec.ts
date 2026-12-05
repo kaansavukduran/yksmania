@@ -162,7 +162,7 @@ test("YKS-016 native sheets and long explanations reflow at 320px, 200% UI and 1
   await setThemePreference(page, "light");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;

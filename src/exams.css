@@ -1,12 +1,31 @@
 .exam-tabs {
   margin-block: 1.5rem;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
 }
 .exam-tabs button {
-  min-width: 0;
-  overflow-wrap: anywhere;
+  flex: 0 0 auto;
+  min-width: 2.75rem;
+  white-space: nowrap;
+}
+/* Tek satır: dar ekranda yatay kayar; odak çizgisi kaydırma alanında kırpılmasın. */
+.exam-tabs button:focus-visible {
+  outline-offset: -2px;
+}
+@media (max-width: 480px) {
+  .exam-tabs button {
+    padding-inline: 0.7rem;
+  }
+}
+/* Sekmeler sığmadığında sağda kalan sekme olduğunu belli eden hafif solma. */
+@media (max-width: 416px) {
+  .exam-tabs {
+    mask-image: linear-gradient(to right, #000 calc(100% - 1rem), transparent);
+  }
 }
 .exam-scope {
   max-width: 75ch;

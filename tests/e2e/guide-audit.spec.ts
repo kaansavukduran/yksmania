@@ -128,7 +128,7 @@ test("YKS-020 inequality remains readable while direction and endpoints survive 
   await setThemePreference(page, "contrast");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await openMath(page, /Basit eşitsizlikler: yön/);
   const lab = page.locator(".algebra-lab");

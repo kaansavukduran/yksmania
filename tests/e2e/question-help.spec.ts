@@ -296,7 +296,7 @@ test("full guidance remains usable at 320px with large type, touch, keyboard, re
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
   await setThemePreference(page, "light");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await rational(page);
   await page.getByRole("button", { name: "İpucu al", exact: true }).click();
   await openSteps(page);

@@ -374,7 +374,7 @@ for (const lesson of units) {
     await page
       .getByLabel("Yalnızca yazı boyutu %", { exact: true })
       .fill("150");
-    await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+    await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
     await expect(page.locator(".save-status")).toContainText(
       "Bu cihazda kaydedildi",
     );

@@ -166,7 +166,7 @@ export function Aion({
       title={
         allowed
           ? "Aion'a dokun: el sallar, düşünür, sevinir veya esner."
-          : "Aion animasyonu kapalı."
+          : "Animasyonlar kapalı."
       }
       onClick={() => {
         const choices = (Object.keys(clips) as Action[]).filter(
