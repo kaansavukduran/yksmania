@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
-import { Aion } from "../components/Aion";
+import { lazy, Suspense, useEffect, useId, useRef, useState, type CSSProperties } from "react";
+import { Aion, type AionCue } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
@@ -52,6 +52,28 @@ const academyIndex = orderedAcademyEpisodes.map((item) => {
   };
 });
 
+const stageOrder: Record<Stage, number> = { intro: 0, learn: 1, challenge: 2, done: 3 };
+
+/** Aşama değişiminin yönü: ileri giden aşama sağdan, geri dönen soldan girer. */
+export function stageDirection(from: Stage, to: Stage): "forward" | "back" {
+  return stageOrder[to] < stageOrder[from] ? "back" : "forward";
+}
+
+/** Görevde bir seçeneğin görünen durumu: yalnız kontrol edilen seçenek işaretlenir. */
+export function answerState(
+  option: { correct?: boolean },
+  isSelected: boolean,
+  checked: boolean,
+): "correct" | "incorrect" | undefined {
+  if (!checked || !isSelected) return undefined;
+  return option.correct === true ? "correct" : "incorrect";
+}
+
+/** Aion’un sözleri arkadaş tarafında, bölümdeki diğer karakterlerin sözleri karşı tarafta durur. */
+export function bubbleSide(speaker: string): "aion" | "npc" {
+  return speaker.trim() === "Aion" ? "aion" : "npc";
+}
+
 const stageLabels: Record<Stage, string> = {
   intro: "Olay yeri",
   learn: "İnceleme",
@@ -74,6 +96,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const [checked, setChecked] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const [direction, setDirection] = useState<"forward" | "back">();
+  // Bölüm açılınca Aion el sallar; cevap kontrolünde düşünür ya da sevinir.
+  const [cue, setCue] = useState<AionCue>({ action: "wave", token: 1 });
+  const bubbles = useRef<HTMLOListElement>(null);
+  const answerGroup = useRef<HTMLFieldSetElement>(null);
   const tableCaptionId = useId();
   const { answers: sourceAnswers, table } = episode.challenge;
   const episodeHash = Array.from(episode.id).reduce(
@@ -97,9 +124,15 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     }
   }, [phase]);
 
+  function showLine(next: number) {
+    setLine(next);
+    bubbles.current?.children[next]?.scrollIntoView({ block: "nearest" });
+  }
+
   async function advance(next: Stage) {
     if (lock.current) return;
     lock.current = true;
+    setDirection(stageDirection(phase, next));
     setSaving(true);
     setSaveError(false);
     try {
@@ -129,7 +162,6 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
 
   const activity = episode.activity;
   const scene = episode.scene;
-  const dialogue = typeof scene === "string" ? undefined : scene[line];
   const figure = "figureTitle" in activity
     ? activity.figure ?? foundation?.pages.find((page) => page.title === activity.figureTitle)?.figure
     : undefined;
@@ -146,7 +178,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
         </div>
         <div className="academy-mascot">
-          <Aion size={112} celebrate={phase === "done"} />
+          <Aion size={112} celebrate={phase === "done"} cue={cue} />
         </div>
       </header>
       <nav aria-label="Klasik çalışma" className="academy-links">
@@ -167,6 +199,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
       <section
         className="panel academy-stage"
         key={phase}
+        data-direction={direction}
         aria-labelledby="academy-stage"
       >
         <h2 id="academy-stage" ref={heading} tabIndex={-1}>
@@ -180,15 +213,25 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 <p>{scene}</p>
               ) : (
                 <>
-                  <p aria-live="polite" aria-atomic="true">
-                    <strong>{dialogue?.speaker}</strong> {dialogue?.text}
-                  </p>
+                  <ol className="academy-dialogue" ref={bubbles}>
+                    {scene.map((entry, index) => (
+                      <li
+                        key={index}
+                        className="academy-bubble"
+                        data-side={bubbleSide(entry.speaker)}
+                        aria-current={index === line ? "step" : undefined}
+                        style={{ "--bubble-index": index } as CSSProperties}
+                      >
+                        <strong>{entry.speaker}</strong> {entry.text}
+                      </li>
+                    ))}
+                  </ol>
                   <div className="academy-actions">
                     <button
                       type="button"
                       className="secondary"
                       disabled={line === 0}
-                      onClick={() => setLine(line - 1)}
+                      onClick={() => showLine(line - 1)}
                     >
                       Önceki söz
                     </button>
@@ -199,7 +242,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                       type="button"
                       className="secondary"
                       disabled={line === scene.length - 1}
-                      onClick={() => setLine(line + 1)}
+                      onClick={() => showLine(line + 1)}
                     >
                       Sonraki söz
                     </button>
@@ -287,7 +330,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
         {phase === "challenge" && (
           <>
             <h3>{episode.challenge.title}</h3>
-            <fieldset className="academy-answers">
+            <fieldset className="academy-answers" ref={answerGroup}>
               <legend>{episode.challenge.question}</legend>
               {episode.challenge.figure && (
                 <SectionFigureView
@@ -324,8 +367,10 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   </table>
                 </div>
               )}
-              {answers.map((option, index) => (
-                <label key={option.label}>
+              {answers.map((option, index) => {
+                const state = answerState(option, answer === index, checked);
+                return (
+                <label key={option.label} data-state={state}>
                   <input
                     type="radio"
                     name="academy-answer"
@@ -336,9 +381,15 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                       setChecked(false);
                     }}
                   />
-                  {option.label}
+                  <span className="academy-answer-text">{option.label}</span>
+                  {state && (
+                    <span className="academy-answer-mark" aria-hidden="true">
+                      {state === "correct" ? "✓ Doğru" : "↺ Henüz değil"}
+                    </span>
+                  )}
                 </label>
-              ))}
+                );
+              })}
             </fieldset>
             <p role="status">
               {checked && selected && (
@@ -364,7 +415,21 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 type="button"
                 className="primary"
                 disabled={!selected || checked}
-                onClick={() => setChecked(true)}
+                onClick={() => {
+                  const correct = selected?.correct === true;
+                  setChecked(true);
+                  setCue((current) => ({
+                    action: correct ? "happy" : "think",
+                    token: current.token + 1,
+                  }));
+                  // Yanlış denemeden sonra bu düğme devre dışı kalır; odak
+                  // kaybolmasın diye seçili seçeneğe döner, oklarla yeni
+                  // seçenek hemen seçilebilir.
+                  if (!correct)
+                    answerGroup.current
+                      ?.querySelector<HTMLInputElement>("input:checked")
+                      ?.focus();
+                }}
               >
                 Cevabı kontrol et
               </button>
@@ -411,6 +476,25 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
   const [subject, setSubject] = useState("all");
   const [search, setSearch] = useState("");
   const episode = orderedAcademyEpisodes.find((item) => item.id === episodeId);
+  const lastOpened = useRef<string | null>(null);
+  const openId = episode?.id;
+  // Bölümden haritaya dönünce 535 kartın en başına değil, az önce açılan
+  // bölümün kartına dönülür; klavye odağı da o kartın bağlantısına gelir.
+  useEffect(() => {
+    if (openId) {
+      lastOpened.current = openId;
+      return;
+    }
+    const id = lastOpened.current;
+    lastOpened.current = null;
+    if (!id) return;
+    const card = document.querySelector<HTMLElement>(
+      `.academy-map [data-episode="${CSS.escape(id)}"]`,
+    );
+    if (!card) return;
+    card.scrollIntoView({ block: "center", behavior: "instant" });
+    card.querySelector<HTMLAnchorElement>("h2 a")?.focus({ preventScroll: true });
+  }, [openId]);
   if (episode) return <AcademyEpisode key={episode.id} episode={episode} />;
   const story = academyJourney(state.explorations);
   const trackEpisodes = academyIndex.filter(
@@ -496,7 +580,7 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
         {visibleEpisodes.map(({ item, course }) => {
           const progress = state.explorations[academyRecordKey(item.id)];
           return (
-            <li className="panel" key={item.id}>
+            <li className="panel" key={item.id} data-episode={item.id}>
               <p className="eyebrow">{course.label}</p>
               <h2>
                 <a href={academyEpisodeHref(item.id)}>
