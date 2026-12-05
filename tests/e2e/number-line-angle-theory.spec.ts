@@ -1960,12 +1960,23 @@ test("A force position graph gives signed work and final kinetic energy", async 
         has: page.getByRole("columnheader", { name: "Çekmenin ortalama gücü" }),
       });
       await expect(table).toBeVisible();
-      await expect(table.getByRole("cell", { name: "36 W", exact: true })).toBeAttached();
-      const scroll = table.locator("..");
-      await scroll.focus();
-      await expect(scroll).toBeFocused();
-      await scroll.press("ArrowRight");
-      await expect.poll(() => scroll.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
+      const power = table.getByRole("cell", { name: "36 W", exact: true });
+      await expect(power).toBeVisible();
+      await expect(power).toHaveText("36 W");
+      await expect(power).toHaveCSS("display", "block");
+      const label = power.locator(".guide-table-cell-label");
+      await expect(label).toHaveAttribute("aria-hidden", "true");
+      await expect(label).toBeVisible();
+      expect(await label.evaluate((element) => getComputedStyle(element, "::before").content))
+        .toBe('"Çekmenin ortalama gücü"');
+      const header = table.getByRole("columnheader", { name: "Çekmenin ortalama gücü", exact: true });
+      const headerId = await header.getAttribute("id");
+      expect(headerId).toBeTruthy();
+      expect((await power.getAttribute("headers"))?.split(" ")).toContain(headerId);
+      const region = table.locator("..");
+      await region.focus();
+      await expect(region).toBeFocused();
+      await expect.poll(() => region.evaluate((element) => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(1);
     }
   }
   expect(learning(await storage(page))).toEqual(before);
