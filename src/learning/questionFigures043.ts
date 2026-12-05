@@ -1,3 +1,4 @@
+import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
 import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
 import { solenoidDensityQuestion } from "./solenoidDensity";
 import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
@@ -456,6 +457,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const ottomanMapQuestion = {
+  id: ottomanStraitMapQuestion.id,
+  prompt: ottomanStraitMapQuestion.prompt.tr,
+  options: ottomanStraitMapQuestion.options.map((option) => option.tr),
+  answer: ottomanStraitMapQuestion.answer,
+  hint: ottomanStraitMapQuestion.hint.tr,
+  explanation: ottomanStraitMapQuestion.explanation.tr,
+  guidance: ottomanStraitMapQuestion.guidance,
 };
 
 const mirrorReturnQuestion = {
@@ -933,6 +944,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
+  }],
+  [ottomanMapQuestion.id, {
+    stemRevision: stemRevision(ottomanMapQuestion),
+    helpRevision: helpRevision(ottomanMapQuestion, ottomanMapQuestion.guidance),
+    title: "2018 TYT Sosyal Bilimler · Osmanlı kuruluş dönemi",
+    pageLabel: "Fiziksel 16. sayfa, basılı 14, 3. soru",
+    itemLabel: "Ortak beceri: kuruluş dönemi haritasında coğrafya ve kanıtın kapsamını okumak. Kıyı ve olay işaretleriyle hazırlanan soru özgün.",
+    publicUrl: "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=16",
+    figures: ottomanStraitMapFigures,
   }],
   [mirrorReturnQuestion.id, {
     stemRevision: stemRevision(mirrorReturnQuestion),

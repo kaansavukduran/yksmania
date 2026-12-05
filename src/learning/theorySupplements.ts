@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
@@ -1659,6 +1660,18 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "osmanli-kurulus-siyaseti": [{
+    title: ottomanStraitSectionTitle,
+    figureTitle: ottomanStraitSectionTitle,
+    paragraphs: [
+      "Kuzeyi bul ve önce Bursa 1326, İznik 1331, İzmit 1337 olaylarını izle. Üçü de Anadolu’dadır. Marmara Denizi çevresindeki şehirler, farklı yıllarda Osmanlı yönetimine giren merkezleri gösterir.",
+      "İkinci adımda Çimpe’yi Çanakkale Boğazı’nın Rumeli yakasında bul. Çimpe 1353’te bir hareket üssü oldu. Haritadaki tek nokta, Rumeli’de tutunulan yeri gösterir. Bütün kıyıların o yıl kime ait olduğunu öğrenmek için başka sınır ve egemenlik verisi gerekir.",
+    ],
+    summary: "Bursa, İznik ve İzmit Anadolu’daki şehir fetihleri. Çimpe, boğazın Rumeli yakasında üs. Haritadaki nokta tek bir yeri gösterir.",
+    appendSection: true,
+    examples: [ottomanStraitWorkedExample],
+  }, ...depth228Supplements["osmanli-kurulus-siyaseti"]],
+
   ...depth230Supplements,
   ...depth231Supplements,
   ...depth232Supplements,

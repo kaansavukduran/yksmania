@@ -1,8 +1,8 @@
 {
-  "version": "0.1057.0",
+  "version": "0.1058.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yeni görselli ayna sorusunda ışını iki yansımayla kaynağına döndür. İpucu ve adım adım çözüm çizimleri çevrimdışı da açılır.",
-    "en": "Guide a ray back to its source through two reflections. The hint and worked diagram steps also open offline."
+    "tr": "TYT Tarih’te Marmara haritasında Bursa, İznik, İzmit ve Çimpe’yi karşılaştır. Harita konu anlatımında, Kopya Kağıdı’nda ve özgün sorunun çözümünde çevrimdışı açılır.",
+    "en": "Compare Bursa, İznik, İzmit and Çimpe on the Marmara map. It opens offline in the history lesson, cheat sheet and worked practice."
   }
 }

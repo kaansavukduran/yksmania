@@ -1,3 +1,4 @@
+import { ottomanStraitMapQuestion } from "../ottomanStraitMap";
 import { txt, type Question } from "../../domain/model";
 import { node as n, type NarrativePack } from "./types";
 
@@ -677,6 +678,7 @@ export const ottomanQuestions: Record<string, Question[]> = {
       "İki örnek de savaş dışında bir araç veriyor.",
       "Çeyiz ve satın alma, ‘bütün kazanımlar yalnız savaşla olur’ genellemesine karşı örnektir. Diğer seçenekler verilen örneklerle uyumludur; siyasi birlik hedeftir, kullanılan araçlar farklılaşabilir.",
     ),
+    ottomanStraitMapQuestion,
   ],
   "osmanli-askeri-teskilat": [
     question(

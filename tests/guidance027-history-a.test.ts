@@ -24,8 +24,12 @@ const lessonIds = [
   "tarih-zaman",
   "insanligin-ilk-donemleri",
 ];
-const oldLessons = lessonIds.map((id) => lessons.find((l) => l.id === id)!);
-const raw = oldLessons.flatMap((l) => l.questions);
+const oldQuestionsByLesson = lessonIds.map((id) =>
+  lessons.find((lesson) => lesson.id === id)!.questions.filter(
+    (question) => question.id !== "osmanli-kurulus-harita-sehirden-use",
+  ),
+);
+const raw = oldQuestionsByLesson.flat();
 const hash = (value: unknown) =>
   createHash("sha256").update(JSON.stringify(value)).digest("hex");
 const frozenPerQuestion = [
@@ -145,7 +149,7 @@ const escape = (s: string) =>
 
 describe("027 historical old35 question guidance", () => {
   it("preserves all35 complete raw questions, including original hint and explanation", () => {
-    expect(oldLessons.map((l) => l.questions.length)).toEqual([
+    expect(oldQuestionsByLesson.map((questions) => questions.length)).toEqual([
       5, 5, 5, 10, 10,
     ]);
     expect(hash(raw)).toBe(
