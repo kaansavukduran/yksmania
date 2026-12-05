@@ -1,3 +1,4 @@
+import { pressureSupportSupplements } from "./pressureSupportAndCut";
 import { pressureAreaSupplements } from "./areaPressure";
 import { footPressureSupplements } from "./footPressure";
 import { magneticAnimalSupplements } from "./magneticAnimals";
@@ -1747,6 +1748,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...solidPressureContactSupplements,
     ...footPressureSupplements,
     ...pressureAreaSupplements,
+    ...pressureSupportSupplements,
     prismRearrangementSupplement,
     depthPressureSupplement,
     ...sourceOilWaterSupplements,

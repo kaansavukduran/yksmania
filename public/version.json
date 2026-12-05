@@ -1,8 +1,8 @@
 {
-  "version": "0.1016.0",
+  "version": "0.1017.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Çivi ve bıçaktaki dar temas yüzeyini, kar ayakkabısını ve paleti aynı kuvvet altında karşılaştır. Modeller ve kaynaklı fotoğraflar çevrimdışı açılır.",
-    "en": "Compare a nail, knife, snowshoe and tracked vehicle using contact area diagrams and attributed photos offline."
+    "tr": "Üst tuğlanın duruşu değişirken zemine ulaşan yükü izle. Silindirden bir çekirdek çıkar ve aynı malzeme için basıncın yükseklikle nasıl değiştiğini karşılaştır.",
+    "en": "See where the load goes as the upper brick turns. Compare the pressure from a full cylinder, its hollow ring and a taller prism."
   }
 }

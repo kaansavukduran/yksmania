@@ -1,3 +1,4 @@
+import { pressureSupportFigures } from "./pressureSupportFigures";
 import { areaPressureFigures } from "./areaPressureFigures";
 import { footPressureFigures } from "./footPressureFigures";
 import { electricalProtectionFigures } from "./electricalProtectionFigures";
@@ -123,6 +124,7 @@ const basinc: Record<string, FigureDef> = {
   ...mebiSolidPressureFigures,
   ...footPressureFigures,
   ...areaPressureFigures,
+  ...pressureSupportFigures,
   ...mebiHydrostaticFillingFigures,
   ...mebiPascalLayersFigures,
   ...mebiHydrostaticForceFigures,

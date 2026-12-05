@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1016.0 adayı. Çivi, bıçak, kar ayakkabısı ve palet için eş yükte temas karşılaştırması ve üç kaynaklı fotoğraf. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#desteğin-genişliği-kar-ayakkabısı-ve-basınç)
+0.1017.0 adayı. Üst tuğla, içi boş silindir ve yükseklik karşılaştırması ders ve Kopya Kağıdı’nda. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#taban-desteği-içi-boş-silindir-ve-yükseklik)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
