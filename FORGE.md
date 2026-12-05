@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1017.0 adayı. Üst tuğla, içi boş silindir ve yükseklik karşılaştırması ders ve Kopya Kağıdı’nda. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#taban-desteği-içi-boş-silindir-ve-yükseklik)
+0.1018.0 adayı. K, L ve M derinliklerinde basınç, eş alan kuvveti ve çözümlü örnek. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#sıvının-k-l-ve-m-noktalarındaki-basıncı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

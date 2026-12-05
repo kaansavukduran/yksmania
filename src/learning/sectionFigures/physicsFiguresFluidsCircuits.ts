@@ -1,3 +1,5 @@
+import { liquidPatchTitle } from "../liquidPatchPressure";
+import { liquidPatchFigure } from "./liquidPatchFigure";
 import { pressureSupportFigures } from "./pressureSupportFigures";
 import { areaPressureFigures } from "./areaPressureFigures";
 import { footPressureFigures } from "./footPressureFigures";
@@ -125,6 +127,7 @@ const basinc: Record<string, FigureDef> = {
   ...footPressureFigures,
   ...areaPressureFigures,
   ...pressureSupportFigures,
+  [liquidPatchTitle]: liquidPatchFigure,
   ...mebiHydrostaticFillingFigures,
   ...mebiPascalLayersFigures,
   ...mebiHydrostaticForceFigures,

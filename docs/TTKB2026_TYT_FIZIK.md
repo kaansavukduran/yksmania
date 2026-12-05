@@ -611,3 +611,7 @@ MEBİ fiziksel 133, basılı 131. sayfanın çivi ve ekmek bıçağındaki küç
 ## Taban desteği, içi boş silindir ve yükseklik
 
 MEBİ fiziksel 134, basılı 132. sayfada L tuğlası üç duruştayken K'nin tabanı aynı kalır. Eğik durum için yükü K'ye aktaran küçük bir dayanak çizildi. Toplam 60 N ve 0,02 m² her durumda 3.000 Pa. Düşey kesitte çıkarılan çekirdek ile kalan halka, aynı malzeme ve yükseklikle aynı ortalama basıncı yapar. Halka yalnız kendi halka biçimli tabanından destek alır. Aynı malzemede sağ prizmanın yüksekliği 0,25 m'den 0,50 m'ye çıkınca 6.000 Pa iki katına çıkar. Ders, Kopya Kağıdı ve çözümlü örnekte görsel karşılıkları var. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=134)
+
+## Sıvının K, L ve M noktalarındaki basıncı
+
+MEBİ fiziksel 135, basılı 133. sayfadaki üç derinlik, aynı yüzey referansıyla çizildi. Su için 0,20, 0,50 ve 0,80 m'de 2, 5 ve 8 kPa hesaplanır. Yana ve aşağı bakan oklar, 0,01 m²'lik küçük yüzeylere dik kuvveti temsil eder. Nokta basıncı yönlü bir büyüklük diye sunulmaz. İkinci model aynı derinlikte karşılıklı eş alanlara eşit büyüklükte zıt kuvveti gösterir. Aynı derinlikte üç farklı kap ve dolarken basınç grafiği mevcut ayrı modellerde sürer. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=135)

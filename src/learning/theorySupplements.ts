@@ -1,3 +1,4 @@
+import { liquidPatchSupplement } from "./liquidPatchPressure";
 import { pressureSupportSupplements } from "./pressureSupportAndCut";
 import { pressureAreaSupplements } from "./areaPressure";
 import { footPressureSupplements } from "./footPressure";
@@ -1749,6 +1750,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...footPressureSupplements,
     ...pressureAreaSupplements,
     ...pressureSupportSupplements,
+    liquidPatchSupplement,
     prismRearrangementSupplement,
     depthPressureSupplement,
     ...sourceOilWaterSupplements,
