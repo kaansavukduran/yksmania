@@ -2,9 +2,9 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1078.1 adayı. Hikâyede iki atlı kaydı gelirle ayırma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#hikâyede-iki-atlı-kaydı-ayırma)
+0.1078.2 adayı. Hikâyede iki atlı kaydı gelirle ayırma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#hikâyede-iki-atlı-kaydı-ayırma)
 
-0.1061.1’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
+0.1061.2’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
 
 ## 0.1055.0 adayı · Optik araçlar ve yüzeyler
 
