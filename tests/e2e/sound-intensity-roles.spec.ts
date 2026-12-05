@@ -28,7 +28,13 @@ test("reads the physical intensity behind the decibel scale offline", async ({ p
     await scale.press("Home");
     await expect(chart.getByText("10⁻¹² W/m²", { exact: true })).toBeVisible();
     await scale.press("End");
+    await expect(chart.getByText("140 dB", { exact: true })).toBeVisible();
+    await expect(chart.getByText("10² W/m²", { exact: true })).toBeVisible();
+    await expect(figure.getByText("Havai fişek", { exact: false })).toBeVisible();
+    await scale.press("ArrowLeft");
+    await scale.press("ArrowLeft");
     await expect(chart.getByText("1 W/m²", { exact: true })).toBeVisible();
+    await expect(figure.getByText("Polis sireni", { exact: false })).toBeVisible();
     expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).toMatchObject({ issues: [] });
 
     if (surface === ".guide-section") {

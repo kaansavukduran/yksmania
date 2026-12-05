@@ -1,8 +1,8 @@
 {
-  "version": "0.1034.0",
+  "version": "0.1036.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su dalgasının parabolik engelden odağa giden yollarını karşılaştır. Odağın konumu değişirken aynı anda varma koşulunu incele.",
-    "en": "Compare water-wave paths reflected by a parabolic barrier. Move the focus and check when the paths arrive together."
+    "tr": "Nefesten havai fişeğe uzanan desibel ölçeğinde örnekleri karşılaştır. Her 10 dB adımda akustik şiddetin nasıl değiştiğini grafikte ve tabloda incele.",
+    "en": "Compare examples from breathing to fireworks on the decibel scale. See how each 10 dB step changes acoustic intensity in the diagram and table."
   }
 }

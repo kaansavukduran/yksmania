@@ -5,6 +5,7 @@ import { playedGuitarPhotoTitle } from "../guitarStringObservation";
 import { playedGuitarPhoto } from "./guitarStringObservationPhoto";
 import { microwaveOvenPhotoTitle } from "../mebiMicrowaveOven";
 import { microwaveOvenPhoto } from "./mebiMicrowaveOvenPhoto";
+import { soundPitchPhotos } from "./soundPitchPhotos";
 import { areaPressurePhotos } from "./areaPressurePhotos";
 import { pressureFeetPhotos } from "./pressureFeetPhotos";
 import { magneticAnimalPhotos } from "./magneticAnimalPhotos";
@@ -896,7 +897,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ayt-biyoteknoloji", biotechnologySafetyImages],
   ["ekoloji-populasyon", populationFieldPhotos],
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
-  ["ses-deprem-dalgalari", new Map([...fetalUltrasoundPhotos, ...baseIsolationPhotos])],
+  ["ses-deprem-dalgalari", new Map<string, LessonPhoto>([...fetalUltrasoundPhotos, ...baseIsolationPhotos, ...soundPitchPhotos])],
   ["isik-bilgisi", crookesPhotos],
   ["golge-yari-golge", opticalMaterialPhotos],
   ["dogrusal-hareket", new Map([[walkwayPhotoTitle, walkwayPhoto]])],

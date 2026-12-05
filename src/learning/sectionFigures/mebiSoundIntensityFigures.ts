@@ -1,12 +1,12 @@
-import { soundIntensityAt, soundIntensityExampleTitle, soundIntensityLevelDifference, soundIntensityTitle } from "../mebiSoundIntensity";
+import { soundIntensityAt, soundIntensityExampleTitle, soundIntensityLevelDifference, soundIntensityRange, soundIntensityTitle, soundLevelExamples } from "../mebiSoundIntensity";
 import { A, L, T, mk } from "./biologyFigures060Kit";
 import { type El } from "./figureKit";
 
-const x = (level: number) => 58 + level * 3.49;
-const graduations = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120];
-const printed = [0, 30, 60, 90, 120];
+const x = (level: number) => 58 + level * 419 / soundIntensityRange.max;
+const graduations = [...soundLevelExamples.keys()];
+const printed = [0, 30, 60, 90, 120, 140];
 const axis: El[] = [
-  L(x(0), 122, x(120), 122, { tone: "ink", bold: true }),
+  L(x(soundIntensityRange.min), 122, x(soundIntensityRange.max), 122, { tone: "ink", bold: true }),
   ...graduations.map((level) => L(x(level), 122, x(level), printed.includes(level) ? 140 : 130, { tone: "ink" })),
   ...printed.map((level) => T(x(level), 166, String(level), "c")),
   T(266, 220, "Düzey (dB)", "c", { bold: true }),
@@ -14,9 +14,9 @@ const axis: El[] = [
 
 const soundIntensityFigure = mk({
   caption: "Ölçekte her 10 dB aralık eşit görünür. Bu aralıklarda fiziksel şiddet her seferinde 10 kat değişir.",
-  alt: "Sıfırdan yüz yirmiye bir desibel cetveli. Seçilen düzeyin üstünde ok, altında aynı düzeyin watt bölü metrekare cinsinden şiddeti yazılı.",
+  alt: "Sıfırdan yüz kırka bir desibel cetveli. Seçilen düzeyin üstünde ok, altında aynı düzeyin watt bölü metrekare cinsinden şiddeti yazılı.",
   h: 324,
-  param: { label: "Ses şiddeti düzeyi", min: 0, max: 120, step: 10, init: 60, unit: " dB", plain: true },
+  param: { label: "Ses şiddeti düzeyi", ...soundIntensityRange, unit: " dB", plain: true },
   draw: (level) => {
     const state = soundIntensityAt(level);
     return {
@@ -26,7 +26,10 @@ const soundIntensityFigure = mk({
         A(x(level), 71, x(level), 110, "a", { bold: true }),
         T(266, 280, state.intensityLabel, "c", { tone: "b", bold: true }),
       ],
-      readout: [`${state.levelDb} dB → ${state.intensityLabel}. Referans şiddetin ${state.relativeIntensity.toLocaleString("tr-TR")} katı.`],
+      readout: [
+        `${state.levelDb} dB → ${state.intensityLabel}. Referans şiddetin ${state.relativeIntensity.toLocaleString("tr-TR")} katı.`,
+        `Cetveldeki örnek: ${soundLevelExamples.get(level)}.`,
+      ],
     };
   },
 });

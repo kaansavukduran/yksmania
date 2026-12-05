@@ -37,26 +37,31 @@ test("reveals pressure predictions and repairs only when requested in both offli
 
 test("reopens the published pressure learner's exact reading position", async ({ page }) => {
   await prepare(page);
-  const savedPosition = { step: 4, guided: false, sectionCount: 31 };
-  await page.evaluate((position) => new Promise<void>((resolve, reject) => {
-    const request = indexedDB.open("yksmania", 2);
-    request.onerror = () => reject(request.error);
-    request.onsuccess = () => {
-      const database = request.result;
-      const transaction = database.transaction("state", "readwrite");
-      const store = transaction.objectStore("state");
-      const record = store.get("current");
-      record.onsuccess = () => {
-        const state = record.result;
-        state.explorations["guide:basinc"] = position;
-        store.put(state, "current");
+  for (const [step, section] of [
+    [4, "Durgun sıvıda düşey derinliği ölç"],
+    [30, "Sprey şişesinde sıvı uca nasıl çıkar?"],
+  ] as const) {
+    const savedPosition = { step, guided: false, sectionCount: 31 };
+    await page.evaluate((position) => new Promise<void>((resolve, reject) => {
+      const request = indexedDB.open("yksmania", 2);
+      request.onerror = () => reject(request.error);
+      request.onsuccess = () => {
+        const database = request.result;
+        const transaction = database.transaction("state", "readwrite");
+        const store = transaction.objectStore("state");
+        const record = store.get("current");
+        record.onsuccess = () => {
+          const state = record.result;
+          state.explorations["guide:basinc"] = position;
+          store.put(state, "current");
+        };
+        transaction.oncomplete = () => { database.close(); resolve(); };
+        transaction.onerror = transaction.onabort = () => { database.close(); reject(transaction.error); };
       };
-      transaction.oncomplete = () => { database.close(); resolve(); };
-      transaction.onerror = transaction.onabort = () => { database.close(); reject(transaction.error); };
-    };
-  }), savedPosition);
-  await page.goto("./#/lesson?id=basinc");
-  await page.reload();
-  await expect(page.locator(".learning-journey")).toContainText("Durgun sıvıda düşey derinliği ölç");
-  expect((await storage(page)).explorations["guide:basinc"]).toEqual(savedPosition);
+    }), savedPosition);
+    await page.goto("./#/lesson?id=basinc");
+    await page.reload();
+    await expect(page.locator(".learning-journey")).toContainText(section);
+    expect((await storage(page)).explorations["guide:basinc"]).toEqual(savedPosition);
+  }
 });

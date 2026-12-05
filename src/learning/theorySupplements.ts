@@ -220,6 +220,8 @@ import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
 import { fixedDepthVolumeSupplement, preservedPressureDifferenceSupplement } from "./sourcePressureConditions";
 import { sourcePressureGasSupplements } from "./sourcePressureGas";
+import { atmosphereBalloonExample, atmosphereBalloonSection } from "./mebiBarometerReadings";
+import { vaporHeadspaceExample, vaporHeadspaceSection } from "./mebiVaporHeadspace";
 import { icePressureSupplements } from "./icePressureObservations";
 import { pressureSurfaceWorkSupplements } from "./sourcePressureSurfaceWork";
 import { pressureExperimentSupplements } from "./sourceSolidPressureExperiments";
@@ -244,6 +246,7 @@ import { ductPressureSupplement } from "./ductPressure";
 import { playedGuitarSupplement } from "./guitarStringObservation";
 import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
 import { parabolicWaterSupplement } from "./parabolicWater";
+import { soundPitchSupplements } from "./soundPitchObservation";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1775,6 +1778,19 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     hydraulicValveSupplement,
     ...hydraulicApplicationSupplements,
     hydraulicMachinesSupplement,
+    // Saved reading steps refer to the published section order.
+    {
+      ...atmosphereBalloonSection,
+      appendSection: true,
+      summary: "Sıcaklık ve gaz miktarı sabitse dış basınç azalınca esnek balonun örnek hacmi büyür.",
+      examples: [atmosphereBalloonExample],
+    },
+    {
+      ...vaporHeadspaceSection,
+      appendSection: true,
+      summary: "Sıvı suyla dengedeki buharın kısmi basıncı sıcaklığa bağlıdır. Kuru hava varsa toplam basınca kendi katkısı eklenir.",
+      examples: [vaporHeadspaceExample],
+    },
     ...icePressureSupplements,
     ductPressureSupplement,
   ],
@@ -1855,7 +1871,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [earthquakeProtectionExample],
     summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
-  }],
+  }, ...soundPitchSupplements],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",

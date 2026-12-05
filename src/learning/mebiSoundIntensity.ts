@@ -3,6 +3,25 @@ import type { GuideSection, WorkedExample } from "./guides/types";
 export const soundIntensityTitle = "Ses şiddeti ve desibel düzeyi";
 export const soundIntensityExampleTitle = "20 dB fark kaç kat şiddet?";
 
+export const soundIntensityRange = { min: 0, max: 140, step: 10, init: 60 };
+export const soundLevelExamples = new Map<number, string>([
+  [0, "Referans düzeyi"],
+  [10, "Nefes"],
+  [20, "Yaprak hışırtısı"],
+  [30, "Fısıltı"],
+  [40, "Buzdolabı"],
+  [50, "Sağanak yağış"],
+  [60, "Konuşma"],
+  [70, "Trafikteki otomobil"],
+  [80, "Kamyon"],
+  [90, "Saç kurutma makinesi"],
+  [100, "Helikopter"],
+  [110, "Trombon"],
+  [120, "Polis sireni"],
+  [130, "Jet motoru"],
+  [140, "Havai fişek"],
+]);
+
 const exponentDigits = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 const superscript = (n: number) => [...String(n)].map((char) => char === "-" ? "⁻" : exponentDigits[Number(char)]).join("");
 const precision = new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 2 });
@@ -29,18 +48,12 @@ export const soundIntensitySection: GuideSection = {
   paragraphs: [
     "Akustikte ses şiddeti, birim alandan geçen ortalama güçtür. Dalga yüzeye dik gelip güç o alana eşit yayılıyorsa I = P/A. Güç birimi watt, alan birimi metrekare olduğundan şiddetin birimi W/m²’dir. Güç enerjinin zamana göre aktarımıdır.",
     "Desibel, ses şiddetinin bir referansa göre aldığı düzeyin birimidir. Havadaki örneklerde referans I₀ = 10⁻¹² W/m². Düzey L = 10 log₁₀(I/I₀) dB. 0 dB referans şiddeti gösterir. Sıfır akustik güç anlamına gelmez.",
-    "Aynı ölçek üzerinde 10 dB artış, ses şiddetini 10 ile çarpar. Yaklaşık 3 dB artış, şiddeti iki kata çıkarır. Bir kaynağın ölçülen düzeyi uzaklığa ve ortama bağlıdır. Çizimdeki örnek düzeyler ölçüm koşulu belirtilmemiş bir kaynağın değişmez değeri olarak okunmaz.",
+    "Aynı ölçek üzerinde 10 dB artış, ses şiddetini 10 ile çarpar. Yaklaşık 3 dB artış, şiddeti iki kata çıkarır. Cetveldeki nefes, fısıltı ve benzeri örnekler ders kitabında yaklaşık konumlarıyla veriliyor. Ölçülen düzeyi belirlerken kaynağa uzaklığı, ortamı ve ölçüm koşullarını da dikkate al.",
   ],
   table: {
     layout: "table",
     headers: ["Düzey", "Şiddet", "Referansa oran", "Yaklaşık örnek"],
-    rows: ([
-      [0, "1.000 Hz için işitme referansı"],
-      [30, "Sessiz ev ortamı"],
-      [60, "Olağan konuşma"],
-      [90, "Ağır bir kamyonun içi"],
-      [120, "Yüksek sesli konser"],
-    ] as const).map(([level, example]) => {
+    rows: Array.from(soundLevelExamples, ([level, example]) => {
       const reading = soundIntensityAt(level);
       return [`${level} dB`, reading.intensityLabel, `${reading.relativeIntensity.toLocaleString("tr-TR")} kat`, example];
     }),
