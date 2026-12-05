@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1011.0 adayı. Altı düzenek, hoparlör ile dinamik mikrofonun ters dönüşümü ve zilin üç adımı. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#elektromıknatıs-uygulamaları)
+0.1012.0 adayı. Jeodinamo, manyetosfer, NASA fotoğrafı ve morötesi ışığın ozonla etkileşimi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#dünya-alanı-ve-kutup-ışıkları)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

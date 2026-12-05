@@ -1,8 +1,8 @@
 {
-  "version": "0.1011.0",
+  "version": "0.1012.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı elektromıknatıs düzeneğini çevrimdışı karşılaştır. Zilde kontağın akımı nasıl kestiğini, hoparlörle dinamik mikrofonun sinyali hangi yönde dönüştürdüğünü şemada izle.",
-    "en": "Compare six electromagnet applications, including a doorbell, speaker and microphone, offline."
+    "tr": "Dünya’nın iletken dış çekirdeğini ve güneş rüzgârını şemada incele. Gerçek NASA fotoğrafında kutup ışıklarını gör ve ozonun neyi soğurduğunu karşılaştır.",
+    "en": "Explore Earth’s liquid outer core and solar wind, examine the real NASA aurora photo and compare magnetic deflection with ozone absorption."
   }
 }
