@@ -63,7 +63,7 @@ function positionDiagram(
     labels: [
       { at: [cableX - 31, (topY + endY) / 2], text: `${cord} cm` },
       { at: [166, (topY + ground) / 2], text: first ? `${firstHeight} cm` : "?", size: 15 },
-      { at: [127, (endY + ground) / 2 - 17], text: `${diagonal} cm`, anchor: "start" },
+      { at: [(cableX + mastX) / 2, (endY + ground) / 2 - 11], text: `${diagonal} cm` },
       ...(showTriangle ? [
         { at: [102, 216] as Point, text: role === "hint" ? "a" : `${commonReach} cm` },
         { at: [53, (endY + ground) / 2] as Point, text: role === "hint" ? "h" : `${rise} cm` },
