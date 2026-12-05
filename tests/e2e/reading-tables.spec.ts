@@ -31,23 +31,22 @@ async function verifyTable(page: Page, cards: boolean, font = 15, tableWords = s
   const region = page.locator(".guide-table").first();
   await expect(region).toBeVisible();
   const geometry = await region.evaluate((element, wordsToInspect) => {
-    const headers = [...element.querySelectorAll("th")].map((e) =>
-      e.textContent!.trim(),
-    );
+    const headerCells = [...element.querySelectorAll("thead th")];
+    const headers = headerCells.map((header) => header.textContent!.trim());
     const rows = [...element.querySelectorAll("tbody tr")].map((row) =>
-      [...row.querySelectorAll("td")].map((cell) => ({
-        text: cell
-          .querySelector(".guide-table-cell-value")
-          ?.textContent?.trim(),
-        label: cell
-          .querySelector(".guide-table-cell-label")
-          ?.textContent?.trim(),
-        labelVisible: !!cell
-          .querySelector(".guide-table-cell-label")
-          ?.getClientRects().length,
-        associated: cell.getAttribute("headers"),
-        font: parseFloat(getComputedStyle(cell).fontSize),
-      })),
+      [...row.querySelectorAll("td")].map((cell, index) => {
+        const label = cell.querySelector(".guide-table-cell-label");
+        return {
+          text: cell.querySelector(".guide-table-cell-value")?.textContent?.trim(),
+          cellText: cell.textContent?.trim(),
+          label: label?.getAttribute("data-column-label"),
+          labelVisible: Boolean(label?.getClientRects().length),
+          visualLabel: label && getComputedStyle(label, "::before").content,
+          labelHiddenFromAccessibilityTree: label?.getAttribute("aria-hidden") === "true",
+          associated: cell.getAttribute("headers")?.split(/\s+/).includes(headerCells[index].id),
+          font: parseFloat(getComputedStyle(cell).fontSize),
+        };
+      }),
     );
     const words = [];
     const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
@@ -87,10 +86,15 @@ async function verifyTable(page: Page, cards: boolean, font = 15, tableWords = s
     expect(row).toHaveLength(geometry.headers.length);
     for (const [index, cell] of row.entries()) {
       expect(cell.text).toBeTruthy();
+      expect(cell.cellText).toBe(cell.text);
       expect(cell.label).toBe(geometry.headers[index]);
       expect(cell.labelVisible).toBe(cards);
-      expect(cell.associated).toBeTruthy();
-      if (cards) expect(cell.font).toBeCloseTo(font, 3);
+      expect(cell.labelHiddenFromAccessibilityTree).toBe(true);
+      expect(cell.associated).toBe(true);
+      if (cards) {
+        expect(cell.visualLabel).toBe(JSON.stringify(geometry.headers[index]));
+        expect(cell.font).toBeCloseTo(font, 3);
+      }
     }
   }
   await expect(region.getByRole("table")).toHaveCount(1);
