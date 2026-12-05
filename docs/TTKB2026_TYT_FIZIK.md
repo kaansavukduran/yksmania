@@ -527,3 +527,7 @@ Fiziksel 117–118, basılı 115–116’daki bir ve birden çok seri pil ile te
 ## Özdeş paralel üreteçlerin akım payları
 
 MEBİ fiziksel 118, basılı 116’daki üç kaynak kolu, ana ampermetre ve ortak voltmetre yeniden çizildi. Aynı 12 V EMK, pil başına 3 Ω ve dışarıda 3 Ω ile üç kol 1 A, ana akım 3 A, ortak uç gerilimi 9 V verir. Eşit paylaşım özdeş iç dirence sahip kolların simetrisidir. İç direnç ihmal edildiğinde ortak uç gerilimi EMK’ye yaklaşır. Gerçek piller için şema bir bağlantı yönergesi değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
+
+## Paralel pilde açık kol ve çalışma süresi
+
+MEBİ fiziksel 119, basılı 117’deki üç ve dört pil kolu, ortak gerilim ve kol payları özgün yükle yeniden çizildi. 12 V ve 4 Ω yükte 3 A kalır. Dört çalışan kolun her biri 0,75 A, üç çalışan kolun her biri 1 A taşır. Açık kolun akımı sıfırdır. Özdeş küçük iç dirençlerin gerilim düşümü ihmal edildi. 1,5 Ah için ideal süre dört pilde 2 saat, başlangıçta bir kol açıkken 1,5 saat. Kaynaktaki yükseltgenme açıklaması, deşarjda anotta elektron verilmesiyle karşılaştırılarak düzeltildi. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=119) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)

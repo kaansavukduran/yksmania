@@ -1,8 +1,8 @@
 {
-  "version": "0.994.0",
+  "version": "0.995.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir, iki ve üç özdeş paralel üreteçte ampermetre ile voltmetreyi izle. Pil başına iç direnci değiştirdiğinde ortak gerilimin ve eşit akım paylarının birlikte değiştiğini gör.",
-    "en": "Compare terminal voltage and current sharing across one, two or three identical parallel cells. Change their common internal resistance."
+    "tr": "Üç ve dört paralel pili aynı yükte karşılaştır. Bir pilin kolunu açarak ana akımı, pil başına akım payını ve tahmini çalışma süresini birlikte izle.",
+    "en": "Compare three and four parallel cells on the same load, then open one branch to see the resulting current sharing and ideal runtime."
   }
 }
