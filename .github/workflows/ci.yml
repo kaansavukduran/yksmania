@@ -25,7 +25,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [functional-1, functional-2, functional-3, functional-4, layout-1, layout-2, layout-3]
+        group:
+          - functional-1
+          - functional-2
+          - functional-3
+          - functional-4
+          - functional-5
+          - functional-6
+          - functional-7
+          - functional-8
+          - layout-1
+          - layout-2
+          - layout-3
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -49,6 +60,7 @@ jobs:
       - name: Run browser tests
         env:
           BROWSER_GROUP: ${{ matrix.group }}
+          YKSMANIA_FUNCTIONAL_SHARDS: "8"
         run: |
           bash scripts/test-browser-group.sh "$BROWSER_GROUP"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2

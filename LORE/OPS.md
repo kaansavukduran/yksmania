@@ -7,3 +7,5 @@ Web dalı `main`. GitHub Pages aynı commit'in başarılı Verify and build pack
 Web’de “Çevrimdışı hazır” bilgisi, sayfayı etkin bir servis işçisi denetlediğinde gösterilir. Bağlantı göstergesi ağ durumunu ayrı bildirir. Yeni profil denetimi önbellek hazırlığı sürerken ve hazırlık bittikten sonra aynı sayfayı sınar. [Tarayıcı denetimi](../tests/e2e/sw-registration-retry.spec.ts)
 
 `npm run progress` geçici dönüştürülmüş modülleri diskte biriktirmeden dört ilerleme belgesini üretir. Tek kullanımlık çalışma ağaçlarında tam birim testleri için de `npm run test -- --no-fsModuleCache` kullanılabilir.
+
+Ana dalın tarayıcı denetimi işlev ve Akademi testlerini sekiz gruba böler. Yerleşim üç grupta kalır. Eski kaynak SHA’larıyla da çalışan yayın sonrası komut, varsayılan dört grubu kullanır. Grup sayısı değiştiğinde test kimliklerinin eksiksiz ve tekrarsız kaldığını Playwright listelemesiyle karşılaştır. [Denetim iş akışı](../.github/workflows/ci.yml) · [Grup betiği](../scripts/test-browser-group.sh)
