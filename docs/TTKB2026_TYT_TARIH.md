@@ -136,3 +136,7 @@ OGM Tarih 10 fiziksel ve basılı 53, Harita 2.2. Üç adımda Marmara, Karadeni
 ## Kayı damgası hangi bilgiyi verir?
 
 OGM Tarih 10 fiziksel ve basılı 53’teki Görsel 2.6’da II. Murad’ın ok ucundaki Kayı damgası yer alır. Amasya Müzesi kataloğunun dijital 454. sayfası bazı mangırlarda aynı işaretin görüldüğünü aktarır. Ders ve Kopya Kağıdı, ok ucu çiziminde damganın yerini, iki ok ile yayın biçimini ve bakır para üzerindeki kullanımını açar. Çözümlü örnekte kullanım kanıtı ile hanedanın soy geçmişini araştırmak için gereken kayıtlar karşılaştırılır. Nesne çizimleri şematiktir. [OGM Görsel 2.6](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=53) · [Amasya Müzesi kataloğu](https://amasya.bel.tr/uploads/e-kitap/kitap/amasya-muzesi/files/basic-html/page454.html)
+
+## Batıda ve doğuda değişen gelişmeler
+
+Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 5, bölüm 3.4. OGM Tarih 10 fiziksel 63 ve 67–68. 1396 Niğbolu, 1400 Sivas ve 1402 Ankara, Rumeli ve Anadolu satırlarında aynı yıl ölçeğine yerleştirildi. Seçilen olayın doğrudan sonucu görünür. Örnek, bir bölgedeki başarının diğer bölgede güvenliği sağladığı çıkarımını üç kayıtla sınar. Sayfa 67’deki iki tarihî tasvirin görsel kaynağı ayrı doğrulanıyor. [OGM Niğbolu](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=63) · [OGM Ankara Savaşı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [TDV Niğbolu Savaşı](https://islamansiklopedisi.org.tr/nigbolu-savasi)

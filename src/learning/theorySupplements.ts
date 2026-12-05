@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { ottomanTwoFrontsSection } from "./ottomanTwoFronts";
 import { kayiMarkSection } from "./kayiMarkEvidence";
 import { bithyniaStudySection } from "./bithyniaStudyMap";
 import { banyaBashiSection, rumeliContinuitySection } from "./rumeliSettlementContinuity";
@@ -1670,6 +1671,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
     ...bithyniaStudySection,
+    appendSection: true,
+  }, {
+    ...ottomanTwoFrontsSection,
     appendSection: true,
   }, {
     ...kayiMarkSection,
