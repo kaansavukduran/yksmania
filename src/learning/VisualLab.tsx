@@ -98,6 +98,7 @@ import { forge093BiologyTopics } from "./forge093Biology";
 import { forge093TurkishTopics } from "./forge093Turkish";
 import { forge093HistoryTopics } from "./forge093History";
 import { lazy, Suspense, type ComponentType } from "react";
+import { LabLoadBoundary, LabLoadComplete } from "./LabLoadBoundary";
 const PrimeSource032 = lazy(() => import("./PrimeSource032Lab"));
 const FactorialSource033 = lazy(() => import("./FactorialSource033Lab"));
 const EbobEkokSource034 = lazy(() => import("./EbobEkokSource034Lab"));
@@ -428,6 +429,14 @@ const summaryFigure040: Record<string, string> = {
 };
 
 export function VisualLab({ id }: { id: string }) {
+  return (
+    <LabLoadBoundary key={id} lessonId={id}>
+      <VisualLabContent id={id} />
+    </LabLoadBoundary>
+  );
+}
+
+function VisualLabContent({ id }: { id: string }) {
   const { t } = useApp();
   if (
     legacy026QuestionIds.has(id) ||
@@ -620,6 +629,7 @@ export function VisualLab({ id }: { id: string }) {
         {EnrichedModel && (
           <EnrichedModel key={`legacy026:${id}`} lessonId={id} />
         )}
+        <LabLoadComplete lessonId={id} />
       </>
     </Suspense>
   );

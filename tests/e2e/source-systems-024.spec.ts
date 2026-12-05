@@ -512,6 +512,10 @@ for (const restored of restoredCases) {
     await expect(
       lab.getByRole("button", { name: restored.button, exact: true }),
     ).toBeEnabled();
+    if (restored.id === "paragrafta-coklu-sorular") {
+      await expect.poll(async () => (await stored(page))?.explorations[restored.key])
+        .toMatchObject({ show: false, reason: restored.freshReason });
+    }
     await lab
       .getByRole("button", { name: restored.button, exact: true })
       .click();
@@ -524,7 +528,11 @@ for (const restored of restoredCases) {
           typeof (await stored(page))?.explorations[restored.key]?.[field],
       )
       .toBe(typeof record[field]);
-    // The feedback appears immediately. Reload only after the write is acknowledged.
+    // Wait for the durable reveal before reloading the paragraph exercise.
+    if (restored.id === "paragrafta-coklu-sorular") {
+      await expect.poll(async () => (await stored(page))?.explorations[restored.key])
+        .toMatchObject({ show: true, reason: restored.freshReason });
+    }
     await expect(page.locator(".save-status")).toContainText(
       "Bu cihazda kaydedildi",
     );

@@ -1,8 +1,8 @@
 {
-  "version": "0.1023.0",
+  "version": "0.1023.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç dersinde tek ve çift ayak desteğini, sıvı derinliğini, su cenderesini ve dört hidrolik makineyi hareketli çizimlerle incele. Bir kabın sağ duvarını döndürerek taban kuvvetini karşılaştır.",
-    "en": "Explore pressure through contact areas, liquid depth, the hydraulic valve and four moving machines. Rotate the hinged wall to compare forces on the same base."
+    "tr": "Basınç dersinde tek ve çift ayak desteğini, sıvı derinliğini, su cenderesini ve dört hidrolik makineyi hareketli çizimlerle incele. Bir kabın sağ duvarını döndürerek taban kuvvetini karşılaştır. Çevrimdışı görsel çalışmanın yüklenmesi yarıda kesilirse uygulama kayıt tamamlandıktan sonra yeniden dener.",
+    "en": "Explore pressure through contact areas, liquid depth, the hydraulic valve and four moving machines. Rotate the hinged wall to compare forces on the same base. If an offline visual is interrupted, the app retries after the current work is saved."
   }
 }

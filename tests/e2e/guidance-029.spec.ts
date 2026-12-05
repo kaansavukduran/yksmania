@@ -17,6 +17,17 @@ const cases = [
   ["Tarih", "degisen-dunya-dengeleri-osmanli", "History"],
 ] as const;
 let lessons: Lesson[];
+const magnetFigureRevisions = new Map([
+  ["miknatislar-ve-manyetik-alan-q1", ["1d614c37611d3f", "181b432a8e3a6a"]],
+  ["miknatislar-ve-manyetik-alan-q3", ["01df2e77648f09", "14bb8adca9a244"]],
+  ["miknatislar-ve-manyetik-alan-q4", ["0084eb516a3dee", "0a679819a05eab"]],
+  ["miknatislar-ve-manyetik-alan-q5", ["0ca60d60075d22", "0a9fb6e877e5e8"]],
+  ["miknatislar-ve-manyetik-alan-q6", ["10772c90fb6ddc", "1b342f867f2630"]],
+  ["miknatislar-ve-manyetik-alan-q7", ["13acf0d49d1f83", "059e16ba5969be"]],
+  ["miknatislar-ve-manyetik-alan-q8", ["015d2b7e045d91", "077f2d0f1c2766"]],
+  ["miknatislar-ve-manyetik-alan-q9", ["1879bd5265138c", "145674c706f95b"]],
+  ["miknatislar-ve-manyetik-alan-q10", ["0af189a57cc063", "08d221893453aa"]],
+]);
 let membraneMetadata: {
   guideMinutes: number;
   guideSections: number;
@@ -279,14 +290,18 @@ for (const [subject, lessonId] of cases) {
       ),
     ).toBe(0);
 
-    const expectedResponses = lesson.questions.map((q, i) => ({
-      questionId: q.id,
-      selected: i === 0 ? (q.answer + 1) % q.options.length : q.answer,
-      correct: i !== 0,
-      assisted: i === 0,
-      confidence: "medium",
-      ...(i === 0 ? { helpLevel: 6, helpPanelCount: 5 } : {}),
-    }));
+    const expectedResponses = lesson.questions.map((q, i) => {
+      const revisions = magnetFigureRevisions.get(q.id);
+      return {
+        questionId: q.id,
+        selected: i === 0 ? (q.answer + 1) % q.options.length : q.answer,
+        correct: i !== 0,
+        assisted: i === 0,
+        confidence: "medium",
+        ...(i === 0 ? { helpLevel: 6, helpPanelCount: 5 } : {}),
+        ...(revisions ? { visibleFigureRevision: revisions[0], solutionFigureRevision: revisions[1] } : {}),
+      };
+    });
     for (let i = 0; i < lesson.questions.length; i++) {
       const q = lesson.questions[i];
       await expect(page.locator(".question-panel h2")).toHaveText(typeset(q.prompt.tr));

@@ -2,7 +2,9 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1023.0 adayı. Tabanı değişmeyen kapta mafsallı sağ duvar ve üç taban kuvveti. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#aynı-kapta-dönen-sağ-duvar)
+0.1023.1 adayı. Basınç ve hidrolik çizimleri, çevrimdışı görsel yükleme onarımı. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#aynı-kapta-dönen-sağ-duvar)
+
+Alt yoldaki çevrimdışı yeniden açılışta bir ders görselinin modül isteği kesildi. Ders metni ve not, görselden bağımsız biçimde açık kalır. Çevrimdışı geçici kesintide kayıt tamamlandıktan sonra bir kez yeniden yüklenir. Kesinti sürerse öğrenci görseli yeniden açabilir. Chromium testleri tek ve sürekli kesintiyi, notun korunmasını ve puan kaydının değişmemesini sınar.
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
