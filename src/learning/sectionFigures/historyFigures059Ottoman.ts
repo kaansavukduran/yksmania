@@ -1,3 +1,4 @@
+import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
 import { originInterpretationsFigure, originInterpretationsTitle } from "../ottomanOriginInterpretations";
 import { ottomanStraitSectionFigure, ottomanStraitSectionTitle } from "../ottomanStraitMap";
 import { fetretCentresFigure, fetretCentresTitle } from "../fetretPoliticalCentres";
@@ -289,6 +290,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Kalemiye: parayı ve kaydın içeriğini izle": duties,
   },
   "osmanli-kurulus-siyaseti": {
+    [bithyniaStudyMapTitle]: bithyniaStudyMap,
     [originInterpretationsTitle]: originInterpretationsFigure,
     [ottomanStraitSectionTitle]: ottomanStraitSectionFigure,
     [fetretCentresTitle]: fetretCentresFigure,

@@ -1,8 +1,8 @@
 {
-  "version": "0.1065.0",
+  "version": "0.1066.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Fetret’te Rumeli’de nelerin sürdüğünü kayıtlarla karşılaştır. Sofya’nın Banyabaşı Camisi arşiv fotoğrafı ve kaynak sorusu çevrimdışı açılır.",
-    "en": "Compare records of what continued in Rumeli during the interregnum. The archival photo of Sofia’s Banya Bashi Mosque and the related question are available offline."
+    "tr": "Bitinya’nın Marmara ve Karadeniz çevresindeki yerlerini üç harita adımında incele. Söğüt ile Domaniç’in yönünü kuzey oku ve gerçek kıyı çizgisiyle bul.",
+    "en": "Explore places around the Marmara and Black Seas in three steps. Use the north arrow and the actual coastline to locate Söğüt relative to Domaniç."
   }
 }
