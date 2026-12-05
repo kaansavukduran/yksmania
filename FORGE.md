@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1105.0 adayı. Enderun Kütüphanesi’nin fotoğrafı ve eğitim kaydı iki okuyucuda. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#enderun-kütüphanesinde-fotoğraf-ve-eğitim-kaydı)
+0.1106.0 adayı. 1617 ve 1618 taht geçişleri ders, Kopya Kağıdı ve çözümlü örnekte. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#1617-ve-1618-taht-geçişleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
