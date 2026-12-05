@@ -376,6 +376,7 @@ import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
+import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
@@ -1136,6 +1137,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [mirrorScreenExample],
     summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
+  }, {
+    ...mirrorUsesSection,
+    appendSection: true,
+    examples: [mirrorUsesExample],
+    summary: "Odak içindeki çukur aynada görüntü düz ve büyük. Tümsek aynada görüntü düz ve küçük. İki durumda da geri uzantılar aynanın arkasında buluşur.",
+  }, {
+    ...mirrorUsesPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta ayna çerçevesinin içindeki yansımayı bul. Yukarıdaki model, boy karşılaştırmasını gösterir.",
   }, {
     ...concaveDistanceTable,
     appendSection: true,

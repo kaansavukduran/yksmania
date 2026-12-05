@@ -250,7 +250,7 @@ MEBİ fiziksel 181–183, basılı 179–181. sayfalardaki merkez normali ve öz
 
 ## Küresel aynanın önünde perdeyi taşı
 
-MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. Kaynakta yer alan diş aynası, el aynası ve araç yan aynası görsellerinin bu bölümdeki karşılıkları ayrıca inceleniyor. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)
+MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)
 
 ## Tümsek aynada görüntü arka odağa yaklaşır
 
@@ -711,3 +711,7 @@ MEBİ fiziksel 173, basılı 171. sayfanın son çiziminde ışıklı kaynak ve 
 ## Tek kaynakta perdenin ön görünüşü
 
 MEBİ fiziksel 172, basılı 170. sayfanın noktasal kaynak ve disk çiziminde gölge perdeye önden bakıldığında dairedir. Mevcut sınır ışınları ile önden koyu daire aynı benzerlik oranını kullanır. Çözümlü örnekte kaynak–disk 30 cm, disk–perde 60 cm, disk çapı 10 cm. Kaynak–perde 90 cm ve gölge çapı 30 cm. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172)
+
+### Küresel aynaların günlük kullanımı
+
+MEBİ fiziksel 184, basılı 182. sayfadaki el aynası ve diş aynası özgün çizimlerle ele alındı. Araç yan aynası için aynı olguyu gösteren CC0 fotoğraf yeniden kullanıldı. Karşılaştırmadaki çukur ve tümsek aynalar 10 cm odak büyüklüğüyle modelleniyor. Model aynaları gerçek ürün özelliklerini varsaymadan karşılaştırır. Odak içindeki çukur ayna ile tümsek ayna, görüntüyü aynı ölçekte çizerek boy ve konum farkını gösterir. Çözümlü diş aynası örneğinde 1 cm’lik cisim 2 cm görünür. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Fotoğraf](https://commons.wikimedia.org/w/index.php?title=File:Our_Past_is_Behind_Us._%28Unsplash%29.jpg&oldid=914430380) · [Çevrimdışı denetim](../tests/e2e/mirror-uses-roles.spec.ts)
