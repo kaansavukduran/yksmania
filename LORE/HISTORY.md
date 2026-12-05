@@ -1,5 +1,10 @@
 # Önceki Forge durumları
 
+## 0.1112.1 · Osmanlı tabloları ve dik üçgen modelleri
+
+- 0.1112.1 adayı. Osmanlı kaynak tabloları, dik üçgen cetvel ve çatı modelleri, 2024 TYT 33 için kaynak çizimleri ve adım adım çözüm. [Kaynak ve denetim](../docs/TTKB2026_TYT_GEOMETRI.md#2024-tyt-33-iki-konumda-pisagor)
+- Sırada İkizkenar Üçgen 5.2 fiziksel 7 ve 11. Taban noktasını içeri alınca üçüncü alanı mevcut dik uzaklık çiziminde göster. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
+
 ## Forge 0909
 
 - 0.894.1’in uzak denetimi dalga sorularındaki kayıt beklentisinin yeni figür kimlikleriyle uyumsuz olduğunu ve nefron sürgüsünün 320 px genişlikte taşabildiğini gösterdi. Figür sürümleri ayrı ve kesin olarak sınanır. Sürgü değeri dar ekranda satır değiştirebilir. [Uzak denetim](https://github.com/kaansavukduran/yksmania/actions/runs/47349006509) · [Dalga soruları](../tests/e2e/guidance-030.spec.ts) · [Nefron yerleşimi](../tests/e2e/source-systems-019.spec.ts)

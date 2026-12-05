@@ -1,8 +1,8 @@
 {
-  "version": "0.1112.1",
+  "version": "0.1113.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Osmanlı kaynak tablolarını ve görevleri büyük yazıyla incele. Dik Üçgenler’de cetvel, verici ve çatı modellerini değiştir. 2024 TYT 33’ün iki konumunu gör ve özgün çözümü adım adım aç.",
-    "en": "Read the Ottoman source tables and roles at large text sizes. Explore the ruler, tower and roof models, then compare the two positions from 2024 TYT question 33 and open the practice solution one step at a time."
+    "tr": "Sorularda doğru ve yanlış cevap artık hareketle gösterilir, üst üste yardımsız doğrular seri olarak sayılır ve Aion tepki verir. Sonraki soru doğrudan ekrana gelir. Derslerde sayfa geçişleri, şekil adımları ve tekrar tarihleri yumuşak açılır. Hikâyede konuşma balonları ve tam kart dokunma alanı var.",
+    "en": "Answers now show right and wrong with motion, unaided streaks are counted and Aion reacts. The next question scrolls into view. Lesson pages, figure steps and review dates open smoothly. Story chapters use speech bubbles and whole-card tap targets."
   }
 }
