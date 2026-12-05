@@ -1,3 +1,4 @@
+import { ottomanAuthorityFigure, ottomanAuthorityTitle } from "../ottomanAuthorityEvidence";
 import { ottomanTwoFrontsFigure, ottomanTwoFrontsTitle } from "../ottomanTwoFronts";
 import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
 import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
@@ -304,6 +305,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Dönüm noktalarını karşılaştırmalı çizelgede oku": foundTimeline,
   },
   "osmanli-askeri-teskilat": {
+    [ottomanAuthorityTitle]: ottomanAuthorityFigure,
     "Kapıkulu: merkeze bağlı sürekli kuvvet": army,
     "Devşirme ve Acemi Ocağı: seçimden eğitime": devsirme,
     "Vergi gelirinden cebelüye ve üretime": timar,

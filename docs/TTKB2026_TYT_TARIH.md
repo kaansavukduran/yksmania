@@ -152,3 +152,9 @@ OGM Tarih 10 fiziksel 67, Görsel 2.28 temsili bir portredir. Aynı kimliği tan
 ## Kayıt değişince çıkarımı yeniden denetle
 
 Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 9, bölüm 6.4. Dört seçim, verilen bilgi, değiştirilen bilgi ve çıkarımın sınırını semantik tabloda gösterir. Öğrenci toprak devri, vergi indirimi, Anadolu beyliklerinin siyasi bağlılığı ve kuruluş görüşlerine ilişkin ayrı kanıtları ders ve Kopya Kağıdı’nda karşılaştırır. Ankara örneği değişen bilginin savaş sonucu ile yeniden bağımsızlık için neyi desteklediğini açar. [OGM Karesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60) · [OGM iskân](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61) · [OGM Ankara’dan sonra](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=69) · [OGM kuruluş görüşleri](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54)
+
+## Gelir ve bağlılıkla merkezî denetim
+
+Devletleşme Sürecinde Savaşçılar ve Askerler Kopya Kağıdı V5 fiziksel 2–4 ve 7. Kaynaktaki kurum ve gelir tabloları, üç seçimli öğretim şekli ve erişilebilir tabloyla açılır. İki atlı birliği gelir ve bağlılıkla ayıran özgün örnek hem ders hem ayrı Kopya Kağıdı’nda çözülür. OGM Tarih 10 ünite özetinin fiziksel 2. sayfasında tımar geliri, reaya, mülkiyet ve merkez ilişkisi doğrulandı. [OGM özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+Kopya Kağıdı’nın 2024 AYT TDE–SB1 atfı 26. soruyu ve fiziksel 9. sayfayı işaretliyor. Güncel resmî kitapçıkta Osmanlı’da merkezî otorite 29. soru, fiziksel 10. sayfa, basılı 8, anahtar fiziksel 49’da B. 26. soru Kök Türkler ve anahtarı E. Uygulama doğrudan güncel resmî sayfayı açar. [2024 AYT fiziksel 10](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=10) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)
