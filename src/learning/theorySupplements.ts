@@ -381,6 +381,7 @@ import { concaveDistanceTable, convexImageExample, convexImageSection } from "./
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
 import { telescopeMirrorExample, telescopeMirrorSection, telescopePhotoSection } from "./mebiReflectorTelescope";
+import { trafficMirrorExample, trafficMirrorPhotoSection, trafficMirrorSection } from "./mebiTrafficMirror";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
@@ -1159,6 +1160,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [telescopeMirrorExample],
     summary: "Çukur ana ayna ışınları toplar. Eğik düz ayna ışınları tüpün yanındaki odakta buluşturur.",
+  }, {
+    ...trafficMirrorPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta çerçevenin içinden görülen yol ile aynanın çevresini ayır.",
+  }, {
+    ...trafficMirrorSection,
+    appendSection: true,
+    examples: [trafficMirrorExample],
+    summary: "Aynı genişlikteki tümsek ayna, bu yerleşimde düz aynaya göre yolun daha geniş bölümünü gösterir.",
   }, {
     ...concaveDistanceTable,
     appendSection: true,

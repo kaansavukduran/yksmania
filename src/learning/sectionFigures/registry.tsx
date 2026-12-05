@@ -185,6 +185,8 @@ import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
 import microscopeImage from "../../assets/binocular-microscope-confidence24-cc-by-sa.jpg";
 import telescopeImage from "../../assets/reflecting-telescope-science-museum-cc-by.jpg";
+import trafficMirrorImage from "../../assets/convex-road-mirror-pattayapatrol-cc-by-sa.jpg";
+import { trafficMirrorPhotoTitle } from "../mebiTrafficMirror";
 import { telescopePhotoTitle } from "../mebiReflectorTelescope";
 import { microscopePhotoTitle } from "../mebiBinocularMicroscope";
 import { rainbowPhotoTitle } from "../mebiRainbowRay";
@@ -910,6 +912,19 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
     url: "https://commons.wikimedia.org/w/index.php?title=File:Large_1924_0209_0005_.jpg&oldid=869422002",
     credit: "Science Museum Group · 1924-209 · 960 px sürüm",
     licence: { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
+  }], [trafficMirrorPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: trafficMirrorPhotoTitle,
+      alt: "Turuncu çerçeveli yuvarlak yol aynasında kaldırım, yol, elektrik direkleri ve uzaktaki yapılar yansıyor. Aynanın yanında bir çatının kenarı görünüyor.",
+      src: trafficMirrorImage,
+      width: 960,
+      height: 640,
+      assetSHA256: "0c54dacbb4f80253a500c25f1fee3d02edacd46034d31f1aedeb5efb0e7bea93",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?oldid=1249905226&title=File:DFC_4509_A_convex_traffic_mirror_reflecting_a_quiet_neighborhood_street_under_a_clear_blue_sky.jpg",
+    credit: "PattayaPatrol · Flickr ve Wikimedia Commons · 960 px sürüm",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
   }]])],
   ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {
     figure: {

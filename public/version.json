@@ -1,8 +1,8 @@
 {
-  "version": "0.1054.0",
+  "version": "0.1055.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynalı teleskobun çukur ana aynası ve eğik düz aynası ışığı nasıl yönlendirir? İki ayrı ışın yolunu izle ve yan odağın yerini değiştir.",
-    "en": "Trace light across a reflecting telescope’s concave primary and tilted flat secondary, then move the side focus."
+    "tr": "Bir kavşağın ne kadarını görebildiğini düz ve tümsek aynada karşılaştır. Aynanın eğrilik yarıçapını değiştirerek yol sınırlarını izle.",
+    "en": "Compare the same road scene in flat and convex mirrors. Adjust the radius of curvature to see how the visible boundary moves."
   }
 }
