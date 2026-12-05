@@ -1,3 +1,4 @@
+import { originInterpretationsFigure, originInterpretationsTitle } from "../ottomanOriginInterpretations";
 import { ottomanStraitSectionFigure, ottomanStraitSectionTitle } from "../ottomanStraitMap";
 import { fetretCentresFigure, fetretCentresTitle } from "../fetretPoliticalCentres";
 import { rumeliCrossingFigure, rumeliCrossingTitle } from "../rumeliCrossingEvidence";
@@ -288,6 +289,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Kalemiye: parayı ve kaydın içeriğini izle": duties,
   },
   "osmanli-kurulus-siyaseti": {
+    [originInterpretationsTitle]: originInterpretationsFigure,
     [ottomanStraitSectionTitle]: ottomanStraitSectionFigure,
     [fetretCentresTitle]: fetretCentresFigure,
     [rumeliCrossingTitle]: rumeliCrossingFigure,

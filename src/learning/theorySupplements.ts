@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { originInterpretationsExample, originInterpretationsSection } from "./ottomanOriginInterpretations";
 import { frontierEvidenceSection } from "./frontierCoalitionEvidence";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
@@ -1665,6 +1666,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth229Supplements,
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
+    ...originInterpretationsSection,
+    examples: [originInterpretationsExample],
+    appendSection: true,
+  }, {
     ...frontierEvidenceSection,
     appendSection: true,
   }, {

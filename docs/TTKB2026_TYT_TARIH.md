@@ -120,3 +120,7 @@ OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski�
 ## Sınırda üç farklı iş birliği
 
 2026 AYT TDE–SB1 29. sorusu sınır önderleri, Bizanslı bazı yerel yöneticiler ve Karesi’den gelen komutanlar üzerinden üç iddiayı ayrı ayrı sınar. Soru fiziksel 11, basılı 9. Fiziksel 50’deki resmî cevap E. Uygulamadaki özgün üç kayıt tablosu aynı kanıt okuma becerisini başka örnekle çalıştırır. Anlatımdaki çözümlü örnek bir kayıt eksildiğinde hangi sonucun açık kaldığını gösterir. Kopya Kağıdı’nda, soru kökünde, ipucunda ve üç çözüm adımında gerekli veri tablosu bulunur. [Resmî kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+## Kuruluşta olay, belge ve tarihçi yorumu
+
+OGM Tarih 10 fiziksel ve basılı 53–54’te kuruluşla ilgili kaynakların sınırı ve üç tarihçinin yaklaşımları yer alır. Kopya Kağıdı ve anlatımda aynı tabloda Wittek’in gaza vurgusu, Köprülü’nün Anadolu kurumları ve İnalcık’ın uç toplumu, göç ve nüfus hareketleri bir arada görülür. Özgün şemada 1302 Koyunhisar Savaşı sabit, seçilen tarihçinin yorumu değişir. Çözümlü örnek temsili bir kitabedeki unvanla bundan türetilen iddiayı ayırır. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54) · [TDV Gazâ maddesi](https://islamansiklopedisi.org.tr/gaza)
