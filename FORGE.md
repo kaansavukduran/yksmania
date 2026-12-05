@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1008.0 adayı. Bobin dersi, Kopya Kağıdı ve mevcut soru sarım, uzunluk ve akımın etkisini aynı ilişkiden açıklar. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#uzun-bobinde-sarım-yoğunluğu)
+0.1009.0 adayı. Bağımsız hikâye kontrolleri dört işlevsel tarayıcı grubuna dağıtılır. Her grubun konu ve hikâye raporları ayrı tutulur.
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

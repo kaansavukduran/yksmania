@@ -50,12 +50,7 @@ jobs:
         env:
           BROWSER_GROUP: ${{ matrix.group }}
         run: |
-          layout_tests='(figure-overlap-052|lab-overlap-054)\.spec\.ts'
-          if [[ "$BROWSER_GROUP" == layout-* ]]; then
-            npm run test:e2e -- "$layout_tests" --workers=2 --shard="${BROWSER_GROUP#layout-}/3"
-          else
-            npm run test:e2e -- --grep-invert "$layout_tests" --workers=2 --shard="${BROWSER_GROUP#functional-}/4"
-          fi
+          bash scripts/test-browser-group.sh "$BROWSER_GROUP"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: failure()
         with:

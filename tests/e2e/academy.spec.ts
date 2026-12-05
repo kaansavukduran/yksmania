@@ -1,6 +1,9 @@
 import { expect, test } from "@playwright/test";
 import { learning, prepare, storage } from "./helpers/revisedCourse";
 
+// Each chapter opens a fresh profile, so the CI groups can split this file.
+test.describe.configure({ mode: "parallel" });
+
 test("Today opens, resumes and advances the same story journey offline", async ({ page, context }) => {
   test.setTimeout(90_000);
   await prepare(page);

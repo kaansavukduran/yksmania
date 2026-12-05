@@ -1,8 +1,8 @@
 {
-  "version": "0.1008.0",
+  "version": "0.1009.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Bobinin sarım sayısı, sarılı uzunluğu ve akımını karşılaştır. Ders, Kopya Kağıdı ve mevcut soru, sarım yoğunluğu değişince alanın nasıl değiştiğini gösterir.",
-    "en": "Compare coil turns, length, and current. The lesson, cheat sheet, and existing practice question show how turn density affects the magnetic field."
+    "tr": "Mıknatıs dersi ve sorularında alan ve bobin çizimlerini incele. Hikâyeli çalışmanın 116 tarayıcı senaryosu dört test grubuna paylaştırıldı.",
+    "en": "Explore field and coil diagrams in the Magnetism lesson and practice. The 116 offline story scenarios are now split across four browser groups."
   }
 }
