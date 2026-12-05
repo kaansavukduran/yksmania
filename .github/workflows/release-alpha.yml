@@ -20,7 +20,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: kaansavukduran/yksmania
       BUILD_RUN: ${{ inputs.build_run }}
-      RELEASE_VERSION: "0.1036.0"
+      RELEASE_VERSION: "0.1036.1"
       ANDROID_VERSION_CODE: "1063"
       INCLUDE_ANDROID: ${{ inputs.include_android }}
     steps:

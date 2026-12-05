@@ -2,9 +2,11 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-## 0.1036.0 adayı · Basınç ve dalga gözlemleri
+## 0.1036.1 adayı · Basınç ve dalga gözlemleri
 
 Balon, su buharı, basınç ölçerler, karda erime ve kanal akışı öğretim çizimleri güncellendi. Basınç bölümündeki eski okuma konumları, yayımlanmış bölüm sırası korunarak açılır. Dalgalarda gitar ve mikrodalga gözlemleri, serbest ve sabit uçtan atma yansıması, parabol odağı, eş süreli ses grafikleri ve 0–140 dB cetveli ders ve Kopya Kağıdı’nda açılır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#desibel-cetvelinde-akustik-şiddet)
+
+Din Kültürü ve Tarih’in üç keşif modelinde gerekçe karşılaştırması cihazdaki işlem onaylanınca açılır. Depolama hatasında gerekçe ekranda kalır ve öğrenci karşılaştırmayı yeniden isteyebilir. Test, reddedilen yazımı, geri açılışı ve öğrenme puanının aynı kalmasını sınar.
 
 ## 0.1023.1 · Çevrimdışı ders ve görsel
 

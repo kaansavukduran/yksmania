@@ -419,6 +419,42 @@ for (const lesson of units) {
   });
 }
 
+test("guncel-dini-meseleler: comparison only appears after the device saves it", async ({ page }) => {
+  const unit = units.find(({ id }) => id === "guncel-dini-meseleler")!;
+  const reason = "Önce üç koşulun ayrı ayrı desteklenip desteklenmediğine bakarım.";
+  await page.goto("/");
+  await openFromCourses(page, unit);
+  const lab = page.locator(unit.lab);
+  const feedback = lab.locator("[data-model-result]");
+  const compare = lab.getByRole("button", { name: "Gerekçemle karşılaştır", exact: true });
+  const before = learningEvidence(await stored(page));
+  await lab.getByRole("textbox", { name: "Gerekçen", exact: true }).fill(reason);
+  await expect.poll(async () => (await stored(page))?.explorations[unit.exploration])
+    .toMatchObject({ reason, reveal: false });
+
+  await page.evaluate((key) => {
+    const original = IDBObjectStore.prototype.put;
+    IDBObjectStore.prototype.put = function (value, id) {
+      if (this.name === "state" && value?.explorations?.[key]?.reveal === true) {
+        IDBObjectStore.prototype.put = original;
+        throw new DOMException("Test storage interruption", "QuotaExceededError");
+      }
+      return original.call(this, value, id);
+    };
+  }, unit.exploration);
+  await compare.click();
+  await expect(page.locator(".save-status")).toHaveClass(/error/);
+  await expect(feedback).not.toContainText("otomatik doğru saymaz");
+  expect((await stored(page))?.explorations[unit.exploration]).toMatchObject({ reason, reveal: false });
+
+  await compare.click();
+  await expect(feedback).toContainText("otomatik doğru saymaz");
+  expect((await stored(page))?.explorations[unit.exploration]).toMatchObject({ reason, reveal: true });
+  await page.reload();
+  await expect(feedback).toContainText("otomatik doğru saymaz");
+  expect(learningEvidence(await stored(page))).toEqual(before);
+});
+
 for (const restored of restoredCases) {
   test(`${restored.id}: raw wrong-type persisted model selection cannot reopen feedback and recovers on explicit input`, async ({
     page,
@@ -523,6 +559,9 @@ for (const restored of restoredCases) {
       )
       .toBe(typeof record[field]);
     const repaired = (await stored(page))!.explorations[restored.key];
+    if (restored.key.startsWith("forge025-humanities:")) {
+      expect(repaired).toMatchObject({ reason: restored.freshReason, reveal: true });
+    }
     await page.reload();
     if (restored.revealedText)
       await expect(feedback).toContainText(restored.revealedText);

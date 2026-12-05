@@ -195,7 +195,7 @@ export default function Forge025HumanitiesLab({
   if (!Object.hasOwn(forge025HumanitiesTopics, lessonId))
     throw new RangeError("Bu konu için keşif bulunamadı.");
   const storageKey = `forge025-humanities:${lessonId}`;
-  const { state } = useApp();
+  const { state, commit, toast } = useApp();
   const raw = state.explorations[storageKey] ?? {};
   const [saved, save] = useExploration(storageKey, humanitiesDefaults025);
   const kind = Object.keys(forge025HumanitiesTopics).indexOf(lessonId);
@@ -265,6 +265,20 @@ export default function Forge025HumanitiesLab({
       reason:
         typeof patch.reason === "string" ? patch.reason.slice(0, 120) : reason,
     });
+  function compareReason() {
+    if (!reason.trim() || reveal) return;
+    void commit((next) => {
+      // A new draft or selection cancels any comparison still being saved.
+      if (next.explorations[storageKey] !== raw) return next;
+      return {
+        ...next,
+        explorations: {
+          ...next.explorations,
+          [storageKey]: { ...raw, reveal: true },
+        },
+      };
+    }).catch(() => toast("Karşılaştırma kaydedilemedi. Yeniden dene."));
+  }
   const change = (patch: Parameters<typeof save>[0]) =>
     set({ ...patch, reason: "", reveal: false });
   const select = (
@@ -387,7 +401,7 @@ export default function Forge025HumanitiesLab({
         <button
           type="button"
           disabled={!reason.trim()}
-          onClick={() => set({ reveal: true })}
+          onClick={compareReason}
         >
           Gerekçemle karşılaştır
         </button>
