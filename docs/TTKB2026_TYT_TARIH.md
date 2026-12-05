@@ -162,3 +162,7 @@ Kopya Kağıdı’nın 2024 AYT TDE–SB1 atfı 26. soruyu ve fiziksel 9. sayfay
 ## Pençik ve devşirmede iki personel kaynağı
 
 Kopya Kağıdı V5 fiziksel 3, bölüm 1.4; OGM Tarih 10 ünite özeti fiziksel 2–3. Mevcut devşirme şemasında saray eğitimiyle saray görevi ayrı gösterilir. İkinci adımda pençik için savaş esiri kaydı, beşte bir esası ve Acemi Ocağı ayrılır. Ders ve Kopya Kağıdı aynı şemayı açar. [OGM pençik](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Acemi ve devşirme](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Tahrir, tımar ve kadı denetimi
+
+Kopya Kağıdı V5 fiziksel 4, bölüm 1.5 ve OGM Tarih 10 ünite özeti fiziksel 2. Kaynaktaki hizmet ve sonuç tablosu, öğrenciye açılabilen satır başlıklarıyla iki okuyucuda yer alır. Şema tahrir kaydını, tahsisi, üretimi, tahsili, cebelü yetiştirmeyi ve seferi gösterir. Kadı denetiminin bu ilişkiler üzerindeki rolü ayrı adımda açıklanır. Özgün örnek, kanuni vergi talebi ile kanuni görevler dışındaki karşılıksız iş talebini karşılaştırır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)

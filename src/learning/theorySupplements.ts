@@ -411,7 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
-import { ottomanAuthoritySection, troopRecruitmentSection } from "./ottomanAuthorityEvidence";
+import { ottomanAuthoritySection, timarServiceSection, troopRecruitmentSection } from "./ottomanAuthorityEvidence";
 import { ottomanClaimCheckSection } from "./ottomanClaimCheck";
 import { bayezidPortraitSection } from "./bayezidPortraitEvidence";
 import { timurManuscriptSection } from "./timurManuscriptEvidence";
@@ -1676,6 +1676,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "osmanli-askeri-teskilat": [
     { ...ottomanAuthoritySection, appendSection: true },
     troopRecruitmentSection,
+    timarServiceSection,
     ...depth228Supplements["osmanli-askeri-teskilat"],
   ],
   "osmanli-kurulus-siyaseti": [{

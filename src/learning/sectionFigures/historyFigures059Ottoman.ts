@@ -1,4 +1,6 @@
-import { ottomanAuthorityFigure, ottomanAuthorityTitle, troopRecruitmentFigureTitle } from "../ottomanAuthorityEvidence";
+import {
+  ottomanAuthorityFigure, ottomanAuthorityTitle, timarServiceSource, timarServiceTitle, troopRecruitmentFigureTitle,
+} from "../ottomanAuthorityEvidence";
 import { ottomanTwoFrontsFigure, ottomanTwoFrontsTitle } from "../ottomanTwoFronts";
 import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
 import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
@@ -239,19 +241,24 @@ const devsirme: FigureDef = {
   },
 };
 
-const timar = stepsFig({
-  items: [
-    { s: "Vergi geliri tahsis edilir", what: "Belirli vergi gelirlerini toplama ve kullanma yetkisi hizmet karşılığında verilir; toprağın mülkiyeti devredilmez." },
-    { s: "Köylü üretir, kanuna göre öder", what: "Üretici köylü toprağı işler; sipahi kanunda belirtilenden fazla vergi isteyemez." },
-    { s: "Sipahi geliri toplar", what: "Gelir taşrada değerlendirilir; merkezden doğrudan maaş ihtiyacı azalır (merkezin hiç askerî harcaması kalmaz denmez)." },
-    { s: "Cebelü yetiştirir", what: "Gelirin büyüklüğüne göre cebelü adı verilen atlı asker yetiştirir; kişiye özgü keyfî oran yoktur." },
-    { s: "Seferde birlikte katılır", what: "Tımarlı sipahi cebelüleriyle sefere katılır; yerel güvenlik ve düzenle de bağlantılıdır." },
-  ],
-  caption:
-    "Tımar zinciri: toprağın kendisi değil vergi geliri tahsis edilir. Gelir taşrada toplanır, sipahi cebelü yetiştirir ve seferde onlarla katılır. Has, zeamet ve tımar gelir büyüklüğüne göre ayrımlardır; bu şemada asker sayısı veya gelir eşiği yoktur.",
-  alt: "Yukarıdan aşağıya beş kutu: vergi geliri tahsisi, köylünün üretimi, sipahinin geliri toplaması, cebelü yetiştirme, sefere katılma. Adımlarla sırayla etkinleşir.",
-  foot: "Tımar yalnız asker toplama tekniği veya yalnız vergi yöntemi değildir.",
-});
+const timar: FigureDef = {
+  ...stepsFig({
+    items: [
+      { s: "Tahrirle gelir kaydı", what: "Devlet önce bölgede hangi vergi gelirlerinin bulunduğunu resmî kayda geçirir." },
+      { s: "Gelir tahsis edilir", what: "Belirli gelirleri toplama ve kullanma yetkisi hizmet karşılığında verilir. Toprağın mülkiyeti devredilmez." },
+      { s: "Köylü üretir ve öder", what: "Köylü toprağı işler ve belirlenmiş vergiyi öder. Kanuni yükümlülüğü dışındaki karşılıksız işi yapmaya zorlanamaz." },
+      { s: "Sipahi geliri toplar", what: "Sipahi belirlenmiş vergileri toplar. Gelire bağlı hizmetlerin yerine getirilmesi beklenir." },
+      { s: "Cebelü yetiştirilir", what: "Sipahi yükümlülüğüne göre cebelü adı verilen atlı asker yetiştirir." },
+      { s: "Sefere katılırlar", what: "Sipahi yetiştirdiği cebelülerle sefere katılır." },
+      { s: "Kadı denetler", what: "Kadı, sipahi ve köylünün kanuni haklarıyla yükümlülüklerinin uygulanmasını denetler. Bu denetim zincirin bütünüyle ilgilidir." },
+    ],
+    caption: "İlk adımda gelirin nasıl belirlendiğini, son adımda tarafların yetki ve görev sınırının nasıl denetlendiğini bul.",
+    alt: "Yedi etiket sırayla tahrir, tahsis, üretim ve vergi, vergi tahsili, cebelü yetiştirme, sefer ve kadı denetimini gösterir. Kadı denetimi diğer basamaklarda da geçerlidir.",
+    foot: "Tımar, vergi tahsilini, üretimi ve askerî hizmeti birbirine bağlar.",
+    w: 7.5,
+  }),
+  source: { label: "OGM Tarih 10 · Tahrir ve kadı denetimi", url: timarServiceSource },
+};
 
 const axesFig = boardFig(
   [
@@ -329,7 +336,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     [ottomanAuthorityTitle]: ottomanAuthorityFigure,
     "Kapıkulu: merkeze bağlı sürekli kuvvet": army,
     [troopRecruitmentFigureTitle]: devsirme,
-    "Vergi gelirinden cebelüye ve üretime": timar,
+    [timarServiceTitle]: timar,
     "Kapıkulu ile tımarlı sipahiyi üç eksende ayır": axesFig,
   },
   "dunya-gucu-osmanli": {
