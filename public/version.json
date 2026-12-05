@@ -1,8 +1,8 @@
 {
-  "version": "0.1032.0",
+  "version": "0.1033.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gerçek bir mikrodalga fırının kapısındaki ağı ve iç hacmi incele. Enerjinin yiyeceğe ulaşmasını üç adımda izle.",
-    "en": "See the mesh and inner cavity in a real microwave oven. Follow the energy to the food in three steps."
+    "tr": "Yay atması yansıyınca K ve L’nin sırasını ve düşey hareketini karşılaştır. Sabit uçta çukurun, serbest uçta tepenin dönüşünü izle.",
+    "en": "Follow K and L before and after a spring pulse reflects. Compare the instantaneous vertical motion at the two points."
   }
 }

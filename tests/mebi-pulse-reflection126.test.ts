@@ -3,6 +3,7 @@ import {
   reflectingPulseAt,
   reflectionEndM,
   reflectionFrameTimes,
+  reflectionMarkerState,
 } from "../src/learning/mebiPulseReflection";
 
 test("the fixed endpoint stays at zero while the free endpoint has zero slope", () => {
@@ -14,6 +15,25 @@ test("the fixed endpoint stays at zero while the free endpoint has zero slope", 
     expect(fixed.endpoint).toBe(0);
     expect((free.height(reflectionEndM + dx) - free.height(reflectionEndM - dx)) / (2 * dx)).toBeCloseTo(0, 8);
   }
+});
+
+test("K remains on the front slope and the vertical motion follows the reflected shape", () => {
+  const initial = reflectingPulseAt(0, "fixed");
+  const incoming = reflectionMarkerState(initial, "fixed", true);
+  expect(incoming.front.x).toBeGreaterThan(incoming.rear.x);
+  expect(incoming.front.verticalVelocity).toBeGreaterThan(0);
+  expect(incoming.rear.verticalVelocity).toBeLessThan(0);
+
+  const fixed = reflectionMarkerState(reflectingPulseAt(reflectionFrameTimes[2], "fixed"), "fixed", false);
+  const free = reflectionMarkerState(reflectingPulseAt(reflectionFrameTimes[2], "free"), "free", false);
+  expect(fixed.front.x).toBeLessThan(fixed.rear.x);
+  expect(free.front.x).toBeLessThan(free.rear.x);
+  expect(fixed.front.y).toBeCloseTo(-incoming.front.y, 8);
+  expect(free.front.y).toBeCloseTo(incoming.front.y, 8);
+  expect(fixed.front.verticalVelocity).toBeLessThan(0);
+  expect(fixed.rear.verticalVelocity).toBeGreaterThan(0);
+  expect(free.front.verticalVelocity).toBeGreaterThan(0);
+  expect(free.rear.verticalVelocity).toBeLessThan(0);
 });
 
 test("at contact the free end doubles the displacement, then both pulses leave with their original width and speed", () => {

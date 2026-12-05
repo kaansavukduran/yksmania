@@ -671,3 +671,7 @@ MEBİ fiziksel 149, basılı 147. sayfanın gitar teli fotoğrafı, Nataev’in 
 ## Mikrodalga fırının gerçek görünümü
 
 MEBİ fiziksel 151, basılı 149. sayfadaki fırın gözlemi MichalPL’nin CC BY-SA 4.0 lisanslı fotoğrafıyla işlendi. Kapıdaki ağ ve iç boşluk fotoğraftan okunur. Kaynak, iç duvar ve yiyecekte enerji aktarımı mevcut üç aşamalı kesitte incelenir. Aynı sayfadaki yan ayna gözlemi mevcut Jake Weirick fotoğrafı ve normalle açı çözümüyle karşılandı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=151) · [Fırın fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Open_microwave_oven.jpg&oldid=1307849751)
+
+## Yansıyan atmada K ve L işaretleri
+
+MEBİ fiziksel 155, basılı 153. sayfadaki iki yansıma çiziminde, K ve L’nin sıra ve düşey hareket ilişkileri uygulamaya bağlandı. Gelen tepede K sağdaki ön yamaçta yukarı, L soldaki arka yamaçta aşağı hareket eder. Yansıyan çukurda K solda aşağı, L sağda yukarı. Serbest uçta K solda yukarı, L sağda aşağı. Yayın her parçası kendi yatay konumunda düşey titreşir. Uçtaki üst üste binme, mevcut orta adımda hesaplanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=155)
