@@ -104,3 +104,7 @@ OGM Tarih 10 kronoloji fiziksel ve basılı 49. sayfada, Harita 2.3 sayfa 58’d
 ### Kuruluş sorusunun doğru kitapçık yeri
 
 2026 AYT TDE–SB1’de uç liderleri, tekfurlar ve Karesi’den gelen denizcilik birikimini birlikte sorgulayan madde **29. soru**, fiziksel **11**, basılı **9**. Fiziksel 50. sayfadaki cevap anahtarında 29’un karşılığı **E**. Aynı sayfadaki 31. soru Trablusgarp hakkındadır ve cevabı A’dır. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+## Rumeli’ye geçişte kanıt ve sonuç
+
+OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve denizcilik birikimi, sonra Çimpe’nin üs olarak kullanılması açıklanıyor. Görsel 2.18’de kayıklarla geçiş temsil ediliyor. Özgün model bu görsel işlevi iki kıyı arasında temsili deniz aracıyla karşılıyor. Üç kayıt arasında klavyeyle geçildiğinde kıyıdaki işaret, deniz aracı ve üs sırayla ekleniyor. Anlatım, ayrı Kopya Kağıdı ve çözümlü örnek aynı kanıt sınırını kullanır. [OGM kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60)

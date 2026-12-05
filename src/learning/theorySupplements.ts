@@ -412,6 +412,7 @@ import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
+import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
@@ -1661,6 +1662,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth229Supplements,
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
+    title: rumeliCrossingTitle,
+    figureTitle: rumeliCrossingTitle,
+    paragraphs: [
+      "Bir belgede yalnız Karesi’nin toprak devri varsa, bu değişimin kapsamını o ifadeyle sınırla. Tecrübeli komutanların Osmanlı hizmetine girdiğini ve deniz faaliyetinin sürdüğünü bildiren bir kayıt, geçiş imkânıyla ayrı bir bağ kurar.",
+      "Bizans yönetimiyle kurulan ilişki, 1353’te Çimpe’nin üs olarak kullanılmasını açıklayan başka bir kanıttır. Çizimdeki temsili deniz aracı geçiş imkânını, kale işareti karşı kıyıda bir hareket noktasını gösterir. Seçtiğin kayıt bir öncekinin bilgilerini içerir.",
+    ],
+    summary: "Toprak devri, denizcilik birikimi ve bir üs hakkında üç farklı kanıtı eşleştir. Her çıkarım için metinde hangi bilginin bulunduğunu kontrol et.",
+    table: { headers: ["Kayıt", "Desteklediği çıkarım"], rows: [
+      ["Arazi devri", "Toprak Osmanlı yönetimine girdi."],
+      ["Komutanlar ve deniz faaliyetleri", "Geçiş imkânını güçlendiren insan ve deneyim birikimi var."],
+      ["Çimpe kaydı", "Rumeli’de hareket üssü elde edildi."],
+    ] },
+    examples: [rumeliCrossingExample],
+    appendSection: true,
+  }, {
     title: ottomanStraitSectionTitle,
     figureTitle: ottomanStraitSectionTitle,
     paragraphs: [

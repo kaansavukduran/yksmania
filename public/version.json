@@ -1,8 +1,8 @@
 {
-  "version": "0.1058.0",
+  "version": "0.1059.0",
   "channel": "alpha",
   "notes": {
-    "tr": "TYT Tarih’te Marmara haritasında Bursa, İznik, İzmit ve Çimpe’yi karşılaştır. Harita konu anlatımında, Kopya Kağıdı’nda ve özgün sorunun çözümünde çevrimdışı açılır.",
-    "en": "Compare Bursa, İznik, İzmit and Çimpe on the Marmara map. It opens offline in the history lesson, cheat sheet and worked practice."
+    "tr": "TYT Tarih’te Rumeli’ye geçişi üç farklı kayıttan incele. Arazi devri, denizcilik birikimi ve Çimpe üssünü aynı modelde karşılaştır.",
+    "en": "Study the Rumeli crossing through three kinds of evidence. Compare land transfer, naval experience and the base at Çimpe in one diagram."
   }
 }
