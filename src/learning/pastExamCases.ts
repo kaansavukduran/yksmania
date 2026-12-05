@@ -14,6 +14,7 @@ import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
 import { lewis2026Reference, lewis2026TeachingCase } from "./chemicalLewisChoices";
 import { plateDropReference, plateDropTeachingCase } from "./plateDropEvidence";
 import { vakfiyeExamReference, vakfiyeTeachingCase } from "./ottomanVakfiyeEvidence";
+import { ottomanSuccessionReference, ottomanSuccessionTeachingCase } from "./ottomanSuccessionEvidence";
 
 export interface ExamTeachingCase {
   prompt: string;
@@ -372,4 +373,5 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   [lewis2026Reference.id]: lewis2026TeachingCase,
   [plateDropReference.id]: plateDropTeachingCase,
   [vakfiyeExamReference.id]: vakfiyeTeachingCase,
+  [ottomanSuccessionReference.id]: ottomanSuccessionTeachingCase,
 };

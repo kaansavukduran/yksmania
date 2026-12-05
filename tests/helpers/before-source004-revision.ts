@@ -113,5 +113,22 @@ export function beforeLaterSourceRevisions(
   const before008 = beforeSource008Revision(surface, id, before004);
   const before009 = beforeSource009Revision(surface, id, before008);
   const before010 = beforeSource010TeachingRevision(surface, id, before009);
-  return beforeSource011TeachingRevision(surface, id, before010);
+  const before011 = beforeSource011TeachingRevision(surface, id, before010);
+  if (
+    (surface === "guides" && id === "dunya-gucu-osmanli") ||
+    (surface === "sheets" && id === "detail-236")
+  ) {
+    const content = before011 as LessonGuide | CheatSheet;
+    const timeline = "Olay listesinden gerekçeli yoruma geç";
+    return {
+      ...content,
+      sections: content.sections.map((section) => {
+        if (section.title !== timeline || section.figureTitle !== timeline) return section;
+        const prior = { ...section };
+        delete prior.figureTitle;
+        return prior;
+      }),
+    };
+  }
+  return before011;
 }

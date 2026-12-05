@@ -238,3 +238,9 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 8/6.1–6.3, OGM Tarih 10 
 ## Beş aşamada yeni kayıtla çalış
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 9/6.5–6.6. Ders ve Kopya Kağıdı aynı beş aşama ve kontrol tablosunu açar. Öğrenci kurmaca bir mahalle kaydında dükkân kirasından kitap bakımına giden bağı ve hamam gelirine dair eksik bilgiyi ayrı gösterir. Bu çalışma şekli oturum veya ustalık kaydı açmaz. Açılan OGM kitap sayfaları kurum işlerini ve şehir bağlamını gösterir. [OGM kurumlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=103) · [OGM şehir bağlamı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=113)
+
+## 1571’de iki ayrı olay
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 2/1.1 ve 4/1.6. OGM Tarih 10 fiziksel ve basılı 140’taki çizelgede Kıbrıs ve İnebahtı ayrı satırlarda, aynı yıldadır. Ders ve Kopya Kağıdı bunları ayrı seçimler ve sonuçlarla açar. [OGM çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)
+
+2023 AYT Türk Dili ve Edebiyatı–Sosyal Bilimler-1 tarih sorusu 29, fiziksel 11, basılı 9. Cevap A, fiziksel 50. Dünya Gücü Osmanlı’nın seçili doğrulanmış kaynak bağı, ayrı özgün sergi kartı, ipucu ve üç çözüm tablosuyla açılır. [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)

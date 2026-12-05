@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1092.0 adayı. Osmanlı Medeniyeti’nde yardımı azaltıp yeni kayıtta kanıt arama. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#beş-aşamada-yeni-kayıtla-çalış)
+0.1093.0 adayı. Dünya Gücü Osmanlı’da 1571 olayları ve 2023 AYT’nin doğrulanmış konu bağı. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#1571de-iki-ayrı-olay)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

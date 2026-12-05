@@ -14,6 +14,7 @@ import { source029Reference } from "../learning/setsSource029Official";
 import { lewis2026Reference } from "../learning/chemicalLewisChoices";
 import { plateDropReference } from "../learning/plateDropEvidence";
 import { vakfiyeExamReference } from "../learning/ottomanVakfiyeEvidence";
+import { ottomanSuccessionReference } from "../learning/ottomanSuccessionEvidence";
 export const officialBooklets = booklets;
 export interface PastExamReference {
   id: string;
@@ -558,6 +559,7 @@ export const pastExamReferences: PastExamReference[] = [
   lewis2026Reference,
   plateDropReference,
   vakfiyeExamReference,
+  ottomanSuccessionReference,
 ];
 // Selected companion links leave all earlier source records and their topic lists intact.
 const sourceCompanionReferences: Record<string, readonly string[]> = {

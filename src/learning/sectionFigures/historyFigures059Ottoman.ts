@@ -291,19 +291,23 @@ const WORLD: Ev[] = [
   { y: 1534, s: "Bağdat", what: "Irakeyn Seferi'nde alındı; Irak ve Basra yönünde siyasi ve ticari bağlantılar." },
   { y: 1538, s: "Preveze", what: "Deniz gücünün yükselişinde önemli." },
   { y: 1555, s: "Amasya", what: "Osmanlı ile Safeviler arasındaki ilk resmî antlaşma." },
-  { y: 1571, s: "Kıbrıs ve İnebahtı", what: "Kıbrıs Venedik'ten alındı; ikisi de 1571'dedir diye aynı sonuçla etiketlenemez." },
+  { y: 1571, s: "Kıbrıs", what: "Kıbrıs Venedik’ten alındı. Osmanlı’nın Doğu Akdeniz’deki konumu güçlendi." },
+  { y: 1571, s: "İnebahtı", what: "Osmanlı donanması ağır yenildi. Donanma ertesi yıl yeniden kuruldu. Yenilgi deniz gücünü bir anda bitirmedi." },
   { y: 1590, s: "Ferhat Paşa", what: "Yeniden başlayan Osmanlı–Safevi savaşlarının ardından; doğuda geniş kazanımlar." },
 ];
-const worldTimeline = timelineFig({
-  events: WORLD,
-  a0: 1450,
-  a1: 1600,
-  ticks: [1450, 1500, 1550, 1600],
-  caption:
-    "1453–1595 dönemindeki bölümde geçen olaylar tek yıl ekseninde. Kronoloji bir başlangıç aracıdır; bir olaya tıklayınca rakibi ve ayırt edici sonucu açılır. 1516–1517 Mercidabık–Ridaniye Safevilere değil Memlûklere karşıdır.",
-  alt: "Yatay eksende 1450–1600; her satırda bir olay: 1453 İstanbul'dan 1590 Ferhat Paşa'ya on üç olay, yılında nokta, 1516–1517 bir çubuk. Olay adları seçilebilir.",
-  foot: "Yılın yanına rakibi yaz: 1533 İstanbul–Habsburg, 1555 Amasya–Safevi.",
-});
+const worldTimeline = {
+  ...timelineFig({
+    events: WORLD,
+    a0: 1450,
+    a1: 1600,
+    ticks: [1450, 1500, 1550, 1600],
+    caption:
+      "1453–1595 dönemindeki bölümde geçen olaylar tek yıl ekseninde. Kronoloji bir başlangıç aracıdır; bir olaya tıklayınca rakibi ve ayırt edici sonucu açılır. 1516–1517 Mercidabık–Ridaniye Safevilere değil Memlûklere karşıdır.",
+    alt: "Yatay eksende 1450–1600; her satırda bir olay: 1453 İstanbul'dan 1590 Ferhat Paşa'ya on dört olay, yılında nokta, 1516–1517 bir çubuk. Olay adları seçilebilir.",
+    foot: "Yılın yanına rakibi yaz: 1533 İstanbul–Habsburg, 1555 Amasya–Safevi.",
+  }),
+  source: { label: "OGM Tarih 10 · 1571 çizelgesi", url: "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140" },
+};
 
 const conquest = stepsFig({
   items: [
