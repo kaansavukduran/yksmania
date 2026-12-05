@@ -1,8 +1,8 @@
 {
-  "version": "0.1050.0",
+  "version": "0.1055.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işığın sıcak yolda ve yağmur damlasında izlediği yolu çizimlerde incele. Dört gölge sorusunun şekilleri, ipuçları ve çözümleri çevrimdışı açılır.",
-    "en": "Follow light above a hot road and inside a raindrop. Four shadow questions now include diagrams, hints, and worked solutions that open offline."
+    "tr": "Mikroskop, reflektör ve teleskopta ışığın yolunu izle. Aynı kavşağın düz ve tümsek aynada nasıl göründüğünü karşılaştır.",
+    "en": "Trace light through a microscope, reflector, and telescope. Compare the same road scene in flat and convex mirrors."
   }
 }

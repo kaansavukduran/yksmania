@@ -63,7 +63,7 @@ test("sabit ve serbest uç modelden hesaplanan sınır davranışını çevrimd�
 test("Kopya Kağıdı sabit uçtaki toplamı ve serbest uçtaki toplamı farklı adımlarda gösterir", async ({ page, context }) => {
   await prepare(page);
   await context.setOffline(true);
-  await page.goto("/#/cheatsheets?topic=detail-128");
+  await page.goto("./#/cheatsheets?topic=detail-128");
   const example = page.locator(".cheat-examples .worked-example").filter({ hasText: pulseReflectionExample.title });
   await example.locator(":scope > summary").press("Enter");
   const solution = example.locator(".cheat-solution");

@@ -2,6 +2,10 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+## 0.1055.0 adayı · Optik araçlar ve yüzeyler
+
+Renkli ışıkta dört yüzeyin geri verdiği güç karşılaştırılır. Reflektörün üç yansıması ve mikroskobun iki kolu ayrı çizimlerle açılır. Çukur ana ayna ile düz ikincil aynanın oluşturduğu yan odak ve tümsek yol aynasındaki görünür aralık, ders ve Kopya Kağıdı’ndaki ölçülerden hesaplanır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#tümsek-yol-aynasında-görülen-aralık)
+
 ## 0.1050.0 adayı · Ses, gölge ve optik
 
 Tacoma Köprüsü ve Selimiye Camii’nde gözlenen ses ve hareket örnekleri, yerel deprem şiddeti ve bir yüzeye ulaşan ışık işlendi. Gölgenin perdeye karşıdan görünüşü ve iki gölgenin kesişimi aynı ölçülerden çizilir. Dört gölge kartında verilenler, ipucu ve çözüm kendi adımlarında açılır. Periskop, refleks fotoğraf makinesi, Porro prizması, kaşık, gökkuşağı ve serap, ders ile Kopya Kağıdı’nda çalışır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#sıcak-yoldaki-serapta-ışığın-eğri-yolu)

@@ -749,3 +749,23 @@ MEBİ fiziksel 187, basılı 185. sayfadaki gökkuşağı örneği Eric Rolph’
 ### Sıcak yoldaki serapta ışığın eğri yolu
 
 MEBİ fiziksel 187, basılı 185. sayfadaki serap örneği Yuri Khristich’in CC0 yol fotoğrafıyla gözlenir. Doğrusal indis gradyanlı örnekte `n(y) cos θ` korunur ve gerçek ışının yükseklikleri bu ilişkiden hesaplanır. Işın yolun 0,25 m üstünde döner. Gözden çizilen düz kesikli uzantı yol düzeyine iner. Yükseklik ölçeği okunurluk için büyütülür. Uzaklıklar bu modelin örnek değerleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf](https://commons.wikimedia.org/w/index.php?title=File:Mirage_over_a_hot_road.jpg&oldid=1166620646) · [Çevrimdışı test](../tests/e2e/road-mirage-roles.spec.ts)
+
+### Dört yüzeyin döndürdüğü renk kanalları
+
+MEBİ fiziksel 198, basılı 196. sayfanın üstündeki beyaz ve siyah yüzey, yaprak ve elma örnekleri aynı üç kanallı güç modeline bağlanır. Yüzde ve güç değerleri öğretim için seçilmiştir. Yüzeyin geri verdiği pay kanal bazında çarpılır. Yaprak ve elma örnekleri için biyoloji dersindeki iki lisanslı fotoğraf yeniden kullanılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=198) · [Yaprak, UdenVH, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Vitis_vinifera_Rondo_leaf.jpg) · [Elma, Chen ve arkadaşları, CC BY 4.0](https://link.springer.com/article/10.1186/s12870-019-2018-1/figures/1) · [Çevrimdışı test](../tests/e2e/material-color-roles.spec.ts)
+
+### Köşe prizmasında ışığın dönüşü
+
+MEBİ fiziksel 197, basılı 195. sayfada anlatılan bisiklet ve yol reflektörlerine karşılık üç dik yüzlü özgün köşe prizması modeli. Giriş yüzü `x + y + z = 1`. Örnek cam indisi 1,50. İçeride her bacağın geliş açısı 54,7°, sınır açısı 41,8°. Üç yüzün her biri yalnız kendi normalindeki yön bileşenini çevirir. Çizim, birim köşenin düzleme izdüşümüdür. Aynı model ders, Kopya Kağıdı ve çözümde çalışır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Geometri denetimi](../tests/corner-reflector.test.ts) · [Çevrimdışı test](../tests/e2e/corner-reflector-roles.spec.ts)
+
+### İki gözlü mikroskopta ışık ayırıcı
+
+MEBİ fiziksel 197, basılı 195. sayfadaki mikroskop uygulamasının özgün ışın şeması. FSU optik laboratuvarının iki gözlü başlık açıklamasına göre bir ayırıcı ve yön değiştiren prizma iki kolu besler. Sürgü kayıpsız modelde `Psol = 100 − Psağ` bağıntısını kullanır. Yansıma payı varsayımsal öğretim değeridir. Fotoğraftaki aygıt gerçek bir örnektir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [FSU optik laboratuvarı](https://micro.magnet.fsu.edu/primer/lightandcolor/prismsandbeamsplitters.html) · [Confidence24, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?oldid=1250814001&title=File:Binocular_compound_microscope.jpg) · [Çevrimdışı test](../tests/e2e/binocular-microscope-roles.spec.ts)
+
+### Aynalı teleskobun yan odağı
+
+MEBİ fiziksel 180, basılı 178. sayfadaki çukur ayna uygulamalarından teleskop. İdeal Newton tipi çizimde birincil ayna paraboldür. Örnek iki asal eksene paralel ışının 45° eğimli düz aynada yansıması, ana odağı yandaki gerçek odağa taşır. Müze fotoğrafı 1924 tarihli Newton teleskobu kopyasına aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=180) · [Science Museum Group, 1924-209](https://collection.sciencemuseumgroup.org.uk/objects/co56834) · [Fotoğraf, CC BY 4.0](https://commons.wikimedia.org/w/index.php?title=File:Large_1924_0209_0005_.jpg&oldid=869422002) · [Çevrimdışı test](../tests/e2e/reflecting-telescope-roles.spec.ts)
+
+### Tümsek yol aynasında görülen aralık
+
+MEBİ fiziksel 180, basılı 178. sayfanın güvenlik ve kavşak aynası örneği. Düz ve tümsek ayna 2 m genişlikte, göz 4 m ve yol 6 m uzakta. Sınır ışınları yüzey normaliyle eşit geliş ve yansıma açısıyla hesaplanır. Düz aynada 5 m, R = 8 m örneğinde yaklaşık 8,50 m yol görünür. Örnek boyutları ve 3,5 m araç konumu öğretim modeline aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=180) · [Fotoğraf, PattayaPatrol, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?oldid=1249905226&title=File:DFC_4509_A_convex_traffic_mirror_reflecting_a_quiet_neighborhood_street_under_a_clear_blue_sky.jpg) · [Çevrimdışı test](../tests/e2e/traffic-mirror-roles.spec.ts)

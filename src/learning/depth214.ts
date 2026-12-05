@@ -2,12 +2,15 @@ import { expansionWorkedSupplement, magnetWorkedSupplement } from "./foundationP
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
+import { materialAppleSection, materialColorExample, materialColorSection, materialLeafSection } from "./mebiMaterialColor";
 import { spectralFilterExample, spectralFilterSection } from "./mebiSpectralFilter";
 import { serialFilterExample, serialFilterSection } from "./mebiSerialFilter";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
 import { prismPeriscopeExample, prismPeriscopeSection } from "./mebiPrismPeriscope";
 import { prismCameraExample, prismCameraSection } from "./mebiPrismCamera";
 import { porroPrismExample, porroPrismSection } from "./mebiPorroPrisms";
+import { cornerReflectorExample, cornerReflectorSection } from "./mebiCornerReflector";
+import { microscopeHeadExample, microscopeHeadSection, microscopePhotoSection } from "./mebiBinocularMicroscope";
 
 /*
  * TYT Fizik optik, manyetizma ve genleşme derinleştirmesi (0.214.0). Kabul
@@ -630,6 +633,20 @@ export const depth214Supplements = {
     summary: "İki Porro prizması birbirine dik düzlemlerde birer bileşeni ters çevirir. Toplam dört tam yansımadan sonra ışık ilk giriş yönüne paralel ve aynı yönde ilerler.",
     examples: [porroPrismExample],
   }, {
+    ...cornerReflectorSection,
+    appendSection: true as const,
+    summary: "Köşe prizmasında üç dik yüz ışının üç yön bileşenini sırayla ters çevirir. Çıkış ışını girişe paralel ve ters yönlüdür.",
+    examples: [cornerReflectorExample],
+  }, {
+    ...microscopePhotoSection,
+    appendSection: true as const,
+    summary: "Fotoğrafta başlığın üstünde göz merceği tüpleri, döner parçada objektifler ve altta örnek tablası görülüyor.",
+  }, {
+    ...microscopeHeadSection,
+    appendSection: true as const,
+    summary: "Ayırıcı objektiften gelen ışığı iki kola böler. Dik prizma kolların birini ikinci göz merceğine çevirir.",
+    examples: [microscopeHeadExample],
+  }, {
     ...paintColorMixSection,
     summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",
     appendSection: true as const,
@@ -639,6 +656,19 @@ export const depth214Supplements = {
     summary: "Opak bir yüzey yalnız gelen ışıkta bulunan ve kendi yansıtabildiği kanalları göze yollar. Beyaz ışıkta renkli yüzey kendi rengini gösterebilir. Mavi ışık altındaki ideal sarı kart koyu, camgöbeği ışık altındaki ideal yeşil kart yeşil görünür.",
     appendSection: true as const,
     examples: [colorSurfaceExample],
+  }, {
+    ...materialLeafSection,
+    appendSection: true as const,
+    summary: "Aynı üzüm çeşidinin yaprağı farklı mevsimlerde farklı ışık bileşenlerini geri yansıtabilir.",
+  }, {
+    ...materialAppleSection,
+    appendSection: true as const,
+    summary: "Fuji kabuklarının rengi örneğe göre değişir. Aşağıdaki modelde tek bir kırmızı kabuk karşılaştırılır.",
+  }, {
+    ...materialColorSection,
+    appendSection: true as const,
+    summary: "Dönen güç, gelen güç ile yüzeyin geri verdiği payın çarpımıdır. Beyaz ve siyah kart, yeşil yaprak ve kırmızı kabuk dört örnek yüzeydir.",
+    examples: [materialColorExample],
   }, {
     ...spectralFilterSection,
     summary: "Gerçek filtre örnekleri ışığı farklı şiddette geçirir. Kalın ok güçlü, ince ok zayıf geçişi gösterir. Soru yalnız güçlü geçişi istiyorsa zayıf şeritleri modelde ihmal et. Tayftaki sarı şeritle RGB karışımındaki iki kanalı ayrı yorumla.",

@@ -28,6 +28,8 @@ import { sphereRefractionExample, sphereRefractionSection } from "../src/learnin
 import { snellReverseExample, snellReverseSection } from "../src/learning/mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "../src/learning/mebiRefractionPair";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "../src/learning/mebiConvexImage";
+import { telescopeMirrorExample, telescopeMirrorSection, telescopePhotoSection } from "../src/learning/mebiReflectorTelescope";
+import { trafficMirrorExample, trafficMirrorPhotoSection, trafficMirrorSection } from "../src/learning/mebiTrafficMirror";
 import { mirrorScreenExample, mirrorScreenSection } from "../src/learning/mebiMirrorScreen";
 import { specialMirrorExample, specialMirrorTitle } from "../src/learning/mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "../src/learning/mebiSphericalAperture";
@@ -110,6 +112,24 @@ const sphericalAdditions = [{
     ...mirrorUsesPhotoSection,
     appendSection: true,
     summary: "Fotoğrafta ayna çerçevesinin içindeki yansımayı bul. Yukarıdaki model, boy karşılaştırmasını gösterir.",
+  }, {
+    ...telescopePhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta teleskobun yanındaki kısa göz merceğini bul.",
+  }, {
+    ...telescopeMirrorSection,
+    appendSection: true,
+    examples: [telescopeMirrorExample],
+    summary: "Çukur ana ayna ışınları toplar. Eğik düz ayna ışınları tüpün yanındaki odakta buluşturur.",
+  }, {
+    ...trafficMirrorPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta çerçevenin içinden görülen yol ile aynanın çevresini ayır.",
+  }, {
+    ...trafficMirrorSection,
+    appendSection: true,
+    examples: [trafficMirrorExample],
+    summary: "Aynı genişlikteki tümsek ayna, bu yerleşimde düz aynaya göre yolun daha geniş bölümünü gösterir.",
   }, {
     ...concaveDistanceTable,
     appendSection: true,

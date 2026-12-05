@@ -7,6 +7,9 @@ import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type Fi
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 import { surfaceFigures } from "./physicsFiguresColorSurface";
 import { spectralFilterFigures } from "./physicsFiguresSpectralFilter";
+import { materialColorFigures } from "./mebiMaterialColorFigures";
+import { cornerReflectorFigures } from "./mebiCornerReflectorFigures";
+import { microscopeHeadFigures } from "./mebiBinocularMicroscopeFigures";
 
 /*
  * Prizmalar ve renkler. Rays are traced with Snell's law at each face (normals
@@ -509,10 +512,13 @@ export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
     [prismCameraSolutionTitle]: prismCameraSolution,
     [porroPrismTitle]: porroPrismFigure,
     [porroPrismSolutionTitle]: porroPrismSolution,
+    ...cornerReflectorFigures,
+    ...microscopeHeadFigures,
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },
     ...surfaceFigures,
+    ...materialColorFigures,
     ...spectralFilterFigures,
     "Filtre bir bileşen yokken onu üretemez": chainFig,
   },

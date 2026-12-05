@@ -39,6 +39,8 @@ import { roadMirageFigures } from "./mebiRoadMirageFigures";
 import { convexImageFigures } from "./mebiConvexImageFigures";
 import { mirrorScreenFigures } from "./mebiMirrorScreenFigures";
 import { mirrorUsesFigures } from "./mebiMirrorUsesFigures";
+import { telescopeMirrorFigures } from "./mebiReflectorTelescopeFigures";
+import { trafficMirrorFigures } from "./mebiTrafficMirrorFigures";
 import { specialMirrorFigures } from "./mebiSpecialMirrorFigures";
 import { mebiSphericalApertureFigures } from "./mebiSphericalApertureFigures";
 import { mebiMirrorViewFieldFigures } from "./mebiMirrorViewFieldFigures";
@@ -732,7 +734,7 @@ const golge: Record<string, FigureDef> = {
 
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
-  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...mirrorUsesFigures, ...convexImageFigures },
+  "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...mirrorUsesFigures, ...telescopeMirrorFigures, ...trafficMirrorFigures, ...convexImageFigures },
   "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...spoonRefractionFigures, ...rainbowRayFigures, ...roadMirageFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
   mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures, ...lensRaysFigures },
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...verticalShadowTangentFigure, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },

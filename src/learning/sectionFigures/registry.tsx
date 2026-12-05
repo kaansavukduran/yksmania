@@ -64,6 +64,9 @@ import { flowerDistributionPhotos } from "./flowerDistributionPhotos";
 import { fruitStructurePhotos } from "./fruitStructurePhotos";
 import { germinationPhotos } from "./germinationPhotos";
 import { variationPhotos } from "./variationPhotos";
+import { grapeLeafTitle } from "../leafOuterEvidence";
+import { appleMutationTitle } from "../variationObservations";
+import { materialAppleTitle, materialLeafTitle } from "../mebiMaterialColor";
 import { adaptationPhotos } from "./adaptationPhotos";
 import { selectionPhotos } from "./selectionPhotos";
 import { testisTissuePhoto } from "./testisTissuePhoto";
@@ -180,6 +183,12 @@ import { visibleMirrorRayTitle } from "../mebiVisibleMirror";
 import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirrorPhoto";
 import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
+import microscopeImage from "../../assets/binocular-microscope-confidence24-cc-by-sa.jpg";
+import telescopeImage from "../../assets/reflecting-telescope-science-museum-cc-by.jpg";
+import trafficMirrorImage from "../../assets/convex-road-mirror-pattayapatrol-cc-by-sa.jpg";
+import { trafficMirrorPhotoTitle } from "../mebiTrafficMirror";
+import { telescopePhotoTitle } from "../mebiReflectorTelescope";
+import { microscopePhotoTitle } from "../mebiBinocularMicroscope";
 import { rainbowPhotoTitle } from "../mebiRainbowRay";
 import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
 import { roadMiragePhotoTitle } from "../mebiRoadMirage";
@@ -868,9 +877,55 @@ type LessonPhoto = {
   credit: string;
   licence?: { label: string; url: string };
 };
+const prismLessonPhotos = new Map<string, LessonPhoto>();
+const leafForColor = leafOuterPhotos.get(grapeLeafTitle);
+const appleForColor = variationPhotos.get(appleMutationTitle);
+if (leafForColor) prismLessonPhotos.set(materialLeafTitle, { ...leafForColor, figure: { ...leafForColor.figure, title: materialLeafTitle } });
+if (appleForColor) prismLessonPhotos.set(materialAppleTitle, { ...appleForColor, figure: { ...appleForColor.figure, title: materialAppleTitle } });
+prismLessonPhotos.set(microscopePhotoTitle, {
+  figure: {
+    kind: "image",
+    title: microscopePhotoTitle,
+    alt: "İki gözlü mikroskop. Başlığın sağ tüpünde mercek yüzeyi, altında döner parçaya takılı objektifler ve örneğin yerleştiği yatay tabla görülüyor.",
+    src: microscopeImage,
+    width: 500,
+    height: 1075,
+    assetSHA256: "8799142e0a7db3d482ea1551ffbeb78e9b8f454b3ed6497d9c8805adf52da547",
+  },
+  url: "https://commons.wikimedia.org/w/index.php?oldid=1250814001&title=File:Binocular_compound_microscope.jpg",
+  credit: "Confidence24 · Wikimedia Commons · 500 px sürüm",
+  licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+});
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
+  ["prizmalar-renkler", prismLessonPhotos],
   ["dalgalara-giris", waveLessonPhotos],
-  ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
+  ["kuresel-aynalar", new Map<string, LessonPhoto>([[visibleMirrorPhoto.title, mirrorLessonPhoto], [telescopePhotoTitle, {
+    figure: {
+      kind: "image",
+      title: telescopePhotoTitle,
+      alt: "Eğik bakır teleskop tüpü bir kaidenin üzerinde. Tüpün açık ağzının yakınındaki kısa silindir yan göz merceğidir.",
+      src: telescopeImage,
+      width: 960,
+      height: 1281,
+      assetSHA256: "2e76797fae943065d8f5a54c61b9fa18879df9523206abdcf32a91f11ffc9116",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Large_1924_0209_0005_.jpg&oldid=869422002",
+    credit: "Science Museum Group · 1924-209 · 960 px sürüm",
+    licence: { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
+  }], [trafficMirrorPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: trafficMirrorPhotoTitle,
+      alt: "Turuncu çerçeveli yuvarlak yol aynasında kaldırım, yol, elektrik direkleri ve uzaktaki yapılar yansıyor. Aynanın yanında bir çatının kenarı görünüyor.",
+      src: trafficMirrorImage,
+      width: 960,
+      height: 640,
+      assetSHA256: "0c54dacbb4f80253a500c25f1fee3d02edacd46034d31f1aedeb5efb0e7bea93",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?oldid=1249905226&title=File:DFC_4509_A_convex_traffic_mirror_reflecting_a_quiet_neighborhood_street_under_a_clear_blue_sky.jpg",
+    credit: "PattayaPatrol · Flickr ve Wikimedia Commons · 960 px sürüm",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }]])],
   ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {
     figure: {
       kind: "image",
