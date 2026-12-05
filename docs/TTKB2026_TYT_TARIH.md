@@ -202,3 +202,7 @@ Kopya Kağıdı V5 fiziksel 5, bölüm 2 ve OGM Tarih 10 ünite özeti fiziksel 
 ## Osmanlı medeniyetinin dört alanı
 
 Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2’deki idare, bilgi, toplum ve kültür kutuları, dersin ve Kopya Kağıdı’nın girişinde seçilebilir hâle geldi. Tablo, örnekleri ait oldukları alan ve bir başlangıç sorusuyla birleştiriyor. Osmanlı şehrinde medrese ile vakıf arasındaki hizmet bağı, alanların neden birlikte değerlendirildiğini gösteriyor. [OGM Tarih 10 ünite özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf)
+
+## 2026 TYT vakıf sorusu
+
+2026 TYT Sosyal Bilimler 3. soru fiziksel 17, basılı 15. sayfada. Cevap A, anahtar fiziksel 45. sayfada. Aynı arşiv kaydı Osmanlı Medeniyeti ve Klasik Çağda Osmanlı Toplum Düzeni konularından açılıyor. Ders ve Kopya Kağıdı’ndaki beş satır, vakıf kaydının hangi çıkarımları desteklediğini gösteriyor. Üç dükkânın aşevine gelir sağladığı ayrı uygulama örneği kurmacadır. [ÖSYM kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
