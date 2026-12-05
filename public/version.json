@@ -1,8 +1,8 @@
 {
-  "version": "0.1091.0",
+  "version": "0.1092.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç Osmanlı Medeniyeti sorusunda görev ile statüyü, maliye ile belge düzenini ve fetva ile mahkeme kaydını kendi tablolarından ayır.",
-    "en": "Use the tables in three Ottoman civilisation questions to distinguish roles, offices and what a legal opinion establishes."
+    "tr": "Osmanlı Medeniyeti’ni beş aşamada çalış. Not ve ipucunu azaltıp yeni bir mahalle kaydında gelir, amaç ve eksik dayanağı ayrı ara.",
+    "en": "Rehearse Ottoman civilisation in five stages, then use a new neighbourhood record to check income, purpose and missing evidence."
   }
 }

@@ -90,7 +90,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
  * Düşey adım zinciri: her adım bir kutu; adım düğmesi ilerledikçe kutular
  * etkinleşir. Yıl ve ad kutuda, açıklama okuma satırında.
  */
-export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[]; caption: string; alt: string; foot: string; w?: number }): FigureDef {
+export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[]; caption: string; alt: string; foot: string; w?: number; largeLabels?: boolean }): FigureDef {
   const w = o.w ?? 6.4;
   return {
     caption: o.caption,
@@ -105,7 +105,7 @@ export function stepsFig(o: { items: { s: string; what: string; tone?: Tone }[];
         const cur = i === step;
         const tone = it.tone ?? "c";
         els.push(rectEl(2, y - 0.38, 2 + w, y + 0.38, { tone: cur ? "a" : on ? tone : "muted", fill: on ? (cur ? "a" : tone) : undefined, thin: !cur, bold: cur, dash: !on }));
-        els.push(txt(v(2 + w / 2, y), it.s, "c", { small: true, bold: on, tone: on ? "ink" : "muted" }));
+        els.push(txt(v(2 + w / 2, y), it.s, "c", { small: !o.largeLabels, large: o.largeLabels, bold: on, tone: on ? "ink" : "muted" }));
         if (i < n - 1) els.push(vec(v(2 + w / 2, y - 0.42), v(2 + w / 2, y - 0.73), { thin: true, tone: i < step ? "ink" : "muted" }));
       });
       els.push(txt(v(0, (n - 1) * 1.15 + 0.6), " ", "c"), txt(v(4 + w, -0.6), " ", "c"));

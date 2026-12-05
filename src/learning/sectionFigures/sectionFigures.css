@@ -248,6 +248,7 @@
   fill: color-mix(in srgb, var(--sf, var(--text)) 10%, var(--bg));
   stroke: color-mix(in srgb, var(--sf, var(--text)) 70%, var(--bg));
 }
+.sf-label.sf-label-large { font-size: 30px; }
 .sf-label.sf-pickable { stroke: none; }
 .sf-label-plate {
   fill: var(--bg);

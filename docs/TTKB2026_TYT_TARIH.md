@@ -234,3 +234,7 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 8/6.1, OGM ünitesinin fiz
 ## Görev, statü ve belge sorularında kayıt
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 8/6.1–6.3, OGM Tarih 10 özetinin fiziksel 2. sayfası. İlk üç özgün soruda ilmiye görevi ve tarihsel statü, kalemiye içindeki iki işlev ve fetvanın kanıt sınırı ayrı tablolarla okunur. İpucu soruları düşünme alanını gösterir. Çözüm tabloları ilgili adım açıldığında görünür. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)
+
+## Beş aşamada yeni kayıtla çalış
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 9/6.5–6.6. Ders ve Kopya Kağıdı aynı beş aşama ve kontrol tablosunu açar. Öğrenci kurmaca bir mahalle kaydında dükkân kirasından kitap bakımına giden bağı ve hamam gelirine dair eksik bilgiyi ayrı gösterir. Bu çalışma şekli oturum veya ustalık kaydı açmaz. Açılan OGM kitap sayfaları kurum işlerini ve şehir bağlamını gösterir. [OGM kurumlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=103) · [OGM şehir bağlamı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=113)
