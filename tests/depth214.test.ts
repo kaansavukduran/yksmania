@@ -8,6 +8,16 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { compassBearingSupplement } from "../src/learning/compassBearing";
+import { earthFieldSupplements } from "../src/learning/earthFieldEvidence";
+import { electromagnetUseSupplements } from "../src/learning/electromagnetUses";
+import { fieldExposureSupplements } from "../src/learning/fieldExposureEvidence";
+import { expansionWorkedSupplement, magnetWorkedSupplement } from "../src/learning/foundationPhysicsWorkedExamples";
+import { horseshoeSupplements } from "../src/learning/horseshoeMagnet";
+import { magnetKindsSupplements } from "../src/learning/magnetKinds";
+import { magneticAnimalSupplements } from "../src/learning/magneticAnimals";
+import { opposedMagnetSupplement } from "../src/learning/opposedMagnetFields";
+import { solenoidDensitySupplement } from "../src/learning/solenoidDensity";
 import { lensRaysExample, lensRaysSection } from "../src/learning/mebiLensRays";
 import { lensColorsExample, lensColorsSection } from "../src/learning/mebiLensColors";
 import { lensPowerExample, lensPowerSection } from "../src/learning/mebiLensPower";
@@ -41,61 +51,73 @@ const g = (a: number, b: number): number => (b === 0 ? Math.abs(a) : g(b, a % b)
 const fr = (n: number, d: number): F => { const k = g(n, d) * Math.sign(d); return [n / k, d / k]; };
 
 describe("depth 0.214.0 TYT Fizik", () => {
-  it("appends one table section and two examples without touching the accepted guide", () => {
+  it("keeps the original tables, worked examples and figure positions as later lessons are added", () => {
     for (const [id, supplement, examples] of added) {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const expected = id === "mercekler" ? [
+        { ...lensPowerSection, examples: [lensPowerExample] },
+        { ...lensColorsSection, examples: [lensColorsExample] },
+        { ...lensRaysSection, examples: [lensRaysExample] },
+        supplement,
+      ] : id === "prizmalar-renkler" ? [
+        { title: lightColorMixTitle, figureTitle: lightColorMixTitle },
+        { ...rightPrismSection, examples: [rightPrismExample] },
+        { ...paintColorMixSection, examples: [paintColorMixExample] },
+        { ...colorSurfaceSection, examples: [colorSurfaceExample] },
+        { ...spectralFilterSection, examples: [spectralFilterExample] },
+        { ...serialFilterSection, examples: [serialFilterExample] },
+        supplement,
+      ] : id === "miknatislar-ve-manyetik-alan" ? [
+        supplement, magnetWorkedSupplement, ...magnetKindsSupplements, ...horseshoeSupplements,
+        opposedMagnetSupplement, solenoidDensitySupplement, ...fieldExposureSupplements,
+        ...electromagnetUseSupplements, ...earthFieldSupplements, ...magneticAnimalSupplements,
+        compassBearingSupplement,
+      ] : [supplement, expansionWorkedSupplement];
+      const workedFigure = id === "miknatislar-ve-manyetik-alan" ? magnetWorkedSupplement
+        : id === "genlesme" ? expansionWorkedSupplement : undefined;
+
+      expect(theorySupplements[id]).toMatchObject(expected);
       expect(raw.sections).toHaveLength(8);
       expect(raw.examples).toHaveLength(4);
       expect(raw.sections.some(({ title }) => title === supplement.title)).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
-      const section = shown.sections.at(-1)!;
-      expect(section.title).toBe(supplement.title);
+      expect(shown.sections.slice(raw.sections.length).map(({ title }) => title))
+        .toEqual(expected.filter(addition => "appendSection" in addition && addition.appendSection).map(({ title }) => title));
+      const section = shown.sections.find(({ title }) => title === supplement.title)!;
       expect(section.figureTitle).toBe(supplement.title);
       expect(section.table?.layout).toBe("table");
       expect(section.table!.rows.length).toBeLessThanOrEqual(8);
       expect(section.table!.headers!.length).toBeLessThanOrEqual(5);
       for (const row of section.table!.rows) expect(row).toHaveLength(section.table!.headers!.length);
-      expect(shown.examples.slice(-2)).toEqual(examples);
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      const extraExamples = expected.flatMap(addition => "examples" in addition ? addition.examples ?? [] : []);
+      expect(shown.examples.slice(raw.examples.length)).toEqual(extraExamples);
+      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples.map(example =>
+        example.title === workedFigure?.workedStep.title
+          ? { ...example, steps: example.steps.map((step, index) => index === workedFigure.workedStep.index
+            ? { ...step, figureTitle: workedFigure.figureTitle }
+            : step) }
+          : example,
+      ));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
         expect(JSON.stringify(example)).not.toMatch(/NaN|undefined|Infinity/);
       }
-      if (id === "mercekler") {
-        expect(theorySupplements[id]).toMatchObject([
-          { ...lensPowerSection, examples: [lensPowerExample] },
-          { ...lensColorsSection, examples: [lensColorsExample] },
-          { ...lensRaysSection, examples: [lensRaysExample] },
-          supplement,
-        ]);
-        expect(shown.examples.slice(raw.examples.length)).toEqual([lensPowerExample, lensColorsExample, lensRaysExample, ...examples]);
-      } else if (id === "prizmalar-renkler") {
-        expect(theorySupplements[id]).toMatchObject([
-          { title: lightColorMixTitle, figureTitle: lightColorMixTitle },
-          { ...rightPrismSection, examples: [rightPrismExample] },
-          { ...paintColorMixSection, examples: [paintColorMixExample] },
-          { ...colorSurfaceSection, examples: [colorSurfaceExample] },
-          { ...spectralFilterSection, examples: [spectralFilterExample] },
-          { ...serialFilterSection, examples: [serialFilterExample] },
-          supplement,
-        ]);
-        expect(shown.examples.slice(raw.examples.length)).toEqual([rightPrismExample, paintColorMixExample, colorSurfaceExample, spectralFilterExample, serialFilterExample, ...examples]);
-      } else {
-        expect(theorySupplements[id]).toHaveLength(1);
-      }
-      expect(theorySupplements[id]!.at(-1)).toBe(supplement);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
       expect(sheetSection.text).toEqual([supplement.summary]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-extraExamples.length).map(({ title }) => title)).toEqual(extraExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-extraExamples.length)).toEqual(extraExamples.map(({ pitfall }) => pitfall));
+      if (workedFigure) {
+        const worked = sheet.examples.find(({ title }) => title === workedFigure.workedStep.title);
+        expect(worked?.stepFigures?.[workedFigure.workedStep.index]).toBe(workedFigure.figureTitle);
+      }
       expect(JSON.stringify(supplement)).not.toMatch(/NaN|undefined|Infinity/);
     }
   });
