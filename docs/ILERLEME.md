@@ -11,7 +11,7 @@ Bu dosya `npm run progress` ile koddan üretilir; elle düzenlenmez.
 | TYT Fizik | 24 / 24 | 24 · 593 | 325 / 325 · %100,00 | 7 / 24 · %29,17 | 63 soru · 9 kitapçık | 0 |
 | TYT Kimya | 55 / 55 | 55 · 352 | 536 / 536 · %100,00 | 38 / 56 · %67,86 | 63 soru · 9 kitapçık | 0 |
 | TYT Biyoloji | 36 / 36 | 36 · 197 | 515 / 515 · %100,00 | 11 / 36 · %30,56 | 54 soru · 9 kitapçık | 0 |
-| TYT Tarih | 24 / 24 | 24 · 148 | 396 / 396 · %100,00 | 8 / 24 · %33,33 | 45 soru · 9 kitapçık | 0 |
+| TYT Tarih | 24 / 24 | 24 · 149 | 396 / 396 · %100,00 | 8 / 24 · %33,33 | 45 soru · 9 kitapçık | 0 |
 | TYT Coğrafya | 40 / 40 | 40 · 196 | 400 / 400 · %100,00 | 9 / 40 · %22,50 | 45 soru · 9 kitapçık | 0 |
 | TYT Felsefe | 17 / 17 | 17 · 86 | 190 / 190 · %100,00 | 5 / 17 · %29,41 | 90 soru · 9 kitapçık | 0 |
 | TYT Din | 20 / 20 | 20 · 101 | 371 / 371 · %100,00 | 5 / 20 · %25,00 | 45 soru · 9 kitapçık | 0 |
@@ -21,7 +21,7 @@ Bu dosya `npm run progress` ile koddan üretilir; elle düzenlenmez.
 | AYT Kimya | 55 / 55 | 55 · 157 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 531 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 3399** | **6.684 / 6.684 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 3400** | **6.684 / 6.684 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |

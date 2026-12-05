@@ -433,6 +433,7 @@ import { enderunLibrarySupplement } from "./ottomanEnderunPhoto";
 import { successionTimelineSupplement } from "./ottomanSuccessionRecords";
 import { ottomanCouncilChairSupplement } from "./ottomanCouncilChair";
 import { enderunFieldChoicesSupplement } from "./enderunFieldChoices";
+import { ottomanPrinceTrainingSupplement } from "./ottomanPrinceTraining";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1706,6 +1707,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ottomanCouncilChairSupplement,
     enderunLibrarySupplement,
     enderunFieldChoicesSupplement,
+    ottomanPrinceTrainingSupplement,
   ],
   "dunya-gucu-osmanli": [{
     title: "Olay listesinden gerekçeli yoruma geç",
