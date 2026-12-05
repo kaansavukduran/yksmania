@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { captureStudyDiagram, learning, openCourse, prepare, storage } from "./helpers/revisedCourse";
+import { captureStudyDiagram, learning, openCourse, prepare, pressRecordedHelpStep, storage } from "./helpers/revisedCourse";
 
 test("Türkçe veri sorularında ay ve yüzde eksenleri yardım kaydından sonra okunur", async ({ page, context }, info) => {
   test.setTimeout(90_000);
@@ -27,11 +27,11 @@ test("Türkçe veri sorularında ay ve yüzde eksenleri yardım kaydından sonra
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
   await panel.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
   const next = panel.getByRole("button", { name: "Sonraki adım", exact: true });
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 3);
   await expect(change).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 4);
   await expect(change.getByRole("img")).toHaveAccessibleDescription(/63’ten 59 metreküpe iner/);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 5);
   await expect(panel.getByRole("cell", { name: "−4 m³", exact: true })).toBeVisible();
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
   expect(learning(await storage(page))).toEqual({
@@ -51,13 +51,13 @@ test("Türkçe veri sorularında ay ve yüzde eksenleri yardım kaydından sonra
   await expect(attendance).toHaveCount(0);
   await expect(percentage).toHaveCount(0);
   await panel.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 2);
   await expect(panel.getByRole("heading", { name: "Çözüm yolu", exact: true })).toBeVisible();
   await expect(attendance).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 3);
   await expect(attendance.getByRole("img")).toHaveAccessibleDescription(/A salonu 42, B salonu 35/);
   await expect(percentage).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 4);
   await expect(percentage.getByRole("img")).toHaveAccessibleDescription(/A salonunun doluluğu yüzde 60, B salonunun doluluğu yüzde 70/);
   await captureStudyDiagram(page, percentage.getByRole("img"), info.outputPath("doluluk.png"));
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);

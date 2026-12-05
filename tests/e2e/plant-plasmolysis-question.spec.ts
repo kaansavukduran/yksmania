@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { captureStudyDiagram, learning, openCourse, prepare, storage } from "./helpers/revisedCourse";
+import { captureStudyDiagram, learning, openCourse, prepare, pressRecordedHelpStep, storage } from "./helpers/revisedCourse";
 
 async function openMembranePractice(page: Page, indexToOpen: number) {
   await openCourse(page, { lesson: "hucre-zarinda-madde-alisverisleri", search: "Hücre zarında madde alışverişleri" });
@@ -37,13 +37,13 @@ test("bitki hücresinde başlangıç şekli, ipucu ve ayrılma üç kayıtlı ya
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
   await panel.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
   const next = panel.getByRole("button", { name: "Sonraki adım", exact: true });
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 3);
   await expect(direction.getByRole("img")).toHaveAccessibleDescription(/sağ taraftaki hipertonik ortama/);
   await expect(change).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 4);
   await expect(change.getByRole("img")).toHaveAccessibleDescription(/Dış çeperler aynı boyutta/);
   await captureStudyDiagram(page, change.getByRole("img"), info.outputPath("ic-zar.png"));
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 5);
   await expect(summary.getByRole("cell", { name: "Çeperden uzaklaşır.", exact: true })).toBeVisible();
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
   expect(learning(await storage(page))).toEqual({
@@ -86,15 +86,15 @@ test("zar keseleri sorusunda başlangıç, iki yön ve süreç adları sırayla 
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
   await panel.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
   const next = panel.getByRole("button", { name: "Sonraki adım", exact: true });
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 3);
   await expect(uptake.getByRole("img")).toHaveAccessibleDescription(/bakteri içteki kapalı kesede/);
   await captureStudyDiagram(page, uptake.getByRole("img"), info.outputPath("iceri-alma.png"));
   await expect(secretion).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 4);
   await expect(secretion.getByRole("img")).toHaveAccessibleDescription(/protein taneleri dışarıdadır/);
   await captureStudyDiagram(page, secretion.getByRole("img"), info.outputPath("disari-salgilama.png"));
   await expect(summary).toHaveCount(0);
-  await next.press("Enter");
+  await pressRecordedHelpStep(page, next, 5);
   await expect(summary.getByRole("cell", { name: "Fagositoz", exact: true })).toBeVisible();
   await expect(summary.getByRole("cell", { name: "Ekzositoz", exact: true })).toBeVisible();
   await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
@@ -142,16 +142,16 @@ test("üç zar geçişi sorusu tablodan okunur ve üç ayrı taşıma yolu çizi
     await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(1);
     await panel.getByRole("button", { name: "Adım adım çözüm", exact: true }).press("Enter");
     const next = panel.getByRole("button", { name: "Sonraki adım", exact: true });
-    await next.press("Enter");
+    await pressRecordedHelpStep(page, next, 3);
     await expect(diagram).toHaveCount(0);
     if (index === 2) {
       await expect(panel.getByRole("figure", { name: "Na⁺ derişiminin gösterdiği yön", exact: true }).getByRole("img"))
         .toHaveAccessibleDescription(/dıştaki 8 birimden içteki 2 birime/);
     }
-    await next.press("Enter");
+    await pressRecordedHelpStep(page, next, 4);
     await expect(diagram).toHaveAccessibleDescription(scenario.alt);
     if (index === 2) await captureStudyDiagram(page, diagram, info.outputPath("sodyum-pompasi.png"));
-    await next.press("Enter");
+    await pressRecordedHelpStep(page, next, 5);
     await expect(conclusion.getByRole("cell", { name: scenario.result, exact: true })).toBeVisible();
     await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
     expect(learning(await storage(page))).toEqual({
