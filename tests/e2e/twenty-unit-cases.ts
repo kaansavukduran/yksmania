@@ -276,14 +276,17 @@ export const units: LessonCase[] = [
   unit(
     "zamirler",
     "forge093-turkish-zamirler",
-    async (_page, lab) => {
-      await lab
-        .getByRole("button", { name: "Açık adı getir", exact: true })
-        .tap();
+    async (page, lab) => {
+      await page.evaluate(() => document.fonts.ready);
+      const restoreNoun = lab.getByRole("button", { name: "Açık adı getir", exact: true });
+      await restoreNoun.scrollIntoViewIfNeeded();
+      await restoreNoun.tap();
+      await expect(lab.getByRole("button", { name: "Adı kaldır", exact: true })).toBeVisible();
+      await expect(lab.locator(".turkish-live-sentence").getByText("öğrenciler", { exact: true })).toBeVisible();
       await turkishCheck(
         lab,
         "Sıfat",
-        "Bazı açık öğrenciler adını belirtir; bu durumda adın yerine geçmez.",
+        "Bazı sözcüğü öğrenciler adını belirtir; adın yerine geçmez.",
       );
       await expect(lab.locator("[data-model-result]")).toContainText("Sıfat");
       await lab

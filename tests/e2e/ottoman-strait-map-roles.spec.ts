@@ -49,7 +49,10 @@ test("restores the source-matched map help and saves an assisted response offlin
   await context.setOffline(true);
   await openCourse(page, { lesson: "osmanli-kurulus-siyaseti", search: "Osmanlı siyaseti" });
   await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
-  for (const { answer } of ottomanQuestions["osmanli-kurulus-siyaseti"].slice(0, -1)) {
+  const questions = ottomanQuestions["osmanli-kurulus-siyaseti"];
+  const index = questions.findIndex(({ id }) => id === ottomanStraitMapQuestion.id);
+  expect(index).toBeGreaterThanOrEqual(0);
+  for (const { answer } of questions.slice(0, index)) {
     await page.locator(".answer-options .answer").nth(answer).click();
     await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
     await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
@@ -79,11 +82,16 @@ test("restores the source-matched map help and saves an assisted response offlin
   expect(await page.evaluate(svgLayoutAudit, { scope })).toMatchObject({ issues: [] });
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
   await expect(steps[1].getByRole("img")).toBeVisible();
-  await page.locator(".answer-options .answer").nth(ottomanStraitMapQuestion.answer).click();
-  await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  for (const [offset, { answer }] of questions.slice(index).entries()) {
+    if (offset) await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
+    await page.locator(".answer-options .answer").nth(answer).click();
+    await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  }
   await page.getByRole("button", { name: "Çalışmayı kaydet", exact: true }).click();
   await expect(page.locator(".result-page")).toBeVisible();
-  const response = (await storage(page)).sessions.at(-1)!.responses.at(-1)!;
+  const responses = (await storage(page)).sessions.at(-1)!.responses;
+  expect(responses.map(({ questionId }) => questionId)).toEqual(questions.map(({ id }) => id));
+  const response = responses[index];
   expect(response).toMatchObject({ questionId: ottomanStraitMapQuestion.id, correct: true, assisted: true });
   expect(response.visibleFigureRevision).toMatch(/^[a-f0-9]{14}$/);
   expect(response.solutionFigureRevision).toMatch(/^[a-f0-9]{14}$/);
