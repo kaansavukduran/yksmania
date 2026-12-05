@@ -1,5 +1,6 @@
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
 import { icePressureObservationPhotos } from "./icePressureObservationPhotos";
+import { flowPressureObservationPhotos } from "./flowPressureObservationPhotos";
 import { areaPressurePhotos } from "./areaPressurePhotos";
 import { pressureFeetPhotos } from "./pressureFeetPhotos";
 import { magneticAnimalPhotos } from "./magneticAnimalPhotos";
@@ -851,6 +852,7 @@ type LessonPhoto = {
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
+  ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
   ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {
     figure: magnetiteLessonPhoto,
     url: magnetiteURL,

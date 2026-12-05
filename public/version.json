@@ -1,8 +1,8 @@
 {
-  "version": "0.1028.0",
+  "version": "0.1029.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dağdaki karı ve taban izini incele. Buzun erime sıcaklığının ek basınçla ne kadar değiştiğini grafikten oku.",
-    "en": "Observe mountain snow and a boot print. Use a graph to see how added pressure changes the melting temperature of ice."
+    "tr": "Yana yatan tekneyi ve fırtınada açılan çatıyı gerçek fotoğraflarda incele. Kuvvetin yönünü ders çizimlerinden karşılaştır.",
+    "en": "Observe a heeling sailboat and a roof damaged by a storm in real photos. Compare the force directions with the lesson diagrams."
   }
 }

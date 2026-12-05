@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1028.0 adayı. Buzun erime eşiğinde basıncın etkisi, iki kaynaklı kar fotoğrafı ve etkileşimli grafik. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#ek-basınç-ve-buzun-erime-eşiği)
+0.1029.0 adayı. Yelken ve fırtına sonrası çatı gözlemleri, gerçek fotoğraflar ve kuvvet çizimleri. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#yelken-ve-çatı-gözlemleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

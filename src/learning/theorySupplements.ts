@@ -239,6 +239,7 @@ import { buoyancySourceReviewSupplement } from "./buoyancySourceReview";
 import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
+import { flowPressureObservationSupplements } from "./flowPressureObservations";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1786,7 +1787,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [sailPressureExample],
     summary: "Yelkenin ileri bileşeninden suyun sürüklemesini çıkar. Bu modelde suyun yanal etkisi yelkenin enine bileşenini dengeler.",
-  }],
+  }, ...flowPressureObservationSupplements],
   "dalgalara-giris": [{
     title: "Genlik ile tepeden çukura uzaklık farklıdır",
     figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır",
