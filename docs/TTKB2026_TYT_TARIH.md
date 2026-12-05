@@ -222,3 +222,7 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 5/3.1–3.2, OGM ünite ö
 ## Mahalle ve beş hizmet
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 5/3.2, OGM ünite özeti fiziksel 3. Mahalle şeması cami, medrese, imaret, çarşı ve hamamın işlevlerini gösterir. Özgün örnekte imarete ayrılan kira ayrı belge kanıtıyla izlenir. Yapıların bir arada anılması ortak kuruluş tarihi veya finansman anlamına gelmez. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)
+
+## Aynı çıkarıma iki yol
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 7/5.3, 8/6.4. Ayrıntılı inceleme ve kısa yol, aynı kurmaca vakıf kaydındaki süreye birlikte bakar. Öğrenci üç kayıt arasında geçerek dayanak bulunmaması, açık karşı kanıt ve açık destek durumlarını ayrı görür. Özgün örnek ve tablo ders ile Kopya Kağıdı’nda açılır.

@@ -1,8 +1,8 @@
 {
-  "version": "0.1088.0",
+  "version": "0.1089.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Osmanlı mahallesindeki beş yapının hangi ihtiyacı karşıladığını seçerek öğren. İmarete ayrılan dükkân kirasını diğer şehir hizmetlerinden kendi kaydıyla ayır.",
-    "en": "Select five buildings to see how Ottoman neighborhoods met everyday needs. Trace shop rent to the public kitchen using the evidence in its record."
+    "tr": "Aynı vakıf iddiasını üç farklı süre kaydıyla test et. Ayrıntılı ve kısa çözümü karşılaştır, dayanağın yokluğu ile karşı kanıt arasındaki farkı gör.",
+    "en": "Test the same foundation claim against three duration clauses. Compare full and short solutions, then distinguish missing support from contrary evidence."
   }
 }
