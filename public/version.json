@@ -1,8 +1,8 @@
 {
-  "version": "0.1005.0",
+  "version": "0.1006.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki Mıknatıslar sorusunda verilen çubuk ve B vektörünü çizimle gör. Çözümü açınca alan çizgisinin dönüşünü ve pusulanın N ucunu incele.",
-    "en": "See the given bar magnet and B vector in two questions. Open the solution to follow the closing field line and the compass orientation."
+    "tr": "Karşılıklı mıknatıslarda kutupları değiştir ve P noktasını hareket ettir. Çözümde orta noktadaki alanı iki mıknatısa etkiyen kuvvetlerden ayır.",
+    "en": "Switch facing magnet poles and move point P. In the worked example, compare the zero field at the midpoint with forces on the two magnets."
   }
 }

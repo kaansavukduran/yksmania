@@ -567,3 +567,7 @@ MEBİ fiziksel 126, basılı 124. sayfadaki N–N düzeni ve her iki kutba çeki
 ## Alan çizgisinde yön ve pusula soruları
 
 MEBİ fiziksel 125, basılı 123. sayfadaki dış/iç alan yolu ve teğet pusula çizimi mevcut iki özgün karta bağlandı. Kökün dış yayı yönsüz. Yönler ve dönüş oku çözüm basamaklarında gösterilir. Diğer kökte verilen sağa B oku bulunur. Pusula iğnesi, önceki yardım adımları açıldıktan sonra görünür. Kaynak sayfası ve soru kimlikleri farklı, özgün kartın cevabı ve geçmişi korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125)
+
+## Karşılıklı kutuplarda toplam alan
+
+MEBİ fiziksel 126, basılı 124. sayfada yönsüz K/L çizgileri ve N/N, S/S, N/S düzenleri görülür. Her iki çubuk için iki ideal kutup katkısı toplanır. Ortadaki P’de simetri nedeniyle toplam B sıfır olabilir. Kuvvet okları iki ayrı mıknatıs üzerindedir ve aynı noktada toplanıp yok olmaz. Demir tozu görseli için yönsüz örüntü gösterilir, oklar belirlenmiş kutup durumunda eklenir. Model öğrenciye ölçülmemiş mutlak değer vermez. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)
