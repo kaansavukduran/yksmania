@@ -1,8 +1,10 @@
+import { ottomanSuccessionTimelineSource, ottomanSuccessionTimelineTitle, successionPeriods } from "../ottomanSuccessionRecords";
 import { istanbulRegionalRoutesFigure, istanbulRegionalRoutesTitle } from "../istanbulRegionalRoutes";
 import { ottomanDiscoveryMatchesFigure, ottomanDiscoveryMatchesTitle } from "../ottomanDiscoveryMatches";
 import { ottomanNavalProjectsFigure, ottomanNavalProjectsTitle } from "../ottomanNavalProjects";
 import { ottomanStructuredGridFigure, ottomanStructuredGridTitle } from "../ottomanStructuredGrid";
 import { ottomanCouncilAgendaFigure, ottomanCouncilAgendaTitle } from "../ottomanCouncilExamEvidence";
+import { ottomanCouncilChairFigure, ottomanCouncilChairTitle } from "../ottomanCouncilChair";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
 import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
@@ -93,19 +95,17 @@ const topkapi = boardFig(
   4.4,
 );
 
-const succession = stepsFig({
-  items: [
-    { s: "Erken dönem: geniş hanedan üyeliği", what: "Taht üzerinde birden çok hak iddiasına zemin oluşturabiliyordu." },
-    { s: "I. Murat: padişah ve oğulları", what: "Merkezî iktidarı koruma ve taht mücadelelerini sınırlama arayışı içinde değerlendirilir." },
-    { s: "Fatih: kardeş katline ilişkin hüküm", what: "Aynı arayışın farklı bir dönem uygulaması; kuruluştan beri işleyen tek kural değildir." },
-    { s: "XVII. yüzyıl: ekber ve erşed", what: "Hanedanın yaşça büyük ve uygun görülen üyesinin önceliği güçlendi; şehzadeler sarayda tutulmaya başlandı." },
-  ],
-  caption:
-    "Veraset: aynı hanedan, değişen uygulamalar. Erken dönemdeki geniş üyelik anlayışından I. Murat ve Fatih dönemi düzenlemelerine, XVII. yüzyılda ekber ve erşed anlayışına. Bunları tek ve değişmez bir kural gibi görmek anakronizmdir.",
-  alt: "Yukarıdan aşağıya dört kutu: erken dönem geniş hanedan üyeliği, I. Murat dönemi, Fatih'in hükmü, XVII. yüzyılda ekber ve erşed. Adımlarla kutular sırayla etkinleşir.",
-  foot: "Taht kavgasını azaltma amacı, her seçimin en yetenekli kişiyi belirlediği garantisi değildir.",
-  w: 7.6,
-});
+const succession: FigureDef = {
+  ...stepsFig({
+    items: [...successionPeriods],
+    caption: "Veraset adımlarını sırayla aç. 1617 ve 1618’de kimin tahta geçtiğini karşılaştır.",
+    alt: "Beş kutu erken dönem, I. Murat, Fatih dönemi, 1617 ve 1618 kayıtlarını sırayla gösterir.",
+    foot: "Yaş önceliği ile tahta çıkan kişinin önceki hükümdara akrabalığını ayrı incele.",
+    w: 7.6,
+    largeLabels: true,
+  }),
+  source: { label: "TDV İslâm Ansiklopedisi · Veliaht", url: ottomanSuccessionTimelineSource },
+};
 
 /* ---------------- Kuruluş siyaseti ---------------- */
 
@@ -331,8 +331,9 @@ const conquest = stepsFig({
 export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>> = {
   "sultan-osmanli-merkez-teskilati": {
     [ottomanCouncilAgendaTitle]: ottomanCouncilAgendaFigure,
+    [ottomanCouncilChairTitle]: ottomanCouncilChairFigure,
     "Merkez teşkilatını bir iş akışı olarak kur": orgChart,
-    "Veraset: aynı hanedan, değişen uygulamalar": succession,
+    [ottomanSuccessionTimelineTitle]: succession,
     "Topkapı: aynı sarayda üç farklı işlev": topkapi,
     "Kalemiye: parayı ve kaydın içeriğini izle": duties,
   },

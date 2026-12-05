@@ -2,37 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1104.1 adayı. Divan gündemi, tahtın geçişi ve 2019 TYT kaynak kaydı. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#divan-gündemi-ve-veraset)
-
-0.1103.1 adayı. İstanbul haritası, Coğrafi Keşifler ve kanal tasarısı aynı ders ve ayrı Kopya Kağıdı’nda. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#kanal-tasarısı-ve-gerçekleşen-sefer)
-
-0.1098.1 adayı. Venedik ve Viyana’da su yollarını iki gerçek fotoğrafla karşılaştır. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#venedik-lagünü-ve-viyanada-tuna)
-
-0.1095.1 adayı. Dünya Gücü Osmanlı’da kapitülasyon belgeleri ve uygulamalı arşiv örneği. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#kapitülasyon-kayıtlarını-ayır)
-
-0.1078.3 adayı. Hikâyede iki atlı kaydı gelirle ayırma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#hikâyede-iki-atlı-kaydı-ayırma)
-
-0.1061.2’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
-
-0.1069.2’nin uzak tarayıcı turu, Marmara sorusunun sırasını son kart kabul ettiği için farklı bir soruyu açtı. 0.1069.3, Marmara kartına kimliğiyle ulaşıp yardım kaydını ve sonraki kartları aynı oturumda denetler. Zamirler dokunma testi, seçimi denetlemeden önce açık adın cümleye döndüğünü doğrular. [CI kaydı](https://github.com/kaansavukduran/yksmania/actions/runs/47530792438)
-
-## 0.1055.0 adayı · Optik araçlar ve yüzeyler
-
-Renkli ışıkta dört yüzeyin geri verdiği güç karşılaştırılır. Reflektörün üç yansıması ve mikroskobun iki kolu ayrı çizimlerle açılır. Çukur ana ayna ile düz ikincil aynanın oluşturduğu yan odak ve tümsek yol aynasındaki görünür aralık, ders ve Kopya Kağıdı’ndaki ölçülerden hesaplanır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#tümsek-yol-aynasında-görülen-aralık)
-
-## 0.1050.0 adayı · Ses, gölge ve optik
-
-Tacoma Köprüsü ve Selimiye Camii’nde gözlenen ses ve hareket örnekleri, yerel deprem şiddeti ve bir yüzeye ulaşan ışık işlendi. Gölgenin perdeye karşıdan görünüşü ve iki gölgenin kesişimi aynı ölçülerden çizilir. Dört gölge kartında verilenler, ipucu ve çözüm kendi adımlarında açılır. Periskop, refleks fotoğraf makinesi, Porro prizması, kaşık, gökkuşağı ve serap, ders ile Kopya Kağıdı’nda çalışır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#sıcak-yoldaki-serapta-ışığın-eğri-yolu)
-
-## 0.1036.1 adayı · Basınç ve dalga gözlemleri
-
-Balon, su buharı, basınç ölçerler, karda erime ve kanal akışı öğretim çizimleri güncellendi. Basınç bölümündeki eski okuma konumları, yayımlanmış bölüm sırası korunarak açılır. Dalgalarda gitar ve mikrodalga gözlemleri, serbest ve sabit uçtan atma yansıması, parabol odağı, eş süreli ses grafikleri ve 0–140 dB cetveli ders ve Kopya Kağıdı’nda açılır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#desibel-cetvelinde-akustik-şiddet)
-
-Din Kültürü ve Tarih’in üç keşif modelinde gerekçe karşılaştırması cihazdaki işlem onaylanınca açılır. Depolama hatasında gerekçe ekranda kalır ve öğrenci karşılaştırmayı yeniden isteyebilir. Test, reddedilen yazımı, geri açılışı ve öğrenme puanının aynı kalmasını sınar.
-
-## 0.1023.1 · Çevrimdışı ders ve görsel
-
-Alt yoldaki çevrimdışı yeniden açılışta bir ders görselinin modül isteği kesildi. Ders metni ve not, görselden bağımsız biçimde açık kalır. Çevrimdışı geçici kesintide kayıt tamamlandıktan sonra bir kez yeniden yüklenir. Kesinti sürerse öğrenci görseli yeniden açabilir. Chromium testleri tek ve sürekli kesintiyi, notun korunmasını ve puan kaydının değişmemesini sınar.
+0.1107.1 adayı. Divan’ın toplantı düzeni ve Enderun’un çalışma alanları iki okuyucuda. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#divanın-başkanlığı-ve-enderunun-eğitimi)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
@@ -1117,7 +1087,7 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | TYT Fizik | 24 / 24 | 24 · 593 | 325 / 325 · %100,00 | 7 / 24 · %29,17 | 63 soru · 9 kitapçık | 0 |
 | TYT Kimya | 55 / 55 | 55 · 352 | 536 / 536 · %100,00 | 38 / 56 · %67,86 | 63 soru · 9 kitapçık | 0 |
 | TYT Biyoloji | 36 / 36 | 36 · 197 | 515 / 515 · %100,00 | 11 / 36 · %30,56 | 54 soru · 9 kitapçık | 0 |
-| TYT Tarih | 24 / 24 | 24 · 147 | 396 / 396 · %100,00 | 8 / 24 · %33,33 | 45 soru · 9 kitapçık | 0 |
+| TYT Tarih | 24 / 24 | 24 · 148 | 396 / 396 · %100,00 | 8 / 24 · %33,33 | 45 soru · 9 kitapçık | 0 |
 | TYT Coğrafya | 40 / 40 | 40 · 196 | 400 / 400 · %100,00 | 9 / 40 · %22,50 | 45 soru · 9 kitapçık | 0 |
 | TYT Felsefe | 17 / 17 | 17 · 86 | 190 / 190 · %100,00 | 5 / 17 · %29,41 | 90 soru · 9 kitapçık | 0 |
 | TYT Din | 20 / 20 | 20 · 101 | 371 / 371 · %100,00 | 5 / 20 · %25,00 | 45 soru · 9 kitapçık | 0 |
@@ -1127,7 +1097,7 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Kimya | 55 / 55 | 55 · 157 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 531 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 3398** | **6.684 / 6.684 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **510 / 510** | **510 · 3399** | **6.684 / 6.684 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |

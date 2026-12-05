@@ -93,8 +93,10 @@ import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
 import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
 import { portPhotos } from "../ottomanPortEvidence";
 import { fleetAndArmyImages } from "../ottomanFleetAndArmyEvidence";
+import { enderunLibraryPhoto } from "../ottomanEnderunPhoto";
 import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
 import { OttomanClaimCheck, ottomanClaimCheckTitle } from "../ottomanClaimCheck";
+import { EnderunFieldChoices, enderunFieldChoicesTitle } from "../enderunFieldChoices";
 import { bayezidPortraitImage, bayezidPortraitTitle, bayezidPortraitSource, bayezidPortraitLicence } from "../bayezidPortraitEvidence";
 import { timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord, timurOpenAccess } from "../timurManuscriptEvidence";
 import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
@@ -908,6 +910,7 @@ prismLessonPhotos.set(microscopePhotoTitle, {
 });
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dunya-gucu-osmanli", new Map<string, LessonPhoto>([...portPhotos, ...fleetAndArmyImages].map((photo) => [photo.figure.title, photo]))],
+  ["sultan-osmanli-merkez-teskilati", new Map<string, LessonPhoto>([[enderunLibraryPhoto.figure.title, enderunLibraryPhoto]])],
   ["osmanli-kurulus-siyaseti", new Map([[banyaBashiTitle, {
     figure: banyaBashiPhoto,
     url: banyaBashiPhotoSource,
@@ -1097,6 +1100,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
+  "sultan-osmanli-merkez-teskilati": { [enderunFieldChoicesTitle]: EnderunFieldChoices },
   "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
 };
 

@@ -288,3 +288,17 @@ TTKB Tarih 10 etkinlik 6, fiziksel 29 ve basılı 30, çalışma kâğıdının 
 ## Divan gündemi ve veraset
 
 Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı, fiziksel 4 ve basılı 4. 2019 TYT Sosyal Bilimler 3, fiziksel 17 ve basılı 15, metinli bir görev ayrımı sorusudur. Resmî yanıt D, anahtar fiziksel 43. Dizin zaten bu konuyu gösteriyordu. Doğrulanmış kayıt şimdi ders ve Kopya Kağıdı’ndaki işlem şemasına ve konunun geçmiş sınavlar alanındaki özgün arşiv örneğine bağlanır. Özgün örnekte verilenler, ipucu ve üç çözüm tablosu kendi adımlarında açılır. [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=17) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
+
+## Enderun Kütüphanesi’nde fotoğraf ve eğitim kaydı
+
+Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 1’deki saray işlevleri ve fiziksel 3’teki Enderun örneği, OGM Tarih 10 Kavram Öğretimi fiziksel 352, basılı 199’daki kütüphane fotoğrafı ve eğitim kaydıyla birlikte incelendi. Ders ve Kopya Kağıdı aynı yapının ayrı lisanslı fotoğrafını açar. Herbert wie, Mart 2002, CC BY-SA 4.0. Görüntü kadraj korunarak 960 piksel genişliğinde WebP olarak hazırlandı. Özgün örnekte kemerli giriş ve çeşme gözlemi, kurum kaydından öğrenilen eğitim işleviyle karşılaştırılır. [OGM Enderun](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page352.html) · [TDV kütüphane kaydı](https://islamansiklopedisi.org.tr/ahmed-iii-kutuphanesi) · [Fotoğraf ve atıf](https://commons.wikimedia.org/w/index.php?title=File:Bibliothek_Ahmeds_III_Topkapi_Palast_Istanbul.jpg&oldid=1268391768) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## 1617 ve 1618 taht geçişleri
+
+Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 1’deki veraset çizelgesi, ders ile ayrı Kopya Kağıdı’nda ortak veriyle açılır. İlk üç dönemden sonra 1617’de I. Ahmed’in kardeşi I. Mustafa’nın ve 1618’de I. Ahmed’in oğlu II. Osman’ın tahta geçişi ayrı adımlarda gösterilir. Özgün örnek, iki akrabalık ilişkisini dönemin yaş önceliğiyle birlikte yorumlatır. [TDV Veliaht](https://islamansiklopedisi.org.tr/veliaht) · [TDV Mustafa I](https://islamansiklopedisi.org.tr/mustafa-i) · [TDV Osman II](https://islamansiklopedisi.org.tr/osman-ii)
+
+## Divan’ın başkanlığı ve Enderun’un eğitimi
+
+Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 2’deki başkanlık ile gözetim ayrımı, Adalet Dergisi fiziksel 242, basılı 240’taki toplantı düzeniyle eşleştirildi. Kafesli pencere ve altında sadrazamın yeri iki okuyucuda seçilebilir. Özgün çözümlü örnek, toplantıyı yönetme ile görüşmeyi izleme görevlerini karşılaştırır. [Adalet Dergisi](https://adaletdergisi.adalet.gov.tr/arsiv/adaletdergisi/2019/62-63.sayi/sayi-62-63.pdf#page=242) · [TDV Topkapı Sarayı](https://islamansiklopedisi.org.tr/topkapi-sarayi)
+
+OGM Enderun etkinliğinde yedi alan ve dört eğitim bilgisi fiziksel 353, basılı 200’de yer alır. Üst bant 107’yi gösterir. Aynı alan ve eğitim bilgileri fiziksel 443, basılı 260’ta Çalışma No. 109 altında karşılık bulur. Uygulama yedi seçimin gerekçesini ve dört eğitim bilgisini ayrıntısıyla gösterir. [OGM etkinliği](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page353.html) · [OGM cevap sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page443.html)
