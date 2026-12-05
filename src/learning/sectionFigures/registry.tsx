@@ -64,6 +64,9 @@ import { flowerDistributionPhotos } from "./flowerDistributionPhotos";
 import { fruitStructurePhotos } from "./fruitStructurePhotos";
 import { germinationPhotos } from "./germinationPhotos";
 import { variationPhotos } from "./variationPhotos";
+import { grapeLeafTitle } from "../leafOuterEvidence";
+import { appleMutationTitle } from "../variationObservations";
+import { materialAppleTitle, materialLeafTitle } from "../mebiMaterialColor";
 import { adaptationPhotos } from "./adaptationPhotos";
 import { selectionPhotos } from "./selectionPhotos";
 import { testisTissuePhoto } from "./testisTissuePhoto";
@@ -868,7 +871,13 @@ type LessonPhoto = {
   credit: string;
   licence?: { label: string; url: string };
 };
+const materialColorPhotos = new Map<string, LessonPhoto>();
+const leafForColor = leafOuterPhotos.get(grapeLeafTitle);
+const appleForColor = variationPhotos.get(appleMutationTitle);
+if (leafForColor) materialColorPhotos.set(materialLeafTitle, { ...leafForColor, figure: { ...leafForColor.figure, title: materialLeafTitle } });
+if (appleForColor) materialColorPhotos.set(materialAppleTitle, { ...appleForColor, figure: { ...appleForColor.figure, title: materialAppleTitle } });
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
+  ["prizmalar-renkler", materialColorPhotos],
   ["dalgalara-giris", waveLessonPhotos],
   ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
   ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {

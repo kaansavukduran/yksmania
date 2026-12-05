@@ -1,5 +1,5 @@
 {
-  "version": "0.1050.0",
+  "version": "0.1051.0",
   "channel": "alpha",
   "notes": {
     "tr": "Noktasal ışık kaynağı, opak disk ve perdeyi yandan ve önden incele. Diski kaynağa yaklaştırınca perdedeki daire çapının nasıl değiştiğini ölç.",

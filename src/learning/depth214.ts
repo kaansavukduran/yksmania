@@ -2,6 +2,7 @@ import { expansionWorkedSupplement, magnetWorkedSupplement } from "./foundationP
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
+import { materialAppleSection, materialColorExample, materialColorSection, materialLeafSection } from "./mebiMaterialColor";
 import { spectralFilterExample, spectralFilterSection } from "./mebiSpectralFilter";
 import { serialFilterExample, serialFilterSection } from "./mebiSerialFilter";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
@@ -639,6 +640,19 @@ export const depth214Supplements = {
     summary: "Opak bir yüzey yalnız gelen ışıkta bulunan ve kendi yansıtabildiği kanalları göze yollar. Beyaz ışıkta renkli yüzey kendi rengini gösterebilir. Mavi ışık altındaki ideal sarı kart koyu, camgöbeği ışık altındaki ideal yeşil kart yeşil görünür.",
     appendSection: true as const,
     examples: [colorSurfaceExample],
+  }, {
+    ...materialLeafSection,
+    appendSection: true as const,
+    summary: "Aynı üzüm çeşidinin yaprağı farklı mevsimlerde farklı ışık bileşenlerini geri yansıtabilir.",
+  }, {
+    ...materialAppleSection,
+    appendSection: true as const,
+    summary: "Fuji kabuklarının rengi örneğe göre değişir. Aşağıdaki modelde tek bir kırmızı kabuk karşılaştırılır.",
+  }, {
+    ...materialColorSection,
+    appendSection: true as const,
+    summary: "Dönen güç, gelen güç ile yüzeyin geri verdiği payın çarpımıdır. Beyaz ve siyah kart, yeşil yaprak ve kırmızı kabuk dört örnek yüzeydir.",
+    examples: [materialColorExample],
   }, {
     ...spectralFilterSection,
     summary: "Gerçek filtre örnekleri ışığı farklı şiddette geçirir. Kalın ok güçlü, ince ok zayıf geçişi gösterir. Soru yalnız güçlü geçişi istiyorsa zayıf şeritleri modelde ihmal et. Tayftaki sarı şeritle RGB karışımındaki iki kanalı ayrı yorumla.",
