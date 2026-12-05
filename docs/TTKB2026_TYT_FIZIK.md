@@ -619,3 +619,7 @@ MEBİ fiziksel 135, basılı 133. sayfadaki üç derinlik, aynı yüzey referans
 ## Dört yüzeye ve araba pistonuna basınç iletimi
 
 MEBİ fiziksel 136, basılı 134. sayfada yandaki piston K, L, M ve N'ye aynı ΔP artışını verir. Yükün doğrultusu çizilir ve basınç artışları ayrı etiketlenir. İkinci sahnede 10.000 N araba ağırlığı, 0,20 m² pistonla 50 kPa ekler. Su katkıları piston seviyesinden hesaplanınca duvarda 4 kPa ve tabanda 6 kPa, araba ile 54 ve 56 kPa olur. Ölçüler özgün örneğe ait. Araba çizimi çözümün ilgili adımında doğrudan açılır. Aynı sayfadaki üç dolum grafiği, h ve P eksenlerini aynı veriyle gösteren mevcut kap modelinde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=136)
+
+## M musluğu ile bağlanan pistonlar
+
+MEBİ fiziksel 137, basılı 135. sayfanın iki farklı alanlı piston ve M musluğu, üç adımlı çizime bağlandı. Kolların başlangıç yükleri 150 ve 1200 N olduğunda eş seviyedeki iki taban basıncı 23 kPa. Sol yük 200 N olursa açılışta 28 ve 23 kPa görülen kollarda su ilk anda sağa gider. İdeal son denge aynı taban basıncı ve hacim korunumu ile hesaplanır. Piston alanları ve yükler özgün örnek değerleri. Aynı sayfanın 2h K katmanlı mevcut modeli korunur. Makine uygulamaları sıradaki görsel kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)

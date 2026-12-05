@@ -1,8 +1,8 @@
 {
-  "version": "0.1019.0",
+  "version": "0.1020.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pistonun dört yüzeye aynı basınç artışını verdiğini incele. Arabanın yükünü değiştir ve duvar ile tabandaki iki toplamı karşılaştır.",
-    "en": "See one piston add the same pressure at four surfaces. Change the load on the car piston and compare total pressure on the wall and bottom."
+    "tr": "Su cenderesinin musluğunu aç, kuvveti değiştir ve akış yönünü üç adımda izle. Son dengede iki pistonun seviyesini ve basıncını karşılaştır.",
+    "en": "Open the hydraulic valve and change the load. Follow the initial flow direction and compare piston heights and pressures at equilibrium."
   }
 }

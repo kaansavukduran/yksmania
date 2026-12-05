@@ -1,3 +1,5 @@
+import { hydraulicValveTitle } from "../mebiHydraulicValve";
+import { hydraulicValveFigure } from "./hydraulicValveFigure";
 import { pascalBoundaryFigures } from "./pascalBoundaryFigure";
 import { liquidPatchTitle } from "../liquidPatchPressure";
 import { liquidPatchFigure } from "./liquidPatchFigure";
@@ -132,6 +134,7 @@ const basinc: Record<string, FigureDef> = {
   ...mebiHydrostaticFillingFigures,
   ...mebiPascalLayersFigures,
   ...pascalBoundaryFigures,
+  [hydraulicValveTitle]: hydraulicValveFigure,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:
