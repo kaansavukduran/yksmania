@@ -92,6 +92,7 @@ import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
 import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
 import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
 import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
+import { OttomanClaimCheck, ottomanClaimCheckTitle } from "../ottomanClaimCheck";
 import { bayezidPortraitImage, bayezidPortraitTitle, bayezidPortraitSource, bayezidPortraitLicence } from "../bayezidPortraitEvidence";
 import { timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord, timurOpenAccess } from "../timurManuscriptEvidence";
 import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
@@ -1092,6 +1093,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
+  "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
   "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
 };
 

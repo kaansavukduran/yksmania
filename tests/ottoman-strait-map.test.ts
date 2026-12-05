@@ -28,8 +28,9 @@ test("binds the history card to its exact revision without changing existing que
   const lesson = lessons.find(({ id }) => id === "osmanli-kurulus-siyaseti")!;
   expect(lesson.questions.map(({ id }) => id)).toEqual([
     "otp-1", "otp-2", "otp-3", "otp-4", "otp-5", "osmanli-kurulus-iskan-yerlesme-kaniti", ottomanStraitMapQuestion.id,
+    "osmanli-kurulus-uc-aktoru-kanitlari", "osmanli-kurulus-rumeli-kalicilik-kaniti",
   ]);
-  const raw = lesson.questions.at(-1)!;
+  const raw = lesson.questions.find(({ id }) => id === ottomanStraitMapQuestion.id)!;
   const question = practiceQuestionView({
     id: raw.id, prompt: raw.prompt.tr, options: raw.options.map(({ tr }) => tr),
     answer: raw.answer, hint: raw.hint.tr, explanation: raw.explanation.tr, guidance: raw.guidance,

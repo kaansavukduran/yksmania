@@ -148,3 +148,7 @@ OGM Tarih 10 fiziksel ve basılı 67’deki Görsel 2.29, Met koleksiyonu 55.121
 ## Yıldırım Bayezid’in 1596 tarihli portresi
 
 OGM Tarih 10 fiziksel 67, Görsel 2.28 temsili bir portredir. Aynı kimliği tanımak ve geç tarihli görsel kanıtın sınırını görmek için uygulamada Aliprando Caprioli’nin Roma 1596 tarihli farklı gravürü açılır. Rijksmuseum RP-P-1910-4545 kamu malı taraması tam sayfa ve çevrimdışı pakettedir. Öğrenci resimdeki Baiazete I yazısını baskı kaydı ve 1389–1402 saltanat yıllarıyla karşılaştırır. OGM portresinin farklı çoğaltım kaynağı ayrıca izlenir. [OGM Görsel 2.28](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [Rijksmuseum koleksiyon kaydı](https://id.rijksmuseum.nl/200437156)
+
+## Kayıt değişince çıkarımı yeniden denetle
+
+Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 9, bölüm 6.4. Dört seçim, verilen bilgi, değiştirilen bilgi ve çıkarımın sınırını semantik tabloda gösterir. Öğrenci toprak devri, vergi indirimi, Anadolu beyliklerinin siyasi bağlılığı ve kuruluş görüşlerine ilişkin ayrı kanıtları ders ve Kopya Kağıdı’nda karşılaştırır. Ankara örneği değişen bilginin savaş sonucu ile yeniden bağımsızlık için neyi desteklediğini açar. [OGM Karesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60) · [OGM iskân](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61) · [OGM Ankara’dan sonra](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=69) · [OGM kuruluş görüşleri](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54)

@@ -7,7 +7,7 @@ import { sectionImageFigures } from "../src/learning/sectionFigures/registry";
 import { timurManuscriptExample, timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord } from "../src/learning/timurManuscriptEvidence";
 
 test("pins the public museum image and preserves the three dates in both readers", () => {
-  const image = readFileSync(new URL("../src/assets/met-timur-before-battle-1436-840.jpg", import.meta.url));
+  const image = readFileSync(new URL("../public/assets/history/met-timur-before-battle_1436_840.jpg", import.meta.url));
   expect(createHash("sha256").update(image).digest("hex")).toBe(timurManuscriptImage.assetSHA256);
   const registered = sectionImageFigures.get("osmanli-kurulus-siyaseti")?.get(timurManuscriptTitle);
   expect(registered?.figure).toBe(timurManuscriptImage);

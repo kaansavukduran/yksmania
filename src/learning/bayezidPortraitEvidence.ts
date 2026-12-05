@@ -9,7 +9,7 @@ export const bayezidPortraitImage = {
   kind: "image",
   title: bayezidPortraitTitle,
   alt: "Açık renkli kâğıt üzerinde, dikdörtgen çerçevede sola bakan sarıklı ve uzun sakallı bir erkek profili. Çerçevenin altında Baiazete I Sig di Turchi yazıyor.",
-  src: new URL("../assets/rijks-bayezid-engraving-1596-1000.jpg", import.meta.url).href,
+  src: `${import.meta.env?.BASE_URL ?? "./"}assets/history/rijks-bayezid-engraving-1596-1000.jpg`,
   width: 1000,
   height: 1006,
   assetSHA256: "a60fe4267beb54650c393602c963aaace0c4573c1ddef4b90cd04588bae12915",

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1070.0 adayı. Rijksmuseum portresinden eser tarihi ve saltanat ayrımı. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#yıldırım-bayezidin-1596-tarihli-portresi)
+0.1071.0 adayı. Dört değişen tarih kaydının çıkarım sınırı. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#kayıt-değişince-çıkarımı-yeniden-denetle)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

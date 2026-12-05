@@ -15,7 +15,7 @@ export const banyaBashiPhoto = {
   kind: "image",
   title: banyaBashiTitle,
   alt: "Sofya’da 19. yüzyılın sonlarından bir arşiv fotoğrafı. Ortada kubbeli Banyabaşı Camisi, solunda ince minare ve önünde açık meydan görülüyor.",
-  src: new URL("../assets/banya-bashi-sofya-arsiv-960.jpg", import.meta.url).href,
+  src: `${import.meta.env?.BASE_URL ?? "./"}assets/history/banya-bashi-sofya-arsiv-960.jpg`,
   width: 960,
   height: 724,
   assetSHA256: "e40d0d388c6352682dc067fe8201a1301fd0022c71d589473f718cc6ac870a91",
