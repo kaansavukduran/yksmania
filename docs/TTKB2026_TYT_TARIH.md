@@ -190,3 +190,7 @@ Kopya Kağıdı V5 fiziksel 8, “Üçlü karşılaştırma”, fiziksel 9, uygu
 ## Kapıkulu sorusunda bütün ve birimler
 
 Kopya Kağıdı V5 fiziksel 3, bölüm 1.3 ve OGM Tarih 10 ünite özeti fiziksel 3. İleri Tarih setinde mevcut soru gövdesindeki piyade ve süvari ayrımı SVG şemasına taşınır. Soru dört birimi gösterir. İpucu yalnız şemanın katlarına bakmayı hatırlatır. Çözüm üst başlığı, kolları ve her birimin yerini ayrı adımda açar. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## İki süvari kaydında eksik kanıt
+
+Kopya Kağıdı V5 fiziksel 8–9 ve OGM Tarih 10 ünite özeti fiziksel 3. Mevcut İleri Tarih sorusundaki A, B ve belge satırları ayrı görünür. İpuçları iki ortak bilgiyi kontrol ettirir. Çözümde eksik görev kaydı okunur ve aday listesinin neden açık kaldığı açıklanır. Soru kimliği, seçenek sırası, cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)

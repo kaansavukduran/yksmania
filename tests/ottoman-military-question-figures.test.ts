@@ -1,7 +1,10 @@
 import { expect, it } from "vitest";
 import { localizedQuestionView } from "../src/domain/questionPresentation";
 import { forge026HistoryLessons } from "../src/learning/forge026History";
-import { ottomanCavalryQuestionFigures, ottomanCavalryQuestionId } from "../src/learning/ottomanCavalryQuestionFigures";
+import {
+  ottomanCavalryQuestionFigures, ottomanCavalryQuestionId,
+  ottomanSharedCluesQuestionFigures, ottomanSharedCluesQuestionId,
+} from "../src/learning/ottomanCavalryQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "../src/learning/ottomanHierarchyQuestionFigures";
 import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
 
@@ -55,4 +58,22 @@ it("allows the hierarchy only on the exact accepted question and keeps its answe
   expect(previousHelp?.figure).toBe(ottomanHierarchyQuestionFigures.figure);
   expect(previousHelp?.hintFigure).toBeUndefined();
   expect(previousHelp?.stepFigures).toBeUndefined();
+});
+
+it("does not attach the missing-evidence solution to a different option revision", () => {
+  const raw = forge026HistoryLessons.flatMap(({ questions }) => questions).find(({ id }) => id === ottomanSharedCluesQuestionId)!;
+  const question = localizedQuestionView(raw);
+  const snapshot = {
+    id: question.id,
+    passage: question.passage?.tr,
+    prompt: question.prompt.tr,
+    options: question.options.map(({ tr }) => tr),
+    answer: question.answer,
+    hint: question.hint.tr,
+    explanation: question.explanation.tr,
+    guidance: question.guidance,
+  };
+  expect(sourceQuestionPresentation(snapshot)).toMatchObject(ottomanSharedCluesQuestionFigures);
+  expect(sourceQuestionPresentation({ ...snapshot, options: snapshot.options.map((text, i) => i === 0 ? "Yeni bir bilgi." : text) })).toBeUndefined();
+  expect(sourceQuestionPresentation({ ...snapshot, guidance: undefined })?.stepFigures).toBeUndefined();
 });

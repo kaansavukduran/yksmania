@@ -1,5 +1,8 @@
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
-import { ottomanCavalryQuestionFigures, ottomanCavalryQuestionId } from "./ottomanCavalryQuestionFigures";
+import {
+  ottomanCavalryQuestionFigures, ottomanCavalryQuestionId,
+  ottomanSharedCluesQuestionFigures, ottomanSharedCluesQuestionId,
+} from "./ottomanCavalryQuestionFigures";
 import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
 import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
@@ -1323,6 +1326,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Kapıkulu, piyade ve süvari kolları. Özgün öğretim sorusu ve özgün şema.",
     publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3",
     figures: ottomanHierarchyQuestionFigures,
+  }],
+  [ottomanSharedCluesQuestionId, {
+    stemRevision: "03b1d79cb2a81d",
+    helpRevision: "0aaa11a6bc0cb5",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "Kapıkulu süvarileri ve ayırt edici görev. Özgün öğretim sorusu ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3",
+    figures: ottomanSharedCluesQuestionFigures,
   }],
   [ottomanCavalryQuestionId, {
     stemRevision: "196121d4a879e0",

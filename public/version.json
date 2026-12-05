@@ -1,8 +1,8 @@
 {
-  "version": "0.1080.0",
+  "version": "0.1081.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kapıkulu sorusunda üst başlığı ve iki kolu şemada izle. İpucu ve çözüm adımlarında Yeniçeri, Cebeci, Sipah ve Silahtarın yerini karşılaştır.",
-    "en": "Follow the Kapıkulu hierarchy through both branches. Compare the roles of the Yeniçeri, Cebeci, Sipah and Silahtar through the hint and solution."
+    "tr": "Ulufe alan iki süvari birimini ve eldeki belgeyi yan yana oku. Çözüm tablolarında ortak bilgileri, eksik görevi ve kanıtın sınırını ayrı incele.",
+    "en": "Compare two salaried cavalry units with the surviving record. Solution tables separate shared facts, missing duties and the limits of the evidence."
   }
 }

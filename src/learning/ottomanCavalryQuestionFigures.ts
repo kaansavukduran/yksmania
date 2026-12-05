@@ -54,3 +54,53 @@ export const ottomanCavalryQuestionFigures = {
     },
   ],
 } satisfies { figure: TableFigure; hintFigure: TableFigure; stepFigures: readonly TableFigure[] };
+
+export const ottomanSharedCluesQuestionId = "f026h-osmanli-askeri-teskilat-3";
+
+export const ottomanSharedCluesQuestionFigures = {
+  figure: {
+    kind: "table",
+    title: "A, B ve incelenen belge",
+    alt: "İki aday ve belge.",
+    headers: ["Satır", "Ödeme", "Birlik türü", "Özel görev"],
+    rows: [
+      ["A · Süvari birliği", "Ulufe", "Atlı", "Veri yok"],
+      ["B · Süvari birliği", "Ulufe", "Atlı", "Veri yok"],
+      ["Belge", "Merkez öder", "Atlı", "Veri yok"],
+    ],
+  },
+  hintFigure: {
+    kind: "table",
+    title: "Belgeyi iki adaya ayrı uygula",
+    alt: "İki düşünme sorusu.",
+    headers: ["Sıra", "Kendine sor"],
+    rows: [["1", "Belgedeki iki bilgi A’ya uyuyor mu?"], ["2", "Aynı bilgileri B’nin satırında da görüyor musun?"]],
+  },
+  stepFigures: [
+    {
+      kind: "table",
+      title: "Ödeme ve birlik türü karşılaştırması",
+      alt: "İki koşul.",
+      headers: ["Aday", "Merkez ödemesi", "Atlı"],
+      rows: [["A", "Uyuyor", "Uyuyor"], ["B", "Uyuyor", "Uyuyor"]],
+    },
+    {
+      kind: "table",
+      title: "Ayırıcı görev bilgisi eksik",
+      alt: "Özel görev.",
+      headers: ["Kayıt", "Özel görev bilgisi"],
+      rows: [["A", "Veri yok"], ["B", "Veri yok"], ["Belge", "Veri yok"]],
+    },
+    {
+      kind: "table",
+      title: "Belge hangi sonuçlara izin verir?",
+      alt: "Kanıtın sınırı.",
+      headers: ["Çıkarım", "Sonuç"],
+      rows: [
+        ["Aday listesi", "A ve B açık kalır."],
+        ["Tek birim adı", "Ayırıcı görev bilgisi gerekir."],
+        ["A ve B’nin aynı birim olması", "Ortak iki özellik bunu göstermez."],
+      ],
+    },
+  ],
+} satisfies { figure: TableFigure; hintFigure: TableFigure; stepFigures: readonly TableFigure[] };
