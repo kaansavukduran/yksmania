@@ -1,3 +1,4 @@
+import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
 import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
 import { settlementEvidenceFigures, settlementEvidenceQuestion, settlementPolicySource } from "./settlementEvidence";
@@ -459,6 +460,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const rumeliEvidenceQuestion = {
+  id: rumeliContinuityQuestion.id,
+  prompt: rumeliContinuityQuestion.prompt.tr,
+  options: rumeliContinuityQuestion.options.map((option) => option.tr),
+  answer: rumeliContinuityQuestion.answer,
+  hint: rumeliContinuityQuestion.hint.tr,
+  explanation: rumeliContinuityQuestion.explanation.tr,
+  guidance: rumeliContinuityQuestion.guidance,
 };
 
 const frontierQuestion = {
@@ -967,6 +978,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
   }],
+  [rumeliEvidenceQuestion.id, {
+    stemRevision: stemRevision(rumeliEvidenceQuestion),
+    helpRevision: helpRevision(rumeliEvidenceQuestion, rumeliEvidenceQuestion.guidance),
+    title: "OGM Tarih 10 · Rumeli’de yerleşim ve Fetret Devri",
+    pageLabel: "Fiziksel ve basılı 61–62, 68–69",
+    itemLabel: "Özgün öğretim sorusu. Rumeli’de siyasi süreklilik ve sonradan kalan mimari izi tarihli verilerle karşılaştır.",
+    publicUrl: rumeliContinuitySource,
+    figures: rumeliContinuityFigures,
+  }],
   [frontierQuestion.id, {
     stemRevision: stemRevision(frontierQuestion),
     helpRevision: helpRevision(frontierQuestion, frontierQuestion.guidance),
@@ -980,7 +1000,7 @@ const bindings = new Map<string, FigureBinding>([
     stemRevision: stemRevision(settlementQuestion),
     helpRevision: helpRevision(settlementQuestion, settlementQuestion.guidance),
     title: "OGM Tarih 10 · Rumeli’de iskân ve istimâlet",
-    pageLabel: "Fiziksel ve basılı 61. sayfa",
+    pageLabel: "Fiziksel ve basılı 61–62. sayfalar",
     itemLabel: "Ortak kavram: yerel halkla ilişki ve nüfus yerleştirme. Sicil örnekleri ve soru özgün.",
     publicUrl: settlementPolicySource,
     figures: settlementEvidenceFigures,

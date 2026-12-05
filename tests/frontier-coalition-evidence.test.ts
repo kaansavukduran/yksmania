@@ -10,7 +10,7 @@ import { missingRequiredSourceVisuals } from "../src/learning/sourceVisualRevisi
 
 test("keeps the three records available in both readers and only shows the matching question roles", () => {
   const lesson = lessons.find(({ id }) => id === "osmanli-kurulus-siyaseti")!;
-  const raw = lesson.questions.at(-1)!;
+  const raw = lesson.questions.find(({ id }) => id === frontierEvidenceQuestion.id)!;
   expect(raw.id).toBe(frontierEvidenceQuestion.id);
   const card = practiceQuestionView({
     id: raw.id, prompt: raw.prompt.tr, options: raw.options.map(({ tr }) => tr),

@@ -111,7 +111,7 @@ OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve de
 
 ## İskân ve istimâlette kanıtın sınırı
 
-OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
+OGM Tarih 10 fiziksel ve basılı 61–62’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
 
 ## Fetret Devri’nde yönetim merkezleri
 
@@ -124,3 +124,7 @@ OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski�
 ## Kuruluşta olay, belge ve tarihçi yorumu
 
 OGM Tarih 10 fiziksel ve basılı 53–54’te kuruluşla ilgili kaynakların sınırı ve üç tarihçinin yaklaşımları yer alır. Kopya Kağıdı ve anlatımda aynı tabloda Wittek’in gaza vurgusu, Köprülü’nün Anadolu kurumları ve İnalcık’ın uç toplumu, göç ve nüfus hareketleri bir arada görülür. Özgün şemada 1302 Koyunhisar Savaşı sabit, seçilen tarihçinin yorumu değişir. Çözümlü örnek temsili bir kitabedeki unvanla bundan türetilen iddiayı ayırır. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54) · [TDV Gazâ maddesi](https://islamansiklopedisi.org.tr/gaza)
+
+## Fetret’te Rumeli’de kalıcılığın kanıtı
+
+OGM Tarih 10 fiziksel ve basılı 61–62’de iskân ve istimâlet, 68–69’da Fetret sırasında bazı Rumeli merkezlerinde yönetimin sürmesi anlatılır. Görsel 2.20’deki Sofya Banyabaşı Camisi, İsveç Ulusal Miras Kurulu’nun başka açıdan çekilmiş 19. yüzyıl sonu fotoğrafıyla açılır. Sofya Belediyesi yapımı 1566–1567’ye tarihler. Öğrenci olayın, yapının ve fotoğrafın tarihini ayrı okur. Özgün soruda kaynak fotoğrafı, kayıt tablosu, ayrı ipucu ve üç çözüm tablosu vardır. [OGM yerleşim](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61) · [Fetret](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Sofya Belediyesi](https://www.sofia.bg/en/web/sofia-municipality/w/banya-bashi-mosque) · [Fotoğraf ve CC0 1.0](https://commons.wikimedia.org/w/index.php?oldid=1201357343&title=File:Banya_Bashi_Mosque_and_minaret,_Sofia,_Bulgaria.jpg)

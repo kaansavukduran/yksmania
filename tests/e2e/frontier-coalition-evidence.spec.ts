@@ -25,7 +25,7 @@ test("reads three frontier records and saves the progressively helped answer off
   await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
   const questions = ottomanQuestions["osmanli-kurulus-siyaseti"];
   const index = questions.findIndex(({ id }) => id === frontierEvidenceQuestion.id);
-  expect(index).toBe(questions.length - 1);
+  expect(index).toBeGreaterThanOrEqual(0);
   for (const { answer } of questions.slice(0, index)) {
     await page.locator(".answer-options .answer").nth(answer).click();
     await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
@@ -64,8 +64,11 @@ test("reads three frontier records and saves the progressively helped answer off
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
   await expect(third).toBeVisible();
 
-  await page.locator(".answer-options .answer").nth(frontierEvidenceQuestion.answer).click();
-  await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  for (const [offset, { answer }] of questions.slice(index).entries()) {
+    if (offset) await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
+    await page.locator(".answer-options .answer").nth(answer).click();
+    await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  }
   await page.getByRole("button", { name: "Çalışmayı kaydet", exact: true }).click();
   await expect(page.locator(".result-page")).toBeVisible();
   const response = (await storage(page)).sessions.at(-1)!.responses.find(({ questionId }) => questionId === frontierEvidenceQuestion.id);
