@@ -1,8 +1,8 @@
 {
-  "version": "0.1026.0",
+  "version": "0.1027.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Hareketli pistonun ısıtma ve gaz ekleme yollarını çizimde ayrı izle. M musluğundan ekleme bittikten sonra son basınç ve hacmi karşılaştır.",
-    "en": "Distinguish heating from adding gas through the valve in the moving-piston model. Compare its final pressure and volume."
+    "tr": "Uçak altimetresini, dağcı saatini ve su altı derinlik ölçerini gerçek fotoğraflarla karşılaştır. Suda basınç farkından derinliği bul.",
+    "en": "Compare real photos of an aircraft altimeter, a wrist altimeter and a dive depth display. Use the water pressure difference to find depth."
   }
 }

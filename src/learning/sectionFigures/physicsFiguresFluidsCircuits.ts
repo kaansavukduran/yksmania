@@ -1,3 +1,5 @@
+import { measurementInstrumentsTitle } from "../pressureInstruments";
+import { pressureInstrumentFigure } from "./pressureInstrumentFigure";
 import { vaporHeadspaceTitle } from "../mebiVaporHeadspace";
 import { vaporHeadspaceFigure } from "./vaporHeadspaceFigure";
 import { hydraulicMachineFigures } from "./hydraulicMachineFigures";
@@ -142,6 +144,7 @@ const basinc: Record<string, FigureDef> = {
   ...hydraulicApplicationFigures,
   ...hydraulicMachineFigures,
   [vaporHeadspaceTitle]: vaporHeadspaceFigure,
+  [measurementInstrumentsTitle]: pressureInstrumentFigure,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:
