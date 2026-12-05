@@ -139,8 +139,46 @@ OGM Tarih 10 fiziksel ve basılı 53’teki Görsel 2.6’da II. Murad’ın ok 
 
 ## Batıda ve doğuda değişen gelişmeler
 
-Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 5, bölüm 3.4. OGM Tarih 10 fiziksel 63 ve 67–68. 1396 Niğbolu, 1400 Sivas ve 1402 Ankara, Rumeli ve Anadolu satırlarında aynı yıl ölçeğine yerleştirildi. Seçilen olayın doğrudan sonucu görünür. Örnek, bir bölgedeki başarının diğer bölgede güvenliği sağladığı çıkarımını üç kayıtla sınar. Görsel 2.29 kaynak düzeltmesi aşağıda. Görsel 2.28’in yeniden kullanım kaynağı açık. [OGM Niğbolu](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=63) · [OGM Ankara Savaşı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [TDV Niğbolu Savaşı](https://islamansiklopedisi.org.tr/nigbolu-savasi)
+Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 5, bölüm 3.4. OGM Tarih 10 fiziksel 63 ve 67–68. 1396 Niğbolu, 1400 Sivas ve 1402 Ankara, Rumeli ve Anadolu satırlarında aynı yıl ölçeğine yerleştirildi. Seçilen olayın doğrudan sonucu görünür. Örnek, bir bölgedeki başarının diğer bölgede güvenliği sağladığı çıkarımını üç kayıtla sınar. Görsel 2.29 kaynak düzeltmesi aşağıda. Görsel 2.28’in portre işlevi için aşağıda Rijksmuseum’daki başka bir temsili eser kullanılır. [OGM Niğbolu](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=63) · [OGM Ankara Savaşı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [TDV Niğbolu Savaşı](https://islamansiklopedisi.org.tr/nigbolu-savasi)
 
 ## Timur minyatürünün yeri ve tarihi
 
 OGM Tarih 10 fiziksel ve basılı 67’deki Görsel 2.29, Met koleksiyonu 55.121.16’nın kırpımıyla eşleşir. At, sancak, tepeler ve miğferler aynı konumdadır. OGM başlığı Anadolu’ya gelişi anlatır. Müze, yaprağın arkasındaki tarih kaydından sahneyi Gürcistan’daki Gortin Kalesi, 3 Ağustos 1403 olarak tanımlar. Yazmanın tarihi 1436’dır. Aynı yaprak Met’in kamu malı taramasından tam sayfa olarak yerel pakete alınır. Çözümlü örnek ve seçilebilir tablo, 1402 Ankara Savaşı, 1403 sahne ve 1436 yazma tarihlerini karşılaştırır. [OGM Görsel 2.29](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [Met koleksiyon kaydı](https://www.metmuseum.org/art/collection/search/451303) · [Met açık erişim](https://www.metmuseum.org/policies/image-resources)
+
+## Yıldırım Bayezid’in 1596 tarihli portresi
+
+OGM Tarih 10 fiziksel 67, Görsel 2.28 temsili bir portredir. Aynı kimliği tanımak ve geç tarihli görsel kanıtın sınırını görmek için uygulamada Aliprando Caprioli’nin Roma 1596 tarihli farklı gravürü açılır. Rijksmuseum RP-P-1910-4545 kamu malı taraması tam sayfa ve çevrimdışı pakettedir. Öğrenci resimdeki Baiazete I yazısını baskı kaydı ve 1389–1402 saltanat yıllarıyla karşılaştırır. OGM portresinin farklı çoğaltım kaynağı ayrıca izlenir. [OGM Görsel 2.28](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=67) · [Rijksmuseum koleksiyon kaydı](https://id.rijksmuseum.nl/200437156)
+
+## Kayıt değişince çıkarımı yeniden denetle
+
+Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 9, bölüm 6.4. Dört seçim, verilen bilgi, değiştirilen bilgi ve çıkarımın sınırını semantik tabloda gösterir. Öğrenci toprak devri, vergi indirimi, Anadolu beyliklerinin siyasi bağlılığı ve kuruluş görüşlerine ilişkin ayrı kanıtları ders ve Kopya Kağıdı’nda karşılaştırır. Ankara örneği değişen bilginin savaş sonucu ile yeniden bağımsızlık için neyi desteklediğini açar. [OGM Karesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60) · [OGM iskân](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61) · [OGM Ankara’dan sonra](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=69) · [OGM kuruluş görüşleri](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=54)
+
+## Gelir ve bağlılıkla merkezî denetim
+
+Devletleşme Sürecinde Savaşçılar ve Askerler Kopya Kağıdı V5 fiziksel 2–4 ve 7. Kaynaktaki kurum ve gelir tabloları, üç seçimli öğretim şekli ve erişilebilir tabloyla açılır. İki atlı birliği gelir ve bağlılıkla ayıran özgün örnek hem ders hem ayrı Kopya Kağıdı’nda çözülür. OGM Tarih 10 ünite özetinin fiziksel 2. sayfasında tımar geliri, reaya, mülkiyet ve merkez ilişkisi doğrulandı. [OGM özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+Kopya Kağıdı’nın 2024 AYT TDE–SB1 atfı 26. soruyu ve fiziksel 9. sayfayı işaretliyor. Güncel resmî kitapçıkta Osmanlı’da merkezî otorite 29. soru, fiziksel 10. sayfa, basılı 8, anahtar fiziksel 49’da B. 26. soru Kök Türkler ve anahtarı E. Uygulama doğrudan güncel resmî sayfayı açar. [2024 AYT fiziksel 10](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=10) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)
+
+## Pençik ve devşirmede iki personel kaynağı
+
+Kopya Kağıdı V5 fiziksel 3, bölüm 1.4; OGM Tarih 10 ünite özeti fiziksel 2–3. Mevcut devşirme şemasında saray eğitimiyle saray görevi ayrı gösterilir. İkinci adımda pençik için savaş esiri kaydı, beşte bir esası ve Acemi Ocağı ayrılır. Ders ve Kopya Kağıdı aynı şemayı açar. [OGM pençik](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Acemi ve devşirme](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Tahrir, tımar ve kadı denetimi
+
+Kopya Kağıdı V5 fiziksel 4, bölüm 1.5 ve OGM Tarih 10 ünite özeti fiziksel 2. Kaynaktaki hizmet ve sonuç tablosu, öğrenciye açılabilen satır başlıklarıyla iki okuyucuda yer alır. Şema tahrir kaydını, tahsisi, üretimi, tahsili, cebelü yetiştirmeyi ve seferi gösterir. Kadı denetiminin bu ilişkiler üzerindeki rolü ayrı adımda açıklanır. Özgün örnek, kanuni vergi talebi ile kanuni görevler dışındaki karşılıksız iş talebini karşılaştırır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Uç çevrelerinden düzenli kuvvetlere geçiş
+
+Kopya Kağıdı V5 fiziksel 2, bölümler 1.1–1.2 ve OGM Tarih 10 ünite özeti fiziksel 1. Altı başlık, kaynak tablosundaki uç çevreleri, düzenli birlik ve yardımcı görev farkını korur. Görselde bir kuvvet seçildiğinde ayırıcı ipucu açılır. Ders ve Kopya Kağıdı tabloyu satır başlıklarıyla verir. Özgün çözümlü örnekte öğrencinin iki atlı kaydı dönem ve görevle ayırması beklenir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1)
+
+## Askerî kayıtlarda dört değişen koşul
+
+Kopya Kağıdı V5 fiziksel 10, bölüm 6.4, OGM Tarih 10 ünite özeti fiziksel 2–3. Dört kayıt gelir türünü, devşirmedeki seçim koşulunu, tımarın hizmete bağlı oluşunu ve yerleşim kaydını öğrenciye tek tek karşılaştırır. İlk kayıt, değişen koşul ve desteklenen yorum aynı anda incelenebilir. Merkezden ulufe alan bir piyade için ocak adı tek başına kesinleşmez. Özgün örnek ve dört satırlı tablo ders ile Kopya Kağıdı içinde yer alır. [OGM gelir ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM personel kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Eksik tımar kaydını tamamlama
+
+Kopya Kağıdı V5 fiziksel 6, bölüm 3.6 ve OGM Tarih 10 ünite özeti fiziksel 2. Öğrenci önce gelir türünü, yetiştirilen atlıyı, hazineye etkisini ve mülkiyet sınırını kendi cümlesiyle tamamlar. Şema yanıtları art arda açar. Aynı iki okuyucuda görsel, cevap vermeyen ipucu tablosu ve adım adım gerekçeli özgün örnek vardır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Hikâyede iki atlı kaydı ayırma
+
+Kopya Kağıdı V5 fiziksel 8, farklı görünen kayıtlarda ayırıcı koşul ve OGM Tarih 10 ünite özeti fiziksel 2. Mevcut Ocak ve Tımarın Ayrı Defterleri bölümünde Aion ve Kâtip iki atlı kaydı gelir türü ve görev üzerinden karşılaştırır. İnceleme sırasında ders ve Kopya Kağıdı ile paylaşılan kayıt şeması açılır. Bölümün kimliği, bağımsız görev ve cevap anahtarı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)

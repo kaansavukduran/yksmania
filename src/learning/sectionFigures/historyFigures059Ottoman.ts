@@ -1,3 +1,9 @@
+import { timarRecordCompletionFigure, timarRecordCompletionTitle } from "../timarRecordCompletion";
+import { ottomanConditionsFigure, ottomanConditionsTitle } from "../ottomanConditions";
+import { earlyOttomanForcesFigure, earlyOttomanForcesTitle } from "../earlyOttomanForces";
+import {
+  ottomanAuthorityFigure, ottomanAuthorityTitle, timarServiceSource, timarServiceTitle, troopRecruitmentFigureTitle,
+} from "../ottomanAuthorityEvidence";
 import { ottomanTwoFrontsFigure, ottomanTwoFrontsTitle } from "../ottomanTwoFronts";
 import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
 import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
@@ -199,37 +205,63 @@ const army: FigureDef = {
   },
 };
 
+const troopRecruitmentSource = "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3";
+const pencikTraining = stepsFig({
+  items: [
+    { s: "Savaş esirleri", what: "Pençik, devletin savaş esirlerinden yararlanmasına dayanır." },
+    { s: "Beşte bir esası", what: "Kural, savaş esirleri arasından devlete ayrılan payla ilgilidir." },
+    { s: "Acemi Ocağı", what: "Seçilenlerin bir bölümü hazırlık ve askerî eğitim aldı." },
+  ],
+  caption: "Pençik için kişi kaynağını, oranın neye uygulandığını ve sonraki hazırlığı bul.",
+  alt: "Üç ayrı basamakta savaş esirleri, beşte bir esası, Acemi Ocağı.",
+  foot: "Devşirme yolunda kaynak, Osmanlı tebaası içindeki belirli ailelerin çocuklarıdır.",
+  w: 8,
+});
+
 const devsirme: FigureDef = {
-  caption:
-    "Devşirmede seçim, hazırlık ve nihai görev ayrı düğümlerdir: belirli Hristiyan tebaa ailelerinin oğulları kurallar çerçevesinde seçilir; Türk aileleri yanında dil ve kültür öğrenilir; Acemi Ocağı'nda eğitim; yeteneğe göre farklı hizmetler. Devşirmelerin tamamı yeniçeri olmaz; bazı adaylar saray hizmetine ayrılır. Kurallar dönemle değişmiştir.",
-  alt: "Akış şeması: seçim kutusundan Türk aileleri yanında dil ve kültür kutusuna, oradan Acemi Ocağı'na; Acemi Ocağı'ndan yeniçeri ve diğer ocaklara giden iki kol. Seçimden ayrıca doğrudan saray hizmetine giden ayrı bir kol.",
-  draw: () => {
+  caption: "Önce kişi kaynağını bul. Devşirmede tebaadan seçim, pençikte savaş esirleri. Sonra hazırlık kurumuyla görev yerlerini karşılaştır.",
+  alt: "İlk adım devşirmede seçimden Acemi Ocağına ve saray eğitimine giden yolları gösterir. İkinci adım pençikte savaş esirleri, beşte bir esası ve Acemi Ocağı.",
+  steps: ["Devşirmeden eğitim yolları", "Pençikte kişi kaynağı"],
+  source: { label: "OGM Tarih 10 · Pençik ve devşirme", url: troopRecruitmentSource },
+  draw: (value, step) => {
+    if (step === 1) return pencikTraining.draw(value, 2);
     const els: El[] = [];
-    els.push(...node(v(2.6, 4.4), 4.4, 0.8, "seçim", "muted"), vec(v(2.6, 3.98), v(2.6, 3.22), { thin: true }));
-    els.push(...node(v(2.6, 2.8), 4.4, 0.8, "Türk aileleri yanında", "c"), vec(v(2.6, 2.38), v(2.6, 1.62), { thin: true }));
+    els.push(...node(v(2.6, 4.4), 4.4, 0.8, "Seçim", "muted"), vec(v(2.6, 3.98), v(2.6, 3.22), { thin: true }));
+    els.push(...node(v(2.6, 2.8), 4.4, 0.8, "Dil ve hazırlık", "c"), vec(v(2.6, 2.38), v(2.6, 1.62), { thin: true }));
     els.push(...node(v(2.6, 1.2), 4.4, 0.8, "Acemi Ocağı", "c"));
     els.push(vec(v(4.85, 1.2), v(6.6, 1.9), { thin: true }), vec(v(4.85, 1.2), v(6.6, 0.5), { thin: true }));
-    els.push(...node(v(9.4, 1.9), 5.2, 0.8, "Yeniçeri Ocağı", "a"), ...node(v(9.4, 0.5), 5.2, 0.8, "cebeci ve diğer görevler", "a"));
-    els.push(vec(v(4.85, 4.4), v(6.6, 4.4), { thin: true, dash: true }), ...node(v(9.4, 4.4), 5.2, 0.8, "saray hizmetleri", "b"));
-    els.push(txt(v(2.6, 5.0), "hazırlık yolu", "n", { small: true, tone: "muted" }), txt(v(9.4, 5.0), "nihai görev", "n", { small: true, tone: "muted" }));
-    els.push(txt(v(-0.1, 5.7), " ", "c"), txt(v(12.2, -0.1), " ", "c"));
-    return { els, readout: ["Acemi Ocağı hazırlık kurumu, Yeniçeri Ocağı görev yerlerinden biridir.", "Sabit bir yaş ya da yıl sayısı bütün tarihe yayılmaz."] };
+    els.push(...node(v(9.4, 1.9), 5.2, 0.8, "Yeniçeri Ocağı", "a"), ...node(v(9.4, 0.5), 5.2, 0.8, "Öteki ocaklar", "a"));
+    els.push(vec(v(4.85, 4.4), v(6.6, 4.4), { thin: true, dash: true }), ...node(v(9.4, 4.4), 5.2, 0.8, "Saray eğitimi", "b"));
+    els.push(vec(v(9.4, 3.98), v(9.4, 3.66), { thin: true }), ...node(v(9.4, 3.22), 5.2, 0.8, "Saray hizmeti", "b"));
+    els.push(txt(v(-0.1, 5.4), " ", "c"), txt(v(12.2, -0.1), " ", "c"));
+    return {
+      els,
+      readout: [
+        "Belirli Hristiyan tebaa ailelerinden kurallı seçim yapılırdı. Türk aileleri yanında dil ve kültür hazırlığından geçenler vardı. Saray için seçilenler ayrıca eğitim alırdı.",
+        "Acemi Ocağı bir hazırlık kurumudur. Eğitimden sonra farklı Kapıkulu ocaklarına geçilebilirdi. Sürecin ayrıntıları döneme ve göreve göre değişirdi.",
+      ],
+    };
   },
 };
 
-const timar = stepsFig({
-  items: [
-    { s: "Vergi geliri tahsis edilir", what: "Belirli vergi gelirlerini toplama ve kullanma yetkisi hizmet karşılığında verilir; toprağın mülkiyeti devredilmez." },
-    { s: "Köylü üretir, kanuna göre öder", what: "Üretici köylü toprağı işler; sipahi kanunda belirtilenden fazla vergi isteyemez." },
-    { s: "Sipahi geliri toplar", what: "Gelir taşrada değerlendirilir; merkezden doğrudan maaş ihtiyacı azalır (merkezin hiç askerî harcaması kalmaz denmez)." },
-    { s: "Cebelü yetiştirir", what: "Gelirin büyüklüğüne göre cebelü adı verilen atlı asker yetiştirir; kişiye özgü keyfî oran yoktur." },
-    { s: "Seferde birlikte katılır", what: "Tımarlı sipahi cebelüleriyle sefere katılır; yerel güvenlik ve düzenle de bağlantılıdır." },
-  ],
-  caption:
-    "Tımar zinciri: toprağın kendisi değil vergi geliri tahsis edilir. Gelir taşrada toplanır, sipahi cebelü yetiştirir ve seferde onlarla katılır. Has, zeamet ve tımar gelir büyüklüğüne göre ayrımlardır; bu şemada asker sayısı veya gelir eşiği yoktur.",
-  alt: "Yukarıdan aşağıya beş kutu: vergi geliri tahsisi, köylünün üretimi, sipahinin geliri toplaması, cebelü yetiştirme, sefere katılma. Adımlarla sırayla etkinleşir.",
-  foot: "Tımar yalnız asker toplama tekniği veya yalnız vergi yöntemi değildir.",
-});
+const timar: FigureDef = {
+  ...stepsFig({
+    items: [
+      { s: "Tahrirle gelir kaydı", what: "Devlet önce bölgede hangi vergi gelirlerinin bulunduğunu resmî kayda geçirir." },
+      { s: "Gelir tahsis edilir", what: "Belirli gelirleri toplama ve kullanma yetkisi hizmet karşılığında verilir. Toprağın mülkiyeti devredilmez." },
+      { s: "Köylü üretir ve öder", what: "Köylü toprağı işler ve belirlenmiş vergiyi öder. Kanuni yükümlülüğü dışındaki karşılıksız işi yapmaya zorlanamaz." },
+      { s: "Sipahi geliri toplar", what: "Sipahi belirlenmiş vergileri toplar. Gelire bağlı hizmetlerin yerine getirilmesi beklenir." },
+      { s: "Cebelü yetiştirilir", what: "Sipahi yükümlülüğüne göre cebelü adı verilen atlı asker yetiştirir." },
+      { s: "Sefere katılırlar", what: "Sipahi yetiştirdiği cebelülerle sefere katılır." },
+      { s: "Kadı denetler", what: "Kadı, sipahi ve köylünün kanuni haklarıyla yükümlülüklerinin uygulanmasını denetler. Bu denetim zincirin bütünüyle ilgilidir." },
+    ],
+    caption: "İlk adımda gelirin nasıl belirlendiğini, son adımda tarafların yetki ve görev sınırının nasıl denetlendiğini bul.",
+    alt: "Yedi etiket sırayla tahrir, tahsis, üretim ve vergi, vergi tahsili, cebelü yetiştirme, sefer ve kadı denetimini gösterir. Kadı denetimi diğer basamaklarda da geçerlidir.",
+    foot: "Tımar, vergi tahsilini, üretimi ve askerî hizmeti birbirine bağlar.",
+    w: 7.5,
+  }),
+  source: { label: "OGM Tarih 10 · Tahrir ve kadı denetimi", url: timarServiceSource },
+};
 
 const axesFig = boardFig(
   [
@@ -304,9 +336,13 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Dönüm noktalarını karşılaştırmalı çizelgede oku": foundTimeline,
   },
   "osmanli-askeri-teskilat": {
+    [timarRecordCompletionTitle]: timarRecordCompletionFigure,
+    [ottomanConditionsTitle]: ottomanConditionsFigure,
+    [earlyOttomanForcesTitle]: earlyOttomanForcesFigure,
+    [ottomanAuthorityTitle]: ottomanAuthorityFigure,
     "Kapıkulu: merkeze bağlı sürekli kuvvet": army,
-    "Devşirme ve Acemi Ocağı: seçimden eğitime": devsirme,
-    "Vergi gelirinden cebelüye ve üretime": timar,
+    [troopRecruitmentFigureTitle]: devsirme,
+    [timarServiceTitle]: timar,
     "Kapıkulu ile tımarlı sipahiyi üç eksende ayır": axesFig,
   },
   "dunya-gucu-osmanli": {

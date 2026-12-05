@@ -1,8 +1,8 @@
 {
-  "version": "0.1069.0",
+  "version": "0.1078.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Zafernâme minyatürünü müze kaydıyla incele. Ankara Savaşı’nın, resmedilen Gürcistan sahnesinin ve yazmanın tarihini ayır.",
-    "en": "Inspect the Zafarnama painting with its museum record. Distinguish the dates of the Battle of Ankara, the scene in Georgia and the manuscript."
+    "tr": "Aion’la Kâtibin aynı rafa koyduğu iki atlı kaydı ayır. Hikâyede gelirin kaynağını ve cebelü yetiştirme görevinin neyi gösterdiğini incele.",
+    "en": "Join Aion in sorting two cavalry records in the same cabinet. Compare the source of pay and the responsibility for raising mounted troops."
   }
 }

@@ -1,5 +1,6 @@
 import { regionalRuleTitle } from "./regionalRuleEvidence";
 import { rumeliCrossingTitle } from "./rumeliCrossingEvidence";
+import { ottomanConditionsTitle } from "./ottomanConditions";
 import type { AcademyEpisode } from "./academyEpisodes";
 
 export const academyTytSeljuksOttoman = [
@@ -108,13 +109,19 @@ export const academyTytSeljuksOttoman = [
     lessonId: "osmanli-askeri-teskilat",
     title: "Ocak ve Tımarın Ayrı Defterleri",
     place: "Tarih Arşivi kurum odası",
-    hook: "Teşkilatı bağlılık ve gelir biçiminden tanı.",
+    hook: "Kâtibin atlı gördüğü her kayda bastığı tımar mührünü durdur.",
     scene: [
       { speaker: "Kâtip", text: "Kapıkulu ve tımarlı sipahi aynı maaş defterine girsin." },
       { speaker: "Aion", text: "Klasik modelde biri merkezle, diğeri dirlik geliriyle ilişkilendirilir." },
+      { speaker: "Kâtip", text: "Atlı olan iki kayda da tımar mührü bastım. Atlar dilekçe yazıp itiraz edebilir." },
+      { speaker: "Aion", text: "Atları bekletme, ödeme satırını oku. Merkezden ulufe alan süvari de var. Dirlik geliri ile cebelü bağı öteki kaydın ipucu." },
     ],
     method: "Kapıkulu kuvvetleri merkeze bağlı sürekli teşkilat içinde ele alınır. Tımarlı sipahiler belirli dirlik gelirleri ve yükümlülükleriyle ilişkilidir. Bir kurumu tanırken gelir, bağlılık ve görev ayrı ölçütlerdir.",
     activity: { figureTitle: "Kapıkulu ile tımarlı sipahiyi üç eksende ayır", instructions: "Gelir, bağlılık ve görev kartlarını sırayla karşılaştır. Aynı görünen bir özelliği tek ölçüt yapma." },
+    relatedActivity: {
+      figureTitle: ottomanConditionsTitle,
+      instructions: "Birliğin geliri kutusunu aç. İlk kayıtta ve değişen kayıtta hangi kanıtın kurum adı için yeterli olduğunu karşılaştır.",
+    },
     example: { question: "Bir kayıtta doğrudan merkezden ulufe verildiği belirtiliyor. Hangi modelle daha uyumlu?", steps: ["Ulufe merkezî ödeme bağını işaretler.", "Bu özellik kapıkulu teşkilatıyla uyumludur."] },
     challenge: {
       title: "İkinci Teşkilat Defteri",

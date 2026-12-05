@@ -411,6 +411,12 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { timarRecordCompletionSection } from "./timarRecordCompletion";
+import { ottomanConditionsSection } from "./ottomanConditions";
+import { earlyOttomanForcesSection } from "./earlyOttomanForces";
+import { ottomanAuthoritySection, timarServiceSection, troopRecruitmentSection } from "./ottomanAuthorityEvidence";
+import { ottomanClaimCheckSection } from "./ottomanClaimCheck";
+import { bayezidPortraitSection } from "./bayezidPortraitEvidence";
 import { timurManuscriptSection } from "./timurManuscriptEvidence";
 import { ottomanTwoFrontsSection } from "./ottomanTwoFronts";
 import { kayiMarkSection } from "./kayiMarkEvidence";
@@ -1670,11 +1676,26 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "osmanli-askeri-teskilat": [
+    earlyOttomanForcesSection,
+    { ...ottomanAuthoritySection, appendSection: true },
+    troopRecruitmentSection,
+    timarServiceSection,
+    { ...timarRecordCompletionSection, appendSection: true },
+    { ...ottomanConditionsSection, appendSection: true },
+    ...depth228Supplements["osmanli-askeri-teskilat"],
+  ],
   "osmanli-kurulus-siyaseti": [{
     ...bithyniaStudySection,
     appendSection: true,
   }, {
     ...ottomanTwoFrontsSection,
+    appendSection: true,
+  }, {
+    ...ottomanClaimCheckSection,
+    appendSection: true,
+  }, {
+    ...bayezidPortraitSection,
     appendSection: true,
   }, {
     ...timurManuscriptSection,

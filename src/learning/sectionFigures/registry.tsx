@@ -92,6 +92,8 @@ import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
 import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
 import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
 import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
+import { OttomanClaimCheck, ottomanClaimCheckTitle } from "../ottomanClaimCheck";
+import { bayezidPortraitImage, bayezidPortraitTitle, bayezidPortraitSource, bayezidPortraitLicence } from "../bayezidPortraitEvidence";
 import { timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord, timurOpenAccess } from "../timurManuscriptEvidence";
 import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
 import { waterGlintPhotoTitle } from "../mebiWaterGlint";
@@ -908,6 +910,11 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
     url: banyaBashiPhotoSource,
     credit: "Fotoğrafçı bilinmiyor · İsveç Ulusal Miras Kurulu · 19. yüzyılın sonları · 960 px",
     licence: { label: "CC0 1.0", url: banyaBashiPhotoLicence },
+  }], [bayezidPortraitTitle, {
+    figure: bayezidPortraitImage,
+    url: bayezidPortraitSource,
+    credit: "Aliprando Caprioli · 1596 · Rijksmuseum · RP-P-1910-4545",
+    licence: { label: "Kamu malı", url: bayezidPortraitLicence },
   }], [timurManuscriptTitle, {
     figure: timurManuscriptImage,
     url: timurMuseumRecord,
@@ -1086,6 +1093,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
+  "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
   "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
 };
 
