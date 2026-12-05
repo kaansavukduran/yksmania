@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useId, useRef, useState, type CSSProperties } from "react";
+import { Check, RotateCcw } from "lucide-react";
 import { Aion, type AionCue } from "../components/Aion";
 import { lessonById, subjectById } from "../domain/content";
 import { foundationById } from "../learning/foundations";
@@ -384,7 +385,12 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   <span className="academy-answer-text">{option.label}</span>
                   {state && (
                     <span className="academy-answer-mark" aria-hidden="true">
-                      {state === "correct" ? "✓ Doğru" : "↺ Henüz değil"}
+                      {state === "correct" ? (
+                        <Check size={14} aria-hidden="true" />
+                      ) : (
+                        <RotateCcw size={14} aria-hidden="true" />
+                      )}
+                      {state === "correct" ? "Doğru" : "Henüz değil"}
                     </span>
                   )}
                 </label>

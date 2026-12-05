@@ -278,6 +278,9 @@
 
 /* Dar seçenekte işaret metnin altına iner, genişte sağda durur. */
 .academy-answer-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
   grid-column: 2;
   justify-self: start;
   padding: 0.1em 0.5em;
