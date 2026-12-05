@@ -1,8 +1,8 @@
 {
-  "version": "0.1061.1",
+  "version": "0.1061.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Dar ekranda soru, ipucu ve Kopya Kağıdı tablolarının başlıkları değerlerden ayrı okunur. Fetret, Rumeli, iskân ve iki ayna içerikleri çevrimdışı açılır.",
-    "en": "Read column labels and cell values separately on narrow screens. The interregnum, Rumelia, settlement and double-mirror content opens offline."
+    "tr": "Tarih ve Geometri sorularındaki görselleri kendi bağlamında incele. Dar ekranda tablolar sütun başlığını koruyor. Türkçe’de aynı örneği yeniden seçtiğinde paragraf sıran kalıyor.",
+    "en": "Read new History and Geometry illustrations in context. Narrow tables retain column labels, and selecting the same Turkish example keeps your reordered paragraph."
   }
 }

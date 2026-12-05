@@ -67,9 +67,10 @@ export default function Forge018TurkishLab({ lessonId }: { lessonId: string }) {
       <ChoiceSelect
         id={`${uid}-pair`}
         value={pair.id}
-        onChange={(event) =>
-          change({ pair: event.target.value, changed: false })
-        }
+        onChange={(event) => {
+          const nextPair = event.currentTarget.value;
+          if (nextPair !== pair.id) change({ pair: nextPair, changed: false });
+        }}
       >
         {cases.map((item) => (
           <option key={item.id} value={item.id}>

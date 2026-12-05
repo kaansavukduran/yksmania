@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1061.1 adayı. Dar ekranda kesin tablo değerleri, başlık bağları ve 11 sorulu düzlem ayna seti. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#fetret-devrinde-yönetim-merkezleri)
+0.1061.2 adayı. Dar ekranda kesin tablo değerleri, başlık bağları ve 11 sorulu düzlem ayna seti. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#fetret-devrinde-yönetim-merkezleri)
 
 0.1061.1’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
 

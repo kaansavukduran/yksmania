@@ -233,16 +233,21 @@ export const turkish018Cases = [
     "paragrafa-giris",
     "forge018-turkish:paragrafa-giris",
     async (_page, lab) => {
-      await lab
-        .getByRole("combobox", { name: "İncelenen örnek", exact: true })
-        .selectOption("etiket");
+      const pair = lab.getByRole("combobox", { name: "İncelenen örnek", exact: true });
+      const order = lab.getByRole("button", { name: "Sırayı değiştir", exact: true });
+      const model = lab.locator(".turkish018-model");
+      await pair.selectOption("etiket");
+      await expect(pair).toHaveValue("etiket");
+      await expect(model).toHaveAttribute("data-variant", "original");
       await expect(lab.locator('svg [data-relation="1-0"]')).toHaveAttribute(
         "data-valid",
         "false",
       );
-      await lab
-        .getByRole("button", { name: "Sırayı değiştir", exact: true })
-        .tap();
+      await order.scrollIntoViewIfNeeded();
+      await order.tap();
+      await expect(model).toHaveAttribute("data-variant", "changed");
+      await pair.selectOption("etiket");
+      await expect(model).toHaveAttribute("data-variant", "changed");
       await compare(
         lab,
         "Öncül önce geliyor",
