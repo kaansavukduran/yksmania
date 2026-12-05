@@ -29,8 +29,9 @@ export function beforeFoundation031Registration(source: string): string {
       "    questions:\n      foundation013QuestionsByLesson[expanded.id] ??\n      foundationQuestionsByLesson[expanded.id] ??\n      expanded.questions,\n",
     )
     .replace('import { waterReflectionQuestion } from "../learning/waterReflectionQuestion136";\n', "")
+    .replace('import { doubleMirrorReturnQuestion } from "../learning/doubleMirrorReturnQuestion";\n', "")
     .replace(
-      '  ...forge012PhysicsLessons.map((lesson) => lesson.id === "su-dalgalari"\n    ? { ...lesson, questions: [...lesson.questions, waterReflectionQuestion] }\n    : lesson),\n',
+      '  ...forge012PhysicsLessons.map((lesson) => {\n    if (lesson.id === "su-dalgalari") return { ...lesson, questions: [...lesson.questions, waterReflectionQuestion] };\n    if (lesson.id === "duzlem-ayna") return { ...lesson, questions: [...lesson.questions, doubleMirrorReturnQuestion] };\n    return lesson;\n  }),\n',
       "  ...forge012PhysicsLessons,\n",
     )
     .replace('import { airBuoyancyQuestion } from "../learning/airBuoyancyQuestion098";\n', "")

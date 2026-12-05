@@ -43,6 +43,7 @@ const requirements = new Map<string, RequiredSourceVisuals>([
   ["f017-bio-kas-doku-5", { stem: true, hint: true, stepIndexes: [0, 1, 2, 3] }],
   ["su-dalgalari-q2", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["su-dalgalari-duz-engel-cephe-acisi", { stem: true, hint: true, stepIndexes: [0, 1] }],
+  ["duzlem-ayna-iki-yansima-geri-donus", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["yay-dalgalari-esit-kutle-yogunluk-cizimi", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["sivilarin-kaldirma-kuvveti-havada-balon", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["newton-iki-grafikte-denge-968", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

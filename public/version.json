@@ -1,8 +1,8 @@
 {
-  "version": "0.1056.0",
+  "version": "0.1057.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Durgun ve dalgalı suya gelen ışınların nasıl yansıdığını karşılaştır. Dalga genliğini değiştirerek her temasın normalini ve ışın yönünü izle.",
-    "en": "Compare light reflected from flat and rippled water. Change the wave amplitude to follow the surface normals and reflected rays."
+    "tr": "Yeni görselli ayna sorusunda ışını iki yansımayla kaynağına döndür. İpucu ve adım adım çözüm çizimleri çevrimdışı da açılır.",
+    "en": "Guide a ray back to its source through two reflections. The hint and worked diagram steps also open offline."
   }
 }

@@ -66,6 +66,7 @@ import { wavePositionQuestionFigures, waveTimeQuestionFigures } from "./waveAxis
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
 import { waterPassageFigures, waterPassageSnapshot } from "./waterPassageEvidence";
 import { waterReflectionQuestion, waterReflectionQuestionFigures } from "./waterReflectionQuestion136";
+import { doubleMirrorReturnQuestion, doubleMirrorReturnFigures } from "./doubleMirrorReturnQuestion";
 import { springDensityQuestion, springDensityQuestionFigures } from "./springDensityQuestion124";
 import { observerShadowQuestionFigures, overlappingShadowQuestionFigures, pointShadowQuestionFigures, separatedShadowQuestionFigures } from "./shadowQuestionFigures";
 import {
@@ -455,6 +456,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const mirrorReturnQuestion = {
+  id: doubleMirrorReturnQuestion.id,
+  prompt: doubleMirrorReturnQuestion.prompt.tr,
+  options: doubleMirrorReturnQuestion.options.map((option) => option.tr),
+  answer: doubleMirrorReturnQuestion.answer,
+  hint: doubleMirrorReturnQuestion.hint.tr,
+  explanation: doubleMirrorReturnQuestion.explanation.tr,
+  guidance: doubleMirrorReturnQuestion.guidance,
 };
 
 const waterQuestion = {
@@ -922,6 +933,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
+  }],
+  [mirrorReturnQuestion.id, {
+    stemRevision: stemRevision(mirrorReturnQuestion),
+    helpRevision: helpRevision(mirrorReturnQuestion, mirrorReturnQuestion.guidance),
+    title: "2023 TYT Fen Bilimleri · Yansıma",
+    pageLabel: "Fiziksel 37. sayfa, basılı 35, 7. soru",
+    itemLabel: "Ortak beceri: iki yansıma ile ışını geri yönlendirme. Optik masa çizimi, açı ve soru özgün.",
+    publicUrl: "https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=37",
+    figures: doubleMirrorReturnFigures,
   }],
   [waterQuestion.id, {
     stemRevision: stemRevision(waterQuestion),
