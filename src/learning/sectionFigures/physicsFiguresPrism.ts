@@ -1,5 +1,6 @@
 import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } from "../mebiColorMix";
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
+import { prismPeriscopeSolutionTitle, prismPeriscopeTitle } from "../mebiPrismPeriscope";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 import { surfaceFigures } from "./physicsFiguresColorSurface";
@@ -283,12 +284,67 @@ const rightPrismSolution: FigureDef = {
   draw: value => drawRightPrism(value, 1),
 };
 
+const periscopeUpper = [v(0, 8), v(4, 8), v(0, 12)];
+const periscopeLower = [v(0, 4), v(4, 4), v(4, 0)];
+
+export function tracePrismPeriscope(entryHeight: number) {
+  const start = { p: v(-4, 8 + entryHeight), d: v(1, 0) };
+  const upper = traceGlass(start, periscopeUpper, 1.5);
+  const upperExit = upper.pts[upper.events.length];
+  const lower = traceGlass({ p: upperExit, d: upper.out }, periscopeLower, 1.5, 3.4);
+  const points = [...upper.pts.slice(0, -1), ...lower.pts.slice(1)];
+  return { points, upper, lower };
+}
+
+function periscopeDiagram(entryHeight: number, step: number) {
+  const { points, upper, lower } = tracePrismPeriscope(entryHeight);
+  const visible = step === 0 ? points.slice(0, upper.events.length + 1) : points;
+  const end = points[points.length - 1];
+  const els: El[] = [
+    poly([v(-1.35, 7.2), v(-3.35, 7.2), v(-3.35, .7), v(-1.35, .7)], { tone: "muted", fill: "muted", thin: true }),
+    poly(periscopeUpper, { tone: "b", fill: "b" }),
+    poly(periscopeLower, { tone: "b", fill: "b" }),
+    seg(v(.05, 4), v(.05, 8), { tone: "muted", thin: true }),
+    seg(v(3.95, 4), v(3.95, 8), { tone: "muted", thin: true }),
+    txt(v(-2.35, 4), "Duvar", "c", { small: true, bold: true }),
+    txt(v(2, 13.25), "Üst prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(2, -1.4), "Alt prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(end[0], 4.8), "Göz merceği", "c", { small: true, bold: true }),
+    seg(v(end[0], .86), v(end[0], 3.14), { tone: "b", bold: true }),
+    ...visible.slice(1).map((point, index) => vec(visible[index], point, { tone: "warn", bold: true })),
+    txt(v(-4.4, 13.85), " ", "c"),
+    txt(v(9.1, -1.9), " ", "c"),
+  ];
+  const upperAngle = upper.events.find(event => event.kind === "tam yansıma")?.angle;
+  const lowerAngle = lower.events.find(event => event.kind === "tam yansıma")?.angle;
+  const readout = step === 0
+    ? [`Üst prizmadaki geliş açısı: ${fmt(upperAngle ?? 0)}°.`, "İlk yansımadan sonra ışık tüpte aşağı gider."]
+    : [`Üst ve alt yüzlerde geliş açıları: ${fmt(upperAngle ?? 0)}° ve ${fmt(lowerAngle ?? 0)}°.`, "İki tam yansıma. Işık göze doğru sağa çıkar."];
+  return { els, readout };
+}
+
+const prismPeriscopeFigure: FigureDef = {
+  caption: "Üst açıklıkta ışının giriş yerini kaydır. Oklar üst prizmadan tüpe, alt prizmadan göze ilerler.",
+  alt: "Sol tarafta görüşü kapatan duvar. Üst açıklıktan sağa gelen ışık üst prizmada aşağı, alt prizmada tekrar sağa döner. Göz alttadır.",
+  steps: ["Üst prizmaya kadar", "Göze kadar"],
+  param: { label: "Üst açıklıkta giriş yüksekliği", min: 1, max: 3, step: 0.25, init: 2, unit: " birim" },
+  draw: periscopeDiagram,
+};
+
+const prismPeriscopeSolution: FigureDef = {
+  caption: "Okları soldan göze kadar izle. Giriş ve çıkış farklı yükseklikte, aynı yöndedir.",
+  alt: "Üst ve alt prizmada birer 45 derecelik yansıma. İlk yatay ışın ve göze giren ışın sağa doğru.",
+  draw: () => periscopeDiagram(2, 1),
+};
+
 export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
   "prizmalar-renkler": {
     "Prizma iki arayüzdür": prismFig,
     "Dik prizmada yansımayı açı belirler": tirFig,
     [rightPrismTitle]: rightPrismFigure,
     [rightPrismSolutionTitle]: rightPrismSolution,
+    [prismPeriscopeTitle]: prismPeriscopeFigure,
+    [prismPeriscopeSolutionTitle]: prismPeriscopeSolution,
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },

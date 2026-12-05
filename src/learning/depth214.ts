@@ -5,6 +5,7 @@ import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
 import { spectralFilterExample, spectralFilterSection } from "./mebiSpectralFilter";
 import { serialFilterExample, serialFilterSection } from "./mebiSerialFilter";
 import { rightPrismExample, rightPrismSection } from "./mebiRightPrism";
+import { prismPeriscopeExample, prismPeriscopeSection } from "./mebiPrismPeriscope";
 
 /*
  * TYT Fizik optik, manyetizma ve genleşme derinleştirmesi (0.214.0). Kabul
@@ -611,6 +612,11 @@ export const depth214Supplements = {
     summary: "Dik ikizkenar prizmanın cam–hava sınırında 45° geliş tam yansımaya yol açar (n = 1,50). Üç düzeni oklarla karşılaştır. Bir dönüş çıkışı dik yapar. İki 45° yansıma geri döndürür. Üçüncü düzen demetin sırasını değiştirir.",
     appendSection: true as const,
     examples: [rightPrismExample],
+  }, {
+    ...prismPeriscopeSection,
+    appendSection: true as const,
+    summary: "Üst prizma ışığı tüpte aşağı, alt prizma göz merceğine çevirir. 45° ile iki tam yansımadan sonra çıkış ışını girişle aynı yöndedir.",
+    examples: [prismPeriscopeExample],
   }, {
     ...paintColorMixSection,
     summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",
