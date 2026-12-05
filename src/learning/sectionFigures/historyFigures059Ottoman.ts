@@ -1,3 +1,4 @@
+import { istanbulRegionalRoutesFigure, istanbulRegionalRoutesTitle } from "../istanbulRegionalRoutes";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
 import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
@@ -354,6 +355,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Kapıkulu ile tımarlı sipahiyi üç eksende ayır": axesFig,
   },
   "dunya-gucu-osmanli": {
+    [istanbulRegionalRoutesTitle]: istanbulRegionalRoutesFigure,
     [ottomanFourFrontsTitle]: ottomanFourFrontsFigure,
     [ottomanTradePrivilegeTitle]: ottomanTradePrivilegeFigure,
     "1453: İstanbul neden hedeflendi, nasıl hazırlandı?": conquest,
