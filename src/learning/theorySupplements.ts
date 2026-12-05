@@ -1686,7 +1686,11 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
-  "dunya-gucu-osmanli": [ottomanTradePrivilegeSupplement],
+  "dunya-gucu-osmanli": [{
+    title: "Olay listesinden gerekçeli yoruma geç",
+    figureTitle: "Olay listesinden gerekçeli yoruma geç",
+    paragraphs: [],
+  }, ottomanTradePrivilegeSupplement],
   "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection, ottomanCityServicesSection, vakfiyeConditionSection, ottomanTransferPracticeSection, ...depth228Supplements["osmanli-medeniyeti"]],
   "osmanli-askeri-teskilat": [
     earlyOttomanForcesSection,

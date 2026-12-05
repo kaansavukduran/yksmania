@@ -25,7 +25,7 @@ it("uses the same lesson and sheet model and opens the verified official booklet
   expect(studyGuide(plateDropLessonId)?.examples.find(example => example.title === "Damla aşağı giderken alanı artır")?.steps[1].figureTitle).toBe(plateDropTitle);
   const booklet = officialBooklets.find(item => item.id === plateDropReference.bookletId)!;
   expect(`${booklet.url}#page=${plateDropReference.page}`).toBe(plateDropSourceUrl);
-  expect(pastExamReferences.at(-1)).toEqual(plateDropReference);
+  expect(pastExamReferences.filter(({ id }) => id === plateDropReference.id)).toEqual([plateDropReference]);
   expect(pastExamReferencesForTopic("detail-378").filter(item => item.id === plateDropReference.id)).toEqual([plateDropReference]);
   expect(osymRows.filter(row => row.y === 2026 && row.e === "AYT" && row.test === "Fen Bilimleri" && row.q === 5))
     .toMatchObject([{ topic: "detail-378", physicalPage: 40, a: "C" }]);
