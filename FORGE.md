@@ -8,6 +8,8 @@ Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/ST
 
 0.1061.2’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
 
+0.1069.2’nin uzak tarayıcı turu, Marmara sorusunun sırasını son kart kabul ettiği için farklı bir soruyu açtı. 0.1069.3, Marmara kartına kimliğiyle ulaşıp yardım kaydını ve sonraki kartları aynı oturumda denetler. Zamirler dokunma testi, seçimi denetlemeden önce açık adın cümleye döndüğünü doğrular. [CI kaydı](https://github.com/kaansavukduran/yksmania/actions/runs/47530792438)
+
 ## 0.1055.0 adayı · Optik araçlar ve yüzeyler
 
 Renkli ışıkta dört yüzeyin geri verdiği güç karşılaştırılır. Reflektörün üç yansıması ve mikroskobun iki kolu ayrı çizimlerle açılır. Çukur ana ayna ile düz ikincil aynanın oluşturduğu yan odak ve tümsek yol aynasındaki görünür aralık, ders ve Kopya Kağıdı’ndaki ölçülerden hesaplanır. [Kaynak ve şekiller](docs/TTKB2026_TYT_FIZIK.md#tümsek-yol-aynasında-görülen-aralık)
