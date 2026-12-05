@@ -21,6 +21,7 @@ import {
   type FigureDef,
   type V,
 } from "./figureKit";
+import { mebiPointShadowFigures } from "./mebiPointShadowFigure";
 import { verticalShadowControlFigure, verticalShadowReadingFigure, verticalShadowTangentFigure } from "./mebiVerticalSourceShadowFigure";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
 import { lensRaysFigures } from "./mebiLensRaysFigures";
@@ -692,26 +693,7 @@ const mercekler: Record<string, FigureDef> = {
 };
 
 const golge: Record<string, FigureDef> = {
-  "Işık yolu ve opak engel": {
-    caption:
-      "Noktasal kaynaktan çıkan doğrusal ışınlar opak engelin iki ucuna teğet geçer. Aradaki bölgeye doğrudan ışık ulaşmaz: perdede tam gölge oluşur.",
-    alt: "Solda noktasal kaynak, ortada opak düşey engel, sağda perde; engelin uçlarından geçen iki sınır ışını ve perdedeki koyu gölge bölgesi.",
-    draw: () => shadowScene(2, 6, 1),
-  },
-  "Tek noktasal kaynakta sınırlar": {
-    caption:
-      "Cismi kaynağa yaklaştır ya da uzaklaştır. Gölge boyu H = (b/a)·h; burada a kaynak–cisim, b kaynak–perde uzaklığıdır (b ≠ cisim–perde uzaklığı).",
-    alt: "Noktasal kaynak, sürgüyle yeri değişen opak cisim ve sabit perde; sınır ışınları ve perdedeki gölge boyu.",
-    param: { label: "a = kaynak–cisim", min: 1, max: 6, step: 0.5, init: 2 },
-    draw: (a) => shadowScene(a, 8, 1),
-  },
-  "Kaynağa ve perdeye yaklaşmayı ayrı değiştir": {
-    caption:
-      "İlk adımda cisim kaynağa yaklaşır (a küçülür), ikinci adımda perde uzaklaşır (b büyür). İkisi de gölgeyi büyütür ama farklı işlemlerdir.",
-    alt: "Kaynak, cisim ve perde düzeni; adıma göre cismin ya da perdenin yeri değişmiş ve gölge boyu yazılı.",
-    steps: ["a = 3, b = 6", "Cisim yaklaştı: a = 2", "Perde uzaklaştı: b = 9"],
-    draw: (_, step) => shadowScene(step === 1 ? 2 : 3, step === 2 ? 9 : 6, 1),
-  },
+  ...mebiPointShadowFigures,
   "İki kaynakta her gölgeyi ayrı çiz": verticalShadowReadingFigure,
   "Örtüşme var mı, önce onu sor": verticalShadowControlFigure,
   "Gözlemci ve perde aynı kanıtı paylaşır": {
@@ -743,30 +725,6 @@ const golge: Record<string, FigureDef> = {
     },
   },
 };
-
-/** Point source at origin, opaque bar of half-height h at x = a, screen at x = b. */
-function shadowScene(a: number, b: number, h: number) {
-  const S = v(0, 0);
-  const T = v(a, h);
-  const B = v(a, -h);
-  const H = (b / a) * h;
-  return {
-    els: [
-      seg(v(b, -Math.max(H, 2) - 0.5), v(b, Math.max(H, 2) + 0.5), { tone: "muted", bold: true }),
-      poly([T, B, v(b, -H), v(b, H)], { fill: "muted", tone: "muted", thin: true }),
-      ...ray(S, v(b, H), "a"),
-      ...ray(S, v(b, -H), "a"),
-      seg(T, B, { bold: true }),
-      seg(v(b, -H), v(b, H), { tone: "warn", bold: true }),
-      pt(S, "kaynak", "w", "a"),
-      dim(S, v(a, 0), `a = ${fmt(a)}`, v(0, 3)),
-      dim(v(a, 0), T, `h = ${fmt(2 * h)}`, v(0, 0)),
-      txt(v(b, H), `gölge ${fmt(2 * H, 2)}`, "ne", { small: true, tone: "warn" }),
-      txt(v(0, -Math.max(H, 2) - 0.8), "", "c"),
-    ],
-    readout: [`H = (b/a)·h = (${fmt(b)}/${fmt(a)})·${fmt(2 * h)} = ${fmt(2 * H, 2)}`],
-  };
-}
 
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },

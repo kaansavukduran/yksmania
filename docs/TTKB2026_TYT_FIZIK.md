@@ -707,3 +707,7 @@ MEBİ fiziksel 173, basılı 171. sayfanın ikinci şekli altlı üstlü iki kay
 ## Eş boyutlu kaynak ve engelde gölge
 
 MEBİ fiziksel 173, basılı 171. sayfanın son çiziminde ışıklı kaynak ve opak cisim eş büyüklüktedir. Ortak eksendeki disk modeli iç sınırı paralel, dış sınırı açılarak gösterir. Yarıçapları 2 m ve araları 8 m olan iki diskte, perde 4 m’den 10 m’ye taşınınca dış yarıçap 4 m’den 7 m’ye çıkar. Tam gölge 2 m kalır. Sayısal ölçüler özgün örnektir. Kaynağın engelden büyük olduğu sayfa 174’ün koni ucu kendi bölümünde açılır. [MEBİ 173](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173) · [MEBİ 174](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=174)
+
+## Tek kaynakta perdenin ön görünüşü
+
+MEBİ fiziksel 172, basılı 170. sayfanın noktasal kaynak ve disk çiziminde gölge perdeye önden bakıldığında dairedir. Mevcut sınır ışınları ile önden koyu daire aynı benzerlik oranını kullanır. Çözümlü örnekte kaynak–disk 30 cm, disk–perde 60 cm, disk çapı 10 cm. Kaynak–perde 90 cm ve gölge çapı 30 cm. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172)

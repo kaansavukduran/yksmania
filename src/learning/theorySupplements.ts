@@ -385,6 +385,7 @@ import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiRe
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
+import { pointShadowSolutionTitle } from "./mebiPointShadow";
 import { equalShadowSupplement } from "./mebiShadowObservers";
 import { verticalShadowSupplement } from "./mebiVerticalSourceShadow";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
@@ -1175,6 +1176,16 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
   }],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], verticalShadowSupplement, equalShadowSupplement, {
+    title: "Tek noktasal kaynakta sınırlar",
+    figureTitle: "Tek noktasal kaynakta sınırlar",
+    paragraphs: [],
+    summary: "Perdeye önden bakınca opak diskin gölgesi dairedir. Benzerlik oranı kaynak–perde bölü kaynak–disk uzaklığıdır.",
+  }, {
+    title: "Perde uzaklığını doğru topla",
+    figureTitle: pointShadowSolutionTitle,
+    paragraphs: [],
+    workedStep: { title: "Perde uzaklığını doğru topla", index: 1 },
+  }, {
     ...opticalMaterialSection,
     appendSection: true,
     examples: [opticalMaterialExample],

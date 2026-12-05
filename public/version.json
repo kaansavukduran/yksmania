@@ -1,8 +1,8 @@
 {
-  "version": "0.1041.0",
+  "version": "0.1042.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Işıklı ve opak disk aynı büyüklükteyken perdeyi hareket ettir. Tam gölgenin yarıçapı sabit kalırken yarı gölgenin dış sınırının nasıl ilerlediğini gör.",
-    "en": "Move a screen behind equal-sized luminous and opaque discs. Watch the outer edge of the penumbra move while the radius of the umbra stays constant."
+    "tr": "Noktasal ışık kaynağı, opak disk ve perdeyi yandan ve önden incele. Diski kaynağa yaklaştırınca perdedeki daire çapının nasıl değiştiğini ölç.",
+    "en": "Follow a point source, opaque disc, and screen from the side and front. Move the disc to measure how the shadow diameter changes."
   }
 }

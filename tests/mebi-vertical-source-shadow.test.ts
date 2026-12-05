@@ -1,4 +1,5 @@
 import { expect, it } from "vitest";
+import { pointShadowDiameter } from "../src/learning/mebiPointShadow";
 import { coneScreenAt, obstacleRadius } from "../src/learning/mebiShadowObservers";
 import { tangentHalfDistanceM, verticalSourceShadow } from "../src/learning/mebiVerticalSourceShadow";
 
@@ -17,4 +18,10 @@ it("keeps the umbra radius fixed only for equal coaxial luminous and opaque disc
   expect(coneScreenAt(10, obstacleRadius)).toMatchObject({ inner: 2, outer: 7, atTip: false });
   expect(coneScreenAt(4).inner).toBeCloseTo(0.5, 10);
   expect(coneScreenAt(9).inner).toBe(0);
+});
+
+it("keeps the point-source projection ratio and the protected example consistent", () => {
+  expect(pointShadowDiameter(2, 8, 1)).toBe(8);
+  expect(pointShadowDiameter(6, 8, 1)).toBeCloseTo(2.6667, 4);
+  expect(pointShadowDiameter(30, 90, 5)).toBe(30);
 });
