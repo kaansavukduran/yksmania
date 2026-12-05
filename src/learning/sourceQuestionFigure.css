@@ -9,6 +9,10 @@
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
+.source-figure-credit {
+  display: block;
+  font-size: 0.82em;
+}
 .source-figure-static {
   display: block;
   max-width: 100%;
