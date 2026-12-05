@@ -3,6 +3,7 @@ import { ottomanCivilizationOverviewFigure, ottomanCivilizationOverviewTitle } f
 import { vakfiyeEvidenceFigure, vakfiyeEvidenceTitle } from "../ottomanVakfiyeEvidence";
 import { ottomanDocumentFigure, ottomanDocumentTitle } from "../ottomanDocumentEvidence";
 import { ottomanRoleCluesFigure, ottomanRoleCluesTitle } from "../ottomanRoleClues";
+import { ottomanCityServicesFigure, ottomanCityServicesTitle } from "../ottomanCityServices";
 import { regionalRuleFigure, regionalRuleTitle } from "../regionalRuleEvidence";
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { boardFig, rectEl, stepsFig, timelineFig } from "./historyFigures059Kit";
@@ -355,6 +356,7 @@ export const historyFigures061TytEarly: Record<string, Record<string, FigureDef>
     [vakfiyeEvidenceTitle]: vakfiyeEvidenceFigure,
     [ottomanDocumentTitle]: ottomanDocumentFigure,
     [ottomanRoleCluesTitle]: ottomanRoleCluesFigure,
+    [ottomanCityServicesTitle]: ottomanCityServicesFigure,
     "Askerî sınıf sözü yalnız savaşçıyı anlatmaz": classes,
     "İlmiye: ders, hüküm ve görüşü ayır": ilmiye,
     "Kurum sorusunu ad değil eylem çözer": arts,

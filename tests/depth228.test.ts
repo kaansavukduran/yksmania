@@ -9,6 +9,7 @@ import { ottomanCivilizationOverviewSection, ottomanCivilizationOverviewTitle } 
 import { vakfiyeEvidenceSection, vakfiyeEvidenceTitle, vakfiyeExample, vakfiyeSectionTitle } from "../src/learning/ottomanVakfiyeEvidence";
 import { ottomanDocumentExample, ottomanDocumentSection, ottomanDocumentTitle } from "../src/learning/ottomanDocumentEvidence";
 import { ottomanRoleCluesExample, ottomanRoleCluesSection, ottomanRoleCluesTitle } from "../src/learning/ottomanRoleClues";
+import { ottomanCityServicesExample, ottomanCityServicesSection, ottomanCityServicesTitle } from "../src/learning/ottomanCityServices";
 import { ottomanMisconceptionsTitle } from "../src/learning/ottomanMisconceptions";
 import { timarRecordCompletionExample, timarRecordCompletionTitle } from "../src/learning/timarRecordCompletion";
 import { ottomanClaimCheckExample, ottomanClaimCheckTitle } from "../src/learning/ottomanClaimCheck";
@@ -87,7 +88,7 @@ describe("TYT Tarih depth 0.228", () => {
         : [];
       const militaryNewSections = [ottomanAuthorityTitle, timarRecordCompletionTitle, ottomanConditionsTitle, ottomanMisconceptionsTitle];
       const militaryExistingSections = [earlyOttomanForcesTitle, troopRecruitmentFigureTitle, timarServiceTitle];
-      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length + (civilization ? 4 : 0));
+      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length + (civilization ? 5 : 0));
       if (military) {
         expect(shown.examples.slice(raw.examples.length, -2)).toEqual(militaryExamples);
         expect(shown.sections.slice(raw.sections.length, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
@@ -114,7 +115,7 @@ describe("TYT Tarih depth 0.228", () => {
       }
       expect(theorySupplements[id]!.at(-1)).toEqual(added);
       const militarySupplements = military ? militaryNewSections.length + militaryExistingSections.length : 0;
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + (civilization ? 5 : 0));
+      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + (civilization ? 6 : 0));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -123,10 +124,12 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       if (civilization) {
-        expect(theorySupplements[id]!.slice(0, 5)).toEqual([ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection]);
+        expect(theorySupplements[id]!.slice(0, 6)).toEqual([ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection, ottomanCityServicesSection]);
+        expect(shown.sections.find(({ title }) => title === ottomanCityServicesTitle)?.table).toBe(ottomanCityServicesSection.table);
+        expect(sheet.sections.find(({ title }) => title === ottomanCityServicesTitle)?.table).toBe(ottomanCityServicesSection.table);
         expect(shown.sections.slice(-3, -1).map(({ figureTitle }) => figureTitle)).toEqual([ottomanDocumentTitle, ottomanRoleCluesTitle]);
         expect(sheet.sections.slice(-3, -1).map(({ table }) => table)).toEqual([ottomanDocumentSection.table, ottomanRoleCluesSection.table]);
-        expect(shown.examples.slice(-6, -2)).toEqual([anatolianTeachersExample, vakfiyeExample, ottomanDocumentExample, ottomanRoleCluesExample]);
+        expect(shown.examples.slice(-7, -2)).toEqual([anatolianTeachersExample, vakfiyeExample, ottomanDocumentExample, ottomanRoleCluesExample, ottomanCityServicesExample]);
         expect(shown.sections.find(({ title }) => title === anatolianTeachersTitle)?.table).toBe(anatolianTeachersSection.table);
         expect(sheet.sections.find(({ title }) => title === anatolianTeachersTitle)?.table).toBe(anatolianTeachersSection.table);
         expect(shown.sections.find(({ title }) => title === vakfiyeSectionTitle)).toMatchObject({

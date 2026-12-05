@@ -218,3 +218,7 @@ Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 4/2.2 ve 5/3.3. D
 ## Kurum ve görev kanıtları
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 5/3.1–3.2, OGM ünite özeti fiziksel 2. Altı kişi veya kurumun işlevi ve kanıt sınırı iki okuyucuda. Aion’un mevcut “İlmiyenin Üç İmza Köşesi” hikâyesinde aynı şema ek inceleme olarak açılıyor. Hikâyedeki görev ve doğru cevap korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)
+
+## Mahalle ve beş hizmet
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 5/3.2, OGM ünite özeti fiziksel 3. Mahalle şeması cami, medrese, imaret, çarşı ve hamamın işlevlerini gösterir. Özgün örnekte imarete ayrılan kira ayrı belge kanıtıyla izlenir. Yapıların bir arada anılması ortak kuruluş tarihi veya finansman anlamına gelmez. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)
