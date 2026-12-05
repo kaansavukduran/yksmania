@@ -43,6 +43,12 @@ export async function captureStudyDiagram(page: Page, diagram: Locator, path: st
   await diagram.screenshot({ path });
 }
 
+export async function pressRecordedHelpStep(page: Page, button: Locator, level: number) {
+  await expect(button).toBeEnabled();
+  await button.press("Enter");
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(level);
+}
+
 export async function openCourse(page: Page, entry: { lesson: string; search: string; title?: string }) {
   const menu = page.getByRole("button", { name: "Menüyü aç", exact: true });
   if (await menu.isVisible()) await menu.click();
