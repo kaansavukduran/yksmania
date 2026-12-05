@@ -66,7 +66,12 @@ test("reuses the role comparison inside Aion's existing story and preserves the 
   await nextLine.press("Enter");
   await expect(page.getByText(/yalnız barınmayı biliyoruz/i)).toBeVisible();
   await page.getByRole("button", { name: "İncelemeye geç", exact: true }).press("Enter");
+  const investigation = page.getByRole("heading", { name: "İnceleme", exact: true });
+  await expect(investigation).toBeVisible();
+  await expect.poll(async () => (await storage(page)).explorations["academy:ilmiyenin-uc-imza-kosesi"])
+    .toMatchObject({ stage: "learn", completed: false });
   expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(investigation).toBeVisible();
 
   const panel = page.locator(".academy-example").filter({ has: page.getByText(ottomanRoleCluesTitle, { exact: true }) });
   const figure = panel.locator(`figure[data-section-figure="${ottomanRoleCluesTitle}"]`);
