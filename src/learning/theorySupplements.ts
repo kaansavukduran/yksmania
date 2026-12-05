@@ -339,6 +339,8 @@ import { projectionHeightsSupplement } from "./rightTriangleHeights";
 import { rightTriangleMethodsSupplement } from "./rightTriangleMethods";
 import { rightTrianglePracticeSupplement } from "./rightTrianglePractice";
 import { rightTriangleTransferSupplements } from "./rightTriangleTransfer";
+import { rightTriangleAreaProjectionSupplements } from "./rightTriangleAreaProjection";
+import { triangleTrigSignsSupplement } from "./rightTriangleTrigSigns";
 import { similarityWorksheetSupplements } from "./similarityWorksheet";
 import { similarityMethodsSupplement } from "./similarityMethods";
 import { similarityApplicationsSupplement } from "./similarityApplications";
@@ -433,6 +435,7 @@ import { enderunLibrarySupplement } from "./ottomanEnderunPhoto";
 import { successionTimelineSupplement } from "./ottomanSuccessionRecords";
 import { ottomanCouncilChairSupplement } from "./ottomanCouncilChair";
 import { enderunFieldChoicesSupplement } from "./enderunFieldChoices";
+import { ottomanPrinceTrainingSupplement } from "./ottomanPrinceTraining";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1706,6 +1709,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ottomanCouncilChairSupplement,
     enderunLibrarySupplement,
     enderunFieldChoicesSupplement,
+    ottomanPrinceTrainingSupplement,
   ],
   "dunya-gucu-osmanli": [{
     title: "Olay listesinden gerekçeli yoruma geç",
@@ -2284,6 +2288,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTrianglePracticeSupplement,
     ladderSupplement,
     ...rightTriangleTransferSupplements,
+    ...rightTriangleAreaProjectionSupplements,
+    triangleTrigSignsSupplement,
     {
       title: sensorRightTriangleTitle,
       figureTitle: sensorRightTriangleTitle,

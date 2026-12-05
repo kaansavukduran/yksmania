@@ -2,6 +2,7 @@ import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures
 import { portActivitySource, portEvidenceFigures, portEvidenceQuestion } from "./ottomanPortEvidence";
 import { fleetAndArmyFigures, fleetAndArmyQuestion, fleetAndArmySource } from "./ottomanFleetAndArmyEvidence";
 import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
+import { ottomanCentreQuestionFigures } from "./ottomanCentreQuestionFigures";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
 import {
@@ -1370,6 +1371,7 @@ const bindings = new Map<string, FigureBinding>([
       publicUrl: `https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=${page}`,
     },
   ]),
+  ...ottomanCentreQuestionFigures.map(({ id, ...binding }): [string, FigureBinding] => [id, binding]),
   ...ottomanOfficeQuestionFigures.map(({ id, ...binding }): [string, FigureBinding] => [
     id,
     {

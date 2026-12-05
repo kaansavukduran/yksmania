@@ -5,6 +5,7 @@ import { ottomanNavalProjectsFigure, ottomanNavalProjectsTitle } from "../ottoma
 import { ottomanStructuredGridFigure, ottomanStructuredGridTitle } from "../ottomanStructuredGrid";
 import { ottomanCouncilAgendaFigure, ottomanCouncilAgendaTitle } from "../ottomanCouncilExamEvidence";
 import { ottomanCouncilChairFigure, ottomanCouncilChairTitle } from "../ottomanCouncilChair";
+import { ottomanPrinceTrainingFigure, ottomanPrinceTrainingTitle } from "../ottomanPrinceTraining";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
 import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
@@ -332,6 +333,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
   "sultan-osmanli-merkez-teskilati": {
     [ottomanCouncilAgendaTitle]: ottomanCouncilAgendaFigure,
     [ottomanCouncilChairTitle]: ottomanCouncilChairFigure,
+    [ottomanPrinceTrainingTitle]: ottomanPrinceTrainingFigure,
     "Merkez teşkilatını bir iş akışı olarak kur": orgChart,
     [ottomanSuccessionTimelineTitle]: succession,
     "Topkapı: aynı sarayda üç farklı işlev": topkapi,

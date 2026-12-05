@@ -12,6 +12,8 @@ import { projectionHeightsFigure, projectionHeightsTitle } from "../rightTriangl
 import { rightTriangleMethodsFigure, rightTriangleMethodsTitle } from "../rightTriangleMethods";
 import { rightTrianglePracticeFigure, rightTrianglePracticeTitle } from "../rightTrianglePractice";
 import { altitudeConditionFigure, altitudeConditionTitle, changedAngleFigure, changedAngleTitle, distanceFigure, distanceTitle } from "../rightTriangleTransfer";
+import { projectionLengthsFigure, projectionLengthsTitle, twoAreaBasesFigure, twoAreaBasesTitle } from "../rightTriangleAreaProjection";
+import { triangleTrigSignsFigure, triangleTrigSignsTitle } from "../rightTriangleTrigSigns";
 import { paperFoldFigure, paperFoldTitle, scaleFromVertexFigure, scaleFromVertexTitle } from "../similarityWorksheet";
 import { similarityMethodsFigure, similarityMethodsTitle } from "../similarityMethods";
 import { similarityApplicationsFigure, similarityApplicationsTitle } from "../similarityApplications";
@@ -866,6 +868,9 @@ const dikUcgen: Record<string, FigureDef> = {
   [distanceTitle]: distanceFigure,
   [changedAngleTitle]: changedAngleFigure,
   [altitudeConditionTitle]: altitudeConditionFigure,
+  [projectionLengthsTitle]: projectionLengthsFigure,
+  [twoAreaBasesTitle]: twoAreaBasesFigure,
+  [triangleTrigSignsTitle]: triangleTrigSignsFigure,
   "Dik yolda eğim ve uzunluk": {
     caption: "Yükselmeyi değiştir. Yatay ilerleme sabit kalır. Eğim için yatay kenarı, sinüs için eğik kenarı kullan.",
     alt: "Yatay tabanı 12 metre olan dik üçgen. Düşey yükselme, eğik yol ve yolun yatayla yaptığı açı işaretlidir.",

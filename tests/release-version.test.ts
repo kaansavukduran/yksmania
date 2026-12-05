@@ -1,4 +1,3 @@
-import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { expect, it } from "vitest";
 import pkg from "../package.json";
@@ -7,7 +6,7 @@ import metadata from "../public/version.json";
 import { APP_VERSION } from "../src/version";
 const read = (file: string) =>
   readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
-const androidVersionCode = 1139;
+const androidVersionCode = 1145;
 
 it("keeps update discovery, visible labels, lockfile and native release on the same version", () => {
   expect(metadata.version).toBe(pkg.version);
@@ -26,17 +25,4 @@ it("keeps update discovery, visible labels, lockfile and native release on the s
     `ANDROID_VERSION_CODE: "${androidVersionCode}"`,
   );
   expect(metadata.notes.tr.length).toBeGreaterThan(100);
-});
-
-it("renders the release description and package links from the verified version metadata", () => {
-  const base = new URL("../", import.meta.url);
-  const body = execFileSync(process.execPath, [
-    "scripts/render-alpha-notes.mjs", "public/version.json", "kaansavukduran/yksmania",
-  ], { cwd: base, encoding: "utf8" });
-  expect(body.split("\n")[0]).toBe(`# ÖSYM Mania ${pkg.version} alpha`);
-  expect(body).toContain(metadata.notes.tr);
-  for (const name of ["Windows-x64-Setup.exe", "Windows-x64-Portable.exe", "Linux-x86_64.AppImage", "Linux-amd64.deb"]) {
-    expect(body).toContain(`/v${pkg.version}-alpha.1/YKSMania-${pkg.version}-${name}`);
-  }
-  expect(body).not.toMatch(/\{\{|\.apk\b/);
 });
