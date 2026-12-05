@@ -639,3 +639,7 @@ MEBİ fiziksel 138, basılı 136. sayfadaki K tabanı ve L yan yüzeyi, tek mafs
 ## Dış basınç ve yükselen esnek balon
 
 MEBİ fiziksel 139, basılı 137. sayfanın esnek balon gözlemi, 760 ve 650 mmHg örnek ölçümlerine bağlanan iki aşamalı bir çizimle açıklandı. Gaz miktarı ve sıcaklık sabit, zarın ek basıncı ihmal edilen küresel modelde 3 L yaklaşık 3,51 L olur. Çap, hacim oranının küp köküyle değişir. Başka hava koşullarına sabit yükseklik-basınç değeri atanmaz. Hava tanecikleri ile Torriçelli sütunları ayrı modellerde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=139)
+
+## Sıvı su, buhar ve kuru hava
+
+MEBİ fiziksel 140, basılı 138. sayfanın üstündeki sıvı ve su buharlı kap, iki durumlu ölçümle ders ve Kopya Kağıdı’na bağlandı. MEBİ TYT Kimya fiziksel 50, basılı 48. sayfadan aktarılan 25 ve 50 °C su buharı tablosu kullanıldı. Hava bulunan durumda üst boşluğun hacmi ve kuru hava miktarı modelde sabit. 50 °C'de 12,33 kPa su buharı ve 86,71 kPa kuru hava yaklaşık 99,04 kPa toplam verir. Kuru hava başlangıç basıncı özgün örnek değeridir. Üç rijit gaz deneyi mevcut bölümlerinde kalır. [MEBİ Fizik sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=140)

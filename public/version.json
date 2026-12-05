@@ -1,8 +1,8 @@
 {
-  "version": "0.1024.0",
+  "version": "0.1025.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Esnek balonu iki örnek açık hava basıncında karşılaştır. Çap ve hacmin farklı oranda değiştiğini ders ve Kopya Kağıdı çiziminde gör.",
-    "en": "Compare a flexible balloon at two example air pressures. Read the change in diameter and volume in the lesson and cheat sheet."
+    "tr": "Kapalı bir örnek kapta su buharıyla kuru havanın basınca katkılarını ayrı oku. İki sıcaklığı değiştir ve göstergedeki toplamı karşılaştır.",
+    "en": "Read water-vapor and dry-air pressure separately in a model vessel. Switch between two temperatures and compare the total on the gauge."
   }
 }

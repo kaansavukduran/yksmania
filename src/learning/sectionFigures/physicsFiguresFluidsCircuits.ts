@@ -1,3 +1,5 @@
+import { vaporHeadspaceTitle } from "../mebiVaporHeadspace";
+import { vaporHeadspaceFigure } from "./vaporHeadspaceFigure";
 import { hydraulicMachineFigures } from "./hydraulicMachineFigures";
 import { hydraulicApplicationFigures } from "./hydraulicApplicationFigures";
 import { hydraulicValveTitle } from "../mebiHydraulicValve";
@@ -139,6 +141,7 @@ const basinc: Record<string, FigureDef> = {
   [hydraulicValveTitle]: hydraulicValveFigure,
   ...hydraulicApplicationFigures,
   ...hydraulicMachineFigures,
+  [vaporHeadspaceTitle]: vaporHeadspaceFigure,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:
