@@ -1,8 +1,8 @@
 {
-  "version": "0.1108.0",
+  "version": "0.1109.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Şehzadenin saray ve sancak eğitimi ders ile Kopya Kağıdı’nda karşılaştırılıyor. Merkez teşkilatından üç sorunun kökü, ipucu ve çözümü kaynakla eşleştirilmiş tablolarla açılıyor.",
-    "en": "Compare a prince’s palace education with provincial training in the lesson and review sheet. Three questions on the imperial administration now have source-linked tables for the prompt, hint, and solution."
+    "tr": "Dik Üçgenler’de 9 ve 16 birimlik izdüşümlerden kenar ve alanı bul. 9–12–15 üçgeninde dik kenar ve hipotenüs tabanlarını değiştirerek aynı alanı karşılaştır.",
+    "en": "Find lengths and area from projections of 9 and 16 units. In the 9–12–15 right triangle, switch between a leg and the hypotenuse as the base to verify the same area."
   }
 }

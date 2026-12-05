@@ -162,3 +162,7 @@ Bunların TYT’ye kopyalanması, resmî test yerleşimine veya resmî soru kan�
 ### Eşlik · Karışık prova ve ters açı
 
 0.484.0 adayı Kenar-Açı-Kenar ve AKA/KKK Eşliği 5.1 özetlerinin fiziksel 9–12. sayfalarındaki 26 prova ve 6 onarım/kısa uygulamayı iki açılır grupta sunar. Yanıtlar tek tek açılır ve puan sayılmaz. KAK fiziksel 4. sayfa örnek 2 ile 10/12. sayfa Y3 için aynı kesişimi iki farklı ters açıyla inceleyen bir öğretim çizimi vardır. İşaretler ve karşılıklı kenarlar çizimin koordinatlarından doğrulanır.
+
+## Dik Üçgenler · izdüşüm, kenar ve iki taban
+
+Dik Üçgenler Kopya Kağıdı 5.2 fiziksel 5’te G1, hipotenüsü 9 ve 16 birime ayırır. Çizimden hipotenüs 25, yükseklik 12, dik kenarlar 15 ve 20, alan 150 birim² okunur. Fiziksel 8 M4’te 9–12–15 üçgeninin alanı dik kenarlarla 54 birim² olur. Hipotenüs taban alındığında yükseklik 36/5 birim çıkar. İki okuyucudaki sürgüler çizim ve hesabı birlikte değiştirir. G1’in mevcut örneği ve M4’ün çözümlü örneği ilgili şekli açar. [TTKB 2026, Pisagor ve Öklid](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=131)
