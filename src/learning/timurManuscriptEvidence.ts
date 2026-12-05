@@ -9,7 +9,7 @@ export const timurManuscriptImage = {
   kind: "image",
   title: timurManuscriptTitle,
   alt: "Bej bir yazma yaprağında üstte yazı, altta tepelerin önünde yeşil örtülü at üzerinde Timur ve yanında süvariler. Ön planda tepeden görünen miğferler var.",
-  src: new URL("../assets/met-timur-before-battle-1436-840.jpg", import.meta.url).href,
+  src: `${import.meta.env?.BASE_URL ?? "./"}assets/history/met-timur-before-battle_1436_840.jpg`,
   width: 840,
   height: 1202,
   assetSHA256: "6524a72381b6381f5c1b80c8bb2a00cc423088ea219e2f2304457a7443411183",

@@ -24,10 +24,15 @@ const lessonIds = [
   "tarih-zaman",
   "insanligin-ilk-donemleri",
 ];
+const laterHistoryItems = new Set([
+  "osmanli-kurulus-harita-sehirden-use",
+  "osmanli-kurulus-iskan-yerlesme-kaniti",
+  "osmanli-kurulus-uc-aktoru-kanitlari",
+  "osmanli-kurulus-rumeli-kalicilik-kaniti",
+]);
 const oldQuestionsByLesson = lessonIds.map((id) =>
   lessons.find((lesson) => lesson.id === id)!.questions.filter(
-    (question) => question.id !== "osmanli-kurulus-harita-sehirden-use" &&
-      question.id !== "osmanli-kurulus-iskan-yerlesme-kaniti",
+    (question) => !laterHistoryItems.has(question.id),
   ),
 );
 const raw = oldQuestionsByLesson.flat();
