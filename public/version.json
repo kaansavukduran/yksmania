@@ -1,8 +1,8 @@
 {
-  "version": "0.1052.0",
+  "version": "0.1053.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Reflektörde ışığın üç dik yüzeyden geçip geliş yönüne doğru dönmesini izle. Yaprak, elma ve kartların farklı ışıklara nasıl tepki verdiğini karşılaştır.",
-    "en": "Follow three reflections that send light back toward the source. Compare how leaves, apples, and cards reflect different colors of light."
+    "tr": "İki gözlü mikroskopta ışığın objektiften göz merceklerine nasıl dağıldığını izle. Ayırıcıyı ayarlayarak iki kola giden gücü karşılaştır.",
+    "en": "Follow light from the objective into both eyepieces of a binocular microscope. Adjust the beam splitter and compare the power in each path."
   }
 }

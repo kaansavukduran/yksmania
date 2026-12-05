@@ -183,6 +183,8 @@ import { visibleMirrorRayTitle } from "../mebiVisibleMirror";
 import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirrorPhoto";
 import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
+import microscopeImage from "../../assets/binocular-microscope-confidence24-cc-by-sa.jpg";
+import { microscopePhotoTitle } from "../mebiBinocularMicroscope";
 import { rainbowPhotoTitle } from "../mebiRainbowRay";
 import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
 import { roadMiragePhotoTitle } from "../mebiRoadMirage";
@@ -871,13 +873,27 @@ type LessonPhoto = {
   credit: string;
   licence?: { label: string; url: string };
 };
-const materialColorPhotos = new Map<string, LessonPhoto>();
+const prismLessonPhotos = new Map<string, LessonPhoto>();
 const leafForColor = leafOuterPhotos.get(grapeLeafTitle);
 const appleForColor = variationPhotos.get(appleMutationTitle);
-if (leafForColor) materialColorPhotos.set(materialLeafTitle, { ...leafForColor, figure: { ...leafForColor.figure, title: materialLeafTitle } });
-if (appleForColor) materialColorPhotos.set(materialAppleTitle, { ...appleForColor, figure: { ...appleForColor.figure, title: materialAppleTitle } });
+if (leafForColor) prismLessonPhotos.set(materialLeafTitle, { ...leafForColor, figure: { ...leafForColor.figure, title: materialLeafTitle } });
+if (appleForColor) prismLessonPhotos.set(materialAppleTitle, { ...appleForColor, figure: { ...appleForColor.figure, title: materialAppleTitle } });
+prismLessonPhotos.set(microscopePhotoTitle, {
+  figure: {
+    kind: "image",
+    title: microscopePhotoTitle,
+    alt: "İki gözlü mikroskop. Başlığın sağ tüpünde mercek yüzeyi, altında döner parçaya takılı objektifler ve örneğin yerleştiği yatay tabla görülüyor.",
+    src: microscopeImage,
+    width: 500,
+    height: 1075,
+    assetSHA256: "8799142e0a7db3d482ea1551ffbeb78e9b8f454b3ed6497d9c8805adf52da547",
+  },
+  url: "https://commons.wikimedia.org/w/index.php?oldid=1250814001&title=File:Binocular_compound_microscope.jpg",
+  credit: "Confidence24 · Wikimedia Commons · 500 px sürüm",
+  licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+});
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
-  ["prizmalar-renkler", materialColorPhotos],
+  ["prizmalar-renkler", prismLessonPhotos],
   ["dalgalara-giris", waveLessonPhotos],
   ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
   ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {

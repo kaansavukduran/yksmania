@@ -10,6 +10,7 @@ import { prismPeriscopeExample, prismPeriscopeSection } from "./mebiPrismPerisco
 import { prismCameraExample, prismCameraSection } from "./mebiPrismCamera";
 import { porroPrismExample, porroPrismSection } from "./mebiPorroPrisms";
 import { cornerReflectorExample, cornerReflectorSection } from "./mebiCornerReflector";
+import { microscopeHeadExample, microscopeHeadSection, microscopePhotoSection } from "./mebiBinocularMicroscope";
 
 /*
  * TYT Fizik optik, manyetizma ve genleşme derinleştirmesi (0.214.0). Kabul
@@ -636,6 +637,15 @@ export const depth214Supplements = {
     appendSection: true as const,
     summary: "Köşe prizmasında üç dik yüz ışının üç yön bileşenini sırayla ters çevirir. Çıkış ışını girişe paralel ve ters yönlüdür.",
     examples: [cornerReflectorExample],
+  }, {
+    ...microscopePhotoSection,
+    appendSection: true as const,
+    summary: "Fotoğrafta başlığın üstünde göz merceği tüpleri, döner parçada objektifler ve altta örnek tablası görülüyor.",
+  }, {
+    ...microscopeHeadSection,
+    appendSection: true as const,
+    summary: "Ayırıcı objektiften gelen ışığı iki kola böler. Dik prizma kolların birini ikinci göz merceğine çevirir.",
+    examples: [microscopeHeadExample],
   }, {
     ...paintColorMixSection,
     summary: "Spot ışıkları aynı yere düştüğünde bileşenleri birleşir. İdeal boyada yalnız bütün katmanlardan kalan ortak kanallar görülür. Camgöbeği + sarı yeşil, camgöbeği + macenta mavi, sarı + macenta kırmızı bırakır. Üçü birlikte ideal modelde siyah görünür.",
