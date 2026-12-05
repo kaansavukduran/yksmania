@@ -376,6 +376,7 @@ import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
 import { spoonPhotoSection, spoonRefractionExample, spoonRefractionSection } from "./mebiSpoonRefraction";
 import { rainbowPhotoSection, rainbowRayExample, rainbowRaySection } from "./mebiRainbowRay";
+import { roadMirageExample, roadMiragePhotoSection, roadMirageSection } from "./mebiRoadMirage";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
@@ -1270,6 +1271,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [rainbowRayExample],
     summary: "Bir su damlasında iki kırılma ve bir iç yansıma birincil gökkuşağının yolunu verir. Örnek sınır açıları kırmızı 42,37°, mor 40,65°. Açı, Güneş’in karşı yönünden ölçülür.",
+  }, {
+    ...roadMiragePhotoSection,
+    appendSection: true,
+    summary: "Fotoğraftaki uzak araçların altındaki parlak görüntü, sıcak asfalt üzerindeki indis değişimiyle açıklanır.",
+  }, {
+    ...roadMirageSection,
+    appendSection: true,
+    examples: [roadMirageExample],
+    summary: "Değişen hava indisi ışığı hava içinde döndürür. Gerçek ışın yola değmeden göze ulaşır. Düz geri uzantı asfalt düzeyine doğru gider.",
   }, {
     ...snellReverseSection,
     appendSection: true,

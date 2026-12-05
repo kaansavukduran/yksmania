@@ -35,6 +35,7 @@ import { snellReverseFigures } from "./mebiSnellReverseFigures";
 import { refractionPairFigures } from "./mebiRefractionPairFigures";
 import { spoonRefractionFigures } from "./mebiSpoonRefractionFigures";
 import { rainbowRayFigures } from "./mebiRainbowRayFigures";
+import { roadMirageFigures } from "./mebiRoadMirageFigures";
 import { convexImageFigures } from "./mebiConvexImageFigures";
 import { mirrorScreenFigures } from "./mebiMirrorScreenFigures";
 import { mirrorUsesFigures } from "./mebiMirrorUsesFigures";
@@ -732,7 +733,7 @@ const golge: Record<string, FigureDef> = {
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...mirrorUsesFigures, ...convexImageFigures },
-  "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...spoonRefractionFigures, ...rainbowRayFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
+  "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...spoonRefractionFigures, ...rainbowRayFigures, ...roadMirageFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
   mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures, ...lensRaysFigures },
   "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...verticalShadowTangentFigure, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };

@@ -258,7 +258,7 @@ MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yeri
 
 ## Su ve ışık aynı sınıra eğik girerse
 
-MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Aynı sayfanın kaşık örneği ayrı görselde işlenir. Gökkuşağı özgün damla modeline bağlanır. Serap ayrı inceleme maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
+MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Aynı sayfanın kaşık örneği ayrı görselde işlenir. Gökkuşağı özgün damla modeline bağlanır. Serap, sıcak yol fotoğrafı ve havadaki eğri ışık yoluyla ayrı bölümde açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
 
 ## Işığın kırılma yolu tersinir
 
@@ -739,3 +739,7 @@ MEBİ fiziksel 187, basılı 185. sayfadaki kaşık örneği Sudzie’nin bardak
 ### Birincil gökkuşağında iki kırılma ve bir yansıma
 
 MEBİ fiziksel 187, basılı 185. sayfadaki gökkuşağı örneği Eric Rolph’un CC BY-SA 2.5 fotoğrafı ve küresel damla modeliyle işlenir. Giriş ve çıkışta Snell bağıntısı, iç sınırda yansıma yasası kullanılır. Kırmızı 1,331 ve mor 1,343 örnek indisleriyle bakış açısı sınırları 42,37° ve 40,65°. Bu açılar Güneş’in tam karşısındaki doğrultudan ölçülür. Fotoğraftaki soluk ikincil yayın iki yansıması ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf ve lisans](https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109) · [Çevrimdışı test](../tests/e2e/rainbow-ray-roles.spec.ts)
+
+### Sıcak yoldaki serapta ışığın eğri yolu
+
+MEBİ fiziksel 187, basılı 185. sayfadaki serap örneği Yuri Khristich’in CC0 yol fotoğrafıyla gözlenir. Doğrusal indis gradyanlı örnekte `n(y) cos θ` korunur ve gerçek ışının yükseklikleri bu ilişkiden hesaplanır. Işın yolun 0,25 m üstünde döner. Gözden çizilen düz kesikli uzantı yol düzeyine iner. Yükseklik ölçeği okunurluk için büyütülür. Uzaklıklar bu modelin örnek değerleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf](https://commons.wikimedia.org/w/index.php?title=File:Mirage_over_a_hot_road.jpg&oldid=1166620646) · [Çevrimdışı test](../tests/e2e/road-mirage-roles.spec.ts)

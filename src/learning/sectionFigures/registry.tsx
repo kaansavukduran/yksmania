@@ -182,6 +182,8 @@ import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
 import { rainbowPhotoTitle } from "../mebiRainbowRay";
 import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
+import { roadMiragePhotoTitle } from "../mebiRoadMirage";
+import roadMirageImage from "../../assets/asphalt-mirage-yuri-khristich-cc0.jpg";
 import { handRadiograph, handRadiographSource } from "./mebiHandRadiograph";
 import { geometryFigures031 } from "./geometryFigures031";
 import { geometryFigures032a } from "./geometryFigures032a";
@@ -895,6 +897,19 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
     url: "https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109",
     credit: "Eric Rolph · Wikimedia Commons · 960 px görüntü",
     licence: { label: "CC BY-SA 2.5", url: "https://creativecommons.org/licenses/by-sa/2.5/" },
+  }], [roadMiragePhotoTitle, {
+    figure: {
+      kind: "image",
+      title: roadMiragePhotoTitle,
+      alt: "Ağaçlarla çevrili asfalt yolda araçlar. Uzaktaki araçların altında su birikintisindeki yansımaya benzeyen parlak, dalgalı biçimler görünüyor.",
+      src: roadMirageImage,
+      width: 428,
+      height: 203,
+      assetSHA256: "8a35f7f1cc6f46aecfe0194da311376525c32a33331106374be640c70d3a46ab",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Mirage_over_a_hot_road.jpg&oldid=1166620646",
+    credit: "Yuri Khristich · Wikimedia Commons",
+    licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
   }]])],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
   ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
