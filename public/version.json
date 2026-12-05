@@ -2,7 +2,7 @@
   "version": "0.1050.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gölge sorularının çizimlerini, aynaları, prizmaları ve kırılma örneklerini ders ve Kopya Kağıtları’nda incele. Soru verilenleri, ipuçları ve çözüm çizimleri kendi adımlarında açılır.",
-    "en": "Explore shadow questions, mirrors, prisms, and refraction in lessons and cheat sheets. Question diagrams, hints, and solution figures appear at their own steps."
+    "tr": "Işığın sıcak yolda ve yağmur damlasında izlediği yolu çizimlerde incele. Dört gölge sorusunun şekilleri, ipuçları ve çözümleri çevrimdışı açılır.",
+    "en": "Follow light above a hot road and inside a raindrop. Four shadow questions now include diagrams, hints, and worked solutions that open offline."
   }
 }

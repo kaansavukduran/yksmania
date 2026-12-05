@@ -8,6 +8,14 @@ import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { theorySupplements } from "../src/learning/theorySupplements";
+import { spherePhotometrySupplement } from "../src/learning/mebiSpherePhotometry";
+import { spoonPhotoSection, spoonRefractionExample, spoonRefractionSection } from "../src/learning/mebiSpoonRefraction";
+import { rainbowPhotoSection, rainbowRayExample, rainbowRaySection } from "../src/learning/mebiRainbowRay";
+import { roadMirageExample, roadMiragePhotoSection, roadMirageSection } from "../src/learning/mebiRoadMirage";
+import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "../src/learning/mebiMirrorUses";
+import { pointShadowSolutionTitle } from "../src/learning/mebiPointShadow";
+import { equalShadowSupplement } from "../src/learning/mebiShadowObservers";
+import { verticalShadowSupplement } from "../src/learning/mebiVerticalSourceShadow";
 import { threeMediaSupplement } from "../src/learning/threeMediaRefraction";
 import type { WorkedExample } from "../src/learning/guides/types";
 import { lampPhotometryExample, lampPhotometrySection } from "../src/learning/mebiLampPhotometry";
@@ -52,8 +60,7 @@ const tr = (x: number, d = 2) => {
 };
 const sind = (d: number) => Math.sin((d * Math.PI) / 180);
 const asind = (x: number) => (Math.asin(x) * 180) / Math.PI;
-const lightAdditions = [
-  {
+const lightAdditions = [spherePhotometrySupplement, {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",
     paragraphs: [],
@@ -77,88 +84,164 @@ const lightAdditions = [
     ...crookesPhotoSection,
     appendSection: true,
     summary: "Fotoğrafta cam hazneyi, kanatları ve ince dönme milini ayırt et.",
-  },
-];
+  }];
 const sphericalAdditions = [{
-  ...sphericalApertureSection,
-  appendSection: true,
-  examples: [sphericalApertureExample],
-  summary: "T tepe, M eğrilik merkezi, F yaklaşık odaktır. Eksene yakın ışında TF yaklaşık R/2. Işın eksenden uzaklaşınca kesişim yeri değişebilir.",
-}, {
-  title: specialMirrorTitle,
-  figureTitle: specialMirrorTitle,
-  paragraphs: [],
-  examples: [specialMirrorExample],
-  summary: "Gelme ve yansıma açısı M ile temas noktasından geçen normalden ölçülür. Tepede bu doğru asal eksen olur. Tümsek aynada odak ve merkez arkadadır.",
-}, {
-  ...mirrorScreenSection,
-  appendSection: true,
-  examples: [mirrorScreenExample],
-  summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
-}, {
-  ...concaveDistanceTable,
-  appendSection: true,
-  summary: "Çukur aynada u = f iken sonlu görüntü oluşmaz. Tablodaki negatif uzaklık aynanın arkasını gösterir.",
-}, {
-  ...convexImageSection,
-  appendSection: true,
-  examples: [convexImageExample],
-  summary: "Tümsek aynada uzaklaşan cismin sanal görüntüsü arkadaki F’ye yaklaşır ve küçülür. Çok uzak eksenel nokta F’de nokta görüntü verir.",
-}];
+    ...sphericalApertureSection,
+    appendSection: true,
+    examples: [sphericalApertureExample],
+    summary: "T tepe, M eğrilik merkezi, F yaklaşık odaktır. Eksene yakın ışında TF yaklaşık R/2. Işın eksenden uzaklaşınca kesişim yeri değişebilir.",
+  }, {
+    title: specialMirrorTitle,
+    figureTitle: specialMirrorTitle,
+    paragraphs: [],
+    examples: [specialMirrorExample],
+    summary: "Gelme ve yansıma açısı M ile temas noktasından geçen normalden ölçülür. Tepede bu doğru asal eksen olur. Tümsek aynada odak ve merkez arkadadır.",
+  }, {
+    ...mirrorScreenSection,
+    appendSection: true,
+    examples: [mirrorScreenExample],
+    summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
+  }, {
+    ...mirrorUsesSection,
+    appendSection: true,
+    examples: [mirrorUsesExample],
+    summary: "Odak içindeki çukur aynada görüntü düz ve büyük. Tümsek aynada görüntü düz ve küçük. İki durumda da geri uzantılar aynanın arkasında buluşur.",
+  }, {
+    ...mirrorUsesPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta ayna çerçevesinin içindeki yansımayı bul. Yukarıdaki model, boy karşılaştırmasını gösterir.",
+  }, {
+    ...concaveDistanceTable,
+    appendSection: true,
+    summary: "Çukur aynada u = f iken sonlu görüntü oluşmaz. Tablodaki negatif uzaklık aynanın arkasını gösterir.",
+  }, {
+    ...convexImageSection,
+    appendSection: true,
+    examples: [convexImageExample],
+    summary: "Tümsek aynada uzaklaşan cismin sanal görüntüsü arkadaki F’ye yaklaşır ve küçülür. Çok uzak eksenel nokta F’de nokta görüntü verir.",
+  }];
 const mirrorAdditions = [{
-  ...reflectionWavefrontSection,
-  appendSection: true,
-  examples: [reflectionWavefrontExample],
-  summary: "Yansıma açısı normalden ölçülür. Düz su cephesinin hareket yönü cepheye diktir ve yansımada normalle aynı açı korunur.",
-}, {
-  ...reflectionWavefrontPhotoSection,
-  appendSection: true,
-  summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
-}, {
-  ...reflectedVisibilitySection,
-  appendSection: true,
-  examples: [reflectedVisibilityExample],
-  summary: "Görmek için önce lamba–top yolunu, sonra top–göz yolunu denetle. Yansıyan ışık göze ulaşmalıdır.",
-}, {
-  ...mirrorSegmentSection,
-  appendSection: true,
-  examples: [mirrorSegmentExample],
-  summary: "A ve B uçlarının sanal görüntülerini iki kesikli ışın uzantısıyla ayrı bul. Görüntü parçasının uzunluğu cisimle aynıdır.",
-}, {
-  ...mirrorViewFieldSection,
-  examples: [mirrorViewFieldExample],
-  summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
-}, {
-  ...ambulanceLetteringSection,
-  appendSection: true,
-  examples: [ambulanceLetteringExample],
-  summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
-}];
-const shadowAdditions = [{
-  ...opticalMaterialSection,
-  appendSection: true,
-  examples: [opticalMaterialExample],
-  summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
-}, ...opticalMaterialPhotoSections, {
-  ...coaxialShadowSection,
-  appendSection: true,
-  examples: [coaxialShadowExample],
-  summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
-}, {
-  ...shadowConeSection,
-  appendSection: true,
-  summary: "Perde koninin ucuna geldiğinde tam gölge bir noktaya iner. Koniyi geçince gölgeli bölgede en az bir bölümden ışık gelir.",
-}, {
-  ...shadowObserverSection,
-  appendSection: true,
-  examples: [shadowObserverExample],
-  summary: "K kaynağı göremez. L kaynağın bir bölümünü, M çevresini halka olarak görür.",
-}, {
-  ...litSphereSection,
-  appendSection: true,
-  examples: [litSphereExample],
-  summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
-}];
+    ...reflectionWavefrontSection,
+    appendSection: true,
+    examples: [reflectionWavefrontExample],
+    summary: "Yansıma açısı normalden ölçülür. Düz su cephesinin hareket yönü cepheye diktir ve yansımada normalle aynı açı korunur.",
+  }, {
+    ...reflectionWavefrontPhotoSection,
+    appendSection: true,
+    summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
+  }, {
+    ...reflectedVisibilitySection,
+    appendSection: true,
+    examples: [reflectedVisibilityExample],
+    summary: "Görmek için önce lamba–top yolunu, sonra top–göz yolunu denetle. Yansıyan ışık göze ulaşmalıdır.",
+  }, {
+    ...mirrorSegmentSection,
+    appendSection: true,
+    examples: [mirrorSegmentExample],
+    summary: "A ve B uçlarının sanal görüntülerini iki kesikli ışın uzantısıyla ayrı bul. Görüntü parçasının uzunluğu cisimle aynıdır.",
+  }, {
+    ...mirrorViewFieldSection,
+    examples: [mirrorViewFieldExample],
+    summary: "Ayna uçlarından geçen iki sınırı yansıyan ışınlar, sanal göz veya normallerle ayrı kur. Üç yöntem aynı duvar aralığını verir.",
+  }, {
+    ...ambulanceLetteringSection,
+    appendSection: true,
+    examples: [ambulanceLetteringExample],
+    summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
+  }];
+const shadowAdditions = [verticalShadowSupplement, equalShadowSupplement, {
+    title: "Tek noktasal kaynakta sınırlar",
+    figureTitle: "Tek noktasal kaynakta sınırlar",
+    paragraphs: [],
+    summary: "Perdeye önden bakınca opak diskin gölgesi dairedir. Benzerlik oranı kaynak–perde bölü kaynak–disk uzaklığıdır.",
+  }, {
+    title: "Perde uzaklığını doğru topla",
+    figureTitle: pointShadowSolutionTitle,
+    paragraphs: [],
+    workedStep: { title: "Perde uzaklığını doğru topla", index: 1 },
+  }, {
+    ...opticalMaterialSection,
+    appendSection: true,
+    examples: [opticalMaterialExample],
+    summary: "Saydam malzeme ayrıntıyı gösterebilir, yarı saydam malzeme ışığı dağıtır, opak malzeme ışığı arkasına geçirmez.",
+  }, ...opticalMaterialPhotoSections, {
+    ...coaxialShadowSection,
+    appendSection: true,
+    examples: [coaxialShadowExample],
+    summary: "Ortak eksende tam gölgenin yarıçapı küçük dairenin yarıçapıdır. Yarı gölgede yalnız bir kaynaktan ışık gelir.",
+  }, {
+    ...shadowConeSection,
+    appendSection: true,
+    summary: "Perde koninin ucuna geldiğinde tam gölge bir noktaya iner. Koniyi geçince gölgeli bölgede en az bir bölümden ışık gelir.",
+  }, {
+    ...shadowObserverSection,
+    appendSection: true,
+    examples: [shadowObserverExample],
+    summary: "K kaynağı göremez. L kaynağın bir bölümünü, M çevresini halka olarak görür.",
+  }, {
+    ...litSphereSection,
+    appendSection: true,
+    examples: [litSphereExample],
+    summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
+  }];
+const refractionAdditions = [threeMediaSupplement, {
+    ...refractionPairSection,
+    appendSection: true,
+    examples: [refractionPairExample],
+    summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+  }, {
+    ...spoonPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta bardağın su çizgisi ile kaşığın biçim değişikliğini bul. Model düz su yüzeyine bakışı açıklar.",
+  }, {
+    ...spoonRefractionSection,
+    appendSection: true,
+    examples: [spoonRefractionExample],
+    summary: "Yüzeye dike yakın bakışta gerçek 8 cm derinlik yaklaşık 6 cm görünür. Gerçek uç sabitken görünen uç ışının açısıyla yer değiştirir.",
+  }, {
+    ...rainbowPhotoSection,
+    appendSection: true,
+    summary: "Parlak birincil yayda kırmızı dışta, mavi ve mor tonlar içtedir. Soluk ikincil yayın renk sırası tersine döner.",
+  }, {
+    ...rainbowRaySection,
+    appendSection: true,
+    examples: [rainbowRayExample],
+    summary: "Bir su damlasında iki kırılma ve bir iç yansıma birincil gökkuşağının yolunu verir. Örnek sınır açıları kırmızı 42,37°, mor 40,65°. Açı, Güneş’in karşı yönünden ölçülür.",
+  }, {
+    ...roadMiragePhotoSection,
+    appendSection: true,
+    summary: "Fotoğraftaki uzak araçların altındaki parlak görüntü, sıcak asfalt üzerindeki indis değişimiyle açıklanır.",
+  }, {
+    ...roadMirageSection,
+    appendSection: true,
+    examples: [roadMirageExample],
+    summary: "Değişen hava indisi ışığı hava içinde döndürür. Gerçek ışın yola değmeden göze ulaşır. Düz geri uzantı asfalt düzeyine doğru gider.",
+  }, {
+    ...snellReverseSection,
+    appendSection: true,
+    examples: [snellReverseExample],
+    summary: "Kırılma yolu tersten izlenebilir. Yön değişince i ile r ve n₁ ile n₂ yer değiştirir. Frekans sabitken ortam içindeki dalga boyu değişir.",
+  }, {
+    ...sphereRefractionSection,
+    appendSection: true,
+    examples: [sphereRefractionExample],
+    summary: "Cam kürede giriş ve çıkış normalleri ayrı temas noktasından merkeze gider. Merkez doğrultusundaki ışın iki yüzeye dik gelir.",
+  }, {
+    ...criticalFourSection,
+    appendSection: true,
+    examples: [criticalFourExample],
+    summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
+  }, {
+    ...apparentDistanceSection,
+    appendSection: true,
+    examples: [apparentDistanceExample],
+    summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
+  }, {
+    ...opticalPlateSection,
+    appendSection: true,
+    examples: [opticalPlateExample],
+    summary: "Paralel levhada ışın aynı açıyla çıkar. Kesikli ilk yol ile çıkan ışın arasındaki dik uzaklık, yana kaymadır.",
+  }];
 
 describe("depth 0.213.0 TYT Fizik optik", () => {
   it("keeps the accepted guide, table sections, and ordered examples alongside later optics material", () => {
@@ -170,37 +253,7 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
         id === "golge-yari-golge" ? shadowAdditions :
         id === "duzlem-ayna" ? mirrorAdditions :
         id === "kuresel-aynalar" ? sphericalAdditions :
-        id === "isigin-kirilmasi" ? [threeMediaSupplement, {
-          ...refractionPairSection,
-          appendSection: true,
-          examples: [refractionPairExample],
-          summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
-        }, {
-          ...snellReverseSection,
-          appendSection: true,
-          examples: [snellReverseExample],
-          summary: "Kırılma yolu tersten izlenebilir. Yön değişince i ile r ve n₁ ile n₂ yer değiştirir. Frekans sabitken ortam içindeki dalga boyu değişir.",
-        }, {
-          ...sphereRefractionSection,
-          appendSection: true,
-          examples: [sphereRefractionExample],
-          summary: "Cam kürede giriş ve çıkış normalleri ayrı temas noktasından merkeze gider. Merkez doğrultusundaki ışın iki yüzeye dik gelir.",
-        }, {
-          ...criticalFourSection,
-          appendSection: true,
-          examples: [criticalFourExample],
-          summary: "Camdan havaya geçişte i=0 yönü korur. Sınır açısında r=90° olur. Sınırın üstünde ışın camda tam yansır.",
-        }, {
-          ...apparentDistanceSection,
-          appendSection: true,
-          examples: [apparentDistanceExample],
-          summary: "Gerçek yer sabit kalır. Geri uzantı havadan suya bakışta görünen uzaklığı küçültür, ters yönde artırır.",
-        }, {
-          ...opticalPlateSection,
-          appendSection: true,
-          examples: [opticalPlateExample],
-          summary: "Paralel levhada ışın aynı açıyla çıkar. Kesikli ilk yol ile çıkan ışın arasındaki dik uzaklık, yana kaymadır.",
-        }] : [];
+        id === "isigin-kirilmasi" ? refractionAdditions : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);
       const appendedExamples = [...examples, ...later.flatMap((entry) => "examples" in entry ? entry.examples ?? [] : [])];
       expect(raw.sections.map(({ title }) => title)).not.toContain(supplement.title);
@@ -218,8 +271,12 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
         expect(row).toHaveLength(section.table!.headers.length);
         for (const c of row) expect(c).not.toMatch(/NaN|Infinity|undefined|-\d/);
       }
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples.slice(-appendedExamples.length)).toEqual(appendedExamples);
+      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples.map(example =>
+        id === "golge-yari-golge" && example.title === "Perde uzaklığını doğru topla"
+          ? { ...example, steps: example.steps.map((step, index) => index === 1 ? { ...step, figureTitle: pointShadowSolutionTitle } : step) }
+          : example,
+      ));
+      expect(shown.examples.slice(raw.examples.length)).toEqual(appendedExamples);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
@@ -235,6 +292,10 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
       expect(sheetSection.text).toEqual([supplement.summary]);
       expect(sheet.examples.slice(-appendedExamples.length).map(({ title }) => title)).toEqual(appendedExamples.map(({ title }) => title));
       expect(sheet.cautions.slice(-appendedExamples.length)).toEqual(appendedExamples.map(({ pitfall }) => pitfall));
+      if (id === "golge-yari-golge") {
+        const worked = sheet.examples.find(({ title }) => title === "Perde uzaklığını doğru topla");
+        expect(worked?.stepFigures?.[1]).toBe(pointShadowSolutionTitle);
+      }
     }
   });
 
