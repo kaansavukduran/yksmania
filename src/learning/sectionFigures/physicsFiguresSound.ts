@@ -4,6 +4,8 @@ import { bellJarCases, bellJarTitle } from "../mebiSoundMedium";
 import { mebiBottlePitchFigures } from "./mebiBottlePitchFigures";
 import { mebiSoundStringControlsFigures } from "./mebiSoundStringControlsFigures";
 import { mebiSoundIntensityFigures } from "./mebiSoundIntensityFigures";
+import { soundPitchTitle } from "../soundPitchObservation";
+import { soundPitchFigure } from "./soundPitchFigure";
 import { mebiTuningForkResonanceFigures } from "./mebiTuningForkResonanceFigures";
 import { mebiSonarEchoFigures } from "./mebiSonarEchoFigures";
 import { ultrasoundEchoTitle } from "../mebiEchoApplications";
@@ -305,6 +307,7 @@ export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
     ...mebiBottlePitchFigures,
     ...mebiSoundStringControlsFigures,
     ...mebiSoundIntensityFigures,
+    [soundPitchTitle]: soundPitchFigure,
     ...mebiTuningForkResonanceFigures,
     ...mebiSonarEchoFigures,
     [ultrasoundEchoTitle]: ultrasoundEchoFigure,

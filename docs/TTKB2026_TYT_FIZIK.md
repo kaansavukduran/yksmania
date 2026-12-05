@@ -679,3 +679,7 @@ MEBİ fiziksel 155, basılı 153. sayfadaki iki yansıma çiziminde, K ve L’ni
 ## Parabolik engelde ortak odak
 
 MEBİ fiziksel 160, basılı 158. sayfanın parabolik engel notu, ideal yansıma yasasıyla incelendi. Su derinliği sabit, gelen yollar simetri eksenine paralel. Parabolde yansıyan yollar ortak F odağına yönelir. Örnek geometride 5 + 2 ve 4,5 + 2,5 cm yolları aynı süratle aynı anda odağa varır. Oklar yüzeyin normalinden hesaplanır. Kıyı örneği ve dairesel engeller mevcut ayrı bölümlerindedir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=160) · [OpenStax parabolün yansıtma özelliği](https://openstax.org/books/precalculus-2e/pages/10-3-the-parabola)
+
+## Eş sürede pes ve tiz ses
+
+MEBİ fiziksel 164, basılı 162. sayfadaki aslan ve kanarya örnekleri lisanslı gerçek fotoğraflarla işlendi. İki genliği eşit ve zaman ölçeği 20 ms olan grafik, 200 ve 400 Hz örneklerinde 4 ve 8 tam titreşim gösterir. Frekans değiştirilince periyot aynı hesapla güncellenir. Sayısal frekanslar özgün model değerleridir. Şişe ve tel modelleri kendi bölümlerindedir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=164) · [Aslan](https://commons.wikimedia.org/w/index.php?title=File:Male_Lion.jpg&oldid=1175398789) · [Kanarya](https://commons.wikimedia.org/w/index.php?title=File:A_yellow_domestic_canary_on_a_stick.jpg&oldid=779149706)

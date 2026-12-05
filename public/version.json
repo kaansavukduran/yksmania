@@ -1,8 +1,8 @@
 {
-  "version": "0.1034.0",
+  "version": "0.1035.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su dalgasının parabolik engelden odağa giden yollarını karşılaştır. Odağın konumu değişirken aynı anda varma koşulunu incele.",
-    "en": "Compare water-wave paths reflected by a parabolic barrier. Move the focus and check when the paths arrive together."
+    "tr": "Aslan ve kanarya örnekleriyle pes ve tiz sesi karşılaştır. Aynı 20 milisaniyede iki sesin kaç tam titreşim yaptığını grafikten oku.",
+    "en": "Compare low and high pitch with lion and canary examples. Count the complete cycles in the same 20 milliseconds."
   }
 }
