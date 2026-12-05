@@ -1,8 +1,8 @@
 {
-  "version": "0.998.0",
+  "version": "0.999.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı dersinde ve Kopya Kağıdı’nda geçen süreyi ve direnci değiştir. Devre ve enerji grafiği, gücün hangi durumda sabit kaldığını birlikte gösterir.",
-    "en": "Change the elapsed time and resistance in the Electricity lesson and cheat sheet. The circuit and energy graph show when power stays constant."
+    "tr": "Elektrik Akımı dersi ve Kopya Kağıdı’nda yedi aletin güç, süre ve enerji tablosunu incele. Buzdolabı ve fırını aynı ölçekle sırayla karşılaştır.",
+    "en": "Compare seven appliances by power, time, and energy in the Electricity lesson and cheat sheet. Toggle between a fridge and an oven on the same graph scale."
   }
 }
