@@ -421,6 +421,7 @@ import { vakfiyeConditionSection } from "./vakfiyeConditionEvidence";
 import { ottomanTransferPracticeSection } from "./ottomanTransferPractice";
 import { ottomanTradePrivilegeSupplement } from "./ottomanTradePrivilege";
 import { ottomanFourFrontsSupplement } from "./ottomanFourFronts";
+import { ottomanAmasyaSupplement } from "./ottomanAmasyaEvidence";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1691,7 +1692,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     title: "Olay listesinden gerekçeli yoruma geç",
     figureTitle: "Olay listesinden gerekçeli yoruma geç",
     paragraphs: [],
-  }, ottomanFourFrontsSupplement, ottomanTradePrivilegeSupplement],
+  }, ottomanFourFrontsSupplement, ottomanTradePrivilegeSupplement, ottomanAmasyaSupplement],
   "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ottomanRoleCluesSection, ottomanCityServicesSection, vakfiyeConditionSection, ottomanTransferPracticeSection, ...depth228Supplements["osmanli-medeniyeti"]],
   "osmanli-askeri-teskilat": [
     earlyOttomanForcesSection,

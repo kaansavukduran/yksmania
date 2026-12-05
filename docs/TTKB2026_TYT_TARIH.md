@@ -256,3 +256,7 @@ Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.5 ve OGM Tarih 10 fiziksel v
 ## Dört cephenin sonuçlarını karşılaştır
 
 Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.4 ve 4/1.6. Orta Avrupa, Doğu, Akdeniz ve Hint Okyanusu için rakip, araç ve sonuç ayrı satırlarda. Öğrenci dört kartı klavyeyle açıp Viyana kuşatmasını fetih ve diplomasiyle karşılaştırır. Orta Avrupa için Macar Krallığı ile Habsburglar ayrı anılır. [OGM Harita 5.7](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=142) · [OGM Viyana kuşatması](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=144) · [OGM 1533 İstanbul Antlaşması](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=145) · [TDV Amasya Antlaşması](https://islamansiklopedisi.org.tr/amasya-antlasmasi)
+
+## Tebriz’e giriş ve Amasya barışı
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 4/1.6 ve 6. Ders ve Kopya Kağıdı aynı sefer haritasını, üç tarihli kayıt tablosunu ve özgün çözümü açar. Tebriz’e 1534 ve 1548’deki geçici girişler, Bağdat ve Basra üzerindeki Osmanlı idaresinin 1555’te tanınması ve 1585’teki ayrı yönetim değişikliği karşılaştırılır. OGM Tarih 10 fiziksel 148’deki Tebriz ifadesi TDV’nin şehir tarihi ve antlaşma maddesiyle çapraz denetlendi. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=148) · [TDV Amasya Antlaşması](https://islamansiklopedisi.org.tr/amasya-antlasmasi) · [TDV Tebriz](https://islamansiklopedisi.org.tr/tebriz)
