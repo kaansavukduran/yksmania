@@ -30,6 +30,25 @@ export function learning(state: AppState) {
   };
 }
 
+export async function expectWholeWords(table: Locator) {
+  await table.page().evaluate(() => document.fonts.ready);
+  const splitWords = await table.evaluate((element) => {
+    const result: string[] = [];
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (!node.parentElement?.closest("caption, th, td") || !node.parentElement.getClientRects().length) continue;
+      for (const word of (node.textContent ?? "").matchAll(/\p{L}+/gu)) {
+        const range = document.createRange();
+        range.setStart(node, word.index!);
+        range.setEnd(node, word.index! + word[0].length);
+        if (range.getClientRects().length > 1) result.push(word[0]);
+      }
+    }
+    return result;
+  });
+  expect(splitWords).toEqual([]);
+}
+
 export async function captureStudyDiagram(page: Page, diagram: Locator, path: string) {
   await page.evaluate(async () => { await document.fonts.ready; });
   await expect.poll(() => diagram.evaluate(async (element) => {

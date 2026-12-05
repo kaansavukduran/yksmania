@@ -1,3 +1,4 @@
+import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
 import {
@@ -1319,6 +1320,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
   }],
+  ...ottomanOfficeQuestionFigures.map(({ id, ...binding }): [string, FigureBinding] => [
+    id,
+    {
+      ...binding,
+      title: "OGM Tarih 10 · Beylikten Devlete Osmanlı Medeniyeti",
+      pageLabel: "Fiziksel 2. sayfa",
+      publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2",
+    },
+  ]),
   [ottomanUrbanQuestionId, {
     stemRevision: "069fa80985852c",
     helpRevision: "03d7d8826b50f2",

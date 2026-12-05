@@ -1,8 +1,8 @@
 {
-  "version": "0.1090.0",
+  "version": "0.1091.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Şehirleşme sorusunda yapıların kurulma zamanını, sonradan bağlandıkları hizmet ağını ve eski mahallelerin kullanımını ayrı tablolardan oku.",
-    "en": "Read the urban history question with separate tables for construction dates, later shared services and the continued use of older neighborhoods."
+    "tr": "Üç Osmanlı Medeniyeti sorusunda görev ile statüyü, maliye ile belge düzenini ve fetva ile mahkeme kaydını kendi tablolarından ayır.",
+    "en": "Use the tables in three Ottoman civilisation questions to distinguish roles, offices and what a legal opinion establishes."
   }
 }

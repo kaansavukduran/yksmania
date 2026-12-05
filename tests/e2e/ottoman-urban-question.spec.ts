@@ -1,28 +1,10 @@
-import { expect, test, type Locator } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { forge026HistoryLessons } from "../../src/learning/forge026History";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "../../src/learning/ottomanUrbanQuestionFigures";
-import { prepare, pressRecordedHelpStep, storage } from "./helpers/revisedCourse";
+import { expectWholeWords, prepare, pressRecordedHelpStep, storage } from "./helpers/revisedCourse";
 
 const lessonId = "osmanli-medeniyeti-ileri";
 
-async function expectWholeWords(table: Locator) {
-  await table.page().evaluate(() => document.fonts.ready);
-  const splitWords = await table.evaluate((element) => {
-    const result: string[] = [];
-    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
-    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-      if (!node.parentElement?.closest("caption, th, td") || !node.parentElement.getClientRects().length) continue;
-      for (const word of (node.textContent ?? "").matchAll(/\p{L}+/gu)) {
-        const range = document.createRange();
-        range.setStart(node, word.index!);
-        range.setEnd(node, word.index! + word[0].length);
-        if (range.getClientRects().length > 1) result.push(word[0]);
-      }
-    }
-    return result;
-  });
-  expect(splitWords).toEqual([]);
-}
 
 
 test("keeps construction dates and later city use separate through the question and help", async ({ page, context }, info) => {

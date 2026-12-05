@@ -230,3 +230,7 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 7/5.3, 8/6.4. Ayrıntılı inceleme
 ## Şehirleşme sorusunda üç kayıt
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 8/6.1, OGM ünitesinin fiziksel 3. sayfasındaki şehir dönüşümü. Var olan şehirleşme sorusunun kayıt, ipucu ve üç çözüm adımı tabloları. Soru metni, seçenek sırası ve cevap anahtarı korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)
+
+## Görev, statü ve belge sorularında kayıt
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.4 ve 8/6.1–6.3, OGM Tarih 10 özetinin fiziksel 2. sayfası. İlk üç özgün soruda ilmiye görevi ve tarihsel statü, kalemiye içindeki iki işlev ve fetvanın kanıt sınırı ayrı tablolarla okunur. İpucu soruları düşünme alanını gösterir. Çözüm tabloları ilgili adım açıldığında görünür. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=2)
