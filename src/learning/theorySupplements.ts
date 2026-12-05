@@ -243,6 +243,8 @@ import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { flowPressureObservationSupplements } from "./flowPressureObservations";
 import { ductPressureSupplement } from "./ductPressure";
+import { seismicIntensitySupplement } from "./mebiSeismicIntensity";
+import { acousticObservationSupplements } from "./mebiAcousticObservations";
 import { playedGuitarSupplement } from "./guitarStringObservation";
 import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
 import { parabolicWaterSupplement } from "./parabolicWater";
@@ -360,6 +362,7 @@ import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplem
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
+import { spherePhotometrySupplement } from "./mebiSpherePhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
 import { lensRaysExample, lensRaysSection } from "./mebiLensRays";
@@ -371,8 +374,12 @@ import { criticalFourExample, criticalFourSection } from "./mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
+import { spoonPhotoSection, spoonRefractionExample, spoonRefractionSection } from "./mebiSpoonRefraction";
+import { rainbowPhotoSection, rainbowRayExample, rainbowRaySection } from "./mebiRainbowRay";
+import { roadMirageExample, roadMiragePhotoSection, roadMirageSection } from "./mebiRoadMirage";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
+import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
@@ -382,6 +389,9 @@ import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiRe
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
+import { pointShadowSolutionTitle } from "./mebiPointShadow";
+import { equalShadowSupplement } from "./mebiShadowObservers";
+import { verticalShadowSupplement } from "./mebiVerticalSourceShadow";
 import { coaxialShadowExample, coaxialShadowSection } from "./mebiCoaxialShadow";
 import { opticalMaterialExample, opticalMaterialPhotoSections, opticalMaterialSection } from "./mebiOpticalMaterials";
 import { depth214Supplements } from "./depth214";
@@ -1131,6 +1141,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [mirrorScreenExample],
     summary: "Yansıyan ışınlar gerçekten buluştuğunda görüntü perdeye düşer. Odakta ışınlar paralel kalır. Odak içindeki sanal görüntü yalnız geri uzantıların kesişimiyle bulunur.",
   }, {
+    ...mirrorUsesSection,
+    appendSection: true,
+    examples: [mirrorUsesExample],
+    summary: "Odak içindeki çukur aynada görüntü düz ve büyük. Tümsek aynada görüntü düz ve küçük. İki durumda da geri uzantılar aynanın arkasında buluşur.",
+  }, {
+    ...mirrorUsesPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta ayna çerçevesinin içindeki yansımayı bul. Yukarıdaki model, boy karşılaştırmasını gösterir.",
+  }, {
     ...concaveDistanceTable,
     appendSection: true,
     summary: "Çukur aynada u = f iken sonlu görüntü oluşmaz. Tablodaki negatif uzaklık aynanın arkasını gösterir.",
@@ -1169,7 +1188,17 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [ambulanceLetteringExample],
     summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
   }],
-  "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], {
+  "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], verticalShadowSupplement, equalShadowSupplement, {
+    title: "Tek noktasal kaynakta sınırlar",
+    figureTitle: "Tek noktasal kaynakta sınırlar",
+    paragraphs: [],
+    summary: "Perdeye önden bakınca opak diskin gölgesi dairedir. Benzerlik oranı kaynak–perde bölü kaynak–disk uzaklığıdır.",
+  }, {
+    title: "Perde uzaklığını doğru topla",
+    figureTitle: pointShadowSolutionTitle,
+    paragraphs: [],
+    workedStep: { title: "Perde uzaklığını doğru topla", index: 1 },
+  }, {
     ...opticalMaterialSection,
     appendSection: true,
     examples: [opticalMaterialExample],
@@ -1194,7 +1223,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [litSphereExample],
     summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
   }],
-  "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
+  "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], spherePhotometrySupplement, {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",
     paragraphs: [],
@@ -1224,6 +1253,33 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [refractionPairExample],
     summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+  }, {
+    ...spoonPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta bardağın su çizgisi ile kaşığın biçim değişikliğini bul. Model düz su yüzeyine bakışı açıklar.",
+  }, {
+    ...spoonRefractionSection,
+    appendSection: true,
+    examples: [spoonRefractionExample],
+    summary: "Yüzeye dike yakın bakışta gerçek 8 cm derinlik yaklaşık 6 cm görünür. Gerçek uç sabitken görünen uç ışının açısıyla yer değiştirir.",
+  }, {
+    ...rainbowPhotoSection,
+    appendSection: true,
+    summary: "Parlak birincil yayda kırmızı dışta, mavi ve mor tonlar içtedir. Soluk ikincil yayın renk sırası tersine döner.",
+  }, {
+    ...rainbowRaySection,
+    appendSection: true,
+    examples: [rainbowRayExample],
+    summary: "Bir su damlasında iki kırılma ve bir iç yansıma birincil gökkuşağının yolunu verir. Örnek sınır açıları kırmızı 42,37°, mor 40,65°. Açı, Güneş’in karşı yönünden ölçülür.",
+  }, {
+    ...roadMiragePhotoSection,
+    appendSection: true,
+    summary: "Fotoğraftaki uzak araçların altındaki parlak görüntü, sıcak asfalt üzerindeki indis değişimiyle açıklanır.",
+  }, {
+    ...roadMirageSection,
+    appendSection: true,
+    examples: [roadMirageExample],
+    summary: "Değişen hava indisi ışığı hava içinde döndürür. Gerçek ışın yola değmeden göze ulaşır. Düz geri uzantı asfalt düzeyine doğru gider.",
   }, {
     ...snellReverseSection,
     appendSection: true,
@@ -1871,7 +1927,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [earthquakeProtectionExample],
     summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
-  }, ...soundPitchSupplements],
+  }, ...soundPitchSupplements, ...acousticObservationSupplements, seismicIntensitySupplement],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",

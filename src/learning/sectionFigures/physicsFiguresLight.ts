@@ -1,4 +1,7 @@
 import { ang, ball, circle, poly, seg, txt, v, vec, type El, type FigureDef, type V } from "./figureKit";
+import {
+  sphereLuminousIntensityCd, spherePatchAreaM2, spherePhotometry, spherePhotometryTitle,
+} from "../mebiSpherePhotometry";
 import { mebiLampPhotometryFigures } from "./mebiLampPhotometryFigures";
 import { mebiLightBeamDistanceFigures } from "./mebiLightBeamDistanceFigures";
 import { mebiCrookesRadiometerFigures } from "./mebiCrookesRadiometerFigures";
@@ -104,33 +107,39 @@ const tilt: FigureDef = {
 
 /* ---------- 3. Küre: toplam akı sabit ---------- */
 const sphere: FigureDef = {
-  caption:
-    "Sürgüyle kaynağı saran kürenin yarıçapını büyüt. Her yöne eşit yayan noktasal kaynakta kürenin topladığı toplam akı Φ = 4πI hep aynıdır (I = 15 cd → 60π lm ≈ 188,5 lm); aynı akı daha büyük alana yayıldığından yüzeydeki E düşer.",
-  alt: "Merkezde kaynak ve her yöne çıkan on altı ışın; çevresinde yarıçapı değişen kesik bir küre kesiti ve üzerinde birim alanı temsil eden küçük bir yay parçası.",
-  param: { label: "Küre yarıçapı r", min: 1, max: 3, step: 1, init: 1, unit: "m" },
-  draw: (r) => {
-    const els: El[] = [];
-    const R = r * 1.2;
-    for (let i = 0; i < 16; i++) {
-      const a = (i * Math.PI) / 8;
-      els.push(vec(v(Math.cos(a) * 0.45, Math.sin(a) * 0.45), v(Math.cos(a) * 3.9, Math.sin(a) * 3.9), { tone: "a", thin: true }));
-    }
-    els.push(circle(v(0, 0), R, { tone: "c", bold: true, dash: true }));
-    // A fixed-size patch on the sphere: fewer rays cross it as r grows.
-    const half = 0.5 / R;
-    const arc: V[] = [];
-    for (let i = 0; i <= 10; i++) {
-      const a = Math.PI / 4 - half + (i / 10) * 2 * half;
-      arc.push(v(Math.cos(a) * R, Math.sin(a) * R));
-    }
-    els.push(poly(arc, { tone: "warn", open: true, bold: true }), txt(v(Math.cos(Math.PI / 4) * (R + 0.35), Math.sin(Math.PI / 4) * (R + 0.35)), "1 m² parça", "ne", { tone: "warn", small: true, bold: true }));
-    els.push(ball(v(0, 0), 0.32, "a"));
-    els.push(txt(v(-4.3, 4.3), " ", "c"), txt(v(5.6, -4.3), " ", "c"));
+  caption: "Yarıçapı büyüt. Kaynak aynı ışık şiddetiyle bütün yönlere yayar. Turuncu 1 m² parçanın kaynaktan görünen açıklığı küçülür.",
+  alt: "Merkezde ışık kaynağı ve dışa doğru temsili ışınlar. Kesik çember küre kesiti. Turuncu yay ve iki kesik sınır, 1 metrekarelik küre parçasının kapladığı yönleri gösterir.",
+  param: { label: "Küre yarıçapı r", min: 1, max: 3, step: 1, init: 1, unit: " m" },
+  draw: (radiusM) => {
+    const { solidAngleSr, halfAngleRad, totalLumens, patchLumens, illuminanceLux } = spherePhotometry(radiusM);
+    const center = v(0, 0);
+    const patchDirection = Math.PI / 4;
+    const drawRadius = radiusM * 1.2;
+    const point = (angle: number, radius: number): V => v(Math.cos(angle) * radius, Math.sin(angle) * radius);
+    const arc = Array.from({ length: 17 }, (_, i) =>
+      point(patchDirection + halfAngleRad * (i / 8 - 1), drawRadius),
+    );
+    const rays = Array.from({ length: 16 }, (_, i) => {
+      const angle = i * Math.PI / 8;
+      const crossesPatch = Math.abs(angle - patchDirection) <= halfAngleRad;
+      return vec(point(angle, 0.38), point(angle, 3.9), { tone: crossesPatch ? "warn" : "muted", thin: true });
+    });
     return {
-      els,
+      els: [
+        ...rays,
+        circle(center, drawRadius, { tone: "c", bold: true, dash: true }),
+        seg(center, arc[0], { tone: "warn", dash: true }),
+        seg(center, arc[arc.length - 1], { tone: "warn", dash: true }),
+        poly(arc, { tone: "warn", open: true, bold: true, smooth: true }),
+        txt(point(patchDirection, drawRadius + 0.45), `${spherePatchAreaM2} m² parça`, "ne", { tone: "warn", small: true, bold: true }),
+        ball(center, 0.32, "a"),
+        txt(v(-4.3, 4.4), " ", "c"),
+        txt(v(6.3, -4.4), " ", "c"),
+      ],
       readout: [
-        `r = ${r} m: Φ (bütün küre) = 4π × 15 = 60π ≈ 188,5 lm · E = 15 / ${r}² ≈ ${fmt(15 / (r * r))} lx`,
-        "2018 TYT Fen 6 mantığı: uzaklıkla I ve tam küreye düşen toplam Φ değişmez, yüzeydeki E değişir. Küçük bir ekrana düşen kısmi akı ise sabit olmak zorunda değildir.",
+        `1 m² parça · ${fmt(solidAngleSr, 3)} sr · ${fmt(patchLumens)} lm.`,
+        `Yüzeyde ${fmt(illuminanceLux)} lx. Bütün kürede ${fmt(totalLumens)} lm.`,
+        `Kaynak ${sphereLuminousIntensityCd} cd. Çizgideki oklar ışın yönlerini temsil eder.`,
       ],
     };
   },
@@ -171,7 +180,7 @@ export const physicsFiguresLight: Record<string, Record<string, FigureDef>> = {
     ...mebiLightBeamDistanceFigures,
     ...mebiCrookesRadiometerFigures,
     "Kaynak olanla görüneni ayır": seen,
-    "Candela, lümen ve lüksü yerlerine koy": sphere,
+    [spherePhotometryTitle]: sphere,
     "Ters kareyi geometriden türet": inverse,
     "Açıyı yüzeyle değil normalle ölç": tilt,
   },

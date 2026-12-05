@@ -5,6 +5,7 @@ import { playedGuitarPhotoTitle } from "../guitarStringObservation";
 import { playedGuitarPhoto } from "./guitarStringObservationPhoto";
 import { microwaveOvenPhotoTitle } from "../mebiMicrowaveOven";
 import { microwaveOvenPhoto } from "./mebiMicrowaveOvenPhoto";
+import { acousticObservationPhotos } from "./acousticObservationPhotos";
 import { soundPitchPhotos } from "./soundPitchPhotos";
 import { areaPressurePhotos } from "./areaPressurePhotos";
 import { pressureFeetPhotos } from "./pressureFeetPhotos";
@@ -177,6 +178,12 @@ import { coastalWaterLicence, coastalWaterSource } from "../mebiCoastalWater";
 import { coastalWaterPhoto } from "./mebiCoastalWaterPhoto";
 import { visibleMirrorRayTitle } from "../mebiVisibleMirror";
 import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirrorPhoto";
+import { spoonPhotoTitle } from "../mebiSpoonRefraction";
+import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
+import { rainbowPhotoTitle } from "../mebiRainbowRay";
+import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
+import { roadMiragePhotoTitle } from "../mebiRoadMirage";
+import roadMirageImage from "../../assets/asphalt-mirage-yuri-khristich-cc0.jpg";
 import { handRadiograph, handRadiographSource } from "./mebiHandRadiograph";
 import { geometryFigures031 } from "./geometryFigures031";
 import { geometryFigures032a } from "./geometryFigures032a";
@@ -843,9 +850,14 @@ for (const pack of figurePacks)
   for (const [guide, figures] of Object.entries(pack))
     sectionFigures[guide] = { ...(sectionFigures[guide] ?? {}), ...figures };
 
+const mirrorLessonPhoto = {
+  figure: visibleMirrorPhoto,
+  url: visibleMirrorPhotoSource,
+  credit: "Jake Weirick · Wikimedia Commons · CC0 1.0",
+} satisfies LessonPhoto;
 const waveLessonPhotos = new Map<string, LessonPhoto>([
   [thermographyPhoto.title, { figure: thermographyPhoto, url: thermographySourceURL, credit: "MartinThoma · Wikimedia Commons · CC0 1.0" }],
-  [visibleMirrorPhoto.title, { figure: visibleMirrorPhoto, url: visibleMirrorPhotoSource, credit: "Jake Weirick · Wikimedia Commons · CC0 1.0" }],
+  [visibleMirrorPhoto.title, mirrorLessonPhoto],
   [handRadiograph.title, { figure: handRadiograph, url: handRadiographSource, credit: "Jochen Lengerke · Wikimedia Commons · CC0 1.0" }],
   [playedGuitarPhotoTitle, playedGuitarPhoto],
   [microwaveOvenPhotoTitle, microwaveOvenPhoto],
@@ -858,6 +870,47 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
+  ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
+  ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: spoonPhotoTitle,
+      alt: "Şeffaf bir bardakta metal kaşığın üst sapı hava içinde. Su çizgisi kaşığın geniş kısmının önünden geçiyor. Su içinde kaşığın kenarları farklı görünür.",
+      src: spoonImage,
+      width: 960,
+      height: 1203,
+      assetSHA256: "a33f09d19cb88f9dba37d6d847f1b9eadca88ad855dcefa7410954bcb32ff842",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Light_refraction_in_glass_with_spoon.jpg&oldid=857013103",
+    credit: "Sudzie · Wikimedia Commons · 960 px görüntü",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }], [rainbowPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: rainbowPhotoTitle,
+      alt: "Alaska’da dağların üzerinde parlak gökkuşağı. Parlak yayın dış kenarı kırmızı, iç kenarı mavi ve mor tonlu. Yukarıda daha soluk ikinci bir yay var.",
+      src: rainbowImage,
+      width: 960,
+      height: 504,
+      assetSHA256: "31aca7c20b2072f271496cb8f6550f72fd8dd628aab87c90a16a0d268145f7b2",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109",
+    credit: "Eric Rolph · Wikimedia Commons · 960 px görüntü",
+    licence: { label: "CC BY-SA 2.5", url: "https://creativecommons.org/licenses/by-sa/2.5/" },
+  }], [roadMiragePhotoTitle, {
+    figure: {
+      kind: "image",
+      title: roadMiragePhotoTitle,
+      alt: "Ağaçlarla çevrili asfalt yolda araçlar. Uzaktaki araçların altında su birikintisindeki yansımaya benzeyen parlak, dalgalı biçimler görünüyor.",
+      src: roadMirageImage,
+      width: 428,
+      height: 203,
+      assetSHA256: "8a35f7f1cc6f46aecfe0194da311376525c32a33331106374be640c70d3a46ab",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Mirage_over_a_hot_road.jpg&oldid=1166620646",
+    credit: "Yuri Khristich · Wikimedia Commons",
+    licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
+  }]])],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
   ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
   ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {
@@ -897,7 +950,7 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["ayt-biyoteknoloji", biotechnologySafetyImages],
   ["ekoloji-populasyon", populationFieldPhotos],
   ["ureme-embriyonik-gelisim", fetalUltrasoundPhotos],
-  ["ses-deprem-dalgalari", new Map<string, LessonPhoto>([...fetalUltrasoundPhotos, ...baseIsolationPhotos, ...soundPitchPhotos])],
+  ["ses-deprem-dalgalari", new Map<string, LessonPhoto>([...fetalUltrasoundPhotos, ...baseIsolationPhotos, ...soundPitchPhotos, ...acousticObservationPhotos])],
   ["isik-bilgisi", crookesPhotos],
   ["golge-yari-golge", opticalMaterialPhotos],
   ["dogrusal-hareket", new Map([[walkwayPhotoTitle, walkwayPhoto]])],

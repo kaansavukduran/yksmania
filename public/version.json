@@ -1,8 +1,8 @@
 {
-  "version": "0.1036.1",
+  "version": "0.1050.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Basınç ve dalga çizimlerini ders ile Kopya Kağıdı’nda incele. Din Kültürü ve Tarih’te gerekçe karşılaştırması cihazda kaydedildikten sonra açılır.",
-    "en": "Explore the pressure and wave diagrams in lessons and cheat sheets. Evidence comparisons open after the device saves your work."
+    "tr": "Gölge sorularının çizimlerini, aynaları, prizmaları ve kırılma örneklerini ders ve Kopya Kağıtları’nda incele. Soru verilenleri, ipuçları ve çözüm çizimleri kendi adımlarında açılır.",
+    "en": "Explore shadow questions, mirrors, prisms, and refraction in lessons and cheat sheets. Question diagrams, hints, and solution figures appear at their own steps."
   }
 }

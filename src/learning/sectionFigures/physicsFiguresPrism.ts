@@ -1,5 +1,8 @@
 import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } from "../mebiColorMix";
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
+import { prismPeriscopeSolutionTitle, prismPeriscopeTitle } from "../mebiPrismPeriscope";
+import { prismCameraSolutionTitle, prismCameraTitle } from "../mebiPrismCamera";
+import { porroPrismSolutionTitle, porroPrismTitle } from "../mebiPorroPrisms";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 import { surfaceFigures } from "./physicsFiguresColorSurface";
@@ -48,14 +51,16 @@ const reflect = (d: V, n: V): V => {
   return v(d[0] - k * n[0], d[1] - k * n[1]);
 };
 const faceNormal = (a: V, b: V): V => norm(v(-(b[1] - a[1]), b[0] - a[0]));
-const degOf = (c: number) => (Math.acos(Math.max(-1, Math.min(1, c))) * 180) / Math.PI;
+// The cross product keeps normal incidence stable for dot products near 1.
+const incidenceDegrees = (direction: V, normal: V) =>
+  Math.atan2(Math.abs(direction[0] * normal[1] - direction[1] * normal[0]), Math.abs(dot(direction, normal))) * 180 / Math.PI;
 
 /** Trace a ray through a closed glass polygon; returns path points and events. */
-function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
+function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4, reflectiveFaces: readonly number[] = []) {
   const pts: V[] = [start.p];
   let r = start;
   let inside = false;
-  const events: { at: V; normal: V; kind: "giriş" | "çıkış" | "tam yansıma"; angle: number }[] = [];
+  const events: { at: V; normal: V; kind: "giriş" | "çıkış" | "tam yansıma" | "kaplı yüzeyden yansıma"; angle: number }[] = [];
   for (let step = 0; step < 6; step++) {
     let best: { t: number; q: V; i: number } | null = null;
     for (let i = 0; i < poly0.length; i++) {
@@ -67,7 +72,7 @@ function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
     const a = poly0[best.i];
     const b = poly0[(best.i + 1) % poly0.length];
     const nrm = faceNormal(a, b);
-    const inc = degOf(Math.abs(dot(nrm, r.d)));
+    const inc = incidenceDegrees(r.d, nrm);
     if (!inside) {
       const d2 = refract(r.d, nrm, 1, n);
       if (!d2) break;
@@ -75,9 +80,10 @@ function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
       r = { p: best.q, d: d2 };
       inside = true;
     } else {
-      const d2 = refract(r.d, nrm, n, 1);
+      const coated = reflectiveFaces.includes(best.i);
+      const d2 = coated ? null : refract(r.d, nrm, n, 1);
       if (!d2) {
-        events.push({ at: best.q, normal: nrm, kind: "tam yansıma", angle: inc });
+        events.push({ at: best.q, normal: nrm, kind: coated ? "kaplı yüzeyden yansıma" : "tam yansıma", angle: inc });
         r = { p: best.q, d: norm(reflect(r.d, nrm)) };
       } else {
         events.push({ at: best.q, normal: nrm, kind: "çıkış", angle: inc });
@@ -283,12 +289,226 @@ const rightPrismSolution: FigureDef = {
   draw: value => drawRightPrism(value, 1),
 };
 
+const periscopeUpper = [v(0, 8), v(4, 8), v(0, 12)];
+const periscopeLower = [v(0, 4), v(4, 4), v(4, 0)];
+
+export function tracePrismPeriscope(entryHeight: number) {
+  const start = { p: v(-4, 8 + entryHeight), d: v(1, 0) };
+  const upper = traceGlass(start, periscopeUpper, 1.5);
+  const upperExit = upper.pts[upper.events.length];
+  const lower = traceGlass({ p: upperExit, d: upper.out }, periscopeLower, 1.5, 3.4);
+  const points = [...upper.pts.slice(0, -1), ...lower.pts.slice(1)];
+  return { points, upper, lower };
+}
+
+function periscopeDiagram(entryHeight: number, step: number) {
+  const { points, upper, lower } = tracePrismPeriscope(entryHeight);
+  const visible = step === 0 ? points.slice(0, upper.events.length + 1) : points;
+  const end = points[points.length - 1];
+  const els: El[] = [
+    poly([v(-1.35, 7.2), v(-3.35, 7.2), v(-3.35, .7), v(-1.35, .7)], { tone: "muted", fill: "muted", thin: true }),
+    poly(periscopeUpper, { tone: "b", fill: "b" }),
+    poly(periscopeLower, { tone: "b", fill: "b" }),
+    seg(v(.05, 4), v(.05, 8), { tone: "muted", thin: true }),
+    seg(v(3.95, 4), v(3.95, 8), { tone: "muted", thin: true }),
+    txt(v(-2.35, 4), "Duvar", "c", { small: true, bold: true }),
+    txt(v(2, 13.25), "Üst prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(2, -1.4), "Alt prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(end[0], 4.8), "Göz merceği", "c", { small: true, bold: true }),
+    seg(v(end[0], .86), v(end[0], 3.14), { tone: "b", bold: true }),
+    ...visible.slice(1).map((point, index) => vec(visible[index], point, { tone: "warn", bold: true })),
+    txt(v(-4.4, 13.85), " ", "c"),
+    txt(v(9.1, -1.9), " ", "c"),
+  ];
+  const upperAngle = upper.events.find(event => event.kind === "tam yansıma")?.angle;
+  const lowerAngle = lower.events.find(event => event.kind === "tam yansıma")?.angle;
+  const readout = step === 0
+    ? [`Üst prizmadaki geliş açısı: ${fmt(upperAngle ?? 0)}°.`, "İlk yansımadan sonra ışık tüpte aşağı gider."]
+    : [`Üst ve alt yüzlerde geliş açıları: ${fmt(upperAngle ?? 0)}° ve ${fmt(lowerAngle ?? 0)}°.`, "İki tam yansıma. Işık göze doğru sağa çıkar."];
+  return { els, readout };
+}
+
+const prismPeriscopeFigure: FigureDef = {
+  caption: "Üst açıklıkta ışının giriş yerini kaydır. Oklar üst prizmadan tüpe, alt prizmadan göze ilerler.",
+  alt: "Sol tarafta görüşü kapatan duvar. Üst açıklıktan sağa gelen ışık üst prizmada aşağı, alt prizmada tekrar sağa döner. Göz alttadır.",
+  steps: ["Üst prizmaya kadar", "Göze kadar"],
+  param: { label: "Üst açıklıkta giriş yüksekliği", min: 1, max: 3, step: 0.25, init: 2, unit: " birim" },
+  draw: periscopeDiagram,
+};
+
+const prismPeriscopeSolution: FigureDef = {
+  caption: "Okları soldan göze kadar izle. Giriş ve çıkış farklı yükseklikte, aynı yöndedir.",
+  alt: "Üst ve alt prizmada birer 45 derecelik yansıma. İlk yatay ışın ve göze giren ışın sağa doğru.",
+  draw: () => periscopeDiagram(2, 1),
+};
+
+const cameraMount = [v(-.85, -.85), v(.85, .85)] as const;
+const cameraShutter = 3.1;
+const cameraSensor = 3.8;
+const cameraPrismSlope = Math.tan(Math.PI / 8);
+const cameraPrismSteep = Math.tan(3 * Math.PI / 8);
+const cameraPrismRightTurn = 1.6;
+const cameraPrismTop = 6;
+const cameraPrismSecondHeight = cameraPrismTop - cameraPrismRightTurn;
+const cameraPrismBase = 2.55;
+const cameraPrismIntercept = cameraPrismSecondHeight - cameraPrismSteep * cameraPrismRightTurn;
+const cameraPrismCorner = (cameraPrismTop - cameraPrismIntercept) / (cameraPrismSlope - cameraPrismSteep);
+const cameraPrism: V[] = [
+  v((cameraPrismIntercept - cameraPrismBase) / cameraPrismSteep, cameraPrismBase),
+  v(2.55, cameraPrismBase),
+  v(3.1, 3.1),
+  v(3.1, cameraPrismTop - 3.1 * cameraPrismSlope),
+  v(cameraPrismCorner, cameraPrismTop - cameraPrismCorner * cameraPrismSlope),
+];
+
+export function traceCameraFinder() {
+  const incoming: Ray = { p: v(-6, 0), d: v(1, 0) };
+  const normal = faceNormal(...cameraMount);
+  const contact = hit(incoming, ...cameraMount);
+  if (!contact) throw new Error("Kamera merkez ışını aynaya değmeli.");
+  const turned = reflect(incoming.d, normal);
+  const prism = traceGlass({ p: contact.q, d: turned }, cameraPrism, 1.5, 1.35, [3, 4]);
+  return { prism, incoming, contact };
+}
+
+function cameraPrismDiagram(capture: boolean) {
+  const { prism, incoming, contact } = traceCameraFinder();
+  const cameraOutline = [v(4.1, 3.65), v(4.1, -1.85), v(-3.8, -1.85), v(-3.8, -.9), v(-3.8, .9), v(-3.8, 2), v(-3.65, 2), v(-2.95, 7.75), v(3.25, 5.15), v(4.1, 5.15)];
+  const els: El[] = [
+    poly(cameraOutline, { tone: "muted", thin: true, open: true }),
+    poly(cameraPrism, { tone: "b", fill: "b" }),
+    seg(cameraPrism[3], cameraPrism[4], { tone: "ink", bold: true }),
+    seg(cameraPrism[4], cameraPrism[0], { tone: "ink", bold: true }),
+    seg(v(-3.25, -.94), v(-3.25, .94), { tone: "b", bold: true }),
+    seg(v(-1.05, 1.3), v(1.05, 1.3), { tone: "a", thin: true }),
+    seg(v(4.45, 3.8), v(4.45, 5.05), { tone: "b", bold: true }),
+    seg(v(cameraSensor, -.95), v(cameraSensor, .95), { tone: "b", bold: true }),
+    seg(v(cameraShutter, 1.15), v(cameraShutter, capture ? .64 : -1.15), { tone: "ink", bold: true }),
+    ...(capture ? [
+      seg(v(cameraShutter, -1.15), v(cameraShutter, -.64), { tone: "ink", bold: true }),
+      seg(v(-.85, .85), v(.85, .85), { tone: "ink", bold: true }),
+      vec(incoming.p, v(cameraSensor, 0), { tone: "warn", bold: true }),
+    ] : [
+      seg(...cameraMount, { tone: "ink", bold: true }),
+      vec(incoming.p, contact.q, { tone: "warn", bold: true }),
+      ...prism.pts.slice(1).map((point, i) => vec(prism.pts[i], point, { tone: "warn", bold: true })),
+    ]),
+    txt(v(-3.45, -2.8), "Objektif", "c", { small: true, bold: true }),
+    txt(v(0, -2.8), capture ? "Ayna kalktı" : "Eğik ayna", "c", { small: true, bold: true }),
+    txt(v(3.8, -2.8), "Algılayıcı", "c", { small: true, bold: true }),
+    txt(v(2.65, 2), capture ? "Perde açık" : "Perde kapalı", "c", { small: true }),
+    txt(v(-.6, 8.45), "Beşgen prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(4.8, 5.9), "Optik vizör", "c", { small: true, bold: true }),
+    txt(v(-6.5, 9), " ", "c"),
+    txt(v(6.4, -3.4), " ", "c"),
+  ];
+  return {
+    els,
+    readout: capture
+      ? ["Ayna kalktı, perde açıldı. Işık algılayıcıya gidiyor.", "Optik vizörün ışık yolu kesildi."]
+      : ["Işık eğik aynadan yukarı, prizmadaki iki kaplı yüzeyden optik vizöre döner.", "Perde kapalı. Gösterilen ışın algılayıcıya ulaşmaz."],
+  };
+}
+
+const prismCameraFigure: FigureDef = {
+  caption: "İki adımda aynı kamerayı karşılaştır. Vizörde ayna ışığı yukarı çevirir. Çekimde ayna kalkar ve perde açılır.",
+  alt: "Solda objektif, ortada hareketli ayna. Üstte beşgen prizma ve sağındaki vizör. Sağ altta perde ile algılayıcı. Vizör ve çekim aşamaları ışığın iki ayrı yolunu gösterir.",
+  steps: ["Vizörden bak", "Çekim yap"],
+  draw: (_value, step) => cameraPrismDiagram(step === 1),
+};
+
+const prismCameraSolution: FigureDef = {
+  caption: "Kalkan ayna ve açılan perde ile aynı merkez ışın sağdaki algılayıcıya ulaşır.",
+  alt: "Ayna yukarı çekilmiş, perde açık. Merkez ışın soldaki objektiften sağdaki algılayıcıya düz ilerliyor.",
+  draw: () => cameraPrismDiagram(true),
+};
+
+type R3 = readonly [number, number, number];
+
+const porroTriangle = [v(-4, 0), v(4, 0), v(0, 4)];
+const toFirstPorro = (point: V, lateral: number): R3 => [point[0], lateral, point[1] + 2];
+const toSecondPorro = (point: V, lateral: number): R3 => [lateral, point[0], -point[1]];
+
+export function tracePorroPair(x: number, y: number) {
+  const first = traceGlass({ p: v(x, -2), d: v(0, 1) }, porroTriangle, 1.5, 2);
+  const firstExit = first.pts[first.events.length];
+  const second = traceGlass({ p: v(y, -2 - firstExit[1]), d: v(0, -first.out[1]) }, porroTriangle, 1.5, 2.4);
+  return {
+    first,
+    second,
+    points: [
+      ...first.pts.slice(0, -1).map(point => toFirstPorro(point, y)),
+      ...second.pts.slice(1).map(point => toSecondPorro(point, firstExit[0])),
+    ],
+  };
+}
+
+const porroProjection = ([x, y, z]: R3) => v(x * .82 + y * .59, z + x * .16 - y * .31);
+
+function porroOutline(near: number, far: number, to3: (point: V, lateral: number) => R3, tone: Tone) {
+  const face = porroTriangle.map(point => porroProjection(to3(point, near)));
+  const back = porroTriangle.map(point => porroProjection(to3(point, far)));
+  return [
+    poly(face, { tone, fill: tone, thin: true }),
+    poly(back, { tone, thin: true }),
+    ...face.map((point, index) => seg(point, back[index], { tone, thin: true })),
+  ];
+}
+
+function porroDiagram(offset: number, step: number) {
+  const y = -1.1;
+  const x = -offset;
+  const { points, first, second } = tracePorroPair(x, y);
+  const visible = step === 0 ? points.slice(0, first.events.length + 1) : points;
+  const route = visible.map(porroProjection);
+  const reflections = (events: typeof first.events) => events.filter(event => event.kind === "tam yansıma").length;
+  const exit = points[points.length - 1];
+  const els: El[] = [
+    ...porroOutline(-.45, -1.75, toFirstPorro, "b"),
+    ...porroOutline(1.35, 2.65, toSecondPorro, "a"),
+    ...route.slice(1).map((point, i) => vec(route[i], point, { tone: "warn", bold: true })),
+    txt(v(-1.6, 7.5), "Birinci prizma", "c", { tone: "b", small: true, bold: true }),
+    txt(v(2.2, -5.5), "İkinci prizma", "c", { tone: "a", small: true, bold: true }),
+    txt(v(-5.35, 7.95), " ", "c"),
+    txt(v(5.4, -6.05), " ", "c"),
+  ];
+  const readout = [
+    "Prizmalar birbirine dik yerleştirilir.",
+    `İlk prizma: ${reflections(first.events)} tam yansıma. Işık geri döner.`,
+    ...(step === 0 ? [] : [
+      `İkinci prizma: ${reflections(second.events)} tam yansıma. Işık yeniden ilk yönünde ilerler.`,
+      `Giriş (x; y): (${fmt(x)}; ${fmt(y)}). Çıkış (x; y): (${fmt(exit[0])}; ${fmt(exit[1])}).`,
+    ]),
+  ];
+  return { els, readout };
+}
+
+const porroPrismFigure: FigureDef = {
+  caption: "İki prizmayı yan yana ve farklı düzlemlerde gör. Önce ilk dönüşü aç, sonra ışığı öbür prizmanın çıkışına kadar izle.",
+  alt: "Biri yukarıda, diğeri aşağıda ve dik döndürülmüş iki üçgen prizma. Birinci prizma ışığı giriş yönüne geri çevirir. İkinci prizma ışığı yeniden ilk yöne, kaymış bir hat üzerinden yollar.",
+  param: { label: "İlk prizma ekseninden giriş uzaklığı", min: 1.5, max: 2.5, step: 0.25, init: 2, unit: " birim" },
+  steps: ["İlk yön değişimi", "İki prizmanın çıkışı"],
+  draw: porroDiagram,
+};
+
+const porroPrismSolution: FigureDef = {
+  caption: "İki farklı düzlemde ikişer yansıma. İlk ve son ok aynı yönde ilerler.",
+  alt: "Birinci prizmada iki, ikinci prizmada iki yansıma. Çıkış ışını girişe paralel ve yana kaymış.",
+  draw: () => porroDiagram(2, 1),
+};
+
 export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
   "prizmalar-renkler": {
     "Prizma iki arayüzdür": prismFig,
     "Dik prizmada yansımayı açı belirler": tirFig,
     [rightPrismTitle]: rightPrismFigure,
     [rightPrismSolutionTitle]: rightPrismSolution,
+    [prismPeriscopeTitle]: prismPeriscopeFigure,
+    [prismPeriscopeSolutionTitle]: prismPeriscopeSolution,
+    [prismCameraTitle]: prismCameraFigure,
+    [prismCameraSolutionTitle]: prismCameraSolution,
+    [porroPrismTitle]: porroPrismFigure,
+    [porroPrismSolutionTitle]: porroPrismSolution,
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },

@@ -1,5 +1,6 @@
 import {
   coneScreenAt,
+  equalShadowTitle,
   observerAt,
   obstacleRadius,
   shadowConeCases,
@@ -19,29 +20,27 @@ const distanceScale = 20;
 const sideRadiusScale = 10;
 const sideY = (height: number) => axisY - height * sideRadiusScale;
 
-function discsInProfile() {
+function discsInProfile(luminousRadius = sourceRadius) {
   return [
     L(sourceX - 25, axisY, 487, axisY, { dash: true, tone: "muted" }),
-    L(sourceX, sideY(sourceRadius), sourceX, sideY(-sourceRadius), { tone: "warn", bold: true }),
+    L(sourceX, sideY(luminousRadius), sourceX, sideY(-luminousRadius), { tone: "warn", bold: true }),
     L(obstacleX, sideY(obstacleRadius), obstacleX, sideY(-obstacleRadius), { tone: "ink", bold: true }),
     T(sourceX, 269, "Işıklı disk", "c", { bold: true }),
     T(obstacleX, 222, "Opak disk", "c", { bold: true }),
   ];
 }
 
-function coneFrame(step: number) {
-  const setting = shadowConeCases[step] ?? shadowConeCases[0];
-  const distance = setting.distance;
-  const shadow = coneScreenAt(distance);
+function coneFrame(distance: number, label: string, luminousRadius = sourceRadius) {
+  const shadow = coneScreenAt(distance, luminousRadius);
   const targetX = obstacleX + distance * distanceScale;
   const innerLabel = shadow.atTip ? "Tek nokta" : shadow.inner > 0 ? `${format(shadow.inner)} m` : "Tam gölge yok";
   return {
     els: [
-      T(266, 24, setting.label, "c", { bold: true }),
-      ...discsInProfile(),
+      T(266, 24, label, "c", { bold: true }),
+      ...discsInProfile(luminousRadius),
       ...[-1, 1].flatMap(direction => [
-        L(sourceX, sideY(direction * sourceRadius), targetX, sideY(direction * shadow.signedInner), { tone: "a" }),
-        L(sourceX, sideY(-direction * sourceRadius), targetX, sideY(direction * shadow.outer), { tone: "b", dash: true }),
+        L(sourceX, sideY(direction * luminousRadius), targetX, sideY(direction * shadow.signedInner), { tone: "a" }),
+        L(sourceX, sideY(-direction * luminousRadius), targetX, sideY(direction * shadow.outer), { tone: "b", dash: true }),
       ]),
       L(targetX, 39, targetX, 243, { tone: "ink", bold: true }),
       T(targetX, 260, "Perde", "c", { bold: true }),
@@ -114,7 +113,17 @@ export const mebiShadowObserverFigures = {
     alt: "Üstte büyük ışıklı disk, küçük opak disk, sınır ışınları ve perde var. Altta perdenin önden görünüşü ve gölge yarıçapları yer alıyor.",
     steps: shadowConeCases.map(item => item.label),
     h: 480,
-    draw: (_, step) => coneFrame(step),
+    draw: (_, step) => {
+      const setting = shadowConeCases[step] ?? shadowConeCases[0];
+      return coneFrame(setting.distance, setting.label);
+    },
+  }),
+  [equalShadowTitle]: mk({
+    caption: "Eş boyutlu disklerin aynı taraftaki kenarlarından çizilen düz sınırlar paralel. Perdeyi taşı ve iki yarıçapı ayrı incele.",
+    alt: "Aynı çapta ışıklı ve opak disk. Düz çizgiler birbirine paralel ve tam gölgeyi sınırlıyor. Kesik çizgiler öne doğru açılıyor. Perdenin önden görünüşünde karanlık disk ve çevresinde yarı gölge halkası var.",
+    h: 480,
+    param: { label: "Disk–perde uzaklığı", min: 2, max: 10, step: 2, init: 4, unit: " m", plain: true },
+    draw: distance => coneFrame(distance, "Eş boyutlu kaynak ve engel", obstacleRadius),
   }),
   [shadowObserverTitle]: mk({
     caption: "K, L ve M arasında ilerle. Üstte gözden engel kenarına uzanan çizgileri, altta örtülen kaynağı karşılaştır.",

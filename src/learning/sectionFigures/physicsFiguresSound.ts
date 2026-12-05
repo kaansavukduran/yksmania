@@ -1,4 +1,5 @@
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type FigureFrame, type Tone, type V } from "./figureKit";
+import { mebiSeismicIntensityFigure } from "./mebiSeismicIntensityFigure";
 import { mebiSeismicFocusFigure } from "./mebiSeismicFocusFigure";
 import { bellJarCases, bellJarTitle } from "../mebiSoundMedium";
 import { mebiBottlePitchFigures } from "./mebiBottlePitchFigures";
@@ -7,6 +8,7 @@ import { mebiSoundIntensityFigures } from "./mebiSoundIntensityFigures";
 import { soundPitchTitle } from "../soundPitchObservation";
 import { soundPitchFigure } from "./soundPitchFigure";
 import { mebiTuningForkResonanceFigures } from "./mebiTuningForkResonanceFigures";
+import { roomReflectionFigure } from "./roomReflectionFigure";
 import { mebiSonarEchoFigures } from "./mebiSonarEchoFigures";
 import { ultrasoundEchoTitle } from "../mebiEchoApplications";
 import { ultrasoundEchoFigure } from "./physicsFigures061Modern";
@@ -304,12 +306,14 @@ const quake: FigureDef = {
 export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
   "ses-deprem-dalgalari": {
     ...mebiSeismicFocusFigure,
+    ...mebiSeismicIntensityFigure,
     ...mebiBottlePitchFigures,
     ...mebiSoundStringControlsFigures,
     ...mebiSoundIntensityFigures,
     [soundPitchTitle]: soundPitchFigure,
     ...mebiTuningForkResonanceFigures,
     ...mebiSonarEchoFigures,
+    ...roomReflectionFigure,
     [ultrasoundEchoTitle]: ultrasoundEchoFigure,
     ...mebiTsunamiFigures,
     ...mebiBaseIsolationFigures,

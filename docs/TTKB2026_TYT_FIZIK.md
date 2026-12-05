@@ -250,7 +250,7 @@ MEBİ fiziksel 181–183, basılı 179–181. sayfalardaki merkez normali ve öz
 
 ## Küresel aynanın önünde perdeyi taşı
 
-MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. Kaynakta yer alan diş aynası, el aynası ve araç yan aynası görsellerinin bu bölümdeki karşılıkları ayrıca inceleniyor. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)
+MEBİ fiziksel 184–185, basılı 182–183. sayfalardaki altı konum için küçük açı modelinde iki ışın çizilir. Perdenin üstündeki izlerin aralığı cisim ve perde konumlarından hesaplanır. Gerçek görüntüde izler birleşir. Odakta ayrı ve paralel kalır. Odak içinde yalnız geri uzantılar aynanın arkasında buluşur. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Çevrimdışı denetim](../tests/e2e/mirror-screen-roles.spec.ts)
 
 ## Tümsek aynada görüntü arka odağa yaklaşır
 
@@ -258,7 +258,7 @@ MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yeri
 
 ## Su ve ışık aynı sınıra eğik girerse
 
-MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Kaynak sayfadaki kaşık, gökkuşağı ve serap örnekleri ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
+MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Aynı sayfanın kaşık örneği ayrı görselde işlenir. Gökkuşağı özgün damla modeline bağlanır. Serap, sıcak yol fotoğrafı ve havadaki eğri ışık yoluyla ayrı bölümde açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
 
 ## Işığın kırılma yolu tersinir
 
@@ -693,3 +693,59 @@ MEBİ fiziksel 164, basılı 162. sayfadaki aslan ve kanarya örnekleri lisansl�
 ## Desibel cetvelinde akustik şiddet
 
 MEBİ fiziksel 165, basılı 163. sayfadaki cetvel 0–140 dB aralığında 15 işareti gösterir. Ders ve Kopya Kağıdı aynı değerleri kullanır. Bir işaret seçildiğinde yaklaşık çevre örneği, W/m² birimindeki şiddet ve referansa oran görünür. Örnek düzeyleri uzaklık ve ölçüm koşulları etkiler. Çözümlü 50–70 dB örneği iki 10 dB adımı ve 100 kat şiddet farkını aynı ölçekte gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=165)
+
+## Tacoma burulması ve salon yansıması
+
+MEBİ fiziksel 166, basılı 164. sayfanın köprü ve iç mekân görselleri arşiv kareleri ve lisanslı Selimiye Camii fotoğrafıyla işlendi. Köprü tabliyesinin burulması, verilen dış frekansla sürülen diyapazon deneyinden ayrı incelenir. WSDOT burulma kararsızlığını başlıca açıklama olarak verir. Düz duvarlı akustik örneği doğrudan ve bir kez yansıyan yolları aynı geometriyle hesaplar. Örnek mesafeler Selimiye Camii ölçümü değildir. Sonar ve ultrason kendi mevcut bölümlerinde açılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=166) · [WSDOT incelemesi](https://apps.wsdot.wa.gov/TNBhistory/bridges-failure.htm) · [Selimiye fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Interior_of_dome,_Selimiye_Mosque,_Edirne_-_Tarik_Kaan_Muslu.jpg&oldid=1221141315)
+
+## Bir deprem, üç yerel şiddet
+
+MEBİ fiziksel 167, basılı 165. sayfadaki odak, dış merkez, büyüklük ve şiddet ayrımı işlendi. Kaynağın rolündeki kesit mevcut fay ve istasyon çiziminde görülür. Yerel şiddet için USGS’nin 14 Nisan 2023 PAGER şehir tahminlerinden Adana VI, Gaziantep VII ve Antakya IX sınıfları karşılaştırılır. Kaynak, 6 Şubat 04.17 TSİ Pazarcık depremi için USGS Mw 7,8 olarak sabit kalır. Sınıflar yaklaşık yerel tahminlerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=167) · [USGS olay kaydı](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz) · [PAGER şehir verisi](https://earthquake.usgs.gov/product/losspager/us6000jllz/us/1681496036124/json/cities.json)
+
+## Işık akısında birim alanın payını ölç
+
+MEBİ fiziksel 170, basılı 168. sayfadaki küre ve 1 m² parça aynı geometriden çizilir. Yarıçap 1, 2 ve 3 m olduğunda parçanın seçtiği katı açı 1, 1/4 ve 1/9 sr. Her yönde 15 cd örnek kaynağında parçanın akısı sırasıyla 15, 3,75 ve yaklaşık 1,67 lm. Tam küre her durumda 60π lm. Aydınlanma değerleri lüks olarak ayrı okunur. Temsili ışınlar enerji paketlerinin sayımı değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [NIST candela açıklaması](https://www.nist.gov/si-redefinition/candela) · [CIE lümen tanımı](https://cie.co.at/eilvterm/17-21-084)
+
+## Perdeye önden bakınca iki gölge
+
+MEBİ fiziksel 173, basılı 171. sayfanın ikinci şekli altlı üstlü iki kaynağın gölgelerini gösterir. Uygulamadaki mevcut yandan görünüşe aynı modelin önden görünüşü eklendi. 0,6 m yarıçaplı ince opak disk için kaynak düzlemi 3 m, perde 8 m konumunda. Her gölgenin yarıçapı 1,6 m. Kaynaklar 1,92 m ayrıldığında perdedeki daireler tek noktada değiyor. Ortak alana iki kaynak da ulaşmaz. Tek dairenin içinde yalnız öteki kaynak görünür. Ölçüler özgün örnektir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173)
+
+## Eş boyutlu kaynak ve engelde gölge
+
+MEBİ fiziksel 173, basılı 171. sayfanın son çiziminde ışıklı kaynak ve opak cisim eş büyüklüktedir. Ortak eksendeki disk modeli iç sınırı paralel, dış sınırı açılarak gösterir. Yarıçapları 2 m ve araları 8 m olan iki diskte, perde 4 m’den 10 m’ye taşınınca dış yarıçap 4 m’den 7 m’ye çıkar. Tam gölge 2 m kalır. Sayısal ölçüler özgün örnektir. Kaynağın engelden büyük olduğu sayfa 174’ün koni ucu kendi bölümünde açılır. [MEBİ 173](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173) · [MEBİ 174](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=174)
+
+## Tek kaynakta perdenin ön görünüşü
+
+MEBİ fiziksel 172, basılı 170. sayfanın noktasal kaynak ve disk çiziminde gölge perdeye önden bakıldığında dairedir. Mevcut sınır ışınları ile önden koyu daire aynı benzerlik oranını kullanır. Çözümlü örnekte kaynak–disk 30 cm, disk–perde 60 cm, disk çapı 10 cm. Kaynak–perde 90 cm ve gölge çapı 30 cm. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172)
+
+### Küresel aynaların günlük kullanımı
+
+MEBİ fiziksel 184, basılı 182. sayfadaki el aynası ve diş aynası özgün çizimlerle ele alındı. Araç yan aynası için aynı olguyu gösteren CC0 fotoğraf yeniden kullanıldı. Karşılaştırmadaki çukur ve tümsek aynalar 10 cm odak büyüklüğüyle modelleniyor. Model aynaları gerçek ürün özelliklerini varsaymadan karşılaştırır. Odak içindeki çukur ayna ile tümsek ayna, görüntüyü aynı ölçekte çizerek boy ve konum farkını gösterir. Çözümlü diş aynası örneğinde 1 cm’lik cisim 2 cm görünür. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=184) · [Fotoğraf](https://commons.wikimedia.org/w/index.php?title=File:Our_Past_is_Behind_Us._%28Unsplash%29.jpg&oldid=914430380) · [Çevrimdışı denetim](../tests/e2e/mirror-uses-roles.spec.ts)
+
+### Periskopta iki kez tam yansıma
+
+MEBİ fiziksel 197, basılı 195. sayfadaki soldaki periskop çiziminde her cam sınırında ışın yeniden izlenir. Cam indisi 1,50, hava indisi 1,00. İki kısa yüze dik giriş ve çıkış, iki hipotenüste 45° tam yansıma hesaplandı. Giriş açıklığındaki farklı konumlarda ışın göze doğru aynı yönde çıkar. Fotoğraf makinesi vizörü ve dürbün/mikroskop çizimleri ayrı kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/prism-periscope-roles.spec.ts)
+
+### Refleks fotoğraf makinesinde vizör ve çekim
+
+MEBİ fiziksel 197, basılı 195. sayfadaki fotoğraf makinesi kesiti iki aşamada yeniden çizilir. Optik vizörde merkez ışın eğik aynadan ve iki kaplı prizma yüzeyinden döner. Camdaki geliş her kaplı yüzeyde 22,5° olduğu için kaplamanın etkisi periskoptaki 45° tam yansımadan ayrı açıklanır. Çekim konumunda ayna kalkar ve algılayıcı perdesi açılır. Gösterilen ışın, objektifin görüntü oluşturan demetinin merkez ışınıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/prism-camera-roles.spec.ts)
+
+### İki Porro prizmasında dört yön değişimi
+
+MEBİ fiziksel 197, basılı 195. sayfanın altındaki birbirine dik prizma çifti bağımsız iki düzlemde hesaplanır ve ortak bir izdüşümde çizilir. İlk prizmanın çıkışı ikinciye giriş olur. Bir düzlemde yatay bileşen, ona dik düzlemde öbür bileşen ters döner. Dört tam yansımadan sonra ışın, başlangıç yönüne paralel ve onunla aynı yönde ilerler. Giriş ve çıkış çizgileri aynı konumda değildir. Şekil bir Porro bloğunu öğretir. Mikroskop ve yol reflektörü uygulamaları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/porro-prism-roles.spec.ts)
+
+### Gölge alıştırmalarında verilen ve çözüm çizimleri
+
+MEBİ fiziksel 172–174, basılı 170–172. sayfalardaki nokta kaynağı, iki gölgenin birleşmesi ve gözlemcinin kaynağa bakışı dört mevcut özgün soruda uygulanır. İlk çizim yalnız verilenleri taşır. İlk ipucunda yön veya aralık düzeni gösterilir. Sayısal sonuç ve aydınlanma sınıfı yalnız ilgili çözüm adımında görünür. Eski soru gövdesiyle uyumsuz çizim ve eski çözüme ait olmayan yardım görseli bağlanmaz. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172) · [Çevrimdışı soru denetimi](../tests/e2e/shadow-question-roles.spec.ts)
+
+### Su dolu bardakta kaşığın görünür ucu
+
+MEBİ fiziksel 187, basılı 185. sayfadaki kaşık örneği Sudzie’nin bardak fotoğrafıyla gözlenir. Wikimedia Commons’un 960 px sürümü CC BY-SA 4.0 ile sunulur. Düz su yüzeyinin ayrı modelinde görünen konum, havaya kırılan ışının geri uzantısından ölçülür. Gerçek derinlik 8 cm. Yüzeye dike yakın bakışta görünen değer yaklaşık 6 cm. Sürgü, su içindeki geliş açısını değiştirir. Fotoğraftaki eğri cam sınırının katkısı ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf ve lisans](https://commons.wikimedia.org/w/index.php?title=File:Light_refraction_in_glass_with_spoon.jpg&oldid=857013103) · [Çevrimdışı test](../tests/e2e/spoon-refraction-roles.spec.ts)
+
+### Birincil gökkuşağında iki kırılma ve bir yansıma
+
+MEBİ fiziksel 187, basılı 185. sayfadaki gökkuşağı örneği Eric Rolph’un CC BY-SA 2.5 fotoğrafı ve küresel damla modeliyle işlenir. Giriş ve çıkışta Snell bağıntısı, iç sınırda yansıma yasası kullanılır. Kırmızı 1,331 ve mor 1,343 örnek indisleriyle bakış açısı sınırları 42,37° ve 40,65°. Bu açılar Güneş’in tam karşısındaki doğrultudan ölçülür. Fotoğraftaki soluk ikincil yayın iki yansıması ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf ve lisans](https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109) · [Çevrimdışı test](../tests/e2e/rainbow-ray-roles.spec.ts)
+
+### Sıcak yoldaki serapta ışığın eğri yolu
+
+MEBİ fiziksel 187, basılı 185. sayfadaki serap örneği Yuri Khristich’in CC0 yol fotoğrafıyla gözlenir. Doğrusal indis gradyanlı örnekte `n(y) cos θ` korunur ve gerçek ışının yükseklikleri bu ilişkiden hesaplanır. Işın yolun 0,25 m üstünde döner. Gözden çizilen düz kesikli uzantı yol düzeyine iner. Yükseklik ölçeği okunurluk için büyütülür. Uzaklıklar bu modelin örnek değerleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf](https://commons.wikimedia.org/w/index.php?title=File:Mirage_over_a_hot_road.jpg&oldid=1166620646) · [Çevrimdışı test](../tests/e2e/road-mirage-roles.spec.ts)
