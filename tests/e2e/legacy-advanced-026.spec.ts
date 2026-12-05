@@ -11,6 +11,38 @@ import type { AppState, Lesson, Question } from "../../src/domain/model";
 import type { QuestionGuidance } from "../../src/domain/questionHelpModel";
 import { practiceQuestionView } from "../../src/learning/practiceQuestionView";
 import { signedWorkQuestionId } from "../../src/learning/signedWork055";
+import { ottomanHierarchyQuestionId } from "../../src/learning/ottomanHierarchyQuestionFigures";
+
+const firstCardVisuals = new Map<string, {
+  stem: string;
+  stemRole: "img" | "table";
+  solution: string;
+  visibleFigureRevision: string;
+  solutionFigureRevision: string;
+}>([
+  [signedWorkQuestionId, {
+    stem: "Yer değiştirme ve verilen kuvvetler",
+    stemRole: "img",
+    solution: "Her kuvvetin yaptığı iş",
+    visibleFigureRevision: "10187853a7d74b",
+    solutionFigureRevision: "0d9fa89fccd484",
+  }],
+  ["f026h-osmanli-medeniyeti-1", {
+    stem: "Görev ve statü kaydı",
+    stemRole: "table",
+    solution: "Görev farklı, statü ortak olabilir",
+    visibleFigureRevision: "177145201ca0ab",
+    solutionFigureRevision: "17c07893f83b27",
+  }],
+  [ottomanHierarchyQuestionId, {
+    stem: "Kapıkulu ve iki kolu",
+    stemRole: "img",
+    solution: "Bir kurum, farklı görevler",
+    visibleFigureRevision: "18cbdc6f171e0c",
+    solutionFigureRevision: "0017e094c4e432",
+  }],
+]);
+
 
 // Expected copy comes from the accepted production question sets. These tests
 // verify routing, staged rendering, scoring flags and durable UI state; they do
@@ -358,17 +390,16 @@ for (const { lesson, question, guidance } of cases) {
       .getByRole("button", { name: "Cevabı kontrol et", exact: true })
       .click();
     await checked026Card(page, question);
-    const visualRevisions = question.id === signedWorkQuestionId
-      ? {
-          visibleFigureRevision: "10187853a7d74b",
-          solutionFigureRevision: "0d9fa89fccd484",
-        }
-      : {};
-    if (question.id === signedWorkQuestionId) {
-      await expect(page.getByRole("figure", { name: "Yer değiştirme ve verilen kuvvetler", exact: true })
-        .getByRole("img")).toBeVisible();
+    const visual = firstCardVisuals.get(question.id);
+    const visualRevisions = visual ? {
+      visibleFigureRevision: visual.visibleFigureRevision,
+      solutionFigureRevision: visual.solutionFigureRevision,
+    } : {};
+    if (visual) {
+      await expect(page.getByRole("figure", { name: visual.stem, exact: true })
+        .getByRole(visual.stemRole)).toBeVisible();
       await expect(page.locator(".question-help").getByRole("figure", {
-        name: "Her kuvvetin yaptığı iş", exact: true,
+        name: visual.solution, exact: true,
       }).getByRole("table")).toBeVisible();
     }
     const expectedResponse = {

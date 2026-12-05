@@ -1,8 +1,8 @@
 {
-  "version": "0.1095.1",
+  "version": "0.1095.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Osmanlı Medeniyeti’nde kurumları, görevleri ve vakıf kayıtlarını açık kanıtlarla karşılaştır. Dünya Gücü Osmanlı’da sefer sorularının tablolarını, 2023 AYT kaydını ve kapitülasyon belgelerini çevrimdışı çalış.",
-    "en": "Read Ottoman institutions, offices and foundation records with their evidence. Study campaign questions, the verified 2023 AYT reference and trade privilege records offline."
+    "tr": "Kapitülasyon örneği ve Tarih kaynak tabloları dar ekranda büyük yazıyla okunur. Görselli sorularda açılan kök ve çözüm çiziminin sürümü, öğrenci çevrimdışı döndüğünde de korunur.",
+    "en": "The capitulations exercise and historical source tables remain readable with enlarged text on narrow screens. Visual question and solution revisions persist when a learner returns offline."
   }
 }
