@@ -1,4 +1,4 @@
-import { ottomanAuthorityFigure, ottomanAuthorityTitle } from "../ottomanAuthorityEvidence";
+import { ottomanAuthorityFigure, ottomanAuthorityTitle, troopRecruitmentFigureTitle } from "../ottomanAuthorityEvidence";
 import { ottomanTwoFrontsFigure, ottomanTwoFrontsTitle } from "../ottomanTwoFronts";
 import { kayiMarkFigure, kayiMarkTitle } from "../kayiMarkEvidence";
 import { bithyniaStudyMap, bithyniaStudyMapTitle } from "../bithyniaStudyMap";
@@ -200,21 +200,42 @@ const army: FigureDef = {
   },
 };
 
+const troopRecruitmentSource = "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3";
+const pencikTraining = stepsFig({
+  items: [
+    { s: "Savaş esirleri", what: "Pençik, devletin savaş esirlerinden yararlanmasına dayanır." },
+    { s: "Beşte bir esası", what: "Kural, savaş esirleri arasından devlete ayrılan payla ilgilidir." },
+    { s: "Acemi Ocağı", what: "Seçilenlerin bir bölümü hazırlık ve askerî eğitim aldı." },
+  ],
+  caption: "Pençik için kişi kaynağını, oranın neye uygulandığını ve sonraki hazırlığı bul.",
+  alt: "Üç ayrı basamakta savaş esirleri, beşte bir esası, Acemi Ocağı.",
+  foot: "Devşirme yolunda kaynak, Osmanlı tebaası içindeki belirli ailelerin çocuklarıdır.",
+  w: 8,
+});
+
 const devsirme: FigureDef = {
-  caption:
-    "Devşirmede seçim, hazırlık ve nihai görev ayrı düğümlerdir: belirli Hristiyan tebaa ailelerinin oğulları kurallar çerçevesinde seçilir; Türk aileleri yanında dil ve kültür öğrenilir; Acemi Ocağı'nda eğitim; yeteneğe göre farklı hizmetler. Devşirmelerin tamamı yeniçeri olmaz; bazı adaylar saray hizmetine ayrılır. Kurallar dönemle değişmiştir.",
-  alt: "Akış şeması: seçim kutusundan Türk aileleri yanında dil ve kültür kutusuna, oradan Acemi Ocağı'na; Acemi Ocağı'ndan yeniçeri ve diğer ocaklara giden iki kol. Seçimden ayrıca doğrudan saray hizmetine giden ayrı bir kol.",
-  draw: () => {
+  caption: "Önce kişi kaynağını bul. Devşirmede tebaadan seçim, pençikte savaş esirleri. Sonra hazırlık kurumuyla görev yerlerini karşılaştır.",
+  alt: "İlk adım devşirmede seçimden Acemi Ocağına ve saray eğitimine giden yolları gösterir. İkinci adım pençikte savaş esirleri, beşte bir esası ve Acemi Ocağı.",
+  steps: ["Devşirmeden eğitim yolları", "Pençikte kişi kaynağı"],
+  source: { label: "OGM Tarih 10 · Pençik ve devşirme", url: troopRecruitmentSource },
+  draw: (value, step) => {
+    if (step === 1) return pencikTraining.draw(value, 2);
     const els: El[] = [];
-    els.push(...node(v(2.6, 4.4), 4.4, 0.8, "seçim", "muted"), vec(v(2.6, 3.98), v(2.6, 3.22), { thin: true }));
-    els.push(...node(v(2.6, 2.8), 4.4, 0.8, "Türk aileleri yanında", "c"), vec(v(2.6, 2.38), v(2.6, 1.62), { thin: true }));
+    els.push(...node(v(2.6, 4.4), 4.4, 0.8, "Seçim", "muted"), vec(v(2.6, 3.98), v(2.6, 3.22), { thin: true }));
+    els.push(...node(v(2.6, 2.8), 4.4, 0.8, "Dil ve hazırlık", "c"), vec(v(2.6, 2.38), v(2.6, 1.62), { thin: true }));
     els.push(...node(v(2.6, 1.2), 4.4, 0.8, "Acemi Ocağı", "c"));
     els.push(vec(v(4.85, 1.2), v(6.6, 1.9), { thin: true }), vec(v(4.85, 1.2), v(6.6, 0.5), { thin: true }));
-    els.push(...node(v(9.4, 1.9), 5.2, 0.8, "Yeniçeri Ocağı", "a"), ...node(v(9.4, 0.5), 5.2, 0.8, "cebeci ve diğer görevler", "a"));
-    els.push(vec(v(4.85, 4.4), v(6.6, 4.4), { thin: true, dash: true }), ...node(v(9.4, 4.4), 5.2, 0.8, "saray hizmetleri", "b"));
-    els.push(txt(v(2.6, 5.0), "hazırlık yolu", "n", { small: true, tone: "muted" }), txt(v(9.4, 5.0), "nihai görev", "n", { small: true, tone: "muted" }));
-    els.push(txt(v(-0.1, 5.7), " ", "c"), txt(v(12.2, -0.1), " ", "c"));
-    return { els, readout: ["Acemi Ocağı hazırlık kurumu, Yeniçeri Ocağı görev yerlerinden biridir.", "Sabit bir yaş ya da yıl sayısı bütün tarihe yayılmaz."] };
+    els.push(...node(v(9.4, 1.9), 5.2, 0.8, "Yeniçeri Ocağı", "a"), ...node(v(9.4, 0.5), 5.2, 0.8, "Öteki ocaklar", "a"));
+    els.push(vec(v(4.85, 4.4), v(6.6, 4.4), { thin: true, dash: true }), ...node(v(9.4, 4.4), 5.2, 0.8, "Saray eğitimi", "b"));
+    els.push(vec(v(9.4, 3.98), v(9.4, 3.66), { thin: true }), ...node(v(9.4, 3.22), 5.2, 0.8, "Saray hizmeti", "b"));
+    els.push(txt(v(-0.1, 5.4), " ", "c"), txt(v(12.2, -0.1), " ", "c"));
+    return {
+      els,
+      readout: [
+        "Belirli Hristiyan tebaa ailelerinden kurallı seçim yapılırdı. Türk aileleri yanında dil ve kültür hazırlığından geçenler vardı. Saray için seçilenler ayrıca eğitim alırdı.",
+        "Acemi Ocağı bir hazırlık kurumudur. Eğitimden sonra farklı Kapıkulu ocaklarına geçilebilirdi. Sürecin ayrıntıları döneme ve göreve göre değişirdi.",
+      ],
+    };
   },
 };
 
@@ -307,7 +328,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
   "osmanli-askeri-teskilat": {
     [ottomanAuthorityTitle]: ottomanAuthorityFigure,
     "Kapıkulu: merkeze bağlı sürekli kuvvet": army,
-    "Devşirme ve Acemi Ocağı: seçimden eğitime": devsirme,
+    [troopRecruitmentFigureTitle]: devsirme,
     "Vergi gelirinden cebelüye ve üretime": timar,
     "Kapıkulu ile tımarlı sipahiyi üç eksende ayır": axesFig,
   },

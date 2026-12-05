@@ -158,3 +158,7 @@ Osmanlı Siyaseti Kopya Kağıdı V5 fiziksel 9, bölüm 6.4. Dört seçim, veri
 Devletleşme Sürecinde Savaşçılar ve Askerler Kopya Kağıdı V5 fiziksel 2–4 ve 7. Kaynaktaki kurum ve gelir tabloları, üç seçimli öğretim şekli ve erişilebilir tabloyla açılır. İki atlı birliği gelir ve bağlılıkla ayıran özgün örnek hem ders hem ayrı Kopya Kağıdı’nda çözülür. OGM Tarih 10 ünite özetinin fiziksel 2. sayfasında tımar geliri, reaya, mülkiyet ve merkez ilişkisi doğrulandı. [OGM özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
 
 Kopya Kağıdı’nın 2024 AYT TDE–SB1 atfı 26. soruyu ve fiziksel 9. sayfayı işaretliyor. Güncel resmî kitapçıkta Osmanlı’da merkezî otorite 29. soru, fiziksel 10. sayfa, basılı 8, anahtar fiziksel 49’da B. 26. soru Kök Türkler ve anahtarı E. Uygulama doğrudan güncel resmî sayfayı açar. [2024 AYT fiziksel 10](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=10) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49)
+
+## Pençik ve devşirmede iki personel kaynağı
+
+Kopya Kağıdı V5 fiziksel 3, bölüm 1.4; OGM Tarih 10 ünite özeti fiziksel 2–3. Mevcut devşirme şemasında saray eğitimiyle saray görevi ayrı gösterilir. İkinci adımda pençik için savaş esiri kaydı, beşte bir esası ve Acemi Ocağı ayrılır. Ders ve Kopya Kağıdı aynı şemayı açar. [OGM pençik](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Acemi ve devşirme](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)

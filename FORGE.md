@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1072.0 adayı. Tımar, Kapıkulu ve iskânda merkezî denetim. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#gelir-ve-bağlılıkla-merkezî-denetim)
+0.1073.0 adayı. Pençik ve devşirmede kişi kaynağı ve eğitim. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#pençik-ve-devşirmede-iki-personel-kaynağı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

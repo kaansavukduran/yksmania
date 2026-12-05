@@ -1,6 +1,14 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { txt, v, vec, type FigureDef } from "./sectionFigures/figureKit";
 
+export const troopRecruitmentFigureTitle = "Devşirme ve Acemi Ocağı: seçimden eğitime";
+export const troopRecruitmentSection = {
+  title: troopRecruitmentFigureTitle,
+  figureTitle: troopRecruitmentFigureTitle,
+  paragraphs: ["Şemada önce kişinin nereden seçildiğini, sonra hazırlık kurumunu ve son olarak görev yerini bul."],
+  summary: "İki adımda kişi kaynağını karşılaştır. Acemi Ocağını hazırlık, Yeniçeri Ocağını görev yeri olarak oku.",
+};
+
 export const ottomanAuthorityTitle = "Gelir ve bağlılıkla merkezî denetim";
 export const ottomanAuthorityOfficial = "https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=10";
 export const ottomanAuthorityKey = "https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf#page=49";
