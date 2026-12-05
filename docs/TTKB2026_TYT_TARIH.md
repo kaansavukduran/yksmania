@@ -206,3 +206,7 @@ Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2’deki idare, b
 ## 2026 TYT vakıf sorusu
 
 2026 TYT Sosyal Bilimler 3. soru fiziksel 17, basılı 15. sayfada. Cevap A, anahtar fiziksel 45. sayfada. Aynı arşiv kaydı Osmanlı Medeniyeti ve Klasik Çağda Osmanlı Toplum Düzeni konularından açılıyor. Ders ve Kopya Kağıdı’ndaki beş satır, vakıf kaydının hangi çıkarımları desteklediğini gösteriyor. Üç dükkânın aşevine gelir sağladığı ayrı uygulama örneği kurmacadır. [ÖSYM kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=17) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_tyt_2026_kitapcik_d350.pdf#page=45)
+
+## Anadolu’nun kandilleri
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2/1.2 ve OGM ünite özeti fiziksel 1. Altı kişi için aynı kaynakla bağlı seçilebilir çizim ve semantik tablo. Öğretim örneğinde dayanışma ortak ipucu, zanaatkârların meslek etrafında örgütlenmesi Ahî Evran’a bağlanan ayırıcı kanıt. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=1)

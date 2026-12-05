@@ -4,6 +4,7 @@ import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rume
 import { ottomanAuthorityExample, ottomanAuthorityTitle, timarDutyExample, timarServiceTitle, troopRecruitmentFigureTitle } from "../src/learning/ottomanAuthorityEvidence";
 import { earlyOttomanForcesExample, earlyOttomanForcesTitle } from "../src/learning/earlyOttomanForces";
 import { ottomanConditionsExample, ottomanConditionsTitle } from "../src/learning/ottomanConditions";
+import { anatolianTeachersExample, anatolianTeachersSection, anatolianTeachersTitle } from "../src/learning/anatolianTeachers";
 import { ottomanCivilizationOverviewSection, ottomanCivilizationOverviewTitle } from "../src/learning/ottomanCivilizationAreas";
 import { vakfiyeEvidenceSection, vakfiyeEvidenceTitle, vakfiyeExample, vakfiyeSectionTitle } from "../src/learning/ottomanVakfiyeEvidence";
 import { ottomanMisconceptionsTitle } from "../src/learning/ottomanMisconceptions";
@@ -84,7 +85,7 @@ describe("TYT Tarih depth 0.228", () => {
         : [];
       const militaryNewSections = [ottomanAuthorityTitle, timarRecordCompletionTitle, ottomanConditionsTitle, ottomanMisconceptionsTitle];
       const militaryExistingSections = [earlyOttomanForcesTitle, troopRecruitmentFigureTitle, timarServiceTitle];
-      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length + Number(civilization));
+      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length + (civilization ? 2 : 0));
       if (military) {
         expect(shown.examples.slice(raw.examples.length, -2)).toEqual(militaryExamples);
         expect(shown.sections.slice(raw.sections.length, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
@@ -111,7 +112,7 @@ describe("TYT Tarih depth 0.228", () => {
       }
       expect(theorySupplements[id]!.at(-1)).toEqual(added);
       const militarySupplements = military ? militaryNewSections.length + militaryExistingSections.length : 0;
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + (civilization ? 2 : 0));
+      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + (civilization ? 3 : 0));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -120,7 +121,10 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       if (civilization) {
-        expect(theorySupplements[id]!.slice(0, 2)).toEqual([ottomanCivilizationOverviewSection, vakfiyeEvidenceSection]);
+        expect(theorySupplements[id]!.slice(0, 3)).toEqual([ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection]);
+        expect(shown.examples.at(-4)).toEqual(anatolianTeachersExample);
+        expect(shown.sections.find(({ title }) => title === anatolianTeachersTitle)?.table).toBe(anatolianTeachersSection.table);
+        expect(sheet.sections.find(({ title }) => title === anatolianTeachersTitle)?.table).toBe(anatolianTeachersSection.table);
         expect(shown.examples.at(-3)).toEqual(vakfiyeExample);
         expect(shown.sections.find(({ title }) => title === vakfiyeSectionTitle)).toMatchObject({
           figureTitle: vakfiyeEvidenceTitle,

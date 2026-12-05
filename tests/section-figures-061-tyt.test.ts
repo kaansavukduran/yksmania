@@ -38,10 +38,10 @@ describe("Forge061 TYT bölüm figürleri", () => {
     }
   });
 
-  it("her figür başlığı rehberdeki bir bölüm başlığıyla birebir eşleşir", () => {
+  it("her figür rehberde doğrudan bölüm başlığı veya açık figür bağıyla kullanılır", () => {
     for (const p of PACKS)
       for (const [g, figs] of Object.entries(p)) {
-        const titles = new Set((studyGuide(g)?.sections ?? []).map((s) => s.title));
+        const titles = new Set((studyGuide(g)?.sections ?? []).map((section) => section.figureTitle ?? section.title));
         for (const t of Object.keys(figs)) expect(titles.has(t), `${g} / ${t}`).toBe(true);
       }
   });

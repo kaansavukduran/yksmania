@@ -61,7 +61,7 @@ export function timelineFig(o: {
 
 export type Card = { name: string; tag: string; what: string; tone: Tone };
 /** Seçilebilir kart panosu: ad kalın, kısa etiket (" · " ile satırlara bölünür) altında. */
-export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9): FigureDef {
+export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9, titleGap = 0.85): FigureDef {
   return {
     caption,
     alt,
@@ -69,7 +69,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
     draw: (_v, _s, pick = -1) => {
       const els: El[] = [];
       const maxLines = Math.max(...cards.map((c) => c.tag.split(" · ").length));
-      const H = 1.6 + 0.85 * maxLines;
+      const H = 0.75 + titleGap + 0.85 * maxLines;
       const rows = Math.ceil(cards.length / cols);
       cards.forEach((c, i) => {
         const x = (i % cols) * (w + 0.3);
@@ -77,7 +77,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
         const on = pick === i;
         els.push(rectEl(x, y, x + w, y + H, { tone: on ? "a" : c.tone, fill: on ? "a" : c.tone, thin: !on, bold: on }));
         els.push(txt(v(x + w / 2, y + H - 0.6), c.name, "c", { bold: true, tone: "ink", pick: i }));
-        c.tag.split(" · ").forEach((l, k) => els.push(txt(v(x + w / 2, y + H - 1.45 - k * 0.85), l, "c", { small: true, tone: on ? "ink" : "muted" })));
+        c.tag.split(" · ").forEach((l, k) => els.push(txt(v(x + w / 2, y + H - 0.6 - titleGap - k * 0.85), l, "c", { small: true, tone: on ? "ink" : "muted" })));
       });
       els.push(txt(v(-0.2, rows * (H + 0.3) + 0.1), " ", "c"), txt(v(cols * (w + 0.3), -0.3), " ", "c"));
       const sel = pick >= 0 ? cards[pick] : undefined;
