@@ -8,6 +8,7 @@ export const ottomanConditionsSource = "https://ogmmateryal.eba.gov.tr/panel/upl
 const conditions = [
   {
     title: "Birliğin geliri",
+    diagramLabel: "Gelir",
     labels: ["Merkezden ulufe", "Dirlik geliri ve cebelü", "Tımarlı sipahi"],
     before: "Merkez hazinesinden ulufe alan bir piyade birliği kaydı.",
     changed: "Taşrada kayıtlı dirlik geliri kullanan ve cebelü yetiştiren atlı görevli kaydı.",
@@ -15,6 +16,7 @@ const conditions = [
   },
   {
     title: "Askerin seçildiği grup",
+    diagramLabel: "Asker kaynağı",
     labels: ["Savaş esirleri", "Belirli tebaa aileleri", "Devşirme"],
     before: "Savaş esirleri içinden beşte bir esasına göre ayrılan insan kaynağı.",
     changed: "Osmanlı tebaasındaki belirli Hristiyan ailelerden devşirme kurallarına göre seçim.",
@@ -22,6 +24,7 @@ const conditions = [
   },
   {
     title: "Toprak üzerindeki hak",
+    diagramLabel: "Toprak hakkı",
     labels: ["Hizmete bağlı gelir", "Kalıtsal özel mülkiyet", "Yetki biçimi değişir"],
     before: "Belirli gelirlerin bir görevin yerine getirilmesi karşılığında tahsisi.",
     changed: "Varsayımda hizmete bağlı tahsisin yerini satılabilen ve miras kalan özel mülkiyet alıyor.",
@@ -29,6 +32,7 @@ const conditions = [
   },
   {
     title: "Yerleşim kaydı",
+    diagramLabel: "Yerleşim",
     labels: ["Konargöçer haneler", "Yerleşim ve vergi kaydı", "İskân kanıtı"],
     before: "Konargöçer grupların bölgede bulunduğunu bildiren kayıt.",
     changed: "Devletçe belirli yere yerleştirilen haneleri ve vergi yükümlülüklerini gösteren kayıt.",
@@ -45,12 +49,16 @@ export const ottomanConditionsFigure: FigureDef = {
     const item = conditions[pick] ?? conditions[0];
     return {
       els: [
+        ...conditions.flatMap(({ diagramLabel }, index) => node(
+          v(2.3 + (index % 2) * 4, 6.9 - Math.floor(index / 2) * 1.1),
+          3.65, 0.85, diagramLabel, "muted", { pick: index, on: pick === index, small: false },
+        )),
         ...node(v(4.3, 4.2), 7.2, 0.9, item.labels[0], "c", { small: false }),
         vec(v(4.3, 3.6), v(4.3, 3.08), { thin: true }),
         ...node(v(4.3, 2.5), 7.2, 0.9, item.labels[1], "b", { small: false }),
         vec(v(4.3, 1.9), v(4.3, 1.38), { thin: true }),
         ...node(v(4.3, 0.8), 7.2, 0.9, item.labels[2], "a", { small: false }),
-        txt(v(0, 5.1), " ", "c"), txt(v(8.6, 0), " ", "c"),
+        txt(v(0, 7.65), " ", "c"), txt(v(8.6, 0), " ", "c"),
       ],
       readout: pick < 0 ? [item.before, item.changed, item.result] : undefined,
     };

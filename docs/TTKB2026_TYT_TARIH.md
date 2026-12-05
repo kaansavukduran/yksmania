@@ -182,3 +182,7 @@ Kopya Kağıdı V5 fiziksel 6, bölüm 3.6 ve OGM Tarih 10 ünite özeti fizikse
 ## Hikâyede iki atlı kaydı ayırma
 
 Kopya Kağıdı V5 fiziksel 8, farklı görünen kayıtlarda ayırıcı koşul ve OGM Tarih 10 ünite özeti fiziksel 2. Mevcut Ocak ve Tımarın Ayrı Defterleri bölümünde Aion ve Kâtip iki atlı kaydı gelir türü ve görev üzerinden karşılaştırır. İnceleme sırasında ders ve Kopya Kağıdı ile paylaşılan kayıt şeması açılır. Bölümün kimliği, bağımsız görev ve cevap anahtarı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Soruda iki atlı profili karşılaştırma
+
+Kopya Kağıdı V5 fiziksel 8, “Üçlü karşılaştırma”, fiziksel 9, uygulama 1 ve 4; OGM Tarih 10 ünite özeti fiziksel 2. İleri Tarih setinde mevcut iki atlı profil sorusunun verilenleri semantik tabloda gösterilir. İpucu cevabı vermeden ortak ve eksik kanıtı aratır. Üç çözüm tablosu, ortak özellikten gelir ayrımına ve sonuç kontrolüne sırayla geçer. Soru kimliği, metni, seçenekleri, doğru cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)

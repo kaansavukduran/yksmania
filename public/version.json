@@ -1,8 +1,8 @@
 {
-  "version": "0.1078.0",
+  "version": "0.1079.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aion’la Kâtibin aynı rafa koyduğu iki atlı kaydı ayır. Hikâyede gelirin kaynağını ve cebelü yetiştirme görevinin neyi gösterdiğini incele.",
-    "en": "Join Aion in sorting two cavalry records in the same cabinet. Compare the source of pay and the responsibility for raising mounted troops."
+    "tr": "İleri Tarih sorusunda iki atlı profilin verilenlerini tablodan oku. İpucu ve çözüm tabloları, hangi bilginin ayrımı sağlayacağını adım adım gösterir.",
+    "en": "Read two cavalry profiles in the advanced history question. Progressive hint and solution tables show which evidence can distinguish them."
   }
 }

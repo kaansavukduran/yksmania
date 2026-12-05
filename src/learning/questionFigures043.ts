@@ -1,3 +1,4 @@
+import { ottomanCavalryQuestionFigures, ottomanCavalryQuestionId } from "./ottomanCavalryQuestionFigures";
 import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
 import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
@@ -1312,6 +1313,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [ottomanCavalryQuestionId, {
+    stemRevision: "196121d4a879e0",
+    helpRevision: "0885f0a2fc8cb1",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 2. sayfa",
+    itemLabel: "Bağlılık, ulufe ve dirlik gelirini ayırma. Özgün öğretim sorusu ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2",
+    figures: ottomanCavalryQuestionFigures,
   }],
   [cardPairQuestion.id, {
     stemRevision: stemRevision(cardPairQuestion),
