@@ -1,3 +1,4 @@
+import { pascalBoundarySupplement } from "./mebiPascalBoundary";
 import { liquidPatchSupplement } from "./liquidPatchPressure";
 import { pressureSupportSupplements } from "./pressureSupportAndCut";
 import { pressureAreaSupplements } from "./areaPressure";
@@ -1761,6 +1762,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     { ...pressureMethodLimits, appendSection: true, summary: pressureMethodLimits.paragraphs[0], recall: pressureRecall },
     fixedDepthVolumeSupplement,
     preservedPressureDifferenceSupplement,
+    pascalBoundarySupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",

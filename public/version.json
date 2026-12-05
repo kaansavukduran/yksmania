@@ -1,8 +1,8 @@
 {
-  "version": "0.1018.0",
+  "version": "0.1019.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı kaptaki üç derinliğin basınçlarını ve yüzeylere dik kuvveti karşılaştır. Özkütleyi değiştir ve iki eş alanda kuvvetlerin nasıl aynı büyüklükte kaldığını gör.",
-    "en": "Compare pressure and surface-normal force at three depths, then change fluid density and compare opposing equal-area surfaces."
+    "tr": "Pistonun dört yüzeye aynı basınç artışını verdiğini incele. Arabanın yükünü değiştir ve duvar ile tabandaki iki toplamı karşılaştır.",
+    "en": "See one piston add the same pressure at four surfaces. Change the load on the car piston and compare total pressure on the wall and bottom."
   }
 }

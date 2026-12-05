@@ -615,3 +615,7 @@ MEBİ fiziksel 134, basılı 132. sayfada L tuğlası üç duruştayken K'nin ta
 ## Sıvının K, L ve M noktalarındaki basıncı
 
 MEBİ fiziksel 135, basılı 133. sayfadaki üç derinlik, aynı yüzey referansıyla çizildi. Su için 0,20, 0,50 ve 0,80 m'de 2, 5 ve 8 kPa hesaplanır. Yana ve aşağı bakan oklar, 0,01 m²'lik küçük yüzeylere dik kuvveti temsil eder. Nokta basıncı yönlü bir büyüklük diye sunulmaz. İkinci model aynı derinlikte karşılıklı eş alanlara eşit büyüklükte zıt kuvveti gösterir. Aynı derinlikte üç farklı kap ve dolarken basınç grafiği mevcut ayrı modellerde sürer. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=135)
+
+## Dört yüzeye ve araba pistonuna basınç iletimi
+
+MEBİ fiziksel 136, basılı 134. sayfada yandaki piston K, L, M ve N'ye aynı ΔP artışını verir. Yükün doğrultusu çizilir ve basınç artışları ayrı etiketlenir. İkinci sahnede 10.000 N araba ağırlığı, 0,20 m² pistonla 50 kPa ekler. Su katkıları piston seviyesinden hesaplanınca duvarda 4 kPa ve tabanda 6 kPa, araba ile 54 ve 56 kPa olur. Ölçüler özgün örneğe ait. Araba çizimi çözümün ilgili adımında doğrudan açılır. Aynı sayfadaki üç dolum grafiği, h ve P eksenlerini aynı veriyle gösteren mevcut kap modelinde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=136)
