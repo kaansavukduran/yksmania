@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1003.0 adayı. U mıknatısta dış alan ile iç dönüşü, asılı mıknatısta coğrafi ve manyetik kuzey farkını değiştirerek incele. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#u-mıknatıs-ve-manyetik-sapma)
+0.1004.0 adayı. İki mevcut Mıknatıslar sorusunun verilenlerini ve çözümünü, karşılıklı kutuplar ve çekilme şekilleri gösteriyor. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#karşılıklı-kutupların-ve-çekilmenin-soru-şekilleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

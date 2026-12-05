@@ -559,3 +559,7 @@ MEBİ fiziksel 124, basılı 122. sayfanın üst üç görseli doğal mıknatıs
 ## U mıknatıs ve manyetik sapma
 
 MEBİ fiziksel 124–125, basılı 122–123’teki U mıknatıs ve asılı çubuk karşılaştırıldı. U aralığının orta düzlemindeki alan oku iki ideal kutuptan türetilir. Aynı uzaklıkta kutupları çevirmek yönü ters çevirir, büyüklüğü korur. Şemada U çekirdeğindeki dönüş oku da gösterilir. Asılı mıknatısta N ucu yerel yatay B’ye bakar. Coğrafi kuzeye göre örnek sapma −30° ile +30° arasında değişir. Cam ve kartonda tozun farklı toplanması tek başına B’nin değişimini göstermez. Yüzey ve ölçüm koşulları ayrıca denetlenmelidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=125)
+
+## Karşılıklı kutupların ve çekilmenin soru şekilleri
+
+MEBİ fiziksel 126, basılı 124. sayfadaki N–N düzeni ve her iki kutba çekilen asılı cisim, mevcut iki özgün sorunun verilenlerine bağlandı. Kök N uçlarını veya X cisminin iki gözlemini gösterir. İpucu verilenleri ayırır. İtme okları ve indüklenmiş kutup modeli yalnız ilgili çözüm adımında açılır. İki sorunun metni, cevap anahtarı ve seçeneği yerinde kalır. Demir tozu karşılaştırması ve ok işaretlenmeyen K/L çıkarımı ayrı öğelerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126)

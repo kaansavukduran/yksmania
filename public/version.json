@@ -1,8 +1,8 @@
 {
-  "version": "0.1003.0",
+  "version": "0.1004.0",
   "channel": "alpha",
   "notes": {
-    "tr": "U mıknatısın kutuplarını değiştirerek aralıktaki alanı incele. Asılı mıknatısın N ucunu coğrafi kuzeyle karşılaştırmak için manyetik sapmayı değiştir.",
-    "en": "Reverse the horseshoe magnet poles and explore the field in its gap. Change declination to compare the hanging magnet’s north pole with geographic north."
+    "tr": "İki mıknatıs sorusunda karşılıklı kutupları ve asılı cismin iki gözlemini çizimle gör. İpucundan sonra kuvvet okları ve mıknatıslanma adımlarını aç.",
+    "en": "See the facing poles and both suspended-object observations in two magnetism questions. Open hints and follow the force and magnetization diagrams."
   }
 }

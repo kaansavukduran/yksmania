@@ -1,3 +1,4 @@
+import { facingPolesFigures, facingPolesQuestion, unknownMagnetismFigures, unknownMagnetismQuestion } from "./magnetObservationsFigures";
 import { northNoonFigures, northNoonQuestionId, polarNoonFigures, polarNoonQuestionId } from "./solarNoonCompanionFigures";
 import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
 import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
@@ -633,6 +634,24 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 112. sayfa · 9.1.4",
     itemLabel: "Yerel öğlede Güneş yüksekliği, özgün uygulama sorusu",
     figures: solarNoonFigures,
+  }],
+  [facingPolesQuestion, {
+    stemRevision: "11814736e843bb",
+    helpRevision: "0f4dd3d28074c4",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 126. sayfa, basılı 124",
+    itemLabel: "Karşılıklı N kutupları, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126",
+    figures: facingPolesFigures,
+  }],
+  [unknownMagnetismQuestion, {
+    stemRevision: "05aaeb59750cff",
+    helpRevision: "002be6c8f98220",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 126. sayfa, basılı 124",
+    itemLabel: "İki kutuptan da çekilme gözlemi, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=126",
+    figures: unknownMagnetismFigures,
   }],
   [northNoonQuestionId, {
     stemRevision: "13744be45ce9e9",
