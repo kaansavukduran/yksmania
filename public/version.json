@@ -1,8 +1,8 @@
 {
-  "version": "0.1098.0",
+  "version": "0.1099.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Venedik lagünü ve Viyana’daki Tuna’yı iki hava fotoğrafından incele. Gözlemlerini dönem kanıtıyla ayır ve aynı görsellerle soruyu çöz.",
-    "en": "Explore the Venetian Lagoon and Vienna’s Danube through two aerial photographs. Separate observation from period evidence and solve the illustrated question."
+    "tr": "Armada resmi ve Zonaro’nun kara ordusu tasvirinde ulaşımı incele. Deniz rotası, kara yolu, ikmal ve insan ihtiyacını ayrı düşün.",
+    "en": "Read the Armada painting and Zonaro’s army scene. Compare transport, supply and personnel across routes on sea and land."
   }
 }

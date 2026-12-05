@@ -10,6 +10,7 @@ export interface RequiredSourceVisuals {
 // independent of the renderer's figure bindings and of frozen question data.
 const requirements = new Map<string, RequiredSourceVisuals>([
   ["dgo-venedik-viyana-fotograf-kaniti", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
+  ["dgo-deniz-kara-ikmal-kaniti", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["osmanli-kurulus-rumeli-kalicilik-kaniti", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["osmanli-kurulus-uc-aktoru-kanitlari", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["osmanli-kurulus-iskan-yerlesme-kaniti", { stem: true, hint: true, stepIndexes: [0, 1] }],

@@ -55,6 +55,7 @@ describe("Dünya Gücü Osmanlı: tarihsel kapsam ve bağımsız sorular", () =>
     expect(questions.map(({ id }) => id)).toEqual([
       ...Array.from({ length: 10 }, (_, i) => `dgo-${i + 1}`),
       "dgo-venedik-viyana-fotograf-kaniti",
+      "dgo-deniz-kara-ikmal-kaniti",
     ]);
     for (const question of questions) {
       expect(questionContentIssues(question), question.id).toEqual([]);

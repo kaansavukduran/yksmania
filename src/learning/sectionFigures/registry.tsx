@@ -92,6 +92,7 @@ import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
 import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
 import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
 import { portPhotos } from "../ottomanPortEvidence";
+import { fleetAndArmyImages } from "../ottomanFleetAndArmyEvidence";
 import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
 import { OttomanClaimCheck, ottomanClaimCheckTitle } from "../ottomanClaimCheck";
 import { bayezidPortraitImage, bayezidPortraitTitle, bayezidPortraitSource, bayezidPortraitLicence } from "../bayezidPortraitEvidence";
@@ -906,7 +907,7 @@ prismLessonPhotos.set(microscopePhotoTitle, {
   licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
 });
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
-  ["dunya-gucu-osmanli", new Map<string, LessonPhoto>(portPhotos.map((photo) => [photo.figure.title, photo]))],
+  ["dunya-gucu-osmanli", new Map<string, LessonPhoto>([...portPhotos, ...fleetAndArmyImages].map((photo) => [photo.figure.title, photo]))],
   ["osmanli-kurulus-siyaseti", new Map([[banyaBashiTitle, {
     figure: banyaBashiPhoto,
     url: banyaBashiPhotoSource,

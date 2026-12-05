@@ -1,5 +1,6 @@
 import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
 import { portActivitySource, portEvidenceFigures, portEvidenceQuestion } from "./ottomanPortEvidence";
+import { fleetAndArmyFigures, fleetAndArmyQuestion, fleetAndArmySource } from "./ottomanFleetAndArmyEvidence";
 import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
@@ -469,6 +470,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const fleetAndArmyQuestionView = {
+  id: fleetAndArmyQuestion.id,
+  prompt: fleetAndArmyQuestion.prompt.tr,
+  options: fleetAndArmyQuestion.options.map((option) => option.tr),
+  answer: fleetAndArmyQuestion.answer,
+  hint: fleetAndArmyQuestion.hint.tr,
+  explanation: fleetAndArmyQuestion.explanation.tr,
+  guidance: fleetAndArmyQuestion.guidance,
 };
 
 const portEvidenceQuestionView = {
@@ -1331,6 +1342,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [fleetAndArmyQuestionView.id, {
+    stemRevision: stemRevision(fleetAndArmyQuestionView),
+    helpRevision: helpRevision(fleetAndArmyQuestionView, fleetAndArmyQuestionView.guidance),
+    title: "TTKB Tarih 10 · Donanma ve kara ordusu",
+    pageLabel: "Fiziksel 27. sayfa, basılı 28",
+    itemLabel: "Etkinlik 6, 4. soru. Eserlerle ilişkili özgün taşıma ve kanıt sorusu.",
+    publicUrl: fleetAndArmySource,
+    figures: fleetAndArmyFigures,
   }],
   [portEvidenceQuestionView.id, {
     stemRevision: stemRevision(portEvidenceQuestionView),

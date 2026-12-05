@@ -161,6 +161,7 @@ additions.add("osmanli-kurulus-iskan-yerlesme-kaniti");
 additions.add("osmanli-kurulus-uc-aktoru-kanitlari");
 additions.add("osmanli-kurulus-rumeli-kalicilik-kaniti");
 additions.add("dgo-venedik-viyana-fotograf-kaniti");
+additions.add("dgo-deniz-kara-ikmal-kaniti");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
 additions.add("dogrusal-hareket-yesil-dalga-varis-960");
 additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
