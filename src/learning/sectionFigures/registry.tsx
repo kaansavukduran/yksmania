@@ -1,6 +1,8 @@
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
 import { icePressureObservationPhotos } from "./icePressureObservationPhotos";
 import { flowPressureObservationPhotos } from "./flowPressureObservationPhotos";
+import { playedGuitarPhotoTitle } from "../guitarStringObservation";
+import { playedGuitarPhoto } from "./guitarStringObservationPhoto";
 import { areaPressurePhotos } from "./areaPressurePhotos";
 import { pressureFeetPhotos } from "./pressureFeetPhotos";
 import { magneticAnimalPhotos } from "./magneticAnimalPhotos";
@@ -850,7 +852,7 @@ type LessonPhoto = {
   licence?: { label: string; url: string };
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
-  ["dalgalara-giris", waveLessonPhotos],
+  ["dalgalara-giris", new Map([...waveLessonPhotos, [playedGuitarPhotoTitle, playedGuitarPhoto]])],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
   ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
   ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {

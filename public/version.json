@@ -1,8 +1,8 @@
 {
-  "version": "0.1030.0",
+  "version": "0.1031.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Oda ve kanal ağzındaki basınçları karşılaştır. Durmakta olan havanın ilk hareket yönünü örnek çizimle incele.",
-    "en": "Compare the pressures in the room and the duct opening. Use the diagram to see which way initially still air starts moving."
+    "tr": "Gitar telinin hangi kısmının titreştiğini gerçek fotoğrafta incele. Cetvel, tel ve sarkaç çiziminde hareketin evresini karşılaştır.",
+    "en": "Locate the vibrating part of a guitar string in a real photo. Compare the motion of a ruler, a string and a pendulum in the diagram."
   }
 }

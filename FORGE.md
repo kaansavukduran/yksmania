@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1030.0 adayı. Oda ve kanal ağzındaki basınç farkından havanın ilk hareket yönü. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#açık-kanal-ve-havanın-ilk-hareketi)
+0.1031.0 adayı. Gitar telinin titreşimi, gerçek fotoğraf ve periyot çizimi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#gitar-telinin-titreşimi)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

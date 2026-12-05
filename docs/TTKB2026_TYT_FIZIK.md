@@ -663,3 +663,7 @@ MEBİ fiziksel 148, basılı 146. sayfanın yelken ve çatı fotoğrafları, ayn
 ## Açık kanal ve havanın ilk hareketi
 
 MEBİ fiziksel 148, basılı 146. sayfadaki aspiratör açıklaması, iki statik basınç değeri ve ilk hareketi gösteren açık kanal çizimine bağlandı. Aynı yükseklikte, hava başlangıçta durgunsa 100.000 Pa oda ve 99.990 Pa kanal ilk hareketi odayı terk edecek yönde başlatır. Basınçlar eşitken modelde ok yok. Gerçek aspiratörde fanın verdiği enerji ve kanalın kayıpları da etkili. Sayılar model örneği. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=148)
+
+## Gitar telinin titreşimi
+
+MEBİ fiziksel 149, basılı 147. sayfanın gitar teli fotoğrafı, Nataev’in CC BY-SA 4.0 lisanslı çalma anı fotoğrafıyla karşılandı. Fotoğraf tele dokunulan yer ve perdeyi gösterir. Titreşimin yönü ve yarım periyottaki konumu, mevcut cetvel–tel–sarkaç çizimiyle ayrı incelenir. Anlatım ve Kopya Kağıdı aynı fotoğrafı ve kaynak atfını açar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=149) · [Gitar fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Close_up_of_an_acoustic_guitar_being_played.jpg&oldid=1304294315)
