@@ -3733,6 +3733,10 @@ progress::-moz-progress-bar {
   border-collapse: collapse;
   width: 100%;
 }
+.guide-table caption {
+  padding: 0.6em min(0.35em, 6px);
+  text-align: start;
+}
 .guide-table th,
 .guide-table td {
   text-align: start;
@@ -3752,6 +3756,12 @@ progress::-moz-progress-bar {
 /* Use the available reading width and actual text size, including user scale.
    Each narrow row retains its column context without squeezing words. */
 @container (max-width: 40em) {
+  .guide-table caption {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+  }
   .guide-table table,
   .guide-table tbody,
   .guide-table tr,

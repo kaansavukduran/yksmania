@@ -23,19 +23,36 @@ export function EnderunFieldChoices() {
   return (
     <figure className="section-figure" data-section-figure={enderunFieldChoicesTitle} aria-label={enderunFieldChoicesTitle}>
       <figcaption>Enderun için üç temel çalışma alanı seç. Her alanı ayrı işaretleyebilirsin.</figcaption>
-      <div className="sf-picks" role="group" aria-label="Enderun çalışma alanları">
-        {fields.map(({ title }) => {
-          const on = selected.includes(title);
-          return (
-            <button key={title} type="button" className={`secondary sf-pick${on ? " is-on" : ""}`} aria-pressed={on}
-              onClick={() => {
-                setSelected((current) => current.includes(title) ? current.filter((value) => value !== title) : [...current, title]);
-                setChecked(false);
-              }}>
-              {title}
-            </button>
-          );
-        })}
+      <div className="guide-table" role="group" aria-label="Enderun çalışma alanları">
+        <table role="table">
+          <caption>Alan ve seçim</caption>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Alan</th>
+              <th scope="col" role="columnheader">İşaret</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {fields.map(({ title }) => {
+              const on = selected.includes(title);
+              return (
+                <tr key={title} role="row">
+                  <th scope="row" role="rowheader">{title}</th>
+                  <td role="cell">
+                    <button type="button" className={`secondary sf-pick${on ? " is-on" : ""}`}
+                      aria-label={`Seç: ${title}`} aria-pressed={on}
+                      onClick={() => {
+                        setSelected((current) => current.includes(title) ? current.filter((value) => value !== title) : [...current, title]);
+                        setChecked(false);
+                      }}>
+                      {on && <span aria-hidden="true">✓ </span>}Seç
+                    </button>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
       </div>
       <button className="secondary" type="button" disabled={selected.length !== 3} onClick={() => setChecked(true)}>
         Seçimleri kontrol et
@@ -46,7 +63,7 @@ export function EnderunFieldChoices() {
             <p className="sf-pick-card">
               {allCorrect ? "Üç alan da doğru eşleşti." : "Seçimlerini gerekçelerle karşılaştırıp yeniden dene."}
             </p>
-            <GuideTable title="Alanların gerekçeleri" table={{
+            <GuideTable title="Alanların gerekçeleri" caption="Alanların gerekçeleri" table={{
               headers: ["Alan", "Gerekçe"],
               rows: fields.map(({ title, detail }) => [title, detail]),
               rowHeaders: true,

@@ -1,8 +1,8 @@
 {
-  "version": "0.1109.0",
+  "version": "0.1110.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik Üçgenler’de 9 ve 16 birimlik izdüşümlerden kenar ve alanı bul. 9–12–15 üçgeninde dik kenar ve hipotenüs tabanlarını değiştirerek aynı alanı karşılaştır.",
-    "en": "Find lengths and area from projections of 9 and 16 units. In the 9–12–15 right triangle, switch between a leg and the hypotenuse as the base to verify the same area."
+    "tr": "Dik Üçgenler’de karşı ve komşu kenarı seçilen açıya göre karşılaştır. Birim çemberde sinüs ve kosinüsün işaretlerini, 90°’de tanjantın neden tanımsız olduğunu çizimle incele.",
+    "en": "Compare opposite and adjacent legs when the selected angle changes. Use the unit-circle drawing to check the signs of sine and cosine and see why tangent is undefined at 90 degrees."
   }
 }

@@ -340,6 +340,7 @@ import { rightTriangleMethodsSupplement } from "./rightTriangleMethods";
 import { rightTrianglePracticeSupplement } from "./rightTrianglePractice";
 import { rightTriangleTransferSupplements } from "./rightTriangleTransfer";
 import { rightTriangleAreaProjectionSupplements } from "./rightTriangleAreaProjection";
+import { triangleTrigSignsSupplement } from "./rightTriangleTrigSigns";
 import { similarityWorksheetSupplements } from "./similarityWorksheet";
 import { similarityMethodsSupplement } from "./similarityMethods";
 import { similarityApplicationsSupplement } from "./similarityApplications";
@@ -2288,6 +2289,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ladderSupplement,
     ...rightTriangleTransferSupplements,
     ...rightTriangleAreaProjectionSupplements,
+    triangleTrigSignsSupplement,
     {
       title: sensorRightTriangleTitle,
       figureTitle: sensorRightTriangleTitle,

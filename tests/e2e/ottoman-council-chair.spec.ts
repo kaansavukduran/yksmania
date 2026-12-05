@@ -44,7 +44,9 @@ test("reads the council window and verifies Enderun fields in both offline reade
     const exercise = page.getByRole("figure", { name: enderunFieldChoicesTitle, exact: true });
     const educationSection = page.locator(reader).filter({ has: exercise });
     const enderun = educationSection.getByRole("figure", { name: enderunFieldChoicesTitle, exact: true });
-    const educationTable = educationSection.getByRole("table");
+    const educationTable = educationSection.getByRole("table").filter({
+      has: page.getByRole("row", { name: /Dil.*Türkçeydi/ }),
+    });
     await expect(educationTable.getByRole("row")).toHaveCount(5);
     await expect(educationTable.getByRole("row", { name: /Dil.*Türkçeydi/ })).toBeVisible();
     await expect(educationTable.getByRole("row", { name: /Öğrenci.*Devşirme/ })).toBeVisible();
@@ -53,25 +55,29 @@ test("reads the council window and verifies Enderun fields in both offline reade
     await expect(enderun.getByRole("link", {name: "OGM etkinliği · s. 200", exact: true})).toHaveAttribute("href", enderunFieldChoicesSource);
     await expect(enderun.getByRole("link", {name: "OGM yanıt kaydı · s. 260", exact: true})).toHaveAttribute("href", enderunFieldChoicesKey);
     const fields = enderun.getByRole("group", { name: "Enderun çalışma alanları", exact: true });
-    await expect(fields.getByRole("button")).toHaveCount(7);
+    const sourceTable = fields.getByRole("table", { name: "Alan ve seçim", exact: true });
+    await expect(sourceTable.getByRole("rowheader")).toHaveCount(7);
+    await expect(sourceTable.getByRole("button")).toHaveCount(7);
+    await expectWholeWords(sourceTable);
+    const explanationTable = enderun.getByRole("table", { name: "Alanların gerekçeleri", exact: true });
     const check = enderun.getByRole("button", { name: "Seçimleri kontrol et", exact: true });
     await expect(check).toBeDisabled();
-    await expect(enderun.getByRole("table")).toHaveCount(0);
+    await expect(explanationTable).toHaveCount(0);
     for (const title of ["Siyaset", "Askerlik", "Ticaret"]) {
-      const option = fields.getByRole("button", { name: title, exact: true });
+      const option = fields.getByRole("button", { name: `Seç: ${title}`, exact: true });
       await option.press("Enter");
       await expect(option).toHaveAttribute("aria-pressed", "true");
     }
     await check.press("Enter");
     await expect(enderun).toContainText("Seçimlerini gerekçelerle karşılaştırıp yeniden dene");
-    await expectWholeWords(enderun.getByRole("table"));
-    await fields.getByRole("button", { name: "Ticaret", exact: true }).press("Enter");
+    await expectWholeWords(explanationTable);
+    await fields.getByRole("button", { name: "Seç: Ticaret", exact: true }).press("Enter");
     await expect(check).toBeDisabled();
-    await expect(enderun.getByRole("table")).toHaveCount(0);
-    await fields.getByRole("button", { name: "Eğitim", exact: true }).press("Enter");
+    await expect(explanationTable).toHaveCount(0);
+    await fields.getByRole("button", { name: "Seç: Eğitim", exact: true }).press("Enter");
     await check.press("Enter");
     await expect(enderun).toContainText("Üç alan da doğru eşleşti");
-    await expect(enderun.getByRole("rowheader")).toHaveCount(7);
+    await expect(explanationTable.getByRole("rowheader")).toHaveCount(7);
 
     const example = page.locator(".worked-example").filter({ hasText: "Pencerenin altında kim oturuyor?" });
     await example.locator(":scope > summary").press("Enter");
