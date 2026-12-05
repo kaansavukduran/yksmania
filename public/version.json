@@ -1,8 +1,8 @@
 {
-  "version": "0.1014.0",
+  "version": "0.1015.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı hayvanın kaynaklı fotoğraflarını çevrimdışı incele. Tür fotoğrafı, göç rotası ve kontrollü manyetik yön bulma deneyinin hangi bilgiyi verdiğini karşılaştır.",
-    "en": "Inspect six attributed wildlife photographs offline and compare the evidence from species images, GPS tracks, and controlled magnetic orientation studies."
+    "tr": "Tek ve çift ayakta aynı yükün zemine nasıl dağıldığını çizimde dene. Ördek ile tavuğun temas eden yüzeylerini gerçek fotoğraflarla incele.",
+    "en": "Compare how the same weight is distributed on one or two feet, then inspect webbed and non-webbed feet using attributed wildlife photos."
   }
 }

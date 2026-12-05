@@ -1,3 +1,4 @@
+import { footPressureFigures } from "./footPressureFigures";
 import { electricalProtectionFigures } from "./electricalProtectionFigures";
 import { lampBrightnessFigures } from "./lampBrightnessFigures";
 import { applianceEnergyFigures } from "./applianceEnergyFigures";
@@ -119,6 +120,7 @@ const basinc: Record<string, FigureDef> = {
   ...mebiBarometerFigures,
   [manometerReferenceTitle]: mebiManometerFigure,
   ...mebiSolidPressureFigures,
+  ...footPressureFigures,
   ...mebiHydrostaticFillingFigures,
   ...mebiPascalLayersFigures,
   ...mebiHydrostaticForceFigures,
