@@ -531,3 +531,7 @@ MEBİ fiziksel 118, basılı 116’daki üç kaynak kolu, ana ampermetre ve orta
 ## Paralel pilde açık kol ve çalışma süresi
 
 MEBİ fiziksel 119, basılı 117’deki üç ve dört pil kolu, ortak gerilim ve kol payları özgün yükle yeniden çizildi. 12 V ve 4 Ω yükte 3 A kalır. Dört çalışan kolun her biri 0,75 A, üç çalışan kolun her biri 1 A taşır. Açık kolun akımı sıfırdır. Özdeş küçük iç dirençlerin gerilim düşümü ihmal edildi. 1,5 Ah için ideal süre dört pilde 2 saat, başlangıçta bir kol açıkken 1,5 saat. Kaynaktaki yükseltgenme açıklaması, deşarjda anotta elektron verilmesiyle karşılaştırılarak düzeltildi. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=119) · [OpenStax pil türleri](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells)
+
+## Genleşme ve mıknatıslarda çözüm çizimleri
+
+MEBİ fiziksel 85, basılı 83’teki ilk boy ve uzama ayrımı, mevcut 2,5 m çubuk örneğinin son adımına bağlandı. Gerçek uzama 2 mm ve son boy 2,502 m. Şemada uzunluk farkı büyütülerek işaretlenir. Fiziksel 127, basılı 125’teki iki ayrı cisme etkiyen eşit ve zıt kuvvetler, mevcut X ve Y mıknatıs örneğindeki S–S kutuplarıyla çizildi. İki örnek de kendi çözüm adımında ders ve Kopya Kağıdı’nda açılır. [Genleşme sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=85) · [Mıknatıslar sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=127)

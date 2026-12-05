@@ -1,8 +1,8 @@
 {
-  "version": "0.995.0",
+  "version": "0.996.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç ve dört paralel pili aynı yükte karşılaştır. Bir pilin kolunu açarak ana akımı, pil başına akım payını ve tahmini çalışma süresini birlikte izle.",
-    "en": "Compare three and four parallel cells on the same load, then open one branch to see the resulting current sharing and ideal runtime."
+    "tr": "Genleşme ve mıknatıs konularındaki mevcut çözümlere çizim eklendi. Çubuğun 2 mm’lik uzamasını son boydan, iki mıknatısın kuvvet yönlerini uç işaretlerinden ayrı okuyabilirsin.",
+    "en": "Two existing physics examples now have drawings at the matching solution step: rod extension and the opposing forces between two magnets."
   }
 }

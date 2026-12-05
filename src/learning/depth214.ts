@@ -1,3 +1,4 @@
+import { expansionWorkedSupplement, magnetWorkedSupplement } from "./foundationPhysicsWorkedExamples";
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
 import { colorSurfaceExample, colorSurfaceSection } from "./mebiColorSurface";
@@ -631,6 +632,6 @@ export const depth214Supplements = {
     appendSection: true as const,
     examples: [serialFilterExample],
   }, filterSupplement214],
-  "miknatislar-ve-manyetik-alan": [magnetSupplement214],
-  genlesme: [expansionSupplement214],
+  "miknatislar-ve-manyetik-alan": [magnetSupplement214, magnetWorkedSupplement],
+  genlesme: [expansionSupplement214, expansionWorkedSupplement],
 };
