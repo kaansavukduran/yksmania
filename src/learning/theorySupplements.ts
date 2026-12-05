@@ -428,6 +428,7 @@ import { istanbulRegionalRoutesSupplement } from "./istanbulRegionalRoutes";
 import { ottomanStructuredGridSupplement } from "./ottomanStructuredGrid";
 import { ottomanDiscoveryMatchesSupplement } from "./ottomanDiscoveryMatches";
 import { ottomanNavalProjectsSupplement } from "./ottomanNavalProjects";
+import { ottomanCouncilAgendaSupplement } from "./ottomanCouncilExamEvidence";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1694,6 +1695,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "sultan-osmanli-merkez-teskilati": [...depth228Supplements["sultan-osmanli-merkez-teskilati"], ottomanCouncilAgendaSupplement],
   "dunya-gucu-osmanli": [{
     title: "Olay listesinden gerekçeli yoruma geç",
     figureTitle: "Olay listesinden gerekçeli yoruma geç",

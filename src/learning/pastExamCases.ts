@@ -15,6 +15,7 @@ import { lewis2026Reference, lewis2026TeachingCase } from "./chemicalLewisChoice
 import { plateDropReference, plateDropTeachingCase } from "./plateDropEvidence";
 import { vakfiyeExamReference, vakfiyeTeachingCase } from "./ottomanVakfiyeEvidence";
 import { ottomanSuccessionReference, ottomanSuccessionTeachingCase } from "./ottomanSuccessionEvidence";
+import { ottomanCouncilExamReference, ottomanCouncilExamTeachingCase } from "./ottomanCouncilExamEvidence";
 
 export interface ExamTeachingCase {
   prompt: string;
@@ -374,4 +375,5 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   [plateDropReference.id]: plateDropTeachingCase,
   [vakfiyeExamReference.id]: vakfiyeTeachingCase,
   [ottomanSuccessionReference.id]: ottomanSuccessionTeachingCase,
+  [ottomanCouncilExamReference.id]: ottomanCouncilExamTeachingCase,
 };

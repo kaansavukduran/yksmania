@@ -2,6 +2,7 @@ import { istanbulRegionalRoutesFigure, istanbulRegionalRoutesTitle } from "../is
 import { ottomanDiscoveryMatchesFigure, ottomanDiscoveryMatchesTitle } from "../ottomanDiscoveryMatches";
 import { ottomanNavalProjectsFigure, ottomanNavalProjectsTitle } from "../ottomanNavalProjects";
 import { ottomanStructuredGridFigure, ottomanStructuredGridTitle } from "../ottomanStructuredGrid";
+import { ottomanCouncilAgendaFigure, ottomanCouncilAgendaTitle } from "../ottomanCouncilExamEvidence";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
 import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
@@ -329,6 +330,7 @@ const conquest = stepsFig({
 
 export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>> = {
   "sultan-osmanli-merkez-teskilati": {
+    [ottomanCouncilAgendaTitle]: ottomanCouncilAgendaFigure,
     "Merkez teşkilatını bir iş akışı olarak kur": orgChart,
     "Veraset: aynı hanedan, değişen uygulamalar": succession,
     "Topkapı: aynı sarayda üç farklı işlev": topkapi,

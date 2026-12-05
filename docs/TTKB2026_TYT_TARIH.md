@@ -284,3 +284,7 @@ TTKB Tarih 10 etkinlik 6, fiziksel 29 ve basılı 30, dördüncü yönergedeki e
 ## Kanal tasarısı ve gerçekleşen sefer
 
 TTKB Tarih 10 etkinlik 6, fiziksel 29 ve basılı 30, çalışma kâğıdının üç çıkarımı. Ders ve Kopya Kağıdı’nda Belgrad kara üssü, 1569 Don–Volga girişimi, 1568 Süveyş hazırlığı ve 1538 Diu hareketi üç farklı kayıt türüyle açıklanır. Kesik çizgi önerilen kanalı, düz çizgi gerçekleşen seferi gösterir. 1869’daki Süveyş Kanalı ayrı bir dönemdir. Diu’ya ulaşılmış olması kalenin alındığını göstermez. [TTKB çalışma kâğıdı](https://mufredat.meb.gov.tr/Dosyalar/TTKB/Lise/10/Tarih/c1-tarih_10.pdf#page=29) · [Belleten Don–Volga incelemesi](https://belleten.gov.tr/tam-metin-pdf/887/tur#page=25) · [TDV Sokullu](https://islamansiklopedisi.org.tr/sokullu-mehmed-pasa) · [TDV Süveyş](https://islamansiklopedisi.org.tr/suveys) · [TDV Gucerât](https://islamansiklopedisi.org.tr/gucerat)
+
+## Divan gündemi ve veraset
+
+Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı, fiziksel 4 ve basılı 4. 2019 TYT Sosyal Bilimler 3, fiziksel 17 ve basılı 15, metinli bir görev ayrımı sorusudur. Resmî yanıt D, anahtar fiziksel 43. Dizin zaten bu konuyu gösteriyordu. Doğrulanmış kayıt şimdi ders ve Kopya Kağıdı’ndaki işlem şemasına ve konunun geçmiş sınavlar alanındaki özgün arşiv örneğine bağlanır. Özgün örnekte verilenler, ipucu ve üç çözüm tablosu kendi adımlarında açılır. [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=17) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf#page=43)
