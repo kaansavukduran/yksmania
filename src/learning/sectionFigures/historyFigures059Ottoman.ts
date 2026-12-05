@@ -1,3 +1,4 @@
+import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
 import { timarRecordCompletionFigure, timarRecordCompletionTitle } from "../timarRecordCompletion";
 import { ottomanConditionsFigure, ottomanConditionsTitle } from "../ottomanConditions";
 import { earlyOttomanForcesFigure, earlyOttomanForcesTitle } from "../earlyOttomanForces";
@@ -336,6 +337,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Dönüm noktalarını karşılaştırmalı çizelgede oku": foundTimeline,
   },
   "osmanli-askeri-teskilat": {
+    [ottomanMisconceptionsTitle]: ottomanMisconceptionsFigure,
     [timarRecordCompletionTitle]: timarRecordCompletionFigure,
     [ottomanConditionsTitle]: ottomanConditionsFigure,
     [earlyOttomanForcesTitle]: earlyOttomanForcesFigure,

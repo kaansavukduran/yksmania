@@ -1,8 +1,8 @@
 {
-  "version": "0.1081.0",
+  "version": "0.1082.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Ulufe alan iki süvari birimini ve eldeki belgeyi yan yana oku. Çözüm tablolarında ortak bilgileri, eksik görevi ve kanıtın sınırını ayrı incele.",
-    "en": "Compare two salaried cavalry units with the surviving record. Solution tables separate shared facts, missing duties and the limits of the evidence."
+    "tr": "Osmanlı askerî teşkilatında sekiz sık yanılgıyı seçip incele. Hangi tarihsel kaydın her yanılgıyı düzelttiğini ders ve Kopya Kağıdı’nda karşılaştır.",
+    "en": "Explore eight common misconceptions about the Ottoman military. Compare the evidence that corrects each one in the lesson and study sheet."
   }
 }

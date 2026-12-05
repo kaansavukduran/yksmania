@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
 import { earlyOttomanForcesSection } from "./earlyOttomanForces";
@@ -1683,6 +1684,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     timarServiceSection,
     { ...timarRecordCompletionSection, appendSection: true },
     { ...ottomanConditionsSection, appendSection: true },
+    { ...ottomanMisconceptionsSection, appendSection: true },
     ...depth228Supplements["osmanli-askeri-teskilat"],
   ],
   "osmanli-kurulus-siyaseti": [{

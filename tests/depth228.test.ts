@@ -4,6 +4,7 @@ import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rume
 import { ottomanAuthorityExample, ottomanAuthorityTitle, timarDutyExample, timarServiceTitle, troopRecruitmentFigureTitle } from "../src/learning/ottomanAuthorityEvidence";
 import { earlyOttomanForcesExample, earlyOttomanForcesTitle } from "../src/learning/earlyOttomanForces";
 import { ottomanConditionsExample, ottomanConditionsTitle } from "../src/learning/ottomanConditions";
+import { ottomanMisconceptionsTitle } from "../src/learning/ottomanMisconceptions";
 import { timarRecordCompletionExample, timarRecordCompletionTitle } from "../src/learning/timarRecordCompletion";
 import { ottomanClaimCheckExample, ottomanClaimCheckTitle } from "../src/learning/ottomanClaimCheck";
 import { bayezidPortraitExample, bayezidPortraitTitle } from "../src/learning/bayezidPortraitEvidence";
@@ -78,7 +79,7 @@ describe("TYT Tarih depth 0.228", () => {
       const militaryExamples = military
         ? [earlyOttomanForcesExample, ottomanAuthorityExample, timarDutyExample, timarRecordCompletionExample, ottomanConditionsExample]
         : [];
-      const militaryNewSections = [ottomanAuthorityTitle, timarRecordCompletionTitle, ottomanConditionsTitle];
+      const militaryNewSections = [ottomanAuthorityTitle, timarRecordCompletionTitle, ottomanConditionsTitle, ottomanMisconceptionsTitle];
       const militaryExistingSections = [earlyOttomanForcesTitle, troopRecruitmentFigureTitle, timarServiceTitle];
       expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length);
       if (military) {
@@ -116,7 +117,7 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       if (military) {
-        expect(sheet.sections.slice(-4, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
+        expect(sheet.sections.slice(-1 - militaryNewSections.length, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
         for (const title of militaryExistingSections)
           expect(sheet.sections.find((section) => section.title === title)?.figureTitle).toBe(title);
       }

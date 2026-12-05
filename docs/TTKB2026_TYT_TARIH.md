@@ -194,3 +194,7 @@ Kopya Kağıdı V5 fiziksel 3, bölüm 1.3 ve OGM Tarih 10 ünite özeti fizikse
 ## İki süvari kaydında eksik kanıt
 
 Kopya Kağıdı V5 fiziksel 8–9 ve OGM Tarih 10 ünite özeti fiziksel 3. Mevcut İleri Tarih sorusundaki A, B ve belge satırları ayrı görünür. İpuçları iki ortak bilgiyi kontrol ettirir. Çözümde eksik görev kaydı okunur ve aday listesinin neden açık kaldığı açıklanır. Soru kimliği, seçenek sırası, cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Sekiz yanlış çıkarımı düzeltme
+
+Kopya Kağıdı V5 fiziksel 5, bölüm 2 ve OGM Tarih 10 ünite özeti fiziksel 1–3. Kaynak tablosunun sekiz hata satırı, seçilebilir başlıklarda ve semantik karşılaştırma tablosunda gösterilir. Her durumda öğrencinin önce sorgulayacağı ayrıntı ile düzeltme ayrı verilir. Görsel, ders ve Kopya Kağıdı okuyucusunda kayıt veya puan yazmadan açılır. [OGM ilk birlikler](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1) · [OGM tımar ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Kapıkulu](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
