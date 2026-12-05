@@ -1,8 +1,8 @@
 {
-  "version": "0.1110.1",
+  "version": "0.1112.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Tarih derslerinde kayıtları, kurumları ve üç soru yardımını görsellerle incele. Dik Üçgenler’de alanı iki tabanla hesapla, birim çemberde oranların işaretini gör. Kaynak tabloları büyük yazıda okunur.",
-    "en": "Explore historical records, institutions and three question guides with illustrations. Compare two bases for a right triangle and check the signs of ratios on the unit circle. Source tables remain readable at large text sizes."
+    "tr": "Osmanlı kaynak tablolarını ve görevleri büyük yazıyla incele. Dik Üçgenler’de cetvel, verici ve çatı modellerini değiştir. 2024 TYT 33’ün iki konumunu gör ve özgün çözümü adım adım aç.",
+    "en": "Read the Ottoman source tables and roles at large text sizes. Explore the ruler, tower and roof models, then compare the two positions from 2024 TYT question 33 and open the practice solution one step at a time."
   }
 }

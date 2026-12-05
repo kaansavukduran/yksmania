@@ -11,6 +11,7 @@ import { source030TeachingCase } from "./cartesianSource030Official";
 import { source028TeachingCase } from "./factorizationSource028Official";
 import { source029TeachingCase } from "./setsSource029Official";
 import type { SourceQuestionFigureSpec } from "./SourceQuestionFigure";
+import { fixedReach2024Reference, fixedReach2024TeachingCase } from "./rightTriangleFixedReachOfficial";
 import { lewis2026Reference, lewis2026TeachingCase } from "./chemicalLewisChoices";
 import { plateDropReference, plateDropTeachingCase } from "./plateDropEvidence";
 import { vakfiyeExamReference, vakfiyeTeachingCase } from "./ottomanVakfiyeEvidence";
@@ -365,6 +366,7 @@ export const examTeachingCases: Record<string, ExamTeachingCase> = {
   "2024-TYT-MAT-16": statisticsTeachingCase037,
   "2024-TYT-MAT-31": lineAnglesTeachingCase042,
   "2024-TYT-MAT-32": triangleAnglesTeachingCase042,
+  [fixedReach2024Reference.id]: fixedReach2024TeachingCase,
   "2021-TYT-MAT-32": triangleSidesTeachingCase042,
   "2025-TYT-MAT-29": permutationTeachingCase032,
   "2018-TYT-MAT-28": repeatedPermutationTeachingCase033,
