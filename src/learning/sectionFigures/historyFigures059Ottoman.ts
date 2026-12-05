@@ -1,5 +1,6 @@
 import { istanbulRegionalRoutesFigure, istanbulRegionalRoutesTitle } from "../istanbulRegionalRoutes";
 import { ottomanDiscoveryMatchesFigure, ottomanDiscoveryMatchesTitle } from "../ottomanDiscoveryMatches";
+import { ottomanNavalProjectsFigure, ottomanNavalProjectsTitle } from "../ottomanNavalProjects";
 import { ottomanStructuredGridFigure, ottomanStructuredGridTitle } from "../ottomanStructuredGrid";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
@@ -360,6 +361,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     [istanbulRegionalRoutesTitle]: istanbulRegionalRoutesFigure,
     [ottomanStructuredGridTitle]: ottomanStructuredGridFigure,
     [ottomanDiscoveryMatchesTitle]: ottomanDiscoveryMatchesFigure,
+    [ottomanNavalProjectsTitle]: ottomanNavalProjectsFigure,
     [ottomanFourFrontsTitle]: ottomanFourFrontsFigure,
     [ottomanTradePrivilegeTitle]: ottomanTradePrivilegeFigure,
     "1453: İstanbul neden hedeflendi, nasıl hazırlandı?": conquest,
