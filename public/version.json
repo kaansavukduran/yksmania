@@ -1,8 +1,8 @@
 {
-  "version": "0.1068.0",
+  "version": "0.1069.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Niğbolu, Sivas ve Ankara gelişmelerini iki satırlı zaman çizelgesinde karşılaştır. Her olayı yılı, yeri ve doğrudan sonucuyla oku.",
-    "en": "Compare Nicopolis, Sivas and Ankara on a two-lane timeline. Read each event by its year, location and immediate outcome."
+    "tr": "Zafernâme minyatürünü müze kaydıyla incele. Ankara Savaşı’nın, resmedilen Gürcistan sahnesinin ve yazmanın tarihini ayır.",
+    "en": "Inspect the Zafarnama painting with its museum record. Distinguish the dates of the Battle of Ankara, the scene in Georgia and the manuscript."
   }
 }

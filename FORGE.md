@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1068.0 adayı. Niğbolu, Sivas ve Ankara aynı zaman ekseninde. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#batıda-ve-doğuda-değişen-gelişmeler)
+0.1069.0 adayı. Timur minyatürünün müze kaydı ve tarih karşılaştırması. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#timur-minyatürünün-yeri-ve-tarihi)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

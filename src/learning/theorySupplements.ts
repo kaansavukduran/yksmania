@@ -411,6 +411,7 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { timurManuscriptSection } from "./timurManuscriptEvidence";
 import { ottomanTwoFrontsSection } from "./ottomanTwoFronts";
 import { kayiMarkSection } from "./kayiMarkEvidence";
 import { bithyniaStudySection } from "./bithyniaStudyMap";
@@ -1674,6 +1675,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
   }, {
     ...ottomanTwoFrontsSection,
+    appendSection: true,
+  }, {
+    ...timurManuscriptSection,
     appendSection: true,
   }, {
     ...kayiMarkSection,
