@@ -43,7 +43,7 @@ Aşağıdaki tablo bu daldaki uygulama envanteridir. Kaynak PDF, çözümlü ör
 | --- | ---: |
 | Tarihsel dal kaydı: okunan veya eşlenen PDF / eski envanter | 147 / 8.981 |
 | Tarihsel 99_ÖSYM kaydı: uygulama karşılığı olan / 20 Kasım envanteri | 18 / 1.001 |
-| 99_ÖSYM: dizindeki soru kaydı · figür ve taktikte atıf yapılan | 1.845 · 102 |
+| 99_ÖSYM: dizindeki soru kaydı · figür ve taktikte atıf yapılan | 1.845 · 101 |
 | Kademeli çözüm paneli bulunan soru | 6.677 / 6.677 · %100,00 |
 | Bağımsız pedagojik kabul, bütün soru bankası | Doğrulanmadı |
 | Öğretici laboratuvar kabulü, bütün konu envanteri | Doğrulanmadı |

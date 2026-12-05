@@ -362,6 +362,7 @@ import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplem
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
+import { spherePhotometrySupplement } from "./mebiSpherePhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
 import { crookesExample, crookesPhotoSection, crookesSection } from "./mebiCrookesRadiometer";
 import { lensRaysExample, lensRaysSection } from "./mebiLensRays";
@@ -1196,7 +1197,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [litSphereExample],
     summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
   }],
-  "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], {
+  "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], spherePhotometrySupplement, {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",
     paragraphs: [],

@@ -695,3 +695,7 @@ MEBİ fiziksel 166, basılı 164. sayfanın köprü ve iç mekân görselleri ar
 ## Bir deprem, üç yerel şiddet
 
 MEBİ fiziksel 167, basılı 165. sayfadaki odak, dış merkez, büyüklük ve şiddet ayrımı işlendi. Kaynağın rolündeki kesit mevcut fay ve istasyon çiziminde görülür. Yerel şiddet için USGS’nin 14 Nisan 2023 PAGER şehir tahminlerinden Adana VI, Gaziantep VII ve Antakya IX sınıfları karşılaştırılır. Kaynak, 6 Şubat 04.17 TSİ Pazarcık depremi için USGS Mw 7,8 olarak sabit kalır. Sınıflar yaklaşık yerel tahminlerdir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=167) · [USGS olay kaydı](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz) · [PAGER şehir verisi](https://earthquake.usgs.gov/product/losspager/us6000jllz/us/1681496036124/json/cities.json)
+
+## Işık akısında birim alanın payını ölç
+
+MEBİ fiziksel 170, basılı 168. sayfadaki küre ve 1 m² parça aynı geometriden çizilir. Yarıçap 1, 2 ve 3 m olduğunda parçanın seçtiği katı açı 1, 1/4 ve 1/9 sr. Her yönde 15 cd örnek kaynağında parçanın akısı sırasıyla 15, 3,75 ve yaklaşık 1,67 lm. Tam küre her durumda 60π lm. Aydınlanma değerleri lüks olarak ayrı okunur. Temsili ışınlar enerji paketlerinin sayımı değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [NIST candela açıklaması](https://www.nist.gov/si-redefinition/candela) · [CIE lümen tanımı](https://cie.co.at/eilvterm/17-21-084)

@@ -1,8 +1,8 @@
 {
-  "version": "0.1038.0",
+  "version": "0.1039.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Pazarcık depreminin katalogdaki moment büyüklüğünü ve üç şehir için USGS’nin tahmin ettiği yerel şiddet sınıflarını aynı çizimde karşılaştır.",
-    "en": "Compare the catalog moment magnitude of the Pazarcık earthquake with the USGS estimated local intensity categories for three cities."
+    "tr": "Kürenin yarıçapını değiştirerek bir metrekarelik parçanın aldığı ışık akısını, yüzeydeki aydınlanmayı ve bütün kürenin topladığı akıyı ayrı oku.",
+    "en": "Change the radius of a sphere to compare the luminous flux on a one-square-meter patch, illuminance, and the total flux across the full sphere."
   }
 }
