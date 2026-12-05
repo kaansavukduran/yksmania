@@ -1,8 +1,8 @@
 {
-  "version": "0.1012.0",
+  "version": "0.1013.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dünya’nın iletken dış çekirdeğini ve güneş rüzgârını şemada incele. Gerçek NASA fotoğrafında kutup ışıklarını gör ve ozonun neyi soğurduğunu karşılaştır.",
-    "en": "Explore Earth’s liquid outer core and solar wind, examine the real NASA aurora photo and compare magnetic deflection with ozone absorption."
+    "tr": "Pusula kapsülündeki doğu ile haritadaki doğuyu yerel sapmayı değiştirerek karşılaştır. Özgün kutup sorusu şimdi kendi şeması ve görsel çözüm adımlarıyla açılır.",
+    "en": "Compare the compass dial with geographic east at different declinations, then solve the existing compass question using its diagram and illustrated steps."
   }
 }

@@ -1,3 +1,4 @@
+import { compassBearingFigures } from "./compassBearingFigures";
 import { earthFieldFigures } from "./earthFieldFigures";
 import { electromagnetUseFigures } from "./electromagnetUseFigures";
 import { solenoidDensityFigures } from "./solenoidDensityFigures";
@@ -232,6 +233,7 @@ export const physicsFiguresMagnetism: Record<string, Record<string, FigureDef>> 
     ...solenoidDensityFigures,
     ...electromagnetUseFigures,
     ...earthFieldFigures,
+    ...compassBearingFigures,
     "B yönlüdür; çizgiler gerçek ip değildir": fieldLines,
     "Kutupları ayırmak, kutbu tek başına üretmek değildir": cut,
     "Çekimden daha ayırt edici gözlem itmedir": rope,

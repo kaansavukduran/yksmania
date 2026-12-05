@@ -1,3 +1,4 @@
+import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
 import { solenoidDensityQuestion } from "./solenoidDensity";
 import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
 import { straightWireDirectionFigures, straightWireDirectionQuestion, straightWireRatioFigures, straightWireRatioQuestion, straightWireStrengthFigures, straightWireStrengthQuestion } from "./straightWireQuestionFigures";
@@ -692,6 +693,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Bobinde iki kat sarım ve uzunluk, özgün öğretim sorusu",
     publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129",
     figures: solenoidDensityQuestionFigures,
+  }],
+  [earthCompassQuestionId, {
+    stemRevision: "0732769aadcf37",
+    helpRevision: "0005a7568a8633",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 131. sayfa, basılı 129",
+    itemLabel: "Coğrafi kuzey yakını ve pusula, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=131",
+    figures: earthCompassQuestionFigures,
   }],
   [facingPolesQuestion, {
     stemRevision: "11814736e843bb",
