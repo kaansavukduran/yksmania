@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1025.0 adayı. Su buharı, kuru hava ve kapalı kaptaki toplam basınç. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#sıvı-su-buhar-ve-kuru-hava)
+0.1026.0 adayı. Hareketli pistonun ısı oku ve M musluğundan gaz girişi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#ısıtma-ve-gaz-ekleme-yolu)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

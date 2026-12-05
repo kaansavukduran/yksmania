@@ -643,3 +643,7 @@ MEBİ fiziksel 139, basılı 137. sayfanın esnek balon gözlemi, 760 ve 650 mmH
 ## Sıvı su, buhar ve kuru hava
 
 MEBİ fiziksel 140, basılı 138. sayfanın üstündeki sıvı ve su buharlı kap, iki durumlu ölçümle ders ve Kopya Kağıdı’na bağlandı. MEBİ TYT Kimya fiziksel 50, basılı 48. sayfadan aktarılan 25 ve 50 °C su buharı tablosu kullanıldı. Hava bulunan durumda üst boşluğun hacmi ve kuru hava miktarı modelde sabit. 50 °C'de 12,33 kPa su buharı ve 86,71 kPa kuru hava yaklaşık 99,04 kPa toplam verir. Kuru hava başlangıç basıncı özgün örnek değeridir. Üç rijit gaz deneyi mevcut bölümlerinde kalır. [MEBİ Fizik sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=140)
+
+## Isıtma ve gaz ekleme yolu
+
+MEBİ fiziksel 141, basılı 139. sayfanın ısıtılan ya da musluktan gaz eklenen serbest piston çizimi ayrı girişleri gösterecek biçimde genişletildi. Isı alırken gaz miktarı aynı kalır. Gaz eklenirken M açılır, ekleme tamamlanınca kapatılır. Dış hava ve piston yükü iki son dengede de aynıysa toplam basınç aynı, hacim daha büyük. Yük ve atmosfer değişiklikleri ile X–Y zar ve esnek balonun denge modelleri aynı sayfaya bağlı mevcut örneklerde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=141)

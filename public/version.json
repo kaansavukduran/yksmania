@@ -1,8 +1,8 @@
 {
-  "version": "0.1025.0",
+  "version": "0.1026.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kapalı bir örnek kapta su buharıyla kuru havanın basınca katkılarını ayrı oku. İki sıcaklığı değiştir ve göstergedeki toplamı karşılaştır.",
-    "en": "Read water-vapor and dry-air pressure separately in a model vessel. Switch between two temperatures and compare the total on the gauge."
+    "tr": "Hareketli pistonun ısıtma ve gaz ekleme yollarını çizimde ayrı izle. M musluğundan ekleme bittikten sonra son basınç ve hacmi karşılaştır.",
+    "en": "Distinguish heating from adding gas through the valve in the moving-piston model. Compare its final pressure and volume."
   }
 }

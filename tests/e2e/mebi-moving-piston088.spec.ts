@@ -23,6 +23,8 @@ test("piston ısıtma ve iki tür dış yükü klavyeyle ayrı modeller", async 
   await expect(figure).toContainText("Son hacim: 1,5 V.");
   const svg = figure.getByRole("img");
   await expect(svg).toHaveAccessibleName(/iki silindirde/);
+  await expect(svg.getByText("Isı", { exact: true })).toBeVisible();
+  await expect(svg.getByText("Gaz yolu", { exact: true })).toHaveCount(0);
   await svg.evaluate((element) => element.scrollIntoView({ block: "center" }));
   await svg.screenshot({ path: info.outputPath("piston088-heating.png") });
   await slider.press("End");
@@ -30,6 +32,12 @@ test("piston ısıtma ve iki tür dış yükü klavyeyle ayrı modeller", async 
   await next.press("Enter");
   await expect(figure).toContainText("Son basınç: 1 + 0,2 = 1,2 atm.");
   await expect(figure).toContainText("Son hacim: 2 V.");
+  await expect(svg.getByText("M", { exact: true })).toHaveCount(2);
+  await expect(svg.getByText("Gaz yolu", { exact: true })).toBeVisible();
+  await expect(svg.getByText("Isı", { exact: true })).toHaveCount(0);
+  await expect(figure).toContainText("Gaz M musluğundan eklendi. Son denge çiziminde musluk kapalı.");
+  await svg.evaluate((element) => element.scrollIntoView({ block: "center" }));
+  await svg.screenshot({ path: info.outputPath("piston-m-muslugu.png") });
   await next.press("Enter");
   await expect(figure).toContainText("Son basınç: 1 + 0,4 = 1,4 atm.");
   await expect(figure).toContainText("Son hacim: 0,86 V.");
