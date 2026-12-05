@@ -35,6 +35,16 @@ test("reads accessible evidence tables in the readers and saves the helped item 
   const [first, second] = settlementEvidenceFigures.stepFigures.map(({ title }) => table(title));
   await expect(given.getByRole("rowheader", { name: "Sicil A", exact: true })).toBeVisible();
   await expect(given.getByRole("rowheader", { name: "Sicil B", exact: true })).toBeVisible();
+  await expect(given.getByRole("cell").first()).toHaveCSS("display", "block");
+  await expect.poll(() => given.evaluate((table) => {
+    const caption = (table as HTMLTableElement).caption!;
+    return caption.getBoundingClientRect().width / table.getBoundingClientRect().width;
+  })).toBeGreaterThan(0.9);
+  const region = given.locator("..");
+  await expect.poll(() => region.evaluate((element) => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(1);
+  await region.focus();
+  await expect(region).toBeFocused();
+  await given.screenshot({ path: test.info().outputPath("iskan-kaydi-320.png") });
   await expect(hint).toHaveCount(0);
   await expect(second).toHaveCount(0);
   await pressRecordedHelpStep(page, page.getByRole("button", { name: "İpucu al", exact: true }), 1);
