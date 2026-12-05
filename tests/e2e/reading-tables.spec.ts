@@ -111,7 +111,7 @@ test("reading tables keep complete words and column context at 320px and 45px te
   page,
 }, testInfo) => {
   test.setTimeout(90000);
-  await page.goto("/");
+  await page.goto("./");
   for (const font of ["system", "lexend"]) {
     await navigate(page, "Ayarlar");
     await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
@@ -151,7 +151,7 @@ test("reading tables retain desktop rows and the same complete content after rot
   page,
 }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto("/");
+  await page.goto("./");
   for (const { title, words } of [
     { title: "Dünya’da topraklar: katlar, süreç ve kanıt", words: soilWords },
     { title: "Simyadan kimyaya: amaç, yöntem ve kanıt", words: historicalMaterialWords },
