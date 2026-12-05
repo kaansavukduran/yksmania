@@ -178,3 +178,7 @@ Kopya Kağıdı V5 fiziksel 10, bölüm 6.4, OGM Tarih 10 ünite özeti fiziksel
 ## Eksik tımar kaydını tamamlama
 
 Kopya Kağıdı V5 fiziksel 6, bölüm 3.6 ve OGM Tarih 10 ünite özeti fiziksel 2. Öğrenci önce gelir türünü, yetiştirilen atlıyı, hazineye etkisini ve mülkiyet sınırını kendi cümlesiyle tamamlar. Şema yanıtları art arda açar. Aynı iki okuyucuda görsel, cevap vermeyen ipucu tablosu ve adım adım gerekçeli özgün örnek vardır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Hikâyede iki atlı kaydı ayırma
+
+Kopya Kağıdı V5 fiziksel 8, farklı görünen kayıtlarda ayırıcı koşul ve OGM Tarih 10 ünite özeti fiziksel 2. Mevcut Ocak ve Tımarın Ayrı Defterleri bölümünde Aion ve Kâtip iki atlı kaydı gelir türü ve görev üzerinden karşılaştırır. İnceleme sırasında ders ve Kopya Kağıdı ile paylaşılan kayıt şeması açılır. Bölümün kimliği, bağımsız görev ve cevap anahtarı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)

@@ -1,8 +1,8 @@
 {
-  "version": "0.1077.0",
+  "version": "0.1078.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tımar kaydında gelir türünü, cebelüyü, hazineye etkisini ve mülkiyet sınırını önce kendin bul. Dört yanıtı sırayla açıp kayıttaki ipucuyla karşılaştır.",
-    "en": "Identify revenue, cavalry, effects on the treasury and ownership in a tımar record. Reveal each answer and compare it with the record."
+    "tr": "Aion’la Kâtibin aynı rafa koyduğu iki atlı kaydı ayır. Hikâyede gelirin kaynağını ve cebelü yetiştirme görevinin neyi gösterdiğini incele.",
+    "en": "Join Aion in sorting two cavalry records in the same cabinet. Compare the source of pay and the responsibility for raising mounted troops."
   }
 }

@@ -1,7 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "../src/learning/ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rumeliCrossingEvidence";
-import { ottomanAuthorityExample, ottomanAuthorityTitle } from "../src/learning/ottomanAuthorityEvidence";
+import { ottomanAuthorityExample, ottomanAuthorityTitle, timarDutyExample, timarServiceTitle, troopRecruitmentFigureTitle } from "../src/learning/ottomanAuthorityEvidence";
+import { earlyOttomanForcesExample, earlyOttomanForcesTitle } from "../src/learning/earlyOttomanForces";
+import { ottomanConditionsExample, ottomanConditionsTitle } from "../src/learning/ottomanConditions";
+import { timarRecordCompletionExample, timarRecordCompletionTitle } from "../src/learning/timarRecordCompletion";
 import { ottomanClaimCheckExample, ottomanClaimCheckTitle } from "../src/learning/ottomanClaimCheck";
 import { bayezidPortraitExample, bayezidPortraitTitle } from "../src/learning/bayezidPortraitEvidence";
 import { timurManuscriptExample, timurManuscriptTitle } from "../src/learning/timurManuscriptEvidence";
@@ -71,11 +74,18 @@ describe("TYT Tarih depth 0.228", () => {
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 13 : 0;
-      const authorityAdditional = Number(id === "osmanli-askeri-teskilat");
-      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + authorityAdditional);
-      if (authorityAdditional) {
-        expect(shown.examples.at(-3)).toBe(ottomanAuthorityExample);
-        expect(shown.sections.at(-2)?.figureTitle).toBe(ottomanAuthorityTitle);
+      const military = id === "osmanli-askeri-teskilat";
+      const militaryExamples = military
+        ? [earlyOttomanForcesExample, ottomanAuthorityExample, timarDutyExample, timarRecordCompletionExample, ottomanConditionsExample]
+        : [];
+      const militaryNewSections = [ottomanAuthorityTitle, timarRecordCompletionTitle, ottomanConditionsTitle];
+      const militaryExistingSections = [earlyOttomanForcesTitle, troopRecruitmentFigureTitle, timarServiceTitle];
+      expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional + militaryExamples.length);
+      if (military) {
+        expect(shown.examples.slice(raw.examples.length, -2)).toEqual(militaryExamples);
+        expect(shown.sections.slice(raw.sections.length, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
+        for (const title of militaryExistingSections)
+          expect(shown.sections.find((section) => section.title === title)?.figureTitle).toBe(title);
       }
       if (straitAdditional) {
         expect(shown.examples.slice(raw.examples.length, -2)).toEqual([bithyniaStudyExample, ottomanTwoFrontsExample, ottomanClaimCheckExample, bayezidPortraitExample, timurManuscriptExample, kayiMarkExample, rumeliContinuityExample, originInterpretationsExample, frontierEvidenceExample, fetretCentresExample, settlementPolicyExample, rumeliCrossingExample, ottomanStraitWorkedExample]);
@@ -96,7 +106,8 @@ describe("TYT Tarih depth 0.228", () => {
         expect(shown.sections.at(-2)?.figureTitle).toBe(ottomanStraitSectionTitle);
       }
       expect(theorySupplements[id]!.at(-1)).toEqual(added);
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + authorityAdditional);
+      const militarySupplements = military ? militaryNewSections.length + militaryExistingSections.length : 0;
+      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -104,7 +115,11 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
-      if (authorityAdditional) expect(sheet.sections.at(-2)?.figureTitle).toBe(ottomanAuthorityTitle);
+      if (military) {
+        expect(sheet.sections.slice(-4, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
+        for (const title of militaryExistingSections)
+          expect(sheet.sections.find((section) => section.title === title)?.figureTitle).toBe(title);
+      }
       if (straitAdditional) {
         expect(sheet.sections.at(-16)?.figureTitle).toBe(bithyniaStudyMapTitle);
         expect(sheet.sections.at(-15)?.figureTitle).toBe(ottomanTwoFrontsTitle);
