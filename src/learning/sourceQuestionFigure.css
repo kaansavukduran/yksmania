@@ -32,6 +32,9 @@
   text-align: start;
 }
 @container (max-width: 40em) {
+  .source-question-figure .guide-table :is(caption, th, td) {
+    overflow-wrap: anywhere;
+  }
   .source-question-figure .guide-table caption {
     display: block;
     width: 100%;
