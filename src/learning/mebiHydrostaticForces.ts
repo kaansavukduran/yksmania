@@ -24,6 +24,25 @@ export function baseAndWeight(shapeIndex: number) {
   return { ...state, weight, baseForce };
 }
 
+export function hingedTank(shapeIndex: number) {
+  const tank = baseAndWeight(shapeIndex);
+  const widthAlongHinge = 2;
+  const bottomWidth = fillingBaseArea / widthAlongHinge;
+  const wallLength = 2.6;
+  const slope = fillingShapes[shapeIndex].change / widthAlongHinge;
+  const wallTop = wallLength / Math.hypot(1, slope);
+  return {
+    ...tank,
+    bottomWidth,
+    widthAlongHinge,
+    slope,
+    wallLength,
+    wallTop,
+    wallX: bottomWidth + slope * wallTop,
+    waterX: bottomWidth + slope * tank.depth,
+  };
+}
+
 export const surfaceForceSection: GuideSection = {
   title: surfaceForceTitle,
   figureTitle: surfaceForceTitle,
@@ -42,7 +61,7 @@ export const baseForceSection: GuideSection = {
   title: baseForceTitle,
   figureTitle: baseForceTitle,
   paragraphs: [
-    "Aynı miktarda suyu, taban alanı aynı olan üç kapta tut. Suyun ağırlığı değişmez. Yukarı doğru daralan kapta aynı su daha yükseğe çıkar. Taban basıncı P = ρgh, tabana etkiyen basınç kuvveti de F = PA olduğundan daralan kapta taban kuvveti büyür.",
+    "Aynı kaptaki suyu dökmeden sağ duvarı tabanındaki mafsaldan döndür. Su miktarı ve taban alanı değişmez. Duvar üstten içe eğilince su daha yükseğe çıkar. Taban basıncı P = ρgh, tabana etkiyen basınç kuvveti de F = PA olduğundan daralan kapta taban kuvveti büyür.",
     "Dik duvarda sıvı üzerindeki yan duvar kuvveti yataydır. Eğik duvar ise düşey yönde de kuvvet uygular. Bu yüzden tek başına taban kuvveti, suyun ağırlığıyla her durumda eşleşmez. Suyu ve kabı birlikte terazide tartarsan dışarıdan başka düşey kuvvet yokken toplam ağırlığı okursun.",
   ],
   table: {

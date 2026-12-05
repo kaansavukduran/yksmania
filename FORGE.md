@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1022.0 adayı. Motosiklet lifti, makaslı platform, forklift ve damper hareketi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#dört-hidrolik-makinenin-hareketi)
+0.1023.0 adayı. Tabanı değişmeyen kapta mafsallı sağ duvar ve üç taban kuvveti. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#aynı-kapta-dönen-sağ-duvar)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

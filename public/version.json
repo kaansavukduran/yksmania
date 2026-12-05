@@ -1,8 +1,8 @@
 {
-  "version": "0.1022.0",
+  "version": "0.1023.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Motosiklet lifti, makaslı platform, forklift ve damperin hareketini değiştir. Pistonun düzeneğe nasıl bağlandığını dört çizimde karşılaştır.",
-    "en": "Move the motorcycle lift, scissor platform, forklift and dump bed. Compare how a hydraulic piston moves four different mechanisms."
+    "tr": "Sağ duvarı mafsalından döndür ve aynı su miktarıyla üç taban kuvvetini karşılaştır. Ders ve Kopya Kağıdı’nda çevrimdışı incele.",
+    "en": "Rotate the hinged wall and compare the force on the same base with a fixed amount of water. Explore it offline in the lesson and cheat sheet."
   }
 }

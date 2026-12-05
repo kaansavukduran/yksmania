@@ -631,3 +631,7 @@ MEBİ fiziksel 137, basılı 135. sayfanın şırınga ve disk fren çizimleri k
 ## Dört hidrolik makinenin hareketi
 
 MEBİ fiziksel 137, basılı 135. sayfadaki araç lifti, makaslı platform, forklift ve damper, özgün mekanizma çizimleriyle işlendi. Makas kolu sabit uzunlukta kalır. Açısı 30°'den 60°'ye çıkınca tek katta 1 m'den yaklaşık 1,73 m'ye yükselir. Forkliftin yükü kılavuz boyunca kalkar. Damper arka mafsalının çevresinde döner ve piston uzunluğu bağlantı noktalarından hesaplanır. Çizim ölçüleri sadeleştirilmiş modelindir. Fotoğraflardan makine ölçüsü veya kapasitesi çıkarılmadı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Aynı kapta dönen sağ duvar
+
+MEBİ fiziksel 138, basılı 136. sayfadaki K tabanı ve L yan yüzeyi, tek mafsallı kaptaki üç konum olarak yeniden çizildi. Taban alanı 4 m², sıvı 6 m³ ve suyun ağırlığı 60 kN sabit. Dik, dışa ve içe konumların taban kuvveti sırasıyla 60, yaklaşık 51,66 ve 80 kN. Sağ duvarın gerçek uzunluğu ve su hacmi konumlar arasında korunur. Aynı sayfadaki 2S, S ve 3S kuvvetleri mevcut yüzey çiziminde kalır. Basınca ait özgün taban sorusunun verilenleri ve çözümü korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=138)
