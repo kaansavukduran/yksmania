@@ -188,6 +188,7 @@ import { biologyFiguresMeiosis } from "./biologyFiguresMeiosis";
 import { chemistryFiguresParticles } from "./chemistryFiguresParticles";
 import { physicsFiguresElectrostatics } from "./physicsFiguresElectrostatics";
 import { magnetiteLicenceURL, magnetiteTitle, magnetiteURL } from "../magnetKinds";
+import { fieldExposurePhotos } from "./fieldExposurePhotos";
 import { magnetiteLessonPhoto } from "./magnetiteLessonPhoto";
 import { physicsFiguresMagnetism } from "./physicsFiguresMagnetism";
 import { physicsFiguresSound } from "./physicsFiguresSound";
@@ -842,7 +843,7 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
-  ["miknatislar-ve-manyetik-alan", new Map([[magnetiteTitle, {
+  ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, [magnetiteTitle, {
     figure: magnetiteLessonPhoto,
     url: magnetiteURL,
     credit: "Rob Lavinsky · iRocks.com · Wikimedia Commons · Özgün JPEG",

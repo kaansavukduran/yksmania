@@ -1,8 +1,8 @@
 {
-  "version": "0.1009.0",
+  "version": "0.1010.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mıknatıs dersi ve sorularında alan ve bobin çizimlerini incele. Hikâyeli çalışmanın 116 tarayıcı senaryosu dört test grubuna paylaştırıldı.",
-    "en": "Explore field and coil diagrams in the Magnetism lesson and practice. The 116 offline story scenarios are now split across four browser groups."
+    "tr": "Mıknatıslar dersinde ve Kopya Kağıdı’nda iki gerçek elektrik tesisi fotoğrafını büyüt. Fotoğraf, alan ölçümü ve sağlık kanıtının farkını örnekte incele.",
+    "en": "Zoom into two licensed electricity infrastructure photos. The Magnetism lesson and cheat sheet distinguish observation, field measurement, and health evidence."
   }
 }

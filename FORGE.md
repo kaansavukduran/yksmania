@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1009.0 adayı. Bağımsız hikâye kontrolleri dört işlevsel tarayıcı grubuna dağıtılır. Her grubun konu ve hikâye raporları ayrı tutulur.
+0.1010.0 adayı. İletim hattı ve trafonun gerçek fotoğraflarını incele. Görüntü, manyetik alan ölçümü ve sağlık çıkarımını ayrı oku. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#iletim-hattı-trafo-ve-alan-kanıtı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
