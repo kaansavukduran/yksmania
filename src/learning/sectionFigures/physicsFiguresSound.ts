@@ -1,4 +1,5 @@
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type FigureFrame, type Tone, type V } from "./figureKit";
+import { mebiSeismicIntensityFigure } from "./mebiSeismicIntensityFigure";
 import { mebiSeismicFocusFigure } from "./mebiSeismicFocusFigure";
 import { bellJarCases, bellJarTitle } from "../mebiSoundMedium";
 import { mebiBottlePitchFigures } from "./mebiBottlePitchFigures";
@@ -305,6 +306,7 @@ const quake: FigureDef = {
 export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
   "ses-deprem-dalgalari": {
     ...mebiSeismicFocusFigure,
+    ...mebiSeismicIntensityFigure,
     ...mebiBottlePitchFigures,
     ...mebiSoundStringControlsFigures,
     ...mebiSoundIntensityFigures,

@@ -1,8 +1,8 @@
 {
-  "version": "0.1037.0",
+  "version": "0.1038.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tacoma arşivinde köprü tabliyesinin burulmasını ve Selimiye Camii’nin iç yüzeylerini incele. Düzenekte duvarı kaydırıp ilk ses yansımasının gecikmesini ölç.",
-    "en": "Inspect the Tacoma bridge archival images and the interior surfaces of Selimiye Mosque. Move a wall in a separate model to measure the delay of the first sound reflection."
+    "tr": "Pazarcık depreminin katalogdaki moment büyüklüğünü ve üç şehir için USGS’nin tahmin ettiği yerel şiddet sınıflarını aynı çizimde karşılaştır.",
+    "en": "Compare the catalog moment magnitude of the Pazarcık earthquake with the USGS estimated local intensity categories for three cities."
   }
 }
