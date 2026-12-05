@@ -1,8 +1,8 @@
 {
-  "version": "0.1053.0",
+  "version": "0.1054.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İki gözlü mikroskopta ışığın objektiften göz merceklerine nasıl dağıldığını izle. Ayırıcıyı ayarlayarak iki kola giden gücü karşılaştır.",
-    "en": "Follow light from the objective into both eyepieces of a binocular microscope. Adjust the beam splitter and compare the power in each path."
+    "tr": "Aynalı teleskobun çukur ana aynası ve eğik düz aynası ışığı nasıl yönlendirir? İki ayrı ışın yolunu izle ve yan odağın yerini değiştir.",
+    "en": "Trace light across a reflecting telescope’s concave primary and tilted flat secondary, then move the side focus."
   }
 }

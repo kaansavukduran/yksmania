@@ -184,6 +184,8 @@ import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirro
 import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
 import microscopeImage from "../../assets/binocular-microscope-confidence24-cc-by-sa.jpg";
+import telescopeImage from "../../assets/reflecting-telescope-science-museum-cc-by.jpg";
+import { telescopePhotoTitle } from "../mebiReflectorTelescope";
 import { microscopePhotoTitle } from "../mebiBinocularMicroscope";
 import { rainbowPhotoTitle } from "../mebiRainbowRay";
 import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
@@ -895,7 +897,20 @@ prismLessonPhotos.set(microscopePhotoTitle, {
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["prizmalar-renkler", prismLessonPhotos],
   ["dalgalara-giris", waveLessonPhotos],
-  ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
+  ["kuresel-aynalar", new Map<string, LessonPhoto>([[visibleMirrorPhoto.title, mirrorLessonPhoto], [telescopePhotoTitle, {
+    figure: {
+      kind: "image",
+      title: telescopePhotoTitle,
+      alt: "Eğik bakır teleskop tüpü bir kaidenin üzerinde. Tüpün açık ağzının yakınındaki kısa silindir yan göz merceğidir.",
+      src: telescopeImage,
+      width: 960,
+      height: 1281,
+      assetSHA256: "2e76797fae943065d8f5a54c61b9fa18879df9523206abdcf32a91f11ffc9116",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Large_1924_0209_0005_.jpg&oldid=869422002",
+    credit: "Science Museum Group · 1924-209 · 960 px sürüm",
+    licence: { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
+  }]])],
   ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {
     figure: {
       kind: "image",

@@ -44,7 +44,7 @@ test("barometre Kopya Kağıdı 760 ve 650 mmHg'yi tablosunda, eğik tüpü çö
   await prepare(page);
   const before = learning(await storage(page));
   await context.setOffline(true);
-  await page.goto("/#/cheatsheets?topic=detail-125");
+  await page.goto("./#/cheatsheets?topic=detail-125");
   const row = page.locator(".cheat-section").filter({
     has: page.getByRole("heading", { name: atmosphereHeightTitle, exact: true }),
   });

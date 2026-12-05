@@ -380,6 +380,7 @@ import { roadMirageExample, roadMiragePhotoSection, roadMirageSection } from "./
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
+import { telescopeMirrorExample, telescopeMirrorSection, telescopePhotoSection } from "./mebiReflectorTelescope";
 import { specialMirrorExample, specialMirrorTitle } from "./mebiSpecialMirrorPaths";
 import { sphericalApertureExample, sphericalApertureSection } from "./mebiSphericalAperture";
 import { ambulanceLetteringExample, ambulanceLetteringSection } from "./mebiAmbulanceLettering";
@@ -1149,6 +1150,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...mirrorUsesPhotoSection,
     appendSection: true,
     summary: "Fotoğrafta ayna çerçevesinin içindeki yansımayı bul. Yukarıdaki model, boy karşılaştırmasını gösterir.",
+  }, {
+    ...telescopePhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta teleskobun yanındaki kısa göz merceğini bul.",
+  }, {
+    ...telescopeMirrorSection,
+    appendSection: true,
+    examples: [telescopeMirrorExample],
+    summary: "Çukur ana ayna ışınları toplar. Eğik düz ayna ışınları tüpün yanındaki odakta buluşturur.",
   }, {
     ...concaveDistanceTable,
     appendSection: true,
