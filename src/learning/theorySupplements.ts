@@ -243,6 +243,7 @@ import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { flowPressureObservationSupplements } from "./flowPressureObservations";
 import { ductPressureSupplement } from "./ductPressure";
+import { acousticObservationSupplements } from "./mebiAcousticObservations";
 import { playedGuitarSupplement } from "./guitarStringObservation";
 import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
 import { parabolicWaterSupplement } from "./parabolicWater";
@@ -1871,7 +1872,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [earthquakeProtectionExample],
     summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
-  }, ...soundPitchSupplements],
+  }, ...soundPitchSupplements, ...acousticObservationSupplements],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",

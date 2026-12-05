@@ -7,6 +7,7 @@ import { mebiSoundIntensityFigures } from "./mebiSoundIntensityFigures";
 import { soundPitchTitle } from "../soundPitchObservation";
 import { soundPitchFigure } from "./soundPitchFigure";
 import { mebiTuningForkResonanceFigures } from "./mebiTuningForkResonanceFigures";
+import { roomReflectionFigure } from "./roomReflectionFigure";
 import { mebiSonarEchoFigures } from "./mebiSonarEchoFigures";
 import { ultrasoundEchoTitle } from "../mebiEchoApplications";
 import { ultrasoundEchoFigure } from "./physicsFigures061Modern";
@@ -310,6 +311,7 @@ export const physicsFiguresSound: Record<string, Record<string, FigureDef>> = {
     [soundPitchTitle]: soundPitchFigure,
     ...mebiTuningForkResonanceFigures,
     ...mebiSonarEchoFigures,
+    ...roomReflectionFigure,
     [ultrasoundEchoTitle]: ultrasoundEchoFigure,
     ...mebiTsunamiFigures,
     ...mebiBaseIsolationFigures,

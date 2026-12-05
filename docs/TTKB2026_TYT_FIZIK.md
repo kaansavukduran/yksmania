@@ -687,3 +687,7 @@ MEBİ fiziksel 164, basılı 162. sayfadaki aslan ve kanarya örnekleri lisansl�
 ## Desibel cetvelinde akustik şiddet
 
 MEBİ fiziksel 165, basılı 163. sayfadaki cetvel 0–140 dB aralığında 15 işareti gösterir. Ders ve Kopya Kağıdı aynı değerleri kullanır. Bir işaret seçildiğinde yaklaşık çevre örneği, W/m² birimindeki şiddet ve referansa oran görünür. Örnek düzeyleri uzaklık ve ölçüm koşulları etkiler. Çözümlü 50–70 dB örneği iki 10 dB adımı ve 100 kat şiddet farkını aynı ölçekte gösterir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=165)
+
+## Tacoma burulması ve salon yansıması
+
+MEBİ fiziksel 166, basılı 164. sayfanın köprü ve iç mekân görselleri arşiv kareleri ve lisanslı Selimiye Camii fotoğrafıyla işlendi. Köprü tabliyesinin burulması, verilen dış frekansla sürülen diyapazon deneyinden ayrı incelenir. WSDOT burulma kararsızlığını başlıca açıklama olarak verir. Düz duvarlı akustik örneği doğrudan ve bir kez yansıyan yolları aynı geometriyle hesaplar. Örnek mesafeler Selimiye Camii ölçümü değildir. Sonar ve ultrason kendi mevcut bölümlerinde açılır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=166) · [WSDOT incelemesi](https://apps.wsdot.wa.gov/TNBhistory/bridges-failure.htm) · [Selimiye fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Interior_of_dome,_Selimiye_Mosque,_Edirne_-_Tarik_Kaan_Muslu.jpg&oldid=1221141315)
