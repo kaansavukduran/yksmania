@@ -1,3 +1,4 @@
+import { northNoonFigures, northNoonQuestionId, polarNoonFigures, polarNoonQuestionId } from "./solarNoonCompanionFigures";
 import { glucoseQuestionFigures, membraneConcentrationSource, oxygenQuestionFigures, sodiumQuestionFigures } from "./membraneConcentrationQuestionFigures";
 import { readingCapacityQuestionFigures, readingLineQuestionFigures, turkishInfographicSource, turkishReadingDataSource } from "./turkishReadingDataQuestionFigures";
 import { vesicleTransportQuestionFigures, vesicleTransportQuestionId, vesicleTransportSource } from "./vesicleTransportQuestionFigures";
@@ -632,6 +633,22 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 112. sayfa · 9.1.4",
     itemLabel: "Yerel öğlede Güneş yüksekliği, özgün uygulama sorusu",
     figures: solarNoonFigures,
+  }],
+  [northNoonQuestionId, {
+    stemRevision: "13744be45ce9e9",
+    helpRevision: "01de9caf109563",
+    title: "TTKB 2026 YKS Coğrafya kazanımları",
+    pageLabel: "Fiziksel 112. sayfa · 9.1.4",
+    itemLabel: "İdeal öğlede aynı yarım kürede yön ve yükseklik, özgün uygulama sorusu.",
+    figures: northNoonFigures,
+  }],
+  [polarNoonQuestionId, {
+    stemRevision: "094d8febe6aeb4",
+    helpRevision: "160486b9a00c30",
+    title: "TTKB 2026 YKS Coğrafya kazanımları",
+    pageLabel: "Fiziksel 112. sayfa · 9.1.4",
+    itemLabel: "Ufuk altı öğle Güneşi, özgün uygulama sorusu.",
+    figures: polarNoonFigures,
   }],
   ogmTranslationBinding(inverseTranslationQuestion, 12, "Görüntünün grafiğinden başlangıç noktası", inverseTranslationFigures),
   ogmTranslationBinding(triangleTranslationQuestion, 13, "ABC üçgeninin üç köşesinin ötelenmesi", triangleTranslationFigures),

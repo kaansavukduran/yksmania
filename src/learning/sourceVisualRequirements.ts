@@ -10,6 +10,8 @@ export interface RequiredSourceVisuals {
 // independent of the renderer's figure bindings and of frozen question data.
 const requirements = new Map<string, RequiredSourceVisuals>([
   ["f020-geo-dunya-sekli-hareket-1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
+  ["f020-geo-dunya-sekli-hareket-2", { stem: true, hint: true, stepIndexes: [0, 1, 2, 3] }],
+  ["f020-geo-dunya-sekli-hareket-3", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f031-tyt-geo-dik-ucgen-031-1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ...Array.from({ length: 9 }, (_, index): [string, RequiredSourceVisuals] => [
     `f031-tyt-geo-dik-ucgen-031-${index + 2}`,

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.996.0 adayı. Genleşme ve Mıknatıslar konularındaki mevcut çözümlerin son adımı, kaynağa göre yeniden çizildi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#genleşme-ve-mıknatıslarda-çözüm-çizimleri)
+0.997.0 adayı. Yerel öğle yönü ve ufuk altı için iki mevcut Coğrafya sorusuna ayrı çizimler eklendi. [Kaynak ve denetim](docs/TTKB2026_TYT_COGRAFYA.md#öğle-yönü-ve-ufuk-altı)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

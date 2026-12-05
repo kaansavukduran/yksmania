@@ -1,8 +1,8 @@
 {
-  "version": "0.996.0",
+  "version": "0.997.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Genleşme ve mıknatıs konularındaki mevcut çözümlere çizim eklendi. Çubuğun 2 mm’lik uzamasını son boydan, iki mıknatısın kuvvet yönlerini uç işaretlerinden ayrı okuyabilirsin.",
-    "en": "Two existing physics examples now have drawings at the matching solution step: rod extension and the opposing forces between two magnets."
+    "tr": "İki coğrafya sorusunda enlemler meridyen üzerinde görünüyor. İpucundan sonra yönü, yüksekliği ve ufuk altı durumu ayrı çözüm şekillerinde incele.",
+    "en": "Two geography practice cards now show the given latitudes on a meridian. The step-by-step drawings explain direction, altitude, and the below-horizon case."
   }
 }

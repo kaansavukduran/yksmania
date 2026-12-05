@@ -96,3 +96,7 @@ Türkiye İklimi dersinin anlatımında, çözümlü örneğinde ve Kopya Kağı
 ## Yirmi altı Coğrafya Kopya Kağıdı görseli
 
 Coğrafyanın tarihinden yerel saate, ışın açısı ve basınçtan yer şekilleri, su, toprak, bitki, yerleşme, nüfus ve çevreye kadar 26 kağıtta aynı ders bölümüyle eşleşen modeller açılır. Şekiller, grafikler, haritalar ve karşılaştırma tabloları ilgili harita okuma veya çıkarım adımını öğretir. 320 px ve büyük metinde her modelde bir klavye etkileşimi çevrimdışı denendi. Öğrenme geçmişi ve puan değişmedi. [Konu kapsamı](KONU_KAPSAMI.md)
+
+## Öğle yönü ve ufuk altı
+
+TTKB fiziksel 112’deki 9.1.4 kazanımına daha önce bağlanan Dünya’nın şekli ve hareketleri dersindeki iki özgün soru görselleştirildi. Kök, verilen enlemleri gösterir. 10° kuzey ve +23,5° deklinasyonda açı farkı, 76,5° yükseklik ve kuzey yönü ayrı adımlarda. 70° kuzey ve −23,5° deklinasyonda −3,5° ufuk altı ve görünür öğle gölgesi olmaması ayrı gösterilir. Görseller mevcut soru ve yardım revizyonuna bağlıdır. [TTKB sayfası](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=112)
