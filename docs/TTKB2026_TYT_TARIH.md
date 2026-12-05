@@ -226,3 +226,7 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 5/3.2, OGM ünite özeti f
 ## Aynı çıkarıma iki yol
 
 Osmanlı Medeniyeti Kopya Kağıdı fiziksel 7/5.3, 8/6.4. Ayrıntılı inceleme ve kısa yol, aynı kurmaca vakıf kaydındaki süreye birlikte bakar. Öğrenci üç kayıt arasında geçerek dayanak bulunmaması, açık karşı kanıt ve açık destek durumlarını ayrı görür. Özgün örnek ve tablo ders ile Kopya Kağıdı’nda açılır.
+
+## Şehirleşme sorusunda üç kayıt
+
+Osmanlı Medeniyeti Kopya Kağıdı fiziksel 3/1.5 ve 8/6.1, OGM ünitesinin fiziksel 3. sayfasındaki şehir dönüşümü. Var olan şehirleşme sorusunun kayıt, ipucu ve üç çözüm adımı tabloları. Soru metni, seçenek sırası ve cevap anahtarı korunuyor. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3)

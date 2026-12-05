@@ -1,3 +1,4 @@
+import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
 import {
   ottomanCavalryQuestionFigures, ottomanCavalryQuestionId,
@@ -1317,6 +1318,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [ottomanUrbanQuestionId, {
+    stemRevision: "069fa80985852c",
+    helpRevision: "03d7d8826b50f2",
+    title: "OGM Tarih 10 · Beylikten Devlete Osmanlı Medeniyeti",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "İmar ile önceki mahallelerin kullanımını ayrı okuyabilme. Özgün soru ve özgün tablolar.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=3",
+    figures: ottomanUrbanQuestionFigures,
   }],
   [ottomanHierarchyQuestionId, {
     stemRevision: "05625ecfd462e5",

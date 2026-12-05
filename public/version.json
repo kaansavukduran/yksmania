@@ -1,8 +1,8 @@
 {
-  "version": "0.1089.0",
+  "version": "0.1090.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı vakıf iddiasını üç farklı süre kaydıyla test et. Ayrıntılı ve kısa çözümü karşılaştır, dayanağın yokluğu ile karşı kanıt arasındaki farkı gör.",
-    "en": "Test the same foundation claim against three duration clauses. Compare full and short solutions, then distinguish missing support from contrary evidence."
+    "tr": "Şehirleşme sorusunda yapıların kurulma zamanını, sonradan bağlandıkları hizmet ağını ve eski mahallelerin kullanımını ayrı tablolardan oku.",
+    "en": "Read the urban history question with separate tables for construction dates, later shared services and the continued use of older neighborhoods."
   }
 }
