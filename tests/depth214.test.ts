@@ -62,11 +62,11 @@ describe("depth 0.214.0 TYT Fizik", () => {
         supplement,
       ] : id === "prizmalar-renkler" ? [
         { title: lightColorMixTitle, figureTitle: lightColorMixTitle },
-        { ...rightPrismSection, examples: [rightPrismExample] },
-        { ...paintColorMixSection, examples: [paintColorMixExample] },
-        { ...colorSurfaceSection, examples: [colorSurfaceExample] },
-        { ...spectralFilterSection, examples: [spectralFilterExample] },
-        { ...serialFilterSection, examples: [serialFilterExample] },
+        { ...rightPrismSection, appendSection: true, examples: [rightPrismExample] },
+        { ...paintColorMixSection, appendSection: true, examples: [paintColorMixExample] },
+        { ...colorSurfaceSection, appendSection: true, examples: [colorSurfaceExample] },
+        { ...spectralFilterSection, appendSection: true, examples: [spectralFilterExample] },
+        { ...serialFilterSection, appendSection: true, examples: [serialFilterExample] },
         supplement,
       ] : id === "miknatislar-ve-manyetik-alan" ? [
         supplement, magnetWorkedSupplement, ...magnetKindsSupplements, ...horseshoeSupplements,
