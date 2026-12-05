@@ -1,8 +1,8 @@
 {
-  "version": "0.1069.0",
+  "version": "0.1070.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Zafernâme minyatürünü müze kaydıyla incele. Ankara Savaşı’nın, resmedilen Gürcistan sahnesinin ve yazmanın tarihini ayır.",
-    "en": "Inspect the Zafarnama painting with its museum record. Distinguish the dates of the Battle of Ankara, the scene in Georgia and the manuscript."
+    "tr": "Rijksmuseum’daki Yıldırım Bayezid gravürünü çevrimdışı büyüt. Portredeki adı, 1596 baskı tarihini ve 1389–1402 saltanat yıllarını ayrı oku.",
+    "en": "Enlarge the Rijksmuseum print of Bayezid I offline. Compare the name in the engraving, its 1596 publication and Bayezid’s reign from 1389 to 1402."
   }
 }

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1069.0 adayı. Timur minyatürünün müze kaydı ve tarih karşılaştırması. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#timur-minyatürünün-yeri-ve-tarihi)
+0.1070.0 adayı. Rijksmuseum portresinden eser tarihi ve saltanat ayrımı. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#yıldırım-bayezidin-1596-tarihli-portresi)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

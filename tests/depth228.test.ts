@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "../src/learning/ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rumeliCrossingEvidence";
+import { bayezidPortraitExample, bayezidPortraitTitle } from "../src/learning/bayezidPortraitEvidence";
 import { timurManuscriptExample, timurManuscriptTitle } from "../src/learning/timurManuscriptEvidence";
 import { ottomanTwoFrontsExample, ottomanTwoFrontsTitle } from "../src/learning/ottomanTwoFronts";
 import { kayiMarkExample, kayiMarkTitle } from "../src/learning/kayiMarkEvidence";
@@ -67,12 +68,13 @@ describe("TYT Tarih depth 0.228", () => {
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
       expect(shown.examples.slice(-2)).toEqual(examples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 11 : 0;
+      const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 12 : 0;
       expect(shown.examples).toHaveLength(raw.examples.length + 2 + straitAdditional);
       if (straitAdditional) {
-        expect(shown.examples.slice(raw.examples.length, -2)).toEqual([bithyniaStudyExample, ottomanTwoFrontsExample, timurManuscriptExample, kayiMarkExample, rumeliContinuityExample, originInterpretationsExample, frontierEvidenceExample, fetretCentresExample, settlementPolicyExample, rumeliCrossingExample, ottomanStraitWorkedExample]);
-        expect(shown.sections.at(-14)?.figureTitle).toBe(bithyniaStudyMapTitle);
-        expect(shown.sections.at(-13)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(shown.examples.slice(raw.examples.length, -2)).toEqual([bithyniaStudyExample, ottomanTwoFrontsExample, bayezidPortraitExample, timurManuscriptExample, kayiMarkExample, rumeliContinuityExample, originInterpretationsExample, frontierEvidenceExample, fetretCentresExample, settlementPolicyExample, rumeliCrossingExample, ottomanStraitWorkedExample]);
+        expect(shown.sections.at(-15)?.figureTitle).toBe(bithyniaStudyMapTitle);
+        expect(shown.sections.at(-14)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(shown.sections.at(-13)?.figureTitle).toBe(bayezidPortraitTitle);
         expect(shown.sections.at(-12)?.figureTitle).toBe(timurManuscriptTitle);
         expect(shown.sections.at(-11)?.figureTitle).toBe(kayiMarkTitle);
         expect(shown.sections.at(-10)?.figureTitle).toBe(banyaBashiTitle);
@@ -95,8 +97,9 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       if (straitAdditional) {
-        expect(sheet.sections.at(-14)?.figureTitle).toBe(bithyniaStudyMapTitle);
-        expect(sheet.sections.at(-13)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(sheet.sections.at(-15)?.figureTitle).toBe(bithyniaStudyMapTitle);
+        expect(sheet.sections.at(-14)?.figureTitle).toBe(ottomanTwoFrontsTitle);
+        expect(sheet.sections.at(-13)?.figureTitle).toBe(bayezidPortraitTitle);
         expect(sheet.sections.at(-12)?.figureTitle).toBe(timurManuscriptTitle);
         expect(sheet.sections.at(-11)?.figureTitle).toBe(kayiMarkTitle);
         expect(sheet.sections.at(-10)?.figureTitle).toBe(banyaBashiTitle);
