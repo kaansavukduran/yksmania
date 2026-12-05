@@ -1,6 +1,7 @@
 import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } from "../mebiColorMix";
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
 import { prismPeriscopeSolutionTitle, prismPeriscopeTitle } from "../mebiPrismPeriscope";
+import { prismCameraSolutionTitle, prismCameraTitle } from "../mebiPrismCamera";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 import { surfaceFigures } from "./physicsFiguresColorSurface";
@@ -49,14 +50,16 @@ const reflect = (d: V, n: V): V => {
   return v(d[0] - k * n[0], d[1] - k * n[1]);
 };
 const faceNormal = (a: V, b: V): V => norm(v(-(b[1] - a[1]), b[0] - a[0]));
-const degOf = (c: number) => (Math.acos(Math.max(-1, Math.min(1, c))) * 180) / Math.PI;
+// The cross product keeps normal incidence stable for dot products near 1.
+const incidenceDegrees = (direction: V, normal: V) =>
+  Math.atan2(Math.abs(direction[0] * normal[1] - direction[1] * normal[0]), Math.abs(dot(direction, normal))) * 180 / Math.PI;
 
 /** Trace a ray through a closed glass polygon; returns path points and events. */
-function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
+function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4, reflectiveFaces: readonly number[] = []) {
   const pts: V[] = [start.p];
   let r = start;
   let inside = false;
-  const events: { at: V; normal: V; kind: "giriş" | "çıkış" | "tam yansıma"; angle: number }[] = [];
+  const events: { at: V; normal: V; kind: "giriş" | "çıkış" | "tam yansıma" | "kaplı yüzeyden yansıma"; angle: number }[] = [];
   for (let step = 0; step < 6; step++) {
     let best: { t: number; q: V; i: number } | null = null;
     for (let i = 0; i < poly0.length; i++) {
@@ -68,7 +71,7 @@ function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
     const a = poly0[best.i];
     const b = poly0[(best.i + 1) % poly0.length];
     const nrm = faceNormal(a, b);
-    const inc = degOf(Math.abs(dot(nrm, r.d)));
+    const inc = incidenceDegrees(r.d, nrm);
     if (!inside) {
       const d2 = refract(r.d, nrm, 1, n);
       if (!d2) break;
@@ -76,9 +79,10 @@ function traceGlass(start: Ray, poly0: V[], n: number, outLen = 4) {
       r = { p: best.q, d: d2 };
       inside = true;
     } else {
-      const d2 = refract(r.d, nrm, n, 1);
+      const coated = reflectiveFaces.includes(best.i);
+      const d2 = coated ? null : refract(r.d, nrm, n, 1);
       if (!d2) {
-        events.push({ at: best.q, normal: nrm, kind: "tam yansıma", angle: inc });
+        events.push({ at: best.q, normal: nrm, kind: coated ? "kaplı yüzeyden yansıma" : "tam yansıma", angle: inc });
         r = { p: best.q, d: norm(reflect(r.d, nrm)) };
       } else {
         events.push({ at: best.q, normal: nrm, kind: "çıkış", angle: inc });
@@ -337,6 +341,87 @@ const prismPeriscopeSolution: FigureDef = {
   draw: () => periscopeDiagram(2, 1),
 };
 
+const cameraMount = [v(-.85, -.85), v(.85, .85)] as const;
+const cameraShutter = 3.1;
+const cameraSensor = 3.8;
+const cameraPrismSlope = Math.tan(Math.PI / 8);
+const cameraPrismSteep = Math.tan(3 * Math.PI / 8);
+const cameraPrismRightTurn = 1.6;
+const cameraPrismTop = 6;
+const cameraPrismSecondHeight = cameraPrismTop - cameraPrismRightTurn;
+const cameraPrismBase = 2.55;
+const cameraPrismIntercept = cameraPrismSecondHeight - cameraPrismSteep * cameraPrismRightTurn;
+const cameraPrismCorner = (cameraPrismTop - cameraPrismIntercept) / (cameraPrismSlope - cameraPrismSteep);
+const cameraPrism: V[] = [
+  v((cameraPrismIntercept - cameraPrismBase) / cameraPrismSteep, cameraPrismBase),
+  v(2.55, cameraPrismBase),
+  v(3.1, 3.1),
+  v(3.1, cameraPrismTop - 3.1 * cameraPrismSlope),
+  v(cameraPrismCorner, cameraPrismTop - cameraPrismCorner * cameraPrismSlope),
+];
+
+export function traceCameraFinder() {
+  const incoming: Ray = { p: v(-6, 0), d: v(1, 0) };
+  const normal = faceNormal(...cameraMount);
+  const contact = hit(incoming, ...cameraMount);
+  if (!contact) throw new Error("Kamera merkez ışını aynaya değmeli.");
+  const turned = reflect(incoming.d, normal);
+  const prism = traceGlass({ p: contact.q, d: turned }, cameraPrism, 1.5, 1.35, [3, 4]);
+  return { prism, incoming, contact };
+}
+
+function cameraPrismDiagram(capture: boolean) {
+  const { prism, incoming, contact } = traceCameraFinder();
+  const cameraOutline = [v(4.1, 3.65), v(4.1, -1.85), v(-3.8, -1.85), v(-3.8, -.9), v(-3.8, .9), v(-3.8, 2), v(-3.65, 2), v(-2.95, 7.75), v(3.25, 5.15), v(4.1, 5.15)];
+  const els: El[] = [
+    poly(cameraOutline, { tone: "muted", thin: true, open: true }),
+    poly(cameraPrism, { tone: "b", fill: "b" }),
+    seg(cameraPrism[3], cameraPrism[4], { tone: "ink", bold: true }),
+    seg(cameraPrism[4], cameraPrism[0], { tone: "ink", bold: true }),
+    seg(v(-3.25, -.94), v(-3.25, .94), { tone: "b", bold: true }),
+    seg(v(-1.05, 1.3), v(1.05, 1.3), { tone: "a", thin: true }),
+    seg(v(4.45, 3.8), v(4.45, 5.05), { tone: "b", bold: true }),
+    seg(v(cameraSensor, -.95), v(cameraSensor, .95), { tone: "b", bold: true }),
+    seg(v(cameraShutter, 1.15), v(cameraShutter, capture ? .64 : -1.15), { tone: "ink", bold: true }),
+    ...(capture ? [
+      seg(v(cameraShutter, -1.15), v(cameraShutter, -.64), { tone: "ink", bold: true }),
+      seg(v(-.85, .85), v(.85, .85), { tone: "ink", bold: true }),
+      vec(incoming.p, v(cameraSensor, 0), { tone: "warn", bold: true }),
+    ] : [
+      seg(...cameraMount, { tone: "ink", bold: true }),
+      vec(incoming.p, contact.q, { tone: "warn", bold: true }),
+      ...prism.pts.slice(1).map((point, i) => vec(prism.pts[i], point, { tone: "warn", bold: true })),
+    ]),
+    txt(v(-3.45, -2.8), "Objektif", "c", { small: true, bold: true }),
+    txt(v(0, -2.8), capture ? "Ayna kalktı" : "Eğik ayna", "c", { small: true, bold: true }),
+    txt(v(3.8, -2.8), "Algılayıcı", "c", { small: true, bold: true }),
+    txt(v(2.65, 2), capture ? "Perde açık" : "Perde kapalı", "c", { small: true }),
+    txt(v(-.6, 8.45), "Beşgen prizma", "c", { small: true, bold: true, tone: "b" }),
+    txt(v(4.8, 5.9), "Optik vizör", "c", { small: true, bold: true }),
+    txt(v(-6.5, 9), " ", "c"),
+    txt(v(6.4, -3.4), " ", "c"),
+  ];
+  return {
+    els,
+    readout: capture
+      ? ["Ayna kalktı, perde açıldı. Işık algılayıcıya gidiyor.", "Optik vizörün ışık yolu kesildi."]
+      : ["Işık eğik aynadan yukarı, prizmadaki iki kaplı yüzeyden optik vizöre döner.", "Perde kapalı. Gösterilen ışın algılayıcıya ulaşmaz."],
+  };
+}
+
+const prismCameraFigure: FigureDef = {
+  caption: "İki adımda aynı kamerayı karşılaştır. Vizörde ayna ışığı yukarı çevirir. Çekimde ayna kalkar ve perde açılır.",
+  alt: "Solda objektif, ortada hareketli ayna. Üstte beşgen prizma ve sağındaki vizör. Sağ altta perde ile algılayıcı. Vizör ve çekim aşamaları ışığın iki ayrı yolunu gösterir.",
+  steps: ["Vizörden bak", "Çekim yap"],
+  draw: (_value, step) => cameraPrismDiagram(step === 1),
+};
+
+const prismCameraSolution: FigureDef = {
+  caption: "Kalkan ayna ve açılan perde ile aynı merkez ışın sağdaki algılayıcıya ulaşır.",
+  alt: "Ayna yukarı çekilmiş, perde açık. Merkez ışın soldaki objektiften sağdaki algılayıcıya düz ilerliyor.",
+  draw: () => cameraPrismDiagram(true),
+};
+
 export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
   "prizmalar-renkler": {
     "Prizma iki arayüzdür": prismFig,
@@ -345,6 +430,8 @@ export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
     [rightPrismSolutionTitle]: rightPrismSolution,
     [prismPeriscopeTitle]: prismPeriscopeFigure,
     [prismPeriscopeSolutionTitle]: prismPeriscopeSolution,
+    [prismCameraTitle]: prismCameraFigure,
+    [prismCameraSolutionTitle]: prismCameraSolution,
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },

@@ -719,3 +719,7 @@ MEBİ fiziksel 184, basılı 182. sayfadaki el aynası ve diş aynası özgün �
 ### Periskopta iki kez tam yansıma
 
 MEBİ fiziksel 197, basılı 195. sayfadaki soldaki periskop çiziminde her cam sınırında ışın yeniden izlenir. Cam indisi 1,50, hava indisi 1,00. İki kısa yüze dik giriş ve çıkış, iki hipotenüste 45° tam yansıma hesaplandı. Giriş açıklığındaki farklı konumlarda ışın göze doğru aynı yönde çıkar. Fotoğraf makinesi vizörü ve dürbün/mikroskop çizimleri ayrı kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/prism-periscope-roles.spec.ts)
+
+### Refleks fotoğraf makinesinde vizör ve çekim
+
+MEBİ fiziksel 197, basılı 195. sayfadaki fotoğraf makinesi kesiti iki aşamada yeniden çizilir. Optik vizörde merkez ışın eğik aynadan ve iki kaplı prizma yüzeyinden döner. Camdaki geliş her kaplı yüzeyde 22,5° olduğu için kaplamanın etkisi periskoptaki 45° tam yansımadan ayrı açıklanır. Çekim konumunda ayna kalkar ve algılayıcı perdesi açılır. Gösterilen ışın, objektifin görüntü oluşturan demetinin merkez ışınıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/prism-camera-roles.spec.ts)
