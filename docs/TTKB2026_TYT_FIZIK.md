@@ -535,3 +535,7 @@ MEBİ fiziksel 119, basılı 117’deki üç ve dört pil kolu, ortak gerilim ve
 ## Genleşme ve mıknatıslarda çözüm çizimleri
 
 MEBİ fiziksel 85, basılı 83’teki ilk boy ve uzama ayrımı, mevcut 2,5 m çubuk örneğinin son adımına bağlandı. Gerçek uzama 2 mm ve son boy 2,502 m. Şemada uzunluk farkı büyütülerek işaretlenir. Fiziksel 127, basılı 125’teki iki ayrı cisme etkiyen eşit ve zıt kuvvetler, mevcut X ve Y mıknatıs örneğindeki S–S kutuplarıyla çizildi. İki örnek de kendi çözüm adımında ders ve Kopya Kağıdı’nda açılır. [Genleşme sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=85) · [Mıknatıslar sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=127)
+
+## Elektrik enerjisi, güç ve süre
+
+MEBİ fiziksel 120–121, basılı 118–119. sayfalardaki yük, gerilim, enerji ve güç bağıntıları ideal 12 V kaynak, 3 ve 6 Ω sabit dirençler ve 1–6 saniye ile yeniden çizildi. Akım ve elektron yönleri ayrı gösterilir. P = VI, E = VIt = I²Rt ve q = It aynı veriden hesaplanır. Enerji–zaman eğiminin birimi J/s, yani watt. Dört saniye ve 6 Ω için çözümlü örnek 8 C, 96 J ve 24 W verir. Ders ve Kopya Kağıdı aynı etkileşimi ve çözüm çizimini açar. [MEBİ elektrik enerjisi](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=120) · [MEBİ güç](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=121)

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.997.0 adayı. Yerel öğle yönü ve ufuk altı için iki mevcut Coğrafya sorusuna ayrı çizimler eklendi. [Kaynak ve denetim](docs/TTKB2026_TYT_COGRAFYA.md#öğle-yönü-ve-ufuk-altı)
+0.998.0 adayı. Elektrik Akımı dersinde ve Kopya Kağıdı’nda geçen süreyi veya direnci değiştirerek akımı, toplam enerjiyi ve gücü karşılaştır. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#elektrik-enerjisi-güç-ve-süre)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
