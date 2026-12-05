@@ -1,7 +1,7 @@
 import { typeset } from "../domain/typeset";
 import { playCue } from "../domain/soundEngine";
 import { localizedQuestionView } from "../domain/questionPresentation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
 import { lessonById, subjectById } from "../domain/content";
@@ -14,7 +14,7 @@ import {
 import type { Draft, Lesson, Session } from "../domain/model";
 import { draftQuestionCount } from "../domain/studyDraft";
 import { learningReviewPlan } from "../domain/learningReviews";
-import { Aion } from "../components/Aion";
+import { Aion, type AionAction, type AionCue } from "../components/Aion";
 import { PastExamQuestions } from "../components/PastExamQuestions";
 import { lessonTopic } from "../domain/studyPlan";
 import { StudyTimer } from "../components/StudyTimer";
@@ -22,7 +22,16 @@ import { GuidedQuestionHelp, type SimilarOffer } from "../components/QuestionHel
 import { helpPanels, previousHelpPanelCount, resolvedGuidance } from "../learning/questionHelp";
 import { effectiveHelpLevel } from "../learning/helpProgression";
 import { SourceQuestionFigure } from "../learning/SourceQuestionFigure";
-import { AnswerOptions } from "../components/AnswerOptions";
+import {
+  AnswerOptions,
+  ProgressSegments,
+  StreakBadge,
+  bringQuestionIntoView,
+  questionSegments,
+  streakAnnouncement,
+  unaidedStreak,
+} from "../components/AnswerOptions";
+import { animate, duration, easing } from "../motion/motion";
 import { Scratchpad } from "../components/Scratchpad";
 import { sourceQuestionPresentation } from "../learning/sourceExercises024";
 import { practiceQuestionView } from "../learning/practiceQuestionView";
@@ -32,6 +41,30 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
   const [busy, setBusy] = useState(false);
   const draft = state.draft;
   const lesson = draft ? lessonById(draft.lessonId) : undefined;
+  // Answer choreography: Aion's one-shot reaction and the question change.
+  // None of this is stored; it only follows the draft that already exists.
+  const [cue, setCue] = useState<AionCue>();
+  const cueCount = useRef(0);
+  const react = (action: AionAction) => setCue({ action, token: ++cueCount.current });
+  const panelRef = useRef<HTMLElement>(null);
+  const promptRef = useRef<HTMLHeadingElement>(null);
+  const shownQuestion = useRef<string | undefined>(undefined);
+  const questionKey = draft ? `${draft.lessonId}-${draft.index}` : undefined;
+  useEffect(() => {
+    const previous = shownQuestion.current;
+    shownQuestion.current = questionKey;
+    // Only a move to another question; never on first open or a reload.
+    if (!questionKey || previous === undefined || previous === questionKey) return;
+    bringQuestionIntoView(panelRef.current, promptRef.current);
+    animate(
+      panelRef.current,
+      [
+        { opacity: 0.35, transform: "translateX(14px)" },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: duration.base, easing: easing.out },
+    );
+  }, [questionKey]);
   if (!draft || !lesson)
     return (
       <section className="panel empty">
@@ -57,6 +90,9 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
   });
   const visualQuestion = { ...helpQuestion, guidance: resolvedGuidance(helpQuestion) };
   const sourcePresentation = sourceQuestionPresentation(visualQuestion);
+  const streak = unaidedStreak(draft.responses);
+  const lastResponse = draft.responses[draft.responses.length - 1];
+  const lastUnaidedCorrect = !!lastResponse && lastResponse.correct && !lastResponse.assisted;
   const panels = helpPanels(helpQuestion),
     previousCount = previousHelpPanelCount(helpQuestion),
     visibleHelpLevel = effectiveHelpLevel(
@@ -105,16 +141,13 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
       )
         playCue({ kind: "repair" }, volume);
       else {
-        let combo = 1;
-        if (!response.assisted)
-          for (let i = draft.responses.length - 1; i >= 0; i--) {
-            const r = draft.responses[i];
-            if (!r.correct || r.assisted) break;
-            combo++;
-          }
+        const combo = response.assisted ? 1 : 1 + unaidedStreak(draft.responses);
         playCue({ kind: "correct", combo }, volume);
       }
     }
+    // Calm either way: a wrong answer gets Aion thinking with the student,
+    // never a celebration or a mocking gesture.
+    react(response.correct ? "happy" : "think");
     patch({
       checked: true,
       responses: [...draft.responses, response],
@@ -230,6 +263,7 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
           },
         };
       });
+      react("think");
     } catch {
       toast("İpucu açılamadı. Kaydın korundu; yeniden dene.");
     } finally {
@@ -256,7 +290,7 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
         <StudyTimer />
       </header>
       <div className="practice-wrap">
-        <section className="panel question-panel">
+        <section className="panel question-panel" ref={panelRef}>
           <div className="question-meta">
             <span>
               {t("question")} {draft.index + 1} / {questionCount}
@@ -265,17 +299,23 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
               {sourcePresentation?.source.shortLabel ?? t("original")}
             </span>
           </div>
-          <progress
-            aria-label={t("progress")}
-            value={draft.responses.length}
-            max={questionCount}
-          />
+          <div className="study-progress">
+            <progress
+              aria-label={t("progress")}
+              value={draft.responses.length}
+              max={questionCount}
+            />
+            <ProgressSegments
+              states={questionSegments(draft.responses, questionCount, draft.index)}
+              fresh={draft.checked ? draft.responses.length - 1 : undefined}
+            />
+          </div>
           {question.passage && (
             <section className="question-passage" aria-label="Sorunun metni">
               <p>{typeset(l(question.passage))}</p>
             </section>
           )}
-          <h2 className="question-prompt">{typeset(l(question.prompt))}</h2>
+          <h2 className="question-prompt" ref={promptRef} tabIndex={-1}>{typeset(l(question.prompt))}</h2>
           {sourcePresentation?.figure && (
             <SourceQuestionFigure figure={sourcePresentation.figure} />
           )}
@@ -344,6 +384,15 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
             </div>
           )}
           <div className="question-actions">
+            <div className="answer-reaction">
+              <div className="answer-reaction-aion" aria-hidden="true" inert>
+                <Aion size={44} cue={cue} />
+              </div>
+              <StreakBadge
+                streak={streak}
+                announcement={streakAnnouncement(streak, draft.checked && lastUnaidedCorrect)}
+              />
+            </div>
             {!draft.checked ? (
               <>
                 <button
