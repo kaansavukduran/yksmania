@@ -242,6 +242,7 @@ import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { flowPressureObservationSupplements } from "./flowPressureObservations";
 import { ductPressureSupplement } from "./ductPressure";
 import { playedGuitarSupplement } from "./guitarStringObservation";
+import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1799,7 +1800,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "İki komşu tepenin yatay konumunu çıkararak bir dalga boyu bulabilirsin. Aynı periyodik çizimde tepe çiftini değiştirince yatay fark aynı kalır.",
     ],
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
-  }, playedGuitarSupplement],
+  }, playedGuitarSupplement, microwaveOvenPhotoSupplement],
   "ses-deprem-dalgalari": [{
     ...bottlePitchSection,
     appendSection: true,

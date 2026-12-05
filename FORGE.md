@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1031.0 adayı. Gitar telinin titreşimi, gerçek fotoğraf ve periyot çizimi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#gitar-telinin-titreşimi)
+0.1032.0 adayı. Mikrodalga fırının gerçek fotoğrafı ve enerji yolu. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#mikrodalga-fırının-gerçek-görünümü)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

@@ -1,8 +1,8 @@
 {
-  "version": "0.1031.0",
+  "version": "0.1032.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Gitar telinin hangi kısmının titreştiğini gerçek fotoğrafta incele. Cetvel, tel ve sarkaç çiziminde hareketin evresini karşılaştır.",
-    "en": "Locate the vibrating part of a guitar string in a real photo. Compare the motion of a ruler, a string and a pendulum in the diagram."
+    "tr": "Gerçek bir mikrodalga fırının kapısındaki ağı ve iç hacmi incele. Enerjinin yiyeceğe ulaşmasını üç adımda izle.",
+    "en": "See the mesh and inner cavity in a real microwave oven. Follow the energy to the food in three steps."
   }
 }

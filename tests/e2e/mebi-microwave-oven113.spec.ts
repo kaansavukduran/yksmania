@@ -1,9 +1,17 @@
-import { expect, test } from "@playwright/test";
-import { microwaveOvenExample, microwaveOvenStages, microwaveOvenTitle } from "../../src/learning/mebiMicrowaveOven";
+import { expect, test, type Page } from "@playwright/test";
+import { microwaveOvenExample, microwaveOvenPhotoTitle, microwaveOvenStages, microwaveOvenTitle } from "../../src/learning/mebiMicrowaveOven";
 import { learning, openCourse, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
 const selector = `figure[data-section-figure="${microwaveOvenTitle}"]`;
+
+async function verifyOvenPhoto(page: Page) {
+  const photo = page.getByRole("figure", { name: microwaveOvenPhotoTitle, exact: true });
+  const image = photo.getByRole("img");
+  await expect(image).toHaveAccessibleName(/delikli metal ağ/);
+  await expect.poll(() => image.evaluate((element: HTMLImageElement) => [element.naturalWidth, element.naturalHeight])).toEqual([800, 600]);
+  await expect(page.getByRole("link", { name: /MichalPL/ })).toHaveAttribute("href", /oldid=1307849751$/);
+}
 
 test("fırın kesitinde kaynaktan yiyeceğe üç ayrı adım çevrimdışı izlenir", async ({ page, context }, info) => {
   await page.setViewportSize({ width: 375, height: 860 });
@@ -11,6 +19,7 @@ test("fırın kesitinde kaynaktan yiyeceğe üç ayrı adım çevrimdışı izle
   const before = learning(await storage(page));
   await context.setOffline(true);
   await openCourse(page, { lesson: "dalgalara-giris", search: "Dalgalara giriş" });
+  await verifyOvenPhoto(page);
   const toc = page.getByRole("navigation", { name: "Anlatım içeriği", exact: true });
   await toc.getByText("İçindekiler", { exact: true }).press("Enter");
   await toc.getByRole("button", { name: microwaveOvenTitle, exact: true }).press("Enter");
@@ -41,6 +50,7 @@ test("ayrı Kopya Kağıdı metal duvar tablosunu ve dalga boyu çözümünü a�
   await prepare(page);
   await context.setOffline(true);
   await page.goto("/#/cheatsheets?topic=detail-127");
+  await verifyOvenPhoto(page);
   const section = page.locator(".cheat-section").filter({ has: page.getByRole("heading", { name: microwaveOvenTitle, exact: true }) });
   await expect(section.getByRole("row", { name: "Metal duvar Mikrodalgalar metal iç duvardan yansıyabilir.", exact: true })).toBeVisible();
   const example = page.locator(".cheat-examples .worked-example").filter({ hasText: microwaveOvenExample.title });

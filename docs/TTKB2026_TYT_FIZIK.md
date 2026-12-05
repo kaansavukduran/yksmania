@@ -667,3 +667,7 @@ MEBİ fiziksel 148, basılı 146. sayfadaki aspiratör açıklaması, iki statik
 ## Gitar telinin titreşimi
 
 MEBİ fiziksel 149, basılı 147. sayfanın gitar teli fotoğrafı, Nataev’in CC BY-SA 4.0 lisanslı çalma anı fotoğrafıyla karşılandı. Fotoğraf tele dokunulan yer ve perdeyi gösterir. Titreşimin yönü ve yarım periyottaki konumu, mevcut cetvel–tel–sarkaç çizimiyle ayrı incelenir. Anlatım ve Kopya Kağıdı aynı fotoğrafı ve kaynak atfını açar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=149) · [Gitar fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Close_up_of_an_acoustic_guitar_being_played.jpg&oldid=1304294315)
+
+## Mikrodalga fırının gerçek görünümü
+
+MEBİ fiziksel 151, basılı 149. sayfadaki fırın gözlemi MichalPL’nin CC BY-SA 4.0 lisanslı fotoğrafıyla işlendi. Kapıdaki ağ ve iç boşluk fotoğraftan okunur. Kaynak, iç duvar ve yiyecekte enerji aktarımı mevcut üç aşamalı kesitte incelenir. Aynı sayfadaki yan ayna gözlemi mevcut Jake Weirick fotoğrafı ve normalle açı çözümüyle karşılandı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=151) · [Fırın fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Open_microwave_oven.jpg&oldid=1307849751)
