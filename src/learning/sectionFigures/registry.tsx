@@ -1,3 +1,4 @@
+import { magneticAnimalPhotos } from "./magneticAnimalPhotos";
 import { auroraPhotoTitle } from "../earthFieldEvidence";
 import { earthAuroraPhoto } from "./earthAuroraPhoto";
 import { walkwayPhoto, walkwayPhotoTitle } from "./mebiWalkwayPhoto";
@@ -845,7 +846,7 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
-  ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {
+  ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {
     figure: magnetiteLessonPhoto,
     url: magnetiteURL,
     credit: "Rob Lavinsky · iRocks.com · Wikimedia Commons · Özgün JPEG",

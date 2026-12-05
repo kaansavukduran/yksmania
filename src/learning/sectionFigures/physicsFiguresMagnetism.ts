@@ -1,3 +1,5 @@
+import { magneticAnimalEvidenceTitle } from "../magneticAnimals";
+import { magneticAnimalEvidenceFigure } from "./magneticAnimalEvidenceFigure";
 import { compassBearingFigures } from "./compassBearingFigures";
 import { earthFieldFigures } from "./earthFieldFigures";
 import { electromagnetUseFigures } from "./electromagnetUseFigures";
@@ -234,6 +236,7 @@ export const physicsFiguresMagnetism: Record<string, Record<string, FigureDef>> 
     ...electromagnetUseFigures,
     ...earthFieldFigures,
     ...compassBearingFigures,
+    [magneticAnimalEvidenceTitle]: magneticAnimalEvidenceFigure,
     "B yönlüdür; çizgiler gerçek ip değildir": fieldLines,
     "Kutupları ayırmak, kutbu tek başına üretmek değildir": cut,
     "Çekimden daha ayırt edici gözlem itmedir": rope,
