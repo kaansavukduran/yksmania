@@ -723,3 +723,7 @@ MEBİ fiziksel 197, basılı 195. sayfadaki soldaki periskop çiziminde her cam 
 ### Refleks fotoğraf makinesinde vizör ve çekim
 
 MEBİ fiziksel 197, basılı 195. sayfadaki fotoğraf makinesi kesiti iki aşamada yeniden çizilir. Optik vizörde merkez ışın eğik aynadan ve iki kaplı prizma yüzeyinden döner. Camdaki geliş her kaplı yüzeyde 22,5° olduğu için kaplamanın etkisi periskoptaki 45° tam yansımadan ayrı açıklanır. Çekim konumunda ayna kalkar ve algılayıcı perdesi açılır. Gösterilen ışın, objektifin görüntü oluşturan demetinin merkez ışınıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/prism-camera-roles.spec.ts)
+
+### İki Porro prizmasında dört yön değişimi
+
+MEBİ fiziksel 197, basılı 195. sayfanın altındaki birbirine dik prizma çifti bağımsız iki düzlemde hesaplanır ve ortak bir izdüşümde çizilir. İlk prizmanın çıkışı ikinciye giriş olur. Bir düzlemde yatay bileşen, ona dik düzlemde öbür bileşen ters döner. Dört tam yansımadan sonra ışın, başlangıç yönüne paralel ve onunla aynı yönde ilerler. Giriş ve çıkış çizgileri aynı konumda değildir. Şekil bir Porro bloğunu öğretir. Mikroskop ve yol reflektörü uygulamaları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/porro-prism-roles.spec.ts)

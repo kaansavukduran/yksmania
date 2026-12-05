@@ -2,6 +2,7 @@ import { lightColorMixTitle, paintColorMixSolutionTitle, paintColorMixTitle } fr
 import { rightPrismReadings, rightPrismSolutionTitle, rightPrismTitle } from "../mebiRightPrism";
 import { prismPeriscopeSolutionTitle, prismPeriscopeTitle } from "../mebiPrismPeriscope";
 import { prismCameraSolutionTitle, prismCameraTitle } from "../mebiPrismCamera";
+import { porroPrismSolutionTitle, porroPrismTitle } from "../mebiPorroPrisms";
 import { ang, ball, circle, fmt, poly, right, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { additiveColorMix, subtractiveColorMix } from "./physicsFiguresColorMix";
 import { surfaceFigures } from "./physicsFiguresColorSurface";
@@ -422,6 +423,80 @@ const prismCameraSolution: FigureDef = {
   draw: () => cameraPrismDiagram(true),
 };
 
+type R3 = readonly [number, number, number];
+
+const porroTriangle = [v(-4, 0), v(4, 0), v(0, 4)];
+const toFirstPorro = (point: V, lateral: number): R3 => [point[0], lateral, point[1] + 2];
+const toSecondPorro = (point: V, lateral: number): R3 => [lateral, point[0], -point[1]];
+
+export function tracePorroPair(x: number, y: number) {
+  const first = traceGlass({ p: v(x, -2), d: v(0, 1) }, porroTriangle, 1.5, 2);
+  const firstExit = first.pts[first.events.length];
+  const second = traceGlass({ p: v(y, -2 - firstExit[1]), d: v(0, -first.out[1]) }, porroTriangle, 1.5, 2.4);
+  return {
+    first,
+    second,
+    points: [
+      ...first.pts.slice(0, -1).map(point => toFirstPorro(point, y)),
+      ...second.pts.slice(1).map(point => toSecondPorro(point, firstExit[0])),
+    ],
+  };
+}
+
+const porroProjection = ([x, y, z]: R3) => v(x * .82 + y * .59, z + x * .16 - y * .31);
+
+function porroOutline(near: number, far: number, to3: (point: V, lateral: number) => R3, tone: Tone) {
+  const face = porroTriangle.map(point => porroProjection(to3(point, near)));
+  const back = porroTriangle.map(point => porroProjection(to3(point, far)));
+  return [
+    poly(face, { tone, fill: tone, thin: true }),
+    poly(back, { tone, thin: true }),
+    ...face.map((point, index) => seg(point, back[index], { tone, thin: true })),
+  ];
+}
+
+function porroDiagram(offset: number, step: number) {
+  const y = -1.1;
+  const x = -offset;
+  const { points, first, second } = tracePorroPair(x, y);
+  const visible = step === 0 ? points.slice(0, first.events.length + 1) : points;
+  const route = visible.map(porroProjection);
+  const reflections = (events: typeof first.events) => events.filter(event => event.kind === "tam yansıma").length;
+  const exit = points[points.length - 1];
+  const els: El[] = [
+    ...porroOutline(-.45, -1.75, toFirstPorro, "b"),
+    ...porroOutline(1.35, 2.65, toSecondPorro, "a"),
+    ...route.slice(1).map((point, i) => vec(route[i], point, { tone: "warn", bold: true })),
+    txt(v(-1.6, 7.5), "Birinci prizma", "c", { tone: "b", small: true, bold: true }),
+    txt(v(2.2, -5.5), "İkinci prizma", "c", { tone: "a", small: true, bold: true }),
+    txt(v(-5.35, 7.95), " ", "c"),
+    txt(v(5.4, -6.05), " ", "c"),
+  ];
+  const readout = [
+    "Prizmalar birbirine dik yerleştirilir.",
+    `İlk prizma: ${reflections(first.events)} tam yansıma. Işık geri döner.`,
+    ...(step === 0 ? [] : [
+      `İkinci prizma: ${reflections(second.events)} tam yansıma. Işık yeniden ilk yönünde ilerler.`,
+      `Giriş (x; y): (${fmt(x)}; ${fmt(y)}). Çıkış (x; y): (${fmt(exit[0])}; ${fmt(exit[1])}).`,
+    ]),
+  ];
+  return { els, readout };
+}
+
+const porroPrismFigure: FigureDef = {
+  caption: "İki prizmayı yan yana ve farklı düzlemlerde gör. Önce ilk dönüşü aç, sonra ışığı öbür prizmanın çıkışına kadar izle.",
+  alt: "Biri yukarıda, diğeri aşağıda ve dik döndürülmüş iki üçgen prizma. Birinci prizma ışığı giriş yönüne geri çevirir. İkinci prizma ışığı yeniden ilk yöne, kaymış bir hat üzerinden yollar.",
+  param: { label: "İlk prizma ekseninden giriş uzaklığı", min: 1.5, max: 2.5, step: 0.25, init: 2, unit: " birim" },
+  steps: ["İlk yön değişimi", "İki prizmanın çıkışı"],
+  draw: porroDiagram,
+};
+
+const porroPrismSolution: FigureDef = {
+  caption: "İki farklı düzlemde ikişer yansıma. İlk ve son ok aynı yönde ilerler.",
+  alt: "Birinci prizmada iki, ikinci prizmada iki yansıma. Çıkış ışını girişe paralel ve yana kaymış.",
+  draw: () => porroDiagram(2, 1),
+};
+
 export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
   "prizmalar-renkler": {
     "Prizma iki arayüzdür": prismFig,
@@ -432,6 +507,8 @@ export const physicsFiguresPrism: Record<string, Record<string, FigureDef>> = {
     [prismPeriscopeSolutionTitle]: prismPeriscopeSolution,
     [prismCameraTitle]: prismCameraFigure,
     [prismCameraSolutionTitle]: prismCameraSolution,
+    [porroPrismTitle]: porroPrismFigure,
+    [porroPrismSolutionTitle]: porroPrismSolution,
     [lightColorMixTitle]: additiveColorMix,
     [paintColorMixTitle]: subtractiveColorMix,
     [paintColorMixSolutionTitle]: { ...subtractiveColorMix, steps: undefined, draw: value => subtractiveColorMix.draw(value, 0) },
