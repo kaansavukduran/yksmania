@@ -1,8 +1,8 @@
 {
-  "version": "0.1027.0",
+  "version": "0.1028.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Uçak altimetresini, dağcı saatini ve su altı derinlik ölçerini gerçek fotoğraflarla karşılaştır. Suda basınç farkından derinliği bul.",
-    "en": "Compare real photos of an aircraft altimeter, a wrist altimeter and a dive depth display. Use the water pressure difference to find depth."
+    "tr": "Dağdaki karı ve taban izini incele. Buzun erime sıcaklığının ek basınçla ne kadar değiştiğini grafikten oku.",
+    "en": "Observe mountain snow and a boot print. Use a graph to see how added pressure changes the melting temperature of ice."
   }
 }

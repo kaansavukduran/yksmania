@@ -220,6 +220,7 @@ import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
 import { fixedDepthVolumeSupplement, preservedPressureDifferenceSupplement } from "./sourcePressureConditions";
 import { sourcePressureGasSupplements } from "./sourcePressureGas";
+import { icePressureSupplements } from "./icePressureObservations";
 import { pressureSurfaceWorkSupplements } from "./sourcePressureSurfaceWork";
 import { pressureExperimentSupplements } from "./sourceSolidPressureExperiments";
 import { sourceOilWaterSupplements } from "./sourceLayerPressure";
@@ -1769,6 +1770,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     hydraulicValveSupplement,
     ...hydraulicApplicationSupplements,
     hydraulicMachinesSupplement,
+    ...icePressureSupplements,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
