@@ -249,6 +249,7 @@ const extendedPracticeCounts: Record<string, number> = {
   "havuz-problemleri": 16,
   "hiz-problemleri": 16,
   "su-dalgalari": 11,
+  "duzlem-ayna": 11,
 };
 
 for (const lesson of units) {

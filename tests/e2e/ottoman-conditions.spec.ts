@@ -24,6 +24,9 @@ test("compares four changed records without granting progress offline", async ({
       .toHaveAttribute("href", ottomanConditionsSource);
     const table = page.locator(reader).filter({ has: page.locator(selector) }).getByRole("table");
     const controls = figure.getByRole("group", { name: "Ayrıntısını açmak için bir öğe seç" });
+    await drawing.getByText("Toprak hakkı", { exact: true }).click();
+    await expect(controls.getByRole("button", { name: "Toprak üzerindeki hak", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(drawing.getByText("Yetki biçimi değişir", { exact: true })).toBeVisible();
 
     for (const [name, label, detail] of [
       ["Birliğin geliri", "Tımarlı sipahi", "tek başına belirli bir Kapıkulu ocağını kesinleştirmez"],
