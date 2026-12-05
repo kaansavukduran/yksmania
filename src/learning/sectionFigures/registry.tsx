@@ -180,6 +180,8 @@ import { visibleMirrorRayTitle } from "../mebiVisibleMirror";
 import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirrorPhoto";
 import { spoonPhotoTitle } from "../mebiSpoonRefraction";
 import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
+import { rainbowPhotoTitle } from "../mebiRainbowRay";
+import rainbowImage from "../../assets/alaska-rainbow-eric-rolph-cc-by-sa.jpg";
 import { handRadiograph, handRadiographSource } from "./mebiHandRadiograph";
 import { geometryFigures031 } from "./geometryFigures031";
 import { geometryFigures032a } from "./geometryFigures032a";
@@ -880,6 +882,19 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
     url: "https://commons.wikimedia.org/w/index.php?title=File:Light_refraction_in_glass_with_spoon.jpg&oldid=857013103",
     credit: "Sudzie · Wikimedia Commons · 960 px görüntü",
     licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }], [rainbowPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: rainbowPhotoTitle,
+      alt: "Alaska’da dağların üzerinde parlak gökkuşağı. Parlak yayın dış kenarı kırmızı, iç kenarı mavi ve mor tonlu. Yukarıda daha soluk ikinci bir yay var.",
+      src: rainbowImage,
+      width: 960,
+      height: 504,
+      assetSHA256: "31aca7c20b2072f271496cb8f6550f72fd8dd628aab87c90a16a0d268145f7b2",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109",
+    credit: "Eric Rolph · Wikimedia Commons · 960 px görüntü",
+    licence: { label: "CC BY-SA 2.5", url: "https://creativecommons.org/licenses/by-sa/2.5/" },
   }]])],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
   ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],

@@ -4,13 +4,13 @@ export const sphereRefractionTitle = "Cam kürede iki temas ve iki normal";
 export const sphereRefractionSolutionTitle = "Merkezden geçen ışın iki sınırda da dik";
 export const glassSphereRadius = 10;
 
-type Point = { x: number; y: number };
+export type SpherePoint = { x: number; y: number };
 
-function dot(a: Point, b: Point) {
+function dot(a: SpherePoint, b: SpherePoint) {
   return a.x * b.x + a.y * b.y;
 }
 
-function transmitted(direction: Point, inward: Point, ratio: number): Point {
+export function refractionThroughSphereNormal(direction: SpherePoint, inward: SpherePoint, ratio: number): SpherePoint {
   const normalAmount = dot(direction, inward);
   const tangent = {
     x: ratio * (direction.x - normalAmount * inward.x),
@@ -20,17 +20,21 @@ function transmitted(direction: Point, inward: Point, ratio: number): Point {
   return { x: tangent.x + projection * inward.x, y: tangent.y + projection * inward.y };
 }
 
+export function nextSphereContact(surface: SpherePoint, direction: SpherePoint) {
+  const chordLength = -2 * dot(surface, direction);
+  return { x: surface.x + chordLength * direction.x, y: surface.y + chordLength * direction.y };
+}
+
 export function glassSphereRay(offset: number) {
   const radius = glassSphereRadius;
   const air = { x: 1, y: 0 };
   const entry = { x: -Math.sqrt(radius ** 2 - offset ** 2), y: offset };
   const towardCenter = { x: -entry.x / radius, y: -entry.y / radius };
-  const inside = transmitted(air, towardCenter, 2 / 3);
-  const chordLength = -2 * dot(entry, inside);
-  const exit = { x: entry.x + chordLength * inside.x, y: entry.y + chordLength * inside.y };
+  const inside = refractionThroughSphereNormal(air, towardCenter, 2 / 3);
+  const exit = nextSphereContact(entry, inside);
   const outward = { x: exit.x / radius, y: exit.y / radius };
-  const after = transmitted(inside, outward, 3 / 2);
-  const angle = (u: Point, v: Point) => Math.acos(Math.min(1, dot(u, v))) * 180 / Math.PI;
+  const after = refractionThroughSphereNormal(inside, outward, 3 / 2);
+  const angle = (u: SpherePoint, v: SpherePoint) => Math.acos(Math.min(1, dot(u, v))) * 180 / Math.PI;
   return { entry, inside, exit, after, entryAngle: angle(air, towardCenter), glassAngle: angle(inside, towardCenter), exitAngle: angle(after, outward) };
 }
 

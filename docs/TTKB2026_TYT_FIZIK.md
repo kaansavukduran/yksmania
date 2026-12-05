@@ -258,7 +258,7 @@ MEBİ fiziksel 186, basılı 184. sayfadaki çukur ayna tablosu, görüntü yeri
 
 ## Su ve ışık aynı sınıra eğik girerse
 
-MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Aynı sayfanın kaşık örneği ayrı görselde işlenir. Gökkuşağı ve serap ayrı inceleme maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
+MEBİ fiziksel 187, basılı 185. sayfadaki derin–sığ su ve hava–su şekilleri ortak hız oranıyla karşılaştırılır. Modelde dalga cepheleri sınırda devam eder, normal ve yayılma doğrultusu ayrı çizilir. Dik girişte hız ve dalga boyu değişirken yön korunur. İndis, ışığın faz süratinden hesaplanır. Aynı sayfanın kaşık örneği ayrı görselde işlenir. Gökkuşağı özgün damla modeline bağlanır. Serap ayrı inceleme maddesidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Çevrimdışı denetim](../tests/e2e/refraction-pair-roles.spec.ts)
 
 ## Işığın kırılma yolu tersinir
 
@@ -735,3 +735,7 @@ MEBİ fiziksel 172–174, basılı 170–172. sayfalardaki nokta kaynağı, iki 
 ### Su dolu bardakta kaşığın görünür ucu
 
 MEBİ fiziksel 187, basılı 185. sayfadaki kaşık örneği Sudzie’nin bardak fotoğrafıyla gözlenir. Wikimedia Commons’un 960 px sürümü CC BY-SA 4.0 ile sunulur. Düz su yüzeyinin ayrı modelinde görünen konum, havaya kırılan ışının geri uzantısından ölçülür. Gerçek derinlik 8 cm. Yüzeye dike yakın bakışta görünen değer yaklaşık 6 cm. Sürgü, su içindeki geliş açısını değiştirir. Fotoğraftaki eğri cam sınırının katkısı ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf ve lisans](https://commons.wikimedia.org/w/index.php?title=File:Light_refraction_in_glass_with_spoon.jpg&oldid=857013103) · [Çevrimdışı test](../tests/e2e/spoon-refraction-roles.spec.ts)
+
+### Birincil gökkuşağında iki kırılma ve bir yansıma
+
+MEBİ fiziksel 187, basılı 185. sayfadaki gökkuşağı örneği Eric Rolph’un CC BY-SA 2.5 fotoğrafı ve küresel damla modeliyle işlenir. Giriş ve çıkışta Snell bağıntısı, iç sınırda yansıma yasası kullanılır. Kırmızı 1,331 ve mor 1,343 örnek indisleriyle bakış açısı sınırları 42,37° ve 40,65°. Bu açılar Güneş’in tam karşısındaki doğrultudan ölçülür. Fotoğraftaki soluk ikincil yayın iki yansıması ayrı açıklanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=187) · [Fotoğraf ve lisans](https://commons.wikimedia.org/w/index.php?title=File:Double-alaskan-rainbow.jpg&oldid=1211658109) · [Çevrimdışı test](../tests/e2e/rainbow-ray-roles.spec.ts)

@@ -375,6 +375,7 @@ import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSph
 import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
 import { spoonPhotoSection, spoonRefractionExample, spoonRefractionSection } from "./mebiSpoonRefraction";
+import { rainbowPhotoSection, rainbowRayExample, rainbowRaySection } from "./mebiRainbowRay";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
@@ -1260,6 +1261,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [spoonRefractionExample],
     summary: "Yüzeye dike yakın bakışta gerçek 8 cm derinlik yaklaşık 6 cm görünür. Gerçek uç sabitken görünen uç ışının açısıyla yer değiştirir.",
+  }, {
+    ...rainbowPhotoSection,
+    appendSection: true,
+    summary: "Parlak birincil yayda kırmızı dışta, mavi ve mor tonlar içtedir. Soluk ikincil yayın renk sırası tersine döner.",
+  }, {
+    ...rainbowRaySection,
+    appendSection: true,
+    examples: [rainbowRayExample],
+    summary: "Bir su damlasında iki kırılma ve bir iç yansıma birincil gökkuşağının yolunu verir. Örnek sınır açıları kırmızı 42,37°, mor 40,65°. Açı, Güneş’in karşı yönünden ölçülür.",
   }, {
     ...snellReverseSection,
     appendSection: true,
