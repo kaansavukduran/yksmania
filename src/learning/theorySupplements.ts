@@ -414,6 +414,7 @@ import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { anatolianTeachersSection } from "./anatolianTeachers";
 import { ottomanCivilizationOverviewSection } from "./ottomanCivilizationAreas";
 import { vakfiyeEvidenceSection } from "./ottomanVakfiyeEvidence";
+import { ottomanDocumentSection } from "./ottomanDocumentEvidence";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1680,7 +1681,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
-  "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ...depth228Supplements["osmanli-medeniyeti"]],
+  "osmanli-medeniyeti": [ottomanCivilizationOverviewSection, anatolianTeachersSection, vakfiyeEvidenceSection, ottomanDocumentSection, ...depth228Supplements["osmanli-medeniyeti"]],
   "osmanli-askeri-teskilat": [
     earlyOttomanForcesSection,
     { ...ottomanAuthoritySection, appendSection: true },

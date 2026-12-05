@@ -210,3 +210,7 @@ Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2’deki idare, b
 ## Anadolu’nun kandilleri
 
 Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2/1.2 ve OGM ünite özeti fiziksel 1. Altı kişi için aynı kaynakla bağlı seçilebilir çizim ve semantik tablo. Öğretim örneğinde dayanışma ortak ipucu, zanaatkârların meslek etrafında örgütlenmesi Ahî Evran’a bağlanan ayırıcı kanıt. [OGM Tarih 10](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf#page=1)
+
+## Ferman ve berat
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 4/2.2 ve 5/3.3. Ders ve Kopya Kağıdı aynı üç kurmaca kayıttan emri, görevlendirmeyi ve eksik kanıtı sırayla açıyor. Tuğra iki belge türünde de görülebildiği için türü tek başına belirlemiyor. [TDV Ferman](https://islamansiklopedisi.org.tr/ferman) · [TDV Berat](https://islamansiklopedisi.org.tr/berat--belge)
