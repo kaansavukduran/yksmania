@@ -187,6 +187,8 @@ import { biologyFiguresMitosis } from "./biologyFiguresMitosis";
 import { biologyFiguresMeiosis } from "./biologyFiguresMeiosis";
 import { chemistryFiguresParticles } from "./chemistryFiguresParticles";
 import { physicsFiguresElectrostatics } from "./physicsFiguresElectrostatics";
+import { magnetiteLicenceURL, magnetiteTitle, magnetiteURL } from "../magnetKinds";
+import { magnetiteLessonPhoto } from "./magnetiteLessonPhoto";
 import { physicsFiguresMagnetism } from "./physicsFiguresMagnetism";
 import { physicsFiguresSound } from "./physicsFiguresSound";
 import { physicsFiguresPrism } from "./physicsFiguresPrism";
@@ -840,6 +842,12 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
+  ["miknatislar-ve-manyetik-alan", new Map([[magnetiteTitle, {
+    figure: magnetiteLessonPhoto,
+    url: magnetiteURL,
+    credit: "Rob Lavinsky · iRocks.com · Wikimedia Commons · Özgün JPEG",
+    licence: { label: "CC BY-SA 3.0", url: magnetiteLicenceURL },
+  }]])],
   ["katilar-viskozite", mebiCrystalPhotos],
   ["sabun-deterjan-temizlik", mebiCleaningPhotos],
   ["ayt-meristem-doku", new Map([...meristemMicroscopePhotos, ...annualRingPhotos])],

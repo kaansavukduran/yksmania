@@ -1,8 +1,8 @@
 {
-  "version": "0.1001.0",
+  "version": "0.1002.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Elektrik Akımı dersi ve Kopya Kağıdı’nda çarpılma yolunu, kabloda ısınmayı ve koruma düzeneklerini çizimlerle incele. Çözümde akım oranını değiştir.",
-    "en": "Explore shock paths, conductor heating, and protection devices through diagrams in the Electricity lesson and cheat sheet. Vary the current ratio in the worked solution."
+    "tr": "Mıknatıslar dersinde ve Kopya Kağıdı’nda gerçek magnetit kristallerine yakından bak. Bobinin akımını ters çevirip kutupların değişimini incele.",
+    "en": "Zoom in on a licensed magnetite specimen in the Magnetism lesson and cheat sheet. Reverse the coil current and observe the pole changes."
   }
 }

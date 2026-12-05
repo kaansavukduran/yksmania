@@ -1,3 +1,4 @@
+import { magnetKindsSupplements } from "./magnetKinds";
 import { electricalProtectionSupplement } from "./electricalProtection";
 import { lampBrightnessSupplement } from "./lampBrightnessConnections";
 import { applianceEnergySupplement } from "./applianceEnergyUse";
@@ -1723,6 +1724,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çift bağ karbonlarının her birinde iki farklı grup ara. 2-metil-2-bütende sağ karbon iki metil taşır ve cis–trans oluşmaz.",
     workedStep: { title: "Geometrik çift mümkün mü?", index: 1 },
   }],
+  "miknatislar-ve-manyetik-alan": magnetKindsSupplements,
   "elektrik-akimi": [chargeThroughSectionSupplement, reservoirPotentialSupplement, circuitSymbolSupplement, shortCircuitSupplement, ohmFixedResistanceSupplement, threeSeriesSupplement, rheostatPathSupplement, threeParallelSupplement, sourceEnergySupplement, dryCellSupplement, rechargeableCellSupplement, cellCapacitySupplement, internalSourceSupplement, seriesCellPolaritySupplement, parallelSourceSharingSupplement, parallelCellRuntimeSupplement, electricalEnergyTimeSupplement, applianceEnergySupplement, lampBrightnessSupplement, electricalProtectionSupplement, {
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",

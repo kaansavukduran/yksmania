@@ -1,3 +1,4 @@
+import { magnetKindsFigures } from "./magnetKindsFigures";
 import { magnetWorkedFigures } from "./foundationPhysicsWorkedFigures";
 import { circle, poly, pt, seg, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 
@@ -220,6 +221,7 @@ const wire: FigureDef = {
 export const physicsFiguresMagnetism: Record<string, Record<string, FigureDef>> = {
   "miknatislar-ve-manyetik-alan": {
     ...magnetWorkedFigures,
+    ...magnetKindsFigures,
     "B yönlüdür; çizgiler gerçek ip değildir": fieldLines,
     "Kutupları ayırmak, kutbu tek başına üretmek değildir": cut,
     "Çekimden daha ayırt edici gözlem itmedir": rope,
