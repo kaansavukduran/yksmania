@@ -1,3 +1,4 @@
+import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
 import { ottomanMisconceptionsFigure, ottomanMisconceptionsTitle } from "../ottomanMisconceptions";
 import { timarRecordCompletionFigure, timarRecordCompletionTitle } from "../timarRecordCompletion";
@@ -353,6 +354,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Kapıkulu ile tımarlı sipahiyi üç eksende ayır": axesFig,
   },
   "dunya-gucu-osmanli": {
+    [ottomanFourFrontsTitle]: ottomanFourFrontsFigure,
     [ottomanTradePrivilegeTitle]: ottomanTradePrivilegeFigure,
     "1453: İstanbul neden hedeflendi, nasıl hazırlandı?": conquest,
     "Olay listesinden gerekçeli yoruma geç": worldTimeline,

@@ -61,7 +61,7 @@ export function timelineFig(o: {
 
 export type Card = { name: string; tag: string; what: string; tone: Tone };
 /** Seçilebilir kart panosu: ad kalın, kısa etiket (" · " ile satırlara bölünür) altında. */
-export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9, titleGap = 0.85): FigureDef {
+export function boardFig(cards: Card[], cols: number, caption: string, alt: string, foot: string, w = 3.9, titleGap = 0.85, largeLabels = false): FigureDef {
   return {
     caption,
     alt,
@@ -76,7 +76,7 @@ export function boardFig(cards: Card[], cols: number, caption: string, alt: stri
         const y = (rows - 1 - Math.floor(i / cols)) * (H + 0.3);
         const on = pick === i;
         els.push(rectEl(x, y, x + w, y + H, { tone: on ? "a" : c.tone, fill: on ? "a" : c.tone, thin: !on, bold: on }));
-        els.push(txt(v(x + w / 2, y + H - 0.6), c.name, "c", { bold: true, tone: "ink", pick: i }));
+        els.push(txt(v(x + w / 2, y + H - 0.6), c.name, "c", { bold: true, tone: "ink", ...(largeLabels ? { large: true } : {}), pick: i }));
         c.tag.split(" · ").forEach((l, k) => els.push(txt(v(x + w / 2, y + H - 0.6 - titleGap - k * 0.85), l, "c", { small: true, tone: on ? "ink" : "muted" })));
       });
       els.push(txt(v(-0.2, rows * (H + 0.3) + 0.1), " ", "c"), txt(v(cols * (w + 0.3), -0.3), " ", "c"));

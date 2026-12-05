@@ -252,3 +252,7 @@ Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.3, 4/1.6 ve 9. Mevcut iki ö
 ## Kapitülasyon kayıtlarını ayır
 
 Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.5 ve OGM Tarih 10 fiziksel ve basılı 148–149. Ders ve Kopya Kağıdı’nda 1517 yenilemesi, 1535 imzasız taslağı ve 1569’da tanınan yeni imtiyaz ayrı adımlarla açılır. Özgün arşiv örneği, görüşme ile yürürlüğe giren imtiyazı belgeyle ayırır. [OGM amaçlar](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=148) · [OGM belge ayrımı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=149)
+
+## Dört cephenin sonuçlarını karşılaştır
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.4 ve 4/1.6. Orta Avrupa, Doğu, Akdeniz ve Hint Okyanusu için rakip, araç ve sonuç ayrı satırlarda. Öğrenci dört kartı klavyeyle açıp Viyana kuşatmasını fetih ve diplomasiyle karşılaştırır. Orta Avrupa için Macar Krallığı ile Habsburglar ayrı anılır. [OGM Harita 5.7](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=142) · [OGM Viyana kuşatması](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=144) · [OGM 1533 İstanbul Antlaşması](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=145) · [TDV Amasya Antlaşması](https://islamansiklopedisi.org.tr/amasya-antlasmasi)
