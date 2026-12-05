@@ -1,8 +1,8 @@
 {
-  "version": "0.1076.0",
+  "version": "0.1077.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Askerin geliri, seçildiği grup, toprak hakkı ve iskân kaydı değişince hangi tarih yorumunun değiştiğini dört örnekte incele.",
-    "en": "Test how changing pay, recruitment, land tenure and settlement records changes the interpretation in four cases."
+    "tr": "Tımar kaydında gelir türünü, cebelüyü, hazineye etkisini ve mülkiyet sınırını önce kendin bul. Dört yanıtı sırayla açıp kayıttaki ipucuyla karşılaştır.",
+    "en": "Identify revenue, cavalry, effects on the treasury and ownership in a tımar record. Reveal each answer and compare it with the record."
   }
 }

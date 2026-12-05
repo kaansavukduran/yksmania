@@ -174,3 +174,7 @@ Kopya Kağıdı V5 fiziksel 2, bölümler 1.1–1.2 ve OGM Tarih 10 ünite özet
 ## Askerî kayıtlarda dört değişen koşul
 
 Kopya Kağıdı V5 fiziksel 10, bölüm 6.4, OGM Tarih 10 ünite özeti fiziksel 2–3. Dört kayıt gelir türünü, devşirmedeki seçim koşulunu, tımarın hizmete bağlı oluşunu ve yerleşim kaydını öğrenciye tek tek karşılaştırır. İlk kayıt, değişen koşul ve desteklenen yorum aynı anda incelenebilir. Merkezden ulufe alan bir piyade için ocak adı tek başına kesinleşmez. Özgün örnek ve dört satırlı tablo ders ile Kopya Kağıdı içinde yer alır. [OGM gelir ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM personel kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Eksik tımar kaydını tamamlama
+
+Kopya Kağıdı V5 fiziksel 6, bölüm 3.6 ve OGM Tarih 10 ünite özeti fiziksel 2. Öğrenci önce gelir türünü, yetiştirilen atlıyı, hazineye etkisini ve mülkiyet sınırını kendi cümlesiyle tamamlar. Şema yanıtları art arda açar. Aynı iki okuyucuda görsel, cevap vermeyen ipucu tablosu ve adım adım gerekçeli özgün örnek vardır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)

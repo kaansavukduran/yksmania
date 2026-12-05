@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1076.0 adayı. Osmanlı askerî kayıtlarında dört değişen koşul. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#askerî-kayıtlarda-dört-değişen-koşul)
+0.1077.0 adayı. Tımar kaydında dört bilgiyi çıkarma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#eksik-tımar-kaydını-tamamlama)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
