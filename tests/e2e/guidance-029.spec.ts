@@ -445,6 +445,24 @@ async function settleRead(page: Page) {
   );
 }
 
+const membraneCards = new Map([
+  ["f093-membrane-1", {
+    table: "O₂ için verilen koşullar",
+    cells: ["Dış derişim", "8", "İç derişim", "2", "Geçiş yolu", "Zar, protein olmadan", "Doğrudan ATP", "Yok"],
+    revisions: { visibleFigureRevision: "10244ce6c9c048", solutionFigureRevision: "19d2b0d83fe45f" },
+  }],
+  ["f093-membrane-2", {
+    table: "Glikoz için verilen koşullar",
+    cells: ["Dış derişim", "6", "İç derişim", "2", "Geçiş yolu", "Glikoza uygun taşıyıcı", "Doğrudan ATP", "Yok"],
+    revisions: { visibleFigureRevision: "01a962cc4dabe4", solutionFigureRevision: "089db593b66ac7" },
+  }],
+  ["f093-membrane-3", {
+    table: "Na⁺ için verilen koşullar",
+    cells: ["Dış derişim", "8", "İç derişim", "2", "Geçiş yolu", "Na⁺ pompası", "Doğrudan ATP", "Var"],
+    revisions: { visibleFigureRevision: "1cc02e9615d9c1", solutionFigureRevision: "05145864e140b8" },
+  }],
+]);
+
 for (const target of guardedCases) {
   test(`${target.id}: ordinary question route retains guarded units/grammar, real answers and full help offline`, async ({
     page,
@@ -485,10 +503,17 @@ for (const target of guardedCases) {
       await expect(page.locator(".answer > span:nth-child(2)")).toHaveText(
         previous.options.map((option) => typeset(option.tr)),
       );
-      const membrane = previous.id === "f093-membrane-2";
+      const membrane = membraneCards.get(previous.id);
       if (membrane) {
-        const figure = page.getByRole("figure", { name: "Zarın iki yanındaki glikoz" });
+        const table = page.getByRole("region", { name: membrane.table, exact: true });
+        const headers = table.getByRole("rowheader");
+        await expect(headers).toHaveCount(4);
+        await expect(headers.or(table.getByRole("cell"))).toHaveText(membrane.cells);
+      }
+      if (previous.id === "f093-membrane-2") {
+        const figure = page.getByRole("figure", { name: "Zarın iki yanındaki glikoz", exact: true });
         await expect(figure.locator("svg text")).toHaveText(["Dış · 6", "İç · 2", "Taşıyıcı"]);
+        await expect(figure.locator("svg circle")).toHaveCount(8);
       }
       await page.locator(".answer").nth(previous.answer).click();
       await page
@@ -501,10 +526,7 @@ for (const target of guardedCases) {
         correct: true,
         assisted: false,
         confidence: "medium",
-        ...(membrane ? {
-          visibleFigureRevision: "00b9d83c2f8682",
-          solutionFigureRevision: "1fce52592481cc",
-        } : {}),
+        ...membrane?.revisions,
       });
       await expect
         .poll(async () => (await stored(page)).draft?.responses)

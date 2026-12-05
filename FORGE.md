@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.987.0 adayı. MEBİ fiziksel 114’teki reosta, sürgü ve bağlı uç birlikte değişebilecek şekilde çizildi. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#reostada-sürgü-ve-bağlı-uç)
+0.987.1 adayı. Biyoloji’de O₂, glikoz ve Na⁺ kartlarının tablo ve çözüm sürümleri gerçek kayıtla sınanır. [Görsel kapsam](docs/KONU_KAPSAMI.md)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
