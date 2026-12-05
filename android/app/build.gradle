@@ -8,8 +8,8 @@ android {
         applicationId "com.fragaria.yksmania"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1056
-        versionName "0.1029.0"
+        versionCode 1057
+        versionName "0.1030.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

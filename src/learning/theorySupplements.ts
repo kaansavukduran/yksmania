@@ -240,6 +240,7 @@ import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { flowPressureObservationSupplements } from "./flowPressureObservations";
+import { ductPressureSupplement } from "./ductPressure";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1772,6 +1773,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...hydraulicApplicationSupplements,
     hydraulicMachinesSupplement,
     ...icePressureSupplements,
+    ductPressureSupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",

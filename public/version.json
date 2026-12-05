@@ -1,8 +1,8 @@
 {
-  "version": "0.1029.0",
+  "version": "0.1030.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yana yatan tekneyi ve fırtınada açılan çatıyı gerçek fotoğraflarda incele. Kuvvetin yönünü ders çizimlerinden karşılaştır.",
-    "en": "Observe a heeling sailboat and a roof damaged by a storm in real photos. Compare the force directions with the lesson diagrams."
+    "tr": "Oda ve kanal ağzındaki basınçları karşılaştır. Durmakta olan havanın ilk hareket yönünü örnek çizimle incele.",
+    "en": "Compare the pressures in the room and the duct opening. Use the diagram to see which way initially still air starts moving."
   }
 }

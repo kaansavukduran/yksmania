@@ -1,6 +1,8 @@
 import { measurementInstrumentsTitle } from "../pressureInstruments";
 import { icePressureScaleTitle } from "../icePressureObservations";
 import { icePressureScaleFigure } from "./icePressureScaleFigure";
+import { ductPressureTitle } from "../ductPressure";
+import { ductPressureFigure } from "./ductPressureFigure";
 import { pressureInstrumentFigure } from "./pressureInstrumentFigure";
 import { vaporHeadspaceTitle } from "../mebiVaporHeadspace";
 import { vaporHeadspaceFigure } from "./vaporHeadspaceFigure";
@@ -148,6 +150,7 @@ const basinc: Record<string, FigureDef> = {
   [vaporHeadspaceTitle]: vaporHeadspaceFigure,
   [measurementInstrumentsTitle]: pressureInstrumentFigure,
   [icePressureScaleTitle]: icePressureScaleFigure,
+  [ductPressureTitle]: ductPressureFigure,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:
