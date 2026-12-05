@@ -178,6 +178,8 @@ import { coastalWaterLicence, coastalWaterSource } from "../mebiCoastalWater";
 import { coastalWaterPhoto } from "./mebiCoastalWaterPhoto";
 import { visibleMirrorRayTitle } from "../mebiVisibleMirror";
 import { visibleMirrorPhoto, visibleMirrorPhotoSource } from "./mebiVisibleMirrorPhoto";
+import { spoonPhotoTitle } from "../mebiSpoonRefraction";
+import spoonImage from "../../assets/spoon-refraction-sudzie-cc-by-sa.jpg";
 import { handRadiograph, handRadiographSource } from "./mebiHandRadiograph";
 import { geometryFigures031 } from "./geometryFigures031";
 import { geometryFigures032a } from "./geometryFigures032a";
@@ -865,6 +867,20 @@ type LessonPhoto = {
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
   ["kuresel-aynalar", new Map([[visibleMirrorPhoto.title, mirrorLessonPhoto]])],
+  ["isigin-kirilmasi", new Map<string, LessonPhoto>([[spoonPhotoTitle, {
+    figure: {
+      kind: "image",
+      title: spoonPhotoTitle,
+      alt: "Şeffaf bir bardakta metal kaşığın üst sapı hava içinde. Su çizgisi kaşığın geniş kısmının önünden geçiyor. Su içinde kaşığın kenarları farklı görünür.",
+      src: spoonImage,
+      width: 960,
+      height: 1203,
+      assetSHA256: "a33f09d19cb88f9dba37d6d847f1b9eadca88ad855dcefa7410954bcb32ff842",
+    },
+    url: "https://commons.wikimedia.org/w/index.php?title=File:Light_refraction_in_glass_with_spoon.jpg&oldid=857013103",
+    credit: "Sudzie · Wikimedia Commons · 960 px görüntü",
+    licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  }]])],
   ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
   ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
   ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {

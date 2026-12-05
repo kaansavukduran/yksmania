@@ -374,6 +374,7 @@ import { criticalFourExample, criticalFourSection } from "./mebiCriticalFour";
 import { sphereRefractionExample, sphereRefractionSection } from "./mebiGlassSphere";
 import { snellReverseExample, snellReverseSection } from "./mebiSnellReverse";
 import { refractionPairExample, refractionPairSection } from "./mebiRefractionPair";
+import { spoonPhotoSection, spoonRefractionExample, spoonRefractionSection } from "./mebiSpoonRefraction";
 import { concaveDistanceTable, convexImageExample, convexImageSection } from "./mebiConvexImage";
 import { mirrorScreenExample, mirrorScreenSection } from "./mebiMirrorScreen";
 import { mirrorUsesExample, mirrorUsesPhotoSection, mirrorUsesSection } from "./mebiMirrorUses";
@@ -1250,6 +1251,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [refractionPairExample],
     summary: "Işıkla su dalgası yavaş ortama eğik girerse ilerleme yönü normale yaklaşır. Dik geçişte yön aynı kalırken sürat ve dalga boyu değişebilir.",
+  }, {
+    ...spoonPhotoSection,
+    appendSection: true,
+    summary: "Fotoğrafta bardağın su çizgisi ile kaşığın biçim değişikliğini bul. Model düz su yüzeyine bakışı açıklar.",
+  }, {
+    ...spoonRefractionSection,
+    appendSection: true,
+    examples: [spoonRefractionExample],
+    summary: "Yüzeye dike yakın bakışta gerçek 8 cm derinlik yaklaşık 6 cm görünür. Gerçek uç sabitken görünen uç ışının açısıyla yer değiştirir.",
   }, {
     ...snellReverseSection,
     appendSection: true,
