@@ -296,3 +296,9 @@ Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 1’deki saray i�
 ## 1617 ve 1618 taht geçişleri
 
 Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 1’deki veraset çizelgesi, ders ile ayrı Kopya Kağıdı’nda ortak veriyle açılır. İlk üç dönemden sonra 1617’de I. Ahmed’in kardeşi I. Mustafa’nın ve 1618’de I. Ahmed’in oğlu II. Osman’ın tahta geçişi ayrı adımlarda gösterilir. Özgün örnek, iki akrabalık ilişkisini dönemin yaş önceliğiyle birlikte yorumlatır. [TDV Veliaht](https://islamansiklopedisi.org.tr/veliaht) · [TDV Mustafa I](https://islamansiklopedisi.org.tr/mustafa-i) · [TDV Osman II](https://islamansiklopedisi.org.tr/osman-ii)
+
+## Divan’ın başkanlığı ve Enderun’un eğitimi
+
+Sultan ve Osmanlı Merkez Teşkilatı Kopya Kağıdı fiziksel 2’deki başkanlık ile gözetim ayrımı, Adalet Dergisi fiziksel 242, basılı 240’taki toplantı düzeniyle eşleştirildi. Kafesli pencere ve altında sadrazamın yeri iki okuyucuda seçilebilir. Özgün çözümlü örnek, toplantıyı yönetme ile görüşmeyi izleme görevlerini karşılaştırır. [Adalet Dergisi](https://adaletdergisi.adalet.gov.tr/arsiv/adaletdergisi/2019/62-63.sayi/sayi-62-63.pdf#page=242) · [TDV Topkapı Sarayı](https://islamansiklopedisi.org.tr/topkapi-sarayi)
+
+OGM Enderun etkinliğinde yedi alan ve dört eğitim bilgisi fiziksel 353, basılı 200’de yer alır. Üst bant 107’yi gösterir. Aynı alan ve eğitim bilgileri fiziksel 443, basılı 260’ta Çalışma No. 109 altında karşılık bulur. Uygulama yedi seçimin gerekçesini ve dört eğitim bilgisini ayrıntısıyla gösterir. [OGM etkinliği](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page353.html) · [OGM cevap sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page443.html)

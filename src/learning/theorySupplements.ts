@@ -431,6 +431,8 @@ import { ottomanNavalProjectsSupplement } from "./ottomanNavalProjects";
 import { ottomanCouncilAgendaSupplement } from "./ottomanCouncilExamEvidence";
 import { enderunLibrarySupplement } from "./ottomanEnderunPhoto";
 import { successionTimelineSupplement } from "./ottomanSuccessionRecords";
+import { ottomanCouncilChairSupplement } from "./ottomanCouncilChair";
+import { enderunFieldChoicesSupplement } from "./enderunFieldChoices";
 import { ottomanMisconceptionsSection } from "./ottomanMisconceptions";
 import { timarRecordCompletionSection } from "./timarRecordCompletion";
 import { ottomanConditionsSection } from "./ottomanConditions";
@@ -1697,7 +1699,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
-  "sultan-osmanli-merkez-teskilati": [...depth228Supplements["sultan-osmanli-merkez-teskilati"], successionTimelineSupplement, ottomanCouncilAgendaSupplement, enderunLibrarySupplement],
+  "sultan-osmanli-merkez-teskilati": [
+    ...depth228Supplements["sultan-osmanli-merkez-teskilati"],
+    successionTimelineSupplement,
+    ottomanCouncilAgendaSupplement,
+    ottomanCouncilChairSupplement,
+    enderunLibrarySupplement,
+    enderunFieldChoicesSupplement,
+  ],
   "dunya-gucu-osmanli": [{
     title: "Olay listesinden gerekçeli yoruma geç",
     figureTitle: "Olay listesinden gerekçeli yoruma geç",
