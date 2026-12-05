@@ -1,4 +1,5 @@
 import {
+  Fragment,
   useEffect,
   useId,
   useLayoutEffect,
@@ -310,7 +311,11 @@ export interface FigureDef {
   caption: string;
   /** Text alternative describing the geometry for screen readers. */
   alt: string;
-  source?: { label: string; url: string };
+  source?: {
+    label: string;
+    url: string;
+    related?: readonly { label: string; url: string }[];
+  };
   param?: {
     label: string;
     min: number;
@@ -1368,6 +1373,7 @@ export function SectionFigureView({
     else if (target === "next") nextRef.current?.focus();
   }, [step]);
   const frame = def.draw(value, step, pick);
+  const sources = def.source ? [def.source, ...(def.source.related ?? [])] : [];
   const togglePick = (i: number) => {
     if (def.resetStepsOnPick) setStep(0);
     setPick((cur) => (cur === i ? -1 : i));
@@ -1561,12 +1567,12 @@ export function SectionFigureView({
       )}
       <figcaption>
         {def.caption}
-        {def.source && (
-          <>
-            {" "}
-            <a href={def.source.url} target="_blank" rel="noopener noreferrer">{def.source.label}</a>
-          </>
-        )}
+        {sources.map(({ label, url }, index) => (
+          <Fragment key={url}>
+            {index === 0 ? " " : " · "}
+            <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>
+          </Fragment>
+        ))}
       </figcaption>
     </figure>
   );

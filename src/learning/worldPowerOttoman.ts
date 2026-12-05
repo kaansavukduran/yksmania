@@ -1,3 +1,4 @@
+import { portEvidenceQuestion } from "./ottomanPortEvidence";
 import { txt, type Lesson } from "../domain/model";
 import type { LessonGuide } from "./guides/types";
 
@@ -671,5 +672,6 @@ export const worldPowerOttomanLesson: Lesson = {
       "Coğrafi keşiflerin teknolojik, ekonomik ve siyasi birden çok nedeni vardır. Atlantik güzergâhları güçlenirken Akdeniz ticareti devam etti; göreli ağırlık değişimi mutlak sona eriş değildir.",
       "çok-nedenli-süreç",
     ),
+    portEvidenceQuestion,
   ],
 };

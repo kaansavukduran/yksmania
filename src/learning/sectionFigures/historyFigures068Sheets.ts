@@ -1,3 +1,4 @@
+import { ottomanAmasyaSource, ottomanAmasyaTitle, ottomanTabrizSource } from "../ottomanAmasyaEvidence";
 import { circle, seg, txt, v, vec, type El, type FigureDef, type FigureFrame, type Tone, type V } from "./figureKit";
 import { CW, LH, fitH, frame, inner, rect, tw, wrap } from "./turkishFigures060Kit";
 
@@ -287,6 +288,11 @@ const EAST_STEPS: { s: string; spots: number[]; route: [number, number][]; owner
   },
 ];
 const eastFigure: FigureDef = {
+  source: {
+    label: "TDV · Amasya Antlaşması",
+    url: ottomanAmasyaSource,
+    related: [{ label: "TDV · Tebriz", url: ottomanTabrizSource }],
+  },
   caption:
     "İleri ile Kanuni'nin doğu siyasetini aç: üç sefer ve 1555 Amasya Antlaşması. Her adımda yalnız o aşamanın yerleri koyulaşır, anahtar her yerin o anki durumunu yazar. Konumlar yaklaşıktır, harita şematiktir ve ölçekli değildir; bugünkü sınırlar çizilmedi.",
   alt: "Altı numaralı halkalı şematik harita: batıda Amasya, ortada Erzurum ve Van, doğuda Nahçıvan ve Tebriz, güneyde Bağdat. Sefer adımlarında Erzurum'dan çıkan oklar Tebriz, Bağdat, Van ve Nahçıvan'a uzanır.",
@@ -797,7 +803,7 @@ const frontsMap: FigureDef = {
 export const historyFigures068Sheets: Record<string, Record<string, FigureDef>> = {
   "dunya-gucu-osmanli": {
     "Fatih’ten II. Bayezid’e: kara, deniz ve iç istikrar": fatihBayezid,
-    "Kanuni’nin doğu siyaseti: harekâttan Amasya’ya": eastFigure,
+    [ottomanAmasyaTitle]: eastFigure,
     "Hint Deniz Seferleri: hedefi ve erişilen sonucu ayrı oku": indianFigure,
     "1566–1595: büyük gücü sürdürmenin koşulları": lateFigure,
   },

@@ -160,6 +160,7 @@ additions.add("osmanli-kurulus-harita-sehirden-use");
 additions.add("osmanli-kurulus-iskan-yerlesme-kaniti");
 additions.add("osmanli-kurulus-uc-aktoru-kanitlari");
 additions.add("osmanli-kurulus-rumeli-kalicilik-kaniti");
+additions.add("dgo-venedik-viyana-fotograf-kaniti");
 additions.add("dogrusal-hareket-yol-tablosu-surat");
 additions.add("dogrusal-hareket-yesil-dalga-varis-960");
 additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
@@ -241,7 +242,7 @@ export function beforeSource031Teaching(
 ): unknown {
   if (surface === "lessons" && value && [
     "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis", "alternatif-akim",
-    "duzlem-ayna", "osmanli-kurulus-siyaseti",
+    "duzlem-ayna", "osmanli-kurulus-siyaseti", "dunya-gucu-osmanli",
   ].includes(id)) {
     const lesson = value as Lesson;
     return { ...lesson, questions: beforeSource031Questions(lesson.questions) };

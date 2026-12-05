@@ -21,7 +21,14 @@ type AngleArc = {
 type FigureDescription = { title: string; alt: string; caption?: string | null };
 type SingleSourceQuestionFigureSpec = FigureDescription &
   (
-    | { kind: "image"; src: string; width: number; height: number; assetSHA256?: string }
+    | {
+        kind: "image";
+        src: string;
+        width: number;
+        height: number;
+        assetSHA256?: string;
+        credit?: { label: string; url: string; licence: { label: string; url: string } };
+      }
     | { kind: "math"; expression: SourceMathNode }
     | { kind: "table"; headers: readonly string[]; rows: readonly (readonly string[])[] }
     | {
@@ -317,6 +324,7 @@ export function SourceQuestionFigure({
   staticImage?: boolean;
 }) {
   const uid = useId().replaceAll(":", "");
+  const credit = figure.kind === "image" ? figure.credit : undefined;
   if (!figure.alt.trim()) return null;
   if (figure.kind === "group") {
     return (
@@ -437,8 +445,17 @@ export function SourceQuestionFigure({
       ) : (
         <p className="source-figure-fallback">{figure.alt}</p>
       )}
-      {figure.caption !== null && (figure.caption || figure.kind === "geometry") && (
-        <figcaption>{figure.caption ?? figure.alt}</figcaption>
+      {(credit || (figure.caption !== null && (figure.caption || figure.kind === "geometry"))) && (
+        <figcaption>
+          {figure.caption ?? (figure.kind === "geometry" ? figure.alt : null)}
+          {credit && (
+            <span className="source-figure-credit">
+              <a href={credit.url} target="_blank" rel="noopener noreferrer">{credit.label}</a>
+              {" · "}
+              <a href={credit.licence.url} target="_blank" rel="noopener noreferrer">{credit.licence.label}</a>
+            </span>
+          )}
+        </figcaption>
       )}
     </figure>
   );

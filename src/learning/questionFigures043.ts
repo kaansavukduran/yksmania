@@ -1,4 +1,5 @@
 import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
+import { portActivitySource, portEvidenceFigures, portEvidenceQuestion } from "./ottomanPortEvidence";
 import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
@@ -468,6 +469,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const portEvidenceQuestionView = {
+  id: portEvidenceQuestion.id,
+  prompt: portEvidenceQuestion.prompt.tr,
+  options: portEvidenceQuestion.options.map((option) => option.tr),
+  answer: portEvidenceQuestion.answer,
+  hint: portEvidenceQuestion.hint.tr,
+  explanation: portEvidenceQuestion.explanation.tr,
+  guidance: portEvidenceQuestion.guidance,
 };
 
 const rumeliEvidenceQuestion = {
@@ -1320,6 +1331,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [portEvidenceQuestionView.id, {
+    stemRevision: stemRevision(portEvidenceQuestionView),
+    helpRevision: helpRevision(portEvidenceQuestionView, portEvidenceQuestionView.guidance),
+    title: "TTKB Tarih 10 · Kara ve deniz siyaseti",
+    pageLabel: "Fiziksel 26. sayfa, basılı 27",
+    itemLabel: "Etkinlik 6, iki şehirle ilgili özgün soru ve lisanslı hava fotoğrafları.",
+    publicUrl: portActivitySource,
+    figures: portEvidenceFigures,
   }],
   ...ottomanCampaignQuestionFigures.map(({ id, page, ...binding }): [string, FigureBinding] => [
     id,

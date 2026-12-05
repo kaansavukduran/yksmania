@@ -52,8 +52,10 @@ describe("Dünya Gücü Osmanlı: tarihsel kapsam ve bağımsız sorular", () =>
 
   it("metne dayalı yorumları kendi kartında sunar ve tek doğru seçenek taşır", () => {
     const questions = worldPowerOttomanLesson.questions;
-    expect(questions).toHaveLength(10);
-    expect(new Set(questions.map((question) => question.id)).size).toBe(10);
+    expect(questions.map(({ id }) => id)).toEqual([
+      ...Array.from({ length: 10 }, (_, i) => `dgo-${i + 1}`),
+      "dgo-venedik-viyana-fotograf-kaniti",
+    ]);
     for (const question of questions) {
       expect(questionContentIssues(question), question.id).toEqual([]);
       expect(question.options).toHaveLength(5);

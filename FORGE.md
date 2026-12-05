@@ -2,9 +2,11 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
+0.1098.1 adayı. Venedik ve Viyana’da su yollarını iki gerçek fotoğrafla karşılaştır. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#venedik-lagünü-ve-viyanada-tuna)
+
 0.1095.1 adayı. Dünya Gücü Osmanlı’da kapitülasyon belgeleri ve uygulamalı arşiv örneği. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#kapitülasyon-kayıtlarını-ayır)
 
-0.1078.2 adayı. Hikâyede iki atlı kaydı gelirle ayırma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#hikâyede-iki-atlı-kaydı-ayırma)
+0.1078.3 adayı. Hikâyede iki atlı kaydı gelirle ayırma. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#hikâyede-iki-atlı-kaydı-ayırma)
 
 0.1061.2’de iki düzlem aynada geri dönen ışın, dalgalı suyun yerel normalleri, TYT Tarih’te Marmara haritası, Rumeli’ye geçiş kanıtları, iskân ve Fetret çalışma akışları birlikte yer alır. Anlatım, ayrı Kopya Kağıdı ve soru yardımı yerel çevrimdışı testlerle karşılaştırılır.
 
