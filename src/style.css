@@ -3794,6 +3794,9 @@ progress::-moz-progress-bar {
     color: var(--text);
     font-weight: 600;
   }
+  .guide-table-cell-label::before {
+    content: attr(data-column-label);
+  }
   .guide-table-cell-value {
     display: block;
   }

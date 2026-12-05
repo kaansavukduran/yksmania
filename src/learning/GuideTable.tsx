@@ -53,7 +53,7 @@ export function GuideTable({
                   }
                   return (
                     <td role="cell" headers={rowHeader ? `${column} ${rowHeader}` : column} key={index}>
-                      <span className="guide-table-cell-label" aria-hidden="true">{formatText(table.headers[index])}</span>
+                      <span className="guide-table-cell-label" aria-hidden="true" data-column-label={formatText(table.headers[index])} />
                       <span className="guide-table-cell-value">{formatText(cell)}</span>
                     </td>
                   );

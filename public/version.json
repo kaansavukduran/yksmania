@@ -1,8 +1,8 @@
 {
-  "version": "0.1061.0",
+  "version": "0.1061.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Fetret Devri’nin yönetim merkezlerini, Rumeli’de iskânı ve iki aynada geri dönen ışını çevrimdışı incele. Chlebowski’nin tablosu kaynak bilgisiyle açılır.",
-    "en": "Explore rival centres during the interregnum, resettlement in Rumeli, and a ray returning through two mirrors. Chlebowski’s painting opens offline with its source credit."
+    "tr": "Dar ekranda soru, ipucu ve Kopya Kağıdı tablolarının başlıkları değerlerden ayrı okunur. Fetret, Rumeli, iskân ve iki ayna içerikleri çevrimdışı açılır.",
+    "en": "Read column labels and cell values separately on narrow screens. The interregnum, Rumelia, settlement and double-mirror content opens offline."
   }
 }
