@@ -1,3 +1,4 @@
+import { pressureAreaSupplements } from "./areaPressure";
 import { footPressureSupplements } from "./footPressure";
 import { magneticAnimalSupplements } from "./magneticAnimals";
 import { compassBearingSupplement } from "./compassBearing";
@@ -1745,6 +1746,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   basinc: [
     ...solidPressureContactSupplements,
     ...footPressureSupplements,
+    ...pressureAreaSupplements,
     prismRearrangementSupplement,
     depthPressureSupplement,
     ...sourceOilWaterSupplements,

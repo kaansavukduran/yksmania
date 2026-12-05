@@ -1,8 +1,8 @@
 {
-  "version": "0.1015.0",
+  "version": "0.1016.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Tek ve çift ayakta aynı yükün zemine nasıl dağıldığını çizimde dene. Ördek ile tavuğun temas eden yüzeylerini gerçek fotoğraflarla incele.",
-    "en": "Compare how the same weight is distributed on one or two feet, then inspect webbed and non-webbed feet using attributed wildlife photos."
+    "tr": "Çivi ve bıçaktaki dar temas yüzeyini, kar ayakkabısını ve paleti aynı kuvvet altında karşılaştır. Modeller ve kaynaklı fotoğraflar çevrimdışı açılır.",
+    "en": "Compare a nail, knife, snowshoe and tracked vehicle using contact area diagrams and attributed photos offline."
   }
 }
