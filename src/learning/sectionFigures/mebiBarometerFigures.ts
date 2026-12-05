@@ -1,4 +1,4 @@
-import { atmosphereHeightTitle, atmosphereReadings, barometerColumn, barometerHeightTitle } from "../mebiBarometerReadings";
+import { atmosphereBalloonTitle, atmosphereBalloonVolume, atmosphereHeightTitle, atmosphereReadings, balloonStartLitres, barometerColumn, barometerHeightTitle } from "../mebiBarometerReadings";
 import { circle, fmt, poly, seg, txt, v, vec, type El, type FigureDef } from "./figureKit";
 
 const altitudeLabels = ["0 m", "1.500 m"];
@@ -40,6 +40,42 @@ export const mebiBarometerFigures: Record<string, FigureDef> = {
           txt(v(4.3, 3.78), "Hava tanecikleri", "n", { small: true }),
         ],
         readout: [`${altitudeLabels[step]} örnek okuması: ${pressure} mmHg.`, "Noktalar nitel bir yoğunluk karşılaştırmasıdır."],
+      };
+    },
+  },
+  [atmosphereBalloonTitle]: {
+    caption: "İki örnek açık hava basıncı arasında geç. Aynı gaz miktarı ve sıcaklıkta balonun hacmini ve çapını karşılaştır.",
+    alt: "Dört dış hava oku küresel balona bakıyor. Balonun boyutu hesaplanan hacme göre değişiyor. İnce kesik daire ilk büyüklüğü işaretliyor.",
+    steps: altitudeLabels,
+    draw: (_, step) => {
+      const { pressure } = atmosphereReadings[step];
+      const { volumeLitres, radiusRatio } = atmosphereBalloonVolume(pressure);
+      const center = v(2.8, 2.27);
+      const initialRadius = .98;
+      const radius = initialRadius * radiusRatio;
+      const arrowLength = .57 * pressure / atmosphereReadings[0].pressure;
+      const skinBottom = center[1] - radius;
+      return {
+        els: [
+          circle(center, radius, { tone: "ink", fill: "b" }),
+          ...(step === 0 ? [] : [circle(center, initialRadius, { tone: "muted", dash: true })]),
+          poly([v(center[0] - .13, skinBottom - .19), v(center[0], skinBottom), v(center[0] + .13, skinBottom - .19)], { tone: "ink", fill: "b" }),
+          seg(v(center[0], skinBottom - .19), v(center[0] + .07, skinBottom - .55), { tone: "ink" }),
+          ...[-1, 1].map((direction) => vec(
+            v(center[0] + direction * (radius + arrowLength + .15), center[1]),
+            v(center[0] + direction * (radius + .11), center[1]), { tone: "a", bold: true },
+          )),
+          ...[-1, 1].map((direction) => vec(
+            v(center[0] + direction * (radius * .76 + arrowLength * .74 + .15), center[1] + radius * .7 + arrowLength * .76),
+            v(center[0] + direction * (radius * .76 + .09), center[1] + radius * .7 + .09), { tone: "a", bold: true },
+          )),
+          txt(v(center[0], center[1]), `${fmt(volumeLitres, 2)} L`, "c", { bold: true }),
+          txt(v(center[0], 3.94), `Dış basınç ${pressure} mmHg`, "c", { small: true }),
+        ],
+        readout: [
+          `${altitudeLabels[step]} örnek okuması ${pressure} mmHg. Balon ${fmt(volumeLitres, 2)} L.`,
+          `İlk hacim ${balloonStartLitres} L. İlk çapa göre çap oranı %${fmt(100 * radiusRatio, 1)}.`,
+        ],
       };
     },
   },

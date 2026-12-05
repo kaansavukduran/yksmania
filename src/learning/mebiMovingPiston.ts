@@ -28,7 +28,7 @@ export const movingPistonSection: GuideSection = {
   figureTitle: movingPistonTitle,
   paragraphs: [
     "Düşey, sızdırmaz bir piston serbestçe hareket edebiliyorsa son durumda durur. Gaz pistonu yukarı iter. Dış hava ve piston yükü aşağı doğru kuvvet uygular. Alan A ve aşağı yönlü yük G ise G/A basınç ekler. Denge basıncı Pgaz = Pdış + G/A olur.",
-    "Dışarıdaki hava ve yük aynı kalırken gaz ısıtılırsa veya içerideki gaz miktarı artırılırsa piston yükselir. Hareket tamamlanınca yeni hacim daha büyüktür. Gazın son basıncı, aynı dış hava ve piston yükünü dengelediği için ilk değerine döner.",
+    "Dış hava ve yük aynı kalırken gaz ısıtılırsa veya M musluğundan gaz eklenirse piston yükselir. Gaz ekleme bitince musluk kapatılır. Hareket tamamlanınca yeni hacim daha büyüktür. Gazın son basıncı, aynı dış hava ve piston yükünü dengelediği için ilk değerine döner.",
     "Dış basınç veya piston yükü büyürse gazı dengeleyen basınç büyür. Sıcaklık ve gaz miktarı sabitken piston aşağı iner, hacim küçülür. Her sabit varsayımın son dengeyi anlattığını unutma.",
   ],
   table: {

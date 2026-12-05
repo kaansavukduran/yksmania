@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { sailPressureExample, sailPressureExampleTitle, sailPressureTitle } from "../../src/learning/mebiSailPressure";
+import { sailObservationTitle, stormRoofTitle } from "../../src/learning/flowPressureObservations";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -32,6 +33,17 @@ test("compares sail and water forces in the lesson and sheet offline", async ({ 
     await pressure.press("End");
     await expect(figure.getByText(/net kuvvet 30 N\. Tekne ileri hızlanır/)).toBeVisible();
     expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true, explore: true })).toMatchObject({ issues: [] });
+
+    for (const [title, width, height, credit] of [
+      [sailObservationTitle, 533, 800, /Katsiaryna Naliuka/],
+      [stormRoofTitle, 800, 600, /Dave Saville/],
+    ] as const) {
+      const section = page.locator(surface).filter({ has: page.getByRole("heading", { name: title, exact: true }) });
+      const photo = section.getByRole("figure", { name: title, exact: true });
+      await expect.poll(() => photo.getByRole("img").evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([width, height]);
+      await expect(section.getByRole("link", { name: credit })).toBeVisible();
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
 
     if (surface === ".guide-section") {
       await captureStudyDiagram(page, chart, info.outputPath("yelken-yatay-kuvvetler-320.png"));

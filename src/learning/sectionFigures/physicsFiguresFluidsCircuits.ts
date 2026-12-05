@@ -1,3 +1,11 @@
+import { measurementInstrumentsTitle } from "../pressureInstruments";
+import { icePressureScaleTitle } from "../icePressureObservations";
+import { icePressureScaleFigure } from "./icePressureScaleFigure";
+import { ductPressureTitle } from "../ductPressure";
+import { ductPressureFigure } from "./ductPressureFigure";
+import { pressureInstrumentFigure } from "./pressureInstrumentFigure";
+import { vaporHeadspaceTitle } from "../mebiVaporHeadspace";
+import { vaporHeadspaceFigure } from "./vaporHeadspaceFigure";
 import { hydraulicMachineFigures } from "./hydraulicMachineFigures";
 import { hydraulicApplicationFigures } from "./hydraulicApplicationFigures";
 import { hydraulicValveTitle } from "../mebiHydraulicValve";
@@ -139,6 +147,10 @@ const basinc: Record<string, FigureDef> = {
   [hydraulicValveTitle]: hydraulicValveFigure,
   ...hydraulicApplicationFigures,
   ...hydraulicMachineFigures,
+  [vaporHeadspaceTitle]: vaporHeadspaceFigure,
+  [measurementInstrumentsTitle]: pressureInstrumentFigure,
+  [icePressureScaleTitle]: icePressureScaleFigure,
+  [ductPressureTitle]: ductPressureFigure,
   ...mebiHydrostaticForceFigures,
   "Birim alana düşen etkiyi düşün": {
     caption:

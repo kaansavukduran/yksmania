@@ -37,7 +37,7 @@ import { periodicSpringAt, periodicSpringTime, periodicSpringTitle, periodicSpri
 import { springDensityAt, springDensityMass, springDensityTitle } from "../mebiSpringDensity";
 import { pulleyTensionAt, pulleyTensionTitle, pulleyTensionWaterG } from "../mebiPulleyTension";
 
-import { fixedReflectionTitle, freeReflectionTitle, reflectingPulseAt, reflectionEndM, reflectionFrameTimes } from "../mebiPulseReflection";
+import { fixedReflectionTitle, freeReflectionTitle, reflectingPulseAt, reflectionEndM, reflectionFrameTimes, reflectionMarkerState } from "../mebiPulseReflection";
 
 import { heavyLightTitle, lightHeavyTitle, pulseInterfaceAt, pulseInterfaceFrameTimes, pulseInterfaceJoinM } from "../mebiPulseInterface";
 
@@ -54,6 +54,8 @@ import { concaveCenterX, concaveFocusX, concaveModes, concaveRadius, concaveStep
 import { sourceDistanceCm, virtualWaterAt, virtualWaterReflectionTitle, virtualWaterTitle } from "../mebiVirtualWater";
 
 import { convexFocusCm, convexWater, convexWaterReflectedTitle, convexWaterTitle, surfaceNormalTitle } from "../mebiConvexWater";
+import { parabolicWaterTitle } from "../parabolicWater";
+import { parabolicWaterFigure } from "./parabolicWaterFigure";
 
 import { strobeDiskRate, strobeSchoolCases, strobeSnapshot, strobeWavelengthCm, stroboscopeTitle } from "../mebiStroboscope";
 import { refractionAngle, refractionCaseTitles, refractionStages, waterRefractionAt, waterRefractionTitle } from "../mebiWaterRefraction";
@@ -146,6 +148,14 @@ function pulseReflectionFigure(boundary: "fixed" | "free", step: number) {
   const incoming = step === 0;
   const center = incoming ? state.incomingCenterM : state.reflectedCenterM;
   const direction = incoming ? 1 : -1;
+  const markers = contact ? undefined : reflectionMarkerState(state, boundary, incoming);
+  const markerArrows = markers ? [markers.front, markers.rear].flatMap((mark) => {
+    const sign = Math.sign(mark.verticalVelocity);
+    return [
+      pt(v(mark.x, mark.y), mark.label, sign > 0 ? "s" : "n", "ink"),
+      vec(v(mark.x, mark.y + sign * .18), v(mark.x, mark.y + sign * .68), { tone: "c" }),
+    ];
+  }) : [];
   const boundaryShape = boundary === "fixed"
     ? wall(end, -2.2, 3.0)
     : [
@@ -162,6 +172,7 @@ function pulseReflectionFigure(boundary: "fixed" | "free", step: number) {
       ...boundaryShape,
       ...components,
       wave(pulseLine(0, end, state.height, 0, 160), "b"),
+      ...markerArrows,
       circle(v(end, state.endpoint), 0.09, { tone: "a", fill: "a" }),
       ...(!contact ? [
         vec(v(center, 2.25), v(center + 1.6 * direction, 2.25), { tone: "ink", bold: true }),
@@ -176,6 +187,9 @@ function pulseReflectionFigure(boundary: "fixed" | "free", step: number) {
           : "Gelen ve yansıyan tepe uçta birleşir. Bu anda halka başlangıç genliğinin iki katı kadar yükselir."
         : `${incoming ? "Gelen tepe" : boundary === "fixed" ? "Yansıyan çukur" : "Yansıyan tepe"} ${incoming ? "sağa" : "sola"} ${fmt(state.speedMps)} m/s ile ilerler. Genişlik ${fmt(state.widthM)} m.`,
       `Uç uzanımı ${fmt(state.endpoint, 2)} m.`,
+      ...(markers ? [
+        `Soldan sağa ${markers.front.x < markers.rear.x ? "K, L" : "L, K"}. K anlık olarak ${verticalDirection(markers.front.verticalVelocity)}, L ${verticalDirection(markers.rear.verticalVelocity)} titreşir.`,
+      ] : []),
     ],
   };
 }
@@ -1092,14 +1106,14 @@ const yay: Record<string, FigureDef> = {
   [fixedReflectionTitle]: {
     caption:
       "Duvara bağlı uç yer değiştiremez. Orta adımda kesikli tepe ve çukur birbirini dengeler. Son adımda kayan çukurun sürati, genişliği ve genlik büyüklüğü korunur.",
-    alt: "Sağda duvar; adım adım önce sağa giden tepe, sonra duvarda biçimi, en son sola giden çukur.",
+    alt: "Sağda sabit duvar. İlk tepe sağa, son çukur sola ilerler. K ve L etiketlerinin yanındaki düşey oklar yay parçalarının o andaki hareketini gösterir.",
     steps: ["Gelen tepe sağa gider", "Uçta toplam uzanım sıfır kalır", "Yansıyan çukur sola döner"],
     draw: (_, step) => pulseReflectionFigure("fixed", step),
   },
   [freeReflectionTitle]: {
     caption:
       "Halka sürtünmesiz çubukta kayabilir. Orta adımda iki eş katkı aynı kesikli eğri üzerinde çakışır. Kesintisiz eğri toplam uzanımı gösterir.",
-    alt: "Sağda dikey çubuk ve halka; adım adım sağa giden tepe, uçta yükselmiş halka ve sola dönen tepe.",
+    alt: "Sağda dikey çubuk ve halka. İlk tepe sağa, son tepe sola ilerler. K ve L etiketlerinin yanındaki düşey oklar yay parçalarının o andaki hareketini gösterir.",
     steps: ["Gelen tepe sağa gider", "Halka en yüksek noktaya çıkar", "Yansıyan tepe sola döner"],
     draw: (_, step) => pulseReflectionFigure("free", step),
   },
@@ -1481,6 +1495,7 @@ const stroboscopeFigure: FigureDef = {
 };
 
 const su: Record<string, FigureDef> = {
+  [parabolicWaterTitle]: parabolicWaterFigure,
   [convexWaterTitle]: convexWaterFigure,
   [convexWaterReflectedTitle]: {
     caption: "Yansıma sol tarafta görülür. Sağa uzatılan çizgiler F çevresine gider.",

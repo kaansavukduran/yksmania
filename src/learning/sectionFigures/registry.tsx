@@ -1,3 +1,10 @@
+import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
+import { icePressureObservationPhotos } from "./icePressureObservationPhotos";
+import { flowPressureObservationPhotos } from "./flowPressureObservationPhotos";
+import { playedGuitarPhotoTitle } from "../guitarStringObservation";
+import { playedGuitarPhoto } from "./guitarStringObservationPhoto";
+import { microwaveOvenPhotoTitle } from "../mebiMicrowaveOven";
+import { microwaveOvenPhoto } from "./mebiMicrowaveOvenPhoto";
 import { areaPressurePhotos } from "./areaPressurePhotos";
 import { pressureFeetPhotos } from "./pressureFeetPhotos";
 import { magneticAnimalPhotos } from "./magneticAnimalPhotos";
@@ -835,10 +842,12 @@ for (const pack of figurePacks)
   for (const [guide, figures] of Object.entries(pack))
     sectionFigures[guide] = { ...(sectionFigures[guide] ?? {}), ...figures };
 
-const waveLessonPhotos = new Map([
+const waveLessonPhotos = new Map<string, LessonPhoto>([
   [thermographyPhoto.title, { figure: thermographyPhoto, url: thermographySourceURL, credit: "MartinThoma · Wikimedia Commons · CC0 1.0" }],
   [visibleMirrorPhoto.title, { figure: visibleMirrorPhoto, url: visibleMirrorPhotoSource, credit: "Jake Weirick · Wikimedia Commons · CC0 1.0" }],
   [handRadiograph.title, { figure: handRadiograph, url: handRadiographSource, credit: "Jochen Lengerke · Wikimedia Commons · CC0 1.0" }],
+  [playedGuitarPhotoTitle, playedGuitarPhoto],
+  [microwaveOvenPhotoTitle, microwaveOvenPhoto],
 ]);
 type LessonPhoto = {
   figure: Extract<SourceQuestionFigureSpec, { kind: "image" }>;
@@ -848,7 +857,8 @@ type LessonPhoto = {
 };
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["dalgalara-giris", waveLessonPhotos],
-  ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos])],
+  ["basinc", new Map<string, LessonPhoto>([...pressureFeetPhotos, ...areaPressurePhotos, ...pressureInstrumentPhotos, ...icePressureObservationPhotos])],
+  ["sivilarin-kaldirma-kuvveti", new Map(flowPressureObservationPhotos)],
   ["miknatislar-ve-manyetik-alan", new Map([...fieldExposurePhotos, ...magneticAnimalPhotos, [auroraPhotoTitle, earthAuroraPhoto], [magnetiteTitle, {
     figure: magnetiteLessonPhoto,
     url: magnetiteURL,

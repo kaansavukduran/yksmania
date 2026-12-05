@@ -1,10 +1,11 @@
+import { depthInstrumentExample, measurementInstrumentsTitle, pressureInstrumentPhotoSupplements } from "./pressureInstruments";
 import type { WorkedExample } from "./guides/types";
 import { waterPressureKPa } from "./mebiHydrostaticFilling";
 import { fmt, poly, seg, txt, v, type FigureDef, type Tone } from "./sectionFigures/figureKit";
 
 export const waterManometerTitle = "Manometrede işareti su düzeyinden bul";
 export const gasVesselComparisonTitle = "Rijit kap ve serbest piston aynı ısıda";
-export const measurementInstrumentsTitle = "Basınç, yükseklik ve derinlik araçları";
+export { measurementInstrumentsTitle } from "./pressureInstruments";
 
 const atmosphericKPa = 100;
 const manometerModes = ["Gaz kolu aşağıda", "Gaz kolu yukarıda", "Kapalı kol vakum"] as const;
@@ -139,7 +140,9 @@ export const sourcePressureGasSupplements = [
   },
   {
     title: measurementInstrumentsTitle,
+    figureTitle: measurementInstrumentsTitle,
     appendSection: true as const,
+    examples: [depthInstrumentExample],
     paragraphs: ["Önce hangi büyüklüğün istendiğini söyle. Atmosfer basıncı, rakım ve su derinliği farklı ölçümlerdir.", "Barometrik altimetre basınçtan yükseklik çıkarır. Su derinliğinde kullanılan düzeneklerde basınç sensörü veya sesin gidiş-dönüş süresi gibi farklı yöntemler bulunabilir."],
     summary: "Atmosfer basıncı barometre, yükseklik altimetre, su derinliği batimetre. Manometre bir akışkanın basıncını veya iki uç arasındaki farkı ölçer.",
     table: {
@@ -153,4 +156,5 @@ export const sourcePressureGasSupplements = [
       ],
     },
   },
+  ...pressureInstrumentPhotoSupplements,
 ];

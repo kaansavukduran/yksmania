@@ -1,6 +1,18 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 
 export const microwaveOvenTitle = "Mikrodalga fırında enerji nereye gider?";
+export const microwaveOvenPhotoTitle = "Mikrodalga fırının içi";
+
+export const microwaveOvenPhotoSupplement = {
+  title: microwaveOvenPhotoTitle,
+  figureTitle: microwaveOvenPhotoTitle,
+  appendSection: true as const,
+  paragraphs: [
+    "Fotoğrafta fırının açık kapısı, iç boşluğu ve kapı penceresindeki delikli metal ağ görülüyor. Isıtma sırasında mikrodalga enerjisinin yiyeceğe aktarılmasını fırın kesitinden izle.",
+    "Metal ağın açıklıkları görünür ışığın bir kısmını geçirir. Fırında kullanılan mikrodalgaların dalga boyu daha büyüktür. Kapıdaki ağ ve çevresindeki yapı, kapı kapalıyken bu enerjinin içeride tutulmasına yardım eder.",
+  ],
+  summary: "Açık kapıda metal ağ ve iç boşluk görünür. Üç adımlı kesit, çalışırken enerjinin yiyeceğe giden yolunu gösterir.",
+};
 export const microwaveOvenFrequencyMHz = 2450;
 const lightSpeedMps = 300_000_000;
 

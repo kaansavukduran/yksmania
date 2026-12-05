@@ -1,6 +1,9 @@
 import type { GuideSection, WorkedExample } from "./guides/types";
 
 export const atmosphereHeightTitle = "Yükseklik arttıkça hava basıncı azalır";
+export const atmosphereBalloonTitle = "Dış basınç azalınca esnek balonun hacmi";
+export const atmosphereBalloonExampleTitle = "İki yükseklikteki örnek balonun hacmini karşılaştır";
+export const balloonStartLitres = 3;
 export const barometerHeightTitle = "Barometrede sütunun düşey yüksekliğine bak";
 export const atmosphereReadings = [
   { altitude: 0, pressure: 760 },
@@ -11,6 +14,34 @@ export function barometerColumn(pressureMmHg: number, densityRatio: number, tilt
   const heightCm = pressureMmHg / (10 * densityRatio);
   return { heightCm, tubeLengthCm: heightCm / Math.cos(tiltDegrees * Math.PI / 180) };
 }
+
+export function atmosphereBalloonVolume(pressureMmHg: number) {
+  const ratio = atmosphereReadings[0].pressure / pressureMmHg;
+  return { volumeLitres: balloonStartLitres * ratio, radiusRatio: Math.cbrt(ratio) };
+}
+
+export const atmosphereBalloonSection: GuideSection = {
+  title: atmosphereBalloonTitle,
+  figureTitle: atmosphereBalloonTitle,
+  paragraphs: [
+    "Yükseldikçe çevredeki havanın basıncı düşebilir. Kapalı bir balonun gaz miktarı aynı kalır. İdeal modelde sıcaklık da sabit ve balon zarı çok kolay genişliyor. Böylece içerideki gaz basıncını dış basınca yakın alırız.",
+    "Örnek iki ölçümde 760 mmHg’deki 3 L balon, 650 mmHg’de yaklaşık 3,51 L olur. Çizimde hacim hesabından küresel balonun çapı bulunuyor. Hacimdeki yüzde değişim çapta aynı oranda görülmez.",
+    "Gerçekte atmosfer sıcaklığı, hava durumu ve balon zarının gerilmesi sonucu etkiler. Bu iki basınç değeri kaynaktaki örnek okumalardır.",
+  ],
+};
+
+export const atmosphereBalloonExample: WorkedExample = {
+  title: atmosphereBalloonExampleTitle,
+  prompt: "760 mmHg açık hava basıncında 3 L olan kapalı esnek balon, dış basıncı örnek olarak 650 mmHg ölçülen bir yere gidiyor. Sıcaklık ve gaz miktarı sabit. Zarın etkisi ihmal edilirse yeni hacim ne olur?",
+  strategy: "İki yerdeki sıcaklık ve gaz miktarı aynı. Dengedeki gaz basıncını dış basınca eşit al ve P·V çarpımlarını eşitle.",
+  steps: [
+    { label: "İki dengeyi eşitle", expression: "760 · 3 = 650 · V₂", explanation: "İki basınç aynı birimde olduğu için ikisini de paskala çevirmek gerekmez." },
+    { label: "Yeni hacmi bul", expression: "V₂ = 2280 / 650 ≈ 3,51 L", explanation: "Dış basınç azaldığı için karşılaştırılan ikinci hacim daha büyük.", figureTitle: atmosphereBalloonTitle },
+  ],
+  answer: "Modelde yaklaşık 3,51 L.",
+  check: "650 mmHg, 760 mmHg’den küçük. Çarpım aynı kaldığında hacim 3 L’den büyük olmalı.",
+  pitfall: "Hacim oranını çap oranı sanma. Küresel hacim çapın küpüyle değişir.",
+};
 
 export const atmosphereSection: GuideSection = {
   title: atmosphereHeightTitle,

@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { vibrationSourceExample, vibrationSourceTitle } from "../../src/learning/mebiVibrationSources";
+import { playedGuitarPhotoTitle } from "../../src/learning/guitarStringObservation";
 import { captureStudyDiagram, learning, prepare, storage } from "./helpers/revisedCourse";
 import { svgLayoutAudit } from "./helpers/svgAudit";
 
@@ -16,6 +17,11 @@ test("compares vibration sources and half-period directions offline", async ({ p
   ]) {
     await page.goto(`./#/${route}`);
     expect((await page.reload())?.fromServiceWorker()).toBe(true);
+    const observation = page.locator(surface).filter({ has: page.getByRole("heading", { name: playedGuitarPhotoTitle, exact: true }) });
+    const photo = observation.getByRole("figure", { name: playedGuitarPhotoTitle, exact: true });
+    await expect.poll(() => photo.getByRole("img").evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([800, 450]);
+    await expect(observation.getByRole("link", { name: /Nataev/ })).toBeVisible();
+    await expect(observation.getByRole("link", { name: "CC BY-SA 4.0", exact: true })).toBeVisible();
     const scope = `${surface} figure[data-section-figure="${vibrationSourceTitle}"]`;
     const model = page.locator(scope);
     const chart = model.getByRole("img");
@@ -25,6 +31,7 @@ test("compares vibration sources and half-period directions offline", async ({ p
     await slider.press("ArrowRight");
     await expect(model.getByText(/dengeye en uzak/)).toBeVisible();
     expect(await page.evaluate(svgLayoutAudit, { scope, figuresOnly: true })).toMatchObject({ issues: [] });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
     await next.press("Enter");
     await expect(chart.getByText("Sabit uç", { exact: true })).toHaveCount(2);
     await slider.press("Home");

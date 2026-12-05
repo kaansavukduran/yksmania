@@ -220,6 +220,7 @@ import { pressureMethodLimits } from "./sourcePressureMethods";
 import { pressureRecall } from "./sourcePressureRecall";
 import { fixedDepthVolumeSupplement, preservedPressureDifferenceSupplement } from "./sourcePressureConditions";
 import { sourcePressureGasSupplements } from "./sourcePressureGas";
+import { icePressureSupplements } from "./icePressureObservations";
 import { pressureSurfaceWorkSupplements } from "./sourcePressureSurfaceWork";
 import { pressureExperimentSupplements } from "./sourceSolidPressureExperiments";
 import { sourceOilWaterSupplements } from "./sourceLayerPressure";
@@ -238,6 +239,11 @@ import { buoyancySourceReviewSupplement } from "./buoyancySourceReview";
 import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
+import { flowPressureObservationSupplements } from "./flowPressureObservations";
+import { ductPressureSupplement } from "./ductPressure";
+import { playedGuitarSupplement } from "./guitarStringObservation";
+import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
+import { parabolicWaterSupplement } from "./parabolicWater";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1769,6 +1775,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     hydraulicValveSupplement,
     ...hydraulicApplicationSupplements,
     hydraulicMachinesSupplement,
+    ...icePressureSupplements,
+    ductPressureSupplement,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
@@ -1784,7 +1792,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [sailPressureExample],
     summary: "Yelkenin ileri bileşeninden suyun sürüklemesini çıkar. Bu modelde suyun yanal etkisi yelkenin enine bileşenini dengeler.",
-  }],
+  }, ...flowPressureObservationSupplements],
   "dalgalara-giris": [{
     title: "Genlik ile tepeden çukura uzaklık farklıdır",
     figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır",
@@ -1793,7 +1801,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "İki komşu tepenin yatay konumunu çıkararak bir dalga boyu bulabilirsin. Aynı periyodik çizimde tepe çiftini değiştirince yatay fark aynı kalır.",
     ],
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
-  }],
+  }, playedGuitarSupplement, microwaveOvenPhotoSupplement],
+  "su-dalgalari": [parabolicWaterSupplement],
   "ses-deprem-dalgalari": [{
     ...bottlePitchSection,
     appendSection: true,

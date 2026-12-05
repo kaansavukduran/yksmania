@@ -641,3 +641,47 @@ MEBİ fiziksel 137, basılı 135. sayfadaki araç lifti, makaslı platform, fork
 ## Aynı kapta dönen sağ duvar
 
 MEBİ fiziksel 138, basılı 136. sayfadaki K tabanı ve L yan yüzeyi, tek mafsallı kaptaki üç konum olarak yeniden çizildi. Taban alanı 4 m², sıvı 6 m³ ve suyun ağırlığı 60 kN sabit. Dik, dışa ve içe konumların taban kuvveti sırasıyla 60, yaklaşık 51,66 ve 80 kN. Sağ duvarın gerçek uzunluğu ve su hacmi konumlar arasında korunur. Aynı sayfadaki 2S, S ve 3S kuvvetleri mevcut yüzey çiziminde kalır. Basınca ait özgün taban sorusunun verilenleri ve çözümü korunur. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=138)
+
+## Dış basınç ve yükselen esnek balon
+
+MEBİ fiziksel 139, basılı 137. sayfanın esnek balon gözlemi, 760 ve 650 mmHg örnek ölçümlerine bağlanan iki aşamalı bir çizimle açıklandı. Gaz miktarı ve sıcaklık sabit, zarın ek basıncı ihmal edilen küresel modelde 3 L yaklaşık 3,51 L olur. Çap, hacim oranının küp köküyle değişir. Başka hava koşullarına sabit yükseklik-basınç değeri atanmaz. Hava tanecikleri ile Torriçelli sütunları ayrı modellerde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=139)
+
+## Sıvı su, buhar ve kuru hava
+
+MEBİ fiziksel 140, basılı 138. sayfanın üstündeki sıvı ve su buharlı kap, iki durumlu ölçümle ders ve Kopya Kağıdı’na bağlandı. MEBİ TYT Kimya fiziksel 50, basılı 48. sayfadan aktarılan 25 ve 50 °C su buharı tablosu kullanıldı. Hava bulunan durumda üst boşluğun hacmi ve kuru hava miktarı modelde sabit. 50 °C'de 12,33 kPa su buharı ve 86,71 kPa kuru hava yaklaşık 99,04 kPa toplam verir. Kuru hava başlangıç basıncı özgün örnek değeridir. Üç rijit gaz deneyi mevcut bölümlerinde kalır. [MEBİ Fizik sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=140)
+
+## Isıtma ve gaz ekleme yolu
+
+MEBİ fiziksel 141, basılı 139. sayfanın ısıtılan ya da musluktan gaz eklenen serbest piston çizimi ayrı girişleri gösterecek biçimde genişletildi. Isı alırken gaz miktarı aynı kalır. Gaz eklenirken M açılır, ekleme tamamlanınca kapatılır. Dış hava ve piston yükü iki son dengede de aynıysa toplam basınç aynı, hacim daha büyük. Yük ve atmosfer değişiklikleri ile X–Y zar ve esnek balonun denge modelleri aynı sayfaya bağlı mevcut örneklerde kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=141)
+
+## Altimetre ve derinlik göstergesinin okuduğu basınç
+
+MEBİ fiziksel 142, basılı 140. sayfanın üç araç fotoğrafına karşılık olarak kamu malı uçak altimetresi ve dalış derinlik göstergesiyle CC BY-SA 3.0 bilek altimetresi kullanıldı. Aynı bölümde su derinliği ayarlanır. 12 m örneğinde 120 kPa su katkısı ve 100 kPa yüzey basıncıyla toplam 220 kPa okunur. Havada kaynak rakım/basınç değerleri örnek olarak kalır. Manometrenin açık ve vakumlu kolu mevcut karşılaştırmada işlenir. Dalış görselindeki rakamlar model girdisi değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=142) · [Uçak altimetresi](https://commons.wikimedia.org/w/index.php?title=File:Aircraft_altimeter.JPG&oldid=1051600068) · [Bilek altimetresi](https://commons.wikimedia.org/w/index.php?title=File:748px-Suunto-hoogtemeter.jpg&oldid=1258092115) · [Derinlik göstergesi](https://commons.wikimedia.org/w/index.php?title=File:Depth_gauge.jpg&oldid=1201322572)
+
+## Ek basınç ve buzun erime eşiği
+
+MEBİ fiziksel 143, basılı 141. sayfanın dağ karı ve kar izi gözlemleri, lisanslı iki gerçek fotoğrafla işlendi. Küçük basınç farkı için saf buz ve sıvı su dengesi ile karın gözlenen durumu ayrı incelenir. IAPWS R14-08 denklem 1 çevresinde 50 kPa ek basınç yaklaşık 0,0037 °C düşüş verir. Basınç kaydırıcısı aynı hesabı grafiğe uygular. Düdüklü tencere ve kaynama koşulları ilgili mevcut çizimde yer alır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=143) · [IAPWS erime bağıntısı](https://iapws.org/relguide/MeltSub.html) · [Matterhorn](https://commons.wikimedia.org/w/index.php?title=File:Peak_of_Matterhorn.jpg&oldid=1209450041) · [Kar izi](https://commons.wikimedia.org/w/index.php?title=File:Hiking_boots_and_foot_print_in_fresh_snow.jpeg&oldid=1095883892)
+
+## Yelken ve çatı gözlemleri
+
+MEBİ fiziksel 148, basılı 146. sayfanın yelken ve çatı fotoğrafları, aynı gözlem işlevini taşıyan iki lisanslı fotoğrafla ders ve Kopya Kağıdı’nda işlendi. Yelkenlinin yana yatışı gözlenebilir. Kuvvet yönleri ve sayısal büyüklükler ayrı model çiziminde incelenir. Floyd Kasırgası sonrası çekilen fotoğraf, çatının açılan kısmını gösterir. Çatının hareketini yorumlarken basınç farkı, ağırlık ve bağlantı dayanımı birlikte ele alınır. Aynı sayfadaki K ve L balonlarının sorusu ve sonuç görselleri kendi kartında kalır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=148) · [Yelkenli](https://commons.wikimedia.org/w/index.php?title=File:Heeling_sailboat.jpg&oldid=1295774783) · [Çatı](https://commons.wikimedia.org/w/index.php?title=File:FEMA_-_24_-_Photograph_by_Dave_Saville_taken_on_10-12-1999_in_North_Carolina.jpg&oldid=1107763071)
+
+## Açık kanal ve havanın ilk hareketi
+
+MEBİ fiziksel 148, basılı 146. sayfadaki aspiratör açıklaması, iki statik basınç değeri ve ilk hareketi gösteren açık kanal çizimine bağlandı. Aynı yükseklikte, hava başlangıçta durgunsa 100.000 Pa oda ve 99.990 Pa kanal ilk hareketi odayı terk edecek yönde başlatır. Basınçlar eşitken modelde ok yok. Gerçek aspiratörde fanın verdiği enerji ve kanalın kayıpları da etkili. Sayılar model örneği. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=148)
+
+## Gitar telinin titreşimi
+
+MEBİ fiziksel 149, basılı 147. sayfanın gitar teli fotoğrafı, Nataev’in CC BY-SA 4.0 lisanslı çalma anı fotoğrafıyla karşılandı. Fotoğraf tele dokunulan yer ve perdeyi gösterir. Titreşimin yönü ve yarım periyottaki konumu, mevcut cetvel–tel–sarkaç çizimiyle ayrı incelenir. Anlatım ve Kopya Kağıdı aynı fotoğrafı ve kaynak atfını açar. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=149) · [Gitar fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Close_up_of_an_acoustic_guitar_being_played.jpg&oldid=1304294315)
+
+## Mikrodalga fırının gerçek görünümü
+
+MEBİ fiziksel 151, basılı 149. sayfadaki fırın gözlemi MichalPL’nin CC BY-SA 4.0 lisanslı fotoğrafıyla işlendi. Kapıdaki ağ ve iç boşluk fotoğraftan okunur. Kaynak, iç duvar ve yiyecekte enerji aktarımı mevcut üç aşamalı kesitte incelenir. Aynı sayfadaki yan ayna gözlemi mevcut Jake Weirick fotoğrafı ve normalle açı çözümüyle karşılandı. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=151) · [Fırın fotoğrafı](https://commons.wikimedia.org/w/index.php?title=File:Open_microwave_oven.jpg&oldid=1307849751)
+
+## Yansıyan atmada K ve L işaretleri
+
+MEBİ fiziksel 155, basılı 153. sayfadaki iki yansıma çiziminde, K ve L’nin sıra ve düşey hareket ilişkileri uygulamaya bağlandı. Gelen tepede K sağdaki ön yamaçta yukarı, L soldaki arka yamaçta aşağı hareket eder. Yansıyan çukurda K solda aşağı, L sağda yukarı. Serbest uçta K solda yukarı, L sağda aşağı. Yayın her parçası kendi yatay konumunda düşey titreşir. Uçtaki üst üste binme, mevcut orta adımda hesaplanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=155)
+
+## Parabolik engelde ortak odak
+
+MEBİ fiziksel 160, basılı 158. sayfanın parabolik engel notu, ideal yansıma yasasıyla incelendi. Su derinliği sabit, gelen yollar simetri eksenine paralel. Parabolde yansıyan yollar ortak F odağına yönelir. Örnek geometride 5 + 2 ve 4,5 + 2,5 cm yolları aynı süratle aynı anda odağa varır. Oklar yüzeyin normalinden hesaplanır. Kıyı örneği ve dairesel engeller mevcut ayrı bölümlerindedir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=160) · [OpenStax parabolün yansıtma özelliği](https://openstax.org/books/precalculus-2e/pages/10-3-the-parabola)
