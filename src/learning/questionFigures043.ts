@@ -1,3 +1,5 @@
+import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
+import { settlementEvidenceFigures, settlementEvidenceQuestion, settlementPolicySource } from "./settlementEvidence";
 import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
 import { solenoidDensityQuestion } from "./solenoidDensity";
 import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
@@ -66,6 +68,7 @@ import { wavePositionQuestionFigures, waveTimeQuestionFigures } from "./waveAxis
 import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOverlapQuestion128";
 import { waterPassageFigures, waterPassageSnapshot } from "./waterPassageEvidence";
 import { waterReflectionQuestion, waterReflectionQuestionFigures } from "./waterReflectionQuestion136";
+import { doubleMirrorReturnQuestion, doubleMirrorReturnFigures } from "./doubleMirrorReturnQuestion";
 import { springDensityQuestion, springDensityQuestionFigures } from "./springDensityQuestion124";
 import { observerShadowQuestionFigures, overlappingShadowQuestionFigures, pointShadowQuestionFigures, separatedShadowQuestionFigures } from "./shadowQuestionFigures";
 import {
@@ -455,6 +458,36 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const settlementQuestion = {
+  id: settlementEvidenceQuestion.id,
+  prompt: settlementEvidenceQuestion.prompt.tr,
+  options: settlementEvidenceQuestion.options.map((option) => option.tr),
+  answer: settlementEvidenceQuestion.answer,
+  hint: settlementEvidenceQuestion.hint.tr,
+  explanation: settlementEvidenceQuestion.explanation.tr,
+  guidance: settlementEvidenceQuestion.guidance,
+};
+
+const ottomanMapQuestion = {
+  id: ottomanStraitMapQuestion.id,
+  prompt: ottomanStraitMapQuestion.prompt.tr,
+  options: ottomanStraitMapQuestion.options.map((option) => option.tr),
+  answer: ottomanStraitMapQuestion.answer,
+  hint: ottomanStraitMapQuestion.hint.tr,
+  explanation: ottomanStraitMapQuestion.explanation.tr,
+  guidance: ottomanStraitMapQuestion.guidance,
+};
+
+const mirrorReturnQuestion = {
+  id: doubleMirrorReturnQuestion.id,
+  prompt: doubleMirrorReturnQuestion.prompt.tr,
+  options: doubleMirrorReturnQuestion.options.map((option) => option.tr),
+  answer: doubleMirrorReturnQuestion.answer,
+  hint: doubleMirrorReturnQuestion.hint.tr,
+  explanation: doubleMirrorReturnQuestion.explanation.tr,
+  guidance: doubleMirrorReturnQuestion.guidance,
 };
 
 const waterQuestion = {
@@ -922,6 +955,33 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
+  }],
+  [settlementQuestion.id, {
+    stemRevision: stemRevision(settlementQuestion),
+    helpRevision: helpRevision(settlementQuestion, settlementQuestion.guidance),
+    title: "OGM Tarih 10 · Rumeli’de iskân ve istimâlet",
+    pageLabel: "Fiziksel ve basılı 61. sayfa",
+    itemLabel: "Ortak kavram: yerel halkla ilişki ve nüfus yerleştirme. Sicil örnekleri ve soru özgün.",
+    publicUrl: settlementPolicySource,
+    figures: settlementEvidenceFigures,
+  }],
+  [ottomanMapQuestion.id, {
+    stemRevision: stemRevision(ottomanMapQuestion),
+    helpRevision: helpRevision(ottomanMapQuestion, ottomanMapQuestion.guidance),
+    title: "2018 TYT Sosyal Bilimler · Osmanlı kuruluş dönemi",
+    pageLabel: "Fiziksel 16. sayfa, basılı 14, 3. soru",
+    itemLabel: "Ortak beceri: kuruluş dönemi haritasında coğrafya ve kanıtın kapsamını okumak. Kıyı ve olay işaretleriyle hazırlanan soru özgün.",
+    publicUrl: "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=16",
+    figures: ottomanStraitMapFigures,
+  }],
+  [mirrorReturnQuestion.id, {
+    stemRevision: stemRevision(mirrorReturnQuestion),
+    helpRevision: helpRevision(mirrorReturnQuestion, mirrorReturnQuestion.guidance),
+    title: "2023 TYT Fen Bilimleri · Yansıma",
+    pageLabel: "Fiziksel 37. sayfa, basılı 35, 7. soru",
+    itemLabel: "Ortak beceri: iki yansıma ile ışını geri yönlendirme. Optik masa çizimi, açı ve soru özgün.",
+    publicUrl: "https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=37",
+    figures: doubleMirrorReturnFigures,
   }],
   [waterQuestion.id, {
     stemRevision: stemRevision(waterQuestion),

@@ -389,6 +389,7 @@ import { mirrorViewFieldExample, mirrorViewFieldSection } from "./mebiMirrorView
 import { mirrorSegmentExample, mirrorSegmentSection } from "./mebiMirrorSegment";
 import { reflectedVisibilityExample, reflectedVisibilitySection } from "./mebiReflectedVisibility";
 import { reflectionWavefrontExample, reflectionWavefrontPhotoSection, reflectionWavefrontSection } from "./mebiReflectionWavefront";
+import { waterGlintExample, waterGlintPhotoSection, waterGlintSection } from "./mebiWaterGlint";
 import { litSphereExample, litSphereSection } from "./mebiLitSphere";
 import { shadowConeSection, shadowObserverExample, shadowObserverSection } from "./mebiShadowObservers";
 import { pointShadowSolutionTitle } from "./mebiPointShadow";
@@ -410,6 +411,10 @@ import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
+import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
+import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
+import { settlementPolicyExample, settlementPolicyTitle } from "./settlementEvidence";
+import { bayezidPaintingSection, fetretCentresExample, fetretCentresTitle } from "./fetretPoliticalCentres";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
@@ -1189,6 +1194,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     summary: "Aynı göl fotoğrafındaki ağaç yansımaları ile kuşun arkasındaki dalga izlerini ayır.",
   }, {
+    ...waterGlintPhotoSection,
+    appendSection: true,
+    summary: "Gerçek kıyı fotoğrafında denizin aydınlık çizgilerini ve aralarındaki koyu suyu ayırt et.",
+  }, {
+    ...waterGlintSection,
+    appendSection: true,
+    examples: [waterGlintExample],
+    summary: "Dalgalı yüzeyin normalleri farklı yönlere bakar. Her temas kendi normaline göre eşit açılarla yansıtır.",
+  }, {
     ...reflectedVisibilitySection,
     appendSection: true,
     examples: [reflectedVisibilityExample],
@@ -1649,6 +1663,62 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   ...depth228Supplements,
+  "osmanli-kurulus-siyaseti": [{
+    ...bayezidPaintingSection,
+    summary: "Chlebowski’nin 1878 tablosu 1402’den sonraki esaretin geç tarihli bir tasviridir. Olayın tarihini ve sonuçlarını dönem kaynaklarıyla birlikte öğren.",
+    appendSection: true,
+  }, {
+    title: fetretCentresTitle,
+    figureTitle: fetretCentresTitle,
+    paragraphs: [
+      "Ankara yenilgisinden sonra bazı Anadolu beylikleri yeniden güç kazandı. Karesi, OGM’nin verdiği ayrılmayan örnektir. Şehzadelerin farklı merkezlerde yönetim kurması, merkezî taht mücadelesiyle siyasi varlığın sürmesinin aynı anda görülebileceğini gösterir.",
+      "Süleyman Çelebi için Rumeli ve Edirne, İsa Çelebi için Bursa, Çelebi Mehmet için Tokat ve Amasya örneklerini izle. Musa Çelebi de mücadeleye katıldı. Çelebi Mehmet’in 1413’te üstün gelmesiyle merkezî birlik yeniden kurulmaya başladı.",
+    ],
+    summary: "1402’de merkezî otorite sarsıldı. Şehzadeler farklı merkezlerde etkin kaldı. 1413’te Çelebi Mehmet’in üstün gelmesiyle toparlanma başladı.",
+    examples: [fetretCentresExample],
+    appendSection: true,
+  }, {
+    title: settlementPolicyTitle,
+    paragraphs: [
+      "İskânı tanımak için kimlerin nereden gelip nereye yerleştiğine bak. İstimâlet için mevcut halkın güvenliğini, günlük yaşamını ve yönetime bağlılığını gözeten uygulamaları ara.",
+      "Mevcut sakinlere vergi kolaylığı sağlanması mali teşvik olabilir. Güven kazanma amacı da verildiyse istimâlet yorumunu destekler. Yerleştiği kaydedilen haneler varsa o ayrı bilgi iskânı gösterir.",
+    ],
+    summary: "Kanıtı iki soruyla oku. Kim yer değiştirdi? Yönetim mevcut halkla nasıl ilişki kurdu?",
+    table: { layout: "table", rowHeaders: true, headers: ["Verilen kayıt", "Doğrudan ne gösterir?", "Ek kanıt gereken konu"], rows: [
+      ["Mevcut halkın borcuna kolaylık", "Mali bir önlem", "Önlemin amacı ve yeni hane yerleştirmesi"],
+      ["Güvenliği somut önlemle koruma", "Yerel halkla ilişki", "Ailelerin nereden gelip nereye gittiği"],
+      ["Hanelerin yeni yere yerleştirilmesi", "İskân uygulaması", "Mevcut halka ayrıca uygulanan tedbirler"],
+    ] },
+    examples: [settlementPolicyExample],
+    recall: [{ prompt: "Bir köyde yalnız vergi kolaylığı verildiği biliniyor. İskân için hangi ayrı bilgiyi ararsın?", answer: "Nüfusun veya hanelerin başka bir yerden gelip belirli yeni alana yerleştirildiğini gösteren kayıt." }],
+    appendSection: true,
+  }, {
+    title: rumeliCrossingTitle,
+    figureTitle: rumeliCrossingTitle,
+    paragraphs: [
+      "Bir belgede yalnız Karesi’nin toprak devri varsa, bu değişimin kapsamını o ifadeyle sınırla. Tecrübeli komutanların Osmanlı hizmetine girdiğini ve deniz faaliyetinin sürdüğünü bildiren bir kayıt, geçiş imkânıyla ayrı bir bağ kurar.",
+      "Bizans yönetimiyle kurulan ilişki, 1353’te Çimpe’nin üs olarak kullanılmasını açıklayan başka bir kanıttır. Çizimdeki temsili deniz aracı geçiş imkânını, kale işareti karşı kıyıda bir hareket noktasını gösterir. Seçtiğin kayıt bir öncekinin bilgilerini içerir.",
+    ],
+    summary: "Toprak devri, denizcilik birikimi ve bir üs hakkında üç farklı kanıtı eşleştir. Her çıkarım için metinde hangi bilginin bulunduğunu kontrol et.",
+    table: { headers: ["Kayıt", "Desteklediği çıkarım"], rows: [
+      ["Arazi devri", "Toprak Osmanlı yönetimine girdi."],
+      ["Komutanlar ve deniz faaliyetleri", "Geçiş imkânını güçlendiren insan ve deneyim birikimi var."],
+      ["Çimpe kaydı", "Rumeli’de hareket üssü elde edildi."],
+    ] },
+    examples: [rumeliCrossingExample],
+    appendSection: true,
+  }, {
+    title: ottomanStraitSectionTitle,
+    figureTitle: ottomanStraitSectionTitle,
+    paragraphs: [
+      "Kuzeyi bul ve önce Bursa 1326, İznik 1331, İzmit 1337 olaylarını izle. Üçü de Anadolu’dadır. Marmara Denizi çevresindeki şehirler, farklı yıllarda Osmanlı yönetimine giren merkezleri gösterir.",
+      "İkinci adımda Çimpe’yi Çanakkale Boğazı’nın Rumeli yakasında bul. Çimpe 1353’te bir hareket üssü oldu. Haritadaki tek nokta, Rumeli’de tutunulan yeri gösterir. Bütün kıyıların o yıl kime ait olduğunu öğrenmek için başka sınır ve egemenlik verisi gerekir.",
+    ],
+    summary: "Bursa, İznik ve İzmit Anadolu’daki şehir fetihleri. Çimpe, boğazın Rumeli yakasında üs. Haritadaki nokta tek bir yeri gösterir.",
+    appendSection: true,
+    examples: [ottomanStraitWorkedExample],
+  }, ...depth228Supplements["osmanli-kurulus-siyaseti"]],
+
   ...depth230Supplements,
   ...depth231Supplements,
   ...depth232Supplements,

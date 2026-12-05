@@ -89,6 +89,10 @@ import { baseIsolationPhotos } from "./mebiBaseIsolationPhoto";
 import { crookesPhotos } from "./mebiCrookesRadiometerPhoto";
 import { ambulanceLetteringPhoto } from "./mebiAmbulanceLetteringPhoto";
 import { reflectionWavefrontPhoto } from "./mebiReflectionWavefrontPhoto";
+import waterGlintImage from "../../assets/sea-light-mingiki-cc0.jpg";
+import bayezidPainting from "../../assets/chlebowski-bayezid-esareti-1878.jpg";
+import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
+import { waterGlintPhotoTitle } from "../mebiWaterGlint";
 import { opticalMaterialPhotos } from "./mebiOpticalMaterialPhotos";
 import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
@@ -897,6 +901,21 @@ prismLessonPhotos.set(microscopePhotoTitle, {
   licence: { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
 });
 export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
+  ["osmanli-kurulus-siyaseti", new Map([[bayezidPaintingTitle, {
+    figure: {
+      kind: "image",
+      title: bayezidPaintingTitle,
+      alt: "Yeşil çinili bir odada Timur bastonuyla ortada ayakta, Yıldırım Bayezid sağda minder üzerinde. Kapının yanında bir grup bekliyor. Stanisław Chlebowski’nin 1878 tarihli yağlıboya tasviri.",
+      src: bayezidPainting,
+      width: 1600,
+      height: 980,
+      assetSHA256: "acff57dc53019d277a12cdfca8010fae2260b77024405f868b53e1952c1652d9",
+    },
+    url: bayezidCommonsSource,
+    credit: "Stanisław Chlebowski · 1878 · Lviv Ulusal Sanat Galerisi · Wikimedia Commons",
+    licence: { label: "Kamu malı", url: "https://creativecommons.org/publicdomain/mark/1.0/" },
+  }]])],
+
   ["prizmalar-renkler", prismLessonPhotos],
   ["dalgalara-giris", waveLessonPhotos],
   ["kuresel-aynalar", new Map<string, LessonPhoto>([[visibleMirrorPhoto.title, mirrorLessonPhoto], [telescopePhotoTitle, {
@@ -1010,8 +1029,22 @@ export const sectionImageFigures = new Map<string, Map<string, LessonPhoto>>([
   ["golge-yari-golge", opticalMaterialPhotos],
   ["dogrusal-hareket", new Map([[walkwayPhotoTitle, walkwayPhoto]])],
   ["madde-ozkutle", new Map([...densityObservationPhotos, ...densityMaterialPhotos, ...supportScalingPhotos, ...surfaceObservationPhotos, ...wettingPhotos])],
-  ["duzlem-ayna", new Map([
+  ["duzlem-ayna", new Map<string, LessonPhoto>([
     [reflectionWavefrontPhoto.figure.title, reflectionWavefrontPhoto],
+    [waterGlintPhotoTitle, {
+      figure: {
+        kind: "image",
+        title: waterGlintPhotoTitle,
+        alt: "Gün batımında kıyıdaki dalgalı suda altın renkli parlak şeritler ve koyu aralıklar. Açık renkli köpük suyun kıyıya ulaştığı çizgide.",
+        src: waterGlintImage,
+        width: 960,
+        height: 541,
+        assetSHA256: "4b32c605f0dddc6bfb71717802122263dd298ad86e92a79f96e05e98146d5bb7",
+      },
+      url: "https://commons.wikimedia.org/w/index.php?oldid=1094844187&title=File:Sunset_rolling_waves.jpg",
+      credit: "Mingiki · Wikimedia Commons · 960 px sürüm",
+      licence: { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
+    }],
     [ambulanceLetteringPhoto.figure.title, ambulanceLetteringPhoto],
   ])],
   ["simyadan-kimyaya", chemistryHistoryPortraitImages],

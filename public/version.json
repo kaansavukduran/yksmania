@@ -1,8 +1,8 @@
 {
-  "version": "0.1055.0",
+  "version": "0.1061.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mikroskop, reflektör ve teleskopta ışığın yolunu izle. Aynı kavşağın düz ve tümsek aynada nasıl göründüğünü karşılaştır.",
-    "en": "Trace light through a microscope, reflector, and telescope. Compare the same road scene in flat and convex mirrors."
+    "tr": "Fetret Devri’nin yönetim merkezlerini, Rumeli’de iskânı ve iki aynada geri dönen ışını çevrimdışı incele. Chlebowski’nin tablosu kaynak bilgisiyle açılır.",
+    "en": "Explore rival centres during the interregnum, resettlement in Rumeli, and a ray returning through two mirrors. Chlebowski’s painting opens offline with its source credit."
   }
 }

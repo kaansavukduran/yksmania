@@ -9,6 +9,8 @@ export interface RequiredSourceVisuals {
 // These are the reviewed roles the current app must display. Keep this list
 // independent of the renderer's figure bindings and of frozen question data.
 const requirements = new Map<string, RequiredSourceVisuals>([
+  ["osmanli-kurulus-iskan-yerlesme-kaniti", { stem: true, hint: true, stepIndexes: [0, 1] }],
+  ["osmanli-kurulus-harita-sehirden-use", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["miknatislar-ve-manyetik-alan-q1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["miknatislar-ve-manyetik-alan-q3", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["miknatislar-ve-manyetik-alan-q4", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
@@ -43,6 +45,7 @@ const requirements = new Map<string, RequiredSourceVisuals>([
   ["f017-bio-kas-doku-5", { stem: true, hint: true, stepIndexes: [0, 1, 2, 3] }],
   ["su-dalgalari-q2", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["su-dalgalari-duz-engel-cephe-acisi", { stem: true, hint: true, stepIndexes: [0, 1] }],
+  ["duzlem-ayna-iki-yansima-geri-donus", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["yay-dalgalari-esit-kutle-yogunluk-cizimi", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["sivilarin-kaldirma-kuvveti-havada-balon", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["newton-iki-grafikte-denge-968", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

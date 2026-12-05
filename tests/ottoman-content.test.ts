@@ -17,7 +17,7 @@ it("keeps the chronological source headings separate while exposing native deep 
     expect(pack.recall).toHaveLength(2);
     expect(pack.source).toContain("PDF");
     const questions = ottomanQuestions[pack.id];
-    expect(questions).toHaveLength(5);
+    expect(questions).toHaveLength(pack.topicId === "detail-233" ? 7 : 5);
     for (const question of questions) {
       expect(ids.has(question.id)).toBe(false);
       ids.add(question.id);
@@ -28,7 +28,7 @@ it("keeps the chronological source headings separate while exposing native deep 
       expect(question.explanation.tr.length).toBeGreaterThan(100);
     }
   }
-  expect(ids.size).toBe(15);
+  expect(ids.size).toBe(17);
 });
 it("preserves the two easy-to-confuse military evidence distinctions and political chronology", () => {
   const military = ottomanEvidence["osmanli-askeri-teskilat"];

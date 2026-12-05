@@ -769,3 +769,11 @@ MEBİ fiziksel 180, basılı 178. sayfadaki çukur ayna uygulamalarından telesk
 ### Tümsek yol aynasında görülen aralık
 
 MEBİ fiziksel 180, basılı 178. sayfanın güvenlik ve kavşak aynası örneği. Düz ve tümsek ayna 2 m genişlikte, göz 4 m ve yol 6 m uzakta. Sınır ışınları yüzey normaliyle eşit geliş ve yansıma açısıyla hesaplanır. Düz aynada 5 m, R = 8 m örneğinde yaklaşık 8,50 m yol görünür. Örnek boyutları ve 3,5 m araç konumu öğretim modeline aittir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=180) · [Fotoğraf, PattayaPatrol, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?oldid=1249905226&title=File:DFC_4509_A_convex_traffic_mirror_reflecting_a_quiet_neighborhood_street_under_a_clear_blue_sky.jpg) · [Çevrimdışı test](../tests/e2e/traffic-mirror-roles.spec.ts)
+
+### Dalgalı suda yerel normal
+
+MEBİ fiziksel 176, basılı 174. sayfada deniz yüzeyi ve yansıma birlikte tanıtılır. Aynı gelen ışın yönü, sinüs kesitindeki beş konumda yüzeyin anlık eğimine göre ayrı yansır. Çizimde beş normalin ve ışınların yönü aynı hesapla güncellenir. Kıyı fotoğrafı gerçek bir gözlem örneğidir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=176) · [NASA, su yüzeyindeki Güneş parıltısı](https://science.nasa.gov/earth/earth-observatory/the-science-of-sunglint-84333/) · [Mingiki, CC0 1.0](https://commons.wikimedia.org/w/index.php?oldid=1094844187&title=File:Sunset_rolling_waves.jpg) · [Çevrimdışı test](../tests/e2e/water-glint-roles.spec.ts)
+
+### İki aynada ışığın kaynağa dönüşü
+
+2023 TYT Fen Bilimleri 7. soru, fiziksel 37 ve basılı 35. sayfa, üç ayrı düzenekte ışının geri dönüşünü karşılaştırır. Fiziksel 42. sayfadaki anahtar kontrol edildi. Özgün optik masa sorusunda aynı beceri iki düzlem aynada tek açıyı bulmak için kullanılır. Kök, yerel normal ipucu ve üç çözüm resmi ayrı görünür. [ÖSYM sorusu](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=37) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf#page=42) · [Çevrimdışı test](../tests/e2e/double-mirror-return-roles.spec.ts)

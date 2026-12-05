@@ -94,3 +94,25 @@ Fiziksel 108–109’daki açıklar, `1.1` eğitim rotası ve `2.3(a)` Sevr hari
 ## Altı Tarih Kopya Kağıdı görseli
 
 İnsanlığın İlk Dönemleri, Orta Çağ, İlk Türk Dünyası, İslam Medeniyetinin Doğuşu, Selçuklu yerleşme ve devletleşmesi ve Dünya Gücü Osmanlı kağıtlarında eşleşen ders çizimleri açılır. Öğrenci zaman çizelgesini, sınıflamayı veya olayın hazırlık, gerçekleşme ve sonuç ilişkisini ilgili bölümde klavyeyle inceleyebilir. Altı şekil 320 px ve büyük arayüzde çevrimdışı denendi. [Konu kapsamı](KONU_KAPSAMI.md)
+
+## Marmara çevresinde şehir ve üs
+
+2018 TYT Sosyal Bilimler 3. sorunun 1340’lar haritası fiziksel 16, basılı 14. sayfada. Fiziksel 42. sayfadaki resmî cevap D. Uygulamadaki özgün alıştırma ortak harita okuma becerisini üç şehir fethi ve daha sonraki bir üs işareti üzerinden çalıştırıyor. Kök, boğazı ve kuzey okunu belirginleştiren ipucu ile iki çözüm adımı ayrı görünüyor. [Kitapçık](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=16) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf#page=42)
+
+OGM Tarih 10 kronoloji fiziksel ve basılı 49. sayfada, Harita 2.3 sayfa 58’de, Çimpe’nin üs olarak kullanıldığı metin 60. sayfada. Özgün çizim seçili yerleri günümüz Natural Earth kıyısı üzerine yaklaşık konumlarıyla yerleştirir. Aynı kıyı çizgisi ve olay işaretleri anlatımda ve ayrı Kopya Kağıdı’nda iki adımla incelenebilir. İnceleme seçili sayfa ve rolleri kapsar. [Kronoloji](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=49) · [OGM Harita 2.3](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=58) · [Çimpe ve Rumeli geçişi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60)
+
+### Kuruluş sorusunun doğru kitapçık yeri
+
+2026 AYT TDE–SB1’de uç liderleri, tekfurlar ve Karesi’den gelen denizcilik birikimini birlikte sorgulayan madde **29. soru**, fiziksel **11**, basılı **9**. Fiziksel 50. sayfadaki cevap anahtarında 29’un karşılığı **E**. Aynı sayfadaki 31. soru Trablusgarp hakkındadır ve cevabı A’dır. [Resmî soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf#page=50)
+
+## Rumeli’ye geçişte kanıt ve sonuç
+
+OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve denizcilik birikimi, sonra Çimpe’nin üs olarak kullanılması açıklanıyor. Görsel 2.18’de kayıklarla geçiş temsil ediliyor. Özgün model bu görsel işlevi iki kıyı arasında temsili deniz aracıyla karşılıyor. Üç kayıt arasında klavyeyle geçildiğinde kıyıdaki işaret, deniz aracı ve üs sırayla ekleniyor. Anlatım, ayrı Kopya Kağıdı ve çözümlü örnek aynı kanıt sınırını kullanır. [OGM kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60)
+
+## İskân ve istimâlette kanıtın sınırı
+
+OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
+
+## Fetret Devri’nde yönetim merkezleri
+
+OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski’nin 1878 tarihli yağlıboya tablosu. Aynı eser, 1.600 × 980 kamu malı çoğaltmasıyla ders ve Kopya Kağıdı’nda çevrimdışı açılır. Eserin 1402’deki olaydan 476 yıl sonra yapıldığı gösterilir. Fiziksel 68–69 anlatımından hareketle üç adımda Ankara yenilgisi, Edirne, Bursa, Tokat–Amasya örnek merkezleri ve 1413’teki toparlanma karşılaştırılır. [OGM sayfası ve Görsel 2.30](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Eser ve kamu malı kaydı](https://commons.wikimedia.org/w/index.php?title=File:Chlebowski-Bajazyt_w_niewoli.jpg&oldid=1199521933)

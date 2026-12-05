@@ -1,0 +1,61 @@
+import { expect, test } from "@playwright/test";
+import { doubleMirrorReturnFigures, doubleMirrorReturnQuestion } from "../../src/learning/doubleMirrorReturnQuestion";
+import { forge012PhysicsLessons } from "../../src/learning/forge012Physics";
+import { learning, openCourse, prepare, pressRecordedHelpStep, storage } from "./helpers/revisedCourse";
+
+test("draws both mirrors in the appropriate steps and restores them offline", async ({ page, context }, info) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 880 });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await openCourse(page, { lesson: "duzlem-ayna", search: "Düzlem ayna" });
+  await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
+  const prior = forge012PhysicsLessons.find(({ id }) => id === "duzlem-ayna")!.questions;
+  for (const { answer } of prior) {
+    await page.locator(".answer-options .answer").nth(answer).click();
+    await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+    await page.getByRole("button", { name: "Sonraki soru", exact: true }).click();
+  }
+  await expect(page.locator(".question-meta")).toContainText(`Soru ${prior.length + 1} / ${prior.length + 1}`);
+  await expect(page.locator(".question-meta")).toContainText("Özgün öğretim soruları");
+  const given = page.getByRole("figure", { name: doubleMirrorReturnFigures.figure.title, exact: true });
+  const hint = page.getByRole("figure", { name: doubleMirrorReturnFigures.hintFigure.title, exact: true });
+  const steps = doubleMirrorReturnFigures.stepFigures.map(({ title }) => page.getByRole("figure", { name: title, exact: true }));
+  const rootDiagram = given.getByRole("img");
+  await expect(rootDiagram).toHaveAccessibleDescription(/32 derece.*yönü çizilmemiştir/);
+  await expect(given.getByText("32°", { exact: true })).toBeVisible();
+  await expect(given.getByText("58°", { exact: true })).toHaveCount(0);
+  await expect(hint).toHaveCount(0);
+  for (const step of steps) await expect(step).toHaveCount(0);
+  await rootDiagram.screenshot({ path: info.outputPath("iki-ayna-soru-koku.png") });
+
+  const before = await storage(page);
+  await pressRecordedHelpStep(page, page.getByRole("button", { name: "İpucu al", exact: true }), 1);
+  await expect(hint.getByRole("img")).toBeVisible();
+  await expect(hint.getByText("58°", { exact: true })).toHaveCount(0);
+  await expect(steps[0]).toHaveCount(0);
+  await pressRecordedHelpStep(page, page.getByRole("button", { name: "Adım adım çözüm", exact: true }), 2);
+  const next = page.getByRole("button", { name: "Sonraki adım", exact: true });
+  await pressRecordedHelpStep(page, next, 3);
+  await expect(steps[0].getByRole("img")).toBeVisible();
+  await expect(steps[1]).toHaveCount(0);
+  await pressRecordedHelpStep(page, next, 4);
+  await expect(steps[1].getByText("58°", { exact: true })).toBeVisible();
+  await steps[1].getByRole("img").screenshot({ path: info.outputPath("iki-ayna-ikinci-yuzey.png") });
+  await expect(steps[2]).toHaveCount(0);
+  await pressRecordedHelpStep(page, next, 5);
+  await expect(steps[2].getByRole("img")).toHaveAccessibleDescription(/B’den A’ya, A’dan ilk kaynağa/);
+  expect(learning({ ...(await storage(page)), draft: before.draft })).toEqual(learning(before));
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(steps[2].getByRole("img")).toBeVisible();
+  await expect.poll(async () => (await storage(page)).draft?.helpLevel).toBe(5);
+  await page.locator(".answer-options .answer").nth(doubleMirrorReturnQuestion.answer).click();
+  await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
+  await page.getByRole("button", { name: "Çalışmayı kaydet", exact: true }).click();
+  await expect(page.locator(".result-page")).toBeVisible();
+  const saved = await storage(page);
+  const response = saved.sessions.at(-1)!.responses.at(-1)!;
+  expect(response).toMatchObject({ questionId: doubleMirrorReturnQuestion.id, correct: true, assisted: true });
+  expect(response.visibleFigureRevision).toMatch(/^[a-f0-9]{14}$/);
+  expect(response.solutionFigureRevision).toMatch(/^[a-f0-9]{14}$/);
+});
