@@ -1,8 +1,8 @@
 {
-  "version": "0.993.0",
+  "version": "0.994.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Aynı yönlü ve ters bağlanan seri pilleri karşılaştır. Net gerilimi değiştir, akımın tersine döndüğü ya da sıfırlandığı anı bul ve açık seri yolu aynı çizimde incele.",
-    "en": "Compare aiding and opposing series cells, find when the circuit current stops or reverses, and inspect the effect of an open series path."
+    "tr": "Bir, iki ve üç özdeş paralel üreteçte ampermetre ile voltmetreyi izle. Pil başına iç direnci değiştirdiğinde ortak gerilimin ve eşit akım paylarının birlikte değiştiğini gör.",
+    "en": "Compare terminal voltage and current sharing across one, two or three identical parallel cells. Change their common internal resistance."
   }
 }

@@ -523,3 +523,7 @@ MEBİ fiziksel 117, basılı 115. sayfanın açık devre voltmetre ve iç diren�
 ## Seri pillerde kutup ve akım
 
 Fiziksel 117–118, basılı 115–116’daki bir ve birden çok seri pil ile ters bağlanan üçüncü pil özgün 6 Ω yükle karşılaştırıldı. İlk iki 1,5 V pil aynı yönde. Ters üçüncü pil 2, 3 veya 4 V olduğunda işaretli toplam +1, 0 veya −1 V. Oklar tek seri akımın yönünü izler. Açık yolda net EMK bulunabilir, akım geçmez. Lamba gücü sabit direnç modeliyle hesaplanır. [MEBİ seri pil karşılaştırması](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=117) · [Ters üçüncü pil](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
+
+## Özdeş paralel üreteçlerin akım payları
+
+MEBİ fiziksel 118, basılı 116’daki üç kaynak kolu, ana ampermetre ve ortak voltmetre yeniden çizildi. Aynı 12 V EMK, pil başına 3 Ω ve dışarıda 3 Ω ile üç kol 1 A, ana akım 3 A, ortak uç gerilimi 9 V verir. Eşit paylaşım özdeş iç dirence sahip kolların simetrisidir. İç direnç ihmal edildiğinde ortak uç gerilimi EMK’ye yaklaşır. Gerçek piller için şema bir bağlantı yönergesi değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=118)
