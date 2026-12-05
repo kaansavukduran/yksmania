@@ -1,8 +1,8 @@
 {
-  "version": "0.1079.0",
+  "version": "0.1080.0",
   "channel": "alpha",
   "notes": {
-    "tr": "İleri Tarih sorusunda iki atlı profilin verilenlerini tablodan oku. İpucu ve çözüm tabloları, hangi bilginin ayrımı sağlayacağını adım adım gösterir.",
-    "en": "Read two cavalry profiles in the advanced history question. Progressive hint and solution tables show which evidence can distinguish them."
+    "tr": "Kapıkulu sorusunda üst başlığı ve iki kolu şemada izle. İpucu ve çözüm adımlarında Yeniçeri, Cebeci, Sipah ve Silahtarın yerini karşılaştır.",
+    "en": "Follow the Kapıkulu hierarchy through both branches. Compare the roles of the Yeniçeri, Cebeci, Sipah and Silahtar through the hint and solution."
   }
 }

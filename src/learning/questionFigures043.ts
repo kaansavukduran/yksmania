@@ -1,3 +1,4 @@
+import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
 import { ottomanCavalryQuestionFigures, ottomanCavalryQuestionId } from "./ottomanCavalryQuestionFigures";
 import { rumeliContinuityFigures, rumeliContinuityQuestion, rumeliContinuitySource } from "./rumeliSettlementContinuity";
 import { frontierEvidenceFigures, frontierEvidenceQuestion, frontierEvidenceSource } from "./frontierCoalitionEvidence";
@@ -1313,6 +1314,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 34. sayfa, basılı 32. sayfa",
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
+  }],
+  [ottomanHierarchyQuestionId, {
+    stemRevision: "05625ecfd462e5",
+    helpRevision: "17f73ef4d111af",
+    title: "OGM Tarih 10 · Devletleşme Sürecinde Savaşçılar ve Askerler",
+    pageLabel: "Fiziksel 3. sayfa",
+    itemLabel: "Kapıkulu, piyade ve süvari kolları. Özgün öğretim sorusu ve özgün şema.",
+    publicUrl: "https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3",
+    figures: ottomanHierarchyQuestionFigures,
   }],
   [ottomanCavalryQuestionId, {
     stemRevision: "196121d4a879e0",

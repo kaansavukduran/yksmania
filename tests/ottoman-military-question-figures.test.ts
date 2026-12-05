@@ -2,6 +2,7 @@ import { expect, it } from "vitest";
 import { localizedQuestionView } from "../src/domain/questionPresentation";
 import { forge026HistoryLessons } from "../src/learning/forge026History";
 import { ottomanCavalryQuestionFigures, ottomanCavalryQuestionId } from "../src/learning/ottomanCavalryQuestionFigures";
+import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "../src/learning/ottomanHierarchyQuestionFigures";
 import { sourceQuestionPresentation } from "../src/learning/sourceExercises024";
 
 it("pins a cavalry comparison's question, hint and solution to their respective revisions", () => {
@@ -32,4 +33,26 @@ it("pins a cavalry comparison's question, hint and solution to their respective 
   expect(differentHint?.hintFigure).toBeUndefined();
   expect(differentHint?.stepFigures).toBeUndefined();
   expect(ottomanCavalryQuestionFigures.hintFigure.rows.flat().join(" ")).not.toMatch(/ulufe|dirlik|gelir/i);
+});
+
+it("allows the hierarchy only on the exact accepted question and keeps its answer key", () => {
+  const raw = forge026HistoryLessons.flatMap(({ questions }) => questions).find(({ id }) => id === ottomanHierarchyQuestionId)!;
+  const question = localizedQuestionView(raw);
+  const snapshot = {
+    id: question.id,
+    passage: question.passage?.tr,
+    prompt: question.prompt.tr,
+    options: question.options.map(({ tr }) => tr),
+    answer: question.answer,
+    hint: question.hint.tr,
+    explanation: question.explanation.tr,
+    guidance: question.guidance,
+  };
+  expect(snapshot.options[snapshot.answer]).toBe("Yeniçeri kapıkulu içindeki bir birimdir; kapıkulunun bütününü tek başına karşılamaz.");
+  expect(sourceQuestionPresentation(snapshot)).toMatchObject(ottomanHierarchyQuestionFigures);
+  expect(sourceQuestionPresentation({ ...snapshot, prompt: "Yalnız piyade ocağını seç." })).toBeUndefined();
+  const previousHelp = sourceQuestionPresentation({ ...snapshot, explanation: "Önce üst başlığı oku." });
+  expect(previousHelp?.figure).toBe(ottomanHierarchyQuestionFigures.figure);
+  expect(previousHelp?.hintFigure).toBeUndefined();
+  expect(previousHelp?.stepFigures).toBeUndefined();
 });

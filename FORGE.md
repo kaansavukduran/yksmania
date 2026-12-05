@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1079.0 adayı. İleri Tarih sorusunun üç aşamalı karşılaştırma tabloları. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#soruda-iki-atlı-profili-karşılaştırma)
+0.1080.0 adayı. Kapıkulu sorusunun teşkilat şeması. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#kapıkulu-sorusunda-bütün-ve-birimler)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

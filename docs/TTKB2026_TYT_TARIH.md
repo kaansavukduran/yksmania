@@ -186,3 +186,7 @@ Kopya Kağıdı V5 fiziksel 8, farklı görünen kayıtlarda ayırıcı koşul v
 ## Soruda iki atlı profili karşılaştırma
 
 Kopya Kağıdı V5 fiziksel 8, “Üçlü karşılaştırma”, fiziksel 9, uygulama 1 ve 4; OGM Tarih 10 ünite özeti fiziksel 2. İleri Tarih setinde mevcut iki atlı profil sorusunun verilenleri semantik tabloda gösterilir. İpucu cevabı vermeden ortak ve eksik kanıtı aratır. Üç çözüm tablosu, ortak özellikten gelir ayrımına ve sonuç kontrolüne sırayla geçer. Soru kimliği, metni, seçenekleri, doğru cevap ve eski yardım kaydı korunur. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Kapıkulu sorusunda bütün ve birimler
+
+Kopya Kağıdı V5 fiziksel 3, bölüm 1.3 ve OGM Tarih 10 ünite özeti fiziksel 3. İleri Tarih setinde mevcut soru gövdesindeki piyade ve süvari ayrımı SVG şemasına taşınır. Soru dört birimi gösterir. İpucu yalnız şemanın katlarına bakmayı hatırlatır. Çözüm üst başlığı, kolları ve her birimin yerini ayrı adımda açar. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
