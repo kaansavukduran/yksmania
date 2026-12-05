@@ -1,8 +1,8 @@
 {
-  "version": "0.1010.0",
+  "version": "0.1011.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Mıknatıslar dersinde ve Kopya Kağıdı’nda iki gerçek elektrik tesisi fotoğrafını büyüt. Fotoğraf, alan ölçümü ve sağlık kanıtının farkını örnekte incele.",
-    "en": "Zoom into two licensed electricity infrastructure photos. The Magnetism lesson and cheat sheet distinguish observation, field measurement, and health evidence."
+    "tr": "Altı elektromıknatıs düzeneğini çevrimdışı karşılaştır. Zilde kontağın akımı nasıl kestiğini, hoparlörle dinamik mikrofonun sinyali hangi yönde dönüştürdüğünü şemada izle.",
+    "en": "Compare six electromagnet applications, including a doorbell, speaker and microphone, offline."
   }
 }
