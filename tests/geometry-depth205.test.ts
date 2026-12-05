@@ -1,3 +1,4 @@
+import { projectionLengthsTitle } from "../src/learning/rightTriangleAreaProjection";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -87,7 +88,14 @@ describe("geometry depth 0.205.0", () => {
       const exampleCount = supplements.reduce((sum, entry) => sum + (entry.examples?.length ?? 0), 0);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(supplements.filter((entry) => entry.appendSection).map(({ title }) => title));
-      expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
+      const displayedExamples = raw.examples.map((example) =>
+        id === "tyt-geo-dik-ucgen-031" && example.title === "İzdüşümlerden bütün kenarlara"
+          ? { ...example, steps: example.steps.map((step, position) =>
+              position === 1 ? { ...step, figureTitle: projectionLengthsTitle } : step,
+            ) }
+          : example,
+      );
+      expect(shown.examples.slice(0, raw.examples.length)).toEqual(displayedExamples);
       expect(shown.examples).toHaveLength(raw.examples.length + exampleCount);
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
       const section = shown.sections[sectionIndex];

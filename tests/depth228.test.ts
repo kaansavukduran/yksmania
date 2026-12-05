@@ -29,6 +29,7 @@ import { successionTimelineSupplement } from "../src/learning/ottomanSuccessionR
 import { ottomanCouncilAgendaSupplement } from "../src/learning/ottomanCouncilExamEvidence";
 import { ottomanCouncilChairSupplement } from "../src/learning/ottomanCouncilChair";
 import { enderunLibrarySupplement } from "../src/learning/ottomanEnderunPhoto";
+import { enderunFieldChoicesSupplement } from "../src/learning/enderunFieldChoices";
 import { ottomanPrinceTrainingSupplement } from "../src/learning/ottomanPrinceTraining";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -76,6 +77,10 @@ describe("TYT Tarih depth 0.228", () => {
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const central = id === "sultan-osmanli-merkez-teskilati";
+      const laterCentralSupplements = [
+        successionTimelineSupplement, ottomanCouncilAgendaSupplement, ottomanCouncilChairSupplement,
+        enderunLibrarySupplement, enderunFieldChoicesSupplement, ottomanPrinceTrainingSupplement,
+      ];
       const laterSections = central
         ? [ottomanCouncilAgendaSupplement.title, enderunLibrarySupplement.title, ottomanPrinceTrainingSupplement.title]
         : [];
@@ -134,12 +139,17 @@ describe("TYT Tarih depth 0.228", () => {
         expect(shown.sections.at(-3)?.figureTitle).toBe(rumeliCrossingTitle);
         expect(shown.sections.at(-2)?.figureTitle).toBe(ottomanStraitSectionTitle);
       }
-      expect(theorySupplements[id]!.at(-1)).toEqual(added);
+      const supplements = theorySupplements[id]!;
+      if (central) expect(supplements).toEqual([added, ...laterCentralSupplements]);
+      else expect(supplements.at(-1)).toEqual(added);
       const militarySupplements = military ? militaryNewSections.length + militaryExistingSections.length : 0;
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + (civilization ? 8 : 0));
+      expect(supplements).toHaveLength(
+        (id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0)
+        + militarySupplements + (civilization ? 8 : 0) + (central ? laterCentralSupplements.length : 0),
+      );
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      const sheetSection = sheet.sections.at(-1 - laterSections.length)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
