@@ -413,6 +413,7 @@ import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
+import { settlementPolicyExample, settlementPolicyTitle } from "./settlementEvidence";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
@@ -1662,6 +1663,21 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth229Supplements,
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
+    title: settlementPolicyTitle,
+    paragraphs: [
+      "İskânı tanımak için kimlerin nereden gelip nereye yerleştiğine bak. İstimâlet için mevcut halkın güvenliğini, günlük yaşamını ve yönetime bağlılığını gözeten uygulamaları ara.",
+      "Mevcut sakinlere vergi kolaylığı sağlanması mali teşvik olabilir. Güven kazanma amacı da verildiyse istimâlet yorumunu destekler. Yerleştiği kaydedilen haneler varsa o ayrı bilgi iskânı gösterir.",
+    ],
+    summary: "Kanıtı iki soruyla oku. Kim yer değiştirdi? Yönetim mevcut halkla nasıl ilişki kurdu?",
+    table: { layout: "table", rowHeaders: true, headers: ["Verilen kayıt", "Doğrudan ne gösterir?", "Ek kanıt gereken konu"], rows: [
+      ["Mevcut halkın borcuna kolaylık", "Mali bir önlem", "Önlemin amacı ve yeni hane yerleştirmesi"],
+      ["Güvenliği somut önlemle koruma", "Yerel halkla ilişki", "Ailelerin nereden gelip nereye gittiği"],
+      ["Hanelerin yeni yere yerleştirilmesi", "İskân uygulaması", "Mevcut halka ayrıca uygulanan tedbirler"],
+    ] },
+    examples: [settlementPolicyExample],
+    recall: [{ prompt: "Bir köyde yalnız vergi kolaylığı verildiği biliniyor. İskân için hangi ayrı bilgiyi ararsın?", answer: "Nüfusun veya hanelerin başka bir yerden gelip belirli yeni alana yerleştirildiğini gösteren kayıt." }],
+    appendSection: true,
+  }, {
     title: rumeliCrossingTitle,
     figureTitle: rumeliCrossingTitle,
     paragraphs: [

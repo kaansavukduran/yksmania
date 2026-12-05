@@ -9,6 +9,7 @@ export interface RequiredSourceVisuals {
 // These are the reviewed roles the current app must display. Keep this list
 // independent of the renderer's figure bindings and of frozen question data.
 const requirements = new Map<string, RequiredSourceVisuals>([
+  ["osmanli-kurulus-iskan-yerlesme-kaniti", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["osmanli-kurulus-harita-sehirden-use", { stem: true, hint: true, stepIndexes: [0, 1] }],
   ["miknatislar-ve-manyetik-alan-q1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["miknatislar-ve-manyetik-alan-q3", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

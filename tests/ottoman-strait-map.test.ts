@@ -27,7 +27,7 @@ test("derives the two map stages from the verified city dates and strait sides",
 test("binds the history card to its exact revision without changing existing question IDs", () => {
   const lesson = lessons.find(({ id }) => id === "osmanli-kurulus-siyaseti")!;
   expect(lesson.questions.map(({ id }) => id)).toEqual([
-    "otp-1", "otp-2", "otp-3", "otp-4", "otp-5", ottomanStraitMapQuestion.id,
+    "otp-1", "otp-2", "otp-3", "otp-4", "otp-5", "osmanli-kurulus-iskan-yerlesme-kaniti", ottomanStraitMapQuestion.id,
   ]);
   const raw = lesson.questions.at(-1)!;
   const question = practiceQuestionView({

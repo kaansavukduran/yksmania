@@ -108,3 +108,7 @@ OGM Tarih 10 kronoloji fiziksel ve basılı 49. sayfada, Harita 2.3 sayfa 58’d
 ## Rumeli’ye geçişte kanıt ve sonuç
 
 OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve denizcilik birikimi, sonra Çimpe’nin üs olarak kullanılması açıklanıyor. Görsel 2.18’de kayıklarla geçiş temsil ediliyor. Özgün model bu görsel işlevi iki kıyı arasında temsili deniz aracıyla karşılıyor. Üç kayıt arasında klavyeyle geçildiğinde kıyıdaki işaret, deniz aracı ve üs sırayla ekleniyor. Anlatım, ayrı Kopya Kağıdı ve çözümlü örnek aynı kanıt sınırını kullanır. [OGM kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=60)
+
+## İskân ve istimâlette kanıtın sınırı
+
+OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)

@@ -1,4 +1,5 @@
 import { ottomanStraitMapFigures, ottomanStraitMapQuestion } from "./ottomanStraitMap";
+import { settlementEvidenceFigures, settlementEvidenceQuestion, settlementPolicySource } from "./settlementEvidence";
 import { earthCompassQuestionFigures, earthCompassQuestionId } from "./earthCompassQuestion";
 import { solenoidDensityQuestion } from "./solenoidDensity";
 import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
@@ -457,6 +458,16 @@ const overlapQuestion = {
   hint: springOverlapQuestion.hint.tr,
   explanation: springOverlapQuestion.explanation.tr,
   guidance: springOverlapQuestion.guidance,
+};
+
+const settlementQuestion = {
+  id: settlementEvidenceQuestion.id,
+  prompt: settlementEvidenceQuestion.prompt.tr,
+  options: settlementEvidenceQuestion.options.map((option) => option.tr),
+  answer: settlementEvidenceQuestion.answer,
+  hint: settlementEvidenceQuestion.hint.tr,
+  explanation: settlementEvidenceQuestion.explanation.tr,
+  guidance: settlementEvidenceQuestion.guidance,
 };
 
 const ottomanMapQuestion = {
@@ -944,6 +955,15 @@ const bindings = new Map<string, FigureBinding>([
     pageLabel: "Fiziksel 39. sayfa, basılı 37, 6. soru",
     itemLabel: "Ortak beceri: dalga sürati, kaynak frekansı ve tepe aralığı. Sayısal ek pratik, leğen çizimi ve ölçüler özgün.",
     figures: waterPassageFigures,
+  }],
+  [settlementQuestion.id, {
+    stemRevision: stemRevision(settlementQuestion),
+    helpRevision: helpRevision(settlementQuestion, settlementQuestion.guidance),
+    title: "OGM Tarih 10 · Rumeli’de iskân ve istimâlet",
+    pageLabel: "Fiziksel ve basılı 61. sayfa",
+    itemLabel: "Ortak kavram: yerel halkla ilişki ve nüfus yerleştirme. Sicil örnekleri ve soru özgün.",
+    publicUrl: settlementPolicySource,
+    figures: settlementEvidenceFigures,
   }],
   [ottomanMapQuestion.id, {
     stemRevision: stemRevision(ottomanMapQuestion),

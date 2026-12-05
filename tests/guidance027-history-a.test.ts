@@ -26,7 +26,8 @@ const lessonIds = [
 ];
 const oldQuestionsByLesson = lessonIds.map((id) =>
   lessons.find((lesson) => lesson.id === id)!.questions.filter(
-    (question) => question.id !== "osmanli-kurulus-harita-sehirden-use",
+    (question) => question.id !== "osmanli-kurulus-harita-sehirden-use" &&
+      question.id !== "osmanli-kurulus-iskan-yerlesme-kaniti",
   ),
 );
 const raw = oldQuestionsByLesson.flat();
