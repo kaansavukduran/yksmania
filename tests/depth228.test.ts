@@ -4,6 +4,7 @@ import { rumeliCrossingExample, rumeliCrossingTitle } from "../src/learning/rume
 import { ottomanAuthorityExample, ottomanAuthorityTitle, timarDutyExample, timarServiceTitle, troopRecruitmentFigureTitle } from "../src/learning/ottomanAuthorityEvidence";
 import { earlyOttomanForcesExample, earlyOttomanForcesTitle } from "../src/learning/earlyOttomanForces";
 import { ottomanConditionsExample, ottomanConditionsTitle } from "../src/learning/ottomanConditions";
+import { ottomanCivilizationOverviewSection, ottomanCivilizationOverviewTitle } from "../src/learning/ottomanCivilizationAreas";
 import { ottomanMisconceptionsTitle } from "../src/learning/ottomanMisconceptions";
 import { timarRecordCompletionExample, timarRecordCompletionTitle } from "../src/learning/timarRecordCompletion";
 import { ottomanClaimCheckExample, ottomanClaimCheckTitle } from "../src/learning/ottomanClaimCheck";
@@ -76,6 +77,7 @@ describe("TYT Tarih depth 0.228", () => {
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const straitAdditional = id === "osmanli-kurulus-siyaseti" ? 13 : 0;
       const military = id === "osmanli-askeri-teskilat";
+      const civilization = id === "osmanli-medeniyeti";
       const militaryExamples = military
         ? [earlyOttomanForcesExample, ottomanAuthorityExample, timarDutyExample, timarRecordCompletionExample, ottomanConditionsExample]
         : [];
@@ -108,7 +110,7 @@ describe("TYT Tarih depth 0.228", () => {
       }
       expect(theorySupplements[id]!.at(-1)).toEqual(added);
       const militarySupplements = military ? militaryNewSections.length + militaryExistingSections.length : 0;
-      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements);
+      expect(theorySupplements[id]!.length).toBe((id === "tarih-zaman" ? 2 : 1) + (straitAdditional ? straitAdditional + 2 : 0) + militarySupplements + Number(civilization));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       const sheetSection = sheet.sections.at(-1)!;
@@ -116,6 +118,19 @@ describe("TYT Tarih depth 0.228", () => {
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
+      if (civilization) {
+        expect(theorySupplements[id]![0]).toEqual(ottomanCivilizationOverviewSection);
+        expect(shown.sections[0]).toMatchObject({
+          title: ottomanCivilizationOverviewTitle,
+          figureTitle: ottomanCivilizationOverviewTitle,
+          table: ottomanCivilizationOverviewSection.table,
+        });
+        expect(sheet.sections.find(({ title }) => title === ottomanCivilizationOverviewTitle)).toMatchObject({
+          figureTitle: ottomanCivilizationOverviewTitle,
+          table: ottomanCivilizationOverviewSection.table,
+        });
+      }
+
       if (military) {
         expect(sheet.sections.slice(-1 - militaryNewSections.length, -1).map(({ figureTitle }) => figureTitle)).toEqual(militaryNewSections);
         for (const title of militaryExistingSections)

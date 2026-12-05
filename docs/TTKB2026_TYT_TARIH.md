@@ -198,3 +198,7 @@ Kopya Kağıdı V5 fiziksel 8–9 ve OGM Tarih 10 ünite özeti fiziksel 3. Mevc
 ## Sekiz yanlış çıkarımı düzeltme
 
 Kopya Kağıdı V5 fiziksel 5, bölüm 2 ve OGM Tarih 10 ünite özeti fiziksel 1–3. Kaynak tablosunun sekiz hata satırı, seçilebilir başlıklarda ve semantik karşılaştırma tablosunda gösterilir. Her durumda öğrencinin önce sorgulayacağı ayrıntı ile düzeltme ayrı verilir. Görsel, ders ve Kopya Kağıdı okuyucusunda kayıt veya puan yazmadan açılır. [OGM ilk birlikler](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1) · [OGM tımar ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM Kapıkulu](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)
+
+## Osmanlı medeniyetinin dört alanı
+
+Beylikten Devlete Osmanlı Medeniyeti Kopya Kağıdı fiziksel 2’deki idare, bilgi, toplum ve kültür kutuları, dersin ve Kopya Kağıdı’nın girişinde seçilebilir hâle geldi. Tablo, örnekleri ait oldukları alan ve bir başlangıç sorusuyla birleştiriyor. Osmanlı şehrinde medrese ile vakıf arasındaki hizmet bağı, alanların neden birlikte değerlendirildiğini gösteriyor. [OGM Tarih 10 ünite özeti](https://ogmmateryal.eba.gov.tr/panel/upload/files/1cjgg2wctnl.pdf)

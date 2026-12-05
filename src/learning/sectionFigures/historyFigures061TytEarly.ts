@@ -1,3 +1,4 @@
+import { ottomanCivilizationOverviewFigure, ottomanCivilizationOverviewTitle } from "../ottomanCivilizationAreas";
 import { regionalRuleFigure, regionalRuleTitle } from "../regionalRuleEvidence";
 import { circle, poly, seg, txt, v, vec, type El, type FigureDef, type Tone } from "./figureKit";
 import { boardFig, rectEl, stepsFig, timelineFig } from "./historyFigures059Kit";
@@ -345,6 +346,7 @@ const regions: FigureDef = {
 
 export const historyFigures061TytEarly: Record<string, Record<string, FigureDef>> = {
   "osmanli-medeniyeti": {
+    [ottomanCivilizationOverviewTitle]: ottomanCivilizationOverviewFigure,
     "Askerî sınıf sözü yalnız savaşçıyı anlatmaz": classes,
     "İlmiye: ders, hüküm ve görüşü ayır": ilmiye,
     "Kurum sorusunu ad değil eylem çözer": arts,
