@@ -1,3 +1,4 @@
+import { earlyOttomanForcesFigure, earlyOttomanForcesTitle } from "../earlyOttomanForces";
 import {
   ottomanAuthorityFigure, ottomanAuthorityTitle, timarServiceSource, timarServiceTitle, troopRecruitmentFigureTitle,
 } from "../ottomanAuthorityEvidence";
@@ -333,6 +334,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
     "Dönüm noktalarını karşılaştırmalı çizelgede oku": foundTimeline,
   },
   "osmanli-askeri-teskilat": {
+    [earlyOttomanForcesTitle]: earlyOttomanForcesFigure,
     [ottomanAuthorityTitle]: ottomanAuthorityFigure,
     "Kapıkulu: merkeze bağlı sürekli kuvvet": army,
     [troopRecruitmentFigureTitle]: devsirme,

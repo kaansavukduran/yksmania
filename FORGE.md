@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1074.0 adayı. Tahrir, tımar ve kadı denetimi. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#tahrir-tımar-ve-kadı-denetimi)
+0.1075.0 adayı. Uç çevrelerinden düzenli kuvvetlere geçiş. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#uç-çevrelerinden-düzenli-kuvvetlere-geçiş)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

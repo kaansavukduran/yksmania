@@ -166,3 +166,7 @@ Kopya Kağıdı V5 fiziksel 3, bölüm 1.4; OGM Tarih 10 ünite özeti fiziksel 
 ## Tahrir, tımar ve kadı denetimi
 
 Kopya Kağıdı V5 fiziksel 4, bölüm 1.5 ve OGM Tarih 10 ünite özeti fiziksel 2. Kaynaktaki hizmet ve sonuç tablosu, öğrenciye açılabilen satır başlıklarıyla iki okuyucuda yer alır. Şema tahrir kaydını, tahsisi, üretimi, tahsili, cebelü yetiştirmeyi ve seferi gösterir. Kadı denetiminin bu ilişkiler üzerindeki rolü ayrı adımda açıklanır. Özgün örnek, kanuni vergi talebi ile kanuni görevler dışındaki karşılıksız iş talebini karşılaştırır. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2)
+
+## Uç çevrelerinden düzenli kuvvetlere geçiş
+
+Kopya Kağıdı V5 fiziksel 2, bölümler 1.1–1.2 ve OGM Tarih 10 ünite özeti fiziksel 1. Altı başlık, kaynak tablosundaki uç çevreleri, düzenli birlik ve yardımcı görev farkını korur. Görselde bir kuvvet seçildiğinde ayırıcı ipucu açılır. Ders ve Kopya Kağıdı tabloyu satır başlıklarıyla verir. Özgün çözümlü örnekte öğrencinin iki atlı kaydı dönem ve görevle ayırması beklenir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1)
