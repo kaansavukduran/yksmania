@@ -623,3 +623,7 @@ MEBİ fiziksel 136, basılı 134. sayfada yandaki piston K, L, M ve N'ye aynı �
 ## M musluğu ile bağlanan pistonlar
 
 MEBİ fiziksel 137, basılı 135. sayfanın iki farklı alanlı piston ve M musluğu, üç adımlı çizime bağlandı. Kolların başlangıç yükleri 150 ve 1200 N olduğunda eş seviyedeki iki taban basıncı 23 kPa. Sol yük 200 N olursa açılışta 28 ve 23 kPa görülen kollarda su ilk anda sağa gider. İdeal son denge aynı taban basıncı ve hacim korunumu ile hesaplanır. Piston alanları ve yükler özgün örnek değerleri. Aynı sayfanın 2h K katmanlı mevcut modeli korunur. Makine uygulamaları sıradaki görsel kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)
+
+## Şırınga ve disk fren
+
+MEBİ fiziksel 137, basılı 135. sayfanın şırınga ve disk fren çizimleri kursun dersine, Kopya Kağıdı’na ve frenin kuvvet hesabına bağlandı. Açık uçta pistonun süpürdüğü hacim ile çıkan sıvı eşit. Kapalı fren hattında 200 N, 4 cm² ana pistonda 500 kPa artış oluşturur. İki 25 cm² pistonun her biri diske dik 1250 N aktarır. Tekerleği yavaşlatan sürtünme disk yüzeyine paraleldir. Ölçüler örnek modelindir. Kaldırma ve damper görselleri sıradaki kapsamdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=137)

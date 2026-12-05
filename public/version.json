@@ -1,8 +1,8 @@
 {
-  "version": "0.1020.0",
+  "version": "0.1021.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Su cenderesinin musluğunu aç, kuvveti değiştir ve akış yönünü üç adımda izle. Son dengede iki pistonun seviyesini ve basıncını karşılaştır.",
-    "en": "Open the hydraulic valve and change the load. Follow the initial flow direction and compare piston heights and pressures at equilibrium."
+    "tr": "Şırıngada çıkan hacmi ve disk frende her balatanın dik kuvvetini hesapla. İki çizim ders ve Kopya Kağıdı’nda çevrimdışı açılır.",
+    "en": "Explore liquid displacement in an open syringe and the force applied by each brake pad in a hydraulic disc brake."
   }
 }
