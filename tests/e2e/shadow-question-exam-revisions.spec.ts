@@ -63,8 +63,13 @@ test("keeps a shadow figure in its current exam snapshot and protects an older s
   await expect(runner.getByRole("figure", { name: oldFigure, exact: true })).toHaveCount(0);
   await expect.poll(async () => (await storage(page)).examDraft?.items).toEqual(items);
   await runner.locator(".exam-answer").nth(old.answer).click();
-  await runner.getByRole("button", { name: "Denemeyi bitir", exact: true }).press("Enter");
-  await page.getByRole("dialog").getByRole("button", { name: "Bitir ve sonucu gör", exact: true }).click();
+  await expect.poll(async () => (await storage(page)).examDraft?.answers).toEqual([0, old.answer]);
+  const finish = runner.getByRole("button", { name: "Denemeyi bitir", exact: true });
+  await expect(finish).toBeEnabled();
+  await finish.press("Enter");
+  const finishDialog = page.getByRole("dialog", { name: "Denemeyi bitirmek istiyor musun?" });
+  await expect(finishDialog).toBeVisible();
+  await finishDialog.getByRole("button", { name: "Bitir ve sonucu gör", exact: true }).click();
   await expect(page.locator(".exam-results")).toBeVisible();
 
   const checkResults = async () => {
