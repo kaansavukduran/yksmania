@@ -1,4 +1,5 @@
 import { istanbulRegionalRoutesFigure, istanbulRegionalRoutesTitle } from "../istanbulRegionalRoutes";
+import { ottomanDiscoveryMatchesFigure, ottomanDiscoveryMatchesTitle } from "../ottomanDiscoveryMatches";
 import { ottomanStructuredGridFigure, ottomanStructuredGridTitle } from "../ottomanStructuredGrid";
 import { ottomanFourFrontsFigure, ottomanFourFrontsTitle } from "../ottomanFourFronts";
 import { ottomanTradePrivilegeFigure, ottomanTradePrivilegeTitle } from "../ottomanTradePrivilege";
@@ -358,6 +359,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
   "dunya-gucu-osmanli": {
     [istanbulRegionalRoutesTitle]: istanbulRegionalRoutesFigure,
     [ottomanStructuredGridTitle]: ottomanStructuredGridFigure,
+    [ottomanDiscoveryMatchesTitle]: ottomanDiscoveryMatchesFigure,
     [ottomanFourFrontsTitle]: ottomanFourFrontsFigure,
     [ottomanTradePrivilegeTitle]: ottomanTradePrivilegeFigure,
     "1453: İstanbul neden hedeflendi, nasıl hazırlandı?": conquest,
