@@ -112,3 +112,7 @@ OGM Tarih 10 fiziksel ve basılı 60’ta önce Karesi’den gelen komutan ve de
 ## İskân ve istimâlette kanıtın sınırı
 
 OGM Tarih 10 fiziksel ve basılı 61’de iskân, vergi kolaylıkları ve yerel halkla ilişkiler açıklanıyor. Özgün iki sicil üzerinden mevcut halka ilişkin işlemlerle yeni hanelerin yerleştirilmesi ayrılıyor. Tablolar ders, Kopya Kağıdı ve özgün soru kökü, ipucu ve açılan çözüm adımlarında düz metin olarak okunabilir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=61)
+
+## Fetret Devri’nde yönetim merkezleri
+
+OGM Tarih 10 fiziksel ve basılı 68’deki Görsel 2.30, Stanisław Chlebowski’nin 1878 tarihli yağlıboya tablosu. Aynı eser, 1.600 × 980 kamu malı çoğaltmasıyla ders ve Kopya Kağıdı’nda çevrimdışı açılır. Eserin 1402’deki olaydan 476 yıl sonra yapıldığı gösterilir. Fiziksel 68–69 anlatımından hareketle üç adımda Ankara yenilgisi, Edirne, Bursa, Tokat–Amasya örnek merkezleri ve 1413’teki toparlanma karşılaştırılır. [OGM sayfası ve Görsel 2.30](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=68) · [Eser ve kamu malı kaydı](https://commons.wikimedia.org/w/index.php?title=File:Chlebowski-Bajazyt_w_niewoli.jpg&oldid=1199521933)

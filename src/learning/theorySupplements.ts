@@ -414,6 +414,7 @@ import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { ottomanStraitSectionTitle, ottomanStraitWorkedExample } from "./ottomanStraitMap";
 import { rumeliCrossingExample, rumeliCrossingTitle } from "./rumeliCrossingEvidence";
 import { settlementPolicyExample, settlementPolicyTitle } from "./settlementEvidence";
+import { bayezidPaintingSection, fetretCentresExample, fetretCentresTitle } from "./fetretPoliticalCentres";
 import { depth230Supplements, traitSupplement230 } from "./depth230";
 import { depth231Supplements } from "./depth231";
 import { depth232Supplements } from "./depth232";
@@ -1663,6 +1664,20 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth229Supplements,
   ...depth228Supplements,
   "osmanli-kurulus-siyaseti": [{
+    ...bayezidPaintingSection,
+    summary: "Chlebowski’nin 1878 tablosu 1402’den sonraki esaretin geç tarihli bir tasviridir. Olayın tarihini ve sonuçlarını dönem kaynaklarıyla birlikte öğren.",
+    appendSection: true,
+  }, {
+    title: fetretCentresTitle,
+    figureTitle: fetretCentresTitle,
+    paragraphs: [
+      "Ankara yenilgisinden sonra bazı Anadolu beylikleri yeniden güç kazandı. Karesi, OGM’nin verdiği ayrılmayan örnektir. Şehzadelerin farklı merkezlerde yönetim kurması, merkezî taht mücadelesiyle siyasi varlığın sürmesinin aynı anda görülebileceğini gösterir.",
+      "Süleyman Çelebi için Rumeli ve Edirne, İsa Çelebi için Bursa, Çelebi Mehmet için Tokat ve Amasya örneklerini izle. Musa Çelebi de mücadeleye katıldı. Çelebi Mehmet’in 1413’te üstün gelmesiyle merkezî birlik yeniden kurulmaya başladı.",
+    ],
+    summary: "1402’de merkezî otorite sarsıldı. Şehzadeler farklı merkezlerde etkin kaldı. 1413’te Çelebi Mehmet’in üstün gelmesiyle toparlanma başladı.",
+    examples: [fetretCentresExample],
+    appendSection: true,
+  }, {
     title: settlementPolicyTitle,
     paragraphs: [
       "İskânı tanımak için kimlerin nereden gelip nereye yerleştiğine bak. İstimâlet için mevcut halkın güvenliğini, günlük yaşamını ve yönetime bağlılığını gözeten uygulamaları ara.",

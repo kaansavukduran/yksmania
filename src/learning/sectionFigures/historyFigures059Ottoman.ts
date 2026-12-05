@@ -1,4 +1,5 @@
 import { ottomanStraitSectionFigure, ottomanStraitSectionTitle } from "../ottomanStraitMap";
+import { fetretCentresFigure, fetretCentresTitle } from "../fetretPoliticalCentres";
 import { rumeliCrossingFigure, rumeliCrossingTitle } from "../rumeliCrossingEvidence";
 import { poly, pt, txt, v, vec, type El, type FigureDef, type Tone, type V } from "./figureKit";
 import { boardFig, elbow, node, stepsFig, timelineFig, type Ev } from "./historyFigures059Kit";
@@ -288,6 +289,7 @@ export const historyFigures059Ottoman: Record<string, Record<string, FigureDef>>
   },
   "osmanli-kurulus-siyaseti": {
     [ottomanStraitSectionTitle]: ottomanStraitSectionFigure,
+    [fetretCentresTitle]: fetretCentresFigure,
     [rumeliCrossingTitle]: rumeliCrossingFigure,
     "Önce haritada üç ayrı soruyu kur": foundMap,
     "Anadolu’da birliği yalnız savaşla arama": means,
