@@ -243,6 +243,7 @@ import { flowPressureObservationSupplements } from "./flowPressureObservations";
 import { ductPressureSupplement } from "./ductPressure";
 import { playedGuitarSupplement } from "./guitarStringObservation";
 import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
+import { parabolicWaterSupplement } from "./parabolicWater";
 import { bottlePitchExample, bottlePitchSection } from "./mebiBottlePitch";
 import { soundStringControlsSection, soundStringExample } from "./mebiSoundStringControls";
 import { soundIntensityExample, soundIntensitySection } from "./mebiSoundIntensity";
@@ -1801,6 +1802,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
   }, playedGuitarSupplement, microwaveOvenPhotoSupplement],
+  "su-dalgalari": [parabolicWaterSupplement],
   "ses-deprem-dalgalari": [{
     ...bottlePitchSection,
     appendSection: true,

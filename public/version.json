@@ -1,8 +1,8 @@
 {
-  "version": "0.1033.0",
+  "version": "0.1034.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Yay atması yansıyınca K ve L’nin sırasını ve düşey hareketini karşılaştır. Sabit uçta çukurun, serbest uçta tepenin dönüşünü izle.",
-    "en": "Follow K and L before and after a spring pulse reflects. Compare the instantaneous vertical motion at the two points."
+    "tr": "Su dalgasının parabolik engelden odağa giden yollarını karşılaştır. Odağın konumu değişirken aynı anda varma koşulunu incele.",
+    "en": "Compare water-wave paths reflected by a parabolic barrier. Move the focus and check when the paths arrive together."
   }
 }

@@ -54,6 +54,8 @@ import { concaveCenterX, concaveFocusX, concaveModes, concaveRadius, concaveStep
 import { sourceDistanceCm, virtualWaterAt, virtualWaterReflectionTitle, virtualWaterTitle } from "../mebiVirtualWater";
 
 import { convexFocusCm, convexWater, convexWaterReflectedTitle, convexWaterTitle, surfaceNormalTitle } from "../mebiConvexWater";
+import { parabolicWaterTitle } from "../parabolicWater";
+import { parabolicWaterFigure } from "./parabolicWaterFigure";
 
 import { strobeDiskRate, strobeSchoolCases, strobeSnapshot, strobeWavelengthCm, stroboscopeTitle } from "../mebiStroboscope";
 import { refractionAngle, refractionCaseTitles, refractionStages, waterRefractionAt, waterRefractionTitle } from "../mebiWaterRefraction";
@@ -1493,6 +1495,7 @@ const stroboscopeFigure: FigureDef = {
 };
 
 const su: Record<string, FigureDef> = {
+  [parabolicWaterTitle]: parabolicWaterFigure,
   [convexWaterTitle]: convexWaterFigure,
   [convexWaterReflectedTitle]: {
     caption: "Yansıma sol tarafta görülür. Sağa uzatılan çizgiler F çevresine gider.",

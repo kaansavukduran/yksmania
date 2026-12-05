@@ -1,6 +1,6 @@
 # Güncel durum
 
-- 0.1033.0 adayı. Atma yansırken K ve L işaretleri ve düşey titreşim yönleri. [Kaynak ve denetim](../docs/TTKB2026_TYT_FIZIK.md#yansıyan-atmada-k-ve-l-işaretleri)
+- 0.1034.0 adayı. Su dalgalarının parabolik engelde odaklanması ve eşit yol hesabı. [Kaynak ve denetim](../docs/TTKB2026_TYT_FIZIK.md#parabolik-engelde-ortak-odak)
 - Uygulamada 510 çalışma planı konusu ve 535 hikâye var. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
 - Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
-- Sırada MEBİ TYT Fizik fiziksel 156–158, basılı 154–156. İnce ve kalın yay geçişindeki ölçüleri ve üst üste binme çizimlerini karşılaştır. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
+- Sırada MEBİ TYT Fizik fiziksel 163–164, basılı 161–162. Ses kaynağı ve frekans karşılaştırmalarının gözlem görsellerini denetle. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)

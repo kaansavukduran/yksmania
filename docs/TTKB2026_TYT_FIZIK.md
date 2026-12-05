@@ -675,3 +675,7 @@ MEBİ fiziksel 151, basılı 149. sayfadaki fırın gözlemi MichalPL’nin CC B
 ## Yansıyan atmada K ve L işaretleri
 
 MEBİ fiziksel 155, basılı 153. sayfadaki iki yansıma çiziminde, K ve L’nin sıra ve düşey hareket ilişkileri uygulamaya bağlandı. Gelen tepede K sağdaki ön yamaçta yukarı, L soldaki arka yamaçta aşağı hareket eder. Yansıyan çukurda K solda aşağı, L sağda yukarı. Serbest uçta K solda yukarı, L sağda aşağı. Yayın her parçası kendi yatay konumunda düşey titreşir. Uçtaki üst üste binme, mevcut orta adımda hesaplanır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=155)
+
+## Parabolik engelde ortak odak
+
+MEBİ fiziksel 160, basılı 158. sayfanın parabolik engel notu, ideal yansıma yasasıyla incelendi. Su derinliği sabit, gelen yollar simetri eksenine paralel. Parabolde yansıyan yollar ortak F odağına yönelir. Örnek geometride 5 + 2 ve 4,5 + 2,5 cm yolları aynı süratle aynı anda odağa varır. Oklar yüzeyin normalinden hesaplanır. Kıyı örneği ve dairesel engeller mevcut ayrı bölümlerindedir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=160) · [OpenStax parabolün yansıtma özelliği](https://openstax.org/books/precalculus-2e/pages/10-3-the-parabola)
