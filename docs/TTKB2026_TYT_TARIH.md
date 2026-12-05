@@ -170,3 +170,7 @@ Kopya Kağıdı V5 fiziksel 4, bölüm 1.5 ve OGM Tarih 10 ünite özeti fizikse
 ## Uç çevrelerinden düzenli kuvvetlere geçiş
 
 Kopya Kağıdı V5 fiziksel 2, bölümler 1.1–1.2 ve OGM Tarih 10 ünite özeti fiziksel 1. Altı başlık, kaynak tablosundaki uç çevreleri, düzenli birlik ve yardımcı görev farkını korur. Görselde bir kuvvet seçildiğinde ayırıcı ipucu açılır. Ders ve Kopya Kağıdı tabloyu satır başlıklarıyla verir. Özgün çözümlü örnekte öğrencinin iki atlı kaydı dönem ve görevle ayırması beklenir. [OGM kaynak sayfası](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=1)
+
+## Askerî kayıtlarda dört değişen koşul
+
+Kopya Kağıdı V5 fiziksel 10, bölüm 6.4, OGM Tarih 10 ünite özeti fiziksel 2–3. Dört kayıt gelir türünü, devşirmedeki seçim koşulunu, tımarın hizmete bağlı oluşunu ve yerleşim kaydını öğrenciye tek tek karşılaştırır. İlk kayıt, değişen koşul ve desteklenen yorum aynı anda incelenebilir. Merkezden ulufe alan bir piyade için ocak adı tek başına kesinleşmez. Özgün örnek ve dört satırlı tablo ders ile Kopya Kağıdı içinde yer alır. [OGM gelir ve reaya](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=2) · [OGM personel kaynağı](https://ogmmateryal.eba.gov.tr/panel/upload/files/pzkck2hrdnn.pdf#page=3)

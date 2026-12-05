@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1075.0 adayı. Uç çevrelerinden düzenli kuvvetlere geçiş. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#uç-çevrelerinden-düzenli-kuvvetlere-geçiş)
+0.1076.0 adayı. Osmanlı askerî kayıtlarında dört değişen koşul. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#askerî-kayıtlarda-dört-değişen-koşul)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

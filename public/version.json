@@ -1,8 +1,8 @@
 {
-  "version": "0.1075.0",
+  "version": "0.1076.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Uç savaşçıları, Orhan Bey’in ilk düzenli birlikleri ve yardımcı kuvvetleri seçilebilir şemada karşılaştır.",
-    "en": "Compare frontier fighters, Orhan Bey’s first regular units and auxiliary forces in a selectable diagram."
+    "tr": "Askerin geliri, seçildiği grup, toprak hakkı ve iskân kaydı değişince hangi tarih yorumunun değiştiğini dört örnekte incele.",
+    "en": "Test how changing pay, recruitment, land tenure and settlement records changes the interpretation in four cases."
   }
 }
