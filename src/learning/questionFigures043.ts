@@ -67,6 +67,7 @@ import { springOverlapQuestion, springOverlapQuestionFigures } from "./springOve
 import { waterPassageFigures, waterPassageSnapshot } from "./waterPassageEvidence";
 import { waterReflectionQuestion, waterReflectionQuestionFigures } from "./waterReflectionQuestion136";
 import { springDensityQuestion, springDensityQuestionFigures } from "./springDensityQuestion124";
+import { observerShadowQuestionFigures, overlappingShadowQuestionFigures, pointShadowQuestionFigures, separatedShadowQuestionFigures } from "./shadowQuestionFigures";
 import {
   inverseTranslationFigures,
   inverseTranslationQuestion,
@@ -517,7 +518,44 @@ const rightTriangleRevisions = [
 
 const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 6", "5, 6, 8"].map(schematicTriangleOption);
 
+const mebiPhysicsSource = "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf";
 const bindings = new Map<string, FigureBinding>([
+  ["golge-yari-golge-q1", {
+    stemRevision: "1158e49fe79d36",
+    helpRevision: "0c3acc3cbd8ac9",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 172. sayfa, basılı 170",
+    itemLabel: "Tek noktasal kaynak ve gölge boyu, özgün veriler",
+    publicUrl: mebiPhysicsSource + "#page=172",
+    figures: pointShadowQuestionFigures,
+  }],
+  ["golge-yari-golge-q4", {
+    stemRevision: "0613a753b82237",
+    helpRevision: "0742013add3242",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 173. sayfa, basılı 171",
+    itemLabel: "İki gölgenin kısmi örtüşmesi, özgün çizgi kesiti ve veriler",
+    publicUrl: mebiPhysicsSource + "#page=173",
+    figures: overlappingShadowQuestionFigures,
+  }],
+  ["golge-yari-golge-q7", {
+    stemRevision: "073479062874fc",
+    helpRevision: "039f947022f93b",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 173. sayfa, basılı 171",
+    itemLabel: "İki ayrı gölge aralığı, özgün çizgi kesiti ve veriler",
+    publicUrl: mebiPhysicsSource + "#page=173",
+    figures: separatedShadowQuestionFigures,
+  }],
+  ["golge-yari-golge-q8", {
+    stemRevision: "1ea04df23d13de",
+    helpRevision: "15a8c6e54b60e7",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 174. sayfa, basılı 172",
+    itemLabel: "Kaynağın bir bölümünü gören gözlemci, özgün çizim",
+    publicUrl: mebiPhysicsSource + "#page=174",
+    figures: observerShadowQuestionFigures,
+  }],
   ["dalgalara-giris-q3", {
     stemRevision: "155fe0d18f0fcc",
     helpRevision: "0e425408162ead",

@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1046.0 adayı. Dürbünün Porro prizmasında iki dik düzlem ve dört tam yansıma. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#iki-porro-prizmasında-dört-yön-değişimi)
+0.1047.0 adayı. Dört gölge sorusunun verilenleri, ipucu ve çözüm görselleri. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#gölge-alıştırmalarında-verilen-ve-çözüm-çizimleri)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

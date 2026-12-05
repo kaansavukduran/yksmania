@@ -727,3 +727,7 @@ MEBİ fiziksel 197, basılı 195. sayfadaki fotoğraf makinesi kesiti iki aşama
 ### İki Porro prizmasında dört yön değişimi
 
 MEBİ fiziksel 197, basılı 195. sayfanın altındaki birbirine dik prizma çifti bağımsız iki düzlemde hesaplanır ve ortak bir izdüşümde çizilir. İlk prizmanın çıkışı ikinciye giriş olur. Bir düzlemde yatay bileşen, ona dik düzlemde öbür bileşen ters döner. Dört tam yansımadan sonra ışın, başlangıç yönüne paralel ve onunla aynı yönde ilerler. Giriş ve çıkış çizgileri aynı konumda değildir. Şekil bir Porro bloğunu öğretir. Mikroskop ve yol reflektörü uygulamaları açık kaynak maddeleridir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=197) · [Çevrimdışı test](../tests/e2e/porro-prism-roles.spec.ts)
+
+### Gölge alıştırmalarında verilen ve çözüm çizimleri
+
+MEBİ fiziksel 172–174, basılı 170–172. sayfalardaki nokta kaynağı, iki gölgenin birleşmesi ve gözlemcinin kaynağa bakışı dört mevcut özgün soruda uygulanır. İlk çizim yalnız verilenleri taşır. İlk ipucunda yön veya aralık düzeni gösterilir. Sayısal sonuç ve aydınlanma sınıfı yalnız ilgili çözüm adımında görünür. Eski soru gövdesiyle uyumsuz çizim ve eski çözüme ait olmayan yardım görseli bağlanmaz. [MEBİ sayfaları](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=172) · [Çevrimdışı soru denetimi](../tests/e2e/shadow-question-roles.spec.ts)
