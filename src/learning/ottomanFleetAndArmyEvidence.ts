@@ -139,7 +139,7 @@ export const fleetAndArmyFigures = {
     title: "İki resimde hareketi bul",
     alt: "Her resmin taşıma aracı ve gözlemin sınırı ayrı satırlarda soruluyor.",
     headers: ["Gözlem", "Sor"],
-    rows: [["Deniz", "Su üstündeki araçlar nasıl hareket ediyor?"], ["Kara", "Ağır yük hangi yolla taşınıyor?"], ["Sınır", "Resmin göstermediği hangi veri eksik?"]],
+    rows: [["Deniz", "Su üstündeki araçlar nasıl hareket ediyor?"], ["Kara", "Ağır yük hangi yolla taşınıyor?"], ["Sınır", "Resimde hangi veri eksik?"]],
   },
   stepFigures: [
     creditedImage(fleetAndArmyImages[0]),

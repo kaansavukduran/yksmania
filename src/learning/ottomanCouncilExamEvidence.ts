@@ -50,7 +50,7 @@ export const ottomanCouncilExamTeachingCase: ExamTeachingCase = {
     figures: [{
       kind: "table",
       title: "Arşivdeki üç kayıt",
-      alt: "Çözüm etiketleri eklenmeden üç kayıt listeleniyor.",
+      alt: "Çözüm öncesi üç kayıt.",
       headers: ["Kayıt", "Verilen bilgi"],
       rows: [
         ["Serhat", "Sınırdaki sorunu görüşmek için karşı tarafa haberci yollanacak."],
