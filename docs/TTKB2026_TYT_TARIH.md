@@ -244,3 +244,7 @@ Osmanlı Medeniyeti Kopya Kağıdı fiziksel 9/6.5–6.6. Ders ve Kopya Kağıd�
 Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 2/1.1 ve 4/1.6. OGM Tarih 10 fiziksel ve basılı 140’taki çizelgede Kıbrıs ve İnebahtı ayrı satırlarda, aynı yıldadır. Ders ve Kopya Kağıdı bunları ayrı seçimler ve sonuçlarla açar. [OGM çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)
 
 2023 AYT Türk Dili ve Edebiyatı–Sosyal Bilimler-1 tarih sorusu 29, fiziksel 11, basılı 9. Cevap A, fiziksel 50. Dünya Gücü Osmanlı’nın seçili doğrulanmış kaynak bağı, ayrı özgün sergi kartı, ipucu ve üç çözüm tablosuyla açılır. [ÖSYM soru sayfası](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=11) · [Cevap anahtarı](https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf#page=50)
+
+## Sefer sonuçlarını karşılaştır
+
+Dünya Gücü Osmanlı Kopya Kağıdı fiziksel 3/1.3, 4/1.6 ve 9. Mevcut iki özgün soruda ilk tablo Çaldıran ile Ridaniye’nin yılını ve yerini, ikincisi Kıbrıs, İnebahtı, donanmanın yeniden kurulması ve Tunus kayıtlarını gösterir. İpucu hangi kanıtın aranacağını belirtir. Çözüm, rakip devletin devamını veya deniz siyasetinin sürmesini adım adım açar. [OGM sefer haritası](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=135) · [OGM olay çizelgesi](https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=140)

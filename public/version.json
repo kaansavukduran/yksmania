@@ -1,8 +1,8 @@
 {
-  "version": "0.1093.0",
+  "version": "0.1094.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kıbrıs ve İnebahtı’yı bir zaman çizelgesinde ayrı karşılaştır. Dünya Gücü Osmanlı’da 2023 AYT sorusunun resmî kaydını ve özgün öğretim örneğini aç.",
-    "en": "Compare Cyprus and Lepanto separately on one timeline. Open the verified 2023 AYT source and its original companion exercise."
+    "tr": "Çaldıran ile Ridaniye’yi, Kıbrıs ile İnebahtı’yı karşılaştır. İki mevcut tarih sorusunda verilen bilgileri, ipucunu ve adım adım çözümü tabloda aç.",
+    "en": "Compare Chaldiran with Ridaniya and Cyprus with Lepanto. Read the evidence, hints and worked steps for two existing history questions in accessible tables."
   }
 }

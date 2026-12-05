@@ -1,3 +1,4 @@
+import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
 import { ottomanOfficeQuestionFigures } from "./ottomanOfficeQuestionFigures";
 import { ottomanUrbanQuestionFigures, ottomanUrbanQuestionId } from "./ottomanUrbanQuestionFigures";
 import { ottomanHierarchyQuestionFigures, ottomanHierarchyQuestionId } from "./ottomanHierarchyQuestionFigures";
@@ -1320,6 +1321,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "2. sorunun yol tablosu ve sürat–zaman şıkları, özgün sayısal veriler",
     figures: speedTableFigureData,
   }],
+  ...ottomanCampaignQuestionFigures.map(({ id, page, ...binding }): [string, FigureBinding] => [
+    id,
+    {
+      ...binding,
+      title: "OGM Tarih 10 · Dünya Gücü Osmanlı",
+      pageLabel: `Fiziksel ve basılı ${page}. sayfa`,
+      publicUrl: `https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=${page}`,
+    },
+  ]),
   ...ottomanOfficeQuestionFigures.map(({ id, ...binding }): [string, FigureBinding] => [
     id,
     {

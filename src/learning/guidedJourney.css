@@ -74,9 +74,6 @@
 .exam-teaching-case .source-question-figure {
   max-inline-size: 22rem;
 }
-.exam-teaching-case .guide-table :is(caption, th, td) {
-  overflow-wrap: normal;
-}
 @media screen and (max-width: 700px) {
   .exam-teaching-case {
     border-inline-start: 0;
