@@ -9,6 +9,7 @@ import {
 import { renderToStaticMarkup } from "react-dom/server";
 import { createHash } from "node:crypto";
 import { sourceNarratives } from "../src/learning/narratives";
+import { beforeSource031Questions } from "./helpers/before-source031-math";
 import { foundation013QuestionsByLesson } from "../src/learning/forge013FoundationQuestions";
 import { questionGuidanceSchema } from "../src/domain/questionHelpModel";
 import { questionContentIssues } from "../src/domain/questionContent";
@@ -104,7 +105,7 @@ describe("026 Tarih: kanıt ve tarihsel zaman", () => {
       const old = sourceNarratives.find((l) => l.id === id)!;
       const actual = {
         ...old,
-        questions: foundation013QuestionsByLesson[id] ?? old.questions,
+        questions: beforeSource031Questions(foundation013QuestionsByLesson[id] ?? old.questions),
       };
       expect(
         createHash("sha256").update(JSON.stringify(actual)).digest("hex"),

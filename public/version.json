@@ -1,8 +1,8 @@
 {
-  "version": "0.1061.0",
+  "version": "0.1062.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Chlebowski’nin 1878 tablosunu incele, Fetret Devri’nde farklı yönetim merkezlerini ve 1413’teki toparlanmayı adımlarla karşılaştır.",
-    "en": "Explore Chlebowski’s 1878 painting, then compare rival centres of power during the interregnum and the reunification that began in 1413."
+    "tr": "Söğüt Arşivinin İki Kayıtçısı’nda belgeleri doğru mühürle eşleştir. Rumeli’ye geçiş modelini hikâyenin içinde de açabilirsin.",
+    "en": "Match the records to the right stamps in the Söğüt archive. Open the Rumeli crossing diagram inside the story."
   }
 }

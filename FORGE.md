@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1061.0 adayı. TYT Tarih’te 1402 yenilgisi, taht mücadelesi ve 1413 toparlanması. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#fetret-devrinde-yönetim-merkezleri)
+0.1062.0 adayı. Söğüt Arşivinin İki Kayıtçısı’nda ayrı belgeler ve Rumeli’ye geçiş modeli. [Kaynak ve denetim](docs/TTKB2026_TYT_TARIH.md#rumeliye-geçişte-kanıt-ve-sonuç)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 
