@@ -699,3 +699,7 @@ MEBİ fiziksel 167, basılı 165. sayfadaki odak, dış merkez, büyüklük ve �
 ## Işık akısında birim alanın payını ölç
 
 MEBİ fiziksel 170, basılı 168. sayfadaki küre ve 1 m² parça aynı geometriden çizilir. Yarıçap 1, 2 ve 3 m olduğunda parçanın seçtiği katı açı 1, 1/4 ve 1/9 sr. Her yönde 15 cd örnek kaynağında parçanın akısı sırasıyla 15, 3,75 ve yaklaşık 1,67 lm. Tam küre her durumda 60π lm. Aydınlanma değerleri lüks olarak ayrı okunur. Temsili ışınlar enerji paketlerinin sayımı değildir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=170) · [NIST candela açıklaması](https://www.nist.gov/si-redefinition/candela) · [CIE lümen tanımı](https://cie.co.at/eilvterm/17-21-084)
+
+## Perdeye önden bakınca iki gölge
+
+MEBİ fiziksel 173, basılı 171. sayfanın ikinci şekli altlı üstlü iki kaynağın gölgelerini gösterir. Uygulamadaki mevcut yandan görünüşe aynı modelin önden görünüşü eklendi. 0,6 m yarıçaplı ince opak disk için kaynak düzlemi 3 m, perde 8 m konumunda. Her gölgenin yarıçapı 1,6 m. Kaynaklar 1,92 m ayrıldığında perdedeki daireler tek noktada değiyor. Ortak alana iki kaynak da ulaşmaz. Tek dairenin içinde yalnız öteki kaynak görünür. Ölçüler özgün örnektir. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=173)

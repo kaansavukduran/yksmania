@@ -21,6 +21,7 @@ import {
   type FigureDef,
   type V,
 } from "./figureKit";
+import { verticalShadowControlFigure, verticalShadowReadingFigure, verticalShadowTangentFigure } from "./mebiVerticalSourceShadowFigure";
 import { mebiCoaxialShadowFigures } from "./mebiCoaxialShadowFigures";
 import { lensRaysFigures } from "./mebiLensRaysFigures";
 import { lensColorsFigures } from "./mebiLensColorsFigures";
@@ -711,19 +712,8 @@ const golge: Record<string, FigureDef> = {
     steps: ["a = 3, b = 6", "Cisim yaklaştı: a = 2", "Perde uzaklaştı: b = 9"],
     draw: (_, step) => shadowScene(step === 1 ? 2 : 3, step === 2 ? 9 : 6, 1),
   },
-  "İki kaynakta her gölgeyi ayrı çiz": {
-    caption:
-      "İki noktasal kaynağın gölgelerini ayrı ayrı çiz. İki gölgenin örtüştüğü yer tam gölge, yalnız birinin gölgesinde kalan yer yarı gölgedir.",
-    alt: "Üst üste iki noktasal kaynak, opak engel ve perde; her kaynaktan iki sınır ışını; perdede ortada tam gölge, iki yanda yarı gölge bölgeleri.",
-    draw: () => twoSources(0.3),
-  },
-  "Örtüşme var mı, önce onu sor": {
-    caption:
-      "Kaynakları birbirinden ayır: iki gölge zıt yönlere kayar, ortak tam gölge daralır ve sonunda kaybolabilir; geriye yalnız yarı gölgeler kalır.",
-    alt: "İki kaynak arası uzaklık sürgüyle değişiyor; perdedeki tam gölge ve yarı gölge aralıkları değişiyor.",
-    param: { label: "Kaynaklar arası yarı uzaklık", min: 0.1, max: 1.2, step: 0.05, init: 0.3 },
-    draw: (s) => twoSources(s),
-  },
+  "İki kaynakta her gölgeyi ayrı çiz": verticalShadowReadingFigure,
+  "Örtüşme var mı, önce onu sor": verticalShadowControlFigure,
   "Geniş kaynakta görünür kısmı düşün": {
     caption:
       "Kaynak engelden büyükse tam gölge koniye benzer ve belirli uzaklıkta biter. Daha uzaktaki perde noktaları kaynağın kenarlarını görür: yalnız yarı gölge kalır.",
@@ -804,45 +794,11 @@ function shadowScene(a: number, b: number, h: number) {
   };
 }
 
-/** Two point sources at (0, ±s), bar ±0.6 at x = 3, screen at x = 8. */
-function twoSources(s: number) {
-  const a = 3;
-  const b = 8;
-  const h = 0.6;
-  const proj = (sy: number, ey: number) => sy + ((ey - sy) * b) / a;
-  const A1 = proj(s, h);
-  const A2 = proj(s, -h);
-  const B1 = proj(-s, h);
-  const B2 = proj(-s, -h);
-  // Interval shadowed by each source on the screen (lower, upper).
-  const I1: [number, number] = [Math.min(A1, A2), Math.max(A1, A2)];
-  const I2: [number, number] = [Math.min(B1, B2), Math.max(B1, B2)];
-  const lo = Math.max(I1[0], I2[0]);
-  const hi = Math.min(I1[1], I2[1]);
-  const els: El[] = [
-    seg(v(b, -5), v(b, 5), { tone: "muted", bold: true }),
-    seg(v(a, -h), v(a, h), { bold: true }),
-    seg(v(0, s), v(b, A1), { tone: "a", thin: true }),
-    seg(v(0, s), v(b, A2), { tone: "a", thin: true }),
-    seg(v(0, -s), v(b, B1), { tone: "c", thin: true }),
-    seg(v(0, -s), v(b, B2), { tone: "c", thin: true }),
-    seg(v(b + 0.25, I1[0]), v(b + 0.25, I1[1]), { tone: "a", bold: true }),
-    seg(v(b + 0.5, I2[0]), v(b + 0.5, I2[1]), { tone: "c", bold: true }),
-    pt(v(0, s), "K₁", "nw", "a"),
-    pt(v(0, -s), "K₂", "sw", "c"),
-  ];
-  if (hi > lo) els.push(seg(v(b + 0.75, lo), v(b + 0.75, hi), { tone: "warn", bold: true }), txt(v(b + 0.9, (lo + hi) / 2), "tam gölge", "e", { small: true, tone: "warn" }));
-  return {
-    els,
-    readout: [hi > lo ? `Tam gölge genişliği ≈ ${fmt(hi - lo, 2)}` : "Ortak tam gölge yok: yalnız yarı gölgeler"],
-  };
-}
-
 export const physicsFiguresOptics: Record<string, Record<string, FigureDef>> = {
   "duzlem-ayna": { ...duzlemAyna, ...mebiReflectionWavefrontFigures, ...mebiReflectedVisibilityFigures, ...mebiMirrorSegmentFigures, ...mebiMirrorViewFieldFigures },
   "kuresel-aynalar": { ...kureselAynalar, ...mebiSphericalApertureFigures, ...specialMirrorFigures, ...mirrorScreenFigures, ...convexImageFigures },
   "isigin-kirilmasi": { ...kirilma, ...refractionPairFigures, ...snellReverseFigures, ...sphereRefractionFigures, ...criticalFourFigures, ...apparentDistanceFigures, ...opticalPlateFigures },
   mercekler: { ...mercekler, ...lensPowerFigures, ...lensColorsFigures, ...lensRaysFigures },
-  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
+  "golge-yari-golge": { ...golge, ...mebiOpticalMaterialsFigures, ...mebiCoaxialShadowFigures, ...verticalShadowTangentFigure, ...mebiShadowObserverFigures, ...mebiLitSphereFigures },
 };
 

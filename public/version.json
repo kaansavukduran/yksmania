@@ -1,8 +1,8 @@
 {
-  "version": "0.1039.0",
+  "version": "0.1040.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Kürenin yarıçapını değiştirerek bir metrekarelik parçanın aldığı ışık akısını, yüzeydeki aydınlanmayı ve bütün kürenin topladığı akıyı ayrı oku.",
-    "en": "Change the radius of a sphere to compare the luminous flux on a one-square-meter patch, illuminance, and the total flux across the full sphere."
+    "tr": "Üst üste duran iki ışık kaynağını ayır. Perdeye önden bakarak iki dairenin örtüşmesini, teğet olmasını ve tam gölgenin kaybolmasını incele.",
+    "en": "Separate two vertically aligned point sources and look at the screen head-on to compare overlapping, tangent, and separated shadow discs."
   }
 }
