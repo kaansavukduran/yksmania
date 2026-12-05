@@ -9,6 +9,8 @@ import { permutationReference032, repeatedPermutationReference033 } from "../lea
 import { source031Reference } from "../learning/logicSource031Official";
 import { source030Reference } from "../learning/cartesianSource030Official";
 import booklets from "../data/official-booklets.json";
+import { fixedReach2024Reference } from "../learning/rightTriangleFixedReachOfficial";
+import type { SourceQuestionFigureSpec } from "../learning/SourceQuestionFigure";
 import { source028Reference } from "../learning/factorizationSource028Official";
 import { source029Reference } from "../learning/setsSource029Official";
 import { lewis2026Reference } from "../learning/chemicalLewisChoices";
@@ -34,6 +36,7 @@ export interface PastExamReference {
   title: string;
   connection: string;
   solution: string[];
+  figures?: readonly SourceQuestionFigureSpec[];
 }
 // Question bodies/images stay in their official PDFs or the user's local copy.
 // Every association below was checked on the question page and answer source.
@@ -553,6 +556,7 @@ export const pastExamReferences: PastExamReference[] = [
   statisticsReference037,
   lineAnglesReference042,
   triangleAnglesReference042,
+  fixedReach2024Reference,
   triangleSidesReference042,
   buoyancy2020Reference,
   cartPressureReference,

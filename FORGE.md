@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1111.0 adayı. Cetvel, verici ve çatı çizimlerinde açı ve kenar oranları. [Kaynak ve denetim](docs/TTKB2026_TYT_GEOMETRI.md#cetvel-verici-ve-çatı)
+0.1112.0 adayı. 2024 TYT 33 için kendi ölçüleriyle iki çizim, özgün alıştırma, ayrı ipucu ve adım adım çözüm. [Kaynak ve denetim](docs/TTKB2026_TYT_GEOMETRI.md#2024-tyt-33-iki-konumda-pisagor)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

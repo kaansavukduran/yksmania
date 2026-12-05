@@ -42,6 +42,8 @@ const laterReferences = new Set([
   "2026-AYT-FEN-5",
   "2026-TYT-SOS-3",
   "2023-AYT-TDE-SB1-29",
+  "2019-TYT-SOSYAL-3",
+  "2024-TYT-MAT-33",
 ]);
 
 export function beforeCurrentQuestionAdditions<T extends { id: string }>(questions: readonly T[]) {

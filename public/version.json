@@ -1,8 +1,8 @@
 {
-  "version": "0.1111.0",
+  "version": "0.1112.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Dik Üçgenler’de cetvel, verici ve çatı örnekleriyle açıları ve kenarları eşleştir. Ölçeği, yerden yükselme açısını ve çatı tabanını değiştirerek sonuçları çizimden kontrol et.",
-    "en": "Read the angles and side lengths in ruler, tower and roof examples. Change the scale, angle of elevation and roof base to test each result in the drawing."
+    "tr": "2024 TYT Matematik 33’ün iki konumunu çizimlerden karşılaştır. Özgün denemede ipucu ile sabit yatay açıklığı bul, ardından iki Pisagor hesabını adım adım izle.",
+    "en": "Compare the two positions from the 2024 TYT Mathematics question 33. Use the hint to find the fixed horizontal distance, then solve the original practice example in stages."
   }
 }

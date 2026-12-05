@@ -146,6 +146,13 @@ export function PastExamQuestions({
                 kaynağı sayfa {ref.answerPage}. Öğretim örneğinin sonucu seçenek
                 harfiyle puanlanmaz.
               </p>
+              {ref.figures?.map((figure) => <SourceQuestionFigure key={figure.title} figure={figure} />)}
+              {ref.figures && (
+                <details>
+                  <summary>Resmî sorunun çözümü</summary>
+                  <ol>{ref.solution.map((step) => <li key={step}>{step}</li>)}</ol>
+                </details>
+              )}
               <a
                 className="text-button"
                 href={`${booklet.url}#page=${ref.page}`}
