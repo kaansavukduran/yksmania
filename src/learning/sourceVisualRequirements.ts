@@ -16,6 +16,7 @@ const requirements = new Map<string, RequiredSourceVisuals>([
   ["miknatislar-ve-manyetik-alan-q6", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["miknatislar-ve-manyetik-alan-q7", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["miknatislar-ve-manyetik-alan-q8", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
+  ["miknatislar-ve-manyetik-alan-q9", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f020-geo-dunya-sekli-hareket-1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["f020-geo-dunya-sekli-hareket-2", { stem: true, hint: true, stepIndexes: [0, 1, 2, 3] }],
   ["f020-geo-dunya-sekli-hareket-3", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

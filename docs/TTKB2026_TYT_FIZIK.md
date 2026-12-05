@@ -575,3 +575,7 @@ MEBİ fiziksel 126, basılı 124. sayfada yönsüz K/L çizgileri ve N/N, S/S, N
 ## Akımlı tel sorularında yön, birim ve oran
 
 MEBİ fiziksel 128, basılı 126. sayfadaki düz tel kesiti, dolanımın teğeti, I ve r ile değişim mevcut üç özgün karta bağlandı. q6’da dışarı akım noktayla verilir, saat yönünün tersi ve P’de yukarı teğet ayrı adımlarda. q7’de kesit akım yönü varsaymaz. 6 A, 3 cm, 0,03 m, 4 × 10⁻⁵ T ve 40 μT dönüşümü adım adım. q8 aynı ölçekli I ve 2I, r ve r/2 çizimleri ile her çarpanı ayrı gösterir. Kaynak MEBİ, kartlar özgün öğretim sorularıdır. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128)
+
+## Uzun bobinde sarım yoğunluğu
+
+MEBİ fiziksel 129, basılı 127. sayfanın altındaki uzun bobinde eksen boyunca yaklaşık düzgün alan, 250 veya 500 sarım, 0,20 veya 0,40 m ve 0–3 A hava çekirdekli modelle karşılaştırılır. Aynı yoğunluk 1.250 sarım/m ve 2 A için yaklaşık 3,14 mT. Ders, ayrı Kopya Kağıdı, mevcut soru kökü ve adımları bağlandı. AYT’nin önceki grafiğiyle aynı formül kullanılır. Sayfa üstündeki sağlık iddiaları bağımsız kanıtla karşılaştırılacak. [MEBİ sayfası](https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129) · [OpenStax uzun bobin](https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids)

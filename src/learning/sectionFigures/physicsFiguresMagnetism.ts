@@ -1,3 +1,4 @@
+import { solenoidDensityFigures } from "./solenoidDensityFigures";
 import { opposedMagnetFigures } from "./opposedMagnetFigures";
 import { horseshoeFigures } from "./horseshoeFigures";
 import { magnetKindsFigures } from "./magnetKindsFigures";
@@ -226,6 +227,7 @@ export const physicsFiguresMagnetism: Record<string, Record<string, FigureDef>> 
     ...magnetKindsFigures,
     ...horseshoeFigures,
     ...opposedMagnetFigures,
+    ...solenoidDensityFigures,
     "B yönlüdür; çizgiler gerçek ip değildir": fieldLines,
     "Kutupları ayırmak, kutbu tek başına üretmek değildir": cut,
     "Çekimden daha ayırt edici gözlem itmedir": rope,

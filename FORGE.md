@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1007.0 adayı. Düz telin çevresindeki alanı soran üç mevcut kartta verilen kesit, çözümde teğet, birim ve oran adımları. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#akımlı-tel-sorularında-yön-birim-ve-oran)
+0.1008.0 adayı. Bobin dersi, Kopya Kağıdı ve mevcut soru sarım, uzunluk ve akımın etkisini aynı ilişkiden açıklar. [Kaynak ve denetim](docs/TTKB2026_TYT_FIZIK.md#uzun-bobinde-sarım-yoğunluğu)
 
 ## 0.464.0 · Çift bağın sağındaki eş gruplar
 

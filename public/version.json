@@ -1,8 +1,8 @@
 {
-  "version": "0.1007.0",
+  "version": "0.1008.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Üç düz tel sorusunda verilen akımı ve dik uzaklığı çizimde gör. Çözümde alan yönünü, santimetre dönüşümünü ve iki değişkenin etkisini ayrı aç.",
-    "en": "See current and perpendicular distance in three existing straight-wire questions. Open the field direction, unit conversion, and two-factor solution in stages."
+    "tr": "Bobinin sarım sayısı, sarılı uzunluğu ve akımını karşılaştır. Ders, Kopya Kağıdı ve mevcut soru, sarım yoğunluğu değişince alanın nasıl değiştiğini gösterir.",
+    "en": "Compare coil turns, length, and current. The lesson, cheat sheet, and existing practice question show how turn density affects the magnetic field."
   }
 }

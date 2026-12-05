@@ -1,3 +1,5 @@
+import { solenoidDensityQuestion } from "./solenoidDensity";
+import { solenoidDensityQuestionFigures } from "./solenoidDensityQuestionFigures";
 import { straightWireDirectionFigures, straightWireDirectionQuestion, straightWireRatioFigures, straightWireRatioQuestion, straightWireStrengthFigures, straightWireStrengthQuestion } from "./straightWireQuestionFigures";
 import { barFieldDirectionFigures, barFieldDirectionQuestion, compassDirectionFigures, compassDirectionQuestion } from "./magnetDirectionQuestionFigures";
 import { facingPolesFigures, facingPolesQuestion, unknownMagnetismFigures, unknownMagnetismQuestion } from "./magnetObservationsFigures";
@@ -681,6 +683,15 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "Akım ve tele dik uzaklığın birlikte değişimi, özgün öğretim sorusu",
     publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=128",
     figures: straightWireRatioFigures,
+  }],
+  [solenoidDensityQuestion, {
+    stemRevision: "17846c14549f8f",
+    helpRevision: "1226046a331605",
+    title: "MEBİ TYT Fizik Konu Özetleri",
+    pageLabel: "Fiziksel 129. sayfa, basılı 127",
+    itemLabel: "Bobinde iki kat sarım ve uzunluk, özgün öğretim sorusu",
+    publicUrl: "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf#page=129",
+    figures: solenoidDensityQuestionFigures,
   }],
   [facingPolesQuestion, {
     stemRevision: "11814736e843bb",
