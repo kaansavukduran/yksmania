@@ -25,7 +25,7 @@ test("keeps a shadow figure in its current exam snapshot and protects an older s
   const before = await storage(page);
   const old = { ...itemFromLesson(4), passage: "Eski deneme sürümünde kaydedilen açıklama." };
   const items = [itemFromLesson(1), old];
-  const startedAt = Date.now();
+  const startedAt = await page.evaluate(() => Date.now());
   const draft = examDraftSchema.parse({
     id: "shadow-figures-offline-exam", title: "Gölge soruları · kayıt denetimi",
     exam: "TYT", kind: "branch", items, answers: [null, null], flagged: [], index: 0,
