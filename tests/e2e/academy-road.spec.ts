@@ -123,6 +123,10 @@ test("finishing a region opens an optional finale that creates no learning recor
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await expect.poll(async () => (await storage(page)).explorations["academy:parantez-isyani"]).toBeTruthy();
   await addExplorations(page, ids.slice(0, -1));
+  // Kayıt doğrudan yazıldı: uygulama onu yeniden yüklemeyle okur, yol da eksik bölgeyi bir kez görür.
+  await page.reload();
+  await page.goto("./#/academy");
+  await expect(page.locator(".academy-road")).toBeVisible();
   await page.goto("./#/academy?id=kavram-fisleri");
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await page.getByRole("button", { name: "Göreve geç" }).click();
