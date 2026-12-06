@@ -43,3 +43,12 @@ Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın taba
 Her yayından sonra bir sonraki ünite kimliğini ve açık alt hedefi kaydet. Geliştirme kuyruğunun toplamı çalışma planındaki öğrenci ilerlemesinden bağımsızdır.
 
 [Ünite kimlikleri ve öğrenci eylemleri](ANATOMY_UNITELER.md)
+
+
+## 7 Aralık 2026 devir kaydı
+
+PR #45 için kaynak `cb8b62710a578db1b693e2356f61b87eb80cae5a`. Ders oynatıcısı, Akademi ve integral için 11 yerel tarayıcı senaryosu geçti. Akademi'de yeniden deneme senaryosu ayrıca üç ardışık çalışmada geçti. Test düzeltmesi seçenekler çizilinceye kadar bekliyor ve integral kitapçık listesini klavyeyle açıyor. PR'ın tam uzaktaki denetimi ayrıca izlenir. [GitHub denetimi](https://github.com/kaansavukduran/yksmania/actions/runs/47702347798)
+
+İlk aday önizlemesinde üç yeni AYT dersi açıldı. Üretimdeki iki sitede Oran Orantı dersi ve sürüm kaydı okundu, her ikisi 0.1095.3 gösterdi. Yeni Anatomy sahnesi için iki hostta kapanan ünite sayısı 0. İlk öğrenci işi TYT-TUR-07, çalışma konusu detail-274 ve ders paragrafta-siralama.
+
+Kalp referansında beş evreden pasif dolum ve kulakçık kasılması, litografi referansında altı evreden damlanın yayılması ve plazma oluşumu tarayıcıda açıldı. Her ikisinde elle evre seçimi, oynatıp duraklatma ve sürgüyü başlangıca alma doğrulandı. Fiziksel konuların ölçümleri ile metin derslerinin anlam ilişkileri kendi kabul örnekleriyle sınanacak.
