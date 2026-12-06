@@ -979,8 +979,8 @@ try {
   await page.context().setOffline(true);
   await navigate("Dünyam");
   await expect(
-    page.getByRole("img", { name: /Genel konu çalışma ilerlemesi/ }),
-  ).toHaveAttribute("aria-label", /1\/513 konu/);
+    page.getByRole("img", { name: /Genel ustalık ilerlemesi/ }),
+  ).toHaveAttribute("aria-label", /1\/513 konu kanıtla bağımsız ya da üstü; 1 konu yalnız işaretli/);
   await expect(
     page.getByRole("region", { name: "TYT konu ağacı", exact: true }),
   ).toBeVisible();
