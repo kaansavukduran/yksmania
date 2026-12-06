@@ -61,13 +61,13 @@ export function PlanPace({ navigate }: { navigate: (route: string) => void }) {
         <>
           <p>
             <strong>
-              Günde {minutes} dakika, {deadline} hedefine yetmiyor.
+              {finish
+                ? `Günde ${minutes} dakikayla son yeni konuya ${finish} civarında başlarsın.`
+                : `Günde ${minutes} dakikayla plandaki bütün konular iki yıldan uzun sürer.`}
             </strong>{" "}
-            {finish
-              ? `Bu hızla son yeni konuya ${finish} civarında başlarsın.`
-              : "Bu hızla plandaki bütün konular iki yıldan uzun sürer."}{" "}
-            Günde 600 dakika bile bu hedefe yetmezdi; günlük süreyi artırmak
-            yine de bitişi öne çeker.
+            {deadline} hedefi bu konu sayısı için dar kalıyor. Günlük süreyi
+            artırmak bitişi öne çeker; hedef tarihi sınav tarihine göre
+            ayarlamak da bir seçenek.
           </p>
           {minutesLink}
         </>
