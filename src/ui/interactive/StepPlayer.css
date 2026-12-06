@@ -1,0 +1,89 @@
+.ix-steps h3.ix-prompt {
+  font-size: 1em;
+  margin: 0;
+}
+.ix-steps-given {
+  margin: 0.6rem 0 0;
+}
+.ix-steps-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  margin-top: 0.9rem;
+}
+.ix-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ix-dots > li {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-spring);
+}
+.ix-dots > li.is-done {
+  border-color: var(--mint);
+  background: var(--mint);
+}
+.ix-dots > li.is-current {
+  border-color: var(--accent);
+  transform: scale(1.2);
+}
+.ix-steps-count {
+  color: var(--muted);
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+}
+.ix-steps-list {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.9rem 0 0;
+  padding-inline-start: 1.6rem;
+}
+.ix-steps-list > li {
+  padding-inline-start: 0.2rem;
+}
+.ix-steps-list > li::marker {
+  color: var(--muted);
+  font-weight: 600;
+}
+.ix-step-title {
+  display: block;
+}
+.ix-steps-figure {
+  margin-top: 0.9rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+.ix-step-choose {
+  min-inline-size: 0;
+  margin: 1rem 0 0;
+  padding: 0.85rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.6rem;
+}
+.ix-step-choose > legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 0.6rem;
+}
+.ix-step-choose > legend + * {
+  clear: both;
+}
+.ix-step-choose .ix-help {
+  display: block;
+}
+.ix-step-choices {
+  display: grid;
+  gap: 0.5rem;
+}

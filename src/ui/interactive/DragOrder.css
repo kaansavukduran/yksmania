@@ -1,0 +1,102 @@
+.ix-order-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ix-order-item {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  min-width: 0;
+  padding: 0.3rem 0.35rem 0.3rem 0;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  background: var(--surface-2);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ix-order-item.is-dragging {
+  z-index: 2;
+  border-color: var(--accent);
+  box-shadow: 0 0.6rem 1.4rem color-mix(in srgb, var(--bg) 70%, transparent);
+  cursor: grabbing;
+}
+.ix-order-list.is-sorting {
+  cursor: grabbing;
+}
+.ix-order-item.is-correct {
+  border-color: var(--mint);
+  border-width: 2px;
+  padding: calc(0.3rem - 1px) calc(0.35rem - 1px) calc(0.3rem - 1px) 0;
+}
+.ix-order-item.is-wrong {
+  border-color: var(--danger);
+  border-style: dashed;
+}
+.ix-order-grip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max(44px, 2.4rem);
+  min-height: max(44px, 2.75rem);
+  align-self: stretch;
+  color: var(--muted);
+  cursor: grab;
+  touch-action: none;
+}
+.ix-order-pos {
+  flex: 0 0 auto;
+  min-width: 1.4rem;
+  color: var(--muted);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.ix-order-text {
+  display: flex;
+  flex: 1 1 0;
+  min-width: min(7.5rem, 100%);
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.6rem;
+  padding: 0.35rem 0;
+  line-height: 1.45;
+}
+.ix-order-state {
+  font-size: 0.8em;
+}
+.is-correct > .ix-order-text .ix-order-state {
+  color: var(--mint);
+}
+.is-wrong > .ix-order-text .ix-order-state {
+  color: var(--danger);
+}
+.ix-order-belongs {
+  color: var(--muted);
+  font-size: 0.8em;
+  font-weight: 600;
+}
+.ix-order-moves {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 0.25rem;
+  margin-inline-start: auto;
+}
+.ix-order-move {
+  width: max(44px, 2.75rem);
+  min-width: max(44px, 2.75rem);
+  min-height: max(44px, 2.75rem);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.ix-order-move[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: default;
+}
+.ix-order-grip svg {
+  width: max(20px, 1.25rem);
+  height: max(20px, 1.25rem);
+}
