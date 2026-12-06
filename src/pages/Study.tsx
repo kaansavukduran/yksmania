@@ -59,7 +59,7 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
     animate(
       panelRef.current,
       [
-        { opacity: 0.35, transform: "translateX(14px)" },
+        { opacity: 0.35, transform: "translateY(10px)" },
         { opacity: 1, transform: "none" },
       ],
       { duration: duration.base, easing: easing.out },

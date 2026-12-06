@@ -343,7 +343,7 @@
   }
 }
 
-/* Aşama geçişi yönlüdür: ileri giden aşama sağdan, geri dönen soldan girer.
+/* Aşama geçişi yönlüdür: ileri giden aşama alttan, geri dönen üstten girer; yatay kayma dar ekranda taşma yapar.
    Hareket kapalıyken style.css'teki ortak kural animasyonu tamamen kaldırır. */
 .academy-stage {
   animation: academy-stage-in var(--dur-base) var(--ease-out);
@@ -356,14 +356,14 @@
 @keyframes academy-stage-in {
   from {
     opacity: 0.6;
-    translate: 0.75rem 0;
+    translate: 0 0.5rem;
   }
 }
 
 @keyframes academy-stage-back {
   from {
     opacity: 0.6;
-    translate: -0.75rem 0;
+    translate: 0 -0.5rem;
   }
 }
 

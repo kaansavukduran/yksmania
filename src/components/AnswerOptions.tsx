@@ -252,10 +252,15 @@ export function StreakBadge({ streak, announcement }: { streak: number; announce
   return (
     <>
       {streak >= STREAK_VISIBLE_FROM && (
-        <span ref={badge} className="study-streak" title="Üst üste yardımsız doğru cevap serisi">
+        <span
+          ref={badge}
+          className="study-streak"
+          role="img"
+          aria-label={`Üst üste ${streak} yardımsız doğru`}
+          title="Üst üste yardımsız doğru cevap serisi"
+        >
           <Flame size={15} aria-hidden="true" />
           <span aria-hidden="true">Seri {streak}</span>
-          <span className="sr-only">Üst üste {streak} yardımsız doğru</span>
         </span>
       )}
       <span className="sr-only" aria-live="polite">
