@@ -79,3 +79,19 @@ Son PR kaynağı `6d8e3188214f4b14a9048be98fc9532d57a25478`. Küre kesitinde uza
 Genişleyen soru setlerinin 24 kaynak ve dokunmatik ekran senaryosu geçti. Ötelemede 19 yanıtın tamamının kaydedilmesi, iki yeni geometri kağıdında sekiz çizimin kendi bölümlerinde okunabilmesi ve çevrimdışı notların korunması sınandı. Önceki paket kabulü 118 çevrimdışı konu grubu ve 535 Akademi bölümünü geçti. Son kaynak için tam CI'yı, masaüstü paketlerini ve iki canlı hedefi ayrı doğrula. Önceki PR kayıtları yeni kaynağın yayın kanıtı değildir. [Son kaynak CI](https://github.com/kaansavukduran/yksmania/actions/runs/47704875816)
 
 Sonraki öğrenci sahnesi TYT-TUR-07 · detail-274 · paragrafta-siralama. Claude sürümü iki hostta kabul alınca yeni ana dalı temel al. O sırada plan dosyalarını bu daldan al. Bu devirde iki hedefte yayımlanmış yeni Anatomy ünitesi sayısı 0.
+
+### Paket doğrulaması ve pilotların mevcut davranışı
+
+`6d8e3188` için tam birim paketi yerelde ve GitHub'da 897 dosya ve 8.806 testle geçti. Linux paketini çevrimdışı yeniden açarken gerçek profil 513 konudan birinde bağımsız çalışma ve ayrı bir konuda elle işaretleme gösterdi. Paket testi eski grafiğin erişilebilir adını aradığı için burada durdu. `7d713a0eed5369c37f229896b482ac967caf826d` üzerindeki test yeni “Genel ustalık ilerlemesi” grafiğinde iki sayıyı ayrı doğrular. Bu commit yalnız masaüstü kabul betiğini değiştirir. [PR doğrulaması](https://github.com/kaansavukduran/yksmania/actions/runs/47706819710) · [0.1114.0 aday ders sayfası](https://f6044cd4.yksmania.pages.dev/#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c)
+
+Son adayın 375 piksel önizlemesinde paragraf, nefron, titrasyon, mercek ve harita dersleriyle bunların beş Kopya Kağıdı açıldı. Özgün dörtlükle çalışılacak AYT Edebiyat dersinin rotası açık. Mevcut derslerin öğrenciye ne yaptırdığı, yeni sahnenin kabulünden önce kaydedilir.
+
+| Mevcut ders | Önizlemede öğrenci eylemi ve gözlem | Sonraki geliştirmede korunacak veya eklenecek davranış |
+|---|---|---|
+| Paragrafta sıralama | İleri ile “Bu depo” bağı eklendiğinde uygun diziliş sayısı 120'den 60'a indi. Geri ile 120 döndü. | Dizilişleri denetleyen mevcut modeli kullan. Öğrenci cümleyi yukarı/aşağı taşıdığında bozulan bağı ve o bağın sözcüklerini seçebilsin. |
+| Nefronun işleyişi | 100 birim süzülme ve 10 birim salgılamada geri emilim 80'den 90'a çıkınca atım 30'dan 20'ye indi. | Bu örneğin temsilî birimlerini koru. mg/dk ile çalışılan yeni örnekte filtratın ve kanın yerini, geçişin yönünü ve ölçümü aynı kesitte göster. |
+| Titrasyon | 19 mL NaOH'de pH yaklaşık 2,64. 20 mL'de iki madde miktarı da 2 mmol ve pH 7. | Mevcut 20 mL deneyinin verilerini koru. Yeni 25 mL deneyinde büret okumasını, eklenen hacmi ve eşdeğerliği ayırt ettir. |
+| İnce kenarlı mercek | f=4 iken u=8'de v=8 ve ters, eş boylu görüntü. u=4'te ışınlar paralel, sonlu görüntü yok. | Mevcut modeli temel al. Odak geçişinin iki yanını seçilebilir yap. Sanal uzantıları çizimde ve erişilebilir açıklamada ayırt ettir. |
+| İzohips | Birinci aralıkta 100'den 180 m'ye çıkış %8. İkinci aralıkta 180'den 120 m'ye iniş %6. İki aralığın yatay uzunluğu da 1 km. | Aynı yükseklik alanından izohipslerle birlikte profil üret. A–B kesitinin tersinde aynı fiziksel nokta aynı yüksekliği vermeli. |
+
+Dört sayısal örnekte sürgü klavyeyle değiştirildi. SVG ve yazılı ölçüm değişti, önceki ayara dönünce ölçüm birebir geri geldi. Ünite tablosunda bu gözlemler başlangıç kanıtıdır. Yeni grupta ilk iş hâlâ TYT-TUR-07'de cümleyi taşıma ve anlam bağını gösterme etkileşimidir.
