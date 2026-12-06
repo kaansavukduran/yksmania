@@ -17,7 +17,7 @@ const cards = lessons
 describe("053 AYT Geometri adım adım çözüm", () => {
   it("every AYT Geometri card now has knowledge, method, steps and a reason per option", () => {
     expect(rows).toHaveLength(40);
-    expect(cards).toHaveLength(45);
+    expect(cards).toHaveLength(85);
     for (const c of cards) {
       const g = resolvedGuidance(c);
       expect(g, c.id).toBeDefined();

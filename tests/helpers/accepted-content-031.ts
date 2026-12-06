@@ -15,6 +15,16 @@ export function beforeFoundation031Registration(source: string): string {
   // Reverse only additive registration lines; every earlier byte is
   // still compared with the unchanged historical SHA-256 by the source gate.
   return source
+    // Forge 1113: appended question bank and the lesson index are additive.
+    .replace('import { forge1113QuestionsByLesson } from "../learning/forge1113QuestionBank";\n', "")
+    .replace(
+      "  const questions = [\n    ...(foundation013QuestionsByLesson[expanded.id] ??\n      foundationQuestionsByLesson[expanded.id] ??\n      expanded.questions),\n    // Forge 1113 (F5): yeni sorular yalnız dizinin sonuna eklenir.\n    ...(forge1113QuestionsByLesson[expanded.id] ?? []),\n  ];\n",
+      "  const questions =\n    foundation013QuestionsByLesson[expanded.id] ??\n    foundationQuestionsByLesson[expanded.id] ??\n    expanded.questions;\n",
+    )
+    .replace(
+      /\/\/ O\(1\) index over `lessons`[\s\S]*?\n};\n/,
+      "export const lessonById = (id: string) => lessons.find((l) => l.id === id);\n",
+    )
     .replace('import { balancedGraphsQuestion } from "../learning/balancedGraphsQuestion";\n', "")
     .replace("      balancedGraphsQuestion,\n", "")
     .replace('import { greenWaveTimingQuestion } from "../learning/greenWaveTimingQuestion";\n', "")
