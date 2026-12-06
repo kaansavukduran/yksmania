@@ -1,0 +1,45 @@
+# Anatomy ile ünite geliştirme planı
+
+## Başlangıç
+
+PR #45 ders oynatıcısını, Akademi yolunu ve üç yeni AYT konusunu getiriyor. Adayı gerçek ders sayfasında doğrula, gerekli denetimlerden geçen sürümü ana dala al, sonra iki üretim adresinde dersin açıldığını ve beklenen sürümün geldiğini ayrı ayrı kaydet. Yeni sahneleri bu yayını izleyen küçük içerik gruplarında geliştir. [PR #45](https://github.com/kaansavukduran/yksmania/pull/45) · [Yayın düzeni](../LORE/OPS.md)
+
+## Kapsamın ölçümü
+
+Ana başlıkları müfredat kimliğiyle, ayrıntılı başlıkları çalışma planındaki kimlikle, öğrenciye açılacak içeriği ders kimliğiyle izle. Aynı derste birden çok kazanım, aynı kazanımda birden çok sahne olabilir. Her bağlantıya öğrencinin gözlemleyeceği sonucu ve o sonucu sınayan görevi yaz. 25 ön derste yeniden kullanılabilecek modelleri ayrıca incele. Dersin sayfada açılması, belirli bir alt kazanımın öğretim kabulünden önceki adımdır. [Konu ve ders dökümü](KONU_KAPSAMI.csv) · [Öğretim kazanımları](TTKB2026_KAPSAM.md)
+
+Her alt hedef için kaynak yılı ve sayfası, ders ve kağıt rotası, mevcut figürün işlevi, eksik etkileşim, kaynak doğrulaması, dersteki kabul testi, çevrimdışı ve erişilebilirlik kanıtı, sürüm ve iki hostun sonucu tutulur. Yıl güncellendiğinde kaynağı tekrar kontrol et. 7 Aralık 2026 incelemesinde 2027 sınav takvimine ulaşıldı. Kazanımlar için doğrulanmış başlangıç kaynağı 2026 belgesidir. [ÖSYM takvimi](https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak) · [TTKB 2026 kazanımları](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+## İlk altı sahne
+
+| Sıra ve hedef | Ders ve Kopya Kağıdı | Öğrenci eylemi, beklenen sonuç ve sınır durumu |
+|---|---|---|
+| 1 · TYT Türkçe · TYT-TUR-07 | Ders `paragrafta-siralama` · kağıt `detail-274` | “Bu değişiklik” diyen cümleyi sebebini açıklayan cümlenin önüne taşı. Öğrenci iki ifadeyi seçer, sonra cümleyi geri alır. Yalnız seçilen bağın durumu değişir. İki bağımsız örneğin yer değişimi geçerli kalabilir. Kağıtta iki cümle ve çözümlenmiş gönderim birlikte okunur. |
+| 2 · AYT Edebiyat · Şiir bilgisi | Edebiyat ders girişi ve kağıt kimliği açılacak | Özgün dörtlükte hece ve durakları işaretle, dize sonlarını hizala. Aynı görevli ekin redifini ayırdıktan sonra kalan ortak sesi ve kafiye türünü gerekçelendir. Harfleri eşleşen ancak görevleri farklı iki eki de dene. Kağıtta bir çözülmüş dize çifti yer alır. |
+| 3 · AYT Biyoloji · AYT-BIO-10 | Ders `nefron-isleyisi` · kağıt `detail-320` | Süzülme, geri emilim ve salgılamayı aynı maddenin mg/dk akışıyla izle. 100 − 80 + 5 = 25. Geri emilimi 90'a çıkarınca 15. Kan ve tüp tarafları, ok yönü ve yazılı bilanço birlikte güncellenir. Negatif atıma götüren giriş sınırını açıkla. |
+| 4 · AYT Kimya · AYT-KIM-20 | Ders `ayt-titrasyon` · kağıt `detail-435` | Mevcut 20 mL eşdeğerlik örneğini koru. İkinci deneyde 25,0 mL 0,100 M HCl ile 0,100 M NaOH kullan. 25 °C'de 25,0 mL eklenince kuvvetli asit ve bazın eşdeğerlik pH'ı yaklaşık 7 olur. Musluk, menisküs, eklenen miktar ve eğri aynı anda okunur. Zayıf asit örneğinde eşdeğerlik pH'ının neden farklı olduğunu açıkla. Tampon ve hidrolizin kendi hedefleri açık kalır. |
+| 5 · TYT Fizik · TYT-FIZ-19 | Ders `mercekler` · kağıt `detail-136` | Odak uzaklığı 10 cm iken cismi 20, 10 ve 5 cm'ye taşı. Görüntü karşı tarafta 20 cm'de ters ve eş boyda, odakta sonsuzda, son durumda cisim tarafında 10 cm'de düz ve iki kat olur. Paralel çıkan ışınları ve sanal uzantıları aynı geometriden çiz. |
+| 6 · TYT Coğrafya · TYT-COG-05 | Ders `harita-bilgisi` · kağıt `detail-76` | Aynı arazi üzerinde A–B kesitini seç. İmlecin konumu, haritanın yüksekliği ve profildeki değer aynı olsun. B–A'ya geçince uçların yüksekliği yer değiştirir. Dik ve yatık yamaçta aynı izohips aralığıyla çizgi sıklığını karşılaştır. Kağıtta yatay ölçek ve düşey abartı yazılı olsun. |
+
+Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın tabanı `#/cheatsheets?topic=<konu>`. Şiirde ders kimliğini, kaynak kazanımı ile rota uygulamada tanımlandıktan sonra kayda geçir.
+
+## Bir sahnenin teslimi
+
+1. Gerçek üniteyi aç. Öğrencinin ilk kez karşılaştığı terimi, verilenleri, tipik hatayı ve beklenen çıkarımı belirle. Kaynaktaki gereken şekli sorunun köküne, görselli şıkkı kendi şıkkına bağla. İpucu yalnız ilk düşünme adımını gösterir.
+2. Öğretim nesnesini tasarla. Fiziksel sistemde kesiti, bağlantıları, hareketli sınırları ve derinlik sırasını çiz. Önce bütününü, 4× yakınlaştırmada bağlantı noktalarını incele. Türkçede seçilebilir cümleler, tarihte kaynağı belirtilen belge ve harita, mantıkta hücresi seçilebilen doğruluk tablosu kullan.
+3. Girdi, evre, ölçüm, grafik, yazılı açıklama ve ekran okuyucu karşılığı aynı modelden türesin. Varsayılan elle ilerlesin. Oynatma açılırsa model zamanı, gösterim süresi ve okuma arası ayrı olsun. Durdurulan kare ve geri sarılan ölçüm sabit kalsın. Azaltılmış harekette aynı bilgi adım seçimiyle okunabilsin.
+4. Aynı girdiyi 30, 60 ve 120 Hz akışında, düzensiz karelerle ve 120 ms gecikmeyle sına. 0,5×, 1× ve 2× hızlara geçişte konumu, her evrenin iki yanını ve sınır anını denetle. Sekmeden dönüş, sahnenin ekran dışına çıkması, son kare ve geri sarma ayrı test edilir.
+5. Normal derste tahmin, müdahale, gerekçelendirme ve yeni örnekte bağımsız çözümü dene. Kopya Kağıdı'ndaki sabit anın değerlerini ders modeliyle karşılaştır. 320 px, büyük yazı, klavye, ekran okuyucu ve çevrimdışı yeniden açılışı denetle. Salt keşif veya izleme öğrenme ödülü üretmez.
+6. Sürüm numarası, kaynak commit ve PR eşleşsin. Ana dalın tam denetimini izle. Pages ve Cloudflare'da sürüm kaydı, gerçek ders ve kağıt rotaları ile önceki kullanıcı kaydının güncelleme sonrası açılışını ayrı sına. Tek host geçtiğinde yalnız o hostun durumunu güncelle.
+
+## İlk altı sahneden sonraki sıra
+
+| Grup | Sıra | Üretim örneği ve sınır |
+|---|---|---|
+| TYT | Türkçe, Matematik, Geometri, Fizik, Kimya, Biyoloji, Tarih, Coğrafya, Felsefe, Din Kültürü | Her derste ana tablonun kimlik sırasını izle. Tek kimlikteki bağımsız ilişkiler ayrı kabul alır. Örneğin basınçta katı temas alanı, sıvı derinliği ve gaz için ayrı ölçüm gerekir. |
+| AYT Sayısal | Matematik, Geometri, Fizik, Kimya, Biyoloji | Türevde değişim oranı ile ekstremumu, organlarda yapı ile madde akışını, kimyada miktar ile derişimi ayrı gözlemlerle sınat. Pilotlarda doğrulanan modelleri yalnız aynı varsayımlar geçerliyse kullan. |
+| AYT Eşit Ağırlık ve Sözel | Edebiyat, Tarih-1/2, Coğrafya-1/2, Felsefe Grubu, Din Kültürü ve alternatif yol | Şiir pilotuyla ders ve kağıt girişini kur. Ardından metin, tarihli belge, ölçekli harita, örnek olay veya mantık tablosuna en uygun etkileşimi ata. Paylaşılan konuda testin derinliğini ve öğrencinin vereceği kanıtı ayrı tut. |
+
+Her yayından sonra bir sonraki ünite kimliğini ve açık alt hedefi kaydet. Geliştirme kuyruğunun toplamı çalışma planındaki öğrenci ilerlemesinden bağımsızdır.
+
+[Ünite kimlikleri ve öğrenci eylemleri](ANATOMY_UNITELER.md)
