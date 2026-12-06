@@ -23,6 +23,8 @@ Her alt hedef için kaynak yılı ve sayfası, ders ve kağıt rotası, mevcut f
 
 Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın tabanı `#/cheatsheets?topic=<konu>`. Şiirde ders kimliğini, kaynak kazanımı ile rota uygulamada tanımlandıktan sonra kayda geçir.
 
+Beş mevcut ders ve bağlı kağıtları, Chromium’da 320, 375, 430 ve 1280 piksel genişlikte ölçüldü. Standart görünüm ve arayüz %200 / yazı %150 birlikte denendi. Azaltılmış hareket açıkken 80 görünümde sayfada yatay taşma, ekran dışına çıkan şekil kabı ve SVG çerçevesinin dışına çıkan metin bulunmadı. Etiketlerin birbirine değmesi ve öğretim doğruluğu ayrı görsel inceleme gerektirir. Bu ölçümler mevcut sahnelere aittir; yeni altı sahnenin kabulü açık. Firefox ve WebKit bu Linux ortamında çalışan öğrenci akışına kadar açılamadı. [Görünüm ölçümleri](anatomy/pilot-ekranlari.csv)
+
 ### Altı pilotun resmî kaynak dayanağı
 
 7 Aralık 2026'da TTKB'nin 2026 YKS konu ve kazanımlar belgesi yeniden indirildi. Dosya 581 fiziksel sayfa ve 21.896.317 bayt. SHA-256 değeri `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`. Aşağıdaki sayfalar pilot tasarımına dayanak sağlar. 2027 kapsamı ayrıca izlenecek. [Resmî belge](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
