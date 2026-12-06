@@ -27,6 +27,9 @@ export default defineConfig({
     baseURL,
     headless: true,
     storageState: legacyReading,
+    // Figür geçişleri ölçümün ortasına denk gelmesin: denetimler azaltılmış
+    // hareketle koşar. Hareketi sınayan testler emulateMedia ile kendisi açar.
+    contextOptions: { reducedMotion: "reduce" },
     launchOptions: {
       executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE || undefined,
     },

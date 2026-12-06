@@ -9,3 +9,5 @@ Web’de “Çevrimdışı hazır” bilgisi, sayfayı etkin bir servis işçisi
 `npm run progress` geçici dönüştürülmüş modülleri diskte biriktirmeden dört ilerleme belgesini üretir. Tek kullanımlık çalışma ağaçlarında tam birim testleri için de `npm run test -- --no-fsModuleCache` kullanılabilir.
 
 Ana dalın tarayıcı denetimi işlev ve Akademi testlerini sekiz gruba böler. Yerleşim üç grupta kalır. Eski kaynak SHA’larıyla da çalışan yayın sonrası komut, varsayılan dört grubu kullanır. Grup sayısı değiştiğinde test kimliklerinin eksiksiz ve tekrarsız kaldığını Playwright listelemesiyle karşılaştır. [Denetim iş akışı](../.github/workflows/ci.yml) · [Grup betiği](../scripts/test-browser-group.sh)
+
+Tarayıcı testleri varsayılan olarak azaltılmış hareketle koşar; figür geçişi ölçümün ortasına denk gelmez. Hareketi sınayan test `emulateMedia` ile kendisi açar. [Yapılandırma](../playwright.config.ts)
