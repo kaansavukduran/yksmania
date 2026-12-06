@@ -23,6 +23,19 @@ Her alt hedef için kaynak yılı ve sayfası, ders ve kağıt rotası, mevcut f
 
 Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın tabanı `#/cheatsheets?topic=<konu>`. Şiirde ders kimliğini, kaynak kazanımı ile rota uygulamada tanımlandıktan sonra kayda geçir.
 
+### Altı pilotun resmî kaynak dayanağı
+
+7 Aralık 2026'da TTKB'nin 2026 YKS konu ve kazanımlar belgesi yeniden indirildi. Dosya 581 fiziksel sayfa ve 21.896.317 bayt. SHA-256 değeri `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`. Aşağıdaki sayfalar pilot tasarımına dayanak sağlar. 2027 kapsamı ayrıca izlenecek. [Resmî belge](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+| Pilot | Fiziksel sayfa | Öğrenciye yansıması |
+|---|---:|---|
+| Paragraf | 12–13 | Yazma ve düzeltmede paragraf ve bölümlerin ilişkisi üzerinde durulur. Okuma etkinliğinde bunun karşılığını iki ifadeyi seçerek gerekçelendirme sağlar. Tek geçerli sırayı yalnız metnin zorunlu tuttuğu yerde kullan. |
+| Şiir | 5 | A.1.3 ahengi sağlayan unsurları ve içerikle ilişkilerini kapsar. Şiirin sesini, tekrarları, ölçüyü ve dizelerin anlamını birlikte okut. İkinci örnekte serbest şiir kullanarak ölçü bulmayı her şiirde şart koşma. |
+| Nefron | 219 | 11.1.6.1 ve 11.1.6.2 yapı, işleyiş ve iç dengeyi ilişkilendirir. Tek madde bilançosunu tüp ve damar arasında göster. Modelde hangi sıvının ve hangi maddenin izlendiğini belirt. |
+| Titrasyon | 199 | 11.6.3.8 kuvvetli asit/baz derişiminin titrasyonla belirlenmesi ve grafiğin yorumlanmasıdır. Eşdeğerliğin kimyasal tanımını indikatörün renk değişiminden ayır. Tampon ve hidrolizi kendi çalışmalarıyla izle. |
+| İnce kenarlı mercek | 167 | 10.4.7.2 deney veya simülasyonla görüntü özelliklerinin incelenmesini ister. Öğrenci cismi taşıyıp taraf, yön ve büyüklüğü karşılaştırsın. Sayısal mercek bağıntısı yazılımın çizim ve testinde kullanılır. TYT görevinde denklem çözme veya ışınları elle çizme şartı koyma. |
+| İzohips | 112 | 9.1.8 eş yükselti eğrileriyle yer şeklini ayırt etmeyi içerir. Harita ve kabartmayı aynı araziden üret. Kesit profili seçilen iki noktayı karşılaştırmayı kolaylaştırır. |
+
 ## Bir sahnenin teslimi
 
 1. Gerçek üniteyi aç. Öğrencinin ilk kez karşılaştığı terimi, verilenleri, tipik hatayı ve beklenen çıkarımı belirle. Kaynaktaki gereken şekli sorunun köküne, görselli şıkkı kendi şıkkına bağla. İpucu yalnız ilk düşünme adımını gösterir.
