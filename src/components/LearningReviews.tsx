@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Wrench } from "lucide-react";
 import { useApp } from "../store";
 import {
   repeatName,
@@ -11,6 +11,28 @@ import { lessonById, subjectById } from "../domain/content";
 import { addDays } from "../domain/scheduler";
 import type { Lesson, ReviewStage } from "../domain/model";
 import { dateTR } from "./DateInput";
+import "./learningReviews.css";
+
+/**
+ * F4 · Bir tekrarın satır bilgisi. performanceReviewPlan çıktısında
+ * status "repair" olan soru tekrarı, planlı aşamadan ayrı gösterilir; özgün
+ * tarih eylem tarihinden farklıysa her zaman görünür kalır. Eski plan
+ * (status yok) aynen eskisi gibi okunur.
+ */
+export const isRepairReview = (item: LearningReview) => item.status === "repair";
+export function repairSummary(item: LearningReview): string {
+  const n = item.repairQuestionIds?.length ?? 0;
+  return `Kısa onarım · ${n} soru · kaçırdığın sorular ve benzerleri`;
+}
+export function ReviewKindTag({ item }: { item: LearningReview }) {
+  if (!isRepairReview(item)) return null;
+  return (
+    <span className="review-repair-tag">
+      <Wrench size={14} aria-hidden="true" />
+      Onarım tekrarı
+    </span>
+  );
+}
 
 export const theoryReviewRoute = (item: LearningReview) =>
   `/topic?id=${item.topicId}&mode=theory&review=${item.stage}`;
@@ -107,6 +129,13 @@ export function TodayReviewQueue({
   const { today } = useApp();
   const due = items.filter((item) => item.scheduled === today);
   const done = items.filter((item) => item.completedDate === today);
+  // Bugün denenip mühürlenmeyen tekrar: kuyruktan sessizce düşmez.
+  const tried = items.filter(
+    (item) =>
+      isRepairReview(item) &&
+      item.lastAttemptDate === today &&
+      item.scheduled !== today,
+  );
   return (
     <section
       className="panel path-panel review-queue"
@@ -126,14 +155,17 @@ export function TodayReviewQueue({
         </p>
       )}
       <ol className="review-queue-list">
-        {[...due, ...done].map((item) => {
+        {[...due, ...done, ...tried].map((item) => {
           const topic = item.topicId ? studyTopicById(item.topicId) : undefined;
           const lesson = item.lessonId ? lessonById(item.lessonId) : undefined;
           const subject = subjectById(
             topic?.subjectId ?? lesson?.subjectId ?? "",
           );
           return (
-            <li className="review-queue-row" key={item.id}>
+            <li
+              className={`review-queue-row${isRepairReview(item) ? " is-repair" : ""}`}
+              key={item.id}
+            >
               <div>
                 <small className="muted">
                   {subject?.exam} {subject?.name.tr} ·{" "}
@@ -143,7 +175,19 @@ export function TodayReviewQueue({
                 <h3>
                   {item.title} ({repeatName(item.stage)})
                 </h3>
-                {item.completedDate ? (
+                <ReviewKindTag item={item} />
+                {isRepairReview(item) && item.scheduled !== today ? (
+                  <p className="small muted">
+                    Bugün denedin; henüz mühürlenmedi. Kısa onarım:{" "}
+                    {item.scheduled ? dateTR(item.scheduled) : dateTR(item.dueDate ?? item.targetDate)}
+                    {" · "}Özgün tarih: {dateTR(item.targetDate)}
+                  </p>
+                ) : isRepairReview(item) ? (
+                  <p className="small muted">
+                    {repairSummary(item)} · Özgün tarih:{" "}
+                    {dateTR(item.targetDate)}
+                  </p>
+                ) : item.completedDate ? (
                   <p className="review-done">
                     <Check size={16} aria-hidden="true" />
                     Tekrar tamamlandı
@@ -157,6 +201,7 @@ export function TodayReviewQueue({
                   </p>
                 )}
               </div>
+              {!(isRepairReview(item) && item.scheduled !== today) && (
               <button
                 className="secondary"
                 onClick={() => {
@@ -173,9 +218,12 @@ export function TodayReviewQueue({
                   ? "Sonucu gör"
                   : item.completedDate
                     ? "Tekrarı aç"
-                    : "Tekrar et"}
+                    : isRepairReview(item)
+                      ? "Onarımı yap"
+                      : "Tekrar et"}
                 <ArrowRight size={17} aria-hidden="true" />
               </button>
+              )}
             </li>
           );
         })}

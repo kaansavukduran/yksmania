@@ -5,8 +5,13 @@ import { addDays, formatDate, isBlocked, localDate } from "../domain/scheduler";
 import { lessonById } from "../domain/content";
 import type { Lesson } from "../domain/model";
 import { DateInput } from "../components/DateInput";
-import { learningReviewPlan, repeatName } from "../domain/learningReviews";
-import { theoryReviewRoute } from "../components/LearningReviews";
+import { performanceReviewPlan, repeatName } from "../domain/learningReviews";
+import {
+  isRepairReview,
+  repairSummary,
+  ReviewKindTag,
+  theoryReviewRoute,
+} from "../components/LearningReviews";
 import { studyPlan } from "../domain/studyPlan";
 export function Calendar({
   start,
@@ -23,7 +28,9 @@ export function Calendar({
   });
   const [selected, setSelected] = useState(localDate());
   const [blockedDate, setBlockedDate] = useState("");
-  const plan = learningReviewPlan(state, today);
+  // F4: a review counts as done only when sealed; a failed attempt stays
+  // open as a short repair the day after, original dates unchanged.
+  const plan = performanceReviewPlan(state, today);
   const study = useMemo(
     () => [
       studyPlan(state, "theory", today),
@@ -44,9 +51,12 @@ export function Calendar({
       weekday: "short",
     }),
   );
-  const chosen = plan.filter(
-    (p) => p.scheduled === selected || p.completedDate === selected,
-  );
+  // A failed attempt stays visible on its own day, next to its repair date.
+  const onDay = (p: (typeof plan)[number], day: string) =>
+    p.scheduled === day ||
+    p.completedDate === day ||
+    (isRepairReview(p) && p.lastAttemptDate === day);
+  const chosen = plan.filter((p) => onDay(p, selected));
   const change = (n: number) => {
     const d = new Date(month + "T12:00:00");
     d.setMonth(d.getMonth() + n);
@@ -103,9 +113,8 @@ export function Calendar({
               (day) => {
                 const closed = isBlocked(day, state.settings);
                 const count =
-                  plan.filter(
-                    (p) => p.scheduled === day || p.completedDate === day,
-                  ).length + (studyLoad.get(day) ?? 0);
+                  plan.filter((p) => onDay(p, day)).length +
+                  (studyLoad.get(day) ?? 0);
                 return (
                   <button
                     key={day}
@@ -162,22 +171,36 @@ export function Calendar({
           </div>
           {chosen.map((p) => {
             const lesson = p.lessonId ? lessonById(p.lessonId) : undefined;
+            const repair = isRepairReview(p);
+            const action = p.dueDate ?? p.targetDate;
             return (
-              <div className="planned-review" key={p.id}>
+              <div
+                className={`planned-review${repair ? " is-repair" : ""}`}
+                key={p.id}
+              >
                 <div>
                   <strong>
                     {p.title} ({repeatName(p.stage)})
                   </strong>
+                  <ReviewKindTag item={p} />
                   <p className="small muted">
                     {p.kind === "theory" ? "Konu anlatımı" : "Sorular"} ·{" "}
                     {p.stage}. gün · Özgün tarih:{" "}
                     {formatDate(p.targetDate, state.settings.locale)}
                     {p.completedDate ? " · Tekrar tamamlandı" : ""}
                   </p>
+                  {repair && (
+                    <p className="small muted">
+                      {repairSummary(p)}
+                      {p.lastAttemptDate
+                        ? ` · Son deneme: ${formatDate(p.lastAttemptDate, state.settings.locale)}, henüz mühürlenmedi`
+                        : ""}
+                    </p>
+                  )}
                 </div>
                 <button
                   className="text-button"
-                  disabled={p.targetDate > today}
+                  disabled={action > today}
                   onClick={() => {
                     if (p.completedSessionId)
                       navigate(
@@ -188,7 +211,11 @@ export function Calendar({
                     else if (lesson) start(lesson, p.id);
                   }}
                 >
-                  {p.completedSessionId ? "Sonucu gör" : "Tekrar"}
+                  {p.completedSessionId
+                    ? "Sonucu gör"
+                    : repair
+                      ? "Onarım"
+                      : "Tekrar"}
                 </button>
               </div>
             );
@@ -334,10 +361,16 @@ export function Calendar({
             .filter((p) => !p.completedDate)
             .slice(0, 12)
             .map((p) => (
-              <div className="upcoming-row" key={p.id}>
+              <div
+                className={`upcoming-row${isRepairReview(p) ? " is-repair" : ""}`}
+                key={p.id}
+              >
                 <span>
                   {p.title} ({repeatName(p.stage)}) · {p.stage}. gün ·{" "}
                   {p.kind === "theory" ? "Konu" : "Sorular"}
+                  {isRepairReview(p)
+                    ? ` · Onarım tekrarı (${p.repairQuestionIds?.length ?? 0} soru)`
+                    : ""}
                 </span>
                 <span className="small muted">
                   Özgün tarih: {formatDate(p.targetDate, state.settings.locale)}{" "}

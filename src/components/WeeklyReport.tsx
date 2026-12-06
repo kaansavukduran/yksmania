@@ -25,6 +25,13 @@ export function WeeklyReportCard({
       {count("Yanlış", c.wrong, p.wrong)}
       {count("Yardımla çözülen", c.assistedSolved, p.assistedSolved)}
       {count("Yapılan tekrar (3/7/21)", c.reviews, p.reviews)}
+      {c.repairsOpen > 0 && (
+        <Row
+          label="Mühür bekleyen tekrar"
+          value={formatReportNumber(c.repairsOpen)}
+          diff="kısa onarımla tamamlanacak"
+        />
+      )}
       {count("Tamamlanan deneme", c.exams, p.exams)}
       <Row
         label="En iyi deneme neti"

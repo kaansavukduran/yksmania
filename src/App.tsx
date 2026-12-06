@@ -44,6 +44,8 @@ import {
 } from "./pages/routes";
 import { useConfirmationDialog } from "./components/ConfirmationDialog";
 import type { Lesson, ReviewStage } from "./domain/model";
+import { reviewOutcome, reviewQuestionOrder } from "./domain/learningReviews";
+import { localDate } from "./domain/scheduler";
 const routes = [
   { route: "/today", key: "today", Icon: Home },
   { route: "/foundations", key: "foundations", Icon: Blocks },
@@ -310,6 +312,23 @@ export default function App() {
         navigate("/practice");
         return;
       }
+      // F4: a question review opens in its own deterministic order (or only
+      // the repair subset). A sealed review is not reopened; its sealing
+      // result is shown instead. Non-review drafts keep the lesson order and
+      // store no questionIds, exactly as before.
+      const order = reviewId
+        ? reviewQuestionOrder(state, reviewId, localDate())
+        : undefined;
+      if (reviewId && !order) {
+        const review = state.reviews.find((r) => r.id === reviewId);
+        const sealedId = review
+          ? reviewOutcome(state, review, localDate()).sealedSessionId
+          : undefined;
+        if (sealedId) {
+          navigate(`/result?id=${encodeURIComponent(sealedId)}`);
+          return;
+        }
+      }
       if (
         state.draft &&
         !(await confirm({
@@ -326,7 +345,8 @@ export default function App() {
             lessonId: lesson.id,
             phase: "practice",
             index: 0,
-            questionCount: lesson.questions.length,
+            questionCount: order?.questionIds.length ?? lesson.questions.length,
+            ...(order ? { questionIds: order.questionIds } : {}),
             responses: [],
             selected: null,
             checked: false,

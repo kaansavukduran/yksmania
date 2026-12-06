@@ -1,11 +1,12 @@
 import { typeset } from "../domain/typeset";
 import { playCue } from "../domain/soundEngine";
 import { localizedQuestionView } from "../domain/questionPresentation";
-import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ArrowLeft, ArrowRight, SkipForward, Stamp, Trophy, Wrench } from "lucide-react";
 import { useApp } from "../store";
 import { lessonById, subjectById } from "../domain/content";
 import {
+  addDays,
   finishSession,
   formatDate,
   independentCorrect,
@@ -13,7 +14,17 @@ import {
 } from "../domain/scheduler";
 import type { Draft, Lesson, Session } from "../domain/model";
 import { draftQuestionCount } from "../domain/studyDraft";
-import { learningReviewPlan } from "../domain/learningReviews";
+import {
+  draftQuestion,
+  performanceReviewPlan,
+  repeatName,
+  REVIEW_SEAL_RATIO,
+  sealsReview,
+} from "../domain/learningReviews";
+import { reviewResult, sessionXp, trophiesRaisedBy } from "../domain/sessionResult";
+import { TIER_NAME } from "../domain/achievements";
+import { questionStars } from "../domain/exams";
+import "./studyResult.css";
 import { Aion, type AionAction, type AionCue } from "../components/Aion";
 import { PastExamQuestions } from "../components/PastExamQuestions";
 import { lessonTopic } from "../domain/studyPlan";
@@ -31,7 +42,7 @@ import {
   streakAnnouncement,
   unaidedStreak,
 } from "../components/AnswerOptions";
-import { animate, duration, easing } from "../motion/motion";
+import { animate, duration, easing, useMotionAllowed } from "../motion/motion";
 import { Scratchpad } from "../components/Scratchpad";
 import { sourceQuestionPresentation } from "../learning/sourceExercises024";
 import { practiceQuestionView } from "../learning/practiceQuestionView";
@@ -50,6 +61,9 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
   const promptRef = useRef<HTMLHeadingElement>(null);
   const shownQuestion = useRef<string | undefined>(undefined);
   const questionKey = draft ? `${draft.lessonId}-${draft.index}` : undefined;
+  // F4: a review draft carries its own question order (questionIds); a draft
+  // saved before F4 has none and keeps the lesson order exactly as before.
+  const rawQuestion = draft && lesson ? draftQuestion(draft, lesson) ?? lesson.questions[draft.index] : undefined;
   useEffect(() => {
     const previous = shownQuestion.current;
     shownQuestion.current = questionKey;
@@ -65,7 +79,7 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
       { duration: duration.base, easing: easing.out },
     );
   }, [questionKey]);
-  if (!draft || !lesson)
+  if (!draft || !lesson || !rawQuestion)
     return (
       <section className="panel empty">
         <h1>{t("courses")}</h1>
@@ -76,8 +90,12 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
       </section>
     );
   const subject = subjectById(lesson.subjectId)!;
-  const questionCount = draftQuestionCount(draft, lesson.questions.length);
-  const question = localizedQuestionView(lesson.questions[draft.index]);
+  const questionCount = draft.questionIds
+    ? Math.max(1, draft.questionIds.length)
+    : draftQuestionCount(draft, lesson.questions.length);
+  const question = localizedQuestionView(rawQuestion);
+  // Scratchpad and option keys follow the shown question; old drafts keep index keys.
+  const shownKey = `${draft.lessonId}-${draft.questionIds ? question.id : draft.index}`;
   const helpQuestion = practiceQuestionView({
     id: question.id,
     prompt: l(question.prompt),
@@ -190,16 +208,9 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
     try {
       await commit((s) => finishSession(s, session));
       if (state.settings.sound) {
-        const review = draft.reviewId
-          ? state.reviews.find((r) => r.id === draft.reviewId)
-          : undefined;
-        const independent = session.responses.filter(
-          (r) => r.correct && !r.assisted,
-        ).length;
-        const sealed =
-          review?.stage === 21 &&
-          session.responses.length > 0 &&
-          independent / session.responses.length >= 0.8;
+        // Same rule as the domain: a review seals at REVIEW_SEAL_RATIO
+        // unaided-correct (sealsReview), at any stage.
+        const sealed = !!draft.reviewId && sealsReview(session);
         playCue({ kind: sealed ? "seal" : "finish" }, state.settings.soundVolume);
       }
       navigate(`/result?id=${encodeURIComponent(session.id)}`);
@@ -215,7 +226,9 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
   // and the Today counts stay exactly as before. This item keeps its own
   // (assisted) answer, which is why it must be answered first.
   const following =
-    draft.index + 1 < questionCount ? lesson.questions[draft.index + 1] : undefined;
+    draft.index + 1 < questionCount
+      ? draftQuestion({ ...draft, index: draft.index + 1 }, lesson)
+      : undefined;
   const similar: SimilarOffer = !following
     ? {
         kind: "none",
@@ -224,7 +237,7 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
       }
     : (() => {
         const label = `Soru ${draft.index + 2} / ${questionCount} (aynı ders seti${
-          following.skill && following.skill === lesson.questions[draft.index].skill ? ", aynı alt beceri" : ""
+          following.skill && following.skill === rawQuestion.skill ? ", aynı alt beceri" : ""
         })`;
         return draft.checked
           ? { kind: "ready", label, onTry: () => void next() }
@@ -319,9 +332,9 @@ export function Study({ navigate }: { navigate: (s: string) => void }) {
           {sourcePresentation?.figure && (
             <SourceQuestionFigure figure={sourcePresentation.figure} />
           )}
-          <Scratchpad key={`scratch-${draft.index}`} questionKey={`${draft.lessonId}-${draft.index}`} />
+          <Scratchpad key={`scratch-${draft.index}`} questionKey={shownKey} />
           <AnswerOptions
-              questionKey={`${draft.lessonId}-${draft.index}`}
+              questionKey={shownKey}
             key={`options-${draft.index}`}
             options={question.options.map((option) => l(option))}
             optionFigures={sourcePresentation?.optionFigures}
@@ -454,18 +467,164 @@ export function Result({
   const { state, t } = useApp();
   const session = state.sessions.find((s) => s.id === id);
   if (!session) return <p>{t("noData")}</p>;
+  return (
+    <SessionResult
+      key={session.id}
+      session={session}
+      navigate={navigate}
+      start={start}
+    />
+  );
+}
+const trophySubject = (lessonId: string) => lessonById(lessonId)?.subjectId;
+/**
+ * Oturum sonucu. Bütün son değerler ilk çizimde DOM'dadır (yardımcı
+ * teknolojiler ve testler için); hareket izinliyse yalnız sunum sırayla
+ * gelir: yardımsız doğru sayısı sayarak artar, sonra açılan tekrar günleri
+ * sırayla, sonra varsa yeni kupa. "Geç" her şeyi hemen son hâline getirir.
+ */
+function SessionResult({
+  session,
+  navigate,
+  start,
+}: {
+  session: Session;
+  navigate: (s: string) => void;
+  start: (l: Lesson) => void;
+}) {
+  const { state, t, today } = useApp();
   const lesson = lessonById(session.lessonId)!;
-  const related = new Set(
-    state.reviews
-      .filter((r) => r.originSessionId === session.id)
-      .map((r) => r.id),
+  const locale = state.settings.locale;
+  const plan = useMemo(() => {
+    const related = new Set(
+      state.reviews
+        .filter((r) => r.originSessionId === session.id)
+        .map((r) => r.id),
+    );
+    return performanceReviewPlan(state, today).filter(
+      (p) => related.has(p.id) && !p.completedDate,
+    );
+  }, [state, today, session.id]);
+  const review = useMemo(
+    () => reviewResult(state, session, today),
+    [state, session, today],
   );
-  const plan = learningReviewPlan(state).filter(
-    (p) => related.has(p.id) && !p.completedDate,
+  const earned = useMemo(() => sessionXp(state, session), [state, session]);
+  const trophies = useMemo(
+    () =>
+      state.settings.gamification
+        ? trophiesRaisedBy(state, session, trophySubject, questionStars)
+        : [],
+    [state, session],
   );
+  const independent = independentCorrect(session);
+  const failedReview = review?.kind === "repair" || review?.kind === "superseded";
+  const sealCue = useMemo<AionCue | undefined>(
+    () => (review?.kind === "sealed" ? { action: "happy", token: 1 } : undefined),
+    [review?.kind],
+  );
+  // Sequence (presentation only).
+  const motion = useMotionAllowed();
+  const tickRef = useRef<HTMLElement>(null);
+  const datesRef = useRef<HTMLDivElement>(null);
+  const trophyRef = useRef<HTMLDivElement>(null);
+  const sealRef = useRef<HTMLSpanElement>(null);
+  const running = useRef<{ animations: Animation[]; frame: number }>({
+    animations: [],
+    frame: 0,
+  });
+  const [playing, setPlaying] = useState(false);
+  const skip = () => {
+    const run = running.current;
+    cancelAnimationFrame(run.frame);
+    for (const a of run.animations) {
+      try {
+        a.finish();
+      } catch {
+        a.cancel();
+      }
+    }
+    run.animations = [];
+    if (tickRef.current) delete tickRef.current.dataset.tick;
+    setPlaying(false);
+  };
+  // The app setting is read too: on a cold reload this effect can run before
+  // App writes <html data-motion>.
+  const sequence = motion && state.settings.motion;
+  useEffect(() => {
+    if (!sequence) return;
+    const run = running.current;
+    const reveal = (el: Element | null, delay: number) => {
+      const a = animate(
+        el,
+        [
+          { opacity: 0, transform: "translateY(8px)" },
+          { opacity: 1, transform: "none" },
+        ],
+        { duration: duration.base, easing: easing.out, delay, fill: "backwards" },
+      );
+      if (a) run.animations.push(a);
+    };
+    const tickFor = duration.scene;
+    let at = tickFor;
+    const rows = [
+      ...(datesRef.current ? Array.from(datesRef.current.querySelectorAll(":scope > .result-reviews > div, :scope > .review-outcome")) : []),
+    ];
+    rows.forEach((row) => {
+      reveal(row, at);
+      at += duration.fast;
+    });
+    if (sealRef.current) {
+      const a = animate(
+        sealRef.current,
+        [
+          { opacity: 0, transform: "scale(0.6)" },
+          { opacity: 1, transform: "scale(1)" },
+        ],
+        { duration: duration.slow, easing: easing.spring, delay: at, fill: "backwards" },
+      );
+      if (a) run.animations.push(a);
+      at += duration.slow;
+    }
+    if (trophyRef.current) {
+      reveal(trophyRef.current, at);
+      at += duration.base;
+    }
+    const el = tickRef.current;
+    const final = independent;
+    const started = performance.now();
+    setPlaying(true);
+    const step = (now: number) => {
+      const k = Math.min(1, (now - started) / tickFor);
+      if (el) {
+        if (k < 1) el.dataset.tick = `${Math.round(final * k)}/${session.responses.length}`;
+        else delete el.dataset.tick;
+      }
+      if (k < 1) run.frame = requestAnimationFrame(step);
+    };
+    if (final > 0) run.frame = requestAnimationFrame(step);
+    const done = setTimeout(() => setPlaying(false), at + duration.base);
+    return () => {
+      clearTimeout(done);
+      cancelAnimationFrame(run.frame);
+      for (const a of run.animations) a.cancel();
+      run.animations = [];
+      if (el) delete el.dataset.tick;
+      setPlaying(false);
+    };
+    // The sequence plays once per opened result.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sequence]);
+  const nextLater = review?.later.find((l) => !l.sealed);
+  const dayWord = (day: string) =>
+    day === today
+      ? "bugün"
+      : day === addDays(today, 1)
+        ? "yarın"
+        : `${formatDate(day, locale)} günü`;
   return (
     <section className="result-page">
-      <Aion celebrate size={192} />
+      <Aion celebrate={!failedReview && !sealCue} cue={sealCue} size={192} />
       <span className="eyebrow">{t("saved")}</span>
       <h1>{t("sessionDone")}</h1>
       <p className="muted">{t("resultBody")}</p>
@@ -478,8 +637,8 @@ export function Result({
           <span>{t("correct")}</span>
         </div>
         <div>
-          <strong>
-            {independentCorrect(session)}/{session.responses.length}
+          <strong className="result-tick" ref={tickRef}>
+            {independent}/{session.responses.length}
           </strong>
           <span>{t("independent")}</span>
         </div>
@@ -488,33 +647,148 @@ export function Result({
           <span>{t("assisted")}</span>
         </div>
       </div>
+      {state.settings.gamification && (
+        <p className={`result-xp${earned.earned ? " earned" : ""}`}>
+          {earned.earned > 0 ? (
+            <>
+              <strong>+{earned.earned} XP</strong> kazandın.
+            </>
+          ) : earned.reason === "no-answers" ? (
+            "Bu oturumda cevap kaydı olmadığı için XP yazılmadı."
+          ) : earned.reason === "below-half" ? (
+            `Bu oturum XP getirmedi: XP, cevapların en az yarısı doğru olunca gelir (bu kez ${earned.correct}/${earned.answered}). Yanlışların ceza sayılmaz; hangi sorulara döneceğimizi gösterir.`
+          ) : session.reviewId ? (
+            "Bu tekrarın XP'si daha önce kazanıldı; aynı tekrar ikinci kez XP vermez."
+          ) : (
+            "Bu dersin XP'si daha önce kazanıldı; aynı ders ikinci kez XP vermez."
+          )}
+        </p>
+      )}
+      <div className="result-sequence" ref={datesRef}>
+        {review && (
+          <section
+            className={`panel review-outcome review-outcome-${review.kind}`}
+            aria-labelledby="review-outcome-heading"
+          >
+            {review.kind === "sealed" ? (
+              <>
+                <h2 id="review-outcome-heading">
+                  <span className="review-seal" ref={sealRef} aria-hidden="true">
+                    <Stamp size={22} />
+                  </span>
+                  Tekrar mühürlendi
+                </h2>
+                <p>
+                  {repeatName(review.stage)} ({review.stage}. gün):{" "}
+                  {review.attempt.unaidedCorrect}/{review.attempt.answered}{" "}
+                  yardımsız doğru. Mühür için %
+                  {Math.round(REVIEW_SEAL_RATIO * 100)} yeterliydi.
+                </p>
+                {nextLater && (
+                  <p className="small muted">
+                    Sıradaki durak: {nextLater.stage}. gün,{" "}
+                    {formatDate(nextLater.originalDueDate, locale)}.
+                  </p>
+                )}
+              </>
+            ) : review.kind === "repair" ? (
+              <>
+                <h2 id="review-outcome-heading">
+                  <Wrench size={20} aria-hidden="true" /> Kısa onarım geliyor
+                </h2>
+                <p>
+                  <strong>
+                    Bu tekrar henüz mühürlenmedi: {dayWord(review.repairDate)}{" "}
+                    yalnız kaçırdığın {review.missed} soruyu ve benzerlerini
+                    soracağım.
+                  </strong>
+                </p>
+                <p className="small">
+                  {review.attempt.unaidedCorrect}/{review.attempt.answered}{" "}
+                  yardımsız doğru; mühür için en az %
+                  {Math.round(REVIEW_SEAL_RATIO * 100)} gerekir. Onarım:{" "}
+                  {formatDate(review.repairDate, locale)} · {review.repairCount}{" "}
+                  soru.
+                </p>
+                {review.later.length > 0 && (
+                  <p className="small muted">
+                    Sonraki aşamalar özgün tarihlerinde kalır:{" "}
+                    {review.later
+                      .map(
+                        (l) =>
+                          `${l.stage}. gün ${formatDate(l.originalDueDate, locale)}`,
+                      )
+                      .join(", ")}
+                    .
+                  </p>
+                )}
+              </>
+            ) : (
+              <>
+                <h2 id="review-outcome-heading">Bu deneme mühürlemedi</h2>
+                <p className="small muted">
+                  {review.outcome.status === "sealed"
+                    ? `Tekrar sonraki denemede mühürlendi (${formatDate(review.outcome.sealedDate!, locale)}).`
+                    : `Onarım sürüyor: sıradaki deneme ${formatDate(review.outcome.dueDate, locale)}.`}
+                </p>
+              </>
+            )}
+          </section>
+        )}
+        {plan.length > 0 && (
+          <div className="panel result-reviews">
+            <h2>{t("reviewDates")}</h2>
+            {plan.map((p) => (
+              <div key={p.id}>
+                <span>
+                  {t("day")} {p.stage}
+                </span>
+                <strong>
+                  {p.scheduled
+                    ? formatDate(p.scheduled, locale)
+                    : t("noAvailability")}
+                </strong>
+                {p.scheduled !== p.targetDate && (
+                  <span className="small muted">
+                    {t("originalDue")}: {formatDate(p.targetDate, locale)}
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+      {trophies.length > 0 && (
+        <div className="panel result-trophies" ref={trophyRef}>
+          <h2>
+            <Trophy size={20} aria-hidden="true" /> Yeni kupa
+          </h2>
+          <ul>
+            {trophies.map((tr) => (
+              <li key={tr.id}>
+                <strong>{tr.title}</strong>{" "}
+                <span className="small muted">
+                  {tr.platinum ? "Platin" : TIER_NAME[tr.tier]}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {playing && (
+        <button
+          type="button"
+          className="text-button result-skip"
+          onClick={skip}
+          aria-label="Sonuç gösterimini geç"
+        >
+          <SkipForward size={16} aria-hidden="true" /> Geç
+        </button>
+      )}
       <PastExamQuestions
         topicId={lessonTopic[lesson.id]}
         subjectId={lesson.subjectId}
       />
-      {plan.length > 0 && (
-        <div className="panel result-reviews">
-          <h2>{t("reviewDates")}</h2>
-          {plan.map((p) => (
-            <div key={p.id}>
-              <span>
-                {t("day")} {p.stage}
-              </span>
-              <strong>
-                {p.scheduled
-                  ? formatDate(p.scheduled, state.settings.locale)
-                  : t("noAvailability")}
-              </strong>
-              {p.scheduled !== p.targetDate && (
-                <span className="small muted">
-                  {t("originalDue")}:{" "}
-                  {formatDate(p.targetDate, state.settings.locale)}
-                </span>
-              )}
-            </div>
-          ))}
-        </div>
-      )}
       <div className="result-actions">
         <button className="primary" onClick={() => navigate("/today")}>
           {t("goToday")}

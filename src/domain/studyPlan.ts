@@ -324,6 +324,18 @@ const completeAttempt = (session: Session, lesson: Lesson) =>
   lesson.questions.length > 0 &&
   session.responses.length > 0 &&
   session.responses.length === Math.min(lesson.questions.length, session.questionCount ?? lesson.questions.length);
+// F4: a repair attempt (a later answered attempt at the same review) opens
+// only the missed questions and their twins, so it is never a full attempt.
+const isRepairAttempt = (session: Session, sessions: readonly Session[]) =>
+  !!session.reviewId &&
+  sessions.some(
+    (s) =>
+      s !== session &&
+      s.reviewId === session.reviewId &&
+      s.responses.length > 0 &&
+      (s.date < session.date ||
+        (s.date === session.date && s.finishedAt < session.finishedAt)),
+  );
 // Latest complete attempt, never a sum/best score across repeated sessions.
 export function topicResults(state: AppState) {
   const results = new Map<string, Session>();
@@ -333,7 +345,8 @@ export function topicResults(state: AppState) {
     if (
       !id ||
       !lesson ||
-      !completeAttempt(session, lesson)
+      !completeAttempt(session, lesson) ||
+      isRepairAttempt(session, state.sessions)
     )
       continue;
     const previous = results.get(id);
