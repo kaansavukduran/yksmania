@@ -45,6 +45,12 @@ Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın taba
 5. Normal derste tahmin, müdahale, gerekçelendirme ve yeni örnekte bağımsız çözümü dene. Kopya Kağıdı'ndaki sabit anın değerlerini ders modeliyle karşılaştır. 320 px, büyük yazı, klavye, ekran okuyucu ve çevrimdışı yeniden açılışı denetle. Salt keşif veya izleme öğrenme ödülü üretmez.
 6. Sürüm numarası, kaynak commit ve PR eşleşsin. Ana dalın tam denetimini izle. Pages ve Cloudflare'da sürüm kaydı, gerçek ders ve kağıt rotaları ile önceki kullanıcı kaydının güncelleme sonrası açılışını ayrı sına. Tek host geçtiğinde yalnız o hostun durumunu güncelle.
 
+## İki referansın zaman davranışı
+
+Kalp ve litografi HTML'leri Chromium'da açıldı. Aynı saniyeyi 30, 60 ve 120 zaman damgasıyla oynatınca kalbin sürgüsü üçünde de 125'e, litografininki 390'a geldi. İlk yarım saniyeden sonra tek kare 500 ms gecikince sonuçlar sırasıyla 68 ve 210 oldu. İki örnek de bir karede en fazla 40 ms hesaba katıyor. Yeni derslerde bu sınır geçen zamanı kaybettirir. Oynatılan sahne görünür olduğu sürece gösterim saatini gerçek geçen zamandan hesapla. Ara hesap gerekiyorsa bu süreyi küçük adımlara böl.
+
+Örneklerde olağan hareket tercihinde oynatma kendiliğinden başlıyor. Derste ilk kareyi öğrencinin seçimine kadar tut. İki referansta 1× hızdan 2× hıza geçiş, duraklatılan konumun korunması ve sürgünün başa dönmesi de denendi. Bunlar sanal zaman damgalarıyla yapılan oynatıcı ölçümleridir. Gerçek 120 Hz ekrandaki akıcılık ayrıca denenir.
+
 ## Temel İnşa ile bağlantı
 
 25 ön dersin her biri 375 piksel genişlikte 0.1114.0 adayının kendi ders sayfasından açıldı. Bu derslerin anlatımlarındaki 57 şeklin 55'inde klavyeyle bir seçim veya değer değiştirince hem çizim hem ekrandaki metin değişti. Kesir çarpma ve kesir bölme sayfalarında iki sabit çizim var. Her dersin Akademi hikâyesine açtığı bağlantı ve her şekilde denenen eylem kayıtlı. Bunlar yeniden kullanılacak adayları gösterir. Alt kazanımın akademik kabulü ayrıca yapılır. [57 şeklin sonuçları](anatomy/temel-insa.csv) · [Denetlenen kaynak](https://github.com/kaansavukduran/yksmania/commit/03e3f3198a9b80b8a728f2a241d414c06d5a030d)
