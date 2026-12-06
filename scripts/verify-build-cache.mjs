@@ -63,6 +63,25 @@ for (const name of cached.keys()) {
   if (!file.startsWith(root + path.sep)) throw Error("Cache URL escapes build");
   await fs.access(file);
 }
+// F7b: the first paint loads only the app shell, Today and the light content
+// index. Lesson bodies, questions, guidance and Academy scenes are dynamic.
+// A static import back into the content registry would show up here.
+const html = await fs.readFile(path.join(root, "index.html"), "utf8");
+const startup = new Set();
+const pendingStartup = [...html.matchAll(/(?:src|href)="\.\/(assets\/[^"]+\.js)"/g)].map((m) => m[1]);
+while (pendingStartup.length) {
+  const name = pendingStartup.pop();
+  if (startup.has(name)) continue;
+  startup.add(name);
+  const code = await fs.readFile(path.join(root, name), "utf8");
+  for (const m of code.matchAll(/(?:^|[;}\n])\s*(?:import|export)\s*(?:\{[^}]*\}\s*from\s*|[\w$*\s,]+from\s*)?["']\.\/([^"']+\.js)["']/g))
+    pendingStartup.push(`assets/${m[1]}`);
+}
+let startupBytes = 0;
+for (const name of startup) startupBytes += (await fs.stat(path.join(root, name))).size;
+const STARTUP_LIMIT = 4 * 1024 * 1024;
+if (startupBytes > STARTUP_LIMIT)
+  throw Error(`Startup JavaScript is ${startupBytes} bytes (limit ${STARTUP_LIMIT}); keep content behind src/domain/contentSplit`);
 console.log(
-  JSON.stringify({ offlineAssets: required.length, bytes: total, largest }),
+  JSON.stringify({ offlineAssets: required.length, bytes: total, largest, startupFiles: startup.size, startupBytes }),
 );

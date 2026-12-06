@@ -39,7 +39,7 @@ AYT Geometri planında dört başlık var. Katı cisimler başlığı yok. F5c s
 | F4 Öğrenme motoru | Sonuca bağlı tekrar, konu ustalığı, katı deneme modu, deneme otopsisi, gerçekçi günlük plan, deneme yanlışlarının onarım kuyruğuna girmesi | Bekliyor |
 | F5 İçerik dalgası | AYT Geometri ve katı cisimler, AYT Matematik, Türkçe paragraf, şekilli fen soruları. Etkileşimi en düşük dersler: AYT Kimya, AYT Matematik, Din, Felsefe | F5c: 3 yeni konu, 45 soru. Video ve hikâye eşlemesi açık |
 | F6 Oyun hissi | Bugün’de tek günlük paket, görünür seri ve onarımla kazanılan seri koruması, ustalık haritası, yol görünümlü Akademi, konuşan Aion | Bekliyor |
-| F7 Performans | İçerik kaydının tembel yüklenmesi, keşif durumunun gecikmeli kaydı | Bekliyor |
+| F7 Performans | İçerik kaydının tembel yüklenmesi, keşif durumunun gecikmeli kaydı | F7b: açılış JS'si 8,97 MB'tan 0,38 MB'a (gzip), içerik ilk çizimden sonra gelir |
 
 ## Açık kararlar
 

@@ -19,6 +19,7 @@ import { streak as deriveStreak } from "../domain/streak";
 import { aionLine, aionSituation, todayPlan, tomorrowPack } from "../domain/todayPack";
 import { DailyPackCard } from "../components/DailyPack";
 import { LevelMeter, StreakBadge } from "../components/StreakBadge";
+import { useContentReady } from "../domain/contentSplit/loader";
 
 export function Today({
   offlineAvailable,
@@ -30,6 +31,8 @@ export function Today({
   navigate: (route: string) => void;
 }) {
   const { state, today, t } = useApp();
+  // F7b: the smart session builds its set from question text; it waits for the full content.
+  const contentReady = useContentReady();
   const closed = isBlocked(today, state.settings);
   const reviews = useMemo(() => performanceReviewPlan(state, today), [state, today]);
   const due = reviews.filter((p) => p.scheduled === today);
@@ -148,7 +151,11 @@ export function Today({
           <ChevronDown size={18} aria-hidden="true" className="today-more-chevron" />
         </summary>
         <div className="today-more-body">
-          <SmartSession navigate={navigate} />
+          {contentReady ? (
+            <SmartSession navigate={navigate} />
+          ) : (
+            <p className="muted small" role="status">Akıllı oturum hazırlanıyor…</p>
+          )}
           <div className="stats-strip">
             <div>
               <span className="stat-number">{state.sessions.length.toLocaleString(state.settings.locale)}</span>

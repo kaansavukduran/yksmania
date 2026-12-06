@@ -26,7 +26,10 @@ import { Capacitor } from "@capacitor/core";
 import { useApp } from "./store";
 import { ExamDeadlineWatcher } from "./pages/ExamDeadlineWatcher";
 import { TrophyToasts } from "./components/Trophies";
+import { RouteBoundary } from "./components/RouteBoundary";
+import { isContentReady, loadFullContent, preloadWhenIdle, useContentReady } from "./domain/contentSplit/loader";
 import {
+  preloadRoutes,
   Academy,
   Calendar,
   Cheatsheets,
@@ -155,6 +158,10 @@ export default function App() {
   const { state, t, commit, status, retry, toast } = useApp();
   const { confirm, confirmationDialog } = useConfirmationDialog();
   const startLock = useRef(false);
+  // F7b: Today paints from the light content index. The full content and the
+  // other screens are warmed once the browser is idle after the first paint.
+  const contentReady = useContentReady();
+  useEffect(() => preloadWhenIdle(() => void preloadRoutes()), []);
   const [route, setRoute] = useState(() => location.hash.slice(1) || "/today");
   const [online, setOnline] = useState(navigator.onLine);
   const webHosted = !Capacitor.isNativePlatform() &&
@@ -285,6 +292,14 @@ export default function App() {
     if (startLock.current) return;
     startLock.current = true;
     try {
+      if (!isContentReady()) {
+        try {
+          await loadFullContent();
+        } catch {
+          toast("İçerik yüklenemedi. Bağlantını denetleyip yeniden dene.");
+          return;
+        }
+      }
       if (practice && !lesson.questions.length) {
         navigate(`/lesson?id=${encodeURIComponent(lesson.id)}`);
         return;
@@ -398,9 +413,12 @@ export default function App() {
         </button>
       )}
       {confirmationDialog}
-      <ExamDeadlineWatcher />
-      <TrophyToasts />
-      {webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
+      {contentReady && <ExamDeadlineWatcher />}
+      {contentReady && <TrophyToasts />}
+      {/* The worker registers after the full content, as it did when the
+          content was part of startup, so its precache does not compete with
+          the first lesson download on a slow connection. */}
+      {contentReady && webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
       <a
         className="skip-link"
         href="#main-content"
@@ -550,6 +568,7 @@ export default function App() {
           tabIndex={-1}
           className={`main-content ${["/study", "/lesson", "/practice"].includes(path) ? "study-main" : ""}`}
         >
+          <RouteBoundary resetKey={route}>
           {path === "/today" ? (
             <Today
               offlineAvailable={offlineAvailable}
@@ -683,6 +702,7 @@ export default function App() {
               navigate={navigate}
             />
           )}
+          </RouteBoundary>
         </main>
         <footer className="app-footer">{t("footer")}</footer>
       </div>
