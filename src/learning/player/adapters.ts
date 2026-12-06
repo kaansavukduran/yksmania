@@ -1,15 +1,22 @@
-import type { StepChoice, StepDef } from "../../ui/interactive/core";
+import type { ReactNode } from "react";
+import type { StepDef } from "../../ui/interactive/core";
+import type { AuthoredExample, AuthoredLesson, AuthoredPrediction } from "../authored/types";
 import type { RecallRating } from "../../ui/interactive/FlipCard";
 import type { FigureDef } from "../sectionFigures/figureKit";
 import type { LessonGuide, WorkedExample } from "../guides/types";
 import type { RecallCheck } from "../recallChecks";
+import { createElement } from "react";
 import { typeset } from "../../domain/typeset";
 
 /*
  * Ders oynatıcısı mevcut rehber verisini sahnelere çevirir. Hiçbir ders
- * yeniden yazılmaz ve yeni öğretim içeriği üretilmez: adaylar, kartlar ve
- * tahmin satırları yalnız aynı dersin kendi verisinden kurulur.
+ * yeniden yazılmaz: adaylar, kartlar ve tahmin satırları aynı dersin kendi
+ * verisinden kurulur. Ders için yazılmış etkileşim (src/learning/authored)
+ * varsa o kullanılır; yoksa türetilmiş davranış aynen kalır.
  */
+
+/** Metin adayı: adapter adayları her zaman düz metindir. */
+export type TextChoice = { text: string; correct?: boolean; reason?: string };
 
 export type Scene =
   | { kind: "section"; index: number; title: string; checks: number; prediction: boolean }
@@ -21,13 +28,13 @@ export type Scene =
  * ardından çözümlü örnekler ve hatırlama. Böylece kayıtlı konum (adım) aynı
  * sahneyi açar.
  */
-export function buildScenes(guide: LessonGuide, checks: readonly RecallCheck[]): Scene[] {
+export function buildScenes(guide: LessonGuide, checks: readonly RecallCheck[], authored?: AuthoredLesson): Scene[] {
   const sections: Scene[] = guide.sections.map((section, index) => ({
     kind: "section",
     index,
     title: typeset(section.title),
     checks: checks.filter((check) => check.after === index).length,
-    prediction: !!section.prediction,
+    prediction: !!section.prediction || !!authoredPrediction(authored, section.title),
   }));
   return [
     ...sections,
@@ -76,13 +83,22 @@ export function stepCandidates(
   exampleIndex: number,
   stepIndex: number,
   max = 3,
-): StepChoice[] {
+  authored?: AuthoredExample,
+): TextChoice[] {
   const example = examples[exampleIndex];
   const step = example?.steps[stepIndex];
   if (!step) return [];
   const truth = stepText(step);
   const seen = new Set([norm(truth)]);
-  const out: StepChoice[] = [{ text: truth, correct: true }];
+  const out: TextChoice[] = [{ text: truth, correct: true }];
+  // 0. Yazılmış yanlış adaylar, gerekçeleriyle, önce gelir.
+  for (const wrong of authoredDistractors(authored, example.title, stepIndex)) {
+    const text = typeset(wrong.text);
+    const key = norm(text);
+    if (!key || seen.has(key) || out.length >= max) continue;
+    seen.add(key);
+    out.push({ text, reason: typeset(wrong.why) });
+  }
   const add = (candidate: Step | undefined, reason: string) => {
     if (!candidate || out.length >= max) return;
     const text = stepText(candidate);
@@ -116,15 +132,46 @@ export function exampleSteps(
   examples: readonly WorkedExample[],
   exampleIndex: number,
   mode: ExampleMode | "choose-all",
+  authored?: AuthoredExample,
 ): StepDef[] {
   const example = examples[exampleIndex];
   if (!example) return [];
+  const own = authored?.example === example.title ? authored : undefined;
+  const labels = own?.labels?.length === example.steps.length ? own.labels : undefined;
   return example.steps.map((step, k) => {
-    const def: StepDef = { title: typeset(step.label), text: stepText(step) };
+    const def: StepDef = { title: typeset(labels?.[k] ?? step.label), text: stepContent(step), key: stepText(step) };
     if (mode === "reveal" || k === 0) return def;
-    const choices = stepCandidates(examples, exampleIndex, k);
+    const choices = stepCandidates(examples, exampleIndex, k, 3, own);
     return choices.length ? { ...def, choices } : def;
   });
+}
+
+/**
+ * Açılmış adımın görünümü: açıklama, varsa işlem satırı ayrı bir satırda.
+ * Adaylar düz metin kalır ki doğru aday biçiminden belli olmasın.
+ */
+export function stepContent(step: Step): ReactNode {
+  if (!step.expression) return typeset(step.explanation);
+  return [
+    typeset(step.explanation),
+    " ",
+    createElement("span", { key: "x", className: "player-step-expr" }, typeset(step.expression)),
+  ];
+}
+
+function authoredDistractors(authored: AuthoredExample | undefined, title: string, stepIndex: number) {
+  if (!authored || authored.example !== title) return [];
+  return authored.steps?.find((s) => s.step === stepIndex)?.distractors ?? [];
+}
+
+/** Ders için yazılmış örnek kaydı (örnek başlığıyla). */
+export function authoredExample(lesson: AuthoredLesson | undefined, title: string): AuthoredExample | undefined {
+  return lesson?.examples?.find((example) => example.example === title);
+}
+
+/** Bölüm için yazılmış tahmin (bölüm başlığıyla). */
+export function authoredPrediction(lesson: AuthoredLesson | undefined, section: string): AuthoredPrediction | undefined {
+  return lesson?.predictions?.find((prediction) => prediction.section === section);
 }
 
 export type RecallCard = { key: string; prompt: string; answer: string; group?: string };

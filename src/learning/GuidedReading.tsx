@@ -21,10 +21,11 @@ import { RecallCheckCard, revealIn } from "./RecallCheckCard";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 import { animate, duration, easing } from "../motion/motion";
 import { readGuideMode, writeGuideMode, type GuideMode } from "./player/mode";
-import { buildScenes, ratingCounts, recallCards, weakCards } from "./player/adapters";
+import { authoredPrediction, buildScenes, ratingCounts, recallCards, weakCards } from "./player/adapters";
 import { RecallDeck, RetrievalCard, RoundSummary } from "./player/Retrieval";
 import { ExamplePlayer } from "./player/ExamplePlayer";
-import { FigurePrompt, SectionPrediction } from "./player/Prediction";
+import { AuthoredSectionPrediction, FigurePrompt, SectionPrediction } from "./player/Prediction";
+import { useAuthoredLesson } from "./authored";
 import type { RecallRating } from "../ui/interactive";
 import "./player/player.css";
 
@@ -244,7 +245,9 @@ export function GuidedReading({
   }
   // Player state lives only in this session: ratings are not evidence.
   const cards = useMemo(() => recallCards(guide, checks), [guide, checks]);
-  const scenes = useMemo(() => buildScenes(guide, checks), [guide, checks]);
+  // Yazılmış etkileşimler yalnız sayfa sayfa oynatıcıda kullanılır; “Tümünü gör” değişmez.
+  const authored = useAuthoredLesson(guide.id);
+  const scenes = useMemo(() => buildScenes(guide, checks, authored), [guide, checks, authored]);
   const [ratings, setRatings] = useState<Record<string, RecallRating>>({});
   const rate = (key: string, rating: RecallRating) => setRatings((value) => ({ ...value, [key]: rating }));
   const [phase, setPhase] = useState<"deck" | "round" | "end">(guide.recall.length ? "deck" : "end");
@@ -515,7 +518,12 @@ export function GuidedReading({
           return (
             <section className="guide-section player-scene" key={section.title} id={`${prefix}-${i}`}>
               <h2 tabIndex={-1}>{typeset(section.title)}</h2>
-              {section.prediction ? (
+              {authoredPrediction(authored, section.title) ? (
+                <AuthoredSectionPrediction
+                  key={`${guide.id}-${i}`}
+                  prediction={authoredPrediction(authored, section.title)!}
+                />
+              ) : section.prediction ? (
                 <SectionPrediction prediction={section.prediction} />
               ) : (
                 sectionFigureGuideIds.has(guide.id) && (
@@ -549,7 +557,7 @@ export function GuidedReading({
         {current === guide.sections.length && (
           <section className="guide-examples player-scene" id={`${prefix}-examples`}>
             <h2 tabIndex={-1}>Çözümlü örnekler</h2>
-            <ExamplePlayer guide={guide} />
+            <ExamplePlayer guide={guide} authored={authored} />
             <PageTurn next={guide.sections.length + 1} title={pageTitle(guide.sections.length + 1)} onTurn={goTo} />
           </section>
         )}

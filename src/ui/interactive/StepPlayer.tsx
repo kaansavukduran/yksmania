@@ -1,6 +1,6 @@
 import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, RotateCcw, X } from "lucide-react";
-import { letter, seedFrom, shuffle, stepAdvance, stepBack, stepNeedsChoice, stepPick, stepStart, stepSummary, type StepDef, type StepState, type StepSummary } from "./core";
+import { letter, seedFrom, shuffle, stepAdvance, stepKey, stepBack, stepNeedsChoice, stepPick, stepStart, stepSummary, type StepDef, type StepState, type StepSummary } from "./core";
 import { Feedback } from "./Feedback";
 import "./ix.css";
 import "./StepPlayer.css";
@@ -182,7 +182,7 @@ export function StepPlayer({ title, given, steps, answer, mode = "reveal", shuff
             {(shuffleChoices
               ? shuffle(
                   current.choices.map((_, i) => i),
-                  seedFrom(`${current.text}#${state.revealed}`),
+                  seedFrom(`${stepKey(current, state.revealed)}#${state.revealed}`),
                 )
               : current.choices.map((_, i) => i)
             ).map((i, shown) => {

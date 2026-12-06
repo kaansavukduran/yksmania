@@ -1,47 +1,45 @@
-import { useEffect, useId, useState } from "react";
-import { Eye, Lightbulb } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Lightbulb } from "lucide-react";
+import { Predict } from "../../ui/interactive";
 import type { RecallEntry } from "../guides/types";
+import type { AuthoredPrediction } from "../authored/types";
 import { typeset } from "../../domain/typeset";
 import { figurePrompt } from "./adapters";
 
+/*
+ * Bölüm tahminleri öğrenme kanıtı değildir: sonuç hiçbir yere bildirilmez,
+ * XP, ustalık ya da kayıt üretmez. Bu dosya depoya ve kayda dokunmaz.
+ */
+
 /**
- * Yazılmış bölüm tahmini: önce kendi tahminin, sonra açıklama. Tahmin serbest
- * metindir ve puanlanmaz; öğrenci açıklamayla kendisi karşılaştırır.
+ * Rehberdeki serbest tahmin: önce kendi tahminin, sonra açıklama. Tahmin
+ * serbest metindir ve puanlanmaz; öğrenci açıklamayla kendisi karşılaştırır.
  */
 export function SectionPrediction({ prediction }: { prediction: RecallEntry }) {
-  const id = useId();
-  const [guess, setGuess] = useState("");
-  const [open, setOpen] = useState(false);
   return (
-    <aside className="ix player-predict" aria-labelledby={`${id}-q`}>
-      <p className="ix-kicker">Önce tahmin et</p>
-      <p id={`${id}-q`} className="ix-prompt">
-        {typeset(prediction.prompt)}
-      </p>
-      {open ? (
-        <>
-          {guess.trim() && (
-            <p className="player-own-answer small">
-              <strong>Tahminin:</strong> {guess.trim()}
-            </p>
-          )}
-          <p className="player-predict-answer" role="status">
-            {typeset(prediction.answer)}
-          </p>
-        </>
-      ) : (
-        <div className="player-commit">
-          <label htmlFor={`${id}-g`} className="small">
-            Tahminin (isteğe bağlı, puanlanmaz)
-          </label>
-          <textarea id={`${id}-g`} rows={2} maxLength={400} value={guess} onChange={(e) => setGuess(e.target.value)} />
-          <button type="button" className="secondary" onClick={() => setOpen(true)}>
-            <Eye size={17} aria-hidden="true" />
-            Tahminimi karşılaştır
-          </button>
-        </div>
-      )}
-    </aside>
+    <div className="player-predict">
+      <Predict text prompt={typeset(prediction.prompt)} explanation={typeset(prediction.answer)} reason={false} />
+    </div>
+  );
+}
+
+/**
+ * Yazılmış şıklı bölüm tahmini. Bölüm okunmadan önce sorulur; açılınca seçilen
+ * ve doğru şıkkın gerekçesi görünür. Bölüm metni tahmini çözer.
+ */
+export function AuthoredSectionPrediction({ prediction }: { prediction: AuthoredPrediction }) {
+  return (
+    <div className="player-predict">
+      <Predict
+        prompt={typeset(prediction.question)}
+        options={prediction.options.map(typeset)}
+        answer={prediction.answer}
+        optionReasons={prediction.why.map(typeset)}
+        explanation="Bölüm bunun nedenini aşağıda adım adım açıklıyor."
+        reason={false}
+        labels={{ kicker: "Okumadan önce tahmin et" }}
+      />
+    </div>
   );
 }
 

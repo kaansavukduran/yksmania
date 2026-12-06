@@ -22,6 +22,11 @@ export type PredictLabels = {
   missed: string;
   reasonNote: string;
   again: string;
+  textLabel: string;
+  textOptional: string;
+  compared: string;
+  whyChosen: string;
+  whyAnswer: string;
 };
 
 export const predictLabels: PredictLabels = {
@@ -41,6 +46,11 @@ export const predictLabels: PredictLabels = {
   missed: "Tahminin tutmadı; nedenini aşağıda karşılaştır.",
   reasonNote: "Senin gerekçen:",
   again: "Yeniden tahmin et",
+  textLabel: "Tahminin",
+  textOptional: " (isteğe bağlı, puanlanmaz)",
+  compared: "Tahminini açıklamayla karşılaştır.",
+  whyChosen: "Seçtiğin şık:",
+  whyAnswer: "Doğru şık:",
 };
 
 export type PredictResult = {
@@ -52,41 +62,83 @@ export type PredictResult = {
   attempt: number;
 };
 
+/** Serbest metin kipinde sonuç: puan yoktur, yalnız yazılan tahmin. */
+export type PredictTextResult = {
+  text: string;
+  reason?: string;
+  attempt: number;
+};
+
 type Common = {
   prompt: string;
   /** Açıldıktan sonra gösterilen asıl sonuç (ne oldu). */
   outcome?: string;
-  explanation: string;
+  /** Açıklama; serbest metin kipinde karşılaştırılacak asıl cevap. */
+  explanation?: string;
   /** Gerekçe alanı: false yok, true isteğe bağlı, "required" zorunlu. Varsayılan true. */
   reason?: boolean | "required";
   labels?: Partial<PredictLabels>;
   id?: string;
   disabled?: boolean;
+};
+export type PredictChoiceProps = Common & {
+  options: string[];
+  answer: number;
+  /** Şık başına bir satırlık gerekçe; açılınca seçilen ve doğru şıkkınki gösterilir. */
+  optionReasons?: string[];
+  unit?: never;
+  text?: never;
   onResult?: (result: PredictResult) => void;
 };
-export type PredictChoiceProps = Common & { options: string[]; answer: number; unit?: never };
-export type PredictNumberProps = Common & NumberSpec & { options?: undefined; unit?: string };
-export type PredictProps = PredictChoiceProps | PredictNumberProps;
+export type PredictNumberProps = Common &
+  NumberSpec & { options?: undefined; optionReasons?: never; unit?: string; text?: never; onResult?: (result: PredictResult) => void };
+/**
+ * Şıksız serbest metin tahmini. Puanlanmaz: açılınca öğrenci kendi
+ * tahminini açıklamayla kendisi karşılaştırır.
+ */
+export type PredictTextProps = Common & {
+  text: true;
+  /** Boş tahminle karşılaştırmaya izin verme. Varsayılan false (isteğe bağlı). */
+  requireGuess?: boolean;
+  options?: undefined;
+  optionReasons?: never;
+  answer?: never;
+  unit?: never;
+  onResult?: (result: PredictTextResult) => void;
+};
+export type PredictProps = PredictChoiceProps | PredictNumberProps | PredictTextProps;
 
 /**
  * Tahmin et, gerekçe yaz, karşılaştır. Seçenekli ya da serbest sayısal tahmin.
  * Gerekçe puanlanmaz; sonuç `onResult` ile bildirilir, kayıt çağıranın işidir.
  */
 export function Predict(props: PredictProps) {
-  const { prompt, outcome, explanation, reason = true, labels, id, disabled, onResult } = props;
+  const { prompt, outcome, explanation, reason = true, labels, id, disabled } = props;
   const L = { ...predictLabels, ...labels };
   const auto = useId();
   const base = id ?? auto;
   const choice = Array.isArray(props.options);
+  const free = props.text === true;
   const [selected, setSelected] = useState<number | null>(null);
   const [raw, setRaw] = useState("");
   const [why, setWhy] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [revealed, setRevealed] = useState<{ guess: number; correct: boolean } | null>(null);
+  const [freeShown, setFreeShown] = useState<string | null>(null);
   const attempt = useRef(0);
   const firstControl = useRef<HTMLElement | null>(null);
 
   function compare() {
+    if (free) {
+      const text = raw.trim();
+      if (props.requireGuess && !text) return setError(L.needGuess);
+      if (reason === "required" && !why.trim()) return setError(L.needReason);
+      setError(null);
+      attempt.current += 1;
+      setFreeShown(text);
+      props.onResult?.({ text, reason: why.trim() || undefined, attempt: attempt.current });
+      return;
+    }
     let guess: number;
     if (choice) {
       if (selected === null) return setError(L.needGuess);
@@ -99,22 +151,34 @@ export function Predict(props: PredictProps) {
     if (reason === "required" && !why.trim()) return setError(L.needReason);
     setError(null);
     const correct = choice
-      ? predictCorrect({ kind: "choice", answer: props.answer }, guess)
-      : predictCorrect({ kind: "number", answer: props.answer, tolerance: (props as PredictNumberProps).tolerance, relativeTolerance: (props as PredictNumberProps).relativeTolerance }, guess);
+      ? predictCorrect({ kind: "choice", answer: (props as PredictChoiceProps).answer }, guess)
+      : predictCorrect({ kind: "number", answer: (props as PredictNumberProps).answer, tolerance: (props as PredictNumberProps).tolerance, relativeTolerance: (props as PredictNumberProps).relativeTolerance }, guess);
     attempt.current += 1;
     setRevealed({ guess, correct });
-    onResult?.({ guess, correct, reason: why.trim() || undefined, attempt: attempt.current });
+    (props as PredictChoiceProps | PredictNumberProps).onResult?.({ guess, correct, reason: why.trim() || undefined, attempt: attempt.current });
   }
 
   function again() {
     setRevealed(null);
+    setFreeShown(null);
     setSelected(null);
     setRaw("");
     requestAnimationFrame(() => firstControl.current?.focus());
   }
 
-  const unit = !choice ? props.unit : undefined;
+  const unit = !choice && !free ? props.unit : undefined;
   const show = (g: number) => (choice ? `${letter(g)}) ${props.options![g]}` : `${formatNumberTr(g)}${unit ? ` ${unit}` : ""}`);
+  // Şık metni zaten noktalama ile bitiyorsa ikinci nokta eklenmez.
+  const sentence = (text: string) => (/[.!?…]$/.test(text) ? text : `${text}.`);
+  const answer = (props as PredictChoiceProps | PredictNumberProps).answer;
+  const reasons = choice ? (props as PredictChoiceProps).optionReasons : undefined;
+  const reasonLines = (g: number) => {
+    if (!reasons) return [];
+    const lines: string[] = [];
+    if (reasons[g]) lines.push(`${g === answer ? L.whyAnswer : L.whyChosen} ${letter(g)}) ${reasons[g]}`);
+    if (g !== answer && reasons[answer]) lines.push(`${L.whyAnswer} ${letter(answer)}) ${reasons[answer]}`);
+    return lines;
+  };
   const errorId = `${base}-err`;
 
   return (
@@ -155,6 +219,27 @@ export function Predict(props: PredictProps) {
               </button>
             );
           })}
+        </div>
+      ) : free ? (
+        <div className="ix-field">
+          <label htmlFor={`${base}-n`}>
+            {L.textLabel}
+            {props.requireGuess ? "" : L.textOptional}
+          </label>
+          <textarea
+            id={`${base}-n`}
+            ref={(el) => void (firstControl.current = el)}
+            rows={2}
+            maxLength={400}
+            value={raw}
+            disabled={disabled}
+            readOnly={freeShown !== null}
+            aria-describedby={error ? errorId : undefined}
+            onChange={(e) => {
+              setRaw(e.target.value);
+              setError(null);
+            }}
+          />
         </div>
       ) : (
         <div className="ix-field">
@@ -214,15 +299,35 @@ export function Predict(props: PredictProps) {
           {error}
         </p>
       )}
-      {revealed ? (
+      {freeShown !== null ? (
+        <Feedback
+          focusOnMount
+          tone="info"
+          title={L.compared}
+          body={[
+            ...(freeShown ? [`${L.yourGuess} “${freeShown}”`] : []),
+            ...(outcome ? [outcome] : []),
+            ...(explanation ? [explanation] : []),
+            ...(why.trim() ? [`${L.reasonNote} “${why.trim()}”`] : []),
+          ]}
+        >
+          <div className="ix-actions">
+            <button type="button" className="secondary" onClick={again}>
+              <RotateCcw size={16} aria-hidden="true" />
+              {L.again}
+            </button>
+          </div>
+        </Feedback>
+      ) : revealed ? (
         <Feedback
           focusOnMount
           tone={revealed.correct ? "correct" : "wrong"}
           title={revealed.correct ? L.matched : L.missed}
           body={[
-            `${L.yourGuess} ${show(revealed.guess)}. ${L.actual} ${show(props.answer)}.`,
+            `${L.yourGuess} ${sentence(show(revealed.guess))} ${L.actual} ${sentence(show(answer))}`,
             ...(outcome ? [outcome] : []),
-            explanation,
+            ...reasonLines(revealed.guess),
+            ...(explanation ? [explanation] : []),
             ...(why.trim() ? [`${L.reasonNote} “${why.trim()}”`] : []),
           ]}
         >

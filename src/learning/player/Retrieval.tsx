@@ -21,15 +21,13 @@ export function RetrievalCard({
   const id = useId();
   const [typed, setTyped] = useState("");
   const [committed, setCommitted] = useState(false);
+  const [flipped, setFlipped] = useState(false);
   const root = useRef<HTMLDivElement>(null);
-  const flipNow = useRef(false);
+  const focusRating = useRef(false);
   useEffect(() => {
-    if (!committed || !flipNow.current) return;
-    flipNow.current = false;
-    // FlipCard denetimsizdir: çevirme kendi düğmesiyle yapılır, odak
-    // değerlendirmeye geçer.
-    const flip = root.current?.querySelector<HTMLButtonElement>(".ix-flip .ix-actions button");
-    flip?.click();
+    if (!committed || !focusRating.current) return;
+    focusRating.current = false;
+    // Kart denetimli olarak çevrildi; odak değerlendirmeye geçer.
     requestAnimationFrame(() =>
       root.current?.querySelector<HTMLButtonElement>(".ix-flip-rating")?.focus({ preventScroll: true }),
     );
@@ -41,6 +39,8 @@ export function RetrievalCard({
         front={card.prompt}
         back={card.answer}
         labels={{ kicker: card.group ?? kicker }}
+        flipped={flipped}
+        onFlip={setFlipped}
         onRate={(rating) => onRate?.(card.key, rating)}
       />
       {committed ? (
@@ -65,7 +65,8 @@ export function RetrievalCard({
             type="button"
             className="primary"
             onClick={() => {
-              flipNow.current = true;
+              focusRating.current = true;
+              setFlipped(true);
               setCommitted(true);
             }}
           >

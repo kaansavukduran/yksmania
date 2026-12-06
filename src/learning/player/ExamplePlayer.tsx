@@ -2,8 +2,9 @@ import { lazy, Suspense, useId, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Eye, TriangleAlert } from "lucide-react";
 import { StepPlayer } from "../../ui/interactive";
 import type { LessonGuide } from "../guides/types";
+import type { AuthoredLesson } from "../authored/types";
 import { typeset } from "../../domain/typeset";
-import { exampleMode, exampleSteps, type ExampleMode } from "./adapters";
+import { authoredExample, exampleMode, exampleSteps, type ExampleMode } from "./adapters";
 
 const SectionFigure = lazy(() =>
   import("../sectionFigures/registry").then((m) => ({ default: m.SectionFigure })),
@@ -16,11 +17,12 @@ const kickers: Record<ExampleMode, string> = {
 };
 
 /** Bir çözümlü örnek: tam, sönümlü (aday seçmeli) ya da önce cevap isteyen. */
-function ExampleCard({ guide, index }: { guide: LessonGuide; index: number }) {
+function ExampleCard({ guide, index, authored }: { guide: LessonGuide; index: number; authored?: AuthoredLesson }) {
   const id = useId();
   const example = guide.examples[index];
   const mode = exampleMode(index, guide.examples.length);
-  const steps = useMemo(() => exampleSteps(guide.examples, index, mode), [guide.examples, index, mode]);
+  const written = authoredExample(authored, example.title);
+  const steps = useMemo(() => exampleSteps(guide.examples, index, mode, written), [guide.examples, index, mode, written]);
   const [done, setDone] = useState(false);
   const [own, setOwn] = useState("");
   const [committed, setCommitted] = useState(mode !== "commit");
@@ -67,7 +69,7 @@ function ExampleCard({ guide, index }: { guide: LessonGuide; index: number }) {
             </p>
           )}
           <StepPlayer
-            key={`${guide.id}-${index}-${mode}`}
+            key={`${guide.id}-${index}-${mode}-${written ? "a" : "d"}`}
             title="Çözüm adımları"
             steps={steps}
             mode={mode === "reveal" ? "reveal" : "choose"}
@@ -96,7 +98,7 @@ function ExampleCard({ guide, index }: { guide: LessonGuide; index: number }) {
 }
 
 /** Çözümlü örnekler sahnesi: örnekler tek tek, kendi küçük sayfalayıcısıyla. */
-export function ExamplePlayer({ guide }: { guide: LessonGuide }) {
+export function ExamplePlayer({ guide, authored }: { guide: LessonGuide; authored?: AuthoredLesson }) {
   const [index, setIndex] = useState(0);
   const box = useRef<HTMLDivElement>(null);
   const count = guide.examples.length;
@@ -116,7 +118,7 @@ export function ExamplePlayer({ guide }: { guide: LessonGuide }) {
       <p className="small muted">
         İlk örnek adım adım açılır. Sonrakilerde sıradaki adımı sen seçersin; son örnekte önce kendi cevabını verirsin.
       </p>
-      <ExampleCard key={index} guide={guide} index={index} />
+      <ExampleCard key={index} guide={guide} index={index} authored={authored} />
       <nav className="player-example-nav" aria-label="Çözümlü örnekler">
         <button type="button" className="secondary" disabled={index === 0} onClick={() => go(index - 1)}>
           <ArrowLeft size={17} aria-hidden="true" />

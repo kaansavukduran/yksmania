@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 /*
  * Ortak etkileşimlerin saf mantığı. React, DOM ve depolama bilmez; her
  * bileşen kararını buradan alır ve birim testleri yalnız bu dosyayı sınar.
@@ -279,8 +280,19 @@ export const attemptsLeft = (state: QuizState, policy: AttemptPolicy) =>
 
 /* ---------- Adım oynatıcı ---------- */
 
-export type StepChoice = { text: string; correct?: boolean; reason?: string };
-export type StepDef = { text: string; title?: string; choices?: StepChoice[] };
+/**
+ * Adım ve aday metni düz metin ya da biçimli içerik olabilir (örneğin işlem
+ * satırı ayrı bir öğede). Biçimli içerikte adayların kararlı karışımı için
+ * `key` ver; düz metinde metnin kendisi kullanılır.
+ */
+export type StepChoice = { text: ReactNode; key?: string; correct?: boolean; reason?: ReactNode };
+export type StepDef = { text: ReactNode; key?: string; title?: ReactNode; choices?: StepChoice[] };
+
+/** Adımın karışım tohumu için kararlı metin. */
+export function stepKey(step: Pick<StepDef, "text" | "key">, index: number): string {
+  if (step.key) return step.key;
+  return typeof step.text === "string" || typeof step.text === "number" ? String(step.text) : `#${index}`;
+}
 
 export type StepState = {
   /** Açılmış adım sayısı. */

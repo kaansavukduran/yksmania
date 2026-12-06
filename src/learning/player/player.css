@@ -169,10 +169,20 @@
   margin-block-start: 0.2rem;
   color: var(--accent);
 }
-.player-predict-answer {
-  margin: 0.75rem 0 0;
-  padding-inline-start: 0.8rem;
-  border-inline-start: 3px solid var(--accent);
+/* Bölüm tahmini: bölüm metninden önce, kendi kartında. */
+.player-predict {
+  min-width: 0;
+  margin-block: 0.5rem 1.1rem;
+}
+.player-predict .ix {
+  margin-bottom: 0;
+}
+/* Açılmış adımda işlem satırı açıklamanın altında, taşmadan. */
+.player-step-expr {
+  display: block;
+  margin-block-start: 0.2rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 }
 
 /* Geri getirme: önce cevap, sonra kart. */

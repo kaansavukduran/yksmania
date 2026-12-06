@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react";
+import { useId, useState } from "react";
 import { CircleCheck, CircleHelp, CircleX, Repeat2 } from "lucide-react";
 import "./ix.css";
 import "./FlipCard.css";
@@ -42,6 +42,13 @@ export type FlipCardProps = {
   /** Her değerlendirmede çağrılır. Kayıt yazmaz; kanıt olup olmadığına çağıran karar verir. */
   onRate?: (rating: RecallRating) => void;
   onFlip?: (flipped: boolean) => void;
+  /** Denetimsiz kullanımda ilk yüz: true ise kart cevap yüzüyle açılır. */
+  defaultFlipped?: boolean;
+  /**
+   * Denetimli kullanım: verilirse görünen yüzü çağıran belirler, çevirme
+   * düğmesi yalnız `onFlip` çağırır. Değişiklik aynı geçişle çevrilir.
+   */
+  flipped?: boolean;
 };
 
 const RATINGS: { key: RecallRating; Icon: typeof CircleCheck }[] = [
@@ -54,17 +61,17 @@ const RATINGS: { key: RecallRating; Icon: typeof CircleCheck }[] = [
  * Çevrilen hatırlama kartı ve öz değerlendirme. İki yüz aynı ızgara hücresinde
  * durur, kart yüksekliği değişmez; görünmeyen yüz erişilebilirlik ağacından çıkar.
  */
-export function FlipCard({ front, back, hint, labels, id, onRate, onFlip }: FlipCardProps) {
+export function FlipCard({ front, back, hint, labels, id, onRate, onFlip, defaultFlipped = false, flipped: controlled }: FlipCardProps) {
   const L = { ...flipCardLabels, ...labels };
   const auto = useId();
   const base = id ?? auto;
-  const [flipped, setFlipped] = useState(false);
+  const [own, setOwn] = useState(defaultFlipped);
+  const flipped = controlled ?? own;
   const [rating, setRating] = useState<RecallRating | null>(null);
-  const toggle = useRef<HTMLButtonElement>(null);
 
   function flip() {
     const next = !flipped;
-    setFlipped(next);
+    if (controlled === undefined) setOwn(next);
     onFlip?.(next);
   }
 
@@ -87,7 +94,7 @@ export function FlipCard({ front, back, hint, labels, id, onRate, onFlip }: Flip
         </div>
       </div>
       <div className="ix-actions">
-        <button ref={toggle} type="button" className="secondary" aria-expanded={flipped} onClick={flip}>
+        <button type="button" className="secondary" aria-expanded={flipped} onClick={flip}>
           <Repeat2 size={16} aria-hidden="true" />
           {flipped ? L.flipBack : L.flip}
         </button>
