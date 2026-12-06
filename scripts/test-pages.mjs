@@ -1272,6 +1272,15 @@ try {
         .getByRole("textbox", { name: "Ders veya konu ara", exact: true })
         .fill(unit.title);
       await page.locator(`.ready-topic[data-lesson-id="${unit.id}"]`).click();
+      if (unit === units[0]) {
+        const modes = page.getByRole("group", { name: "Okuma biçimi", exact: true });
+        await expect(modes.getByRole("button", { name: /^Sayfa sayfa/ })).toHaveAttribute("aria-pressed", "true");
+        await page.getByRole("button", { name: "Sonraki sayfa", exact: true }).click();
+        await expect(page.getByRole("progressbar", { name: "Anlatımda konum" })).toHaveAttribute("aria-valuenow", "2");
+        const all = modes.getByRole("button", { name: "Tümünü gör", exact: true });
+        await all.click();
+        await expect(all).toHaveAttribute("aria-pressed", "true");
+      }
       const lab = page.locator(unit.selector || `[data-forge011="${unit.id}"]`);
       await expect(lab).toBeVisible();
       const model = lab.locator(unit.model || "svg").first();

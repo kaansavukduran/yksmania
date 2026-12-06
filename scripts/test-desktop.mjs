@@ -181,6 +181,15 @@ try {
     await page.getByRole("button", { name: "TYT", exact: true }).click();
     await page.getByRole("button", { name: /Kimya.*17 konu/ }).click();
     await page.getByRole("button", { name: title }).click();
+    if (i === 0) {
+      const modes = page.getByRole("group", { name: "Okuma biçimi", exact: true });
+      await expect(modes.getByRole("button", { name: /^Sayfa sayfa/ })).toHaveAttribute("aria-pressed", "true");
+      await page.getByRole("button", { name: "Sonraki sayfa", exact: true }).click();
+      await expect(page.getByRole("progressbar", { name: "Anlatımda konum" })).toHaveAttribute("aria-valuenow", "2");
+      const all = modes.getByRole("button", { name: "Tümünü gör", exact: true });
+      await all.click();
+      await expect(all).toHaveAttribute("aria-pressed", "true");
+    }
     await expect(page.locator(".chemistry-lab")).toBeVisible();
     if (!i) {
       await page
@@ -971,7 +980,7 @@ try {
   await navigate("Dünyam");
   await expect(
     page.getByRole("img", { name: /Genel konu çalışma ilerlemesi/ }),
-  ).toHaveAttribute("aria-label", /1\/510 konu/);
+  ).toHaveAttribute("aria-label", /1\/513 konu/);
   await expect(
     page.getByRole("region", { name: "TYT konu ağacı", exact: true }),
   ).toBeVisible();
@@ -1203,7 +1212,7 @@ try {
   await expect(page.locator(".stat-number").first()).toHaveText("0");
   await expect(
     page.getByRole("region", { name: "Konu planı", exact: true }),
-  ).toContainText("0/510");
+  ).toContainText("0/513");
   await openSheet("Hücre Organelleri");
   await expect(
     page.getByRole("textbox", { name: "Notun", exact: true }),
