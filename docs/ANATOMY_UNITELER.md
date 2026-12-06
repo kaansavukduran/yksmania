@@ -40,7 +40,9 @@ Sayfalar, TTKB’nin 581 sayfalık 2026 YKS belgesinde tasarıma başlanacak fiz
 | Mantık · Sembolik mantık | Bağlaç veya parantez değişince doğruluk tablosunun etkilenen satırlarını işaretle. | 244–245 |
 | Din kültürü · İnanç, ahlak ve yorum | Kaynaklı metinde kavramı ve dayanağını seç, gerekçeyi iki örnekte karşılaştır. | 54, 65–66, 70 |
 | Din kültürü · Dinler ve kültür | Tarih, coğrafya, kurum ve uygulamayı ilgili geleneğin kendi bağlamında eşleştir. | 67, 73 |
-| Alternatif felsefe grubu | Resmî kitapçık yönergesine göre doğru yolu sun. Aynı konu havuzunu alternatif görev ve ölçme hedefleriyle bağla. | Sınava giriş koşulu için ilgili yılın ÖSYM kılavuzu doğrulanacak. |
+| Alternatif felsefe grubu | Resmî kitapçık yönergesine göre doğru yolu sun. Aynı konu havuzunu alternatif görev ve ölçme hedefleriyle bağla. | 2026 AYT kitapçığı, fiziksel s. 2. 2027 yönergesi bekleniyor. |
+
+2026 AYT kitapçığında Sosyal Bilimler-2 için iki yol vardır. Din Kültürü ve Ahlak Bilgisi dersini yasal olarak almak zorunda olan adaylar ile imam hatip öğrencileri ve mezunları 1–40. soruları cevaplar. Dersi yasal olarak almak zorunda olmayan veya farklı müfredatla alan adaylar 1–34 ve 41–46. soruları cevaplar. Ünite seçici bu ayrımı öğrenciye açıklamalı. 2027 seçeneği o yılın resmî yönergesiyle doğrulanacak. [ÖSYM 2026 AYT kitapçığı, fiziksel s. 2](https://dokuman.osym.gov.tr/pdfdokuman/2026/yks/tsk/yks_ayt_2026_kitapcik_kt12.pdf#page=2)
 
 ## Mevcut 341 müfredat kimliği
 
