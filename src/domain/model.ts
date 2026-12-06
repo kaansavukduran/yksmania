@@ -119,6 +119,10 @@ export const draftSchema = z.object({
   note: z.string().max(20000),
   startedAt: z.number(),
   reviewId: id.optional(),
+  // F4: order of the question ids opened in this draft (deterministic review
+  // shuffle or a repair subset). Optional: drafts without it keep the lesson
+  // order, exactly as before. Options are never reordered.
+  questionIds: z.array(id).min(1).max(100).optional(),
 });
 export type Draft = z.infer<typeof draftSchema>;
 export const reviewStages = [3, 7, 21] as const;

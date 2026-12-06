@@ -67,11 +67,20 @@ export function validateState(input: unknown): AppState {
   if (state.draft) {
     const d = state.draft;
     const lesson = lessonById(d.lessonId);
+    // Drafts without questionIds use the lesson order, as before.
+    const order = d.questionIds;
+    const current = !lesson
+      ? undefined
+      : order
+        ? lesson.questions.find((q) => q.id === order[d.index])
+        : lesson.questions[d.index];
     if (
       !lesson ||
-      d.index >= lesson.questions.length ||
-      (d.selected !== null &&
-        d.selected >= lesson.questions[d.index].options.length) ||
+      !current ||
+      (order &&
+        (new Set(order).size !== order.length ||
+          order.some((qid) => !lesson.questions.some((q) => q.id === qid)))) ||
+      (d.selected !== null && d.selected >= current.options.length) ||
       (!d.checked && (d.helpLevel ?? 0) > 0 && !d.hint) ||
       (d.reviewId && !reviewIds.has(d.reviewId))
     )

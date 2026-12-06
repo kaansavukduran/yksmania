@@ -16,7 +16,11 @@ const session: Session = {
   kind: "learn",
   minutes: 1,
   note: "",
-  responses: [],
+  // F4 XP rule (5 Aralık 2026): a session earns XP only when at least half of
+  // its answers are correct, so the reward fixtures carry one correct answer.
+  responses: [
+    { questionId: "q1", selected: 0, correct: true, assisted: false, confidence: "medium" },
+  ],
 };
 describe("day-ordinal review policy and real availability", () => {
   it("uses day 1 as the learning day, including month/year boundaries", () => {
