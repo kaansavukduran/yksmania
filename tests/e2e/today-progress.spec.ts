@@ -77,7 +77,7 @@ test("YKS-013 completed daily topics retain the actual four-of-five score offlin
     "5 soruda 4 doğru · 1 yanlış",
   );
   await expect(card(page)).toContainText(
-    "Bugünün hedefi: 5 konu · 1 tamamlandı",
+    "Sıradaki 5 konu · bugün 1 tamamlandı",
   );
   await expect(
     card(page)

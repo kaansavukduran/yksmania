@@ -5,6 +5,7 @@ test.use({ locale: "tr-TR", timezoneId: "Europe/Istanbul" });
 
 test("a finished 16-question session shows a fatigue curve and a +5 net compass from the saved answers only", async ({ page }) => {
   await page.goto("/#/today");
+  await page.locator(".today-more > summary").click();
   await page.locator(".smart-session").getByRole("button", { name: "30 dk · 16 soru" }).click();
   await expect(page.locator(".exam-question-meta")).toContainText("Soru 1 / 16");
   // Answer the first question with A, leave the rest blank.
