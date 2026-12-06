@@ -2,7 +2,7 @@
 
 Güncel devir, kaynak bağları ve sıradaki çalışma [LORE/STATUS.md](LORE/STATUS.md) başında.
 
-0.1113.0 adayı. Hareket zemini, cevap koreografisi, ders okuma geçişleri, Akademi konuşma balonları ve kimlik sözleşmesi testi. [Forge planı](docs/FORGE_PLAN.md)
+0.1114.0 adayı. Forge planının F0–F7 aşamaları: hareket zemini, cevap koreografisi, ortak etkileşim parçaları, sayfa sayfa ders oynatıcısı, sonuca bağlı tekrar ve ustalık, katı deneme, günlük paket ve seri, Akademi yolu, üç yeni AYT konusu, 175 yeni soru ve hızlı açılış. [Forge planı](docs/FORGE_PLAN.md)
 
 ## 0.1112.1 · Osmanlı tabloları ve dik üçgen modelleri
 

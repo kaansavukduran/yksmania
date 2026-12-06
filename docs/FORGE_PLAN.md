@@ -32,20 +32,22 @@ AYT Geometri planında dört başlık var. Katı cisimler başlığı yok. F5c s
 
 | Aşama | İş | Durum |
 | --- | --- | --- |
-| F0 Zemin | Hareket tokenları, tek hareket kapısı, kimlik sözleşmesi testi, gezinme hataları | 0.1113.0 |
-| F1 Cevap koreografisi | Doğru ve yanlış animasyonu, seri, Aion tepkisi, soru geçişi | 0.1113.0, Sorular ve Akademi. Deneme ve Akıllı oturum sırada |
-| F2 Figür motoru | `figureKit` öğelerine kararlı kimlik ve kareler arası geçiş. Ortak parçalar: sürgü, adım oynatıcı, tahmin ve karşılaştır, mikro sınav, sürükle sırala, sürükle eşleştir, zaman şeridi, sayısal giriş | Sırada |
-| F3 Ders oynatıcısı | Sayfa sayfa varsayılan. Tahmin, figür, mekanizma, çözümlü örnek, “sıradaki adımı sen seç”, denetlenen mikro kontrol. Mevcut rehber verisi adaptörle sahneye çevrilir | Bekliyor |
-| F4 Öğrenme motoru | Sonuca bağlı tekrar, konu ustalığı, katı deneme modu, deneme otopsisi, gerçekçi günlük plan, deneme yanlışlarının onarım kuyruğuna girmesi | Bekliyor |
-| F5 İçerik dalgası | AYT Geometri ve katı cisimler, AYT Matematik, Türkçe paragraf, şekilli fen soruları. Etkileşimi en düşük dersler: AYT Kimya, AYT Matematik, Din, Felsefe | F5c: 3 yeni konu, 45 soru. Video ve hikâye eşlemesi açık |
-| F6 Oyun hissi | Bugün’de tek günlük paket, görünür seri ve onarımla kazanılan seri koruması, ustalık haritası, yol görünümlü Akademi, konuşan Aion | Bekliyor |
-| F7 Performans | İçerik kaydının tembel yüklenmesi, keşif durumunun gecikmeli kaydı | F7b: açılış JS'si 8,97 MB'tan 0,38 MB'a (gzip), içerik ilk çizimden sonra gelir |
+| F0 Zemin | Hareket tokenları, tek hareket kapısı, kimlik sözleşmesi testi, gezinme hataları | Yapıldı |
+| F1 Cevap koreografisi | Doğru ve yanlış animasyonu, seri, Aion tepkisi, soru geçişi | Yapıldı: Sorular, Akademi, deneme ve Akıllı oturum |
+| F2 Figür motoru | `figureKit` öğelerine kararlı kimlik ve kareler arası geçiş. Ortak parçalar: sürgü, adım oynatıcı, tahmin ve karşılaştır, mikro sınav, sürükle sırala, sürükle eşleştir, zaman şeridi, sayısal giriş | Yapıldı: öğe kimliği ve kare geçişi, `src/ui/interactive` ortak parçaları |
+| F3 Ders oynatıcısı | Sayfa sayfa varsayılan. Tahmin, figür, mekanizma, çözümlü örnek, “sıradaki adımı sen seç”, denetlenen mikro kontrol. Mevcut rehber verisi adaptörle sahneye çevrilir | Yapıldı: sayfa sayfa oynatıcı varsayılan, “Tümünü gör” aynı kaldı |
+| F4 Öğrenme motoru | Sonuca bağlı tekrar, konu ustalığı, katı deneme modu, deneme otopsisi, gerçekçi günlük plan, deneme yanlışlarının onarım kuyruğuna girmesi | Yapıldı. Kurallar [kararlarda](../LORE/DECISIONS.md) |
+| F5 İçerik dalgası | AYT Geometri ve katı cisimler, AYT Matematik, Türkçe paragraf, şekilli fen soruları. Etkileşimi en düşük dersler: AYT Kimya, AYT Matematik, Din, Felsefe | Yapıldı: 130 yeni soru, 3 yeni konu ve 45 soru, dört derste 232 yazılmış tahmin ve 608 örnekte yazılmış yanlış adım. Yeni üç konunun videosu ve hikâyesi açık |
+| F6 Oyun hissi | Bugün’de tek günlük paket, görünür seri ve onarımla kazanılan seri koruması, ustalık haritası, yol görünümlü Akademi, konuşan Aion | Yapıldı: günlük paket, seri ve koruma, ustalık haritası, Akademi yolu ve bölge sınavı |
+| F7 Performans | İçerik kaydının tembel yüklenmesi, keşif durumunun gecikmeli kaydı | Yapıldı: açılış JS'si 8,97 MB'tan 0,38 MB'a (gzip), keşif yazımı sürükleme sırasında birleştirilir. Açık: içeriğin derse göre bölünmesi |
 
 ## Açık kararlar
 
+- Hedef tarih ve günlük dakika: 90 dakikayla 28 Şubat 2027 hedefi tutmuyor. Plan bunu gösterir, karar kullanıcıdadır.
+- Akademi yolundaki bölge adları ve karakterlerin tonu.
+- Deneme yanlışları Yanlışlarım'a yalnız düğmeyle girer. Otomatik giriş istenirse karar değişir.
 - Sayısal giriş ve sürükle eşleştir yanıtları puanlı kayda girecek mi? Kayıt şemasına ek alan gerekir.
-- XP yardımsız doğruya bağlanacak mı? Mevcut toplamlar yeniden hesaplanır.
-- Akademi listesi gruplanırsa kart sayısını sayan tarayıcı testleri birlikte güncellenir.
+- Yeni üç AYT konusunun videosu ve hikâyesi için denetlenmiş kaynak.
 
 ## Çalışma düzeni
 

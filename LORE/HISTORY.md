@@ -1,5 +1,9 @@
 # Önceki Forge durumları
 
+## 0.1113.0 · Hareket zemini ve cevap koreografisi
+
+- 0.1113.0 adayı. Hareket tokenları ve tek hareket kapısı, Sorular'da cevap koreografisi ve seri, ders okuma geçişleri, Akademi konuşma balonları, kimlik sözleşmesi testi. Ardından gelen F2–F7 işleri 0.1114.0 adayında toplandı. [Forge planı](../docs/FORGE_PLAN.md)
+
 ## 0.1112.1 · Osmanlı tabloları ve dik üçgen modelleri
 
 - 0.1112.1 adayı. Osmanlı kaynak tabloları, dik üçgen cetvel ve çatı modelleri, 2024 TYT 33 için kaynak çizimleri ve adım adım çözüm. [Kaynak ve denetim](../docs/TTKB2026_TYT_GEOMETRI.md#2024-tyt-33-iki-konumda-pisagor)
