@@ -95,3 +95,9 @@ Son adayın 375 piksel önizlemesinde paragraf, nefron, titrasyon, mercek ve har
 | İzohips | Birinci aralıkta 100'den 180 m'ye çıkış %8. İkinci aralıkta 180'den 120 m'ye iniş %6. İki aralığın yatay uzunluğu da 1 km. | Aynı yükseklik alanından izohipslerle birlikte profil üret. A–B kesitinin tersinde aynı fiziksel nokta aynı yüksekliği vermeli. |
 
 Dört sayısal örnekte sürgü klavyeyle değiştirildi. SVG ve yazılı ölçüm değişti, önceki ayara dönünce ölçüm birebir geri geldi. Ünite tablosunda bu gözlemler başlangıç kanıtıdır. Yeni grupta ilk iş hâlâ TYT-TUR-07'de cümleyi taşıma ve anlam bağını gösterme etkileşimidir.
+
+### Çevrimdışı paket kanıtı
+
+Son PR commit'inde GitHub 897 dosyadaki 8.806 testi ve üretim derlemesini tamamladı. Yerel Linux paketinde 118 çevrimdışı konu grubu, kapatıp yeniden açma, çözülen paragrafın yanıtı ve notu, deneme taslağı ve süre kaydı geçti. Görüntüleyici işleminde hata sayısı 0. İlk çalıştırmada fermantasyon dersinin sonuç alanı yeniden yüklemeden sonra beş saniyede görünmedi. Aynı commit'in tam tekrarında önceki sonuç ve kayıt geri geldi. Ardından altı bağımsız temiz profilde altı derslik Forge022 grubu tam olarak denendi. 36 ders denemesinin her birinde işlem, sayfa yenileme ve uygulama yeniden başlatılınca sonucun korunması doğrulandı. İlk bekleme hatasının nedeni kesinleşmedi. [Birim testleri ve derleme](https://github.com/kaansavukduran/yksmania/actions/runs/47706819710/job/146263149002)
+
+Yerel Pages kurulumunda 118 konu grubu ve 535 Akademi bölümüyle çevrimdışı kabul geçti. Eksik kaynak ve görüntüleyici hatası 0. Bu çalışmanın kaynağı `6d8e3188`. Sonraki `7d713a0e` yalnız masaüstü kabul betiğini değiştirdi. Üretim adresleri son kontrolde 0.1095.3 gösteriyordu. 0.1114.0 için PR'ın tam CI sonucunu ve ardından iki üretim adresini doğrula. Sıradaki eğitim işi TYT-TUR-07 / detail-274 / paragrafta-siralama.
