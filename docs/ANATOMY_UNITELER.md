@@ -4,41 +4,43 @@
 
 ## AYT Edebiyat ve Sosyal Bilimler için 33 öneri
 
-| Alan ve konu | Sahne, öğrenci müdahalesi ve öğrenme kanıtı |
-| --- | --- |
-| Edebiyat · Şiir bilgisi | Dizeyi hece, durak, ölçü, redif ve kafiye katmanlarında oku. Her tercihi ses ve görevle gerekçelendir. |
-| Edebiyat · Söz sanatları | Aynı dizedeki benzetme unsurlarını ve mecazı işaretle. Sözcük değişince hangi sanatın gerekçesinin kaybolduğunu göster. |
-| Edebiyat · Destan ve halk hikâyesi | Olay dizisini kur. Anlatıcı, motif ve sözlü gelenek için metinden birer kanıt seç. |
-| Edebiyat · Halk ve divan şiiri | İki metinde nazım birimi, ölçü, imge ve söyleyiş için bağımsız karşılaştırma yap. |
-| Edebiyat · Tanzimat, Servetifünun, Fecriati | Tarihli örnekleri yazar, tür, dil ve yayın çevresine göre diz. Dönem yargısının metindeki dayanağını seç. |
-| Edebiyat · Millî Edebiyat ve Cumhuriyet | Metinleri dil, anlatıcı, tema ve tür üzerinden karşılaştır. Tarih tek başına sınıflamaya yetmediğinde kanıt iste. |
-| Edebiyat · Roman ve hikâye | Anlatıcı değişince aynı olay hakkında okurun erişebildiği bilgiyi göster. Olay zamanı ve anlatma zamanını ayrı düzenle. |
-| Edebiyat · Tiyatro | Replik, çatışma, sahne yönergesi ve kişi ilişkisini sahne üzerinde eşleştir. |
-| Edebiyat · Öğretici metin | Aynı konuyu işleyen deneme ve makalede iddia, kişisel değerlendirme ve kanıt bölümlerini ayırt et. |
-| Edebiyat · Akımlar, yazar ve eser | Özgün kısa örnekte iki üslup özelliği seç, adayları daralt. Eser ve yazar bilgisini güvenilir bibliyografya ile doğrula. |
-| Tarih · İlk çağlar ve devlet düzenleri | Üretim, hukuk ve yönetim için aynı ölçütü iki arkeolojik/belgesel örneğe uygula. |
-| Tarih · Türk ve İslam devletleri | Bir kurumun farklı dönemlerdeki işlevini harita, tarih ve belgeden birlikte çıkar. |
-| Tarih · Osmanlı kuruluş ve klasik dönem | Bir kentin el değiştirmesini idari yapı ve ekonomik ağla ilişkilendir. Kanıtlanan sınır ve yaklaşık alanı ayır. |
-| Tarih · Değişim, diplomasi ve modernleşme | Bir antlaşmanın maddelerini önceki/sonraki durumla eşleştir. Yürürlük tarihi ve uzun vadeli sonucu ayrı göster. |
-| Tarih · Millî Mücadele ve inkılaplar | Karar, uygulama, belge ve sonuç kartlarını tarihe yerleştir. Neden-sonuç yorumunu belgesiyle göster. |
-| Tarih · Dünya savaşları, Soğuk Savaş, çağdaş gelişmeler | Aynı tarih aralığında Türkiye ve dünya katmanlarını aç. İttifak, kriz ve sonuçları kaynağa göre tart. |
-| Coğrafya · Biyoçeşitlilik ve döngüler | Kesitte yükselti ve nemi seç, biyom örneklerini karşılaştır. Karbon ve su için farklı akış göster. |
-| Coğrafya · Nüfus, göç ve şehirler | Tarih aralığını seç, miktar ile oranı ayrı göster. Kaynak, hedef ve net göç hesabını haritada denetlet. |
-| Coğrafya · Türkiye ekonomisi ve arazi kullanımı | Tarım, enerji ve sanayi katmanlarını topoğrafya ve ulaşım ağıyla karşılaştır. Coğrafi çıkarıma veri yılı ekle. |
-| Coğrafya · Ticaret, turizm ve bölgeler | Ölçütü değiştirerek işlevsel bölgeleri yeniden oluştur. Hacim ve yönü ayrı kodla. |
-| Coğrafya · Afet ve çevre politikaları | Aynı tehlikede farklı maruziyet ve kırılganlığı karşılaştır. Yargıyı seçilen veriyle sınat. |
-| Felsefe · Dönemler ve problemler | Aynı problemi iki özgün argüman üzerinden çöz. Varsayım değişince hangi sonucun dayanaksız kaldığını bul. |
-| Psikoloji · Araştırma ve davranış | Kurgusal bir deneyde bağımsız, bağımlı ve karıştırıcı değişkenleri ayır. Hangi çıkarımın mümkün olduğunu belirt. |
-| Psikoloji · Öğrenme, algı ve bellek | Örnek olayın zaman dizisini değiştir, öğrenme türünün hangi kanıtla sınıflandırıldığını incele. |
-| Psikoloji · Gelişim ve kişilik | İki yaklaşımı aynı kurgusal gözleme uygula. Gözlemle teorik yorumu ayırt et. |
-| Sosyoloji · Birey, grup ve toplumsal yapı | Aynı kişinin farklı ortamlardaki statü, rol ve beklentilerini örnek olay üzerinde eşleştir. |
-| Sosyoloji · Kültür, kurum ve değişme | İki döneme ait kaynaklı örneği aynı ölçütlerle incele. Değişme iddiasını kaynağa bağla. |
-| Sosyoloji · Araştırma | Örnekleme yöntemini değiştir. Karşılaştırılabilir kurgusal veriyle seçilim yanlılığını görünür kıl. |
-| Mantık · Kavram, önerme ve kıyas | Terimleri ve niceliği değiştir, sonucu çürüten karşı örnek kur. |
-| Mantık · Sembolik mantık | Bağlaç veya parantez değişince doğruluk tablosunun etkilenen satırlarını işaretle. |
-| Din kültürü · İnanç, ahlak ve yorum | Kaynaklı metinde kavramı ve dayanağını seç, gerekçeyi iki örnekte karşılaştır. |
-| Din kültürü · Dinler ve kültür | Tarih, coğrafya, kurum ve uygulamayı ilgili geleneğin kendi bağlamında eşleştir. |
-| Alternatif felsefe grubu | Resmî kitapçık yönergesine göre doğru yolu sun. Aynı konu havuzunu alternatif görev ve ölçme hedefleriyle bağla. |
+Sayfalar, TTKB’nin 581 sayfalık 2026 YKS belgesinde tasarıma başlanacak fiziksel sayfalardır. Bir satır birden çok kazanım içerebilir. Alternatif felsefe grubunda önce adayın hangi sorulardan sorumlu olduğunun yıl kılavuzundaki karşılığı gerekir. [TTKB belgesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+| Alan ve konu | Sahne, öğrenci müdahalesi ve öğrenme kanıtı | Başlangıç sayfası |
+| --- | --- | --- |
+| Edebiyat · Şiir bilgisi | Dizeyi hece, durak, ölçü, redif ve kafiye katmanlarında oku. Her tercihi ses ve görevle gerekçelendir. | 5, 18 |
+| Edebiyat · Söz sanatları | Aynı dizedeki benzetme unsurlarını ve mecazı işaretle. Sözcük değişince hangi sanatın gerekçesinin kaybolduğunu göster. | 5 |
+| Edebiyat · Destan ve halk hikâyesi | Olay dizisini kur. Anlatıcı, motif ve sözlü gelenek için metinden birer kanıt seç. | 26, 28 |
+| Edebiyat · Halk ve divan şiiri | İki metinde nazım birimi, ölçü, imge ve söyleyiş için bağımsız karşılaştırma yap. | 27 |
+| Edebiyat · Tanzimat, Servetifünun, Fecriati | Tarihli örnekleri yazar, tür, dil ve yayın çevresine göre diz. Dönem yargısının metindeki dayanağını seç. | 36 |
+| Edebiyat · Millî Edebiyat ve Cumhuriyet | Metinleri dil, anlatıcı, tema ve tür üzerinden karşılaştır. Tarih tek başına sınıflamaya yetmediğinde kanıt iste. | 35–36, 44–45 |
+| Edebiyat · Roman ve hikâye | Anlatıcı değişince aynı olay hakkında okurun erişebildiği bilgiyi göster. Olay zamanı ve anlatma zamanını ayrı düzenle. | 7–8, 17, 20 |
+| Edebiyat · Tiyatro | Replik, çatışma, sahne yönergesi ve kişi ilişkisini sahne üzerinde eşleştir. | 9–10, 21 |
+| Edebiyat · Öğretici metin | Aynı konuyu işleyen deneme ve makalede iddia, kişisel değerlendirme ve kanıt bölümlerini ayırt et. | 10–11, 37–38 |
+| Edebiyat · Akımlar, yazar ve eser | Özgün kısa örnekte iki üslup özelliği seç, adayları daralt. Eser ve yazar bilgisini güvenilir bibliyografya ile doğrula. | 6–8, 34 |
+| Tarih · İlk çağlar ve devlet düzenleri | Üretim, hukuk ve yönetim için aynı ölçütü iki arkeolojik/belgesel örneğe uygula. | 76–79 |
+| Tarih · Türk ve İslam devletleri | Bir kurumun farklı dönemlerdeki işlevini harita, tarih ve belgeden birlikte çıkar. | 79–83 |
+| Tarih · Osmanlı kuruluş ve klasik dönem | Bir kentin el değiştirmesini idari yapı ve ekonomik ağla ilişkilendir. Kanıtlanan sınır ve yaklaşık alanı ayır. | 84–89 |
+| Tarih · Değişim, diplomasi ve modernleşme | Bir antlaşmanın maddelerini önceki/sonraki durumla eşleştir. Yürürlük tarihi ve uzun vadeli sonucu ayrı göster. | 90–100 |
+| Tarih · Millî Mücadele ve inkılaplar | Karar, uygulama, belge ve sonuç kartlarını tarihe yerleştir. Neden-sonuç yorumunu belgesiyle göster. | 104–105 |
+| Tarih · Dünya savaşları, Soğuk Savaş, çağdaş gelişmeler | Aynı tarih aralığında Türkiye ve dünya katmanlarını aç. İttifak, kriz ve sonuçları kaynağa göre tart. | 106–109 |
+| Coğrafya · Biyoçeşitlilik ve döngüler | Kesitte yükselti ve nemi seç, biyom örneklerini karşılaştır. Karbon ve su için farklı akış göster. | 116 |
+| Coğrafya · Nüfus, göç ve şehirler | Tarih aralığını seç, miktar ile oranı ayrı göster. Kaynak, hedef ve net göç hesabını haritada denetlet. | 115, 117, 120 |
+| Coğrafya · Türkiye ekonomisi ve arazi kullanımı | Tarım, enerji ve sanayi katmanlarını topoğrafya ve ulaşım ağıyla karşılaştır. Coğrafi çıkarıma veri yılı ekle. | 117–118, 120 |
+| Coğrafya · Ticaret, turizm ve bölgeler | Ölçütü değiştirerek işlevsel bölgeleri yeniden oluştur. Hacim ve yönü ayrı kodla. | 118, 120–121 |
+| Coğrafya · Afet ve çevre politikaları | Aynı tehlikede farklı maruziyet ve kırılganlığı karşılaştır. Yargıyı seçilen veriyle sınat. | 116, 119, 122 |
+| Felsefe · Dönemler ve problemler | Aynı problemi iki özgün argüman üzerinden çöz. Varsayım değişince hangi sonucun dayanaksız kaldığını bul. | 230–231, 233–237 |
+| Psikoloji · Araştırma ve davranış | Kurgusal bir deneyde bağımsız, bağımlı ve karıştırıcı değişkenleri ayır. Hangi çıkarımın mümkün olduğunu belirt. | 259–260 |
+| Psikoloji · Öğrenme, algı ve bellek | Örnek olayın zaman dizisini değiştir, öğrenme türünün hangi kanıtla sınıflandırıldığını incele. | 262–265 |
+| Psikoloji · Gelişim ve kişilik | İki yaklaşımı aynı kurgusal gözleme uygula. Gözlemle teorik yorumu ayırt et. | 261–262, 267 |
+| Sosyoloji · Birey, grup ve toplumsal yapı | Aynı kişinin farklı ortamlardaki statü, rol ve beklentilerini örnek olay üzerinde eşleştir. | 249–250 |
+| Sosyoloji · Kültür, kurum ve değişme | İki döneme ait kaynaklı örneği aynı ölçütlerle incele. Değişme iddiasını kaynağa bağla. | 251–254 |
+| Sosyoloji · Araştırma | Örnekleme yöntemini değiştir. Karşılaştırılabilir kurgusal veriyle seçilim yanlılığını görünür kıl. | 248 |
+| Mantık · Kavram, önerme ve kıyas | Terimleri ve niceliği değiştir, sonucu çürüten karşı örnek kur. | 241–242 |
+| Mantık · Sembolik mantık | Bağlaç veya parantez değişince doğruluk tablosunun etkilenen satırlarını işaretle. | 244–245 |
+| Din kültürü · İnanç, ahlak ve yorum | Kaynaklı metinde kavramı ve dayanağını seç, gerekçeyi iki örnekte karşılaştır. | 54, 65–66, 70 |
+| Din kültürü · Dinler ve kültür | Tarih, coğrafya, kurum ve uygulamayı ilgili geleneğin kendi bağlamında eşleştir. | 67, 73 |
+| Alternatif felsefe grubu | Resmî kitapçık yönergesine göre doğru yolu sun. Aynı konu havuzunu alternatif görev ve ölçme hedefleriyle bağla. | Sınava giriş koşulu için ilgili yılın ÖSYM kılavuzu doğrulanacak. |
 
 ## Mevcut 341 müfredat kimliği
 
