@@ -78,6 +78,7 @@ test("a wrong try locks the options until Tekrar dene, then they reshuffle; Aion
   await page.getByRole("button", { name: "İncelemeye geç" }).click();
   await page.getByRole("button", { name: "Göreve geç" }).click();
   const labels = page.locator(".academy-answers label");
+  await expect(labels).toHaveCount(3);
   const first = (await labels.allTextContents()).map((text) => text.trim());
   await page.getByRole("radio", { name: "2", exact: true }).check();
   await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
