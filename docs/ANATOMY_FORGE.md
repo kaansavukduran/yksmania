@@ -42,7 +42,7 @@ Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın taba
 
 Her yayından sonra bir sonraki ünite kimliğini ve açık alt hedefi kaydet. Geliştirme kuyruğunun toplamı çalışma planındaki öğrenci ilerlemesinden bağımsızdır.
 
-[Ünite kimlikleri ve öğrenci eylemleri](ANATOMY_UNITELER.md)
+[Ünite kimlikleri ve öğrenci eylemleri](ANATOMY_UNITELER.md) · [513 çalışma konusunun ders ve kağıt bağlantıları](anatomy/calisma-konulari.csv) · [Önceki 165 tasarımın ünite karşılıkları](anatomy/onceki-katalog.csv)
 
 
 ## 7 Aralık 2026 devir kaydı
