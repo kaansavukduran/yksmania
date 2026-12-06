@@ -45,6 +45,17 @@ Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın taba
 5. Normal derste tahmin, müdahale, gerekçelendirme ve yeni örnekte bağımsız çözümü dene. Kopya Kağıdı'ndaki sabit anın değerlerini ders modeliyle karşılaştır. 320 px, büyük yazı, klavye, ekran okuyucu ve çevrimdışı yeniden açılışı denetle. Salt keşif veya izleme öğrenme ödülü üretmez.
 6. Sürüm numarası, kaynak commit ve PR eşleşsin. Ana dalın tam denetimini izle. Pages ve Cloudflare'da sürüm kaydı, gerçek ders ve kağıt rotaları ile önceki kullanıcı kaydının güncelleme sonrası açılışını ayrı sına. Tek host geçtiğinde yalnız o hostun durumunu güncelle.
 
+## Öğrencinin gördüğü dersler ve kağıtlar
+
+`03e3f319` üretim derlemesinde 375 piksel genişlikte 513 gerçek ders rotasının “Tümünü gör” görünümü ve aynı 513 konunun Kopya Kağıdı açıldı. Dersin anlatım bölümleriyle kağıdın içerik bölümlerinde yükleme tamamlandıktan sonra görülen öğeler sayıldı. Çözümlü örneklerin açılır adımları ve soru şıkları bu ölçümün dışında tutuldu. Bir görsel birden fazla yerde kullanılıyorsa her kullanım ayrı sayılır.
+
+| Öğrenci ekranı | Rota | Bölüm | Şekil veya fotoğraf alanı | Şekil dışında semantik tablo | İçinde kontrol bulunan görsel veya tablo |
+|---|---:|---:|---:|---:|---:|
+| Konu anlatımı | 513 | 8.122 | 3.912 | 765 | 3.192 |
+| Kopya Kağıdı | 513 | 7.877 | 1.667 | 596 | 1.538 |
+
+İlk hızlı taramada tarayıcı işlemi çöktü. Yükleme tamamlanmasını bekleyen taramada dört ders ilk sekiz saniyede okuma seçicisini açamadı. Aynı dört rota ayrı tarayıcıda tekrar açıldı ve şekilleri okundu. Sonuçta 1.026 rotanın her birinde bölüm içeriği alındı. Bu sayım bir şeklin doğru ilişkiyi öğrettiğini veya kontrolünün doğru çalıştığını tek başına kanıtlamaz. Her yeni sahnede öğrenci görevi, hesap ve geri alma ayrıca sınanır. [Konu başına iki ekranın ölçümleri](anatomy/ogrenci-ekrani.csv)
+
 ## İki referansın zaman davranışı
 
 Kalp ve litografi HTML'leri Chromium'da açıldı. Aynı saniyeyi 30, 60 ve 120 zaman damgasıyla oynatınca kalbin sürgüsü üçünde de 125'e, litografininki 390'a geldi. İlk yarım saniyeden sonra tek kare 500 ms gecikince sonuçlar sırasıyla 68 ve 210 oldu. İki örnek de bir karede en fazla 40 ms hesaba katıyor. Yeni derslerde bu sınır geçen zamanı kaybettirir. Oynatılan sahne görünür olduğu sürece gösterim saatini gerçek geçen zamandan hesapla. Ara hesap gerekiyorsa bu süreyi küçük adımlara böl.
