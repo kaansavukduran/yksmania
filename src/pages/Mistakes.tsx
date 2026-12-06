@@ -26,6 +26,8 @@ import { sourceQuestionPresentation } from "../learning/sourceExercises024";
 import { practiceQuestionView } from "../learning/practiceQuestionView";
 import { resolvedGuidance } from "../learning/questionHelp";
 import { savedSourceVisuals } from "../learning/sourceVisualRevisions";
+import { examMistakes, queuedExamIds } from "../domain/examMistakes";
+import type { Response } from "../domain/model";
 
 const subjectOrder = subjects.map((s) => s.id);
 export function Mistakes({
@@ -63,7 +65,7 @@ export function Mistakes({
   }
   const [tab, setTab] = useState("mistakes");
   const [filter, setFilter] = useState<MistakeStatus | "hepsi">("hepsi");
-  const allItems = state.sessions
+  const sessionItems = state.sessions
     .flatMap((s) =>
       s.responses
         .filter((r) => !r.correct || r.assisted)
@@ -105,10 +107,63 @@ export function Mistakes({
             assistedOnly: r.correct,
             stars: questionStars(r.questionId) ?? 0,
             finishedAt: s.finishedAt,
+            examSource: undefined as { title: string; blank: boolean } | undefined,
           };
         }),
-    )
-    .sort(compareMistakes);
+    );
+  // Onarım kuyruğuna alınmış denemelerin yanlış ve boşları. Bir çalışma
+  // oturumundan hâlâ onarılmayı bekleyen soru ikinci kez listelenmez.
+  const openFromSessions = new Set(
+    sessionItems.filter((x) => x.status !== "kalici").map((x) => x.response.questionId),
+  );
+  const examItems = examMistakes(state.examSessions, queuedExamIds(state.explorations), openFromSessions).map(
+    ({ exam, item, selected, origin }) => {
+      const lesson = lessonById(item.lessonId);
+      const source = lesson?.questions.find((q) => q.id === item.id);
+      const twinId = lesson
+        ? twinForMistake(lesson.questions, state.sessions, state.examSessions, origin, item.id)
+        : undefined;
+      const progress = repairProgress(state.sessions, origin, item.id, state.examSessions, twinId);
+      const response: Response = {
+        questionId: item.id,
+        selected: selected ?? 0,
+        correct: false,
+        assisted: false,
+        confidence: "medium",
+      };
+      const displayed = source ? localizedQuestionView(source) : undefined;
+      const helpQuestion = displayed
+        ? practiceQuestionView({
+            id: displayed.id,
+            passage: displayed.passage ? l(displayed.passage) : undefined,
+            prompt: l(displayed.prompt),
+            options: displayed.options.map(l),
+            answer: displayed.answer,
+            explanation: l(displayed.explanation),
+            hint: l(displayed.hint),
+            guidance: displayed.guidance,
+          })
+        : undefined;
+      const figures = helpQuestion
+        ? savedSourceVisuals({ ...helpQuestion, guidance: resolvedGuidance(helpQuestion) }, sourceQuestionPresentation(helpQuestion), response)
+        : undefined;
+      return {
+        session: origin,
+        response,
+        lesson,
+        question: displayed,
+        figures,
+        progress,
+        status: statusOfStage(progress.stage),
+        confident: false,
+        assistedOnly: false,
+        stars: questionStars(item.id) ?? 0,
+        finishedAt: origin.finishedAt,
+        examSource: { title: exam.title, blank: selected === null },
+      };
+    },
+  );
+  const allItems = [...sessionItems, ...examItems].sort(compareMistakes);
   const counts = {
     hepsi: allItems.length,
     acik: allItems.filter((x) => x.status === "acik").length,
@@ -233,10 +288,11 @@ export function Mistakes({
                   answerFigure: x.figures?.options?.[x.question!.answer],
                 }))}
             />
-            {items.map(({ session, response, lesson, question, status, confident, stars, progress, figures }, i) => {
+            {items.map(({ session, response, lesson, question, status, confident, stars, progress, figures, examSource }, i) => {
+              const blank = !!examSource?.blank;
               const osym = lesson ? osymTopicCount(osymRows, lessonTopic[lesson.id], lesson.subjectId) : undefined;
               const figuresUnavailable = figures?.figuresUnavailable;
-              const selectedFigure = figures?.options?.[response.selected];
+              const selectedFigure = blank ? undefined : figures?.options?.[response.selected];
               const correctFigure = question ? figures?.options?.[question.answer] : undefined;
               return (
               question && lesson ? (
@@ -246,15 +302,15 @@ export function Mistakes({
                 >
                   <div className="section-heading">
                     <span className="small muted">
-                      {l(lesson.title)} ·{" "}
+                      {examSource ? `Deneme: ${examSource.title}` : l(lesson.title)} ·{" "}
                       {formatDate(session.date, state.settings.locale)}
                     </span>
                     <span
                       className={
-                        response.assisted ? "quiet-chip" : "error-chip"
+                        response.assisted || blank ? "quiet-chip" : "error-chip"
                       }
                     >
-                      {t(response.assisted ? "assisted" : "incorrect")}
+                      {blank ? "Boş" : t(response.assisted ? "assisted" : "incorrect")}
                     </span>
                   </div>
                   <div className="mistake-meta">
@@ -273,7 +329,11 @@ export function Mistakes({
                   {figures?.stem && <SourceQuestionFigure figure={figures.stem} />}
                   <p>
                     <span className="muted">{t("yourAnswer")}: </span>
-                    {figuresUnavailable ? String.fromCharCode(65 + response.selected) : l(question.options[response.selected])}
+                    {blank
+                      ? "Boş bıraktın"
+                      : figuresUnavailable
+                        ? String.fromCharCode(65 + response.selected)
+                        : l(question.options[response.selected])}
                   </p>
                   {selectedFigure && (
                     <div className="answer-option-figure"><SourceQuestionFigure figure={selectedFigure} /></div>
@@ -322,6 +382,7 @@ export function Mistakes({
                       begin={startSprint}
                     />
                   </MistakeRepair>}
+                  {examSource && <p className="small muted">{l(lesson.title)}</p>}
                   <MistakeBridge lessonId={lesson.id} subjectId={lesson.subjectId} navigate={navigate} />
                   <button className="text-button" onClick={() => start(lesson)}>
                     {t("repair")}

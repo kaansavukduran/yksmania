@@ -1,0 +1,74 @@
+/* Deneme otopsisi: konu ısı tablosu, zorluk × sonuç, boşlar, hata türleri. */
+.exam-autopsy {
+  margin-top: 1.5rem;
+  padding: max(var(--card-pad-y), min(3vw, 28px)) max(var(--card-pad-x), min(3vw, 28px));
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.exam-autopsy h2 {
+  margin-top: 0;
+}
+.exam-autopsy-block + .exam-autopsy-block {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+.exam-autopsy-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.exam-autopsy h3 {
+  margin: 0 0 0.4rem;
+}
+.exam-autopsy-sort {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.exam-autopsy-sort button {
+  min-width: 0;
+  max-width: 100%;
+}
+.exam-autopsy table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.exam-autopsy th,
+.exam-autopsy td {
+  padding: 0.55rem 0.6rem;
+  text-align: start;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+.exam-autopsy table th,
+.exam-autopsy table td {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.exam-autopsy thead th,
+.exam-autopsy td {
+  white-space: nowrap;
+}
+.exam-autopsy tbody th {
+  font-weight: 500;
+  min-width: 8rem;
+}
+.exam-heat {
+  min-width: 28rem;
+}
+.exam-heat-subject th,
+.exam-heat-subject td {
+  font-weight: 650;
+  background: var(--surface-2, transparent);
+}
+.exam-heat-cell {
+  background: color-mix(in srgb, var(--repair) calc(var(--heat, 0) * 55%), transparent);
+}
+.exam-error-types {
+  margin: 0.4rem 0;
+  padding-left: 1.2rem;
+  line-height: 1.8;
+}

@@ -73,6 +73,13 @@ function buildSnapshot(lesson: Lesson): ExamItem[] {
   });
 }
 // Interleave lesson questions, so a short section samples several taught skills.
+/** Bir dersin (ya da ders grubunun) ders ders soru satırları; sıra içerik sırasıdır. */
+export function subjectRows(ids: readonly string[], fiveOptionsOnly = false): ExamItem[][] {
+  return lessons
+    .filter((l) => ids.includes(l.subjectId) && l.questions.length)
+    .map((lesson) => snapshot(lesson).filter((item) => !fiveOptionsOnly || item.options.length === 5))
+    .filter((row) => row.length > 0);
+}
 function subjectItems(
   ids: string[],
   limit: number,
@@ -102,7 +109,7 @@ function subjectItems(
       if (row[index] && result.length < limit) result.push(row[index]);
   return result;
 }
-function groupTargets(exam: "TYT" | "AYT"): [string[], number][] {
+export function groupTargets(exam: "TYT" | "AYT"): [string[], number][] {
   return exam === "TYT"
     ? [
         [["tyt-turkce"], 40],
@@ -178,7 +185,7 @@ function branchSpec(subject: Subject): ExamSpec | undefined {
     missingSubjects: [],
   };
 }
-function previewForId(id: string): ExamSpec | undefined {
+export function previewForId(id: string): ExamSpec | undefined {
   // The catalogue is deterministic, so its cached paper is the preview.
   catalogueCache ??= buildCatalogue();
   return catalogueCache.find((spec) => spec.id === id);
@@ -284,7 +291,7 @@ function buildCatalogue(): ExamSpec[] {
 }
 // A variant is generated once, at start. Drafts and past sessions always use
 // their complete stored question snapshots; no shuffle runs during resume.
-function shuffle<T>(items: readonly T[], random: () => number): T[] {
+export function shuffle<T>(items: readonly T[], random: () => number): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
@@ -292,7 +299,7 @@ function shuffle<T>(items: readonly T[], random: () => number): T[] {
   }
   return copy;
 }
-function seededRandom(seed: string): () => number {
+export function seededRandom(seed: string): () => number {
   let value = 2166136261;
   for (let i = 0; i < seed.length; i++)
     value = Math.imul(value ^ seed.charCodeAt(i), 16777619);
@@ -303,7 +310,7 @@ function seededRandom(seed: string): () => number {
     return ((n ^ (n >>> 14)) >>> 0) / 4294967296;
   };
 }
-const copyItem = (item: ExamItem): ExamItem => structuredClone(item);
+export const copyItem = (item: ExamItem): ExamItem => structuredClone(item);
 
 export function selectExamVariant(
   spec: ExamSpec,
@@ -355,6 +362,17 @@ export function selectExamVariant(
     if (group) group.push(group.shift()!);
   }
   return selected.flat().map(copyItem);
+}
+
+/**
+ * Sınav modu (gerçek sınav provası): `mode: "simulation"` ve açıkça
+ * `helpEnabled: false` ile başlatılan deneme. Bu ikili yalnız sınav modunun
+ * başlangıcında yazılır; varsayılan öğrenme denemesi ve eski kayıtlar bu
+ * kurala girmez, 21 Kasım 2026 kararı (süre dolsa da deneme açık kalır)
+ * onlar için aynen geçerlidir. Sınav modunda yardım yoktur, süre bağlayıcıdır.
+ */
+export function isStrictExam(record: Pick<ExamDraft, "mode" | "helpEnabled">): boolean {
+  return record.mode === "simulation" && record.helpEnabled === false;
 }
 
 export function beginExam(
@@ -416,7 +434,7 @@ export function changeExam(
 ): AppState {
   const draft = state.examDraft;
   if (!draft || draft.id !== id) throw Error("EXAM_CHANGED");
-  // Resmî süre dolsa da deneme öğrenci bitirene kadar açık kalır.
+  // Resmî süre dolsa da deneme öğrenci bitirene kadar açık kalır (sınav modu hariç).
   if (
     !Number.isInteger(action.index) ||
     action.index < 0 ||
@@ -431,8 +449,13 @@ export function changeExam(
           ? { ...draft, index: action.index }
           : { ...recordView(draft, draft.index, now), index: action.index },
     };
-  if (action.type === "help-enabled")
+  const strict = isStrictExam(draft);
+  // Sınav modunda süre bağlayıcıdır: süre dolunca yanıt ve işaret değişmez.
+  if (strict && now >= draft.deadline) throw Error("EXAM_TIME_UP");
+  if (action.type === "help-enabled") {
+    if (strict) throw Error("EXAM_HELP_DISABLED");
     return { ...state, examDraft: { ...draft, helpEnabled: action.value } };
+  }
   if (action.type === "help") {
     if (draft.mode !== "learning" && !draft.helpEnabled)
       throw Error("EXAM_HELP_DISABLED");
@@ -502,7 +525,11 @@ export function finishExam(state: AppState, id: string, now: number): AppState {
   const draft = state.examDraft;
   if (!draft || draft.id !== id) throw Error("EXAM_CHANGED");
   // Bitiş anı resmî süreye kırpılmaz; deneme yalnız öğrenci bitirince biter.
-  const finishedAt = Math.max(now, draft.startedAt);
+  // Sınav modunda ise teslim en geç resmî bitiş anıdır: uygulama kapalıyken
+  // süre dolduysa kayıt bitiş anında teslim edilmiş sayılır.
+  const finishedAt = isStrictExam(draft)
+    ? Math.min(Math.max(now, draft.startedAt), draft.deadline)
+    : Math.max(now, draft.startedAt);
   // Açık sorunun süresi bitiş anına kadar eklenir; görüntüleme başlangıcı
   // yalnız taslakta anlamlıdır, oturuma taşınmaz.
   const timed =
