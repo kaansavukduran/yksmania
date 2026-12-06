@@ -1,6 +1,6 @@
 import { buildEssayNote, essayLessonId, essaySectionTitle, lessonNoteLimit } from "../learning/essayNote";
 import { academyEpisodeForLesson } from "../learning/academyEpisodes";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { narrativeById } from "../learning/narratives";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
@@ -10,6 +10,7 @@ import { VisualLab } from "../learning/VisualLab";
 import { Aion } from "../components/Aion";
 import { StudyTimer } from "../components/StudyTimer";
 import { GuidedReading } from "../learning/GuidedReading";
+import { readGuideMode, type GuideMode } from "../learning/player/mode";
 import { studyGuide } from "../learning/guides";
 import { TheoryReviewAction } from "../components/LearningReviews";
 import { TopicCompletion } from "../components/StudyPlanning";
@@ -29,12 +30,13 @@ const NarrativeRecall = lazy(() =>
  * state, and undo works through the same button as before.
  */
 function useCompletionMoment(lessonId: string) {
-  const box = useRef<HTMLDivElement>(null);
+  // A callback ref: in the lesson player the completion box mounts only at
+  // the end of the lesson, after the recall round.
+  const [root, box] = useState<HTMLDivElement | null>(null);
   const [message, setMessage] = useState({ lessonId, text: "" });
   const currentLesson = useRef(lessonId);
   currentLesson.current = lessonId;
   useEffect(() => {
-    const root = box.current;
     if (!root || typeof MutationObserver === "undefined") return;
     const pressed = () =>
       root.querySelector(".topic-completion > button")?.getAttribute("aria-pressed") === "true";
@@ -87,7 +89,7 @@ function useCompletionMoment(lessonId: string) {
       attributeFilter: ["aria-pressed"],
     });
     return () => observer.disconnect();
-  }, [lessonId]);
+  }, [lessonId, root]);
   return { box, announcement: message.lessonId === lessonId ? message.text : "" };
 }
 const VideoRecommendations031 = lazy(() =>
@@ -110,6 +112,10 @@ export function Theory({
   const noteInput = useRef<HTMLTextAreaElement>(null);
   const lesson = lessonById(id);
   const completion = useCompletionMoment(id);
+  // Reading mode is a device preference; the lesson player is the default.
+  const [mode, setMode] = useState<GuideMode>(readGuideMode);
+  const [atEnd, setAtEnd] = useState(false);
+  const onAtEndChange = useCallback((value: boolean) => setAtEnd(value), []);
   if (!lesson)
     return (
       <section className="panel empty">
@@ -150,6 +156,74 @@ export function Theory({
   const questionSetCount = relatedTopic
     ? topicLessons(relatedTopic).filter((l) => l.questions.length > 0).length
     : 0;
+  const player = !!guide && mode === "page";
+  const objectives = (
+    <>
+      <h2>{t("objectives")}</h2>
+      <ul>
+        {(guide?.objectives ?? lesson.objectives.map(l)).map((v, i) => (
+          <li key={i}>{v}</li>
+        ))}
+      </ul>
+    </>
+  );
+  const extras = (
+    <>
+      <OriginalExerciseReader
+        lessonId={lesson.id}
+        onPractice={(id) => {
+          const set = lessonById(id);
+          if (set) practice(set);
+        }}
+      />
+      <Suspense fallback={<p role="status">Video önerileri açılıyor…</p>}>
+        <VideoRecommendations031 lessonId={lesson.id} />
+      </Suspense>
+      {relatedTopic && <OsymTopicPanel topicId={relatedTopic} subjectId={lesson.subjectId} embedded />}
+      <div className="source-box">
+        <strong>{t("sourceInfo")}</strong>
+        <p>{guide?.source ?? l(lesson.source)}</p>
+      </div>
+    </>
+  );
+  const completionBlock =
+    reviewStage && lessonTopic[lesson.id] ? (
+      <TheoryReviewAction
+        topicId={lessonTopic[lesson.id]}
+        stage={reviewStage}
+        navigate={navigate}
+      />
+    ) : (
+      lessonTopic[lesson.id] && (
+        <div ref={completion.box} className="topic-completion-moment">
+          <TopicCompletion id={lessonTopic[lesson.id]} mode="theory" />
+        </div>
+      )
+    );
+  const questionActions = (label: string) =>
+    lesson.questions.length > 0 ? (
+      <div className="lesson-question-actions">
+        <button className="primary" onClick={() => practice(lesson)}>
+          {label}
+          <ArrowRight size={18} />
+        </button>
+        {questionSetCount > 1 && (
+          <button
+            className="secondary"
+            onClick={() =>
+              navigate(`/topic?id=${relatedTopic}&mode=questions`)
+            }
+          >
+            Bu konunun soru setleri ({questionSetCount})
+          </button>
+        )}
+      </div>
+    ) : (
+      <p className="small muted">
+        Bu konu şu aşamada anlatım olarak hazır. Soru seti ayrı aşamada
+        hazırlanacak.
+      </p>
+    );
   return (
     <>
       <button
@@ -159,7 +233,7 @@ export function Theory({
         <ArrowLeft size={17} />
         {t("courses")}
       </button>
-      <header className="study-heading">
+      <header className={player ? "study-heading player-heading" : "study-heading"}>
         <div className="study-title">
           <span className="eyebrow">
             {subject.exam} · {l(subject.name)} · {t("courses")}
@@ -174,20 +248,32 @@ export function Theory({
             </a>
           )}
         </div>
-        <StudyTimer />
+        {!player && <StudyTimer />}
       </header>
       <div className="study-layout">
-        <article className="panel lesson-article">
-          <h2>{t("objectives")}</h2>
-          <ul>
-            {(guide?.objectives ?? lesson.objectives.map(l)).map((v, i) => (
-              <li key={i}>{v}</li>
-            ))}
-          </ul>
+        <article className={player ? "panel lesson-article is-player" : "panel lesson-article"}>
+          {!player && objectives}
           {guide ? (
             <GuidedReading
               key={guide.id}
               guide={guide}
+              mode={mode}
+              onModeChange={setMode}
+              heading={l(lesson.title)}
+              tools={
+                <>
+                  <StudyTimer />
+                  <div className="player-objectives">{objectives}</div>
+                </>
+              }
+              notices={[t("readingNotMastery")]}
+              onAtEndChange={onAtEndChange}
+              endSlot={
+                <>
+                  {completionBlock}
+                  {questionActions("Soruları başlat")}
+                </>
+              }
               sectionActivity={essay ? {
                 title: essaySectionTitle,
                 content: (
@@ -229,60 +315,15 @@ export function Theory({
               <NarrativeRecall id={lesson.id} />
             </Suspense>
           )}
-          <OriginalExerciseReader
-            lessonId={lesson.id}
-            onPractice={(id) => {
-              const set = lessonById(id);
-              if (set) practice(set);
-            }}
-          />
-          <Suspense fallback={<p role="status">Video önerileri açılıyor…</p>}>
-            <VideoRecommendations031 lessonId={lesson.id} />
-          </Suspense>
-          {relatedTopic && <OsymTopicPanel topicId={relatedTopic} subjectId={lesson.subjectId} embedded />}
-          <div className="source-box">
-            <strong>{t("sourceInfo")}</strong>
-            <p>{guide?.source ?? l(lesson.source)}</p>
-          </div>
-          {reviewStage && lessonTopic[lesson.id] ? (
-            <TheoryReviewAction
-              topicId={lessonTopic[lesson.id]}
-              stage={reviewStage}
-              navigate={navigate}
-            />
-          ) : (
-            lessonTopic[lesson.id] && (
-              <div ref={completion.box} className="topic-completion-moment">
-                <TopicCompletion id={lessonTopic[lesson.id]} mode="theory" />
-              </div>
-            )
-          )}
+          {/* In the lesson player the after-lesson material follows the last
+              scene; the completion and “Soruları başlat” sit in that scene,
+              after the recall round. */}
+          {(!player || atEnd) && extras}
+          {!player && completionBlock}
           <p className="sr-only" aria-live="polite">
             {completion.announcement}
           </p>
-          {lesson.questions.length > 0 ? (
-            <div className="lesson-question-actions">
-              <button className="primary" onClick={() => practice(lesson)}>
-                {t("startQuestions")}
-                <ArrowRight size={18} />
-              </button>
-              {questionSetCount > 1 && (
-                <button
-                  className="secondary"
-                  onClick={() =>
-                    navigate(`/topic?id=${relatedTopic}&mode=questions`)
-                  }
-                >
-                  Bu konunun soru setleri ({questionSetCount})
-                </button>
-              )}
-            </div>
-          ) : (
-            <p className="small muted">
-              Bu konu şu aşamada anlatım olarak hazır. Soru seti ayrı aşamada
-              hazırlanacak.
-            </p>
-          )}
+          {!player && questionActions(t("startQuestions"))}
         </article>
         <aside className="panel study-notes" aria-label={t("studyNotes")}>
           <h2>{t("note")}</h2>
@@ -300,7 +341,7 @@ export function Theory({
               })).catch(() => {});
             }}
           />
-          <p className="small muted">{t("readingNotMastery")}</p>
+          {!player && <p className="small muted">{t("readingNotMastery")}</p>}
           <Aion size={144} />
         </aside>
       </div>
