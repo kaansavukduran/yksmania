@@ -216,6 +216,7 @@ export function GuidedReading({
   const visualSection = visualFirstLessonIds.has(guide.id) ? 0 : 1;
   // A separately loaded section figure must not move the geometry controls.
   const labBeforeSectionFigure = geometryFoundation031Ids.some((id) => id === guide.id);
+  // Reveal a following lab with its section figure so a late figure cannot move a live tap target.
   const visualLab = !geometryCircle040Ids.includes(guide.id) && <VisualLab id={guide.id} />;
   const pageId = (i: number) =>
     i < guide.sections.length
@@ -537,14 +538,14 @@ export function GuidedReading({
                 <GuideTable title={section.title} table={section.table} idPrefix={`${prefix}-table-${i}`} />
               )}
               {i === visualSection && labBeforeSectionFigure && visualLab}
-              {sectionFigureGuideIds.has(guide.id) && (
-                <Suspense fallback={null}>
+              <Suspense fallback={null}>
+                {sectionFigureGuideIds.has(guide.id) && (
                   <SectionFigure guideId={guide.id} title={section.figureTitle ?? section.title} />
-                </Suspense>
-              )}
-              <SectionPlaces text={[section.title, ...section.paragraphs].join(" ")} />
-              {sectionActivity?.title === section.title && sectionActivity.content}
-              {i === visualSection && !labBeforeSectionFigure && visualLab}
+                )}
+                <SectionPlaces text={[section.title, ...section.paragraphs].join(" ")} />
+                {sectionActivity?.title === section.title && sectionActivity.content}
+                {i === visualSection && !labBeforeSectionFigure && visualLab}
+              </Suspense>
               {checks.map((check, order) =>
                 check.after === i ? (
                   <RetrievalCard key={cards.mid[order].key} card={cards.mid[order]} onRate={rate} />
@@ -679,14 +680,14 @@ export function GuidedReading({
                 <GuideTable title={section.title} table={section.table} idPrefix={`${prefix}-table-${i}`} />
               )}
               {i === visualSection && labBeforeSectionFigure && visualLab}
-              {sectionFigureGuideIds.has(guide.id) && (
-                <Suspense fallback={null}>
+              <Suspense fallback={null}>
+                {sectionFigureGuideIds.has(guide.id) && (
                   <SectionFigure guideId={guide.id} title={section.figureTitle ?? section.title} />
-                </Suspense>
-              )}
-              <SectionPlaces text={[section.title, ...section.paragraphs].join(" ")} />
-              {sectionActivity?.title === section.title && sectionActivity.content}
-              {i === visualSection && !labBeforeSectionFigure && visualLab}
+                )}
+                <SectionPlaces text={[section.title, ...section.paragraphs].join(" ")} />
+                {sectionActivity?.title === section.title && sectionActivity.content}
+                {i === visualSection && !labBeforeSectionFigure && visualLab}
+              </Suspense>
               {checks
                 .filter((check) => check.after === i)
                 .map((check) => (

@@ -280,3 +280,32 @@ for (const lesson of units) {
     ).toEqual([]);
   });
 }
+
+test.describe("lesson controls with a slow figure download", () => {
+  test.use({ serviceWorkers: "block" });
+
+  test("the pronoun button stays below its figure from the first frame in which it can be tapped", async ({ page }) => {
+    let delayedRequests = 0;
+    await page.route(/\/assets\/registry-[^/]+\.js$/, async (route) => {
+      delayedRequests++;
+      const response = await route.fetch();
+      // Exercise late arrival of the figure definitions while the lab code is already available.
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      await route.fulfill({ response });
+    });
+    await page.goto("/#/lesson?id=zamirler", { waitUntil: "domcontentloaded" });
+    const firstFrame = await page.waitForFunction(() => {
+      const button = document.querySelector<HTMLElement>('[data-forge093="zamirler"] .turkish-transform-action');
+      if (!button?.getClientRects().length) return null;
+      const figure = button.closest(".guide-section")?.querySelector<HTMLElement>("[data-section-figure]");
+      return { figureTitle: figure?.dataset.sectionFigure };
+    });
+    expect(delayedRequests).toBeGreaterThan(0);
+    expect(await firstFrame.jsonValue()).toEqual({ figureTitle: "Kişi zamirleri ve çekimleri" });
+
+    const lab = page.locator('[data-forge093="zamirler"]');
+    await lab.getByRole("button", { name: "Açık adı getir", exact: true }).tap();
+    await expect(lab.getByRole("button", { name: "Adı kaldır", exact: true })).toBeVisible();
+    await expect(lab.locator(".turkish-live-sentence")).toContainText("öğrenciler");
+  });
+});
