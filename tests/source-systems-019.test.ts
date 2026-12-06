@@ -107,8 +107,9 @@ it("teaches the next thirty ordered headings with 27 new full guides and three c
     if (!old) {
       fresh.push(lesson.id);
       expect(Object.hasOwn(oldTeaching, lesson.id), lesson.id).toBe(false);
-      expect(lesson.questions, topic.title).toHaveLength(10);
-    } else expect(lesson.questions, topic.title).toHaveLength(5);
+      // Forge 1113 (F5) soruları derslerin sonuna sonradan eklendi; bu kayıt yalnız 019 sorularını sayar.
+      expect(lesson.questions.filter((q) => !q.id.startsWith("f1113-")), topic.title).toHaveLength(10);
+    } else expect(lesson.questions.filter((q) => !q.id.startsWith("f1113-")), topic.title).toHaveLength(5);
     const sheet = builtInCheatSheets.get(topic.id)!;
     expect(sheet.lessonId, topic.title).toBe(lesson.id);
     const text = sheet.sections.flatMap((s) => s.text).join("\n");

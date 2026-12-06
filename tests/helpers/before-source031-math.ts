@@ -168,7 +168,8 @@ additions.add("tyt-olasilik-iki-kartta-ayni-toplam");
 additions.add("alternatif-akim-seri-devre-gorselli-siklar");
 
 export function beforeSource031Questions<T extends { id: string }>(questions: readonly T[]) {
-  return questions.filter(({ id }) => !additions.has(id));
+  // Forge 1113 (F5) soruları derslerin sonuna eklendi; eski kayıt karşılaştırmasında ayıklanır.
+  return questions.filter(({ id }) => !additions.has(id) && !id.startsWith("f1113-"));
 }
 
 export function beforeSource032Registration(source: string) {
@@ -241,6 +242,9 @@ export function beforeSource031Teaching(
   id: string,
   value: unknown,
 ): unknown {
+  // Forge 1113 (F5) soruları birçok dersin sonuna eklendi; eski ders özetlerinde yer almazlar.
+  if (surface === "lessons" && value && (value as Lesson).questions?.some(({ id }) => id.startsWith("f1113-")))
+    value = { ...(value as Lesson), questions: (value as Lesson).questions.filter(({ id }) => !id.startsWith("f1113-")) };
   if (surface === "lessons" && value && [
     "sivilarin-kaldirma-kuvveti", "yay-dalgalari", "dalgalara-giris", "su-dalgalari", "dogrusal-hareket", "kimyasal-turler-lewis", "alternatif-akim",
     "duzlem-ayna", "osmanli-kurulus-siyaseti", "dunya-gucu-osmanli",

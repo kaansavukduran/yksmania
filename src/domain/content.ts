@@ -143,6 +143,7 @@ import { mathLessons } from "../learning/mathLessons";
 import { algebraLessons } from "../learning/algebraLessons";
 import { sourceExpansionLessons } from "../learning/sourceExpansionLessons";
 import { aytLessons } from "../learning/aytLessons";
+import { forge1113QuestionsByLesson } from "../learning/forge1113QuestionBank";
 import curriculum from "../data/curriculum.json";
 import { paragraphPassage } from "../data/reading";
 import { txt as t, type Subject, type Lesson, type Question } from "./model";
@@ -1088,10 +1089,13 @@ export const lessons: Lesson[] = baseLessons.map((lesson) => {
       ? nucleicAcidsLesson
       : (turkishLanguageLessons.find((item) => item.id === lesson.id) ??
         lesson);
-  const questions =
-    foundation013QuestionsByLesson[expanded.id] ??
-    foundationQuestionsByLesson[expanded.id] ??
-    expanded.questions;
+  const questions = [
+    ...(foundation013QuestionsByLesson[expanded.id] ??
+      foundationQuestionsByLesson[expanded.id] ??
+      expanded.questions),
+    // Forge 1113 (F5): yeni sorular yalnız dizinin sonuna eklenir.
+    ...(forge1113QuestionsByLesson[expanded.id] ?? []),
+  ];
   return {
     ...expanded,
     questions: expanded.id === "dogrusal-hareket"
@@ -1102,5 +1106,16 @@ export const lessons: Lesson[] = baseLessons.map((lesson) => {
       : (lessonGuides.get(expanded.id)?.minutes ?? expanded.minutes),
   };
 });
-export const lessonById = (id: string) => lessons.find((l) => l.id === id);
+// O(1) index over `lessons`; the first lesson with an id wins, exactly like
+// `lessons.find`. Rebuilt if the array length ever changes.
+let lessonIndex: Map<string, Lesson> | undefined;
+let lessonIndexSize = -1;
+export const lessonById = (id: string): Lesson | undefined => {
+  if (!lessonIndex || lessonIndexSize !== lessons.length) {
+    lessonIndex = new Map();
+    for (const l of lessons) if (!lessonIndex.has(l.id)) lessonIndex.set(l.id, l);
+    lessonIndexSize = lessons.length;
+  }
+  return lessonIndex.get(id);
+};
 export const subjectById = (id: string) => subjects.find((s) => s.id === id);

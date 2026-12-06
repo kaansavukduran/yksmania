@@ -9,7 +9,8 @@ import { savedSourceVisuals, sourceVisualRevisions } from "../src/learning/sourc
 import { ogmTranslationPractice } from "../src/learning/ogmTranslationPractice071";
 
 it("retains the original practice queue and binds every OGM adaptation to its own figures", () => {
-  expect(lessonById("donusum-oteleme-donme")?.questions).toHaveLength(10);
+  // Forge 1113 (F5) soruları dersin sonuna eklendi; özgün uygulama kuyruğu 10 soru olarak kalır.
+  expect(lessonById("donusum-oteleme-donme")?.questions.filter(({ id }) => !id.startsWith("f1113-"))).toHaveLength(10);
   expect(lessonTopic[ogmTranslationPractice.id]).toBe("detail-405");
   const questions = examItemsByIds(ogmTranslationPractice.questions.map(({ id }) => id));
   expect(questions.map((question) => question.options[question.answer])).toEqual([
