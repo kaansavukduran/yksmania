@@ -23,6 +23,7 @@ test("finds each verified AYT Science booklet from the Physics, Chemistry or Bio
     await page.goto(`./#/topic?id=${topic}&mode=questions`);
     const panel = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?", exact: true });
     const more = panel.getByRole("button", { name: /^Tümünü göster/ });
+    await expect(panel.locator(".osym-pattern").first()).toBeVisible();
     if (await more.isVisible()) await more.press("Enter");
     const record = panel.locator(".osym-pattern").filter({ hasText: `${year} AYT · Fen Bilimleri · ${question}. soru` });
     await expect(record).toHaveCount(1);

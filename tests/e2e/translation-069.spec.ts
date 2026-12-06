@@ -31,6 +31,8 @@ test("öteleme çizimi önce verilenleri, son çözüm adımında görüntüyü 
   await expect(stem.locator("svg circle")).toHaveCount(1);
   await expect(hint).toHaveCount(0);
   await expect(final).toHaveCount(0);
+  const questionCount = 19;
+  await expect(page.locator(".question-panel")).toContainText(`Soru 1 / ${questionCount}`);
   const before = await storage(page);
   await stem.screenshot({ path: info.outputPath("oteleme-soru-320.png") });
   await page.getByRole("button", { name: "İpucu al", exact: true }).press("Enter");
@@ -88,16 +90,17 @@ test("öteleme çizimi önce verilenleri, son çözüm adımında görüntüyü 
 
   const next = page.getByRole("button", { name: "Sonraki soru", exact: true });
   await next.click();
-  for (let index = 1; index < 10; index++) {
+  for (let index = 1; index < questionCount; index++) {
     await page.locator(".answer-options .answer").first().click();
     await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).click();
-    await (index === 9 ? page.getByRole("button", { name: "Çalışmayı kaydet", exact: true }) : next).click();
+    await (index === questionCount - 1 ? page.getByRole("button", { name: "Çalışmayı kaydet", exact: true }) : next).click();
   }
   await expect(page.locator(".result-stats")).toBeVisible();
   const completed = await storage(page);
   const session = completed.sessions.at(-1)!;
   expect(session.lessonId).toBe("donusum-oteleme-donme");
-  expect(session.responses).toHaveLength(10);
+  expect(session.responses).toHaveLength(questionCount);
+  expect(new Set(session.responses.map((response) => response.questionId)).size).toBe(questionCount);
   expect(session.responses[0]).toEqual(checked.draft?.responses[0]);
 
   await page.getByRole("button", { name: "Menüyü aç", exact: true }).press("Enter");

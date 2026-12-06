@@ -65,7 +65,7 @@ const cubeEdges = (a: number, tone: T = "ink"): El[] => {
 /* ---------- Konu 1: kesit ve yerleşim ---------- */
 const kesit: Record<string, FigureDef> = {
   "AYT'de katı cisim: formül yetmez, kesit görmek gerekir": {
-    caption: "Dönel cismi ekseninden geçen düzlemle kes: silindir dikdörtgen, koni ikizkenar üçgen, küre çember verir. Cismi seç, sağdaki eksen kesitine bak.",
+    caption: "Dönel cismi ekseninden geçen düzlemle kes: silindir dikdörtgen, koni ikizkenar üçgen, küre daire verir. Cismi seç, sağdaki eksen kesitine bak.",
     alt: "Solda eğik görünümde seçilen dönel cisim ve ekseni, sağda aynı ölçülerle eksen kesiti.",
     steps: ["Silindir", "Koni", "Küre"],
     draw: (_v, step) => {
@@ -79,7 +79,7 @@ const kesit: Record<string, FigureDef> = {
             : circle(v(X, r), r, { tone: "b", fill: "b" });
       return {
         els: [...solid, seg(v(0, -0.3), v(0, h + 0.3), { tone: "muted", dash: true }), section, seg(v(X, -0.3), v(X, h + 0.3), { tone: "muted", dash: true })],
-        readout: [["Eksen kesiti: 2r × h dikdörtgen", "Eksen kesiti: tabanı 2r, eş kenarları ℓ olan ikizkenar üçgen", "Eksen kesiti: yarıçapı r olan büyük çember"][step] ?? ""],
+        readout: [["Eksen kesiti: 2r × h dikdörtgen", "Eksen kesiti: tabanı 2r, eş kenarları ℓ olan ikizkenar üçgen", "Eksen kesiti: yarıçapı r olan büyük daire. Dairenin sınırı büyük çemberdir."][step] ?? ""],
       };
     },
   },
@@ -101,13 +101,13 @@ const kesit: Record<string, FigureDef> = {
           seg(O, C, { tone: "c" }),
           seg(O, E, { tone: "b" }),
           ...(d > 0 ? [right(C, O, E)] : []),
-          pt(O, "O", "sw"),
-          pt(C, "M", "nw"),
+          pt(O, d === 0 ? "O = M" : "O", "sw"),
+          ...(d > 0 ? [pt(C, "M", "nw")] : []),
           txt(v((r * s) / 2, d * s), `r = ${fmt(r, 2)}`, "n", { small: true, tone: "a" }),
-          txt(v(0, (d * s) / 2), `d = ${d}`, "w", { small: true, tone: "c" }),
+          ...(d > 0 ? [txt(v(-0.55, (d * s) / 2), `d = ${d}`, "w", { small: true, tone: "c" })] : []),
           txt(v((r * s) / 2, (d * s) / 2), "R = 10", "se", { small: true, tone: "b" }),
         ],
-        readout: [`r² = 10² − ${d}² = ${100 - d * d}`, `Kesit alanı π·${100 - d * d} = ${100 - d * d}π`],
+        readout: [`OM = ${d}`, `r² = 10² − ${d}² = ${100 - d * d}`, `Kesit alanı π·${100 - d * d} = ${100 - d * d}π`],
       };
     },
   },
@@ -170,7 +170,7 @@ const kesit: Record<string, FigureDef> = {
           seg(v(0, 0), C, { tone: "b", bold: true }),
           seg(v(0, 0), v(3 * s, 0), { tone: "muted", dash: true }),
           pt(v(0, 0), "O", "w"),
-          dim(B, C, `h = ${h}`, 1, "c"),
+          dim(B, C, `h = ${h}`, v(0, 0), "c"),
           txt(v(1.5 * s, 0), "r = 3", "s", { small: true, tone: "muted" }),
         ],
         readout: [`R² = 3² + ${h / 2}² = ${9 + (h / 2) ** 2}`, `R = ${Number.isInteger(R) ? R : fmt(R, 2)}`],

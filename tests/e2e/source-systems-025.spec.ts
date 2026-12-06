@@ -1,3 +1,4 @@
+import { expandedQuestionCount } from "./helpers/expandedQuestionCount";
 import { setThemePreference } from "./helpers/theme";
 import { restoredCases } from "./forge025-restored-case-meta";
 import { test, expect, type Page, type Locator } from "@playwright/test";
@@ -333,7 +334,7 @@ for (const lesson of units) {
     expect(learningEvidence(await stored(page))).toEqual(before);
     await page.getByRole("button", { name: "Sorulara geç", exact: true }).tap();
     await expect(page.locator(".question-meta")).toContainText(
-      `Soru 1 / ${lesson.questionCount}`,
+      `Soru 1 / ${expandedQuestionCount(lesson.id, lesson.questionCount)}`,
     );
     await expect(page.locator(".answer")).toHaveCount(lesson.optionCount ?? 5);
     await expect(page.locator(".question-panel h2")).toHaveText(

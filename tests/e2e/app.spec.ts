@@ -911,6 +911,7 @@ test("built-in cheatsheet notes belong to their topic and stay independent after
 test("pixel atlas keeps all 32 planted-foot anchors; pointer and click change poses without actor drift", async ({
   page,
 }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await open(page);
   const metadata = await import("../../src/data/aion-pixel-atlas.json", {
     with: { type: "json" },
@@ -1021,7 +1022,7 @@ async function completeAyt(page: Page, answers: number[]) {
   await page.getByRole("button", { name: "Sorulara geç", exact: true }).click();
   for (const [i, index] of answers.entries())
     await answer(page, index, i === answers.length - 1);
-  await expect(page.locator(".result-stats")).toContainText("5/5");
+  await expect(page.locator(".result-stats")).toContainText(`${answers.length}/${answers.length}`);
 }
 test("AYT derivative compares signed secants with a tangent and rejects a continuous corner before independent questions", async ({
   page,
@@ -1066,7 +1067,7 @@ test("AYT derivative compares signed secants with a tangent and rejects a contin
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator(".tangent-result")).toContainText("türev yok");
-  await completeAyt(page, [1, 2, 0, 1, 2]);
+  await completeAyt(page, [1, 2, 0, 1, 2, 0, 1, 2]);
 });
 test("AYT electric field keeps source field fixed when test charge changes and obeys inverse square distance", async ({
   page,

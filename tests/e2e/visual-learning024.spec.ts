@@ -50,6 +50,21 @@ async function offlineReady(page: Page) {
   });
 }
 
+const solidSectionTitles: Record<string, string[]> = {
+  "ayt-geo-kati-kesit-yerlesim-f5c": [
+    "Küreyi düzlemle kes: kesit bir dairedir",
+    "Küpün üç küresi: yüzlere, ayrıtlara ve köşelere değen",
+    "Koninin iç teğet küresi: üçgenin iç teğet çemberi",
+    "Küpten köşe kesmek: dik üç yüzlü piramit",
+  ],
+  "ayt-geo-kesik-donel-birlesik-f5c": [
+    "Kesik koni: büyük koniden küçüğü çıkar",
+    "Dik üçgeni hipotenüs etrafında döndür: iki koni",
+    "Dik yamuk hangi kenar etrafında döndü?",
+    "Birleşik cisim: hacim toplanır, ortak yüz alana girmez",
+  ],
+};
+
 async function openSheet(page: Page, id: string) {
   const sheet = geometry.find((candidate) => candidate.lessonId === id);
   expect(sheet, `Geometry summary ${id} must remain available`).toBeDefined();
@@ -57,6 +72,20 @@ async function openSheet(page: Page, id: string) {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     sheet!.title,
   );
+  // These sheets place one model beside each formula in the teaching sections.
+  const titles = solidSectionTitles[id];
+  if (titles) {
+    const figures = page.locator(".cheat-section figure[data-section-figure]");
+    await expect(figures).toHaveCount(titles.length);
+    for (const [index, title] of titles.entries()) {
+      const figure = figures.nth(index);
+      await expect(figure).toHaveAttribute("data-section-figure", title);
+      const drawing = figure.getByRole("img");
+      await expect(drawing).toBeVisible();
+      await expect(drawing).toHaveAccessibleName(/\S/);
+    }
+    return figures.first();
+  }
   const model = page.locator(`[data-cheat-model="${id}"]`);
   // Lucide icons and the companion are not teaching figures.
   await expect(model.locator('svg[role="img"]').first()).toBeVisible();

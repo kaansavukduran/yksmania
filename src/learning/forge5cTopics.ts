@@ -65,7 +65,7 @@ const packsF5c: PackF5c[] = [
         title: "AYT'de katı cisim: formül yetmez, kesit görmek gerekir",
         paragraphs: [
           "Prizma, piramit, silindir, koni ve kürenin hacim ve alan formülleri TYT konularında kuruldu. AYT soruları bu formülleri bilinen sayar ve iki cismi iç içe koyar, bir cismi düzlemle keser ya da bir köşesini kesip atar. Zorluk formülde değil, hangi uzunluğun hangi dik üçgende saklı olduğunu görmektedir.",
-          "Bu konudaki ana araç eksen kesitidir. Dönel bir cismi (silindir, koni, küre) ekseninden geçen bir düzlemle kesersen düzlemde bir dikdörtgen, ikizkenar üçgen ya da çember görürsün. Üç boyutlu soru böylece bilinen bir düzlem geometrisi sorusuna dönüşür.",
+          "Bu konudaki ana araç eksen kesitidir. Dönel bir cismi (silindir, koni, küre) ekseninden geçen bir düzlemle kesersen sırasıyla dikdörtgen, ikizkenar üçgen ve daire elde edersin. Kürenin kesitinde iç bölge daireye, çevresi çembere karşılık gelir. Üç boyutlu soru böylece bilinen bir düzlem geometrisi sorusuna dönüşür.",
         ],
         table: {
           headers: ["Cisim", "Hacim", "Yüzey alanı"],
@@ -124,7 +124,7 @@ const packsF5c: PackF5c[] = [
       {
         title: "Koninin iç teğet küresi: üçgenin iç teğet çemberi",
         paragraphs: [
-          "Koninin eksen kesiti, tabanı 2r, eş kenarları ℓ olan ikizkenar üçgendir. Koniye tabanından ve yan yüzünden değen kürenin eksen kesiti, bu üçgenin iç teğet çemberidir. Üçgende iç teğet çember yarıçapı alan bölü yarı çevredir: ρ = Alan / u.",
+          "Koninin eksen kesiti, tabanı 2r, eş kenarları ℓ olan ikizkenar üçgendir. Koniye tabanından ve yan yüzünden değen kürenin eksen kesiti bir dairedir. Dairenin sınırı, üçgenin iç teğet çemberidir. Üçgende iç teğet çember yarıçapı alan bölü yarı çevredir: ρ = Alan / u.",
           "r = 5, h = 12 olan konide ℓ = 13, üçgenin alanı 10·12/2 = 60, yarı çevresi (10 + 13 + 13)/2 = 18; ρ = 60/18 = 10/3. Aynı sonuç benzer üçgenlerden de çıkar: ρ = r·h/(r + ℓ) = 60/18. Eksen kesiti eşkenar üçgen olan konide ρ, yüksekliğin üçte biridir.",
         ],
       },
