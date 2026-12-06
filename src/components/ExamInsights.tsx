@@ -19,11 +19,21 @@ const fmt = (x: number) => String(Math.round(x * 100) / 100).replace(".", ",");
 export function ExamInsights({
   session,
   showOrderAccuracy,
+  target: controlledTarget,
+  onTarget,
 }: {
   session: ExamSession;
   showOrderAccuracy: boolean;
+  /** İsteğe bağlı: sonuç ekranı hedefi net eğilimiyle paylaşır. */
+  target?: CompassTarget;
+  onTarget?: (target: CompassTarget) => void;
 }) {
-  const [target, setTarget] = useState<CompassTarget>(DEFAULT_COMPASS_TARGET);
+  const [ownTarget, setOwnTarget] = useState<CompassTarget>(DEFAULT_COMPASS_TARGET);
+  const target = controlledTarget ?? ownTarget;
+  const setTarget = (value: CompassTarget) => {
+    setOwnTarget(value);
+    onTarget?.(value);
+  };
   const quarters = showOrderAccuracy ? fatigueCurve(session) : null;
   const compass = netCompass(session, target);
   const lost = lostNetTable(session);

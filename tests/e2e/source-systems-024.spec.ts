@@ -1,3 +1,4 @@
+import { expandedQuestionCount } from "./helpers/expandedQuestionCount";
 import { setThemePreference } from "./helpers/theme";
 import { units as olderUnits } from "./forge023-unit-cases";
 import { restoredCases } from "./forge024-restored-case-meta";
@@ -334,7 +335,7 @@ for (const lesson of units) {
     expect(learningEvidence(await stored(page))).toEqual(before);
     await page.getByRole("button", { name: "Sorulara geç", exact: true }).tap();
     await expect(page.locator(".question-meta")).toContainText(
-      `Soru 1 / ${lesson.questionCount}`,
+      `Soru 1 / ${expandedQuestionCount(lesson.id, lesson.questionCount)}`,
     );
     await expect(page.locator(".answer")).toHaveCount(lesson.optionCount ?? 5);
     await expect(page.locator(".question-panel h2")).toHaveText(
@@ -375,7 +376,7 @@ for (const lesson of units) {
     await page
       .getByLabel("Yalnızca yazı boyutu %", { exact: true })
       .fill("150");
-    await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+    await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
     await expect(page.locator(".save-status")).toContainText(
       "Bu cihazda kaydedildi",
     );
@@ -656,7 +657,7 @@ test("anadoluda-islam: canonical long place name uses visible discretionary hyph
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
   await page.getByLabel("Yazı tipi", { exact: true }).selectOption("lexend");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   const loaded = await page.evaluate(async () => {

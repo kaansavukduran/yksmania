@@ -38,6 +38,7 @@ import { ebobEkokSource034Sheets } from "./ebobEkokSource034";
 import { rationalSource035Sheets } from "./rationalSource035";
 import { geometryExpansion032Sheets } from "./geometryExpansion032";
 import { geometryCircle040Sheets } from "./geometryCircle040";
+import { forge5cSheets } from "./forge5cTopics";
 import { geometryFoundation031Sheets } from "./geometryFoundation031";
 import { forge025MathTopics } from "./forge025Math";
 import { forge025ChemistryTopics } from "./forge025Chemistry";
@@ -488,6 +489,7 @@ export const builtInCheatSheets = new Map<string, CheatSheet>(
     ...permutationSheets032033,
     ...countingSheets034035,
     probabilitySheet036,
+    ...forge5cSheets,
   ].map((sheet) => [sheet.topicId, sheet]),
 );
 

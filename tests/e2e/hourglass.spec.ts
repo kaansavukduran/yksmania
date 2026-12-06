@@ -149,7 +149,7 @@ test("hourglass settings remain usable with touch, large text and reduced motion
   await setThemePreference(page, "light");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await rational(page);
   await page
@@ -361,7 +361,7 @@ test("progress reset is cancellable and atomic, preserves legacy files and nativ
   await nav(page, "Bugün");
   await expect(
     page.getByRole("region", { name: "Konu planı", exact: true }),
-  ).toContainText("0/510");
+  ).toContainText("0/513");
   await expect(page.locator(".stat-number").first()).toHaveText("0");
   await nav(page, "Kopya Kağıtları");
   await page

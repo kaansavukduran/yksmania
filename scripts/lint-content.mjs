@@ -65,7 +65,7 @@ const RULES = [
   ["çift noktalama", /(?<![.\d])(,,|;;|,\.|\.,)(?!\d)/g],
   ["eksik glif riski (✦ ✓ ✕ gibi dingbat)", /[✀-➿]/g],
 ];
-const UI = ["src/pages", "src/components", "src/i18n.ts", "src/App.tsx"];
+const UI = ["src/pages", "src/components", "src/ui", "src/i18n.ts", "src/App.tsx"];
 const CONTENT = ["src/learning", "src/data"];
 const strRe = /"((?:[^"\\\n]|\\.)*)"/g;
 

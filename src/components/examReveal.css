@@ -1,0 +1,158 @@
+/* Sonucun sıralı gösterimi. Süreler motion/tokens.css'ten; hareket kapalıyken
+   style.css'teki ortak kural animasyonları durdurur, son sayılar her zaman
+   DOM'dadır. */
+.exam-reveal {
+  margin-top: 1.5rem;
+  padding: max(var(--card-pad-y), min(3vw, 28px)) max(var(--card-pad-x), min(3vw, 28px));
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.exam-reveal-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.exam-reveal-head h2 {
+  margin: 0;
+}
+.exam-reveal-skip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+}
+.exam-reveal-sections {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  gap: 0.75rem;
+}
+.exam-reveal-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.15rem 0.4rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  background: var(--surface-2, var(--surface));
+  min-width: 0;
+}
+.exam-reveal-label {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+.exam-reveal-value {
+  position: relative;
+  font-size: 1.8em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+/* Sayma sırasında son değer yerinde kalır (okunur), üstüne geçici değer çizilir. */
+.exam-reveal-value[data-count] {
+  color: transparent;
+}
+.exam-reveal-value[data-count]::after {
+  content: attr(data-count);
+  position: absolute;
+  inset: 0 auto auto 0;
+  color: var(--text);
+  white-space: nowrap;
+}
+.exam-reveal-unit {
+  color: var(--muted);
+}
+.exam-reveal-card small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+}
+.exam-trend {
+  margin: 1.5rem 0 0;
+}
+.exam-trend svg {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  overflow: visible;
+}
+.exam-trend-grid {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.exam-trend-goal {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.exam-trend-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.exam-trend-dot {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+.exam-trend-dot.is-current {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.exam-trend-axis {
+  fill: var(--muted);
+  font-size: 11px;
+}
+.exam-trend-value {
+  fill: var(--text);
+  font-size: 12px;
+  font-weight: 650;
+}
+.exam-reveal-top {
+  margin-top: 1.25rem;
+}
+.exam-reveal-top h3 {
+  margin: 0 0 0.5rem;
+}
+.exam-reveal-top ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.exam-reveal-top li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.exam-reveal-top li > div:first-child {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+  flex: 1 1 14rem;
+}
+.exam-reveal-top small {
+  color: var(--muted);
+}
+.exam-reveal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.exam-reveal-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+}

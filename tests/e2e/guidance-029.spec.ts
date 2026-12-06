@@ -704,7 +704,7 @@ async function useLexend(page: Page, scale: number, textSize: number) {
   await page
     .getByLabel("Yalnızca yazı boyutu %", { exact: true })
     .fill(String(textSize));
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await expect
     .poll(async () => {
       const state = await stored(page);
@@ -912,7 +912,7 @@ test.describe("linked membrane guide and built-in sheet", () => {
         sheetSections: 10,
         sheetExamples: 2,
         sheetRecall: 5,
-        sheetCount: 510,
+        sheetCount: 513,
       });
       const lesson = lessons.find(
         (item) => item.id === "hucre-zarinda-madde-alisverisleri",
@@ -1009,7 +1009,7 @@ test.describe("linked membrane guide and built-in sheet", () => {
 
       await nav(page, "Kopya Kağıtları");
       await expect(page.locator(".page-heading")).toContainText(
-        "510 hazır kağıt",
+        "513 hazır kağıt",
       );
       await page.getByRole("button", { name: "TYT", exact: true }).click();
       await page

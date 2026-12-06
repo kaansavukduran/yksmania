@@ -3,6 +3,7 @@ import { countingTopicMap034035, supplementalCountingTopics034035 } from "../dat
 import { permutationTopicMap032033, supplementalPermutationTopics032033 } from "../data/supplementalPermutationTopics032033";
 import { supplementalTopics040, geometryCircle040TopicMap } from "../learning/geometryCircle040";
 import { supplementalTopics041, areaTransform041TopicMap } from "../data/supplementalTopics041";
+import { supplementalTopicsF5c, forge5cTopicMap } from "../learning/forge5cTopics";
 import { legacy026Topics } from "../learning/legacy026";
 import { forge025MathTopics } from "../learning/forge025Math";
 import { forge025ChemistryTopics } from "../learning/forge025Chemistry";
@@ -164,6 +165,8 @@ export const studyTopics = [
     ...supplementalPermutationTopics032033,
     ...supplementalCountingTopics034035,
     probabilityTopic,
+    // Forge F5c: AYT katı cisimler ve türev uygulamaları; planın sonuna eklenir.
+    ...supplementalTopicsF5c,
   ].map((topic, i) => ({
     ...topic,
     order: workbookStudyTopics.length + i + 1,
@@ -189,6 +192,7 @@ export const lessonTopic: Record<string, string> = {
   ...permutationTopicMap032033,
   ...countingTopicMap034035,
   [probabilityId]: probabilityTopic.id,
+  ...forge5cTopicMap,
   ...legacy026Topics,
   ...forge025MathTopics,
   ...forge025ChemistryTopics,
@@ -324,6 +328,18 @@ const completeAttempt = (session: Session, lesson: Lesson) =>
   lesson.questions.length > 0 &&
   session.responses.length > 0 &&
   session.responses.length === Math.min(lesson.questions.length, session.questionCount ?? lesson.questions.length);
+// F4: a repair attempt (a later answered attempt at the same review) opens
+// only the missed questions and their twins, so it is never a full attempt.
+const isRepairAttempt = (session: Session, sessions: readonly Session[]) =>
+  !!session.reviewId &&
+  sessions.some(
+    (s) =>
+      s !== session &&
+      s.reviewId === session.reviewId &&
+      s.responses.length > 0 &&
+      (s.date < session.date ||
+        (s.date === session.date && s.finishedAt < session.finishedAt)),
+  );
 // Latest complete attempt, never a sum/best score across repeated sessions.
 export function topicResults(state: AppState) {
   const results = new Map<string, Session>();
@@ -333,7 +349,8 @@ export function topicResults(state: AppState) {
     if (
       !id ||
       !lesson ||
-      !completeAttempt(session, lesson)
+      !completeAttempt(session, lesson) ||
+      isRepairAttempt(session, state.sessions)
     )
       continue;
     const previous = results.get(id);

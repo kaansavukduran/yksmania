@@ -37,6 +37,7 @@ test("continues Aion's existing ledger story and compares evidence offline", asy
   await page.getByRole("radio", { name: "Merkezî ulufe düzeni", exact: true }).check();
   await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).press("Enter");
   await expect(page.getByText(/Bir daha dene/)).toBeVisible();
+  await page.getByRole("button", { name: "Tekrar dene", exact: true }).press("Enter");
   await page.getByRole("radio", { name: "Tımar düzeni", exact: true }).check();
   await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).press("Enter");
   await page.getByRole("button", { name: "Bölümü bitir", exact: true }).press("Enter");

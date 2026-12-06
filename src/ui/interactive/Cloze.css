@@ -1,0 +1,66 @@
+.ix-cloze-text {
+  margin: 0.9rem 0 0;
+  line-height: 2.7;
+  overflow-wrap: anywhere;
+}
+.ix-blank {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 4.5rem;
+  min-height: max(44px, 2.75rem);
+  max-width: 100%;
+  margin: 0 0.15rem;
+  padding: 0.1rem 0.6rem;
+  border: 0;
+  border-bottom: 2px dashed var(--muted);
+  border-radius: 0.35rem 0.35rem 0 0;
+  background: var(--surface-2);
+  color: var(--text);
+  line-height: 1.4;
+  vertical-align: middle;
+  text-align: start;
+}
+.ix-blank.is-filled {
+  border-bottom-style: solid;
+  font-weight: 600;
+}
+.ix-blank.is-active {
+  border-bottom-color: var(--accent);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.ix-blank.is-correct {
+  border-bottom-color: var(--mint);
+}
+.ix-blank.is-correct .ix-blank-icon {
+  color: var(--mint);
+}
+.ix-blank.is-wrong {
+  border-bottom-color: var(--danger);
+  border-bottom-style: dotted;
+}
+.ix-blank.is-wrong .ix-blank-icon {
+  color: var(--danger);
+}
+.ix-blank-n {
+  color: var(--muted);
+  font-size: 0.8em;
+  font-weight: 650;
+}
+.ix-cloze-bank {
+  margin-top: 0.9rem;
+  padding: 0.7rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.6rem;
+}
+.ix-cloze-bank ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ix-cloze-bank .ix-chip {
+  touch-action: manipulation;
+}

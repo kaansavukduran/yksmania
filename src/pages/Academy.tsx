@@ -1,13 +1,16 @@
-import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
-import { Aion } from "../components/Aion";
-import { lessonById, subjectById } from "../domain/content";
-import { foundationById } from "../learning/foundations";
+import { lazy, Suspense, useEffect, useId, useRef, useState, type CSSProperties } from "react";
+import { Check, List, RotateCcw, Route, Target } from "lucide-react";
+import { Aion, type AionCue } from "../components/Aion";
 import { SectionFigureView } from "../learning/sectionFigures/figureKit";
-import { lessonTopic } from "../domain/studyPlan";
 import { sourceWords } from "../domain/catalogue";
 import { academyEpisodeHref, academyJourney, academyRecordKey, orderedAcademyEpisodes } from "../learning/academyJourney";
+import { chapterFrame, greetingState, localDay, regionOfFinale, retryOrder, roadGreeting } from "../learning/academyRoad";
 import { useApp } from "../store";
 import { AcademyLegacyImport } from "./AcademyLegacyImport";
+import { AcademyFinale } from "./academy/AcademyFinale";
+import { AcademyRoad } from "./academy/AcademyRoad";
+import { describeCourse, type Episode } from "./academy/course";
+import { readAcademyView, roadMemory, writeAcademyView, type AcademyView } from "./academy/memory";
 import "./academy.css";
 
 const SectionFigure = lazy(() =>
@@ -16,32 +19,7 @@ const SectionFigure = lazy(() =>
   })),
 );
 
-type Episode = (typeof orderedAcademyEpisodes)[number];
 type Stage = "intro" | "learn" | "challenge" | "done";
-
-function describeCourse(episode: Episode) {
-  const foundation = episode.foundation
-    ? foundationById(episode.lessonId)
-    : undefined;
-  const lesson = foundation ? undefined : lessonById(episode.lessonId);
-  const subject = subjectById(foundation?.subjectId ?? lesson?.subjectId ?? "");
-  const subjectName = subject ? `${subject.exam} ${subject.name.tr}` : "";
-  const href = episode.foundation ? "#/foundations" : "#/lesson";
-  const studyId = foundation
-    ? foundation.prepares.find((id) => lessonTopic[id])
-    : episode.lessonId;
-  return {
-    foundation,
-    track: foundation ? "foundation" : subject?.exam,
-    subjectId: subject?.id,
-    subjectName: subject?.name.tr,
-    trackSubjectName: subjectName,
-    lessonName: foundation?.title ?? lesson?.title.tr,
-    href: `${href}?id=${encodeURIComponent(episode.lessonId)}`,
-    label: foundation ? `Temel İnşa · ${subjectName}` : subjectName,
-    topic: studyId ? lessonTopic[studyId] : undefined,
-  };
-}
 
 const academyIndex = orderedAcademyEpisodes.map((item) => {
   const course = describeCourse(item);
@@ -51,6 +29,28 @@ const academyIndex = orderedAcademyEpisodes.map((item) => {
     searchable: sourceWords([item.title, item.place, course.lessonName, course.subjectName].join(" ")),
   };
 });
+
+const stageOrder: Record<Stage, number> = { intro: 0, learn: 1, challenge: 2, done: 3 };
+
+/** Aşama değişiminin yönü: ileri giden aşama sağdan, geri dönen soldan girer. */
+export function stageDirection(from: Stage, to: Stage): "forward" | "back" {
+  return stageOrder[to] < stageOrder[from] ? "back" : "forward";
+}
+
+/** Görevde bir seçeneğin görünen durumu: yalnız kontrol edilen seçenek işaretlenir. */
+export function answerState(
+  option: { correct?: boolean },
+  isSelected: boolean,
+  checked: boolean,
+): "correct" | "incorrect" | undefined {
+  if (!checked || !isSelected) return undefined;
+  return option.correct === true ? "correct" : "incorrect";
+}
+
+/** Aion’un sözleri arkadaş tarafında, bölümdeki diğer karakterlerin sözleri karşı tarafta durur. */
+export function bubbleSide(speaker: string): "aion" | "npc" {
+  return speaker.trim() === "Aion" ? "aion" : "npc";
+}
 
 const stageLabels: Record<Stage, string> = {
   intro: "Olay yeri",
@@ -74,6 +74,14 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
   const [checked, setChecked] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const [direction, setDirection] = useState<"forward" | "back">();
+  // Yanlış denemeden sonra "Tekrar dene" ile yeni tur başlar; şıklar yeniden dizilir.
+  const [round, setRound] = useState(0);
+  const actionButton = useRef<HTMLButtonElement>(null);
+  // Bölüm açılınca Aion el sallar; cevap kontrolünde düşünür ya da sevinir.
+  const [cue, setCue] = useState<AionCue>({ action: "wave", token: 1 });
+  const bubbles = useRef<HTMLOListElement>(null);
+  const answerGroup = useRef<HTMLFieldSetElement>(null);
   const tableCaptionId = useId();
   const { answers: sourceAnswers, table } = episode.challenge;
   const episodeHash = Array.from(episode.id).reduce(
@@ -81,7 +89,11 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     0,
   );
   const offset = episodeHash % sourceAnswers.length;
-  const answers = [...sourceAnswers.slice(offset), ...sourceAnswers.slice(0, offset)];
+  const answers = retryOrder(
+    [...sourceAnswers.slice(offset), ...sourceAnswers.slice(0, offset)],
+    episode.id,
+    round,
+  );
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const previousPhase = useRef(phase);
@@ -89,6 +101,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     answer === undefined ? undefined : answers[answer];
   const { foundation, href, label, topic } = describeCourse(episode);
   const nextStory = phase === "done" ? academyJourney(state.explorations, episode.id) : undefined;
+  const frame = chapterFrame(episode.id);
 
   useEffect(() => {
     if (previousPhase.current !== phase) {
@@ -97,9 +110,20 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
     }
   }, [phase]);
 
+  // Tekrar dene: yeni dizilişte odak ilk şıkka gelir.
+  useEffect(() => {
+    if (round > 0) answerGroup.current?.querySelector<HTMLInputElement>("input")?.focus();
+  }, [round]);
+
+  function showLine(next: number) {
+    setLine(next);
+    bubbles.current?.children[next]?.scrollIntoView({ block: "nearest" });
+  }
+
   async function advance(next: Stage) {
     if (lock.current) return;
     lock.current = true;
+    setDirection(stageDirection(phase, next));
     setSaving(true);
     setSaveError(false);
     try {
@@ -119,6 +143,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
       setEvidence(undefined);
       setAnswer(undefined);
       setChecked(false);
+      setRound(0);
     } catch {
       setSaveError(true);
     } finally {
@@ -129,7 +154,6 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
 
   const activity = episode.activity;
   const scene = episode.scene;
-  const dialogue = typeof scene === "string" ? undefined : scene[line];
   const figure = "figureTitle" in activity
     ? activity.figure ?? foundation?.pages.find((page) => page.title === activity.figureTitle)?.figure
     : undefined;
@@ -144,9 +168,14 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
           <h1>{episode.title}</h1>
           <p>{episode.hook}</p>
           {episode.scopeNote && <p className="muted">{episode.scopeNote}</p>}
+          {frame && phase !== "done" && (
+            <p className="academy-aion-line">
+              <strong>Aion</strong> {frame.intro}
+            </p>
+          )}
         </div>
         <div className="academy-mascot">
-          <Aion size={112} celebrate={phase === "done"} />
+          <Aion size={112} celebrate={phase === "done"} cue={cue} />
         </div>
       </header>
       <nav aria-label="Klasik çalışma" className="academy-links">
@@ -167,6 +196,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
       <section
         className="panel academy-stage"
         key={phase}
+        data-direction={direction}
         aria-labelledby="academy-stage"
       >
         <h2 id="academy-stage" ref={heading} tabIndex={-1}>
@@ -180,15 +210,25 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 <p>{scene}</p>
               ) : (
                 <>
-                  <p aria-live="polite" aria-atomic="true">
-                    <strong>{dialogue?.speaker}</strong> {dialogue?.text}
-                  </p>
+                  <ol className="academy-dialogue" ref={bubbles}>
+                    {scene.map((entry, index) => (
+                      <li
+                        key={index}
+                        className="academy-bubble"
+                        data-side={bubbleSide(entry.speaker)}
+                        aria-current={index === line ? "step" : undefined}
+                        style={{ "--bubble-index": index } as CSSProperties}
+                      >
+                        <strong>{entry.speaker}</strong> {entry.text}
+                      </li>
+                    ))}
+                  </ol>
                   <div className="academy-actions">
                     <button
                       type="button"
                       className="secondary"
                       disabled={line === 0}
-                      onClick={() => setLine(line - 1)}
+                      onClick={() => showLine(line - 1)}
                     >
                       Önceki söz
                     </button>
@@ -199,7 +239,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                       type="button"
                       className="secondary"
                       disabled={line === scene.length - 1}
-                      onClick={() => setLine(line + 1)}
+                      onClick={() => showLine(line + 1)}
                     >
                       Sonraki söz
                     </button>
@@ -287,7 +327,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
         {phase === "challenge" && (
           <>
             <h3>{episode.challenge.title}</h3>
-            <fieldset className="academy-answers">
+            <fieldset className="academy-answers" ref={answerGroup}>
               <legend>{episode.challenge.question}</legend>
               {episode.challenge.figure && (
                 <SectionFigureView
@@ -324,21 +364,34 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   </table>
                 </div>
               )}
-              {answers.map((option, index) => (
-                <label key={option.label}>
+              {answers.map((option, index) => {
+                const state = answerState(option, answer === index, checked);
+                return (
+                <label key={`${round}-${option.label}`} data-state={state}>
                   <input
                     type="radio"
                     name="academy-answer"
                     checked={answer === index}
-                    disabled={saving || (checked && selected?.correct === true)}
+                    disabled={saving || checked}
                     onChange={() => {
                       setAnswer(index);
                       setChecked(false);
                     }}
                   />
-                  {option.label}
+                  <span className="academy-answer-text">{option.label}</span>
+                  {state && (
+                    <span className="academy-answer-mark" aria-hidden="true">
+                      {state === "correct" ? (
+                        <Check size={14} aria-hidden="true" />
+                      ) : (
+                        <RotateCcw size={14} aria-hidden="true" />
+                      )}
+                      {state === "correct" ? "Doğru" : "Henüz değil"}
+                    </span>
+                  )}
                 </label>
-              ))}
+                );
+              })}
             </fieldset>
             <p role="status">
               {checked && selected && (
@@ -347,6 +400,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                     {selected.correct ? "Doğru. " : "Bir daha dene. "}
                   </strong>
                   {selected.feedback}
+                  {!selected.correct && " Okuduktan sonra Tekrar dene ile şıklar yeniden dizilir."}
                 </>
               )}
             </p>
@@ -359,12 +413,43 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
               >
                 Bölümü bitir
               </button>
-            ) : (
+            ) : checked ? (
               <button
+                key="retry"
                 type="button"
                 className="primary"
-                disabled={!selected || checked}
-                onClick={() => setChecked(true)}
+                ref={actionButton}
+                onClick={() => {
+                  setRound((value) => value + 1);
+                  setAnswer(undefined);
+                  setChecked(false);
+                }}
+              >
+                Tekrar dene
+              </button>
+            ) : (
+              <button
+                key="check"
+                type="button"
+                className="primary"
+                disabled={!selected}
+                onClick={() => {
+                  const correct = selected?.correct === true;
+                  setChecked(true);
+                  setCue((current) => ({
+                    action: correct ? "happy" : "think",
+                    token: current.token + 1,
+                  }));
+                  if (correct) {
+                    // İlk denemede doğru: yalnız bu oturumda rozet olarak görünür.
+                    if (round === 0) roadMemory.firstTry.add(episode.id);
+                    else roadMemory.firstTry.delete(episode.id);
+                  } else {
+                    // Şıklar kilitlenir; geri bildirim okunduktan sonra odak
+                    // Tekrar dene düğmesindedir.
+                    requestAnimationFrame(() => actionButton.current?.focus());
+                  }
+                }}
               >
                 Cevabı kontrol et
               </button>
@@ -376,7 +461,18 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>
               <strong>Hikâye bölümü tamamlandı.</strong>
             </p>
+            {roadMemory.firstTry.has(episode.id) && (
+              <p className="academy-badge">
+                <Target size={16} aria-hidden="true" />
+                İlk denemede
+              </p>
+            )}
             <p>{episode.ending}</p>
+            {frame && (
+              <p className="academy-aion-line">
+                <strong>Aion</strong> {frame.outro}
+              </p>
+            )}
             <p>
               Konuyu bağımsız çalışmak için klasik alıştırmaları açabilirsin.
             </p>
@@ -410,8 +506,33 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
   const [track, setTrack] = useState("all");
   const [subject, setSubject] = useState("all");
   const [search, setSearch] = useState("");
+  const [view, setView] = useState<AcademyView>(readAcademyView);
+  const finale = regionOfFinale(episodeId);
   const episode = orderedAcademyEpisodes.find((item) => item.id === episodeId);
+  const lastOpened = useRef<string | null>(null);
+  const openId = episode?.id ?? (finale ? episodeId : undefined);
+  // Bölümden haritaya dönünce 535 kartın en başına değil, az önce açılan
+  // bölümün kartına (yol görünümünde durağına) dönülür; klavye odağı da o
+  // bağlantıya gelir.
+  useEffect(() => {
+    if (openId) {
+      lastOpened.current = openId;
+      roadMemory.lastChapter = openId;
+      return;
+    }
+    const id = lastOpened.current;
+    lastOpened.current = null;
+    roadMemory.lastChapter = undefined;
+    if (!id) return;
+    const card = document.querySelector<HTMLElement>(
+      `:is(.academy-map, .academy-road) [data-episode="${CSS.escape(id)}"]`,
+    );
+    if (!card) return;
+    card.scrollIntoView({ block: "center", behavior: "instant" });
+    card.querySelector<HTMLAnchorElement>("h2 a, a[data-roving]")?.focus({ preventScroll: true });
+  }, [openId]);
   if (episode) return <AcademyEpisode key={episode.id} episode={episode} />;
+  if (finale) return <AcademyFinale key={finale.id} region={finale} />;
   const story = academyJourney(state.explorations);
   const trackEpisodes = academyIndex.filter(
     ({ course }) => track === "all" || course.track === track,
@@ -431,6 +552,22 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
   const completed = orderedAcademyEpisodes.filter(
     (item) => state.explorations[academyRecordKey(item.id)]?.completed === true,
   ).length;
+  // Arama ya da filtre açıkken yol yerine düz sonuç listesi görünür.
+  const filtering = track !== "all" || subject !== "all" || !!query;
+  const road = view === "road" && !filtering;
+  const resume = story && (
+    <div className={road ? "academy-resume road-resume" : "academy-resume"}>
+      <a className="academy-next" href={academyEpisodeHref(story.episode.id)}>
+        {story.resumed ? "Hikâyeye devam et" : "Hikâyeye başla"}
+        {road && <span className="road-resume-title">: {story.episode.title}</span>}
+      </a>
+      {!road && <p>{story.episode.title}</p>}
+    </div>
+  );
+  const chooseView = (next: AcademyView) => {
+    setView(next);
+    writeAcademyView(next);
+  };
   return (
     <>
       <header className="academy-hero panel">
@@ -442,13 +579,12 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           <p>
             {completed} / {orderedAcademyEpisodes.length} hikâye bölümü tamamlandı
           </p>
-          {story && (
-            <div className="academy-resume">
-              <a className="academy-next" href={academyEpisodeHref(story.episode.id)}>
-                {story.resumed ? "Hikâyeye devam et" : "Hikâyeye başla"}
-              </a>
-              <p>{story.episode.title}</p>
-            </div>
+          {road ? (
+            <p className="academy-aion-line">
+              <strong>Aion</strong> {roadGreeting(localDay(new Date()), greetingState(state.explorations))}
+            </p>
+          ) : (
+            resume
           )}
         </div>
         <div className="academy-mascot">
@@ -460,6 +596,16 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           Bu bölüm bulunamadı. Haritadan bir bölüm seçebilirsin.
         </p>
       )}
+      <div className="academy-view" role="group" aria-label="Görünüm">
+        <button type="button" aria-pressed={view === "road"} onClick={() => chooseView("road")}>
+          <Route size={18} aria-hidden="true" />
+          Yol
+        </button>
+        <button type="button" aria-pressed={view === "list"} onClick={() => chooseView("list")}>
+          <List size={18} aria-hidden="true" />
+          Liste
+        </button>
+      </div>
       <div className="academy-filter">
         <div>
           <label htmlFor="academy-track">Bölümleri göster</label>
@@ -491,30 +637,42 @@ export function Academy({ episodeId }: { episodeId: string | null }) {
           <input id="academy-search" type="search" value={search} onChange={(event) => setSearch(event.currentTarget.value)} />
         </div>
       </div>
-      {visibleEpisodes.length === 0 && <p role="status">Bu aramaya uyan bölüm bulunamadı.</p>}
-      <ul className="academy-map" aria-label="Bölüm haritası">
-        {visibleEpisodes.map(({ item, course }) => {
-          const progress = state.explorations[academyRecordKey(item.id)];
-          return (
-            <li className="panel" key={item.id}>
-              <p className="eyebrow">{course.label}</p>
-              <h2>
-                <a href={academyEpisodeHref(item.id)}>
-                  {item.title}
-                </a>
-              </h2>
-              <p>{item.hook}</p>
-              <p className="small muted">
-                {progress?.completed === true
-                  ? "Tamamlandı"
-                  : progress
-                    ? "Devam ediyor"
-                    : "Başlanmadı"}
-              </p>
-            </li>
-          );
-        })}
-      </ul>
+      {view === "road" && filtering && (
+        <p className="small muted">Arama ya da filtre açıkken bölümler düz liste olarak görünür.</p>
+      )}
+      {road ? (
+        <div className="academy-road-wrap">
+          <AcademyRoad explorations={state.explorations} currentId={story?.episode.id} />
+          {resume}
+        </div>
+      ) : (
+        <>
+          {visibleEpisodes.length === 0 && <p role="status">Bu aramaya uyan bölüm bulunamadı.</p>}
+          <ul className="academy-map" aria-label="Bölüm haritası">
+            {visibleEpisodes.map(({ item, course }) => {
+              const progress = state.explorations[academyRecordKey(item.id)];
+              return (
+                <li className="panel" key={item.id} data-episode={item.id}>
+                  <p className="eyebrow">{course.label}</p>
+                  <h2>
+                    <a href={academyEpisodeHref(item.id)}>
+                      {item.title}
+                    </a>
+                  </h2>
+                  <p>{item.hook}</p>
+                  <p className="small muted">
+                    {progress?.completed === true
+                      ? "Tamamlandı"
+                      : progress
+                        ? "Devam ediyor"
+                        : "Başlanmadı"}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
       <AcademyLegacyImport />
     </>
   );

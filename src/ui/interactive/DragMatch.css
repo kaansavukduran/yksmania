@@ -1,0 +1,118 @@
+.ix-match-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+@container ixmatch (min-width: 34rem) {
+  .ix-match-grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+  }
+}
+.ix-match {
+  container: ixmatch / inline-size;
+}
+.ix-match-pool {
+  min-width: 0;
+  padding: 0.7rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.6rem;
+}
+.ix-match-pool.is-drop {
+  border-color: var(--accent);
+}
+.ix-match-cards,
+.ix-match-targets ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ix-match-targets ul {
+  display: grid;
+  gap: 0.5rem;
+}
+.ix-chip.is-selected,
+.ix-slot.is-selected .ix-chip-face {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.ix-chip.is-dragging,
+.ix-chip-face.is-dragging {
+  position: relative;
+  z-index: 3;
+  cursor: grabbing;
+  box-shadow: 0 0.6rem 1.4rem color-mix(in srgb, var(--bg) 70%, transparent);
+}
+.ix-match-target {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.3rem;
+  min-width: 0;
+}
+.ix-match-label {
+  font-weight: 600;
+  font-size: 0.92em;
+}
+.ix-slot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  width: 100%;
+  min-height: max(48px, 3rem);
+  padding: 0.3rem 0.4rem;
+  border: 1px dashed var(--border);
+  border-radius: 0.55rem;
+  background: transparent;
+  color: var(--text);
+  text-align: start;
+}
+.ix-slot.is-filled {
+  border-style: solid;
+}
+.ix-slot.is-armed {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.ix-slot.is-correct {
+  border: 2px solid var(--mint);
+  padding: calc(0.3rem - 1px) calc(0.4rem - 1px);
+}
+.ix-slot.is-correct .ix-state {
+  color: var(--mint);
+}
+.ix-slot.is-wrong {
+  border-color: var(--danger);
+}
+.ix-slot.is-wrong .ix-state {
+  color: var(--danger);
+}
+.ix-slot-empty {
+  padding-inline-start: 0.4rem;
+  color: var(--muted);
+  font-size: 0.88em;
+}
+.ix-chip-face {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 2.4rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  background: var(--surface-2);
+  overflow-wrap: anywhere;
+}
+.ix-slot .ix-state {
+  margin-inline-start: auto;
+  padding-inline-end: 0.3rem;
+}
+.ix-match-return {
+  margin-top: 0.6rem;
+  min-height: max(44px, 2.75rem);
+}

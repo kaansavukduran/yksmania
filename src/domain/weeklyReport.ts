@@ -1,4 +1,5 @@
 import type { AppState } from "./model";
+import { reviewOutcomes } from "./learningReviews";
 import { addDays, independentCorrect, localDate } from "./scheduler";
 import { examAssistance, examScore } from "./exams";
 import { NET_LOSS_PER_WRONG, wrongAnswers } from "./mistakePatterns";
@@ -9,6 +10,9 @@ import { NET_LOSS_PER_WRONG, wrongAnswers } from "./mistakePatterns";
  * It awards nothing (no XP, trophy or mastery) and writes no record.
  * "Yardımsız doğru" uses the existing independent-correct rules:
  * independentCorrect() for study sets and examAssistance() for exams.
+ * F4 (5 Aralık 2026): a question review counts in the week it was sealed
+ * (reviewOutcomes, unaided-correct ≥ %70); an attempt that did not seal is
+ * not a done review. Theory recall keeps its explicit completion record.
  */
 export type ReportSource = Pick<
   AppState,
@@ -22,6 +26,8 @@ export type WeekSummary = {
   wrong: number;
   assistedSolved: number;
   reviews: number;
+  /** Bu hafta denenen ama henüz mühürlenmeyen soru tekrarları (onarım bekliyor). */
+  repairsOpen: number;
   exams: number;
   bestExamNet: number | null;
   topLossSubject: { subjectId: string; netLoss: number } | null;
@@ -72,10 +78,15 @@ export function weekSummary(
     mockExams++;
     if (bestExamNet === null || score.net > bestExamNet) bestExamNet = score.net;
   }
-  const sessionDates = new Map(state.sessions.map((s) => [s.id, s.date]));
+  // reviewOutcomes reads sessions, reviews and (for repair twins) exam
+  // sessions only; the report source carries all three.
+  const outcomes = [...reviewOutcomes(state as AppState, end).values()];
   const reviews =
-    state.reviews.filter((r) => r.completedSessionId && inWeek(sessionDates.get(r.completedSessionId))).length +
+    outcomes.filter((o) => inWeek(o.sealedDate)).length +
     state.theoryReviewCompletions.filter((r) => inWeek(r.completedDate)).length;
+  const repairsOpen = outcomes.filter(
+    (o) => o.status === "repair" && o.attempts.some((a) => inWeek(a.date)),
+  ).length;
   const loss = new Map<string, number>();
   for (const w of wrongAnswers(sessions, exams, {}, subjectOf))
     loss.set(w.subjectId, (loss.get(w.subjectId) ?? 0) + NET_LOSS_PER_WRONG);
@@ -89,6 +100,7 @@ export function weekSummary(
     wrong,
     assistedSolved,
     reviews,
+    repairsOpen,
     exams: mockExams,
     bestExamNet,
     topLossSubject,

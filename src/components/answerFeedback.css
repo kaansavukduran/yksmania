@@ -1,0 +1,197 @@
+/* Cevap koreografisi. Süre ve eğriler yalnız motion/tokens.css'ten gelir.
+   Hareket kapalıyken (data-motion="off" ya da sistem tercihi) style.css'teki
+   ortak kural bütün animasyonları durdurur; renk, simge ve metin aynı kalır. */
+
+/* Doğru: seçilen şık kısa bir "pop" ve nane rengi parıltı. */
+.answer.chosen.answer-correct {
+  animation: answer-pop var(--dur-slow) var(--ease-spring);
+}
+@keyframes answer-pop {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--mint) 55%, transparent);
+  }
+  40% {
+    transform: scale(1.025);
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--mint) 28%, transparent);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px color-mix(in srgb, var(--mint) 0%, transparent);
+  }
+}
+
+/* Yanlış: üç küçük salınım, sonra göz doğru şıkka yönlendirilir. */
+.answer.answer-wrong {
+  animation: answer-shake var(--dur-slow) var(--ease-out);
+}
+@keyframes answer-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  16% {
+    transform: translateX(-4px);
+  }
+  33% {
+    transform: translateX(4px);
+  }
+  50% {
+    transform: translateX(-3px);
+  }
+  66% {
+    transform: translateX(3px);
+  }
+  83% {
+    transform: translateX(-1px);
+  }
+}
+.answer.answer-correct:not(.chosen) {
+  animation: answer-lead var(--dur-scene) var(--ease-out) var(--dur-base) both;
+}
+@keyframes answer-lead {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--mint) 0%, transparent);
+  }
+  35% {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--mint) 40%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--mint) 0%, transparent);
+  }
+}
+
+/* Onay simgesi soldan sağa çizilerek gelir. */
+.answer .answer-check {
+  flex-shrink: 0;
+  animation: answer-check-draw var(--dur-base) var(--ease-out) both;
+}
+.answer.answer-correct:not(.chosen) .answer-check {
+  animation-delay: var(--dur-base);
+}
+@keyframes answer-check-draw {
+  from {
+    clip-path: inset(0 100% 0 0);
+    transform: scale(0.7) rotate(-12deg);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+/* Açıklama kutusu kayarak ve belirerek gelir. */
+.question-panel .feedback {
+  animation: feedback-in var(--dur-base) var(--ease-out) both;
+}
+@keyframes feedback-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Soru içi ilerleme: yerel <progress> yerinde kalır, bölmeler üstüne çizilir. */
+.study-progress {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+.question-panel .study-progress > progress {
+  margin-bottom: 0;
+}
+.question-panel .study-progress:has(.study-segments) > progress {
+  opacity: 0;
+}
+.study-segments {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+.study-segment {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 1rem;
+  background: var(--border);
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+.study-segment.is-correct {
+  background: var(--mint);
+}
+.study-segment.is-assisted {
+  background: color-mix(in srgb, var(--mint) 50%, var(--border));
+}
+.study-segment.is-wrong {
+  background: var(--repair);
+}
+.study-segment.is-current {
+  background: color-mix(in srgb, var(--text) 55%, var(--border));
+}
+.study-segment.is-fresh {
+  animation: segment-fill var(--dur-slow) var(--ease-spring);
+}
+@keyframes segment-fill {
+  0% {
+    transform: scaleY(1);
+  }
+  45% {
+    transform: scaleY(1.9);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* Soru kartı sırası: Aion ve seri, onay düğmesiyle aynı satırda durur;
+   şıkların üstüne yükseklik eklenmez. */
+.answer-reaction {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.answer-reaction-aion {
+  flex: 0 0 auto;
+  width: 44px;
+}
+.answer-reaction-aion .aion-companion {
+  width: 44px;
+}
+.study-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid color-mix(in srgb, var(--mint) 55%, var(--border));
+  border-radius: 1rem;
+  color: var(--mint);
+  font-size: 0.85em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Yeni soruda odak soru köküne taşınır (ekran okuyucu oradan okur); bu
+   etkileşimli bir öğe değil, .main-content:focus gibi çerçeve çizilmez. */
+.question-prompt[tabindex="-1"]:focus,
+.question-prompt[tabindex="-1"]:focus-visible {
+  outline: 0;
+}
+
+@media (max-width: 560px) {
+  /* Telefonda yardım notu tam satırda üstte kalır; Aion ve seri düğmenin
+     solunda aynı satırı paylaşır. */
+  .question-actions > .small {
+    order: -1;
+  }
+  .question-actions > .answer-reaction {
+    align-self: center;
+  }
+}

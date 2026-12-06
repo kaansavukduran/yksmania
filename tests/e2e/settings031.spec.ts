@@ -112,7 +112,7 @@ test("031 current and Matrix themes preserve custom dates, independent settings 
   await page.getByLabel("Yazı tipi", { exact: true }).selectOption("lexend");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("135");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("145");
-  await page.getByRole("switch", { name: /^Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await saved(page);
   await patchStored(page, {}, true);
   await page.reload();

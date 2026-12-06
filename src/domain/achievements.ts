@@ -1,10 +1,12 @@
 import { foundationsMastered } from "./foundationAttempts";
 import type { AppState, Session } from "./model";
 import type { ExamSession } from "./examModel";
+import { reviewOutcomes } from "./learningReviews";
 
 /*
  * Trophies (kupalar), derived — never stored — from real learning evidence:
- * independent correct answers (no hint, no help), completed 3/7/21 reviews,
+ * independent correct answers (no hint, no help), 3/7/21 review attempts
+ * (F4: read through reviewOutcomes, so a failed attempt is never "completed"),
  * wrong answers later answered correctly without help (repair), and finished
  * exams taken without help. Reading, time spent, exploring a model, imports
  * and manual check marks never count. The engine is pure and deterministic, so
@@ -73,7 +75,7 @@ const BASE: TrophyDef[] = [
   { id: "temel-insa", title: "Temel İnşa", goal: "{n} ön dersin bütün kontrol sorularını ilk denemede doğru çöz", category: "ustalik", thresholds: [3, 10, 25] },
   { id: "hata-mezarligi", title: "Hata Mezarlığı", goal: "Yanlış yaptığın {n} soruyu sonra yardımsız doğru çözerek onar", category: "ustalik", thresholds: [25, 50, 100] },
   { id: "tuzak-avcisi", title: "Tuzak Avcısı", goal: "\"Eminim\" deyip yanlış yaptığın {n} soruyu sonra yardımsız doğru çöz", category: "ustalik", thresholds: [1, 10, 30] },
-  { id: "tekrar-dongusu", title: "Hatırlama Döngüsü", goal: "Vadesi gelen {n} tekrarı en az bir yardımsız doğruyla tamamla", category: "sureklilik", thresholds: [5, 30, 100] },
+  { id: "tekrar-dongusu", title: "Hatırlama Döngüsü", goal: "{n} tekrarda en az bir soruyu yardımsız doğru hatırla", category: "sureklilik", thresholds: [5, 30, 100] },
   { id: "altin-bellek", title: "21. Gün Mühürcüsü", goal: "{n} konuyu 21. gün tekrarında %80 yardımsız doğruyla mühürle", category: "sureklilik", thresholds: [1, 10, 30] },
   { id: "ritim", title: "Ritim", goal: "Art arda {n} gün en az bir soruyu yardımsız doğru çöz", category: "sureklilik", thresholds: [3, 7, 21] },
   { id: "deneme-savascisi", title: "Deneme Savaşçısı", goal: "Yardımsız {n} deneme bitir", category: "sinav", thresholds: [1, 5, 15] },
@@ -167,15 +169,19 @@ export function evaluateTrophies(
   values["tuzak-avcisi"] = repairedHigh.size;
   values["gizli:inatci"] = stubborn.size;
 
-  // Reviews completed with real recall.
-  const byId = new Map(sessions.map((s) => [s.id, s]));
+  // Reviews with real recall (F4, 5 Aralık 2026). Attempts come from
+  // reviewOutcomes: the first attempt and repairs up to the sealing one.
+  // "Hatırlama Döngüsü" counts a review once when any attempt had an unaided
+  // correct answer; it measures recall, not completion, so its goal no longer
+  // says "tamamla". "21. Gün Mühürcüsü" needs the stage to be sealed by an
+  // attempt with at least 80 % unaided correct. Both are supersets of the
+  // older first-attempt rule, so no earlier trophy disappears.
   let reviewsDone = 0;
   const sealed = new Set<string>();
-  for (const review of state.reviews) {
-    const s = review.completedSessionId ? byId.get(review.completedSessionId) : undefined;
-    if (!s) continue;
-    if (s.responses.some((r) => r.correct && !r.assisted)) reviewsDone++;
-    if (review.stage === 21 && s.responses.length > 0 && independentRatio(s) >= MASTERY_RATIO) sealed.add(review.lessonId);
+  for (const [, outcome] of reviewOutcomes(state)) {
+    if (outcome.attempts.some((a) => a.unaidedCorrect > 0)) reviewsDone++;
+    const seal = outcome.attempts.find((a) => a.sealed);
+    if (outcome.stage === 21 && seal && seal.unaidedRatio >= MASTERY_RATIO) sealed.add(outcome.lessonId);
   }
   values["tekrar-dongusu"] = reviewsDone;
   values["altin-bellek"] = sealed.size;

@@ -12,14 +12,14 @@ describe("geometry summary browser coverage", () => {
         title,
         subjectId,
       }));
-    expect(geometry).toHaveLength(23);
+    expect(geometry).toHaveLength(25);
     expect(geometrySummary024Inventory).toEqual(geometry);
-    expect(new Set(geometry.map((sheet) => sheet.lessonId)).size).toBe(23);
+    expect(new Set(geometry.map((sheet) => sheet.lessonId)).size).toBe(25);
     expect(
       geometry.filter((sheet) => sheet.subjectId === "tyt-geometri"),
     ).toHaveLength(19);
     expect(
       geometry.filter((sheet) => sheet.subjectId === "ayt-geometri"),
-    ).toHaveLength(4);
+    ).toHaveLength(6);
   });
 });

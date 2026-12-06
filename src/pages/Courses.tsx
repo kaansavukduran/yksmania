@@ -2,7 +2,8 @@ import { normalizeSearchText } from "../domain/searchText";
 import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "../learning/geometryCircle040";
 import { lessonGuides } from "../learning/guides";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { motionAllowed } from "../motion/motion";
 import { Search, ChevronDown, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
 import { lessons, subjectById, subjects } from "../domain/content";
@@ -40,6 +41,26 @@ export function Courses({
   const [exam, setExam] = useState("TYT");
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
+  // Telefonda açılan dersin içeriği ekranın altında kalabilir (üstteki açık
+  // ders kapanınca sayfa da kayar). Açılan başlığı görünür alana getir; odağı
+  // açma düğmesinde bırak.
+  const panels = useRef(new Map<string, HTMLElement>());
+  const revealOnOpen = useRef(false);
+  useEffect(() => {
+    if (!open || !revealOnOpen.current) return;
+    revealOnOpen.current = false;
+    const frame = requestAnimationFrame(() => {
+      const panel = panels.current.get(open);
+      if (!panel) return;
+      const top = panel.getBoundingClientRect().top;
+      if (top >= 0 && top <= window.innerHeight * 0.35) return;
+      panel.scrollIntoView({
+        block: "start",
+        behavior: motionAllowed() ? "smooth" : "auto",
+      });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [open]);
   const query = normalizeSearchText(search);
   const aytMathematics = subjectById(aytMathematicsId);
   const matchesSubject = aytMathematics && normalizeSearchText(l(aytMathematics.name)).includes(query);
@@ -141,11 +162,23 @@ export function Courses({
               (!query || normalizeSearchText(v.title).includes(query)),
           );
           return (
-            <section className="panel subject-panel" key={subject.id}>
+            <section
+              className="panel subject-panel"
+              key={subject.id}
+              style={{ scrollMarginTop: "0.75rem" }}
+              ref={(node) => {
+                if (node) panels.current.set(subject.id, node);
+                else panels.current.delete(subject.id);
+              }}
+            >
               <button
                 className="subject-header"
                 aria-expanded={expanded}
-                onClick={() => setOpen(open === subject.id ? null : subject.id)}
+                onClick={() => {
+                  const opening = open !== subject.id;
+                  revealOnOpen.current = opening && !query;
+                  setOpen(opening ? subject.id : null);
+                }}
               >
                 <SubjectMark id={subject.id} />
                 <span>

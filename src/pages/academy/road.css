@@ -1,0 +1,385 @@
+/* Hikâye yolu. Durum biçim, simge, renk ve metinle birlikte verilir.
+   Hareket yalnız tokenlarla; style.css'teki ortak kural hareket kapalıyken
+   hepsini durdurur ve son düzen her zaman CSS'in kendisidir. */
+
+.road-news:not(:empty) {
+  margin-block: 0.75rem;
+  padding: 0.55rem 0.8rem;
+  border: 2px solid var(--mint);
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--surface), var(--mint) 14%);
+  font-weight: 600;
+}
+
+.academy-road {
+  display: grid;
+  gap: 0.6rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.road-region > details {
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--surface);
+  min-inline-size: 0;
+}
+
+.road-region[data-complete] > details {
+  border-color: color-mix(in srgb, var(--border), var(--mint) 60%);
+}
+
+.road-region summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  min-block-size: 44px;
+  padding: 0.7rem var(--card-pad-x);
+  list-style: none;
+  cursor: pointer;
+  border-radius: inherit;
+}
+
+.road-region summary::-webkit-details-marker {
+  display: none;
+}
+
+.road-region-head {
+  display: grid;
+  gap: 0.1rem;
+  flex: 1 1 12rem;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.road-region-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.1em;
+  font-weight: 700;
+}
+
+.road-chevron {
+  flex: none;
+  transition: rotate var(--dur-fast) var(--ease-out);
+}
+
+details[open] > summary .road-chevron {
+  rotate: 180deg;
+}
+
+.road-region-place {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.road-region-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.road-meter {
+  display: inline-block;
+  inline-size: 4.5rem;
+  block-size: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.road-meter > span {
+  display: block;
+  block-size: 100%;
+  background: var(--mint);
+}
+
+.road-stake {
+  margin: 0;
+  padding: 0 var(--card-pad-x) 0.4rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+details[open] > .road-track {
+  animation: road-open var(--dur-base) var(--ease-out);
+}
+
+@keyframes road-open {
+  from {
+    opacity: 0.4;
+    translate: 0 -0.35rem;
+  }
+}
+
+/* Yol: düğümlerin gerçek merkezlerinden geçen kesik çizgi (AcademyRoad ölçer). */
+.road-track {
+  position: relative;
+  container-type: inline-size;
+  overflow: clip;
+  padding: 0.4rem var(--card-pad-x) 1rem;
+}
+
+.road-path {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.road-path path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--border), var(--accent) 35%);
+  stroke-width: 3;
+  stroke-dasharray: 2 7;
+  stroke-linecap: round;
+}
+
+.road-stops {
+  position: relative;
+  max-inline-size: 46rem;
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.road-stop {
+  --swing: min(7rem, 28cqi);
+  --node-col: min(2.9rem, 52px);
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--node-col) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.6rem;
+  min-block-size: 52px;
+  padding-block: 0.2rem;
+  padding-inline-start: calc(var(--x, 0) * var(--swing));
+  border-radius: 0.7rem;
+}
+
+.road-node {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  inline-size: min(2.2rem, 40px);
+  block-size: min(2.2rem, 40px);
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.road-stop[data-state="done"] .road-node {
+  border-color: var(--mint);
+  background: var(--mint);
+  color: var(--surface);
+}
+
+.road-stop[data-state="current"] .road-node {
+  inline-size: min(2.8rem, 48px);
+  block-size: min(2.8rem, 48px);
+  border: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--surface), var(--accent) 22%);
+  box-shadow: 0 0 0 4px color-mix(in srgb, transparent, var(--accent) 25%);
+}
+
+/* Başlanmış ama bitmemiş durak: elmas. */
+.road-stop[data-state="started"] .road-node {
+  border-color: var(--accent);
+  border-radius: 0.4rem;
+  rotate: 45deg;
+  inline-size: min(1.9rem, 32px);
+  block-size: min(1.9rem, 32px);
+}
+
+.road-stop[data-state="started"] .road-node svg {
+  rotate: -45deg;
+}
+
+.road-stop[data-state="new"] .road-node,
+.road-stop[data-state="locked"] .road-node {
+  border-style: dashed;
+  color: var(--muted);
+  inline-size: min(2rem, 36px);
+  block-size: min(2rem, 36px);
+}
+
+.road-stop[data-state="finale"] .road-node {
+  border-color: var(--accent);
+  border-radius: 0.55rem;
+  background: color-mix(in srgb, var(--surface), var(--accent) 16%);
+}
+
+.road-label {
+  display: grid;
+  gap: 0.05rem;
+  min-inline-size: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  padding-block: 0.3rem;
+}
+
+.road-label > * {
+  min-inline-size: 0;
+}
+
+.road-label a,
+.road-finale-name {
+  font-weight: 600;
+}
+
+.road-label a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor, transparent 55%);
+  text-underline-offset: 0.18em;
+}
+
+.road-state {
+  color: var(--muted);
+  font-size: 0.85em;
+}
+
+.road-stop[data-state="current"] .road-state {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Bütün satır bağlantının dokunma alanıdır; bağlantının adı değişmez. */
+.road-label a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.road-stop:has(a:hover) {
+  background: color-mix(in srgb, var(--surface), var(--accent) 7%);
+}
+
+@supports selector(:has(a)) {
+  .road-stop:has(a:focus-visible) {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .road-label a:focus-visible {
+    outline: none;
+  }
+}
+
+/* Sıradaki durak: Aion düğümün üstünde durur. */
+.road-stop[data-state="current"] {
+  padding-block-start: calc(52px + 0.2rem);
+  background: color-mix(in srgb, transparent, var(--accent) 6%);
+}
+
+.road-marker {
+  position: absolute;
+  inset-block-start: 0.1rem;
+  inset-inline-start: calc(var(--x, 0) * var(--swing) + (var(--node-col) - 52px) / 2);
+  inline-size: 52px;
+  pointer-events: none;
+}
+
+.road-marker .aion-companion {
+  inline-size: 52px;
+}
+
+/* Hikâyeye devam: yol boyunca ekranın altında kalır, yolun sonunda yerine oturur. */
+.road-resume {
+  position: sticky;
+  inset-block-end: max(0.5rem, env(safe-area-inset-bottom));
+  z-index: 5;
+  margin-block: 0.5rem 1rem;
+  padding: 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--surface);
+  box-shadow: 0 6px 22px color-mix(in srgb, transparent, #000 35%);
+}
+
+.road-resume .academy-next {
+  display: block;
+  inline-size: 100%;
+  box-sizing: border-box;
+  background: color-mix(in srgb, var(--surface), var(--accent) 18%);
+  /* Tek satır: büyük yazıda da çubuk yolu örtmez; tam ad bağlantının adındadır. */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.road-resume-title {
+  font-weight: 500;
+}
+
+/* Görünüm seçimi. */
+.academy-view {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem 0;
+}
+
+.academy-view button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-block-size: 44px;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.academy-view button[aria-pressed="true"] {
+  border: 2px solid var(--accent);
+  padding: calc(0.4rem - 1px) calc(1rem - 1px);
+  background: color-mix(in srgb, var(--surface), var(--accent) 16%);
+  font-weight: 700;
+}
+
+/* Bölge sınavı. */
+.road-finale-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.road-finale-list > li {
+  display: grid;
+  gap: 0.6rem;
+  min-inline-size: 0;
+}
+
+.road-revisit a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* Dar yolda (telefon ve büyük yazı) kıvrım küçülür, sonra kalkar; başlıklar
+   kelime ortasından bölünmez. rem kök yazı boyutunu izler. */
+@container (max-width: 30rem) {
+  .road-stop {
+    --swing: min(3rem, 14cqi);
+  }
+}
+
+@container (max-width: 20rem) {
+  .road-stop {
+    --swing: 0px;
+  }
+}

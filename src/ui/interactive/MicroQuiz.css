@@ -1,0 +1,4 @@
+/* Mikro sınav: satır ve gerekçe stilleri ix.css içinde ortaktır. */
+.ix-quiz .ix-actions .ix-note {
+  flex-basis: 100%;
+}

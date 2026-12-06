@@ -1,8 +1,8 @@
 {
-  "version": "0.1112.1",
+  "version": "0.1114.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Osmanlı kaynak tablolarını ve görevleri büyük yazıyla incele. Dik Üçgenler’de cetvel, verici ve çatı modellerini değiştir. 2024 TYT 33’ün iki konumunu gör ve özgün çözümü adım adım aç.",
-    "en": "Read the Ottoman source tables and roles at large text sizes. Explore the ruler, tower and roof models, then compare the two positions from 2024 TYT question 33 and open the practice solution one step at a time."
+    "tr": "Dersler artık sayfa sayfa açılır: bölüm başında tahmin, kademeli çözümlü örnek ve önce cevap isteyen hatırlama kartları var. Tekrar tarihi sonucuna göre ayarlanır, konu ustalığı dört basamakta izlenir, katı deneme modu ve deneme otopsisi eklendi. Bugün ekranında günlük paket, seri ve seri koruması görünür. Akademi yol görünümüyle açılır. AYT'ye üç konu ve bankaya 175 soru eklendi. Uygulama ilk açılışta çok daha hızlı çizilir.",
+    "en": "Lessons now open page by page with a prediction at the start of a section, faded worked examples and answer-first recall cards. Review dates follow results, topic mastery has four steps, and a strict mock mode with an exam autopsy was added. Today shows a daily pack, the streak and streak protection. The Academy opens as a road. Three AYT topics and 175 questions were added. The app paints much sooner on first launch."
   }
 }

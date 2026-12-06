@@ -1,23 +1,36 @@
 import { useState } from "react";
 import { subjects } from "../domain/content";
 import { studyTopics, topicLessons, type StudyMode } from "../domain/studyPlan";
+import type { TopicMastery } from "../domain/mastery";
 import { SubjectIcon } from "./SubjectIcon";
 import { ChoiceSelect } from "./ChoiceSelect";
+import { VISUAL_LABEL, evidenceShare, isMastered, nodeVisual } from "./masteryMapModel";
+/*
+ * Ustalık haritasının erişilebilir liste karşılığı. Konu durumu yalnız
+ * masteryMap() çıktısından gelir: elle "Konuyu çalıştım" işareti
+ * "İşaretledin, henüz kanıt yok" olarak ayrı görünür ve tamamlanmış sayılmaz.
+ * Soru dalı yalnız kayıtlı oturumla tamamlanır; elle soru işareti ayrı yazılır.
+ */
 export function StudyTree({
   exam,
-  completed,
+  mastery,
   questions,
+  manualQuestions,
   navigate,
 }: {
   exam: "TYT" | "AYT";
-  completed: Map<string, string>;
-  questions: Map<string, string>;
+  mastery: ReadonlyMap<string, TopicMastery>;
+  /** Kayıtlı oturumla tamamlanan soru setleri (elle işaret hariç). */
+  questions: ReadonlyMap<string, string>;
+  /** Yalnız elle işaretlenen soru çalışmaları. */
+  manualQuestions: ReadonlySet<string>;
   navigate: (r: string) => void;
 }) {
   const list = subjects.filter((s) => s.exam === exam);
   const [selected, setSelected] = useState(list[0].id);
   const subject = list.find((s) => s.id === selected)!;
   const topics = studyTopics.filter((t) => t.subjectId === selected);
+  const share = evidenceShare(topics.map((t) => mastery.get(t.id)!).filter(Boolean));
   const go = (id: string, mode: StudyMode) =>
     navigate(`/topic?id=${id}&mode=${mode}`);
   return (
@@ -109,23 +122,34 @@ export function StudyTree({
       <div className="section-heading">
         <h3>{subject.name.tr}</h3>
         <span className="small muted">
-          {topics.filter((t) => completed.has(t.id)).length}/{topics.length}{" "}
-          konu
+          {share.mastered}/{topics.length} konu bağımsız ya da üstü
+          {share.manual ? ` · ${share.manual} işaretli` : ""}
         </span>
       </div>
       <ol
         className="skill-branches"
         style={{ "--branch-color": subject.color } as React.CSSProperties}
       >
-        {topics.map((topic) => (
+        {topics.map((topic) => {
+          const m = mastery.get(topic.id);
+          const visual = nodeVisual(m);
+          return (
           <li key={topic.id}>
             <button
-              className={`skill-topic ${completed.has(topic.id) ? "is-complete" : ""}`}
+              className={`skill-topic stage-${visual}${m?.evidenceBased ? " is-complete" : ""}${isMastered(m) ? " is-mastered" : ""}${visual === "manual" ? " is-manual" : ""}`}
               onClick={() => go(topic.id, "theory")}
             >
               <small>
+                <span className="mm-mark" data-stage={visual} data-fading={m?.fading ? "" : undefined} aria-hidden="true">
+                  <span className="mm-tile" />
+                </span>
                 {topic.order}. konu ·{" "}
-                {completed.has(topic.id) ? "Çalışıldı" : "Sırada"}
+                {visual === "none"
+                  ? "Sırada"
+                  : visual === "manual"
+                    ? "İşaretledin, henüz kanıt yok"
+                    : VISUAL_LABEL[visual]}
+                {m?.fading ? " · tekrar zamanı geldi" : ""}
               </small>
               <strong>{topic.title}</strong>
             </button>
@@ -137,7 +161,9 @@ export function StudyTree({
                 Sorular ·{" "}
                 {questions.has(topic.id)
                   ? "Çalışıldı"
-                  : topicLessons(topic.id).some(
+                  : manualQuestions.has(topic.id)
+                    ? "İşaretledin"
+                    : topicLessons(topic.id).some(
                         (lesson) => lesson.questions.length > 0,
                       )
                     ? `${topicLessons(topic.id).reduce((n, l) => n + l.questions.length, 0)} soru`
@@ -145,7 +171,8 @@ export function StudyTree({
               </button>
             </div>
           </li>
-        ))}
+          );
+        })}
       </ol>
     </section>
   );

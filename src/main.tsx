@@ -7,6 +7,7 @@ import "@fontsource/lexend/latin-ext-400.css";
 import "@fontsource/lexend/latin-600.css";
 import "@fontsource/lexend/latin-ext-600.css";
 import "./style.css";
+import "./motion/tokens.css";
 import App from "./App";
 import { Provider } from "./store";
 createRoot(document.getElementById("root")!).render(

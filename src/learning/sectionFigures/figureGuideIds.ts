@@ -512,4 +512,7 @@ export const sectionFigureGuideIds = new Set<string>([
   "tyt-mat-kombinasyon-kaynak-034",
   "tyt-mat-binom-kaynak-035",
   "tyt-mat-olasilik-kaynak-036",
+  "ayt-geo-kati-kesit-yerlesim-f5c",
+  "ayt-geo-kesik-donel-birlesik-f5c",
+  "ayt-mat-turev-uygulamalari-f5c",
 ]);

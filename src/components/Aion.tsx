@@ -10,6 +10,9 @@ const clips = {
   stretch: [28, 29, 30, 30, 31],
 };
 type Action = keyof typeof clips;
+export type AionAction = Action;
+/** Dışarıdan tetiklenen tepki: token her değiştiğinde action bir kez oynar. */
+export type AionCue = { action: AionAction; token: number };
 const labels: Record<Action, string> = {
   wave: "Aion el sallıyor.",
   think: "Aion düşünüyor.",
@@ -22,8 +25,10 @@ export function Aion({
   celebrate = false,
   size = 192,
   facing = "right",
+  cue,
 }: {
   celebrate?: boolean;
+  cue?: AionCue;
   size?: number;
   facing?: "left" | "right";
 }) {
@@ -71,6 +76,11 @@ export function Aion({
   useEffect(() => {
     if (celebrate) act("happy");
   }, [celebrate, act]);
+  const cueAction = cue?.action,
+    cueToken = cue?.token;
+  useEffect(() => {
+    if (cueAction && cueToken !== undefined) act(cueAction);
+  }, [cueAction, cueToken, act]);
   useEffect(() => {
     if (!allowed) {
       setFrame(0);
@@ -156,7 +166,7 @@ export function Aion({
       title={
         allowed
           ? "Aion'a dokun: el sallar, düşünür, sevinir veya esner."
-          : "Aion animasyonu kapalı."
+          : "Animasyonlar kapalı."
       }
       onClick={() => {
         const choices = (Object.keys(clips) as Action[]).filter(

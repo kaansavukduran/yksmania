@@ -1,0 +1,75 @@
+.ix-flip-card {
+  display: grid;
+  margin-top: 0.4rem;
+  perspective: 1200px;
+}
+.ix-flip-face {
+  grid-area: 1 / 1;
+  min-width: 0;
+  min-height: 7.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: var(--surface-2);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition:
+    transform var(--dur-slow) var(--ease-in-out),
+    visibility 0s linear var(--dur-slow);
+}
+.ix-flip-back {
+  border-color: var(--accent);
+  transform: rotateY(180deg);
+  visibility: hidden;
+}
+.ix-flip-card.is-flipped .ix-flip-front {
+  transform: rotateY(-180deg);
+  visibility: hidden;
+}
+.ix-flip-card.is-flipped .ix-flip-back {
+  transform: none;
+  visibility: visible;
+}
+.ix-flip-card.is-flipped .ix-flip-back,
+.ix-flip-card:not(.is-flipped) .ix-flip-front {
+  transition:
+    transform var(--dur-slow) var(--ease-in-out),
+    visibility 0s;
+}
+.ix-flip-side {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  font-size: 0.8em;
+  font-weight: 650;
+}
+.ix-flip-text {
+  margin: 0;
+  font-size: 1.05em;
+  font-weight: 600;
+}
+.ix-flip-rate {
+  min-inline-size: 0;
+  margin: 1rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.ix-flip-rate > legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.ix-flip-ratings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.5rem;
+}
+.ix-flip-rating.is-knew > svg {
+  color: var(--mint);
+}
+.ix-flip-rating.is-forgot > svg {
+  color: var(--danger);
+}
+.ix-flip-rating.is-unsure > svg {
+  color: var(--guidance, var(--accent));
+}

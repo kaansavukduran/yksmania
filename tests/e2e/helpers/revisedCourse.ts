@@ -83,6 +83,9 @@ export async function prepare(page: Page, largeText = false) {
   await page.clock.setFixedTime(new Date("2026-11-23T12:00:00Z"));
   await page.goto("./#/settings");
   await setThemePreference(page, largeText ? "light" : "dark");
+  // Existing specs open chapters from the flat Academy list by link name; the
+  // road view has its own spec (academy-road.spec.ts).
+  await page.evaluate(() => localStorage.setItem("yksmania.academyView", "list"));
   if (largeText) {
     await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
     await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");

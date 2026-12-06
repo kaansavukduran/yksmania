@@ -24,6 +24,7 @@ async function stored(page: Page) {
 
 for (const width of [1280, 320])
   test(`045 Malazgirt battle plays stage by stage at ${width}px without learning evidence`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "no-preference" });
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Bugün", exact: true })).toBeVisible();

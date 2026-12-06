@@ -26,7 +26,10 @@ import { Capacitor } from "@capacitor/core";
 import { useApp } from "./store";
 import { ExamDeadlineWatcher } from "./pages/ExamDeadlineWatcher";
 import { TrophyToasts } from "./components/Trophies";
+import { RouteBoundary } from "./components/RouteBoundary";
+import { isContentReady, loadFullContent, preloadWhenIdle, useContentReady } from "./domain/contentSplit/loader";
 import {
+  preloadRoutes,
   Academy,
   Calendar,
   Cheatsheets,
@@ -44,6 +47,8 @@ import {
 } from "./pages/routes";
 import { useConfirmationDialog } from "./components/ConfirmationDialog";
 import type { Lesson, ReviewStage } from "./domain/model";
+import { reviewOutcome, reviewQuestionOrder } from "./domain/learningReviews";
+import { localDate } from "./domain/scheduler";
 const routes = [
   { route: "/today", key: "today", Icon: Home },
   { route: "/foundations", key: "foundations", Icon: Blocks },
@@ -153,6 +158,10 @@ export default function App() {
   const { state, t, commit, status, retry, toast } = useApp();
   const { confirm, confirmationDialog } = useConfirmationDialog();
   const startLock = useRef(false);
+  // F7b: Today paints from the light content index. The full content and the
+  // other screens are warmed once the browser is idle after the first paint.
+  const contentReady = useContentReady();
+  useEffect(() => preloadWhenIdle(() => void preloadRoutes()), []);
   const [route, setRoute] = useState(() => location.hash.slice(1) || "/today");
   const [online, setOnline] = useState(navigator.onLine);
   const webHosted = !Capacitor.isNativePlatform() &&
@@ -283,6 +292,14 @@ export default function App() {
     if (startLock.current) return;
     startLock.current = true;
     try {
+      if (!isContentReady()) {
+        try {
+          await loadFullContent();
+        } catch {
+          toast("İçerik yüklenemedi. Bağlantını denetleyip yeniden dene.");
+          return;
+        }
+      }
       if (practice && !lesson.questions.length) {
         navigate(`/lesson?id=${encodeURIComponent(lesson.id)}`);
         return;
@@ -310,6 +327,23 @@ export default function App() {
         navigate("/practice");
         return;
       }
+      // F4: a question review opens in its own deterministic order (or only
+      // the repair subset). A sealed review is not reopened; its sealing
+      // result is shown instead. Non-review drafts keep the lesson order and
+      // store no questionIds, exactly as before.
+      const order = reviewId
+        ? reviewQuestionOrder(state, reviewId, localDate())
+        : undefined;
+      if (reviewId && !order) {
+        const review = state.reviews.find((r) => r.id === reviewId);
+        const sealedId = review
+          ? reviewOutcome(state, review, localDate()).sealedSessionId
+          : undefined;
+        if (sealedId) {
+          navigate(`/result?id=${encodeURIComponent(sealedId)}`);
+          return;
+        }
+      }
       if (
         state.draft &&
         !(await confirm({
@@ -326,7 +360,8 @@ export default function App() {
             lessonId: lesson.id,
             phase: "practice",
             index: 0,
-            questionCount: lesson.questions.length,
+            questionCount: order?.questionIds.length ?? lesson.questions.length,
+            ...(order ? { questionIds: order.questionIds } : {}),
             responses: [],
             selected: null,
             checked: false,
@@ -378,9 +413,12 @@ export default function App() {
         </button>
       )}
       {confirmationDialog}
-      <ExamDeadlineWatcher />
-      <TrophyToasts />
-      {webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
+      {contentReady && <ExamDeadlineWatcher />}
+      {contentReady && <TrophyToasts />}
+      {/* The worker registers after the full content, as it did when the
+          content was part of startup, so its precache does not compete with
+          the first lesson download on a slow connection. */}
+      {contentReady && webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
       <a
         className="skip-link"
         href="#main-content"
@@ -530,6 +568,7 @@ export default function App() {
           tabIndex={-1}
           className={`main-content ${["/study", "/lesson", "/practice"].includes(path) ? "study-main" : ""}`}
         >
+          <RouteBoundary resetKey={route}>
           {path === "/today" ? (
             <Today
               offlineAvailable={offlineAvailable}
@@ -663,6 +702,7 @@ export default function App() {
               navigate={navigate}
             />
           )}
+          </RouteBoundary>
         </main>
         <footer className="app-footer">{t("footer")}</footer>
       </div>

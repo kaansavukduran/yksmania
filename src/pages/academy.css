@@ -99,6 +99,42 @@
   overflow-wrap: anywhere;
 }
 
+/* Kartın tamamı başlık bağlantısının dokunma alanıdır. Bağlantının kendisi
+   ve adı değişmez; boş ::after katmanı kartı örter, iç içe etkileşim olmaz. */
+.academy-map li {
+  position: relative;
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+
+.academy-map h2 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.academy-map li:has(h2 a:hover) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--surface), var(--accent) 5%);
+}
+
+@supports selector(:has(a)) {
+  .academy-map li:has(h2 a:focus-visible) {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .academy-map h2 a:focus-visible {
+    outline: none;
+  }
+}
+
+.academy-map li:has(h2 a:active) {
+  background: color-mix(in srgb, var(--surface), var(--accent) 10%);
+}
+
 .academy-stage {
   margin-block: 1rem;
 }
@@ -214,26 +250,172 @@
 }
 
 .academy-answers label {
-  display: flex;
-  align-items: baseline;
-  gap: 0.6rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.35rem 0.6rem;
   cursor: pointer;
+  container-type: inline-size;
 }
 
+/* Yuvarlak, metnin ilk satırının ortasına oturur (uzun seçenekte de). */
 .academy-answers input {
   flex: none;
+  inline-size: 1.1em;
+  block-size: 1.1em;
+  /* Genel input kuralının 44 px yüksekliği ve iç boşluğu yuvarlağı aşağı itiyordu. */
+  min-block-size: 0;
+  padding: 0;
+  border: 0;
+  margin: 0.2em 0 0;
+  margin-block-start: calc((1lh - 1.1em) / 2);
+  accent-color: var(--accent);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  :root:not([data-motion="off"]) .academy-stage {
-    animation: academy-stage-in 180ms ease-out;
+.academy-answer-text {
+  min-inline-size: 0;
+}
+
+/* Dar seçenekte işaret metnin altına iner, genişte sağda durur. */
+.academy-answer-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  grid-column: 2;
+  justify-self: start;
+  padding: 0.1em 0.5em;
+  border-radius: 999px;
+  font-size: 0.85em;
+  font-weight: 600;
+  max-inline-size: 100%;
+}
+
+/* Doğru ve yanlış yalnız renkle verilmez: simge, metin ve kalın kenar da var.
+   Yanlış deneme ücretsizdir; işaret sakin kalır. */
+.academy-answers label[data-state="correct"] {
+  border-color: var(--mint);
+  border-width: 2px;
+  padding: calc(0.6rem - 1px) calc(0.85rem - 1px);
+  background: color-mix(in srgb, var(--surface), var(--mint) 14%);
+  animation: academy-pop var(--dur-slow) var(--ease-spring);
+}
+
+.academy-answers label[data-state="correct"] .academy-answer-mark {
+  background: color-mix(in srgb, var(--surface), var(--mint) 28%);
+  color: var(--text);
+}
+
+.academy-answers label[data-state="incorrect"] {
+  border-color: var(--danger);
+  border-style: dashed;
+  animation: academy-shake var(--dur-slow) var(--ease-in-out);
+}
+
+.academy-answers label[data-state="incorrect"] .academy-answer-mark {
+  border: 1px dashed var(--danger);
+  color: var(--text);
+}
+
+/* Üçüncü sütun örtük oluşur ve işaretin genişliği kadardır. */
+@container (min-width: 30rem) {
+  .academy-answer-mark {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: center;
   }
+}
+
+@keyframes academy-pop {
+  45% {
+    scale: 1.025;
+  }
+}
+
+@keyframes academy-shake {
+  20% {
+    translate: -4px 0;
+  }
+  45% {
+    translate: 3px 0;
+  }
+  70% {
+    translate: -2px 0;
+  }
+}
+
+/* Aşama geçişi yönlüdür: ileri giden aşama alttan, geri dönen üstten girer; yatay kayma dar ekranda taşma yapar.
+   Hareket kapalıyken style.css'teki ortak kural animasyonu tamamen kaldırır. */
+.academy-stage {
+  animation: academy-stage-in var(--dur-base) var(--ease-out);
+}
+
+.academy-stage[data-direction="back"] {
+  animation-name: academy-stage-back;
 }
 
 @keyframes academy-stage-in {
   from {
-    opacity: 0.7;
-    translate: 0 0.25rem;
+    opacity: 0.6;
+    translate: 0 0.5rem;
+  }
+}
+
+@keyframes academy-stage-back {
+  from {
+    opacity: 0.6;
+    translate: 0 -0.5rem;
+  }
+}
+
+/* Olay yeri: bütün sözler en baştan DOM'da ve görünür; yalnız girişleri
+   sırayla oynar. Aion'un sözleri bir tarafta, diğer karakterler karşı tarafta. */
+.academy-dialogue {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.35rem 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.academy-bubble {
+  position: relative;
+  justify-self: start;
+  max-inline-size: min(100%, 34rem);
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem 0.9rem 0.9rem 0.25rem;
+  background: var(--surface-2);
+  animation: academy-bubble-in var(--dur-slow) var(--ease-out) backwards;
+  animation-delay: calc(var(--bubble-index, 0) * var(--stagger) * 4);
+}
+
+.academy-bubble strong {
+  display: block;
+  font-size: 0.85em;
+  color: var(--muted);
+}
+
+.academy-bubble[data-side="aion"] {
+  justify-self: end;
+  border-color: color-mix(in srgb, var(--border), var(--accent) 45%);
+  border-radius: 0.9rem 0.9rem 0.25rem 0.9rem;
+  background: color-mix(in srgb, var(--surface), var(--accent) 12%);
+}
+
+.academy-bubble[data-side="aion"] strong {
+  color: var(--text);
+}
+
+.academy-bubble[aria-current="step"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+@keyframes academy-bubble-in {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
+    scale: 0.97;
   }
 }
 
@@ -268,4 +450,29 @@
   inline-size: 100%;
   min-inline-size: 0;
   min-block-size: 44px;
+}
+
+/* Aion'un bölge sözü: bölüm metnine eklenen tek satır, konu bilgisi söylemez. */
+.academy-aion-line {
+  max-inline-size: 40rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--border), var(--accent) 45%);
+  border-radius: 0.9rem 0.9rem 0.9rem 0.25rem;
+  background: color-mix(in srgb, var(--surface), var(--accent) 10%);
+  overflow-wrap: anywhere;
+}
+
+.academy-aion-line strong {
+  margin-inline-end: 0.35em;
+}
+
+.academy-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.2em 0.75em;
+  border: 2px solid var(--mint);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface), var(--mint) 18%);
+  font-weight: 600;
 }

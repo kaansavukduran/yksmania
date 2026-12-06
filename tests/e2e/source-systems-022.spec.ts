@@ -1,3 +1,4 @@
+import { expandedQuestionCount } from "./helpers/expandedQuestionCount";
 import { setThemePreference } from "./helpers/theme";
 import { test, expect, type Page, type Locator } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
@@ -309,7 +310,7 @@ for (const lesson of units) {
     expect(learningEvidence(await stored(page))).toEqual(before);
     await page.getByRole("button", { name: "Sorulara geç", exact: true }).tap();
     await expect(page.locator(".question-meta")).toContainText(
-      `Soru 1 / ${lesson.questionCount}`,
+      `Soru 1 / ${expandedQuestionCount(lesson.id, lesson.questionCount)}`,
     );
     await expect(page.locator(".answer")).toHaveCount(5);
     await expect(page.locator(".question-panel h2")).toHaveText(
@@ -350,7 +351,7 @@ for (const lesson of units) {
     await page
       .getByLabel("Yalnızca yazı boyutu %", { exact: true })
       .fill("150");
-    await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+    await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
     await expect(page.locator(".save-status")).toContainText(
       "Bu cihazda kaydedildi",
     );

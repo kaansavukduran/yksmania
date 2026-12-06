@@ -68,7 +68,7 @@ test("YKS-016 full-width theory and separate ready cheatsheets retain notes offl
   await nav(page, "Bugün");
   await expect(
     page.getByRole("region", { name: "Konu planı", exact: true }),
-  ).toContainText("0/510");
+  ).toContainText("0/513");
   await expect(page.locator(".stat-number").first()).toHaveText("0");
 });
 test("YKS-016 guides explain steps and keep topic/question cards padded; completed practice offers verified OSYM references without material imports", async ({
@@ -162,7 +162,7 @@ test("YKS-016 native sheets and long explanations reflow at 320px, 200% UI and 1
   await setThemePreference(page, "light");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
@@ -259,5 +259,5 @@ test("guided study advances meaningful sections, keeps its place and notes offli
   await expect(page.locator(".stat-number").first()).toHaveText("0");
   await expect(
     page.getByRole("region", { name: "Konu planı", exact: true }),
-  ).toContainText("0/510");
+  ).toContainText("0/513");
 });

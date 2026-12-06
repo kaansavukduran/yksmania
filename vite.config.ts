@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 import { legacyPublicImages } from "./scripts/legacy-public-assets.mjs";
+import { contentSplit } from "./scripts/vite-content-split.mjs";
 const appBase = process.env.YKSMANIA_BASE_PATH || "./";
 export default defineConfig({
   base: appBase,
@@ -10,6 +11,15 @@ export default defineConfig({
       output: {
         codeSplitting: {
           groups: [
+            {
+              // F7b: everything the first paint needs (the app shell, Today
+              // and the light content index) stays together. Without this
+              // group the content groups below would capture shared modules
+              // and pull whole content packs into the startup download.
+              name: "boot",
+              tags: ["$initial"],
+              priority: 1000,
+            },
             {
               name: "learning-model",
               test: /[\\/]src[\\/]domain[\\/](?:model|examModel|focusTimer)\.ts$/,
@@ -91,6 +101,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    contentSplit(),
     react(),
     VitePWA({
       strategies: "injectManifest",

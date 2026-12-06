@@ -12,7 +12,7 @@ test("changes the initial value and reads derivative areas and root count offlin
   await page.goto("./#/lesson?id=ayt-belirli-integral");
   const panel = page.getByRole("region", { name: "ÖSYM bu konuyu nasıl sordu?", exact: true });
   const all = panel.getByRole("button", { name: /^Tümünü göster/ });
-  if (await all.isVisible()) await all.press("Enter");
+  await all.press("Enter");
   const source = panel.locator(".osym-pattern").filter({ hasText: "2021 AYT · Matematik · 24. soru" });
   await expect(source.getByRole("link", { name: /ÖSYM’de soru sayfasını aç/ })).toHaveAttribute("href", "https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf#page=32");
 

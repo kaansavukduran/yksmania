@@ -10,8 +10,10 @@ import {
   Check,
   Flag,
   Hourglass,
+  ListPlus,
   Minus,
   Repeat,
+  ShieldCheck,
   Timer,
   Trophy,
   X,
@@ -24,9 +26,18 @@ import {
   examScore,
   examAssistance,
   finishExam,
+  isStrictExam,
+  mistakeSprintSpec,
   questionStars,
   type ExamSpec,
 } from "../domain/exams";
+import { beginStrictExam, questionLastSeen, strictCue, strictPlan } from "../domain/examStrict";
+import { examMissIndices, isExamQueued, queueExamRepair } from "../domain/examMistakes";
+import { ExamStrictStart } from "../components/ExamStrictStart";
+import { ExamReveal } from "../components/ExamReveal";
+import { ExamAutopsy } from "../components/ExamAutopsy";
+import "../components/examStrict.css";
+import { DEFAULT_COMPASS_TARGET, type CompassTarget } from "../domain/examInsights";
 import { StarPractice, StarBadge } from "../components/StarPractice";
 import { formatCountdown } from "../domain/focusTimer";
 import type { ExamDraft, ExamSession } from "../domain/examModel";
@@ -83,6 +94,9 @@ export function Exams({
   // Hints are always available: learning while taking the exam is the goal.
   const mode = "learning" as const;
   const [catalog, setCatalog] = useState(false);
+  // Sınav modu başlangıç onayı: tohum ekran açılırken sabitlenir, böylece
+  // gösterilen yeni/görülmüş sayıları başlayan kâğıtla aynıdır.
+  const [strictChoice, setStrictChoice] = useState<{ spec: ExamSpec; seed: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const lock = useRef(false);
@@ -121,6 +135,33 @@ export function Exams({
       setBusy(false);
     }
   }
+  async function startStrict(spec: ExamSpec, seed: string) {
+    if (lock.current) return;
+    lock.current = true;
+    setBusy(true);
+    setError("");
+    const now = Date.now();
+    try {
+      const order = spec.kind === "mixed" ? blockOrders[spec.exam] : undefined;
+      await commit((s) => beginStrictExam(s, spec, now, seed, order));
+      setStrictChoice(null);
+      setCatalog(false);
+      navigate("/exams");
+    } catch {
+      setError("Sınav başlatılamadı. Önceki kayıtların korundu; yeniden dene.");
+    } finally {
+      lock.current = false;
+      setBusy(false);
+    }
+  }
+  const strictOrder = strictChoice?.spec.kind === "mixed" ? blockOrders[strictChoice.spec.exam] : undefined;
+  const plan = useMemo(
+    () =>
+      strictChoice
+        ? strictPlan(strictChoice.spec, questionLastSeen(state), strictChoice.seed, strictOrder)
+        : undefined,
+    [strictChoice, state.sessions, state.examSessions, strictOrder], // eslint-disable-line react-hooks/exhaustive-deps
+  );
   if (result) return <ExamResults session={result} navigate={navigate} />;
   if (state.examDraft && !catalog)
     return (
@@ -128,6 +169,20 @@ export function Exams({
         draft={state.examDraft}
         navigate={navigate}
         showCatalog={() => setCatalog(true)}
+      />
+    );
+  if (strictChoice && plan && !state.examDraft)
+    return (
+      <ExamStrictStart
+        title={strictChoice.spec.title}
+        plan={plan}
+        busy={busy}
+        error={error}
+        onStart={() => void startStrict(strictChoice.spec, strictChoice.seed)}
+        onCancel={() => {
+          setStrictChoice(null);
+          setError("");
+        }}
       />
     );
   return (
@@ -144,8 +199,9 @@ export function Exams({
             <p>
               {state.examDraft.answers.filter((v) => v !== null).length}/
               {state.examDraft.items.length} soru yanıtlandı.
-              {timersOn &&
-                " Süre, bu ekrandan ayrılsan da devam eder."}
+              {isStrictExam(state.examDraft)
+                ? " Sınav modu: süre durmaz, süre dolunca kâğıdın teslim edilir."
+                : timersOn && " Süre, bu ekrandan ayrılsan da devam eder."}
             </p>
           </div>
           <button className="primary" onClick={() => setCatalog(false)}>
@@ -189,6 +245,11 @@ export function Exams({
         Denemelerde ipucu ve adım adım çözüm her soruda açıktır; amaç sınav
         olurken öğrenmektir. Açtığın ipuçları ayrıca kaydedilir; doğru, yanlış
         ve net hesabı değişmez.
+      </p>
+      <p className="small muted exam-mode-strict">
+        Gerçek sınav provası için kartlardaki “Sınav modunda başlat”ı seç: ipucu
+        ve çözüm kapalıdır, süre bağlayıcıdır ve süre dolunca kâğıdın teslim
+        edilir. Önce hiç görmediğin sorular seçilir.
       </p>
       {tab === "Zorluk" && (
         <StarPractice
@@ -248,6 +309,21 @@ export function Exams({
               >
                 Denemeyi başlat <ArrowRight size={17} />
               </button>
+              <button
+                className="secondary exam-strict-launch"
+                disabled={busy || !!state.examDraft}
+                aria-label={`Sınav modunda başlat: ${spec.title}`}
+                onClick={() => {
+                  setError("");
+                  setStrictChoice({
+                    spec,
+                    seed: `${spec.id}:${Date.now()}:${state.examSessions.length}`,
+                  });
+                }}
+              >
+                <ShieldCheck size={17} aria-hidden="true" />
+                Sınav modunda başlat
+              </button>
               {!!state.examDraft && (
                 <p className="small muted">
                   Yeni bir deneme için devam eden denemeyi bitir.
@@ -287,6 +363,7 @@ export function Exams({
                         )}{" "}
                         · {score.correct} doğru · {score.wrong} yanlış ·{" "}
                         {score.blank} boş
+                        {isStrictExam(session) && " · Sınav modu"}
                       </small>
                     </span>
                     <span>
@@ -336,7 +413,10 @@ function ExamRunner({
     cancel = useRef<HTMLButtonElement>(null);
   // Zamanlayıcılar ayarla kapatılabilir (undefined = açık). Resmî süre dolsa
   // da deneme açık kalır; süre yalnız bilgi olarak gösterilir.
-  const timersOn = state.settings.timers !== false;
+  // Sınav modunda süre ayardan bağımsız olarak her zaman görünür ve bağlayıcıdır.
+  const strict = isStrictExam(draft);
+  const timersOn = state.settings.timers !== false || strict;
+  const coaching = timersOn && !strict;
   const remaining = Math.max(0, draft.deadline - now),
     expired = remaining <= 0;
   const clockText = expired
@@ -344,17 +424,19 @@ function ExamRunner({
     : formatCountdown(remaining);
   const clockParts = clockText.split(":");
   const answered = draft.answers.filter((value) => value !== null).length;
-  const pace = timersOn
+  const pace = coaching
     ? examPace(
         { answered, total: draft.items.length, startedAt: draft.startedAt, deadline: draft.deadline },
         now,
       )
     : null;
   const showPaceNote =
-    timersOn && !paceNoteClosed && !dismissedPaceNotes.has(draft.id) && paceCheckpointDue(draft, now);
+    coaching && !paceNoteClosed && !dismissedPaceNotes.has(draft.id) && paceCheckpointDue(draft, now);
   const flaggedTarget = nextFlagged(draft.flagged, draft.index, draft.items.length);
   // Süre nabzı: ekranda canlı hesaplanır, hiçbir tik kaydedilmez.
-  const pulse = timersOn ? timePulse(draft, now) : null;
+  const pulse = coaching ? timePulse(draft, now) : null;
+  const cue = strict ? strictCue(remaining, draft.durationSeconds * 1000) : null;
+  const locked = strict && expired;
   // 2. tur listesi girişte sabitlenir; böylece boş bir soruyu yanıtlamak
   // turdaki sırayı kaydırmaz. Yalnız bu ekranın belleğinde tutulur.
   const [roundState, setRoundState] = useState<{ id: string; list: number[] } | null>(null);
@@ -374,6 +456,9 @@ function ExamRunner({
     previousHelpPanelCount(q),
     q.hint,
   );
+  // Öğrenme denemesinde tam çözüm açıldığı an, alıştırma ekranındaki cevap
+  // koreografisi şıklarda oynar (doğru şık, seçilen yanlış şık).
+  const solutionShown = !strict && visibleHelpLevel > helpPanels(q).length;
   const questionHeading = useRef<HTMLHeadingElement>(null);
   const previousIndex = useRef(draft.index);
   useEffect(() => {
@@ -424,6 +509,10 @@ function ExamRunner({
       setBusy(false);
     }
   }, [commit, draft.id, navigate]);
+  // Sınav modunda süre dolunca kâğıt teslim edilir (izleyici de aynısını yapar).
+  useEffect(() => {
+    if (locked) void finish();
+  }, [locked, finish]);
   async function change(action: Parameters<typeof changeExam>[2]) {
     if (lock.current) return;
     const time = Date.now();
@@ -467,13 +556,13 @@ function ExamRunner({
     <section className="exam-runner" aria-label="Devam eden sınav">
       <button className="text-button back-link" onClick={showCatalog}>
         <ArrowLeft size={17} />
-        {timersOn ? "Sınavlara dön · süre devam eder" : "Sınavlara dön"}
+        {strict ? "Sınavlara dön · süre durmaz" : timersOn ? "Sınavlara dön · süre devam eder" : "Sınavlara dön"}
       </button>
       <header className="exam-runner-heading">
         <div>
           <span className="eyebrow">
-            {draft.exam === "AYT" ? "AYT Sayısal" : "TYT"} · Özgün alıştırma
-            denemesi
+            {draft.exam === "AYT" ? "AYT Sayısal" : "TYT"} ·{" "}
+            {strict ? "Sınav modu · gerçek sınav provası" : "Özgün alıştırma denemesi"}
           </span>
           <h1>{draft.title}</h1>
           <p>
@@ -502,14 +591,40 @@ function ExamRunner({
           </div>
         )}
       </header>
-      <p className="small muted">
-        {timersOn
-          ? "Süre duraklatılmaz; sayfadan ayrılsan veya uygulamayı kapatsan da son zaman korunur. Süre dolsa da deneme sen bitirene kadar açık kalır."
-          : "Deneme sen bitirene kadar açık kalır; istediğin kadar düşünebilirsin."}
-      </p>
-      <p className="small muted">
-        Öğrenme denemesi · ipucu ve çözüm her soruda açık
-      </p>
+      {strict ? (
+        <>
+          <p className="small muted">
+            Süre duraklatılmaz ve bağlayıcıdır. Uygulamayı kapatsan da süre işler; süre dolunca kâğıdın otomatik teslim edilir.
+          </p>
+          <p className="small muted">
+            <span className="exam-strict-badge">
+              <ShieldCheck size={15} aria-hidden="true" />
+              Sınav modu
+            </span>{" "}
+            İpucu, çözüm ve doğru-yanlış bilgisi sınav bitene kadar kapalı.
+          </p>
+          <p className="exam-strict-cue" role="status">
+            {cue && !expired ? `Son ${cue} dakika. Yanıtlarını optik formda kontrol et.` : ""}
+          </p>
+        </>
+      ) : (
+        <>
+          <p className="small muted">
+            {timersOn
+              ? "Süre duraklatılmaz; sayfadan ayrılsan veya uygulamayı kapatsan da son zaman korunur. Süre dolsa da deneme sen bitirene kadar açık kalır."
+              : "Deneme sen bitirene kadar açık kalır; istediğin kadar düşünebilirsin."}
+          </p>
+          <p className="small muted">
+            Öğrenme denemesi · ipucu ve çözüm her soruda açık
+          </p>
+        </>
+      )}
+      {locked && (
+        <div className="panel exam-timeup" role="alert">
+          <h2>Süre doldu</h2>
+          <p>Kâğıdın teslim ediliyor. Yanıtların kaydedildi; artık değiştirilemez.</p>
+        </div>
+      )}
       {timersOn && pace && !expired && (
         <p className="exam-pace" aria-live="off">
           {paceSummary(pace)}
@@ -583,7 +698,7 @@ function ExamRunner({
           {sourcePresentation?.figure && (
             <SourceQuestionFigure figure={sourcePresentation.figure} />
           )}
-          <div className="exam-options">
+          <div className="exam-options" data-reveal={solutionShown ? String(q.answer) : undefined}>
             <AnswerOptions
               questionKey={q.id}
               key={q.id}
@@ -593,7 +708,7 @@ function ExamRunner({
               selected={draft.answers[draft.index] ?? null}
               checked={false}
               answer={-1}
-              busy={busy}
+              busy={busy || locked}
               label="Seçenekler"
               onSelect={(index) =>
                 void change({ type: "answer", index: draft.index, value: index })
@@ -602,13 +717,17 @@ function ExamRunner({
                 if (!busy && nextTarget !== null)
                   void change({ type: "index", index: nextTarget });
               }}
-              onHint={() => {
-                if (visibleHelpLevel < helpPanels(q).length + 1)
-                  void change({ type: "help", index: draft.index, level: visibleHelpLevel + 1 });
-              }}
+              onHint={
+                strict
+                  ? undefined
+                  : () => {
+                      if (visibleHelpLevel < helpPanels(q).length + 1)
+                        void change({ type: "help", index: draft.index, level: visibleHelpLevel + 1 });
+                    }
+              }
             />
           </div>
-          {(
+          {!strict && (
             <GuidedQuestionHelp
               key={q.id}
               question={q}
@@ -622,7 +741,7 @@ function ExamRunner({
           <div className="exam-question-tools">
             <button
               className="text-button"
-              disabled={busy || draft.answers[draft.index] === null}
+              disabled={busy || locked || draft.answers[draft.index] === null}
               onClick={() =>
                 void change({ type: "answer", index: draft.index, value: null })
               }
@@ -631,7 +750,7 @@ function ExamRunner({
             </button>
             <button
               className="secondary"
-              disabled={busy}
+              disabled={busy || locked}
               aria-pressed={draft.flagged.includes(draft.index)}
               onClick={() => void change({ type: "flag", index: draft.index })}
             >
@@ -731,9 +850,26 @@ function ExamRunner({
         </section>
         <aside className="panel exam-map" aria-label="Soru haritası">
           <h2>Sorular</h2>
-          <p className="small muted">
-            Onay işareti yanıtı, bayrak sonra bakacağın soruyu gösterir.
-          </p>
+          {strict ? (
+            <ul className="exam-optic-legend" aria-label="Optik form işaretleri">
+              <li>
+                <span className="exam-number-bubble" aria-hidden="true" style={{ background: "var(--accent)", borderColor: "var(--accent)" }} />
+                Dolu: yanıtlandı
+              </li>
+              <li>
+                <Flag size={13} aria-hidden="true" />
+                İşaretli
+              </li>
+              <li>
+                <span className="exam-number-bubble" aria-hidden="true" />
+                Boş
+              </li>
+            </ul>
+          ) : (
+            <p className="small muted">
+              Onay işareti yanıtı, bayrak sonra bakacağın soruyu gösterir.
+            </p>
+          )}
           <button
             className="primary exam-finish"
             disabled={busy}
@@ -745,18 +881,26 @@ function ExamRunner({
           >
             Denemeyi bitir
           </button>
-          <div className="exam-numbers">
+          <div className={strict ? "exam-numbers exam-numbers-optic" : "exam-numbers"}>
             {draft.items.map((item, index) => (
               <button
                 key={item.id}
-                className={`exam-number ${draft.answers[index] !== null ? "answered" : ""}`}
-                aria-label={`Soru ${index + 1}, ${draft.answers[index] !== null ? "yanıtlandı" : "boş"}${draft.flagged.includes(index) ? ", işaretli" : ""}${(draft.helpLevels?.[index] ?? 0) > 0 ? ", yardım alındı" : ""}`}
+                className={`exam-number ${draft.answers[index] !== null ? "answered" : ""}${strict && draft.flagged.includes(index) ? " flagged" : ""}`}
+                aria-label={`Soru ${index + 1}, ${draft.answers[index] !== null ? `yanıtlandı${strict ? ` (${String.fromCharCode(65 + draft.answers[index]!)})` : ""}` : "boş"}${draft.flagged.includes(index) ? ", işaretli" : ""}${(draft.helpLevels?.[index] ?? 0) > 0 ? ", yardım alındı" : ""}`}
                 aria-current={draft.index === index ? "step" : undefined}
                 disabled={busy}
                 onClick={() => void change({ type: "index", index })}
               >
                 <span>{index + 1}</span>
-                {draft.flagged.includes(index) ? (
+                {strict ? (
+                  <span className="exam-number-bubble" aria-hidden="true">
+                    {draft.answers[index] !== null
+                      ? String.fromCharCode(65 + draft.answers[index]!)
+                      : draft.flagged.includes(index)
+                        ? <Flag size={10} aria-hidden="true" />
+                        : null}
+                  </span>
+                ) : draft.flagged.includes(index) ? (
                   <Flag size={13} aria-hidden="true" />
                 ) : draft.answers[index] !== null ? (
                   <Check size={13} aria-hidden="true" />
@@ -821,10 +965,44 @@ function ExamResults({
 }) {
   const score = examScore(session);
   const assistance = examAssistance(session);
-  const { state } = useApp();
-  const timersOn = state.settings.timers !== false;
+  const { state, commit } = useApp();
+  const strict = isStrictExam(session);
+  // Sınav modunda süre her zaman sonucun parçasıdır.
+  const timersOn = state.settings.timers !== false || strict;
   const slowest = timersOn ? slowestItems(session) : null;
   const overtimeMs = session.finishedAt - session.deadline;
+  const [target, setTarget] = useState<CompassTarget>(DEFAULT_COMPASS_TARGET);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  const misses = examMissIndices(session).length;
+  const queued = isExamQueued(state.explorations, session.id);
+  async function queueRepair() {
+    if (busy) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      await commit((s) => queueExamRepair(s, session.id));
+      setMessage(`${misses} soru onarım kuyruğuna alındı. Yanlışlarım'da kaynağıyla birlikte görünür.`);
+    } catch {
+      setMessage("Kuyruğa alınamadı. Kayıtların korundu; yeniden dene.");
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function startRepair(ids: string[]) {
+    const spec = mistakeSprintSpec(ids);
+    if (!spec || busy) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      await commit((s) => beginExam(s, spec, Date.now(), "learning"));
+      navigate("/exams");
+    } catch {
+      setMessage("Onarım başlatılamadı. Devam eden bir deneme varsa önce onu bitir.");
+    } finally {
+      setBusy(false);
+    }
+  }
   return (
     <section className="exam-results">
       <button
@@ -836,9 +1014,16 @@ function ExamResults({
       </button>
       <header className="page-heading">
         <div>
-          <span className="eyebrow">Kaydedilmiş deneme sonucu</span>
+          <span className="eyebrow">
+            Kaydedilmiş deneme sonucu{strict && " · Sınav modu"}
+          </span>
           <h1>{session.title}</h1>
-          <p>Denemeyi bitirdin. {session.items.length} soru</p>
+          <p>
+            {strict && session.timedOut
+              ? "Süre doldu; kâğıdın otomatik teslim edildi."
+              : "Denemeyi bitirdin."}{" "}
+            {session.items.length} soru
+          </p>
           {timersOn && (
             <>
               <p className="small muted">
@@ -846,7 +1031,7 @@ function ExamResults({
                 {" · "}Referans süre {duration(session.durationSeconds)}
                 {overtimeMs >= 1_000 && ` · Ek süre ${spokenDuration(overtimeMs)}`}
               </p>
-              {session.timedOut && overtimeMs === 0 && (
+              {session.timedOut && overtimeMs === 0 && !strict && (
                 <p className="small muted">
                   Bu kayıtta referans süre sonrasına ait süre bilgisi yok.
                 </p>
@@ -874,6 +1059,7 @@ function ExamResults({
         tahmini değildir; konu tamamlanması ve XP oluşturmaz.
       </p>
       <p className="exam-assistance-summary" aria-label="Yardım kullanımı">
+        {strict && "Sınav modu: ipucu ve çözüm kapalıydı, sonuç yardımsız kanıttır. "}
         {assistance.independentCorrect} bağımsız doğru ·{" "}
         {assistance.assistedCorrect} yardımlı doğru · {assistance.helped} soruda
         yardım açıldı.
@@ -881,6 +1067,45 @@ function ExamResults({
           session.mode === undefined &&
           " Önceki sürümden kaydedilen bu denemede çözüm desteği yoktu."}
       </p>
+      <ExamReveal
+        session={session}
+        exams={state.examSessions}
+        target={target}
+        busy={busy || !!state.examDraft}
+        onLesson={(lessonId) => navigate(`/lesson?id=${encodeURIComponent(lessonId)}`)}
+        onRepair={(ids) => void startRepair(ids)}
+      />
+      <section className="panel exam-repair-queue" aria-labelledby="exam-repair-title">
+        <div>
+          <h2 id="exam-repair-title">Onarım kuyruğu</h2>
+          <p>
+            {misses === 0
+              ? "Bu denemede yanlış ya da boş yok."
+              : queued
+                ? `${misses} yanlış ve boş soru Yanlışlarım'da onarım kuyruğunda. Bir çalışma oturumundan zaten açık olan sorular yeniden eklenmez.`
+                : `${score.wrong} yanlış ve ${score.blank} boş soru Yanlışlarım'daki üç aşamalı onarıma alınabilir: yeniden dene, ikiz soru, gecikmeli kontrol.`}
+          </p>
+        </div>
+        {misses > 0 &&
+          (queued ? (
+            <button className="secondary" onClick={() => navigate("/mistakes")}>
+              Yanlışlarım'a git <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          ) : (
+            <button className="primary" disabled={busy} onClick={() => void queueRepair()}>
+              <ListPlus size={17} aria-hidden="true" />
+              Yanlışlarımı onarım kuyruğuna al
+            </button>
+          ))}
+        <p className="sr-only" role="status">
+          {message}
+        </p>
+        {message && (
+          <p className="small muted" aria-hidden="true">
+            {message}
+          </p>
+        )}
+      </section>
       <section className="panel exam-breakdown" aria-label="Ders sonuçları">
         <h2>Ders sonuçları</h2>
         <div
@@ -958,7 +1183,8 @@ function ExamResults({
         )}
         </section>
       )}
-      <ExamInsights session={session} showOrderAccuracy={timersOn} />
+      <ExamInsights session={session} showOrderAccuracy={timersOn} target={target} onTarget={setTarget} />
+      <ExamAutopsy session={session} sessions={state.sessions} explorations={state.explorations} />
       <section
         className="exam-solutions"
         aria-label="Açıklamalı deneme çözümleri"
@@ -974,7 +1200,16 @@ function ExamResults({
           const selected = session.answers[index],
             correct = selected === q.answer;
           return (
-            <details className="panel exam-solution" key={q.id}>
+            <details
+              className="panel exam-solution"
+              key={q.id}
+              onToggle={(event) => {
+                // Çözüm açıldığı an alıştırma ekranındaki cevap koreografisi oynar.
+                const element = event.currentTarget;
+                if (element.open) element.dataset.revealed = "";
+                else delete element.dataset.revealed;
+              }}
+            >
               <summary>
                 {index + 1}. soru · {q.subjectName} ·{" "}
                 {selected === null ? "Boş" : correct ? "Doğru" : "Yanlış"}
@@ -1004,7 +1239,16 @@ function ExamResults({
                 {q.options.map((option, i) => {
                   const figure = sourcePresentation?.optionFigures?.[i];
                   return (
-                    <li key={i}>
+                    <li
+                      key={i}
+                      className={
+                        i === q.answer
+                          ? `exam-solution-key${i === selected ? " exam-solution-choice" : ""}`
+                          : i === selected
+                            ? "exam-solution-choice is-wrong"
+                            : undefined
+                      }
+                    >
                       {option}
                       {i === q.answer && <strong> · Doğru yanıt</strong>}
                       {i === selected && <span> · Senin yanıtın</span>}

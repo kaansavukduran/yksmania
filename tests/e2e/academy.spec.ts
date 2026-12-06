@@ -6,6 +6,7 @@ test.describe.configure({ mode: "parallel" });
 
 test("Today opens, resumes and advances the same story journey offline", async ({ page, context }) => {
   test.setTimeout(90_000);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await prepare(page);
   await page.goto("/#/today");
   const before = learning(await storage(page));
@@ -86,6 +87,7 @@ test("Academy chapters share the classic save and finish offline without learnin
   await expect(page.getByRole("button", { name: "Bölümü bitir" })).toHaveCount(
     0,
   );
+  await page.getByRole("button", { name: "Tekrar dene", exact: true }).click();
   await page
     .getByRole("radio", { name: "Su hücreye girer ve hücre şişer." })
     .check();

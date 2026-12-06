@@ -83,7 +83,7 @@ test("factorization pieces preserve area, signed factors preserve coefficients a
   await setThemePreference(page, "light");
   await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("200");
   await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("150");
-  await page.getByRole("switch", { name: /Aion animasyonu/ }).uncheck();
+  await page.getByRole("switch", { name: /^Animasyonlar/ }).uncheck();
   await page.setViewportSize({ width: 320, height: 844 });
   await open(page);
   await lab.getByRole("button", { name: "Baştan incele", exact: true }).tap();

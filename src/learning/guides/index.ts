@@ -106,6 +106,7 @@ import { ebobEkokSource034Guides } from "../ebobEkokSource034";
 import { rationalSource035Guides } from "../rationalSource035";
 import { geometryExpansion032Guides } from "../geometryExpansion032";
 import { geometryCircle040Guides } from "../geometryCircle040";
+import { forge5cGuides } from "../forge5cTopics";
 import { geometryFoundation031Guides } from "../geometryFoundation031";
 import { forge025MathGuides } from "../forge025Math";
 import { forge025ChemistryGuides } from "../forge025Chemistry";
@@ -370,6 +371,7 @@ export const lessonGuides = new Map(
   ...countingGuides034035,
   probabilityGuide036,
     ...geometryCircle040Guides,
+    ...forge5cGuides,
   ].map((guide) => [guide.id, guide]),
 );
 

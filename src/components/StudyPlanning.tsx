@@ -14,8 +14,127 @@ import {
 import type { Session } from "../domain/model";
 import { repeatName } from "../domain/learningReviews";
 import { reviewStages } from "../domain/model";
-import { independentCorrect, addDays } from "../domain/scheduler";
+import { independentCorrect, addDays, formatDate } from "../domain/scheduler";
 import { dateTR } from "./DateInput";
+import { THEORY_DEADLINE } from "../domain/model";
+import { capacityPlan, dailyPack } from "../domain/planCapacity";
+import { manualTheoryBacklog } from "../domain/todayPack";
+
+const VISIBLE_PENDING = 3;
+const longDate = (day: string) =>
+  formatDate(day, "tr", { day: "numeric", month: "long", year: "numeric" });
+
+/**
+ * Dürüst hız (F6): kapasite planını öğrenci diliyle söyler. Hedefe bu günlük
+ * dakikayla yetişilip yetişilmediğini, yetişilmiyorsa iki seçeneği (gereken
+ * dakika ya da bu hızla ulaşılan tarih) verir. Kaçırılan gün borç olmaz.
+ */
+export function PlanPace({ navigate }: { navigate: (route: string) => void }) {
+  const { state, today } = useApp();
+  const capacity = useMemo(
+    () => capacityPlan(state, today),
+    [state.topicProgress, state.sessions, state.reviews, state.theoryReviewCompletions, state.examSessions, state.settings, today],
+  );
+  const backlog = useMemo(
+    () => manualTheoryBacklog(state, dailyPack(state, today), today),
+    [state.topicProgress, state.sessions, state.reviews, state.theoryReviewCompletions, state.examSessions, state.settings, today],
+  );
+  const minutes = capacity.dailyMinutes;
+  const finish = capacity.finishDate ? longDate(capacity.finishDate) : null;
+  const deadline = longDate(capacity.deadline);
+  const dateEditable = state.settings.examDate < THEORY_DEADLINE;
+  const minutesLink = (
+    <button className="text-button" onClick={() => navigate("/calendar")}>
+      Günlük dakikayı değiştir
+      <ArrowRight size={16} aria-hidden="true" />
+    </button>
+  );
+  return (
+    <div className="panel plan-pace">
+      {capacity.status === "on-track" ? (
+        <p>
+          <strong>Günde {minutes} dakikayla hedefe yetişiyorsun.</strong> Bu
+          hızla son yeni konuya {finish} civarında başlarsın. Hedef: {deadline}.
+        </p>
+      ) : capacity.status === "over-capacity" &&
+        capacity.requiredDailyMinutes === null ? (
+        <>
+          <p>
+            <strong>
+              {finish
+                ? `Günde ${minutes} dakikayla son yeni konuya ${finish} civarında başlarsın.`
+                : `Günde ${minutes} dakikayla plandaki bütün konular iki yıldan uzun sürer.`}
+            </strong>{" "}
+            {deadline} hedefi bu konu sayısı için dar kalıyor. Günlük süreyi
+            artırmak bitişi öne çeker; hedef tarihi sınav tarihine göre
+            ayarlamak da bir seçenek.
+          </p>
+          {minutesLink}
+        </>
+      ) : capacity.status === "over-capacity" ? (
+        <>
+          <p>
+            <strong>
+              Günde {minutes} dakika, {deadline} hedefine yetmiyor.
+            </strong>{" "}
+            İki dürüst seçenek var:
+          </p>
+          <ul className="plan-pace-options">
+            <li>
+              Günde en az {capacity.requiredDailyMinutes} dakika ayırmak.
+              {minutesLink}
+            </li>
+            <li>
+              {finish
+                ? `Günde ${minutes} dakikayla devam edip son yeni konuya ${finish} civarında başlamak.`
+                : `Günde ${minutes} dakikayla devam etmek; plandaki bütün konular iki yıldan uzun sürer.`}
+              {dateEditable && (
+                <button className="text-button" onClick={() => navigate("/settings")}>
+                  Hedef tarihi değiştir
+                  <ArrowRight size={16} aria-hidden="true" />
+                </button>
+              )}
+            </li>
+          </ul>
+        </>
+      ) : capacity.status === "overdue" ? (
+        <p>
+          {finish
+            ? `Hedef tarih geçti. Günde ${minutes} dakikayla son yeni konuya ${finish} civarında başlarsın.`
+            : `Hedef tarih geçti. Günde ${minutes} dakikayla plandaki bütün konular iki yıldan uzun sürüyor.`}
+        </p>
+      ) : capacity.status === "unavailable" ? (
+        <p>
+          Uygun gün yok. Takvim’den müsait günlerini düzenle.{" "}
+          <button className="text-button" onClick={() => navigate("/calendar")}>
+            Takvimi aç
+            <ArrowRight size={16} aria-hidden="true" />
+          </button>
+        </p>
+      ) : (
+        <p>{capacity.message}</p>
+      )}
+      {backlog > 0 && (
+        <p className="plan-pace-backlog">
+          Elle işaretlediğin eski konulardan {backlog} konu tekrarı bekliyor ve
+          bugünün süresini dolduruyor; bu yüzden yeni konu bugün başlamıyor.
+          Tekrarları sırayla yap ya da gerçekten çalışmadığın konuların
+          işaretini geri al.{" "}
+          <button className="text-button" onClick={() => navigate("/calendar")}>
+            Tekrarları takvimde gör
+            <ArrowRight size={16} aria-hidden="true" />
+          </button>
+        </p>
+      )}
+      {capacity.status !== "complete" && (
+        <p className="small muted">
+          Kaçırılan gün sonraki günlere yığılmaz; plan her gün bugünden yeniden
+          kurulur.
+        </p>
+      )}
+    </div>
+  );
+}
 
 export function TopicCompletion({
   id,
@@ -94,8 +213,10 @@ function PlannedTopicRow({
   scheduledDate,
   result,
   detailed = false,
+  hidden = false,
   navigate,
 }: {
+  hidden?: boolean;
   topic: (typeof studyTopics)[number];
   mode: StudyMode;
   completedDate?: string;
@@ -112,6 +233,7 @@ function PlannedTopicRow({
   return (
     <li
       className={completedDate ? "planned-topic is-complete" : "planned-topic"}
+      hidden={hidden}
     >
       <button
         className="ready-topic"
@@ -194,6 +316,9 @@ export function DailyStudyPlans({
 }) {
   const { state, today } = useApp();
   const [expanded, setExpanded] = useState({ theory: false, questions: false });
+  // Only the next three pending topics show by default; work touched today
+  // always stays visible. The rest of the list opens on request.
+  const [more, setMore] = useState({ theory: false, questions: false });
   const results = useMemo(() => topicResults(state), [state.sessions]);
   const plans = useMemo(
     () => [
@@ -205,6 +330,7 @@ export function DailyStudyPlans({
   return (
     <section className="daily-study-plans" aria-label="Bugünün çalışma yolu">
       <h2>Bugünün çalışma yolu</h2>
+      <PlanPace navigate={navigate} />
       <div className="daily-plan-grid">
         {plans.map((plan) => {
           const completed = completionDates(state, plan.mode);
@@ -212,12 +338,18 @@ export function DailyStudyPlans({
             plan.scheduled.map((v) => [v.topic.id, v.day]),
           );
           const pendingToday = new Set(plan.items.map(({ topic }) => topic.id));
+          const touched = (id: string) =>
+            completed.get(id) === today || results.get(id)?.date === today;
           const dailyTopics = studyTopics.filter(
-            (topic) =>
-              pendingToday.has(topic.id) ||
-              completed.get(topic.id) === today ||
-              results.get(topic.id)?.date === today,
+            (topic) => pendingToday.has(topic.id) || touched(topic.id),
           );
+          let pendingSeen = 0;
+          const folded = new Set(
+            dailyTopics
+              .filter((topic) => !touched(topic.id) && pendingSeen++ >= VISIBLE_PENDING)
+              .map((topic) => topic.id),
+          );
+          const listId = `planned-topics-${plan.mode}`;
           return (
             <section
               className="panel daily-plan"
@@ -240,24 +372,11 @@ export function DailyStudyPlans({
                 max={plan.total}
               />
               <p className="plan-equation">
-                <strong>{plan.remaining}</strong> kalan konu ÷{" "}
+                <strong>{plan.remaining}</strong> kalan konu ·{" "}
                 <strong>{plan.days}</strong> uygun gün
-                {plan.perDay !== null && (
-                  <>
-                    {" "}
-                    ={" "}
-                    <strong>
-                      {new Intl.NumberFormat("tr-TR", {
-                        maximumFractionDigits: 2,
-                      }).format(plan.perDay)}
-                    </strong>{" "}
-                    konu/gün
-                  </>
-                )}
               </p>
               <p className="small muted">
-                {plan.done}/{plan.total} konu çalışıldı. Bugün ve hedef günü
-                hesaba dahildir.
+                {plan.done}/{plan.total} konu çalışıldı.
               </p>
               {plan.status === "complete" ? (
                 <p className="plan-status">Bu çalışma listesini tamamladın.</p>
@@ -279,16 +398,13 @@ export function DailyStudyPlans({
               ) : (
                 <>
                   <p className="plan-today-target">
-                    Bugünün hedefi: <strong>{plan.target} konu</strong> ·{" "}
+                    Sıradaki <strong>{plan.target} konu</strong> · bugün{" "}
                     {plan.doneToday} tamamlandı
                   </p>
-                  {!plan.items.length && (
-                    <p className="plan-status">Bugünkü hedefini tamamladın.</p>
-                  )}
                 </>
               )}
               {dailyTopics.length > 0 && (
-                <ol className="planned-topics" aria-label="Bugünün konuları">
+                <ol className="planned-topics" id={listId} aria-label="Bugünün konuları">
                   {dailyTopics.map((topic) => (
                     <PlannedTopicRow
                       key={topic.id}
@@ -296,10 +412,26 @@ export function DailyStudyPlans({
                       mode={plan.mode}
                       completedDate={completed.get(topic.id)}
                       result={results.get(topic.id)}
+                      hidden={!more[plan.mode] && folded.has(topic.id)}
                       navigate={navigate}
                     />
                   ))}
                 </ol>
+              )}
+              {folded.size > 0 && (
+                <button
+                  type="button"
+                  className="text-button plan-more"
+                  aria-expanded={more[plan.mode]}
+                  aria-controls={listId}
+                  onClick={() =>
+                    setMore((v) => ({ ...v, [plan.mode]: !v[plan.mode] }))
+                  }
+                >
+                  {more[plan.mode]
+                    ? "Daha az göster"
+                    : `Sıradaki ${folded.size} konuyu da göster`}
+                </button>
               )}
               <details
                 className="plan-full-order"

@@ -1,5 +1,10 @@
 import { openDB } from "idb";
-import { initialState, stateSchema, type AppState } from "./model";
+import {
+  initialState,
+  stateSchema,
+  type AppState,
+  type Question,
+} from "./model";
 import { lessonById } from "./content";
 import { addDays } from "./scheduler";
 import { studyTopicById } from "./studyPlan";
@@ -9,6 +14,21 @@ import {
   type SourceCatalogue,
   type ResourceKind,
 } from "./catalogue";
+// Per-lesson question index; the first question with an id wins, exactly like
+// `questions.find`. Keyed by the (static) questions array, rebuilt if its
+// length changes, so results stay identical to the linear lookups.
+type QuestionIndex = { size: number; byId: Map<string, Question> };
+const questionIndexes = new WeakMap<readonly Question[], QuestionIndex>();
+function questionById(questions: readonly Question[], id: string) {
+  let index = questionIndexes.get(questions);
+  if (!index || index.size !== questions.length) {
+    const byId = new Map<string, Question>();
+    for (const q of questions) if (!byId.has(q.id)) byId.set(q.id, q);
+    index = { size: questions.length, byId };
+    questionIndexes.set(questions, index);
+  }
+  return index.byId.get(id);
+}
 export function validateState(input: unknown): AppState {
   const state = stateSchema.parse(input);
   if (Object.keys(state.topicProgress).some((id) => !studyTopicById(id)))
@@ -42,7 +62,7 @@ export function validateState(input: unknown): AppState {
     if (!lesson.questions.length) throw Error("LESSON_HAS_NO_QUESTION_SET");
     const questionIds = new Set<string>();
     for (const r of session.responses) {
-      const q = lesson.questions.find((q) => q.id === r.questionId);
+      const q = questionById(lesson.questions, r.questionId);
       if (
         !q ||
         r.selected >= q.options.length ||
@@ -67,17 +87,26 @@ export function validateState(input: unknown): AppState {
   if (state.draft) {
     const d = state.draft;
     const lesson = lessonById(d.lessonId);
+    // Drafts without questionIds use the lesson order, as before.
+    const order = d.questionIds;
+    const current = !lesson
+      ? undefined
+      : order
+        ? questionById(lesson.questions, order[d.index])
+        : lesson.questions[d.index];
     if (
       !lesson ||
-      d.index >= lesson.questions.length ||
-      (d.selected !== null &&
-        d.selected >= lesson.questions[d.index].options.length) ||
+      !current ||
+      (order &&
+        (new Set(order).size !== order.length ||
+          order.some((qid) => !questionById(lesson.questions, qid)))) ||
+      (d.selected !== null && d.selected >= current.options.length) ||
       (!d.checked && (d.helpLevel ?? 0) > 0 && !d.hint) ||
       (d.reviewId && !reviewIds.has(d.reviewId))
     )
       throw Error("INVALID_DRAFT");
     for (const r of d.responses) {
-      const q = lesson.questions.find((q) => q.id === r.questionId);
+      const q = questionById(lesson.questions, r.questionId);
       if (
         !q ||
         r.selected >= q.options.length ||

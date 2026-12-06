@@ -1,10 +1,12 @@
 import {
+  Component,
   Fragment,
   useEffect,
   useId,
   useLayoutEffect,
   useRef,
   useState,
+  type MouseEvent,
   type ReactNode,
 } from "react";
 import {
@@ -18,6 +20,15 @@ import {
   type Seg,
   type Spot,
 } from "./labelPlacement";
+import {
+  animate,
+  duration,
+  easing,
+  motionAllowed,
+  useMotionAllowed,
+} from "../../motion/motion";
+import { FigureTweener, type Slot } from "./figureTween";
+import { sweepPosition } from "./tween";
 
 /*
  * Section figures: one static or lightly interactive diagram for a single
@@ -119,7 +130,12 @@ interface Style {
   thin?: boolean;
   bold?: boolean;
 }
-export type El =
+/**
+ * A drawn element. The optional `id` names the same object across frames
+ * (steps, picks, slider values) so a transition can move it instead of
+ * fading it; without it a conservative match by position and text is used.
+ */
+export type El = { id?: string } & (
   | ({ k: "seg"; a: V; b: V } & Style)
   | ({ k: "line"; a: V; b: V; ext?: number } & Style)
   | ({ k: "ray"; a: V; b: V; ext?: number } & Style)
@@ -167,7 +183,8 @@ export type El =
       soft?: boolean;
       /** Index into FigureDef.picks: clicking the label opens that detail card. */
       pick?: number;
-    };
+    }
+);
 
 export const seg = (a: V, b: V, s: Style = {}): El => ({
   k: "seg",
@@ -878,7 +895,7 @@ function PickLabel({
   className: string;
   estimate: number;
   size: number;
-  onPick?: () => void;
+  onPick?: (e: MouseEvent<SVGGElement>) => void;
   plate?: boolean;
   children: string;
 }) {
@@ -970,16 +987,20 @@ function Render({
   desc,
   onPick,
   maxHeight,
+  sink,
 }: {
   els: El[];
   title: string;
   desc: string;
-  onPick?: (i: number) => void;
+  onPick?: (i: number, trusted: boolean) => void;
   maxHeight?: number;
+  /** Receives which element each top-level drawn node belongs to (transitions). */
+  sink?: { order: Slot[] };
 }) {
   const tid = useId();
   const { P, height, plan } = renderedFigureLayout(els, maxHeight, Boolean(onPick));
   const plates: ReactNode[] = [];
+  const plateOf: number[] = [];
   /** A planned label: plain text, or drawn last on a plate. */
   const label = (
     i: number,
@@ -993,6 +1014,7 @@ function Render({
     if (!at || at.hidden) return null;
     const { x, y, anchor, dy } = at.spot;
     if (at.plate) {
+      plateOf.push(i);
       plates.push(
         <PickLabel
           key={`plate-${i}`}
@@ -1289,7 +1311,7 @@ function Render({
               className={`${labelClass} sf-pickable`}
               estimate={textWidth(el.s, fontSize, weight)}
               size={fontSize}
-              onPick={() => onPick(pick)}
+              onPick={(e) => onPick(pick, e.nativeEvent.isTrusted)}
             >
               {el.s}
             </PickLabel>
@@ -1308,6 +1330,11 @@ function Render({
       }
     }
   });
+  if (sink)
+    sink.order = [
+      ...nodes.flatMap((node, i) => (node == null ? [] : [{ i, plate: false }])),
+      ...plateOf.map((i) => ({ i, plate: true })),
+    ];
   return (
     <svg
       viewBox={`0 0 ${W} ${height}`}
@@ -1341,11 +1368,59 @@ function Render({
   );
 }
 
-function prefersReducedMotion() {
-  return (
-    typeof matchMedia === "function" &&
-    matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
+interface TransitionProps {
+  els: El[];
+  sink: { order: Slot[] };
+  /** Bumped by a change the reader made at once (step, pick, slider jump). */
+  seq: number;
+  highlight: boolean;
+  svgOf: () => SVGSVGElement | null;
+  children: ReactNode;
+}
+
+/**
+ * Element-level transitions between consecutive frames. The class lifecycle
+ * gives the one moment before React writes the new frame
+ * (getSnapshotBeforeUpdate): the figure as it looks then is copied and any
+ * running transition is settled, so React always patches a settled DOM. After
+ * the commit the copy is carried to the new frame (figureTween.ts). Adds no
+ * DOM of its own.
+ */
+class FigureTransition extends Component<TransitionProps> {
+  private tweener = new FigureTweener();
+  private order: Slot[] = [];
+  componentDidMount() {
+    this.order = [...this.props.sink.order];
+  }
+  getSnapshotBeforeUpdate(prev: TransitionProps) {
+    const svg = this.props.svgOf();
+    const snap =
+      svg && this.props.seq !== prev.seq && motionAllowed()
+        ? this.tweener.capture(svg, this.order, prev.els)
+        : undefined;
+    this.tweener.finish();
+    return snap ?? null;
+  }
+  componentDidUpdate(
+    _prev: TransitionProps,
+    _state: unknown,
+    snap: ReturnType<FigureTweener["capture"]> | null,
+  ) {
+    this.order = [...this.props.sink.order];
+    const svg = this.props.svgOf();
+    if (!snap || !svg) return;
+    this.tweener.start(svg, snap, this.order, this.props.els, this.props.highlight);
+    if (import.meta.env?.DEV) {
+      const log = (globalThis as { __sfTween?: unknown[] }).__sfTween;
+      log?.push({ ...this.tweener.stats });
+    }
+  }
+  componentWillUnmount() {
+    this.tweener.finish();
+  }
+  render() {
+    return this.props.children;
+  }
 }
 
 export function SectionFigureView({
@@ -1360,7 +1435,20 @@ export function SectionFigureView({
   const [step, setStep] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [pick, setPick] = useState(-1);
-  const raf = useRef<number | undefined>(undefined);
+  /** Discrete change counter for FigureTransition; untouched while dragging or playing. */
+  const [tween, setTween] = useState({ seq: 0, highlight: false });
+  const valueRef = useRef(value);
+  // Playback follows both gates: the in-app motion setting (<html
+  // data-motion="off">) and the system reduced-motion preference.
+  const motionOk = useMotionAllowed();
+  const figureRef = useRef<HTMLElement>(null);
+  const [sink] = useState<{ order: Slot[] }>(() => ({ order: [] }));
+  const shownFrame = useRef({ step, pick });
+  const shownReadout = useRef<{ seq: number; lines: string[] | undefined }>({
+    seq: 0,
+    lines: undefined,
+  });
+  const drag = useRef({ down: false, moves: 0 });
   // A step button that becomes disabled at either end would drop keyboard
   // focus to the page; hand it to the other step button instead.
   const backRef = useRef<HTMLButtonElement>(null);
@@ -1372,67 +1460,140 @@ export function SectionFigureView({
     if (target === "back") backRef.current?.focus();
     else if (target === "next") nextRef.current?.focus();
   }, [step]);
+  useEffect(() => {
+    valueRef.current = value;
+  }, [value]);
+  // Only a change the reader made directly (a trusted event) moves the
+  // drawing element by element; programmatic changes and continuous input
+  // (dragging, playback) redraw at once, as the value itself is continuous.
+  const markTween = (trusted: boolean, highlight: boolean) => {
+    if (trusted && motionOk) setTween((t) => ({ seq: t.seq + 1, highlight }));
+  };
+  // The changed caption or card gets a short emphasis.
+  useEffect(() => {
+    const before = shownFrame.current;
+    shownFrame.current = { step, pick };
+    if (before.step === step && before.pick === pick) return;
+    const root = figureRef.current;
+    if (!root) return;
+    if (before.step !== step)
+      animate(root.querySelector(".sf-step-label"), { opacity: [0.2, 1] }, {
+        duration: duration.base,
+      });
+    if (before.pick !== pick && pick >= 0)
+      animate(root.querySelector(".sf-pick-card"), { opacity: [0, 1] }, {
+        duration: duration.base,
+      });
+  }, [step, pick]);
   const frame = def.draw(value, step, pick);
+  // Readout lines that changed with a discrete change rise into place. The
+  // text itself changes exactly as before, so the live region announces it
+  // once, as it always did.
+  useEffect(() => {
+    const before = shownReadout.current;
+    shownReadout.current = { seq: tween.seq, lines: frame.readout };
+    if (before.seq === tween.seq) return;
+    const items = figureRef.current?.querySelectorAll(":scope > .sf-readout > li");
+    items?.forEach((li, k) => {
+      if (before.lines?.[k] !== frame.readout?.[k])
+        animate(
+          li,
+          { opacity: [0.25, 1], transform: ["translateY(4px)", "translateY(0)"] },
+          { duration: duration.base, easing: easing.out },
+        );
+    });
+  });
   const sources = def.source ? [def.source, ...(def.source.related ?? [])] : [];
-  const togglePick = (i: number) => {
+  const togglePick = (i: number, trusted = false) => {
+    markTween(trusted, false);
     if (def.resetStepsOnPick) setStep(0);
     setPick((cur) => (cur === i ? -1 : i));
   };
   const p = def.param;
   const fractionDigits = p ? Math.max(decimalPlaces(p.min), decimalPlaces(p.step)) : 0;
   useEffect(() => {
-    if (!playing || !p) return;
-    const start = performance.now();
-    const span = p.max - p.min;
+    if (!motionOk) setPlaying(false);
+  }, [motionOk]);
+  useEffect(() => {
+    if (!playing || !p || !motionOk) return;
+    const span = p.max - p.min || 1;
     const dur = p.playMs ?? 6000;
     const snap = (raw: number) => {
       const offset = Math.round((raw - p.min) / p.step) * p.step;
       return Number((p.min + offset).toFixed(fractionDigits));
     };
-    if (p.once) {
-      // Story playback: run forward to the end, restarting if already there.
-      const from = value >= p.max ? p.min : value;
-      const total = (dur * (p.max - from)) / span;
-      const tick = (now: number) => {
-        const k = Math.min(1, (now - start) / Math.max(total, 1));
-        const raw = from + k * (p.max - from);
-        setValue(snap(raw));
-        if (k < 1) raf.current = requestAnimationFrame(tick);
-        else setPlaying(false);
-      };
-      raf.current = requestAnimationFrame(tick);
-      return () => {
-        if (raf.current !== undefined) cancelAnimationFrame(raf.current);
-      };
-    }
-    const from = value;
+    // Story playback runs forward to the end (restarting if already there);
+    // otherwise one slow back-and-forth sweep from the current value, slowing
+    // into each turn.
+    const start = valueRef.current;
+    const from = p.once && start >= p.max ? p.min : start;
+    const total = p.once ? Math.max(1, (dur * (p.max - from)) / span) : dur;
+    const at = (k: number) =>
+      p.once
+        ? from + k * (p.max - from)
+        : k >= 1
+          ? from
+          : p.min + sweepPosition((from - p.min) / span, k) * span;
+    // Time only advances while the figure is on screen and the tab is
+    // visible; the loop sleeps otherwise. React only hears about a new value
+    // when the snapped value actually changes.
+    let elapsed = 0;
+    let last: number | undefined;
+    let shown = valueRef.current;
+    let frameId: number | undefined;
+    let visible = true;
     const tick = (now: number) => {
-      // One slow back-and-forth sweep from the current value.
-      const t = ((now - start) / dur) % 1;
-      const phase = (from - p.min) / span;
-      const x = (phase + t * 2) % 2;
-      const pos = x <= 1 ? x : 2 - x;
-      const raw = p.min + pos * span;
-      setValue(snap(raw));
-      if (now - start < dur) raf.current = requestAnimationFrame(tick);
-      else setPlaying(false);
+      frameId = undefined;
+      const dt = last === undefined ? 0 : Math.min(now - last, 64);
+      last = now;
+      if (!document.hidden) elapsed += dt;
+      const k = Math.min(1, elapsed / total);
+      const next = snap(at(k));
+      if (next !== shown) {
+        shown = next;
+        setValue(next);
+      }
+      if (k >= 1) {
+        setPlaying(false);
+        return;
+      }
+      if (visible) frameId = requestAnimationFrame(tick);
     };
-    raf.current = requestAnimationFrame(tick);
+    const observer =
+      typeof IntersectionObserver === "function" && figureRef.current
+        ? new IntersectionObserver((entries) => {
+            visible = entries[entries.length - 1]?.isIntersecting ?? true;
+            if (visible && frameId === undefined) {
+              last = undefined;
+              frameId = requestAnimationFrame(tick);
+            }
+          })
+        : undefined;
+    if (observer && figureRef.current) observer.observe(figureRef.current);
+    frameId = requestAnimationFrame(tick);
     return () => {
-      if (raf.current !== undefined) cancelAnimationFrame(raf.current);
+      observer?.disconnect();
+      if (frameId !== undefined) cancelAnimationFrame(frameId);
     };
-    // value intentionally read once when play starts
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playing, p, fractionDigits]);
+  }, [playing, p, fractionDigits, motionOk]);
   return (
-    <figure className="section-figure" data-section-figure={title}>
-      <Render
+    <figure ref={figureRef} className="section-figure" data-section-figure={title}>
+      <FigureTransition
         els={frame.els}
-        title={`${title}: şekil`}
-        desc={def.alt}
-        onPick={def.picks ? togglePick : undefined}
-        maxHeight={def.maxHeight}
-      />
+        sink={sink}
+        seq={tween.seq}
+        highlight={tween.highlight}
+        svgOf={() => figureRef.current?.querySelector<SVGSVGElement>(":scope > svg") ?? null}
+      >
+        <Render
+          els={frame.els}
+          title={`${title}: şekil`}
+          desc={def.alt}
+          onPick={def.picks ? togglePick : undefined}
+          maxHeight={def.maxHeight}
+          sink={sink}
+        />
+      </FigureTransition>
       {def.picks && def.picks.length > 0 && (
         <div
           className="sf-picks"
@@ -1445,7 +1606,7 @@ export function SectionFigureView({
               type="button"
               className={`secondary sf-pick${pick === i ? " is-on" : ""}`}
               aria-pressed={pick === i}
-              onClick={() => togglePick(i)}
+              onClick={(e) => togglePick(i, e.nativeEvent.isTrusted)}
             >
               {item.label}
             </button>
@@ -1496,14 +1657,32 @@ export function SectionFigureView({
                 max={p.max}
                 step={p.step}
                 value={value}
+                onPointerDown={() => {
+                  drag.current = { down: true, moves: 0 };
+                  const end = () => {
+                    drag.current.down = false;
+                    removeEventListener("pointerup", end);
+                    removeEventListener("pointercancel", end);
+                  };
+                  addEventListener("pointerup", end);
+                  addEventListener("pointercancel", end);
+                }}
                 onChange={(e) => {
                   setPlaying(false);
+                  // A key press or a click on the track jumps: transition.
+                  // Dragging a fine slider is already continuous: redraw at
+                  // once. A coarse slider (few positions) glides even then.
+                  const d = drag.current;
+                  const fine = (p.max - p.min) / p.step > 12;
+                  if (!(d.down && d.moves > 0 && fine))
+                    markTween(e.nativeEvent.isTrusted, false);
+                  if (d.down) d.moves++;
                   setValue(Number(e.target.value));
                 }}
               />
             </label>
           )}
-          {p && !prefersReducedMotion() && (
+          {p && motionOk && (
             <button
               type="button"
               className="secondary sf-play"
@@ -1521,6 +1700,7 @@ export function SectionFigureView({
                 className="secondary"
                 disabled={step === 0}
                 onClick={(e) => {
+                  markTween(e.nativeEvent.isTrusted, true);
                   if (step <= 1 && document.activeElement === e.currentTarget) refocus.current = "next";
                   setStep((s) => Math.max(0, s - 1));
                 }}
@@ -1533,6 +1713,7 @@ export function SectionFigureView({
                 className="secondary"
                 disabled={step === def.steps.length - 1}
                 onClick={(e) => {
+                  markTween(e.nativeEvent.isTrusted, true);
                   if (step >= def.steps!.length - 2 && document.activeElement === e.currentTarget) refocus.current = "back";
                   setStep((s) => Math.min(def.steps!.length - 1, s + 1));
                 }}

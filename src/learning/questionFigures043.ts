@@ -33,6 +33,7 @@ import { populationNotchFigures, populationNotchQuestionId } from "./populationN
 import { sarcomereQuestionFigures, sarcomereQuestionSnapshot } from "./sarcomerePassageEvidence";
 import { starlingQuestionBindings } from "./starlingQuestionFigures";
 import { spinalRootQuestionFigures, spinalRootQuestionId } from "./spinalRootQuestionFigures";
+import { forge1113FigureCards } from "./forge1113QuestionBank";
 import { identityHash, type HelpQuestion } from "../domain/questionHelpModel";
 import type { Question } from "../domain/model";
 import type { SourceMathNode, SourceQuestionFigureSpec } from "./SourceQuestionFigure";
@@ -1425,6 +1426,25 @@ const bindings = new Map<string, FigureBinding>([
     itemLabel: "30. sorudaki sayı kartları, özgün kart değerleri",
     figures: cardSumFigureData,
   }],
+  ...forge1113FigureCards.map(({ question, figure }): [string, FigureBinding] => {
+    const view = {
+      id: question.id,
+      prompt: question.prompt.tr,
+      options: question.options.map(({ tr }) => tr),
+      answer: question.answer,
+      hint: question.hint.tr,
+      explanation: question.explanation.tr,
+      guidance: question.guidance!,
+    };
+    return [question.id, {
+      stemRevision: stemRevision(view),
+      helpRevision: helpRevision(view, view.guidance),
+      title: "YKSMania özgün AYT Geometri soruları",
+      pageLabel: "Özgün soru",
+      itemLabel: "Analitik düzlem çizimi soru metnindeki verileri gösterir; özgün alıştırma.",
+      figures: { figure, hintFigure: figure, stepFigures: [] },
+    }];
+  }),
 ]);
 
 export function questionFigures043(question: QuestionForFigures) {
