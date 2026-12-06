@@ -1,5 +1,5 @@
 Konu kimliği,Ders rotası,Kağıt rotası,Ders bölümü,Ders çizim veya fotoğraf alanı,Ders dış tablo,Ders kontrol bulunan görsel alan,Ders görselde SVG,Ders görselde resim,Kağıt bölümü,Kağıt çizim veya fotoğraf alanı,Kağıt dış tablo,Kağıt kontrol bulunan görsel alan,Kağıt görselde SVG,Kağıt görselde resim
-detail-139,#/lesson?id=simyadan-kimyaya,#/cheatsheets?topic=detail-139,18,16,6,16,9,7,18,5,5,5,1,4
+detail-139,#/lesson?id=simyadan-kimyaya,#/cheatsheets?topic=detail-139,18,16,6,16,9,7,18,11,5,11,4,7
 detail-140,#/lesson?id=kimya-disiplinleri,#/cheatsheets?topic=detail-140,11,8,5,8,8,0,11,5,5,5,5,0
 detail-141,#/lesson?id=sembolik-dil,#/cheatsheets?topic=detail-141,12,6,6,5,6,0,12,4,4,4,4,0
 detail-142,#/lesson?id=kimya-guvenlik,#/cheatsheets?topic=detail-142,15,12,8,12,12,0,15,8,8,8,8,0
@@ -14,7 +14,7 @@ detail-2,#/lesson?id=bilimsel-yontem,#/cheatsheets?topic=detail-2,23,10,2,9,10,0
 detail-3,#/lesson?id=mineraller,#/cheatsheets?topic=detail-3,23,6,0,5,6,0,23,1,0,1,1,0
 detail-199,#/lesson?id=sayi-basamaklari,#/cheatsheets?topic=detail-199,20,8,0,6,8,0,20,3,0,3,3,0
 detail-226,#/lesson?id=tarih-zaman,#/cheatsheets?topic=detail-226,17,3,3,3,3,0,17,2,1,2,2,0
-detail-227,#/lesson?id=insanligin-ilk-donemleri,#/cheatsheets?topic=detail-227,20,0,2,0,0,0,20,2,0,1,1,0
+detail-227,#/lesson?id=insanligin-ilk-donemleri,#/cheatsheets?topic=detail-227,20,4,2,3,4,0,20,2,0,1,1,0
 detail-114,#/lesson?id=fizik-bilimine-giris,#/cheatsheets?topic=detail-114,29,12,4,12,12,0,29,6,4,6,6,0
 detail-115,#/lesson?id=madde-ozkutle,#/cheatsheets?topic=detail-115,51,31,5,29,18,13,51,26,5,24,13,13
 detail-116,#/lesson?id=dogrusal-hareket,#/cheatsheets?topic=detail-116,36,21,4,14,20,1,36,13,3,13,12,1
@@ -58,9 +58,9 @@ detail-11,#/lesson?id=hucre-organelleri,#/cheatsheets?topic=detail-11,9,7,2,7,7,
 detail-153,#/lesson?id=iyonik-bag-ve-guclu-etkilesimler,#/cheatsheets?topic=detail-153,11,4,2,4,4,0,11,3,2,3,3,0
 detail-154,#/lesson?id=iyonik-bilesik-adlandirma,#/cheatsheets?topic=detail-154,12,6,4,5,6,0,12,1,4,1,1,0
 detail-155,#/lesson?id=kovalent-bag-polar-apolar,#/cheatsheets?topic=detail-155,12,5,2,3,5,0,12,2,2,2,2,0
-detail-156,#/lesson?id=molekullerde-polarlik-apolarlik,#/cheatsheets?topic=detail-156,11,0,2,0,0,0,11,1,1,1,1,0
+detail-156,#/lesson?id=molekullerde-polarlik-apolarlik,#/cheatsheets?topic=detail-156,11,2,2,2,2,0,11,1,1,1,1,0
 detail-120,#/lesson?id=genlesme,#/cheatsheets?topic=detail-120,9,9,1,4,9,0,9,1,1,1,1,0
-detail-121,#/lesson?id=hal-degisimi,#/cheatsheets?topic=detail-121,9,8,2,4,8,0,9,3,0,1,1,0
+detail-121,#/lesson?id=hal-degisimi,#/cheatsheets?topic=detail-121,9,8,2,4,8,0,9,4,0,2,2,0
 detail-205,#/lesson?id=mutlak-deger,#/cheatsheets?topic=detail-205,10,4,1,4,4,0,10,2,1,2,2,0
 detail-206,#/lesson?id=uslu-sayilar,#/cheatsheets?topic=detail-206,10,2,1,2,2,0,10,1,1,1,1,0
 detail-12,#/lesson?id=hucre-zarinda-madde-alisverisleri,#/cheatsheets?topic=detail-12,14,9,3,7,9,0,14,5,2,4,4,0
@@ -131,11 +131,11 @@ detail-131,#/lesson?id=isik-bilgisi,#/cheatsheets?topic=detail-131,13,9,2,9,8,1,
 detail-132,#/lesson?id=golge-yari-golge,#/cheatsheets?topic=detail-132,17,16,1,13,13,3,17,12,1,12,9,3
 detail-133,#/lesson?id=duzlem-ayna,#/cheatsheets?topic=detail-133,16,16,1,11,13,3,16,9,1,9,6,3
 detail-247,#/lesson?id=iki-savas-arasi-turkiye-dunya,#/cheatsheets?topic=detail-247,11,10,1,8,10,0,11,1,1,1,1,0
-detail-248,#/lesson?id=kuresel-savaslar-arasinda-turkiye-dunya,#/cheatsheets?topic=detail-248,10,8,1,7,8,0,10,0,1,0,0,0
+detail-248,#/lesson?id=kuresel-savaslar-arasinda-turkiye-dunya,#/cheatsheets?topic=detail-248,10,8,1,7,8,0,10,1,1,1,1,0
 detail-27,#/lesson?id=mendelden-sapmalar,#/cheatsheets?topic=detail-27,9,9,1,8,9,0,9,1,1,1,1,0
-detail-28,#/lesson?id=kan-gruplari,#/cheatsheets?topic=detail-28,9,5,2,3,5,0,9,0,2,0,0,0
+detail-28,#/lesson?id=kan-gruplari,#/cheatsheets?topic=detail-28,9,5,2,3,5,0,9,2,2,2,2,0
 detail-29,#/lesson?id=eseyin-belirlenmesi,#/cheatsheets?topic=detail-29,9,5,1,3,5,0,9,2,1,2,2,0
-detail-30,#/lesson?id=soy-agaclari,#/cheatsheets?topic=detail-30,11,7,3,7,7,0,11,0,3,0,0,0
+detail-30,#/lesson?id=soy-agaclari,#/cheatsheets?topic=detail-30,11,7,3,7,7,0,11,3,3,3,3,0
 detail-249,#/lesson?id=ikinci-dunya-savasi-sonrasi,#/cheatsheets?topic=detail-249,20,17,10,16,17,0,20,10,10,10,10,0
 detail-167,#/lesson?id=su-hayat-cevre,#/cheatsheets?topic=detail-167,10,7,5,7,7,0,10,4,4,4,4,0
 detail-168,#/lesson?id=kutle-korunumu-sabit-oran,#/cheatsheets?topic=detail-168,10,6,3,4,6,0,10,2,2,2,2,0
@@ -150,8 +150,8 @@ detail-220,#/lesson?id=grafik-problemleri,#/cheatsheets?topic=detail-220,16,6,2,
 detail-221,#/lesson?id=carpanlara-ayirma,#/cheatsheets?topic=detail-221,18,6,1,4,6,0,18,1,0,1,1,0
 detail-222,#/lesson?id=kumeler,#/cheatsheets?topic=detail-222,16,6,2,5,6,0,16,4,1,4,4,0
 detail-173,#/lesson?id=mol-kutle-iliskisi,#/cheatsheets?topic=detail-173,10,6,1,6,6,0,10,1,1,1,1,0
-detail-31,#/lesson?id=ekoloji-giris,#/cheatsheets?topic=detail-31,9,0,1,0,0,0,9,1,1,1,1,0
-detail-32,#/lesson?id=besin-piramidi,#/cheatsheets?topic=detail-32,9,5,1,5,5,0,9,0,1,0,0,0
+detail-31,#/lesson?id=ekoloji-giris,#/cheatsheets?topic=detail-31,9,2,1,2,2,0,9,1,1,1,1,0
+detail-32,#/lesson?id=besin-piramidi,#/cheatsheets?topic=detail-32,9,5,1,5,5,0,9,1,1,1,1,0
 detail-33,#/lesson?id=besin-zinciri-agi,#/cheatsheets?topic=detail-33,9,6,1,6,6,0,9,1,1,1,1,0
 detail-34,#/lesson?id=madde-donguleri,#/cheatsheets?topic=detail-34,11,5,1,5,5,0,11,1,1,1,1,0
 detail-35,#/lesson?id=guncel-cevre-sorunlari,#/cheatsheets?topic=detail-35,10,4,1,4,4,0,10,1,1,1,1,0
@@ -281,7 +281,7 @@ detail-420,#/lesson?id=ayt-iyon-derisimi,#/cheatsheets?topic=detail-420,12,4,0,2
 detail-68,#/lesson?id=dunya-turkiye-gocler,#/cheatsheets?topic=detail-68,15,5,0,4,5,0,15,1,0,1,1,0
 detail-69,#/lesson?id=ekonomik-faaliyetler,#/cheatsheets?topic=detail-69,12,6,0,4,6,0,12,1,0,1,1,0
 detail-138,#/lesson?id=noktanin-analitigi,#/cheatsheets?topic=detail-138,21,19,0,6,19,0,21,3,0,3,3,0
-detail-269,#/lesson?id=paragrafa-giris,#/cheatsheets?topic=detail-269,18,6,2,6,6,0,18,0,2,0,0,0
+detail-269,#/lesson?id=paragrafa-giris,#/cheatsheets?topic=detail-269,18,6,2,6,6,0,18,2,2,2,2,0
 detail-373,#/lesson?id=basit-makineler-ayt,#/cheatsheets?topic=detail-373,13,6,1,5,6,0,13,1,1,1,1,0
 detail-374,#/lesson?id=elektriksel-kuvvet-ayt,#/cheatsheets?topic=detail-374,12,5,0,4,5,0,12,1,0,1,1,0
 detail-313,#/lesson?id=dolasim-kan-doku,#/cheatsheets?topic=detail-313,18,11,1,9,8,2,18,10,1,9,7,2
@@ -352,7 +352,7 @@ detail-405,#/lesson?id=donusum-oteleme-donme,#/cheatsheets?topic=detail-405,19,1
 detail-406,#/lesson?id=donusum-yansima-simetri,#/cheatsheets?topic=detail-406,13,13,0,2,13,0,13,1,0,1,1,0
 detail-407,#/lesson?id=cemberin-analitigi,#/cheatsheets?topic=detail-407,16,16,0,8,16,0,16,2,0,2,2,0
 detail-463,#/lesson?id=ayt-fonksiyonlar,#/cheatsheets?topic=detail-463,22,5,0,4,5,0,22,3,0,3,3,0
-detail-103,#/lesson?id=din-felsefesi,#/cheatsheets?topic=detail-103,19,6,1,6,6,0,19,0,1,0,0,0
+detail-103,#/lesson?id=din-felsefesi,#/cheatsheets?topic=detail-103,19,6,1,6,6,0,19,1,1,1,1,0
 detail-104,#/lesson?id=siyaset-felsefesi,#/cheatsheets?topic=detail-104,23,12,1,12,12,0,23,1,1,1,1,0
 detail-105,#/lesson?id=sanat-felsefesi,#/cheatsheets?topic=detail-105,21,11,1,11,11,0,21,2,1,2,2,0
 detail-437,#/lesson?id=cozunurluk-faktorleri,#/cheatsheets?topic=detail-437,14,6,0,4,6,0,14,1,0,1,1,0
@@ -450,9 +450,9 @@ detail-475,#/lesson?id=ayt-turev-alma-kurallari,#/cheatsheets?topic=detail-475,1
 detail-476,#/lesson?id=turev-teget,#/cheatsheets?topic=detail-476,24,7,4,7,7,0,24,5,4,5,5,0
 detail-399,#/lesson?id=ozel-gorelilik,#/cheatsheets?topic=detail-399,18,4,0,4,4,0,18,1,0,1,1,0
 detail-400,#/lesson?id=siyah-cisim-foton,#/cheatsheets?topic=detail-400,16,5,0,5,5,0,16,1,0,1,1,0
-detail-401,#/lesson?id=fotoelektrik-olay,#/cheatsheets?topic=detail-401,19,4,1,4,4,0,19,0,1,0,0,0
+detail-401,#/lesson?id=fotoelektrik-olay,#/cheatsheets?topic=detail-401,19,4,1,4,4,0,19,4,1,4,4,0
 detail-351,#/lesson?id=bitki-hormonlari,#/cheatsheets?topic=detail-351,30,15,3,11,9,6,30,11,3,9,5,6
-detail-352,#/lesson?id=bitkilerde-hareket,#/cheatsheets?topic=detail-352,31,16,4,14,8,8,31,0,4,0,0,0
+detail-352,#/lesson?id=bitkilerde-hareket,#/cheatsheets?topic=detail-352,31,16,4,14,8,8,31,14,4,14,6,8
 detail-353,#/lesson?id=bitki-fotoperiyodizm,#/cheatsheets?topic=detail-353,22,12,1,10,8,4,22,6,1,6,2,4
 detail-354,#/lesson?id=cicek-yapisi-ureme,#/cheatsheets?topic=detail-354,27,17,1,13,11,6,27,11,1,11,5,6
 detail-355,#/lesson?id=bitki-tozlasma,#/cheatsheets?topic=detail-355,19,7,0,4,7,0,19,2,0,2,2,0
@@ -484,7 +484,7 @@ topic-tyt-geo-ucgen-esitsizligi-031,#/lesson?id=tyt-geo-ucgen-esitsizligi-031,#/
 topic-tyt-geo-dik-ucgen-031,#/lesson?id=tyt-geo-dik-ucgen-031,#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031,31,31,4,30,31,0,28,23,4,23,23,0
 topic-tyt-geo-eslik-benzerlik-031,#/lesson?id=tyt-geo-eslik-benzerlik-031,#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031,32,31,4,27,31,0,27,23,4,23,23,0
 topic-tyt-geo-ucgen-merkezleri-031,#/lesson?id=tyt-geo-ucgen-merkezleri-031,#/cheatsheets?topic=topic-tyt-geo-ucgen-merkezleri-031,13,13,1,11,13,0,7,5,1,5,5,0
-topic-tyt-geo-cokgenler-032,#/lesson?id=tyt-geo-cokgenler-032,#/cheatsheets?topic=topic-tyt-geo-cokgenler-032,13,13,1,5,13,0,8,0,1,0,0,0
+topic-tyt-geo-cokgenler-032,#/lesson?id=tyt-geo-cokgenler-032,#/cheatsheets?topic=topic-tyt-geo-cokgenler-032,13,13,1,5,13,0,8,4,1,4,4,0
 topic-tyt-geo-dortgen-hiyerarsi-032,#/lesson?id=tyt-geo-dortgen-hiyerarsi-032,#/cheatsheets?topic=topic-tyt-geo-dortgen-hiyerarsi-032,15,15,1,5,15,0,8,4,1,4,4,0
 topic-tyt-geo-yamuk-deltoid-032,#/lesson?id=tyt-geo-yamuk-deltoid-032,#/cheatsheets?topic=topic-tyt-geo-yamuk-deltoid-032,12,12,1,8,12,0,7,4,1,4,4,0
 topic-tyt-geo-paralelkenar-ozel-dortgenler-032,#/lesson?id=tyt-geo-paralelkenar-ozel-dortgenler-032,#/cheatsheets?topic=topic-tyt-geo-paralelkenar-ozel-dortgenler-032,14,14,2,13,14,0,9,7,2,7,7,0

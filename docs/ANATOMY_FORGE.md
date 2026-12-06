@@ -51,10 +51,10 @@ Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın taba
 
 | Öğrenci ekranı | Rota | Bölüm | Şekil veya fotoğraf alanı | Şekil dışında semantik tablo | İçinde kontrol bulunan görsel veya tablo |
 |---|---:|---:|---:|---:|---:|
-| Konu anlatımı | 513 | 8.122 | 3.912 | 765 | 3.192 |
-| Kopya Kağıdı | 513 | 7.877 | 1.667 | 596 | 1.538 |
+| Konu anlatımı | 513 | 8.122 | 3.920 | 765 | 3.199 |
+| Kopya Kağıdı | 513 | 7.877 | 1.706 | 596 | 1.577 |
 
-İlk hızlı taramada tarayıcı işlemi çöktü. Yükleme tamamlanmasını bekleyen taramada dört ders ilk sekiz saniyede okuma seçicisini açamadı. Aynı dört rota ayrı tarayıcıda tekrar açıldı ve şekilleri okundu. Sonuçta 1.026 rotanın her birinde bölüm içeriği alındı. Bu sayım bir şeklin doğru ilişkiyi öğrettiğini veya kontrolünün doğru çalıştığını tek başına kanıtlamaz. Her yeni sahnede öğrenci görevi, hesap ve geri alma ayrıca sınanır. [Konu başına iki ekranın ölçümleri](anatomy/ogrenci-ekrani.csv)
+İlk hızlı taramada tarayıcı işlemi çöktü. Yükleme tamamlanmasını bekleyen taramada dört ders ilk sekiz saniyede okuma seçicisini açamadı. Aynı dört rota ayrı tarayıcıda tekrar açıldı ve şekilleri okundu. Sonuçta 1.026 rotanın her birinde bölüm içeriği alındı. Ardından her kayıtlı şeklin konu ve bölüm başlığı ile ekrandaki karşılığı tek tek eşleştirildi. İlk okumada 16 rotadaki 49 eşleşme eksikti. O rotalar aynı kaynak ağacının önizlemesinde her şeklin kendi bölümünde görünmesi beklenerek tekrar açıldı. Plazma-serum tablosu başlığı ve fibrinojen seçicisiyle doğrulandı. Son ölçüm 5.122 kayıtlı bölüm figürünün hepsini ilgili ekranda buldu. Yukarıdaki tablo son ölçümü içerir. Bu sayım bir şeklin doğru ilişkiyi öğrettiğini veya kontrolünün doğru çalıştığını tek başına kanıtlamaz. Her yeni sahnede öğrenci görevi, hesap ve geri alma ayrıca sınanır. [Konu başına iki ekranın ölçümleri](anatomy/ogrenci-ekrani.csv)
 
 ## İki referansın zaman davranışı
 
