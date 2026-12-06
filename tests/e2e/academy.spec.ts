@@ -86,6 +86,7 @@ test("Academy chapters share the classic save and finish offline without learnin
   await expect(page.getByRole("button", { name: "Bölümü bitir" })).toHaveCount(
     0,
   );
+  await page.getByRole("button", { name: "Tekrar dene", exact: true }).click();
   await page
     .getByRole("radio", { name: "Su hücreye girer ve hücre şişer." })
     .check();

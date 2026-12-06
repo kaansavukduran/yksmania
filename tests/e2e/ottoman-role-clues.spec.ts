@@ -84,6 +84,7 @@ test("reuses the role comparison inside Aion's existing story and preserves the 
   await page.getByRole("radio", { name: "Müftü", exact: true }).check();
   await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).press("Enter");
   await expect(page.getByText(/Bir daha dene/)).toBeVisible();
+  await page.getByRole("button", { name: "Tekrar dene", exact: true }).press("Enter");
   await page.getByRole("radio", { name: "Kadı", exact: true }).check();
   await page.getByRole("button", { name: "Cevabı kontrol et", exact: true }).press("Enter");
   await page.getByRole("button", { name: "Bölümü bitir", exact: true }).press("Enter");

@@ -451,3 +451,28 @@
   min-inline-size: 0;
   min-block-size: 44px;
 }
+
+/* Aion'un bölge sözü: bölüm metnine eklenen tek satır, konu bilgisi söylemez. */
+.academy-aion-line {
+  max-inline-size: 40rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--border), var(--accent) 45%);
+  border-radius: 0.9rem 0.9rem 0.9rem 0.25rem;
+  background: color-mix(in srgb, var(--surface), var(--accent) 10%);
+  overflow-wrap: anywhere;
+}
+
+.academy-aion-line strong {
+  margin-inline-end: 0.35em;
+}
+
+.academy-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.2em 0.75em;
+  border: 2px solid var(--mint);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface), var(--mint) 18%);
+  font-weight: 600;
+}
