@@ -227,10 +227,11 @@ test("YKS-010 one subject-colored progress chart and separate TYT/AYT trees link
   ).toBeVisible();
   await nav(page, "Dünyam");
   const chart = page.getByRole("img", {
-    name: /Genel konu çalışma ilerlemesi/,
+    name: /Genel ustalık ilerlemesi/,
   });
   await expect(chart).toHaveCount(1);
-  await expect(chart).toHaveAttribute("aria-label", /1\/510 konu/);
+  // F6: a manual tick is not evidence; it shows as its own category.
+  await expect(chart).toHaveAttribute("aria-label", /0\/510 konu kanıtla.*1 konu yalnız işaretli/);
   await expect(page.locator(".subject-progress-table tbody tr")).toHaveCount(
     15,
   );
@@ -260,7 +261,7 @@ test("YKS-010 one subject-colored progress chart and separate TYT/AYT trees link
   await branch.focus();
   await page.keyboard.press("Enter");
   await expect(left.getByRole("combobox")).toHaveValue("tyt-kimya");
-  await expect(left.locator(".skill-topic").first()).toHaveClass(/is-complete/);
+  await expect(left.locator(".skill-topic").first()).toHaveClass(/is-manual/);
   await left.locator(".skill-question").first().click();
   await expect(
     page.getByRole("heading", {
