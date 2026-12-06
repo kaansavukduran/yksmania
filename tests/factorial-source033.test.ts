@@ -59,11 +59,11 @@ it("preserves every prior6077question/528lesson/494guide/sheet value and the493-
   expect(studyTopics.slice(0, 493)).toEqual(baseline.studyTopics);
 });
 it("registers one source unit, separate rich guide/concise summary and43 self-contained fully-guided questions", () => {
-  expect(lessons).toHaveLength(546);
-  expect(lessons.flatMap((l) => l.questions)).toHaveLength(6814);
-  expect(lessonGuides.size).toBe(510);
-  expect(builtInCheatSheets.size).toBe(510);
-  expect(studyTopics).toHaveLength(510);
+  expect(lessons).toHaveLength(549);
+  expect(lessons.flatMap((l) => l.questions)).toHaveLength(6859);
+  expect(lessonGuides.size).toBe(513);
+  expect(builtInCheatSheets.size).toBe(513);
+  expect(studyTopics).toHaveLength(513);
   const lesson = lessonById(id)!,
     guide = lessonGuides.get(id)!,
     sheet = builtInCheatSheets.get(topic)!;
@@ -101,7 +101,7 @@ it("registers one source unit, separate rich guide/concise summary and43 self-co
   expect(lesson.questions).toHaveLength(43);
   expect(
     new Set(lessons.flatMap((l) => l.questions).map((q) => q.id)).size,
-  ).toBe(6814);
+  ).toBe(6859);
   for (const q of lesson.questions) {
     expect(questionContentIssues(q), q.id).toEqual([]);
     expect(q.options).toHaveLength(5);

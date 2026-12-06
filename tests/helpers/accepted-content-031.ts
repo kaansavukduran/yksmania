@@ -15,6 +15,9 @@ export function beforeFoundation031Registration(source: string): string {
   // Reverse only additive registration lines; every earlier byte is
   // still compared with the unchanged historical SHA-256 by the source gate.
   return source
+    // Forge F5c: appended AYT topics (katı cisimler, türev uygulamaları) are additive.
+    .replace('import { forge5cLessons } from "../learning/forge5cTopics";\n', "")
+    .replace("  // Forge F5c: yeni konular listenin sonuna eklenir.\n  ...forge5cLessons,\n", "")
     // Forge 1113: appended question bank and the lesson index are additive.
     .replace('import { forge1113QuestionsByLesson } from "../learning/forge1113QuestionBank";\n', "")
     .replace(

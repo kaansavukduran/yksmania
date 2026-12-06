@@ -138,4 +138,16 @@ export const geometrySummary024Inventory = [
     title: "Dik üçgende trigonometrik oranlar",
     subjectId: "tyt-geometri",
   },
+  {
+    topicId: "topic-ayt-geo-kati-kesit-yerlesim-f5c",
+    lessonId: "ayt-geo-kati-kesit-yerlesim-f5c",
+    title: "Katı cisimlerde kesit, iç teğet ve çevrel küre",
+    subjectId: "ayt-geometri",
+  },
+  {
+    topicId: "topic-ayt-geo-kesik-donel-birlesik-f5c",
+    lessonId: "ayt-geo-kesik-donel-birlesik-f5c",
+    title: "Kesik koni, dönel ve birleşik cisimler",
+    subjectId: "ayt-geometri",
+  },
 ] as const;

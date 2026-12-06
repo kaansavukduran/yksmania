@@ -9,6 +9,7 @@ import { pastExamReferences } from "../src/domain/pastExams";
 import { draftQuestionCount } from "../src/domain/studyDraft";
 import { lessonTopic, studyTopics } from "../src/domain/studyPlan";
 import { builtInCheatSheets } from "../src/learning/cheatsheetContent";
+import { supplementalTopicsF5c } from "../src/learning/forge5cTopics";
 import {
   conditionalDice036,
   twoDraws036,
@@ -70,7 +71,8 @@ it("gives each raw measurement one left-closed class using the strict MEB width"
 });
 
 it("registers checked source questions and preserves legacy Veri Analizi reading and drafts", () => {
-  expect(studyTopics.at(-1)?.id).toBe(probabilityTopic.id);
+  // Forge F5c konuları olasılık konusunun ardına eklenir.
+  expect(studyTopics.at(-1 - supplementalTopicsF5c.length)?.id).toBe(probabilityTopic.id);
   expect(lessonTopic["veri-analizi"]).toBe("detail-225");
   expect(
     lessonById(probabilityId)?.questions.map((q) => q.options[q.answer].tr),

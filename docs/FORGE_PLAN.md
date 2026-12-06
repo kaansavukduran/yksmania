@@ -18,7 +18,7 @@
 | Plan | 510 konu ÷ 86 gün | Günlük dakika ve tekrar yükü hesaba girmiyor |
 | İlk yük | İlk boyamadan önce yaklaşık 9 MB sıkıştırılmış JS | Yavaş telefonda ilk boyama 8,6 sn |
 
-AYT Geometri planında dört başlık var. Katı cisimler başlığı yok.
+AYT Geometri planında dört başlık var. Katı cisimler başlığı yok. F5c sonrası: AYT Geometri planında altı başlık var. TYT-GEO-15 temel formülleri (prizma, piramit, silindir, koni, küre) TYT konularında kalır; AYT-GEO-07 için “Katı cisimlerde kesit, iç teğet ve çevrel küre” ile “Kesik koni, dönel ve birleşik cisimler” eklendi. AYT-MAT-31/32 için “Türevin uygulamaları: artma-azalma, ekstremum ve optimizasyon” eklendi; teğet ve normal “Türevin geometrik yorumu” konusunda kalır. Her konuda 15 özgün, iki yoldan doğrulanmış soru var.
 
 ## İlkeler
 
@@ -37,7 +37,7 @@ AYT Geometri planında dört başlık var. Katı cisimler başlığı yok.
 | F2 Figür motoru | `figureKit` öğelerine kararlı kimlik ve kareler arası geçiş. Ortak parçalar: sürgü, adım oynatıcı, tahmin ve karşılaştır, mikro sınav, sürükle sırala, sürükle eşleştir, zaman şeridi, sayısal giriş | Sırada |
 | F3 Ders oynatıcısı | Sayfa sayfa varsayılan. Tahmin, figür, mekanizma, çözümlü örnek, “sıradaki adımı sen seç”, denetlenen mikro kontrol. Mevcut rehber verisi adaptörle sahneye çevrilir | Bekliyor |
 | F4 Öğrenme motoru | Sonuca bağlı tekrar, konu ustalığı, katı deneme modu, deneme otopsisi, gerçekçi günlük plan, deneme yanlışlarının onarım kuyruğuna girmesi | Bekliyor |
-| F5 İçerik dalgası | AYT Geometri ve katı cisimler, AYT Matematik, Türkçe paragraf, şekilli fen soruları. Etkileşimi en düşük dersler: AYT Kimya, AYT Matematik, Din, Felsefe | Bekliyor |
+| F5 İçerik dalgası | AYT Geometri ve katı cisimler, AYT Matematik, Türkçe paragraf, şekilli fen soruları. Etkileşimi en düşük dersler: AYT Kimya, AYT Matematik, Din, Felsefe | F5c: 3 yeni konu, 45 soru. Video ve hikâye eşlemesi açık |
 | F6 Oyun hissi | Bugün’de tek günlük paket, görünür seri ve onarımla kazanılan seri koruması, ustalık haritası, yol görünümlü Akademi, konuşan Aion | Bekliyor |
 | F7 Performans | İçerik kaydının tembel yüklenmesi, keşif durumunun gecikmeli kaydı | Bekliyor |
 

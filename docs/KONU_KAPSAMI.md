@@ -14,17 +14,22 @@ Uygulama sürümü 0.1113.0. Her satır çalışma planındaki bir konuyu ve nor
 | TYT Coğrafya | 40 | 40 | 40 | 40 | 40 | 40 | 9 / 40 |
 | TYT Felsefe | 17 | 17 | 17 | 17 | 17 | 17 | 5 / 17 |
 | TYT Din | 20 | 20 | 20 | 20 | 20 | 20 | 5 / 20 |
-| AYT Matematik | 17 | 17 | 17 | 17 | 17 | 17 | 2 / 17 |
-| AYT Geometri | 4 | 4 | 4 | 4 | 4 | 4 | 1 / 4 |
+| AYT Matematik | 18 | 18 | 18 | 18 | 17 | 17 | 2 / 17 |
+| AYT Geometri | 6 | 6 | 6 | 6 | 4 | 4 | 1 / 4 |
 | AYT Fizik | 46 | 46 | 46 | 46 | 46 | 46 | 7 / 46 |
 | AYT Kimya | 55 | 55 | 55 | 55 | 55 | 55 | 11 / 55 |
 | AYT Biyoloji | 75 | 75 | 75 | 75 | 75 | 75 | 11 / 75 |
-| **Toplam** | 510 | 510 | 510 | 510 | 510 | 510 | 137 / 517 |
+| **Toplam** | 513 | 513 | 513 | 513 | 510 | 510 | 137 / 517 |
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
 
 Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar. Bir bölüm bütün bir konuyu kapsamayabilir. Temel İnşa'da 25 / 25 ön derse hikâye bağlı. Yayın kanıtı ayrı kaydedilir.
 
+## Eşlemesi açık konular
+
+- Geometri · Katı cisimlerde kesit, iç teğet ve çevrel küre · video
+- Geometri · Kesik koni, dönel ve birleşik cisimler · video
+- Matematik · Türevin uygulamaları: artma-azalma, ekstremum ve optimizasyon · video
 
 ## Anlatım ve Kopya Kağıdı görselleri
 
@@ -42,12 +47,12 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | TYT Coğrafya | 40 | 40 | 40 | 8 | 40 | 8 |
 | TYT Felsefe | 17 | 17 | 17 | 2 | 17 | 2 |
 | TYT Din | 20 | 20 | 20 | 2 | 20 | 2 |
-| AYT Matematik | 17 | 17 | 17 | 9 | 17 | 9 |
-| AYT Geometri | 4 | 4 | 4 | 4 | 4 | 4 |
+| AYT Matematik | 18 | 18 | 18 | 10 | 18 | 10 |
+| AYT Geometri | 6 | 6 | 6 | 6 | 6 | 6 |
 | AYT Fizik | 46 | 46 | 46 | 12 | 46 | 12 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 55 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 18 | 75 | 18 |
-| **Toplam** | 510 | 510 | 510 | 179 | 510 | 178 |
+| **Toplam** | 513 | 513 | 513 | 182 | 513 | 181 |
 
 ## Soru ekranındaki görseller
 
@@ -55,7 +60,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 
 | Ders | Kart | Soru şekli | Şık şekli | Sorunun ipucu şekli | İpucunda konu figürü | Çözüm şekli |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| TYT Türkçe | 380 | 2 | 0 | 2 | 77 | 2 |
+| TYT Türkçe | 410 | 2 | 0 | 2 | 78 | 2 |
 | TYT Matematik | 913 | 9 | 0 | 9 | 150 | 9 |
 | TYT Geometri | 231 | 12 | 1 | 12 | 99 | 12 |
 | TYT Fizik | 325 | 45 | 2 | 46 | 97 | 46 |
@@ -65,12 +70,12 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | TYT Coğrafya | 400 | 6 | 0 | 6 | 122 | 6 |
 | TYT Felsefe | 190 | 0 | 0 | 0 | 26 | 0 |
 | TYT Din | 371 | 0 | 0 | 0 | 54 | 0 |
-| AYT Matematik | 253 | 1 | 0 | 1 | 11 | 1 |
-| AYT Geometri | 45 | 6 | 0 | 6 | 19 | 6 |
+| AYT Matematik | 328 | 1 | 0 | 1 | 23 | 1 |
+| AYT Geometri | 115 | 24 | 0 | 24 | 48 | 6 |
 | AYT Fizik | 542 | 3 | 1 | 3 | 114 | 3 |
 | AYT Kimya | 680 | 2 | 0 | 2 | 85 | 2 |
 | AYT Biyoloji | 907 | 8 | 0 | 8 | 248 | 8 |
-| **Toplam** | 6684 | 121 | 5 | 123 | 1438 | 123 |
+| **Toplam** | 6859 | 139 | 5 | 141 | 1480 | 123 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 

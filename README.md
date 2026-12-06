@@ -33,26 +33,26 @@ Aşağıdaki tablo bu daldaki uygulama envanteridir. Kaynak PDF, çözümlü ör
 | TYT Coğrafya | 40 / 40 | 40 · 196 | 400 / 400 · %100,00 | 9 / 40 · %22,50 | 45 soru · 9 kitapçık | 0 |
 | TYT Felsefe | 17 / 17 | 17 · 86 | 190 / 190 · %100,00 | 5 / 17 · %29,41 | 90 soru · 9 kitapçık | 0 |
 | TYT Din | 20 / 20 | 20 · 101 | 371 / 371 · %100,00 | 5 / 20 · %25,00 | 45 soru · 9 kitapçık | 0 |
-| AYT Matematik | 17 / 17 | 17 · 59 | 313 / 313 · %100,00 | 2 / 17 · %11,76 | 273 soru · 9 kitapçık | 0 |
-| AYT Geometri | 4 / 4 | 4 · 63 | 85 / 85 · %100,00 | 1 / 4 · %25,00 | 87 soru · 9 kitapçık | 0 |
+| AYT Matematik | 18 / 18 | 18 · 66 | 328 / 328 · %100,00 | 2 / 17 · %11,76 | 273 soru · 9 kitapçık | 0 |
+| AYT Geometri | 6 / 6 | 6 · 80 | 115 / 115 · %100,00 | 1 / 4 · %25,00 | 87 soru · 9 kitapçık | 0 |
 | AYT Fizik | 46 / 46 | 46 · 196 | 542 / 542 · %100,00 | 7 / 46 · %15,22 | 126 soru · 9 kitapçık | 0 |
 | AYT Kimya | 55 / 55 | 55 · 157 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 531 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
 | Denemeler | 17 hazır deneme (2 karma, 15 ders) | — | 17 denemede toplam 800 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **510 / 510** | **510 · 3406** | **6.814 / 6.814 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **513 / 513** | **513 · 3430** | **6.859 / 6.859 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |
 | Tarihsel dal kaydı: okunan veya eşlenen PDF / eski envanter | 147 / 8.981 |
 | Tarihsel 99_ÖSYM kaydı: uygulama karşılığı olan / 20 Kasım envanteri | 18 / 1.001 |
 | 99_ÖSYM: dizindeki soru kaydı · figür ve taktikte atıf yapılan | 1.845 · 101 |
-| Kademeli çözüm paneli bulunan soru | 6.814 / 6.814 · %100,00 |
+| Kademeli çözüm paneli bulunan soru | 6.859 / 6.859 · %100,00 |
 | Bağımsız pedagojik kabul, bütün soru bankası | Doğrulanmadı |
 | Öğretici laboratuvar kabulü, bütün konu envanteri | Doğrulanmadı |
-| Ara hatırlama (mikro ritim): ders · soru | 505 / 510 · %99,02 · 3.052 soru |
+| Ara hatırlama (mikro ritim): ders · soru | 505 / 513 · %98,44 · 3.052 soru |
 | Gösterim onarımı: soru alanı · ders paragrafı | 1.132 · 1.634 |
 | Kopya kâğıdı (kısmi aktarım / toplam) | 137 / 517 · %26,50 |
-| Resmî ana başlık · anlatımlı konu · hazır anlatım | 341 · 510 · 510 |
+| Resmî ana başlık · anlatımlı konu · hazır anlatım | 341 · 513 · 513 |
 | İleri ve kaynak soru seti (anlatımı ana konusunda) | 36 |
 <!-- ilerleme:bitir -->
 

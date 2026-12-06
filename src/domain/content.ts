@@ -144,6 +144,7 @@ import { algebraLessons } from "../learning/algebraLessons";
 import { sourceExpansionLessons } from "../learning/sourceExpansionLessons";
 import { aytLessons } from "../learning/aytLessons";
 import { forge1113QuestionsByLesson } from "../learning/forge1113QuestionBank";
+import { forge5cLessons } from "../learning/forge5cTopics";
 import curriculum from "../data/curriculum.json";
 import { paragraphPassage } from "../data/reading";
 import { txt as t, type Subject, type Lesson, type Question } from "./model";
@@ -1082,6 +1083,8 @@ const baseLessons: Lesson[] = [
   ...permutationLessons032033,
   ...countingLessons034035,
   probabilityLesson036,
+  // Forge F5c: yeni konular listenin sonuna eklenir.
+  ...forge5cLessons,
 ];
 export const lessons: Lesson[] = baseLessons.map((lesson) => {
   const expanded =
