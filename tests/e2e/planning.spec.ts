@@ -232,9 +232,12 @@ test("YKS-010 one subject-colored progress chart and separate TYT/AYT trees link
   await expect(chart).toHaveCount(1);
   // F6: a manual tick is not evidence; it shows as its own category.
   await expect(chart).toHaveAttribute("aria-label", /0\/514 konu kanıtla.*1 konu yalnız işaretli/);
-  await expect(page.locator(".subject-progress-table tbody tr")).toHaveCount(
-    15,
-  );
+  const subjectProgress = page.locator(".subject-progress-table tbody");
+  await expect(subjectProgress.getByRole("row")).toHaveCount(16);
+  await expect(subjectProgress.getByRole("rowheader", {
+    name: "AYT Türk Dili ve Edebiyatı",
+    exact: true,
+  })).toHaveCount(1);
   const left = page.getByRole("region", {
     name: "TYT konu ağacı",
     exact: true,
