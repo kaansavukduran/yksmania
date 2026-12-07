@@ -1,3 +1,4 @@
+import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
 import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
 import { hydraulicApplicationSupplements } from "./mebiHydraulicApplications";
@@ -620,6 +621,11 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "mercekler": [{
+    title: lensRailTitle, figureTitle: lensRailTitle, appendSection: true,
+    paragraphs: ["Görüntü, cisimden çıkan ışınların mercekten geçtikten sonra nerede kesiştiğiyle belirlenir. Işınlar birbirinden uzaklaşıyorsa geri uzantılarını incele. Önce 20 cm, sonra 10 cm ve 5 cm düğmelerini dene. Her durumda görüntünün yeri ile yönünü birlikte kontrol et."],
+    summary: "Yakınsak mercekte 2F’deki cisim karşı 2F’de ters ve eş boyda görünür. Odakta çıkan ışınlar paraleldir. Odak içinde görüntü cismin tarafında, düz ve büyüktür.",
+  }],
   "ayt-titrasyon": [{
     title: buretWorkshopTitle,
     figureTitle: buretWorkshopTitle,

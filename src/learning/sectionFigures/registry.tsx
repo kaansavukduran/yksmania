@@ -1,3 +1,5 @@
+import LensRailFigure from "../LensRailFigure";
+import { lensRailTitle } from "../lensRail";
 import BuretWorkshopFigure from "../BuretWorkshopFigure";
 import { buretWorkshopTitle } from "../buretWorkshop";
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
@@ -1113,6 +1115,7 @@ export const sectionInteractiveTables: Record<string, Record<string, ComponentTy
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
+  "mercekler": { [lensRailTitle]: LensRailFigure },
   "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
