@@ -123,7 +123,7 @@ export function CheatReader({
             ))}
             {sheet.lessonId && section.figureTitle && !testing && (
               <Suspense fallback={null}>
-                <SectionFigure guideId={sheet.lessonId} title={section.figureTitle} />
+                <SectionFigure reference guideId={sheet.lessonId} title={section.figureTitle} />
               </Suspense>
             )}
             {section.table?.layout === "table" && (
@@ -194,7 +194,7 @@ export function CheatReader({
                         {typeset(step)}
                         {sheet.lessonId && figureTitle && (
                           <Suspense fallback={null}>
-                            <SectionFigure guideId={sheet.lessonId} title={figureTitle} />
+                            <SectionFigure reference guideId={sheet.lessonId} title={figureTitle} />
                           </Suspense>
                         )}
                       </li>

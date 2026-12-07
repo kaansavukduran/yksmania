@@ -412,6 +412,7 @@ import { depth224Supplements } from "./depth224";
 import { depth225Supplements, historySupplement225, notationSupplement225 } from "./depth225";
 import { depth226Supplements } from "./depth226";
 import { depth227Supplements } from "./depth227";
+import { paragraphLinkSupplement } from "./paragraphLinks";
 import { depth229Supplements } from "./depth229";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { anatolianTeachersSection } from "./anatolianTeachers";
@@ -1702,6 +1703,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth227Supplements,
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
+  "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],
   ...depth228Supplements,
   "sultan-osmanli-merkez-teskilati": [
     ...depth228Supplements["sultan-osmanli-merkez-teskilati"],

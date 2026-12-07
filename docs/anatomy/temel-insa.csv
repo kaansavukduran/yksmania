@@ -1,0 +1,58 @@
+Ön ders,Ön ders rotası,Hikâye rotası,Şeklin bulunduğu sayfa,Çizimdeki kontrol,Klavye ile sınanan eylem,Çizim değişti,Açıklama değişti
+Dört işlem ve işlem önceliği,#/foundations?id=temel-mat-islem-onceligi,#/academy?id=parantez-isyani,Dört işlem ne yapar?,1,3 → 4,Evet,Evet
+Dört işlem ve işlem önceliği,#/foundations?id=temel-mat-islem-onceligi,#/academy?id=parantez-isyani,Uzun işlemde sıra,2,İleri,Evet,Evet
+Dört işlem ve işlem önceliği,#/foundations?id=temel-mat-islem-onceligi,#/academy?id=parantez-isyani,Aynı basamakta soldan sağa,2,Soldan sağa: (12 ÷ 3) × 2,Evet,Evet
+Negatif sayılar ve işaret kuralları,#/foundations?id=temel-mat-negatif-sayilar,#/academy?id=bodrumun-eksi-kati,Sayı doğrusu ve yön,1,5 → 6,Evet,Evet
+Negatif sayılar ve işaret kuralları,#/foundations?id=temel-mat-negatif-sayilar,#/academy?id=bodrumun-eksi-kati,Çıkarma = zıttını ekleme,4,3 − 4,Evet,Evet
+Negatif sayılar ve işaret kuralları,#/foundations?id=temel-mat-negatif-sayilar,#/academy?id=bodrumun-eksi-kati,Çarpma ve bölmede işaret,4,(+) × (+),Evet,Evet
+Kesirlerle dört işlem ve sadeleştirme,#/foundations?id=temel-mat-kesirler,#/academy?id=kesir-terazisi,Kesir ne anlatır?,1,2 → 3,Evet,Evet
+Kesirlerle dört işlem ve sadeleştirme,#/foundations?id=temel-mat-kesirler,#/academy?id=kesir-terazisi,Toplama ve çıkarma: ortak payda,2,İleri,Evet,Evet
+Kesirlerle dört işlem ve sadeleştirme,#/foundations?id=temel-mat-kesirler,#/academy?id=kesir-terazisi,Çarpma: “nin” işlemi,0,sabit,Sabit,Sabit
+Kesirlerle dört işlem ve sadeleştirme,#/foundations?id=temel-mat-kesirler,#/academy?id=kesir-terazisi,Bölme: kaç tane sığar?,0,sabit,Sabit,Sabit
+Ondalık sayılar,#/foundations?id=temel-mat-ondalik,#/academy?id=kacan-virguller,Virgülden sonra ne var?,1,37 → 38,Evet,Evet
+Ondalık sayılar,#/foundations?id=temel-mat-ondalik,#/academy?id=kacan-virguller,10 ile çarpma ve bölme,1,1 → 2,Evet,Evet
+Üslü ve köklü sayılara giriş,#/foundations?id=temel-mat-uslu-koklu-giris,#/academy?id=kuvvet-robotu,Üs: kaç kez çarpıldı?,1,3 → 4,Evet,Evet
+Üslü ve köklü sayılara giriş,#/foundations?id=temel-mat-uslu-koklu-giris,#/academy?id=kuvvet-robotu,Karekök: kareyi geri al,1,7 → 8,Evet,Evet
+Harfli ifade ve bir bilinmeyenli denklem,#/foundations?id=temel-mat-harfli-ifade-terazi,#/academy?id=x-terazisi,Harf neden kullanılır?,4,2x + 3x,Evet,Evet
+Harfli ifade ve bir bilinmeyenli denklem,#/foundations?id=temel-mat-harfli-ifade-terazi,#/academy?id=x-terazisi,Denklem: terazi dengesi,2,İleri,Evet,Evet
+Temel çarpanlara ayırma: alan modeli,#/foundations?id=temel-mat-carpanlara-ayirma-alan,#/academy?id=alan-korsani,Çarpım bir dikdörtgendir,1,2 → 3,Evet,Evet
+Temel çarpanlara ayırma: alan modeli,#/foundations?id=temel-mat-carpanlara-ayirma-alan,#/academy?id=alan-korsani,Çarpımı ve toplamı tutan çift,4,1 · 12,Evet,Evet
+"Nokta, doğru, ışın ve açı",#/foundations?id=temel-geo-nokta-dogru-aci,#/academy?id=aci-dedektifi,Dört temel nesne,4,Nokta A,Evet,Evet
+"Nokta, doğru, ışın ve açı",#/foundations?id=temel-geo-nokta-dogru-aci,#/academy?id=aci-dedektifi,Açı ve türleri,1,60 → 75,Evet,Evet
+"Nokta, doğru, ışın ve açı",#/foundations?id=temel-geo-nokta-dogru-aci,#/academy?id=aci-dedektifi,Açı çiftleri,3,Tümler: toplam 90°,Evet,Evet
+"Açıölçer ve uzunluk, alan, hacim birimleri",#/foundations?id=temel-geo-aciolcer-birimler,#/academy?id=fayans-deposu,Açıölçeri okumak,1,50 → 60,Evet,Evet
+"Açıölçer ve uzunluk, alan, hacim birimleri",#/foundations?id=temel-geo-aciolcer-birimler,#/academy?id=fayans-deposu,"Uzunluk, alan, hacim",2,İleri,Evet,Evet
+Temel üçgen ve dörtgen tanıma,#/foundations?id=temel-geo-ucgen-dortgen-tanima,#/academy?id=ucgen-catida-isyanda,Üçgen türleri,5,Eşkenar,Evet,Evet
+Temel üçgen ve dörtgen tanıma,#/foundations?id=temel-geo-ucgen-dortgen-tanima,#/academy?id=ucgen-catida-isyanda,İç açılar toplamı 180°,2,İleri,Evet,Evet
+Temel üçgen ve dörtgen tanıma,#/foundations?id=temel-geo-ucgen-dortgen-tanima,#/academy?id=ucgen-catida-isyanda,Dörtgen ailesi,5,Kare,Evet,Evet
+SI birimleri ve birim dönüşümleri,#/foundations?id=temel-fiz-si-donusum,#/academy?id=uzay-servisi,Birimler de sadeleşir,1,72 → 90,Evet,Evet
+SI birimleri ve birim dönüşümleri,#/foundations?id=temel-fiz-si-donusum,#/academy?id=uzay-servisi,Önekler: 10’un kuvvetleri,4,k (kilo) = 10³,Evet,Evet
+Bilimsel gösterim (a × 10ⁿ),#/foundations?id=temel-fiz-bilimsel-gosterim,#/academy?id=tozun-bilimsel-etiketi,Katsayı ve üs,1,3 → 4,Evet,Evet
+Bilimsel gösterim (a × 10ⁿ),#/foundations?id=temel-fiz-bilimsel-gosterim,#/academy?id=tozun-bilimsel-etiketi,Çarpma ve bölme,2,İleri,Evet,Evet
+Doğru ve ters orantı,#/foundations?id=temel-fiz-oranti,#/academy?id=musluk-orkestrasi,Doğru orantı: oran sabit,1,3 → 4,Evet,Evet
+Doğru ve ters orantı,#/foundations?id=temel-fiz-oranti,#/academy?id=musluk-orkestrasi,Ters orantı: çarpım sabit,1,4 → 5,Evet,Evet
+Basit grafik okuma: eğim ve alan,#/foundations?id=temel-fiz-grafik-okuma,#/academy?id=konum-grafigi-kacakcisi,Eğim: ne kadar hızlı değişiyor?,1,2 → 3,Evet,Evet
+Basit grafik okuma: eğim ve alan,#/foundations?id=temel-fiz-grafik-okuma,#/academy?id=konum-grafigi-kacakcisi,Alan: ne kadar birikti?,1,3 → 4,Evet,Evet
+"Madde, element, bileşik ve karışım",#/foundations?id=temel-kim-madde-siniflari,#/academy?id=sise-kimlik-kontrolu,Tanecik resmini oku,4,Element (atomlar),Evet,Evet
+"Madde, element, bileşik ve karışım",#/foundations?id=temel-kim-madde-siniflari,#/academy?id=sise-kimlik-kontrolu,İki soruluk sınıflandırma,2,İleri,Evet,Evet
+Maddenin hâlleri ve hâl değişimi,#/foundations?id=temel-kim-hal-degisimi,#/academy?id=buzun-mola-dakikalari,"Üç hâl, aynı tanecik",3,Katı,Evet,Evet
+Maddenin hâlleri ve hâl değişimi,#/foundations?id=temel-kim-hal-degisimi,#/academy?id=buzun-mola-dakikalari,Isınma eğrisi,1,3 → 4,Evet,Evet
+Yaygın element sembolleri ve yüzde–oran,#/foundations?id=temel-kim-sembol-yuzde,#/academy?id=alasim-fisi,Sembolü doğru oku,9,Na,Evet,Evet
+Yaygın element sembolleri ve yüzde–oran,#/foundations?id=temel-kim-sembol-yuzde,#/academy?id=alasim-fisi,Yüzde: parça ÷ bütün,1,30 → 40,Evet,Evet
+Canlı–cansız ayrımı ve yapı basamakları,#/foundations?id=temel-biy-canli-hiyerarsi,#/academy?id=kalbin-kadro-listesi,Canlıyı ne tanımlar?,5,Hücreden oluşur,Evet,Evet
+Canlı–cansız ayrımı ve yapı basamakları,#/foundations?id=temel-biy-canli-hiyerarsi,#/academy?id=kalbin-kadro-listesi,Hücreden organizmaya,5,Hücre,Evet,Evet
+Mikro ve makro ölçek duygusu,#/foundations?id=temel-biy-olcek,#/academy?id=mikrometre-sahnesi,Onar kat büyüyen bir doğru,5,Virüs ~100 nm,Evet,Evet
+Mikro ve makro ölçek duygusu,#/foundations?id=temel-biy-olcek,#/academy?id=mikrometre-sahnesi,Önce birimi eşitle,2,İleri,Evet,Evet
+"Sözcük, cümle ve paragraf",#/foundations?id=temel-tr-sozcuk-cumle-paragraf,#/academy?id=manset-canavari,Cümle bir yargıdır,2,İleri,Evet,Evet
+"Sözcük, cümle ve paragraf",#/foundations?id=temel-tr-sozcuk-cumle-paragraf,#/academy?id=manset-canavari,Paragraf bir düşüncedir,4,1. Giriş cümlesi,Evet,Evet
+"Kök, ek ve aktif okuma",#/foundations?id=temel-tr-kok-ek-aktif-okuma,#/academy?id=ek-bavulu,Kök ve ekler,2,İleri,Evet,Evet
+"Kök, ek ve aktif okuma",#/foundations?id=temel-tr-kok-ek-aktif-okuma,#/academy?id=ek-bavulu,Aktif okuma,4,Anahtar sözcük: “alışkanlık”,Evet,Evet
+"Yönler, harita ölçeği ve koordinat okuma",#/foundations?id=temel-cog-yon-olcek-koordinat,#/academy?id=pusula-arizasi,Yönler,8,K,Evet,Evet
+"Yönler, harita ölçeği ve koordinat okuma",#/foundations?id=temel-cog-yon-olcek-koordinat,#/academy?id=pusula-arizasi,Ölçek,1,3 → 4,Evet,Evet
+"Yönler, harita ölçeği ve koordinat okuma",#/foundations?id=temel-cog-yon-olcek-koordinat,#/academy?id=pusula-arizasi,Enlem ve boylam,3,Nokta A,Evet,Evet
+"Yüzyıl, çağ ve MÖ–MS kronolojisi",#/foundations?id=temel-tar-yuzyil-cag,#/academy?id=yuzyil-ayarcisi,Yılı yüzyıla çevir,1,1450 → 1500,Evet,Evet
+"Yüzyıl, çağ ve MÖ–MS kronolojisi",#/foundations?id=temel-tar-yuzyil-cag,#/academy?id=yuzyil-ayarcisi,Çağlar,4,İlk Çağ,Evet,Evet
+"Argüman okuma: öncül, sonuç, karşı örnek",#/foundations?id=temel-fel-arguman-okuma,#/academy?id=oncul-tamircisi,Öncül ve sonuç,2,İleri,Evet,Evet
+"Argüman okuma: öncül, sonuç, karşı örnek",#/foundations?id=temel-fel-arguman-okuma,#/academy?id=oncul-tamircisi,Argümanın haritası,4,"“çünkü, zira”",Evet,Evet
+"Temel kavram haritası: vahiy, iman, ibadet, ahlak",#/foundations?id=temel-din-kavram-haritasi,#/academy?id=kavram-fisleri,Kavramlar arası ilişki,5,Vahiy,Evet,Evet
+"Temel kavram haritası: vahiy, iman, ibadet, ahlak",#/foundations?id=temel-din-kavram-haritasi,#/academy?id=kavram-fisleri,Davranışı kavrama bağla,3,ahlak,Evet,Evet

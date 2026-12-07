@@ -1,0 +1,514 @@
+Konu kimliği,Ders kimliği,Sınav,Ders,Başlık,Anlatım figürü,Kağıt bölüm figürü,Ders,Kağıt,Ana başlık bağı,Eşleme dayanağı,Yeni sahne kabulü
+detail-139,simyadan-kimyaya,TYT,Kimya,Simyadan kimyaya,13,11,#/lesson?id=simyadan-kimyaya,#/cheatsheets?topic=detail-139,TYT-KIM-01,Başlık ve içerik karşılaştırması,Açık
+detail-140,kimya-disiplinleri,TYT,Kimya,Kimya disiplinleri,8,5,#/lesson?id=kimya-disiplinleri,#/cheatsheets?topic=detail-140,TYT-KIM-01,Kitapçık dizini,Açık
+detail-141,sembolik-dil,TYT,Kimya,Kimyanın sembolik dili,6,4,#/lesson?id=sembolik-dil,#/cheatsheets?topic=detail-141,TYT-KIM-02,Kitapçık dizini,Açık
+detail-142,kimya-guvenlik,TYT,Kimya,Kimyada iş sağlığı ve güvenliği,12,8,#/lesson?id=kimya-guvenlik,#/cheatsheets?topic=detail-142,TYT-KIM-02,Kitapçık dizini,Açık
+detail-143,atom-modelleri,TYT,Kimya,Atom modelleri,5,3,#/lesson?id=atom-modelleri,#/cheatsheets?topic=detail-143,TYT-KIM-03,Kitapçık dizini,Açık
+detail-194,temel-kavramlar,TYT,Matematik,Temel Kavramlar,11,8,#/lesson?id=temel-kavramlar,#/cheatsheets?topic=detail-194,TYT-MAT-01,Kitapçık dizini,Açık
+detail-195,tek-cift-isaret,TYT,Matematik,Tek Çift Pozitif Negatif Sayılar,5,1,#/lesson?id=tek-cift-isaret,#/cheatsheets?topic=detail-195,TYT-MAT-02,Kitapçık dizini,Açık
+detail-196,ardisik-sayilar,TYT,Matematik,Ardışık Sayılar,7,2,#/lesson?id=ardisik-sayilar,#/cheatsheets?topic=detail-196,TYT-MAT-02,Kitapçık dizini,Açık
+detail-197,asal-sayilar,TYT,Matematik,Asal Sayılar,7,1,#/lesson?id=asal-sayilar,#/cheatsheets?topic=detail-197,TYT-MAT-04,Kitapçık dizini,Açık
+detail-198,faktoriyel,TYT,Matematik,Faktöriyel Kavramı,5,1,#/lesson?id=faktoriyel,#/cheatsheets?topic=detail-198,TYT-MAT-26,Kitapçık dizini,Açık
+detail-1,canli-ozellikleri,TYT,Biyoloji,Canlıların Karakteristik Özellikleri,4,1,#/lesson?id=canli-ozellikleri,#/cheatsheets?topic=detail-1,TYT-BIO-01,Kitapçık dizini,Açık
+detail-2,bilimsel-yontem,TYT,Biyoloji,Bilimsel Yöntem ve Çalışma Basamakları,9,1,#/lesson?id=bilimsel-yontem,#/cheatsheets?topic=detail-2,TYT-BIO-02,Kitapçık dizini,Açık
+detail-3,mineraller,TYT,Biyoloji,Mineraller,5,1,#/lesson?id=mineraller,#/cheatsheets?topic=detail-3,TYT-BIO-03,Başlık ve içerik karşılaştırması,Açık
+detail-199,sayi-basamaklari,TYT,Matematik,Sayı Basamakları,7,3,#/lesson?id=sayi-basamaklari,#/cheatsheets?topic=detail-199,TYT-MAT-03,Kitapçık dizini,Açık
+detail-226,tarih-zaman,TYT,Tarih,Tarih ve Zaman,3,2,#/lesson?id=tarih-zaman,#/cheatsheets?topic=detail-226,TYT-TAR-01,Kitapçık dizini,Açık
+detail-227,insanligin-ilk-donemleri,TYT,Tarih,İnsanlığın İlk Dönemleri,4,1,#/lesson?id=insanligin-ilk-donemleri,#/cheatsheets?topic=detail-227,TYT-TAR-02,Başlık ve içerik karşılaştırması,Açık
+detail-114,fizik-bilimine-giris,TYT,Fizik,Fizik Bilimine Giriş,12,6,#/lesson?id=fizik-bilimine-giris,#/cheatsheets?topic=detail-114,"TYT-FIZ-01, TYT-FIZ-02",Kitapçık dizini,Açık
+detail-115,madde-ozkutle,TYT,Fizik,Madde bilgisi,31,26,#/lesson?id=madde-ozkutle,#/cheatsheets?topic=detail-115,"TYT-FIZ-03, TYT-FIZ-04",Kitapçık dizini,Açık
+detail-116,dogrusal-hareket,TYT,Fizik,Doğrusal hareket,21,13,#/lesson?id=dogrusal-hareket,#/cheatsheets?topic=detail-116,TYT-FIZ-05,Kitapçık dizini,Açık
+detail-228,ortacag-dunya,TYT,Tarih,Orta Çağda Dünya,3,1,#/lesson?id=ortacag-dunya,#/cheatsheets?topic=detail-228,TYT-TAR-02,Kitapçık dizini,Açık
+detail-229,ilk-turk-dunyasi,TYT,Tarih,İlk ve Orta Çağlarda Türk Dünyası,4,1,#/lesson?id=ilk-turk-dunyasi,#/cheatsheets?topic=detail-229,TYT-TAR-03,Kitapçık dizini,Açık
+detail-4,su-asit-baz-tuz,TYT,Biyoloji,"Su, Asit-Baz ve Tuz",2,1,#/lesson?id=su-asit-baz-tuz,#/cheatsheets?topic=detail-4,TYT-BIO-03,Başlık ve içerik karşılaştırması,Açık
+detail-5,karbohidratlar,TYT,Biyoloji,Karbohidratlar,7,1,#/lesson?id=karbohidratlar,#/cheatsheets?topic=detail-5,TYT-BIO-04,Kitapçık dizini,Açık
+detail-6,lipitler,TYT,Biyoloji,Lipitler - Yağlar,4,1,#/lesson?id=lipitler,#/cheatsheets?topic=detail-6,TYT-BIO-04,Kitapçık dizini,Açık
+detail-230,islam-medeniyetinin-dogusu,TYT,Tarih,İslam Medeniyetinin Doğuşu,3,1,#/lesson?id=islam-medeniyetinin-dogusu,#/cheatsheets?topic=detail-230,TYT-TAR-04,Başlık ve içerik karşılaştırması,Açık
+detail-231,turklerin-islamiyeti-kabulu,TYT,Tarih,Türklerin İslamiyeti Kabulü,5,1,#/lesson?id=turklerin-islamiyeti-kabulu,#/cheatsheets?topic=detail-231,"TYT-TAR-05, TYT-TAR-06",Kitapçık dizini,Açık
+detail-7,proteinler,TYT,Biyoloji,Proteinler,6,2,#/lesson?id=proteinler,#/cheatsheets?topic=detail-7,TYT-BIO-04,Kitapçık dizini,Açık
+detail-144,atomun-temel-tanecikleri,TYT,Kimya,Atomun temel tanecikleri,4,1,#/lesson?id=atomun-temel-tanecikleri,#/cheatsheets?topic=detail-144,TYT-KIM-03,Başlık ve içerik karşılaştırması,Açık
+detail-145,izotop-izoton-izobar,TYT,Kimya,Atom türleri izotop izoton izobar izoelektronik,6,1,#/lesson?id=izotop-izoton-izobar,#/cheatsheets?topic=detail-145,TYT-KIM-03,Kitapçık dizini,Açık
+detail-146,periyodik-sistem,TYT,Kimya,Periyodik cetvel genel özellikler,9,5,#/lesson?id=periyodik-sistem,#/cheatsheets?topic=detail-146,TYT-KIM-04,Başlık ve içerik karşılaştırması,Açık
+detail-117,newton,TYT,Fizik,Newton hareket yasaları,20,12,#/lesson?id=newton,#/cheatsheets?topic=detail-117,TYT-FIZ-06,Kitapçık dizini,Açık
+detail-118,enerji-ve-hareket,TYT,Fizik,Enerji ve hareket,28,8,#/lesson?id=enerji-ve-hareket,#/cheatsheets?topic=detail-118,TYT-FIZ-07,Kitapçık dizini,Açık
+detail-200,bolme-bolunebilme,TYT,Matematik,Bölme Bölünebilme Kuralları,7,3,#/lesson?id=bolme-bolunebilme,#/cheatsheets?topic=detail-200,TYT-MAT-04,Kitapçık dizini,Açık
+detail-201,ebob-ekok,TYT,Matematik,Ebob Ekok,2,1,#/lesson?id=ebob-ekok,#/cheatsheets?topic=detail-201,TYT-MAT-05,Başlık ve içerik karşılaştırması,Açık
+detail-202,rasyonel-sayilar,TYT,Matematik,Rasyonel Sayılar,6,2,#/lesson?id=rasyonel-sayilar,#/cheatsheets?topic=detail-202,TYT-MAT-06,Kitapçık dizini,Açık
+detail-250,ses-bilgisi,TYT,Türkçe,Ses bilgisi,3,1,#/lesson?id=ses-bilgisi,#/cheatsheets?topic=detail-250,TYT-TUR-09,Kitapçık dizini,Açık
+detail-251,sozcukte-yapi,TYT,Türkçe,Sözcükte yapı,7,1,#/lesson?id=sozcukte-yapi,#/cheatsheets?topic=detail-251,TYT-TUR-10,Kitapçık dizini,Açık
+detail-8,enzimler,TYT,Biyoloji,Enzimler,6,3,#/lesson?id=enzimler,#/cheatsheets?topic=detail-8,TYT-BIO-05,Başlık ve içerik karşılaştırması,Açık
+detail-9,vitaminler,TYT,Biyoloji,Vitaminler,6,1,#/lesson?id=vitaminler,#/cheatsheets?topic=detail-9,TYT-BIO-05,Başlık ve içerik karşılaştırması,Açık
+detail-203,birinci-dereceden-denklemler,TYT,Matematik,Birinci Dereceden Denklemler,6,2,#/lesson?id=birinci-dereceden-denklemler,#/cheatsheets?topic=detail-203,TYT-MAT-07,Kitapçık dizini,Açık
+detail-204,basit-esitsizlikler,TYT,Matematik,Basit Eşitsizlikler,7,2,#/lesson?id=basit-esitsizlikler,#/cheatsheets?topic=detail-204,TYT-MAT-08,Kitapçık dizini,Açık
+detail-232,selcuklu-yerlesme-devletlesme,TYT,Tarih,Yerleşme ve Devletleşme Sürecinde Selçuklu,4,1,#/lesson?id=selcuklu-yerlesme-devletlesme,#/cheatsheets?topic=detail-232,"TYT-TAR-05, TYT-TAR-06",Kitapçık dizini,Açık
+detail-147,katman-elektron-dizilimi,TYT,Kimya,Katman elektron dizilimi,6,1,#/lesson?id=katman-elektron-dizilimi,#/cheatsheets?topic=detail-147,TYT-KIM-04,Kitapçık dizini,Açık
+detail-233,osmanli-kurulus-siyaseti,TYT,Tarih,Beylikten Devlete Osmanlı Siyaseti,16,13,#/lesson?id=osmanli-kurulus-siyaseti,#/cheatsheets?topic=detail-233,TYT-TAR-07,Kitapçık dizini,Açık
+detail-234,osmanli-askeri-teskilat,TYT,Tarih,Devletleşme Sürecinde Savaşçılar ve Askerler,10,8,#/lesson?id=osmanli-askeri-teskilat,#/cheatsheets?topic=detail-234,TYT-TAR-08,Başlık ve içerik karşılaştırması,Açık
+detail-148,elementlerin-siniflandirilmasi,TYT,Kimya,Elementlerin sınıflandırılması,7,1,#/lesson?id=elementlerin-siniflandirilmasi,#/cheatsheets?topic=detail-148,TYT-KIM-03,Kitapçık dizini,Açık
+detail-149,atom-capi-karsilastirma,TYT,Kimya,Atom çapı karşılaştırma,7,1,#/lesson?id=atom-capi-karsilastirma,#/cheatsheets?topic=detail-149,TYT-KIM-04,Kitapçık dizini,Açık
+detail-150,iyonlasma-enerjisi,TYT,Kimya,İyonlaşma enerjisi,6,2,#/lesson?id=iyonlasma-enerjisi,#/cheatsheets?topic=detail-150,TYT-KIM-04,Başlık ve içerik karşılaştırması,Açık
+detail-151,elektron-ilgisi-elektronegatiflik,TYT,Kimya,Elektron ilgisi / elektronegatiflik / metalik ametalik özellik,7,1,#/lesson?id=elektron-ilgisi-elektronegatiflik,#/cheatsheets?topic=detail-151,TYT-KIM-04,Başlık ve içerik karşılaştırması,Açık
+detail-235,osmanli-medeniyeti,TYT,Tarih,Beylikten Devlete Osmanlı Medeniyeti,12,9,#/lesson?id=osmanli-medeniyeti,#/cheatsheets?topic=detail-235,TYT-TAR-08,Kitapçık dizini,Açık
+detail-236,dunya-gucu-osmanli,TYT,Tarih,Dünya Gücü Osmanlı,16,13,#/lesson?id=dunya-gucu-osmanli,#/cheatsheets?topic=detail-236,TYT-TAR-09,Başlık ve içerik karşılaştırması,Açık
+detail-152,kimyasal-turler-lewis,TYT,Kimya,Kimyasal türler / lewis yapısı,9,5,#/lesson?id=kimyasal-turler-lewis,#/cheatsheets?topic=detail-152,"TYT-KIM-02, TYT-KIM-05",Kitapçık dizini,Açık
+detail-119,isi-ve-sicaklik,TYT,Fizik,Isı ve sıcaklık,14,6,#/lesson?id=isi-ve-sicaklik,#/cheatsheets?topic=detail-119,TYT-FIZ-08,Kitapçık dizini,Açık
+detail-10,nukleik-asitler,TYT,Biyoloji,Nükleik Asitler DNA ve RNA,5,1,#/lesson?id=nukleik-asitler,#/cheatsheets?topic=detail-10,TYT-BIO-06,Kitapçık dizini,Açık
+detail-283,atp-metabolizma,AYT,Biyoloji,ATP ve Metabolizma,6,6,#/lesson?id=atp-metabolizma,#/cheatsheets?topic=detail-283,"AYT-BIO-19, AYT-BIO-22",Kitapçık dizini,Açık
+detail-11,hucre-organelleri,TYT,Biyoloji,Hücre Organelleri,7,1,#/lesson?id=hucre-organelleri,#/cheatsheets?topic=detail-11,"TYT-BIO-07, TYT-BIO-08",Kitapçık dizini,Açık
+detail-153,iyonik-bag-ve-guclu-etkilesimler,TYT,Kimya,Güçlü etkileşimler / iyonik bağ,4,3,#/lesson?id=iyonik-bag-ve-guclu-etkilesimler,#/cheatsheets?topic=detail-153,TYT-KIM-05,Kitapçık dizini,Açık
+detail-154,iyonik-bilesik-adlandirma,TYT,Kimya,İyonik bileşiklerin sistematik adlandırılması,6,1,#/lesson?id=iyonik-bilesik-adlandirma,#/cheatsheets?topic=detail-154,TYT-KIM-05,Başlık ve içerik karşılaştırması,Açık
+detail-155,kovalent-bag-polar-apolar,TYT,Kimya,Kovalent bağ / polar apolar bağ,5,2,#/lesson?id=kovalent-bag-polar-apolar,#/cheatsheets?topic=detail-155,TYT-KIM-05,Kitapçık dizini,Açık
+detail-156,molekullerde-polarlik-apolarlik,TYT,Kimya,Moleküllerde polarlık apolarlık,2,1,#/lesson?id=molekullerde-polarlik-apolarlik,#/cheatsheets?topic=detail-156,TYT-KIM-05,Kitapçık dizini,Açık
+detail-120,genlesme,TYT,Fizik,Genleşme,9,1,#/lesson?id=genlesme,#/cheatsheets?topic=detail-120,TYT-FIZ-09,Kitapçık dizini,Açık
+detail-121,hal-degisimi,TYT,Fizik,Isı ve Sıcaklık: Hâl Değişimi,8,2,#/lesson?id=hal-degisimi,#/cheatsheets?topic=detail-121,TYT-FIZ-09,Başlık ve içerik karşılaştırması,Açık
+detail-205,mutlak-deger,TYT,Matematik,Mutlak Değer,4,2,#/lesson?id=mutlak-deger,#/cheatsheets?topic=detail-205,TYT-MAT-09,Kitapçık dizini,Açık
+detail-206,uslu-sayilar,TYT,Matematik,Üslü Sayılar,2,1,#/lesson?id=uslu-sayilar,#/cheatsheets?topic=detail-206,TYT-MAT-10,Kitapçık dizini,Açık
+detail-12,hucre-zarinda-madde-alisverisleri,TYT,Biyoloji,Hücre Zarında Madde Alışverişleri,9,4,#/lesson?id=hucre-zarinda-madde-alisverisleri,#/cheatsheets?topic=detail-12,TYT-BIO-09,Kitapçık dizini,Açık
+detail-13,canlilarin-siniflandirilmasi,TYT,Biyoloji,Canlıların Sınıflandırılması,9,1,#/lesson?id=canlilarin-siniflandirilmasi,#/cheatsheets?topic=detail-13,TYT-BIO-10,Kitapçık dizini,Açık
+detail-122,durgun-elektrik,TYT,Fizik,Durgun elektrik,13,9,#/lesson?id=durgun-elektrik,#/cheatsheets?topic=detail-122,TYT-FIZ-10,Kitapçık dizini,Açık
+detail-123,elektrik-akimi,TYT,Fizik,Elektrik akımı,27,24,#/lesson?id=elektrik-akimi,#/cheatsheets?topic=detail-123,TYT-FIZ-11,Kitapçık dizini,Açık
+detail-252,isimler-isim-tamlamasi,TYT,Türkçe,İsimler / isim tamlaması,7,1,#/lesson?id=isimler-isim-tamlamasi,#/cheatsheets?topic=detail-252,"TYT-TUR-11, TYT-TUR-15",Kitapçık dizini,Açık
+detail-253,sifatlar,TYT,Türkçe,Sıfatlar,8,1,#/lesson?id=sifatlar,#/cheatsheets?topic=detail-253,TYT-TUR-11,Kitapçık dizini,Açık
+detail-254,zamirler,TYT,Türkçe,Zamirler,9,1,#/lesson?id=zamirler,#/cheatsheets?topic=detail-254,TYT-TUR-12,Kitapçık dizini,Açık
+detail-207,bilimsel-gosterim-katsayi,TYT,Matematik,Bilimsel Gösterim ve Katsayı,5,1,#/lesson?id=bilimsel-gosterim-katsayi,#/cheatsheets?topic=detail-207,"TYT-MAT-10, TYT-MAT-13",Kitapçık dizini,Açık
+detail-124,miknatislar-ve-manyetik-alan,TYT,Fizik,Mıknatıslar ve manyetik alan,28,24,#/lesson?id=miknatislar-ve-manyetik-alan,#/cheatsheets?topic=detail-124,TYT-FIZ-12,Başlık ve içerik karşılaştırması,Açık
+detail-237,sultan-osmanli-merkez-teskilati,TYT,Tarih,Sultan ve Osmanlı Merkez Teşkilatı,10,7,#/lesson?id=sultan-osmanli-merkez-teskilati,#/cheatsheets?topic=detail-237,TYT-TAR-08,Kitapçık dizini,Açık
+detail-238,klasik-cag-osmanli-toplum-duzeni,TYT,Tarih,Klasik Çağda Osmanlı Toplum Düzeni,4,1,#/lesson?id=klasik-cag-osmanli-toplum-duzeni,#/cheatsheets?topic=detail-238,TYT-TAR-10,Kitapçık dizini,Açık
+detail-239,degisen-dunya-dengeleri-osmanli,TYT,Tarih,Değişen Dünya Dengeleri Osmanlı,4,1,#/lesson?id=degisen-dunya-dengeleri-osmanli,#/cheatsheets?topic=detail-239,TYT-TAR-11,Kitapçık dizini,Açık
+detail-208,koklu-sayilar,TYT,Matematik,Köklü Sayılar,13,3,#/lesson?id=koklu-sayilar,#/cheatsheets?topic=detail-208,TYT-MAT-11,Kitapçık dizini,Açık
+detail-209,oran-oranti,TYT,Matematik,Oran Orantı,2,1,#/lesson?id=oran-oranti,#/cheatsheets?topic=detail-209,TYT-MAT-13,Kitapçık dizini,Açık
+detail-210,sayi-problemleri,TYT,Matematik,Sayı Problemleri,16,13,#/lesson?id=sayi-problemleri,#/cheatsheets?topic=detail-210,"TYT-MAT-07, TYT-MAT-13, TYT-MAT-14, TYT-MAT-26",Kitapçık dizini,Açık
+detail-14,virusler,TYT,Biyoloji,Virüsler,6,2,#/lesson?id=virusler,#/cheatsheets?topic=detail-14,TYT-BIO-11,Başlık ve içerik karşılaştırması,Açık
+detail-15,bakteri-ve-arke,TYT,Biyoloji,Bakteri ve Arke,4,1,#/lesson?id=bakteri-ve-arke,#/cheatsheets?topic=detail-15,TYT-BIO-11,Kitapçık dizini,Açık
+detail-16,protista,TYT,Biyoloji,Protista,3,1,#/lesson?id=protista,#/cheatsheets?topic=detail-16,TYT-BIO-10,Kitapçık dizini,Açık
+detail-17,bitkiler,TYT,Biyoloji,Bitki,3,1,#/lesson?id=bitkiler,#/cheatsheets?topic=detail-17,TYT-BIO-11,Başlık ve içerik karşılaştırması,Açık
+detail-18,mantarlar,TYT,Biyoloji,Mantar,7,1,#/lesson?id=mantarlar,#/cheatsheets?topic=detail-18,TYT-BIO-11,Kitapçık dizini,Açık
+detail-19,omurgasizlar,TYT,Biyoloji,Omurgasızlar,6,1,#/lesson?id=omurgasizlar,#/cheatsheets?topic=detail-19,TYT-BIO-11,Başlık ve içerik karşılaştırması,Açık
+detail-20,omurgalilar,TYT,Biyoloji,Omurgalılar,3,1,#/lesson?id=omurgalilar,#/cheatsheets?topic=detail-20,TYT-BIO-10,Kitapçık dizini,Açık
+detail-211,kesir-problemleri,TYT,Matematik,Kesir Problemleri,5,2,#/lesson?id=kesir-problemleri,#/cheatsheets?topic=detail-211,"TYT-MAT-06, TYT-MAT-14",Kitapçık dizini,Açık
+detail-240,degisim-caginda-avrupa-osmanli,TYT,Tarih,Değişim Çağında Avrupa ve Osmanlı,4,1,#/lesson?id=degisim-caginda-avrupa-osmanli,#/cheatsheets?topic=detail-240,TYT-TAR-12,Kitapçık dizini,Açık
+detail-241,devrimler-caginda-devlet-toplum,TYT,Tarih,Devrimler Çağında Değişen Devlet Toplum,7,1,#/lesson?id=devrimler-caginda-devlet-toplum,#/cheatsheets?topic=detail-241,TYT-TAR-13,Kitapçık dizini,Açık
+detail-242,denge-stratejisi,TYT,Tarih,Uluslararası İlişkilerde Denge Stratejisi,9,1,#/lesson?id=denge-stratejisi,#/cheatsheets?topic=detail-242,TYT-TAR-14,Kitapçık dizini,Açık
+detail-243,degisen-sosyoekonomik-hayat,TYT,Tarih,XIX ve XX. Yüzyılda Değişen Sosyoekonomik Hayat,5,1,#/lesson?id=degisen-sosyoekonomik-hayat,#/cheatsheets?topic=detail-243,TYT-TAR-15,Başlık ve içerik karşılaştırması,Açık
+detail-157,kovalent-adlandirma-metalik-bag,TYT,Kimya,Kovalent bileşiklerde isimlendirme / metalik bağ,4,2,#/lesson?id=kovalent-adlandirma-metalik-bag,#/cheatsheets?topic=detail-157,"TYT-KIM-02, TYT-KIM-05",Kitapçık dizini,Açık
+detail-255,zarflar,TYT,Türkçe,Zarflar,4,1,#/lesson?id=zarflar,#/cheatsheets?topic=detail-255,TYT-TUR-12,Başlık ve içerik karşılaştırması,Açık
+detail-21,mitoz,TYT,Biyoloji,Hücre Bölünmeleri - Mitoz,4,1,#/lesson?id=mitoz,#/cheatsheets?topic=detail-21,TYT-BIO-12,Kitapçık dizini,Açık
+detail-22,eseysiz-ureme,TYT,Biyoloji,Eşeysiz Üreme,4,1,#/lesson?id=eseysiz-ureme,#/cheatsheets?topic=detail-22,TYT-BIO-12,Kitapçık dizini,Açık
+detail-23,mayoz,TYT,Biyoloji,Hücre Bölünmeleri - Mayoz,5,1,#/lesson?id=mayoz,#/cheatsheets?topic=detail-23,"TYT-BIO-12, TYT-BIO-13, TYT-BIO-14",Kitapçık dizini,Açık
+detail-158,zayif-etkilesimler,TYT,Kimya,Zayıf etkileşimler,5,2,#/lesson?id=zayif-etkilesimler,#/cheatsheets?topic=detail-158,TYT-KIM-05,Kitapçık dizini,Açık
+detail-159,hidrojen-bagi,TYT,Kimya,Hidrojen bağı,9,3,#/lesson?id=hidrojen-bagi,#/cheatsheets?topic=detail-159,TYT-KIM-05,Başlık ve içerik karşılaştırması,Açık
+detail-244,yirminci-yuzyil-baslarinda-osmanli,TYT,Tarih,20.Yüzyıl Başlarında Osmanlı ve Dünya,8,1,#/lesson?id=yirminci-yuzyil-baslarinda-osmanli,#/cheatsheets?topic=detail-244,"TYT-TAR-16, TYT-TAR-17",Başlık ve içerik karşılaştırması,Açık
+detail-125,basinc,TYT,Fizik,Basınç,75,70,#/lesson?id=basinc,#/cheatsheets?topic=detail-125,TYT-FIZ-13,Kitapçık dizini,Açık
+detail-126,sivilarin-kaldirma-kuvveti,TYT,Fizik,Sıvılarda kaldırma kuvveti,21,17,#/lesson?id=sivilarin-kaldirma-kuvveti,#/cheatsheets?topic=detail-126,TYT-FIZ-14,Kitapçık dizini,Açık
+detail-127,dalgalara-giris,TYT,Fizik,Dalgalara giriş,26,19,#/lesson?id=dalgalara-giris,#/cheatsheets?topic=detail-127,TYT-FIZ-15,Kitapçık dizini,Açık
+detail-128,yay-dalgalari,TYT,Fizik,Yay dalgaları,16,10,#/lesson?id=yay-dalgalari,#/cheatsheets?topic=detail-128,TYT-FIZ-15,Kitapçık dizini,Açık
+detail-160,fiziksel-kimyasal-degisimler,TYT,Kimya,Fiziksel ve Kimyasal Değişimler,4,1,#/lesson?id=fiziksel-kimyasal-degisimler,#/cheatsheets?topic=detail-160,TYT-KIM-06,Kitapçık dizini,Açık
+detail-161,maddenin-halleri,TYT,Kimya,Maddenin halleri,7,4,#/lesson?id=maddenin-halleri,#/cheatsheets?topic=detail-161,TYT-KIM-07,Kitapçık dizini,Açık
+detail-212,yas-problemleri,TYT,Matematik,Yaş Problemleri,5,1,#/lesson?id=yas-problemleri,#/cheatsheets?topic=detail-212,TYT-MAT-15,Kitapçık dizini,Açık
+detail-213,yuzde-problemleri,TYT,Matematik,Yüzde Problemleri,4,1,#/lesson?id=yuzde-problemleri,#/cheatsheets?topic=detail-213,TYT-MAT-16,Kitapçık dizini,Açık
+detail-214,kar-zarar-problemleri,TYT,Matematik,Kar Zarar Problemleri,8,3,#/lesson?id=kar-zarar-problemleri,#/cheatsheets?topic=detail-214,"TYT-MAT-14, TYT-MAT-16",Kitapçık dizini,Açık
+detail-215,faiz-problemleri,TYT,Matematik,Faiz Problemleri,4,1,#/lesson?id=faiz-problemleri,#/cheatsheets?topic=detail-215,TYT-MAT-16,Başlık ve içerik karşılaştırması,Açık
+detail-216,karisim-problemleri,TYT,Matematik,Karışım Problemleri,2,1,#/lesson?id=karisim-problemleri,#/cheatsheets?topic=detail-216,TYT-MAT-17,Kitapçık dizini,Açık
+detail-245,milli-mucadele,TYT,Tarih,Milli Mücadele Dönemi,5,1,#/lesson?id=milli-mucadele,#/cheatsheets?topic=detail-245,"TYT-TAR-18, TYT-TAR-19",Kitapçık dizini,Açık
+detail-162,katilar-viskozite,TYT,Kimya,Katılar / viskozite,9,5,#/lesson?id=katilar-viskozite,#/cheatsheets?topic=detail-162,TYT-KIM-07,Kitapçık dizini,Açık
+detail-163,buharlasma-buhar-basinci,TYT,Kimya,Buharlaşma / buhar basıncı,5,3,#/lesson?id=buharlasma-buhar-basinci,#/cheatsheets?topic=detail-163,TYT-KIM-07,Kitapçık dizini,Açık
+detail-164,kaynama-bagil-nem,TYT,Kimya,"Kaynama , bağıl nem , sıvılar karma test",7,4,#/lesson?id=kaynama-bagil-nem,#/cheatsheets?topic=detail-164,TYT-KIM-07,Başlık ve içerik karşılaştırması,Açık
+detail-246,ataturkculuk-inkilap,TYT,Tarih,Atatürkçülük ve Türk İnkılabı,2,1,#/lesson?id=ataturkculuk-inkilap,#/cheatsheets?topic=detail-246,TYT-TAR-20,Kitapçık dizini,Açık
+detail-165,gazlar-hal-degisim-plazma,TYT,Kimya,"Gazlar , hal değişim grafiği , plazma",8,5,#/lesson?id=gazlar-hal-degisim-plazma,#/cheatsheets?topic=detail-165,TYT-KIM-07,Başlık ve içerik karşılaştırması,Açık
+detail-256,edat-baglac-unlem,TYT,Türkçe,Edat / bağlaç / ünlem,4,1,#/lesson?id=edat-baglac-unlem,#/cheatsheets?topic=detail-256,TYT-TUR-13,Kitapçık dizini,Açık
+detail-24,eseyli-ureme,TYT,Biyoloji,Eşeyli Üreme,4,1,#/lesson?id=eseyli-ureme,#/cheatsheets?topic=detail-24,TYT-BIO-13,Kitapçık dizini,Açık
+detail-25,kalitima-giris,TYT,Biyoloji,Kalıtıma Giriş,5,1,#/lesson?id=kalitima-giris,#/cheatsheets?topic=detail-25,TYT-BIO-14,Başlık ve içerik karşılaştırması,Açık
+detail-26,mendel-genetigi,TYT,Biyoloji,Mendel Genetiği,7,2,#/lesson?id=mendel-genetigi,#/cheatsheets?topic=detail-26,TYT-BIO-14,Kitapçık dizini,Açık
+detail-217,isci-problemleri,TYT,Matematik,İşçi Problemleri,2,1,#/lesson?id=isci-problemleri,#/cheatsheets?topic=detail-217,TYT-MAT-19,Başlık ve içerik karşılaştırması,Açık
+detail-218,havuz-problemleri,TYT,Matematik,İşçi - Havuz Problemleri,5,1,#/lesson?id=havuz-problemleri,#/cheatsheets?topic=detail-218,TYT-MAT-19,Başlık ve içerik karşılaştırması,Açık
+detail-219,hiz-problemleri,TYT,Matematik,Hız Problemleri,5,2,#/lesson?id=hiz-problemleri,#/cheatsheets?topic=detail-219,TYT-MAT-18,Kitapçık dizini,Açık
+detail-257,fiiller,TYT,Türkçe,Fiiller,4,1,#/lesson?id=fiiller,#/cheatsheets?topic=detail-257,TYT-TUR-14,Kitapçık dizini,Açık
+detail-166,doga-ve-kimya,TYT,Kimya,Doğa ve kimya,7,4,#/lesson?id=doga-ve-kimya,#/cheatsheets?topic=detail-166,TYT-KIM-08,Başlık ve içerik karşılaştırması,Açık
+detail-258,fiilde-cati,TYT,Türkçe,Fiilde çatı,8,1,#/lesson?id=fiilde-cati,#/cheatsheets?topic=detail-258,TYT-TUR-16,Başlık ve içerik karşılaştırması,Açık
+detail-129,su-dalgalari,TYT,Fizik,Su dalgaları,19,15,#/lesson?id=su-dalgalari,#/cheatsheets?topic=detail-129,TYT-FIZ-16,Kitapçık dizini,Açık
+detail-130,ses-deprem-dalgalari,TYT,Fizik,Ses ve deprem dalgaları,26,22,#/lesson?id=ses-deprem-dalgalari,#/cheatsheets?topic=detail-130,TYT-FIZ-16,Başlık ve içerik karşılaştırması,Açık
+detail-131,isik-bilgisi,TYT,Fizik,Işık bilgisi,9,7,#/lesson?id=isik-bilgisi,#/cheatsheets?topic=detail-131,TYT-FIZ-17,Kitapçık dizini,Açık
+detail-132,golge-yari-golge,TYT,Fizik,Gölge ve yarı gölge,16,12,#/lesson?id=golge-yari-golge,#/cheatsheets?topic=detail-132,TYT-FIZ-17,Başlık ve içerik karşılaştırması,Açık
+detail-133,duzlem-ayna,TYT,Fizik,Düzlem ayna,16,9,#/lesson?id=duzlem-ayna,#/cheatsheets?topic=detail-133,TYT-FIZ-18,Kitapçık dizini,Açık
+detail-247,iki-savas-arasi-turkiye-dunya,TYT,Tarih,İki Savaş Arasındaki Dönemde Türkiye ve Dünya,4,1,#/lesson?id=iki-savas-arasi-turkiye-dunya,#/cheatsheets?topic=detail-247,"TYT-TAR-21, TYT-TAR-22",Başlık ve içerik karşılaştırması,Açık
+detail-248,kuresel-savaslar-arasinda-turkiye-dunya,TYT,Tarih,İki Küresel Savaş Arasında Türkiye ve Dünya,4,1,#/lesson?id=kuresel-savaslar-arasinda-turkiye-dunya,#/cheatsheets?topic=detail-248,"TYT-TAR-21, TYT-TAR-22",Başlık ve içerik karşılaştırması,Açık
+detail-27,mendelden-sapmalar,TYT,Biyoloji,Mendel'den Sapmalar,9,1,#/lesson?id=mendelden-sapmalar,#/cheatsheets?topic=detail-27,TYT-BIO-15,Başlık ve içerik karşılaştırması,Açık
+detail-28,kan-gruplari,TYT,Biyoloji,Kan Grupları,5,2,#/lesson?id=kan-gruplari,#/cheatsheets?topic=detail-28,TYT-BIO-15,Başlık ve içerik karşılaştırması,Açık
+detail-29,eseyin-belirlenmesi,TYT,Biyoloji,Eşeyin Belirlenmesi X ve Y Kromozomları,5,2,#/lesson?id=eseyin-belirlenmesi,#/cheatsheets?topic=detail-29,"TYT-BIO-14, TYT-BIO-16",Kitapçık dizini,Açık
+detail-30,soy-agaclari,TYT,Biyoloji,Soy Ağaçları,7,3,#/lesson?id=soy-agaclari,#/cheatsheets?topic=detail-30,TYT-BIO-16,Kitapçık dizini,Açık
+detail-249,ikinci-dunya-savasi-sonrasi,TYT,Tarih,II. Dünya Savaşı Sürecinde ve Sonrasında Türkiye ve Dünya,14,10,#/lesson?id=ikinci-dunya-savasi-sonrasi,#/cheatsheets?topic=detail-249,TYT-TAR-22,Başlık ve içerik karşılaştırması,Açık
+detail-167,su-hayat-cevre,TYT,Kimya,"Su, Hayat ve Çevre Kimyası",7,4,#/lesson?id=su-hayat-cevre,#/cheatsheets?topic=detail-167,TYT-KIM-08,Başlık ve içerik karşılaştırması,Açık
+detail-168,kutle-korunumu-sabit-oran,TYT,Kimya,Kütle korunumu ve sabit oranlar kanunu,6,2,#/lesson?id=kutle-korunumu-sabit-oran,#/cheatsheets?topic=detail-168,TYT-KIM-09,Kitapçık dizini,Açık
+detail-169,sinirlayici-artan-madde,TYT,Kimya,Sabit oranlar kanunu sınırlayıcı ( aşırı ) madde problemleri,4,1,#/lesson?id=sinirlayici-artan-madde,#/cheatsheets?topic=detail-169,"TYT-KIM-09, TYT-KIM-12",Başlık ve içerik karşılaştırması,Açık
+detail-170,katli-oranlar,TYT,Kimya,Katlı oranlar kanunu,6,2,#/lesson?id=katli-oranlar,#/cheatsheets?topic=detail-170,TYT-KIM-09,Kitapçık dizini,Açık
+detail-171,mol,TYT,Kimya,Mol kavramı mol tanecik ilişkisi,3,2,#/lesson?id=mol,#/cheatsheets?topic=detail-171,TYT-KIM-10,Başlık ve içerik karşılaştırması,Açık
+detail-172,mol-tanecik-iliskisi,TYT,Kimya,Mol tanecik ilişkisi,6,1,#/lesson?id=mol-tanecik-iliskisi,#/cheatsheets?topic=detail-172,TYT-KIM-10,Başlık ve içerik karşılaştırması,Açık
+detail-37,doga-insan-cografya,TYT,Coğrafya,Doğa ve insan - Coğrafyanın Bölümleri,8,3,#/lesson?id=doga-insan-cografya,#/cheatsheets?topic=detail-37,TYT-COG-01,Kitapçık dizini,Açık
+detail-38,cografyanin-tarihi-gelisimi,TYT,Coğrafya,Coğrafyanın Tarihi Gelişimi,5,1,#/lesson?id=cografyanin-tarihi-gelisimi,#/cheatsheets?topic=detail-38,TYT-COG-01,Başlık ve içerik karşılaştırması,Açık
+detail-39,yerel-saat,TYT,Coğrafya,Yerel saat ve hesaplama,5,1,#/lesson?id=yerel-saat,#/cheatsheets?topic=detail-39,TYT-COG-04,Başlık ve içerik karşılaştırması,Açık
+detail-220,grafik-problemleri,TYT,Matematik,Grafik Problemleri,5,2,#/lesson?id=grafik-problemleri,#/cheatsheets?topic=detail-220,"TYT-MAT-20, TYT-MAT-24",Kitapçık dizini,Açık
+detail-221,carpanlara-ayirma,TYT,Matematik,Çarpanlara Ayırma,5,1,#/lesson?id=carpanlara-ayirma,#/cheatsheets?topic=detail-221,"TYT-MAT-12, TYT-MAT-24",Kitapçık dizini,Açık
+detail-222,kumeler,TYT,Matematik,Kümeler,5,4,#/lesson?id=kumeler,#/cheatsheets?topic=detail-222,TYT-MAT-22,Kitapçık dizini,Açık
+detail-173,mol-kutle-iliskisi,TYT,Kimya,Mol kütle ilişkisi,6,1,#/lesson?id=mol-kutle-iliskisi,#/cheatsheets?topic=detail-173,TYT-KIM-10,Başlık ve içerik karşılaştırması,Açık
+detail-31,ekoloji-giris,TYT,Biyoloji,Ekoloji Giriş,2,1,#/lesson?id=ekoloji-giris,#/cheatsheets?topic=detail-31,TYT-BIO-17,Kitapçık dizini,Açık
+detail-32,besin-piramidi,TYT,Biyoloji,Besin Piramidi,5,1,#/lesson?id=besin-piramidi,#/cheatsheets?topic=detail-32,TYT-BIO-17,Kitapçık dizini,Açık
+detail-33,besin-zinciri-agi,TYT,Biyoloji,Besin Zinciri ve Ağı,6,1,#/lesson?id=besin-zinciri-agi,#/cheatsheets?topic=detail-33,TYT-BIO-17,Kitapçık dizini,Açık
+detail-34,madde-donguleri,TYT,Biyoloji,Madde Döngüleri,5,1,#/lesson?id=madde-donguleri,#/cheatsheets?topic=detail-34,TYT-BIO-17,Başlık ve içerik karşılaştırması,Açık
+detail-35,guncel-cevre-sorunlari,TYT,Biyoloji,Güncel Çevre Sorunları,4,1,#/lesson?id=guncel-cevre-sorunlari,#/cheatsheets?topic=detail-35,TYT-BIO-18,Kitapçık dizini,Açık
+detail-36,dogal-kaynaklar-surdurulebilirlik,TYT,Biyoloji,Doğal kaynaklar ve sürdürebilirlik,4,1,#/lesson?id=dogal-kaynaklar-surdurulebilirlik,#/cheatsheets?topic=detail-36,TYT-BIO-18,Kitapçık dizini,Açık
+detail-40,atmosfer-katmanlari,TYT,Coğrafya,Atmosferin Katmanları ve Özellikleri,4,1,#/lesson?id=atmosfer-katmanlari,#/cheatsheets?topic=detail-40,TYT-COG-06,Kitapçık dizini,Açık
+detail-41,cografya-sicaklik,TYT,Coğrafya,Sıcaklık,6,1,#/lesson?id=cografya-sicaklik,#/cheatsheets?topic=detail-41,"TYT-COG-06, TYT-COG-09",Kitapçık dizini,Açık
+detail-134,kuresel-aynalar,TYT,Fizik,Küresel aynalar,18,11,#/lesson?id=kuresel-aynalar,#/cheatsheets?topic=detail-134,TYT-FIZ-18,Kitapçık dizini,Açık
+detail-42,basinc-ruzgarlar,TYT,Coğrafya,Basınç ve Rüzgarlar,6,1,#/lesson?id=basinc-ruzgarlar,#/cheatsheets?topic=detail-42,TYT-COG-07,Başlık ve içerik karşılaştırması,Açık
+detail-43,nem-yagis,TYT,Coğrafya,Nem ve Yağış,4,1,#/lesson?id=nem-yagis,#/cheatsheets?topic=detail-43,TYT-COG-08,Kitapçık dizini,Açık
+detail-223,kartezyen-carpim,TYT,Matematik,Kümeler: Kartezyen Çarpım,5,2,#/lesson?id=kartezyen-carpim,#/cheatsheets?topic=detail-223,TYT-MAT-23,Başlık ve içerik karşılaştırması,Açık
+detail-224,mantik-onerme,TYT,Matematik,Mantık Önerme,4,1,#/lesson?id=mantik-onerme,#/cheatsheets?topic=detail-224,TYT-MAT-21,Kitapçık dizini,Açık
+detail-135,isigin-kirilmasi,TYT,Fizik,Işığın kırılması,22,14,#/lesson?id=isigin-kirilmasi,#/cheatsheets?topic=detail-135,TYT-FIZ-19,Kitapçık dizini,Açık
+detail-136,mercekler,TYT,Fizik,Mercekler,9,4,#/lesson?id=mercekler,#/cheatsheets?topic=detail-136,TYT-FIZ-19,Kitapçık dizini,Açık
+detail-137,prizmalar-renkler,TYT,Fizik,Prizmalar ve renkler,19,16,#/lesson?id=prizmalar-renkler,#/cheatsheets?topic=detail-137,TYT-FIZ-20,Kitapçık dizini,Açık
+detail-259,ek-fiil,TYT,Türkçe,Ek fiil,6,1,#/lesson?id=ek-fiil,#/cheatsheets?topic=detail-259,TYT-TUR-15,Başlık ve içerik karşılaştırması,Açık
+detail-260,fiilimsiler,TYT,Türkçe,Fiilimsiler,5,1,#/lesson?id=fiilimsiler,#/cheatsheets?topic=detail-260,TYT-TUR-15,Kitapçık dizini,Açık
+detail-284,genetik-cesitlilik,AYT,Biyoloji,Genetik Çeşitlilik,5,1,#/lesson?id=genetik-cesitlilik,#/cheatsheets?topic=detail-284,AYT-BIO-29,Kitapçık dizini,Açık
+detail-285,sinir-sistemi-noron-ve-glialar,AYT,Biyoloji,Sinir Sistemi Nöron ve Glialar,6,3,#/lesson?id=sinir-sistemi-noron-ve-glialar,#/cheatsheets?topic=detail-285,AYT-BIO-01,Kitapçık dizini,Açık
+detail-286,sinir-sistemi-aksiyon-potansiyeli,AYT,Biyoloji,Sinir Sistemi Aksiyon Potansiyeli,4,4,#/lesson?id=sinir-sistemi-aksiyon-potansiyeli,#/cheatsheets?topic=detail-286,AYT-BIO-01,Kitapçık dizini,Açık
+detail-287,sinir-sistemi-on-beyin,AYT,Biyoloji,Sinir Sistemi Ön Beyin,5,4,#/lesson?id=sinir-sistemi-on-beyin,#/cheatsheets?topic=detail-287,AYT-BIO-01,Başlık ve içerik karşılaştırması,Açık
+detail-358,vektorler,AYT,Fizik,Vektörler,6,2,#/lesson?id=vektorler,#/cheatsheets?topic=detail-358,AYT-FIZ-01,Kitapçık dizini,Açık
+detail-174,gercek-kutle-akb-nk,TYT,Kimya,Gerçek kütle / AKB / normal koşullarda hacim,4,1,#/lesson?id=gercek-kutle-akb-nk,#/cheatsheets?topic=detail-174,TYT-KIM-10,Kitapçık dizini,Açık
+detail-175,tepkimeler-denklemler,TYT,Kimya,Kimyasal tepkimeler ve denklemler,7,2,#/lesson?id=tepkimeler-denklemler,#/cheatsheets?topic=detail-175,TYT-KIM-11,Kitapçık dizini,Açık
+detail-176,tepkime-turleri,TYT,Kimya,Kimyasal tepkime türleri,6,2,#/lesson?id=tepkime-turleri,#/cheatsheets?topic=detail-176,TYT-KIM-11,Başlık ve içerik karşılaştırması,Açık
+detail-177,denklemli-miktar-gecisi,TYT,Kimya,Denklemli miktar geçiş hesaplamaları,6,1,#/lesson?id=denklemli-miktar-gecisi,#/cheatsheets?topic=detail-177,TYT-KIM-12,Kitapçık dizini,Açık
+detail-178,sinirlayici-bilesen,TYT,Kimya,Sınırlayıcı bileşen hesaplamaları,5,1,#/lesson?id=sinirlayici-bilesen,#/cheatsheets?topic=detail-178,TYT-KIM-12,Kitapçık dizini,Açık
+detail-179,kati-kutlesi-degisimi,TYT,Kimya,Kimyasal hesaplamalar katı kütlesi değişim problemleri,5,1,#/lesson?id=kati-kutlesi-degisimi,#/cheatsheets?topic=detail-179,TYT-KIM-12,Başlık ve içerik karşılaştırması,Açık
+detail-44,buyuk-iklim-tipleri,TYT,Coğrafya,Büyük İklim Tipleri,8,2,#/lesson?id=buyuk-iklim-tipleri,#/cheatsheets?topic=detail-44,TYT-COG-09,Kitapçık dizini,Açık
+detail-45,turkiye-iklimi,TYT,Coğrafya,Türkiye İklimi,10,4,#/lesson?id=turkiye-iklimi,#/cheatsheets?topic=detail-45,TYT-COG-09,Kitapçık dizini,Açık
+detail-46,dunyanin-tektonik-olusumu,TYT,Coğrafya,Dünyanın Tektonik oluşumu,7,1,#/lesson?id=dunyanin-tektonik-olusumu,#/cheatsheets?topic=detail-46,TYT-COG-11,Kitapçık dizini,Açık
+detail-261,cumlenin-ogeleri,TYT,Türkçe,Cümlenin öğeleri,3,2,#/lesson?id=cumlenin-ogeleri,#/cheatsheets?topic=detail-261,TYT-TUR-17,Kitapçık dizini,Açık
+detail-262,cumle-turleri,TYT,Türkçe,Cümle türleri,5,1,#/lesson?id=cumle-turleri,#/cheatsheets?topic=detail-262,TYT-TUR-18,Kitapçık dizini,Açık
+detail-288,sinir-sistemi-orta-arka-beyin,AYT,Biyoloji,Sinir Sistemi Orta ve Arka Beyin,5,2,#/lesson?id=sinir-sistemi-orta-arka-beyin,#/cheatsheets?topic=detail-288,AYT-BIO-01,Başlık ve içerik karşılaştırması,Açık
+detail-289,sinir-sistemi-omurilik,AYT,Biyoloji,Sinir Sistemi Omurilik,5,3,#/lesson?id=sinir-sistemi-omurilik,#/cheatsheets?topic=detail-289,AYT-BIO-01,Kitapçık dizini,Açık
+detail-290,sinir-sistemi-css-hastaliklar,AYT,Biyoloji,Sinir Sistemi ÇSS ve Hastalıklar,9,6,#/lesson?id=sinir-sistemi-css-hastaliklar,#/cheatsheets?topic=detail-290,AYT-BIO-01,Başlık ve içerik karşılaştırması,Açık
+detail-180,yuzde-verim,TYT,Kimya,Yüzde verim hesaplama,6,2,#/lesson?id=yuzde-verim,#/cheatsheets?topic=detail-180,TYT-KIM-12,Kitapçık dizini,Açık
+detail-181,safsizlik-problemleri,TYT,Kimya,Safsızlık problemleri,5,1,#/lesson?id=safsizlik-problemleri,#/cheatsheets?topic=detail-181,TYT-KIM-12,Başlık ve içerik karşılaştırması,Açık
+detail-359,bagil-hareket,AYT,Fizik,Bağıl hareket,5,1,#/lesson?id=bagil-hareket,#/cheatsheets?topic=detail-359,AYT-FIZ-02,Kitapçık dizini,Açık
+detail-182,atom-kutlesi-hesaplari,TYT,Kimya,Atom kütlesi hesaplama problemleri,4,2,#/lesson?id=atom-kutlesi-hesaplari,#/cheatsheets?topic=detail-182,"TYT-KIM-10, TYT-KIM-12",Başlık ve içerik karşılaştırması,Açık
+detail-183,tepkimeli-karisim,TYT,Kimya,Kimyasal hesaplamalar karışım problemleri,5,1,#/lesson?id=tepkimeli-karisim,#/cheatsheets?topic=detail-183,TYT-KIM-12,Başlık ve içerik karşılaştırması,Açık
+detail-184,karisim-sinif-cozunme,TYT,Kimya,Karışımların sınıflandırılması / çözünme süreci,8,3,#/lesson?id=karisim-sinif-cozunme,#/cheatsheets?topic=detail-184,TYT-KIM-13,Kitapçık dizini,Açık
+detail-185,cozelti-derisimi,TYT,Kimya,Çözeltilerde derişim,8,2,#/lesson?id=cozelti-derisimi,#/cheatsheets?topic=detail-185,TYT-KIM-14,Kitapçık dizini,Açık
+detail-360,nehir-problemleri,AYT,Fizik,Nehir problemleri,4,1,#/lesson?id=nehir-problemleri,#/cheatsheets?topic=detail-360,AYT-FIZ-02,Başlık ve içerik karşılaştırması,Açık
+detail-225,veri-analizi,TYT,Matematik,Veri Analizi (İstatistik),6,2,#/lesson?id=veri-analizi,#/cheatsheets?topic=detail-225,TYT-MAT-29,Kitapçık dizini,Açık
+detail-47,ic-kuvvetler,TYT,Coğrafya,İç kuvvetler,7,1,#/lesson?id=ic-kuvvetler,#/cheatsheets?topic=detail-47,TYT-COG-12,Kitapçık dizini,Açık
+detail-48,cografya-kayaclar,TYT,Coğrafya,Kayaçlar,5,1,#/lesson?id=cografya-kayaclar,#/cheatsheets?topic=detail-48,TYT-COG-11,Başlık ve içerik karşılaştırması,Açık
+detail-49,turkiye-ic-kuvvetler,TYT,Coğrafya,Türkiye'de iç kuvvetler,1,1,#/lesson?id=turkiye-ic-kuvvetler,#/cheatsheets?topic=detail-49,TYT-COG-12,Kitapçık dizini,Açık
+detail-50,dis-kuvvetler-akarsular,TYT,Coğrafya,Dış kuvvetler Akarsular,6,1,#/lesson?id=dis-kuvvetler-akarsular,#/cheatsheets?topic=detail-50,TYT-COG-13,Kitapçık dizini,Açık
+detail-291,endokrin-hipotalamus,AYT,Biyoloji,Endokrin Sistem Hipotalamus,5,2,#/lesson?id=endokrin-hipotalamus,#/cheatsheets?topic=detail-291,AYT-BIO-02,Kitapçık dizini,Açık
+detail-292,endokrin-hipofiz,AYT,Biyoloji,Endokrin Sistem Hipofiz,6,3,#/lesson?id=endokrin-hipofiz,#/cheatsheets?topic=detail-292,AYT-BIO-02,Başlık ve içerik karşılaştırması,Açık
+detail-293,endokrin-tiroit,AYT,Biyoloji,Endokrin Sistem Tiroit,6,3,#/lesson?id=endokrin-tiroit,#/cheatsheets?topic=detail-293,AYT-BIO-02,Kitapçık dizini,Açık
+detail-51,karstik-sekiller,TYT,Coğrafya,Dış kuvvetler Karstik şekiller,3,1,#/lesson?id=karstik-sekiller,#/cheatsheets?topic=detail-51,TYT-COG-13,Kitapçık dizini,Açık
+detail-52,ruzgar-ve-buzul,TYT,Coğrafya,Rüzgar ve buzul,4,1,#/lesson?id=ruzgar-ve-buzul,#/cheatsheets?topic=detail-52,TYT-COG-13,Başlık ve içerik karşılaştırması,Açık
+detail-53,dalga-akinti-kiyi-tipleri,TYT,Coğrafya,Dalga ve Akıntılar - Kıyı tipleri,4,1,#/lesson?id=dalga-akinti-kiyi-tipleri,#/cheatsheets?topic=detail-53,TYT-COG-13,Başlık ve içerik karşılaştırması,Açık
+detail-186,koligatif-ayirma,TYT,Kimya,Koligatif özellikler / karışımların ayrılması,9,5,#/lesson?id=koligatif-ayirma,#/cheatsheets?topic=detail-186,"TYT-KIM-13, TYT-KIM-15",Kitapçık dizini,Açık
+detail-187,asit-baz-tuz-ozellikleri,TYT,Kimya,Asit baz ve tuzlar genel özellikler,8,5,#/lesson?id=asit-baz-tuz-ozellikleri,#/cheatsheets?topic=detail-187,TYT-KIM-16,Kitapçık dizini,Açık
+detail-188,asit-baz-tepkimeleri,TYT,Kimya,Asit baz tepkimeleri,6,1,#/lesson?id=asit-baz-tepkimeleri,#/cheatsheets?topic=detail-188,TYT-KIM-16,Kitapçık dizini,Açık
+detail-361,ayt-newton-hareket-yasalari,AYT,Fizik,Newton hareket yasaları,5,1,#/lesson?id=ayt-newton-hareket-yasalari,#/cheatsheets?topic=detail-361,AYT-FIZ-03,Kitapçık dizini,Açık
+detail-362,bir-boyutta-sabit-ivmeli-hareket,AYT,Fizik,Bir boyutta sabit ivmeli hareket,4,1,#/lesson?id=bir-boyutta-sabit-ivmeli-hareket,#/cheatsheets?topic=detail-362,AYT-FIZ-04,Kitapçık dizini,Açık
+detail-294,endokrin-paratiroit,AYT,Biyoloji,Endokrin Sistem Paratiroit,6,4,#/lesson?id=endokrin-paratiroit,#/cheatsheets?topic=detail-294,AYT-BIO-02,Başlık ve içerik karşılaştırması,Açık
+detail-295,endokrin-bobrek-ustu,AYT,Biyoloji,Endokrin Sistem Böbrek Üstü Bezi,5,2,#/lesson?id=endokrin-bobrek-ustu,#/cheatsheets?topic=detail-295,AYT-BIO-01,Kitapçık dizini,Açık
+detail-296,endokrin-pankreas,AYT,Biyoloji,Endokrin Sistem Pankreas,4,3,#/lesson?id=endokrin-pankreas,#/cheatsheets?topic=detail-296,AYT-BIO-02,Kitapçık dizini,Açık
+detail-297,endokrin-epifiz,AYT,Biyoloji,Endokrin Sistem Epifiz,5,1,#/lesson?id=endokrin-epifiz,#/cheatsheets?topic=detail-297,AYT-BIO-02,Kitapçık dizini,Açık
+detail-298,duyu-organlari-deri,AYT,Biyoloji,Duyu Organları Deri,7,6,#/lesson?id=duyu-organlari-deri,#/cheatsheets?topic=detail-298,AYT-BIO-03,Başlık ve içerik karşılaştırması,Açık
+detail-299,duyu-organlari-dil-burun,AYT,Biyoloji,Duyu Organları Dil Burun,6,3,#/lesson?id=duyu-organlari-dil-burun,#/cheatsheets?topic=detail-299,AYT-BIO-03,Başlık ve içerik karşılaştırması,Açık
+detail-300,duyu-organlari-goz,AYT,Biyoloji,Duyu Organları Göz,6,6,#/lesson?id=duyu-organlari-goz,#/cheatsheets?topic=detail-300,AYT-BIO-03,Kitapçık dizini,Açık
+detail-263,yazim-kurallari,TYT,Türkçe,Yazım kuralları,4,1,#/lesson?id=yazim-kurallari,#/cheatsheets?topic=detail-263,TYT-TUR-20,Kitapçık dizini,Açık
+detail-264,noktalama-isaretleri,TYT,Türkçe,Noktalama işaretleri,4,1,#/lesson?id=noktalama-isaretleri,#/cheatsheets?topic=detail-264,TYT-TUR-21,Kitapçık dizini,Açık
+detail-54,turkiye-dis-kuvvetler,TYT,Coğrafya,Türkiye'de Dış Kuvvetler,6,1,#/lesson?id=turkiye-dis-kuvvetler,#/cheatsheets?topic=detail-54,"TYT-COG-13, TYT-COG-14",Başlık ve içerik karşılaştırması,Açık
+detail-55,turkiye-yer-sekilleri,TYT,Coğrafya,Türkiye'nin yer şekilleri,5,1,#/lesson?id=turkiye-yer-sekilleri,#/cheatsheets?topic=detail-55,TYT-COG-14,Kitapçık dizini,Açık
+detail-56,dunyada-sular,TYT,Coğrafya,Dünya'da sular,2,1,#/lesson?id=dunyada-sular,#/cheatsheets?topic=detail-56,TYT-COG-15,Başlık ve içerik karşılaştırması,Açık
+detail-363,sabit-ivmeli-hareket-grafikleri,AYT,Fizik,Bir boyutta sabit ivmeli hareket grafikleri,4,1,#/lesson?id=sabit-ivmeli-hareket-grafikleri,#/cheatsheets?topic=detail-363,AYT-FIZ-04,Kitapçık dizini,Açık
+detail-301,duyu-organlari-kulak,AYT,Biyoloji,Duyu Organları Kulak,6,5,#/lesson?id=duyu-organlari-kulak,#/cheatsheets?topic=detail-301,AYT-BIO-03,Kitapçık dizini,Açık
+detail-302,destek-hareket-kemik,AYT,Biyoloji,Destek Hareket Sistemi Kemik,11,9,#/lesson?id=destek-hareket-kemik,#/cheatsheets?topic=detail-302,AYT-BIO-04,Kitapçık dizini,Açık
+detail-303,destek-hareket-kikirdak-eklem,AYT,Biyoloji,Destek Hareket Sistemi Kıkırdak ve Eklem,11,7,#/lesson?id=destek-hareket-kikirdak-eklem,#/cheatsheets?topic=detail-303,AYT-BIO-04,Başlık ve içerik karşılaştırması,Açık
+detail-189,asit-baz-metaller,TYT,Kimya,Asit ve bazların metallerle tepkimeleri,7,2,#/lesson?id=asit-baz-metaller,#/cheatsheets?topic=detail-189,TYT-KIM-16,Kitapçık dizini,Açık
+detail-190,hayatimizda-asit-baz,TYT,Kimya,Hayatımızdaki asit ve bazlar,8,4,#/lesson?id=hayatimizda-asit-baz,#/cheatsheets?topic=detail-190,TYT-KIM-16,Başlık ve içerik karşılaştırması,Açık
+detail-191,sabun-deterjan-temizlik,TYT,Kimya,"Sabun, Deterjan ve Temizlik Maddeleri",11,6,#/lesson?id=sabun-deterjan-temizlik,#/cheatsheets?topic=detail-191,TYT-KIM-17,Başlık ve içerik karşılaştırması,Açık
+detail-265,anlatim-bozukluklari,TYT,Türkçe,Anlatım bozuklukları,4,1,#/lesson?id=anlatim-bozukluklari,#/cheatsheets?topic=detail-265,TYT-TUR-19,Kitapçık dizini,Açık
+detail-364,serbest-dusme-limit-hiz,AYT,Fizik,Atış hareketleri serbest düşme ve limit hız,4,1,#/lesson?id=serbest-dusme-limit-hiz,#/cheatsheets?topic=detail-364,"AYT-FIZ-04, AYT-FIZ-05",Kitapçık dizini,Açık
+detail-365,dusey-atis,AYT,Fizik,Düşey atış hareketleri,4,1,#/lesson?id=dusey-atis,#/cheatsheets?topic=detail-365,AYT-FIZ-05,Kitapçık dizini,Açık
+detail-57,turkiye-sulari,TYT,Coğrafya,Türkiye'de sular,7,1,#/lesson?id=turkiye-sulari,#/cheatsheets?topic=detail-57,TYT-COG-15,Kitapçık dizini,Açık
+detail-58,dunya-topraklari,TYT,Coğrafya,Dünya'da topraklar,4,1,#/lesson?id=dunya-topraklari,#/cheatsheets?topic=detail-58,TYT-COG-16,Başlık ve içerik karşılaştırması,Açık
+detail-366,yatay-atis,AYT,Fizik,Yatay atış hareketi,4,1,#/lesson?id=yatay-atis,#/cheatsheets?topic=detail-366,AYT-FIZ-05,Kitapçık dizini,Açık
+detail-367,egik-atis,AYT,Fizik,Eğik atış hareketi,1,1,#/lesson?id=egik-atis,#/cheatsheets?topic=detail-367,AYT-FIZ-05,Kitapçık dizini,Açık
+detail-192,polimer-kozmetik-ilac,TYT,Kimya,"Polimerler, Kozmetik Ürünler ve İlaçlar",10,6,#/lesson?id=polimer-kozmetik-ilac,#/cheatsheets?topic=detail-192,TYT-KIM-17,Kitapçık dizini,Açık
+detail-193,polimer-gida-ilac-yag,TYT,Kimya,Polimer - hazır gıda - ilaç - yağ,9,5,#/lesson?id=polimer-gida-ilac-yag,#/cheatsheets?topic=detail-193,TYT-KIM-17,Kitapçık dizini,Açık
+detail-304,kas-doku,AYT,Biyoloji,Destek Hareket Sistemi Kas Doku,13,12,#/lesson?id=kas-doku,#/cheatsheets?topic=detail-304,AYT-BIO-04,Kitapçık dizini,Açık
+detail-368,ayt-enerji-hareket,AYT,Fizik,Enerji ve hareket,5,1,#/lesson?id=ayt-enerji-hareket,#/cheatsheets?topic=detail-368,AYT-FIZ-06,Kitapçık dizini,Açık
+detail-408,ayt-modern-atom-elektron-dizilimi,AYT,Kimya,Modern atom teorisi / elektron dizilimi,2,1,#/lesson?id=ayt-modern-atom-elektron-dizilimi,#/cheatsheets?topic=detail-408,AYT-KIM-01,Kitapçık dizini,Açık
+detail-409,ayt-kuantum-sayilari,AYT,Kimya,Kuantum sayıları,4,1,#/lesson?id=ayt-kuantum-sayilari,#/cheatsheets?topic=detail-409,AYT-KIM-01,Kitapçık dizini,Açık
+detail-410,ayt-periyodik-sistem-atom-capi,AYT,Kimya,Periyodik sisteme giriş ve atom çapı,3,1,#/lesson?id=ayt-periyodik-sistem-atom-capi,#/cheatsheets?topic=detail-410,AYT-KIM-02,Kitapçık dizini,Açık
+detail-59,turkiye-topraklari,TYT,Coğrafya,Türkiye'de topraklar,4,1,#/lesson?id=turkiye-topraklari,#/cheatsheets?topic=detail-59,TYT-COG-16,Kitapçık dizini,Açık
+detail-60,dunya-bitkileri,TYT,Coğrafya,Dünya'da bitkiler,5,1,#/lesson?id=dunya-bitkileri,#/cheatsheets?topic=detail-60,TYT-COG-16,Kitapçık dizini,Açık
+detail-61,turkiye-bitkileri,TYT,Coğrafya,Türkiye'de bitkiler,3,1,#/lesson?id=turkiye-bitkileri,#/cheatsheets?topic=detail-61,TYT-COG-16,Kitapçık dizini,Açık
+detail-62,dunya-yerlesmeleri,TYT,Coğrafya,Dünya'da Yerleşmeler,3,1,#/lesson?id=dunya-yerlesmeleri,#/cheatsheets?topic=detail-62,TYT-COG-10,Başlık ve içerik karşılaştırması,Açık
+detail-63,turkiye-yerlesmeleri,TYT,Coğrafya,Türkiye'de Yerleşmeler,5,1,#/lesson?id=turkiye-yerlesmeleri,#/cheatsheets?topic=detail-63,TYT-COG-10,Başlık ve içerik karşılaştırması,Açık
+detail-64,nufus-onemi-ozellikleri,TYT,Coğrafya,Nüfusun önemi ve özellikleri,3,1,#/lesson?id=nufus-onemi-ozellikleri,#/cheatsheets?topic=detail-64,TYT-COG-17,Kitapçık dizini,Açık
+detail-411,ayt-iyonlasma-elektron-ilgisi-en,AYT,Kimya,İyonlaşma enerjisi / elektron ilgisi / elektronegatiflik,3,1,#/lesson?id=ayt-iyonlasma-elektron-ilgisi-en,#/cheatsheets?topic=detail-411,AYT-KIM-02,Başlık ve içerik karşılaştırması,Açık
+detail-412,ayt-elementler-yukseltgenme,AYT,Kimya,"Metalik ametalik özellik, elementleri tanıyalım,yükseltgenme basamağı",5,1,#/lesson?id=ayt-elementler-yukseltgenme,#/cheatsheets?topic=detail-412,AYT-KIM-03,Kitapçık dizini,Açık
+detail-413,ayt-gaz-ozellikleri,AYT,Kimya,Gazların özellikleri ve gaz yasaları,3,1,#/lesson?id=ayt-gaz-ozellikleri,#/cheatsheets?topic=detail-413,AYT-KIM-04,Başlık ve içerik karşılaştırması,Açık
+detail-414,ayt-gaz-yasalari,AYT,Kimya,Gaz yasaları,1,1,#/lesson?id=ayt-gaz-yasalari,#/cheatsheets?topic=detail-414,AYT-KIM-04,Kitapçık dizini,Açık
+detail-305,sindirim-agiz-yutak-yemek-borusu,AYT,Biyoloji,Sindirim Sistemi Ağız Yutak Yemek Borusu,10,9,#/lesson?id=sindirim-agiz-yutak-yemek-borusu,#/cheatsheets?topic=detail-305,AYT-BIO-05,Başlık ve içerik karşılaştırması,Açık
+detail-306,sindirim-mide,AYT,Biyoloji,Sindirim Sistemi Mide,7,4,#/lesson?id=sindirim-mide,#/cheatsheets?topic=detail-306,AYT-BIO-05,Başlık ve içerik karşılaştırması,Açık
+detail-266,sozcukte-anlam,TYT,Türkçe,Sözcükte anlam,5,1,#/lesson?id=sozcukte-anlam,#/cheatsheets?topic=detail-266,"TYT-TUR-01, TYT-TUR-03",Kitapçık dizini,Açık
+detail-307,sindirim-bagirsaklar,AYT,Biyoloji,Sindirim Sistemi Bağırsaklar,9,9,#/lesson?id=sindirim-bagirsaklar,#/cheatsheets?topic=detail-307,AYT-BIO-05,Kitapçık dizini,Açık
+detail-308,sindirim-enzimler-hormonlar,AYT,Biyoloji,Sindirim Sistemi Enzimler ve Hormonal Düzenleme,6,2,#/lesson?id=sindirim-enzimler-hormonlar,#/cheatsheets?topic=detail-308,AYT-BIO-05,Kitapçık dizini,Açık
+detail-309,sindirim-karaciger-safra,AYT,Biyoloji,Sindirim Sistemi Karaciğer ve Safra Kesesi,6,4,#/lesson?id=sindirim-karaciger-safra,#/cheatsheets?topic=detail-309,AYT-BIO-05,Kitapçık dizini,Açık
+detail-267,deyimler-ve-atasozleri,TYT,Türkçe,Deyimler ve Atasözleri,5,1,#/lesson?id=deyimler-ve-atasozleri,#/cheatsheets?topic=detail-267,TYT-TUR-02,Kitapçık dizini,Açık
+detail-268,cumlede-anlam,TYT,Türkçe,Cümlede anlam,5,1,#/lesson?id=cumlede-anlam,#/cheatsheets?topic=detail-268,TYT-TUR-04,Kitapçık dizini,Açık
+detail-369,itme-momentum,AYT,Fizik,İtme ve momentum,4,1,#/lesson?id=itme-momentum,#/cheatsheets?topic=detail-369,AYT-FIZ-07,Kitapçık dizini,Açık
+detail-370,kesisen-kuvvetler-dengesi,AYT,Fizik,Kesişen kuvvetlerin dengesi,4,1,#/lesson?id=kesisen-kuvvetler-dengesi,#/cheatsheets?topic=detail-370,AYT-FIZ-08,Başlık ve içerik karşılaştırması,Açık
+detail-310,sindirim-pankreas,AYT,Biyoloji,Sindirim Sistemi Pankreas,5,3,#/lesson?id=sindirim-pankreas,#/cheatsheets?topic=detail-310,AYT-BIO-05,Başlık ve içerik karşılaştırması,Açık
+detail-311,dolasim-kalp,AYT,Biyoloji,Dolaşım Sistemi Kalp,9,9,#/lesson?id=dolasim-kalp,#/cheatsheets?topic=detail-311,AYT-BIO-06,Kitapçık dizini,Açık
+detail-312,dolasim-damarlar-starling,AYT,Biyoloji,Dolaşım Sistemi Damarlar ve Starling,7,5,#/lesson?id=dolasim-damarlar-starling,#/cheatsheets?topic=detail-312,AYT-BIO-06,Kitapçık dizini,Açık
+detail-371,tork-denge,AYT,Fizik,Tork ve denge,7,4,#/lesson?id=tork-denge,#/cheatsheets?topic=detail-371,AYT-FIZ-08,Kitapçık dizini,Açık
+detail-415,ayt-kinetik-yogunluk,AYT,Kimya,"Kinetik teori, ideal gaz denklemi, yoğunluk",3,1,#/lesson?id=ayt-kinetik-yogunluk,#/cheatsheets?topic=detail-415,AYT-KIM-05,Kitapçık dizini,Açık
+detail-416,ayt-kismi-basinci-suustu,AYT,Kimya,Kısmi basınç/gaz karışımları/gazların su üstünde toplanması,3,1,#/lesson?id=ayt-kismi-basinci-suustu,#/cheatsheets?topic=detail-416,AYT-KIM-06,Kitapçık dizini,Açık
+detail-417,ayt-gercek-gaz-faz,AYT,Kimya,Gerçek gaz / ideal gaz / faz diyagramı / kritik sıcaklık,4,1,#/lesson?id=ayt-gercek-gaz-faz,#/cheatsheets?topic=detail-417,"AYT-KIM-05, AYT-KIM-06",Başlık ve içerik karşılaştırması,Açık
+detail-65,dunya-nufus-dagilisi,TYT,Coğrafya,Dünya'da nüfusun dağılışı,9,1,#/lesson?id=dunya-nufus-dagilisi,#/cheatsheets?topic=detail-65,TYT-COG-17,Kitapçık dizini,Açık
+detail-66,nufus-piramitleri,TYT,Coğrafya,Nüfus piramitleri,2,1,#/lesson?id=nufus-piramitleri,#/cheatsheets?topic=detail-66,TYT-COG-17,Kitapçık dizini,Açık
+detail-67,turkiye-nufusu,TYT,Coğrafya,Türkiye'de nüfus,7,1,#/lesson?id=turkiye-nufusu,#/cheatsheets?topic=detail-67,TYT-COG-17,Kitapçık dizini,Açık
+detail-372,kutle-agirlik-merkezi,AYT,Fizik,Kütle ve ağırlık merkezi,4,1,#/lesson?id=kutle-agirlik-merkezi,#/cheatsheets?topic=detail-372,AYT-FIZ-08,Başlık ve içerik karşılaştırması,Açık
+detail-418,ayt-cozucu-cozunen,AYT,Kimya,Çözücü çözünen etkileşimleri ve çözeltilerde derişim,3,1,#/lesson?id=ayt-cozucu-cozunen,#/cheatsheets?topic=detail-418,AYT-KIM-08,Kitapçık dizini,Açık
+detail-419,ayt-molarite,AYT,Kimya,Molarite,3,1,#/lesson?id=ayt-molarite,#/cheatsheets?topic=detail-419,AYT-KIM-08,Kitapçık dizini,Açık
+detail-420,ayt-iyon-derisimi,AYT,Kimya,Molarite / iyon derişimi,3,1,#/lesson?id=ayt-iyon-derisimi,#/cheatsheets?topic=detail-420,AYT-KIM-08,Kitapçık dizini,Açık
+detail-68,dunya-turkiye-gocler,TYT,Coğrafya,Dünya ve Türkiye'de göçler,4,1,#/lesson?id=dunya-turkiye-gocler,#/cheatsheets?topic=detail-68,TYT-COG-18,Başlık ve içerik karşılaştırması,Açık
+detail-69,ekonomik-faaliyetler,TYT,Coğrafya,Ekonomik faaliyetler,4,1,#/lesson?id=ekonomik-faaliyetler,#/cheatsheets?topic=detail-69,TYT-COG-19,Kitapçık dizini,Açık
+detail-138,noktanin-analitigi,TYT,Geometri,Noktanın Analitiği,18,3,#/lesson?id=noktanin-analitigi,#/cheatsheets?topic=detail-138,TYT-GEO-16,Kitapçık dizini,Açık
+detail-269,paragrafa-giris,TYT,Türkçe,Paragrafa Giriş,6,2,#/lesson?id=paragrafa-giris,#/cheatsheets?topic=detail-269,"TYT-TUR-04, TYT-TUR-05, TYT-TUR-06",Kitapçık dizini,Açık
+detail-373,basit-makineler-ayt,AYT,Fizik,Basit makineler,5,1,#/lesson?id=basit-makineler-ayt,#/cheatsheets?topic=detail-373,AYT-FIZ-09,Kitapçık dizini,Açık
+detail-374,elektriksel-kuvvet-ayt,AYT,Fizik,Elektriksel kuvvet,4,1,#/lesson?id=elektriksel-kuvvet-ayt,#/cheatsheets?topic=detail-374,AYT-FIZ-10,Kitapçık dizini,Açık
+detail-313,dolasim-kan-doku,AYT,Biyoloji,Dolaşım Sistemi Kan Doku,11,10,#/lesson?id=dolasim-kan-doku,#/cheatsheets?topic=detail-313,"AYT-BIO-02, AYT-BIO-06",Kitapçık dizini,Açık
+detail-314,lenf-sistemi,AYT,Biyoloji,Lenf Sistemi,8,5,#/lesson?id=lenf-sistemi,#/cheatsheets?topic=detail-314,AYT-BIO-07,Kitapçık dizini,Açık
+detail-315,bagisiklik-sistemi,AYT,Biyoloji,Bağışıklık Sistemi,11,8,#/lesson?id=bagisiklik-sistemi,#/cheatsheets?topic=detail-315,AYT-BIO-08,Kitapçık dizini,Açık
+detail-270,paragraf,TYT,Türkçe,Paragrafta ana düşünce,4,1,#/lesson?id=paragraf,#/cheatsheets?topic=detail-270,TYT-TUR-05,Kitapçık dizini,Açık
+detail-271,yardimci-dusunce,TYT,Türkçe,Paragrafta yardımcı düşünce,5,1,#/lesson?id=yardimci-dusunce,#/cheatsheets?topic=detail-271,"TYT-TUR-06, TYT-TUR-07",Kitapçık dizini,Açık
+detail-404,dogrunun-analitigi,AYT,Geometri,Doğrunun Analitiği,19,3,#/lesson?id=dogrunun-analitigi,#/cheatsheets?topic=detail-404,AYT-GEO-02,Kitapçık dizini,Açık
+detail-316,solunum-organlar,AYT,Biyoloji,Solunum Sistemi Organlar,19,18,#/lesson?id=solunum-organlar,#/cheatsheets?topic=detail-316,AYT-BIO-09,Başlık ve içerik karşılaştırması,Açık
+detail-317,soluk-alisverisi,AYT,Biyoloji,Solunum Sistemi Soluk Alışverişi,9,4,#/lesson?id=soluk-alisverisi,#/cheatsheets?topic=detail-317,AYT-BIO-09,Kitapçık dizini,Açık
+detail-70,bolge-turleri,TYT,Coğrafya,Bölge ve bölge türleri,3,1,#/lesson?id=bolge-turleri,#/cheatsheets?topic=detail-70,TYT-COG-10,Kitapçık dizini,Açık
+detail-71,ulasim-aglari,TYT,Coğrafya,Ulaşım,4,1,#/lesson?id=ulasim-aglari,#/cheatsheets?topic=detail-71,TYT-COG-19,Başlık ve içerik karşılaştırması,Açık
+detail-421,ayt-molalite-koligatif,AYT,Kimya,Molalite /koligatif özellikler,5,1,#/lesson?id=ayt-molalite-koligatif,#/cheatsheets?topic=detail-421,"AYT-KIM-08, AYT-KIM-09",Kitapçık dizini,Açık
+detail-422,ayt-cozunurluk,AYT,Kimya,Çözünürlük,4,1,#/lesson?id=ayt-cozunurluk,#/cheatsheets?topic=detail-422,AYT-KIM-10,Kitapçık dizini,Açık
+detail-423,ayt-tepkimelerde-enerji,AYT,Kimya,Kimyasal tepkimelerde enerji,3,1,#/lesson?id=ayt-tepkimelerde-enerji,#/cheatsheets?topic=detail-423,AYT-KIM-11,Kitapçık dizini,Açık
+detail-72,cevre-toplum,TYT,Coğrafya,Çevre ve Toplum,4,1,#/lesson?id=cevre-toplum,#/cheatsheets?topic=detail-72,TYT-COG-21,Başlık ve içerik karşılaştırması,Açık
+detail-73,afetler-risk,TYT,Coğrafya,Afetler,5,1,#/lesson?id=afetler-risk,#/cheatsheets?topic=detail-73,TYT-COG-20,Kitapçık dizini,Açık
+detail-375,elektrik-alan,AYT,Fizik,Elektriksel alan,5,1,#/lesson?id=elektrik-alan,#/cheatsheets?topic=detail-375,AYT-FIZ-10,Kitapçık dizini,Açık
+detail-376,elektriksel-potansiyel-enerji,AYT,Fizik,Elektriksel potansiyel enerji,4,1,#/lesson?id=elektriksel-potansiyel-enerji,#/cheatsheets?topic=detail-376,AYT-FIZ-11,Başlık ve içerik karşılaştırması,Açık
+detail-424,ayt-entalpi-bag-hess,AYT,Kimya,Entalpi / bağ enerjileri/hess yasası,4,2,#/lesson?id=ayt-entalpi-bag-hess,#/cheatsheets?topic=detail-424,AYT-KIM-12,Kitapçık dizini,Açık
+detail-425,ayt-tepkime-hizi,AYT,Kimya,Kimyasal tepkimelerde hız,6,1,#/lesson?id=ayt-tepkime-hizi,#/cheatsheets?topic=detail-425,"AYT-KIM-14, AYT-KIM-15",Kitapçık dizini,Açık
+detail-318,solunum-gaz-tasinmasi,AYT,Biyoloji,Solunum Sistemi Gazların Taşınması,7,4,#/lesson?id=solunum-gaz-tasinmasi,#/cheatsheets?topic=detail-318,AYT-BIO-09,Kitapçık dizini,Açık
+detail-319,uriner-organlar,AYT,Biyoloji,Üriner Sistem Organlar,8,6,#/lesson?id=uriner-organlar,#/cheatsheets?topic=detail-319,AYT-BIO-10,Kitapçık dizini,Açık
+detail-320,nefron-isleyisi,AYT,Biyoloji,Üriner Sistem Nefronun İşleyişi,12,12,#/lesson?id=nefron-isleyisi,#/cheatsheets?topic=detail-320,AYT-BIO-10,Kitapçık dizini,Açık
+detail-321,erkek-ureme-organlari,AYT,Biyoloji,Üreme Sistemi Erkek Üreme Organları,11,10,#/lesson?id=erkek-ureme-organlari,#/cheatsheets?topic=detail-321,AYT-BIO-11,Başlık ve içerik karşılaştırması,Açık
+detail-426,kimyasal-denge,AYT,Kimya,Kimyasal tepkimelerde denge,1,1,#/lesson?id=kimyasal-denge,#/cheatsheets?topic=detail-426,AYT-KIM-16,Kitapçık dizini,Açık
+detail-427,ayt-denge-hesaplari,AYT,Kimya,Denge hesaplamaları,4,1,#/lesson?id=ayt-denge-hesaplari,#/cheatsheets?topic=detail-427,AYT-KIM-16,Kitapçık dizini,Açık
+detail-428,ayt-denge-derisim,AYT,Kimya,Dengeye etki eden faktörler/derişim etkisi,3,1,#/lesson?id=ayt-denge-derisim,#/cheatsheets?topic=detail-428,AYT-KIM-17,Kitapçık dizini,Açık
+detail-429,ayt-denge-sicaklik-kesir,AYT,Kimya,Dengeye etki eden faktörler/sıcaklık etkisi/denge kesri,2,1,#/lesson?id=ayt-denge-sicaklik-kesir,#/cheatsheets?topic=detail-429,AYT-KIM-17,Kitapçık dizini,Açık
+detail-377,elektriksel-potansiyel,AYT,Fizik,Elektriksel potansiyel,4,1,#/lesson?id=elektriksel-potansiyel,#/cheatsheets?topic=detail-377,AYT-FIZ-11,Kitapçık dizini,Açık
+detail-378,duzgun-alan-paralel-levhalar,AYT,Fizik,Düzgün elektrik alan ve paralel levhalar,7,6,#/lesson?id=duzgun-alan-paralel-levhalar,#/cheatsheets?topic=detail-378,AYT-FIZ-12,Kitapçık dizini,Açık
+detail-379,sigaclar-kondansatorler,AYT,Fizik,Sığaçlar-kondansatörler,4,1,#/lesson?id=sigaclar-kondansatorler,#/cheatsheets?topic=detail-379,AYT-FIZ-13,Kitapçık dizini,Açık
+detail-272,ikiye-bolme,TYT,Türkçe,Paragrafta ikiye bölme,4,1,#/lesson?id=ikiye-bolme,#/cheatsheets?topic=detail-272,TYT-TUR-07,Kitapçık dizini,Açık
+detail-273,akisi-bozan-cumle,TYT,Türkçe,Paragrafta akışı bozan cümleler,4,1,#/lesson?id=akisi-bozan-cumle,#/cheatsheets?topic=detail-273,TYT-TUR-07,Kitapçık dizini,Açık
+detail-380,manyetik-alan-ayt,AYT,Fizik,Manyetik alan,5,1,#/lesson?id=manyetik-alan-ayt,#/cheatsheets?topic=detail-380,AYT-FIZ-14,Kitapçık dizini,Açık
+detail-322,ureme-kadin-organlar,AYT,Biyoloji,Üreme Sistemi Kadın Üreme Organları,9,8,#/lesson?id=ureme-kadin-organlar,#/cheatsheets?topic=detail-322,AYT-BIO-11,Başlık ve içerik karşılaştırması,Açık
+detail-323,ureme-gametogenez,AYT,Biyoloji,Üreme Sistemi Gametogenez,5,2,#/lesson?id=ureme-gametogenez,#/cheatsheets?topic=detail-323,AYT-BIO-11,Kitapçık dizini,Açık
+detail-324,ureme-menstrual-dongu,AYT,Biyoloji,Üreme Sistemi Menstrual Döngü,2,2,#/lesson?id=ureme-menstrual-dongu,#/cheatsheets?topic=detail-324,AYT-BIO-11,Kitapçık dizini,Açık
+detail-74,dunya-sekli-hareket,TYT,Coğrafya,Dünya'nın şekli ve hareketleri,5,1,#/lesson?id=dunya-sekli-hareket,#/cheatsheets?topic=detail-74,TYT-COG-02,Kitapçık dizini,Açık
+detail-75,cografi-konum,TYT,Coğrafya,Coğrafi konum,4,1,#/lesson?id=cografi-konum,#/cheatsheets?topic=detail-75,TYT-COG-03,Kitapçık dizini,Açık
+detail-76,harita-bilgisi,TYT,Coğrafya,Harita bilgisi,5,2,#/lesson?id=harita-bilgisi,#/cheatsheets?topic=detail-76,TYT-COG-05,Kitapçık dizini,Açık
+detail-430,ayt-denge-basinc-hacim,AYT,Kimya,Dengeye etki eden faktörler/basınç-hacim etkisi,3,1,#/lesson?id=ayt-denge-basinc-hacim,#/cheatsheets?topic=detail-430,AYT-KIM-17,Kitapçık dizini,Açık
+detail-431,ayt-sulu-asit-baz-denge,AYT,Kimya,Sulu çözeltilerde denge/asit baz dengesi,4,1,#/lesson?id=ayt-sulu-asit-baz-denge,#/cheatsheets?topic=detail-431,"AYT-KIM-18, AYT-KIM-19",Kitapçık dizini,Açık
+detail-97,felsefeyi-tanima,TYT,Felsefe,Felsefeyi Tanıma,5,2,#/lesson?id=felsefeyi-tanima,#/cheatsheets?topic=detail-97,TYT-FEL-01,Kitapçık dizini,Açık
+detail-98,felsefe-ile-dusunme,TYT,Felsefe,Felsefe ile Düşünme,5,1,#/lesson?id=felsefe-ile-dusunme,#/cheatsheets?topic=detail-98,TYT-FEL-02,Kitapçık dizini,Açık
+detail-99,varlik-felsefesi,TYT,Felsefe,Varlık Felsefesi,5,1,#/lesson?id=varlik-felsefesi,#/cheatsheets?topic=detail-99,TYT-FEL-03,Kitapçık dizini,Açık
+detail-325,ureme-embriyonik-gelisim,AYT,Biyoloji,Üreme Sistemi Embriyonik Gelişim,13,11,#/lesson?id=ureme-embriyonik-gelisim,#/cheatsheets?topic=detail-325,AYT-BIO-12,Başlık ve içerik karşılaştırması,Açık
+detail-326,ekoloji-komunite,AYT,Biyoloji,Komünite Ekolojisi,21,20,#/lesson?id=ekoloji-komunite,#/cheatsheets?topic=detail-326,AYT-BIO-13,Kitapçık dizini,Açık
+detail-381,manyetik-kuvvet,AYT,Fizik,Manyetik kuvvet,1,1,#/lesson?id=manyetik-kuvvet,#/cheatsheets?topic=detail-381,AYT-FIZ-14,Kitapçık dizini,Açık
+detail-382,elektromanyetik-induksiyon,AYT,Fizik,Elektromanyetik indüksiyon,2,2,#/lesson?id=elektromanyetik-induksiyon,#/cheatsheets?topic=detail-382,AYT-FIZ-15,Kitapçık dizini,Açık
+detail-383,alternatif-akim,AYT,Fizik,Alternatif akım,8,3,#/lesson?id=alternatif-akim,#/cheatsheets?topic=detail-383,AYT-FIZ-16,Kitapçık dizini,Açık
+detail-384,transformatorler,AYT,Fizik,Transformatör,5,1,#/lesson?id=transformatorler,#/cheatsheets?topic=detail-384,AYT-FIZ-17,Kitapçık dizini,Açık
+detail-385,cembersel-hareket,AYT,Fizik,Çembersel hareket,2,2,#/lesson?id=cembersel-hareket,#/cheatsheets?topic=detail-385,AYT-FIZ-18,Kitapçık dizini,Açık
+detail-432,ayt-zayif-asit-baz-tampon,AYT,Kimya,Zayıf asit bazlarda denge tampon çözeltiler tuzlarda asitlik bazlık,3,1,#/lesson?id=ayt-zayif-asit-baz-tampon,#/cheatsheets?topic=detail-432,AYT-KIM-19,Kitapçık dizini,Açık
+detail-433,ayt-hidroliz,AYT,Kimya,Hidroliz,3,1,#/lesson?id=ayt-hidroliz,#/cheatsheets?topic=detail-433,AYT-KIM-20,Başlık ve içerik karşılaştırması,Açık
+detail-434,ayt-notrallesme,AYT,Kimya,Nötralleşme tepkimeleri,3,1,#/lesson?id=ayt-notrallesme,#/cheatsheets?topic=detail-434,"AYT-KIM-19, AYT-KIM-20",Başlık ve içerik karşılaştırması,Açık
+detail-327,ekoloji-populasyon,AYT,Biyoloji,Popülasyon Ekolojisi,16,13,#/lesson?id=ekoloji-populasyon,#/cheatsheets?topic=detail-327,AYT-BIO-14,Kitapçık dizini,Açık
+detail-328,nukleik-asitler-yapi,AYT,Biyoloji,Nükleik Asitler,7,6,#/lesson?id=nukleik-asitler-yapi,#/cheatsheets?topic=detail-328,AYT-BIO-15,Kitapçık dizini,Açık
+detail-329,kalitim-molekulu-kesfi,AYT,Biyoloji,Kalıtım Molekülünün Keşfi,5,2,#/lesson?id=kalitim-molekulu-kesfi,#/cheatsheets?topic=detail-329,AYT-BIO-15,Kitapçık dizini,Açık
+detail-330,dna-eslenmesi,AYT,Biyoloji,DNA Replikasyonu,4,4,#/lesson?id=dna-eslenmesi,#/cheatsheets?topic=detail-330,AYT-BIO-16,Kitapçık dizini,Açık
+detail-100,bilgi-felsefesi,TYT,Felsefe,Bilgi Felsefesi,2,1,#/lesson?id=bilgi-felsefesi,#/cheatsheets?topic=detail-100,TYT-FEL-04,Kitapçık dizini,Açık
+detail-101,bilim-felsefesi,TYT,Felsefe,Bilim Felsefesi,5,1,#/lesson?id=bilim-felsefesi,#/cheatsheets?topic=detail-101,TYT-FEL-05,Kitapçık dizini,Açık
+detail-102,ahlak-felsefesi,TYT,Felsefe,Ahlak Felsefesi,5,1,#/lesson?id=ahlak-felsefesi,#/cheatsheets?topic=detail-102,TYT-FEL-06,Kitapçık dizini,Açık
+detail-435,ayt-titrasyon,AYT,Kimya,Titrasyon,2,2,#/lesson?id=ayt-titrasyon,#/cheatsheets?topic=detail-435,AYT-KIM-20,Kitapçık dizini,Açık
+detail-436,ayt-cozunurluk-dengesi,AYT,Kimya,ÇÖZÜNÜRLÜK DENGESİ / MOLAR ÇÖZÜNÜRLÜK Kç İLİŞKİSİ,3,1,#/lesson?id=ayt-cozunurluk-dengesi,#/cheatsheets?topic=detail-436,AYT-KIM-21,Kitapçık dizini,Açık
+detail-386,donerek-oteleme-hareketi,AYT,Fizik,Dönerek öteleme hareketi,4,1,#/lesson?id=donerek-oteleme-hareketi,#/cheatsheets?topic=detail-386,AYT-FIZ-19,Kitapçık dizini,Açık
+detail-405,donusum-oteleme-donme,AYT,Geometri,Dönüşümler: Öteleme ve Dönme,17,8,#/lesson?id=donusum-oteleme-donme,#/cheatsheets?topic=detail-405,"AYT-GEO-01, AYT-GEO-04, AYT-GEO-08",Kitapçık dizini,Açık
+detail-406,donusum-yansima-simetri,AYT,Geometri,Dönüşümler: Yansıma ve Simetri,12,1,#/lesson?id=donusum-yansima-simetri,#/cheatsheets?topic=detail-406,AYT-GEO-08,Kitapçık dizini,Açık
+detail-407,cemberin-analitigi,AYT,Geometri,Çemberin analitiği,15,2,#/lesson?id=cemberin-analitigi,#/cheatsheets?topic=detail-407,AYT-GEO-09,Kitapçık dizini,Açık
+detail-463,ayt-fonksiyonlar,AYT,Matematik,Fonksiyonlar,4,3,#/lesson?id=ayt-fonksiyonlar,#/cheatsheets?topic=detail-463,"AYT-MAT-02, AYT-MAT-03, AYT-MAT-04, AYT-MAT-05",Kitapçık dizini,Açık
+detail-103,din-felsefesi,TYT,Felsefe,Din Felsefesi,3,1,#/lesson?id=din-felsefesi,#/cheatsheets?topic=detail-103,TYT-FEL-07,Kitapçık dizini,Açık
+detail-104,siyaset-felsefesi,TYT,Felsefe,Siyaset Felsefesi,5,1,#/lesson?id=siyaset-felsefesi,#/cheatsheets?topic=detail-104,TYT-FEL-08,Kitapçık dizini,Açık
+detail-105,sanat-felsefesi,TYT,Felsefe,Sanat Felsefesi,6,2,#/lesson?id=sanat-felsefesi,#/cheatsheets?topic=detail-105,TYT-FEL-09,Kitapçık dizini,Açık
+detail-437,cozunurluk-faktorleri,AYT,Kimya,Çözünürlük dengesine etki eden faktörler/sıcaklık ve ortak iyon etkisi,4,1,#/lesson?id=cozunurluk-faktorleri,#/cheatsheets?topic=detail-437,AYT-KIM-21,Kitapçık dizini,Açık
+detail-438,redoks-denklestirme,AYT,Kimya,Elektrokimya redox denkleştirme,5,1,#/lesson?id=redoks-denklestirme,#/cheatsheets?topic=detail-438,AYT-KIM-22,Kitapçık dizini,Açık
+detail-274,paragrafta-siralama,TYT,Türkçe,Paragrafta sıralama,5,1,#/lesson?id=paragrafta-siralama,#/cheatsheets?topic=detail-274,TYT-TUR-07,Kitapçık dizini,Açık
+detail-275,paragrafta-cumle-ekleme,TYT,Türkçe,Paragrafta cümle ekleme,4,1,#/lesson?id=paragrafta-cumle-ekleme,#/cheatsheets?topic=detail-275,TYT-TUR-07,Kitapçık dizini,Açık
+detail-276,paragrafta-bosluk-doldurma,TYT,Türkçe,Paragrafta boşluk doldurma,4,1,#/lesson?id=paragrafta-bosluk-doldurma,#/cheatsheets?topic=detail-276,"TYT-TUR-04, TYT-TUR-07",Kitapçık dizini,Açık
+detail-331,ayt-kodon-antikodon,AYT,Biyoloji,Kodon Antikodon İlişkisi,2,1,#/lesson?id=ayt-kodon-antikodon,#/cheatsheets?topic=detail-331,AYT-BIO-17,Kitapçık dizini,Açık
+detail-332,ayt-protein-sentezi,AYT,Biyoloji,Protein Sentezi,6,6,#/lesson?id=ayt-protein-sentezi,#/cheatsheets?topic=detail-332,AYT-BIO-17,Kitapçık dizini,Açık
+detail-333,ayt-biyoteknoloji,AYT,Biyoloji,Biyoteknoloji,8,6,#/lesson?id=ayt-biyoteknoloji,#/cheatsheets?topic=detail-333,AYT-BIO-18,Kitapçık dizini,Açık
+detail-334,ayt-fotosentez-genel,AYT,Biyoloji,Fotosentez: Genel Kurallar,8,8,#/lesson?id=ayt-fotosentez-genel,#/cheatsheets?topic=detail-334,AYT-BIO-20,Kitapçık dizini,Açık
+detail-387,acisal-momentum,AYT,Fizik,Açısal momentum,4,1,#/lesson?id=acisal-momentum,#/cheatsheets?topic=detail-387,AYT-FIZ-20,Kitapçık dizini,Açık
+detail-388,newton-genel-cekim-yasasi,AYT,Fizik,Newton genel çekim yasası,4,1,#/lesson?id=newton-genel-cekim-yasasi,#/cheatsheets?topic=detail-388,"AYT-FIZ-20, AYT-FIZ-21",Kitapçık dizini,Açık
+detail-389,kepler-yasalari,AYT,Fizik,Kepler yasaları,4,1,#/lesson?id=kepler-yasalari,#/cheatsheets?topic=detail-389,"AYT-FIZ-18, AYT-FIZ-21",Kitapçık dizini,Açık
+detail-464,ayt-polinomlar,AYT,Matematik,Polinomlar,2,1,#/lesson?id=ayt-polinomlar,#/cheatsheets?topic=detail-464,"AYT-MAT-06, AYT-MAT-07",Kitapçık dizini,Açık
+detail-335,ayt-fotosentez-tepkimeler,AYT,Biyoloji,Fotosentez: Tepkimeler,7,3,#/lesson?id=ayt-fotosentez-tepkimeler,#/cheatsheets?topic=detail-335,AYT-BIO-20,Kitapçık dizini,Açık
+detail-336,fotosentez-hiz-faktorleri,AYT,Biyoloji,Fotosentez: Çevresel ve Genetik Faktörler,6,6,#/lesson?id=fotosentez-hiz-faktorleri,#/cheatsheets?topic=detail-336,AYT-BIO-20,Başlık ve içerik karşılaştırması,Açık
+detail-106,felsefi-okuma-ve-yazma,TYT,Felsefe,Felsefi Okuma ve Yazma,5,1,#/lesson?id=felsefi-okuma-ve-yazma,#/cheatsheets?topic=detail-106,TYT-FEL-10,Kitapçık dizini,Açık
+detail-107,ilk-cag-felsefesi,TYT,Felsefe,İlk Çağ Felsefesi,5,1,#/lesson?id=ilk-cag-felsefesi,#/cheatsheets?topic=detail-107,TYT-FEL-11,Kitapçık dizini,Açık
+detail-108,orta-cag-felsefesi,TYT,Felsefe,Orta Çağ Felsefesi,4,1,#/lesson?id=orta-cag-felsefesi,#/cheatsheets?topic=detail-108,TYT-FEL-12,Kitapçık dizini,Açık
+detail-337,kemosentez-enerji-karbon,AYT,Biyoloji,Kemosentez,6,3,#/lesson?id=kemosentez-enerji-karbon,#/cheatsheets?topic=detail-337,AYT-BIO-21,Kitapçık dizini,Açık
+detail-338,solunum-oksijenli-bilanco,AYT,Biyoloji,Oksijenli Solunum,10,7,#/lesson?id=solunum-oksijenli-bilanco,#/cheatsheets?topic=detail-338,"AYT-BIO-20, AYT-BIO-22",Kitapçık dizini,Açık
+detail-339,solunum-oksijensiz-alicilar,AYT,Biyoloji,Oksijensiz Solunum,6,2,#/lesson?id=solunum-oksijensiz-alicilar,#/cheatsheets?topic=detail-339,AYT-BIO-22,Başlık ve içerik karşılaştırması,Açık
+detail-439,metalik-aktiflik,AYT,Kimya,Elektrokimya aktiflik,3,1,#/lesson?id=metalik-aktiflik,#/cheatsheets?topic=detail-439,AYT-KIM-23,Kitapçık dizini,Açık
+detail-465,ayt-ikinci-dereceden-denklemler,AYT,Matematik,2.Dereceden Denklemler,4,1,#/lesson?id=ayt-ikinci-dereceden-denklemler,#/cheatsheets?topic=detail-465,"AYT-MAT-09, AYT-MAT-12",Kitapçık dizini,Açık
+detail-466,ayt-karmasik-sayilar,AYT,Matematik,Karmaşık Sayılar,5,1,#/lesson?id=ayt-karmasik-sayilar,#/cheatsheets?topic=detail-466,AYT-MAT-10,Kitapçık dizini,Açık
+detail-440,elektrokimyasal-piller,AYT,Kimya,Elektrokimyasal piller,2,2,#/lesson?id=elektrokimyasal-piller,#/cheatsheets?topic=detail-440,AYT-KIM-23,Kitapçık dizini,Açık
+detail-441,pil-gerilimi-derisim-pilleri,AYT,Kimya,Pil gerilimine etki eden faktörler ve derişim pilleri,3,1,#/lesson?id=pil-gerilimi-derisim-pilleri,#/cheatsheets?topic=detail-441,AYT-KIM-23,Kitapçık dizini,Açık
+detail-442,elektroliz,AYT,Kimya,Elektroliz,1,1,#/lesson?id=elektroliz,#/cheatsheets?topic=detail-442,AYT-KIM-24,Kitapçık dizini,Açık
+detail-390,basit-harmonik-hareket,AYT,Fizik,Basit harmonik hareket,2,1,#/lesson?id=basit-harmonik-hareket,#/cheatsheets?topic=detail-390,AYT-FIZ-22,Kitapçık dizini,Açık
+detail-277,paragrafta-anlatim-bicimleri,TYT,Türkçe,Paragrafta anlatım biçimleri,4,1,#/lesson?id=paragrafta-anlatim-bicimleri,#/cheatsheets?topic=detail-277,TYT-TUR-08,Kitapçık dizini,Açık
+detail-109,ronesans-felsefesi,TYT,Felsefe,Rönesans Felsefesi,9,1,#/lesson?id=ronesans-felsefesi,#/cheatsheets?topic=detail-109,TYT-FEL-13,Kitapçık dizini,Açık
+detail-110,15-17-yuzyil-felsefesi,TYT,Felsefe,"15–17. Yüzyıl Felsefesi: Hümanizm, Bilimsel Yöntem, Kartezyen Düşünce ve Hukuk Felsefesi",4,1,#/lesson?id=15-17-yuzyil-felsefesi,#/cheatsheets?topic=detail-110,TYT-FEL-13,Kitapçık dizini,Açık
+detail-111,aydinlanma-felsefesi,TYT,Felsefe,Aydınlanma Felsefesi,5,1,#/lesson?id=aydinlanma-felsefesi,#/cheatsheets?topic=detail-111,TYT-FEL-14,Kitapçık dizini,Açık
+detail-112,18-19-yuzyil-felsefesi,TYT,Felsefe,18–19. Yüzyıl Felsefesi: Akıl-Deney ve Birey-Devlet İlişkisi,5,1,#/lesson?id=18-19-yuzyil-felsefesi,#/cheatsheets?topic=detail-112,TYT-FEL-14,Kitapçık dizini,Açık
+detail-443,faraday-yasalari,AYT,Kimya,Elektroliz faraday yasaları,1,1,#/lesson?id=faraday-yasalari,#/cheatsheets?topic=detail-443,AYT-KIM-24,Kitapçık dizini,Açık
+detail-444,korozyon-katodik-koruma,AYT,Kimya,"Korozyon, Katodik Koruma",1,1,#/lesson?id=korozyon-katodik-koruma,#/cheatsheets?topic=detail-444,AYT-KIM-24,Kitapçık dizini,Açık
+detail-445,karbon-kimyasina-giris,AYT,Kimya,Karbon kimyasına giriş,4,1,#/lesson?id=karbon-kimyasina-giris,#/cheatsheets?topic=detail-445,"AYT-KIM-25, AYT-KIM-26",Kitapçık dizini,Açık
+detail-446,basit-ve-molekul-formul,AYT,Kimya,Basit ve Molekül Formül,7,1,#/lesson?id=basit-ve-molekul-formul,#/cheatsheets?topic=detail-446,AYT-KIM-25,Kitapçık dizini,Açık
+detail-447,hibritlesme,AYT,Kimya,Hibritleşme,5,1,#/lesson?id=hibritlesme,#/cheatsheets?topic=detail-447,AYT-KIM-27,Kitapçık dizini,Açık
+detail-448,molekul-geometrisi,AYT,Kimya,Molekül geometrisi,2,1,#/lesson?id=molekul-geometrisi,#/cheatsheets?topic=detail-448,AYT-KIM-27,Kitapçık dizini,Açık
+detail-113,cagdas-felsefe,TYT,Felsefe,Çağdaş Felsefe,8,1,#/lesson?id=cagdas-felsefe,#/cheatsheets?topic=detail-113,"TYT-FEL-14, TYT-FEL-15",Kitapçık dizini,Açık
+detail-467,ayt-esitsizlikler,AYT,Matematik,Eşitsizlikler,5,1,#/lesson?id=ayt-esitsizlikler,#/cheatsheets?topic=detail-467,"AYT-MAT-01, AYT-MAT-13",Kitapçık dizini,Açık
+detail-468,ayt-parabol,AYT,Matematik,Parabol,1,1,#/lesson?id=ayt-parabol,#/cheatsheets?topic=detail-468,AYT-MAT-11,Kitapçık dizini,Açık
+detail-391,su-dalgalarinda-kirinim,AYT,Fizik,Su dalgalarında kırınım,4,1,#/lesson?id=su-dalgalarinda-kirinim,#/cheatsheets?topic=detail-391,AYT-FIZ-23,Kitapçık dizini,Açık
+detail-392,su-dalgalarinda-girisim,AYT,Fizik,Su dalgalarında girişim,4,1,#/lesson?id=su-dalgalarinda-girisim,#/cheatsheets?topic=detail-392,AYT-FIZ-23,Kitapçık dizini,Açık
+detail-469,ayt-trigonometri,AYT,Matematik,Trigonometri,7,2,#/lesson?id=ayt-trigonometri,#/cheatsheets?topic=detail-469,"AYT-MAT-14, AYT-MAT-15, AYT-MAT-16",Kitapçık dizini,Açık
+detail-449,alkanlar,AYT,Kimya,Alkanlar,3,1,#/lesson?id=alkanlar,#/cheatsheets?topic=detail-449,"AYT-KIM-28, AYT-KIM-29",Kitapçık dizini,Açık
+detail-340,ayt-fermantasyon,AYT,Biyoloji,Fermentasyon,6,5,#/lesson?id=ayt-fermantasyon,#/cheatsheets?topic=detail-340,AYT-BIO-23,Kitapçık dizini,Açık
+detail-341,ayt-fotosentez-solunum,AYT,Biyoloji,Fotosentez - solunum ilişkisi,6,2,#/lesson?id=ayt-fotosentez-solunum,#/cheatsheets?topic=detail-341,AYT-BIO-24,Kitapçık dizini,Açık
+detail-342,ayt-meristem-doku,AYT,Biyoloji,Bitkisel Dokular - Meristem Doku,14,12,#/lesson?id=ayt-meristem-doku,#/cheatsheets?topic=detail-342,AYT-BIO-25,Kitapçık dizini,Açık
+detail-343,ayt-temel-doku,AYT,Biyoloji,Bitkisel Dokular - Temel Doku,9,8,#/lesson?id=ayt-temel-doku,#/cheatsheets?topic=detail-343,AYT-BIO-25,Kitapçık dizini,Açık
+detail-344,ayt-iletim-doku,AYT,Biyoloji,Bitkisel Dokular - İletim Doku,6,5,#/lesson?id=ayt-iletim-doku,#/cheatsheets?topic=detail-344,AYT-BIO-25,Kitapçık dizini,Açık
+detail-77,bilgi-ve-inanc,TYT,Din Kültürü,Bilgi ve inanç,4,1,#/lesson?id=bilgi-ve-inanc,#/cheatsheets?topic=detail-77,TYT-DIN-01,Kitapçık dizini,Açık
+detail-78,din-ve-islam,TYT,Din Kültürü,Din ve islam,4,1,#/lesson?id=din-ve-islam,#/cheatsheets?topic=detail-78,TYT-DIN-02,Kitapçık dizini,Açık
+detail-79,islam-ve-ibadet,TYT,Din Kültürü,İslam ve ibadet,6,2,#/lesson?id=islam-ve-ibadet,#/cheatsheets?topic=detail-79,TYT-DIN-03,Kitapçık dizini,Açık
+detail-80,ahlaki-tutum-ve-davranislar,TYT,Din Kültürü,Ahlak ve değerler - ahlaki tutum ve davranışlar,8,1,#/lesson?id=ahlaki-tutum-ve-davranislar,#/cheatsheets?topic=detail-80,TYT-DIN-09,Kitapçık dizini,Açık
+detail-450,ayt-sikloalkanlar,AYT,Kimya,Sikloalkanlar ve izomerlik,4,1,#/lesson?id=ayt-sikloalkanlar,#/cheatsheets?topic=detail-450,AYT-KIM-29,Kitapçık dizini,Açık
+detail-451,ayt-alkenler,AYT,Kimya,Alkenler,1,1,#/lesson?id=ayt-alkenler,#/cheatsheets?topic=detail-451,"AYT-KIM-28, AYT-KIM-29",Kitapçık dizini,Açık
+detail-81,genclik-ve-degerler,TYT,Din Kültürü,Gençlik ve Değerler,5,1,#/lesson?id=genclik-ve-degerler,#/cheatsheets?topic=detail-81,TYT-DIN-04,Başlık ve içerik karşılaştırması,Açık
+detail-82,gonul-cografyamiz,TYT,Din Kültürü,Gönül coğrafyamız,6,1,#/lesson?id=gonul-cografyamiz,#/cheatsheets?topic=detail-82,TYT-DIN-05,Kitapçık dizini,Açık
+detail-470,ayt-toplam-fark-yarim-aci,AYT,Matematik,Toplam-Fark ve Yarım Açı Formülleri,2,1,#/lesson?id=ayt-toplam-fark-yarim-aci,#/cheatsheets?topic=detail-470,AYT-MAT-16,Kitapçık dizini,Açık
+detail-393,isik-teorileri,AYT,Fizik,Işık teorileri,5,1,#/lesson?id=isik-teorileri,#/cheatsheets?topic=detail-393,AYT-FIZ-23,Kitapçık dizini,Açık
+detail-394,doppler-etkisi,AYT,Fizik,Doppler etkisi,6,3,#/lesson?id=doppler-etkisi,#/cheatsheets?topic=detail-394,AYT-FIZ-24,Kitapçık dizini,Açık
+detail-395,elektromanyetik-dalgalar,AYT,Fizik,Elektromanyetik dalgalar,4,1,#/lesson?id=elektromanyetik-dalgalar,#/cheatsheets?topic=detail-395,AYT-FIZ-25,Kitapçık dizini,Açık
+detail-396,atom-modelleri-fizik,AYT,Fizik,Atom modelleri,4,1,#/lesson?id=atom-modelleri-fizik,#/cheatsheets?topic=detail-396,AYT-FIZ-26,Kitapçık dizini,Açık
+detail-471,ayt-trigonometrik-denklemler,AYT,Matematik,Trigonometrik Denklemler,1,1,#/lesson?id=ayt-trigonometrik-denklemler,#/cheatsheets?topic=detail-471,AYT-MAT-17,Kitapçık dizini,Açık
+detail-278,paragrafta-soru-cevap,TYT,Türkçe,Paragrafta soru cevap,4,1,#/lesson?id=paragrafta-soru-cevap,#/cheatsheets?topic=detail-278,"TYT-TUR-05, TYT-TUR-06",Kitapçık dizini,Açık
+detail-279,paragrafta-roportaj,TYT,Türkçe,Paragrafta röportaj,4,1,#/lesson?id=paragrafta-roportaj,#/cheatsheets?topic=detail-279,"TYT-TUR-05, TYT-TUR-07",Kitapçık dizini,Açık
+detail-345,bitki-ortu-doku,AYT,Biyoloji,Bitkisel Dokular - Örtü Doku,14,12,#/lesson?id=bitki-ortu-doku,#/cheatsheets?topic=detail-345,AYT-BIO-25,Başlık ve içerik karşılaştırması,Açık
+detail-452,ayt-alkinler,AYT,Kimya,Alkinler,4,1,#/lesson?id=ayt-alkinler,#/cheatsheets?topic=detail-452,AYT-KIM-28,Kitapçık dizini,Açık
+detail-453,ayt-arenler,AYT,Kimya,Aromatik bileşikler /arenler,4,1,#/lesson?id=ayt-arenler,#/cheatsheets?topic=detail-453,AYT-KIM-28,Kitapçık dizini,Açık
+detail-454,ayt-alkoller,AYT,Kimya,Fonksiyonel gruplar / alkoller,2,1,#/lesson?id=ayt-alkoller,#/cheatsheets?topic=detail-454,AYT-KIM-30,Kitapçık dizini,Açık
+detail-472,ayt-logaritma,AYT,Matematik,Logaritma,2,1,#/lesson?id=ayt-logaritma,#/cheatsheets?topic=detail-472,"AYT-MAT-19, AYT-MAT-20",Kitapçık dizini,Açık
+detail-83,din-ve-hayat,TYT,Din Kültürü,Din ve hayat,6,1,#/lesson?id=din-ve-hayat,#/cheatsheets?topic=detail-83,TYT-DIN-08,Kitapçık dizini,Açık
+detail-84,hz-muhammed-ve-gencler,TYT,Din Kültürü,Hz. muhammed ve gençler,1,1,#/lesson?id=hz-muhammed-ve-gencler,#/cheatsheets?topic=detail-84,TYT-DIN-07,Kitapçık dizini,Açık
+detail-85,allah-ve-insan-iliskisi,TYT,Din Kültürü,Allah ve insan ilişkisi,6,1,#/lesson?id=allah-ve-insan-iliskisi,#/cheatsheets?topic=detail-85,TYT-DIN-06,Kitapçık dizini,Açık
+detail-86,islam-dusuncesinde-mezhepler,TYT,Din Kültürü,İslam düşüncesinde mezhepler,3,2,#/lesson?id=islam-dusuncesinde-mezhepler,#/cheatsheets?topic=detail-86,TYT-DIN-10,Kitapçık dizini,Açık
+detail-87,kur-ana-gore-hz-muhammed,TYT,Din Kültürü,Kur'ana göre hz.muhammed,4,1,#/lesson?id=kur-ana-gore-hz-muhammed,#/cheatsheets?topic=detail-87,TYT-DIN-12,Kitapçık dizini,Açık
+detail-346,bitki-kok-anatomisi,AYT,Biyoloji,Bitkisel Organlar - Kök,8,8,#/lesson?id=bitki-kok-anatomisi,#/cheatsheets?topic=detail-346,AYT-BIO-25,Başlık ve içerik karşılaştırması,Açık
+detail-473,ayt-diziler,AYT,Matematik,Diziler,1,1,#/lesson?id=ayt-diziler,#/cheatsheets?topic=detail-473,"AYT-MAT-21, AYT-MAT-22",Kitapçık dizini,Açık
+detail-474,ayt-limit-sureklilik,AYT,Matematik,Limit ve süreklilik,5,3,#/lesson?id=ayt-limit-sureklilik,#/cheatsheets?topic=detail-474,"AYT-MAT-26, AYT-MAT-27",Kitapçık dizini,Açık
+detail-88,kur-anda-gecen-bazi-kavramlar,TYT,Din Kültürü,Kur'anda geçen bazı kavramlar,4,1,#/lesson?id=kur-anda-gecen-bazi-kavramlar,#/cheatsheets?topic=detail-88,TYT-DIN-13,Kitapçık dizini,Açık
+detail-89,inanc-ile-ilgili-meseleler,TYT,Din Kültürü,İnanç ile ilgili meseleler,4,1,#/lesson?id=inanc-ile-ilgili-meseleler,#/cheatsheets?topic=detail-89,TYT-DIN-14,Kitapçık dizini,Açık
+detail-90,dunya-ve-ahiret,TYT,Din Kültürü,Dünya ve ahiret,4,1,#/lesson?id=dunya-ve-ahiret,#/cheatsheets?topic=detail-90,TYT-DIN-11,Kitapçık dizini,Açık
+detail-280,paragrafta-coklu-sorular,TYT,Türkçe,Paragrafta çoklu sorular,4,1,#/lesson?id=paragrafta-coklu-sorular,#/cheatsheets?topic=detail-280,"TYT-TUR-01, TYT-TUR-04, TYT-TUR-05, TYT-TUR-06",Kitapçık dizini,Açık
+detail-281,paragrafta-konu,TYT,Türkçe,Paragrafta konu,3,1,#/lesson?id=paragrafta-konu,#/cheatsheets?topic=detail-281,TYT-TUR-05,Başlık ve içerik karşılaştırması,Açık
+detail-347,ayt-govde-yapisi,AYT,Biyoloji,Bitkisel Organlar - Gövde,14,11,#/lesson?id=ayt-govde-yapisi,#/cheatsheets?topic=detail-347,AYT-BIO-25,Başlık ve içerik karşılaştırması,Açık
+detail-348,ayt-yaprak-yapisi,AYT,Biyoloji,Bitkisel Organlar - Yaprak,13,9,#/lesson?id=ayt-yaprak-yapisi,#/cheatsheets?topic=detail-348,AYT-BIO-25,Kitapçık dizini,Açık
+detail-349,bitki-madde-tasinmasi,AYT,Biyoloji,Bitkilerde Madde Taşınması,10,9,#/lesson?id=bitki-madde-tasinmasi,#/cheatsheets?topic=detail-349,AYT-BIO-26,Kitapçık dizini,Açık
+detail-350,stoma-nodul-mikoriza,AYT,Biyoloji,"Bitkilerde Stoma, Nodül ve Mikoriza",13,8,#/lesson?id=stoma-nodul-mikoriza,#/cheatsheets?topic=detail-350,AYT-BIO-26,Kitapçık dizini,Açık
+detail-397,buyuk-patlama-atomalti,AYT,Fizik,Bigbang teorisi ve atomaltı parçacıklar,5,1,#/lesson?id=buyuk-patlama-atomalti,#/cheatsheets?topic=detail-397,AYT-FIZ-27,Kitapçık dizini,Açık
+detail-398,radyoaktivite,AYT,Fizik,Radyoaktivite,2,1,#/lesson?id=radyoaktivite,#/cheatsheets?topic=detail-398,AYT-FIZ-28,Kitapçık dizini,Açık
+detail-475,ayt-turev-alma-kurallari,AYT,Matematik,Türev Alma Kuralları,2,1,#/lesson?id=ayt-turev-alma-kurallari,#/cheatsheets?topic=detail-475,AYT-MAT-29,Kitapçık dizini,Açık
+detail-476,turev-teget,AYT,Matematik,Türevin Geometrik Yorumu,7,5,#/lesson?id=turev-teget,#/cheatsheets?topic=detail-476,"AYT-MAT-28, AYT-MAT-30, AYT-MAT-31, AYT-MAT-32",Kitapçık dizini,Açık
+detail-399,ozel-gorelilik,AYT,Fizik,Modern fizik izafiyet teorisi,4,1,#/lesson?id=ozel-gorelilik,#/cheatsheets?topic=detail-399,AYT-FIZ-29,Kitapçık dizini,Açık
+detail-400,siyah-cisim-foton,AYT,Fizik,Siyah cisim ışıması ve foton,5,1,#/lesson?id=siyah-cisim-foton,#/cheatsheets?topic=detail-400,AYT-FIZ-30,Kitapçık dizini,Açık
+detail-401,fotoelektrik-olay,AYT,Fizik,Fotoelektrik olay,4,4,#/lesson?id=fotoelektrik-olay,#/cheatsheets?topic=detail-401,AYT-FIZ-30,Kitapçık dizini,Açık
+detail-351,bitki-hormonlari,AYT,Biyoloji,Bitkisel Hormonlar,14,11,#/lesson?id=bitki-hormonlari,#/cheatsheets?topic=detail-351,AYT-BIO-27,Kitapçık dizini,Açık
+detail-352,bitkilerde-hareket,AYT,Biyoloji,Bitkilerde Hareket,15,14,#/lesson?id=bitkilerde-hareket,#/cheatsheets?topic=detail-352,AYT-BIO-27,Kitapçık dizini,Açık
+detail-353,bitki-fotoperiyodizm,AYT,Biyoloji,Fotoperiyodizm,11,6,#/lesson?id=bitki-fotoperiyodizm,#/cheatsheets?topic=detail-353,AYT-BIO-27,Başlık ve içerik karşılaştırması,Açık
+detail-354,cicek-yapisi-ureme,AYT,Biyoloji,Bitkilerde Üreme Çiçek Yapısı,15,11,#/lesson?id=cicek-yapisi-ureme,#/cheatsheets?topic=detail-354,AYT-BIO-28,Kitapçık dizini,Açık
+detail-355,bitki-tozlasma,AYT,Biyoloji,Bitkilerde Üreme Tozlaşma,6,2,#/lesson?id=bitki-tozlasma,#/cheatsheets?topic=detail-355,AYT-BIO-28,Başlık ve içerik karşılaştırması,Açık
+detail-91,yahudilik-ve-hristiyanlik,TYT,Din Kültürü,Yahudilik ve hristiyanlık,3,1,#/lesson?id=yahudilik-ve-hristiyanlik,#/cheatsheets?topic=detail-91,TYT-DIN-15,Başlık ve içerik karşılaştırması,Açık
+detail-92,islam-ve-bilim,TYT,Din Kültürü,İslam ve bilim,4,1,#/lesson?id=islam-ve-bilim,#/cheatsheets?topic=detail-92,TYT-DIN-16,Kitapçık dizini,Açık
+detail-93,anadoluda-islam,TYT,Din Kültürü,Anadoluda islam,9,1,#/lesson?id=anadoluda-islam,#/cheatsheets?topic=detail-93,TYT-DIN-17,Kitapçık dizini,Açık
+detail-455,ayt-alkol-eldesi-tepkimeleri,AYT,Kimya,Alkollerin eldesi ve kimyasal tepkimeleri,1,1,#/lesson?id=ayt-alkol-eldesi-tepkimeleri,#/cheatsheets?topic=detail-455,AYT-KIM-30,Başlık ve içerik karşılaştırması,Açık
+detail-456,ayt-eterler,AYT,Kimya,Eterler,1,1,#/lesson?id=ayt-eterler,#/cheatsheets?topic=detail-456,AYT-KIM-30,Kitapçık dizini,Açık
+detail-457,ayt-aldehit-keton,AYT,Kimya,Aldehit ve ketonlar,1,1,#/lesson?id=ayt-aldehit-keton,#/cheatsheets?topic=detail-457,AYT-KIM-31,Kitapçık dizini,Açık
+detail-458,ayt-karboksilik-asitler,AYT,Kimya,Karboksilik asitler,1,1,#/lesson?id=ayt-karboksilik-asitler,#/cheatsheets?topic=detail-458,AYT-KIM-32,Kitapçık dizini,Açık
+detail-459,ayt-esterler,AYT,Kimya,Esterler,1,1,#/lesson?id=ayt-esterler,#/cheatsheets?topic=detail-459,AYT-KIM-32,Kitapçık dizini,Açık
+detail-402,compton-debroglie,AYT,Fizik,Compton Saçılması ve De Broglie Dalga Boyu,4,1,#/lesson?id=compton-debroglie,#/cheatsheets?topic=detail-402,AYT-FIZ-31,Kitapçık dizini,Açık
+detail-403,modern-fizik-teknoloji,AYT,Fizik,Modern fiziğin teknolojideki uygulamaları,6,1,#/lesson?id=modern-fizik-teknoloji,#/cheatsheets?topic=detail-403,AYT-FIZ-32,Kitapçık dizini,Açık
+detail-282,metin-tablo-gorsel-yorumlama,TYT,Türkçe,"Metin, Tablo ve Görsel Yorumlama",7,2,#/lesson?id=metin-tablo-gorsel-yorumlama,#/cheatsheets?topic=detail-282,TYT-TUR-22,Kitapçık dizini,Açık
+detail-477,ayt-belirsiz-integral,AYT,Matematik,Belirsiz İntegral,1,1,#/lesson?id=ayt-belirsiz-integral,#/cheatsheets?topic=detail-477,"AYT-MAT-33, AYT-MAT-34",Kitapçık dizini,Açık
+detail-478,ayt-belirli-integral,AYT,Matematik,Belirli İntegral,4,2,#/lesson?id=ayt-belirli-integral,#/cheatsheets?topic=detail-478,"AYT-MAT-34, AYT-MAT-35",Kitapçık dizini,Açık
+detail-479,ayt-alan-riemann,AYT,Matematik,Alan ve Riemann,6,2,#/lesson?id=ayt-alan-riemann,#/cheatsheets?topic=detail-479,"AYT-MAT-31, AYT-MAT-36",Kitapçık dizini,Açık
+detail-460,ayt-enerji-kaynaklari-gelismeler,AYT,Kimya,Enerji Kaynakları ve Bilimsel Gelişmeler,1,1,#/lesson?id=ayt-enerji-kaynaklari-gelismeler,#/cheatsheets?topic=detail-460,"AYT-KIM-33, AYT-KIM-34",Başlık ve içerik karşılaştırması,Açık
+detail-94,islam-dusuncesinde-tasavvufi-yorumlar,TYT,Din Kültürü,İslam düşüncesinde tasavvufi yorumlar,9,1,#/lesson?id=islam-dusuncesinde-tasavvufi-yorumlar,#/cheatsheets?topic=detail-94,TYT-DIN-17,Kitapçık dizini,Açık
+detail-95,guncel-dini-meseleler,TYT,Din Kültürü,Güncel dini meseleler,7,1,#/lesson?id=guncel-dini-meseleler,#/cheatsheets?topic=detail-95,TYT-DIN-18,Kitapçık dizini,Açık
+detail-96,hint-ve-cin-dinleri,TYT,Din Kültürü,Hint ve çin dinleri,4,1,#/lesson?id=hint-ve-cin-dinleri,#/cheatsheets?topic=detail-96,TYT-DIN-19,Başlık ve içerik karşılaştırması,Açık
+detail-461,ayt-surdurulebilirlik-geri-donusum,AYT,Kimya,Sürdürülebilirlik ve Geri Dönüşüm,1,1,#/lesson?id=ayt-surdurulebilirlik-geri-donusum,#/cheatsheets?topic=detail-461,AYT-KIM-33,Başlık ve içerik karşılaştırması,Açık
+detail-462,ayt-nanoteknoloji-gelismeler,AYT,Kimya,Nanoteknoloji ve Bilimsel Gelişmeler,1,1,#/lesson?id=ayt-nanoteknoloji-gelismeler,#/cheatsheets?topic=detail-462,AYT-KIM-34,Başlık ve içerik karşılaştırması,Açık
+detail-356,bitkilerde-dollenme-cimlenme,AYT,Biyoloji,Bitkilerde Döllenme ve Çimlenme,17,14,#/lesson?id=bitkilerde-dollenme-cimlenme,#/cheatsheets?topic=detail-356,AYT-BIO-28,Kitapçık dizini,Açık
+detail-357,canlilar-ve-cevre,AYT,Biyoloji,Canlılar ve Çevre,20,15,#/lesson?id=canlilar-ve-cevre,#/cheatsheets?topic=detail-357,"AYT-BIO-10, AYT-BIO-29",Kitapçık dizini,Açık
+topic-tyt-geo-temel-acilar-031,tyt-geo-temel-acilar-031,TYT,Geometri,Temel açılar ve paralel doğrular,9,1,#/lesson?id=tyt-geo-temel-acilar-031,#/cheatsheets?topic=topic-tyt-geo-temel-acilar-031,"TYT-GEO-01, TYT-GEO-02",Kitapçık dizini,Açık
+topic-tyt-geo-ucgende-acilar-031,tyt-geo-ucgende-acilar-031,TYT,Geometri,Üçgende açılar,12,5,#/lesson?id=tyt-geo-ucgende-acilar-031,#/cheatsheets?topic=topic-tyt-geo-ucgende-acilar-031,TYT-GEO-03,Kitapçık dizini,Açık
+topic-tyt-geo-ucgen-esitsizligi-031,tyt-geo-ucgen-esitsizligi-031,TYT,Geometri,Üçgen eşitsizliği ve açı–kenar ilişkisi,9,2,#/lesson?id=tyt-geo-ucgen-esitsizligi-031,#/cheatsheets?topic=topic-tyt-geo-ucgen-esitsizligi-031,TYT-GEO-04,Kitapçık dizini,Açık
+topic-tyt-geo-dik-ucgen-031,tyt-geo-dik-ucgen-031,TYT,Geometri,Dik üçgen: Pisagor ve Öklid,31,23,#/lesson?id=tyt-geo-dik-ucgen-031,#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031,TYT-GEO-05,Kitapçık dizini,Açık
+topic-tyt-geo-eslik-benzerlik-031,tyt-geo-eslik-benzerlik-031,TYT,Geometri,Üçgenlerde eşlik ve benzerlik,30,23,#/lesson?id=tyt-geo-eslik-benzerlik-031,#/cheatsheets?topic=topic-tyt-geo-eslik-benzerlik-031,TYT-GEO-07,Kitapçık dizini,Açık
+topic-tyt-geo-ucgen-merkezleri-031,tyt-geo-ucgen-merkezleri-031,TYT,Geometri,Üçgende yardımcı elemanlar ve merkezler,13,5,#/lesson?id=tyt-geo-ucgen-merkezleri-031,#/cheatsheets?topic=topic-tyt-geo-ucgen-merkezleri-031,TYT-GEO-08,Kitapçık dizini,Açık
+topic-tyt-geo-cokgenler-032,tyt-geo-cokgenler-032,TYT,Geometri,"Çokgenler: açı, köşegen ve düzgünlük",13,4,#/lesson?id=tyt-geo-cokgenler-032,#/cheatsheets?topic=topic-tyt-geo-cokgenler-032,TYT-GEO-11,Kitapçık dizini,Açık
+topic-tyt-geo-dortgen-hiyerarsi-032,tyt-geo-dortgen-hiyerarsi-032,TYT,Geometri,Dörtgenlerin özellikleri ve aile ilişkileri,15,4,#/lesson?id=tyt-geo-dortgen-hiyerarsi-032,#/cheatsheets?topic=topic-tyt-geo-dortgen-hiyerarsi-032,TYT-GEO-12,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-geo-yamuk-deltoid-032,tyt-geo-yamuk-deltoid-032,TYT,Geometri,Yamuk ve deltoid,12,4,#/lesson?id=tyt-geo-yamuk-deltoid-032,#/cheatsheets?topic=topic-tyt-geo-yamuk-deltoid-032,TYT-GEO-12,Kitapçık dizini,Açık
+topic-tyt-geo-paralelkenar-ozel-dortgenler-032,tyt-geo-paralelkenar-ozel-dortgenler-032,TYT,Geometri,"Paralelkenar, dikdörtgen, eşkenar dörtgen ve kare",14,7,#/lesson?id=tyt-geo-paralelkenar-ozel-dortgenler-032,#/cheatsheets?topic=topic-tyt-geo-paralelkenar-ozel-dortgenler-032,TYT-GEO-12,Kitapçık dizini,Açık
+topic-tyt-geo-dik-prizmalar-032,tyt-geo-dik-prizmalar-032,TYT,Geometri,"Dik prizmalar: açınım, alan ve hacim",17,9,#/lesson?id=tyt-geo-dik-prizmalar-032,#/cheatsheets?topic=topic-tyt-geo-dik-prizmalar-032,TYT-GEO-15,Kitapçık dizini,Açık
+topic-tyt-geo-piramitler-032,tyt-geo-piramitler-032,TYT,Geometri,"Piramitler: yükseklik, yüzey ve kesit",10,2,#/lesson?id=tyt-geo-piramitler-032,#/cheatsheets?topic=topic-tyt-geo-piramitler-032,TYT-GEO-15,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-geo-acilar-kaynak-pekitirme-032,tyt-geo-acilar-kaynak-pekitirme-032,TYT,Geometri,Geometrinin dili: kaynakla pekiştirme,10,2,#/lesson?id=tyt-geo-acilar-kaynak-pekitirme-032,#/cheatsheets?topic=topic-tyt-geo-acilar-kaynak-pekitirme-032,TYT-GEO-01,Kitapçık dizini,Açık
+topic-tyt-mat-asal-kaynak-032,tyt-mat-asal-kaynak-032,TYT,Matematik,Asal sayılar: elekten kaynak sorularına,8,1,#/lesson?id=tyt-mat-asal-kaynak-032,#/cheatsheets?topic=topic-tyt-mat-asal-kaynak-032,TYT-MAT-04,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-faktoriyel-kaynak-033,tyt-mat-faktoriyel-kaynak-033,TYT,Matematik,Faktöriyel: çarpımdan kaynak problemlerine,6,1,#/lesson?id=tyt-mat-faktoriyel-kaynak-033,#/cheatsheets?topic=topic-tyt-mat-faktoriyel-kaynak-033,TYT-MAT-26,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-ebob-ekok-kaynak-034,tyt-mat-ebob-ekok-kaynak-034,TYT,Matematik,EBOB ve EKOK: ortak birimden kaynak problemlerine,8,3,#/lesson?id=tyt-mat-ebob-ekok-kaynak-034,#/cheatsheets?topic=topic-tyt-mat-ebob-ekok-kaynak-034,TYT-MAT-05,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-rasyonel-kaynak-035,tyt-mat-rasyonel-kaynak-035,TYT,Matematik,"Rasyonel sayılar: bütün, işlem ve kaynak problemleri",6,1,#/lesson?id=tyt-mat-rasyonel-kaynak-035,#/cheatsheets?topic=topic-tyt-mat-rasyonel-kaynak-035,TYT-MAT-06,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-dogrusal-denklemler-kaynak-036,tyt-mat-dogrusal-denklemler-kaynak-036,TYT,Matematik,"Birinci dereceden denklemler: eşitliği koru, modeli kur",5,1,#/lesson?id=tyt-mat-dogrusal-denklemler-kaynak-036,#/cheatsheets?topic=topic-tyt-mat-dogrusal-denklemler-kaynak-036,TYT-MAT-07,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-basit-esitsizlikler-kaynak-037,tyt-mat-basit-esitsizlikler-kaynak-037,TYT,Matematik,"Basit eşitsizlikler: sırayı koru, bütün çözümü gör",8,1,#/lesson?id=tyt-mat-basit-esitsizlikler-kaynak-037,#/cheatsheets?topic=topic-tyt-mat-basit-esitsizlikler-kaynak-037,TYT-MAT-08,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-mutlak-deger-kaynak-038,tyt-mat-mutlak-deger-kaynak-038,TYT,Matematik,"Mutlak değer: uzaklık, koşul ve grafiğin mantığı",3,1,#/lesson?id=tyt-mat-mutlak-deger-kaynak-038,#/cheatsheets?topic=topic-tyt-mat-mutlak-deger-kaynak-038,TYT-MAT-09,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-uslu-sayilar-kaynak-039,tyt-mat-uslu-sayilar-kaynak-039,TYT,Matematik,"Üslü sayılar: çarpan, koşul ve ölçeğin mantığı",13,8,#/lesson?id=tyt-mat-uslu-sayilar-kaynak-039,#/cheatsheets?topic=topic-tyt-mat-uslu-sayilar-kaynak-039,TYT-MAT-10,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-geo-cember-aci-040,tyt-geo-cember-aci-040,TYT,Geometri,"Çemberde açı, kiriş ve teğet",17,7,#/lesson?id=tyt-geo-cember-aci-040,#/cheatsheets?topic=topic-tyt-geo-cember-aci-040,TYT-GEO-13,Kitapçık dizini,Açık
+topic-tyt-geo-daire-040,tyt-geo-daire-040,TYT,Geometri,"Daire, daire dilimi, çevre ve alan",13,4,#/lesson?id=tyt-geo-daire-040,#/cheatsheets?topic=topic-tyt-geo-daire-040,TYT-GEO-14,Kitapçık dizini,Açık
+topic-tyt-geo-silindir-koni-kure-040,tyt-geo-silindir-koni-kure-040,TYT,Geometri,"Silindir, koni ve küre",16,7,#/lesson?id=tyt-geo-silindir-koni-kure-040,#/cheatsheets?topic=topic-tyt-geo-silindir-koni-kure-040,TYT-GEO-15,Kitapçık dizini,Açık
+topic-tyt-geo-trigonometrik-oranlar-040,tyt-geo-trigonometrik-oranlar-040,TYT,Geometri,Dik üçgende trigonometrik oranlar,12,2,#/lesson?id=tyt-geo-trigonometrik-oranlar-040,#/cheatsheets?topic=topic-tyt-geo-trigonometrik-oranlar-040,TYT-GEO-09,Başlık ve içerik karşılaştırması,Açık
+lesson:alan-donusumleri,alan-donusumleri,TYT,Geometri,Üçgen ve paralelkenarda alan,10,1,#/lesson?id=alan-donusumleri,#/cheatsheets?topic=lesson:alan-donusumleri,TYT-GEO-10,Kitapçık dizini,Açık
+topic-tyt-mat-permutasyon-kaynak-032,tyt-mat-permutasyon-kaynak-032,TYT,Matematik,Permütasyon,11,6,#/lesson?id=tyt-mat-permutasyon-kaynak-032,#/cheatsheets?topic=topic-tyt-mat-permutasyon-kaynak-032,TYT-MAT-26,Kitapçık dizini,Açık
+topic-tyt-mat-tekrarli-permutasyon-kaynak-033,tyt-mat-tekrarli-permutasyon-kaynak-033,TYT,Matematik,Tekrarlı permütasyon,6,1,#/lesson?id=tyt-mat-tekrarli-permutasyon-kaynak-033,#/cheatsheets?topic=topic-tyt-mat-tekrarli-permutasyon-kaynak-033,TYT-MAT-26,Başlık ve içerik karşılaştırması,Açık
+topic-tyt-mat-kombinasyon-kaynak-034,tyt-mat-kombinasyon-kaynak-034,TYT,Matematik,Kombinasyon,7,2,#/lesson?id=tyt-mat-kombinasyon-kaynak-034,#/cheatsheets?topic=topic-tyt-mat-kombinasyon-kaynak-034,"TYT-MAT-26, TYT-MAT-27",Kitapçık dizini,Açık
+topic-tyt-mat-binom-kaynak-035,tyt-mat-binom-kaynak-035,TYT,Matematik,Binom açılımı,7,3,#/lesson?id=tyt-mat-binom-kaynak-035,#/cheatsheets?topic=topic-tyt-mat-binom-kaynak-035,TYT-MAT-26,Kitapçık dizini,Açık
+topic-tyt-mat-olasilik-kaynak-036,tyt-mat-olasilik-kaynak-036,TYT,Matematik,Olasılık,11,6,#/lesson?id=tyt-mat-olasilik-kaynak-036,#/cheatsheets?topic=topic-tyt-mat-olasilik-kaynak-036,TYT-MAT-28,Kitapçık dizini,Açık
+topic-ayt-geo-kati-kesit-yerlesim-f5c,ayt-geo-kati-kesit-yerlesim-f5c,AYT,Geometri,"Katı cisimlerde kesit, iç teğet ve çevrel küre",9,4,#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c,#/cheatsheets?topic=topic-ayt-geo-kati-kesit-yerlesim-f5c,AYT-GEO-07,Başlık ve içerik karşılaştırması,Açık
+topic-ayt-geo-kesik-donel-birlesik-f5c,ayt-geo-kesik-donel-birlesik-f5c,AYT,Geometri,"Kesik koni, dönel ve birleşik cisimler",8,4,#/lesson?id=ayt-geo-kesik-donel-birlesik-f5c,#/cheatsheets?topic=topic-ayt-geo-kesik-donel-birlesik-f5c,AYT-GEO-07,Başlık ve içerik karşılaştırması,Açık
+topic-ayt-mat-turev-uygulamalari-f5c,ayt-mat-turev-uygulamalari-f5c,AYT,Matematik,"Türevin uygulamaları: artma-azalma, ekstremum ve optimizasyon",7,4,#/lesson?id=ayt-mat-turev-uygulamalari-f5c,#/cheatsheets?topic=topic-ayt-mat-turev-uygulamalari-f5c,"AYT-MAT-31, AYT-MAT-32",Başlık ve içerik karşılaştırması,Açık
