@@ -15,6 +15,10 @@ export function beforeFoundation031Registration(source: string): string {
   // Reverse only additive registration lines; every earlier byte is
   // still compared with the unchanged historical SHA-256 by the source gate.
   return source
+    // This later registration appends one subject and one lesson; the historical source hash stays fixed.
+    .replace('import { poetryLesson, poetrySubject } from "../learning/poetryLesson";\n', "")
+    .replace("  poetrySubject,\n", "")
+    .replace("  poetryLesson,\n", "")
     // Forge F5c: appended AYT topics (katı cisimler, türev uygulamaları) are additive.
     .replace('import { forge5cLessons } from "../learning/forge5cTopics";\n', "")
     .replace("  // Forge F5c: yeni konular listenin sonuna eklenir.\n  ...forge5cLessons,\n", "")
