@@ -1,3 +1,5 @@
+import WordContextFigure from "../WordContextFigure";
+import { wordContextTitle } from "../wordContext";
 import ContourProfileFigure from "../ContourProfileFigure";
 import { contourProfileTitle } from "../contourProfile";
 import LensRailFigure from "../LensRailFigure";
@@ -1114,6 +1116,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 };
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
