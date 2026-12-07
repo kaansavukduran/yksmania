@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
-import { lessons } from "../src/domain/content";
+import { lessons, subjects } from "../src/domain/content";
 import curriculum from "../src/data/curriculum.json";
 import { lessonGuides } from "../src/learning/guides";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
@@ -17,7 +17,7 @@ import { recallCheckCount, recallCheckLessonCount } from "../src/learning/recall
  * numbers cannot drift. `npm run progress` rewrites docs/ILERLEME.json and
  * docs/ILERLEME.md; the plain test run fails if they are stale.
  */
-const SUBJECTS: [id: string, name: string, sheets: number][] = [
+const SHEET_INVENTORY: [id: string, name: string, sheets: number][] = [
   ["tyt-turkce", "TYT Türkçe", 33],
   ["tyt-matematik", "TYT Matematik", 38],
   ["tyt-geometri", "TYT Geometri", 32],
@@ -44,7 +44,7 @@ function compute() {
   const sheetsDone: Record<string, number> = {};
   for (const m of ledger.matchAll(/^\| \d{3} (TYT|AYT) (\S+(?: Kültürü)?) – [^|]*\(kopya kâğıdı\)/gm)) {
     const key = `${m[1]} ${m[2]}`.replace("Din Kültürü", "Din");
-    const id = SUBJECTS.find(([, name]) => name === key)?.[0];
+    const id = SHEET_INVENTORY.find(([, name]) => name === key)?.[0];
     if (id) sheetsDone[id] = (sheetsDone[id] ?? 0) + 1;
   }
   const pdf = ledger.match(/Okunduğu doğrulanan PDF toplamı[^|]*\|\s*(\d+) \/ ([\d.]+)/);
@@ -70,7 +70,11 @@ function compute() {
   for (const file of [...readdirSync(figureDir).map((f) => `${figureDir}/${f}`), "src/learning/questionTactics.ts"])
     if (file.endsWith(".ts")) for (const m of readFileSync(file, "utf8").matchAll(cite)) cited.add(m[0]);
 
-  const rows = SUBJECTS.map(([id, name, sheets]) => {
+  const rows = subjects.map((subject) => {
+    const { id } = subject;
+    const entry = SHEET_INVENTORY.find(([sourceId]) => sourceId === id);
+    const name = entry?.[1] ?? subject.exam + " " + subject.name.tr;
+    const sheets = entry?.[2] ?? null;
     const ls = lessons.filter((l) => l.subjectId === id);
     const questions = ls.flatMap((l) => l.questions);
     const stepped = questions.filter((raw) => {
@@ -97,14 +101,14 @@ function compute() {
       figures: ls.reduce((n, l) => n + Object.keys(sectionFigures[l.id] ?? {}).length, 0),
       questions: questions.length,
       stepped,
-      sheetsDone: sheetsDone[id] ?? 0,
+      sheetsDone: sheets === null ? null : (sheetsDone[id] ?? 0),
       sheets,
       osymQuestions: osymMine.length,
       osymBooklets: new Set(osymMine.map((r) => `${r.y}-${r.e}`)).size,
       open: ls.length - questionSets - figureLessons,
     };
   });
-  const sum = (k: keyof (typeof rows)[number]) => rows.reduce((n, r) => n + (r[k] as number), 0);
+  const sum = (k: keyof (typeof rows)[number]) => rows.reduce((n, r) => n + Number(r[k] ?? 0), 0);
   if (sum("sheets") !== Number(sheetTotals[1]) || sum("sheetsDone") !== Number(sheetTotals[2])) {
     throw new Error("Kopya kâğıdı kayıtları beyan edilen toplamla eşleşmiyor.");
   }
@@ -159,7 +163,7 @@ function markdown(data: ReturnType<typeof compute>) {
   ];
   const body = data.rows.map(
     (r) =>
-      `| ${r.name} | ${r.readyLessons} / ${r.topics} | ${r.figureLessons} · ${r.figures} | ${frac(r.stepped, r.questions)} | ${frac(r.sheetsDone, r.sheets)} | ${r.osymQuestions ? `${tr(r.osymQuestions)} soru · ${r.osymBooklets} kitapçık` : "0"} | ${r.open} |`,
+      `| ${r.name} | ${r.readyLessons} / ${r.topics} | ${r.figureLessons} · ${r.figures} | ${frac(r.stepped, r.questions)} | ${r.sheets === null || r.sheetsDone === null ? "Kaynak sayımı bekliyor" : frac(r.sheetsDone, r.sheets)} | ${r.osymQuestions ? `${tr(r.osymQuestions)} soru · ${r.osymBooklets} kitapçık` : "0"} | ${r.open} |`,
   );
   const x = data.exams;
   body.push(
@@ -178,7 +182,7 @@ function markdown(data: ReturnType<typeof compute>) {
     "| Öğretici laboratuvar kabulü, bütün konu envanteri | Doğrulanmadı |",
     `| Ara hatırlama (mikro ritim): ders · soru | ${frac(t.recallLessons, t.readyLessons)} · ${tr(t.recallChecks)} soru |`,
     `| Gösterim onarımı: soru alanı · ders paragrafı | ${tr(t.displayFixCards)} · ${tr(t.displayFixParagraphs)} |`,
-    `| Kopya kâğıdı (kısmi aktarım / toplam) | ${frac(t.sheetsDone, t.sheets)} |`,
+    `| Kopya kâğıdı (kısmi aktarım / sayımı bulunan kaynaklar) | ${frac(t.sheetsDone, t.sheets)} |`,
     `| Resmî ana başlık · anlatımlı konu · hazır anlatım | ${t.officialHeadings} · ${t.topics} · ${t.readyLessons} |`,
     `| İleri ve kaynak soru seti (anlatımı ana konusunda) | ${t.questionSets} |`,
   ];
@@ -188,6 +192,10 @@ function markdown(data: ReturnType<typeof compute>) {
 describe("ilerleme tablosu", () => {
   it("docs/ILERLEME.json and docs/ILERLEME.md match the code", () => {
     const data = compute();
+    expect(data.totals.questions).toBe(lessons.reduce((n, lesson) => n + lesson.questions.length, 0));
+    expect(data.rows.find((row) => row.id === "ayt-edebiyat")).toMatchObject({
+      topics: 1, questions: 5, sheets: null, sheetsDone: null,
+    });
     const json = JSON.stringify(data, null, 1) + "\n";
     const md = `# İlerleme tablosu\n\nBu dosya \`npm run progress\` ile koddan üretilir; elle düzenlenmez.\n\n${markdown(data)}`;
     if (process.env.UPDATE_PROGRESS) {
