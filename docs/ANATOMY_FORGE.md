@@ -1,0 +1,160 @@
+# Anatomy ile ünite geliştirme planı
+
+## Başlangıç
+
+PR #45 ders oynatıcısını, Akademi yolunu ve üç yeni AYT konusunu getiriyor. Adayı gerçek ders sayfasında doğrula, gerekli denetimlerden geçen sürümü ana dala al, sonra iki üretim adresinde dersin açıldığını ve beklenen sürümün geldiğini ayrı ayrı kaydet. Yeni sahneleri bu yayını izleyen küçük içerik gruplarında geliştir. [PR #45](https://github.com/kaansavukduran/yksmania/pull/45) · [Yayın düzeni](../LORE/OPS.md)
+
+## Kapsamın ölçümü
+
+Ana başlıkları müfredat kimliğiyle, ayrıntılı başlıkları çalışma planındaki kimlikle, öğrenciye açılacak içeriği ders kimliğiyle izle. Aynı derste birden çok kazanım, aynı kazanımda birden çok sahne olabilir. Her bağlantıya öğrencinin gözlemleyeceği sonucu ve o sonucu sınayan görevi yaz. 25 ön derste yeniden kullanılabilecek modelleri ayrıca incele. Dersin sayfada açılması, belirli bir alt kazanımın öğretim kabulünden önceki adımdır. [Konu ve ders dökümü](KONU_KAPSAMI.csv) · [Öğretim kazanımları](TTKB2026_KAPSAM.md)
+
+Her alt hedef için kaynak yılı ve sayfası, ders ve kağıt rotası, mevcut figürün işlevi, eksik etkileşim, kaynak doğrulaması, dersteki kabul testi, çevrimdışı ve erişilebilirlik kanıtı, sürüm ve iki hostun sonucu tutulur. Yıl güncellendiğinde kaynağı tekrar kontrol et. 7 Aralık 2026 incelemesinde 2027 sınav takvimine ulaşıldı. Kazanımlar için doğrulanmış başlangıç kaynağı 2026 belgesidir. [ÖSYM takvimi](https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak) · [TTKB 2026 kazanımları](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+## İlk altı sahne
+
+| Sıra ve hedef | Ders ve Kopya Kağıdı | Öğrenci eylemi, beklenen sonuç ve sınır durumu |
+|---|---|---|
+| 1 · TYT Türkçe · TYT-TUR-07 | Ders `paragrafta-siralama` · kağıt `detail-274` | “Bu değişiklik” diyen cümleyi sebebini açıklayan cümlenin önüne taşı. Öğrenci iki ifadeyi seçer, sonra cümleyi geri alır. Yalnız seçilen bağın durumu değişir. İki bağımsız örneğin yer değişimi geçerli kalabilir. Kağıtta iki cümle ve çözümlenmiş gönderim birlikte okunur. |
+| 2 · AYT Edebiyat · Şiir bilgisi | Edebiyat ders girişi ve kağıt kimliği açılacak | Özgün dörtlükte hece ve durakları işaretle, dize sonlarını hizala. Aynı görevli ekin redifini ayırdıktan sonra kalan ortak sesi ve kafiye türünü gerekçelendir. Harfleri eşleşen ancak görevleri farklı iki eki de dene. Kağıtta bir çözülmüş dize çifti yer alır. |
+| 3 · AYT Biyoloji · AYT-BIO-10 | Ders `nefron-isleyisi` · kağıt `detail-320` | Süzülme, geri emilim ve salgılamayı aynı maddenin mg/dk akışıyla izle. 100 − 80 + 5 = 25. Geri emilimi 90'a çıkarınca 15. Kan ve tüp tarafları, ok yönü ve yazılı bilanço birlikte güncellenir. Negatif atıma götüren giriş sınırını açıkla. |
+| 4 · AYT Kimya · AYT-KIM-20 | Ders `ayt-titrasyon` · kağıt `detail-435` | Mevcut 20 mL eşdeğerlik örneğini koru. İkinci deneyde 25,0 mL 0,100 M HCl ile 0,100 M NaOH kullan. 25 °C'de 25,0 mL eklenince kuvvetli asit ve bazın eşdeğerlik pH'ı yaklaşık 7 olur. Musluk, menisküs, eklenen miktar ve eğri aynı anda okunur. Zayıf asit örneğinde eşdeğerlik pH'ının neden farklı olduğunu açıkla. Tampon ve hidrolizin kendi hedefleri açık kalır. |
+| 5 · TYT Fizik · TYT-FIZ-19 | Ders `mercekler` · kağıt `detail-136` | Odak uzaklığı 10 cm iken cismi 20, 10 ve 5 cm'ye taşı. Görüntü karşı tarafta 20 cm'de ters ve eş boyda, odakta sonsuzda, son durumda cisim tarafında 10 cm'de düz ve iki kat olur. Paralel çıkan ışınları ve sanal uzantıları aynı geometriden çiz. |
+| 6 · TYT Coğrafya · TYT-COG-05 | Ders `harita-bilgisi` · kağıt `detail-76` | Aynı arazi üzerinde A–B kesitini seç. İmlecin konumu, haritanın yüksekliği ve profildeki değer aynı olsun. B–A'ya geçince uçların yüksekliği yer değiştirir. Dik ve yatık yamaçta aynı izohips aralığıyla çizgi sıklığını karşılaştır. Kağıtta yatay ölçek ve düşey abartı yazılı olsun. |
+
+Mevcut beş ders bağlantısının tabanı `#/lesson?id=<ders>`, kağıdın tabanı `#/cheatsheets?topic=<konu>`. Şiirde ders kimliğini, kaynak kazanımı ile rota uygulamada tanımlandıktan sonra kayda geçir.
+
+Beş mevcut ders ve bağlı kağıtları, Chromium’da 320, 375, 430 ve 1280 piksel genişlikte ölçüldü. Standart görünüm ve arayüz %200 / yazı %150 birlikte denendi. Azaltılmış hareket açıkken 80 görünümde sayfada yatay taşma, ekran dışına çıkan şekil kabı ve SVG çerçevesinin dışına çıkan metin bulunmadı. Etiketlerin birbirine değmesi ve öğretim doğruluğu ayrı görsel inceleme gerektirir. Bu ölçümler mevcut sahnelere aittir; yeni altı sahnenin kabulü açık. Firefox ve WebKit bu Linux ortamında çalışan öğrenci akışına kadar açılamadı. [Görünüm ölçümleri](anatomy/pilot-ekranlari.csv)
+
+### Altı pilotun resmî kaynak dayanağı
+
+7 Aralık 2026'da TTKB'nin 2026 YKS konu ve kazanımlar belgesi yeniden indirildi. Dosya 581 fiziksel sayfa ve 21.896.317 bayt. SHA-256 değeri `f52502743b6372e5df7de42d741b02a0b18eec087eac785b50a1fe3dd4a6d536`. Aşağıdaki sayfalar pilot tasarımına dayanak sağlar. 2027 kapsamı ayrıca izlenecek. [Resmî belge](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+| Pilot | Fiziksel sayfa | Öğrenciye yansıması |
+|---|---:|---|
+| Paragraf | 12–13 | Yazma ve düzeltmede paragraf ve bölümlerin ilişkisi üzerinde durulur. Okuma etkinliğinde bunun karşılığını iki ifadeyi seçerek gerekçelendirme sağlar. Tek geçerli sırayı yalnız metnin zorunlu tuttuğu yerde kullan. |
+| Şiir | 5 | A.1.3 ahengi sağlayan unsurları ve içerikle ilişkilerini kapsar. Şiirin sesini, tekrarları, ölçüyü ve dizelerin anlamını birlikte okut. İkinci örnekte serbest şiir kullanarak ölçü bulmayı her şiirde şart koşma. |
+| Nefron | 219 | 11.1.6.1 ve 11.1.6.2 yapı, işleyiş ve iç dengeyi ilişkilendirir. Tek madde bilançosunu tüp ve damar arasında göster. Modelde hangi sıvının ve hangi maddenin izlendiğini belirt. |
+| Titrasyon | 199 | 11.6.3.8 kuvvetli asit/baz derişiminin titrasyonla belirlenmesi ve grafiğin yorumlanmasıdır. Eşdeğerliğin kimyasal tanımını indikatörün renk değişiminden ayır. Tampon ve hidrolizi kendi çalışmalarıyla izle. |
+| İnce kenarlı mercek | 167 | 10.4.7.2 deney veya simülasyonla görüntü özelliklerinin incelenmesini ister. Öğrenci cismi taşıyıp taraf, yön ve büyüklüğü karşılaştırsın. Sayısal mercek bağıntısı yazılımın çizim ve testinde kullanılır. TYT görevinde denklem çözme veya ışınları elle çizme şartı koyma. |
+| İzohips | 112 | 9.1.8 eş yükselti eğrileriyle yer şeklini ayırt etmeyi içerir. Harita ve kabartmayı aynı araziden üret. Kesit profili seçilen iki noktayı karşılaştırmayı kolaylaştırır. |
+
+## Bir sahnenin teslimi
+
+1. Gerçek üniteyi aç. Öğrencinin ilk kez karşılaştığı terimi, verilenleri, tipik hatayı ve beklenen çıkarımı belirle. Kaynaktaki gereken şekli sorunun köküne, görselli şıkkı kendi şıkkına bağla. İpucu yalnız ilk düşünme adımını gösterir.
+2. Öğretim nesnesini tasarla. Fiziksel sistemde kesiti, bağlantıları, hareketli sınırları ve derinlik sırasını çiz. Önce bütününü, 4× yakınlaştırmada bağlantı noktalarını incele. Türkçede seçilebilir cümleler, tarihte kaynağı belirtilen belge ve harita, mantıkta hücresi seçilebilen doğruluk tablosu kullan.
+3. Girdi, evre, ölçüm, grafik, yazılı açıklama ve ekran okuyucu karşılığı aynı modelden türesin. Varsayılan elle ilerlesin. Oynatma açılırsa model zamanı, gösterim süresi ve okuma arası ayrı olsun. Durdurulan kare ve geri sarılan ölçüm sabit kalsın. Azaltılmış harekette aynı bilgi adım seçimiyle okunabilsin.
+4. Aynı girdiyi 30, 60 ve 120 Hz akışında, düzensiz karelerle ve 120 ms gecikmeyle sına. 0,5×, 1× ve 2× hızlara geçişte konumu, her evrenin iki yanını ve sınır anını denetle. Sekmeden dönüş, sahnenin ekran dışına çıkması, son kare ve geri sarma ayrı test edilir.
+5. Normal derste tahmin, müdahale, gerekçelendirme ve yeni örnekte bağımsız çözümü dene. Kopya Kağıdı'ndaki sabit anın değerlerini ders modeliyle karşılaştır. 320 px, büyük yazı, klavye, ekran okuyucu ve çevrimdışı yeniden açılışı denetle. Salt keşif veya izleme öğrenme ödülü üretmez.
+6. Sürüm numarası, kaynak commit ve PR eşleşsin. Ana dalın tam denetimini izle. Pages ve Cloudflare'da sürüm kaydı, gerçek ders ve kağıt rotaları ile önceki kullanıcı kaydının güncelleme sonrası açılışını ayrı sına. Tek host geçtiğinde yalnız o hostun durumunu güncelle.
+
+## Öğrencinin gördüğü dersler ve kağıtlar
+
+`03e3f319` üretim derlemesinde 375 piksel genişlikte 513 gerçek ders rotasının “Tümünü gör” görünümü ve aynı 513 konunun Kopya Kağıdı açıldı. Dersin anlatım bölümleriyle kağıdın içerik bölümlerinde yükleme tamamlandıktan sonra görülen öğeler sayıldı. Çözümlü örneklerin açılır adımları ve soru şıkları bu ölçümün dışında tutuldu. Bir görsel birden fazla yerde kullanılıyorsa her kullanım ayrı sayılır.
+
+| Öğrenci ekranı | Rota | Bölüm | Şekil veya fotoğraf alanı | Şekil dışında semantik tablo | İçinde kontrol bulunan görsel veya tablo |
+|---|---:|---:|---:|---:|---:|
+| Konu anlatımı | 513 | 8.122 | 3.920 | 765 | 3.199 |
+| Kopya Kağıdı | 513 | 7.877 | 1.706 | 596 | 1.577 |
+
+İlk hızlı taramada tarayıcı işlemi çöktü. Yükleme tamamlanmasını bekleyen taramada dört ders ilk sekiz saniyede okuma seçicisini açamadı. Aynı dört rota ayrı tarayıcıda tekrar açıldı ve şekilleri okundu. Sonuçta 1.026 rotanın her birinde bölüm içeriği alındı. Ardından her kayıtlı şeklin konu ve bölüm başlığı ile ekrandaki karşılığı tek tek eşleştirildi. İlk okumada 16 rotadaki 49 eşleşme eksikti. O rotalar aynı kaynak ağacının önizlemesinde her şeklin kendi bölümünde görünmesi beklenerek tekrar açıldı. Plazma-serum tablosu başlığı ve fibrinojen seçicisiyle doğrulandı. Son ölçüm 5.122 kayıtlı bölüm figürünün hepsini ilgili ekranda buldu. Yukarıdaki tablo son ölçümü içerir. Bu sayım bir şeklin doğru ilişkiyi öğrettiğini veya kontrolünün doğru çalıştığını tek başına kanıtlamaz. Her yeni sahnede öğrenci görevi, hesap ve geri alma ayrıca sınanır. [Konu başına iki ekranın ölçümleri](anatomy/ogrenci-ekrani.csv)
+
+## İki referansın zaman davranışı
+
+Kalp ve litografi HTML'leri Chromium'da açıldı. Aynı saniyeyi 30, 60 ve 120 zaman damgasıyla oynatınca kalbin sürgüsü üçünde de 125'e, litografininki 390'a geldi. İlk yarım saniyeden sonra tek kare 500 ms gecikince sonuçlar sırasıyla 68 ve 210 oldu. İki örnek de bir karede en fazla 40 ms hesaba katıyor. Yeni derslerde bu sınır geçen zamanı kaybettirir. Oynatılan sahne görünür olduğu sürece gösterim saatini gerçek geçen zamandan hesapla. Ara hesap gerekiyorsa bu süreyi küçük adımlara böl.
+
+Örneklerde olağan hareket tercihinde oynatma kendiliğinden başlıyor. Derste ilk kareyi öğrencinin seçimine kadar tut. İki referansta 1× hızdan 2× hıza geçiş, duraklatılan konumun korunması ve sürgünün başa dönmesi de denendi. Bunlar sanal zaman damgalarıyla yapılan oynatıcı ölçümleridir. Gerçek 120 Hz ekrandaki akıcılık ayrıca denenir.
+
+## Temel İnşa ile bağlantı
+
+25 ön dersin her biri 375 piksel genişlikte 0.1114.0 adayının kendi ders sayfasından açıldı. Bu derslerin anlatımlarındaki 57 şeklin 55'inde klavyeyle bir seçim veya değer değiştirince hem çizim hem ekrandaki metin değişti. Kesir çarpma ve kesir bölme sayfalarında iki sabit çizim var. Her dersin Akademi hikâyesine açtığı bağlantı ve her şekilde denenen eylem kayıtlı. Bunlar yeniden kullanılacak adayları gösterir. Alt kazanımın akademik kabulü ayrıca yapılır. [57 şeklin sonuçları](anatomy/temel-insa.csv) · [Denetlenen kaynak](https://github.com/kaansavukduran/yksmania/commit/03e3f3198a9b80b8a728f2a241d414c06d5a030d)
+
+Paragraf pilotunda “Paragraf bir düşüncedir” ön dersini, izohipste “Ölçek” ön dersini başlangıç olarak kullan. Titrasyonda derişim ile toplam miktarı ayırt etmek için “Birimler de sadeleşir” örneği, mercekte konum ve işaret için “Sayı doğrusu ve yön” örneği açılabilir. Nefronda “Hücreden organizmaya” böbreğin hangi ölçekte incelendiğine hazırlık sağlar. Şiirde “Kök ve ekler” sözcük çözümlemesini hazırlar. Dize sonundaki görevi belirleme ve ses benzerliğini yorumlama AYT dersinde ayrıca öğretilir.
+
+## İlk altı sahneden sonraki sıra
+
+| Grup | Sıra | Üretim örneği ve sınır |
+|---|---|---|
+| TYT | Türkçe, Matematik, Geometri, Fizik, Kimya, Biyoloji, Tarih, Coğrafya, Felsefe, Din Kültürü | Her derste ana tablonun kimlik sırasını izle. Tek kimlikteki bağımsız ilişkiler ayrı kabul alır. Örneğin basınçta katı temas alanı, sıvı derinliği ve gaz için ayrı ölçüm gerekir. |
+| AYT Sayısal | Matematik, Geometri, Fizik, Kimya, Biyoloji | Türevde değişim oranı ile ekstremumu, organlarda yapı ile madde akışını, kimyada miktar ile derişimi ayrı gözlemlerle sınat. Pilotlarda doğrulanan modelleri yalnız aynı varsayımlar geçerliyse kullan. |
+| AYT Eşit Ağırlık ve Sözel | Edebiyat, Tarih-1/2, Coğrafya-1/2, Felsefe Grubu, Din Kültürü ve alternatif yol | Şiir pilotuyla ders ve kağıt girişini kur. Ardından metin, tarihli belge, ölçekli harita, örnek olay veya mantık tablosuna en uygun etkileşimi ata. Paylaşılan konuda testin derinliğini ve öğrencinin vereceği kanıtı ayrı tut. |
+
+Her yayından sonra bir sonraki ünite kimliğini ve açık alt hedefi kaydet. Geliştirme kuyruğunun toplamı çalışma planındaki öğrenci ilerlemesinden bağımsızdır.
+
+[Ünite kimlikleri ve öğrenci eylemleri](ANATOMY_UNITELER.md) · [513 çalışma konusunun ders ve kağıt bağlantıları](anatomy/calisma-konulari.csv) · [Önceki 165 tasarımın ünite karşılıkları](anatomy/onceki-katalog.csv)
+
+
+## 7 Aralık 2026 devir kaydı
+
+PR #45 için kaynak `cb8b62710a578db1b693e2356f61b87eb80cae5a`. Ders oynatıcısı, Akademi ve integral için 11 yerel tarayıcı senaryosu geçti. Akademi'de yeniden deneme senaryosu ayrıca üç ardışık çalışmada geçti. Test düzeltmesi seçenekler çizilinceye kadar bekliyor ve integral kitapçık listesini klavyeyle açıyor. PR'ın tam uzaktaki denetimi ayrıca izlenir. [GitHub denetimi](https://github.com/kaansavukduran/yksmania/actions/runs/47702347798)
+
+İlk aday önizlemesinde üç yeni AYT dersi açıldı. Üretimdeki iki sitede Oran Orantı dersi ve sürüm kaydı okundu, her ikisi 0.1095.3 gösterdi. Yeni Anatomy sahnesi için iki hostta kapanan ünite sayısı 0. İlk öğrenci işi TYT-TUR-07, çalışma konusu detail-274 ve ders paragrafta-siralama.
+
+Kalp referansında beş evreden pasif dolum ve kulakçık kasılması, litografi referansında altı evreden damlanın yayılması ve plazma oluşumu tarayıcıda açıldı. Her ikisinde elle evre seçimi, oynatıp duraklatma ve sürgüyü başlangıca alma doğrulandı. Fiziksel konuların ölçümleri ile metin derslerinin anlam ilişkileri kendi kabul örnekleriyle sınanacak.
+
+### Ders oynatıcısının paket kabulü
+
+PR kaynağı `e94db5cde1e81d9a695b7a90db08fb690f5af97e`. Pages için yerel çevrimdışı test önce Sayı Problemleri dersinin ilk sayfasında ikinci sayfadaki laboratuvarı arayıp durdu. Paket testleri artık varsayılan okuma biçimini doğruluyor, öğrenci düğmesiyle ikinci sayfayı açıyor ve bütün laboratuvarları incelemek için “Tümünü gör” seçimini yapıyor. Masaüstünde üç yeni konuyla çalışma planının paydası 513. Yeni kaynak üzerinde uzak tarayıcı ve yerel paket işleri tamamlanınca durumu yeniden oku. [PR](https://github.com/kaansavukduran/yksmania/pull/45) · [Tam denetim](https://github.com/kaansavukduran/yksmania/actions/runs/47703258238)
+
+Bu kaynağın Cloudflare önizlemesinde Oran Orantı dersinin ilk iki sayfası ve üç yeni AYT konusunun ders başlıkları tarayıcıda doğrulandı. 0.1095.3 üretim sürümünde her iki host için ayrı temiz profilde Sayı Basamakları dersine not yazıldı. Bağlantı kapatılıp sayfa yeniden yüklenince ders ve not iki profilde de açıldı. [Adaydaki türev dersi](https://fe7645dc.yksmania.pages.dev/#/lesson?id=ayt-mat-turev-uygulamalari-f5c) · [Üretim Pages](https://kaansavukduran.github.io/yksmania/#/lesson?id=sayi-basamaklari) · [Üretim Cloudflare](https://yksmania.pages.dev/#/lesson?id=sayi-basamaklari)
+
+### Geometri çizimleri ve kaynak soru setleri
+
+Son PR kaynağı `6d8e3188214f4b14a9048be98fc9532d57a25478`. Küre kesitinde uzaklık sıfırsa merkez ve izdüşüm tek noktada gösteriliyor. Silindirin yükseklik ölçüsü şeklin dışında okunuyor. Üç yeni AYT konusunun şekilleri 320, 375 ve 1280 pikselde kaydırıcı ve evre seçenekleri boyunca denetlendi. Kürenin dolu kesiti daire, sınırı çember olarak açıklandı. [Kaynak değişikliği](https://github.com/kaansavukduran/yksmania/commit/6d8e3188214f4b14a9048be98fc9532d57a25478)
+
+Genişleyen soru setlerinin 24 kaynak ve dokunmatik ekran senaryosu geçti. Ötelemede 19 yanıtın tamamının kaydedilmesi, iki yeni geometri kağıdında sekiz çizimin kendi bölümlerinde okunabilmesi ve çevrimdışı notların korunması sınandı. Önceki paket kabulü 118 çevrimdışı konu grubu ve 535 Akademi bölümünü geçti. Son kaynak için tam CI'yı, masaüstü paketlerini ve iki canlı hedefi ayrı doğrula. Önceki PR kayıtları yeni kaynağın yayın kanıtı değildir. [Son kaynak CI](https://github.com/kaansavukduran/yksmania/actions/runs/47704875816)
+
+Sonraki öğrenci sahnesi TYT-TUR-07 · detail-274 · paragrafta-siralama. Claude sürümü iki hostta kabul alınca yeni ana dalı temel al. O sırada plan dosyalarını bu daldan al. Bu devirde iki hedefte yayımlanmış yeni Anatomy ünitesi sayısı 0.
+
+### Paket doğrulaması ve pilotların mevcut davranışı
+
+`6d8e3188` için tam birim paketi yerelde ve GitHub'da 897 dosya ve 8.806 testle geçti. Linux paketini çevrimdışı yeniden açarken gerçek profil 513 konudan birinde bağımsız çalışma ve ayrı bir konuda elle işaretleme gösterdi. Paket testi eski grafiğin erişilebilir adını aradığı için burada durdu. `7d713a0eed5369c37f229896b482ac967caf826d` üzerindeki test yeni “Genel ustalık ilerlemesi” grafiğinde iki sayıyı ayrı doğrular. Bu commit yalnız masaüstü kabul betiğini değiştirir. [PR doğrulaması](https://github.com/kaansavukduran/yksmania/actions/runs/47706819710) · [0.1114.0 aday ders sayfası](https://f6044cd4.yksmania.pages.dev/#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c)
+
+Son adayın 375 piksel önizlemesinde paragraf, nefron, titrasyon, mercek ve harita dersleriyle bunların beş Kopya Kağıdı açıldı. Özgün dörtlükle çalışılacak AYT Edebiyat dersinin rotası açık. Mevcut derslerin öğrenciye ne yaptırdığı, yeni sahnenin kabulünden önce kaydedilir.
+
+| Mevcut ders | Önizlemede öğrenci eylemi ve gözlem | Sonraki geliştirmede korunacak veya eklenecek davranış |
+|---|---|---|
+| Paragrafta sıralama | İleri ile “Bu depo” bağı eklendiğinde uygun diziliş sayısı 120'den 60'a indi. Geri ile 120 döndü. | Dizilişleri denetleyen mevcut modeli kullan. Öğrenci cümleyi yukarı/aşağı taşıdığında bozulan bağı ve o bağın sözcüklerini seçebilsin. |
+| Nefronun işleyişi | 100 birim süzülme ve 10 birim salgılamada geri emilim 80'den 90'a çıkınca atım 30'dan 20'ye indi. | Bu örneğin temsilî birimlerini koru. mg/dk ile çalışılan yeni örnekte filtratın ve kanın yerini, geçişin yönünü ve ölçümü aynı kesitte göster. |
+| Titrasyon | 19 mL NaOH'de pH yaklaşık 2,64. 20 mL'de iki madde miktarı da 2 mmol ve pH 7. | Mevcut 20 mL deneyinin verilerini koru. Yeni 25 mL deneyinde büret okumasını, eklenen hacmi ve eşdeğerliği ayırt ettir. |
+| İnce kenarlı mercek | f=4 iken u=8'de v=8 ve ters, eş boylu görüntü. u=4'te ışınlar paralel, sonlu görüntü yok. | Mevcut modeli temel al. Odak geçişinin iki yanını seçilebilir yap. Sanal uzantıları çizimde ve erişilebilir açıklamada ayırt ettir. |
+| İzohips | Birinci aralıkta 100'den 180 m'ye çıkış %8. İkinci aralıkta 180'den 120 m'ye iniş %6. İki aralığın yatay uzunluğu da 1 km. | Aynı yükseklik alanından izohipslerle birlikte profil üret. A–B kesitinin tersinde aynı fiziksel nokta aynı yüksekliği vermeli. |
+
+Dört sayısal örnekte sürgü klavyeyle değiştirildi. SVG ve yazılı ölçüm değişti, önceki ayara dönünce ölçüm birebir geri geldi. Ünite tablosunda bu gözlemler başlangıç kanıtıdır. Yeni grupta ilk iş hâlâ TYT-TUR-07'de cümleyi taşıma ve anlam bağını gösterme etkileşimidir.
+
+### Çevrimdışı paket kanıtı
+
+Son PR commit'inde GitHub 897 dosyadaki 8.806 testi ve üretim derlemesini tamamladı. Yerel Linux paketinde 118 çevrimdışı konu grubu, kapatıp yeniden açma, çözülen paragrafın yanıtı ve notu, deneme taslağı ve süre kaydı geçti. Görüntüleyici işleminde hata sayısı 0. İlk çalıştırmada fermantasyon dersinin sonuç alanı yeniden yüklemeden sonra beş saniyede görünmedi. Aynı commit'in tam tekrarında önceki sonuç ve kayıt geri geldi. Ardından altı bağımsız temiz profilde altı derslik Forge022 grubu tam olarak denendi. 36 ders denemesinin her birinde işlem, sayfa yenileme ve uygulama yeniden başlatılınca sonucun korunması doğrulandı. İlk bekleme hatasının nedeni kesinleşmedi. [Birim testleri ve derleme](https://github.com/kaansavukduran/yksmania/actions/runs/47706819710/job/146263149002)
+
+Yerel Pages kurulumunda 118 konu grubu ve 535 Akademi bölümüyle çevrimdışı kabul geçti. Eksik kaynak ve görüntüleyici hatası 0. Bu çalışmanın kaynağı `6d8e3188`. Sonraki `7d713a0e` yalnız masaüstü kabul betiğini değiştirdi. Üretim adresleri son kontrolde 0.1095.3 gösteriyordu. 0.1114.0 için PR'ın tam CI sonucunu ve ardından iki üretim adresini doğrula. Sıradaki eğitim işi TYT-TUR-07 / detail-274 / paragrafta-siralama.
+
+### Dokunma sırasında yer değiştiren ders kontrolü
+
+İkinci adayın uzak tarayıcı denetiminde Zamirler dersinde “Açık adı getir” düğmesine dokununca açık ad geri gelmedi. Aynı akış normal bağlantıda on ardışık denemede geçti. Şekil dosyasının gelişini parmak ekrana değene kadar geciktirince sorun yeniden oluştu. Düğmenin üst kenarı 386 pikselden 1.259 piksele kaydı. Parmağın altına kişi zamirleri çizimi geldi.
+
+`03e3f3198a9b80b8a728f2a241d414c06d5a030d` ders çizimini ve onu izleyen kontrolü aynı anda gösterir. Gecikmeli yükleme testi önceki kaynakta kontrolün üstünde şekil görmeden hata verdi. Düzeltilmiş kaynakta aynı test, 320 piksel dokunma ve çevrimdışı ders senaryoları dörder kez olmak üzere 12 deneme geçti. Ders oynatıcısının altı senaryosu da geçti. Sonraki işlem bu commit'in PR, paket ve iki üretim adresindeki sonuçlarını okumaktır. [Değişiklik](https://github.com/kaansavukduran/yksmania/commit/03e3f3198a9b80b8a728f2a241d414c06d5a030d) · [Tam CI](https://github.com/kaansavukduran/yksmania/actions/runs/47711620296)
+
+### Son adayın çevrimdışı doğrulaması
+
+`03e3f319` Linux paketinde 118 konu grubunun işlemleri ve uygulama yeniden açıldığında kayıtlarının korunması geçti. Yerel Pages kurulumunda ilk denemede “Yerel saat” sonucu çevrimdışı yeniden yüklemeden sonraki beş saniye içinde görünmedi. Aynı kaynakla üç temiz tarayıcı profilinde iki boylam, saat ve dakika, saat dilimleri ve yolculuk süresi değiştirildi. Çevrimdışı yeniden açılışta her üçünde de sonuç ve kaydedilen değerler geri geldi. İlk gecikmenin nedeni kesinleşmedi.
+
+Aynı commit'in temiz Pages kurulumu tam akışı ikinci denemede geçti. 118 konu grubu tamamlandı, 535 Akademi bölümünün çevrimdışı denetimi geçti. Eksik kaynak ve görüntüleyici hatası 0. İlk hata kaydının SHA-256 değeri `14ff844d5bdc2e62787affe69ad435626bd5a99981ee0a57605a89e6b669381e`, başarılı Pages kaydınınki `b54bd23c874b196621d2013b8a3cbd6fc9448cb77b5dc605d85625d75afc0c75`, Linux paket denetimininki `775a90b0f3c24a190f9cf3d833dd7991b2e1058a5a0b82716b1f2c650bcee230`. GitHub'ın tam uzak çalışmasında birim testleri, derleme ve önceki dokunma hatasını içeren sekizinci işlev grubu geçti. Birleştirme için diğer işlerin ve paketlerin sonucunu aynı çalışmadan oku. [GitHub Actions](https://github.com/kaansavukduran/yksmania/actions/runs/47711620296)
+
+### PR #45 ana dala alındı
+
+7 Aralık 2026 02.35 Türkiye saatiyle PR #45 birleştirildi. Birleşim commit'i `2a4c32296e814393d5441905e4a50c6ff885880b`. Git ağacı `18b93cf42d1ffef1a44ef8ba4a6ca3690cc75f1d` hem son PR kaydında hem birleşimde aynı. PR'ın 11 tarayıcı grubu, Windows ve Linux paketleri geçti. GitHub'dan Windows ve Linux paketlerinin oluştuğu doğrulandı. Android paket işi bu çalışmada atlandı.
+
+Birleşimden hemen sonra iki üretim adresinin de sürüm kaydı 0.1095.3 alpha gösteriyordu. Ana dal denetimi `47717128543` başlatıldı. Bu çalışmadan sonra Pages yayını, aynı commit'in Cloudflare üretimi, ders ve kağıt sayfaları, eski öğrenci kaydının çevrimdışı yeniden açılması ayrı ayrı doğrulanacak. Yeni Anatomy ünitesi kabulü 0. İlk iş TYT-TUR-07 / detail-274 / paragrafta-siralama. [Birleşim](https://github.com/kaansavukduran/yksmania/pull/45) · [Ana dal denetimi](https://github.com/kaansavukduran/yksmania/actions/runs/47717128543)
+
+### Çalışma konusundan kaynak satırına
+
+0.1114.0 birleşimindeki 513 çalışma konusunun 510’unda ders kimliği ve Kopya Kağıdı kimliği aynı eski kaynak satırında bulunuyor. Çizelge her satıra kalıcı bağlantı verir ve önceki incelemenin kapsam sınırlamasını korur. Üç yeni AYT dersinde 2026 belgesinin fiziksel 138, 143 ve 147. sayfaları ayrıca açılıp okundu. Türevde artma, azalma, ekstremum ve optimizasyon açık kazanımlardır. Geometride dik prizma, piramit, küre, dik silindir ve dik koninin bağıntıları açık kazanımlardır. İç teğet küre yerleşimi ve kesik koniyi parçalara ayırma bunların uygulamalarıdır. Bu kaynak kaydı 2027 kapsam onayı veya yeni Anatomy ünitesi kabulü vermez. [513 konu için kaynak satırları](anatomy/kazanim-kaynaklari.csv) · [TTKB 2026](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf)
+
+0.1114.0 Cloudflare önizlemesinde 390 piksel genişlikte her yeni AYT dersinin doğru başlığı açıldı. Her birinde öğrencinin “Sonraki sayfa” seçimi konumu 1’den 2’ye taşıdı. “Tümünü gör” ile üç derste on birer anlatım bölümü, üç ayrı Kopya Kağıdı’nda dörder bölüm okundu. Ana dalın yayın sonrası kabulünde aynı altı rota iki üretim adresinde tekrar açılır. [Önizlemede katı cisimler](https://3964882b.yksmania.pages.dev/#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c) · [Önizlemede Kopya Kağıdı](https://3964882b.yksmania.pages.dev/#/cheatsheets?topic=topic-ayt-geo-kati-kesit-yerlesim-f5c)
+
+### İki yayındaki sonuç
+
+PR #45’in ana dal denetimi ve Pages’in yayın sonrası denetimi başarılı. 0.1114.0 alpha sürüm kaydı GitHub Pages ve Cloudflare üretim adreslerinden ayrı ayrı okundu. İki sitede de türev uygulamaları ve iki katı cisim dersinde sayfa 1’den 2’ye geçildi. Üç dersin üç Kopya Kağıdı da doğru başlıkla açıldı. Her sitede eski 0.1095.3 sürümünde kaydedilen bir öğrenci notu, 0.1114.0 güncellemesinden sonra aynı tarayıcı profilinde ve çevrimdışı yeniden yüklemede geri geldi. Her iki profil de kendi kökeninde yksmania veritabanının 2. sürümünü kullandı. [GitHub Pages](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c) · [Cloudflare](https://yksmania.pages.dev/#/lesson?id=ayt-geo-kati-kesit-yerlesim-f5c) · [Pages denetimi](https://github.com/kaansavukduran/yksmania/actions/runs/47723124569)
+
+Cloudflare ilk üretim denemesini CI tamamlanmadan durdurdu. Başarılı ana dal çalışmasından sonra aynı commit için yeniden başlatılan üretim dağıtımı 003004d8-3656-40a5-ad42-a234e1c1a198 başarıyla bitti. GitHub Release etiketi v0.1114.0-alpha.1 aynı ana dal commit’ine gider. Dört Windows/Linux paketi, SHA256SUMS.txt ve verified-run.json yayımlandı. Sağlama listesindeki beş özet GitHub’ın sürüm varlığı özetleriyle ve verified-run.json ana dalın başarılı denetimiyle eşleşti. [Sürüm](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.0-alpha.1)
+
+İlk yeni sahnenin hedefi TYT-TUR-07, çalışma kimliği detail-274, ders paragrafta-siralama. Adayda iki özgün parçada cümle sırasını değiştirme, gönderim kanıtını seçme, iki farklı geçerli sırayı karşılaştırma, geri alma ve Kopya Kağıdı üzerinde çözümlenmiş örnek bulunur. İki üretim hedefinin kabulüne kadar bu yeni Anatomy sahnesi açık kalır. Sonraki hedef AYT Edebiyat şiir bilgisidir.
