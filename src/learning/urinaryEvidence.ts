@@ -126,13 +126,6 @@ export const urinaryTractSupplements = [
 
 export const nephronSupplements = [
   {
-    title: nephronMassTitle,
-    figureTitle: nephronMassTitle,
-    appendSection: true as const,
-    paragraphs: ["Geçebilen tek bir X maddesini izle. Sağlıklı bir kişide ölçüm yapmıyoruz. Modelde X tüpte üretilmiyor, parçalanmıyor ve birikmiyor. Süzülme 100 ve salgılama 5 mg/dk iken geri emilimi 80’den 90’a getir. İdrarla çıkan miktarın değişimini kana dönen miktarla ilişkilendir."],
-    summary: "Madde korunur. Süzülen ve salgılananın toplamından kana geri emileni çıkar. Aynı maddenin aynı süre içindeki değerlerini kullan.",
-  },
-  {
     title: nephronOutlineTitle,
     figureTitle: nephronOutlineTitle,
     paragraphs: ["Bir böbrekte çok sayıda nefron bulunur. Korteksteki bir böbrek cisimciğinden başlayarak süzüntünün tüp ve toplama kanalına ilerleyişini gör. Farklı nefronlar aynı toplama sistemine katılabilir."],
@@ -211,5 +204,12 @@ export const nephronSupplements = [
     appendSection: true as const,
     paragraphs: ["Solunumla CO₂ uzaklaştırılır. Böbrekler asit atımına ve bikarbonatın korunmasına katkı verir. Arteriyel kan pH’sı için ders referansı 7,35–7,45’tir. Altındaki durum asidemi, üstündeki alkalemidir. Asidoz ve alkaloz bu yönlerde etki eden süreçlerdir."],
     summary: "H₂CO₃ karbonik asittir. HCO₃⁻ bikarbonattır. Solunum ve böbrekler dengenin farklı bileşenlerini düzenler.",
+  },
+  {
+    title: nephronMassTitle,
+    figureTitle: nephronMassTitle,
+    appendSection: true as const,
+    paragraphs: ["Geçebilen tek bir X maddesini izle. Sağlıklı bir kişide ölçüm yapmıyoruz. Modelde X tüpte üretilmiyor, parçalanmıyor ve birikmiyor. Süzülme 100 ve salgılama 5 mg/dk iken geri emilimi 80’den 90’a getir. İdrarla çıkan miktarın değişimini kana dönen miktarla ilişkilendir."],
+    summary: "Madde korunur. Süzülen ve salgılananın toplamından kana geri emileni çıkar. Aynı maddenin aynı süre içindeki değerlerini kullan.",
   },
 ];
