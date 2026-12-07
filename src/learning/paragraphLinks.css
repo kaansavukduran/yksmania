@@ -20,7 +20,7 @@
 .paragraph-links th,
 .paragraph-links td {
   padding: 0.5rem;
-  border-bottom: 1px solid currentColor;
+  border-bottom: 1px solid var(--border);
   text-align: start;
   vertical-align: top;
   overflow-wrap: anywhere;
@@ -41,6 +41,11 @@
   white-space: normal;
   overflow-wrap: anywhere;
   min-height: 2.75rem;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.28rem 0.6rem;
 }
 .paragraph-phrase {
   text-decoration: underline;
@@ -49,8 +54,9 @@
 }
 .paragraph-links button[aria-pressed="true"],
 .paragraph-actions button[aria-pressed="true"] {
-  outline: 2px solid currentColor;
-  outline-offset: -3px;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
   font-weight: 700;
 }
 .paragraph-links svg {
@@ -68,5 +74,36 @@
 }
 .paragraph-links svg text {
   fill: currentColor;
-  font: 600 14px sans-serif;
+  font: 600 14px var(--font-display);
+}
+
+.paragraph-links mark {
+  color: var(--text);
+  background: var(--surface-2);
+  border-bottom: 0.18em solid var(--accent);
+}
+.paragraph-links fieldset {
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.6rem;
+}
+.paragraph-links fieldset button {
+  margin: 0.2rem;
+}
+.paragraph-links .paragraph-phrase:not([aria-pressed="true"]) {
+  color: var(--accent);
+  background: transparent;
+  border-color: transparent;
+  padding-inline: 0.2rem;
+}
+.paragraph-links svg {
+  color: var(--text);
+}
+.paragraph-links svg path,
+.paragraph-links svg .linked-node {
+  stroke: var(--accent);
+}
+.paragraph-links [role="status"]:not(:empty) {
+  border-inline-start: 0.2rem solid var(--accent);
+  padding-inline-start: 0.8rem;
 }
