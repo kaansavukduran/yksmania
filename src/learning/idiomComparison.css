@@ -9,3 +9,10 @@
 .idiom-readings mark { color: inherit; background: transparent; text-decoration: underline; text-underline-offset: .2em; }
 .idiom-comparison table { width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
 .idiom-comparison th, .idiom-comparison td { text-align: start; vertical-align: top; }
+.idiom-comparison table { border-collapse: collapse; margin-block: 1rem; line-height: 1.5; }
+.idiom-comparison caption { text-align: start; font-weight: 650; margin-block-end: .45rem; }
+.idiom-comparison th, .idiom-comparison td { padding: .45em .35em; border-block-end: 1px solid var(--border, currentColor); }
+.idiom-comparison th:first-child, .idiom-comparison td:first-child { padding-inline-start: 0; }
+.idiom-comparison th:last-child, .idiom-comparison td:last-child { padding-inline-end: 0; }
+.idiom-comparison .idiom-map th:first-child { width: 24%; }
+.idiom-comparison th span { font-weight: normal; }
