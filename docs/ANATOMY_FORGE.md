@@ -158,3 +158,11 @@ PR #45’in ana dal denetimi ve Pages’in yayın sonrası denetimi başarılı.
 Cloudflare ilk üretim denemesini CI tamamlanmadan durdurdu. Başarılı ana dal çalışmasından sonra aynı commit için yeniden başlatılan üretim dağıtımı 003004d8-3656-40a5-ad42-a234e1c1a198 başarıyla bitti. GitHub Release etiketi v0.1114.0-alpha.1 aynı ana dal commit’ine gider. Dört Windows/Linux paketi, SHA256SUMS.txt ve verified-run.json yayımlandı. Sağlama listesindeki beş özet GitHub’ın sürüm varlığı özetleriyle ve verified-run.json ana dalın başarılı denetimiyle eşleşti. [Sürüm](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.0-alpha.1)
 
 İlk yeni sahnenin hedefi TYT-TUR-07, çalışma kimliği detail-274, ders paragrafta-siralama. Adayda iki özgün parçada cümle sırasını değiştirme, gönderim kanıtını seçme, iki farklı geçerli sırayı karşılaştırma, geri alma ve Kopya Kağıdı üzerinde çözümlenmiş örnek bulunur. İki üretim hedefinin kabulüne kadar bu yeni Anatomy sahnesi açık kalır. Sonraki hedef AYT Edebiyat şiir bilgisidir.
+
+### Paragraf sahnesinin yerel kabulü
+
+İki özgün paragrafın her birindeki 24 olası sıranın altısında iki gönderim de öncülünden sonra geldi. On ikisinde yalnız bir gönderim, altısında hiçbir gönderim bu koşulu sağlamadı. Öğrenci bağın kaynağını seçmeden çözüm gösterilmiyor. Kopya Kağıdı aynı verinin çözümlenmiş sırasını açıyor. Model elle çalışır ve süreye bağlı bir evresi yoktur.
+
+İlk klavye denemesi ders oynatıcısının kapalı araç çekmecesinde hedef bölüme ulaşamadı. Çekmece ve içindekiler sırayla açılınca 320 piksel, %200 arayüz ve %150 yazıda gönderim seçimi, cümle taşıma, alternatif sıra, geri alma ve ikinci parçada bağımsız deneme çevrimdışı geçti. Kağıt internet kapalıyken yeniden açıldı. Denetim öncesi ve sonrasında öğrenme kaydı eşleşti.
+
+İlk görsel denetim düğmelerde yetersiz kontrast buldu. Tema renkleri uygulandığında aynı kontrol tekrarlandı. Ders ve kağıt 320, 375, 390, 430 ve 1280 pikselde hem varsayılan hem büyük görünümde yatay taşma yapmadı. İki görünümde iki yüzeyin otomatik erişilebilirlik taramasında ciddi veya kritik bulgu kalmadı. Bir ekran okuyucu ile sesli kullanım ayrıca denetlenecek. [Paragraf adayı](https://github.com/kaansavukduran/yksmania/pull/46)

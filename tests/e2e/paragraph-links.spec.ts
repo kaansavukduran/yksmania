@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
 import { paragraphLinkTitle } from "../../src/learning/paragraphLinks";
 import { learning, prepare, storage } from "./helpers/revisedCourse";
 
@@ -14,7 +15,9 @@ test("moves sentences and tests reference evidence in the offline lesson and its
   const before = learning(await storage(page));
   await context.setOffline(true);
   await page.goto("./#/lesson?id=paragrafta-siralama");
-  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  await page
+    .getByText("Araçlar ve içindekiler", { exact: true })
+    .press("Enter");
   const contents = page.locator(".guide-contents details");
   if ((await contents.getAttribute("open")) === null)
     await contents.locator("summary").press("Enter");
@@ -57,6 +60,15 @@ test("moves sentences and tests reference evidence in the offline lesson and its
   expect(
     await figure.evaluate((node) => node.scrollWidth <= node.clientWidth + 1),
   ).toBe(true);
+
+  const audit = await new AxeBuilder({ page })
+    .include(`figure[data-section-figure="${paragraphLinkTitle}"]`)
+    .analyze();
+  expect(
+    audit.violations.filter((issue) =>
+      ["serious", "critical"].includes(issue.impact ?? ""),
+    ),
+  ).toEqual([]);
 
   await page.goto("./#/cheatsheets?topic=detail-274");
   const sheet = page.locator(
