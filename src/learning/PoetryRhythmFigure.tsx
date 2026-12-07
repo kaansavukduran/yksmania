@@ -56,13 +56,14 @@ function LineWorkshop({ line }: { line: PoetryLine }) {
   );
 }
 
-function EndingBands({ index, length, showRhyme = false }: { index: number; length: number; showRhyme?: boolean }) {
+function EndingBands({ index, length, showRhyme = false }: { index: number; length?: number; showRhyme?: boolean }) {
   const rhyme = showRhyme ? poetryPairs[index].rhyme : "";
   return <table>
-    <caption>İki dize sonunda aynı sınır. {showRhyme ? (rhyme ? "Altı çizili sesler kafiyeyi oluşturur." : "Kalan bölümlerin son sesleri farklı.") : ""}</caption>
+    <caption>Dize sonlarını karşılaştır. {showRhyme ? (rhyme ? "Altı çizili sesler kafiyeyi oluşturur." : "Kalan bölümlerin son sesleri farklı.") : ""}</caption>
     <thead><tr><th scope="col">Dize sonu</th><th scope="col">Kalan bölüm</th><th scope="col">Ayırdığın bölüm</th></tr></thead>
     <tbody>{poetryPairs[index].words.map((word, i) => {
-      const parts = splitPoetryEnding(word, length);
+      const parts = length === undefined ? undefined : splitPoetryEnding(word, length);
+      if (!parts) return <tr key={i}><th scope="row">{word}</th><td colSpan={2}>Sınır seçilince sözcük burada ikiye ayrılır.</td></tr>;
       return <tr key={i}><th scope="row">{word}</th><td>{rhyme ? <>{parts.base.slice(0, -rhyme.length)}<strong className="poetry-rhyme">{rhyme}</strong></> : parts.base || "Yok"}</td><td>{parts.ending || "Yok"}</td></tr>;
     })}</tbody>
   </table>;
@@ -84,7 +85,7 @@ function EndingWorkshop({ index }: { index: number }) {
         {Array.from({ length: maxLength }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{pair.words[0].slice(-n)} / {pair.words[1].slice(-n)}</option>)}
       </select>
     </label>
-    {length !== undefined && <EndingBands index={index} length={length} showRhyme={checked && correct && showRhyme} />}
+    <EndingBands index={index} length={length} showRhyme={checked && correct && showRhyme} />
     <label>Bu sınıra hangi gerekçeyle karar verdin?
       <select value={role} onChange={(e) => { setRole(e.target.value); setChecked(false); }}>
         <option value="">Gerekçe seç</option>
