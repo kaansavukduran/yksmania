@@ -86,9 +86,9 @@ it("preserves every accepted 033 lesson, guide, summary, question value and thei
 it("adds exactly two rich source companions and 94 fully guided self-contained cards", () => {
   expect(lessons).toHaveLength(549);
   expect(lessons.flatMap((l) => l.questions)).toHaveLength(6859);
-  expect(lessonGuides.size).toBe(513);
-  expect(builtInCheatSheets.size).toBe(513);
-  expect(studyTopics).toHaveLength(513);
+  expect(lessonGuides.size).toBe(514);
+  expect(builtInCheatSheets.size).toBe(514);
+  expect(studyTopics).toHaveLength(514);
   expect(
     new Set(lessons.flatMap((l) => l.questions).map((q) => q.id)).size,
   ).toBe(6859);

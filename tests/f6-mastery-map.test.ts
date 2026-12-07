@@ -44,14 +44,14 @@ const withSessions = (sessions: Session[]): AppState => ({ ...initialState(), se
 
 describe("F6 mastery map layout", () => {
   const map = layoutMasteryMap();
-  it("places every one of the 513 plan topics exactly once, TYT and AYT, 15 regions", () => {
+  it("places every one of the 514 plan topics exactly once, TYT and AYT, 16 regions", () => {
     const ids = map.flatMap((c) => c.regions.flatMap((r) => r.nodes.map((n) => n.topicId)));
     expect(ids.length).toBe(studyTopics.length);
     expect(new Set(ids).size).toBe(studyTopics.length);
     expect(map.map((c) => c.exam)).toEqual(["TYT", "AYT"]);
     expect(map[0].total).toBe(studyTopics.filter((t) => subjects.find((s) => s.id === t.subjectId)?.exam === "TYT").length);
-    expect(map[0].total + map[1].total).toBe(513);
-    expect(map.reduce((n, c) => n + c.regions.length, 0)).toBe(15);
+    expect(map[0].total + map[1].total).toBe(514);
+    expect(map.reduce((n, c) => n + c.regions.length, 0)).toBe(16);
   });
   it("is deterministic and follows plan order row by row", () => {
     expect(layoutMasteryMap()).toEqual(map);
@@ -91,7 +91,7 @@ describe("F6 mastery map layout", () => {
 describe("F6 node state comes from masteryMap only", () => {
   it("a brand-new student: everything undiscovered, 0 share", () => {
     const share = evidenceShare(masteryMap(initialState(), "2026-12-06").values());
-    expect(share.counts.none).toBe(513);
+    expect(share.counts.none).toBe(514);
     expect(share.share).toBe(0);
     expect(share.mastered).toBe(0);
   });
@@ -120,7 +120,7 @@ describe("F6 node state comes from masteryMap only", () => {
     expect(isMastered(m)).toBe(true);
     const share = evidenceShare(map.values());
     expect(share.mastered).toBe(1);
-    expect(share.share).toBeCloseTo(1 / 513);
+    expect(share.share).toBeCloseTo(1 / 514);
     const indep = masteryMap(withSessions([session("s1", "2026-12-01", 9)]), "2026-12-01").get(TOPIC)!;
     expect(nodeVisual(indep)).toBe("independent");
     expect(nextStepText(indep, true)).toContain("7 Aralık");

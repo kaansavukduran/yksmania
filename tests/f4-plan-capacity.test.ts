@@ -67,7 +67,7 @@ describe("F4 topic estimates and the real cursor", () => {
 });
 
 describe("F4 capacity plan", () => {
-  it("default profile (513 topics, 90 min/day) honestly reports it cannot meet 28 Şubat 2027", () => {
+  it("default profile (514 topics, 90 min/day) honestly reports it cannot meet 28 Şubat 2027", () => {
     const plan = capacityPlan(initialState(), TODAY);
     expect(plan.deadline).toBe("2027-02-28");
     expect(plan.dailyMinutes).toBe(90);
