@@ -117,7 +117,7 @@ it("preserves approved teaching with pinned C10 choice CSS, C7 state and C8 log 
   expect((lab.match(/usePower039State(?:<[^>]+>)?\(/g) ?? [])).toHaveLength(40);
   expect(lab).not.toMatch(/useState\(/);
   expect(lessons).toHaveLength(550);
-  expect(lessons.flatMap((value) => value.questions)).toHaveLength(6862);
+  expect(lessons.flatMap((value) => value.questions)).toHaveLength(6864);
   expect(lessonGuides.size).toBe(514);
   expect(builtInCheatSheets.size).toBe(514);
   expect(studyTopics).toHaveLength(514);

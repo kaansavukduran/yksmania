@@ -17,7 +17,7 @@ describe("AYT Edebiyat şiir atölyesi", () => {
     expect(studyGuide(poetryLessonId)?.sections.some((s) => s.figureTitle === poetryFigureTitle)).toBe(true);
     expect(studyCheatSheet(poetryTopicId)?.sections.some((s) => s.figureTitle === poetryFigureTitle)).toBe(true);
     const questions = lessons.find((l) => l.id === poetryLessonId)!.questions;
-    expect(questions.map((q) => q.options[q.answer].tr)).toEqual(["söyler", "-da rediftir, öncesinde uyak yoktur", "Cinaslı uyak"]);
+    expect(questions.map((q) => q.options[q.answer].tr)).toEqual(["söyler", "-da rediftir, öncesinde uyak yoktur", "Cinaslı uyak", "ol", "S ünsüzünün birçok sözcükte yinelenmesi"]);
     questions.forEach((q) => expect(q.guidance?.optionReasons[q.answer]).toMatch(/^Doğru:/));
   });
   it("keeps the syllable count unchanged while the reader moves the pause", () => {

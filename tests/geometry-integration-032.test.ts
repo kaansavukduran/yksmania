@@ -54,7 +54,7 @@ describe("032 source transfer retains old learning while adding usable geometry"
 
   it("provides eight full lessons, distinct concise summaries and138 fully explained independent questions", () => {
     expect(lessons).toHaveLength(550);
-    expect(lessons.flatMap((l) => l.questions)).toHaveLength(6862);
+    expect(lessons.flatMap((l) => l.questions)).toHaveLength(6864);
     expect(lessonGuides.size).toBe(514);
     expect(builtInCheatSheets.size).toBe(514);
     expect(studyTopics).toHaveLength(514);

@@ -79,6 +79,14 @@ export const poetryLesson: Lesson = {
       "İlk yazma elle tutulabilen neyi adlandırıyor? İkinci yazma okura ne yaptırıyor?",
       ["İlk yazma bir başörtüsüdür. İkinci yazma olumsuz emirdir.", "Söyleniş aynı, anlamlar farklı. Bu örnekte cinaslı uyak vardır."],
       ["Doğru: Aynı söyleniş farklı anlamlarla kullanılmış.", "İki yazma aynı anlamda kullanılmıyor.", "İki sözcükte de çoğul eki bulunmaz."]),
+    exercise("ortak-ses", "“Yük ağır kaldı kollarda / İnce iz kaldı yollarda.” Dize sonlarında -larda redifini ayırdığında hangi ortak sesler kalır?", ["larda", "ol", "ar"], 1,
+      "Kollarda sözcüğünü tek bir kol, yollarda sözcüğünü tek bir yol bildirecek biçime döndür.",
+      ["Kökler kol ve yoldur. Çoğul ve bulunma ekleri aynı görevle kullanılmıştır.", "İki kökün sonundaki o ve l ortaktır. Bunlar iki sestir ve tam uyak oluşturur."],
+      ["-larda iki köke eklenen rediftir.", "Doğru: Kol ve yol sözcüklerinin sonundaki o ve l sesleri ortaktır.", "ar sesleri köklerin sonunda yer almaz."]),
+    exercise("serbest", "“Ses sürüklenir / Sessizce sokağa siner.” Bu iki dizede, hece sayılarının farklı olmasına karşın, hangi işitilebilir özellik ahenk sağlar?", ["Her iki dizede eşit hece sayısı", "İki dizenin aynı sözcükle bitmesi", "S ünsüzünün birçok sözcükte yinelenmesi"], 2,
+      "Dizeleri yüksek sesle oku. Hece toplamını ve farklı sözcüklerin başındaki sesleri ayrı ayrı karşılaştır.",
+      ["İlk dizede beş, ikincide sekiz hece vardır. Eşit hece ölçüsü kurulmamıştır.", "Ses, sürüklenir, sessizce, sokağa ve siner kelimelerinde s tekrarını duyarsın. Bu ünsüz tekrarı aliterasyondur."],
+      ["İki dizede eşit hece sayısı yoktur.", "Dizeler sürüklenir ve siner kelimeleriyle biter. Bunlar farklı sözcüklerdir.", "Doğru: S ünsüzünün sözcükler boyunca tekrarı ahenge katkıda bulunur."]),
   ],
 };
 export const poetrySheet: CheatSheet = {
