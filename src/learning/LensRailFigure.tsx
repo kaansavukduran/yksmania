@@ -46,7 +46,7 @@ export default function LensRailFigure({reference=false}:{reference?:boolean}) {
     </svg>
     {!reference && <fieldset><legend>Cismi optik rayda taşı</legend>
       <label>Cisim uzaklığı · {fmt(u)} cm<input type="range" aria-label="Optik rayda cisim uzaklığı" aria-valuetext={fmt(u)+" cm"} min="3" max="30" step=".5" value={u} onChange={e=>setDistance(Number(e.currentTarget.value))}/></label>
-      {[20,10,5].map(n=><button key={n} type="button" onClick={()=>setDistance(n)} aria-pressed={u===n}>{n} cm</button>)}
+      {[20,10,5].map(n=><button className="secondary" key={n} type="button" onClick={()=>setDistance(n)} aria-pressed={u===n}>{n} cm</button>)}
     </fieldset>}
     <p aria-live="polite">{description} {imagePoint&&!inView&&"Görüntü ucu bu sabit ölçekli çizim alanının dışında."}</p>
     <table><caption>İki ışını nasıl okursun?</caption><tbody>

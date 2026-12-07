@@ -74,7 +74,7 @@ export default function NephronMassFigure({reference = false}: {reference?: bool
     <NephronCutaway amounts={current} step={active} excreted={result?.excreted}/>
     <p>Kılcal yumak kapsülün içindedir. Kapsül boşluğu kıvrımlı tüpe açılır. Tüp aşağıya kıvrılıp geri döner ve sağdaki toplama kanalına bağlanır.</p>
     {!reference && <fieldset><legend>Kesitte izle</legend>
-      {stages.map(([name],i)=><button key={name} type="button" aria-pressed={i===active} onClick={()=>setStep(i)}>{i+1}. {name}</button>)}
+      {stages.map(([name],i)=><button className="secondary" key={name} type="button" aria-pressed={i===active} onClick={()=>setStep(i)}>{i+1}. {name}</button>)}
     </fieldset>}
     <p><strong>{active+1}. {stages[active][0]}.</strong> {stages[active][1]}</p>
     {!reference && <fieldset><legend>Bir dakikadaki X miktarlarını değiştir</legend>

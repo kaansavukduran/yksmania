@@ -55,8 +55,8 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
     <figcaption>25,0 mL asit için büreti sen oku</figcaption>
     <p>Asit ve NaOH çözeltileri 0,100 mol/L, sıcaklık 25 °C. Büret 0,0 mL çizgisinden başlıyor. Sıvının içbükey yüzeyinin en alt noktasını oku. Şemada sıvı rengi seviyeyi ayırt etmeye yarar.</p>
     {!reference && <fieldset><legend>Erlen içindeki asit</legend>
-      <button type="button" aria-pressed={acid==="strong"} onClick={()=>setAcid("strong")}>HCl</button>
-      <button type="button" aria-pressed={acid==="weak"} onClick={()=>setAcid("weak")}>Asetik asit</button>
+      <button className="secondary" type="button" aria-pressed={acid==="strong"} onClick={()=>setAcid("strong")}>HCl</button>
+      <button className="secondary" type="button" aria-pressed={acid==="weak"} onClick={()=>setAcid("weak")}>Asetik asit</button>
     </fieldset>}
     <div className="buret-diagrams"><Instrument dose={current}/>
     <svg viewBox="0 0 242 154" role="img" aria-label={`Eklenen ${number(r.ml,1)} mL, pH ${number(r.pH,2)}.`}>
@@ -70,9 +70,9 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
     </svg></div>
     {!reference && <fieldset><legend>Büretten eklenen NaOH</legend>
       <label>{number(r.ml,1)} mL<input aria-label="Eklenen NaOH" aria-valuetext={number(r.ml,1)+" mL"} type="range" min="0" max="500" step="1" value={dose} onChange={e=>setDose(Number(e.currentTarget.value))}/></label>
-      <button type="button" onClick={()=>setDose(Math.min(500,dose+1))} disabled={dose>=500}>0,1 mL ekle</button>
-      <button type="button" onClick={()=>setDose(249)}>24,9 mL’ye getir</button>
-      <button type="button" onClick={()=>setDose(0)}>Başa dön</button>
+      <button className="secondary" type="button" onClick={()=>setDose(Math.min(500,dose+1))} disabled={dose>=500}>0,1 mL ekle</button>
+      <button className="secondary" type="button" onClick={()=>setDose(249)}>24,9 mL’ye getir</button>
+      <button className="secondary" type="button" onClick={()=>setDose(0)}>Başa dön</button>
     </fieldset>}
     <p aria-live="polite"><strong>pH {number(r.pH,2)}.</strong> {reason}</p>
     <table><caption>İdeal tek protonlu asit modeli</caption><tbody>

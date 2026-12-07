@@ -95,7 +95,7 @@ export default function ContourProfileFigure({reference=false}:{reference?:boole
           <input type="range" aria-label={label+" "+(axis==="x"?"doğu–batı":"kuzey–güney")} min={axis==="x"?-3:-2.5} max={axis==="x"?4:2.5} step=".1" value={point[axis]} onChange={e=>setPoint({...point,[axis]:Number(e.currentTarget.value)})}/>
         </label>)}
       </div>)}
-      <button type="button" onClick={reverse}>Kesiti B’den A’ya çevir</button>
+      <button className="secondary" type="button" onClick={reverse}>Kesiti B’den A’ya çevir</button>
       <label>Kesitteki işaret · %{percent}<input aria-label="Kesitteki işaret" type="range" min="0" max="100" step="1" value={percent} onChange={e=>setPercent(Number(e.currentTarget.value))}/></label>
       <label>Profilin düşey abartısı · {exaggeration} kat<input aria-label="Profilin düşey abartısı" type="range" min="1" max="8" value={exaggeration} onChange={e=>setExaggeration(Number(e.currentTarget.value))}/></label>
     </fieldset>}
