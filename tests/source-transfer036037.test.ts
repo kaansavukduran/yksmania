@@ -49,9 +49,9 @@ it("preserves all BBB lesson, question, guide, sheet values and complete study o
 });
 
 it("keeps two independent companions with 107 self-contained fully guided cards", () => {
-  expect(lessons).toHaveLength(549);
-  expect(lessons.flatMap((v) => v.questions)).toHaveLength(6859);
-  expect(new Set(lessons.flatMap((v) => v.questions).map((v) => v.id)).size).toBe(6859);
+  expect(lessons).toHaveLength(550);
+  expect(lessons.flatMap((v) => v.questions)).toHaveLength(6862);
+  expect(new Set(lessons.flatMap((v) => v.questions).map((v) => v.id)).size).toBe(6862);
   expect(lessonGuides.size).toBe(514);
   expect(builtInCheatSheets.size).toBe(514);
   expect(studyTopics).toHaveLength(514);

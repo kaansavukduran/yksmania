@@ -116,8 +116,8 @@ it("preserves approved teaching with pinned C10 choice CSS, C7 state and C8 log 
   const lab = readFileSync(new URL("../src/learning/PowersSource039Lab.tsx", import.meta.url), "utf8");
   expect((lab.match(/usePower039State(?:<[^>]+>)?\(/g) ?? [])).toHaveLength(40);
   expect(lab).not.toMatch(/useState\(/);
-  expect(lessons).toHaveLength(549);
-  expect(lessons.flatMap((value) => value.questions)).toHaveLength(6859);
+  expect(lessons).toHaveLength(550);
+  expect(lessons.flatMap((value) => value.questions)).toHaveLength(6862);
   expect(lessonGuides.size).toBe(514);
   expect(builtInCheatSheets.size).toBe(514);
   expect(studyTopics).toHaveLength(514);
