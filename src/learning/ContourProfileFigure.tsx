@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState, type PointerEvent } from "react";
 import { altitude, initialA, initialB, levelPoint, levels, sectionDistance, sectionPoint, type TerrainPoint } from "./contourProfile";
 import "./contourProfile.css";
 
@@ -10,10 +10,34 @@ const path=(points:TerrainPoint[],project:Projection)=>points.map((p,i)=>(i?"L":
 const sectionSamples=(a:TerrainPoint,b:TerrainPoint)=>Array.from({length:101},(_,i)=>sectionPoint(a,b,i/100));
 const contours=levels.map(z=>Array.from({length:97},(_,i)=>levelPoint(z,2*Math.PI*i/96)));
 const palette=["#719686","#85aa8a","#abc192","#d1c59b","#dfcaaf"];
-function Terrain({a,b,position,oblique}:{a:TerrainPoint;b:TerrainPoint;position:TerrainPoint;oblique?:boolean}) {
+type DragTarget = "a" | "b" | "cursor";
+function Terrain({a,b,position,oblique,onDrag}:{a:TerrainPoint;b:TerrainPoint;position:TerrainPoint;oblique?:boolean;onDrag?:(target:DragTarget,point:TerrainPoint)=>void}) {
+  const drag=useRef<{id:number;target:DragTarget} | null>(null);
+  function localPoint(event: PointerEvent<SVGSVGElement>){
+    const matrix=event.currentTarget.getScreenCTM();
+    if(!matrix) return null;
+    const point=new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix.inverse());
+    return {x:(point.x-118)/23,y:(83-point.y)/23};
+  }
+  function begin(event:PointerEvent<SVGSVGElement>){
+    if(!onDrag || !event.isPrimary || event.button!==0) return;
+    const point=localPoint(event);
+    if(!point) return;
+    const da=sectionDistance(a,point),db=sectionDistance(b,point);
+    const target=Math.min(da,db)>.5?"cursor":da<=db?"a":"b";
+    drag.current={id:event.pointerId,target};
+    event.currentTarget.setPointerCapture(event.pointerId);
+    onDrag(target,point);
+  }
+  function move(event:PointerEvent<SVGSVGElement>){
+    const point=localPoint(event);
+    if(onDrag && point && drag.current?.id===event.pointerId) onDrag(drag.current.target,point);
+  }
   const project=oblique?relief:map;
   const [cx,cy]=project(position);
-  return <svg viewBox="0 0 240 167" role="img" aria-label={`${oblique?"Kabartma":"İzohips haritası"}. Batı yamacında çizgiler yakın. Kesit işaretinde ${tr(altitude(position))} metre.`}>
+  return <svg viewBox="0 0 240 167" role="img" data-draggable={onDrag?"true":undefined}
+    onPointerDown={onDrag?begin:undefined} onPointerMove={onDrag?move:undefined}
+    onLostPointerCapture={()=>{drag.current=null;}} aria-label={`${oblique?"Kabartma":"İzohips haritası"}. Batı yamacında çizgiler yakın. Kesit işaretinde ${tr(altitude(position))} metre.`}>
     {levels.map((z,i)=><path key={z} d={path(contours[i],project)+"Z"} fill={palette[i]} stroke="#344d42" strokeWidth=".9"/>)}
     {!oblique && levels.map(z=>{const [x,y]=map(levelPoint(z,Math.PI*.28));return <text key={z} x={x} y={y} fontSize="7.5" textAnchor="middle" fill="#142e24" stroke="#e7efda" strokeWidth="1.7" paintOrder="stroke">{z}</text>;})}
     <path d={path(sectionSamples(a,b),project)} fill="none" stroke="#251f35" strokeWidth="3"/>
@@ -23,11 +47,11 @@ function Terrain({a,b,position,oblique}:{a:TerrainPoint;b:TerrainPoint;position:
     {!oblique && <g fill="currentColor" fontSize="8"><path d="M9 153h23m-23-3v6m23-6v6" stroke="currentColor"/><text x="37" y="156">1 km</text><text x="10" y="15">↑ K</text></g>}
   </svg>;
 }
-function Profile({a,b,t}:{a:TerrainPoint;b:TerrainPoint;t:number}) {
+function Profile({a,b,t,exaggeration}:{a:TerrainPoint;b:TerrainPoint;t:number;exaggeration:number}) {
   const length=sectionDistance(a,b);
   // One kilometre spans 26 viewBox units in either direction before vertical exaggeration.
   const x=(u:number)=>24+26*u*length;
-  const y=(h:number)=>84-26*0.001*6*h;
+  const y=(h:number)=>84-26*0.001*exaggeration*h;
   const heights=sectionSamples(a,b).map(altitude);
   const at=altitude(sectionPoint(a,b,t));
   return <svg viewBox="0 0 291 110" role="img" aria-label={`A’dan B’ye profil. İşaret A’dan ${tr(t*length,2)} km uzakta, yükseklik ${tr(at)} m.`}>
@@ -43,16 +67,29 @@ function Profile({a,b,t}:{a:TerrainPoint;b:TerrainPoint;t:number}) {
 }
 export default function ContourProfileFigure({reference=false}:{reference?:boolean}) {
   const [a,setA]=useState(initialA),[b,setB]=useState(initialB),[percent,setPercent]=useState(50);
+  const [exaggeration,setExaggeration]=useState(6);
   const t = reference ? 0.5 : percent / 100;
   const length=sectionDistance(a,b);
   const position=sectionPoint(a,b,t);
+  function dragPoint(target:DragTarget,point:TerrainPoint){
+    if(target==="cursor"){
+      if(length===0) return;
+      const projection=((point.x-a.x)*(b.x-a.x)+(point.y-a.y)*(b.y-a.y))/(length*length);
+      setPercent(Math.round(100*Math.max(0,Math.min(1,projection))));
+      return;
+    }
+    const bound=(n:number,min:number,max:number)=>Math.round(10*Math.max(min,Math.min(max,n)))/10;
+    const next={x:bound(point.x,-3,4),y:bound(point.y,-2.5,2.5)};
+    if(target==="a") setA(next); else setB(next);
+  }
   function reverse(){setA(b);setB(a);setPercent(100-percent);}
   return <figure className="contour-profile">
     <figcaption>Bir tepenin kesitini çıkar</figcaption>
     <p>Bu temsili arazide her iki çizgi arasında 50 m yükselti farkı var. Haritanın solu batı. Zirve 300 m. Aynı yüksekliğe batıdan mı, doğudan mı daha kısa bir yatay mesafede ulaşırsın?</p>
-    <div className="contour-views"><div><strong>Üstten harita</strong><Terrain a={a} b={b} position={position}/></div><div><strong>Eğik kabartma</strong><Terrain a={a} b={b} position={position} oblique/></div></div>
-    <p>Kabartmada düşey boyut 4 kat, aşağıdaki profilde 6 kat abartılmıştır. Tabloda arazinin gerçek yüksekliğini model birimiyle okursun.</p>
+    <div className="contour-views"><div><strong>Üstten harita</strong><Terrain a={a} b={b} position={position} onDrag={reference?undefined:dragPoint}/></div><div><strong>Eğik kabartma</strong><Terrain a={a} b={b} position={position} oblique/></div></div>
+    <p>Kabartmada düşey boyut 4 kat, aşağıdaki profilde {exaggeration} kat abartılmıştır. Tabloda arazinin gerçek yüksekliğini model birimiyle okursun.</p>
     {!reference && <fieldset><legend>Kesiti değiştir</legend>
+      <p>Haritada A veya B’yi sürükle. Diğer bir noktaya dokunduğunda işaret kesit üzerinde en yakın konuma gelir. Klavyeyle aşağıdaki kaydırıcıları kullanabilirsin.</p>
       {([[a,setA,"A"],[b,setB,"B"]] as const).map(([point,setPoint,label])=><div key={label}>
         {(["x","y"] as const).map(axis=><label key={axis}>{label} · {axis==="x"?"doğu–batı":"kuzey–güney"} · {tr(point[axis])} km
           <input type="range" aria-label={label+" "+(axis==="x"?"doğu–batı":"kuzey–güney")} min={axis==="x"?-3:-2.5} max={axis==="x"?4:2.5} step=".1" value={point[axis]} onChange={e=>setPoint({...point,[axis]:Number(e.currentTarget.value)})}/>
@@ -60,8 +97,9 @@ export default function ContourProfileFigure({reference=false}:{reference?:boole
       </div>)}
       <button type="button" onClick={reverse}>Kesiti B’den A’ya çevir</button>
       <label>Kesitteki işaret · %{percent}<input aria-label="Kesitteki işaret" type="range" min="0" max="100" step="1" value={percent} onChange={e=>setPercent(Number(e.currentTarget.value))}/></label>
+      <label>Profilin düşey abartısı · {exaggeration} kat<input aria-label="Profilin düşey abartısı" type="range" min="1" max="8" value={exaggeration} onChange={e=>setExaggeration(Number(e.currentTarget.value))}/></label>
     </fieldset>}
-    <Profile a={a} b={b} t={t}/>
+    <Profile a={a} b={b} t={t} exaggeration={exaggeration}/>
     <p aria-live="polite">{length===0?"Uçlar aynı noktada. Bir profil oluşturmak için uçlardan birini taşı.":`Kesit ${tr(length,2)} km. İşaret A’dan ${tr(t*length,2)} km uzakta ve ${tr(altitude(position))} m yükseklikte.`}</p>
     <table><caption>Kesitin yükseklikleri</caption><thead><tr><th>Nokta</th><th>Metre</th></tr></thead><tbody>
       {[["A",altitude(a)],["İşaret",altitude(position)],["B",altitude(b)]].map(([label,z])=><tr key={label}><th scope="row">{label}</th><td>{tr(Number(z))}</td></tr>)}

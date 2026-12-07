@@ -6,3 +6,4 @@
 .contour-profile label { display: grid; grid-template-columns: minmax(0,1fr); }
 .contour-profile input { width: 100%; min-width: 0; }
 .contour-profile table { width: 100%; }
+.contour-profile svg[data-draggable="true"] { touch-action: none; cursor: crosshair; }

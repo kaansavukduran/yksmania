@@ -26,6 +26,11 @@ test("a point on the terrain keeps its altitude when section endpoints swap",asy
   await expect(f.getByRole("row",{name:/^B /}).locator("td")).toHaveText(altitudeA);
   await expect(f.getByRole("row",{name:/^İşaret /}).locator("td")).toHaveText(height);
   await expect(f.getByRole("img",{name:new RegExp(height+" m")})).toHaveCount(3);
+  const profile=f.getByRole("img",{name:/A’dan B’ye profil/});
+  const oldY=await profile.locator("circle").getAttribute("cy");
+  await f.getByRole("slider",{name:"Profilin düşey abartısı"}).press("Home");
+  await expect(f.getByRole("row",{name:/^İşaret /}).locator("td")).toHaveText(height);
+  expect(await profile.locator("circle").getAttribute("cy")).not.toBe(oldY);
   expect(await f.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
   await page.goto("./#/cheatsheets?topic=detail-76");
   const sheet=page.locator(".cheat-section .contour-profile");
