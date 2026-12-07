@@ -980,7 +980,7 @@ try {
   await navigate("Dünyam");
   await expect(
     page.getByRole("img", { name: /Genel ustalık ilerlemesi/ }),
-  ).toHaveAttribute("aria-label", /1\/513 konu kanıtla bağımsız ya da üstü; 1 konu yalnız işaretli/);
+  ).toHaveAttribute("aria-label", /1\/514 konu kanıtla bağımsız ya da üstü; 1 konu yalnız işaretli/);
   await expect(
     page.getByRole("region", { name: "TYT konu ağacı", exact: true }),
   ).toBeVisible();
@@ -1212,7 +1212,7 @@ try {
   await expect(page.locator(".stat-number").first()).toHaveText("0");
   await expect(
     page.getByRole("region", { name: "Konu planı", exact: true }),
-  ).toContainText("0/513");
+  ).toContainText("0/514");
   await openSheet("Hücre Organelleri");
   await expect(
     page.getByRole("textbox", { name: "Notun", exact: true }),
