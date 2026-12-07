@@ -1,0 +1,43 @@
+import { expect, test } from "@playwright/test";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { readings, wordContexts, wordContextTitle } from "../../src/learning/wordContext";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("connects the meaning to selected evidence and opens the worked sheet offline", async ({ page, context }) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const initial = learning(await storage(page));
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=sozcukte-anlam");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: wordContextTitle, exact: true }).press("Enter");
+  const workshop = page.locator(".word-context");
+  const check = workshop.getByRole("button", { name: "Bağı kontrol et" });
+  await expect(check).toBeDisabled();
+  await workshop.getByRole("button", { name: wordContexts[0].clues[0].text }).press("Enter");
+  await workshop.getByRole("button", { name: readings.cause }).press("Enter");
+  await check.press("Enter");
+  await expect(workshop.getByRole("status")).toContainText("Bağı yeniden incele");
+  await expect(workshop.locator('[data-meaning-link="cause"]')).toHaveAttribute("stroke-dasharray", "4 3");
+  await workshop.getByRole("button", { name: readings.plant }).press("Enter");
+  await expect(workshop.getByRole("status")).toHaveCount(0);
+  await check.press("Enter");
+  await expect(workshop.getByRole("status")).toContainText("Kanıt ve anlam uyuşuyor");
+  await expect(workshop.getByRole("row", { name: /Anlam tahminin/ })).toContainText(readings.plant);
+  await expect(workshop.locator('[data-meaning-link="plant"]')).not.toHaveAttribute("stroke-dasharray", "4 3");
+  await workshop.getByRole("button", { name: "Tahta başında" }).press("Enter");
+  await expect(workshop.locator("[data-meaning-link]")).toHaveCount(0);
+  await expect(check).toBeDisabled();
+  expect(await workshop.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  await page.goto("./#/cheatsheets?topic=detail-266");
+  const sheet = page.locator(".cheat-section .word-context");
+  await expect(sheet.locator("[data-meaning-link]")).toHaveCount(3);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await page.reload();
+  await expect(sheet.getByRole("table")).toContainText("Denklemi doğru yapan değer");
+  expect(learning(await storage(page))).toEqual(initial);
+});

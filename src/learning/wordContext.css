@@ -1,0 +1,17 @@
+.word-context { min-width: 0; margin: 1rem 0; }
+.word-context figcaption { font-weight: 700; }
+.word-context fieldset { min-inline-size: 0; display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1rem; }
+.word-context .context-passage { padding-inline-start: .75rem; border-inline-start: .2rem solid var(--accent); }
+.word-context mark { color: var(--accent-text); background: var(--accent); padding-inline: .12em; }
+.word-context button { max-width: 100%; overflow-wrap: anywhere; text-align: start; }
+.word-context button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; }
+.word-context table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-block: 1rem; }
+.word-context th, .word-context td { padding: .55rem; border-bottom: 1px solid var(--border); text-align: start; vertical-align: top; overflow-wrap: anywhere; }
+.word-context caption { text-align: start; font-weight: 650; margin-block-end: .4rem; }
+.word-context svg { display: block; margin-block: .8rem; width: min(100%,37rem); height: auto; }
+.word-context svg text { font-size: 12px; fill: var(--text); }
+.word-context svg .map-heading { font-size: 10px; }
+.word-context .context-link { fill: none; stroke: var(--text); opacity: .38; }
+.word-context .context-link.active { stroke: var(--accent); stroke-width: 2.5; opacity: 1; }
+.word-context .context-node { stroke: var(--border); fill: var(--surface-2); }
+.word-context .context-node.selected { stroke: var(--text); stroke-width: 1.5; }

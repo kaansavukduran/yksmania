@@ -7,6 +7,7 @@ export const nephronOutlineTitle = "Nefron iki komşu yolun çalışma birimidir
 export const glomerulusPathsTitle = "Glomerulusta kan ve süzüntü ayrılır";
 export const glomerularBarrierTitle = "Seçici filtrasyon bariyerini katman katman gör";
 export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
+export const nephronMassTitle = "Bir maddenin nefrondaki bilançosu";
 export const nephronProcessTitle = "Süzülmeden atıma dört yön";
 export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
@@ -203,5 +204,13 @@ export const nephronSupplements = [
     appendSection: true as const,
     paragraphs: ["Solunumla CO₂ uzaklaştırılır. Böbrekler asit atımına ve bikarbonatın korunmasına katkı verir. Arteriyel kan pH’sı için ders referansı 7,35–7,45’tir. Altındaki durum asidemi, üstündeki alkalemidir. Asidoz ve alkaloz bu yönlerde etki eden süreçlerdir."],
     summary: "H₂CO₃ karbonik asittir. HCO₃⁻ bikarbonattır. Solunum ve böbrekler dengenin farklı bileşenlerini düzenler.",
+  },
+  {
+    title: nephronMassTitle,
+    figureTitle: nephronMassTitle,
+    appendSection: true as const,
+    paragraphs: ["Geçebilen tek bir X maddesini izle. Sağlıklı bir kişide ölçüm yapmıyoruz. Modelde X tüpte üretilmiyor, parçalanmıyor ve birikmiyor. Süzülme 100 ve salgılama 5 mg/dk iken geri emilimi 80’den 90’a getir. İdrarla çıkan miktarın değişimini kana dönen miktarla ilişkilendir."],
+    recall: [{ prompt: "X için süzülme 60, salgılama 5 ve idrarla atım 15 mg/dk ise tüpten kana dönen miktar kaçtır?", answer: "Tüpe 65 mg/dk girer. 15 mg/dk atıldığına göre 50 mg/dk geri emilir. Sahnede 60, 50 ve 5 değerleriyle denetle." }],
+    summary: "Madde korunur. Süzülen ve salgılananın toplamından kana geri emileni çıkar. Aynı maddenin aynı süre içindeki değerlerini kullan.",
   },
 ];

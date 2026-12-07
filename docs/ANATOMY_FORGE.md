@@ -174,3 +174,44 @@ Cloudflare ilk üretim denemesini CI tamamlanmadan durdurdu. Başarılı ana dal
 Durak yerini değiştiren öğrenci aynı yedi hecenin iki gruba nasıl dağıldığını görür. “Taşlarda / kaşlarda” çiftinde aynı görevli çoğul ve bulunma eklerinden önce iki ortak ses kalır. “Avluda / kapıda” çiftinde bulunma ekinden önce ortak ses yoktur. “Yazma” çiftinde sözcüğün görevi ve anlamı değişir. Çözümde sesleri görünür kılmak için önce ek sınırı ve gerekçe birlikte seçilir. Serbest dizeler ile dörtlüğü karşılaştıran ikinci çizimde bir çizgi bir hecedir.
 
 Sahne, beş özgün alıştırma ve çözümlü kağıt ayrı sınanır. Video ve hikâye eşleşmesi açık. Diğer edebiyat kazanımları kendi satırlarında izlenir. Sonraki pilot AYT-BIO-10, `nefron-isleyisi`, `detail-320`. Yeni sürüm için ana dal denetimi ve iki web yayını ayrı izlenir.
+
+## Altı pilotun geliştirme devri, 7 Aralık 2026
+
+| Sıra | Aday | Gerçek ders / Kopya Kağıdı | Kabul durumu |
+| --- | --- | --- | --- |
+| 1 | 0.1114.1 | paragrafta-siralama / detail-274 | PR #46. Tarayıcı denetiminde dört AYT dersinin erişilebilirlik taraması ayrı senaryolara ayrıldı. Aynı öğrenci profilindeki dört geçiş ve taslak onayları ayrıca korunuyor. |
+| 2 | 0.1114.2 | ayt-siirde-ahenk / topic-ayt-siirde-ahenk | Hece, durak, ek ve ses benzerliği gerçek öğrenci akışında denendi. Kaynak sayımı bilinmeyen edebiyat satırı ilerleme tablosuna eklendi. |
+| 3 | 0.1114.3 | nefron-isleyisi / detail-320 | Süzülme, geri emilim ve salgılama aynı kesite, mg/dk tablosuna ve açıklamaya bağlı. |
+| 4 | 0.1114.3 | ayt-titrasyon / detail-435 | Menisküs, mol farkı ve pH eğrisi 24,9 / 25,0 / 25,1 mL sınırlarının iki yanında denendi. |
+| 5 | 0.1114.3 | mercekler / detail-136 | F, 2F ve F/2 konumlarında yön, görüntü yeri ve gerçek/sanal ışın çizimi karşılaştırıldı. |
+| 6 | 0.1114.3 | harita-bilgisi / detail-76 | Aynı yükseklik alanı izohipsleri, kabartmayı ve kesiti besler. Uçlar sürüklenebilir, klavyeden ayarlanabilir ve ters çevrilebilir. |
+
+Dört sahnenin ortak derlemesi ve sayısal modeller geçti. İlk denetimde dört dersin düğmelerinde kontrast hatası görüldü. Uygulamanın tema düğmeleri kullanıldı, dört ders ve dört kağıt tekrar açıldı. 320, 375, 430 ve 1280 pikselde 32 ölçümde taşma yok. Sekiz yüzeyin axe taramasında ciddi veya kritik bulgu kalmadı. Önceki iki çalıştırmada çevrimdışı tekrar açılış sırasında tablonun görünmesi gecikti. Aynı süre ve beklentilerle son iki tam turda dört kağıt da geçti. Ek süre verilmedi.
+
+Büret varsayılan olarak elle ayarlanır. İsteğe bağlı gösterim tek monoton saatten örnek alır. Hacim, menisküs, eğrideki nokta ve açıklama aynı hacim değerini kullanır. 24,9 / 25,0 / 25,1 mL durakları, 30/60/120 Hz ve gecikmiş kareler, üç hız, ileri–geri seçme ve duraklama sayısal testten geçti. Gerçek tarayıcıda duraklatıp hız değiştirdikten sonra pH ve menisküs birlikte denetlendi. Hareketi azaltınca aynı sabit hacimler elle seçilebiliyor. Sonuç: 6 odaklı birim denetimi ve 5 tarayıcı senaryosu geçti. Biyoloji, kimya, fizik ve coğrafya için 584 dosyalı çevrimdışı aday paketi sınandı. Yazılımlar ve tarayıcı testi `dbd2fc19` kaydında. Şiir adayının önceki tam test kaydı `deb0e3b4` üzerinde 898 dosyada 8.814 başarılı testtir. İlerleme tablosundaki sonraki edebiyat düzeltmesi ayrıca üç testte sınandı. Açık denetimler tamamlanmadan pilotu yayında sayma. PR #46 için [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47733554648), ardından ana dal CI, Pages ve Cloudflare beklenir. Her sürümde iki gerçek ders ve kağıt bağlantısını ilgili host üzerinde doğrula. İlk altı kabul edildikten sonra ünite tablosunun başına dön: TYT-TUR-01, detail-266, sozcukte-anlam. İlk iş gerçek/mecaz/terim anlamını belirleyen iki bağlamı karşılaştırmak.
+
+### 0.1114.3 adayının son doğrulaması
+
+`1b7dda3cbbf6530f86171b9541604599c466b92b` kaydında 901 test dosyasındaki 8.822 test geçti. Önceki tam çalıştırmadaki üç hata giderildi. Harita kesitinin yönü klavye ve ekran okuyucuya seçili durum olarak iletilir. Optik ve coğrafya denetimleri yeni bölümlerin eski örnek, şekil ve tabloların arkasına eklendiğini doğrular. Üretim derlemesi, dört sahne için 4.205 odaklı denetim ve beş öğrenci akışı geçti. A–B yönü değiştirilirken ve düşey abartı ayarlanırken öğrencinin seçtiği yerin yüksekliği korundu.
+
+Küçük çizgi aralığı 0,1 mL olan büretin yakın okuması eklendi. Tarayıcıda 0,5× gösterim hızında alınan üç ayrı karede menisküs, eğri ve pH açıklaması 24,9 / 25,0 / 25,1 mL’ye birlikte geldi. Dört ders ve kağıt dört ekran genişliğinde açıldı. Altı pilot kağıdında tarayıcının yazdırma görünümünde çizimler ve tablolar göründü. Bunlar önizleme kabul sonuçlarıdır. [Nefron](https://07208ff8.yksmania.pages.dev/#/lesson?id=nefron-isleyisi) · [Titrasyon](https://07208ff8.yksmania.pages.dev/#/lesson?id=ayt-titrasyon) · [Mercek](https://07208ff8.yksmania.pages.dev/#/lesson?id=mercekler) · [İzohips](https://07208ff8.yksmania.pages.dev/#/lesson?id=harita-bilgisi)
+
+### İlk altı pilot sonrasında TYT-TUR-01
+
+Sözcükte Anlam dersi `sozcukte-anlam`, kağıdı `detail-266`. 2026 TTKB belgesinin aynı SHA-256 ile indirilen 581 sayfalık sürümünde fiziksel 7. sayfa ve A.2.1 açıklaması görsel olarak incelendi. Kazanım, öyküleyici metindeki bir sözün anlamını bağlamdan tahmin etmeyi ve kaynaktan denetlemeyi kapsıyor. Diğer metin türleri ve 2027 kapsamı kendi kanıtını gerektiriyor. [TTKB 2026, s. 7](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=7)
+
+Öğrenci *kök* sözcüğünü fidan, anlaşmazlık ve denklem bağlamlarında okuyor. Metinsel kanıt ve anlam tahmini ayrı seçiliyor. Yanıt denetlendiğinde geri bildirim seçilen cümleyi açıklıyor. Kopya Kağıdı aynı üç bağı, kanıtlarıyla birlikte çizim ve tablo olarak veriyor. Başka bir sözcüğe aktarım örneği “açı” ile kuruluyor.
+
+### 7 Aralık 2026 · yayın ve devam kaydı
+
+| Grup | Kaynak ve durum | Öğrenci kabulü |
+| --- | --- | --- |
+| Claude · 0.1114.0 | PR #45, ana dal `2a4c32296e814393d5441905e4a50c6ff885880b`, [Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.0-alpha.1) | Üç AYT dersi ve kağıtları her iki asıl sitede açıldı. Önceki sürümden kalan notlar iki origin üzerinde ayrı ayrı korundu. |
+| Paragraf · 0.1114.1 | [PR #46](https://github.com/kaansavukduran/yksmania/pull/46) birleşti. Ana dal `d792ef48672eaf941515a7b5700a984ca159e339`. [Ana dal CI](https://github.com/kaansavukduran/yksmania/actions/runs/47740488584). | Önizlemede kabul edildi. Bu kayıt yazılırken iki üretim sunucusunun sürüm kaydı 0.1114.0 gösteriyordu. |
+| Şiir · 0.1114.2 | [PR #47](https://github.com/kaansavukduran/yksmania/pull/47) · `12856e86b99f2d2ae4c0214b07ad7a69fffc70bc` | Öğrenci önizlemesi ve çevrimdışı kabul geçti. Ana dal ve iki site açık. |
+| Nefron, titrasyon, mercek, izohips · 0.1114.3 | `forge/anatomy-nefron-madde` · `b732056ec73e3074cbb5a512e563772ec562628c` | Dört ders ve dört kağıt önizlemede açıldı. Şiirin yayınından sonra PR ve üretim kabulü yapılacak. |
+| Sözcükte Anlam · 0.1114.4 | `forge/anatomy-tyt-soz-baglami` · ilk uygulama ve tarayıcı testi `c16eabba` | 27 anlam/kanıt birleşimi, 320 px ekranda klavye, yanlış seçimden dönüş, çevrimdışı kağıt ve eski öğrenme kaydının korunması sınandı. Sekiz genişlik/yüzey ölçümünde taşma görülmedi. İki yüzeyde ciddi veya kritik axe bulgusu çıkmadı. Üretim kabulü açık. |
+
+**Önce yayın.** PR #46'nın ana dal CI sonucunu ve aynı SHA için Pages, Cloudflare ve Release kayıtlarını oku. İki üretim adresinde `#/lesson?id=paragrafta-siralama` ve `#/cheatsheets?topic=detail-274` içinde yeni atölyeyi aç. Eski kullanıcı notunu aynı site adresinde yeniden denetle. Açık PR #47 için kendi sürümünün CI sonucuyla devam et.
+
+**Sıradaki içerik** TYT-TUR-02, `detail-267`, `deyimler-ve-atasozleri`. Önceki sekiz kalıplık ders korunur. Yeni işlemde öğrenci bir deyimi aynı anlamdaki yalın ifadeyle aynı cümlede değiştirip olaya ve anlatım etkisine bakacak. Kullanım ve anlamları dersin doğrulanmış örnekleriyle denetle. TYT-TUR-03 için çok anlamlılık ve anlam ilişkileri ayrıca izlenecek. Bu turdaki sahne sayısı bütün kazanımların tamamlanma sayısından ayrı tutulur.
