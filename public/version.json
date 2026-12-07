@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.0",
+  "version": "0.1114.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Dersler artık sayfa sayfa açılır: bölüm başında tahmin, kademeli çözümlü örnek ve önce cevap isteyen hatırlama kartları var. Tekrar tarihi sonucuna göre ayarlanır, konu ustalığı dört basamakta izlenir, katı deneme modu ve deneme otopsisi eklendi. Bugün ekranında günlük paket, seri ve seri koruması görünür. Akademi yol görünümüyle açılır. AYT'ye üç konu ve bankaya 175 soru eklendi. Uygulama ilk açılışta çok daha hızlı çizilir.",
-    "en": "Lessons now open page by page with a prediction at the start of a section, faded worked examples and answer-first recall cards. Review dates follow results, topic mastery has four steps, and a strict mock mode with an exam autopsy was added. Today shows a daily pack, the streak and streak protection. The Academy opens as a road. Three AYT topics and 175 questions were added. The app paints much sooner on first launch."
+    "tr": "Paragrafta sıralama dersinde cümleleri yerinden oynatabilir ve bir gönderimin hangi söze dayandığını sınayabilirsin. Kopya Kağıdı aynı bağı çözülmüş bir örnekle gösterir. Kürenin merkezinden geçen kesitin açıklaması da düzeltildi.",
+    "en": "In the paragraph order lesson, move sentences and choose the words a reference points back to. The study sheet shows a worked connection. The sphere cross-section now explains what happens when the cutting plane passes through the centre."
   }
 }

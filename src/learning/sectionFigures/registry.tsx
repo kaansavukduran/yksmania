@@ -108,6 +108,8 @@ import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
+import { ParagraphLinksFigure } from "../ParagraphLinksFigure";
+import { paragraphLinkTitle } from "../paragraphLinks";
 import type { ComponentType } from "react";
 import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThresholdTitle } from "../weeklyTime";
 import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
@@ -1099,7 +1101,8 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
-export const sectionInteractiveTables: Record<string, Record<string, ComponentType>> = {
+export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+  "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
   "sultan-osmanli-merkez-teskilati": { [enderunFieldChoicesTitle]: EnderunFieldChoices },
@@ -1114,16 +1117,18 @@ export function SectionFigure({
   guideId,
   title,
   label,
+  reference = false,
 }: {
   guideId: string;
   title: string;
   /** Optional lead-in shown only when the section really has a figure. */
   label?: string;
+  reference?: boolean;
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
   const Table = sectionInteractiveTables[guideId]?.[title];
-  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table /></>;
+  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table reference={reference} /></>;
   if (!def && !photo) return null;
   return (
     <>
