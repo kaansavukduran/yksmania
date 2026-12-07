@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import { buretReading, type BuretAcid } from "./buretWorkshop";
 import "./buretWorkshop.css";
+import { useBuretPlayback } from "./useBuretPlayback";
 
 function number(value: number, places: number) {
   return value.toLocaleString("tr-TR", { minimumFractionDigits: places, maximumFractionDigits: places });
@@ -42,7 +43,7 @@ function Instrument({ dose }: {dose:number}) {
 }
 
 export default function BuretWorkshopFigure({reference=false}:{reference?:boolean}) {
-  const [dose,setDose]=useState(0);
+  const { figure, dose, seek, playing, play, pause, motion, rate, changeRate } = useBuretPlayback(reference);
   const [acid,setAcid]=useState<BuretAcid>("strong");
   const current=reference?250:dose;
   const kind=reference?"strong":acid;
@@ -51,12 +52,12 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
     ? "HCl ve NaOH eşdeğer miktarda. İdeal çözeltide 25 °C’de suyun dengesi pH’ı 7 yapar."
     : "Asit ve baz yine eşdeğer miktarda. Asetat iyonunun suyla tepkimesinde OH⁻ oluştuğu için pH 7’nin üzerindedir."
     : current<250 ? "Eklenen baz, başlangıçtaki asidin tamamını karşılamadı." : "Başlangıçtaki asidi karşılayan miktarın üzerinde OH⁻ eklendi.";
-  return <figure className="buret-workshop">
+  return <figure className="buret-workshop" ref={figure}>
     <figcaption>25,0 mL asit için büreti sen oku</figcaption>
     <p>Asit ve NaOH çözeltileri 0,100 mol/L, sıcaklık 25 °C. Büret 0,0 mL çizgisinden başlıyor. Sıvının içbükey yüzeyinin en alt noktasını oku. Şemada sıvı rengi seviyeyi ayırt etmeye yarar.</p>
     {!reference && <fieldset><legend>Erlen içindeki asit</legend>
-      <button className="secondary" type="button" aria-pressed={acid==="strong"} onClick={()=>setAcid("strong")}>HCl</button>
-      <button className="secondary" type="button" aria-pressed={acid==="weak"} onClick={()=>setAcid("weak")}>Asetik asit</button>
+      <button className="secondary" type="button" aria-pressed={acid==="strong"} onClick={()=>{ pause(); setAcid("strong"); }}>HCl</button>
+      <button className="secondary" type="button" aria-pressed={acid==="weak"} onClick={()=>{ pause(); setAcid("weak"); }}>Asetik asit</button>
     </fieldset>}
     <div className="buret-diagrams"><Instrument dose={current}/>
     <svg viewBox="0 0 242 154" role="img" aria-label={`Eklenen ${number(r.ml,1)} mL, pH ${number(r.pH,2)}.`}>
@@ -69,12 +70,24 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
       <circle cx={px(r.ml)} cy={py(r.pH)} r="4" stroke="currentColor" strokeWidth="2" fill="var(--panel)"/>
     </svg></div>
     {!reference && <fieldset><legend>Büretten eklenen NaOH</legend>
-      <label>{number(r.ml,1)} mL<input aria-label="Eklenen NaOH" aria-valuetext={number(r.ml,1)+" mL"} type="range" min="0" max="500" step="1" value={dose} onChange={e=>setDose(Number(e.currentTarget.value))}/></label>
-      <button className="secondary" type="button" onClick={()=>setDose(Math.min(500,dose+1))} disabled={dose>=500}>0,1 mL ekle</button>
-      <button className="secondary" type="button" onClick={()=>setDose(249)}>24,9 mL’ye getir</button>
-      <button className="secondary" type="button" onClick={()=>setDose(0)}>Başa dön</button>
+      <label>{number(r.ml,1)} mL<input aria-label="Eklenen NaOH" aria-valuetext={number(r.ml,1)+" mL"} type="range" min="0" max="500" step="1" value={dose} onChange={e=>seek(Number(e.currentTarget.value))}/></label>
+      <button className="secondary" type="button" onClick={()=>seek(Math.min(500,dose+1))} disabled={dose>=500}>0,1 mL ekle</button>
+      <button className="secondary" type="button" onClick={()=>seek(249)}>24,9 mL’ye getir</button>
+      <button className="secondary" type="button" onClick={()=>seek(250)}>Eşdeğerlikte dur</button>
+      <button className="secondary" type="button" onClick={()=>seek(0)}>Başa dön</button>
+      {motion && <>
+        <button className="secondary" type="button" onClick={playing ? pause : play} disabled={!playing && dose === 500}>
+          {playing ? "Gösterimi duraklat" : "Hacim değişimini oynat"}
+        </button>
+        <label>Gösterim hızı
+          <select value={rate} onChange={event => changeRate(Number(event.currentTarget.value))}>
+            <option value="0.5">0,5×</option><option value="1">1×</option><option value="2">2×</option>
+          </select>
+        </label>
+        <p>Gösterim 24,9, 25,0 ve 25,1 mL değerlerinde yavaşlar. Süre, okumayı kolaylaştırmak için seçilmiştir.</p>
+      </>}
     </fieldset>}
-    <p aria-live="polite"><strong>pH {number(r.pH,2)}.</strong> {reason}</p>
+    <p aria-live={playing ? "off" : "polite"}><strong>pH {number(r.pH,2)}.</strong> {reason}</p>
     <table><caption>İdeal tek protonlu asit modeli</caption><tbody>
       <tr><th scope="row">Başlangıçtaki asit</th><td>2,500 mmol</td></tr>
       <tr><th scope="row">Eklenen baz</th><td>{number(r.baseMmol,3)} mmol</td></tr>
