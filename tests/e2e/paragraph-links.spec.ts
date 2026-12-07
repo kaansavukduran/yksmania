@@ -14,6 +14,7 @@ test("moves sentences and tests reference evidence in the offline lesson and its
   const before = learning(await storage(page));
   await context.setOffline(true);
   await page.goto("./#/lesson?id=paragrafta-siralama");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
   const contents = page.locator(".guide-contents details");
   if ((await contents.getAttribute("open")) === null)
     await contents.locator("summary").press("Enter");
