@@ -7,4 +7,4 @@
 - 0.1114.2 şiir adayında AYT-EDE-01 yeni 514. çalışma konusu. Beş soru, iki örnek, hece ve kafiye atölyesi ile ayrı Kopya Kağıdı bulunur. Dört sonraki pilotun ders ve kağıt eşleşmeleri aşağıdaki devirde. [Kaynak, kabul ve açık işler](../docs/ANATOMY_FORGE.md)
 - Önceki açık işler: yeni üç AYT konusuna video ve hikâye, içeriğin derse göre bölünmesi, Electron ve Capacitor cihaz denemesi. İçerik sırası değişmedi: İkizkenar Üçgen 5.2 fiziksel 7 ve 11. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
 
-- 0.1114.3 adayında nefron, büret, optik ray ve izohips kesiti çalışmaları ders ve kağıda bağlı. Çevrimdışı soğuk açılışta Kopya Kağıdı tablosunu bekleyen tarayıcı denetimi henüz kararlı değil. Son yayım 0.1114.0. [Açık denetimler ve sıra](../docs/ANATOMY_FORGE.md)
+- 0.1114.3 adayında nefron, büret, optik ray ve izohips kesiti çalışmaları ders ve kağıda bağlı. Dört kağıdın çevrimdışı soğuk açılışı ve büretin zaman denemesi dahil beş öğrenci akışı geçti. Sekiz yüzeyin 32 genişlik ölçümü ve ciddi/kritik erişilebilirlik denetimi geçti. Son yayım 0.1114.0. [Açık denetimler ve sıra](../docs/ANATOMY_FORGE.md)
