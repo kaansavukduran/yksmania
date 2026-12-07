@@ -7,3 +7,7 @@
 .contour-profile input { width: 100%; min-width: 0; }
 .contour-profile table { width: 100%; }
 .contour-profile svg[data-draggable="true"] { touch-action: none; cursor: crosshair; }
+
+.contour-legend ol { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: 0; list-style: none; margin: .4rem 0; }
+.contour-legend li { display: inline-flex; align-items: center; gap: .35rem; }
+.contour-legend li span { width: 1em; height: .65em; border: 1px solid currentColor; }

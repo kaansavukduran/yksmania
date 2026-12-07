@@ -25,24 +25,34 @@ export default function LensRailFigure({reference=false}:{reference?:boolean}) {
   return <figure className="lens-rail">
     <figcaption>Bir cisim, iki ışın, bir görüntü</figcaption>
     <p>İnce kenarlı merceğin odak uzaklığı 10 cm. Soldaki 4 cm boyunda cisimden gelen ışığı sağa doğru izle. Önce cismin görüntüsünün hangi tarafta oluşacağını tahmin et.</p>
-    <svg viewBox="0 0 320 166" role="img" aria-label={`Cisim uzaklığı ${fmt(u)} cm. ${description}`}>
+    <svg viewBox="-4 -4 328 197" role="img" aria-label={`Cisim uzaklığı ${fmt(u)} cm. ${description}`}>
       <path d="M5 83H315" stroke="currentColor" opacity=".6"/>
       <path d="M160 27Q147 83 160 139Q173 83 160 27Z" fill="#86bece" stroke="#477687"/>
-      {[-20,-10,10,20].map(x=><g key={x}><circle cx={X(x)} cy={Y(0)} r="2.1" fill="currentColor"/><text x={X(x)} y={Y(0)+13} textAnchor="middle" fill="currentColor" fontSize="10">{Math.abs(x)===10?"F":"2F"}</text></g>)}
+      {[-20,-10,10,20].map(x=><g key={x}>
+        <circle cx={X(x)} cy={Y(0)} r="2.1" fill="currentColor"/>
+        <path d={`M${X(x)} 144v4`} stroke="currentColor"/>
+        <text x={X(x)} y="161" textAnchor="middle" fill="currentColor" fontSize="10">{Math.abs(x)===10?"F":"2F"}</text>
+      </g>)}
       <path d={`M${X(-u)} ${Y(0)}V${Y(4)}m-3 6 3-6 3 6`} fill="none" stroke="currentColor" strokeWidth="2"/>
       {[m.parallel,m.central].map((ray,i)=>{
-        const at=(x:number)=>ray.start.y+x*ray.direction.y/ray.direction.x;
+        const slope=ray.direction.y/ray.direction.x;
+        const at=(x:number)=>ray.start.y+x*slope;
+        // The optical field extends 12 cm above and below the axis. Keep the focal scale below it.
+        const limit=(side:number)=>slope===0?32:Math.min(32,Math.abs(((side*slope>0?12:-12)-ray.start.y)/slope));
+        const end=limit(1);
+        const arrow=Math.min(5,end*.65);
+        const extension=imagePoint?-Math.min(Math.abs(imagePoint.x),limit(-1)):0;
         const color=i===0?"var(--accent, currentColor)":"currentColor";
         return <g key={i} fill="none" stroke={color}>
-          <path d={`M${X(-u)} ${Y(4)}L${X(0)} ${Y(ray.start.y)}L${X(32)} ${Y(at(32))}`}/>
-          <path d={`M${X(5)-4} ${Y(at(5))-1.8}L${X(5)} ${Y(at(5))}l-3 3.5`}/>
-          {image.kind==="virtual" && imagePoint && <path d={`M${X(0)} ${Y(ray.start.y)}L${X(imagePoint.x)} ${Y(imagePoint.y)}`} strokeDasharray="4 3"/>}
+          <path d={`M${X(-u)} ${Y(4)}L${X(0)} ${Y(ray.start.y)}L${X(end)} ${Y(at(end))}`}/>
+          <path d={`M${X(arrow)-4} ${Y(at(arrow))-1.8}L${X(arrow)} ${Y(at(arrow))}l-3 3.5`}/>
+          {image.kind==="virtual" && imagePoint && <path d={`M${X(0)} ${Y(ray.start.y)}L${X(extension)} ${Y(at(extension))}`} strokeDasharray="4 3"/>}
         </g>;
       })}
       {inView && imageArrow(imagePoint.x,imagePoint.y,image.kind==="virtual")}
-      <text x="8" y="157" fill="currentColor" fontSize="9">Ölçek</text>
-      <path d="M40 151v5m0-2h50m0-3v5" stroke="currentColor"/>
-      <text x="95" y="157" fill="currentColor" fontSize="9">10 cm</text>
+      <text x="8" y="182" fill="currentColor" fontSize="9">Ölçek</text>
+      <path d="M40 176v5m0-2h50m0-3v5" stroke="currentColor"/>
+      <text x="95" y="182" fill="currentColor" fontSize="9">10 cm</text>
     </svg>
     {!reference && <fieldset><legend>Cismi optik rayda taşı</legend>
       <label>Cisim uzaklığı · {fmt(u)} cm<input type="range" aria-label="Optik rayda cisim uzaklığı" aria-valuetext={fmt(u)+" cm"} min="3" max="30" step=".5" value={u} onChange={e=>setDistance(Number(e.currentTarget.value))}/></label>
