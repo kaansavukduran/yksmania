@@ -166,3 +166,11 @@ Cloudflare ilk üretim denemesini CI tamamlanmadan durdurdu. Başarılı ana dal
 İlk klavye denemesi ders oynatıcısının kapalı araç çekmecesinde hedef bölüme ulaşamadı. Çekmece ve içindekiler sırayla açılınca 320 piksel, %200 arayüz ve %150 yazıda gönderim seçimi, cümle taşıma, alternatif sıra, geri alma ve ikinci parçada bağımsız deneme çevrimdışı geçti. Kağıt internet kapalıyken yeniden açıldı. Denetim öncesi ve sonrasında öğrenme kaydı eşleşti.
 
 İlk görsel denetim düğmelerde yetersiz kontrast buldu. Tema renkleri uygulandığında aynı kontrol tekrarlandı. Ders ve kağıt 320, 375, 390, 430 ve 1280 pikselde hem varsayılan hem büyük görünümde yatay taşma yapmadı. İki görünümde iki yüzeyin otomatik erişilebilirlik taramasında ciddi veya kritik bulgu kalmadı. Bir ekran okuyucu ile sesli kullanım ayrıca denetlenecek. [Paragraf adayı](https://github.com/kaansavukduran/yksmania/pull/46)
+
+### AYT Edebiyat adayı · Şiirde ahenk
+
+Öneri-01'in kalıcı kimliği AYT-EDE-01, ders yolu `#/lesson?id=ayt-siirde-ahenk`, kağıt yolu `#/cheatsheets?topic=topic-ayt-siirde-ahenk`. Aday 0.1114.2, önceki 513 çalışma konusundan sonra gelir. Hece, durak, kafiye, redif ve serbest ölçü açıklamaları fiziksel sayfa 1'de incelendi. Dizeler bu ders için yazıldı. [OGM Ahenk Unsurları](https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/qed5epchmrd.pdf)
+
+Durak yerini değiştiren öğrenci aynı yedi hecenin iki gruba nasıl dağıldığını görür. “Taşlarda / kaşlarda” çiftinde aynı görevli çoğul ve bulunma eklerinden önce iki ortak ses kalır. “Avluda / kapıda” çiftinde bulunma ekinden önce ortak ses yoktur. “Yazma” çiftinde sözcüğün görevi ve anlamı değişir. Çözümde sesleri görünür kılmak için önce ek sınırı ve gerekçe birlikte seçilir. Serbest dizeler ile dörtlüğü karşılaştıran ikinci çizimde bir çizgi bir hecedir.
+
+Sahne, beş özgün alıştırma ve çözümlü kağıt ayrı sınanır. Video ve hikâye eşleşmesi açık. Diğer edebiyat kazanımları kendi satırlarında izlenir. Sonraki pilot AYT-BIO-10, `nefron-isleyisi`, `detail-320`. Yeni sürüm için ana dal denetimi ve iki web yayını ayrı izlenir.
