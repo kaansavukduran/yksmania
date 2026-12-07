@@ -1,3 +1,4 @@
+import { idiomComparisonSupplement } from "../src/learning/idiomComparison";
 import { fullPredicateSupplement } from "../src/learning/sentencePredicateEvidence";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -82,7 +83,9 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.slice(0, raw.sections.length)).toEqual(raw.sections);
       const addedPredicate = id === "cumlenin-ogeleri" ? fullPredicateSupplement : undefined;
-      const appendedSections = addedPredicate ? [added.title, addedPredicate.title] : [added.title];
+      const lastSupplement = id === "deyimler-ve-atasozleri" ? idiomComparisonSupplement : addedPredicate;
+      const expectedSupplements = lastSupplement ? [added, lastSupplement] : [added];
+      const appendedSections = expectedSupplements.map(section => section.title);
       const appendedExamples = addedPredicate ? [...examples, ...addedPredicate.examples] : [...examples];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appendedSections);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
@@ -97,9 +100,16 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(lastSection.table!.headers.length).toBeLessThanOrEqual(5);
       expect(lastSection.table!.rows.every((row) => row.length === lastSection.table!.headers.length)).toBe(true);
       expect(shown.examples).toEqual([...raw.examples, ...appendedExamples]);
-      expect(theorySupplements[id]).toEqual(addedPredicate ? [added, addedPredicate] : [added]);
+      expect(theorySupplements[id]).toEqual(expectedSupplements);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
+      if (id === "deyimler-ve-atasozleri") {
+        expect(sheet.sections.at(-1)).toMatchObject({
+          title: idiomComparisonSupplement.title,
+          figureTitle: idiomComparisonSupplement.figureTitle,
+          text: [idiomComparisonSupplement.summary],
+        });
+      }
       expect(sheet.sections.slice(-appendedSections.length).map(({ title }) => title)).toEqual(appendedSections);
       const sheetSection = sheet.sections.at(-appendedSections.length)!;
       expect(sheetSection.title).toBe(added.title);

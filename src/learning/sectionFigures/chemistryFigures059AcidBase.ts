@@ -10,8 +10,8 @@ import { axes, box, curve, nf, pad, xtick, ytick } from "./physicsFigures058Kit"
  * (Kw = 1,0×10⁻¹⁴, 25 °C; Ka = 1,8×10⁻⁵ asetik asit için tablo değeri).
  */
 
-const KW = 1e-14;
-const KA = 1.8e-5;
+import { aceticKa25 as KA, ionicProduct25 as KW, solvePH } from "../aqueousPH";
+export { solvePH } from "../aqueousPH";
 
 /** Bilimsel gösterim: 3×10⁻⁶ biçiminde (Türkçe ondalık). */
 const SUP: Record<string, string> = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹" };
@@ -25,24 +25,6 @@ export function sci(x: number, d = 2) {
   }
   const exp = String(e).split("").map((c) => SUP[c] ?? c).join("");
   return Math.abs(m - 1) < 1e-9 ? `10${exp}` : `${nf(m, d)}×10${exp}`;
-}
-
-/**
- * Yük denkliği: [H⁺] + [Na⁺] = [A⁻] + [OH⁻], [A⁻] = Ca·Ka/(Ka + [H⁺]).
- * ka = Infinity kuvvetli asit demektir. log[H⁺] üzerinde ikiye bölme.
- */
-export function solvePH(Ca: number, Na: number, ka: number) {
-  let lo = -15;
-  let hi = 1;
-  for (let i = 0; i < 100; i++) {
-    const m = (lo + hi) / 2;
-    const h = 10 ** m;
-    const a = Number.isFinite(ka) ? (Ca * ka) / (ka + h) : Ca;
-    const f = h + Na - a - KW / h;
-    if (f > 0) hi = m;
-    else lo = m;
-  }
-  return -(lo + hi) / 2;
 }
 
 /* ---------- ayt-sulu-asit-baz-denge ---------- */

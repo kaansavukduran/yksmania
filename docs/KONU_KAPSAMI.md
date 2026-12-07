@@ -1,6 +1,6 @@
 # TYT ve AYT konu kapsamı
 
-Uygulama sürümü 0.1114.2. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.1114.5. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ Uygulama sürümü 0.1114.2. Her satır çalışma planındaki bir konuyu ve nor
 | AYT Fizik | 46 | 46 | 46 | 46 | 46 | 46 | 7 / 46 |
 | AYT Kimya | 55 | 55 | 55 | 55 | 55 | 55 | 11 / 55 |
 | AYT Biyoloji | 75 | 75 | 75 | 75 | 75 | 75 | 11 / 75 |
-| AYT Türk Dili ve Edebiyatı | 1 | 1 | 1 | 1 | 0 | 0 | Kaynak sayımı bekliyor |
+| AYT Türk Dili ve Edebiyatı | 1 | 1 | 1 | 1 | 0 | 0 | null / null |
 | **Toplam** | 514 | 514 | 514 | 514 | 510 | 510 | 137 / 517 |
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
@@ -54,6 +54,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 12 | 46 | 12 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 55 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 18 | 75 | 18 |
+| AYT Türk Dili ve Edebiyatı | 1 | 1 | 1 | 0 | 1 | 0 |
 | **Toplam** | 514 | 514 | 514 | 182 | 514 | 181 |
 
 ## Soru ekranındaki görseller
@@ -77,7 +78,8 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | AYT Fizik | 542 | 3 | 1 | 3 | 114 | 3 |
 | AYT Kimya | 680 | 2 | 0 | 2 | 85 | 2 |
 | AYT Biyoloji | 907 | 8 | 0 | 8 | 248 | 8 |
-| **Toplam** | 6859 | 139 | 5 | 141 | 1480 | 123 |
+| AYT Türk Dili ve Edebiyatı | 5 | 0 | 0 | 0 | 0 | 0 |
+| **Toplam** | 6864 | 139 | 5 | 141 | 1480 | 123 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 
@@ -102,6 +104,7 @@ Dizin 2018–2026 TYT ve AYT Sayısal kayıtlarını kapsar. İptal edilenler bu
 | AYT Fizik | 126 | 126 | 53 | 5 | 3 | 0 | 0 |
 | AYT Kimya | 117 | 117 | 11 | 5 | 5 | 0 | 0 |
 | AYT Biyoloji | 117 | 117 | 9 | 9 | 1 | 0 | 0 |
+| AYT Türk Dili ve Edebiyatı | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **Toplam** | 1844 | 1844 | 355 | 92 | 46 | 16 | 0 |
 
 [Konu ve ders kimlikleriyle ayrıntılı tablo](KONU_KAPSAMI.csv)
