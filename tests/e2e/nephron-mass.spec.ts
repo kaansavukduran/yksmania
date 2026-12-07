@@ -1,0 +1,40 @@
+import { expect, test } from "@playwright/test";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { nephronMassTitle } from "../../src/learning/urinaryEvidence";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("changes solute return and reads the same mass balance in the nephron cutaway and sheet offline", async ({page,context})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width:320,height:900});
+  await prepare(page,true);
+  const before=learning(await storage(page));
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=nefron-isleyisi");
+  await page.getByText("Araçlar ve içindekiler",{exact:true}).press("Enter");
+  const toc=page.locator(".guide-contents details");
+  if(await toc.getAttribute("open")===null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button",{name:nephronMassTitle,exact:true}).press("Enter");
+  const figure=page.locator(".nephron-mass");
+  await expect(figure.locator("strong").filter({hasText:"25 mg/dk idrarla atılır."})).toBeVisible();
+  const amount=figure.getByRole("slider",{name:"Geri emilen"});
+  await amount.press("ArrowRight");
+  await amount.press("ArrowRight");
+  await expect(figure.getByRole("img")).toHaveAccessibleName(/Geri emilim · 90 mg\/dk/);
+  await expect(figure.locator("svg").getByText("15 mg/dk",{exact:true})).toBeVisible();
+  await expect(figure.getByRole("row",{name:/Toplama kanalı.*idrar/})).toContainText("15");
+  await expect(figure).toContainText("100 − 90 + 5 = 15");
+  await amount.press("End");
+  await expect(figure.getByRole("alert")).toContainText("105 mg/dk");
+  await expect(figure.getByRole("row",{name:/Toplama kanalı.*idrar/})).toContainText("Girişi düzelt");
+  await figure.getByRole("button",{name:"4. Atım"}).press("Enter");
+  await expect(figure.getByRole("img")).toHaveAccessibleName(/Bilanço için girişleri kontrol et/);
+  expect(await figure.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+  await page.goto("./#/cheatsheets?topic=detail-320");
+  const sheet=page.locator(".cheat-section .nephron-mass");
+  await expect(sheet.getByRole("img")).toHaveAccessibleName(/Atım · 15 mg\/dk/);
+  await expect(sheet.getByRole("slider")).toHaveCount(0);
+  await page.reload();
+  await expect(sheet.getByRole("table")).toBeVisible();
+  expect(learning(await storage(page))).toEqual(before);
+});

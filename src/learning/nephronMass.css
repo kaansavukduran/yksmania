@@ -1,0 +1,9 @@
+.nephron-mass { margin: 1rem 0; min-inline-size: 0; }
+.nephron-mass figcaption { font-weight: 650; }
+.nephron-mass svg { display: block; max-inline-size: 24rem; inline-size: 100%; margin: .65rem auto; }
+.nephron-mass fieldset { display: flex; flex-wrap: wrap; gap: .6rem; margin: .75rem 0; min-inline-size: 0; }
+.nephron-mass label { display: grid; grid-template-columns: minmax(0,1fr); inline-size: 100%; }
+.nephron-mass input { inline-size: 100%; min-inline-size: 0; }
+.nephron-mass button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; }
+.nephron-mass table { width: 100%; overflow-wrap: anywhere; }
+.nephron-mass th, .nephron-mass td { text-align: start; }

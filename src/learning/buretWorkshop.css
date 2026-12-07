@@ -1,0 +1,10 @@
+.buret-workshop { margin: 1rem 0; min-width: 0; }
+.buret-workshop figcaption { font-weight: 650; }
+.buret-diagrams { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.55fr); align-items: end; }
+.buret-diagrams svg { display: block; width: 100%; max-height: 20rem; }
+.buret-workshop fieldset { display: flex; flex-wrap: wrap; min-width: 0; gap: .55rem; }
+.buret-workshop label { display: grid; width: 100%; grid-template-columns: minmax(0,1fr); }
+.buret-workshop input { min-width: 0; width: 100%; }
+.buret-workshop table { width: 100%; overflow-wrap: anywhere; }
+.buret-workshop button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; }
+@media (max-width: 32rem) { .buret-diagrams { grid-template-columns: minmax(0,1fr); } }
