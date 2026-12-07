@@ -2044,5 +2044,11 @@
     "exam": "AYT",
     "title": "Çevre, varyasyon, adaptasyon ve seçilim",
     "subjectId": "ayt-biyoloji"
+  },
+  {
+    "id": "AYT-EDE-01",
+    "exam": "AYT",
+    "title": "Şiirde ahenk: hece, durak, redif ve kafiye",
+    "subjectId": "ayt-edebiyat"
   }
 ]
