@@ -1,4 +1,4 @@
-import IdiomComparison from "../IdiomComparison";
+import IdiomComparison from "../IdiomComparisonFigure";
 import { idiomComparisonTitle } from "../idiomComparison";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
