@@ -3,6 +3,7 @@ import { lessons, subjects } from "../src/domain/content";
 import { lessonTopic, studyTopics, topicLessons } from "../src/domain/studyPlan";
 import { studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
+import { poetryMeasureFigures } from "../src/learning/sectionFigures/poetryMeasure";
 import { countNuclei, freeLines, matchesSyllables, measuredStanza, measureLine, poetryFigureTitle, poetryLessonId, poetryPairs, poetryTopicId, splitPoetryEnding } from "../src/learning/poetryRhythm";
 
 describe("AYT Edebiyat şiir atölyesi", () => {
@@ -33,6 +34,21 @@ describe("AYT Edebiyat şiir atölyesi", () => {
       expect(matchesSyllables(line,line.endSyllables.join(""))).toBe(false);
     }
     expect(freeLines.map(countNuclei)).toEqual([12,9]);
+  });
+  it("uses the same horizontal distance for every syllable on both readings", () => {
+    const figure = poetryMeasureFigures[poetryLessonId]["Serbest şiirde ritim"];
+    for (const [step, counts] of [[7, 7, 7, 7], [12, 9]].entries()) {
+      const frame = figure.draw(0, step);
+      expect(frame.readout).toHaveLength(counts.length);
+      counts.forEach((count, row) => {
+        const positions = frame.els.flatMap((mark) =>
+          mark.k === "seg" && mark.tone === "a" && Math.abs(mark.a[1] + row * 2 + 0.35) < 1e-6
+            ? [mark.a[0]] : [],
+        );
+        expect(positions).toEqual(Array.from({ length: count }, (_, n) => n + 0.1));
+        expect(frame.readout?.[row]).toMatch(new RegExp(count + " hece\\.$"));
+      });
+    }
   });
   it("separates grammatical repetition from the sounds left behind", () => {
     const expected = [[["taş","larda"],["kaş","larda"]],[["avlu","da"],["kapı","da"]],[["yazma",""],["yazma",""]]];
