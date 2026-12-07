@@ -8,3 +8,10 @@
 .word-context table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-block: 1rem; }
 .word-context th, .word-context td { padding: .55rem; border-bottom: 1px solid var(--border); text-align: start; vertical-align: top; overflow-wrap: anywhere; }
 .word-context caption { text-align: start; font-weight: 650; margin-block-end: .4rem; }
+.word-context svg { display: block; margin-block: .8rem; width: min(100%,37rem); height: auto; }
+.word-context svg text { font-size: 12px; fill: var(--text); }
+.word-context svg .map-heading { font-size: 10px; }
+.word-context .context-link { fill: none; stroke: var(--text); opacity: .38; }
+.word-context .context-link.active { stroke: var(--accent); stroke-width: 2.5; opacity: 1; }
+.word-context .context-node { stroke: var(--border); fill: var(--surface-2); }
+.word-context .context-node.selected { stroke: var(--text); stroke-width: 1.5; }

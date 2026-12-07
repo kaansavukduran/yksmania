@@ -43,7 +43,7 @@ export const wordContexts: WordContext[] = [
       { text: "x yerine 5 yazınca iki taraf da 8 oldu.", supports: true, reason: "Eşitliği doğru yapan değer doğrudan sınanıyor." },
       { text: "Çözüm kümesini {5} diye yazdı.", supports: true, reason: "Çözüm kümesindeki sayı denklemi sağlar." },
     ],
-    reading: "solution", why: "Matematikte denklem kökü, yerine yazıldığında eşitliği sağlayan değerdir. Köşeli bir yazı ya da sayı görmek tek başına terim kullanımına kanıt olmaz.",
+    reading: "solution", why: "Matematikte denklem kökü, yerine yazıldığında eşitliği sağlayan değerdir. Sözcüğün burada terim oluşunu sağlayan şey, denklemde tanımlı bir değer adlandırmasıdır.",
   },
 ];
 
