@@ -66,7 +66,12 @@ function Profile({a,b,t,exaggeration}:{a:TerrainPoint;b:TerrainPoint;t:number;ex
   </svg>;
 }
 export default function ContourProfileFigure({reference=false}:{reference?:boolean}) {
-  const [a,setA]=useState(initialA),[b,setB]=useState(initialB),[percent,setPercent]=useState(50);
+  const first = useState(initialA);
+  const second = useState(initialB);
+  const [reversed, setReversed] = useState(false);
+  const [a, setA] = reversed ? second : first;
+  const [b, setB] = reversed ? first : second;
+  const [percent, setPercent] = useState(50);
   const [exaggeration,setExaggeration]=useState(6);
   const t = reference ? 0.5 : percent / 100;
   const length=sectionDistance(a,b);
@@ -82,7 +87,10 @@ export default function ContourProfileFigure({reference=false}:{reference?:boole
     const next={x:bound(point.x,-3,4),y:bound(point.y,-2.5,2.5)};
     if(target==="a") setA(next); else setB(next);
   }
-  function reverse(){setA(b);setB(a);setPercent(100-percent);}
+  function reverse() {
+    setReversed(value => !value);
+    setPercent(value => 100 - value);
+  }
   return <figure className="contour-profile">
     <figcaption>Bir tepenin kesitini çıkar</figcaption>
     <p>Bu temsili arazide her iki çizgi arasında 50 m yükselti farkı var. Haritanın solu batı. Zirve 300 m. Aynı yüksekliğe batıdan mı, doğudan mı daha kısa bir yatay mesafede ulaşırsın?</p>
@@ -95,7 +103,7 @@ export default function ContourProfileFigure({reference=false}:{reference?:boole
           <input type="range" aria-label={label+" "+(axis==="x"?"doğu–batı":"kuzey–güney")} min={axis==="x"?-3:-2.5} max={axis==="x"?4:2.5} step=".1" value={point[axis]} onChange={e=>setPoint({...point,[axis]:Number(e.currentTarget.value)})}/>
         </label>)}
       </div>)}
-      <button className="secondary" type="button" onClick={reverse}>Kesiti B’den A’ya çevir</button>
+      <button className="secondary" type="button" aria-pressed={reversed} onClick={reverse}>Kesiti ters yönde oku</button>
       <label>Kesitteki işaret · %{percent}<input aria-label="Kesitteki işaret" type="range" min="0" max="100" step="1" value={percent} onChange={e=>setPercent(Number(e.currentTarget.value))}/></label>
       <label>Profilin düşey abartısı · {exaggeration} kat<input aria-label="Profilin düşey abartısı" type="range" min="1" max="8" value={exaggeration} onChange={e=>setExaggeration(Number(e.currentTarget.value))}/></label>
     </fieldset>}

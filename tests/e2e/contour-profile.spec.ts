@@ -21,7 +21,10 @@ test("a point on the terrain keeps its altitude when section endpoints swap",asy
   const altitudeA=await f.getByRole("row",{name:/^A /}).locator("td").innerText();
   const altitudeB=await f.getByRole("row",{name:/^B /}).locator("td").innerText();
   expect(altitudeA).not.toEqual(altitudeB);
-  await f.getByRole("button",{name:"Kesiti B’den A’ya çevir"}).press("Enter");
+  const direction = f.getByRole("button",{name:"Kesiti ters yönde oku"});
+  await expect(direction).toHaveAttribute("aria-pressed","false");
+  await direction.press("Enter");
+  await expect(direction).toHaveAttribute("aria-pressed","true");
   await expect(f.getByRole("row",{name:/^A /}).locator("td")).toHaveText(altitudeB);
   await expect(f.getByRole("row",{name:/^B /}).locator("td")).toHaveText(altitudeA);
   await expect(f.getByRole("row",{name:/^İşaret /}).locator("td")).toHaveText(height);
