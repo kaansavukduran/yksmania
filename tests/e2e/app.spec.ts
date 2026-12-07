@@ -1,4 +1,4 @@
-import { test, expect, type Page } from "@playwright/test";
+import { test, expect, type BrowserContext, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { registerOfflineBootDiagnostics } from "./helpers/offlineBootDiagnostics";
 registerOfflineBootDiagnostics();
@@ -1161,13 +1161,13 @@ test("AYT DNA preserves twelve parental nucleotides while making two antiparalle
   await completeAyt(page, [1, 2, 0, 1, 2]);
 });
 const offlineAytLessons = [
-    ["Matematik", "Türev: kirişten teğete"],
-    ["Fizik", "Elektrik alan ve test yükü"],
-    ["Kimya", "Denge: derişim ve tepkime hızı"],
-    ["Biyoloji", "DNA eşlenmesi: eski ve yeni zincirler"],
+  ["Matematik", "Türev: kirişten teğete"],
+  ["Fizik", "Elektrik alan ve test yükü"],
+  ["Kimya", "Denge: derişim ve tepkime hızı"],
+  ["Biyoloji", "DNA eşlenmesi: eski ve yeni zincirler"],
 ] as const;
 
-async function prepareLargeOfflineAyt(page: Page, context: import("@playwright/test").BrowserContext) {
+async function prepareLargeOfflineAyt(page: Page, context: BrowserContext) {
   await page.setViewportSize({ width: 320, height: 844 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await open(page);
