@@ -81,7 +81,7 @@ const packsF5c: PackF5c[] = [
       {
         title: "Küreyi düzlemle kes: kesit bir dairedir",
         paragraphs: [
-          "Yarıçapı R olan küreyi, merkezine uzaklığı d olan bir düzlemle kes (d < R). Kesit her zaman bir dairedir. Merkezden düzleme inen dikme, kesit dairesinin merkezine düşer. Merkez, kesit merkezi ve kesit çemberindeki bir nokta dik üçgen oluşturur: r² + d² = R².",
+          "Yarıçapı R olan küreyi, merkezine uzaklığı d olan bir düzlemle kes (d < R). Kesit her zaman bir dairedir. Merkezden düzleme inen dikme, kesit dairesinin merkezine düşer. 0 < d < R iken kürenin merkezi, kesitin merkezi ve kesit çemberindeki bir nokta bir dik üçgen oluşturur. Pisagor bağıntısı r² + d² = R² olur.",
           "R = 10, d = 6 ise r² = 100 − 36 = 64, r = 8 ve kesit alanı 64π olur. d = 0 iken düzlem merkezden geçer ve en büyük kesit, yarıçapı R olan büyük daire oluşur. d büyüdükçe kesit küçülür; d = R olduğunda düzlem küreye teğettir ve ortak nokta tek kalır.",
         ],
       },

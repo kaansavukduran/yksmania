@@ -84,8 +84,8 @@ const kesit: Record<string, FigureDef> = {
     },
   },
   "Küreyi düzlemle kes: kesit bir dairedir": {
-    caption: "R = 10. Düzlemin merkeze uzaklığı d'yi değiştir: merkez, kesit merkezi ve kesit çemberindeki nokta her zaman dik üçgen kurar.",
-    alt: "Kürenin eksen kesiti: büyük çember, merkezden d uzaklıkta yatay kesit doğrusu, merkezden kesit ucuna R, kesit merkezine d ve kesit yarıçapı r ile dik üçgen.",
+    caption: "R = 10. Düzlemi merkeze yaklaştır ve kesit yarıçapını izle. d = 0 olduğunda iki merkez çakışır ve kesitin yarıçapı 10 olur.",
+    alt: "Kürenin eksen kesitinde O kürenin, M kesitin merkezidir. Yatay kesitin yarıçapı r, OM uzunluğu d olarak gösterilir. Düzlem O’dan geçince M de O’ya gelir.",
     param: { label: "d", min: 0, max: 9, step: 1, init: 6, unit: "" },
     draw: (d) => {
       const s = 0.3;
@@ -178,7 +178,7 @@ const kesit: Record<string, FigureDef> = {
     },
   },
   "Koninin iç teğet küresi: üçgenin iç teğet çemberi": {
-    caption: "r = 5, h = 12. Eksen kesitindeki ikizkenar üçgenin iç teğet çemberi, koniye değen kürenin büyük dairesidir: ρ = alan / yarı çevre.",
+    caption: "r = 5, h = 12. Eksen kesitinde küre bir daire verir. Dairenin sınırı, ikizkenar üçgenin iç teğet çemberidir. Yarıçap ρ, üçgenin alanının yarı çevresine bölümüdür.",
     alt: "Tabanı 10, yüksekliği 12 olan ikizkenar üçgen; tabana ve iki yan kenara değen iç teğet çember, merkezden tabana yarıçap.",
     draw: () => {
       const s = 0.3;
