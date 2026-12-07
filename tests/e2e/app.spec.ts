@@ -1007,12 +1007,10 @@ test("pixel atlas keeps all 32 planted-foot anchors; pointer and click change po
 
 async function openAyt(page: Page, subject: string, title: string) {
   await open(page);
-  const menu = page.getByRole("button", { name: "Menüyü aç", exact: true });
-  if (await menu.isVisible()) await menu.click();
-  await page
-    .locator(".sidebar")
-    .getByRole("button", { name: "Konu Anlatımı", exact: true })
-    .click();
+  await selectAytFromSidebar(page, subject, title);
+}
+async function selectAytFromSidebar(page: Page, subject: string, title: string) {
+  await nav(page, "Konu Anlatımı");
   await page.getByRole("button", { name: "AYT", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(subject) }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
@@ -1180,13 +1178,14 @@ async function prepareLargeOfflineAyt(page: Page, context: BrowserContext) {
   ).toBeVisible();
   await offlineReady(page);
   await context.setOffline(true);
+  await open(page);
 }
 
 test("all four new AYT lessons first open offline at 320px and preserve the draft replacement flow", async ({ page, context }) => {
   await prepareLargeOfflineAyt(page, context);
   let discardedDrafts = 0;
   for (const [subject, title] of offlineAytLessons) {
-    await openAyt(page, subject, title);
+    await selectAytFromSidebar(page, subject, title);
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),
     ).toBeLessThanOrEqual(321);
@@ -1215,7 +1214,7 @@ test("all four new AYT lessons first open offline at 320px and preserve the draf
 for (const [subject, title] of offlineAytLessons) {
   test(`large offline AYT diagrams are accessible: ${title}`, async ({ page, context }) => {
     await prepareLargeOfflineAyt(page, context);
-    await openAyt(page, subject, title);
+    await selectAytFromSidebar(page, subject, title);
     const scan = await new AxeBuilder({ page })
       .include(".main-content")
       .analyze();
