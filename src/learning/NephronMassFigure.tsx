@@ -26,7 +26,7 @@ function NephronCutaway({ amounts, step, excreted }: { amounts: Amounts; step: n
   ];
   const values = [amounts.filtered, amounts.reabsorbed, amounts.secreted, excreted];
   const selected = values[step];
-  return <svg viewBox="0 0 262 240" role="img" aria-label={stages[step][0] + " · " + (selected === undefined ? "Bilanço için girişleri kontrol et." : selected + " mg/dk. " + stages[step][1])}>
+  return <svg viewBox="0 0 262 317" role="img" aria-label={stages[step][0] + " · " + (selected === undefined ? "Bilanço için girişleri kontrol et." : selected + " mg/dk. " + stages[step][1])}>
     <defs>
       <linearGradient id={id+"wall"} x2=".25" y2="1" gradientUnits="objectBoundingBox">
         <stop stopColor="#fadeac"/><stop offset=".33" stopColor="#daac72"/><stop offset=".68" stopColor="#c58b57"/><stop offset="1" stopColor="#875637"/>
@@ -50,6 +50,14 @@ function NephronCutaway({ amounts, step, excreted }: { amounts: Amounts; step: n
       <circle r="9" fill="var(--panel, #18252a)" stroke="currentColor" strokeWidth={i===step?2:0.8}/>
       <text textAnchor="middle" y="3.6" fill="currentColor" fontSize="11">{i+1}</text>
     </g>)}
+    <g transform="translate(15 242)" fill="currentColor">
+      {values.map((n,i)=><g key={i} transform={`translate(0 ${i*17})`}>
+        <text y="9" fontSize="9.5">{i+1}. {stages[i][0]}</text>
+        <path d="M79 6h102" stroke="currentColor" strokeOpacity=".3"/>
+        {n !== undefined && <rect x="79" y="3" width={n*0.4} height="6" fill="currentColor" opacity={i===step?1:.65}/>}
+        <text x="187" y="9" fontSize="9.5">{n===undefined?"—":n+" mg/dk"}</text>
+      </g>)}
+    </g>
   </svg>;
 }
 
@@ -72,7 +80,7 @@ export default function NephronMassFigure({reference = false}: {reference?: bool
     {!reference && <fieldset><legend>Bir dakikadaki X miktarlarını değiştir</legend>
       {(Object.keys(labels) as (keyof Amounts)[]).map(key=><label key={key}>
         <span>{labels[key]} · {current[key]} mg/dk</span>
-        <input type="range" min="0" max={key==="secreted"?50:200} step="5" value={current[key]} aria-label={labels[key]} aria-valuetext={current[key]+" mg/dk"} onChange={e=>{const n=Number(e.currentTarget.value);setAmounts(old=>({...old,[key]:n}));}}/>
+        <input type="range" min="0" max={key==="secreted"?50:200} step="5" value={current[key]} aria-label={labels[key]} aria-valuetext={current[key]+" mg/dk"} onChange={e=>{const n=Number(e.currentTarget.value);setAmounts(old=>({...old,[key]:n}));setStep(key==="filtered"?0:key==="reabsorbed"?1:2);}}/>
       </label>)}
     </fieldset>}
     <div aria-live="polite">
