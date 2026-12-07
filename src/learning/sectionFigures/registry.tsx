@@ -223,6 +223,7 @@ import { physicsFiguresEnergy } from "./physicsFiguresEnergy";
 import { physicsFiguresWaves } from "./physicsFiguresWaves";
 import { physicsFiguresThermal } from "./physicsFiguresThermal";
 import { geometryFiguresCircle040 } from "./geometryFiguresCircle040";
+import { poetryMeasureFigures } from "./poetryMeasure";
 import { forge5cFigures } from "./forge5cFigures";
 import { geometryFiguresDepth206 } from "./geometryFiguresDepth206";
 import { geometryFiguresDepth205 } from "./geometryFiguresDepth205";
@@ -529,6 +530,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   physicsFiguresThermal,
   geometryFiguresCircle040,
   forge5cFigures,
+  poetryMeasureFigures,
   geometryFiguresDepth205,
   historyFiguresSeljuk,
   biologyFiguresNucleic,
