@@ -1183,34 +1183,31 @@ async function prepareLargeOfflineAyt(page: Page, context: BrowserContext) {
 }
 
 test("all four new AYT lessons first open offline at 320px and preserve the draft replacement flow", async ({ page, context }) => {
-  test.setTimeout(90_000);
-  await test.step("İlk açılış ve çevrimdışı profil", () => prepareLargeOfflineAyt(page, context), { timeout: 20_000 });
+  await prepareLargeOfflineAyt(page, context);
   let discardedDrafts = 0;
   for (const [subject, title] of offlineAytLessons) {
-    await test.step(subject + " · ilk açılış ve taslak", async () => {
-      await openAyt(page, subject, title);
-      expect(
-        await page.evaluate(() => document.documentElement.scrollWidth),
-      ).toBeLessThanOrEqual(321);
-      const a = await page.locator(".lesson-article").boundingBox(),
-        n = await page.locator(".study-notes").boundingBox();
-      expect(n!.y).toBeGreaterThanOrEqual(a!.y + a!.height);
-      await page
-        .getByRole("button", { name: "Sorulara geç", exact: true })
+    await openAyt(page, subject, title);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBeLessThanOrEqual(321);
+    const a = await page.locator(".lesson-article").boundingBox(),
+      n = await page.locator(".study-notes").boundingBox();
+    expect(n!.y).toBeGreaterThanOrEqual(a!.y + a!.height);
+    await page
+      .getByRole("button", { name: "Sorulara geç", exact: true })
+      .click();
+    if (discardedDrafts < 3 && title !== "Türev: kirişten teğete") {
+      const modal = page.getByRole("dialog", {
+        name: "Yarım kalan çalışmayı değiştirelim mi?",
+        exact: true,
+      });
+      await expect(modal).toBeVisible();
+      await modal
+        .getByRole("button", { name: "Yeni çalışmayı aç", exact: true })
         .click();
-      if (discardedDrafts < 3 && title !== "Türev: kirişten teğete") {
-        const modal = page.getByRole("dialog", {
-          name: "Yarım kalan çalışmayı değiştirelim mi?",
-          exact: true,
-        });
-        await expect(modal).toBeVisible();
-        await modal
-          .getByRole("button", { name: "Yeni çalışmayı aç", exact: true })
-          .click();
-        discardedDrafts++;
-      }
-      await expect(page.locator(".answer")).toHaveCount(3);
-    }, { timeout: 17_500 });
+      discardedDrafts++;
+    }
+    await expect(page.locator(".answer")).toHaveCount(3);
   }
   expect(discardedDrafts).toBe(3);
 });
