@@ -1,6 +1,6 @@
-# TYT ve AYT Sayısal konu kapsamı
+# TYT ve AYT konu kapsamı
 
-Uygulama sürümü 0.1114.1. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.1114.2. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,8 @@ Uygulama sürümü 0.1114.1. Her satır çalışma planındaki bir konuyu ve nor
 | AYT Fizik | 46 | 46 | 46 | 46 | 46 | 46 | 7 / 46 |
 | AYT Kimya | 55 | 55 | 55 | 55 | 55 | 55 | 11 / 55 |
 | AYT Biyoloji | 75 | 75 | 75 | 75 | 75 | 75 | 11 / 75 |
-| **Toplam** | 513 | 513 | 513 | 513 | 510 | 510 | 137 / 517 |
+| AYT Türk Dili ve Edebiyatı | 1 | 1 | 1 | 1 | 0 | 0 | Kaynak sayımı bekliyor |
+| **Toplam** | 514 | 514 | 514 | 514 | 510 | 510 | 137 / 517 |
 
 Anlatım, örnek, Kopya Kağıdı ve video sütunları uygulamadaki mevcut içeriği gösterir. Kaynak kağıdı aktarımı ayrı paydalıdır ve mevcut [kaynak ilerleme tablosundan](ILERLEME.md) gelir. Her konunun kaynakla karşılaştırılması ve öğretim kalitesi ayrıca doğrulanır.
 
@@ -30,6 +31,7 @@ Hikâye sütunu, Absürd Akademi'ye bağlı çalışma planı konularını sayar
 - Geometri · Katı cisimlerde kesit, iç teğet ve çevrel küre · video
 - Geometri · Kesik koni, dönel ve birleşik cisimler · video
 - Matematik · Türevin uygulamaları: artma-azalma, ekstremum ve optimizasyon · video
+- Türk Dili ve Edebiyatı · Şiirde ahenk: hece, durak, redif ve kafiye · video
 
 ## Anlatım ve Kopya Kağıdı görselleri
 
@@ -52,7 +54,7 @@ Sütunlar ilgili rol için en az bir figürü kayıtlı olan konuları sayar. Et
 | AYT Fizik | 46 | 46 | 46 | 12 | 46 | 12 |
 | AYT Kimya | 55 | 55 | 55 | 10 | 55 | 10 |
 | AYT Biyoloji | 75 | 75 | 75 | 18 | 75 | 18 |
-| **Toplam** | 513 | 513 | 513 | 182 | 513 | 181 |
+| **Toplam** | 514 | 514 | 514 | 182 | 514 | 181 |
 
 ## Soru ekranındaki görseller
 
