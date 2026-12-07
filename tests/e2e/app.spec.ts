@@ -1160,11 +1160,14 @@ test("AYT DNA preserves twelve parental nucleotides while making two antiparalle
   await expect(page.locator(".model-results")).toContainText("3. konumda");
   await completeAyt(page, [1, 2, 0, 1, 2]);
 });
-test("all four new AYT lessons first open offline at 320px with large Turkish controls and accessible diagrams", async ({
-  page,
-  context,
-}) => {
-  let discardedDrafts = 0;
+const offlineAytLessons = [
+    ["Matematik", "Türev: kirişten teğete"],
+    ["Fizik", "Elektrik alan ve test yükü"],
+    ["Kimya", "Denge: derişim ve tepkime hızı"],
+    ["Biyoloji", "DNA eşlenmesi: eski ve yeni zincirler"],
+] as const;
+
+async function prepareLargeOfflineAyt(page: Page, context: import("@playwright/test").BrowserContext) {
   await page.setViewportSize({ width: 320, height: 844 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await open(page);
@@ -1175,16 +1178,14 @@ test("all four new AYT lessons first open offline at 320px with large Turkish co
   await expect(
     page.getByText("Bu cihazda kaydedildi", { exact: true }),
   ).toBeVisible();
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
+  await offlineReady(page);
   await context.setOffline(true);
-  for (const [subject, title] of [
-    ["Matematik", "Türev: kirişten teğete"],
-    ["Fizik", "Elektrik alan ve test yükü"],
-    ["Kimya", "Denge: derişim ve tepkime hızı"],
-    ["Biyoloji", "DNA eşlenmesi: eski ve yeni zincirler"],
-  ]) {
+}
+
+test("all four new AYT lessons first open offline at 320px and preserve the draft replacement flow", async ({ page, context }) => {
+  await prepareLargeOfflineAyt(page, context);
+  let discardedDrafts = 0;
+  for (const [subject, title] of offlineAytLessons) {
     await openAyt(page, subject, title);
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),
@@ -1192,14 +1193,6 @@ test("all four new AYT lessons first open offline at 320px with large Turkish co
     const a = await page.locator(".lesson-article").boundingBox(),
       n = await page.locator(".study-notes").boundingBox();
     expect(n!.y).toBeGreaterThanOrEqual(a!.y + a!.height);
-    const scan = await new AxeBuilder({ page })
-      .include(".main-content")
-      .analyze();
-    expect(
-      scan.violations.filter((v) =>
-        ["serious", "critical"].includes(v.impact ?? ""),
-      ),
-    ).toEqual([]);
     await page
       .getByRole("button", { name: "Sorulara geç", exact: true })
       .click();
@@ -1218,6 +1211,21 @@ test("all four new AYT lessons first open offline at 320px with large Turkish co
   }
   expect(discardedDrafts).toBe(3);
 });
+
+for (const [subject, title] of offlineAytLessons) {
+  test(`large offline AYT diagrams are accessible: ${title}`, async ({ page, context }) => {
+    await prepareLargeOfflineAyt(page, context);
+    await openAyt(page, subject, title);
+    const scan = await new AxeBuilder({ page })
+      .include(".main-content")
+      .analyze();
+    expect(
+      scan.violations.filter((v) =>
+        ["serious", "critical"].includes(v.impact ?? ""),
+      ),
+    ).toEqual([]);
+  });
+}
 
 test("YKS-008 separate native cheatsheets keep a saved question draft and notes offline", async ({
   page,
