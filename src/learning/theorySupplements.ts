@@ -1,3 +1,4 @@
+import { buretWorkshopTitle } from "./buretWorkshop";
 import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
 import { hydraulicApplicationSupplements } from "./mebiHydraulicApplications";
 import { hydraulicValveSupplement } from "./mebiHydraulicValve";
@@ -619,6 +620,13 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
+  "ayt-titrasyon": [{
+    title: buretWorkshopTitle,
+    figureTitle: buretWorkshopTitle,
+    appendSection: true,
+    paragraphs: ["Bir damla eklemeden önce 24,9 mL ile 25,1 mL ölçümlerinden hangisinde baz fazlası beklediğini düşün. Büreti 24,9 mL’ye getir, sonra iki kez 0,1 mL ekle. Her duruşta menisküsü, eğrideki noktayı ve mol bilançosunu karşılaştır. Aynı hacimleri asetik asitle dene."],
+    summary: "Büret ölçeği aşağı doğru artar. Eşdeğerlikte asit-baz tepkimesinin mol oranı sağlanır. Eşdeğerlik pH’ı asit ve bazın türüne bağlıdır.",
+  }],
   "tyt-mat-asal-kaynak-032": [{
     title: "Birden çok sayıyı birlikte ele: 1–50 eleği",
     figureTitle: "Birden çok sayıyı birlikte ele: 1–50 eleği",

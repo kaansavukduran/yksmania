@@ -1,3 +1,5 @@
+import BuretWorkshopFigure from "../BuretWorkshopFigure";
+import { buretWorkshopTitle } from "../buretWorkshop";
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
 import { icePressureObservationPhotos } from "./icePressureObservationPhotos";
 import { flowPressureObservationPhotos } from "./flowPressureObservationPhotos";
@@ -1110,6 +1112,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
+  "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
   "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
