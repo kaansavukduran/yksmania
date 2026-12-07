@@ -189,7 +189,7 @@ try {
   await writeFile(join(root, "docs/KONU_KAPSAMI.csv"), "\ufeff" + cells.map((row) => row.map(csvCell).join(";")).join("\n") + "\n");
 
   const table = [
-    "# TYT ve AYT Sayısal konu kapsamı",
+    "# TYT ve AYT konu kapsamı",
     "",
     "Uygulama sürümü " + version + ". Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.",
     "",
@@ -199,12 +199,14 @@ try {
   const count = (topicRows, key) => topicRows.filter((row) => row[key] > 0).length;
   const hasVideo = (row) => row.recommended + row.alternatives > 0;
   const hasStory = (row) => row.storyIds.length > 0;
-  for (const entry of sourceProgress) {
-    const subjectRows = rows.filter(({ topic }) => topic.subjectId === entry.id);
-    table.push("| " + entry.name + " | " + [
+  const sourceBySubject = new Map(sourceProgress.map((entry) => [entry.id, entry]));
+  for (const subject of subjects.values()) {
+    const entry = sourceBySubject.get(subject.id);
+    const subjectRows = rows.filter(({ topic }) => topic.subjectId === subject.id);
+    table.push("| " + (entry?.name ?? subject.exam + " " + subject.name.tr) + " | " + [
       subjectRows.length, count(subjectRows, "sections"), count(subjectRows, "examples"),
       count(subjectRows, "sheetSections"), subjectRows.filter(hasVideo).length, subjectRows.filter(hasStory).length,
-      entry.sheetsDone + " / " + entry.sheets,
+      entry ? entry.sheetsDone + " / " + entry.sheets : "Kaynak sayımı bekliyor",
     ].join(" | ") + " |");
   }
   table.push("| **Toplam** | " + [

@@ -72,7 +72,9 @@ it("gives each raw measurement one left-closed class using the strict MEB width"
 
 it("registers checked source questions and preserves legacy Veri Analizi reading and drafts", () => {
   // Forge F5c konuları olasılık konusunun ardına eklenir.
-  expect(studyTopics.at(-1 - supplementalTopicsF5c.length)?.id).toBe(probabilityTopic.id);
+  expect(studyTopics.slice(509, 513).map((topic) => topic.id)).toEqual([
+    probabilityTopic.id, ...supplementalTopicsF5c.map((topic) => topic.id),
+  ]);
   expect(lessonTopic["veri-analizi"]).toBe("detail-225");
   expect(
     lessonById(probabilityId)?.questions.map((q) => q.options[q.answer].tr),

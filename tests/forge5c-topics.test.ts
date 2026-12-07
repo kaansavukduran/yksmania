@@ -26,8 +26,8 @@ const strictlyLongest = (q: Question) =>
 
 describe("Forge F5c konuları", () => {
   it("üç konu planın sonunda, doğru derslerde ve tek derse bağlı", () => {
-    expect(studyTopics.slice(-3).map((t) => t.id)).toEqual(supplementalTopicsF5c.map((t) => t.id));
-    expect(studyTopics.slice(-3).map((t) => t.order)).toEqual([511, 512, 513]);
+    expect(studyTopics.slice(510, 513).map((t) => t.id)).toEqual(supplementalTopicsF5c.map((t) => t.id));
+    expect(studyTopics.slice(510, 513).map((t) => t.order)).toEqual([511, 512, 513]);
     expect(supplementalTopicsF5c.map((t) => t.subjectId)).toEqual(["ayt-geometri", "ayt-geometri", "ayt-matematik"]);
     for (const id of forge5cIds) {
       expect(lessonTopic[id]).toBe(`topic-${id}`);
@@ -116,8 +116,8 @@ describe("Forge F5c konuları", () => {
     const done = completionDates(restored, "theory");
     for (const t of supplementalTopicsF5c) expect(done.has(t.id)).toBe(false);
     const plan = studyPlan(restored, "theory", "2026-12-06");
-    expect(plan.total).toBe(513);
+    expect(plan.total).toBe(514);
     expect(plan.done).toBe(2);
-    expect(plan.scheduled.slice(-3).map((s) => s.topic.id)).toEqual(supplementalTopicsF5c.map((t) => t.id));
+    expect(plan.scheduled.slice(-4, -1).map((s) => s.topic.id)).toEqual(supplementalTopicsF5c.map((t) => t.id));
   });
 });

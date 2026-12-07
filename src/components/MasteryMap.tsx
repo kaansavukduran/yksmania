@@ -28,7 +28,7 @@ import {
 import "./masteryMap.css";
 
 /*
- * F6 · Ustalık haritası. 513 konu, sınav başına bir kıta, ders başına bir
+ * F6 · Ustalık haritası. Çalışma konuları, sınav başına bir kıta, ders başına bir
  * bölge. Düğüm durumu yalnız masteryMap() çıktısından gelir ve şekil (dolu
  * yükseklik, çizgi türü) ile renk birlikte taşır. Klavye: Sekme bölgeler
  * arasında, ok tuşları bölge içinde gezer (her bölgede tek sekme durağı).

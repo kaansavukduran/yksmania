@@ -26,12 +26,13 @@ const catalogue = {
   ],
 };
 describe("source catalogue and workbook coverage", () => {
-  it("preserves all 341 reference IDs and all 479 detailed headings without marking them as lessons", () => {
-    expect(curriculum).toHaveLength(341);
-    expect(new Set(curriculum.map((t) => t.id)).size).toBe(341);
+  it("retains the 341 earlier references, adds AYT poetry and preserves 479 detailed headings without marking them as lessons", () => {
+    expect(curriculum).toHaveLength(342);
+    expect(curriculum.at(-1)).toMatchObject({ id: "AYT-EDE-01", subjectId: "ayt-edebiyat" });
+    expect(new Set(curriculum.map((t) => t.id)).size).toBe(342);
     expect(details).toHaveLength(479);
     expect(curriculum.filter((t) => t.exam === "TYT")).toHaveLength(201);
-    expect(curriculum.filter((t) => t.exam === "AYT")).toHaveLength(140);
+    expect(curriculum.filter((t) => t.exam === "AYT")).toHaveLength(141);
     expect(new Set(curriculum.map((t) => t.subjectId))).toEqual(
       new Set(subjects.map((s) => s.id)),
     );

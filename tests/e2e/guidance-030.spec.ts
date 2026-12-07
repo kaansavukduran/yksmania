@@ -1075,7 +1075,7 @@ test.describe("030 linked virus and plant guides and built-in sheets", () => {
           sheetSections: target.sections,
           sheetExamples: 2,
           sheetRecall: target.recall,
-          sheetCount: 513,
+          sheetCount: 514,
         });
         await nav(page, "Konu Anlatımı");
         await page.getByRole("button", { name: "TYT", exact: true }).click();
@@ -1148,7 +1148,7 @@ test.describe("030 linked virus and plant guides and built-in sheets", () => {
         expect(await allWrites(page)).toEqual([]);
         await nav(page, "Kopya Kağıtları");
         await expect(page.locator(".page-heading")).toContainText(
-          "513 hazır kağıt",
+          "514 hazır kağıt",
         );
         await page.getByRole("button", { name: "TYT", exact: true }).click();
         await page

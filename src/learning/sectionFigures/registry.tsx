@@ -109,6 +109,8 @@ import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages
 import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
 import { ParagraphLinksFigure } from "../ParagraphLinksFigure";
+import { PoetryRhythmFigure } from "../PoetryRhythmFigure";
+import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
 import { paragraphLinkTitle } from "../paragraphLinks";
 import type { ComponentType } from "react";
 import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThresholdTitle } from "../weeklyTime";
@@ -221,6 +223,7 @@ import { physicsFiguresEnergy } from "./physicsFiguresEnergy";
 import { physicsFiguresWaves } from "./physicsFiguresWaves";
 import { physicsFiguresThermal } from "./physicsFiguresThermal";
 import { geometryFiguresCircle040 } from "./geometryFiguresCircle040";
+import { poetryMeasureFigures } from "./poetryMeasure";
 import { forge5cFigures } from "./forge5cFigures";
 import { geometryFiguresDepth206 } from "./geometryFiguresDepth206";
 import { geometryFiguresDepth205 } from "./geometryFiguresDepth205";
@@ -527,6 +530,7 @@ export const figurePacks: Record<string, Record<string, FigureDef>>[] = [
   physicsFiguresThermal,
   geometryFiguresCircle040,
   forge5cFigures,
+  poetryMeasureFigures,
   geometryFiguresDepth205,
   historyFiguresSeljuk,
   biologyFiguresNucleic,
@@ -1103,6 +1107,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
+  [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
   "sultan-osmanli-merkez-teskilati": { [enderunFieldChoicesTitle]: EnderunFieldChoices },

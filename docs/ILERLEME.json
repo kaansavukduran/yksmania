@@ -269,28 +269,46 @@
    "osymQuestions": 117,
    "osymBooklets": 9,
    "open": 0
+  },
+  {
+   "id": "ayt-edebiyat",
+   "name": "AYT Türk Dili ve Edebiyatı",
+   "officialHeadings": 1,
+   "lessons": 1,
+   "topics": 1,
+   "questionSets": 0,
+   "readyLessons": 1,
+   "figureLessons": 1,
+   "figures": 1,
+   "questions": 5,
+   "stepped": 5,
+   "sheetsDone": null,
+   "sheets": null,
+   "osymQuestions": 0,
+   "osymBooklets": 0,
+   "open": 0
   }
  ],
  "exams": {
-  "specs": 17,
-  "branch": 15,
+  "specs": 18,
+  "branch": 16,
   "fullLength": 2,
-  "items": 800
+  "items": 805
  },
  "foundations": {
   "lessons": 25,
   "figures": 57
  },
  "totals": {
-  "officialHeadings": 341,
-  "lessons": 549,
-  "topics": 513,
+  "officialHeadings": 342,
+  "lessons": 550,
+  "topics": 514,
   "questionSets": 36,
-  "readyLessons": 513,
-  "figureLessons": 513,
-  "figures": 3430,
-  "questions": 6859,
-  "stepped": 6859,
+  "readyLessons": 514,
+  "figureLessons": 514,
+  "figures": 3431,
+  "questions": 6864,
+  "stepped": 6864,
   "sheetsDone": 137,
   "sheets": 517,
   "open": 0,

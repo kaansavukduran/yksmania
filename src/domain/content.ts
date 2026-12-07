@@ -144,6 +144,7 @@ import { algebraLessons } from "../learning/algebraLessons";
 import { sourceExpansionLessons } from "../learning/sourceExpansionLessons";
 import { aytLessons } from "../learning/aytLessons";
 import { forge1113QuestionsByLesson } from "../learning/forge1113QuestionBank";
+import { poetryLesson, poetrySubject } from "../learning/poetryLesson";
 import { forge5cLessons } from "../learning/forge5cTopics";
 import curriculum from "../data/curriculum.json";
 import { paragraphPassage } from "../data/reading";
@@ -457,6 +458,7 @@ const baseSubjects: Subject[] = [
       "Bitki biyolojisi",
     ],
   },
+  poetrySubject,
 ];
 export const subjects: Subject[] = baseSubjects.map((subject) => ({
   ...subject,
@@ -1085,6 +1087,7 @@ const baseLessons: Lesson[] = [
   probabilityLesson036,
   // Forge F5c: yeni konular listenin sonuna eklenir.
   ...forge5cLessons,
+  poetryLesson,
 ];
 export const lessons: Lesson[] = baseLessons.map((lesson) => {
   const expanded =

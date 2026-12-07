@@ -3,6 +3,8 @@ import { countingTopicMap034035, supplementalCountingTopics034035 } from "../dat
 import { permutationTopicMap032033, supplementalPermutationTopics032033 } from "../data/supplementalPermutationTopics032033";
 import { supplementalTopics040, geometryCircle040TopicMap } from "../learning/geometryCircle040";
 import { supplementalTopics041, areaTransform041TopicMap } from "../data/supplementalTopics041";
+import { poetryTopic } from "../learning/poetryLesson";
+import { poetryLessonId, poetryTopicId } from "../learning/poetryRhythm";
 import { supplementalTopicsF5c, forge5cTopicMap } from "../learning/forge5cTopics";
 import { legacy026Topics } from "../learning/legacy026";
 import { forge025MathTopics } from "../learning/forge025Math";
@@ -167,6 +169,7 @@ export const studyTopics = [
     probabilityTopic,
     // Forge F5c: AYT katı cisimler ve türev uygulamaları; planın sonuna eklenir.
     ...supplementalTopicsF5c,
+    poetryTopic,
   ].map((topic, i) => ({
     ...topic,
     order: workbookStudyTopics.length + i + 1,
@@ -193,6 +196,7 @@ export const lessonTopic: Record<string, string> = {
   ...countingTopicMap034035,
   [probabilityId]: probabilityTopic.id,
   ...forge5cTopicMap,
+  [poetryLessonId]: poetryTopicId,
   ...legacy026Topics,
   ...forge025MathTopics,
   ...forge025ChemistryTopics,
