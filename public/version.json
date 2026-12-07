@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.1",
+  "version": "0.1114.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Paragrafta sıralama dersinde cümleleri yerinden oynatabilir ve bir gönderimin hangi söze dayandığını sınayabilirsin. Kopya Kağıdı aynı bağı çözülmüş bir örnekle gösterir. Kürenin merkezinden geçen kesitin açıklaması da düzeltildi.",
-    "en": "In the paragraph order lesson, move sentences and choose the words a reference points back to. The study sheet shows a worked connection. The sphere cross-section now explains what happens when the cutting plane passes through the centre."
+    "tr": "AYT Türk Dili ve Edebiyatı dersinde özgün bir dörtlüğün durağını seç, hecelerini ayır ve iki dize sonunu karşılaştır. Çözümlenmiş örnek aynı konunun Kopya Kağıdı’nda da açılır.",
+    "en": "In the new AYT Turkish literature lesson, mark pauses and syllables in a stanza and compare two verse endings. The study sheet includes a worked reading."
   }
 }
