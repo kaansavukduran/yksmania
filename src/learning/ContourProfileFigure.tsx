@@ -1,0 +1,70 @@
+import { useState } from "react";
+import { altitude, initialA, initialB, levelPoint, levels, sectionDistance, sectionPoint, type TerrainPoint } from "./contourProfile";
+import "./contourProfile.css";
+
+const tr=(n:number,d=1)=>n.toLocaleString("tr-TR",{maximumFractionDigits:d});
+type Projection=(p:TerrainPoint)=>readonly [number,number];
+const map:Projection=p=>[118+23*p.x,83-23*p.y];
+const relief:Projection=p=>[113+17*p.x-12*p.y,112-6*p.x-10*p.y-0.001*4*20*altitude(p)];
+const path=(points:TerrainPoint[],project:Projection)=>points.map((p,i)=>(i?"L":"M")+project(p).join(" ")).join(" ");
+const sectionSamples=(a:TerrainPoint,b:TerrainPoint)=>Array.from({length:101},(_,i)=>sectionPoint(a,b,i/100));
+const contours=levels.map(z=>Array.from({length:97},(_,i)=>levelPoint(z,2*Math.PI*i/96)));
+const palette=["#719686","#85aa8a","#abc192","#d1c59b","#dfcaaf"];
+function Terrain({a,b,position,oblique}:{a:TerrainPoint;b:TerrainPoint;position:TerrainPoint;oblique?:boolean}) {
+  const project=oblique?relief:map;
+  const [cx,cy]=project(position);
+  return <svg viewBox="0 0 240 167" role="img" aria-label={`${oblique?"Kabartma":"İzohips haritası"}. Batı yamacında çizgiler yakın. Kesit işaretinde ${tr(altitude(position))} metre.`}>
+    {levels.map((z,i)=><path key={z} d={path(contours[i],project)+"Z"} fill={palette[i]} stroke="#344d42" strokeWidth=".9"/>)}
+    {!oblique && levels.map(z=>{const [x,y]=map(levelPoint(z,Math.PI*.28));return <text key={z} x={x} y={y} fontSize="7.5" textAnchor="middle" fill="#142e24" stroke="#e7efda" strokeWidth="1.7" paintOrder="stroke">{z}</text>;})}
+    <path d={path(sectionSamples(a,b),project)} fill="none" stroke="#251f35" strokeWidth="3"/>
+    <path d={path(sectionSamples(a,b),project)} fill="none" stroke="#fff" strokeDasharray="3 3"/>
+    {[a,b].map((point,i)=>{const [x,y]=project(point);return <g key={i}><circle cx={x} cy={y} r="6" fill="#212638"/><text x={x} y={y+2.8} fill="white" textAnchor="middle" fontSize="8">{i?"B":"A"}</text></g>;})}
+    <circle cx={cx} cy={cy} r="3.7" fill="#fef7cc" stroke="#232333" strokeWidth="2"/>
+    {!oblique && <g fill="currentColor" fontSize="8"><path d="M9 153h23m-23-3v6m23-6v6" stroke="currentColor"/><text x="37" y="156">1 km</text><text x="10" y="15">↑ K</text></g>}
+  </svg>;
+}
+function Profile({a,b,t}:{a:TerrainPoint;b:TerrainPoint;t:number}) {
+  const length=sectionDistance(a,b);
+  // One kilometre spans 26 viewBox units in either direction before vertical exaggeration.
+  const x=(u:number)=>24+26*u*length;
+  const y=(h:number)=>84-26*0.001*6*h;
+  const heights=sectionSamples(a,b).map(altitude);
+  const at=altitude(sectionPoint(a,b,t));
+  return <svg viewBox="0 0 291 110" role="img" aria-label={`A’dan B’ye profil. İşaret A’dan ${tr(t*length,2)} km uzakta, yükseklik ${tr(at)} m.`}>
+    <path d="M24 16v68h260" fill="none" stroke="currentColor"/>
+    {[0,150,300].map(z=><text x="20" y={y(z)+2} textAnchor="end" key={z} fontSize="7" fill="currentColor">{z}</text>)}
+    <path d={heights.map((h,i)=>(i?"L":"M")+x(i/100)+" "+y(h)).join(" ")} stroke="currentColor" strokeWidth="2" fill="none"/>
+    <path d={`M${x(t)} 84V${y(at)}`} stroke="currentColor" strokeDasharray="2 2"/>
+    <circle cx={x(t)} cy={y(at)} r="3" fill="#fef7cc" stroke="#252336"/>
+    <text x="6" y="12" fontSize="9" fill="currentColor">m</text>
+    {Array.from({length:Math.floor(length)+1},(_,i)=><text x={24+i*26} y="96" key={i} textAnchor="middle" fontSize="8" fill="currentColor">{i}</text>)}
+    <text x="256" y="101" fill="currentColor" fontSize="8">km</text>
+  </svg>;
+}
+export default function ContourProfileFigure({reference=false}:{reference?:boolean}) {
+  const [a,setA]=useState(initialA),[b,setB]=useState(initialB),[percent,setPercent]=useState(50);
+  const t = reference ? 0.5 : percent / 100;
+  const length=sectionDistance(a,b);
+  const position=sectionPoint(a,b,t);
+  function reverse(){setA(b);setB(a);setPercent(100-percent);}
+  return <figure className="contour-profile">
+    <figcaption>Bir tepenin kesitini çıkar</figcaption>
+    <p>Bu temsili arazide her iki çizgi arasında 50 m yükselti farkı var. Haritanın solu batı. Zirve 300 m. Aynı yüksekliğe batıdan mı, doğudan mı daha kısa bir yatay mesafede ulaşırsın?</p>
+    <div className="contour-views"><div><strong>Üstten harita</strong><Terrain a={a} b={b} position={position}/></div><div><strong>Eğik kabartma</strong><Terrain a={a} b={b} position={position} oblique/></div></div>
+    <p>Kabartmada düşey boyut 4 kat, aşağıdaki profilde 6 kat abartılmıştır. Tabloda arazinin gerçek yüksekliğini model birimiyle okursun.</p>
+    {!reference && <fieldset><legend>Kesiti değiştir</legend>
+      {([[a,setA,"A"],[b,setB,"B"]] as const).map(([point,setPoint,label])=><div key={label}>
+        {(["x","y"] as const).map(axis=><label key={axis}>{label} · {axis==="x"?"doğu–batı":"kuzey–güney"} · {tr(point[axis])} km
+          <input type="range" aria-label={label+" "+(axis==="x"?"doğu–batı":"kuzey–güney")} min={axis==="x"?-3:-2.5} max={axis==="x"?4:2.5} step=".1" value={point[axis]} onChange={e=>setPoint({...point,[axis]:Number(e.currentTarget.value)})}/>
+        </label>)}
+      </div>)}
+      <button type="button" onClick={reverse}>Kesiti B’den A’ya çevir</button>
+      <label>Kesitteki işaret · %{percent}<input aria-label="Kesitteki işaret" type="range" min="0" max="100" step="1" value={percent} onChange={e=>setPercent(Number(e.currentTarget.value))}/></label>
+    </fieldset>}
+    <Profile a={a} b={b} t={t}/>
+    <p aria-live="polite">{length===0?"Uçlar aynı noktada. Bir profil oluşturmak için uçlardan birini taşı.":`Kesit ${tr(length,2)} km. İşaret A’dan ${tr(t*length,2)} km uzakta ve ${tr(altitude(position))} m yükseklikte.`}</p>
+    <table><caption>Kesitin yükseklikleri</caption><thead><tr><th>Nokta</th><th>Metre</th></tr></thead><tbody>
+      {[["A",altitude(a)],["İşaret",altitude(position)],["B",altitude(b)]].map(([label,z])=><tr key={label}><th scope="row">{label}</th><td>{tr(Number(z))}</td></tr>)}
+    </tbody></table>
+  </figure>;
+}

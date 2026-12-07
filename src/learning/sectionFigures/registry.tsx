@@ -1,3 +1,5 @@
+import ContourProfileFigure from "../ContourProfileFigure";
+import { contourProfileTitle } from "../contourProfile";
 import LensRailFigure from "../LensRailFigure";
 import { lensRailTitle } from "../lensRail";
 import BuretWorkshopFigure from "../BuretWorkshopFigure";
@@ -1116,6 +1118,7 @@ export const sectionInteractiveTables: Record<string, Record<string, ComponentTy
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
   "mercekler": { [lensRailTitle]: LensRailFigure },
+  "harita-bilgisi": { [contourProfileTitle]: ContourProfileFigure },
   "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },

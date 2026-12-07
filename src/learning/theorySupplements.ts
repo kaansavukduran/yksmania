@@ -1,3 +1,4 @@
+import { contourProfileTitle } from "./contourProfile";
 import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
 import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
@@ -2237,6 +2238,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Nokta konumu, çizgi yolu, alan sınırların içini gösterir. Sorgu iki katmanın nerede buluştuğunu hesaplar.",
     appendSection: true,
     examples: [floodMapExample],
+  }, {
+    title: contourProfileTitle, figureTitle: contourProfileTitle, appendSection: true,
+    paragraphs: ["İzohips aynı yükseltideki noktaları birleştirir. Eşit yükselti farkını daha kısa yatay mesafede aşan yamaç daha diktir. Kesit uçlarını değiştirerek eğim tahminini sınayabilirsin. Aynı noktayı üç görünümde de işaretle. Sonra kesit yönünü ters çevir ve yükseklikleri karşılaştır."],
+    summary: "Yatay ölçeği ve metre cinsinden izohips aralığını birlikte oku. Kesit yönünü ters çevirmek araziyi değiştirmez. Başlangıç ve bitiş yüksekliklerinin yerleri değişir.",
   }],
   "afetler-risk": [{
     title: floodMapTitle,
