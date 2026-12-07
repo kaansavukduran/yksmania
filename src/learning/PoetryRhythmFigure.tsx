@@ -56,13 +56,14 @@ function LineWorkshop({ line }: { line: PoetryLine }) {
   );
 }
 
-function EndingBands({ index, length }: { index: number; length: number }) {
+function EndingBands({ index, length, showRhyme = false }: { index: number; length: number; showRhyme?: boolean }) {
+  const rhyme = showRhyme ? poetryPairs[index].rhyme : "";
   return <table>
-    <caption>Seçtiğin sınır iki dize sonuna da uygulanır.</caption>
+    <caption>İki dize sonunda aynı sınır. {showRhyme ? (rhyme ? "Altı çizili sesler kafiyeyi oluşturur." : "Kalan bölümlerin son sesleri farklı.") : ""}</caption>
     <thead><tr><th scope="col">Dize sonu</th><th scope="col">Kalan bölüm</th><th scope="col">Ayırdığın bölüm</th></tr></thead>
     <tbody>{poetryPairs[index].words.map((word, i) => {
       const parts = splitPoetryEnding(word, length);
-      return <tr key={i}><th scope="row">{word}</th><td>{parts.base || "∅"}</td><td>{parts.ending || "∅"}</td></tr>;
+      return <tr key={i}><th scope="row">{word}</th><td>{rhyme ? <>{parts.base.slice(0, -rhyme.length)}<strong className="poetry-rhyme">{rhyme}</strong></> : parts.base || "Yok"}</td><td>{parts.ending || "Yok"}</td></tr>;
     })}</tbody>
   </table>;
 }
@@ -71,7 +72,9 @@ function EndingWorkshop({ index }: { index: number }) {
   const pair = poetryPairs[index];
   const [length, setLength] = useState<number>();
   const [role, setRole] = useState("");
+  const [showRhyme, setShowRhyme] = useState(false);
   const [checked, setChecked] = useState(false);
+  const correct = length === pair.sharedEnding.length && role === pair.role;
   const maxLength = Math.min(...pair.words.map((word) => word.length));
   return <>
     {index === 2 && <blockquote>{freeLines.map((line) => <p key={line}>{line}</p>)}</blockquote>}
@@ -81,7 +84,7 @@ function EndingWorkshop({ index }: { index: number }) {
         {Array.from({ length: maxLength }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{pair.words[0].slice(-n)} / {pair.words[1].slice(-n)}</option>)}
       </select>
     </label>
-    {length !== undefined && <EndingBands index={index} length={length} />}
+    {length !== undefined && <EndingBands index={index} length={length} showRhyme={checked && correct && showRhyme} />}
     <label>Bu sınıra hangi gerekçeyle karar verdin?
       <select value={role} onChange={(e) => { setRole(e.target.value); setChecked(false); }}>
         <option value="">Gerekçe seç</option>
@@ -90,8 +93,9 @@ function EndingWorkshop({ index }: { index: number }) {
       </select>
     </label>
     <button type="button" disabled={length === undefined || !role} onClick={() => setChecked(true)}>Sınırı ve gerekçemi kontrol et</button>
-    {checked && <p role="status">{length === pair.sharedEnding.length && role === pair.role ? pair.reason :
+    {checked && <p role="status">{correct ? pair.reason :
       "İki sözcüğü cümledeki anlamıyla oku. Ortak seslerin aynı işi gören bölümünü ayır, sonra kalan bölümleri karşılaştır."}</p>}
+    {checked && correct && <button type="button" aria-pressed={showRhyme} onClick={() => setShowRhyme(!showRhyme)}>{showRhyme ? "Kafiye işaretini gizle" : "Kafiye sesini işaretle"}</button>}
   </>;
 }
 
@@ -105,7 +109,7 @@ export function PoetryRhythmFigure({ reference = false }: { reference?: boolean 
     {reference ? <>
       <BeatStrip line={measuredStanza[0]} after={measuredStanza[0].pauseAfter} />
       <p>Gün ışıldar │ taşlarda · 4 + 3 = 7 hece.</p>
-      <EndingBands index={0} length={poetryPairs[0].sharedEnding.length} />
+      <EndingBands index={0} length={poetryPairs[0].sharedEnding.length} showRhyme />
       <p>{poetryPairs[0].reason}</p>
     </> : <>
       <label>Okuyacağın dize<select value={row} onChange={(e) => setRow(Number(e.target.value))}>

@@ -16,3 +16,4 @@
 .poetry-rhythm th, .poetry-rhythm td { border-bottom: 1px solid var(--border); padding: .35rem; text-align: start; overflow-wrap: anywhere; }
 .poetry-rhythm caption { text-align: start; padding: .4rem 0; }
 @media print { .poetry-rhythm { break-inside: avoid; } }
+.poetry-rhyme { text-decoration: underline; text-decoration-thickness: .14em; text-underline-offset: .15em; }

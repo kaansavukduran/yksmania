@@ -34,6 +34,8 @@ test("marks a verse, explains two different endings and reads the worked sheet o
   await reason.selectOption("Çoğul ve bulunma ekleri aynı görevde.");
   await figure.getByRole("button",{name:"Sınırı ve gerekçemi kontrol et"}).press("Enter");
   await expect(figure.getByText(/Bu ekler rediftir/)).toBeVisible();
+  await figure.getByRole("button",{name:"Kafiye sesini işaretle"}).press("Enter");
+  await expect(figure.locator(".poetry-rhyme")).toHaveText(["aş","aş"]);
   await figure.getByLabel("Karşılaştıracağın dize sonları").selectOption("2");
   await expect(figure.getByText("Sandıktan çıktı işlemeli bir yazma")).toBeVisible();
   await ending.selectOption("0");
