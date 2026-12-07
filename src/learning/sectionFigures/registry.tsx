@@ -1,3 +1,5 @@
+import IdiomComparison from "../IdiomComparison";
+import { idiomComparisonTitle } from "../idiomComparison";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
 import ContourProfileFigure from "../ContourProfileFigure";
@@ -1116,6 +1118,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 };
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+  "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
