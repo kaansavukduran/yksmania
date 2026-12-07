@@ -1100,21 +1100,22 @@ Bu tablo `npm run progress` ile koddan üretilir (docs/ILERLEME.md ile aynıdır
 | AYT Fizik | 46 / 46 | 46 · 196 | 542 / 542 · %100,00 | 7 / 46 · %15,22 | 126 soru · 9 kitapçık | 0 |
 | AYT Kimya | 55 / 55 | 55 · 157 | 680 / 680 · %100,00 | 11 / 55 · %20,00 | 117 soru · 9 kitapçık | 0 |
 | AYT Biyoloji | 75 / 75 | 75 · 531 | 907 / 907 · %100,00 | 11 / 75 · %14,67 | 117 soru · 9 kitapçık | 0 |
+| AYT Türk Dili ve Edebiyatı | 1 / 1 | 1 · 1 | 5 / 5 · %100,00 | Kaynak sayımı bekliyor | 0 | 0 |
 | Denemeler | 18 hazır deneme (2 karma, 16 ders) | — | 18 denemede toplam 805 soru; incelemede aynı çözüm paneli | — | 18 / 18 YKS kitapçığı (2018–2026) | tam resmî dağılımlı deneme: 2 |
-| **Toplam** | **513 / 513** | **513 · 3430** | **6.859 / 6.859 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
+| **Toplam** | **514 / 514** | **514 · 3431** | **6.864 / 6.864 · %100,00** | **137 / 517 · %26,50** | **1.845 uygulama soru kaydı** | **0** |
 
 | Genel gösterge | Değer |
 | --- | ---: |
 | Tarihsel dal kaydı: okunan veya eşlenen PDF / eski envanter | 147 / 8.981 |
 | Tarihsel 99_ÖSYM kaydı: uygulama karşılığı olan / 20 Kasım envanteri | 18 / 1.001 |
 | 99_ÖSYM: dizindeki soru kaydı · figür ve taktikte atıf yapılan | 1.845 · 101 |
-| Kademeli çözüm paneli bulunan soru | 6.859 / 6.859 · %100,00 |
+| Kademeli çözüm paneli bulunan soru | 6.864 / 6.864 · %100,00 |
 | Bağımsız pedagojik kabul, bütün soru bankası | Doğrulanmadı |
 | Öğretici laboratuvar kabulü, bütün konu envanteri | Doğrulanmadı |
-| Ara hatırlama (mikro ritim): ders · soru | 505 / 513 · %98,44 · 3.052 soru |
+| Ara hatırlama (mikro ritim): ders · soru | 505 / 514 · %98,25 · 3.052 soru |
 | Gösterim onarımı: soru alanı · ders paragrafı | 1.132 · 1.634 |
-| Kopya kâğıdı (kısmi aktarım / toplam) | 137 / 517 · %26,50 |
-| Resmî ana başlık · anlatımlı konu · hazır anlatım | 341 · 513 · 513 |
+| Kopya kâğıdı (kısmi aktarım / sayımı bulunan kaynaklar) | 137 / 517 · %26,50 |
+| Resmî ana başlık · anlatımlı konu · hazır anlatım | 342 · 514 · 514 |
 | İleri ve kaynak soru seti (anlatımı ana konusunda) | 36 |
 <!-- ilerleme:bitir -->
 
