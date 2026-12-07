@@ -110,6 +110,8 @@ import { periodicMapTitle } from "../mebiPeriodicTable";
 import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
 import { ParagraphLinksFigure } from "../ParagraphLinksFigure";
 import { PoetryRhythmFigure } from "../PoetryRhythmFigure";
+import NephronMassFigure from "../NephronMassFigure";
+import { nephronMassTitle } from "../urinaryEvidence";
 import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
 import { paragraphLinkTitle } from "../paragraphLinks";
 import type { ComponentType } from "react";
@@ -1108,6 +1110,7 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
+  "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
   "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
   "sultan-osmanli-merkez-teskilati": { [enderunFieldChoicesTitle]: EnderunFieldChoices },

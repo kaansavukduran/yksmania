@@ -7,6 +7,7 @@ export const nephronOutlineTitle = "Nefron iki komşu yolun çalışma birimidir
 export const glomerulusPathsTitle = "Glomerulusta kan ve süzüntü ayrılır";
 export const glomerularBarrierTitle = "Seçici filtrasyon bariyerini katman katman gör";
 export const nephronTubuleTitle = "Nefronun beş tüp bölümü";
+export const nephronMassTitle = "Bir maddenin nefrondaki bilançosu";
 export const nephronProcessTitle = "Süzülmeden atıma dört yön";
 export const collectingAdhTitle = "Toplama kanalında ADH etkisi";
 export const tubularConcentrationTitle = "Hacim azalınca derişim ne olur?";
@@ -124,6 +125,13 @@ export const urinaryTractSupplements = [
 ];
 
 export const nephronSupplements = [
+  {
+    title: nephronMassTitle,
+    figureTitle: nephronMassTitle,
+    appendSection: true as const,
+    paragraphs: ["Geçebilen tek bir X maddesini izle. Sağlıklı bir kişide ölçüm yapmıyoruz. Modelde X tüpte üretilmiyor, parçalanmıyor ve birikmiyor. Süzülme 100 ve salgılama 5 mg/dk iken geri emilimi 80’den 90’a getir. İdrarla çıkan miktarın değişimini kana dönen miktarla ilişkilendir."],
+    summary: "Madde korunur. Süzülen ve salgılananın toplamından kana geri emileni çıkar. Aynı maddenin aynı süre içindeki değerlerini kullan.",
+  },
   {
     title: nephronOutlineTitle,
     figureTitle: nephronOutlineTitle,
