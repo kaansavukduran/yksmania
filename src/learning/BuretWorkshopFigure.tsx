@@ -19,6 +19,11 @@ function Instrument({ dose }: {dose:number}) {
   const id=useId().replace(/:/g,"");
   const ml=dose/10;
   const level=12+ml*1.9;
+  // Ten minor divisions enlarge one millilitre, keeping 24.9, 25.0 and
+  // 25.1 in the same window. Integer tenths keep the scale aligned.
+  const zoomCenter = Math.min(495, Math.max(5, Math.round(dose / 10) * 10));
+  const firstTick = zoomCenter - 5;
+  const zoomLevel = 29 + (dose - firstTick) * 5;
   // Integrate the cross-sectional area of the flask from its flat base.
   // The walls narrow from radius 26 at y=204 to radius 6 at y=168.
   const taper = 20/36;
@@ -31,6 +36,21 @@ function Instrument({ dose }: {dose:number}) {
       <linearGradient id={id+"glass"}><stop stopColor="#6995ae"/><stop offset=".32" stopColor="#eff9ff"/><stop offset=".68" stopColor="#abcbd4"/><stop offset="1" stopColor="#50748a"/></linearGradient>
       <clipPath id={id+"flask"}><path d="M57 155v13l-20 34q-2 6 6 6h41q7 0 4-6l-19-34v-13Z"/></clipPath>
     </defs>
+    <g aria-hidden="true">
+      <text x="2" y="19" fill="currentColor" fontSize="7.5">Yakın okuma</text>
+      <rect x="7" y="26" width="12" height="56" rx="2" fill={`url(#${id}glass)`}/>
+      <path d={`M8 ${zoomLevel-1.5}q5 3 10 0V81H8Z`} fill="#4e849d"/>
+      <path d={`M8 ${zoomLevel-1.5}q5 3 10 0`} fill="none" stroke="#142e45"/>
+      {Array.from({length:11}, (_, i) => {
+        const y = 29 + i * 5;
+        const major = i % 5 === 0;
+        return <g key={i}>
+          <path d={`M19 ${y}h${major?5:3}`} stroke="currentColor" strokeWidth=".8"/>
+          {major && <text x="26" y={y+2} fill="currentColor" fontSize="6.5">{number((firstTick+i)/10,1)}</text>}
+        </g>;
+      })}
+      <text x="3" y="93" fill="currentColor" fontSize="8.5" fontWeight="bold">{number(ml,1)} mL</text>
+    </g>
     <rect x="55" y="7" width="17" height="108" rx="3" fill={`url(#${id}glass)`}/>
     <path d={`M58 ${level}q5.5 3 11 0V111H58Z`} fill="#4e849d"/>
     <path d={`M58 ${level}q5.5 3 11 0`} fill="none" stroke="#142e45" strokeWidth="1.4"/>
@@ -38,7 +58,7 @@ function Instrument({ dose }: {dose:number}) {
     <path d="M59 115v13l4 14 3-14v-13" fill={`url(#${id}glass)`}/><path d="M49 122h28" stroke="#ae8147" strokeWidth="5"/>
     <path d="M57 155v13l-20 34q-2 6 6 6h41q7 0 4-6l-19-34v-13" fill="none" stroke="currentColor" strokeWidth="2"/>
     <rect x="34" y={fillY} width="61" height={210-fillY} fill="#659ba6" clipPath={`url(#${id}flask)`}/>
-    <text x="10" y="12" fill="currentColor" fontSize="9">mL</text>
+    <text x="82" y="7" fill="currentColor" fontSize="7">mL</text>
   </svg>;
 }
 
@@ -54,7 +74,7 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
     : current<250 ? "Eklenen baz, başlangıçtaki asidin tamamını karşılamadı." : "Başlangıçtaki asidi karşılayan miktarın üzerinde OH⁻ eklendi.";
   return <figure className="buret-workshop" ref={figure}>
     <figcaption>25,0 mL asit için büreti sen oku</figcaption>
-    <p>Asit ve NaOH çözeltileri 0,100 mol/L, sıcaklık 25 °C. Büret 0,0 mL çizgisinden başlıyor. Sıvının içbükey yüzeyinin en alt noktasını oku. Şemada sıvı rengi seviyeyi ayırt etmeye yarar.</p>
+    <p>Asit ve NaOH çözeltileri 0,100 mol/L, sıcaklık 25 °C. Büret 0,0 mL çizgisinden başlıyor. Yakın okumada iki küçük çizgi arası 0,1 mL. Sıvının içbükey yüzeyinin en alt noktasını oku. Şemada sıvı rengi seviyeyi ayırt etmeye yarar.</p>
     {!reference && <fieldset><legend>Erlen içindeki asit</legend>
       <button className="secondary" type="button" aria-pressed={acid==="strong"} onClick={()=>{ pause(); setAcid("strong"); }}>HCl</button>
       <button className="secondary" type="button" aria-pressed={acid==="weak"} onClick={()=>{ pause(); setAcid("weak"); }}>Asetik asit</button>
