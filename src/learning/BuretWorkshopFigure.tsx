@@ -18,9 +18,13 @@ function Instrument({ dose }: {dose:number}) {
   const id=useId().replace(/:/g,"");
   const ml=dose/10;
   const level=12+ml*1.9;
-  // The flask is a frustum in this elevation. The meniscus rises more for
-  // each mL near the narrower neck. This schematic does not calibrate the flask.
-  const fillY=194-(Math.cbrt(1+ml/25)-1)*60;
+  // Integrate the cross-sectional area of the flask from its flat base.
+  // The walls narrow from radius 26 at y=204 to radius 6 at y=168.
+  const taper = 20/36;
+  const initialLiquidHeight = 4;
+  const firstVolume = 26**3 - (26-taper*initialLiquidHeight)**3;
+  const topRadius = Math.cbrt(26**3 - firstVolume*(25+ml)/25);
+  const fillY = 204 - (26-topRadius)/taper;
   return <svg viewBox="0 0 135 220" role="img" aria-label={`Büret menisküsü ${number(ml,1)} mL. Aşağı yönde artan ölçek.`}>
     <defs>
       <linearGradient id={id+"glass"}><stop stopColor="#6995ae"/><stop offset=".32" stopColor="#eff9ff"/><stop offset=".68" stopColor="#abcbd4"/><stop offset="1" stopColor="#50748a"/></linearGradient>

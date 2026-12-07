@@ -1,4 +1,4 @@
-import { solvePH } from "./sectionFigures/chemistryFigures059AcidBase";
+import { aceticKa25, solvePH } from "./aqueousPH";
 
 export const buretWorkshopTitle = "Menisküsten eşdeğerlik noktasına";
 export type BuretAcid = "strong" | "weak";
@@ -9,6 +9,6 @@ export function buretReading(tenths: number, acid: BuretAcid) {
   const volume = 25 + ml;
   const baseMmol = tenths / 100;
   const difference = (250 - tenths) / 100;
-  const pH = solvePH(2.5 / volume, baseMmol / volume, acid === "strong" ? Infinity : 1.8e-5);
+  const pH = solvePH(2.5 / volume, baseMmol / volume, acid === "strong" ? Infinity : aceticKa25);
   return { ml, volume, baseMmol, difference, pH };
 }
