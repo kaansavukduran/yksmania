@@ -82,9 +82,9 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
     <div className="buret-diagrams"><Instrument dose={current}/>
     <svg viewBox="-4 -4 250 170" role="img" aria-label={`Eklenen ${number(r.ml,1)} mL, pH ${number(r.pH,2)}.`}>
       <path d="M34 17V125H220" fill="none" stroke="currentColor"/>
-      {[0,7,14].map(p=><text key={p} x="29" y={py(p)+3} textAnchor="end" fontSize="9" fill="currentColor">{p}</text>)}
-      {[0,25,50].map(v=><text key={v} x={px(v)} y="137" textAnchor="middle" fontSize="9" fill="currentColor">{v}</text>)}
-      <text x="10" y="12" fill="currentColor" fontSize="10">pH</text><text x="125" y="151" fill="currentColor" fontSize="9">Eklenen NaOH (mL)</text>
+      {[0,7,14].map(p=><text key={p} x="22" y={py(p)+3} textAnchor="end" fontSize="9" fill="currentColor">{p}</text>)}
+      {[0,25,50].map(v=><text key={v} x={px(v)} y="142" textAnchor="middle" fontSize="9" fill="currentColor">{v}</text>)}
+      <text x="10" y="12" fill="currentColor" fontSize="10">pH</text><text x="125" y="156" fill="currentColor" fontSize="9">Eklenen NaOH (mL)</text>
       <path d={`M${px(25)} 22V125M34 ${py(7)}H214`} stroke="currentColor" opacity=".45" strokeDasharray="3 3"/>
       <path d={paths[kind]} fill="none" stroke="currentColor" strokeWidth="1.8"/>
       <circle cx={px(r.ml)} cy={py(r.pH)} r="4" stroke="currentColor" strokeWidth="2" fill="var(--panel)"/>
