@@ -15,7 +15,7 @@ function MeaningMap({ index, guess, checked, reference = false }: {
   const description = reference
     ? wordContexts.map(context => context.setting + ": " + readings[context.reading]).join(". ")
     : wordContexts[index].setting + (guess ? " için seçtiğin anlam: " + readings[guess] : " seçildi. Henüz bir anlam bağı kurulmadı.");
-  return <svg viewBox="0 0 360 150" role="img" aria-label={description}>
+  return <svg viewBox="-9 -9 378 168" role="img" aria-label={description}>
     <text x="4" y="8" className="map-heading">Sözcük</text>
     <text x="64" y="8" className="map-heading">Bağlam</text>
     <text x="225" y="8" className="map-heading">{reference ? "Bağlamdaki anlam" : "Olası anlam"}</text>
