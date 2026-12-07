@@ -39,10 +39,13 @@ function Terrain({a,b,position,oblique,onDrag}:{a:TerrainPoint;b:TerrainPoint;po
     onPointerDown={onDrag?begin:undefined} onPointerMove={onDrag?move:undefined}
     onLostPointerCapture={()=>{drag.current=null;}} aria-label={`${oblique?"Kabartma":"İzohips haritası"}. Batı yamacında çizgiler yakın. Kesit işaretinde ${tr(altitude(position))} metre.`}>
     {levels.map((z,i)=><path key={z} d={path(contours[i],project)+"Z"} fill={palette[i]} stroke="#344d42" strokeWidth=".9"/>)}
-    {!oblique && levels.map(z=>{const [x,y]=map(levelPoint(z,Math.PI*.28));return <text key={z} x={x} y={y} fontSize="7.5" textAnchor="middle" fill="#142e24" stroke="#e7efda" strokeWidth="1.7" paintOrder="stroke">{z}</text>;})}
     <path d={path(sectionSamples(a,b),project)} fill="none" stroke="#251f35" strokeWidth="3"/>
     <path d={path(sectionSamples(a,b),project)} fill="none" stroke="#fff" strokeDasharray="3 3"/>
-    {[a,b].map((point,i)=>{const [x,y]=project(point);return <g key={i}><circle cx={x} cy={y} r="6" fill="#212638"/><text x={x} y={y+2.8} fill="white" textAnchor="middle" fontSize="8">{i?"B":"A"}</text></g>;})}
+    {[a,b].map((point,i)=>{
+      const [x,y]=project(point);
+      return i===0?<circle key="a" cx={x} cy={y} r="6" fill="#212638" stroke="white"/>:
+        <rect key="b" x={x-5} y={y-5} width="10" height="10" fill="#212638" stroke="white"/>;
+    })}
     <circle cx={cx} cy={cy} r="3.7" fill="#fef7cc" stroke="#232333" strokeWidth="2"/>
     {!oblique && <g fill="currentColor" fontSize="8"><path d="M9 153h23m-23-3v6m23-6v6" stroke="currentColor"/><text x="37" y="156">1 km</text><text x="10" y="15">↑ K</text></g>}
   </svg>;
@@ -52,11 +55,13 @@ function Profile({a,b,t,exaggeration}:{a:TerrainPoint;b:TerrainPoint;t:number;ex
   // One kilometre spans 26 viewBox units in either direction before vertical exaggeration.
   const x=(u:number)=>24+26*u*length;
   const y=(h:number)=>84-26*0.001*exaggeration*h;
+  const metreInterval=[100,150,200,300,500,1000].find(metres=>84-y(metres)>=19)!;
+  const axisTicks=Array.from({length:1+Math.floor(59/(84-y(metreInterval)))},(_,i)=>i*metreInterval);
   const heights=sectionSamples(a,b).map(altitude);
   const at=altitude(sectionPoint(a,b,t));
-  return <svg viewBox="0 0 291 110" role="img" aria-label={`A’dan B’ye profil. İşaret A’dan ${tr(t*length,2)} km uzakta, yükseklik ${tr(at)} m.`}>
+  return <svg viewBox="-8 -3 307 118" role="img" aria-label={`A’dan B’ye profil. İşaret A’dan ${tr(t*length,2)} km uzakta, yükseklik ${tr(at)} m.`}>
     <path d="M24 16v68h260" fill="none" stroke="currentColor"/>
-    {[0,150,300].map(z=><text x="20" y={y(z)+2} textAnchor="end" key={z} fontSize="7" fill="currentColor">{z}</text>)}
+    {axisTicks.map(z=><text x="20" y={y(z)+2} textAnchor="end" key={z} fontSize="7" fill="currentColor">{z}</text>)}
     <path d={heights.map((h,i)=>(i?"L":"M")+x(i/100)+" "+y(h)).join(" ")} stroke="currentColor" strokeWidth="2" fill="none"/>
     <path d={`M${x(t)} 84V${y(at)}`} stroke="currentColor" strokeDasharray="2 2"/>
     <circle cx={x(t)} cy={y(at)} r="3" fill="#fef7cc" stroke="#252336"/>
@@ -95,6 +100,11 @@ export default function ContourProfileFigure({reference=false}:{reference?:boole
     <figcaption>Bir tepenin kesitini çıkar</figcaption>
     <p>Bu temsili arazide her iki çizgi arasında 50 m yükselti farkı var. Haritanın solu batı. Zirve 300 m. Aynı yüksekliğe batıdan mı, doğudan mı daha kısa bir yatay mesafede ulaşırsın?</p>
     <div className="contour-views"><div><strong>Üstten harita</strong><Terrain a={a} b={b} position={position} onDrag={reference?undefined:dragPoint}/></div><div><strong>Eğik kabartma</strong><Terrain a={a} b={b} position={position} oblique/></div></div>
+    <p>Kesitin başlangıcı A koyu daire, bitişi B koyu karedir. Açık renkli nokta kesitte seçtiğin yeri gösterir.</p>
+    <div className="contour-legend" role="group" aria-label="İzohips yükseklikleri">
+      <strong>Dış çizgiden iç çizgiye</strong>
+      <ol>{levels.map((level,i)=><li key={level}><span aria-hidden="true" style={{backgroundColor:palette[i]}}/>{level} m</li>)}</ol>
+    </div>
     <p>Kabartmada düşey boyut 4 kat, aşağıdaki profilde {exaggeration} kat abartılmıştır. Tabloda arazinin gerçek yüksekliğini model birimiyle okursun.</p>
     {!reference && <fieldset><legend>Kesiti değiştir</legend>
       <p>Haritada A veya B’yi sürükle. Diğer bir noktaya dokunduğunda işaret kesit üzerinde en yakın konuma gelir. Klavyeyle aşağıdaki kaydırıcıları kullanabilirsin.</p>

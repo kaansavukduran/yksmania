@@ -31,7 +31,7 @@ function Instrument({ dose }: {dose:number}) {
   const firstVolume = 26**3 - (26-taper*initialLiquidHeight)**3;
   const topRadius = Math.cbrt(26**3 - firstVolume*(25+ml)/25);
   const fillY = 204 - (26-topRadius)/taper;
-  return <svg viewBox="0 0 135 220" role="img" aria-label={`Büret menisküsü ${number(ml,1)} mL. Aşağı yönde artan ölçek.`}>
+  return <svg viewBox="-8 -9 151 238" role="img" aria-label={`Büret menisküsü ${number(ml,1)} mL. Aşağı yönde artan ölçek.`}>
     <defs>
       <linearGradient id={id+"glass"}><stop stopColor="#6995ae"/><stop offset=".32" stopColor="#eff9ff"/><stop offset=".68" stopColor="#abcbd4"/><stop offset="1" stopColor="#50748a"/></linearGradient>
       <clipPath id={id+"flask"}><path d="M57 155v13l-20 34q-2 6 6 6h41q7 0 4-6l-19-34v-13Z"/></clipPath>
@@ -80,7 +80,7 @@ export default function BuretWorkshopFigure({reference=false}:{reference?:boolea
       <button className="secondary" type="button" aria-pressed={acid==="weak"} onClick={()=>{ pause(); setAcid("weak"); }}>Asetik asit</button>
     </fieldset>}
     <div className="buret-diagrams"><Instrument dose={current}/>
-    <svg viewBox="0 0 242 154" role="img" aria-label={`Eklenen ${number(r.ml,1)} mL, pH ${number(r.pH,2)}.`}>
+    <svg viewBox="-4 -4 250 170" role="img" aria-label={`Eklenen ${number(r.ml,1)} mL, pH ${number(r.pH,2)}.`}>
       <path d="M34 17V125H220" fill="none" stroke="currentColor"/>
       {[0,7,14].map(p=><text key={p} x="29" y={py(p)+3} textAnchor="end" fontSize="9" fill="currentColor">{p}</text>)}
       {[0,25,50].map(v=><text key={v} x={px(v)} y="137" textAnchor="middle" fontSize="9" fill="currentColor">{v}</text>)}
