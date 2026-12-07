@@ -174,3 +174,16 @@ Cloudflare ilk üretim denemesini CI tamamlanmadan durdurdu. Başarılı ana dal
 Durak yerini değiştiren öğrenci aynı yedi hecenin iki gruba nasıl dağıldığını görür. “Taşlarda / kaşlarda” çiftinde aynı görevli çoğul ve bulunma eklerinden önce iki ortak ses kalır. “Avluda / kapıda” çiftinde bulunma ekinden önce ortak ses yoktur. “Yazma” çiftinde sözcüğün görevi ve anlamı değişir. Çözümde sesleri görünür kılmak için önce ek sınırı ve gerekçe birlikte seçilir. Serbest dizeler ile dörtlüğü karşılaştıran ikinci çizimde bir çizgi bir hecedir.
 
 Sahne, beş özgün alıştırma ve çözümlü kağıt ayrı sınanır. Video ve hikâye eşleşmesi açık. Diğer edebiyat kazanımları kendi satırlarında izlenir. Sonraki pilot AYT-BIO-10, `nefron-isleyisi`, `detail-320`. Yeni sürüm için ana dal denetimi ve iki web yayını ayrı izlenir.
+
+## Altı pilotun geliştirme devri, 7 Aralık 2026
+
+| Sıra | Aday | Gerçek ders / Kopya Kağıdı | Kabul durumu |
+| --- | --- | --- | --- |
+| 1 | 0.1114.1 | paragrafta-siralama / detail-274 | PR #46. Tarayıcı denetiminde dört AYT dersinin erişilebilirlik taraması ayrı senaryolara ayrıldı. Aynı öğrenci profilindeki dört geçiş ve taslak onayları ayrıca korunuyor. |
+| 2 | 0.1114.2 | ayt-siirde-ahenk / topic-ayt-siirde-ahenk | Hece, durak, ek ve ses benzerliği gerçek öğrenci akışında denendi. Kaynak sayımı bilinmeyen edebiyat satırı ilerleme tablosuna eklendi. |
+| 3 | 0.1114.3 | nefron-isleyisi / detail-320 | Süzülme, geri emilim ve salgılama aynı kesite, mg/dk tablosuna ve açıklamaya bağlı. |
+| 4 | 0.1114.3 | ayt-titrasyon / detail-435 | Menisküs, mol farkı ve pH eğrisi 24,9 / 25,0 / 25,1 mL sınırlarının iki yanında denendi. |
+| 5 | 0.1114.3 | mercekler / detail-136 | F, 2F ve F/2 konumlarında yön, görüntü yeri ve gerçek/sanal ışın çizimi karşılaştırıldı. |
+| 6 | 0.1114.3 | harita-bilgisi / detail-76 | Aynı yükseklik alanı izohipsleri, kabartmayı ve kesiti besler. Uçlar sürüklenebilir, klavyeden ayarlanabilir ve ters çevrilebilir. |
+
+Dört sahnenin ortak derlemesi ve sayısal modeller geçti. Çevrimdışı tekrar açılıştan sonra çözümlü kağıdın tablosuna erişim ayrıca doğrulanacak. Açık denetimler tamamlanmadan pilotu yayında sayma. PR #46 için [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47733554648), ardından ana dal CI, Pages ve Cloudflare beklenir. Her sürümde iki gerçek ders ve kağıt bağlantısını ilgili host üzerinde doğrula. İlk altı kabul edildikten sonra ünite tablosunun başına dön: TYT-TUR-01, detail-266, sozcukte-anlam. İlk iş gerçek/mecaz/terim anlamını belirleyen iki bağlamı karşılaştırmak.
