@@ -66,6 +66,7 @@ describe("031 additive geometry learning path", () => {
         ...supplementalCountingTopics034035,
         probabilityTopic,
         ...supplementalTopicsF5c,
+        { id: "topic-ayt-siirde-ahenk" },
       ].map((topic) => topic.id),
     );
     expect(restored.topicProgress).toEqual(state.topicProgress);
