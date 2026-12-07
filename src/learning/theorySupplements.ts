@@ -622,16 +622,12 @@ const factorialMultipleSupplement: TheorySupplement = {
 };
 
 export const theorySupplements: Readonly<Record<string, readonly TheorySupplement[] | undefined>> = {
-  "mercekler": [{
-    title: lensRailTitle, figureTitle: lensRailTitle, appendSection: true,
-    paragraphs: ["Görüntü, cisimden çıkan ışınların mercekten geçtikten sonra nerede kesiştiğiyle belirlenir. Işınlar birbirinden uzaklaşıyorsa geri uzantılarını incele. Önce 20 cm, sonra 10 cm ve 5 cm düğmelerini dene. Her durumda görüntünün yeri ile yönünü birlikte kontrol et."],
-    summary: "Yakınsak mercekte 2F’deki cisim karşı 2F’de ters ve eş boyda görünür. Odakta çıkan ışınlar paraleldir. Odak içinde görüntü cismin tarafında, düz ve büyüktür.",
-  }],
   "ayt-titrasyon": [{
     title: buretWorkshopTitle,
     figureTitle: buretWorkshopTitle,
     appendSection: true,
     paragraphs: ["Bir damla eklemeden önce 24,9 mL ile 25,1 mL ölçümlerinden hangisinde baz fazlası beklediğini düşün. Büreti 24,9 mL’ye getir, sonra iki kez 0,1 mL ekle. Her duruşta menisküsü, eğrideki noktayı ve mol bilançosunu karşılaştır. Aynı hacimleri asetik asitle dene."],
+    recall: [{ prompt: "Aynı miktardaki asetik asidi güçlü bazla eşdeğerliğe kadar titre edersen 25,0 mL yeter mi? pH neden farklı olur?", answer: "Tek protonlu asitler aynı molde başlar, ikisinde de 25,0 mL gerekir. Asetatın hidrolizi eşdeğerlikte ortamı bazik yapar." }],
     summary: "Büret ölçeği aşağı doğru artar. Eşdeğerlikte asit-baz tepkimesinin mol oranı sağlanır. Eşdeğerlik pH’ı asit ve bazın türüne bağlıdır.",
   }],
   "tyt-mat-asal-kaynak-032": [{
@@ -1409,7 +1405,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...lensRaysSection,
     examples: [lensRaysExample],
     summary: "İnce ve kalın kenarlı mercekte çıkış yolunu ve kesikli uzantıyı ayrı izle. Optik merkezden geçen ışın ince mercek modelinde sapmaz.",
-  }, ...depth214Supplements.mercekler],
+  }, ...depth214Supplements.mercekler, {
+    title: lensRailTitle, figureTitle: lensRailTitle, appendSection: true,
+    paragraphs: ["Görüntü, cisimden çıkan ışınların mercekten geçtikten sonra nerede kesiştiğiyle belirlenir. Işınlar birbirinden uzaklaşıyorsa geri uzantılarını incele. Önce 20 cm, sonra 10 cm ve 5 cm düğmelerini dene. Her durumda görüntünün yeri ile yönünü birlikte kontrol et."],
+    recall: [{ prompt: "Cismi 2F ile F arasına getir. Gerçek görüntü hangi tarafta ve cisme göre ne büyüklükte olur?", answer: "Karşı tarafta, ters ve büyüktür. Örneğin cisim 15 cm uzaktayken görüntü 30 cm uzakta ve iki kat büyüktür." }],
+    summary: "Yakınsak mercekte 2F’deki cisim karşı 2F’de ters ve eş boyda görünür. Odakta çıkan ışınlar paraleldir. Odak içinde görüntü cismin tarafında, düz ve büyüktür.",
+  }],
   ...depth215Supplements,
   "soy-agaclari": [...depth215Supplements["soy-agaclari"], xLinkedSupplement, autosomalPedigreeSupplement],
   "basit-harmonik-hareket": [pendulumSpeedSupplement],
@@ -2241,6 +2242,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, {
     title: contourProfileTitle, figureTitle: contourProfileTitle, appendSection: true,
     paragraphs: ["İzohips aynı yükseltideki noktaları birleştirir. Eşit yükselti farkını daha kısa yatay mesafede aşan yamaç daha diktir. Kesit uçlarını değiştirerek eğim tahminini sınayabilirsin. Aynı noktayı üç görünümde de işaretle. Sonra kesit yönünü ters çevir ve yükseklikleri karşılaştır."],
+    recall: [{ prompt: "Batı ve doğu yamaçlarında 150 ve 200 m çizgilerini bul. Aynı 50 m yükselişi hangi yamaçta daha kısa yürürsün?", answer: "Batıda iki izohipsin yatay uzaklığı daha azdır. Aynı yükselti farkı daha kısa yatay mesafeye düştüğünden ortalama eğim daha büyüktür." }],
     summary: "Yatay ölçeği ve metre cinsinden izohips aralığını birlikte oku. Kesit yönünü ters çevirmek araziyi değiştirmez. Başlangıç ve bitiş yüksekliklerinin yerleri değişir.",
   }],
   "afetler-risk": [{
