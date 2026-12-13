@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.15",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Feneri doğruya yerleştir, paralel rayların açılarını karşılaştır. Üçgenin köşelerini yan yana getir, çubuklarla sınırları keşfet ve hipotenüs üzerindeki ayağı kaydır.",
+    "en": "Locate the beacon, compare angles, join triangle corners, explore the triangle inequality and slide the foot of the altitude."
   }
 }

@@ -1,0 +1,43 @@
+import { test, expect } from "@playwright/test";
+import { panBalanceTitle } from "../../src/learning/panBalance";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { prepare, storage, learning } from "./helpers/revisedCourse";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("inspect the worked drawing without resetting a trial, then open it from the sheet offline", async ({ page, context }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  const lesson = workshopLink("birinci-dereceden-denklemler", panBalanceTitle);
+  await page.goto("./" + lesson);
+  const exercise = page.locator(".player-scene > .pan-balance");
+  const comparison = page.locator(".workshop-compare");
+  const toggle = comparison.locator("summary");
+  await exercise.getByRole("button", { name: "Yalnız soldan" }).press("Enter");
+  await exercise.getByRole("button", { name: "Bir kutu al" }).press("Enter");
+  await expect(exercise.locator(".pan-equation")).toHaveText("2x + 2 < x + 10");
+  await expect(comparison.locator("figure")).toHaveCount(0);
+  await toggle.press("Enter");
+  await expect(comparison.locator(".pan-equation")).toHaveText(["3x + 2 = x + 9", "2x + 2 = 9", "2x = 7", "x = 7/2"]);
+  await expect(comparison.locator("button, input")).toHaveCount(0);
+  await expect(page.locator("html")).toHaveJSProperty("scrollWidth", 320);
+  await toggle.press("Space");
+  await expect(comparison.locator("figure")).toHaveCount(0);
+  await expect(exercise.locator(".pan-equation")).toHaveText("2x + 2 < x + 10");
+  await toggle.press("Enter");
+  await comparison.getByRole("link").press("Enter");
+  await expect(page).toHaveURL(/#\/cheatsheets\?topic=detail-203$/);
+  const testMode = page.locator(".cheat-test-toggle button");
+  const back = page.getByRole("link", { name: "Atölyede dene, " + panBalanceTitle });
+  await expect(back).toHaveAttribute("href", lesson);
+  await testMode.press("Enter");
+  await expect(back).toHaveCount(0);
+  await testMode.press("Enter");
+  await back.press("Enter");
+  await expect(exercise).toBeVisible();
+  await expect(comparison.locator("figure")).toHaveCount(0);
+  expect(learning(await storage(page))).toEqual(learning(before));
+});

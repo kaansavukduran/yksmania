@@ -6,6 +6,8 @@ import {
   factorialBig202, factorialExamples202, factorialZeroRows202, numberDepth202Supplements, parityExamples202, parityRows202,
   primeDecades202, primeExamples202, primesUpTo202,
 } from "../src/learning/numberDepth202";
+import { signedSupplement } from "../src/learning/signedBlocks";
+import { factorTilesTitle } from "../src/learning/factorTiles";
 import { primePairExample, primePairTitle } from "../src/learning/numberConditionCases";
 
 const isPrime = (n: number) => n > 1 && Array.from({ length: Math.floor(Math.sqrt(n)) - 1 }, (_, i) => i + 2).every((d) => n % d !== 0);
@@ -21,8 +23,8 @@ describe("number depth 0.202.0", () => {
       const shown = studyGuide(id)!;
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       const chapter = numberDepth202Supplements[id][0];
-      const followingTitles = id === "asal-sayilar" ? [primePairTitle] : [];
-      const expectedExamples = id === "asal-sayilar" ? [...added, primePairExample] : added;
+      const followingTitles = id === "asal-sayilar" ? [primePairTitle, factorTilesTitle] : id === "tek-cift-isaret" ? [signedSupplement.title] : [];
+      const expectedExamples = id === "asal-sayilar" ? [...added, primePairExample] : id === "tek-cift-isaret" ? [...added, ...signedSupplement.examples] : added;
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title))
         .toEqual([chapter.title, ...followingTitles]);
       expect(shown.sections[raw.sections.length].table).toBe(chapter.table);
@@ -30,9 +32,10 @@ describe("number depth 0.202.0", () => {
       expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const sheet = studyCheatSheet(lessonTopic[id])!;
-      expect(sheet.sections.slice(-1 - followingTitles.length).map(({ title }) => title))
-        .toEqual([chapter.title, ...followingTitles]);
-      expect(sheet.sections.at(-1 - followingTitles.length)!.table).toBe(chapter.table);
+      const sheetTitles = [chapter.title, ...followingTitles];
+      if (id === "faktoriyel") sheetTitles.push("Üç kuklayı dizince neden 0! kalır?");
+      expect(sheet.sections.slice(-sheetTitles.length).map(({ title }) => title)).toEqual(sheetTitles);
+      expect(sheet.sections.at(-sheetTitles.length)!.table).toBe(chapter.table);
       expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title))
         .toEqual(expectedExamples.map(({ title }) => title));
       expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));

@@ -1,0 +1,36 @@
+.price-ribbon {
+  min-inline-size: 0;
+  max-inline-size: 44rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.price-ribbon figcaption, .price-ribbon legend { font-weight: 700; }
+.price-ribbon fieldset, .ribbon-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em;
+  min-inline-size: 0;
+  margin: .85em 0;
+  padding: 0;
+  border: 0;
+}
+.price-ribbon legend { padding: 0; margin-block-end: .4em; max-inline-size: 100%; }
+.price-ribbon input[type="range"] { display: block; min-inline-size: 0; inline-size: 100%; margin: 0; min-block-size: 44px; }
+.price-ribbon button { min-block-size: 44px; max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.price-ribbon button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.price-ribbon svg { display: block; width: 100%; max-width: 26rem; height: auto; margin: .75em auto; }
+.ribbon-readout ol { padding-inline-start: 1.4em; margin-block: .5em; font-variant-numeric: tabular-nums; }
+.ribbon-readout li + li { margin-block-start: .45em; }
+.ribbon-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: 1em;
+}
+.ribbon-pair > div { break-inside: avoid; }
+@media print {
+  .price-ribbon svg { max-width: 8cm; print-color-adjust: exact; }
+}

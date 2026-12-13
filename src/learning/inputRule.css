@@ -1,0 +1,33 @@
+.input-rule {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.input-rule figcaption, .input-rule legend { font-weight: 650; }
+.input-rule fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.input-rule legend { padding: 0; max-width: 100%; }
+.input-rule .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.input-rule [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.input-rule svg { display: block; width: 100%; height: auto; max-width: 24rem; margin: .75rem auto; }
+.input-rule label { display: block; margin: .5em 0; }
+.input-rule input { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.input-rule p { margin: .5em 0; }
+.input-rule table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.input-rule th, .input-rule td { text-align: center; padding: .25em; border-bottom: 1px solid var(--border); }
+.input-rule [aria-current="true"] { font-weight: 700; outline: 2px solid var(--highlight); outline-offset: -2px; }
+.input-rule caption { padding-bottom: .35em; }
+.rule-chain { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4em; }
+.rule-chain b { padding: .1em .45em; border-radius: .45em; border: 2px solid var(--highlight); }
+.rule-chain span { min-width: 0; padding: .3em; border: 1px solid var(--border); border-radius: .25em; }
+.input-rule[data-mode="solved"] { break-inside: avoid; }
