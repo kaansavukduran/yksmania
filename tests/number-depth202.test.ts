@@ -32,9 +32,10 @@ describe("number depth 0.202.0", () => {
       expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       const sheet = studyCheatSheet(lessonTopic[id])!;
-      expect(sheet.sections.slice(-1 - followingTitles.length).map(({ title }) => title))
-        .toEqual([chapter.title, ...followingTitles]);
-      expect(sheet.sections.at(-1 - followingTitles.length)!.table).toBe(chapter.table);
+      const sheetTitles = [chapter.title, ...followingTitles];
+      if (id === "faktoriyel") sheetTitles.push("Üç kuklayı dizince neden 0! kalır?");
+      expect(sheet.sections.slice(-sheetTitles.length).map(({ title }) => title)).toEqual(sheetTitles);
+      expect(sheet.sections.at(-sheetTitles.length)!.table).toBe(chapter.table);
       expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title))
         .toEqual(expectedExamples.map(({ title }) => title));
       expect(sheet.cautions.slice(-expectedExamples.length)).toEqual(expectedExamples.map(({ pitfall }) => pitfall));
