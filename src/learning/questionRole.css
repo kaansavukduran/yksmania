@@ -1,0 +1,38 @@
+.question-role {
+  min-inline-size: 0;
+  max-inline-size: 42rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.question-role figcaption,
+.question-role legend { font-weight: 700; }
+.question-role fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+  margin: .8em 0;
+  gap: .5rem;
+  padding: 0;
+  border: 0;
+}
+.question-role legend { padding: 0; margin-block-end: .4em; max-inline-size: 100%; }
+.question-role button {
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.question-role button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.question-exchange { display: block; width: 100%; max-width: 22rem; height: auto; margin-inline: auto; }
+.question-worked { border-block-start: 1px solid currentColor; break-inside: avoid; margin-block: .8rem; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .question-link { transition: transform 200ms ease-out; }
+}
+@media print {
+  .question-exchange { max-width: 6cm; print-color-adjust: exact; }
+}

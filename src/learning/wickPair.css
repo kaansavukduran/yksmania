@@ -1,0 +1,26 @@
+.wick-pair {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.wick-pair figcaption, .wick-pair legend { font-weight: 650; }
+.wick-pair fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.wick-pair legend { padding: 0; max-width: 100%; }
+.wick-pair .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.wick-pair [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.wick-pair label { display: block; margin-top: .5em; }
+.wick-pair input { display:block; min-width:0; width:100%; min-height:44px; margin:0; }
+.wick-pair p { margin:.5em 0; }
+.wick-pair svg { display:block; width:100%; max-width:24rem; height:auto; margin:.5em auto; }
+.wick-pair .wick-reading { break-inside:avoid; }

@@ -1,0 +1,20 @@
+.pyramid-fold { margin: 1em 0; min-inline-size: 0; overflow-wrap: anywhere; }
+.pyramid-fold figcaption, .pyramid-fold legend { font-weight: 700; }
+.pyramid-fold fieldset { margin: .6em 0; padding: 0; min-inline-size: 0; border: 0; }
+.pyramid-fold legend { padding: 0; max-inline-size: 100%; }
+.pyramid-fold button { min-height: 44px; max-width: 100%; white-space: normal; }
+.pyramid-fold fieldset button { margin: .15em; max-inline-size: calc(100% - .3em); }
+.pyramid-fold [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.pyramid-fold-solid { display: block; width: min(100%, 23rem); height: auto; }
+.pyramid-fold-face, .pyramid-fold-base, .pyramid-fold-hinges, .pyramid-fold-plane, .pyramid-fold-section { stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+.pyramid-fold-base { fill: #c89a59; fill-opacity: .5; }
+.pyramid-fold-face { fill: #67a8b3; fill-opacity: .27; }
+.pyramid-fold-face.face-1, .pyramid-fold-face.face-2 { fill-opacity: .46; }
+.pyramid-fold-hinges { fill: none; stroke-width: 3; stroke-dasharray: 5 4; }
+.pyramid-fold-plane { fill: #d6ad45; fill-opacity: .20; stroke-dasharray: 6 5; }
+.pyramid-fold-section { fill: #409f84; fill-opacity: .62; stroke-width: 3; }
+.pyramid-fold-profile svg { display: block; width: min(100%, 9rem); height: auto; }
+.pyramid-fold-profile p { margin: .3em 0; }
+.pyramid-fold-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 11rem),1fr)); align-items: center; gap: .4em; }
+.pyramid-fold-example { margin-block: 1em; }
+@media print { .pyramid-fold-solid { width: min(100%, 6cm); } .pyramid-fold-example { break-inside: avoid; } }

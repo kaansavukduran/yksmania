@@ -1,0 +1,10 @@
+.needle-walk { max-inline-size: 36rem; min-inline-size: 0; margin: 1em auto; overflow-wrap: anywhere; }
+.needle-walk :is(figcaption, legend, label) { font-weight: 700; max-inline-size: 100%; padding: 0; }
+.needle-walk p { margin-block: .45em; }
+.needle-walk svg { display: block; width: 100%; height: auto; max-width: 30rem; margin: .8em auto; }
+.needle-walk[data-mode="explore"] svg { user-select: none; touch-action: none; cursor: pointer; }
+.needle-walk input[type="range"] { display: block; min-width: 0; width: 100%; min-height: 44px; margin: 0; }
+.needle-walk fieldset { min-inline-size: 0; padding: 0; border: 0; margin: .5em 0; }
+.needle-walk button { min-height: 44px; max-width: 100%; white-space: normal; margin: .25em .3em .25em 0; padding: .35em .6em; }
+.needle-walk [aria-pressed="true"] { text-decoration: underline; box-shadow: inset 0 0 0 2px currentColor; }
+@media print { .needle-sample { break-inside: avoid; } .needle-walk svg { max-width: 9cm; print-color-adjust: exact; } }

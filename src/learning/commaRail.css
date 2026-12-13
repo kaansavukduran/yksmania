@@ -1,0 +1,26 @@
+.comma-rail {
+  max-width: 44rem;
+  margin: 1rem auto;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.comma-rail figcaption, .comma-rail legend { font-weight: 650; }
+.comma-rail fieldset { min-width: 0; margin: .75em 0; padding: 0; border: 0; }
+.comma-rail legend { max-width: 100%; }
+.comma-rail .secondary { min-height: 44px; margin: .25em .25em 0 0; padding: .35em .65em; white-space: normal; }
+.comma-rail .secondary[aria-pressed="true"] { border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em; }
+.comma-rail p { margin: .5em 0; }
+.comma-case { display: block; width: 100%; height: auto; max-width: 32rem; margin: 0 auto; }
+.comma-case text { font-family: inherit; font-weight: 650; font-size: 16px; }
+.comma-case .comma-word { fill: #232932; }
+.comma-bracket path { stroke: var(--text); stroke-width: 1.5; fill: none; }
+.comma-bracket text { fill: var(--text); }
+.comma-reading { padding-block: .5rem; break-inside: avoid; }
+.comma-transfer, .comma-reading + .comma-reading { border-block-start: 1px solid var(--border); }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="off"]) .comma-carriage { transition: transform var(--dur-base) var(--ease-out); }
+}

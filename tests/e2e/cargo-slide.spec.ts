@@ -1,0 +1,66 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { xp } from "../../src/domain/scheduler";
+import { cargoSlideTitle } from "../../src/learning/cargoSlide";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+test("Kasayı kaydır, aynı itişte farklı ilk hızları çevrimdışı karşılaştır", async ({ page, context }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=newton");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: cargoSlideTitle, exact: true }).press("Enter");
+  const figure = page.locator(".cargo-slide");
+  const status = figure.getByRole("status");
+  const force = figure.getByRole("slider", { name: "Sağa itiş (N)", exact: true });
+  const choose = (name: string) => figure.getByRole("button", { name, exact: true }).press("Enter");
+  const layout = async () => {
+    expect(await figure.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".cargo-slide" })).issues).toEqual([]);
+  };
+  const verify = async (text: string, position: number) => {
+    await expect(status).toContainText(text);
+    const x = await figure.locator("[data-crate]").evaluate(el =>
+      (el as SVGGElement).transform.baseVal.getItem(0).matrix.e);
+    expect((x-36)/44).toBeCloseTo(position, 5);
+    await layout();
+  };
+  await verify("Statik sürtünme tam sınırında", 0);
+  await force.press("ArrowLeft");
+  await verify("Büyüklüğü 24 N", 0);
+  await force.press("ArrowRight");
+  await verify("Statik sürtünme tam sınırında", 0);
+  await force.press("ArrowRight");
+  await verify("Net kuvvet sağa 6 N", .6);
+  await expect(figure.getByRole("img")).toHaveAccessibleName(/Sürtünme sola 20 N/);
+  await choose("0,5 s");
+  await verify("konum 0,15 m", .15);
+  await choose("1 s");
+  for (let i = 0; i < 6; i++) await force.press("ArrowLeft");
+  await verify("Duruyor", 0);
+  await choose("Başta sağa 5 m/s");
+  await verify("Sağa sabit hızla kayıyor", 5);
+  await force.press("Home");
+  await verify("Sağa kayarken yavaşlıyor", 3);
+  await expect(figure.locator('[data-force="push"]')).toHaveCount(0);
+  await force.press("End");
+  await verify("konum 7 m", 7);
+  const axe = await new AxeBuilder({ page }).include(".cargo-slide").analyze();
+  expect(axe.violations.filter(v => ["serious", "critical"].includes(v.impact ?? ""))).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-117");
+  await expect(figure.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(figure.getByRole("status")).toContainText(["konum 0 m", "konum 5 m"]);
+  await expect(figure.locator("input, button")).toHaveCount(0);
+  await layout();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

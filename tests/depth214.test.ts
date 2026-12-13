@@ -1,3 +1,5 @@
+import { needleWalkSupplement } from "../src/learning/needleWalk";
+import { thermalSwitchSupplement } from "../src/learning/heatBench";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -147,7 +149,8 @@ describe("depth 0.214.0 TYT Fizik", () => {
         opposedMagnetSupplement, solenoidDensitySupplement, ...fieldExposureSupplements,
         ...electromagnetUseSupplements, ...earthFieldSupplements, ...magneticAnimalSupplements,
         compassBearingSupplement,
-      ] : [supplement, expansionWorkedSupplement];
+        needleWalkSupplement,
+      ] : [supplement, expansionWorkedSupplement, thermalSwitchSupplement];
       const workedFigure = id === "miknatislar-ve-manyetik-alan" ? magnetWorkedSupplement
         : id === "genlesme" ? expansionWorkedSupplement : undefined;
 
