@@ -1,3 +1,4 @@
+import { secretionSupplement } from "./secretion";
 import { cellSectionSupplement } from "./cellSection";
 import { adenineLensSupplement } from "./adenineLens";
 import { bondWindowSupplement } from "./bondWindow";
@@ -2283,7 +2284,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, ...soundPitchSupplements, ...acousticObservationSupplements, seismicIntensitySupplement, signalGatesSupplement],
   "enzimler": [enzymeTemperatureSupplement, activityCluesSupplement],
   "vitaminler": [vitaminCluesSupplement],
-  "hucre-organelleri": [...depth212Supplements["hucre-organelleri"], cellSectionSupplement],
+  "hucre-organelleri": [...depth212Supplements["hucre-organelleri"], cellSectionSupplement, secretionSupplement],
   "nukleik-asitler": [adenineLensSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",

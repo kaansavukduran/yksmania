@@ -1,3 +1,4 @@
+import { secretionTitle } from "../secretion";
 import { cellSectionTitle } from "../cellSection";
 import { adenineLensTitle } from "../adenineLens";
 import { bondWindowTitle } from "../bondWindow";
@@ -248,7 +249,7 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "canli-ozellikleri": [livingPairsTitle],
   "bilimsel-yontem": [lightPairsTitle],
   "karbohidratlar": [bondWindowTitle],
-  "hucre-organelleri": [cellSectionTitle],
+  "hucre-organelleri": [cellSectionTitle, secretionTitle],
   "nukleik-asitler": [adenineLensTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
