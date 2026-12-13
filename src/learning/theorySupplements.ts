@@ -1,3 +1,7 @@
+import { apexRailSupplement } from "./apexRail";
+import { guyWireSupplement } from "./guyWire";
+import { centerPanelSupplement } from "./centerPanels";
+import { tracingTriangleSupplement } from "./tracingTriangle";
 import { specialRatioSupplement } from "./specialRatio";
 import { altitudeFootSupplement } from "./altitudeFoot";
 import { rodCompassNote } from "./rodCompass";
@@ -1230,6 +1234,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: faradayCopperComparison,
     examples: [faradayCopperExample],
   }],
+  "alan-donusumleri": [apexRailSupplement],
   ...numberDepth202Supplements,
   ...geometryDepth203Supplements,
   ...geometryDepth206Supplements,
@@ -1948,7 +1953,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [comparableTransportExample],
   }, membraneCrossSectionSupplement, osmosisTubeSupplement],
-  "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
+  "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], tracingTriangleSupplement, {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,
     paragraphs: [
@@ -2355,6 +2360,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, ironPlatinumCellSupplement],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
+    guyWireSupplement,
     halfTurnTrigonometrySupplement,
     {
       title: archDiagonalTitle,
@@ -2371,6 +2377,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
+    centerPanelSupplement,
   ],
   "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], rodCompassNote, {
     title: reciprocalHeightsTitle,

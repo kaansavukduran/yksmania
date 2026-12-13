@@ -1,3 +1,11 @@
+import ApexRailFigure from "../ApexRailFigure";
+import { apexRailTitle } from "../apexRail";
+import GuyWireFigure from "../GuyWireFigure";
+import { guyWireTitle } from "../guyWire";
+import CenterPanelsFigure from "../CenterPanelsFigure";
+import { centerPanelTitle } from "../centerPanels";
+import TracingTriangleFigure from "../TracingTriangleFigure";
+import { tracingTriangleTitle } from "../tracingTriangle";
 import SpecialRatioFigure from "../SpecialRatioFigure";
 import { specialRatioTitle } from "../specialRatio";
 import AltitudeFootFigure from "../AltitudeFootFigure";
@@ -137,6 +145,10 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "alan-donusumleri": { [apexRailTitle]: ApexRailFigure },
+  "tyt-geo-trigonometrik-oranlar-040": { [guyWireTitle]: GuyWireFigure },
+  "tyt-geo-ucgen-merkezleri-031": { [centerPanelTitle]: CenterPanelsFigure },
+  "tyt-geo-eslik-benzerlik-031": { [tracingTriangleTitle]: TracingTriangleFigure },
   "tyt-geo-dik-ucgen-031": { [altitudeFootTitle]: AltitudeFootFigure },
   "tyt-geo-ucgen-esitsizligi-031": { [rodCompassTitle]: RodCompassFigure },
   "tyt-geo-ucgende-acilar-031": { [angleFitTitle]: AngleFitFigure },

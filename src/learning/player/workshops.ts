@@ -1,3 +1,7 @@
+import { apexRailTitle } from "../apexRail";
+import { guyWireTitle } from "../guyWire";
+import { centerPanelTitle } from "../centerPanels";
+import { tracingTriangleTitle } from "../tracingTriangle";
 import { specialRatioTitle } from "../specialRatio";
 import { altitudeFootTitle } from "../altitudeFoot";
 import { rodCompassTitle } from "../rodCompass";
@@ -138,6 +142,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "tyt-geo-ucgende-acilar-031": [angleFitTitle],
   "tyt-geo-ucgen-esitsizligi-031": [rodCompassTitle],
   "tyt-geo-dik-ucgen-031": [specialRatioTitle, altitudeFootTitle],
+  "tyt-geo-eslik-benzerlik-031": [tracingTriangleTitle],
+  "tyt-geo-ucgen-merkezleri-031": [centerPanelTitle],
+  "tyt-geo-trigonometrik-oranlar-040": [guyWireTitle],
+  "alan-donusumleri": [apexRailTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

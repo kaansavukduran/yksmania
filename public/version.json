@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.15",
+  "version": "0.1115.16",
   "channel": "alpha",
   "notes": {
-    "tr": "Feneri doğruya yerleştir, paralel rayların açılarını karşılaştır. Üçgenin köşelerini yan yana getir, çubuklarla sınırları keşfet ve hipotenüs üzerindeki ayağı kaydır.",
-    "en": "Locate the beacon, compare angles, join triangle corners, explore the triangle inequality and slide the foot of the altitude."
+    "tr": "İki üçgeni üst üste getir, bir üçgenin dört merkezini karşılaştır. Gergi telinin açısını değiştir ve aynı yükseklikteki üçgenlerin alanlarını ölç.",
+    "en": "Overlay triangles, compare four centers, change the angle of a guy wire and measure triangles of equal height."
   }
 }
