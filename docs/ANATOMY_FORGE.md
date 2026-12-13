@@ -1,5 +1,12 @@
 # Anatomy ile ünite geliştirme planı
 
+## 0.1115.30 · Salgı proteininin yolu
+
+- [#80](https://github.com/kaansavukduran/yksmania/pull/80) üzerinde `aaf2316804458af32293d7ec92663638f81a89c0` için [Kesir Terazisi](https://56b52e39.yksmania.pages.dev/#/academy?id=kesir-terazisi) önizlemesi, ardından bağlantı kapalıyken [Türkçe görevinde](https://56b52e39.yksmania.pages.dev/#/academy?id=sahap-gumrugunde-sesin-yeri) iki seçenek ve hücre dersinde DNA denetlendi.
+- TYT-BIO-08, `detail-11` üzerinde ikinci atölye. Yıldız aynı salgı proteinini gösterir. Son kaynaşmayı engellemek ilk dört basamağı değiştirmez. Beşinci basamakta yıldız kapalı salgı keseciğinde kalır. [Ders ve kağıt](anatomy/atolyeler.csv) toplamı 134 farklı çalışma konusunda 142 bağlantıya çıktı. Hücre Organelleri dersinde 11 bölüm ve 8 çözümlü örnek var.
+- TYT-BIO-09 için `hucre-zarinda-madde-alisverisleri` dersindeki zar kesiti ve ozmoz düzeneğini koru. İki ortam arasında geçebilen ve geçemeyen tanecikleri ayırt ettir. Denge durumunda net akış ile iki yönlü hareketi ayır.
+- #78, #79 ve #80 ana dal ve iki üretim onayını bekliyor. PDF revizyonu veya tamamlanma kararı değişmedi.
+
 ## 0.1115.29 · Hikâye görevlerinde yardım
 
 - [#78](https://github.com/kaansavukduran/yksmania/pull/78) kaynak kodu `d097bcfbb374553f2564414d83363e381c7134e4`. [#79](https://github.com/kaansavukduran/yksmania/pull/79) kaynak kodu `584443d5fdc641566c3c36dc235d119c87e64237`. [Hücre önizlemesinde](https://3491c36b.yksmania.pages.dev/#/lesson?id=hucre-organelleri&workshop=DNA%E2%80%99y%C4%B1%20hangi%20s%C4%B1n%C4%B1r%20%C3%A7evreliyor%3F) DNA konumu, kesitlerin ayrılması, çevrimdışı ders açılışı ve kağıt doğrulandı.

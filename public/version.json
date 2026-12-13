@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.29",
+  "version": "0.1115.30",
   "channel": "alpha",
   "notes": {
-    "tr": "Hikâye görevlerinde seçenekleri karşılaştır, gerekçeleri adım adım aç. Asansörde eksi katları sayı doğrusunda izle, tepsileri eşit parçalara böl.",
-    "en": "Compare choices and reveal reasons in story challenges. Trace negative floors on a number line and divide trays into equal shares."
+    "tr": "Bir salgı proteinini üretildiği yerden hücre dışına kadar izle. Kesecik hücre zarıyla kaynaşamazsa proteinin nerede kaldığını karşılaştır.",
+    "en": "Trace a secreted protein from production to release. Block vesicle fusion to see where the protein stays."
   }
 }

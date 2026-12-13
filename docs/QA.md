@@ -1809,3 +1809,9 @@ Gerçek artifact 14345182613 indirildi: ZIP 37.763 byte, SHA-256 `b60006e0b43403
 [44091144353 / attempt2](https://github.com/kaansavukduran/yksmania/actions/runs/44091144353/attempts/2), tam kaynak `197dc1b31c0a45ad03a3782106665591cc0c32fc`, üç işin tamamı SUCCESS. Yalnız verify-published yeniden çalıştı: 17 Kasım 16:07:50–16:12:50 UTC, iş 134176260055. Önceden başarılı build/deploy yürütmelerinin başlangıç, bitiş ve bütün adımları aynen korunmuştur; API ikinci denemede bunlara yeni taşınan iş satırı kimlikleri vermiştir. Yeni build, deploy veya Release yürütmesi yoktur.
 
 Gerçek artifact 14346896112 indirildi: ZIP 30.104 byte, SHA-256 `287c709287f7206cac5b942f43301f0982555405d328932e3433a1dd4b2dac0e`. Kaydedilmiş sonuçta 108 benzersiz model sırası, ayrı bounded doğrulamadaki 108 ile birebir eşleşir. Soru geri bildirimi, notlar, çevrimdışı kayıt/reload ve puansız keşif PASS; renderer ve eksik istek sıfırdır. Böylece kaynak N’nin özgün otomatik yayın kapısı da tamamlandı. İlk denemenin CANCELLED sonucu, ilk log ve kesinleştirilmeyen takılma nedeni korunur. Sonraki başarılı koşu, ilk takılmanın gerçek nedenini kendiliğinden kanıtlamaz.
+
+## 0.1115.30 · Salgı yolu
+
+- İlk sürümde atölye düğmesinin basılı durumunu sınayan ortak test başarısız oldu. Engeli iki durumlu düğmeye bağladık. 4.350 hedefli test geçti.
+- Çevrimdışı hücre kağıdını yenilerken ilk denemede 5 saniye içinde iki sınır etiketi bulunamadı. Aynı süreyle iki kez üç akış geçti. Gecikmenin nedeni doğrulanamadı.
+- Taşıma keseciğinin okunu Golgi çizgisinden ayırdık. 320 pikselde sabit gezinme başlığı örtebildiğinden çizimin kaydırma payını artırdık. [Son üç akış](../tests/e2e/secretion.spec.ts) başlığın önünde başka öğe olmadığını, yıldızın yerini, basılı durumu, çevrimdışı kağıdı ve XP’yi denetledi. Denetim, derleme ve bu üç akış geçti. Son önbellek 587 dosya, 81.429.007 bayt.
