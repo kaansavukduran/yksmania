@@ -1,0 +1,49 @@
+.interval-gates {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.interval-gates figcaption, .interval-gates legend { font-weight: 650; }
+.interval-gates fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.interval-gates legend { padding: 0; max-width: 100%; }
+.interval-gates .secondary, .interval-gates .text-button {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.interval-gates [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.gate-ends { display: flex; flex-wrap: wrap; column-gap: 1em; }
+.gate-ends label { display: flex; align-items: center; gap: .4em; min-height: 44px; cursor: pointer; }
+.interval-reading { break-inside: avoid; margin-top: .75em; }
+.interval-reading p { margin: .5em 0; }
+.gate-stage { position: relative; max-width: 28rem; margin: 0 auto; }
+.gate-stage svg { display: block; width: 100%; height: auto; }
+/* The native thumb centres follow the ticks at x = 60 through 300 in the 360-wide SVG. */
+.gate-stage input[type="range"] {
+  position: absolute;
+  left: calc(100% / 6 - 13px);
+  width: calc(200% / 3 + 26px);
+  height: 44px;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  transform: translateY(-50%);
+  appearance: none;
+  background: transparent;
+  cursor: grab;
+}
+.gate-stage input:active { cursor: grabbing; }
+.gate-stage input:focus-visible { outline: 3px solid #6334ac; outline-offset: 1px; }
+.gate-stage .gate-low { top: calc(100% * 34 / 230); }
+.gate-stage .gate-high { top: calc(100% * 196 / 230); }
+.gate-stage input::-webkit-slider-thumb {
+  appearance: none; width: 26px; height: 26px; background: transparent; border: 0;
+}
+.gate-stage input::-moz-range-track { background: transparent; border: 0; }
+.gate-stage input::-moz-range-thumb { width: 26px; height: 26px; background: transparent; border: 0; }

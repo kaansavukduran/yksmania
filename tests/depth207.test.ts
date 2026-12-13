@@ -1,3 +1,4 @@
+import { rodCompassTitle } from "../src/learning/rodCompass";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -8,6 +9,9 @@ import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { gateTitle, gateExample } from "../src/learning/intervalGates";
+import { movingZeroSupplement } from "../src/learning/movingZero";
+import { panBalanceTitle } from "../src/learning/panBalance";
 import { transferBalanceExample, transferBalanceTitle } from "../src/learning/rulerAndBalance";
 import { branchingOrderExample, branchingOrderTitle } from "../src/learning/branchingPaths";
 import { roadDistancesSupplement, roadDistancesTitle } from "../src/learning/perpendicularRoadDistances";
@@ -33,10 +37,10 @@ const added207 = {
 
 type AddedExample = (typeof absExamples207)[number];
 const laterSupplements: Record<string, { titles: readonly string[]; examples: readonly AddedExample[] }> = {
-  "tyt-geo-ucgen-esitsizligi-031": { titles: [reciprocalHeightsTitle], examples: [heightExample] },
-  "mutlak-deger": { titles: [roadDistancesTitle], examples: roadDistancesSupplement.examples },
-  "birinci-dereceden-denklemler": { titles: [transferBalanceTitle], examples: [transferBalanceExample] },
-  "basit-esitsizlikler": { titles: [branchingOrderTitle], examples: [branchingOrderExample] },
+  "tyt-geo-ucgen-esitsizligi-031": { titles: [reciprocalHeightsTitle, rodCompassTitle], examples: [heightExample] },
+  "mutlak-deger": { titles: [roadDistancesTitle, movingZeroSupplement.title], examples: roadDistancesSupplement.examples },
+  "birinci-dereceden-denklemler": { titles: [transferBalanceTitle, panBalanceTitle], examples: [transferBalanceExample] },
+  "basit-esitsizlikler": { titles: [branchingOrderTitle, gateTitle], examples: [branchingOrderExample, gateExample] },
   "tyt-geo-dortgen-hiyerarsi-032": {
     titles: [quadrilateralReassemblySupplement.title, tileMotifSupplement.title],
     examples: quadrilateralReassemblySupplement.examples,
@@ -79,6 +83,11 @@ describe("depth 0.207.0", () => {
       expect(shown.examples.slice(-expectedExamples.length)).toEqual(expectedExamples);
       expect(theorySupplements[id]!.at(position)).toBe(supplement);
       const sheet = studyCheatSheet(lessonTopic[id])!;
+      if (id === "mutlak-deger") {
+        expect(shown.sections.at(-1)?.figureTitle).toBe(movingZeroSupplement.title);
+        expect(sheet.sections.at(-1)).toMatchObject({ title: movingZeroSupplement.title,
+          figureTitle: movingZeroSupplement.figureTitle, text: [movingZeroSupplement.summary] });
+      }
       expect(sheet.sections.slice(position).map(({ title }) => title)).toEqual(expectedTitles);
       expect(sheet.sections.at(position)!.table).toBe(shown.sections.at(position)!.table);
       expect(sheet.sections.at(position)!.text).toEqual([supplement.summary]);
