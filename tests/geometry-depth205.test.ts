@@ -1,3 +1,4 @@
+import { frameKiteTitle, frameSquareTitle } from "../src/learning/jointedFrame";
 import { projectionLengthsTitle } from "../src/learning/rightTriangleAreaProjection";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
@@ -129,16 +130,18 @@ describe("geometry depth 0.205.0", () => {
       }
     }
     // Daha önceki ekler korunur.
-    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.slice(-4).map(({ title }) => title)).toEqual([
+    expect(studyGuide("tyt-geo-paralelkenar-ozel-dortgenler-032")!.sections.slice(-5).map(({ title }) => title)).toEqual([
       "Orta noktalarla iç kareyi kur",
       quadSupplement205.title,
       squareFrameTitle,
       layeredFoldTitle,
+      frameSquareTitle,
     ]);
     expect(theorySupplements["tyt-geo-yamuk-deltoid-032"]?.map(({ title }) => title)).toEqual([
       "Deltoidde alanı dört dik üçgenle tamamla",
       trapezoidSupplement205.title,
       turbineTitle,
+      frameKiteTitle,
     ]);
   });
 

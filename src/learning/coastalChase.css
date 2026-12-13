@@ -1,0 +1,45 @@
+.coastal-chase {
+  min-inline-size: 0;
+  max-inline-size: 49rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.coastal-chase :is(legend, figcaption) {
+  max-inline-size: 100%;
+  font-weight: 700;
+  margin-block-end: .6em;
+  padding: 0;
+}
+.coastal-panes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: .5em 1em;
+}
+.coastal-panes > * { min-inline-size: 0; break-inside: avoid; }
+.coastal-drawing { display: block; width: 100%; height: auto; max-width: 26rem; margin: 0 auto .6em; }
+.coastal-chase label { display: block; }
+.coastal-chase input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.coastal-chase :is(fieldset, [role="group"]) {
+  display: flex;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+  gap: .45em;
+  padding: 0;
+  border: 0;
+  margin: 0 0 .6em;
+}
+.coastal-chase button {
+  min-block-size: 44px;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.coastal-chase button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.coastal-reading p { margin: .5em 0; }
+.coastal-transfer { border-block-start: 1px dashed currentColor; margin-top: 1em; padding-top: 1em; }
+/* A time jump can cross a departure. Both markers must use the new sample immediately. */
+@media print {
+  .coastal-drawing { max-width: 7.5cm; print-color-adjust: exact; }
+}

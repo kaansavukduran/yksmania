@@ -1,0 +1,58 @@
+.arc-window {
+  margin: 1rem auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  max-width: 42rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.arc-window p {
+  margin: 0.5rem 0;
+}
+.arc-window svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 28rem;
+  margin: 0.75rem auto;
+}
+.arc-window figcaption,
+.arc-window legend {
+  font-weight: 700;
+}
+.arc-window fieldset {
+  min-width: 0;
+  margin: 0.8rem 0;
+  padding: 0;
+  border: 0;
+}
+.arc-window legend {
+  max-width: 100%;
+}
+.arc-window .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0 0;
+  padding: 0.4rem 0.65rem;
+  white-space: normal;
+}
+.arc-window [aria-pressed="true"] {
+  border-color: var(--highlight);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.arc-window input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+}
+.arc-window .arc-reading {
+  padding-inline-start: 0.65rem;
+  border-inline-start: 3px solid var(--highlight);
+  font-variant-numeric: tabular-nums;
+}
+.arc-window[data-mode="solved"] {
+  break-inside: avoid;
+}

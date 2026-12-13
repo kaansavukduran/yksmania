@@ -1,0 +1,7 @@
+# TYT-GEO-10 · Üçgende alan
+
+**Üçgen ve paralelkenarda alan** dersindeki **Tepeyi hangi yönde taşımak alanı değiştirir?** bölümünde üçgen bir yelken kalıbının AB kenarı 8 cm’dir. Tepeyi paralel cetvel üzerinde sürükleyebilir veya yatay konumu kaydırıcının ok tuşlarıyla değiştirebilirsin. İkinci kaydırıcı cetvelin tabana dik uzaklığını değiştirir. Bir ölçümü alıp sonraki konumlarla karşılaştırabilirsin. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=alan-donusumleri)
+
+Önce C, A’nın 3 cm sağında ve tabandan 4 cm yukarıdadır. Alan 16 cm²’dir. C’yi B’nin 2 cm sağına kaydırınca yükseklik ayağı H taban uzantısına geçer. Paraleller arası dik uzaklık 4 cm kalır ve alan yine 16 cm²’dir. C aynı yatay konumdayken cetveli 6 cm yüksekliğe çıkarınca alan 24 cm²’ye ulaşır. Kopya Kağıdı üç konumu hesaplar ve dış yükseklikli üçgeni ölçekli çizer. Yerleşik dersin kağıt ve kişisel not anahtarı `lesson:alan-donusumleri` biçimindedir. [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=lesson:alan-donusumleri)
+
+TTKB 2026 YKS kapsam belgesinin 131. sayfasında 9.4.5.1(a) seçilen taban ve yüksekliğiyle alan hesabını, (c) aynı tabanı paylaşan üçgenlerin alanlarıyla yükseklikleri arasındaki ilişkiyi, (d) ise değişen ölçülerin etkisini teknolojiyle gözlemlemeyi kapsar. Bu çalışma tabanı sabit tutar ve dik yüksekliği bağımsız değiştirir. [TTKB 2026, s. 131](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=131)

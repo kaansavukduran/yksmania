@@ -1,3 +1,6 @@
+import { cornerFanTitle } from "../src/learning/cornerFan";
+import { arcWindowSupplement } from "../src/learning/arcWindow";
+import { pyramidFoldTitle } from "../src/learning/pyramidFold";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -5,6 +8,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { radicalValue203 } from "../src/learning/geometryDepth203";
+import { exponentRailTitle } from "../src/learning/exponentRail";
 import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDistances";
 import { polygonSupplement } from "../src/learning/sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "../src/learning/solidMeasurements";
@@ -55,17 +59,19 @@ const lessons206 = {
   "tyt-geo-piramitler-032": [pyramidSupplement206, pyramidExamples206],
 } as const;
 const laterByLesson = new Map([
+  ["uslu-sayilar", { sections: [exponentRailTitle], examples: [] }],
+  ["tyt-geo-piramitler-032", { sections: [pyramidFoldTitle], examples: [] }],
   ["tyt-geo-dik-prizmalar-032", {
     sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title, cornerCutTitle, steppedPrismTitle, spaceProjectionTitle],
     examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples, cornerCutExample, steppedPrismExample, spaceProjectionExample],
   }],
   ["tyt-geo-cokgenler-032", {
-    sections: [polygonSupplement.title, apertureTitle],
+    sections: [polygonSupplement.title, apertureTitle, cornerFanTitle],
     examples: [...polygonSupplement.examples, apertureExample],
   }],
   ["tyt-geo-cember-aci-040", {
-    sections: [visibleDiscTitle, circleScaleTitle, dialChordTitle],
-    examples: [visibleDiscExample, circleScaleExample, dialChordExample],
+    sections: [visibleDiscTitle, circleScaleTitle, dialChordTitle, arcWindowSupplement.title],
+    examples: [visibleDiscExample, circleScaleExample, dialChordExample, ...arcWindowSupplement.examples],
   }],
   ["tyt-geo-silindir-koni-kure-040", {
     sections: [tankSupplement.title, pairedConeVolumeTitle, sharpenedRodTitle],
@@ -94,6 +100,8 @@ describe("geometry and powers depth 0.206.0", () => {
       expect(theorySupplements[id]!.at(-1 - followingSections.length)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
+      expect(sheet.sections.slice(-1 - followingSections.length).map(({ title }) => title))
+        .toEqual([added.title, ...followingSections]);
       const sheetSection = sheet.sections.at(-1 - followingSections.length)!;
       expect(sheetSection.table).toBe(section.table);
       expect(sheetSection.text).toEqual([added.summary]);
