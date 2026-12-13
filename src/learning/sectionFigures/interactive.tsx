@@ -1,3 +1,15 @@
+import ChalkRulerFigure from "../ChalkRulerFigure";
+import { chalkRulerTitle } from "../chalkRuler";
+import CargoSlideFigure from "../CargoSlideFigure";
+import { cargoSlideTitle } from "../cargoSlide";
+import InspectionCartFigure from "../InspectionCartFigure";
+import { inspectionCartTitle } from "../inspectionCart";
+import WickPairFigure from "../WickPairFigure";
+import { wickPairTitle } from "../wickPair";
+import SampleCylinderFigure from "../SampleCylinderFigure";
+import { sampleCylinderTitle } from "../sampleCylinder";
+import ForceDialFigure from "../ForceDialFigure";
+import { forceDialTitle } from "../forceDial";
 import EqualSlicesFigure from "../EqualSlicesFigure";
 import { equalSlicesTitle } from "../equalSlices";
 import SlopeRulerFigure from "../SlopeRulerFigure";
@@ -159,6 +171,10 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "newton": { [cargoSlideTitle]: CargoSlideFigure },
+  "dogrusal-hareket": { [inspectionCartTitle]: InspectionCartFigure },
+  "madde-ozkutle": { [sampleCylinderTitle]: SampleCylinderFigure, [wickPairTitle]: WickPairFigure },
+  "fizik-bilimine-giris": { [chalkRulerTitle]: ChalkRulerFigure, [forceDialTitle]: ForceDialFigure },
   "tyt-geo-silindir-koni-kure-040": { [equalSlicesTitle]: EqualSlicesFigure },
   "noktanin-analitigi": { [slopeRulerTitle]: SlopeRulerFigure },
   "tyt-geo-piramitler-032": { [pyramidFoldTitle]: PyramidFoldFigure },

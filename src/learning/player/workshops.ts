@@ -1,3 +1,9 @@
+import { chalkRulerTitle } from "../chalkRuler";
+import { cargoSlideTitle } from "../cargoSlide";
+import { inspectionCartTitle } from "../inspectionCart";
+import { wickPairTitle } from "../wickPair";
+import { sampleCylinderTitle } from "../sampleCylinder";
+import { forceDialTitle } from "../forceDial";
 import { equalSlicesTitle } from "../equalSlices";
 import { slopeRulerTitle } from "../slopeRuler";
 import { pyramidFoldTitle } from "../pyramidFold";
@@ -162,6 +168,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "tyt-geo-piramitler-032": [pyramidFoldTitle],
   "noktanin-analitigi": [slopeRulerTitle],
   "tyt-geo-silindir-koni-kure-040": [equalSlicesTitle],
+  "fizik-bilimine-giris": [chalkRulerTitle, forceDialTitle],
+  "madde-ozkutle": [sampleCylinderTitle, wickPairTitle],
+  "dogrusal-hareket": [inspectionCartTitle],
+  "newton": [cargoSlideTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

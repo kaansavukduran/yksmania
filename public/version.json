@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.19",
+  "version": "0.1115.20",
   "channel": "alpha",
   "notes": {
-    "tr": "Sabun kalıplarını aynı yükseklikte kes. Yarım küre ve oyuk silindirde kesitlerin nasıl değiştiğini karşılaştırıp eşit hacmin nedenini keşfet.",
-    "en": "Move the cutting plane to compare disks and rings and find out why two differently shaped molds hold the same volume."
+    "tr": "Altı fizik deneyiyle ölçüm, kuvvet, özkütle ve kılcallığı incele. Arabayı hareket ettirip iki grafiği aynı anda izle. Duran ve kayan kasaları karşılaştır.",
+    "en": "Explore six experiments on measurement, forces, density and capillarity. Read a moving cart and its two graphs together, then compare a resting and sliding crate."
   }
 }

@@ -1,3 +1,9 @@
+import { chalkRulerSupplement } from "./chalkRuler";
+import { cargoSlideSupplement } from "./cargoSlide";
+import { inspectionCartSupplement } from "./inspectionCart";
+import { wickPairSupplement } from "./wickPair";
+import { sampleCylinderSupplement } from "./sampleCylinder";
+import { forceDialNote } from "./forceDial";
 import { equalSlicesSupplement } from "./equalSlices";
 import { slopeRulerSupplement } from "./slopeRuler";
 import { pyramidFoldSupplement } from "./pyramidFold";
@@ -2828,7 +2834,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     appendSection: true,
   }],
-  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, frictionDirectionSupplement, {
+  "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, frictionDirectionSupplement, cargoSlideSupplement, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
     paragraphs: [
@@ -2923,7 +2929,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Ek pratik. Dönüş t=4 s. Yer değiştirme +8+4−1−4=+7 m. Yol 8+4+1+4=17 m. Ortalama için ikisini ayrı ayrı 7 saniyeye böl.",
     appendSection: true,
-  }, linearMotionGraphSupplement, motionTypesSupplement, walkwayPhotoSupplement, walkwaySupplement, motionPathsSupplement, closedTrackSupplement, velocitySecantSupplement, tripAveragesSupplement, uniformMotionSupplement, greenWaveSupplement, ...signedAccelerationSupplements],
+  }, linearMotionGraphSupplement, motionTypesSupplement, walkwayPhotoSupplement, walkwaySupplement, motionPathsSupplement, closedTrackSupplement, velocitySecantSupplement, tripAveragesSupplement, uniformMotionSupplement, greenWaveSupplement, ...signedAccelerationSupplements, inspectionCartSupplement],
   "sembolik-dil": [{
     title: "Alt indis, parantez ve katsayının görevi",
     figureTitle: "Alt indis, parantez ve katsayının görevi",
@@ -2970,7 +2976,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "5/10=%50 ve 0,8/1=%80. Ham miktarı daha az olanı seçmek yanlış sonuç verir. Karşılanan gereksinim en az olan X sınırlayıcıdır.",
     appendSection: true,
   }],
-  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, oilAndWaterSupplement, mixtureDensitySupplement, ...densityObservationSupplements, ...densityMaterialSupplements, equalVolumeMetalsSupplement, supportScalingSupplement, ...supportObservationSupplements, ...surfaceObservationSupplements, surfaceForceSupplement, capillaryLevelsSupplement, wettingAngleSupplement, ...wettingObservationSupplements, {
+  "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, sampleCylinderSupplement, oilAndWaterSupplement, mixtureDensitySupplement, ...densityObservationSupplements, ...densityMaterialSupplements, equalVolumeMetalsSupplement, supportScalingSupplement, ...supportObservationSupplements, ...surfaceObservationSupplements, surfaceForceSupplement, capillaryLevelsSupplement, wettingAngleSupplement, ...wettingObservationSupplements, {
     title: "Eksenler değişince eğimin birimi değişir",
     figureTitle: "Eksenler değişince eğimin birimi değişir",
     paragraphs: [
@@ -2979,7 +2985,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Kütle düşeydeyse eğim 2 g/cm³. Hacim düşeydeyse 0,5 cm³/g, yani özkütlenin tersi. Doğrunun görünüşü yerine birimi ve iki koordinat farkını oku.",
     appendSection: true,
-  }],
+  }, wickPairSupplement],
   "kimya-disiplinleri": [{
     title: flameAnalysisTitle,
     figureTitle: flameAnalysisTitle,
@@ -3051,7 +3057,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...siReadingSection,
     summary: "Nicelik, birim ve ölçüm aracı ayrı kavramlardır. Zaman saniyeyle yazılır ve kronometreyle ölçülebilir. Tablodaki yedi temel büyüklüğün birimlerini ve sembollerini karşılaştır.",
     appendSection: true,
-  }, {
+  }, chalkRulerSupplement, {
     ...siDerivedSection,
     summary: "Kuvvet N = kg·m/s² ve enerji J = kg·m²/s². Alan m², hacim m³, hız m/s. Araçla doğrudan ölçülebilmek bir niceliği temel yapmaz.",
     appendSection: true,
@@ -3065,7 +3071,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Sağ pozitif seçilirse 3 birim sağ ve 5 birim sağ birlikte 8 birim sağa, 3 birim sağ ve 5 birim sol birlikte 2 birim sola bileşke verir. Sonucun işareti yönü gösterir.",
     appendSection: true,
     examples: [vectorResultantExample],
-  }, {
+  }, forceDialNote, {
     ...physicsInstitutesSection,
     summary: "Bir araştırmayı kuruma bağlamak için ölçülen olayı ve kullanılan aracı birlikte oku. CERN parçacık deneylerine, NASA ile ESA uzay ve Dünya gözlemlerine örnektir. Altı kurumun örnek faaliyetleri tabloda yer alır.",
     appendSection: true,
