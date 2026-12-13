@@ -1,3 +1,5 @@
+import { frameFamilyTitle } from "../src/learning/jointedFrame";
+import { rodCompassTitle } from "../src/learning/rodCompass";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -36,12 +38,12 @@ const added207 = {
 
 type AddedExample = (typeof absExamples207)[number];
 const laterSupplements: Record<string, { titles: readonly string[]; examples: readonly AddedExample[] }> = {
-  "tyt-geo-ucgen-esitsizligi-031": { titles: [reciprocalHeightsTitle], examples: [heightExample] },
+  "tyt-geo-ucgen-esitsizligi-031": { titles: [reciprocalHeightsTitle, rodCompassTitle], examples: [heightExample] },
   "mutlak-deger": { titles: [roadDistancesTitle, movingZeroSupplement.title], examples: roadDistancesSupplement.examples },
   "birinci-dereceden-denklemler": { titles: [transferBalanceTitle, panBalanceTitle], examples: [transferBalanceExample] },
   "basit-esitsizlikler": { titles: [branchingOrderTitle, gateTitle], examples: [branchingOrderExample, gateExample] },
   "tyt-geo-dortgen-hiyerarsi-032": {
-    titles: [quadrilateralReassemblySupplement.title, tileMotifSupplement.title],
+    titles: [quadrilateralReassemblySupplement.title, tileMotifSupplement.title, frameFamilyTitle],
     examples: quadrilateralReassemblySupplement.examples,
   },
 };

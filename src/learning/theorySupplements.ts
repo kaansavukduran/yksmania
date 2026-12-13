@@ -669,6 +669,8 @@ interface TheorySupplement {
   summary?: string;
   appendSection?: true;
   sheetTitle?: string;
+  /** Give an existing lesson section a separate worked panel on its sheet. */
+  appendSheetTitle?: string;
   tableLayout?: "table";
   table?: GuideSection["table"];
   workedStep?: { title: string; index: number };
@@ -1960,7 +1962,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [comparableTransportExample],
   }, membraneCrossSectionSupplement, osmosisTubeSupplement],
-  "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], tracingTriangleSupplement, {
+  "tyt-geo-eslik-benzerlik-031": [...geometryDepth205Supplements["tyt-geo-eslik-benzerlik-031"], {
     title: equalShadowsTitle,
     figureTitle: equalShadowsTitle,
     paragraphs: [
@@ -2031,6 +2033,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       appendSection: true,
       examples: [triangleAreaBandsExample],
     },
+    tracingTriangleSupplement,
   ],
   "sayi-basamaklari": [{
     title: keypadTitle,
@@ -2367,7 +2370,6 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, ironPlatinumCellSupplement],
   "tyt-geo-trigonometrik-oranlar-040": [
     ...geometryDepth203Supplements["tyt-geo-trigonometrik-oranlar-040"],
-    guyWireSupplement,
     halfTurnTrigonometrySupplement,
     {
       title: archDiagonalTitle,
@@ -2380,13 +2382,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       appendSection: true,
       examples: [archDiagonalExample],
     },
+    guyWireSupplement,
   ],
   "tyt-geo-ucgen-merkezleri-031": [
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
     centerPanelSupplement,
   ],
-  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], rodCompassNote, {
+  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], {
     title: reciprocalHeightsTitle,
     figureTitle: reciprocalHeightsTitle,
     paragraphs: [
@@ -2396,7 +2399,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kenarları yüksekliklerin tersiyle oranla. En uzun kenarı, öteki iki kenarın toplamıyla karşılaştır.",
     appendSection: true,
     examples: [heightExample],
-  }],
+  }, rodCompassNote],
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
@@ -2409,7 +2412,6 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTriangleMethodsSupplement,
     rightTrianglePracticeSupplement,
     ladderSupplement,
-    specialRatioSupplement,
     ...rightTriangleTransferSupplements,
     ...rightTriangleAreaProjectionSupplements,
     triangleTrigSignsSupplement,
@@ -2425,13 +2427,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       appendSection: true,
       examples: [sensorRightTriangleExample],
     },
+    specialRatioSupplement,
     altitudeFootSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
-    frameNote("family"),
     quadrilateralReassemblySupplement,
     tileMotifSupplement,
+    frameNote("family"),
   ],
   "ikinci-dunya-savasi-sonrasi": [
     ...depth235Supplements["ikinci-dunya-savasi-sonrasi"],
@@ -3197,7 +3200,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [polygonProductsExample],
   }, setCompassSupplement],
-  "tyt-geo-acilar-kaynak-pekitirme-032": [beaconRaySupplement, {
+  "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     figureTitle: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     paragraphs: [
@@ -3206,7 +3209,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "a=|BC|, b=|CA|, c=|AB|. Taban değişince ona dik yüksekliği seç. Aynı üçgende 4·4/2=5·3,2/2=8 cm².",
     appendSection: true,
-  }],
+  }, beaconRaySupplement],
   "tyt-mat-permutasyon-kaynak-032": [rowNote("pair"), {
     title: "Birbirinden ayrı kişilere ayrı boşluklar ver",
     figureTitle: "Birbirinden ayrı kişilere ayrı boşluklar ver",
@@ -3547,7 +3550,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     angleFitSupplement,
   ],
-  "tyt-geo-paralelkenar-ozel-dortgenler-032": [frameNote("square"), {
+  "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",
     paragraphs: [
@@ -3577,7 +3580,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Yalnız bir kat çizgisinin örttüğü bölgeler 2 kat, iki örtünün kesişimi 4 kat. Kat sayısıyla ağırlıklandırılan alan toplamı ilk kâğıdın alanıdır.",
     appendSection: true,
     examples: [layeredFoldExample],
-  }],
+  }, frameNote("square")],
   "kar-zarar-problemleri": [ribbonSupplement("profit"), {
     title: "Sabit gider ve birim katkı başabaşı belirler",
     figureTitle: "Sabit gider ve birim katkı başabaşı belirler",
@@ -3597,7 +3600,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [tradeExample],
   }],
-  "tyt-geo-yamuk-deltoid-032": [frameNote("kite"), {
+  "tyt-geo-yamuk-deltoid-032": [{
     title: "Deltoidde alanı dört dik üçgenle tamamla",
     figureTitle: "Deltoidde alanı dört dik üçgenle tamamla",
     paragraphs: [
@@ -3605,7 +3608,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "13 ve 20 yan kenarlar, BD=24. Yarım BD=12’den diğer köşegen parçaları 5 ve 16 çıkar. Alan 252, çevre 66.",
     sheetTitle: "Deltoid",
-  }, trapezoidSupplement205, turbineSupplement],
+  }, trapezoidSupplement205, turbineSupplement, frameNote("kite")],
   "faiz-problemleri": [ribbonSupplement("yield"), {
     title: "Ayı ve günü oranla aynı döneme çevir",
     figureTitle: "Ayı ve günü oranla aynı döneme çevir",
@@ -3631,7 +3634,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "r=13, d=5 için kiriş 24. OP=17 için teğet √120=2√30. Dik açı hipotenüsü belirler.",
     appendSection: true,
-  }, circleAngleSupplement206, arcWindowSupplement, {
+  }, circleAngleSupplement206, {
     title: visibleDiscTitle,
     figureTitle: visibleDiscTitle,
     paragraphs: [
@@ -3661,7 +3664,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Simetrik iki kiriş arası 2r · cos(merkez açının yarısı). Kadranın çapı 2r.",
     examples: [dialChordExample],
     appendSection: true,
-  }],
+  }, arcWindowSupplement],
   "karisim-problemleri": [{
     title: "Karışırken şeker ve su kütlesini ayrı topla",
     figureTitle: "Karışırken şeker ve su kütlesini ayrı topla",
@@ -3710,7 +3713,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [equalWireArcsExample],
   }, sectorStripSupplement],
-  "tyt-geo-cokgenler-032": [cornerFanSupplement, ...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement, {
+  "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement, {
     title: apertureTitle,
     figureTitle: apertureTitle,
     paragraphs: [
@@ -3720,7 +3723,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Temassız geçiş için topun çapı iç teğet çemberin çapından küçük olmalı. Eşit çapta kenar teması olur.",
     examples: [apertureExample],
     appendSection: true,
-  }],
+  }, cornerFanSupplement],
   "havuz-problemleri": [tankRatesNote, {
     title: "Gecikmiş açılış yeni evre başlatır",
     figureTitle: "Gecikmiş açılış yeni evre başlatır",
@@ -3840,7 +3843,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "u=x² için (u−1)(u−4)=0. x²=1 veya x²=4. Kökler −2, −1, 1 ve 2.",
     appendSection: true,
   }, algebraTilesSupplement, factorRuleSupplement],
-  "tyt-geo-silindir-koni-kure-040": [equalSlicesSupplement, {
+  "tyt-geo-silindir-koni-kure-040": [{
     title: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     figureTitle: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     paragraphs: [
@@ -3885,7 +3888,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Yüzde kayıp = ikinci uçtaki hacim farkı / başlangıç hacmi × 100.",
     examples: [sharpenedRodExample],
     appendSection: true,
-  }],
+  }, equalSlicesSupplement],
   "ayt-fotosentez-genel": [...photosynthesisSourceRoleSupplements, {
     title: organelleMapTitle,
     table: organelleMap,
@@ -4038,7 +4041,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, rehearsalSetsSupplement, digitSetsSupplement, lightGridSupplement, {
+  }, digitSetsSupplement, lightGridSupplement, {
     title: primeRegionsTitle,
     figureTitle: primeRegionsTitle,
     paragraphs: [
@@ -4048,7 +4051,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kesişimde iki bölünebilme koşulu birlikte sağlanır. Fark varsa çıkarılan kümenin çemberi dışında kal.",
     examples: [primeRegionsExample],
     appendSection: true,
-  }],
+  }, rehearsalSetsSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
