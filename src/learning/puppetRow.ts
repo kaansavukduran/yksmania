@@ -37,6 +37,7 @@ export function rowNote(kind: RowKind) {
   const { title, prompt, summary } = puppetRows[kind];
   return {
     title, figureTitle: title, summary, paragraphs: [prompt], appendSection: kind === "twin" ? true as const : undefined,
+    appendSheetTitle: kind === "first" ? "Üç kuklayı dizince neden 0! kalır?" : undefined,
     sheetTitle: { first: firstRowTitle, guest: "Doğrusal sıralama ve katmanlı adet", pair: "Sıralı seçim", twin: twinRowTitle }[kind],
   };
 }
