@@ -63,9 +63,9 @@ function Theatre({ kind, reference }: { kind: RowKind; reference?: boolean }) {
       {free > 0 && <>
         <p>{prefix.length + 1}. koltuğa bir kukla seç. Her harfin altında o seçimle kaç farklı sıra yapılabileceğini gör.</p>
         <div className="puppet-choices">
-          {options.map(({ letter, count }) => <button key={letter} type="button" className="secondary" aria-label={letter + " · " + count + " sıra"}
+          {options.map(({ letter, count }) => <button key={letter} type="button" className="secondary"
             onClick={() => set(prefix + letter)}>
-            <strong>{letter}</strong>
+            <strong>{letter}</strong>{" "}
             <span>{count} sıra</span>
             <span className="puppet-track" aria-hidden="true"><i style={{ width: (count / total * 100) + "%" }} /></span>
           </button>)}
