@@ -264,3 +264,20 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 | [Sözcükte yapı](anatomy/tyt-tur-10.md) | detail-251 | Davuldan davulcuya geç. “Davulcuları” biçimini iki cümlede karşılaştır. |
 
 13 Aralık 2026 yerel üretim denetiminde üç ders ve kağıt çevrimdışı yeniden açıldı. İçerik denetimi, 13 dosyada 327 birim testi, ilerleme tablosu ve üç Chromium senaryosu geçti. Çizimlerde 320, 375, 430 ve 1360 pikselde yatay taşma görülmedi. Derlemede 584 varlık ve 80.413.829 bayt ölçüldü. Bu üç etkinliğin iki canlı adreste doğrulanması ve ilgili kazanımların kalan çalışmaları açık.
+
+### Atölyeli konuları bul
+
+0.1115.3 adayında **Konu Anlatımı → Atölyeli konular → Türkçe** yolunu izle. Sınavı değiştirdiğinde seçim korunur. Ders ve atölye adıyla arayabilirsin. Örneğin “davulcuya” yazınca Sözcükte Yapı dersi gelir. Soru setleri kendi bölümünde kalır.
+
+| Konu | Ders ve kağıt | Öğrenci neyi deniyor? |
+| --- | --- | --- |
+| [TYT-TUR-11](anatomy/tyt-tur-11.md) | `isimler-isim-tamlamasi`, detail-252 ve `sifatlar`, detail-253 | Tamlayan değişince kapak hangi nesneye ait oluyor? Sıfatın yeri değişince hangi parça renkleniyor? |
+| [TYT-TUR-12](anatomy/tyt-tur-12.md) | `zamirler`, detail-254 ve `zarflar`, detail-255 | “Ne” sorusuna karşılık olarak ad mı, neden mi gerekiyor? |
+| [TYT-TUR-13](anatomy/tyt-tur-13.md) | `edat-baglac-unlem`, detail-256 | “İle” iki özneyi mi bağlıyor, kullanılan aracı mı belirtiyor? Ünlem değişince anlatıcının tepkisi ne oluyor? |
+
+13 Aralık 2026 kontrolü
+
+- [İlk dört atölyenin CI sonuçları](https://github.com/kaansavukduran/yksmania/actions/runs/49054042401) dört çizimin etkileşimli tablo olarak kaydedildiğini gösterdi. Tablolarda başlık ve hücre denetimleri korundu. Çizimlere ders, kağıt, etiket ve kontrol denetimi eklendi. [#52](https://github.com/kaansavukduran/yksmania/pull/52) `247f5b6dba830d1719b4da48ebc5d83493a19602` için aynı iki dosyada 4.198 test geçti.
+- [#53](https://github.com/kaansavukduran/yksmania/pull/53) `8c1a374004a257cc5a59e9eb4b83fd1532a8fdc0` ile çizimlerin hem derste hem kağıtta sayılması korundu. Ses bilgisinde ilk denemenin cevabını gösteren “kitap” örneği girişte “kalem” olarak değişti. Çözümlü kağıtta kitap örneği korunuyor. Çevrimdışı akış yeniden geçti.
+- 0.1115.3 uygulama ağacı `33b4e4fb` için dokuz dosyada 4.270 birim testi, içerik denetimi ve üretim derlemesi geçti. 584 varlık 80.450.224 bayt. Beş yeni dersin 320, 375, 430 ve 1360 pikselde toplam 20 ölçümünde yatay taşma görülmedi. Altı Chromium senaryosu filtreyi, iki sınavın atölye listesini, çevrimdışı dersleri, kağıtları ve öğrenme kayıtlarını denetledi.
+- Toplam 19 ders adresinde 20 etkinlik bağlantısı var. İki ders aynı “ne” alıştırmasını paylaşır. Etkinlik bağlantıları, güncel PDF veya tamamlanmış ünite sayısı olarak sayılmaz. Adayların tam CI ve iki üretim kabulü ayrı izlenir.
