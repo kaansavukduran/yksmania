@@ -77,3 +77,55 @@
   stroke: var(--accent);
   stroke-width: 3;
 }
+
+.story-compare {
+  margin: 0;
+  display: grid;
+  min-width: 0;
+  gap: 0.5rem;
+  border: 0;
+  padding: 0.25rem 0;
+}
+.story-compare legend {
+  max-width: 100%;
+  white-space: normal;
+  font-weight: 650;
+  padding: 0;
+}
+.story-compare button {
+  text-align: start;
+  justify-content: flex-start;
+}
+.story-compare button[aria-pressed="true"] {
+  box-shadow: inset 4px 0 var(--accent);
+  font-weight: 700;
+}
+.story-pair,
+.story-branch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-block: 0.6rem;
+}
+.story-pair strong {
+  flex: 1 1 8rem;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+}
+.story-branch {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: 0.75rem;
+}
+.story-branch span {
+  color: var(--accent);
+}
+.story-pair mark {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.18em;
+}

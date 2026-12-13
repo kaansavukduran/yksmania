@@ -394,7 +394,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 );
               })}
             </fieldset>
-            <StoryHelp key={round} episode={episode} busy={saving} />
+            <StoryHelp key={round} episode={episode} options={answers} busy={saving} />
             <p role="status">
               {checked && selected && (
                 <>

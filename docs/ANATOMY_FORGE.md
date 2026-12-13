@@ -1,5 +1,12 @@
 # Anatomy ile ünite geliştirme planı
 
+## 0.1115.29 · Hikâye görevlerinde yardım
+
+- [#78](https://github.com/kaansavukduran/yksmania/pull/78) kaynak kodu `d097bcfbb374553f2564414d83363e381c7134e4`. [#79](https://github.com/kaansavukduran/yksmania/pull/79) kaynak kodu `584443d5fdc641566c3c36dc235d119c87e64237`. [Hücre önizlemesinde](https://3491c36b.yksmania.pages.dev/#/lesson?id=hucre-organelleri&workshop=DNA%E2%80%99y%C4%B1%20hangi%20s%C4%B1n%C4%B1r%20%C3%A7evreliyor%3F) DNA konumu, kesitlerin ayrılması, çevrimdışı ders açılışı ve kağıt doğrulandı.
+- Altı görevde özel çizimli veya işlem adımlı yardım var. Bu turda `bodrumun-eksi-kati` ve `kesir-terazisi` eklendi. Diğer 529 görevde ipucu iki seçeneğin farklı sözcüklerini gösterir. Öğrenci çözümü açınca yöntem, seçeneklere özgü gerekçeler ve doğru seçenek sırasıyla görünür. Bu 529 görev için özel çizim kabulü açık.
+- [535 görevde](../tests/story-reasoning.test.ts) seçenek sırası ters çevrildiğinde de gerekçe bağı doğrulandı. Yerel denetim, derleme, 14 hedefli birim testi ve 10 tarayıcı akışı geçti. [Üç çevrimdışı örnekte](../tests/e2e/story-reasoning.spec.ts) 320 piksel, klavye, yardım kaydı, seçili şık ve XP kontrol edildi. Bu testler tüm gerekçelerin bağımsız ders denetimi anlamına gelmez.
+- Ana dal, Pages ve Cloudflare üretim kabulleri bekliyor. Özel PDF kaydı değişmedi. TYT-BIO-08 için salgı yolunu hücre kesiti ve kağıt üzerinde adım adım göster.
+
 ## 0.1115.28 · Hücre kesitleri
 
 - [Önceki adayın](https://github.com/kaansavukduran/yksmania/pull/78) GitHub doğrulaması ve derlemesi geçti. [Önizlemede](https://46bb887c.yksmania.pages.dev/#/academy?id=parantez-isyani) dört işlem, çevrimdışı yeniden açılış ve üçgen alıştırması doğrulandı. Temiz profilde sayfa sayfa okuma açık. Sorulara geçmek için önce “Tümünü gör” seçildi. Önizleme üretimden ayrı.

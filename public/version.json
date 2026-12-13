@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.28",
+  "version": "0.1115.29",
   "channel": "alpha",
   "notes": {
-    "tr": "Hücre Organelleri dersinde bakteri ve hayvan hücresini karşılaştır. Kesiti döndür, parçaları ayır ve DNA’nın çevresindeki sınırı incele.",
-    "en": "Compare bacterial and animal cells. Rotate the cutaway, separate its parts and inspect the boundary around the DNA."
+    "tr": "Hikâye görevlerinde seçenekleri karşılaştır, gerekçeleri adım adım aç. Asansörde eksi katları sayı doğrusunda izle, tepsileri eşit parçalara böl.",
+    "en": "Compare choices and reveal reasons in story challenges. Trace negative floors on a number line and divide trays into equal shares."
   }
 }
