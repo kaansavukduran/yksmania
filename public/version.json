@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.9",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Üssü bir artırınca sayı neden on katına çıkıyor? Rakamları basamak cetvelinde izle. Dört kareyi iki sıra ve iki sütuna dizip büyük karenin kenarını ölç. Cebir karolarını döndürerek dikdörtgenin kenarlarından çarpanları bul.",
+    "en": "Slide digits along the place-value rail to explore powers of ten. Measure a square made of four tiles. Rotate algebra tiles to read factors from the sides of a rectangle."
   }
 }

@@ -1,7 +1,23 @@
+import { algebraTilesSupplement } from "./algebraTiles";
+import { caliperSupplement } from "./rootCaliper";
+import { exponentRailSupplement } from "./exponentRail";
+import { headlineSupplement } from "./headlineFrame";
+import { idiomComparisonSupplement } from "./idiomComparison";
+import { inferenceScopeSupplement } from "./inferenceScope";
+import { sensePairsSupplement } from "./sensePairs";
+import { panBalanceSupplement } from "./panBalance";
+import { factorTilesSupplement } from "./factorTiles";
+import { ferrySentenceSupplement } from "./ferrySentence";
+import { passageLayersSupplement } from "./passageLayers";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
+import { spellingPaletteSupplement } from "./spellingPalette";
+import { ledgerLessonId, ledgerSupplement } from "./ledgerEvidence";
+import { verbDialSupplement } from "./verbDial";
+import { nounPhraseSupplement, adjectivePhraseSupplement } from "./phraseWorkshop";
 import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
+import { suffixPressSupplement } from "./suffixPress";
 import { hydraulicMachinesSupplement } from "./mebiHydraulicMachines";
 import { hydraulicApplicationSupplements } from "./mebiHydraulicApplications";
 import { hydraulicValveSupplement } from "./mebiHydraulicValve";
@@ -212,6 +228,7 @@ import { assistedReproductionSupplement, embryonicAssistedReproductionSupplement
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
+import { sentenceGroupsSupplement } from "./sentenceGroups";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
@@ -295,6 +312,7 @@ import { parallelDopplerSupplement } from "./parallelDoppler";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
+import { movingZeroSupplement } from "./movingZero";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
 import { beadRepeatSupplement } from "./beadRepeat";
 import { compositionFromGraphSupplement } from "./compositionFromGraph";
@@ -304,6 +322,7 @@ import { priceStandExample, priceStandTitle } from "./priceStand";
 import { concentricStackExample, concentricStackTitle } from "./concentricStack";
 import { primeRegionsExample, primeRegionsTitle } from "./primeRegions";
 import { oppositeSeatsExample, oppositeSeatsTitle } from "./oppositeSeats";
+import { setCompassSupplement } from "./setCompass";
 import { polygonProductsExample, polygonProductsTitle } from "./polygonProducts";
 import { balancedPlantChoicesSupplement } from "./balancedPlantChoices";
 import { corridorRoomSumsSupplement } from "./corridorRoomSums";
@@ -311,6 +330,7 @@ import { serpentineCabinetSupplement } from "./serpentineCabinet";
 import { membraneCrossSectionSupplement } from "./membraneCrossSection";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
+import { gateSupplement } from "./intervalGates";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
 import { keypadExample, keypadTitle, scalesExample, scalesTable, scalesTitle } from "./keypadAndMeasurements";
 import { equalShadowsExample, equalShadowsTitle, layeredFoldExample, layeredFoldTitle } from "./shadowsAndFolds";
@@ -325,6 +345,7 @@ import { particleCoordinatesSource006 } from "./particleCoordinatesSource006";
 import { glucoseSource005 } from "./glucoseSource005";
 import { germinationSource002, germinationTotal } from "./germinationSource002";
 import type { GuideSection, LessonGuide, WorkedExample } from "./guides/types";
+import { signedSupplement, runSupplement } from "./signedBlocks";
 import { numberDepth202Supplements } from "./numberDepth202";
 import { depth211Supplements } from "./depth211";
 import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDepth203";
@@ -414,10 +435,18 @@ import { depth222Supplements } from "./depth222";
 import { depth223Supplements } from "./depth223";
 import { depth224Supplements } from "./depth224";
 import { depth225Supplements, historySupplement225, notationSupplement225 } from "./depth225";
+import { curtainCopulaSupplement, curtainVerbalSupplement } from "./curtainGrammar";
 import { depth226Supplements } from "./depth226";
+import { morphemeSupplement } from "./morphemeStrip";
+import { fableSupplement } from "./fableLinks";
+import { commaSupplement } from "./commaRail";
+import { kiteSupplement } from "./kiteVoice";
+import { gardenSupplement } from "./gardenScope";
+import { supportSupplement } from "./supportClips";
 import { depth227Supplements } from "./depth227";
 import { paragraphLinkSupplement } from "./paragraphLinks";
 import { depth229Supplements } from "./depth229";
+import { questionRoleSupplement } from "./questionRole";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { anatolianTeachersSection } from "./anatolianTeachers";
 import { ottomanCivilizationOverviewSection } from "./ottomanCivilizationAreas";
@@ -469,6 +498,7 @@ import { depth235Supplements } from "./depth235";
 import { depth236Supplements } from "./depth236";
 import { signedBinomial035 } from "./signedBinomialSource035Model";
 import { statisticsSource037Classes } from "./statisticsSource037Revision";
+import { stripPulseSupplement } from "./stripPulse";
 import { ebobSpreadsheetSupplement } from "./ebobSpreadsheet";
 import { faradayCopperComparison, faradayCopperExample, faradayCopperTitle } from "./faradayCopper";
 import { graphiteLayersExample, graphiteLayersTitle } from "./graphiteLayers";
@@ -513,6 +543,7 @@ import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjection
 import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
 import { logarithmicRulersExample, logarithmicRulersTitle } from "./logarithmicRulers";
 import { chartOrderExample, chartOrderTitle, dualPieExample, dualPieTitle } from "./tytChartComparisons";
+import { foldedStripSupplement } from "./foldedStrip";
 import { fractionOfPieceExample, fractionOfPieceTitle, rootHeightExample, rootHeightTitle } from "./fractionAndRootComparison";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
 import { lewisDiatomicSupplement } from "./lewisDiatomic";
@@ -564,6 +595,7 @@ import { oxideTrendTable, oxideTrendTitle, periodicTrendsTable, periodicTrendsTi
 import { ionizationSeriesTitle, ionizationSourceExample, ionizationSourceTable } from "./mebiIonization";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTable, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "./weeklyTime";
 import { equalGroupExample, equalGroupTitle, packageChoiceExample, packageChoiceTitle, packageStockTable, paintedRowExample, paintedRowTitle, rowClueTable } from "./constraintGroups";
+import { beadExchangeSupplement } from "./beadExchange";
 import { carryValuesExample, carryValuesTitle, fourOperationBoardTitle, operationBoardExample, operationBoardTable, polygonRuleExample, polygonRuleTitle } from "./numberPlacements";
 import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concentricSlicesTitle, equalWireArcsExample, equalWireArcsTitle } from "./circleMeasurements";
 import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle } from "./geometryConstraints";
@@ -1176,10 +1208,14 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...numberDepth202Supplements,
   ...geometryDepth203Supplements,
   ...geometryDepth206Supplements,
+  "uslu-sayilar": [...geometryDepth206Supplements["uslu-sayilar"], exponentRailSupplement],
+  "bilimsel-gosterim-katsayi": [exponentRailSupplement],
   ...geometryDepth205Supplements,
   ...depth207Supplements,
-  "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement],
+  "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement, movingZeroSupplement],
   ...depth208Supplements,
+  "tek-cift-isaret": [...numberDepth202Supplements["tek-cift-isaret"], signedSupplement],
+  "ardisik-sayilar": [...depth208Supplements["ardisik-sayilar"], runSupplement],
   ...depth209Supplements,
   ...depth211Supplements,
   ...depth212Supplements,
@@ -1716,12 +1752,32 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oilHandlingExample],
   }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
-  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
+  "ek-fiil": [...depth226Supplements["ek-fiil"], curtainCopulaSupplement],
+  fiilimsiler: [...depth226Supplements.fiilimsiler, curtainVerbalSupplement],
+  "cumle-turleri": [...depth226Supplements["cumle-turleri"], ferrySentenceSupplement],
+  "deyimler-ve-atasozleri": [...depth226Supplements["deyimler-ve-atasozleri"], idiomComparisonSupplement],
+  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement, sentenceGroupsSupplement],
   ...depth227Supplements,
+  "fiiller": [verbDialSupplement],
+  "yazim-kurallari": [spellingPaletteSupplement],
+  [ledgerLessonId]: [ledgerSupplement],
+  "isimler-isim-tamlamasi": [nounPhraseSupplement],
+  "sifatlar": [adjectivePhraseSupplement],
+  "yardimci-dusunce": [...depth227Supplements["yardimci-dusunce"], supportSupplement],
+  "cumlede-anlam": [...depth227Supplements["cumlede-anlam"], inferenceScopeSupplement],
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
-  "sozcukte-anlam": [wordContextSupplement],
+  "sozcukte-anlam": [wordContextSupplement, sensePairsSupplement],
+  "sozcukte-yapi": [morphemeSupplement],
+  "edat-baglac-unlem": [fableSupplement],
+  "fiilde-cati": [kiteSupplement],
+  "anlatim-bozukluklari": [gardenSupplement],
+  "noktalama-isaretleri": [commaSupplement],
+  "paragrafta-konu": [headlineSupplement],
+  "paragrafta-anlatim-bicimleri": [...depth229Supplements["paragrafta-anlatim-bicimleri"], passageLayersSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],
+  "zamirler": [questionRoleSupplement],
+  "zarflar": [questionRoleSupplement],
   ...depth228Supplements,
   "sultan-osmanli-merkez-teskilati": [
     ...depth228Supplements["sultan-osmanli-merkez-teskilati"],
@@ -1958,7 +2014,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Yer değiştiren harfin rakamı aynı kalır. Elde değerlerini ayrı yaz, sağdan sola ilerle ve bulunan sayılarla toplamı baştan kontrol et.",
     appendSection: true,
     examples: [carryValuesExample],
-  }],
+  }, beadExchangeSupplement],
   "basit-esitsizlikler": [...depth207Supplements["basit-esitsizlikler"], {
     title: branchingOrderTitle,
     figureTitle: branchingOrderTitle,
@@ -1969,7 +2025,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Ok zincirinin zorunlu kıldığı sırayı kur. Sırası belirsiz değerler aynı iki yer arasında değişiyorsa toplamları sabit kalır.",
     appendSection: true,
     examples: [branchingOrderExample],
-  }],
+  }, gateSupplement],
   "birinci-dereceden-denklemler": [...depth207Supplements["birinci-dereceden-denklemler"], {
     title: transferBalanceTitle,
     figureTitle: transferBalanceTitle,
@@ -1980,7 +2036,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Başlangıç kefeleri eşitse, sağdan sola m gram taşındıktan sonra dengeyi kurmak için sağa 2m gram eklenmiş olmalıdır.",
     appendSection: true,
     examples: [transferBalanceExample],
-  }],
+  }, panBalanceSupplement],
   "rasyonel-sayilar": [...depth208Supplements["rasyonel-sayilar"], {
     title: fractionOfPieceTitle,
     figureTitle: fractionOfPieceTitle,
@@ -1991,7 +2047,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bir dilimin 1/k’si, bütünün 1/(6k)’sidir. k küçük pay toplanınca bütünün 1/6’sı elde edilir.",
     appendSection: true,
     examples: [fractionOfPieceExample],
-  }],
+  }, foldedStripSupplement],
   [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
   "buyuk-iklim-tipleri": [...depth234Supplements["buyuk-iklim-tipleri"], seasonalClimateSupplement],
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement, seasonalClimateSupplement],
@@ -2560,7 +2616,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
-  }],
+  }, suffixPressSupplement],
   "tarih-zaman": [{
     title: "Yıl etiketleri ile geçen süreyi ayır",
     figureTitle: "Yıl etiketleri ile geçen süreyi ayır",
@@ -3095,7 +3151,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Çokgeni çarpım listesine çevir. Her ortak çarpanı birer kez sil ve kalanları çarp.",
     appendSection: true,
     examples: [polygonProductsExample],
-  }],
+  }, setCompassSupplement],
   "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     figureTitle: "Karşı kenarı ve ona ait yüksekliği eşleştir",
@@ -3304,7 +3360,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce yükseklik aralığını yaz. Pozitif uçları karele ve kökün içindeki sayıyı çıkan aralıkla karşılaştır.",
     appendSection: true,
     examples: [rootHeightExample],
-  }],
+  }, caliperSupplement],
   "oran-oranti": [{
     title: "Pompa sayısını değiştir, sabit işi koru",
     figureTitle: "Pompa sayısını değiştir, sabit işi koru",
@@ -3725,7 +3781,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [chartOrderExample],
   }],
-  "ebob-ekok": [ebobSpreadsheetSupplement],
+  "ebob-ekok": [ebobSpreadsheetSupplement, stripPulseSupplement],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement, factorialMultipleSupplement],
   "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement],
   "carpanlara-ayirma": [{
@@ -3737,7 +3793,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "u=x² için (u−1)(u−4)=0. x²=1 veya x²=4. Kökler −2, −1, 1 ve 2.",
     appendSection: true,
-  }],
+  }, algebraTilesSupplement],
   "tyt-geo-silindir-koni-kure-040": [{
     title: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     figureTitle: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
@@ -3874,7 +3930,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: primePairTable,
     examples: [primePairExample],
-  }],
+  }, factorTilesSupplement],
   "bolme-bolunebilme": [{
     title: circleRemainderTitle,
     figureTitle: circleRemainderTitle,
@@ -3908,7 +3964,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     table: divisionChoiceTable,
     examples: [divisionChoiceExample],
-  }],
+  }, factorTilesSupplement],
   "mantik-onerme": [{
     title: implicationFigureTitle,
     figureTitle: implicationFigureTitle,
