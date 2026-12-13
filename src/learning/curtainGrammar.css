@@ -1,0 +1,48 @@
+.curtain-grammar {
+  margin: 1rem 0;
+  max-inline-size: 42rem;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.curtain-grammar figcaption, .curtain-grammar legend, .curtain-line { font-weight: 700; }
+.curtain-grammar fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+  margin: .9em 0;
+  gap: .5rem;
+  padding: 0;
+  border: 0;
+}
+.curtain-grammar legend { padding: 0; margin-block-end: .45em; max-inline-size: 100%; }
+.curtain-grammar button {
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.curtain-grammar button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.curtain-stage { display: block; width: 100%; max-width: 25rem; height: auto; margin: .55em auto; }
+.curtain-grammar .curtain-frames {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.curtain-frames li { flex: 1 0 5em; min-inline-size: 0; max-inline-size: 100%; text-align: center; }
+.curtain-frames button { width: 100%; text-align: center; }
+.curtain-worked { margin-top: 1em; border-block-start: 1px solid currentColor; break-inside: avoid; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .curtain-folds { transition: transform 240ms ease-in-out; }
+  :root[data-motion="on"] :is(.curtain-focus, .curtain-outline) { transition: cx 180ms ease-out, cy 180ms ease-out; }
+}
+@media print {
+  .curtain-stage { max-width: 7cm; print-color-adjust: exact; }
+}

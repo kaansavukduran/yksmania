@@ -1,0 +1,52 @@
+.birthday-timeline {
+  min-inline-size: 0;
+  max-inline-size: 48rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.birthday-timeline :is(legend, figcaption) {
+  max-inline-size: 100%;
+  font-weight: 700;
+  padding: 0;
+  margin-block-end: .5em;
+}
+.birthday-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: 1em;
+}
+.birthday-comparison > div { min-inline-size: 0; break-inside: avoid; }
+.birthday-calendar { display: block; width: 100%; max-width: 26rem; height: auto; margin-inline: auto; }
+.birthday-timeline input[type="range"] {
+  display: block;
+  width: 100%;
+  margin: 0;
+  min-inline-size: 0;
+  min-height: 44px;
+}
+.birthday-timeline :is(fieldset, [role="group"]) {
+  display: flex;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: 0 0 .6em;
+  gap: .45em;
+}
+.birthday-timeline button {
+  min-block-size: 44px;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.birthday-timeline button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.birthday-reading { font-variant-numeric: tabular-nums; }
+.birthday-reading p { margin: .5em 0; }
+.birthday-transfer { border-block-start: 1px dashed currentColor; margin-top: .8em; padding-top: 1em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .birthday-timeline :is(.birthday-month, .birthday-pair) { transition: transform .28s ease-in-out; }
+}
+@media print {
+  .birthday-calendar { max-width: 8cm; print-color-adjust: exact; }
+}

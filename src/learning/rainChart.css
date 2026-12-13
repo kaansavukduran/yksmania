@@ -1,0 +1,30 @@
+.rain-chart {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.rain-chart figcaption, .rain-chart legend { font-weight: 650; }
+.rain-chart fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.rain-chart legend { padding: 0; max-width: 100%; }
+.rain-chart .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.rain-chart [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.rain-chart svg { display: block; width: 100%; height: auto; max-width: 24rem; margin: .75rem auto; }
+.rain-chart input { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.rain-chart p { margin: .5em 0; }
+.rain-chart table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.rain-chart th, .rain-chart td { text-align: center; padding: .15em; border-bottom: 1px solid var(--border); }
+.rain-chart th .secondary { width: 100%; margin: 0; }
+.rain-chart caption { padding-bottom: .35em; }
+.rain-reading { font-variant-numeric: tabular-nums; }
+.rain-chart[data-mode="solved"] { break-inside: avoid; }

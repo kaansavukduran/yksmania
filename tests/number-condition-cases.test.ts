@@ -1,3 +1,4 @@
+import { factorTilesTitle } from "../src/learning/factorTiles";
 import { expect, it } from "vitest";
 import { topicPatternSummary } from "../src/domain/osymPatterns";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -37,8 +38,8 @@ it("retains the previous prime lesson supplement and solved examples in both rea
   const [prior] = numberDepth202Supplements["asal-sayilar"];
   const guide = studyGuide("asal-sayilar")!;
   const sheet = studyCheatSheet("detail-197")!;
-  expect(guide.sections.slice(-2).map(({ title }) => title)).toEqual([prior.title, primePairTitle]);
-  expect(sheet.sections.slice(-2).map(({ title }) => title)).toEqual([prior.title, primePairTitle]);
+  expect(guide.sections.slice(-3).map(({ title }) => title)).toEqual([prior.title, primePairTitle, factorTilesTitle]);
+  expect(sheet.sections.slice(-3).map(({ title }) => title)).toEqual([prior.title, primePairTitle, factorTilesTitle]);
   expect(guide.examples.slice(-3).map(({ title }) => title))
     .toEqual([...prior.examples.map(({ title }) => title), primePairExampleTitle]);
   expect(sheet.examples.slice(-3).map(({ title }) => title))
