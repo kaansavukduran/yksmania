@@ -36,6 +36,7 @@ it("measures the triangle from its actual vertices across the rail", () => {
 });
 
 for (const [lesson, prefix, indices] of [
+  ["hucre-organelleri", "cell-", [1, 2]],
   ["alan-donusumleri", "area-", [1, 2, 3, 4, 5]],
   ["kumeler", "kumeler-014-", [5, 6, 9]],
 ] as const)

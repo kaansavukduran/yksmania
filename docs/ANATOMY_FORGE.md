@@ -1,5 +1,12 @@
 # Anatomy ile ünite geliştirme planı
 
+## 0.1115.28 · Hücre kesitleri
+
+- [Önceki adayın](https://github.com/kaansavukduran/yksmania/pull/78) GitHub doğrulaması ve derlemesi geçti. [Önizlemede](https://46bb887c.yksmania.pages.dev/#/academy?id=parantez-isyani) dört işlem, çevrimdışı yeniden açılış ve üçgen alıştırması doğrulandı. Temiz profilde sayfa sayfa okuma açık. Sorulara geçmek için önce “Tümünü gör” seçildi. Önizleme üretimden ayrı.
+- TYT-BIO-07, çalışma konusu `detail-11`. [Ders ve kağıt adresleri](anatomy/atolyeler.csv). Bakteri ve tipik hayvan hücresini aynı açıda incele. Ribozom, hücre zarı, DNA ve çekirdek zarını sırayla seç. Ayrıştırılmış görünüm temsilî bir kesit. Ölçek, sayı ve hareket canlı hücre ölçümü sunmuyor.
+- İlk denetimde DNA dönüş sırasında çekirdek sınırına taşıyordu. Çizgi yeniden boyutlandırıldı. [Kesit testi](../tests/cell-section.test.ts) iki örnekte 73 açı ve 21 ayrılma kademesini tarıyor. Eski organel tablosunun üzerine yazma hatası düzeltildi. [Önceki içeriğin korunması](../tests/depth212.test.ts) ve [ders akışı](../tests/e2e/cell-section.spec.ts) ayrı kontrol edilir.
+- Hücre Organelleri dersinin ilk iki özgün sorusunda amino asit zinciri ve salgı yolu çizimleri. Soru, ipucu ve üç işlem adımı ayrı. Kaynak PDF kapanışı yok. Sonraki hedef TYT-BIO-08.
+
 ## 0.1115.27 · Kümeler, alan ve hikâyede yardım
 
 [Alan](https://yksmania.pages.dev/#/lesson?id=alan-donusumleri) ve [kümeler](https://yksmania.pages.dev/#/lesson?id=kumeler) derslerinin soru bölümünde sırasıyla 1–5 ile 5, 6 ve 9. kartlar. Bu adresler ders rotasıdır. Yeni içeriğin canlı kabulü bekliyor.

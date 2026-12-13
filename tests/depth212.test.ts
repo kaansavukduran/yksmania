@@ -1,3 +1,4 @@
+import { cellSectionSupplement } from "../src/learning/cellSection";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -51,9 +52,10 @@ describe("TYT Biyoloji derinleştirmesi 0.212", () => {
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
       const hasNewTransport = id === "hucre-zarinda-madde-alisverisleri";
-      const expectedSections = hasNewTransport ? [added.title, comparableTransportTitle, membraneCrossSectionTitle, osmosisTubeTitle] : [added.title];
+      const additions = id === "hucre-organelleri" ? [cellSectionSupplement] : [];
+      const expectedSections = hasNewTransport ? [added.title, comparableTransportTitle, membraneCrossSectionTitle, osmosisTubeTitle] : [added.title, ...additions.map(s => s.title)];
       const addedSectionCount = expectedSections.length;
-      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample, membraneCrossSectionExample, ...osmosisTubeSupplement.examples] : examples;
+      const expectedExamples = hasNewTransport ? [...examples, comparableTransportExample, membraneCrossSectionExample, ...osmosisTubeSupplement.examples] : [...examples, ...additions.flatMap(s => s.examples)];
       expect(shown.sections.slice(-addedSectionCount).map(({ title }) => title)).toEqual(expectedSections);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);

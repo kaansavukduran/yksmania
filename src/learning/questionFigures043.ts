@@ -1,3 +1,4 @@
+import { cellCards } from "./cellQuestionFigures";
 import { areaSetCards } from "./areaSetFigures";
 import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
 import { portActivitySource, portEvidenceFigures, portEvidenceQuestion } from "./ottomanPortEvidence";
@@ -608,6 +609,8 @@ const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 
 
 const mebiPhysicsSource = "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf";
 const bindings = new Map<string, FigureBinding>([
+  ["cell-1", { stemRevision: "0ea02726e3dc20", helpRevision: "03286f5c860a4f", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Hücre organelleri", figures: cellCards["cell-1"] }],
+  ["cell-2", { stemRevision: "1c7276ef49f8e1", helpRevision: "1a3bc897e5a83a", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Hücre organelleri", figures: cellCards["cell-2"] }],
   ["area-1", { stemRevision: "13cca649366d5a", helpRevision: "0f53e78f9f32b2", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-1"] }],
   ["area-2", { stemRevision: "11e93ed4742dd8", helpRevision: "03b6819f70d641", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-2"] }],
   ["area-3", { stemRevision: "0f03958ef0bb0d", helpRevision: "1954b9a94d0667", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-3"] }],

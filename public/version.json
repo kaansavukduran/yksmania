@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.27",
+  "version": "0.1115.28",
   "channel": "alpha",
   "notes": {
-    "tr": "Kümeler ve alan sorularında şekli incele, çözümden sonra değerleri değiştir. Dört hikâye görevinde ipucunu ve çözüm adımlarını ayrı ayrı açabilirsin.",
-    "en": "Explore sets and area with diagrams and test a change after the solution. Four story challenges now offer separate hints and guided visual solutions."
+    "tr": "Hücre Organelleri dersinde bakteri ve hayvan hücresini karşılaştır. Kesiti döndür, parçaları ayır ve DNA’nın çevresindeki sınırı incele.",
+    "en": "Compare bacterial and animal cells. Rotate the cutaway, separate its parts and inspect the boundary around the DNA."
   }
 }
