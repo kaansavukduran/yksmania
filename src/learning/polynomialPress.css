@@ -1,0 +1,11 @@
+.polynomial-press { margin: 1em 0; max-inline-size: 38rem; min-inline-size: 0; overflow-wrap: anywhere; }
+.polynomial-press figcaption, .polynomial-press legend { font-weight: 700; }
+.polynomial-press :is(fieldset, [role="group"]) {
+  display: flex; flex-wrap: wrap; gap: .45em; min-inline-size: 0; border: 0; padding: 0; margin: .8em 0;
+}
+.polynomial-press legend { max-inline-size: 100%; padding: 0; margin-bottom: .4em; }
+.polynomial-press button { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; padding: .4em .65em; }
+.polynomial-press [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; text-underline-offset: .18em; }
+.polynomial-press svg { display: block; width: 100%; height: auto; max-width: 25rem; margin: .8em auto; }
+.polynomial-press p { margin: .35em 0; }
+@media print { .polynomial-press svg { max-width: 7cm; print-color-adjust: exact; } }

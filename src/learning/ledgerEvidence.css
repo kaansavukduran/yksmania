@@ -1,0 +1,19 @@
+.ledger-workshop { min-width: 0; margin-inline: 0; }
+.ledger-workshop figcaption, .ledger-register caption { font-weight: 700; text-align: start; }
+.ledger-workshop button { font: inherit; max-width: 100%; }
+.ledger-workshop blockquote { margin: 1em 0; padding-inline-start: .8em; border-inline-start: .2em solid currentColor; }
+.ledger-register { width: 100%; border-collapse: collapse; }
+.ledger-register th, .ledger-register td { padding: .25em; text-align: start; overflow-wrap: anywhere; }
+.ledger-workshop fieldset { margin: .8em 0; padding: .45em; min-inline-size: 0; }
+.ledger-workshop fieldset button { margin: .15em; }
+.ledger-workshop button { min-height: 2.75rem; white-space: normal; }
+.ledger-workshop button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; font-weight: 700; }
+.ledger-workshop button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.ledger-evidence { list-style: none; padding: 0; margin: .5em 0; }
+.ledger-evidence li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3em .8em; border-block-end: 1px solid currentColor; }
+.ledger-readings { padding-inline-start: 1.4em; }
+.ledger-workshop, .ledger-workshop legend, .ledger-evidence li > * { overflow-wrap: anywhere; }
+.ledger-workshop legend { max-inline-size: 100%; }
+.ledger-register { table-layout: fixed; }
+.ledger-register button { width: 100%; padding: .25em .05em; }
+.ledger-workshop fieldset button { max-width: calc(100% - .3em); }

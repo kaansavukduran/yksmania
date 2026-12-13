@@ -1,0 +1,17 @@
+.altitude-foot { margin: 1em 0; min-inline-size: 0; overflow-wrap: anywhere; }
+.altitude-foot figcaption, .altitude-foot dt { font-weight: 700; }
+.altitude-foot svg { display: block; width: min(100%, 30rem); height: auto; }
+.altitude-foot-left { fill: #43999d; fill-opacity: .3; }
+.altitude-foot-right { fill: #ce9943; fill-opacity: .26; }
+.altitude-foot-edge, .altitude-foot-marks, .altitude-foot-height { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.altitude-foot-height { stroke-dasharray: 5 4; }
+.altitude-foot-labels { font: bold 16px system-ui, sans-serif; }
+.altitude-foot-track { cursor: ew-resize; touch-action: none; }
+.altitude-foot-slider { display: grid; gap: .2em; width: min(100%, 30rem); }
+.altitude-foot-slider input { width: 100%; min-height: 44px; margin: 0; box-sizing: border-box; }
+.altitude-foot-presets { display: flex; gap: .4em; flex-wrap: wrap; }
+.altitude-foot-presets button { max-width: 100%; min-height: 44px; white-space: normal; }
+.altitude-foot-measures dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13em), 1fr)); gap: .6em 1em; }
+.altitude-foot-measures dd { margin: .2em 0 0; font-variant-numeric: tabular-nums; }
+@media print { .altitude-foot svg { width: min(100%, 8cm); break-inside: avoid; } }
+.altitude-foot-presets [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; }

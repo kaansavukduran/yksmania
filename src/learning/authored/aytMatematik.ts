@@ -345,6 +345,9 @@ export const aytMatematikAuthored: AuthoredSet = {
         ["İki tane.", "İki farklı gerçek kök için Δ>0 gerekir."]),
     ],
     examples: [
+      ex("İki kesişimden teğetliğe", undefined, 1,
+        ["Karekök pozitif olduğundan tek olasılık var. · x − 1 = 2", "√4 = 2 olsa da (−2)² = 4 olduğu için x − 1 = −2 olasılığını da incele."],
+        ["Parantezdeki terimlerin karelerini çıkar. · x² − 1 = 4", "Parantezi kendisiyle çarptığında (x − 1)² = x² − 2x + 1 elde edersin."]),
       ex("Derece düşen aile", undefined, 1,
         ["x²+3x−6=0 çözülür.", "m=2’de x² katsayısı 0’dır; denklem doğrusaldır."],
         ["3x=−6, x=−2.", "−6 karşıya geçince +6 olur: 3x=6."]),
@@ -447,6 +450,9 @@ export const aytMatematikAuthored: AuthoredSet = {
         ["x=3’te; değeri 9.", "Doğru: kapalı aralıkta tepe ve uçlar karşılaştırılır."]),
     ],
     examples: [
+      ex("Yükseklik sabitken köklerin aralığı", ["İlk kökleri bul", "Tepeyi sola taşı", "Uzaklıkları karşılaştır"], 1,
+        ["İki birim sola gitmek için x’ten 2 çıkar. · (x − 3)² = 4", "x − 3 ifadesi 3’te sıfır olur, oysa yeni tepe için parantezin −1’de sıfır olması gerekir."],
+        ["Tepe iki birim kaydığı için yüksekliğe de 2 ekle. · (x + 1)² = 2", "Tepe yine x ekseninin 4 birim altında kaldığı için kareyi 4’e eşitle."]),
       ex("Üç biçimi aynı eğride gör", undefined, 1,
         ["Görüntü (−∞,−5].", "a>0 iken kollar yukarı açılır; en küçük değer −5’tir: [−5,∞)."],
         ["Görüntü [2,∞).", "Görüntü y değerleridir; tepenin y’si −5’tir."]),
@@ -488,6 +494,9 @@ export const aytMatematikAuthored: AuthoredSet = {
         ["Evet; her fonksiyonun tersi vardır.", "Ters fonksiyon için bire bir ve örten olmak gerekir."]),
     ],
     examples: [
+      ex("Eksi birin görüntüsü", undefined, 1,
+        ["Önce bir ekle, sonra ikiyle çarp. · 2 × (−1 + 1) = 0", "2x + 1 kuralında 2 yalnızca x’i çarpar, bu yüzden 1’i çarpımdan sonra ekle."],
+        ["Eksi işaretini sonuca uygula. · −(2 × 1 + 1) = −3", "−1’i yalnızca x’in yerine yazdığında sabit terim +1 olarak kalır."]),
       ex("Aynı kural, farklı ters koşulu", undefined, 1,
         ["−1 ve 1 aynı çıktıya gittiği için f fonksiyon değildir.", "Farklı girdilerin aynı çıktısı fonksiyonluğu bozmaz, yalnız bire birliği bozar."],
         ["Her girişin tek çıktısı olduğundan f bire birdir.", "Bu fonksiyon tanımıdır; bire birlik farklı girdilerin farklı çıktısını ister."]),
@@ -582,6 +591,9 @@ export const aytMatematikAuthored: AuthoredSet = {
         ["P(0)", "P(0) sabit terimdir; kalanla ancak bölen x ise eşleşir."]),
     ],
     examples: [
+      ex("İki ikinci derece polinomun toplamı sabit olabilir mi?", undefined, 2,
+        ["Toplamın derecesi iki polinomunkiyle aynıdır. · 4 + (−1) = 3, derece 2", "x² ve x katsayıları ayrı ayrı sıfırlandığından geriye derecesi 0 olan sabit polinom kalır."],
+        ["Değişkenli terimler silinince sıfır polinomu kalır. · Toplam 0, derece tanımsız", "Sıfır polinomu için sabit terim de sıfır olmalı, oysa 4 + (−1) = 3."]),
       ex("Sabit kalması gereken terimler", undefined, 1,
         ["x² katsayısı serbesttir; P=(b+1)x²+3.", "Sabit polinom için x² katsayısı da sıfır olmalıdır: b=−1."],
         ["b+1=0 ⇒ b=1.", "b+1=0 ⇒ b=−1."]),

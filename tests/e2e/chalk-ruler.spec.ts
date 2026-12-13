@@ -1,0 +1,95 @@
+import { expect, test, type Locator } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { chalkRulerTitle, clipQuestion } from "../../src/learning/chalkRuler";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("reads the same chalk on three rulers by keyboard and checks the worked pair offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./" + workshopLink("fizik-bilimine-giris", chalkRulerTitle));
+
+  const scene = page.locator('.chalk-ruler[data-mode="lesson"]');
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const audit = async (area: Locator) => {
+    expect(await area.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".chalk-ruler", explore: false })).issues).toEqual([]);
+  };
+  const marker = scene.getByRole("slider", { name: "Okuma işareti" });
+  const drawing = scene.getByRole("img");
+  const ticks = drawing.locator("[data-tick]");
+  const arrow = drawing.locator("[data-pointer]");
+  await expect(button("1 cm")).toHaveAttribute("aria-pressed", "true");
+  await expect(button("cm")).toHaveAttribute("aria-pressed", "true");
+  await expect(ticks).toHaveCount(7);
+  await expect(arrow).toHaveCSS("transition-duration", "0s");
+  await press("Ölçümü kontrol et");
+  await expect(scene).toContainText("Sağa kaydır.");
+  await marker.press("ArrowRight");
+  await expect(scene).not.toContainText("Sağa kaydır.");
+  await marker.press("ArrowRight");
+  await press("Ölçümü kontrol et");
+  await expect(scene).toContainText("50 mm = 5 cm = 0,05 m");
+  await expect(arrow).toHaveAttribute("transform", "translate(300 0)");
+  await press("m");
+  await expect(button("m")).toHaveAttribute("aria-pressed", "true");
+  await expect(marker).toHaveAttribute("aria-valuetext", "0,05 m");
+  await expect(arrow).toHaveAttribute("transform", "translate(300 0)");
+  await expect(drawing).toContainText("0,06");
+  await audit(scene);
+
+  await press("5 mm");
+  await expect(button("5 mm")).toHaveAttribute("aria-pressed", "true");
+  await expect(ticks).toHaveCount(13);
+  await expect(scene).not.toContainText("50 mm = 5 cm = 0,05 m");
+  await button("Bir çizgi sola").click();
+  await press("Ölçümü kontrol et");
+  await expect(scene).toContainText("45 mm = 4,5 cm = 0,045 m");
+  await press("1 mm");
+  await expect(ticks).toHaveCount(61);
+  await press("mm");
+  await marker.press("ArrowRight");
+  await button("Bir çizgi sağa").click();
+  await expect(marker).toHaveAttribute("aria-valuetext", "47 mm");
+  await expect(arrow).toHaveAttribute("transform", "translate(285 0)");
+  await expect(drawing.locator('[data-guide="47"]')).toHaveAttribute("x1", "285");
+  await press("Ölçümü kontrol et");
+  await expect(scene).toContainText("47 mm = 4,7 cm = 0,047 m");
+  await audit(scene);
+
+  const feedback = scene.getByRole("status");
+  const correct = clipQuestion.options[clipQuestion.correct];
+  await press(clipQuestion.options[0].text);
+  await expect(feedback).toBeEmpty();
+  await press("Dönüşümü kontrol et");
+  await expect(feedback).toContainText(clipQuestion.options[0].why);
+  await press(correct.text);
+  await expect(feedback).toBeEmpty();
+  await expect(scene).not.toContainText(correct.why);
+  await press("Dönüşümü kontrol et");
+  await expect(feedback).toContainText(correct.why);
+  await press(clipQuestion.options[2].text);
+  await expect(feedback).toBeEmpty();
+
+  await page.goto("./#/cheatsheets?topic=detail-114");
+  const sheet = page.locator('.cheat-section .chalk-ruler[data-mode="sheet"]');
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("50 mm = 5 cm = 0,05 m");
+  await expect(sheet).toContainText("47 mm = 4,7 cm = 0,047 m");
+  await expect(sheet).not.toContainText(correct.why);
+  await audit(sheet);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

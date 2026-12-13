@@ -1,0 +1,12 @@
+.slope-ruler { max-inline-size: 36rem; min-inline-size: 0; margin: 1em auto; overflow-wrap: anywhere; }
+.slope-ruler :is(figcaption, legend) { max-inline-size: 100%; padding: 0; font-weight: 700; }
+.slope-ruler p { margin-block: .5em; }
+.slope-ruler svg { display: block; height: auto; width: 100%; max-width: 27rem; margin: .8em auto; }
+.slope-ruler[data-mode="explore"] svg { touch-action: none; cursor: crosshair; user-select: none; }
+.slope-ruler[data-mode="explore"] [data-handle] { cursor: grab; }
+.slope-ruler fieldset { min-inline-size: 0; margin: .75em 0; border: none; padding: 0; }
+.slope-ruler button { min-height: 44px; max-width: 100%; white-space: normal; padding: .4em .65em; margin: .35em .35em .35em 0; }
+.slope-ruler button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.slope-ruler label { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .6em; font-variant-numeric: tabular-nums; }
+.slope-ruler input[type="range"] { width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+@media print { .slope-ruler svg { max-width: 7cm; print-color-adjust: exact; } }
