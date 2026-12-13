@@ -488,6 +488,9 @@ export const aytMatematikAuthored: AuthoredSet = {
         ["Evet; her fonksiyonun tersi vardır.", "Ters fonksiyon için bire bir ve örten olmak gerekir."]),
     ],
     examples: [
+      ex("Eksi birin görüntüsü", undefined, 1,
+        ["Önce bir ekle, sonra ikiyle çarp. · 2 × (−1 + 1) = 0", "2x + 1 kuralında 2 yalnızca x’i çarpar, bu yüzden 1’i çarpımdan sonra ekle."],
+        ["Eksi işaretini sonuca uygula. · −(2 × 1 + 1) = −3", "−1’i yalnızca x’in yerine yazdığında sabit terim +1 olarak kalır."]),
       ex("Aynı kural, farklı ters koşulu", undefined, 1,
         ["−1 ve 1 aynı çıktıya gittiği için f fonksiyon değildir.", "Farklı girdilerin aynı çıktısı fonksiyonluğu bozmaz, yalnız bire birliği bozar."],
         ["Her girişin tek çıktısı olduğundan f bire birdir.", "Bu fonksiyon tanımıdır; bire birlik farklı girdilerin farklı çıktısını ister."]),
