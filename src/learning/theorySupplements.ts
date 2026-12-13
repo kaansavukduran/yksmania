@@ -5,6 +5,7 @@ import { sensePairsSupplement } from "./sensePairs";
 import { passageLayersSupplement } from "./passageLayers";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
+import { verbDialSupplement } from "./verbDial";
 import { nounPhraseSupplement, adjectivePhraseSupplement } from "./phraseWorkshop";
 import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
@@ -421,9 +422,11 @@ import { depth222Supplements } from "./depth222";
 import { depth223Supplements } from "./depth223";
 import { depth224Supplements } from "./depth224";
 import { depth225Supplements, historySupplement225, notationSupplement225 } from "./depth225";
+import { curtainCopulaSupplement, curtainVerbalSupplement } from "./curtainGrammar";
 import { depth226Supplements } from "./depth226";
 import { morphemeSupplement } from "./morphemeStrip";
 import { fableSupplement } from "./fableLinks";
+import { kiteSupplement } from "./kiteVoice";
 import { supportSupplement } from "./supportClips";
 import { depth227Supplements } from "./depth227";
 import { paragraphLinkSupplement } from "./paragraphLinks";
@@ -1727,9 +1730,12 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oilHandlingExample],
   }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
+  "ek-fiil": [...depth226Supplements["ek-fiil"], curtainCopulaSupplement],
+  fiilimsiler: [...depth226Supplements.fiilimsiler, curtainVerbalSupplement],
   "deyimler-ve-atasozleri": [...depth226Supplements["deyimler-ve-atasozleri"], idiomComparisonSupplement],
   "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
+  "fiiller": [verbDialSupplement],
   "isimler-isim-tamlamasi": [nounPhraseSupplement],
   "sifatlar": [adjectivePhraseSupplement],
   "yardimci-dusunce": [...depth227Supplements["yardimci-dusunce"], supportSupplement],
@@ -1739,6 +1745,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "sozcukte-anlam": [wordContextSupplement, sensePairsSupplement],
   "sozcukte-yapi": [morphemeSupplement],
   "edat-baglac-unlem": [fableSupplement],
+  "fiilde-cati": [kiteSupplement],
   "paragrafta-konu": [headlineSupplement],
   "paragrafta-anlatim-bicimleri": [...depth229Supplements["paragrafta-anlatim-bicimleri"], passageLayersSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],

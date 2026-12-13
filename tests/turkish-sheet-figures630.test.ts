@@ -1,11 +1,13 @@
 import { morphemeSupplement } from "../src/learning/morphemeStrip";
 import { questionRoleSupplement } from "../src/learning/questionRole";
 import { fableSupplement } from "../src/learning/fableLinks";
+import { kiteSupplement } from "../src/learning/kiteVoice";
 import { headlineSupplement } from "../src/learning/headlineFrame";
 import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { sensePairsSupplement } from "../src/learning/sensePairs";
 import { wordContextSupplement } from "../src/learning/wordContext";
+import { verbDialSupplement } from "../src/learning/verbDial";
 import { nounPhraseSupplement, adjectivePhraseSupplement } from "../src/learning/phraseWorkshop";
 import { studyGuide } from "../src/learning/guides";
 import { sectionFigureDefinition } from "../src/learning/sectionFigures/registry";
@@ -30,6 +32,14 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
   if (topicId === "detail-256") {
     expectedSections.push({ title: fableSupplement.title, text: [fableSupplement.summary] });
     expect(sheet.sections.at(-1)?.figureTitle).toBe(fableSupplement.figureTitle);
+  }
+  if (topicId === "detail-257") {
+    expectedSections.push({ title: verbDialSupplement.title, text: [verbDialSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(verbDialSupplement.figureTitle);
+  }
+  if (topicId === "detail-258") {
+    expectedSections.push({ title: kiteSupplement.title, text: [kiteSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(kiteSupplement.figureTitle);
   }
   if (topicId === "detail-266") {
     expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });

@@ -6,10 +6,14 @@ import InferenceScopeFigure from "../InferenceScopeFigure";
 import { inferenceScopeTitle } from "../inferenceScope";
 import PassageLayersFigure from "../PassageLayersFigure";
 import { passageLayersTitle } from "../passageLayers";
+import VerbDialFigure from "../VerbDialFigure";
+import { verbDialTitle } from "../verbDial";
 import QuestionRoleFigure from "../QuestionRoleFigure";
 import { questionRoleTitle } from "../questionRole";
 import SensePairsFigure from "../SensePairsFigure";
 import { sensePairsTitle } from "../sensePairs";
+import { CurtainCopulaFigure, CurtainVerbalFigure } from "../CurtainGrammarFigure";
+import { curtainCopulaTitle, curtainVerbalTitle } from "../curtainGrammar";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
 import SuffixPressFigure from "../SuffixPressFigure";
@@ -487,6 +491,8 @@ import { morphemeTitle } from "../morphemeStrip";
 import MorphemeStripFigure from "../MorphemeStripFigure";
 import { fableTitle } from "../fableLinks";
 import FableLinksFigure from "../FableLinksFigure";
+import { kiteTitle } from "../kiteVoice";
+import KiteVoiceFigure from "../KiteVoiceFigure";
 import SupportClipsFigure from "../SupportClipsFigure";
 import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
@@ -1142,6 +1148,10 @@ type InteractiveSections = Record<string, Record<string, ComponentType<{ referen
 export const sectionInteractiveDiagrams: InteractiveSections = {
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
   "edat-baglac-unlem": { [fableTitle]: FableLinksFigure },
+  "fiilde-cati": { [kiteTitle]: KiteVoiceFigure },
+  "fiiller": { [verbDialTitle]: VerbDialFigure },
+  "ek-fiil": { [curtainCopulaTitle]: CurtainCopulaFigure },
+  "fiilimsiler": { [curtainVerbalTitle]: CurtainVerbalFigure },
   "isimler-isim-tamlamasi": { [nounPhraseTitle]: NounPhraseFigure },
   "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
   "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },

@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.3",
+  "version": "0.1115.4",
   "channel": "alpha",
   "notes": {
-    "tr": "Konu Anlatımı’nda Atölyeli konular seçeneğini işaretle. Tamlayanı değiştirip kapağı taşı, “ne” ile sorulan iki soruyu karşılaştır ve baykuşun masalında sözcüklerin görevini dene.",
-    "en": "Filter lessons by workshop, move a lid by changing a noun phrase, compare question words, and explore how short words change the meaning of a fable."
+    "tr": "Kip ve kişi halkalarını çevirip fiili değiştir. Tiyatro perdesiyle ek fiil ve fiilimsi görevlerini karşılaştır. Uçurtmayı onaranın adı geri çekilince etken ve edilgen cümlelerde ne değiştiğini gör.",
+    "en": "Turn two dials to conjugate a verb. Use a theatre curtain to compare predicates and verbals, then repair a kite in active and passive sentences."
   }
 }

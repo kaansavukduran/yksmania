@@ -281,3 +281,17 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 - [#53](https://github.com/kaansavukduran/yksmania/pull/53) `8c1a374004a257cc5a59e9eb4b83fd1532a8fdc0` ile çizimlerin hem derste hem kağıtta sayılması korundu. Ses bilgisinde ilk denemenin cevabını gösteren “kitap” örneği girişte “kalem” olarak değişti. Çözümlü kağıtta kitap örneği korunuyor. Çevrimdışı akış yeniden geçti.
 - 0.1115.3 uygulama ağacı `33b4e4fb` için dokuz dosyada 4.270 birim testi, içerik denetimi ve üretim derlemesi geçti. 584 varlık 80.450.224 bayt. Beş yeni dersin 320, 375, 430 ve 1360 pikselde toplam 20 ölçümünde yatay taşma görülmedi. Altı Chromium senaryosu filtreyi, iki sınavın atölye listesini, çevrimdışı dersleri, kağıtları ve öğrenme kayıtlarını denetledi.
 - Toplam 19 ders adresinde 20 etkinlik bağlantısı var. İki ders aynı “ne” alıştırmasını paylaşır. Etkinlik bağlantıları, güncel PDF veya tamamlanmış ünite sayısı olarak sayılmaz. Adayların tam CI ve iki üretim kabulü ayrı izlenir.
+
+### 0.1114.3 yayın kabulü · 13 Aralık 2026
+
+[PR #48](https://github.com/kaansavukduran/yksmania/pull/48) ana dal kaydı `6787ce7b3580dd8b9fcf911c341cd0df2d0bfc5d`. [CI](https://github.com/kaansavukduran/yksmania/actions/runs/49051513831) ve [masaüstü yayını](https://github.com/kaansavukduran/yksmania/actions/runs/49055903675) geçti. Etikette altı dosya var. Cloudflare üretiminde dört ders ve dört Kopya Kağıdı çevrimiçi açıldı, 0.1114.2 deneme notu çevrimdışı korundu. [Pages işlemini](https://github.com/kaansavukduran/yksmania/actions/runs/49055894916) ve canlı dersleri ayrıca doğrula.
+
+### Fiil atölyeleri · 0.1115.4 adayı
+
+| Konu | Derste ve kağıtta | Deneme |
+| --- | --- | --- |
+| [TYT-TUR-14](anatomy/tyt-tur-14.md) | `fiiller`, detail-257 | İki halkada altı kip ve altı kişiyi eşleştir. Aynı çekimi zaman sözüyle yeniden yorumla. |
+| [TYT-TUR-15](anatomy/tyt-tur-15.md) | `ek-fiil`, detail-259 ve `fiilimsiler`, detail-260 | Perdenin durumunu hareketinden ayır. Fiilimsinin cümlede bağlandığı sözü izle. |
+| [TYT-TUR-16](anatomy/tyt-tur-16.md) | `fiilde-cati`, detail-258 | Uçurtma onarımını etken ve edilgen cümlelerle anlat. Özneyle işi yapanı karşılaştır. |
+
+Dört ders ve karşılık gelen kağıtlar çevrimdışı sınandı. İçerik denetimi, dokuz dosyada 4.275 test, ilerleme üretimi ve dört Chromium senaryosu geçti. 320, 375, 430 ve 1360 pikselde 16 ölçümde yatay taşma görülmedi. Üretim derlemesi 584 varlık, 80.485.531 bayt. Atölyeler öğrencinin bağımsız başarı kaydını değiştirmez. Bu sayılar dört dersin etkinliklerine ait. Ana dalın ve iki üretim adresinin kabulü ayrıca gerekir.
