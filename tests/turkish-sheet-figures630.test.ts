@@ -1,3 +1,4 @@
+import { morphemeSupplement } from "../src/learning/morphemeStrip";
 import { headlineSupplement } from "../src/learning/headlineFrame";
 import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -15,6 +16,10 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
   expect(sheet.lessonId).toBe(lessonId);
   expect(previous.sections.find(section => section.title === title)?.figureTitle).toBeUndefined();
   const expectedSections = previous.sections.map(({ figureTitle: _, ...section }) => section);
+  if (topicId === "detail-251") {
+    expectedSections.push({ title: morphemeSupplement.title, text: [morphemeSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(morphemeSupplement.figureTitle);
+  }
   if (topicId === "detail-266") {
     expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });
     expectedSections.push({ title: sensePairsSupplement.title, text: [sensePairsSupplement.summary] });

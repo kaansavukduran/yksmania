@@ -4,9 +4,12 @@ import { headlineTitle } from "../headlineFrame";
 import { idiomComparisonTitle } from "../idiomComparison";
 import { inferenceScopeTitle } from "../inferenceScope";
 import { lensRailTitle } from "../lensRail";
+import { morphemeTitle } from "../morphemeStrip";
+import { passageLayersTitle } from "../passageLayers";
 import { paragraphLinkTitle } from "../paragraphLinks";
 import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
 import { sensePairsTitle } from "../sensePairs";
+import { suffixPressTitle } from "../suffixPress";
 import { supportTitle } from "../supportClips";
 import { nephronMassTitle } from "../urinaryEvidence";
 import { wordContextTitle } from "../wordContext";
@@ -21,6 +24,9 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "paragrafta-konu": [headlineTitle],
   "yardimci-dusunce": [supportTitle],
   "paragrafta-siralama": [paragraphLinkTitle],
+  "paragrafta-anlatim-bicimleri": [passageLayersTitle],
+  "ses-bilgisi": [suffixPressTitle],
+  "sozcukte-yapi": [morphemeTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

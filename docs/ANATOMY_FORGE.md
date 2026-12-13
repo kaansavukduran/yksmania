@@ -250,3 +250,17 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 - İçerik denetimi ve derleme geçti. 584 çevrimdışı varlık 80.378.676 bayt tuttu. Dokuz dosyada 147 birim testi ve beş Chromium senaryosu geçti. [Ders ve kağıt bağlantıları](../tests/workshop-navigation.test.ts) · [Klavye ve çevrimdışı okuma](../tests/e2e/sense-pairs.spec.ts)
 - Dört çizim 320, 375, 430 ve 1360 pikselde yatay sayfa taşması olmadan açıldı. İkinci tarayıcı kontrolünde TYT-TUR-01–06 etkinlikleri ve altı çözümlü kağıt çevrimiçi ve çevrimdışı yeniden açıldı. Bir ölçümde kağıt beş saniyede hazır olmadı. Aynı derlemede yeniden yükleme ve notu okuma geçti. Uzak CI ve her iki canlı site için ayrı kabul gerekiyor.
 - Bağımsız incelemede bir teknenin denize açıldıktan sonra geri dönebileceği görüldü. Çizim artık yola çıkış anını açıklıyor. Çoğunluk yargısı, o an gerçekleşen olaya dayanıyor. Sözlükte ayraçlar iki yaprakta da okuma sırasına göre yer değiştiriyor. İki durum ilk denetimdeki testlere eklenip aynı girişlerden yeniden sınandı.
+
+### Anlatım, ses ve yapı
+
+[Arayüz](https://github.com/kaansavukduran/yksmania/pull/51) `0b2271e392b9e342ea6e988e28dc9efe89923d7f` ile [ilk dört etkinlik](https://github.com/kaansavukduran/yksmania/pull/52) `4512780e8fa1dd742723943e2b656633fd3543c1` bir arada sınandı. İkinci derlemede 80.379.207 bayt ve 584 önbellek varlığı ölçüldü. Menü, altı temada marka, kayıtlı konu konumu, yardım ve atölyeler için 10 Chromium senaryosu geçti.
+
+0.1115.2 adayında **Konu Anlatımı → TYT → Türkçe** altında şu üç konuya girip **Atölye** bölümünü aç.
+
+| Ders ve dayanak | Kopya Kağıdı | Etkileşim |
+| --- | --- | --- |
+| [Paragrafta anlatım biçimleri](anatomy/tyt-tur-08.md) | detail-277 | Örneği karşılaştırmayla değiştir. Yazarın amacının hangi cümlelerden anlaşıldığını bul. |
+| [Ses bilgisi](anatomy/tyt-tur-09.md) | detail-250 | “Kitabı” ve “kitapta” biçimlerinde değişen harfin ekin mi, sözcüğün mü parçası olduğunu gör. |
+| [Sözcükte yapı](anatomy/tyt-tur-10.md) | detail-251 | Davuldan davulcuya geç. “Davulcuları” biçimini iki cümlede karşılaştır. |
+
+13 Aralık 2026 yerel üretim denetiminde üç ders ve kağıt çevrimdışı yeniden açıldı. İçerik denetimi, 13 dosyada 327 birim testi, ilerleme tablosu ve üç Chromium senaryosu geçti. Çizimlerde 320, 375, 430 ve 1360 pikselde yatay taşma görülmedi. Derlemede 584 varlık ve 80.413.829 bayt ölçüldü. Bu üç etkinliğin iki canlı adreste doğrulanması ve ilgili kazanımların kalan çalışmaları açık.

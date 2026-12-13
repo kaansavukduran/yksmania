@@ -1,0 +1,28 @@
+.morpheme-strip {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.morpheme-strip figcaption, .morpheme-strip legend { font-weight: 650; }
+.morpheme-strip fieldset { margin: .65em 0; padding: 0; border: 0; min-width: 0; }
+.morpheme-strip legend { padding: 0; max-width: 100%; }
+.morpheme-strip .secondary {
+  min-height: 44px; max-width: 100%; white-space: normal;
+  margin: .3em .3em 0 0; padding: .4em .65em;
+}
+.morpheme-strip [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.morpheme-stage { display: block; width: 100%; height: auto; max-width: 27rem; margin: .75rem auto; }
+.morpheme-focus { transition: transform var(--dur-base) var(--ease-out); }
+.morpheme-reading { break-inside: avoid; }
+.morpheme-reading p { margin: .5em 0; }
+.morpheme-reading + .morpheme-reading { border-top: 1px solid var(--border); margin-top: 1em; }
+@media (prefers-reduced-motion: reduce) {
+  .morpheme-focus { transition: none; }
+}

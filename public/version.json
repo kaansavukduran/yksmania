@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.1",
+  "version": "0.1115.2",
   "channel": "alpha",
   "notes": {
-    "tr": "Atölye kısayoluyla dersin içindeki uygulamaya geç. İki cümlede bir sözcüğün anlamını karşılaştır, iskeledeki teknelerle çıkarım yap, paragrafı kapsayan başlığı seç ve yardımcı düşüncenin hangi cümleye dayandığını bul.",
-    "en": "Open a workshop from the lesson. Compare word meanings, test an inference at a pier, choose a heading that fits the passage and find which sentence supports a detail."
+    "tr": "Türkçe derslerinde bir paragrafın dayanağını değiştir, kitap ve anıt sözcüklerine ek getirip sesleri karşılaştır. Davuldan davulcuya geçerken hangi ekin yeni bir sözcük yaptığını gör. Üç etkinliğin çözümlü örnekleri Kopya Kağıtlarında da var.",
+    "en": "Change the evidence in a paragraph, compare how Turkish consonants respond to suffixes, and build words one suffix at a time. Each workshop has worked examples in the study sheets."
   }
 }

@@ -1,0 +1,52 @@
+.suffix-press {
+  min-inline-size: 0;
+  max-inline-size: 44rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+  container: suffix-press / inline-size;
+}
+.suffix-press figcaption { font-weight: 700; }
+.suffix-press fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: 0;
+  border: 0;
+  margin: .8em 0;
+  min-inline-size: 0;
+}
+.suffix-press legend { font-weight: 650; padding: 0; margin-block-end: .4em; }
+.suffix-press button {
+  max-width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.suffix-press button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.suffix-stick { display: block; inline-size: 100%; block-size: auto; margin-inline: auto; max-inline-size: 28rem; }
+.suffix-press [role="status"]:not(:empty) { margin-block-start: .8em; }
+.suffix-press table + p { margin-block-start: .75em; }
+.suffix-forms { font-size: 1.15em; text-align: center; }
+.suffix-worked { break-inside: avoid; margin-block-start: 1em; }
+.suffix-press table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.suffix-press :is(th,td,caption) { text-align: start; padding: .4em; }
+.suffix-press tr { border-block-end: 1px solid var(--border); }
+.suffix-press small { display: block; color: var(--muted); }
+.suffix-press u { font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.suffix-key { display: none; }
+@container suffix-press (max-width: 26em) {
+  .suffix-press table, .suffix-press caption, .suffix-press tbody, .suffix-press tr, .suffix-press th, .suffix-press td { display: block; width: auto; }
+  .suffix-press thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .suffix-press .suffix-key { display: block; font-size: .9em; }
+  .suffix-press tr { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .suffix-slide { transition: transform 220ms ease-out; }
+}
+@media print {
+  .suffix-stick { max-inline-size: 7cm; print-color-adjust: exact; }
+}

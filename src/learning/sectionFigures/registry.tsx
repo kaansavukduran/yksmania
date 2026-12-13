@@ -4,10 +4,14 @@ import IdiomComparison from "../IdiomComparisonFigure";
 import { idiomComparisonTitle } from "../idiomComparison";
 import InferenceScopeFigure from "../InferenceScopeFigure";
 import { inferenceScopeTitle } from "../inferenceScope";
+import PassageLayersFigure from "../PassageLayersFigure";
+import { passageLayersTitle } from "../passageLayers";
 import SensePairsFigure from "../SensePairsFigure";
 import { sensePairsTitle } from "../sensePairs";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
+import SuffixPressFigure from "../SuffixPressFigure";
+import { suffixPressTitle } from "../suffixPress";
 import ContourProfileFigure from "../ContourProfileFigure";
 import { contourProfileTitle } from "../contourProfile";
 import LensRailFigure from "../LensRailFigure";
@@ -475,6 +479,8 @@ import { chemistryFigures061TytLab } from "./chemistryFigures061TytLab";
 import { biologyFigures061TytLife } from "./biologyFigures061TytLife";
 import { biologyFigures061TytEnv } from "./biologyFigures061TytEnv";
 import { turkishFigures061Paragraph } from "./turkishFigures061Paragraph";
+import { morphemeTitle } from "../morphemeStrip";
+import MorphemeStripFigure from "../MorphemeStripFigure";
 import SupportClipsFigure from "../SupportClipsFigure";
 import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
@@ -1129,9 +1135,12 @@ export const sectionInteractiveTables: Record<string, Record<string, ComponentTy
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
   "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure, [sensePairsTitle]: SensePairsFigure },
+  "sozcukte-yapi": { [morphemeTitle]: MorphemeStripFigure },
   "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
+  "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
+  "ses-bilgisi": { [suffixPressTitle]: SuffixPressFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
   "mercekler": { [lensRailTitle]: LensRailFigure },
   "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
