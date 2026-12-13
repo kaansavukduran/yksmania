@@ -90,21 +90,21 @@ export function Courses({
   );
   return (
     <>
-      <header className="page-heading">
+      <header className="page-heading course-heading">
         <div>
           <h1>{t(mode === "theory" ? "courses" : "questions")}</h1>
+          <span className="small muted">
+            {mode === "theory"
+              ? `${contentCounts.officialHeadings} ana başlık · ${contentCounts.readyLessons} hazır anlatım`
+              : `${contentCounts.questionSets} soru seti · ${contentCounts.originalQuestions.toLocaleString("tr-TR")} özgün soru`}
+          </span>
         </div>
-        <span className="quiet-chip">
-          {mode === "theory"
-            ? `${contentCounts.officialHeadings} ana başlık · ${contentCounts.readyLessons} hazır anlatım`
-            : `${contentCounts.questionSets} soru seti · ${contentCounts.originalQuestions.toLocaleString("tr-TR")} özgün soru`}
-        </span>
         <StudyTimer />
       </header>
       <p className="lead muted">
         {t(mode === "theory" ? "theoryIntro" : "questionsIntro")}
       </p>
-      <div className="toolbar">
+      <div className="toolbar course-toolbar">
         <div className="segmented" aria-label={t("examChoice")}>
           {["TYT", "AYT"].map((x) => (
             <button

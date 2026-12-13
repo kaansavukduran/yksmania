@@ -11,6 +11,56 @@ test.use({ locale: "tr-TR", timezoneId: "Europe/Istanbul", storageState: { cooki
 const pager = (page: Page) => page.getByRole("navigation", { name: "Anlatım sayfaları" });
 const nextPage = (page: Page) => pager(page).getByRole("button", { name: "Sonraki sayfa", exact: true });
 
+test("the diagram sits beside the reading and follows it when space runs out", async ({ page }) => {
+  await page.setViewportSize({ width: 1360, height: 850 });
+  await page.goto("/#/lesson?id=nefron-isleyisi");
+  const scene = page.locator(".player-scene");
+  const diagram = scene.locator("> figure").first();
+  const paragraph = scene.locator("> p").first();
+  await expect(diagram).toBeVisible();
+  const text = (await paragraph.boundingBox())!;
+  const figure = (await diagram.boundingBox())!;
+  expect(figure.x).toBeGreaterThan(text.x + text.width);
+  expect(figure.y).toBeLessThan(text.y);
+  for (const width of [430, 375, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    const narrow = (await paragraph.boundingBox())!;
+    const drawing = (await diagram.boundingBox())!;
+    expect(drawing.y).toBeGreaterThanOrEqual(narrow.y + narrow.height);
+    expect(drawing.x + drawing.width).toBeLessThanOrEqual(width);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+});
+
+test("mobile navigation, focus mode and large text keep the study controls usable", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto("/#/courses");
+  const menu = page.getByRole("button", { name: "Menüyü aç" });
+  await menu.press("Enter");
+  await expect(page.locator('.sidebar [aria-current="page"]')).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(menu).toBeFocused();
+  await menu.press("Enter");
+  await page.keyboard.press("f");
+  await expect(page.getByRole("button", { name: "Odaktan çık" })).toBeVisible();
+  const ayt = page.getByRole("button", { name: "AYT", exact: true });
+  await ayt.click();
+  await expect(ayt).toHaveAttribute("aria-pressed", "true");
+  expect((await ayt.boundingBox())!.y).toBe((await page.getByRole("button", { name: "TYT", exact: true }).boundingBox())!.y);
+  await page.keyboard.press("Escape");
+  await page.getByRole("link", { name: "Ayarlar" }).click();
+  await page.getByLabel("Arayüz ölçeği %", { exact: true }).fill("150");
+  await page.getByLabel("Yalnızca yazı boyutu %", { exact: true }).fill("125");
+  await expect(page.locator(".save-status")).toContainText("Bu cihazda kaydedildi");
+  await page.setViewportSize({ width: 1024, height: 768 });
+  await menu.press("Enter");
+  await page.locator(".sidebar").getByRole("button", { name: "Konu Anlatımı" }).click();
+  await page.getByRole("button", { name: "Kum saati süre ayarları" }).click();
+  const panel = (await page.locator(".hourglass-menu").boundingBox())!;
+  expect(panel.x).toBeGreaterThanOrEqual(0);
+  expect(panel.x + panel.width).toBeLessThanOrEqual(1024);
+});
+
 async function openContents(page: Page, target: string) {
   const drawer = page.locator(".player-drawer");
   if (!(await drawer.evaluate((d) => (d as HTMLDetailsElement).open))) await drawer.locator("> summary").click();

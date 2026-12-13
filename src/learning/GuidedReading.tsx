@@ -531,9 +531,14 @@ export function GuidedReading({
                   <FigurePrompt guideId={guide.id} title={section.figureTitle ?? section.title} />
                 )
               )}
-              {section.paragraphs.map((paragraph, j) => (
-                <p key={j}>{typeset(paragraph)}</p>
-              ))}
+              {section.paragraphs.length > 0 && <p>{typeset(section.paragraphs[0])}</p>}
+              {section.paragraphs.length > 1 && (
+                <div className="player-detail">
+                  {section.paragraphs.slice(1).map((paragraph, j) => (
+                    <p key={j}>{typeset(paragraph)}</p>
+                  ))}
+                </div>
+              )}
               {section.table && (
                 <GuideTable title={section.title} table={section.table} idPrefix={`${prefix}-table-${i}`} />
               )}

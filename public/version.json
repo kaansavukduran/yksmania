@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.5",
+  "version": "0.1115.0",
   "channel": "alpha",
   "notes": {
-    "tr": "Deyimler ve atasözleri dersinde aynı olayı farklı sözlerle okuyabilir, anlamın nerede değiştiğini karşılaştırabilirsin. Çözümlü Kopya Kağıdı üç örneği bir araya getiriyor.",
-    "en": "Compare three passages using an idiom or proverb, a plain paraphrase and a different expression. The study sheet explains all three."
+    "tr": "Geniş ekranda açıklamayı okurken çizimi yanında inceleyebilirsin. Telefonda tek sütunda ilerle, üstteki ayar düğmesinden görünümü değiştir. Koyu temada seçili ders ve ana işlem turuncuyla belirginleşir.",
+    "en": "Read explanations alongside diagrams on wide screens. On phones, follow the lesson in one column and open settings from the top bar. Orange highlights the current section and primary action in dark mode."
   }
 }
