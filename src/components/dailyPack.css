@@ -347,6 +347,11 @@
     padding-inline: clamp(12px, 4vw, 1.4rem);
   }
 }
+@media (max-width: 360px) {
+  .today-pack .pack .primary {
+    padding-inline: min(0.35em, 3vw);
+  }
+}
 @media (max-width: 560px) {
   /* Telefonda önce paket ve düğme, Aion kartın altında. */
   .hero.today-pack {
