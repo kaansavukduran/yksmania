@@ -22,7 +22,10 @@ function Rail({ row, label, fill }: { row: Frame["top"]; label: string; fill: st
       return <g key={offset} className="rail-type" data-column={column}
         style={{ transform: "translate(" + x(column) + "px,58px)" }}>
         <rect x="-16" y="-22" width="32" height="44" rx="4" fill={fill} />
-        <path d="M-11 -17H11M-11 17H11" stroke="#405260" strokeWidth="1.5" />
+        <g stroke="#405260" strokeWidth="1.5">
+          <line x1="-11" x2="11" y1="-18" y2="-18" />
+          <line x1="-11" x2="11" y1="18" y2="18" />
+        </g>
         <text y="9" textAnchor="middle" fontWeight="700" fontSize="26" fill="#13263b">{row.digits[column]}</text>
       </g>;
     })}
