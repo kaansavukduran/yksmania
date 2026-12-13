@@ -33,6 +33,37 @@
   min-width: 0;
   flex: 1 1 12rem;
 }
+.workshop-nav {
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.workshop-nav > summary {
+  color: var(--highlight);
+  font-size: 0.9em;
+  font-weight: 650;
+  min-height: 44px;
+  padding: 0.65em 0.25em;
+  cursor: pointer;
+}
+.workshop-nav[open] {
+  flex-basis: 100%;
+}
+.workshop-nav > button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 0.75em;
+  border-block-start: 1px solid var(--border);
+  color: var(--text);
+}
+.workshop-nav > button svg {
+  flex: none;
+  color: var(--highlight);
+}
+@media print {
+  .workshop-nav { display: none; }
+}
 .player-drawer > summary,
 .player-info > summary {
   display: inline-flex;
@@ -91,7 +122,7 @@
   margin-block-end: 0.75rem;
 }
 .player-bar .journey-actions {
-  padding-block-start: 2px;
+  padding-block: 0.5rem;
 }
 .guide-progress.player-progress {
   position: static;
@@ -150,14 +181,50 @@
 .player-scene > h2 {
   margin-block-start: 0.25rem;
 }
+.guided-reader.is-player > .player-scene :is(.player-detail > p, .player-figure-prompt),
+.guided-reader.is-player > .player-scene > p:not(.page-turn) {
+  max-inline-size: 70ch;
+  color: var(--text);
+  line-height: 1.7;
+}
+.player-scene > .player-figure-prompt {
+  font-size: 0.95em;
+}
+/* Keep the initial explanation and the drawing together. Tables, recall
+   cards and secondary labs use the full reading width below the pair. */
+@media screen {
+  @container guided-reader (min-width: 60rem) {
+    .player-scene:has(> figure) {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-rows: auto auto auto 1fr;
+      align-items: start;
+      column-gap: clamp(1.5rem, 3cqi, 3rem);
+    }
+    .player-scene:has(> figure) > * {
+      grid-column: 1 / -1;
+      min-inline-size: 0;
+    }
+    .player-scene:has(> figure) > :is(h2, .player-predict, .player-figure-prompt, p:not(.page-turn), .player-detail) {
+      grid-column: 1;
+    }
+    .player-scene > figure:first-of-type {
+      grid-column: 2;
+      grid-row: 1 / 5;
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto 1.25rem;
+    }
+  }
+}
 .player-figure-prompt {
   display: flex;
   gap: 0.5rem;
   align-items: flex-start;
   margin: 0.5rem 0 1rem;
   padding: 0.6rem 0.8rem;
-  border-inline-start: 3px solid var(--accent);
-  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  border-inline-start: 3px solid var(--plot-blue);
+  background: color-mix(in srgb, var(--plot-blue) 9%, var(--surface));
   border-radius: 0 0.5rem 0.5rem 0;
   color: var(--text);
 }
@@ -167,7 +234,7 @@
 .player-figure-prompt svg {
   flex: none;
   margin-block-start: 0.2rem;
-  color: var(--accent);
+  color: var(--plot-blue);
 }
 /* Bölüm tahmini: bölüm metninden önce, kendi kartında. */
 .player-predict {

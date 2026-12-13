@@ -28,6 +28,7 @@ export default defineConfig({
             {
               // Co-locate adjacent content packs to reduce simultaneous startup requests.
               // The build-cache check enforces the size limit for every group.
+              debugName: "lesson-packs",
               name: (id) => {
                 const pack = id.match(
                   /[\\/]learning[\\/]forge(\d{3})[A-Z][^\\/]*\.ts$/,
@@ -62,6 +63,7 @@ export default defineConfig({
             },
             {
               // Subjects in the same exam share a download for solution guidance.
+              debugName: "solution-guidance",
               name: (id) => {
                 const pack = id.match(/[\\/]learning[\\/]guidance053[\\/]([a-z-]+)\.json$/);
                 return pack ? `guidance-${pack[1].split("-")[0]}` : null;
@@ -113,8 +115,8 @@ export default defineConfig({
         name: "ÖSYM Mania",
         short_name: "ÖSYM Mania",
         description: "Öğren, hatırla, keşfet.",
-        theme_color: "#15191f",
-        background_color: "#15191f",
+        theme_color: "#15161b",
+        background_color: "#15161b",
         display: "standalone",
         start_url: appBase,
         scope: appBase,

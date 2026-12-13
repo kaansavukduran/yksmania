@@ -1,0 +1,66 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { pyramidFoldTitle } from "../../src/learning/pyramidFold";
+import { xp } from "../../src/domain/scheduler";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+
+test.use({storageState:{cookies:[],origins:[]}});
+test("folds the pyramid, predicts both plane sections and reads their worked drawings offline", async ({page,context}) => {
+  test.setTimeout(120000);
+  await page.setViewportSize({width:320,height:900});
+  await prepare(page,true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=tyt-geo-piramitler-032");
+  await page.getByText("Araçlar ve içindekiler",{exact:true}).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open")===null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button",{name:pyramidFoldTitle,exact:true}).press("Enter");
+  const figure = page.locator(".pyramid-fold");
+  const button = (name: string) => figure.getByRole("button",{name,exact:true});
+  async function press(name: string) {
+    await button(name).press("Enter");
+    await expect(button(name)).toHaveAttribute("aria-pressed","true");
+  }
+  const audit = async () => {
+    expect(await figure.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+    const report = await new AxeBuilder({page}).include(".pyramid-fold").analyze();
+    expect(report.violations.filter(v=>v.impact==="serious" || v.impact==="critical")).toEqual([]);
+  };
+  await expect(button("Açınım")).toHaveAttribute("aria-pressed","true");
+  const firstFace = figure.locator('[data-face="0"]');
+  const flat = await firstFace.getAttribute("points");
+  await press("Yarı katla");
+  await expect(firstFace).not.toHaveAttribute("points",flat!);
+  await press("Piramidi kapat");
+  await expect(button("Tabana paralel")).toHaveAttribute("aria-pressed","true");
+  await expect(button("Kesiti aç")).toBeDisabled();
+  await press("Üçgen");
+  await button("Kesiti aç").press("Enter");
+  await expect(figure).toContainText("Kesitte 4 köşe var");
+  await expect(figure.getByRole("img",{name:/Kesite dik bakış: Kare/})).toBeVisible();
+  await expect(figure).toContainText("3 × 3 = 9 cm²");
+  await press("Tepeden dik");
+  await expect(button("Kesiti aç")).toBeDisabled();
+  await expect(figure).not.toContainText("3 × 3 = 9 cm²");
+  await press("Üçgen");
+  await button("Kesiti aç").press("Enter");
+  await expect(figure).toContainText("Tahminin kesitle örtüşüyor");
+  await expect(figure).toContainText("6 × 4 / 2 = 12 cm²");
+  await audit();
+  await press("Açınım");
+  await press("Piramidi kapat");
+  await expect(button("Kesiti aç")).toBeDisabled();
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-piramitler-032");
+  await expect(page.locator(".cheat-section .pyramid-fold")).toBeVisible();
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(figure.getByRole("button")).toHaveCount(0);
+  await expect(figure.getByRole("img",{name:/Kesite dik bakış/})).toHaveCount(2);
+  await expect(figure).toContainText("96 cm²");
+  await expect(figure).toContainText("9 cm²");
+  await expect(figure).toContainText("12 cm²");
+  await audit();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

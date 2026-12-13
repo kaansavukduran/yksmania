@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.19",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Sabun kalıplarını aynı yükseklikte kes. Yarım küre ve oyuk silindirde kesitlerin nasıl değiştiğini karşılaştırıp eşit hacmin nedenini keşfet.",
+    "en": "Move the cutting plane to compare disks and rings and find out why two differently shaped molds hold the same volume."
   }
 }
