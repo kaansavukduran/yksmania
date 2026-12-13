@@ -1,0 +1,11 @@
+.label-match { margin: 1em 0; min-width: 0; max-width: 39rem; overflow-wrap: anywhere; }
+.label-match figcaption { font-weight: 700; }
+.label-match svg { display: block; margin: .7em auto; width: 100%; max-width: 15rem; height: auto; }
+.label-match-keys { display: flex; gap: .5em; flex-wrap: wrap; align-items: center; justify-content: center; margin-block: .75em; }
+.label-match button { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.label-match button[aria-pressed=true] { text-decoration: underline; text-underline-offset: .15em; box-shadow: inset 0 0 0 2px currentColor; }
+.label-match-options, .label-match-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14em),1fr)); gap: .5em; }
+.label-match-pair > div { break-inside: avoid; }
+@media print {
+  .label-match svg { max-width: 6cm; print-color-adjust: exact; }
+}

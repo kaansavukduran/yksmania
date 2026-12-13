@@ -1,0 +1,15 @@
+.gas-records { max-inline-size: 48rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.gas-records :is(legend, figcaption) { padding: 0; margin-block-end: .55em; font-weight: 700; max-inline-size: 100%; }
+.gas-records fieldset { display: flex; flex-wrap: wrap; gap: .4em; min-inline-size: 0; padding: 0; margin: 0 0 .85em; border: 0; }
+.gas-records button { min-block-size: 44px; min-inline-size: min(44px, 100%); max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.gas-records button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.gas-records p { margin-block: .55em; }
+.gas-ledger { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); align-items: start; gap: .8em; margin-block-end: .8em; }
+.gas-ledger > div { break-inside: avoid; min-inline-size: 0; }
+.gas-ledger svg { display: block; width: 100%; height: auto; margin-inline: auto; max-width: 24rem; }
+.gas-ledger [aria-live] p { margin: 0 0 .65em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .gas-records[data-mode="lesson"] [data-record] { animation: gas-record-in .18s ease-out; }
+  @keyframes gas-record-in { from { opacity: .25; } to { opacity: 1; } }
+}
+@media print { .gas-ledger svg { max-width: 9cm; print-color-adjust: exact; } }

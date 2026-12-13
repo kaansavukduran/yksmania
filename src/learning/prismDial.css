@@ -1,0 +1,12 @@
+.prism-dial { max-inline-size: 52rem; min-inline-size: 0; margin: .8em 0; overflow-wrap: anywhere; }
+.prism-dial :is(figcaption, legend) { margin-block-end: .35em; font-weight: 700; }
+.prism-dial input[type="range"] { display: block; margin-inline: 0; box-sizing: border-box; max-inline-size: 24rem; inline-size: 100%; min-block-size: 44px; }
+.prism-dial fieldset { min-inline-size: 0; margin: .4em 0; padding: 0; border: 0; }
+.prism-dial button { max-inline-size: 100%; min-block-size: 44px; margin: .15em; white-space: normal; }
+.prism-dial [aria-pressed="true"] { text-decoration: underline; box-shadow: inset 0 0 0 2px currentColor; }
+.prism-dial svg { display: block; inline-size: min(100%, 25rem); block-size: auto; }
+.prism-dial p { margin-block: .45em; }
+.prism-dial-key { max-inline-size: 42em; }
+.prism-dial-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1em; }
+.prism-dial-pair > div { break-inside: avoid; min-inline-size: 0; }
+@media print { .prism-dial svg { max-inline-size: 8cm; print-color-adjust: exact; } }

@@ -2,8 +2,8 @@
    gelir; azaltılmış hareket ve data-motion="off" style.css'teki ortak kuralla
    bütün animasyonları durdurur. Giriş hareketi yalnız dikey ve opaklık. */
 .hero.today-pack {
-  --pack-muted: #bec5c8;
-  --pack-accent: #ffad94;
+  --pack-muted: #c4c6d1;
+  --pack-accent: #ff915c;
   --pack-line: rgb(255 255 255 / 0.14);
   min-height: 0;
   margin-bottom: var(--stack-gap);
@@ -18,7 +18,7 @@
   --pack-line: rgb(31 38 51 / 0.14);
 }
 .today-pack .hero-content {
-  padding: 1.6rem 1.8rem;
+  padding: 1.5rem;
   min-width: 0;
 }
 .today-pack .pack h2,
@@ -143,6 +143,8 @@
 .today-pack .pack .primary {
   width: 100%;
   margin-top: 0;
+  min-block-size: 3.25rem;
+  font-size: 1.05em;
 }
 .pack-complete p {
   margin: 0.2rem 0 0.4rem;
@@ -155,11 +157,42 @@
   max-width: 100%;
   flex-wrap: wrap;
 }
-.pack-foundations {
+.today-pack .pack-foundations {
   margin-top: 0.3rem;
+  flex-wrap: nowrap;
+  text-align: left;
+}
+.today-alternatives {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-top: 0.4rem;
+}
+.today-alternatives > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.today-alternatives .today-workshops,
+.today-alternatives .hero-story a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  max-width: 100%;
+  color: var(--pack-accent);
+  font-weight: 650;
+  text-underline-offset: 0.22em;
+}
+.today-workshops svg {
+  flex-shrink: 0;
 }
 .today-pack .hero-story {
-  margin: 0.4rem 0 0;
+  margin: 0;
+}
+.today-pack .hero-story a {
+  color: var(--pack-accent);
 }
 .today-pack .hero-story span {
   color: var(--pack-muted);
@@ -196,8 +229,8 @@
   gap: 0.55rem;
   padding: 0.75rem 0.85rem;
   border-radius: 0.7rem;
-  background: rgb(21 25 31 / 0.88);
-  color: #eeeae1;
+  background: rgb(21 22 27 / 0.94);
+  color: #f3f3f6;
   font-size: 0.86rem;
   line-height: 1.45;
   overflow-wrap: anywhere;
@@ -258,7 +291,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: #ffad94;
+  background: var(--pack-accent);
   transform-origin: left center;
 }
 
@@ -338,6 +371,11 @@
   .today-pack .hero-content {
     padding: 1.3rem;
     padding-inline: clamp(12px, 4vw, 1.4rem);
+  }
+}
+@media (max-width: 360px) {
+  .today-pack .pack .primary {
+    padding-inline: min(0.35em, 3vw);
   }
 }
 @media (max-width: 560px) {

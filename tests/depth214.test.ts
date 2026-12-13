@@ -1,3 +1,6 @@
+import { prismDialSupplement } from "../src/learning/prismDial";
+import { needleWalkSupplement } from "../src/learning/needleWalk";
+import { thermalSwitchSupplement } from "../src/learning/heatBench";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -142,12 +145,14 @@ describe("depth 0.214.0 TYT Fizik", () => {
           examples: [serialFilterExample],
         },
         supplement,
+        prismDialSupplement,
       ] : id === "miknatislar-ve-manyetik-alan" ? [
         supplement, magnetWorkedSupplement, ...magnetKindsSupplements, ...horseshoeSupplements,
         opposedMagnetSupplement, solenoidDensitySupplement, ...fieldExposureSupplements,
         ...electromagnetUseSupplements, ...earthFieldSupplements, ...magneticAnimalSupplements,
         compassBearingSupplement,
-      ] : [supplement, expansionWorkedSupplement];
+        needleWalkSupplement,
+      ] : [supplement, expansionWorkedSupplement, thermalSwitchSupplement];
       const workedFigure = id === "miknatislar-ve-manyetik-alan" ? magnetWorkedSupplement
         : id === "genlesme" ? expansionWorkedSupplement : undefined;
 

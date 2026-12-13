@@ -1,0 +1,47 @@
+.headline-frame {
+  min-inline-size: 0;
+  max-inline-size: 44rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.headline-frame figcaption { font-weight: 700; }
+.headline-frame ol { padding-inline-start: 1.55em; margin-block: .6em; }
+.headline-frame li {
+  border-inline-start: .18em solid transparent;
+  padding: .3em .5em;
+}
+.headline-frame li[data-covered="true"] {
+  border-color: var(--highlight);
+  background: var(--surface-2);
+}
+.headline-film { display: block; width: 100%; height: auto; margin-inline: auto; max-width: 32rem; }
+.headline-frame fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: 0;
+  border: 0;
+  margin: .8em 0;
+  min-inline-size: 0;
+}
+.headline-frame legend { font-weight: 650; padding: 0; margin-block-end: .4em; }
+.headline-frame button {
+  max-width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.headline-frame button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.headline-worked { margin-block-start: 1.25em; break-inside: avoid; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .headline-stop { transition: transform 220ms ease-out; }
+  :root[data-motion="on"] .headline-mask { transition: x 220ms ease-out, width 220ms ease-out; }
+}
+@media print {
+  .headline-film { max-inline-size: 9cm; print-color-adjust: exact; }
+}

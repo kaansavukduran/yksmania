@@ -1,0 +1,26 @@
+.sector-strip {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.sector-strip figcaption, .sector-strip legend { font-weight: 650; }
+.sector-strip fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.sector-strip legend { padding: 0; max-width: 100%; }
+.sector-strip .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.sector-strip [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.sector-strip label { display: block; margin-top: .5em; }
+.sector-strip input { display:block; min-width:0; width:100%; min-height:44px; margin:0; }
+.sector-strip p { margin:.5em 0; }
+.sector-strip svg { display:block; width:100%; max-width:25rem; height:auto; margin:.5em auto; }
+.sector-strip .strip-reading { break-inside:avoid; }
