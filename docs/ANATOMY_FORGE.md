@@ -1,5 +1,14 @@
 # Anatomy ile ünite geliştirme planı
 
+## 0.1115.27 · Kümeler, alan ve hikâyede yardım
+
+[Alan](https://yksmania.pages.dev/#/lesson?id=alan-donusumleri) ve [kümeler](https://yksmania.pages.dev/#/lesson?id=kumeler) derslerinin soru bölümünde sırasıyla 1–5 ile 5, 6 ve 9. kartlar. Bu adresler ders rotasıdır. Yeni içeriğin canlı kabulü bekliyor.
+
+- Sekiz özgün kartta soru, ipucu ve çözüm adımları ayrı şekillere bağlandı. [Envanter](KONU_KAPSAMI.md) 6.864 kartta 147 soru şekli, 149 soruya özel ipucu şekli ve 131 görsel çözüm gösteriyor. Bunlar PDF aktarım sayıları değildir.
+- Alanın ilk ve kümelerin beşinci sorusunda çözümden sonra tepeyi veya ortak eleman sayısını değiştir. Asıl soru sabit kalır. Dışarı düşen dikme örneğinde sağ kenar kadrajdan çıkıyordu. Sekiz şeklin sınırlarını [birim testi](../tests/area-set-figures.test.ts) denetliyor.
+- [Hikâye ve ders testi](../tests/e2e/visual-transfer.spec.ts) dört görevde çevrimdışı yardımı, Parantez İsyanı’nda başarısız kayıt sonrası yeniden denemeyi ve iki derste puansız keşfi denetliyor. Bu yardım 535 bölümün dördünde var. Diğer bölümler ayrı içerik incelemesi bekliyor.
+- Önceki adayda Kopya Kağıdı çözümü kapalıyken yüklenen büret çizimi artık çözüm açılınca yükleniyor. İyonlaşma enerjisi dersinde yeni bölümün başlığı ve dokuz bölüm doğrulanıyor. Arama denetimi aynı adla açılan ikinci arama alanına yazmadan önce Sorular başlığını bekliyor. Uzak arama hatası yerelde yeniden üretilemedi.
+
 ## Başlangıç
 
 PR #45 ders oynatıcısını, Akademi yolunu ve üç yeni AYT konusunu getiriyor. Adayı gerçek ders sayfasında doğrula, gerekli denetimlerden geçen sürümü ana dala al, sonra iki üretim adresinde dersin açıldığını ve beklenen sürümün geldiğini ayrı ayrı kaydet. Yeni sahneleri bu yayını izleyen küçük içerik gruplarında geliştir. [PR #45](https://github.com/kaansavukduran/yksmania/pull/45) · [Yayın düzeni](../LORE/OPS.md)

@@ -1,3 +1,4 @@
+import { StoryHelp } from "./academy/StoryHelp";
 import { lazy, Suspense, useEffect, useId, useRef, useState, type CSSProperties } from "react";
 import { Check, List, RotateCcw, Route, Target } from "lucide-react";
 import { Aion, type AionCue } from "../components/Aion";
@@ -393,6 +394,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                 );
               })}
             </fieldset>
+            <StoryHelp key={round} episode={episode} busy={saving} />
             <p role="status">
               {checked && selected && (
                 <>
@@ -442,7 +444,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
                   }));
                   if (correct) {
                     // İlk denemede doğru: yalnız bu oturumda rozet olarak görünür.
-                    if (round === 0) roadMemory.firstTry.add(episode.id);
+                    if (round === 0 && !stored?.assisted) roadMemory.firstTry.add(episode.id);
                     else roadMemory.firstTry.delete(episode.id);
                   } else {
                     // Şıklar kilitlenir; geri bildirim okunduktan sonra odak
@@ -461,7 +463,7 @@ function AcademyEpisode({ episode }: { episode: Episode }) {
             <p>
               <strong>Hikâye bölümü tamamlandı.</strong>
             </p>
-            {roadMemory.firstTry.has(episode.id) && (
+            {!stored?.assisted && roadMemory.firstTry.has(episode.id) && (
               <p className="academy-badge">
                 <Target size={16} aria-hidden="true" />
                 İlk denemede

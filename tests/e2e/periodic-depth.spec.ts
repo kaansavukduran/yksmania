@@ -15,7 +15,12 @@ test("four new lessons expose explanations, actual changing models and saved off
   await page.goto("/");
   for (const id of ids) {
     await page.goto("/#/lesson?id=" + id);
-    await expectGuideSections(page, id === "iyonlasma-enerjisi" ? 8 : 7);
+    await expectGuideSections(page, id === "iyonlasma-enerjisi" ? 9 : 7);
+    if (id === "iyonlasma-enerjisi") {
+      await expect(page.locator(".guide-contents details button").filter({
+        hasText: "Hangi atom ilk elektronunu bırakabilir?",
+      })).toHaveCount(1);
+    }
     const lab = page.locator(".periodic-comparison");
     await expect(lab).toBeVisible();
     const first = await lab.getByLabel("İncelenecek durum").inputValue();

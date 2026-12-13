@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.26",
+  "version": "0.1115.27",
   "channel": "alpha",
   "notes": {
-    "tr": "Telefonda Bugün ekranında Aion artık seri ve seviye kutusunun sağında duruyor. Sola, kendi mesajına doğru bakıyor.",
-    "en": "On phones, Aion now stands on the right of the streak and level panel on Today, looking left toward the message."
+    "tr": "Kümeler ve alan sorularında şekli incele, çözümden sonra değerleri değiştir. Dört hikâye görevinde ipucunu ve çözüm adımlarını ayrı ayrı açabilirsin.",
+    "en": "Explore sets and area with diagrams and test a change after the solution. Four story challenges now offer separate hints and guided visual solutions."
   }
 }

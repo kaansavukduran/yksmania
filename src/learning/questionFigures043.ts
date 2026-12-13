@@ -1,3 +1,4 @@
+import { areaSetCards } from "./areaSetFigures";
 import { ottomanCampaignQuestionFigures } from "./ottomanCampaignQuestionFigures";
 import { portActivitySource, portEvidenceFigures, portEvidenceQuestion } from "./ottomanPortEvidence";
 import { fleetAndArmyFigures, fleetAndArmyQuestion, fleetAndArmySource } from "./ottomanFleetAndArmyEvidence";
@@ -607,6 +608,14 @@ const rightTriangleOptionFigures = ["6, 8, 11", "7, 8, 10", "8, 15, 17", "4, 5, 
 
 const mebiPhysicsSource = "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/a9ec5005-1c27-40c1-a956-945e59380bfc/pdf.pdf";
 const bindings = new Map<string, FigureBinding>([
+  ["area-1", { stemRevision: "13cca649366d5a", helpRevision: "0f53e78f9f32b2", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-1"] }],
+  ["area-2", { stemRevision: "11e93ed4742dd8", helpRevision: "03b6819f70d641", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-2"] }],
+  ["area-3", { stemRevision: "0f03958ef0bb0d", helpRevision: "1954b9a94d0667", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-3"] }],
+  ["area-4", { stemRevision: "031cf35afcfeed", helpRevision: "113a22b7995a7a", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-4"] }],
+  ["area-5", { stemRevision: "16c8cd566b3db4", helpRevision: "1ba294fcfc4758", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Üçgen ve paralelkenarda alan", figures: areaSetCards["area-5"] }],
+  ["kumeler-014-5", { stemRevision: "168e1142e9cff5", helpRevision: "1f534fabec6ba1", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Kümeler", figures: areaSetCards["kumeler-014-5"] }],
+  ["kumeler-014-6", { stemRevision: "005ce278eaab07", helpRevision: "0962bd8e6c59e7", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Kümeler", figures: areaSetCards["kumeler-014-6"] }],
+  ["kumeler-014-9", { stemRevision: "134db6ac95d6e6", helpRevision: "1ca12d68135419", title: "Özgün öğretim sorusu", pageLabel: "TYT", itemLabel: "Kümeler", figures: areaSetCards["kumeler-014-9"] }],
   ["golge-yari-golge-q1", {
     stemRevision: "1158e49fe79d36",
     helpRevision: "0c3acc3cbd8ac9",

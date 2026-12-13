@@ -36,6 +36,10 @@ test("seats distinct and identical puppets and verifies the remaining orders off
       const row = Array.from({ length: slots }, (_, i) => prefix[i] || "");
       await expect(img.locator("[data-seat]")).toHaveText(row.map((letter, i) => letter + (i + 1)));
       await expect(img).toHaveAccessibleName(new RegExp("koltuklar " + row.map(s => s || "boş").join(", ")));
+      if (title === guestRowTitle && !prefix) {
+        await expect(stage.locator(".puppet-choices strong")).toHaveText(["B", "C", "D"]);
+        await expect(stage.getByRole("button", { name: /^A\b/ })).toHaveCount(0);
+      }
       expect(await stage.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
     };
     if (title === firstRowTitle) {

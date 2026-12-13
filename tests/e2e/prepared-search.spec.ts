@@ -19,6 +19,9 @@ test("search separates question-only packs from theory and exposes the newly pre
     page.getByText("Bu aramada konu bulunamadı.", { exact: true }),
   ).toBeVisible();
   await nav("Sorular");
+  await expect(
+    page.getByRole("heading", { name: "Sorular", level: 1, exact: true }),
+  ).toBeVisible();
   await page
     .getByRole("textbox", { name: "Ders veya konu ara", exact: true })
     .fill("Birinci dereceden denklemler:");
