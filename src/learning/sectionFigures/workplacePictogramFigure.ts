@@ -11,7 +11,7 @@ import { workplacePictograms, workplacePictogramsSource } from "../workplacePict
 import { txt, v, type FigureDef } from "./figureKit";
 import { pad } from "./physicsFigures058Kit";
 
-const images = {
+export const workplaceImages = {
   GHS01: bomb,
   GHS02: flame,
   GHS03: oxidizer,
@@ -33,7 +33,7 @@ export const workplacePictogramFigure: FigureDef = {
     const { code, name, shape, meaning, sample } = workplacePictograms[step];
     return {
       els: [
-        { k: "image", a: v(2.65, 0.69), b: v(5.35, 3.39), src: images[code] },
+        { k: "image", a: v(2.65, 0.69), b: v(5.35, 3.39), src: workplaceImages[code] },
         txt(v(4, 0.22), code, "c", { bold: true }),
         ...pad(0, 3.75, 8, -0.1),
       ],

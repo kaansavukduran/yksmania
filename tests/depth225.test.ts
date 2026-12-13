@@ -1,3 +1,4 @@
+import { gasRecordsSupplement } from "../src/learning/gasRecords";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -59,13 +60,17 @@ describe("TYT Kimya depth 0.225", () => {
       expect(sectionFigureGuideIds, id).toContain(id);
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const workshop = id === "simyadan-kimyaya" ? gasRecordsSupplement : undefined;
+      const later = workshop ? [workshop.title] : [];
+      const orderedExamples = [...examples, ...(workshop?.examples ?? [])];
+      expect(shown.sections.slice(-1 - later.length).map(s => s.title)).toEqual([added.title, ...later]);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      const appended = [...(relatedSections[id] ?? []), added.title];
+      const appended = [...(relatedSections[id] ?? []), added.title, ...later];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appended);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const last = shown.sections.at(-1 - later.length)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -75,21 +80,20 @@ describe("TYT Kimya depth 0.225", () => {
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(-orderedExamples.length)).toEqual(orderedExamples);
       expect(shown.examples.slice(0, raw.examples.length).map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
       expect(shown.examples).toHaveLength(raw.examples.length + (theorySupplements[id] ?? []).reduce((n, s) => n + (s.examples?.length ?? 0), 0));
-      // Earlier supplements of the lesson stay; the new one is last.
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(theorySupplements[id]!.at(-1 - later.length)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      const sheetSection = sheet.sections.at(-1 - later.length)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheetText(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-orderedExamples.length).map(({ title }) => title)).toEqual(orderedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-orderedExamples.length)).toEqual(orderedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const field of [example.title, example.prompt, example.strategy, example.answer, example.check, example.pitfall]) expect(field.trim().length).toBeGreaterThan(10);
@@ -115,6 +119,7 @@ describe("TYT Kimya depth 0.225", () => {
       "Kütleyi hangi sistemde ölçtüğünü belirle",
       ...portraitTitles,
       historySupplement225.title,
+      gasRecordsSupplement.title,
     ]);
     expect(theorySupplements["sembolik-dil"]!.map(({ title }) => title)).toEqual([
       "Alt indis, parantez ve katsayının görevi",

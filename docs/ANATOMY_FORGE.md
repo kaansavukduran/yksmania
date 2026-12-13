@@ -462,3 +462,9 @@ Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç
 - Prizma sürgüsü 270 pikselde 2 piksel taşıyordu. Kenar payı düzeltildi. Dört kukla düğmesinin erişilebilir adı görünür metniyle eşleştirildi. 115 bağlantı, koyu normal ve açık büyük yazı koşullarında tekrar tarandı. 230 görünümde aynı denetimler temiz. Beş dosyada 4.437 odaklı test ve 14 tarayıcı senaryosu geçti. 587 dosyalık web paketi üretildi. Uzak CI ve iki üretim yayını bekliyor.
 
 - Tam yerel koşuda 9.695 test geçti. İki eski test örnek ve grafik sırasının sonuna yeni etkinlikleri katmıyordu. Önceki bütün örnek, çözüm adımı ve grafik denetimlerini koruyarak son sıralarına yeni kayıtları ekledik. Aynı iki dosyayla iki ilgili atölye yeniden sınandı, 10 test geçti. Bu tekrar tam koşu yerine sayılmaz.
+
+### TYT-KIM-01–06 · 0.1115.23 adayı
+
+- Bugün ekranında **Atölye bul** doğrudan filtrelenmiş ders listesine gider. Normal giriş ayrı kalır. Çevrimdışı arayıp bir derse girme, geri dönüşte seçimi koruma ve filtreyi kaldırma sınandı. Yeni ana ekranın 320, 375, 430 ve 1280 piksel, yedi görünüm ve iki ölçek birleşiminde 56 yerleşim kontrolü geçti.
+- Altı konuya gözlem kayıtları, tehlike simgeleri, hidrojen çizgileri, iyonlaşma, molekül çiftleri ve atom takibi eklendi. Kayıt gizliyken demir adıyla kütlesinin ayrımı, sıfır enerjili foton sınırı ve polar bağda elektron yoğunluğu bağımsız incelemede düzeltildi. Kaynak ve sınırlar [01](anatomy/tyt-kim-01.md), [02](anatomy/tyt-kim-02.md), [03](anatomy/tyt-kim-03.md), [04](anatomy/tyt-kim-04.md), [05](anatomy/tyt-kim-05.md), [06](anatomy/tyt-kim-06.md) kayıtlarında.
+- İki sürgünün dar ekran taşması, tayfın kenar boşluğu ve şema etiketi denetimi düzeltildi. Aynı denetimler son sürümde geçti. 19 dosyada 4.525 odaklı test, 11 tarayıcı akışı ve altı etkinlikte üç genişlikte çizim denetimi. Check ve derleme geçti. 586 dosya, 81.223.608 bayt. Tam uzak testler ve iki yayın bekliyor. Bu ölçüm PDF tamlık sayacı değildir.

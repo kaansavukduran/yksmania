@@ -54,6 +54,7 @@ const messages: Record<string, string> = {
   offlinePending: "Çevrimdışı hazırlık tamamlanmadı",
   search: "Ders veya konu ara",
   alternateWorkshops: "Aramanla eşleşen {exam} atölyeleri",
+  findWorkshop: "Atölye bul",
   workshopsOnly: "Atölyeli konular",
   tryWorkshop: "Atölyede dene",
   compareWorkshop: "Kopya Kağıdı ile karşılaştır",

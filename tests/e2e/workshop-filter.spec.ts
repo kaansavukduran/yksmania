@@ -91,3 +91,30 @@ test("TYT ekranında AYT atölyesi bulunur, geri dönünce arama ve odak korunur
   await expect(result).toHaveCount(0);
   expect(learning(await storage(page))).toEqual(learning(before));
 });
+
+test("Bugünden atölyelere çevrimdışı geç, filtreyi kapat ve geri gel", async ({ page, context }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 840 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/today");
+  const link = page.getByRole("link", { name: "Atölye bul", exact: true });
+  await expect(link).toHaveAttribute("href", "#/courses?workshops=1");
+  await expect(page.locator("html")).toHaveJSProperty("scrollWidth", 320);
+  await link.press("Enter");
+  const filter = page.getByRole("checkbox", { name: "Atölyeli konular" });
+  await expect(filter).toBeChecked();
+  await page.getByRole("textbox").fill("Lavoisier");
+  await page.getByRole("link", { name: "Lavoisier’nin üç kaydını karşılaştır" }).press("Enter");
+  await expect(page.locator(".gas-records")).toBeVisible();
+  await page.goBack();
+  await expect(filter).toBeChecked();
+  await expect(page.getByRole("textbox")).toHaveValue("Lavoisier");
+  await filter.press("Space");
+  await expect(filter).not.toBeChecked();
+  await page.goto("./#/courses");
+  await expect(filter).not.toBeChecked();
+  await expect(page.getByRole("textbox")).toHaveValue("");
+  expect(learning(await storage(page))).toEqual(learning(before));
+});

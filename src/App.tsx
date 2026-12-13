@@ -606,6 +606,8 @@ export default function App() {
             <Foundations key={route} route={route} navigate={navigate} />
           ) : path === "/courses" ? (
             <Courses
+              key={route}
+              showWorkshops={new URLSearchParams(route.split("?")[1]).get("workshops") === "1"}
               start={(l) => {
                 void start(l);
               }}

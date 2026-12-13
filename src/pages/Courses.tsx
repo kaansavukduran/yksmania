@@ -44,7 +44,9 @@ const sharedCountingTopics = [
 export function Courses({
   start,
   mode = "theory",
+  showWorkshops = false,
 }: {
+  showWorkshops?: boolean;
   start: (l: Lesson) => void;
   mode?: "theory" | "questions";
 }) {
@@ -53,7 +55,7 @@ export function Courses({
   const back = saved?.mode === mode ? saved : undefined;
   const [exam, setExam] = useState(back?.exam === "AYT" ? "AYT" : "TYT");
   const [search, setSearch] = useState<string>(typeof back?.search === "string" ? back.search : "");
-  const [filterWorkshops, setFilterWorkshops] = useState(back?.filterWorkshops === true);
+  const [filterWorkshops, setFilterWorkshops] = useState(back ? back.filterWorkshops === true : showWorkshops);
   const workshopsOnly = mode === "theory" && filterWorkshops;
   const [open, setOpen] = useState<string | null>(typeof back?.open === "string" ? back.open : null);
   // Remember only this browser history entry. A fresh visit to the catalogue

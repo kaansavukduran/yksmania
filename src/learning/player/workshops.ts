@@ -1,3 +1,9 @@
+import { atomTrailTitle } from "../atomTrail";
+import { pairLoupeTitle } from "../pairLoupe";
+import { ionizationGateTitle } from "../ionizationGate";
+import { hydrogenRulerTitle } from "../hydrogenRuler";
+import { labelMatchTitle } from "../labelMatch";
+import { gasRecordsTitle } from "../gasRecords";
 import { mirrorSeatTitle } from "../mirrorSeat";
 import { prismDialTitle } from "../prismDial";
 import { screenProbeTitle } from "../screenProbe";
@@ -200,6 +206,12 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "golge-yari-golge": [screenProbeTitle],
   "prizmalar-renkler": [prismDialTitle],
   "duzlem-ayna": [mirrorSeatTitle],
+  "simyadan-kimyaya": [gasRecordsTitle],
+  "kimya-guvenlik": [labelMatchTitle],
+  "atom-modelleri": [hydrogenRulerTitle],
+  "iyonlasma-enerjisi": [ionizationGateTitle],
+  "zayif-etkilesimler": [pairLoupeTitle],
+  "fiziksel-kimyasal-degisimler": [atomTrailTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

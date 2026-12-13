@@ -1,3 +1,4 @@
+import { pairLoupeSupplement } from "./pairLoupe";
 import { waterGatesSupplement, signalGatesSupplement } from "./waveGates";
 import { mirrorSeatSupplement } from "./mirrorSeat";
 import { heatBridgeNote } from "./heatBridge";
@@ -402,6 +403,7 @@ import { depth211Supplements } from "./depth211";
 import { geometryDepth203Supplements, sectorSupplement203 } from "./geometryDepth203";
 import { equilateralDistancesSupplement } from "./equilateralDistances330";
 import { halfTurnTrigonometrySupplement } from "./halfTurnTrigonometry331";
+import { ionizationGateSupplement } from "./ionizationGate";
 import { enzymeTemperatureSupplement } from "./enzymeTemperature333";
 import { kayseriClimateSupplement, mgmClimateSupplement, seasonalClimateSupplement } from "./mgmClimateNormals334";
 import { rightTriangleProofSupplements } from "./rightTriangleProof337";
@@ -437,6 +439,7 @@ import { depth207Supplements } from "./depth207";
 import { chainSupplement208, depth208Supplements, placeValueSupplement208, wordSupplement208 } from "./depth208";
 import { depth209Supplements } from "./depth209";
 import { depth217Supplements } from "./depth217";
+import { hydrogenRulerSupplement } from "./hydrogenRuler";
 import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplement } from "./depth220";
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
@@ -609,6 +612,7 @@ import { mebiIonicNameSupplements } from "./mebiIonicNames";
 import { hydrideBoilingSupplement } from "./mebiHydrideBoiling";
 import { hydrogenDonorSupplement } from "./mebiHydrogenDonors";
 import { mebiChangeSupplements } from "./mebiChangeExamples";
+import { atomTrailSupplement } from "./atomTrail";
 import { mebiAirSupplements } from "./mebiAirDistillation";
 import { phaseParticleSupplement } from "./mebiPhysicalStates";
 import { phaseApplicationsSupplement } from "./mebiPhaseApplications";
@@ -634,10 +638,12 @@ import { cosmeticLabelTitle, cosmeticRolesTable, medicineExample, medicineFormsT
 import { foodLabelComparisonTitle, foodProcessingTable, foodProcessingTitle, oilAppearanceTitle, oilHandlingExample, oilHandlingTable, oilOxidationTitle } from "./mebiFoodAndOil";
 import { chemistryPeriodTable, chemistryPeriodTitle, historicalCraftsTable, historicalCraftsTitle, historicalTransitionTable, scienceEvidenceExample, scienceEvidenceTitle } from "./mebiChemistryHistory";
 import { chemistryPortraitSupplements } from "./chemistryHistoryPortraits";
+import { gasRecordsSupplement } from "./gasRecords";
 import { analyticalBranchesTable, analyticalBranchesTitle, flameAnalysisTitle } from "./disciplineBranches";
 import { chemistryProfessionsTable, chemistryProfessionsTitle, industryFieldsTable, industryFieldsTitle, industryWaterExample } from "./industryFields";
 import { goldSignsTable, goldSignTitle, matterTreeTitle, pureMatterTable, pureMatterTitle, pureWaterMassExample } from "./symbolHistoryAndMatter";
 import { labSafetyExample, labSafetyStagesTable, labSafetyStagesTitle } from "./schoolLabSafety";
+import { labelMatchNote } from "./labelMatch";
 import { workplacePictogramsTable, workplacePictogramsTitle } from "./workplacePictograms";
 import { labSignRolesTable, labSignRolesTitle } from "./labSignRoles";
 import { ecosystemContextTable, ecosystemContextTitle, healthContextTable, healthContextTitle, sodiumAndSaltExample } from "./substanceContext";
@@ -1598,6 +1604,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth218Supplements,
   ...depth219Supplements,
   ...depth220Supplements,
+  "zayif-etkilesimler": [...depth220Supplements["zayif-etkilesimler"], pairLoupeSupplement],
   "iyonik-bag-ve-guclu-etkilesimler": [...depth220Supplements["iyonik-bag-ve-guclu-etkilesimler"], ionicTransferSupplement, naclCellSupplement],
   "iyonik-bilesik-adlandirma": [...depth220Supplements["iyonik-bilesik-adlandirma"], ...mebiIonicNameSupplements],
   "kovalent-adlandirma-metalik-bag": [...depth220Supplements["kovalent-adlandirma-metalik-bag"], covalentPrefixSupplement, mebiCovalentNamesSupplement],
@@ -1674,7 +1681,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth223Supplements,
   "katilar-viskozite": [...depth223Supplements["katilar-viskozite"], ...crystalPhotoSupplements],
   "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
-  "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements],
+  "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements, atomTrailSupplement],
   ...depth224Supplements,
   "cozelti-derisimi": [{
     title: comparedSolutionsTitle,
@@ -2800,7 +2807,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: ionizationSourceTable,
     examples: [ionizationSourceExample],
     appendSection: true,
-  }],
+  }, ionizationGateSupplement],
   "lipitler": [{
     title: "Fosfolipitte iki farklı uç",
     figureTitle: "Fosfolipitte iki farklı uç",
@@ -2837,7 +2844,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "C→A: bir geçiş, 8 birim. C→B→A: iki geçiş, 4+4=8 birim. Yolu değiştirince geçiş sayısı değişir, toplam fark aynı kalır.",
     appendSection: true,
-  }, atomModelSupplement210],
+  }, atomModelSupplement210, hydrogenRulerSupplement],
   "karbohidratlar": [{
     title: "Glikozun toplam miktarı ile artışını ayır",
     figureTitle: "Glikozun toplam miktarı ile artışını ayır",
@@ -2928,7 +2935,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "İlk okuma 2,0 mL ve son okuma 7,5 mL ise fark 5,5 mL. Aynı aletten okunmuş iki ölçek değeri gerekir.",
     appendSection: true,
-  }, pictogramSupplement210],
+  }, pictogramSupplement210, labelMatchNote],
   "su-asit-baz-tuz": [{
     title: "Eşit enerjide iki sıvının sıcaklık artışını karşılaştır",
     figureTitle: "Eşit enerjide iki sıvının sıcaklık artışını karşılaştır",
@@ -3143,7 +3150,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
-  }, ...chemistryPortraitSupplements, historySupplement225],
+  }, ...chemistryPortraitSupplements, historySupplement225, gasRecordsSupplement],
   "canli-ozellikleri": [{
     title: "İki farklı sınıflama ekseni",
     figureTitle: "İki farklı sınıflama ekseni",

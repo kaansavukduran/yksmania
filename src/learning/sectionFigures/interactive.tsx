@@ -1,3 +1,15 @@
+import AtomTrailFigure from "../AtomTrailFigure";
+import { atomTrailTitle } from "../atomTrail";
+import PairLoupeFigure from "../PairLoupeFigure";
+import { pairLoupeTitle } from "../pairLoupe";
+import { IonizationGateFigure } from "../IonizationGateFigure";
+import { ionizationGateTitle } from "../ionizationGate";
+import HydrogenRulerFigure from "../HydrogenRulerFigure";
+import { hydrogenRulerTitle } from "../hydrogenRuler";
+import LabelMatchFigure from "../LabelMatchFigure";
+import { labelMatchTitle } from "../labelMatch";
+import GasRecordsFigure from "../GasRecordsFigure";
+import { gasRecordsTitle } from "../gasRecords";
 import MirrorSeatFigure from "../MirrorSeatFigure";
 import { mirrorSeatTitle } from "../mirrorSeat";
 import PrismDialFigure from "../PrismDialFigure";
@@ -197,6 +209,12 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "fiziksel-kimyasal-degisimler": { [atomTrailTitle]: AtomTrailFigure },
+  "zayif-etkilesimler": { [pairLoupeTitle]: PairLoupeFigure },
+  "iyonlasma-enerjisi": { [ionizationGateTitle]: IonizationGateFigure },
+  "atom-modelleri": { [hydrogenRulerTitle]: HydrogenRulerFigure },
+  "kimya-guvenlik": { [labelMatchTitle]: LabelMatchFigure },
+  "simyadan-kimyaya": { [gasRecordsTitle]: GasRecordsFigure },
   "duzlem-ayna": { [mirrorSeatTitle]: MirrorSeatFigure },
   "prizmalar-renkler": { [prismDialTitle]: PrismDialFigure },
   "golge-yari-golge": { [screenProbeTitle]: ScreenProbeFigure },

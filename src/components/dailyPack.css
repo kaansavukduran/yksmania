@@ -162,8 +162,34 @@
   flex-wrap: nowrap;
   text-align: left;
 }
+.today-alternatives {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-top: 0.4rem;
+}
+.today-alternatives > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.today-alternatives .today-workshops,
+.today-alternatives .hero-story a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  max-width: 100%;
+  color: var(--pack-accent);
+  font-weight: 650;
+  text-underline-offset: 0.22em;
+}
+.today-workshops svg {
+  flex-shrink: 0;
+}
 .today-pack .hero-story {
-  margin: 0.4rem 0 0;
+  margin: 0;
 }
 .today-pack .hero-story a {
   color: var(--pack-accent);

@@ -1,0 +1,72 @@
+.ionization-gate {
+  max-width: 42rem;
+  margin: 1rem auto;
+  padding: clamp(0.55rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.ionization-gate figcaption,
+.ionization-gate legend {
+  font-weight: 700;
+}
+.ionization-gate svg {
+  display: block;
+  width: 100%;
+  max-width: 27rem;
+  height: auto;
+  margin: 0.8rem auto;
+}
+.ionization-gate p {
+  margin: 0.65rem 0;
+}
+.ionization-gate fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0.75rem 0;
+}
+.ionization-gate legend,
+.ionization-gate label {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.5rem;
+}
+.ionization-gate input,
+.ionization-gate select {
+  min-height: 44px;
+  display: block;
+  max-width: 100%;
+}
+.ionization-gate input {
+  width: 100%;
+  margin: 0;
+}
+.ionization-gate .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  padding: 0.35rem 0.6rem;
+  white-space: normal;
+}
+.ionization-gate [aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  border-color: var(--highlight);
+}
+.ionization-gate table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ionization-gate caption,
+.ionization-gate th,
+.ionization-gate td {
+  text-align: start;
+}
+.ionization-gate th,
+.ionization-gate td {
+  padding: 0.2em;
+  border-bottom: 1px solid var(--border);
+}

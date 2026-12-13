@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, Check, ChevronDown, Sprout } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Search, Sprout } from "lucide-react";
 import { useApp } from "../store";
 import { contentCounts } from "../domain/counts";
 import { lessonById, subjects } from "../domain/content";
@@ -101,14 +101,19 @@ export function Today({
               navigate={navigate}
             />
           )}
-          {story && (
-            <p className="hero-story">
-              <a href={academyEpisodeHref(story.episode.id)}>
-                {story.resumed ? "Aion’la hikâyeye devam et" : "Aion’la hikâyeye başla"}
-              </a>
-              <span>{story.episode.title}</span>
-            </p>
-          )}
+          <div className="today-alternatives">
+            {story && (
+              <p className="hero-story">
+                <a href={academyEpisodeHref(story.episode.id)}>
+                  {story.resumed ? "Aion’la hikâyeye devam et" : "Aion’la hikâyeye başla"}
+                </a>
+                <span>{story.episode.title}</span>
+              </p>
+            )}
+            <a className="today-workshops" href="#/courses?workshops=1">
+              <Search size={18} aria-hidden="true" />{t("findWorkshop")}
+            </a>
+          </div>
           <p className="hero-foot small">
             {contentCounts.readyLessons} {t("readyLessonCount")} · {contentCounts.originalQuestions} {t("originalQuestions")} · {t(offlineAvailable ? "available" : "offlinePending")}
           </p>
