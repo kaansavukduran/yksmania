@@ -1,3 +1,9 @@
+import CoastalChaseFigure from "../CoastalChaseFigure";
+import { coastalChaseTitle } from "../coastalChase";
+import { syrupTitle } from "../syrupMixer";
+import SyrupMixerFigure from "../SyrupMixerFigure";
+import { RollbackFigure, SaleFloorFigure, YieldBaseFigure } from "../PriceRibbonFigure";
+import { rollbackTitle, saleFloorTitle, yieldBaseTitle } from "../priceRibbon";
 import BirthdayTimelineFigure from "../BirthdayTimelineFigure";
 import { birthdayTimelineTitle } from "../birthdayTimeline";
 import { shareTrayTitle, wholeTrayTitle } from "../seedTrays";
@@ -1198,6 +1204,11 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
   "kesir-problemleri": { [shareTrayTitle]: ShareTraysFigure },
   "sayi-problemleri": { [wholeTrayTitle]: WholeTraysFigure },
   "yas-problemleri": { [birthdayTimelineTitle]: BirthdayTimelineFigure },
+  "yuzde-problemleri": { [rollbackTitle]: RollbackFigure },
+  "kar-zarar-problemleri": { [saleFloorTitle]: SaleFloorFigure },
+  "faiz-problemleri": { [yieldBaseTitle]: YieldBaseFigure },
+  "karisim-problemleri": { [syrupTitle]: SyrupMixerFigure },
+  "hiz-problemleri": { [coastalChaseTitle]: CoastalChaseFigure },
   "birinci-dereceden-denklemler": { [panBalanceTitle]: PanBalanceFigure },
   "bolme-bolunebilme": { [factorTilesTitle]: FactorTilesFigure },
   "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },

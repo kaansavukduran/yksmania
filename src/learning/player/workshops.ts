@@ -1,3 +1,6 @@
+import { coastalChaseTitle } from "../coastalChase";
+import { syrupTitle } from "../syrupMixer";
+import { rollbackTitle, saleFloorTitle, yieldBaseTitle } from "../priceRibbon";
 import { birthdayTimelineTitle } from "../birthdayTimeline";
 import { shareTrayTitle, wholeTrayTitle } from "../seedTrays";
 import { recipeMeasuresTitle } from "../recipeMeasures";
@@ -88,6 +91,11 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "sayi-problemleri": [wholeTrayTitle],
   "kesir-problemleri": [shareTrayTitle],
   "yas-problemleri": [birthdayTimelineTitle],
+  "yuzde-problemleri": [rollbackTitle],
+  "kar-zarar-problemleri": [saleFloorTitle],
+  "faiz-problemleri": [yieldBaseTitle],
+  "karisim-problemleri": [syrupTitle],
+  "hiz-problemleri": [coastalChaseTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

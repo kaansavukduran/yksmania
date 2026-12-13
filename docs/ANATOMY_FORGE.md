@@ -377,3 +377,9 @@ Konu Anlatımı → Atölyeli konular → Birinci dereceden denklemler → Teraz
 13 Aralık 2026. Dokuz dosyadaki 4.314 test ve yedi Chromium senaryosu geçti. 320, 375, 430 ve 1360 pikselde dört yeni dersi ölçtük. Dersin içindeki deneme, kağıt çizimleri, klavye, çevrimdışı açılış ve eski öğrenme kayıtlarını kontrol ettik. İlk eşzamanlı tip denetimi bellek sınırına takıldı. Ayrı tekrarda içerik ve tür denetimi geçti.
 
 İlk görsel taramada yedi bağlantıda kenar veya çizgi sorunu çıktı. Fiil çarkında 36 çekimi 320, 375 ve 1280 pikselde ayrı denedik. Uzun ekler için dış halkadaki yazıların merkezini değiştirdik. Ayrık çizgileri tek yol olarak veren diyagramlarda ölçüm bu parçaların arasını birleştiriyordu. Bunun için sınırları ayrı çizdik. Cetvelde görünür pencereye sığan 13 etiket kaldı. Aynı SVG denetimi, çalışma ve karşılaştırma açıkken 49 bağlantının üçer genişliğinde geçti. Dar ölçekte aralık etiketlerinin kenar payı ayrıca artırıldı.
+
+### Değişen taban, şeker miktarı ve konum · 0.1115.11 adayı
+
+TYT-MAT-16–18 için yüzde, kâr ve zarar, faiz, karışım ve hız dersleri aynı veriden şekli ve açıklamayı üretir. Öğrenci zamdan sonra hangi tutarın esas alındığını, şeker oranına hangi kütlenin katkı yaptığını ve gecikmeli kalkan aracın buluşma noktasını görür. Her sahnede ayrı çözümlü kağıt var.
+
+Yerel üretim derlemesi, denetim ve 4.343 birim testi geçti. Şeker oranı yazımı ve başlangıçta konum ile grafik arasında fark yaratan geçiş düzeltildi. Dört genişlikte 20 düzen kontrolü yapıldı. Dar ekranda konum eksenindeki etiket aralığı düzeltildikten sonra altı dersin üç genişlikte açık karşılaştırması geçti. İlk tarayıcı turunda çevrimdışı yenilemede Türkçe çizimi bir kez beş saniyede görünmedi. Beklenti değişmeden dört izole tekrar ve aynı dokuz test birlikte geçti. İlk gecikmenin nedeni kesinleşmedi. Uzak doğrulama ve ana dal yayını ayrı izleniyor.

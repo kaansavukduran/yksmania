@@ -1,3 +1,6 @@
+import { coastalChaseSupplement } from "./coastalChase";
+import { syrupSupplement } from "./syrupMixer";
+import { ribbonSupplement } from "./priceRibbon";
 import { birthdayTimelineSupplement } from "./birthdayTimeline";
 import { shareTraySupplement, wholeTraySupplement } from "./seedTrays";
 import { recipeMeasuresSupplement } from "./recipeMeasures";
@@ -3473,7 +3476,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "30−16=14. Dört yıl sonra 34−20=14. Yaş farkı sabit kalırken oran değişir.",
   }, birthdayTimelineSupplement],
-  "yuzde-problemleri": [{
+  "yuzde-problemleri": [ribbonSupplement("restore"), {
     title: "Paket fiyatıyla birim fiyat aynı değişken değildir",
     figureTitle: "Paket fiyatıyla birim fiyat aynı değişken değildir",
     paragraphs: [
@@ -3535,7 +3538,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [layeredFoldExample],
   }],
-  "kar-zarar-problemleri": [{
+  "kar-zarar-problemleri": [ribbonSupplement("profit"), {
     title: "Sabit gider ve birim katkı başabaşı belirler",
     figureTitle: "Sabit gider ve birim katkı başabaşı belirler",
     paragraphs: [
@@ -3563,7 +3566,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "13 ve 20 yan kenarlar, BD=24. Yarım BD=12’den diğer köşegen parçaları 5 ve 16 çıkar. Alan 252, çevre 66.",
     sheetTitle: "Deltoid",
   }, trapezoidSupplement205, turbineSupplement],
-  "faiz-problemleri": [{
+  "faiz-problemleri": [ribbonSupplement("yield"), {
     title: "Ayı ve günü oranla aynı döneme çevir",
     figureTitle: "Ayı ve günü oranla aynı döneme çevir",
     paragraphs: [
@@ -3627,7 +3630,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "120 g %20 ile 80 g %40 birleşirse 56 g şeker ve 144 g su olur. Oran 56/200=%28.",
     appendSection: true,
-  }],
+  }, syrupSupplement],
   "isci-problemleri": [{
     title: "İş payı grafiğinde eğimleri topla",
     figureTitle: "İş payı grafiğinde eğimleri topla",
@@ -3704,7 +3707,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "A, 20 km’den +40 km/sa ile, B, 140 km’den −20 km/sa işaretli hızla ilerliyor. 20+40t=140−20t olduğunda 60t=120 ve t=2 saat. Her iki denklem 100 km verir. Grafikte eğim yönü, kesişim aynı konumu ve zamanı gösterir.",
     ],
     summary: "20+40t=140−20t, t=2 saat ve konum 100 km. Bir konumun azalması negatif yönü gösterir.",
-  }, travelComparisonSupplement],
+  }, travelComparisonSupplement, coastalChaseSupplement],
   "tyt-geo-dik-prizmalar-032": [{
     title: "Altıgen tabandan prizmanın en uzun köşegenine",
     figureTitle: "Altıgen tabandan prizmanın en uzun köşegenine",
