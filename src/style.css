@@ -2844,6 +2844,22 @@ progress::-moz-progress-bar {
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--border);
 }
+.alternate-workshops {
+  margin-block: 1rem;
+}
+.alternate-workshops h2 {
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+.alternate-workshops a {
+  padding-block: .875rem;
+  border-top: 1px solid var(--border);
+}
+.alternate-workshops small {
+  display: block;
+  color: var(--muted);
+  margin-block-end: .25rem;
+}
 .workshop-compare {
   border-block-start: 1px solid var(--border);
   margin-block: .75rem;

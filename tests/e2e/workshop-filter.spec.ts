@@ -56,3 +56,38 @@ test("finds workshops by title across both exams and opens a lesson offline", as
   await expect(filter).toHaveCount(0);
   expect(learning(await storage(page))).toEqual(learning(before));
 });
+
+test("TYT ekranında AYT atölyesi bulunur, geri dönünce arama ve odak korunur", async ({ page, context }) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({ width: 320, height: 840 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/courses");
+  const search = page.getByRole("textbox", { name: "Ders veya konu ara" });
+  const exam = page.getByRole("button", { name:"TYT", exact:true });
+  const filter = page.getByRole("checkbox", { name:"Atölyeli konular" });
+  await search.fill("İki kök hangi");
+  const result = page.getByRole("link", { name: /İki kök hangi anda birleşir/ });
+  await expect(result).toBeVisible();
+  await expect(filter).not.toBeChecked();
+  await expect(page.getByRole("heading", { name: /eşleşen AYT atölyeleri/ })).toBeVisible();
+  await filter.check();
+  await expect(exam).toHaveAttribute("aria-pressed","true");
+  await expect(page.locator("html")).toHaveJSProperty("scrollWidth",320);
+  await result.press("Enter");
+  await expect(page.locator(".root-lift")).toBeVisible();
+  await page.goBack();
+  await expect(result).toBeFocused();
+  await expect(search).toHaveValue("İki kök hangi");
+  await expect(filter).toBeChecked();
+  await expect(exam).toHaveAttribute("aria-pressed","true");
+  await filter.uncheck();
+  await page.getByRole("button", { name:"AYT", exact:true }).press("Enter");
+  await expect(page.locator(".alternate-workshops")).toHaveCount(0);
+  await expect(result).toBeVisible();
+  await search.fill("xyz987654");
+  await expect(page.getByText("Bu aramada konu bulunamadı.")).toBeVisible();
+  await expect(result).toHaveCount(0);
+  expect(learning(await storage(page))).toEqual(learning(before));
+});

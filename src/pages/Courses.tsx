@@ -58,16 +58,18 @@ export function Courses({
   const [open, setOpen] = useState<string | null>(typeof back?.open === "string" ? back.open : null);
   // Remember only this browser history entry. A fresh visit to the catalogue
   // should not inherit a previous subject, query or workshop filter.
-  function remember(lessonId: string) {
-    const courseList = { mode, exam, search, filterWorkshops, open, lessonId };
+  function remember(lessonId: string, alternateTitle?: string) {
+    const courseList = { mode, exam, search, filterWorkshops, open, lessonId, alternateTitle };
     window.history.replaceState({ ...window.history.state, courseList }, "");
   }
+  const returnLink = useRef<HTMLAnchorElement>(null);
   const returnTo = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    if (!returnTo.current) return;
+    const target = returnLink.current ?? returnTo.current;
+    if (!target) return;
     const frame = requestAnimationFrame(() => {
-      returnTo.current?.focus({ preventScroll: true });
-      returnTo.current?.scrollIntoView({ block: "center" });
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: "center" });
     });
     return () => cancelAnimationFrame(frame);
   }, []);
@@ -118,6 +120,18 @@ export function Courses({
       return [{ subject, ready: ready.sort((a, b) => rank(a) - rank(b)) }];
     });
   }, [exam, query, l, mode, showShared, workshopsOnly]);
+  // Search never changes the student's selected exam. Show named matches in the
+  // other exam only when this exam has no matching lesson.
+  const otherExam = exam === "TYT" ? "AYT" : "TYT";
+  const suggestions = useMemo(() => {
+    if (!query || mode !== "theory" || filtered.length) return [];
+    return lessons.flatMap(lesson => {
+      const titles = workshopTitles[lesson.id];
+      if (!titles || subjectById(lesson.subjectId)?.exam !== otherExam) return [];
+      return titles.filter(title => normalizeSearchText(title).includes(query))
+        .map(title => ({ lesson, title }));
+    });
+  }, [query, mode, filtered, otherExam]);
   return (
     <>
       <header className="page-heading course-heading">
@@ -223,40 +237,46 @@ export function Courses({
                   {!!ready.length && (
                     <div className="ready-topic-list">
                       <h3>{t(workshopsOnly ? "workshopsOnly" : mode === "theory" ? "readyNarratives" : "readyQuestionSets")}</h3>
-                      {ready.map((lesson) => (
-                        <Fragment key={lesson.id}>
-                          <button
-                            className={workshopsOnly ? "ready-topic has-workshops" : "ready-topic"}
-                            data-lesson-id={lesson.id}
-                            ref={back?.lessonId === lesson.id ? returnTo : undefined}
-                            onClick={() => { remember(lesson.id); start(lesson); }}
-                          >
-                            <span>
-                              {l(lesson.title)}
-                              <small>
-                                {mode === "theory"
-                                  ? `${lessonGuides.get(lesson.id)?.minutes ?? lesson.minutes} ${t("minutes")}`
-                                  : `${lesson.questions.length} ${isSourceQuestionLesson(lesson.id) ? "kaynak sorusu" : t("originalQuestions")}`}
-                                {mode === "theory" && workshopTitles[lesson.id]?.length > 0 &&
-                                  ` · ${workshopTitles[lesson.id].length} ${t("workshopCount")}`}
-                              </small>
-                            </span>
-                            <ArrowRight size={18} />
-                          </button>
-                          {workshopsOnly && (
-                            <div className="course-workshops">
-                              {workshopTitles[lesson.id].map(title => (
-                                <a key={title}
-                                  href={workshopLink(lesson.id, title)}
-                                  onClick={() => remember(lesson.id)}>
-                                  {title}
-                                  <ArrowRight size={16} aria-hidden="true" />
-                                </a>
-                              ))}
-                            </div>
-                          )}
-                        </Fragment>
-                      ))}
+                      {ready.map((lesson) => {
+                        const workshops = mode === "theory" ? workshopTitles[lesson.id] ?? [] : [];
+                        const titles = workshopsOnly ? workshops : workshops.filter(
+                          title => query && normalizeSearchText(title).includes(query)
+                        );
+                        return (
+                          <Fragment key={lesson.id}>
+                            <button
+                              className={titles.length ? "ready-topic has-workshops" : "ready-topic"}
+                              data-lesson-id={lesson.id}
+                              ref={back?.lessonId === lesson.id ? returnTo : undefined}
+                              onClick={() => { remember(lesson.id); start(lesson); }}
+                            >
+                              <span>
+                                {l(lesson.title)}
+                                <small>
+                                  {mode === "theory"
+                                    ? `${lessonGuides.get(lesson.id)?.minutes ?? lesson.minutes} ${t("minutes")}`
+                                    : `${lesson.questions.length} ${isSourceQuestionLesson(lesson.id) ? "kaynak sorusu" : t("originalQuestions")}`}
+                                  {mode === "theory" && workshopTitles[lesson.id]?.length > 0 &&
+                                    ` · ${workshopTitles[lesson.id].length} ${t("workshopCount")}`}
+                                </small>
+                              </span>
+                              <ArrowRight size={18} />
+                            </button>
+                            {titles.length > 0 && (
+                              <div className="course-workshops">
+                                {titles.map(title => (
+                                  <a key={title}
+                                    href={workshopLink(lesson.id, title)}
+                                    onClick={() => remember(lesson.id)}>
+                                    {title}
+                                    <ArrowRight size={16} aria-hidden="true" />
+                                  </a>
+                                ))}
+                              </div>
+                            )}
+                          </Fragment>
+                        );
+                      })}
                     </div>
                   )}
                   {mode === "questions" &&
@@ -317,7 +337,22 @@ export function Courses({
           );
         })}
       </div>
-      {!filtered.length && <Empty text={t("noResults")} />}
+      {!!suggestions.length && (
+        <section className="alternate-workshops" aria-labelledby="other-exam-matches">
+          <div role="status"><h2 id="other-exam-matches">{t("alternateWorkshops").replace("{exam}", otherExam)}</h2></div>
+          <div className="course-workshops">
+            {suggestions.map(({ lesson, title }) => (
+              <a key={lesson.id + title} href={workshopLink(lesson.id, title)}
+                ref={back?.lessonId === lesson.id && back?.alternateTitle === title ? returnLink : undefined}
+                onClick={() => remember(lesson.id, title)}>
+                <span><small>{l(lesson.title)}</small>{title}</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+      {!filtered.length && !suggestions.length && <Empty text={t("noResults")} />}
       <p className="scope-note">{t("curriculumScope").replace("{n}", String(contentCounts.officialHeadings))}</p>
     </>
   );

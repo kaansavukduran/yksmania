@@ -419,3 +419,9 @@ Beş ders ve Kopya Kağıdı’nda altı deney var. Öğrenci önce ışının y
 Aydıngerde çakışma, dört üçgen merkezi, direk ve gergi telinde açıya göre kenar seçimi, sabit tabanda alan. Her derste etkileşimli deney ve çözümlü kağıt mevcut. Alan deneyinde önceki ölçümün kesikli çizimini aç, tepeyi hareket ettir ve iki şekli karşılaştır. Taban 8 cm iken yüksekliği 4 cm’den 6 cm’ye değiştirince alan 16 cm²’den 24 cm²’ye çıkar.
 
 İlk derlemede gergi telindeki kenar adlarının türü genişliyordu. Okuma modeli artık kenar bilgisini koruyor. 1280 pikselde tepenin x = 4, h = 2 konumunda C harfine ilk üçgenin kenarı değdi. Etiketi her iki tepenin üstüne aldık, aynı konuma klavyeyle dönüş ve iki ayrı karşılaştırma çiziminin koordinat denetimini ekledik. 4.378 test geçti. Etiket düzeltmesinin ardından ilgili 4.344 test, check, üretim derlemesi, altı tarayıcı akışı ve 12 karşılaştırma görünümü geçti. [Çizelge](anatomy/atolyeler.csv) 80 derste 85 giriş gösteriyor. Fiziksel PDF ve sunucu kabulü ayrı izleniyor.
+
+### Atölye araması · 0.1115.17 adayı
+
+0.1115.14 önizlemesinde TYT seçiliyken “İki kök hangi” yazıldığında hiç eşleşme görünmüyordu. AYT’yi elle seçince ders açılıyordu. Artık seçili sınavda eşleşme yoksa diğer sınavdaki gerçek atölye adı, ders ve bağlantısı birlikte sunuluyor. Uygulama öğrencinin sınav seçimini değiştirmiyor. Aynı sınavda başlık eşleşince de doğrudan bağlantı çıkıyor. Soru listesi aramaları ayrı kalıyor.
+
+320 pikselde çevrimdışı klavye ile ders açma ve geri dönüş denendi. Arama, sınav, atölye filtresi ve odak korundu. Olmayan başlık için boş durum, öğrenme verisine dokunmama ve kağıtla karşılaştırma doğrulandı. Check, 89 hedef testi, 3 tarayıcı akışı ve 587 dosyalı derleme geçti. Bu değişiklik ders veya PDF sayısını artırmıyor.
