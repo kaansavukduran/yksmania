@@ -1,0 +1,18 @@
+.valve-bench {
+  margin: 1em 0;
+  max-inline-size: 40rem;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.valve-bench figcaption { font-weight: 700; }
+.valve-bench svg { display: block; inline-size: 100%; max-inline-size: 26rem; block-size: auto; margin: .7em auto; }
+.valve-bench input[type="range"] { display: block; margin: 0; inline-size: 100%; min-inline-size: 0; min-block-size: 44px; }
+.valve-bench .bench-keys { display: flex; gap: .5em; flex-wrap: wrap; margin-block: .65em; }
+.valve-bench button { white-space: normal; max-inline-size: 100%; min-block-size: 44px; overflow-wrap: anywhere; }
+.valve-bench button[aria-pressed] { display: grid; gap: .15em; flex: 1 1 9em; }
+.valve-bench button[aria-pressed=true] { box-shadow: inset 0 0 0 2px currentColor; }
+.valve-bench button span { font-size: .9em; font-weight: 700; }
+@media print {
+  .valve-bench svg { max-width: 8cm; print-color-adjust: exact; }
+}

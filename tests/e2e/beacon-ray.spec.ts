@@ -1,0 +1,78 @@
+import { expect, test, type Locator } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { beaconRayTitle, crossingQuestion } from "../../src/learning/beaconRay";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("reverses a ray, compares line and segment, then rotates both points offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  const lesson = "tyt-geo-acilar-kaynak-pekitirme-032";
+  await page.goto("./" + workshopLink(lesson, beaconRayTitle));
+
+  const scene = page.locator('.beacon-ray[data-mode="lesson"]');
+  const press = (name: string) => scene.getByRole("button", { name, exact: true }).press("Enter");
+  const slider = (name: string) => scene.getByRole("slider", { name, exact: true });
+  const fits = async (area: Locator) => expect(await area.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  const image = scene.getByRole("img");
+  const arrows = image.locator("[data-tip]");
+  const extent = image.locator("[data-extent]");
+  await expect(arrows).toHaveCount(1);
+  await expect(extent).toHaveAttribute("x2", "329");
+  await expect(scene).toContainText("AB ışını F’yi içerir.");
+  await press("A ile B’yi değiştir");
+  await expect(extent).toHaveAttribute("x2", "43");
+  await expect(scene).toContainText("AB ışını F’yi içermez.");
+  await expect(scene).toContainText("m(∠BAF) = 180°");
+  await press("AB doğrusu");
+  await expect(arrows).toHaveCount(2);
+  await expect(scene).toContainText("AB doğrusu F’yi içerir.");
+  await press("AB doğru parçası");
+  await expect(arrows).toHaveCount(0);
+  await expect(extent).toHaveAttribute("x2", "82");
+  await press("İlk çizime dön");
+  await slider("B yatay konumu").press("Home");
+  await expect(extent).toHaveCount(0);
+  await expect(scene).toContainText("A ve B çakıştı");
+  await slider("B düşey konumu").press("End");
+  await expect(scene).toContainText("|AB| = 2 birim. m(∠BAF) = 90°");
+  await slider("B düşey konumu").press("ArrowLeft");
+  await expect(scene).toContainText("|AB| = 1 birim. m(∠BAF) = 90°");
+  await slider("A düşey konumu").press("Home");
+  await expect(scene).toContainText("m(∠BAF) = 45°");
+  expect((await page.evaluate(svgLayoutAudit, { scope: ".beacon-ray", explore: false })).issues).toEqual([]);
+
+  const feedback = scene.getByRole("status");
+  const correct = crossingQuestion.options[crossingQuestion.correct];
+  await press(crossingQuestion.options[0].text);
+  await expect(feedback).toBeEmpty();
+  await press("İskeleleri kontrol et");
+  await expect(feedback).toContainText(crossingQuestion.options[0].why);
+  await press(correct.text);
+  await expect(feedback).toBeEmpty();
+  await expect(scene).not.toContainText(correct.why);
+  await press("İskeleleri kontrol et");
+  await expect(feedback).toContainText(correct.why);
+  await fits(scene);
+
+  await page.goto("./#/cheatsheets?topic=topic-" + lesson);
+  const sheet = page.locator('.cheat-section .beacon-ray[data-mode="sheet"]');
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("AB ışını F’yi içerir.");
+  await expect(sheet).toContainText("AB ışını F’yi içermez.");
+  await expect(sheet).not.toContainText(correct.why);
+  await fits(sheet);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

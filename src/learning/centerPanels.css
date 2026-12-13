@@ -1,0 +1,30 @@
+.center-panels {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.center-panels figcaption, .center-panels legend { font-weight: 650; }
+.center-panels fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.center-panels legend { padding: 0; max-width: 100%; }
+.center-panels .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.center-panels [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.center-panels label { display: block; margin-top: .5em; }
+.center-panels input { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.center-panels p { margin: .5em 0; }
+.center-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1em .55em; }
+.center-grid > div { display:grid; grid-row:span 3; grid-template-rows:subgrid; row-gap:.3rem; break-inside: avoid; }
+.center-grid > div > strong:first-child { display:block;  }
+.center-grid svg { display: block; margin: .25em auto; width:100%; height:auto; max-width: 15rem; }
+.center-grip { touch-action:none; cursor: grab; }
+.center-grip:active { cursor: grabbing; }
