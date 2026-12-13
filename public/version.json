@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.3",
+  "version": "0.1114.4",
   "channel": "alpha",
   "notes": {
-    "tr": "Nefronda madde akışını, titrasyonda büret ile pH eğrisini, ince kenarlı mercekte görüntüyü ve izohipste arazi profilini değiştirerek incele. Her derste ayrı çözümlü Kopya Kağıdı bulunur.",
-    "en": "Trace solute through the nephron, read a burette alongside its pH curve, move an object across a lens focus, and reverse a terrain profile. Each lesson has a worked study sheet."
+    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
+    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
   }
 }

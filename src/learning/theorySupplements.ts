@@ -1,3 +1,4 @@
+import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
 import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
@@ -1719,6 +1720,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth227Supplements,
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
+  "sozcukte-anlam": [wordContextSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],
   ...depth228Supplements,
   "sultan-osmanli-merkez-teskilati": [

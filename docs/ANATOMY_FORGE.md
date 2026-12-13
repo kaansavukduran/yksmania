@@ -200,4 +200,18 @@ Küçük çizgi aralığı 0,1 mL olan büretin yakın okuması eklendi. Tarayı
 
 Sözcükte Anlam dersi `sozcukte-anlam`, kağıdı `detail-266`. 2026 TTKB belgesinin aynı SHA-256 ile indirilen 581 sayfalık sürümünde fiziksel 7. sayfa ve A.2.1 açıklaması görsel olarak incelendi. Kazanım, öyküleyici metindeki bir sözün anlamını bağlamdan tahmin etmeyi ve kaynaktan denetlemeyi kapsıyor. Diğer metin türleri ve 2027 kapsamı kendi kanıtını gerektiriyor. [TTKB 2026, s. 7](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=7)
 
-İlk sahnede öğrenci *kök* sözcüğünü üç özgün bağlamda okuyacak: fidanın toprak altındaki bölümü, anlaşmazlığın nedeni ve bir denklemi sağlayan değer. Önce anlamı tahmin edecek, sonra cümlede kararını değiştiren sözü işaretleyecek. Terim kullanımının bir alanın özel kavramını göstermesi ile mecazın anlam aktarımı olması ayrı değerlendirilecek. Sözcük tek başına bir türe kilitlenmeyecek. Son örnek farklı bir sözcükle çözülecek. Mevcut temel ve yan anlam anlatımı, kullanıcı notları ve kağıttaki örnekler korunacak. Bu satır sonraki çalışmanın tasarımıdır.
+Öğrenci *kök* sözcüğünü fidan, anlaşmazlık ve denklem bağlamlarında okuyor. Metinsel kanıt ve anlam tahmini ayrı seçiliyor. Yanıt denetlendiğinde geri bildirim seçilen cümleyi açıklıyor. Kopya Kağıdı aynı üç bağı, kanıtlarıyla birlikte çizim ve tablo olarak veriyor. Başka bir sözcüğe aktarım örneği “açı” ile kuruluyor.
+
+### 7 Aralık 2026 · yayın ve devam kaydı
+
+| Grup | Kaynak ve durum | Öğrenci kabulü |
+| --- | --- | --- |
+| Claude · 0.1114.0 | PR #45, ana dal `2a4c32296e814393d5441905e4a50c6ff885880b`, [Release](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.0-alpha.1) | Üç AYT dersi ve kağıtları her iki asıl sitede açıldı. Önceki sürümden kalan notlar iki origin üzerinde ayrı ayrı korundu. |
+| Paragraf · 0.1114.1 | [PR #46](https://github.com/kaansavukduran/yksmania/pull/46) birleşti. Ana dal `d792ef48672eaf941515a7b5700a984ca159e339`. [Ana dal CI](https://github.com/kaansavukduran/yksmania/actions/runs/47740488584). | Önizlemede kabul edildi. Bu kayıt yazılırken iki üretim sunucusunun sürüm kaydı 0.1114.0 gösteriyordu. |
+| Şiir · 0.1114.2 | [PR #47](https://github.com/kaansavukduran/yksmania/pull/47) · `12856e86b99f2d2ae4c0214b07ad7a69fffc70bc` | Öğrenci önizlemesi ve çevrimdışı kabul geçti. Ana dal ve iki site açık. |
+| Nefron, titrasyon, mercek, izohips · 0.1114.3 | `forge/anatomy-nefron-madde` · `b732056ec73e3074cbb5a512e563772ec562628c` | Dört ders ve dört kağıt önizlemede açıldı. Şiirin yayınından sonra PR ve üretim kabulü yapılacak. |
+| Sözcükte Anlam · 0.1114.4 | `forge/anatomy-tyt-soz-baglami` · ilk uygulama ve tarayıcı testi `c16eabba` | 27 anlam/kanıt birleşimi, 320 px ekranda klavye, yanlış seçimden dönüş, çevrimdışı kağıt ve eski öğrenme kaydının korunması sınandı. Sekiz genişlik/yüzey ölçümünde taşma görülmedi. İki yüzeyde ciddi veya kritik axe bulgusu çıkmadı. Üretim kabulü açık. |
+
+**Önce yayın.** PR #46'nın ana dal CI sonucunu ve aynı SHA için Pages, Cloudflare ve Release kayıtlarını oku. İki üretim adresinde `#/lesson?id=paragrafta-siralama` ve `#/cheatsheets?topic=detail-274` içinde yeni atölyeyi aç. Eski kullanıcı notunu aynı site adresinde yeniden denetle. Açık PR #47 için kendi sürümünün CI sonucuyla devam et.
+
+**Sıradaki içerik** TYT-TUR-02, `detail-267`, `deyimler-ve-atasozleri`. Önceki sekiz kalıplık ders korunur. Yeni işlemde öğrenci bir deyimi aynı anlamdaki yalın ifadeyle aynı cümlede değiştirip olaya ve anlatım etkisine bakacak. Kullanım ve anlamları dersin doğrulanmış örnekleriyle denetle. TYT-TUR-03 için çok anlamlılık ve anlam ilişkileri ayrıca izlenecek. Bu turdaki sahne sayısı bütün kazanımların tamamlanma sayısından ayrı tutulur.

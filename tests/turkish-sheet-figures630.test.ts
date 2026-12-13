@@ -1,5 +1,6 @@
 import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
+import { wordContextSupplement } from "../src/learning/wordContext";
 import { studyGuide } from "../src/learning/guides";
 import { sectionFigureDefinition } from "../src/learning/sectionFigures/registry";
 import { tytTurkishStudySheetFigures } from "../src/learning/tytTurkishStudySheetFigures";
@@ -11,7 +12,12 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
   const figure = sectionFigureDefinition(lessonId, title)!;
   expect(sheet.lessonId).toBe(lessonId);
   expect(previous.sections.find(section => section.title === title)?.figureTitle).toBeUndefined();
-  expect(sheet.sections.map(({ figureTitle: _, ...section }) => section)).toEqual(previous.sections.map(({ figureTitle: _, ...section }) => section));
+  const expectedSections = previous.sections.map(({ figureTitle: _, ...section }) => section);
+  if (topicId === "detail-266") {
+    expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(wordContextSupplement.figureTitle);
+  }
+  expect(sheet.sections.map(({ figureTitle: _, ...section }) => section)).toEqual(expectedSections);
   expect(sheet.examples).toEqual(previous.examples);
   expect(sheet.sections.find(section => section.title === title)).toMatchObject({ figureTitle: title, text: expect.arrayContaining([guideSection.paragraphs[0]]) });
   expect(figure.alt).not.toHaveLength(0);
