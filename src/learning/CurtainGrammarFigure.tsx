@@ -63,7 +63,7 @@ function Frames({ row, reference }: { row: Reading; reference: boolean }) {
     <ol className="curtain-frames" aria-label="Dört karede temsili perde açıklığı">
       {openings.map((value, i) => <li key={i}>
         {reference ? <span>%{value}</span> : <button type="button" className="secondary" aria-pressed={frame === i}
-          aria-label={(i + 1) + ". kare, açıklık yüzde " + value} onClick={() => select(i)}>{i + 1}. kare<br />%{value}</button>}
+          aria-label={(i + 1) + ". kare %" + value + " açıklık"} onClick={() => select(i)}>{i + 1}. kare<br />%{value}</button>}
       </li>)}
     </ol>
     <p className="small">Yüzdeler çizimde perdenin ne kadar açık olduğunu gösterir. Cümle kesin bir ölçü vermez.</p>
