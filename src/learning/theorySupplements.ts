@@ -1,3 +1,9 @@
+import { slopeRulerSupplement } from "./slopeRuler";
+import { pyramidFoldSupplement } from "./pyramidFold";
+import { sectorStripSupplement } from "./sectorStrip";
+import { arcWindowSupplement } from "./arcWindow";
+import { frameNote } from "./jointedFrame";
+import { cornerFanSupplement } from "./cornerFan";
 import { apexRailSupplement } from "./apexRail";
 import { guyWireSupplement } from "./guyWire";
 import { centerPanelSupplement } from "./centerPanels";
@@ -2422,6 +2428,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
+    frameNote("family"),
     quadrilateralReassemblySupplement,
     tileMotifSupplement,
   ],
@@ -3539,7 +3546,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     angleFitSupplement,
   ],
-  "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
+  "tyt-geo-paralelkenar-ozel-dortgenler-032": [frameNote("square"), {
     title: "Orta noktalarla iç kareyi kur",
     figureTitle: "Orta noktalarla iç kareyi kur",
     paragraphs: [
@@ -3589,7 +3596,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [tradeExample],
   }],
-  "tyt-geo-yamuk-deltoid-032": [{
+  "tyt-geo-yamuk-deltoid-032": [frameNote("kite"), {
     title: "Deltoidde alanı dört dik üçgenle tamamla",
     figureTitle: "Deltoidde alanı dört dik üçgenle tamamla",
     paragraphs: [
@@ -3623,7 +3630,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "r=13, d=5 için kiriş 24. OP=17 için teğet √120=2√30. Dik açı hipotenüsü belirler.",
     appendSection: true,
-  }, circleAngleSupplement206, {
+  }, circleAngleSupplement206, arcWindowSupplement, {
     title: visibleDiscTitle,
     figureTitle: visibleDiscTitle,
     paragraphs: [
@@ -3701,8 +3708,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Yay uzunluğu L, açı θ radyan ise r = L/θ. Kiriş üstü yükseklik r · (1 − cos(θ/2)).",
     appendSection: true,
     examples: [equalWireArcsExample],
-  }],
-  "tyt-geo-cokgenler-032": [...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement, {
+  }, sectorStripSupplement],
+  "tyt-geo-cokgenler-032": [cornerFanSupplement, ...geometryDepth206Supplements["tyt-geo-cokgenler-032"], polygonSupplement, {
     title: apertureTitle,
     figureTitle: apertureTitle,
     paragraphs: [
@@ -3731,7 +3738,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "AP:PB=1:2 için P=A+(B−A)/3. (−2; 1)+(3; 2)=(1; 3).",
     appendSection: true,
-  }, ...coordinateMapSupplements],
+  }, ...coordinateMapSupplements, slopeRulerSupplement],
   "hiz-problemleri": [{
     title: "Grafik ile çözümü geri denetle",
     figureTitle: "Grafik ile çözümü geri denetle",
@@ -4050,7 +4057,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "a=2 ve h=3 için iç yarıçap √3, yüz yüksekliği 2√3, yan ayrıt √13. Toplam alan 18√3 cm², hacim 6√3 cm³.",
     appendSection: true,
-  }, pyramidSupplement206],
+  }, pyramidSupplement206, pyramidFoldSupplement],
   "kesir-problemleri": [{
     title: "Kalanın kesri yeni bir taban kullanır",
     figureTitle: "Kalanın kesri yeni bir taban kullanır",

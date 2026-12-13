@@ -1,3 +1,9 @@
+import { slopeRulerTitle } from "../slopeRuler";
+import { pyramidFoldTitle } from "../pyramidFold";
+import { sectorStripTitle } from "../sectorStrip";
+import { arcWindowTitle } from "../arcWindow";
+import { frameFamilyTitle, frameKiteTitle, frameSquareTitle } from "../jointedFrame";
+import { cornerFanTitle } from "../cornerFan";
 import { apexRailTitle } from "../apexRail";
 import { guyWireTitle } from "../guyWire";
 import { centerPanelTitle } from "../centerPanels";
@@ -146,6 +152,14 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "tyt-geo-ucgen-merkezleri-031": [centerPanelTitle],
   "tyt-geo-trigonometrik-oranlar-040": [guyWireTitle],
   "alan-donusumleri": [apexRailTitle],
+  "tyt-geo-cokgenler-032": [cornerFanTitle],
+  "tyt-geo-dortgen-hiyerarsi-032": [frameFamilyTitle],
+  "tyt-geo-yamuk-deltoid-032": [frameKiteTitle],
+  "tyt-geo-paralelkenar-ozel-dortgenler-032": [frameSquareTitle],
+  "tyt-geo-cember-aci-040": [arcWindowTitle],
+  "tyt-geo-daire-040": [sectorStripTitle],
+  "tyt-geo-piramitler-032": [pyramidFoldTitle],
+  "noktanin-analitigi": [slopeRulerTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

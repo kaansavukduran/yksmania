@@ -1,3 +1,15 @@
+import SlopeRulerFigure from "../SlopeRulerFigure";
+import { slopeRulerTitle } from "../slopeRuler";
+import PyramidFoldFigure from "../PyramidFoldFigure";
+import { pyramidFoldTitle } from "../pyramidFold";
+import SectorStripFigure from "../SectorStripFigure";
+import { sectorStripTitle } from "../sectorStrip";
+import ArcWindowFigure from "../ArcWindowFigure";
+import { arcWindowTitle } from "../arcWindow";
+import { FrameFamilyFigure, FrameKiteFigure, FrameSquareFigure } from "../JointedFrameFigure";
+import { frameFamilyTitle, frameKiteTitle, frameSquareTitle } from "../jointedFrame";
+import CornerFanFigure from "../CornerFanFigure";
+import { cornerFanTitle } from "../cornerFan";
 import ApexRailFigure from "../ApexRailFigure";
 import { apexRailTitle } from "../apexRail";
 import GuyWireFigure from "../GuyWireFigure";
@@ -145,6 +157,14 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "noktanin-analitigi": { [slopeRulerTitle]: SlopeRulerFigure },
+  "tyt-geo-piramitler-032": { [pyramidFoldTitle]: PyramidFoldFigure },
+  "tyt-geo-daire-040": { [sectorStripTitle]: SectorStripFigure },
+  "tyt-geo-cember-aci-040": { [arcWindowTitle]: ArcWindowFigure },
+  "tyt-geo-paralelkenar-ozel-dortgenler-032": { [frameSquareTitle]: FrameSquareFigure },
+  "tyt-geo-yamuk-deltoid-032": { [frameKiteTitle]: FrameKiteFigure },
+  "tyt-geo-dortgen-hiyerarsi-032": { [frameFamilyTitle]: FrameFamilyFigure },
+  "tyt-geo-cokgenler-032": { [cornerFanTitle]: CornerFanFigure },
   "alan-donusumleri": { [apexRailTitle]: ApexRailFigure },
   "tyt-geo-trigonometrik-oranlar-040": { [guyWireTitle]: GuyWireFigure },
   "tyt-geo-ucgen-merkezleri-031": { [centerPanelTitle]: CenterPanelsFigure },

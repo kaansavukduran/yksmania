@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.17",
+  "version": "0.1115.18",
   "channel": "alpha",
   "notes": {
-    "tr": "Bir atölyeyi başlığıyla ara. Seçili sınavda sonuç çıkmazsa diğer sınavdaki atölyeyi doğrudan aç. Geri döndüğünde araman ve seçimin korunur.",
-    "en": "Open a workshop by title. If there are no local matches, see workshops from the other exam without losing your filter or search."
+    "tr": "Çokgenlerden dörtgenlere sekiz derste yeni çizimler var. Daire dilimlerini sırala, kare piramidi katla, haritada iki nokta için eğim ve uzaklığı gör.",
+    "en": "Explore eight new workshops. Line up sectors, fold a square pyramid and compare slope and distance on a map."
   }
 }

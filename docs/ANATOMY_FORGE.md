@@ -425,3 +425,11 @@ Aydıngerde çakışma, dört üçgen merkezi, direk ve gergi telinde açıya g�
 0.1115.14 önizlemesinde TYT seçiliyken “İki kök hangi” yazıldığında hiç eşleşme görünmüyordu. AYT’yi elle seçince ders açılıyordu. Artık seçili sınavda eşleşme yoksa diğer sınavdaki gerçek atölye adı, ders ve bağlantısı birlikte sunuluyor. Uygulama öğrencinin sınav seçimini değiştirmiyor. Aynı sınavda başlık eşleşince de doğrudan bağlantı çıkıyor. Soru listesi aramaları ayrı kalıyor.
 
 320 pikselde çevrimdışı klavye ile ders açma ve geri dönüş denendi. Arama, sınav, atölye filtresi ve odak korundu. Olmayan başlık için boş durum, öğrenme verisine dokunmama ve kağıtla karşılaştırma doğrulandı. Check, 89 hedef testi, 3 tarayıcı akışı ve 587 dosyalı derleme geçti. Bu değişiklik ders veya PDF sayısını artırmıyor.
+
+### TYT-GEO-11–16 · 0.1115.18 adayı
+
+Çokgeni elle üçgenlere ayır. Mafsallı dörtgende paralellik, diklik ve kenar eşitliği koşullarını üç derste değiştir. Çemberde açının gördüğü yayı belirle. Daireyi dilimlere ayırıp yeniden diz. Kare piramidi katlayıp iki kesiti karşılaştır. İki durağın arasındaki eğimi ve uzaklığı ölç. Sekiz dersin sekiz Kopya Kağıdı’na çözümlü çizimler eklendi. Eski dilim çiziminde dilimler arasında kalan aralık gerçek kiriş uzunluğu ve merkez uzaklığıyla düzeltildi.
+
+Yerel check, 4.402 hedef testi, 9 tarayıcı akışı, 32 ekran genişliği ölçümü ve 24 karşılaştırma görünümü geçti. Üretim derlemesinde 587 dosya 80.986.875 bayt. 88 ders, 93 atölye bağlantısı var. Geometride 16 kimliğin her birinde en az bir atölye çalışıyor. Bir üniteye bir atölye eklenmesi tam kapsam kanıtı sayılmaz. Özellikle [dilimlerde](anatomy/tyt-geo-14.md) Arşimet yöntemi ve [cisimlerde](anatomy/tyt-geo-15.md) diğer tabanlar, prizmalar ve dönel cisimler açık.
+
+[#66 önizlemesinde](https://febf41dd.yksmania.pages.dev/#/lesson?id=tyt-geo-dik-ucgen-031&workshop=Y%C3%BCkseklik%20aya%C4%9F%C4%B1%20kay%C4%B1nca%20dik%20kenarlar%20nas%C4%B1l%20de%C4%9Fi%C5%9Fir%3F) mobil menü, klavye, 7–24–25 ve 15–20–25 karşılaştırması, çevrimdışı yeniden açılış ve kağıt geçti. Bu, 0.1115.15 önizlemesinin kanıtıdır. #53–65 adaylarındaki Türkçe hatırlama denetimleri güncellendi. Yeni kodlara ait doğrulamalar geçmeden bu dalları birleşmiş sayma.
