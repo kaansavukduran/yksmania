@@ -1,3 +1,9 @@
+import { specialRatioTitle } from "../specialRatio";
+import { altitudeFootTitle } from "../altitudeFoot";
+import { rodCompassTitle } from "../rodCompass";
+import { angleFitTitle } from "../angleFit";
+import { railCutterTitle } from "../railCutter";
+import { beaconRayTitle } from "../beaconRay";
 import { rootLiftTitle, shiftLiftTitle } from "../rootLift";
 import { polynomialPressTitle } from "../polynomialPress";
 import { medianTrackTitle } from "../medianTrack";
@@ -127,6 +133,11 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "ayt-polinomlar": [polynomialPressTitle],
   "ayt-ikinci-dereceden-denklemler": [rootLiftTitle],
   "ayt-parabol": [shiftLiftTitle],
+  "tyt-geo-acilar-kaynak-pekitirme-032": [beaconRayTitle],
+  "tyt-geo-temel-acilar-031": [railCutterTitle],
+  "tyt-geo-ucgende-acilar-031": [angleFitTitle],
+  "tyt-geo-ucgen-esitsizligi-031": [rodCompassTitle],
+  "tyt-geo-dik-ucgen-031": [specialRatioTitle, altitudeFootTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

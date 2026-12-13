@@ -1,3 +1,9 @@
+import { specialRatioSupplement } from "./specialRatio";
+import { altitudeFootSupplement } from "./altitudeFoot";
+import { rodCompassNote } from "./rodCompass";
+import { angleFitSupplement } from "./angleFit";
+import { railCutterSupplement } from "./railCutter";
+import { beaconRaySupplement } from "./beaconRay";
 import { rootLiftNote, shiftLiftNote } from "./rootLift";
 import { stickerOrderSupplement } from "./stickerOrder";
 import { inputRuleSupplement, factorRuleSupplement } from "./inputRule";
@@ -2068,7 +2074,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [fractionOfPieceExample],
   }, foldedStripSupplement],
-  [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement],
+  [gridSightLinesLesson]: [...geometryDepth203Supplements[gridSightLinesLesson], gridSightLinesSupplement, railCutterSupplement],
   "buyuk-iklim-tipleri": [...depth234Supplements["buyuk-iklim-tipleri"], seasonalClimateSupplement],
   "turkiye-iklimi": [...depth234Supplements["turkiye-iklimi"], mgmClimateSupplement, kayseriClimateSupplement, seasonalClimateSupplement],
   "mendel-genetigi": [{
@@ -2366,7 +2372,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
   ],
-  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], {
+  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], rodCompassNote, {
     title: reciprocalHeightsTitle,
     figureTitle: reciprocalHeightsTitle,
     paragraphs: [
@@ -2389,6 +2395,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTriangleMethodsSupplement,
     rightTrianglePracticeSupplement,
     ladderSupplement,
+    specialRatioSupplement,
     ...rightTriangleTransferSupplements,
     ...rightTriangleAreaProjectionSupplements,
     triangleTrigSignsSupplement,
@@ -2404,6 +2411,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       appendSection: true,
       examples: [sensorRightTriangleExample],
     },
+    altitudeFootSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
     ...depth207Supplements["tyt-geo-dortgen-hiyerarsi-032"],
@@ -3174,7 +3182,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [polygonProductsExample],
   }, setCompassSupplement],
-  "tyt-geo-acilar-kaynak-pekitirme-032": [{
+  "tyt-geo-acilar-kaynak-pekitirme-032": [beaconRaySupplement, {
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     figureTitle: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     paragraphs: [
@@ -3522,6 +3530,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       summary: "Eski metinlerde zaviye açı, müselles üçgendir. ∠ABC’nin köşesi B’dir. Ali Kuşçu’nun kitabı alanları ve ispatları işler. Atatürk’ün 1937’de yayımlanan Geometri kitabı Türkçe terimlerle öğretime katkı sağladı.",
     },
+    angleFitSupplement,
   ],
   "tyt-geo-paralelkenar-ozel-dortgenler-032": [{
     title: "Orta noktalarla iç kareyi kur",

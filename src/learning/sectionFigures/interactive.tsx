@@ -1,3 +1,15 @@
+import SpecialRatioFigure from "../SpecialRatioFigure";
+import { specialRatioTitle } from "../specialRatio";
+import AltitudeFootFigure from "../AltitudeFootFigure";
+import { altitudeFootTitle } from "../altitudeFoot";
+import RodCompassFigure from "../RodCompassFigure";
+import { rodCompassTitle } from "../rodCompass";
+import AngleFitFigure from "../AngleFitFigure";
+import { angleFitTitle } from "../angleFit";
+import RailCutterFigure from "../RailCutterFigure";
+import { railCutterTitle } from "../railCutter";
+import BeaconRayFigure from "../BeaconRayFigure";
+import { beaconRayTitle } from "../beaconRay";
 import { rootLiftTitle, shiftLiftTitle } from "../rootLift";
 import { RootLiftFigure, ShiftLiftFigure } from "../RootLiftFigure";
 import PolynomialPressFigure from "../PolynomialPressFigure";
@@ -125,6 +137,11 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "tyt-geo-dik-ucgen-031": { [altitudeFootTitle]: AltitudeFootFigure },
+  "tyt-geo-ucgen-esitsizligi-031": { [rodCompassTitle]: RodCompassFigure },
+  "tyt-geo-ucgende-acilar-031": { [angleFitTitle]: AngleFitFigure },
+  "tyt-geo-temel-acilar-031": { [railCutterTitle]: RailCutterFigure },
+  "tyt-geo-acilar-kaynak-pekitirme-032": { [beaconRayTitle]: BeaconRayFigure },
   "ayt-parabol": { [shiftLiftTitle]: ShiftLiftFigure },
   "ayt-ikinci-dereceden-denklemler": { [rootLiftTitle]: RootLiftFigure },
   "ayt-polinomlar": { [polynomialPressTitle]: PolynomialPressFigure },
@@ -189,6 +206,7 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
 };
 
 export const sectionInteractiveTables: InteractiveSections = {
+  "tyt-geo-dik-ucgen-031": { [specialRatioTitle]: SpecialRatioFigure },
   "ayt-fonksiyonlar": { [inputRuleTitle]: InputRuleFigure },
   "mantik-onerme": { [cardRulesTitle]: CardRulesFigure },
   "grafik-problemleri": { [rainChartTitle]: RainChartFigure, [inputRuleTitle]: InputRuleFigure },

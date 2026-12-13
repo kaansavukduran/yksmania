@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.14",
+  "version": "0.1115.15",
   "channel": "alpha",
   "notes": {
-    "tr": "Baykuşları sahneye yerleştir, baskı sıralarını say. Vitrayda olasılığı, durakta ortancayı, polinomlarda katsayıları ve parabolde kökleri değiştirerek incele.",
-    "en": "Arrange owl puppets, count print patterns, choose glass panes, compare waiting times, align coefficients and shift a parabola."
+    "tr": "Feneri doğruya yerleştir, paralel rayların açılarını karşılaştır. Üçgenin köşelerini yan yana getir, çubuklarla sınırları keşfet ve hipotenüs üzerindeki ayağı kaydır.",
+    "en": "Locate the beacon, compare angles, join triangle corners, explore the triangle inequality and slide the foot of the altitude."
   }
 }

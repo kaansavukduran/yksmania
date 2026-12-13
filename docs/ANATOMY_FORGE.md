@@ -405,3 +405,11 @@ TYT-MAT-26–31 önerileri 11 ayrı derste. Dördü kukla dizileri, diğerleri b
 İlk denetimde eksik örnek başlığı, dört kukla sahnesinde seçim karşılaştırmasının eksikliği ve dar ekrandaki numara boşluğu bulundu. Başlangıç ile kalan seçenek sayısını karşılaştıran kontrol eklendi. Doğrudan atölye yeniden açılırken bu kez dersin kendisi yükleniyordu. Profilin okunmasını beklemeden ilgili ders ve atölyenin yüklenmesi başlatıldı. Denetim, üretim, 4.384 birim testi, aynı 9 tarayıcı senaryosu, 44 düzen ve 33 açık karşılaştırma geçti. 587 çevrimdışı dosya, 80.847.982 bayt.
 
 [#52 uzak denetiminde](https://github.com/kaansavukduran/yksmania/actions/runs/49059005546/job/150908810830) İslam ve Bilim dersine çevrimdışı dönüşte geri bildirim zaman aşımı görüldü. 63b1655b08d67bd14570a9ce322c523d7e035cb2 kaynak arşiviyle üç yerel tekrarın üçü geçti. Uzak başarısızlık henüz kapanmadı.
+
+### TYT-GEO-01–06 · 0.1115.15 adayı
+
+Beş ders ve Kopya Kağıdı’nda altı deney var. Öğrenci önce ışının yönünü değiştirir, sonra paralellik koşulunu bozup açıların neden değiştiğini görür. İç açıları bir doğruya taşır, iki çemberin kesişmesi için gerekli kenar sınırlarını bulur. Dik üçgen dersinde yüksekliği sürükleyip 7–24–25 üçgenini kurabilir. İkinci deneyde gönye büyürken kenar oranını izler. [Çizelge](anatomy/atolyeler.csv) 76 derste 81 bağlantıyı listeliyor. Bu sayılar PDF kapanışı veya canlı ders sayısı vermiyor.
+
+İlk denetimde yükseklik cetvelinde seçili ölçünün erişilebilir durumu eksikti. Ölçüyü hem çerçeve hem de aria-pressed ile gösterdik. Yerelde check, 4.376 hedef testi, üretim derlemesi (587 dosya), 8 tarayıcı senaryosu, 5 derste 20 genişlik ölçümü ve 6 çizimin 18 karşılaştırma görünümü geçti. Dar ekranda klavye, sürükleme, çevrimdışı çözüm ve kayıt koruması sınandı.
+
+[Önceki adayda](https://ef77a9fb.yksmania.pages.dev/#/lesson?id=ayt-ikinci-dereceden-denklemler&workshop=%C4%B0ki%20k%C3%B6k%20hangi%20anda%20birle%C5%9Fir%3F) 375 pikselde menüden AYT aramasına, parabolün iki, bir ve sıfır gerçek köküne ve çevrimdışı kağıda kadar erişim doğrulandı. Türkçe atölyeleri eklendikten sonra eski tarayıcı testi hâlâ dört soru bekliyordu. İki derste eski dördü ve yeni beşinciyi ayrı ayrı, metin ve sırayla denetleyen senaryo 0.1115.2, 0.1115.3 ve bu adayda yerelde geçti. 0.1115.2–14 arasındaki dallar birleşmeden önce aynı testi ve kendi CI sonuçlarını doğrula.

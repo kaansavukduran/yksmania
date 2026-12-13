@@ -478,10 +478,10 @@ AYT;Kimya;Sürdürülebilirlik ve Geri Dönüşüm;detail-461;ayt-surdurulebilir
 AYT;Kimya;Nanoteknoloji ve Bilimsel Gelişmeler;detail-462;ayt-nanoteknoloji-gelismeler;477;18;6;18;6;1;2;nanokupun-yeni-komsulari;1;1;0;1;0;0;0
 AYT;Biyoloji;Bitkilerde Döllenme ve Çimlenme;detail-356;bitkilerde-dollenme-cimlenme;478;38;8;38;8;1;5;cift-dollenmenin-iki-ayri-odasi;17;5;0;14;0;3;3
 AYT;Biyoloji;Canlılar ve Çevre;detail-357;canlilar-ve-cevre;479;39;8;39;8;1;3;kalenin-cesitlilik-kapisi;20;3;0;15;0;3;3
-TYT;Geometri;Temel açılar ve paralel doğrular;topic-tyt-geo-temel-acilar-031;tyt-geo-temel-acilar-031;480;9;6;7;5;1;7;paralel-korsani;9;8;1;1;1;2;2
-TYT;Geometri;Üçgende açılar;topic-tyt-geo-ucgende-acilar-031;tyt-geo-ucgende-acilar-031;481;14;9;11;8;3;16;dis-acinin-kapisi;12;9;4;5;3;1;1
-TYT;Geometri;Üçgen eşitsizliği ve açı–kenar ilişkisi;topic-tyt-geo-ucgen-esitsizligi-031;tyt-geo-ucgen-esitsizligi-031;482;13;8;9;7;1;4;cubuk-kapanma-krizi;9;5;1;2;1;2;2
-TYT;Geometri;Dik üçgen: Pisagor ve Öklid;topic-tyt-geo-dik-ucgen-031;tyt-geo-dik-ucgen-031;483;31;24;28;22;1;6;hipotenus-ekspresi;31;30;20;23;20;4;4
+TYT;Geometri;Temel açılar ve paralel doğrular;topic-tyt-geo-temel-acilar-031;tyt-geo-temel-acilar-031;480;10;7;8;6;1;7;paralel-korsani;10;9;1;2;1;2;2
+TYT;Geometri;Üçgende açılar;topic-tyt-geo-ucgende-acilar-031;tyt-geo-ucgende-acilar-031;481;15;10;12;9;3;16;dis-acinin-kapisi;13;10;4;6;3;1;1
+TYT;Geometri;Üçgen eşitsizliği ve açı–kenar ilişkisi;topic-tyt-geo-ucgen-esitsizligi-031;tyt-geo-ucgen-esitsizligi-031;482;14;8;10;7;1;4;cubuk-kapanma-krizi;10;6;1;3;1;2;2
+TYT;Geometri;Dik üçgen: Pisagor ve Öklid;topic-tyt-geo-dik-ucgen-031;tyt-geo-dik-ucgen-031;483;33;25;30;23;1;6;hipotenus-ekspresi;33;32;20;25;20;4;4
 TYT;Geometri;Üçgenlerde eşlik ve benzerlik;topic-tyt-geo-eslik-benzerlik-031;tyt-geo-eslik-benzerlik-031;484;32;10;27;9;3;8;kelebek-klonlayici;30;26;5;23;4;4;4
 TYT;Geometri;Üçgende yardımcı elemanlar ve merkezler;topic-tyt-geo-ucgen-merkezleri-031;tyt-geo-ucgen-merkezleri-031;485;13;7;7;5;3;11;kenarortay-golemi;13;11;1;5;1;1;1
 TYT;Geometri;Çokgenler: açı, köşegen ve düzgünlük;topic-tyt-geo-cokgenler-032;tyt-geo-cokgenler-032;486;13;8;8;6;1;3;sekizgen-ari-krali;13;5;4;4;4;1;1
@@ -490,7 +490,7 @@ TYT;Geometri;Yamuk ve deltoid;topic-tyt-geo-yamuk-deltoid-032;tyt-geo-yamuk-delt
 TYT;Geometri;Paralelkenar, dikdörtgen, eşkenar dörtgen ve kare;topic-tyt-geo-paralelkenar-ozel-dortgenler-032;tyt-geo-paralelkenar-ozel-dortgenler-032;489;14;8;9;6;4;13;kosegen-mimarbasisi;14;13;2;7;2;2;2
 TYT;Geometri;Dik prizmalar: açınım, alan ve hacim;topic-tyt-geo-dik-prizmalar-032;tyt-geo-dik-prizmalar-032;490;17;12;14;10;7;5;prizma-kargo-labi;17;13;6;9;6;2;2
 TYT;Geometri;Piramitler: yükseklik, yüzey ve kesit;topic-tyt-geo-piramitler-032;tyt-geo-piramitler-032;491;10;6;7;4;2;3;piramidin-uc-kabi;10;6;0;2;0;1;1
-TYT;Geometri;Geometrinin dili: kaynakla pekiştirme;topic-tyt-geo-acilar-kaynak-pekitirme-032;tyt-geo-acilar-kaynak-pekitirme-032;492;13;10;7;3;1;7;acinin-adresi;10;6;1;2;1;0;0
+TYT;Geometri;Geometrinin dili: kaynakla pekiştirme;topic-tyt-geo-acilar-kaynak-pekitirme-032;tyt-geo-acilar-kaynak-pekitirme-032;492;14;10;8;3;1;7;acinin-adresi;11;7;1;3;1;0;0
 TYT;Matematik;Asal sayılar: elekten kaynak sorularına;topic-tyt-mat-asal-kaynak-032;tyt-mat-asal-kaynak-032;493;20;12;6;3;1;6;karekok-kontrol-kulesi;8;8;0;1;0;1;1
 TYT;Matematik;Faktöriyel: çarpımdan kaynak problemlerine;topic-tyt-mat-faktoriyel-kaynak-033;tyt-mat-faktoriyel-kaynak-033;494;21;17;9;3;1;7;sifir-basima-sirasi;7;7;1;2;1;3;1
 TYT;Matematik;EBOB ve EKOK: ortak birimden kaynak problemlerine;topic-tyt-mat-ebob-ekok-kaynak-034;tyt-mat-ebob-ekok-kaynak-034;495;31;26;14;5;1;6;kare-fayans-zanaati;8;8;2;3;2;2;1
