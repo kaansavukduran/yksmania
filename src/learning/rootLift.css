@@ -1,0 +1,11 @@
+.root-lift { margin: 1em 0; min-width: 0; max-width: 46rem; overflow-wrap: anywhere; }
+.root-lift figcaption, .root-lift summary { font-weight: 700; }
+.root-lift [role="group"] { display: flex; flex-wrap: wrap; gap: .5em; margin-block: .75em; }
+.root-lift button { min-height: 44px; max-width: 100%; white-space: normal; }
+.root-lift [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.root-lift input { display: block; margin: 0; min-height: 44px; width: 100%; min-width: 0; }
+.root-lift svg { display: block; width: 100%; max-width: 25rem; height: auto; margin: .6em auto; }
+.root-lift .lift-examples { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: 1em; }
+.root-lift .lift-plot { min-inline-size: 0; break-inside: avoid; }
+.root-lift p { margin: .5em 0; }
+.root-lift summary { padding-block: .5em; cursor: pointer; }

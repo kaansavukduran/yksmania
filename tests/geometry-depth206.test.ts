@@ -5,6 +5,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { radicalValue203 } from "../src/learning/geometryDepth203";
+import { exponentRailTitle } from "../src/learning/exponentRail";
 import { cubeCornerExample, cubeCornerTitle } from "../src/learning/cubeCornerDistances";
 import { polygonSupplement } from "../src/learning/sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "../src/learning/solidMeasurements";
@@ -55,6 +56,7 @@ const lessons206 = {
   "tyt-geo-piramitler-032": [pyramidSupplement206, pyramidExamples206],
 } as const;
 const laterByLesson = new Map([
+  ["uslu-sayilar", { sections: [exponentRailTitle], examples: [] }],
   ["tyt-geo-dik-prizmalar-032", {
     sections: [cubeCornerTitle, faceSupplement.title, prismScalePaperSupplement.title, cornerCutTitle, steppedPrismTitle, spaceProjectionTitle],
     examples: [cubeCornerExample, ...faceSupplement.examples, ...prismScalePaperSupplement.examples, cornerCutExample, steppedPrismExample, spaceProjectionExample],

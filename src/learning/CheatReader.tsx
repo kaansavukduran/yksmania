@@ -1,4 +1,5 @@
-import { lazy, Suspense, useState } from "react";
+import { ReaderFigure as SectionFigure } from "./sectionFigures/ReaderFigure";
+import { Suspense, useState } from "react";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { useApp } from "../store";
 import { lessonById } from "../domain/content";
@@ -7,11 +8,9 @@ import { VisualLab } from "./VisualLab";
 import { typeset } from "../domain/typeset";
 import { SourceQuestionFigure } from "./SourceQuestionFigure";
 import { GuideTable } from "./GuideTable";
+import { workshopLink, workshopTitles } from "./player/workshops";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 
-const SectionFigure = lazy(() =>
-  import("./sectionFigures/registry").then((module) => ({ default: module.SectionFigure })),
-);
 
 /*
  * "Kendini sına": the right-hand side of each formula (text after "=" up to
@@ -124,6 +123,13 @@ export function CheatReader({
             {sheet.lessonId && section.figureTitle && !testing && (
               <Suspense fallback={null}>
                 <SectionFigure reference guideId={sheet.lessonId} title={section.figureTitle} />
+                {workshopTitles[sheet.lessonId]?.includes(section.figureTitle) && (
+                  <a className="workshop-jump"
+                    href={workshopLink(sheet.lessonId, section.figureTitle)}
+                    aria-label={`${t("tryWorkshop")}, ${section.figureTitle}`}>
+                    {t("tryWorkshop")} <ArrowRight size={17} aria-hidden="true" />
+                  </a>
+                )}
               </Suspense>
             )}
             {section.table?.layout === "table" && (

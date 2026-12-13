@@ -3,6 +3,8 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { lessons, subjects } from "../src/domain/content";
 import curriculum from "../src/data/curriculum.json";
 import { lessonGuides } from "../src/learning/guides";
+import { lessonTopic } from "../src/domain/studyPlan";
+import { workshopTitles } from "../src/learning/player/workshops";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { foundationLessons } from "../src/learning/foundations";
 import { localizedQuestionView } from "../src/domain/questionPresentation";
@@ -190,6 +192,28 @@ function markdown(data: ReturnType<typeof compute>) {
 }
 
 describe("ilerleme tablosu", () => {
+  it("lists each classroom workshop and the matching study sheet in the same build", () => {
+    const rows = Object.entries(workshopTitles).flatMap(([id, titles]) => {
+      const lesson = lessons.find(item => item.id === id)!;
+      const subject = subjects.find(item => item.id === lesson.subjectId)!;
+      const topicId = lessonTopic[id];
+      expect(topicId, id).toBeTruthy();
+      expect(new Set(titles).size, id).toBe(titles.length);
+      return titles.map(title => [
+        subject.exam, subject.name.tr, topicId, lesson.title.tr, title,
+        `#/lesson?id=${encodeURIComponent(id)}&workshop=${encodeURIComponent(title)}`,
+        `#/cheatsheets?topic=${encodeURIComponent(topicId)}`,
+      ]);
+    });
+    const path = "docs/anatomy/atolyeler.csv";
+    const labels = ["Sınav", "Ders", "Çalışma kimliği", "Anlatım", "Atölye", "Etkinlik rotası", "Kopya Kağıdı rotası"];
+    const csv = [labels, ...rows].map(row => row.map(value =>
+      /[",\n\r]/.test(value) ? '"' + value.replaceAll('"', '""') + '"' : value,
+    ).join(",")).join("\n") + "\n";
+    if (process.env.UPDATE_PROGRESS) writeFileSync(path, csv);
+    expect(readFileSync(path, "utf8"), "Atölyeleri güncellemek için npm run progress çalıştır").toBe(csv);
+  });
+
   it("docs/ILERLEME.json and docs/ILERLEME.md match the code", () => {
     const data = compute();
     expect(data.totals.questions).toBe(lessons.reduce((n, lesson) => n + lesson.questions.length, 0));

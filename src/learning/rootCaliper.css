@@ -1,0 +1,25 @@
+.root-caliper {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.root-caliper figcaption, .root-caliper legend { font-weight: 650; }
+.root-caliper fieldset { margin: .75em 0; padding: .75em 0 0; border: 0; min-width: 0; }
+.root-caliper legend { padding: 0; max-width: 100%; }
+.root-caliper .secondary, .root-caliper .text-button {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.root-caliper [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.root-caliper svg { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.root-caliper label { display: block; }
+.root-caliper input[type="range"] { display: block; width: 100%; min-height: 44px; margin: 0; }
+.root-caliper p { margin: .5em 0; }
+.tile-reading { margin-top: .75em; break-inside: avoid; }

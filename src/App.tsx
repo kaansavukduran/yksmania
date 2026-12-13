@@ -170,15 +170,20 @@ export default function App() {
     () => !webHosted || navigator.serviceWorker?.controller?.state === "activated",
   );
   const [menu, setMenu] = useState(false);
-  const [mobile, setMobile] = useState(
-    () => matchMedia("(max-width:850px)").matches,
-  );
+  // The same breakpoint drives layout and keyboard access, even with enlarged text.
+  const navWidth = Math.max(850, Math.round(850 * state.settings.scale * state.settings.textSize / 10000));
+  const navQuery = `(max-width:${navWidth}px)`;
+  const [mobile, setMobile] = useState(() => matchMedia(navQuery).matches);
   useEffect(() => {
-    const media = matchMedia("(max-width:850px)");
-    const listener = () => setMobile(media.matches);
+    const media = matchMedia(navQuery);
+    const listener = () => {
+      setMobile(media.matches);
+      if (!media.matches) setMenu(false);
+    };
+    listener();
     media.addEventListener("change", listener);
     return () => media.removeEventListener("change", listener);
-  }, []);
+  }, [navQuery]);
   useEffect(() => {
     const workers = webHosted ? navigator.serviceWorker : undefined;
     if (!workers) return;
@@ -197,24 +202,24 @@ export default function App() {
       controller?.removeEventListener("statechange", updateReadiness);
     };
   }, [webHosted]);
+  const closeMenu = () => {
+    setMenu(false);
+    requestAnimationFrame(() => document.querySelector<HTMLButtonElement>(".mobile-menu")?.focus());
+  };
   useEffect(() => {
-    if (!menu) return;
+    if (!menu || !mobile) return;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setMenu(false);
-        setTimeout(
-          () =>
-            document.querySelector<HTMLButtonElement>(".mobile-menu")?.focus(),
-          0,
-        );
-      }
+      // Keep navigation keys within the drawer. The invisible lesson and
+      // question views still listen on window, even when their DOM is inert.
+      if (event.key !== "f" && event.key !== "F") event.stopPropagation();
+      if (event.key === "Escape") closeMenu();
     };
     document.addEventListener("keydown", onKey);
     document
       .querySelector<HTMLButtonElement>('.sidebar button[aria-current="page"]')
       ?.focus();
     return () => document.removeEventListener("keydown", onKey);
-  }, [menu]);
+  }, [menu, mobile]);
   const [updateReady, setUpdateReady] = useState(false);
   const [apply, setApply] = useState<() => void>(() => () => {});
   const navigate = (r: string) => {
@@ -231,6 +236,7 @@ export default function App() {
     }
   });
   const setZen = (on: boolean) => {
+    if (on) setMenu(false);
     setZenState(on);
     try {
       localStorage.setItem("yksmania.zen", on ? "1" : "0");
@@ -406,7 +412,7 @@ export default function App() {
     },
   )[0];
   return (
-    <div className={zen ? "app-shell zen" : "app-shell"}>
+    <div className={zen ? "app-shell zen" : "app-shell"} data-compact={mobile || undefined}>
       {zen && (
         <button type="button" className="zen-exit secondary" onClick={() => setZen(false)} aria-keyshortcuts="F Escape">
           <Minimize2 size={16} aria-hidden="true" /> Odaktan çık
@@ -421,6 +427,7 @@ export default function App() {
       {contentReady && webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
       <a
         className="skip-link"
+        inert={mobile && menu}
         href="#main-content"
         onClick={(e) => {
           e.preventDefault();
@@ -430,23 +437,31 @@ export default function App() {
         {t("skipToContent")}
       </a>
       <aside
+        id="app-navigation"
         className={`sidebar ${menu ? "menu-open" : ""}`}
         aria-label={t("mainNavigation")}
         inert={mobile && !menu}
+        aria-hidden={mobile && !menu || undefined}
       >
-        <a className="brand" href="#/today">
-          <img
-            className="brand-symbol"
-            src={`${import.meta.env.BASE_URL}icon.svg`}
-            width={40}
-            height={40}
-            alt=""
-          />
-          <span>
-            ÖSYM <span>Mania</span>
-          </span>
-        </a>
-        <p className="sidebar-caption">{t("brandNote")}</p>
+        <div className="brand-row">
+          <a className="brand" href="#/today" onClick={() => setMenu(false)}>
+            <img
+              className="brand-symbol"
+              src={`${import.meta.env.BASE_URL}icon.svg`}
+              width={40}
+              height={40}
+              alt=""
+            />
+            <span>
+              ÖSYM <span>Mania</span>
+            </span>
+          </a>
+          {mobile && (
+            <button type="button" className="icon-button" aria-label={t("close")} onClick={closeMenu}>
+              <X aria-hidden="true" />
+            </button>
+          )}
+        </div>
         <nav aria-label={t("mainNavigation")}>
           {routes
             .filter((v) => v.key !== "settings")
@@ -459,7 +474,6 @@ export default function App() {
               >
                 <Icon size={20} />
                 <span>{t(key)}</span>
-                {navKey === key && <span className="nav-dot" />}
               </button>
             ))}
         </nav>
@@ -480,25 +494,29 @@ export default function App() {
         </div>
       </aside>
       {menu && (
-        <button
+        <div
           className="menu-backdrop"
-          aria-label={t("close")}
-          onClick={() => setMenu(false)}
+          aria-hidden="true"
+          onClick={closeMenu}
         />
       )}
-      <div className="main-shell">
+      <div className="main-shell" inert={mobile && menu} aria-hidden={mobile && menu || undefined}>
         <header className="topbar">
           <button
             className="icon-button mobile-menu"
             aria-label={menu ? t("close") : t("openMenu")}
             aria-expanded={menu}
+            aria-controls="app-navigation"
             onClick={() => setMenu(!menu)}
           >
             {menu ? <X /> : <Menu />}
           </button>
-          <span className="breadcrumb">
-            ÖSYM Mania <span>/</span> {t(navKey)}
-          </span>
+          {mobile && (
+            <a className="mobile-brand" href="#/today">
+              <img src={`${import.meta.env.BASE_URL}icon.svg`} width={30} height={30} alt="" />
+              ÖSYM Mania
+            </a>
+          )}
           <div className="topbar-status">
             <button
               type="button"
@@ -521,18 +539,23 @@ export default function App() {
               ) : (
                 <span className="saving-dot" />
               )}
-              {t(
+              <span className="save-label">{t(
                 status === "saved"
                   ? "saved"
                   : status === "saving"
                     ? "saving"
                     : "saveError",
-              )}
+              )}</span>
             </span>
             <span className="connection">
               {online ? <Wifi size={15} /> : <WifiOff size={15} />}
               <span>{t(online ? "online" : offlineAvailable ? "offline" : "noConnection")}</span>
             </span>
+            {mobile && (
+              <a className="icon-button settings-shortcut" href="#/settings" aria-label={t("settings")}>
+                <Settings2 aria-hidden="true" />
+              </a>
+            )}
           </div>
         </header>
         {status === "error" && (
@@ -631,6 +654,7 @@ export default function App() {
           ) : path === "/lesson" ? (
             <Theory
               id={new URLSearchParams(route.split("?")[1]).get("id") ?? ""}
+              workshop={new URLSearchParams(route.split("?")[1]).get("workshop") ?? undefined}
               practice={(l) => {
                 void start(l, undefined, true);
               }}

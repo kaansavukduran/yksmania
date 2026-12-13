@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { factorialMultipleExample, factorialMultipleTitle } from "../src/learning/primeLedger";
+import { stripPulseTitle } from "../src/learning/stripPulse";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 
 const lesson = "tyt-mat-ebob-ekok-kaynak-034";
@@ -22,7 +23,7 @@ describe("EBOB and EKOK spreadsheet", () => {
     expect(guide.examples.slice(0, baseGuide.examples.length)).toEqual(baseGuide.examples);
     expect(sheet.sections.slice(0, baseSheet.sections.length)).toEqual(baseSheet.sections);
     expect(sheet.examples.slice(0, baseSheet.examples.length)).toEqual(baseSheet.examples);
-    const addedTitles = withFactorial ? [title, factorialMultipleTitle] : [title];
+    const addedTitles = withFactorial ? [title, factorialMultipleTitle] : [title, stripPulseTitle];
     expect(guide.sections.slice(baseGuide.sections.length).map(({ title }) => title)).toEqual(addedTitles);
     expect(sheet.sections.slice(baseSheet.sections.length).map(({ title }) => title)).toEqual(addedTitles);
     expect(guide.examples).toHaveLength(baseGuide.examples.length + addedTitles.length);
