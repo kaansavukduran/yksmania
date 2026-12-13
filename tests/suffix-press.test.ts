@@ -5,6 +5,9 @@ import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 
 it("preserves the vowel comparison in the lesson and sheet, then appends the same consonant workshop", () => {
   const guide = studyGuide("ses-bilgisi")!;
+  const intro = guide.sections.find(section => section.figureTitle === suffixPressTitle)!.paragraphs.join(" ");
+  expect(intro).toContain("Kalemi");
+  expect(intro.toLocaleLowerCase("tr")).not.toMatch(/kitabı|kitapta/);
   const sheet = studyCheatSheet("detail-250")!;
   expect(sheet.lessonId).toBe("ses-bilgisi");
   expect(guide.sections).toHaveLength(12);

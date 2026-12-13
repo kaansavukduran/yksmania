@@ -61,7 +61,7 @@ export function pressForm(entry: Entry, key: CaseKey) {
 export const suffixPressSupplement = {
   title: suffixPressTitle, figureTitle: suffixPressTitle, appendSection: true as const,
   paragraphs: [
-    "“Kitabı aldım.” derken neyi aldığını, “Kitapta bir iz var.” derken izin nerede olduğunu söylersin. İlkinde belirtme, ikincisinde bulunma eki kullanırsın.",
+    "“Kalemi aldım.” cümlesinde “Neyi aldım?” sorusunu belirtme ekiyle yanıtlarsın. “Kalemde bir çatlak var.” cümlesinde ise bulunma eki çatlağın nerede olduğunu gösterir.",
     "Ekten önceki son harfle ekin ilk harfini ayrı ayrı izle. Bir de “kanat” ve “anıt” sözcüklerine aynı belirtme ekini tak. İkisi de iki heceli, ikisi de t ile bitiyor. Sence aynı değişimi görecek misin?",
   ],
   summary: "“Kitap” sözcüğüne -ı eklenince p yumuşar ve “kitabı” olur. “Kitapta” sözcüğünde ise p korunur, ekin başı sertleşir. Artı işareti yalnızca parçaları ayırır. Sözcüğü birleşmiş biçimiyle yaz.",
