@@ -1,3 +1,6 @@
+import { birthdayTimelineSupplement } from "./birthdayTimeline";
+import { shareTraySupplement, wholeTraySupplement } from "./seedTrays";
+import { recipeMeasuresSupplement } from "./recipeMeasures";
 import { algebraTilesSupplement } from "./algebraTiles";
 import { caliperSupplement } from "./rootCaliper";
 import { exponentRailSupplement } from "./exponentRail";
@@ -3361,7 +3364,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [rootHeightExample],
   }, caliperSupplement],
-  "oran-oranti": [{
+  "oran-oranti": [recipeMeasuresSupplement, {
     title: "Pompa sayısını değiştir, sabit işi koru",
     figureTitle: "Pompa sayısını değiştir, sabit işi koru",
     paragraphs: [
@@ -3461,7 +3464,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: rowClueTable,
     appendSection: true,
     examples: [paintedRowExample],
-  }],
+  }, wholeTraySupplement],
   "yas-problemleri": [{
     title: "Aynı anda herkes aynı süre yaşlanır",
     figureTitle: "Aynı anda herkes aynı süre yaşlanır",
@@ -3469,7 +3472,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "İkinci çizimde Deniz bugün 30 ve Işıl 16 yaşında. Dört yıl sonra 34 ve 20 yaşındalar. Aynı tarihte düşey uzaklık hep 14 yıldır. Yaş oranını hesaplamak için iki yaşı da aynı tarihten oku.",
     ],
     summary: "30−16=14. Dört yıl sonra 34−20=14. Yaş farkı sabit kalırken oran değişir.",
-  }],
+  }, birthdayTimelineSupplement],
   "yuzde-problemleri": [{
     title: "Paket fiyatıyla birim fiyat aynı değişken değildir",
     figureTitle: "Paket fiyatıyla birim fiyat aynı değişken değildir",
@@ -4020,5 +4023,5 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       "120 birimde önce 30 kullan ve 90 bırak. Kalanın 1/3’ü 30 birimdir ve 60 kalır. İkinci kesir ilk bütünün 1/3’ü olsaydı 40 kullanılır, 50 kalırdı. İki şeritte aynı sayıda eş parça var. İkinci kullanımın hangi bütüne ait olduğuna bak.",
     ],
     summary: "120’den önce 1/4, sonra ara kalanın 1/3’ü alınırsa 60 kalır. İki kesir de ilk bütüne aitse 50 kalır.",
-  }, chainSupplement208],
+  }, chainSupplement208, shareTraySupplement],
 };

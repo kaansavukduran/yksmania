@@ -1,3 +1,9 @@
+import BirthdayTimelineFigure from "../BirthdayTimelineFigure";
+import { birthdayTimelineTitle } from "../birthdayTimeline";
+import { shareTrayTitle, wholeTrayTitle } from "../seedTrays";
+import { ShareTraysFigure, WholeTraysFigure } from "../SeedTraysFigure";
+import RecipeMeasuresFigure from "../RecipeMeasuresFigure";
+import { recipeMeasuresTitle } from "../recipeMeasures";
 import AlgebraTilesFigure from "../AlgebraTilesFigure";
 import { algebraTilesTitle } from "../algebraTiles";
 import { caliperTitle } from "../rootCaliper";
@@ -1188,6 +1194,10 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
   "bilimsel-gosterim-katsayi": { [exponentRailTitle]: ExponentRailFigure },
   "koklu-sayilar": { [caliperTitle]: RootCaliperFigure },
   "carpanlara-ayirma": { [algebraTilesTitle]: AlgebraTilesFigure },
+  "oran-oranti": { [recipeMeasuresTitle]: RecipeMeasuresFigure },
+  "kesir-problemleri": { [shareTrayTitle]: ShareTraysFigure },
+  "sayi-problemleri": { [wholeTrayTitle]: WholeTraysFigure },
+  "yas-problemleri": { [birthdayTimelineTitle]: BirthdayTimelineFigure },
   "birinci-dereceden-denklemler": { [panBalanceTitle]: PanBalanceFigure },
   "bolme-bolunebilme": { [factorTilesTitle]: FactorTilesFigure },
   "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },

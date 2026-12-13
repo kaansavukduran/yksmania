@@ -1,3 +1,6 @@
+import { birthdayTimelineTitle } from "../birthdayTimeline";
+import { shareTrayTitle, wholeTrayTitle } from "../seedTrays";
+import { recipeMeasuresTitle } from "../recipeMeasures";
 import { algebraTilesTitle } from "../algebraTiles";
 import { caliperTitle } from "../rootCaliper";
 import { exponentRailTitle } from "../exponentRail";
@@ -81,6 +84,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "bilimsel-gosterim-katsayi": [exponentRailTitle],
   "koklu-sayilar": [caliperTitle],
   "carpanlara-ayirma": [algebraTilesTitle],
+  "oran-oranti": [recipeMeasuresTitle],
+  "sayi-problemleri": [wholeTrayTitle],
+  "kesir-problemleri": [shareTrayTitle],
+  "yas-problemleri": [birthdayTimelineTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

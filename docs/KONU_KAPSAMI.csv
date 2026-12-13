@@ -76,8 +76,8 @@ TYT;Tarih;Sultan ve Osmanlı Merkez Teşkilatı;detail-237;sultan-osmanli-merkez
 TYT;Tarih;Klasik Çağda Osmanlı Toplum Düzeni;detail-238;klasik-cag-osmanli-toplum-duzeni;75;11;6;11;4;1;3;vakif-degirmeninin-gelir-oku;4;4;0;1;0;1;1
 TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri-osmanli;76;12;6;12;4;1;3;antlasma-masasinin-kaymayan-tarihleri;4;3;0;1;0;1;1
 TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;19;10;19;5;1;7;kok-ayiran-golem;14;9;2;4;2;2;2
-TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi;2;2;0;1;0;2;2
-TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;24;18;24;15;1;7;sira-tutan-parantez;16;16;14;13;14;6;6
+TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi;3;3;0;2;0;2;2
+TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;25;19;25;16;1;7;sira-tutan-parantez;17;17;14;14;14;6;6
 TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;hucre-kapisinda-kapsit-karti;6;4;0;2;0;2;2
 TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;uc-ust-alemin-gise-karti;4;4;0;1;0;1;1
 TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;tatli-su-otobusunun-kofulu;3;2;0;1;0;1;1
@@ -85,7 +85,7 @@ TYT;Biyoloji;Bitki;detail-17;bitkiler;83;9;6;9;4;1;5;tohum-pasaportunun-yumurtal
 TYT;Biyoloji;Mantar;detail-18;mantarlar;84;9;6;9;4;1;4;mantar-sefinin-dis-mutfagi;7;7;0;1;0;1;1
 TYT;Biyoloji;Omurgasızlar;detail-19;omurgasizlar;85;11;6;11;4;1;3;alti-bacakli-bilet-kontrolu;6;6;0;1;0;1;1
 TYT;Biyoloji;Omurgalılar;detail-20;omurgalilar;86;11;6;11;4;1;2;baligin-tek-turlu-kalbi;3;2;0;1;0;1;1
-TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;15;7;15;4;1;7;kesir-devi-ikinci-tabak;5;3;0;2;0;3;3
+TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;16;8;16;5;1;7;kesir-devi-ikinci-tabak;6;4;0;3;0;3;3
 TYT;Tarih;Değişim Çağında Avrupa ve Osmanlı;detail-240;degisim-caginda-avrupa-osmanli;88;11;6;11;4;2;4;matbaanin-denetimli-haberi;4;4;0;1;0;1;1
 TYT;Tarih;Devrimler Çağında Değişen Devlet Toplum;detail-241;devrimler-caginda-devlet-toplum;89;11;6;11;4;1;4;anayasa-dosyasinin-kayip-yili;7;7;0;1;0;1;1
 TYT;Tarih;Uluslararası İlişkilerde Denge Stratejisi;detail-242;denge-stratejisi;90;11;6;11;4;2;3;denge-masasinin-donen-destegi;9;7;0;1;0;1;1
@@ -104,7 +104,7 @@ TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;27;18;27;16;1;3;dalga-
 TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;17;14;17;12;1;4;yay-ucun-tersligi;16;15;14;10;14;9;9
 TYT;Kimya;Fiziksel ve Kimyasal Değişimler;detail-160;fiziksel-kimyasal-degisimler;104;12;7;12;5;1;2;kar-tanesinin-kimligi;4;4;0;1;0;4;4
 TYT;Kimya;Maddenin halleri;detail-161;maddenin-halleri;105;14;8;14;5;1;3;kiran-kapisi;7;4;3;4;3;3;3
-TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;15;6;15;2;1;7;yas-farki-saatcisi;5;5;0;1;0;3;3
+TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;16;6;16;2;1;7;yas-farki-saatcisi;6;6;0;2;0;3;3
 TYT;Matematik;Yüzde Problemleri;detail-213;yuzde-problemleri;107;15;8;15;2;1;7;eski-etiket-yanilgisi;4;4;0;1;0;2;2
 TYT;Matematik;Kar Zarar Problemleri;detail-214;kar-zarar-problemleri;108;17;9;17;3;1;7;duble-etiket-defteri;8;8;2;3;2;5;5
 TYT;Matematik;Faiz Problemleri;detail-215;faiz-problemleri;109;14;7;14;7;1;1;faiz-kum-saati;4;4;0;1;0;2;2

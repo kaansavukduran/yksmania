@@ -14,6 +14,7 @@ import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
 import { setCompassSupplement } from "../src/learning/setCompass";
 import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle } from "../src/learning/rulerAndBalance";
+import { shareTraySupplement, wholeTraySupplement } from "../src/learning/seedTrays";
 import { stackExample, stackTitle } from "../src/learning/priceAndStack";
 import { foldedStripSupplement } from "../src/learning/foldedStrip";
 import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
@@ -48,6 +49,7 @@ const laterWordSections = [
   { title: packageChoiceTitle, examples: [packageChoiceExample] },
   { title: equalGroupTitle, examples: [equalGroupExample] },
   { title: paintedRowTitle, examples: [paintedRowExample] },
+  wholeTraySupplement,
 ];
 const laterBasicSections = [
   { title: rulerMarginsTitle, examples: [rulerMarginsExample] },
@@ -81,6 +83,7 @@ describe("depth 0.208.0 TYT Matematik", () => {
         ? [realCoordinateSupplement, ...laterBasicSections]
         : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }]
         : id === "ardisik-sayilar" ? [runSupplement]
+        : id === "kesir-problemleri" ? [shareTraySupplement]
         : id === "sayi-problemleri" ? laterWordSections : [];
       const expectedSections = [supplement, ...later, ...(id === "rasyonel-sayilar" ? [foldedStripSupplement] : [])];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
@@ -132,7 +135,8 @@ describe("depth 0.208.0 TYT Matematik", () => {
       .toEqual(laterBasicSections);
     expect(theorySupplements["sayi-problemleri"]!.slice(1).map(({ title, examples }) => ({ title, examples })))
       .toEqual([wordSupplement208, ...laterWordSections].map(({ title, examples }) => ({ title, examples })));
-    expect(theorySupplements["kesir-problemleri"]).toHaveLength(2);
+    expect(theorySupplements["kesir-problemleri"]).toHaveLength(3);
+    expect(theorySupplements["kesir-problemleri"]!.slice(1)).toEqual([chainSupplement208, shareTraySupplement]);
   });
 
   it("registers one drawable figure per new section", () => {

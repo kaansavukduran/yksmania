@@ -363,3 +363,17 @@ Her alan adında sürüm dosyası ayrı okundu. Chromium’da her ders ve kağı
 - [TYT-MAT-12](anatomy/tyt-mat-12.md) · Çarpanlara ayırma (221) çalışmasında 8 uzun karo iki kenara dağıtılır. 15 birim kare 3 × 5 köşeyi, 16 birim kare 4 × 4 köşeyi doldurur. Şekilde x bir uzunluktur. Özdeşlik her gerçek x için geçerlidir.
 
 13 Aralık 2026. 9 dosyada 4.305 test ve beş Chromium senaryosu geçti. 584 çevrimdışı varlık, 80.667.781 bayt. Dört derste 320, 375, 430 ve 1360 pikselde 16 ölçüm yapıldı. Yatay taşma görülmedi. Üç atölyenin çevrimdışı işlemleri ve kağıtları sınandı. Arşiv ve iki canlı yayının kabulü ayrı izlenir.
+
+### Atölye ile Kopya Kağıdı arasında · 0.1115.10 adayı
+
+Konu Anlatımı → Atölyeli konular → Birinci dereceden denklemler → Terazide kutuyu yalnız bırak. Yalnız soldan bir kutu al. **Kopya Kağıdı ile karşılaştır** başlığının altındaki dört denge resmini incele. Paneli kapatınca terazinin denemeden kalan dengesizliği ve seçimin korunur. Tam kağıdı açmak ayrı bir sayfaya götürür. Kağıtta **Atölyede dene** aynı başlığa döner ve yeni bir deneme başlatır. Kendini sına modunda örnek ve bağlantısı gizlenir.
+
+| Başlık | Ders ve kağıt | Öğrenme kontrolü |
+| --- | --- | --- |
+| [TYT-MAT-13](anatomy/tyt-mat-13.md) | `oran-oranti`, 209 | 12 L öz ve 20 L suya yalnız 8 L su eklemekle 3 L öz ve 5 L su eklemeyi karşılaştır. |
+| [TYT-MAT-14](anatomy/tyt-mat-14.md) | `sayi-problemleri`, 210 ve `kesir-problemleri`, 211 | Kalandan bütünü bul. Eşit kasalarla tam 12 fide göndermenin mümkün olup olmadığını denetle. |
+| [TYT-MAT-15](anatomy/tyt-mat-15.md) | `yas-problemleri`, 212 | Tamamlanmış yaşlar arasındaki fark 4 ile 5 arasında değişirken gerçek fark 54 ay kalır. |
+
+13 Aralık 2026. Dokuz dosyadaki 4.314 test ve yedi Chromium senaryosu geçti. 320, 375, 430 ve 1360 pikselde dört yeni dersi ölçtük. Dersin içindeki deneme, kağıt çizimleri, klavye, çevrimdışı açılış ve eski öğrenme kayıtlarını kontrol ettik. İlk eşzamanlı tip denetimi bellek sınırına takıldı. Ayrı tekrarda içerik ve tür denetimi geçti.
+
+İlk görsel taramada yedi bağlantıda kenar veya çizgi sorunu çıktı. Fiil çarkında 36 çekimi 320, 375 ve 1280 pikselde ayrı denedik. Uzun ekler için dış halkadaki yazıların merkezini değiştirdik. Ayrık çizgileri tek yol olarak veren diyagramlarda ölçüm bu parçaların arasını birleştiriyordu. Bunun için sınırları ayrı çizdik. Cetvelde görünür pencereye sığan 13 etiket kaldı. Aynı SVG denetimi, çalışma ve karşılaştırma açıkken 49 bağlantının üçer genişliğinde geçti. Dar ölçekte aralık etiketlerinin kenar payı ayrıca artırıldı.
