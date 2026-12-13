@@ -439,3 +439,11 @@ Yerel check, 4.402 hedef testi, 9 tarayıcı akışı, 32 ekran genişliği öl�
 [Kesit çalışması](anatomy/tyt-geo-15-kesit.md) altı seviyeyi tek hesapla çiziyor. Bağımsız denetimin ardından kesikli çemberin taban izi olduğunu açıkladık. Gerçek tarayıcıda yalnız yazıya bakmadan her seviyede dairenin yarıçapı, beş seviyede halkanın iç ve dış sınırları arasında 56’şar örnek noktanın dolgu durumu ve son seviyede çemberin dolgusuz oluşu sınandı. Kağıtta 250π/3 cm³ ve küre hacmine geçiş var.
 
 Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç genişlikte karşılaştırma denetimi geçti. 89 derste 94 bağlantı. Katı cisimlerin yüzey alanları ve diğer piramit tabanları açık. TYT-GEO-15’in önceki notundaki dönel cisimler artık bu örneği içeriyor.
+
+### TYT-FIZ-01–06 · 0.1115.20 adayı
+
+- [01](anatomy/tyt-fiz-01.md) cetvel, [02](anatomy/tyt-fiz-02.md) yön, [03](anatomy/tyt-fiz-03.md) özkütle, [04](anatomy/tyt-fiz-04.md) kılcallık, [05](anatomy/tyt-fiz-05.md) konum ve hız grafikleri, [06](anatomy/tyt-fiz-06.md) sürtünme. Dört ders ve kağıda altı bağlantı eklendi. Çizelge 93 derste 100 bağlantı gösteriyor.
+- Hareket denemesinde 30, 60 ve 120 Hz, gecikme, gizli sekmeden dönüş ve hız değişimi sınandı. Deneme saati başlangıçtan önce ilerleyip 1 saniye yerine 1,5 saniye gösterince Playwright saati girişten önce sabitlendi. Aynı beklentilerle üç saat denemesi ve on tarayıcı testi geçti.
+- #63–70 adaylarında yeni atölyeler eski sıraları etkiledi. Eski konumları korumak için kümülatif ekler sona taşındı. Dört AYT matematik örneğine sekiz gerekçeli seçenek eklendi. Faktöriyel kağıdında önceki metin korunup yeni örnek ayrı başlığa alındı. Yeni sayfa, tablo ve örnek sırası denetimleri eklendi. Kümeler ve üç fizik dersinde eski adımlardan geri dönüş sınandı.
+- İlk check, son derleme (587 çevrimdışı dosya), son konum denetimi 4.577, faktöriyel sırası dahil 4.574 birim testi ve 12 tarayıcı senaryosu geçti. Birim kümeleri örtüşür. Adayın uzak kabulü açık.
+- 0.1114.4 ana dal CI 49059586964, Release 49069170886 ve Cloudflare kabulü geçti. Önceki sürüm notu korundu. Kökün anlamı dersi ve kağıdı çevrimiçi ve çevrimdışı doğrulandı. 13 Aralık 05.15 UTC itibarıyla Pages 49069154114 kuyrukta.
