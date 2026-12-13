@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.13",
+  "version": "0.1115.14",
   "channel": "alpha",
   "notes": {
-    "tr": "Prova gruplarındaki öğrencileri taşı, sıralı ikilinin yerini seç. Fonksiyonun girdisini değiştir ve iki işlemin sırasını ters çevirince sonucun neden değiştiğini gör.",
-    "en": "Move students between rehearsal groups, locate ordered pairs, plot the output of a function and swap the order of two operations."
+    "tr": "Baykuşları sahneye yerleştir, baskı sıralarını say. Vitrayda olasılığı, durakta ortancayı, polinomlarda katsayıları ve parabolde kökleri değiştirerek incele.",
+    "en": "Arrange owl puppets, count print patterns, choose glass panes, compare waiting times, align coefficients and shift a parabola."
   }
 }

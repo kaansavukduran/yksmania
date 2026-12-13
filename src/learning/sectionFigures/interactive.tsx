@@ -1,3 +1,15 @@
+import { rootLiftTitle, shiftLiftTitle } from "../rootLift";
+import { RootLiftFigure, ShiftLiftFigure } from "../RootLiftFigure";
+import PolynomialPressFigure from "../PolynomialPressFigure";
+import { polynomialPressTitle } from "../polynomialPress";
+import MedianTrackFigure from "../MedianTrackFigure";
+import { medianTrackTitle } from "../medianTrack";
+import WindowLotteryFigure from "../WindowLotteryFigure";
+import { windowLotteryTitle } from "../windowLottery";
+import { PrintSelectionFigure, PrintBinomialFigure } from "../PrintBlocksFigure";
+import { printSelectionTitle, printBinomialTitle } from "../printBlocks";
+import { FirstRowFigure, GuestRowFigure, PairRowFigure, TwinRowFigure } from "../PuppetRowFigure";
+import { firstRowTitle, guestRowTitle, pairRowTitle, twinRowTitle } from "../puppetRow";
 import StickerOrderFigure from "../StickerOrderFigure";
 import { stickerOrderTitle } from "../stickerOrder";
 import { inputRuleTitle } from "../inputRule";
@@ -113,6 +125,17 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "ayt-parabol": { [shiftLiftTitle]: ShiftLiftFigure },
+  "ayt-ikinci-dereceden-denklemler": { [rootLiftTitle]: RootLiftFigure },
+  "ayt-polinomlar": { [polynomialPressTitle]: PolynomialPressFigure },
+  "veri-analizi": { [medianTrackTitle]: MedianTrackFigure },
+  "tyt-mat-olasilik-kaynak-036": { [windowLotteryTitle]: WindowLotteryFigure },
+  "tyt-mat-binom-kaynak-035": { [printBinomialTitle]: PrintBinomialFigure },
+  "tyt-mat-kombinasyon-kaynak-034": { [printSelectionTitle]: PrintSelectionFigure },
+  "tyt-mat-tekrarli-permutasyon-kaynak-033": { [twinRowTitle]: TwinRowFigure },
+  "tyt-mat-permutasyon-kaynak-032": { [pairRowTitle]: PairRowFigure },
+  "tyt-mat-faktoriyel-kaynak-033": { [guestRowTitle]: GuestRowFigure },
+  "faktoriyel": { [firstRowTitle]: FirstRowFigure },
   "ayt-fonksiyonlar": { [stickerOrderTitle]: StickerOrderFigure },
   "kartezyen-carpim": { [pairBoardTitle]: PairBoardFigure },
   "kumeler": { [rehearsalSetsTitle]: RehearsalSetsFigure },

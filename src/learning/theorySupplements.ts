@@ -1,3 +1,4 @@
+import { rootLiftNote, shiftLiftNote } from "./rootLift";
 import { stickerOrderSupplement } from "./stickerOrder";
 import { inputRuleSupplement, factorRuleSupplement } from "./inputRule";
 import { pairBoardSupplement } from "./pairBoard";
@@ -14,6 +15,7 @@ import { recipeMeasuresSupplement } from "./recipeMeasures";
 import { algebraTilesSupplement } from "./algebraTiles";
 import { caliperSupplement } from "./rootCaliper";
 import { exponentRailSupplement } from "./exponentRail";
+import { rowNote } from "./puppetRow";
 import { headlineSupplement } from "./headlineFrame";
 import { idiomComparisonSupplement } from "./idiomComparison";
 import { inferenceScopeSupplement } from "./inferenceScope";
@@ -39,6 +41,7 @@ import { liquidPatchSupplement } from "./liquidPatchPressure";
 import { pressureSupportSupplements } from "./pressureSupportAndCut";
 import { pressureAreaSupplements } from "./areaPressure";
 import { footPressureSupplements } from "./footPressure";
+import { polynomialPressSupplement } from "./polynomialPress";
 import { magneticAnimalSupplements } from "./magneticAnimals";
 import { compassBearingSupplement } from "./compassBearing";
 import { earthFieldSupplements } from "./earthFieldEvidence";
@@ -317,6 +320,7 @@ import { polygonSupplement, sweepSupplement } from "./sweepAndPolygons";
 import { faceSupplement, tankSupplement } from "./solidMeasurements";
 import { chargeChainSupplement } from "./chargeSignChain";
 import { threeMediaSupplement } from "./threeMediaRefraction";
+import { printBinomialSupplement, printSelectionSupplement } from "./printBlocks";
 import { lightGridSupplement } from "./lightPassingGrid";
 import { xLinkedSupplement } from "./xLinkedPedigree";
 import { autosomalPedigreeSupplement } from "./autosomalPedigree";
@@ -556,6 +560,7 @@ import { areaRatioExample, areaRatioTitle, trigProjectionExample, trigProjection
 import { squareBisectionExample, squareBisectionTitle, squareReflectionExample, squareReflectionTitle } from "./squareAnalyticGeometry";
 import { logarithmicRulersExample, logarithmicRulersTitle } from "./logarithmicRulers";
 import { chartOrderExample, chartOrderTitle, dualPieExample, dualPieTitle } from "./tytChartComparisons";
+import { medianTrackSupplement } from "./medianTrack";
 import { foldedStripSupplement } from "./foldedStrip";
 import { fractionOfPieceExample, fractionOfPieceTitle, rootHeightExample, rootHeightTitle } from "./fractionAndRootComparison";
 import { rolleConditionsTable, rolleConditionsTitle, rolleExample } from "./rolleConditions";
@@ -614,6 +619,7 @@ import { archDiagonalExample, archDiagonalTitle, concentricSlicesExample, concen
 import { cornerCutExample, cornerCutTitle, heightExample, reciprocalHeightsTitle } from "./geometryConstraints";
 import { factorialMultipleExample, factorialMultipleTitle, primeBaseTable, quotientPrimeExample, quotientPrimeTitle } from "./primeLedger";
 import { productGridExample, productGridTitle, productSetTable } from "./productGrid";
+import { windowLotterySupplement } from "./windowLottery";
 import { conditionalGridExample, conditionalGridTitle, matchingGridExample, matchingGridTitle } from "./conditionalGrid";
 import { chordAngleExample, chordAngleTitle, curveAngleExample, curveAngleTitle } from "./trigCoordinateAngles";
 import { sensorRightTriangleExample, sensorRightTriangleTitle } from "./sensorRightTriangle";
@@ -1227,6 +1233,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth207Supplements,
   "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement, movingZeroSupplement],
   ...depth208Supplements,
+  "faktoriyel": [...numberDepth202Supplements["faktoriyel"], rowNote("first")],
   "tek-cift-isaret": [...numberDepth202Supplements["tek-cift-isaret"], signedSupplement],
   "ardisik-sayilar": [...depth208Supplements["ardisik-sayilar"], runSupplement],
   ...depth209Supplements,
@@ -2447,6 +2454,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "A(3t; t), B(12; 8−t) için iki eşitlik de t=4 s ve (12; 4) m verir. B(12; 9−t) olursa eşitlikler 4 s ve 4,5 s ister, buluşma olmaz.",
     appendSection: true,
   }],
+  "ayt-ikinci-dereceden-denklemler": [rootLiftNote],
+  "ayt-parabol": [shiftLiftNote],
   "ayt-polinomlar": [{
     title: "İkinci derece bölenin iki köküyle kalanı kur",
     figureTitle: "İkinci derece bölenin iki köküyle kalanı kur",
@@ -2457,7 +2466,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "D’nin iki farklı kökünde P=R. P(1)=4 ve P(2)=13, u+v=4 ve 2u+v=13 verir. Kalan 9x−5. Kalanın derecesi 1 ve böleninki 2.",
     appendSection: true,
-  }],
+  }, polynomialPressSupplement],
   "atp-metabolizma": [...adenosineCycleSupplements, {
     title: "ATP’nin parçalarını say, besinle rolünü karıştırma",
     figureTitle: "ATP’nin parçalarını say, besinle rolünü karıştırma",
@@ -3175,7 +3184,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "a=|BC|, b=|CA|, c=|AB|. Taban değişince ona dik yüksekliği seç. Aynı üçgende 4·4/2=5·3,2/2=8 cm².",
     appendSection: true,
   }],
-  "tyt-mat-permutasyon-kaynak-032": [{
+  "tyt-mat-permutasyon-kaynak-032": [rowNote("pair"), {
     title: "Birbirinden ayrı kişilere ayrı boşluklar ver",
     figureTitle: "Birbirinden ayrı kişilere ayrı boşluklar ver",
     sheetTitle: "Boşluklar",
@@ -3223,7 +3232,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oppositeSeatsExample],
     appendSection: true,
   }],
-  "tyt-mat-tekrarli-permutasyon-kaynak-033": [{
+  "tyt-mat-tekrarli-permutasyon-kaynak-033": [rowNote("twin"), {
     title: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     figureTitle: "Zorunlu durakta yolu böl, kaçınanı tümleyenden bul",
     sheetTitle: "Zorunlu durak",
@@ -3236,7 +3245,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     sheetTitle: "Üçgen, doğru ve köşegen",
     paragraphs: [],
     summary: "Yalnız dört tanesi doğrusal sekiz nokta için 56−4=52 üçgen, 28−6+1=23 doğru. Aynı doğruyu veren altı çift bir doğruya karşılık gelir.",
-  }, balancedPlantChoicesSupplement],
+  }, balancedPlantChoicesSupplement, printSelectionSupplement],
   "tyt-mat-binom-kaynak-035": [{
     title: "Seçim sayısıyla sayısal çarpanı birbirinden ayır",
     sheetTitle: "Pascal ve işaret",
@@ -3263,7 +3272,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Her varış için üst iki komşunun yol sayılarını topla. Aynı adım sırasındaki bütün varışları topladığında 2ⁿ yol elde edilir.",
     appendSection: true,
     examples: [staircasePathsExample],
-  }, binomialHistorySupplement],
+  }, binomialHistorySupplement, printBinomialSupplement],
   "tyt-mat-olasilik-kaynak-036": [{
     title: "Yeni bilgi geldiğinde paydayı değiştir",
     figureTitle: "Yeni bilgi geldiğinde paydayı değiştir",
@@ -3312,7 +3321,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce her somut kap ve kapaktan örnek uzayı kur. Uygun hücreleri say ve bütün hücrelerin sayısına böl.",
     appendSection: true,
     examples: [matchingGridExample],
-  }],
+  }, windowLotterySupplement],
   "veri-analizi": [{
     title: "Ham ölçümleri eş genişlikli sınıflara ayır",
     figureTitle: "Ham ölçümleri eş genişlikli sınıflara ayır",
@@ -3333,7 +3342,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Aynı grubu iki dairede bul. Kütle açısını adet açısına böl. Her grubun sırasını ortak çarpan değiştirmez.",
     appendSection: true,
     examples: [dualPieExample],
-  }],
+  }, medianTrackSupplement],
   "koklu-sayilar": [{
     title: "Köklü denklemde önce koşul, sonra kare",
     figureTitle: "Köklü denklemde önce koşul, sonra kare",
@@ -3796,7 +3805,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }, rainChartSupplement, inputRuleSupplement],
   "ebob-ekok": [ebobSpreadsheetSupplement, stripPulseSupplement],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement, factorialMultipleSupplement],
-  "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement],
+  "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement, rowNote("guest")],
   "carpanlara-ayirma": [{
     title: "x² yerine u yazarak dört kökü bul",
     figureTitle: "x² yerine u yazarak dört kökü bul",

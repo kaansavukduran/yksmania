@@ -397,3 +397,11 @@ TYT-MAT-19–21. Dört derste duvar alanını, depodaki suyu, yağmur grafiğini
 TYT-MAT-22–25 için beş ders ve altı bağlantı. İki ders önceki atölyesini koruyor. Fonksiyonlar dersinde hem girdi grafiği hem iki işlemi ters sırayla geri alma var. [Mevcut ders köprüsü](anatomy/tyt-mat-25.md) yeni bir TYT konu kaydı sayılmıyor.
 
 İlk derlemede küme anahtarları geniş bir dizge tipine dönüşüyordu. İkililerin tipleri korundu. İşaretli hücrede yeni bir görsel rolü iki çizimi dört gibi gösterdi. Sembolü ekran okuyucuya metinle verdik, iki çizim ve iki adlandırılmış hücreyi ayrı ayrı denetledik. Denetim, üretim derlemesi, 4.334 birim testi, 6 tarayıcı senaryosu ve üç genişlikte sekiz bağlantının 24 açık karşılaştırması geçti. 587 çevrimdışı dosya ve 80.794.801 bayt.
+
+### Sayma, veri ve cebir · 0.1115.14 adayı
+
+TYT-MAT-26–31 önerileri 11 ayrı derste. Dördü kukla dizileri, diğerleri baskı seçimleri, binom katsayıları, vitray olasılığı, ortanca, polinom, ikinci derece denklem ve parabol. Polinom ve son iki grafik mevcut AYT kayıtlarına bağlı. Parabolde 21 ayarın 2.121 örnek noktası bağımsız hesapla karşılaştırıldı. Öğretim sınırları ve kaynaklar her başlığın dosyasında.
+
+İlk denetimde eksik örnek başlığı, dört kukla sahnesinde seçim karşılaştırmasının eksikliği ve dar ekrandaki numara boşluğu bulundu. Başlangıç ile kalan seçenek sayısını karşılaştıran kontrol eklendi. Doğrudan atölye yeniden açılırken bu kez dersin kendisi yükleniyordu. Profilin okunmasını beklemeden ilgili ders ve atölyenin yüklenmesi başlatıldı. Denetim, üretim, 4.384 birim testi, aynı 9 tarayıcı senaryosu, 44 düzen ve 33 açık karşılaştırma geçti. 587 çevrimdışı dosya, 80.847.982 bayt.
+
+[#52 uzak denetiminde](https://github.com/kaansavukduran/yksmania/actions/runs/49059005546/job/150908810830) İslam ve Bilim dersine çevrimdışı dönüşte geri bildirim zaman aşımı görüldü. 63b1655b08d67bd14570a9ce322c523d7e035cb2 kaynak arşiviyle üç yerel tekrarın üçü geçti. Uzak başarısızlık henüz kapanmadı.

@@ -1,3 +1,9 @@
+import { rootLiftTitle, shiftLiftTitle } from "../rootLift";
+import { polynomialPressTitle } from "../polynomialPress";
+import { medianTrackTitle } from "../medianTrack";
+import { windowLotteryTitle } from "../windowLottery";
+import { printSelectionTitle, printBinomialTitle } from "../printBlocks";
+import { firstRowTitle, guestRowTitle, pairRowTitle, twinRowTitle } from "../puppetRow";
 import { stickerOrderTitle } from "../stickerOrder";
 import { inputRuleTitle } from "../inputRule";
 import { pairBoardTitle } from "../pairBoard";
@@ -110,6 +116,17 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "kumeler": [rehearsalSetsTitle],
   "kartezyen-carpim": [pairBoardTitle],
   "ayt-fonksiyonlar": [inputRuleTitle, stickerOrderTitle],
+  "faktoriyel": [firstRowTitle],
+  "tyt-mat-faktoriyel-kaynak-033": [guestRowTitle],
+  "tyt-mat-permutasyon-kaynak-032": [pairRowTitle],
+  "tyt-mat-tekrarli-permutasyon-kaynak-033": [twinRowTitle],
+  "tyt-mat-kombinasyon-kaynak-034": [printSelectionTitle],
+  "tyt-mat-binom-kaynak-035": [printBinomialTitle],
+  "tyt-mat-olasilik-kaynak-036": [windowLotteryTitle],
+  "veri-analizi": [medianTrackTitle],
+  "ayt-polinomlar": [polynomialPressTitle],
+  "ayt-ikinci-dereceden-denklemler": [rootLiftTitle],
+  "ayt-parabol": [shiftLiftTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
