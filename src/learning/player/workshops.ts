@@ -1,3 +1,9 @@
+import { heatBridgeTitle } from "../heatBridge";
+import { crateHoistTitle } from "../crateHoist";
+import {twinIceTitle,thermalSwitchTitle} from "../heatBench";
+import { needleWalkTitle } from "../needleWalk";
+import { meterBoardTitle } from "../meterBoard";
+import { chargePatchTitle } from "../chargePatch";
 import { chalkRulerTitle } from "../chalkRuler";
 import { cargoSlideTitle } from "../cargoSlide";
 import { inspectionCartTitle } from "../inspectionCart";
@@ -172,6 +178,13 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "madde-ozkutle": [sampleCylinderTitle, wickPairTitle],
   "dogrusal-hareket": [inspectionCartTitle],
   "newton": [cargoSlideTitle],
+  "durgun-elektrik": [chargePatchTitle],
+  "elektrik-akimi": [meterBoardTitle],
+  "miknatislar-ve-manyetik-alan": [needleWalkTitle],
+  "hal-degisimi": [twinIceTitle],
+  "genlesme": [thermalSwitchTitle],
+  "enerji-ve-hareket": [crateHoistTitle],
+  "isi-ve-sicaklik": [heatBridgeTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

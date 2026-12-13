@@ -1,0 +1,77 @@
+.heat-bench {
+  margin: 1rem auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  max-width: 42rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.heat-bench svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 29rem;
+  margin: 0.75rem auto;
+}
+.heat-bench figcaption,
+.heat-bench legend {
+  font-weight: 700;
+}
+.heat-bench p {
+  margin: 0.55rem 0;
+}
+.heat-bench fieldset {
+  min-width: 0;
+  margin: 0.8rem 0;
+  padding: 0;
+  border: 0;
+}
+.heat-bench legend,
+.heat-bench label {
+  max-width: 100%;
+  display: block;
+}
+.heat-bench .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0 0;
+  padding: 0.4rem 0.6rem;
+  white-space: normal;
+}
+.heat-bench [aria-pressed="true"] {
+  border-color: var(--highlight);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.heat-bench input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+}
+.heat-bench .ice-reading {
+  padding-inline-start: 0.6rem;
+  border-inline-start: 3px solid var(--highlight);
+  font-variant-numeric: tabular-nums;
+}
+.heat-bench[data-mode="solved"] {
+  break-inside: avoid;
+}
+
+.heat-bench table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.heat-bench caption {
+  text-align: start;
+  margin: 0.6rem 0 0.25rem;
+}
+.heat-bench td,
+.heat-bench th {
+  text-align: start;
+  padding: 0.2em;
+  border-bottom: 1px solid var(--border);
+}

@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.20",
+  "version": "0.1115.21",
   "channel": "alpha",
   "notes": {
-    "tr": "Altı fizik deneyiyle ölçüm, kuvvet, özkütle ve kılcallığı incele. Arabayı hareket ettirip iki grafiği aynı anda izle. Duran ve kayan kasaları karşılaştır.",
-    "en": "Explore six experiments on measurement, forces, density and capillarity. Read a moving cart and its two graphs together, then compare a resting and sliding crate."
+    "tr": "Fizikte aynı kasayı farklı sürelerde kaldır, sıcaklıkları ve ısı alışverişini izle. Sıcaklık anahtarı, yük dağılımı, devre ve pusulayı derste ve Kopya Kağıtlarında dene.",
+    "en": "Lift the same crate over different durations and observe heat exchange. Try a thermal switch, electrostatics, circuits and a compass in lessons and study sheets."
   }
 }

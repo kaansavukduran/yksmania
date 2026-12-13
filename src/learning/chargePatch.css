@@ -1,0 +1,25 @@
+.charge-patch {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.charge-patch figcaption, .charge-patch legend { font-weight: 650; }
+.charge-patch fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.charge-patch legend { padding: 0; max-width: 100%; }
+.charge-patch .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.charge-patch [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.charge-patch p { margin:.5em 0; }
+.charge-patch svg { display:block; width:100%; max-width:20rem; height:auto; margin:.5em auto; }
+.charge-pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr)); gap:.75rem; }
+.charge-pair > div { break-inside:avoid; }

@@ -1,3 +1,15 @@
+import HeatBridgeFigure from "../HeatBridgeFigure";
+import { heatBridgeTitle } from "../heatBridge";
+import CrateHoistFigure from "../CrateHoistFigure";
+import { crateHoistTitle } from "../crateHoist";
+import {TwinIceFigure,ThermalSwitchFigure} from "../HeatBenchFigure";
+import {twinIceTitle,thermalSwitchTitle} from "../heatBench";
+import NeedleWalkFigure from "../NeedleWalkFigure";
+import { needleWalkTitle } from "../needleWalk";
+import MeterBoardFigure from "../MeterBoardFigure";
+import { meterBoardTitle } from "../meterBoard";
+import ChargePatchFigure from "../ChargePatchFigure";
+import { chargePatchTitle } from "../chargePatch";
 import ChalkRulerFigure from "../ChalkRulerFigure";
 import { chalkRulerTitle } from "../chalkRuler";
 import CargoSlideFigure from "../CargoSlideFigure";
@@ -171,6 +183,13 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "isi-ve-sicaklik": { [heatBridgeTitle]: HeatBridgeFigure },
+  "enerji-ve-hareket": { [crateHoistTitle]: CrateHoistFigure },
+  "genlesme": { [thermalSwitchTitle]: ThermalSwitchFigure },
+  "hal-degisimi": { [twinIceTitle]: TwinIceFigure },
+  "miknatislar-ve-manyetik-alan": { [needleWalkTitle]: NeedleWalkFigure },
+  "elektrik-akimi": { [meterBoardTitle]: MeterBoardFigure },
+  "durgun-elektrik": { [chargePatchTitle]: ChargePatchFigure },
   "newton": { [cargoSlideTitle]: CargoSlideFigure },
   "dogrusal-hareket": { [inspectionCartTitle]: InspectionCartFigure },
   "madde-ozkutle": { [sampleCylinderTitle]: SampleCylinderFigure, [wickPairTitle]: WickPairFigure },

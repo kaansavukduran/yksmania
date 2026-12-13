@@ -1,3 +1,9 @@
+import { heatBridgeNote } from "./heatBridge";
+import { crateHoistSupplement } from "./crateHoist";
+import {thermalSwitchSupplement,twinIceSupplement} from "./heatBench";
+import { needleWalkSupplement } from "./needleWalk";
+import { meterBoardSupplement } from "./meterBoard";
+import { chargePatchSupplement } from "./chargePatch";
 import { chalkRulerSupplement } from "./chalkRuler";
 import { cargoSlideSupplement } from "./cargoSlide";
 import { inspectionCartSupplement } from "./inspectionCart";
@@ -922,7 +928,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [quotientPrimeExample],
   }],
-  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement, electrostaticShieldSupplement, chargedPairSupplement],
+  "durgun-elektrik": [twoSphereInductionSupplement, polarizedDielectricSupplement, chargeChainSupplement, electroscopeContactSupplement, conductingCavitySupplement, electrostaticShieldSupplement, chargedPairSupplement, chargePatchSupplement],
   "ayt-logaritma": [{
     title: logarithmicRulersTitle,
     figureTitle: logarithmicRulersTitle,
@@ -1701,6 +1707,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "RSC sıralaması cıva, galyum, çinko, altın, tungsten. Bu eşikler saf metallere aittir. Alaşımın erime aralığı ayrıca belirlenir.",
     table: metalMeltingTable,
   }, ...depth224Supplements["koligatif-ayirma"]],
+  "hal-degisimi": [twinIceSupplement],
+  genlesme: [...depth214Supplements.genlesme, thermalSwitchSupplement],
   "gazlar-hal-degisim-plazma": [...depth223Supplements["gazlar-hal-degisim-plazma"], pureWaterPhaseEnergySupplement],
   "karisim-sinif-cozunme": [{
     title: purityPhasesTitle,
@@ -2116,13 +2124,13 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }],
   "miknatislar-ve-manyetik-alan": [
     ...depth214Supplements["miknatislar-ve-manyetik-alan"],
-    ...magnetKindsSupplements, ...horseshoeSupplements, opposedMagnetSupplement, solenoidDensitySupplement, ...fieldExposureSupplements, ...electromagnetUseSupplements, ...earthFieldSupplements, ...magneticAnimalSupplements, compassBearingSupplement],
+    ...magnetKindsSupplements, ...horseshoeSupplements, opposedMagnetSupplement, solenoidDensitySupplement, ...fieldExposureSupplements, ...electromagnetUseSupplements, ...earthFieldSupplements, ...magneticAnimalSupplements, compassBearingSupplement, needleWalkSupplement],
   "elektrik-akimi": [chargeThroughSectionSupplement, reservoirPotentialSupplement, circuitSymbolSupplement, shortCircuitSupplement, ohmFixedResistanceSupplement, threeSeriesSupplement, rheostatPathSupplement, threeParallelSupplement, sourceEnergySupplement, dryCellSupplement, rechargeableCellSupplement, cellCapacitySupplement, internalSourceSupplement, seriesCellPolaritySupplement, parallelSourceSharingSupplement, parallelCellRuntimeSupplement, electricalEnergyTimeSupplement, applianceEnergySupplement, lampBrightnessSupplement, electricalProtectionSupplement, {
     title: "Seri bağda aynı akım, paylaşılan gerilim",
     figureTitle: "Seri bağda aynı akım, paylaşılan gerilim",
     paragraphs: ["Pil aynı gerilimi sağlarken R₂ artarsa toplam direnç artar ve ortak akım azalır. R₁ üzerindeki gerilim azalır. R₂ kaynak geriliminin daha büyük bir payını alır."],
     summary: "Seri devrede akım ortaktır. R₁ + R₂ artarsa akım azalır. İki gerilim düşümünün toplamı, ideal kaynağın gerilimidir.",
-  }],
+  }, meterBoardSupplement],
   basinc: [
     ...solidPressureContactSupplements,
     ...footPressureSupplements,
@@ -2690,7 +2698,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Q–ΔT grafiğinin eğimi C=m·c. 0,2 ve 0,3 kg suda eğimler 840 ve 1260 J/°C. 5 °C için Q=4200 ve 6300 J.",
     appendSection: true,
-  }],
+  }, heatBridgeNote],
   "atomun-temel-tanecikleri": [{
     title: "Grafikte önce eksenleri tabloya çevir",
     figureTitle: "Grafikte önce eksenleri tabloya çevir",
@@ -2803,7 +2811,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Kuvvet–konum grafiğinde işaretli alanlar 12, 6 ve −2 J. Net iş 16 J. Başlangıç 10 J ise son kinetik enerji 26 J.",
     appendSection: true,
-  }],
+  }, crateHoistSupplement],
   "atom-modelleri": [{
     title: "Rutherford: çoğu geçer, azı güçlü sapar",
     figureTitle: "Rutherford: çoğu geçer, azı güçlü sapar",
