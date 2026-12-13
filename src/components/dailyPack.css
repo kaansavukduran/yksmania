@@ -389,7 +389,7 @@
     border-radius: 0 0 0.85rem 0.85rem;
   }
   .today-pack .companion-row {
-    flex-direction: row;
+    flex-direction: row-reverse;
     align-items: flex-end;
     margin-top: 0.4rem;
     padding: 0 0.75rem;
@@ -397,7 +397,7 @@
   .today-pack .hero-art .aion-companion {
     flex: none;
     width: 5.5rem !important;
-    max-width: 5.5rem;
+    max-width: 28%;
   }
   .companion-talk {
     padding: 0.6rem 0.7rem;

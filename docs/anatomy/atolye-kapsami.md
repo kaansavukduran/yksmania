@@ -1,6 +1,6 @@
 # Derslere göre atölyeler
 
-Sürüm 0.1115.25 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu anlatımları](../KONU_KAPSAMI.md)
+Sürüm 0.1115.26 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu anlatımları](../KONU_KAPSAMI.md)
 
 Çalışma konuları kendi kimlikleriyle birer kez sayılır. Aynı konuya bağlı farklı deneyler ayrı bağlantılardır. Atölyesi bulunmayan bir derste başka görseller olabilir. Bu tablo kaynak PDF, müfredat veya yayın kabulü ölçmez. Temel İnşa ve henüz çalışma planına girmeyen öneriler bu sayılara dahil değildir.
 
