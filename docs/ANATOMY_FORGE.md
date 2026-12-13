@@ -433,3 +433,9 @@ Aydıngerde çakışma, dört üçgen merkezi, direk ve gergi telinde açıya g�
 Yerel check, 4.402 hedef testi, 9 tarayıcı akışı, 32 ekran genişliği ölçümü ve 24 karşılaştırma görünümü geçti. Üretim derlemesinde 587 dosya 80.986.875 bayt. 88 ders, 93 atölye bağlantısı var. Geometride 16 kimliğin her birinde en az bir atölye çalışıyor. Bir üniteye bir atölye eklenmesi tam kapsam kanıtı sayılmaz. Özellikle [dilimlerde](anatomy/tyt-geo-14.md) Arşimet yöntemi ve [cisimlerde](anatomy/tyt-geo-15.md) diğer tabanlar, prizmalar ve dönel cisimler açık.
 
 [#66 önizlemesinde](https://febf41dd.yksmania.pages.dev/#/lesson?id=tyt-geo-dik-ucgen-031&workshop=Y%C3%BCkseklik%20aya%C4%9F%C4%B1%20kay%C4%B1nca%20dik%20kenarlar%20nas%C4%B1l%20de%C4%9Fi%C5%9Fir%3F) mobil menü, klavye, 7–24–25 ve 15–20–25 karşılaştırması, çevrimdışı yeniden açılış ve kağıt geçti. Bu, 0.1115.15 önizlemesinin kanıtıdır. #53–65 adaylarındaki Türkçe hatırlama denetimleri güncellendi. Yeni kodlara ait doğrulamalar geçmeden bu dalları birleşmiş sayma.
+
+### TYT-GEO-15 · Yarım küre ve oyuk silindir · 0.1115.19 adayı
+
+[Kesit çalışması](anatomy/tyt-geo-15-kesit.md) altı seviyeyi tek hesapla çiziyor. Bağımsız denetimin ardından kesikli çemberin taban izi olduğunu açıkladık. Gerçek tarayıcıda yalnız yazıya bakmadan her seviyede dairenin yarıçapı, beş seviyede halkanın iç ve dış sınırları arasında 56’şar örnek noktanın dolgu durumu ve son seviyede çemberin dolgusuz oluşu sınandı. Kağıtta 250π/3 cm³ ve küre hacmine geçiş var.
+
+Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç genişlikte karşılaştırma denetimi geçti. 89 derste 94 bağlantı. Katı cisimlerin yüzey alanları ve diğer piramit tabanları açık. TYT-GEO-15’in önceki notundaki dönel cisimler artık bu örneği içeriyor.

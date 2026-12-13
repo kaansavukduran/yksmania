@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.18",
+  "version": "0.1115.19",
   "channel": "alpha",
   "notes": {
-    "tr": "Çokgenlerden dörtgenlere sekiz derste yeni çizimler var. Daire dilimlerini sırala, kare piramidi katla, haritada iki nokta için eğim ve uzaklığı gör.",
-    "en": "Explore eight new workshops. Line up sectors, fold a square pyramid and compare slope and distance on a map."
+    "tr": "Sabun kalıplarını aynı yükseklikte kes. Yarım küre ve oyuk silindirde kesitlerin nasıl değiştiğini karşılaştırıp eşit hacmin nedenini keşfet.",
+    "en": "Move the cutting plane to compare disks and rings and find out why two differently shaped molds hold the same volume."
   }
 }

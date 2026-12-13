@@ -1,3 +1,4 @@
+import { equalSlicesSupplement } from "./equalSlices";
 import { slopeRulerSupplement } from "./slopeRuler";
 import { pyramidFoldSupplement } from "./pyramidFold";
 import { sectorStripSupplement } from "./sectorStrip";
@@ -3839,7 +3840,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "u=x² için (u−1)(u−4)=0. x²=1 veya x²=4. Kökler −2, −1, 1 ve 2.",
     appendSection: true,
   }, algebraTilesSupplement, factorRuleSupplement],
-  "tyt-geo-silindir-koni-kure-040": [{
+  "tyt-geo-silindir-koni-kure-040": [equalSlicesSupplement, {
     title: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     figureTitle: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     paragraphs: [

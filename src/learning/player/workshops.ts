@@ -1,3 +1,4 @@
+import { equalSlicesTitle } from "../equalSlices";
 import { slopeRulerTitle } from "../slopeRuler";
 import { pyramidFoldTitle } from "../pyramidFold";
 import { sectorStripTitle } from "../sectorStrip";
@@ -160,6 +161,7 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "tyt-geo-daire-040": [sectorStripTitle],
   "tyt-geo-piramitler-032": [pyramidFoldTitle],
   "noktanin-analitigi": [slopeRulerTitle],
+  "tyt-geo-silindir-koni-kure-040": [equalSlicesTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

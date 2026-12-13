@@ -1,3 +1,5 @@
+import EqualSlicesFigure from "../EqualSlicesFigure";
+import { equalSlicesTitle } from "../equalSlices";
 import SlopeRulerFigure from "../SlopeRulerFigure";
 import { slopeRulerTitle } from "../slopeRuler";
 import PyramidFoldFigure from "../PyramidFoldFigure";
@@ -157,6 +159,7 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "tyt-geo-silindir-koni-kure-040": { [equalSlicesTitle]: EqualSlicesFigure },
   "noktanin-analitigi": { [slopeRulerTitle]: SlopeRulerFigure },
   "tyt-geo-piramitler-032": { [pyramidFoldTitle]: PyramidFoldFigure },
   "tyt-geo-daire-040": { [sectorStripTitle]: SectorStripFigure },
