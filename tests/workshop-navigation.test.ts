@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import { lessonTopic } from "../src/domain/studyPlan";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { studyGuide } from "../src/learning/guides";
-import { sectionInteractiveTables } from "../src/learning/sectionFigures/registry";
+import { sectionInteractiveTables, sectionInteractiveDiagrams } from "../src/learning/sectionFigures/registry";
 import { workshopPages, workshopTitles } from "../src/learning/player/workshops";
 
 it.each(Object.entries(workshopTitles))("opens the same workshops in %s and its study sheet", (id, titles) => {
@@ -13,7 +13,9 @@ it.each(Object.entries(workshopTitles))("opens the same workshops in %s and its 
   expect(sheet.lessonId).toBe(id);
   for (const { title, index } of links) {
     expect(guide.sections[index].figureTitle).toBe(title);
-    expect(sectionInteractiveTables[id][title]).toBeTypeOf("function");
+    const views = [sectionInteractiveTables[id]?.[title], sectionInteractiveDiagrams[id]?.[title]].filter(Boolean);
+    expect(views).toHaveLength(1);
+    expect(views[0]).toBeTypeOf("function");
     expect(sheet.sections.filter(section => section.figureTitle === title)).toHaveLength(1);
   }
   const extra = { title: "Ön okuma", paragraphs: ["Başlamadan önce"] };
