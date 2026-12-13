@@ -447,3 +447,11 @@ Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç
 - #63–70 adaylarında yeni atölyeler eski sıraları etkiledi. Eski konumları korumak için kümülatif ekler sona taşındı. Dört AYT matematik örneğine sekiz gerekçeli seçenek eklendi. Faktöriyel kağıdında önceki metin korunup yeni örnek ayrı başlığa alındı. Yeni sayfa, tablo ve örnek sırası denetimleri eklendi. Kümeler ve üç fizik dersinde eski adımlardan geri dönüş sınandı.
 - İlk check, son derleme (587 çevrimdışı dosya), son konum denetimi 4.577, faktöriyel sırası dahil 4.574 birim testi ve 12 tarayıcı senaryosu geçti. Birim kümeleri örtüşür. Adayın uzak kabulü açık.
 - 0.1114.4 ana dal CI 49059586964, Release 49069170886 ve Cloudflare kabulü geçti. Önceki sürüm notu korundu. Kökün anlamı dersi ve kağıdı çevrimiçi ve çevrimdışı doğrulandı. 13 Aralık 05.15 UTC itibarıyla Pages 49069154114 kuyrukta.
+
+### TYT-FIZ-07–12 · 0.1115.21 adayı
+
+- [İş ve güç](anatomy/tyt-fiz-07.md), [ısı alışverişi](anatomy/tyt-fiz-08.md), [hâl değişimi ve genleşme](anatomy/tyt-fiz-09.md), [yük dağılımı](anatomy/tyt-fiz-10.md), [elektrik ölçümü](anatomy/tyt-fiz-11.md) ve [pusula](anatomy/tyt-fiz-12.md). Yedi ders ve kağıt. Yeni durgun elektrik örneği eski yedi örneğin arkasında.
+- Önceki adayın [Cloudflare önizlemesinde](https://6ee2e716.yksmania.pages.dev/#/courses) 3668126e kaynağıyla ana menüden hareket kaydı arandı. 3 s anında aynı konumda +2 ve −2 m/s görüldü. Ağ kesilince yeniden açılan ders ve kağıt aynı ölçümü korudu.
+- İlk tam test 9.654 geçti, 2 kaldı. Pusula ve genleşme eklerini ve faktöriyel kağıdındaki ayrı kukla başlığını önceki tablo ve örneklerle birlikte sıralı doğruladık. Bu iki dosya dahil 22 dosyada 4.610 test, yeni derleme ve 10 çevrimdışı tarayıcı akışı geçti. Bu sonuç tam paketin yeniden geçtiği anlamına gelmez.
+- #60 üzerindeki ek fiil testinde ekran okuyucu adı görünen yüzdeyi içermiyordu. 320 pikselde arayüz %200 ve metin %150 ile aynı hata yeniden üretildi. Dört düğmede ad görünen kare ve yüzdeyle başlıyor. Aynı senaryo ile çevrimdışı dört kare denetimi geçti. #55 ve sonrasına aynı iki dosya taşındı.
+- 0.1114.4 Pages işi 13 Aralık 05.26 UTC itibarıyla çalışıyor. Bu adayın üretim kabulü açık.
