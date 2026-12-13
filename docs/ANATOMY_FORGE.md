@@ -9,6 +9,8 @@
 - [Hikâye ve ders testi](../tests/e2e/visual-transfer.spec.ts) dört görevde çevrimdışı yardımı, Parantez İsyanı’nda başarısız kayıt sonrası yeniden denemeyi ve iki derste puansız keşfi denetliyor. Bu yardım 535 bölümün dördünde var. Diğer bölümler ayrı içerik incelemesi bekliyor.
 - Önceki adayda Kopya Kağıdı çözümü kapalıyken yüklenen büret çizimi artık çözüm açılınca yükleniyor. İyonlaşma enerjisi dersinde yeni bölümün başlığı ve dokuz bölüm doğrulanıyor. Arama denetimi aynı adla açılan ikinci arama alanına yazmadan önce Sorular başlığını bekliyor. Uzak arama hatası yerelde yeniden üretilemedi.
 
+- [İlk CI](https://github.com/kaansavukduran/yksmania/actions/runs/49113326343/job/151080595123) atölyeden dönünce filtrenin kapanmadığını yakaladı. Önceki bağlantıya gecikmeli odak vermek, öğrenci filtreyi seçtiğinde klavye odağını geri alabiliyordu. [Ek test](../tests/e2e/workshop-filter.spec.ts) ilk kareden önce filtreyi seçtiğinde eski sürümde başarısız oldu. Artık kullanıcı başka bir alana geçmişse odak ve kaydırma korunuyor. Yerel dört akış geçti.
+
 ## Başlangıç
 
 PR #45 ders oynatıcısını, Akademi yolunu ve üç yeni AYT konusunu getiriyor. Adayı gerçek ders sayfasında doğrula, gerekli denetimlerden geçen sürümü ana dala al, sonra iki üretim adresinde dersin açıldığını ve beklenen sürümün geldiğini ayrı ayrı kaydet. Yeni sahneleri bu yayını izleyen küçük içerik gruplarında geliştir. [PR #45](https://github.com/kaansavukduran/yksmania/pull/45) · [Yayın düzeni](../LORE/OPS.md)

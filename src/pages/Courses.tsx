@@ -70,6 +70,9 @@ export function Courses({
     const target = returnLink.current ?? returnTo.current;
     if (!target) return;
     const frame = requestAnimationFrame(() => {
+      // A keyboard user can already have moved to the filter before this frame.
+      const focused = document.activeElement;
+      if (!target.isConnected || (focused && focused !== document.body && focused !== target)) return;
       target.focus({ preventScroll: true });
       target.scrollIntoView({ block: "center" });
     });

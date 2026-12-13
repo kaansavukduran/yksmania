@@ -118,3 +118,34 @@ test("Bugünden atölyelere çevrimdışı geç, filtreyi kapat ve geri gel", as
   await expect(page.getByRole("textbox")).toHaveValue("");
   expect(learning(await storage(page))).toEqual(learning(before));
 });
+
+test("Geri dönüşte öğrenci filtreye geçtiyse eski bağlantı odağı geri almaz", async ({ page, context }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 840 });
+  await prepare(page, true);
+  await context.setOffline(true);
+  await page.goto("./#/courses?workshops=1");
+  await page.getByRole("textbox").fill("Lavoisier");
+  await page.getByRole("link", { name: "Lavoisier’nin üç kaydını karşılaştır" }).press("Enter");
+  await expect(page.locator(".gas-records")).toBeVisible();
+  // Move focus as soon as the catalogue is mounted, before its next animation frame.
+  await page.evaluate(() => {
+    const observer = new MutationObserver(() => {
+      const box = document.querySelector<HTMLInputElement>(".workshop-filter input");
+      if (!box) return;
+      observer.disconnect();
+      box.focus();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  });
+  await page.goBack();
+  const filter = page.getByRole("checkbox", { name: "Atölyeli konular" });
+  await expect(filter).toBeChecked();
+  await page.evaluate(() => new Promise<void>(resolve =>
+    requestAnimationFrame(() => requestAnimationFrame(() => resolve()))
+  ));
+  await expect(filter).toBeFocused();
+  await page.keyboard.press("Space");
+  await expect(filter).not.toBeChecked();
+  await expect(page.getByRole("textbox")).toHaveValue("Lavoisier");
+});
