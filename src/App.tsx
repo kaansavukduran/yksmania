@@ -209,9 +209,10 @@ export default function App() {
   useEffect(() => {
     if (!menu || !mobile) return;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        closeMenu();
-      }
+      // Keep navigation keys within the drawer. The invisible lesson and
+      // question views still listen on window, even when their DOM is inert.
+      if (event.key !== "f" && event.key !== "F") event.stopPropagation();
+      if (event.key === "Escape") closeMenu();
     };
     document.addEventListener("keydown", onKey);
     document
@@ -426,6 +427,7 @@ export default function App() {
       {contentReady && webHosted && navigator.serviceWorker && <WebUpdates onReady={updateCallback} />}
       <a
         className="skip-link"
+        inert={mobile && menu}
         href="#main-content"
         onClick={(e) => {
           e.preventDefault();
@@ -439,6 +441,7 @@ export default function App() {
         className={`sidebar ${menu ? "menu-open" : ""}`}
         aria-label={t("mainNavigation")}
         inert={mobile && !menu}
+        aria-hidden={mobile && !menu || undefined}
       >
         <div className="brand-row">
           <a className="brand" href="#/today" onClick={() => setMenu(false)}>
@@ -497,7 +500,7 @@ export default function App() {
           onClick={closeMenu}
         />
       )}
-      <div className="main-shell" inert={mobile && menu}>
+      <div className="main-shell" inert={mobile && menu} aria-hidden={mobile && menu || undefined}>
         <header className="topbar">
           <button
             className="icon-button mobile-menu"

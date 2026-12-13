@@ -365,3 +365,11 @@ MEBİ TYT Fizik fiziksel 191–201. sayfalardaki kırmızı ve mor odak, özel �
 - Önceki açık işler: yeni üç AYT konusuna video ve hikâye, içeriğin derse göre bölünmesi, Electron ve Capacitor cihaz denemesi. İçerik sırası değişmedi: İkizkenar Üçgen 5.2 fiziksel 7 ve 11. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
 
 - 0.1114.3 adayında nefron, büret, optik ray ve izohips kesiti çalışmaları ders ve kağıda bağlı. Dört kağıdın çevrimdışı soğuk açılışı ve büretin zaman denemesi dahil beş öğrenci akışı geçti. Sekiz yüzeyin 32 genişlik ölçümü ve ciddi/kritik erişilebilirlik denetimi geçti. Son yayım 0.1114.0. [Açık denetimler ve sıra](../docs/ANATOMY_FORGE.md)
+
+### 13 Aralık 2026 · Mobil menü ve ders tuşları
+
+[0.1115.0 adayının](https://github.com/kaansavukduran/yksmania/pull/51) ilk kaydı `30c3e9ecb89b13d56176fa85c6e270748ea0f0c9` üzerinde 902 dosyada 8.851 birim testi ve 27 tarayıcı senaryosu geçti. Sonraki iki denetim ayrı sorunlar buldu.
+
+- Menü açıkken sağ ok ve PageDown, görünmeyen dersi 1. sayfadan 3. sayfaya ilerletiyordu. Menü artık pencere düzeyindeki ders, cevap ve yardım kısayollarını durdurur. F odak moduna, Escape menü düğmesine döner. [Ders](../tests/e2e/lesson-player-f3.spec.ts) · [Şık ve ipucu](../tests/e2e/question-tools-042.spec.ts)
+- Marka denetiminde iki bağlantı aynı anda eşleşti. Dar ekranda yalnızca etkin bölüm erişilebilirlik ağacına katılır. Logo ve tam sözcükler gerektiğinde alt satıra yerleşir. [Altı tema, 320 piksel, büyük yazı ve çevrimdışı kayıt](../tests/e2e/osym-brand044.spec.ts)
+- Düzeltmeden sonra üretim derlemesinde dört hedef senaryo geçti. Çevrimdışı önbellekte 584 varlık ve 80.325.027 bayt ölçüldü. Tam güncel test ve yayın durumunu ilgili PR ve ana dalda ayrıca denetle.
