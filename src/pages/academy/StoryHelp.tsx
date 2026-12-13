@@ -1,3 +1,5 @@
+import { FloorLine, Trays, Contrast } from "./StoryDiagrams";
+import { reasoningFor } from "./storyReasoning";
 import { useRef, useState, type ReactNode } from "react";
 import { SourceQuestionFigure } from "../../learning/SourceQuestionFigure";
 import { vennDiagram } from "../../learning/areaSetFigures";
@@ -175,9 +177,45 @@ type Guide = {
   hint: string;
   steps: string[];
   draw: (stage: number) => ReactNode;
-  retry: { prompt: string; answers: string[]; correct: number; reason: string };
+  retry?: {
+    prompt: string;
+    answers: string[];
+    correct: number;
+    reason: string;
+  };
 };
 const guides: Record<string, Guide> = {
+  "bodrumun-eksi-kati": {
+    hint: "Asansör −4’te. Çıkarılan sayı negatif. Ekleme biçiminde yazarsan yön ne olur?",
+    steps: [
+      "Çıkarmayı zıt sayıyı eklemeye çevir. −6 yerine +6 ekleyeceksin. Henüz hareket etmedin.",
+      "Sağa dört adım at. −3, −2, −1 ve 0. Altı adımın ikisi kaldı.",
+      "İki adım daha gidince +2’ye ulaşırsın. −10 bulmak için ters yöne gitmen gerekirdi.",
+    ],
+    draw: (stage) => <FloorLine stage={stage} />,
+    retry: {
+      prompt: "Asansör −3’te. −3 − (−5) işlemi hangi katta biter?",
+      answers: ["−8", "2", "−2"],
+      correct: 1,
+      reason:
+        "−3’e 5 ekle. Üç adımda sıfıra, iki adım daha atınca +2’ye varırsın.",
+    },
+  },
+  "kesir-terazisi": {
+    hint: "Tepsiler eşit. Bir tepsinin dörtte biri ile diğerinin altıda biri aynı büyüklükte mi?",
+    steps: [
+      "İki tepsiyi de 12 eş parçaya bölebilirsin. Her çeyrek üç dilim eder. Üç çeyrek, 3 × 3 = 9 dilimdir.",
+      "Her altıda birlik parça iki küçük dilime ayrılır. 1/6 = 2/12 olur.",
+      "Aynı büyüklükteki dilimleri say. 9 + 2 = 11 dilim, yani 11/12 tepsi. Yalnız paydaları eşitleyip payları aynı bırakırsan boyalı alanı değiştirirsin.",
+    ],
+    draw: (stage) => <Trays stage={stage} />,
+    retry: {
+      prompt: "Eş büyüklükteki tepsilerin 1/3’ü ile 1/4’ü toplam kaç tepsidir?",
+      answers: ["2/7", "2/12", "7/12"],
+      correct: 2,
+      reason: "1/3 = 4/12 ve 1/4 = 3/12. Toplam 7/12.",
+    },
+  },
   "parantez-isyani": {
     hint: "Altı çizili grup önce tek bir sayıya dönüşmeli. Hangi işlem parantezin içinde?",
     steps: [
@@ -260,14 +298,38 @@ const guides: Record<string, Guide> = {
   },
 };
 
+function comparisonGuide(
+  episode: Episode,
+  options: Episode["challenge"]["answers"],
+): Guide {
+  const { hint, choices, rule, branches } = reasoningFor(episode, options);
+  return {
+    hint,
+    steps: [rule, ...branches.map((branch) => branch.feedback)],
+    draw(stage) {
+      if (stage === 0) return <Contrast items={choices} />;
+      if (stage === 1) return <strong>Hangi kuralı kullanabilirsin?</strong>;
+      const branch = branches[stage - 2];
+      return (
+        <div className="story-branch">
+          <strong>{branch.label}</strong>
+          <span>{branch.verdict}</span>
+        </div>
+      );
+    },
+  };
+}
+
 export function StoryHelp({
   episode,
+  options,
   busy,
 }: {
   episode: Episode;
+  options: Episode["challenge"]["answers"];
   busy: boolean;
 }) {
-  const guide = guides[episode.id];
+  const guide = guides[episode.id] ?? comparisonGuide(episode, options);
   const { commit, state } = useApp();
   const key = academyRecordKey(episode.id);
   const [step, setStep] = useState<number | null>(null);
@@ -277,7 +339,6 @@ export function StoryHelp({
   const lock = useRef(false);
   const [choice, setChoice] = useState<number>();
   const [practice, setPractice] = useState(false);
-  if (!guide) return null;
   const { hint, steps, draw, retry } = guide;
   const showSteps = step !== null && step > 0;
   const last = step === steps.length || all;
@@ -339,8 +400,8 @@ export function StoryHelp({
       <div aria-live="polite" aria-atomic="true">
         {step === 0 && (
           <div className="story-step">
-            {draw(0)}
             <p>{hint}</p>
+            {draw(0)}
           </div>
         )}
         {showSteps &&
@@ -384,7 +445,7 @@ export function StoryHelp({
           </button>
         </div>
       )}
-      {showSteps && last && (
+      {retry && showSteps && last && (
         <button
           type="button"
           className="text-button"
@@ -398,7 +459,7 @@ export function StoryHelp({
           Yeni soruyla dene
         </button>
       )}
-      {practice && step === null && (
+      {retry && practice && step === null && (
         <fieldset>
           <legend>{retry.prompt}</legend>
           <div className="story-controls">
