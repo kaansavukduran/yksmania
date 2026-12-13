@@ -1,0 +1,26 @@
+.phrase-workshop { max-width: 46rem; min-width: 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.phrase-workshop figcaption { font-weight: 700; }
+.phrase-workshop fieldset { min-inline-size: 0; border: 0; padding: 0; margin: .85rem 0; }
+.phrase-workshop legend { padding: 0; margin-bottom: .45em; font-weight: 650; }
+.phrase-workshop .phrase-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.phrase-workshop button { white-space: normal; max-width: 100%; min-height: 44px; overflow-wrap: anywhere; text-align: start; }
+.phrase-workshop button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .18em; box-shadow: inset 0 0 0 2px currentColor; }
+.phrase-workshop .phrase-bench { display: block; width: min(100%, 32rem); height: auto; margin: .5rem auto; }
+.phrase-workshop .phrase-words { text-align: center; font-weight: 650; line-height: 1.65; }
+.phrase-workshop mark { background: var(--accent); color: var(--accent-text); padding-inline: .18em; }
+.phrase-workshop u { text-decoration-thickness: .14em; text-underline-offset: .21em; }
+.phrase-workshop .phrase-worked { break-inside: avoid; }
+.phrase-workshop .phrase-transfer, .phrase-workshop .phrase-worked + .phrase-worked { border-block-start: 1px solid var(--border); }
+.phrase-cover[data-owner="basket"] { transform: translateX(180px); }
+@supports (offset-path: path("M0 0Q90 -140 180 0")) {
+  .phrase-cover {
+    offset-path: path("M0 0Q90 -140 180 0");
+    offset-anchor: 0 0;
+    offset-rotate: 0deg;
+    offset-distance: 0%;
+  }
+  .phrase-cover[data-owner="basket"] { transform: none; offset-distance: 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    :root[data-motion="on"] .phrase-cover { transition: offset-distance .58s ease-in-out; }
+  }
+}

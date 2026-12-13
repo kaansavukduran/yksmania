@@ -1,4 +1,6 @@
 import { typeset } from "../domain/typeset";
+import { lessonTopic } from "../domain/studyPlan";
+import { translate } from "../i18n";
 import { GuideTable } from "./GuideTable";
 import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "./geometryCircle040";
@@ -21,6 +23,7 @@ import { RecallCheckCard, revealIn } from "./RecallCheckCard";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 import { animate, duration, easing } from "../motion/motion";
 import { readGuideMode, writeGuideMode, type GuideMode } from "./player/mode";
+import { workshopPages } from "./player/workshops";
 import { authoredPrediction, buildScenes, ratingCounts, recallCards, weakCards } from "./player/adapters";
 import { RecallDeck, RetrievalCard, RoundSummary } from "./player/Retrieval";
 import { ExamplePlayer } from "./player/ExamplePlayer";
@@ -166,6 +169,23 @@ function PageTurn({ next, title, onTurn }: { next: number; title: string; onTurn
   );
 }
 
+function WorkshopComparison({ id, title }: { id: string; title: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details className="workshop-compare" onToggle={e => setOpen(e.currentTarget.open)}>
+      <summary>{translate("compareWorkshop")}</summary>
+      {open && (
+        <Suspense fallback={<p role="status">{translate("loading")}</p>}>
+          <SectionFigure reference guideId={id} title={title} />
+          <a className="workshop-jump" href={`#/cheatsheets?topic=${encodeURIComponent(lessonTopic[id])}`}>
+            {translate("openFullSheet")} <ArrowRight size={17} aria-hidden="true" />
+          </a>
+        </Suspense>
+      )}
+    </details>
+  );
+}
+
 export function GuidedReading({
   guide,
   recallSupplement,
@@ -176,9 +196,11 @@ export function GuidedReading({
   tools,
   endSlot,
   onAtEndChange,
+  workshop,
   notices = [],
 }: {
   guide: LessonGuide;
+  workshop?: string;
   recallSupplement?: ReactNode;
   sectionActivity?: { title: string; content: ReactNode };
   /** Okuma biçimini Theory tutar; verilmezse bileşen kendi durumunu kullanır. */
@@ -202,6 +224,11 @@ export function GuidedReading({
     sectionCount: 0,
   });
   const stages = guide.sections.length + 2;
+  const workshops = workshopPages(guide);
+  const comparison = (index: number) => {
+    const page = workshops.find(item => item.index === index);
+    return page && <WorkshopComparison key={page.title} id={guide.id} title={page.title} />;
+  };
   const step = resolveGuideStep(
     guide.id,
     journey.step,
@@ -227,7 +254,10 @@ export function GuidedReading({
   // The page position belongs to one guide. Theory remounts this reader per
   // lesson; the id check also keeps a reused instance from carrying one
   // lesson's page number into another.
-  const [position, setPosition] = useState({ id: guide.id, page: step });
+  // A shared workshop link is a temporary view. Only an explicit page
+  // turn may replace the student's saved place in the lesson.
+  const entry = workshops.find(item => item.title === workshop)?.index ?? step;
+  const [position, setPosition] = useState({ id: guide.id, page: entry });
   const current = position.id === guide.id ? position.page : step;
   const setCurrent = (page: number) =>
     setPosition((cur) =>
@@ -271,7 +301,7 @@ export function GuidedReading({
   }, [atEnd, onAtEndChange]);
   // A page opened or turned stays aligned (even while lazy figures load)
   // until the learner scrolls, touches or clicks.
-  const pinned = useRef<number | null>(step > 0 ? step : null);
+  const pinned = useRef<number | null>(entry > 0 ? entry : null);
   function setJourney(changes: Partial<typeof journey>) {
     persistJourney({
       ...changes,
@@ -303,7 +333,7 @@ export function GuidedReading({
   // Reopen the last turned page without moving keyboard focus, and keep the
   // pinned page aligned while content above it finishes loading.
   useEffect(() => {
-    pinned.current = step > 0 ? step : null;
+    pinned.current = entry > 0 ? entry : null;
     const align = () => {
       if (pinned.current === null) return;
       document.getElementById(pageId(pinned.current))?.scrollIntoView({ block: "start" });
@@ -383,6 +413,23 @@ export function GuidedReading({
         ? "Birlikte çöz"
         : "Bakmadan hatırla";
 
+  const workshopNav = workshops.length > 0 && (
+    <details className="workshop-nav">
+      <summary>{workshops.length === 1 ? "Atölye" : `Atölyeler (${workshops.length})`}</summary>
+      {workshops.map(({ title, index }) => (
+        <button key={title} type="button" className="text-button" aria-current={current === index ? "page" : undefined}
+          onClick={(event) => {
+            const list = event.currentTarget.closest("details");
+            if (list) list.open = false;
+            jump(index);
+          }}>
+          {typeset(title)}
+          <ArrowRight size={16} aria-hidden="true" />
+        </button>
+      ))}
+    </details>
+  );
+
   const modeSwitch = (
     <div className="segmented guide-modes" role="group" aria-label="Okuma biçimi">
       <button type="button" className={paged ? "active" : ""} aria-pressed={paged} onClick={() => setMode("page")}>
@@ -458,6 +505,7 @@ export function GuidedReading({
               </details>
             </div>
           </details>
+          {workshopNav}
         </div>
         <div className="player-bar journey-sticky">
           <div
@@ -531,9 +579,14 @@ export function GuidedReading({
                   <FigurePrompt guideId={guide.id} title={section.figureTitle ?? section.title} />
                 )
               )}
-              {section.paragraphs.map((paragraph, j) => (
-                <p key={j}>{typeset(paragraph)}</p>
-              ))}
+              {section.paragraphs.length > 0 && <p>{typeset(section.paragraphs[0])}</p>}
+              {section.paragraphs.length > 1 && (
+                <div className="player-detail">
+                  {section.paragraphs.slice(1).map((paragraph, j) => (
+                    <p key={j}>{typeset(paragraph)}</p>
+                  ))}
+                </div>
+              )}
               {section.table && (
                 <GuideTable title={section.title} table={section.table} idPrefix={`${prefix}-table-${i}`} />
               )}
@@ -546,6 +599,7 @@ export function GuidedReading({
                 {sectionActivity?.title === section.title && sectionActivity.content}
                 {i === visualSection && !labBeforeSectionFigure && visualLab}
               </Suspense>
+              {comparison(i)}
               {checks.map((check, order) =>
                 check.after === i ? (
                   <RetrievalCard key={cards.mid[order].key} card={cards.mid[order]} onRate={rate} />
@@ -650,6 +704,7 @@ export function GuidedReading({
           <ArrowRight size={17} aria-hidden="true" />
         </button>
       </nav>
+      {workshopNav}
       {contents}
       {shown(0) && guide.quickReference && (
         <section className="guide-section">
@@ -688,6 +743,7 @@ export function GuidedReading({
                 {sectionActivity?.title === section.title && sectionActivity.content}
                 {i === visualSection && !labBeforeSectionFigure && visualLab}
               </Suspense>
+              {comparison(i)}
               {checks
                 .filter((check) => check.after === i)
                 .map((check) => (

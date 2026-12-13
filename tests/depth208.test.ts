@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { runSupplement } from "../src/learning/signedBlocks";
 import { beadRepeatSupplement } from "../src/learning/beadRepeat";
 import { corridorRoomSumsSupplement } from "../src/learning/corridorRoomSums";
 import { serpentineCabinetSupplement } from "../src/learning/serpentineCabinet";
@@ -10,9 +11,12 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { setCompassSupplement } from "../src/learning/setCompass";
 import { realCoordinateSupplement } from "../src/learning/realCoordinateGeometry";
 import { rulerMarginsExample, rulerMarginsTitle } from "../src/learning/rulerAndBalance";
+import { shareTraySupplement, wholeTraySupplement } from "../src/learning/seedTrays";
 import { stackExample, stackTitle } from "../src/learning/priceAndStack";
+import { foldedStripSupplement } from "../src/learning/foldedStrip";
 import { fractionOfPieceExample, fractionOfPieceTitle } from "../src/learning/fractionAndRootComparison";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { overlapWindowExample, overlapWindowTitle, weeklyOffsetExample, weeklyOffsetTitle, weeklyScheduleExample, weeklyScheduleTitle, weeklyThresholdExample, weeklyThresholdTitle } from "../src/learning/weeklyTime";
@@ -45,12 +49,14 @@ const laterWordSections = [
   { title: packageChoiceTitle, examples: [packageChoiceExample] },
   { title: equalGroupTitle, examples: [equalGroupExample] },
   { title: paintedRowTitle, examples: [paintedRowExample] },
+  wholeTraySupplement,
 ];
 const laterBasicSections = [
   { title: rulerMarginsTitle, examples: [rulerMarginsExample] },
   { title: polygonRuleTitle, examples: [polygonRuleExample] },
   { title: fourOperationBoardTitle, examples: [operationBoardExample] },
   { title: polygonProductsTitle, examples: [polygonProductsExample] },
+  { title: setCompassSupplement.title, examples: setCompassSupplement.examples },
 ];
 
 /* Bağımsız kesin aritmetik: BigInt kesirler. */
@@ -76,8 +82,10 @@ describe("depth 0.208.0 TYT Matematik", () => {
       const later = id === "temel-kavramlar"
         ? [realCoordinateSupplement, ...laterBasicSections]
         : id === "rasyonel-sayilar" ? [{ title: fractionOfPieceTitle, examples: [fractionOfPieceExample] }]
+        : id === "ardisik-sayilar" ? [runSupplement]
+        : id === "kesir-problemleri" ? [shareTraySupplement]
         : id === "sayi-problemleri" ? laterWordSections : [];
-      const expectedSections = [supplement, ...later];
+      const expectedSections = [supplement, ...later, ...(id === "rasyonel-sayilar" ? [foldedStripSupplement] : [])];
       const expectedExamples = [...examples, ...later.flatMap((addition) => addition.examples)];
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
@@ -100,6 +108,11 @@ describe("depth 0.208.0 TYT Matematik", () => {
         .toEqual(expectedSections.map(({ title, examples }) => ({ title, examples })));
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
+      if (id === "rasyonel-sayilar") {
+        expect(shown.sections.at(-1)?.figureTitle).toBe(foldedStripSupplement.title);
+        expect(sheet.sections.at(-1)).toMatchObject({ title: foldedStripSupplement.title,
+          figureTitle: foldedStripSupplement.figureTitle, text: [foldedStripSupplement.summary] });
+      }
       const sheetSection = sheet.sections.find(({ title }) => title === supplement.title)!;
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
@@ -114,12 +127,16 @@ describe("depth 0.208.0 TYT Matematik", () => {
     expect(theorySupplements["temel-kavramlar"]![0].title).toBe("Sayı kümelerinde önce değeri hesapla");
     expect(theorySupplements["sayi-problemleri"]![0].title).toBe("Kapasite eşitliği birimlerin oranını buldurur");
     expect(theorySupplements["kesir-problemleri"]![0].title).toBe("Kalanın kesri yeni bir taban kullanır");
+    expect(studyCheatSheet("detail-194")!.sections.at(-1)).toMatchObject({
+      title: setCompassSupplement.title, figureTitle: setCompassSupplement.title, text: [setCompassSupplement.summary],
+    });
     expect(theorySupplements["temel-kavramlar"]!.slice(1, 3)).toEqual([placeValueSupplement208, realCoordinateSupplement]);
     expect(theorySupplements["temel-kavramlar"]!.slice(3).map(({ title, examples }) => ({ title, examples })))
       .toEqual(laterBasicSections);
     expect(theorySupplements["sayi-problemleri"]!.slice(1).map(({ title, examples }) => ({ title, examples })))
       .toEqual([wordSupplement208, ...laterWordSections].map(({ title, examples }) => ({ title, examples })));
-    expect(theorySupplements["kesir-problemleri"]).toHaveLength(2);
+    expect(theorySupplements["kesir-problemleri"]).toHaveLength(3);
+    expect(theorySupplements["kesir-problemleri"]!.slice(1)).toEqual([chainSupplement208, shareTraySupplement]);
   });
 
   it("registers one drawable figure per new section", () => {

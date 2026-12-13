@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.10",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Atölyeden ayrılmadan Kopya Kağıdındaki çözümlü çizimi aç. Çizimi kapattığında denemen aynı yerde kalır. Kopya Kağıdındaki Atölyede dene bağlantısıyla ilgili dersin doğrudan o bölümüne geç. Karışım oranını kaplarda, bütünü fide kasalarında ve yaş farkını takvimde sınayabilirsin.",
+    "en": "Compare your trial with the worked drawing without leaving the lesson. From the sheet, jump straight to the matching workshop. Explore ratios with measuring jugs, fractions with seedlings and age differences on a calendar."
   }
 }
