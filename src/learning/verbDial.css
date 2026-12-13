@@ -1,0 +1,14 @@
+.verb-dial { margin: 1rem 0; max-width: 44rem; min-width: 0; overflow-wrap: anywhere; }
+.verb-dial figcaption, .verb-dial legend { font-weight: 700; }
+.verb-dial .verb-wheels { display: block; width: min(100%, 22rem); height: auto; margin: .8rem auto; }
+.verb-dial:has(fieldset) [data-wheel] { cursor: pointer; }
+.verb-dial fieldset { min-inline-size: 0; border: 0; padding: 0; margin: .9rem 0; }
+.verb-dial legend { padding: 0; margin-bottom: .4rem; }
+.verb-dial fieldset > div { display: flex; flex-wrap: wrap; gap: .4rem; }
+.verb-dial button { white-space: normal; overflow-wrap: anywhere; min-height: 44px; max-width: 100%; }
+.verb-dial button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .2em; box-shadow: inset 0 0 0 2px currentColor; }
+.verb-dial .verb-reading, .verb-dial .verb-studio { border-block-start: 1px solid var(--border); padding-block: .4rem; }
+.verb-dial .verb-reading p { margin-block: .4em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .verb-dial .verb-spin { transition: transform .42s ease-in-out; }
+}

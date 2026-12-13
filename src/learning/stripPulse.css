@@ -1,0 +1,29 @@
+.strip-pulse {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.strip-pulse figcaption, .strip-pulse legend { font-weight: 650; }
+.strip-pulse fieldset { margin: .75em 0; padding: .75em 0 0; border: 0; min-width: 0; }
+.strip-pulse legend { padding: 0; max-width: 100%; }
+.strip-pulse .secondary, .strip-pulse .text-button {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.strip-pulse [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.strip-pulse svg { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.strip-pulse label { display: block; }
+.strip-pulse input[type="range"] { display: block; width: 100%; min-height: 44px; margin: 0; }
+.strip-pulse p { margin: .5em 0; }
+.strip-reading, .pulse-reading { break-inside: avoid; margin-top: 1em; }
+@keyframes strip-hit { from { r: 14px; } to { r: 10px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .strip-hit { animation: strip-hit var(--dur-base) var(--ease-out); }
+}

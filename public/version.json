@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.7",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Kesri sayı doğrusuna yerleştir, karekökü pergelle taşı. İşaretli bloklarla toplamı denetle. Abaküste bir boncuğu başka basamağa taşımakla on birliği bir onlukta gruplamayı karşılaştır. Karolarla çarpanları bul, iki şeritte EBOB’u ve ritimde EKOK’u dene. Bir kesri katlayarak ondalık gösterimiyle eşleştir.",
+    "en": "Place fractions and roots on a number line. Pair signed blocks and check consecutive sums. On an abacus, compare moving one bead with regrouping ten ones as a ten. Find factor pairs with tiles, explore the GCD on two strips and the LCM with beats, then match a folded fraction to a decimal."
   }
 }

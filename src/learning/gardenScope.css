@@ -1,0 +1,31 @@
+.garden-scope {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.garden-scope figcaption, .garden-scope legend { font-weight: 650; }
+.garden-scope fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.garden-scope legend { padding: 0; max-width: 100%; }
+.garden-scope .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.garden-scope [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.garden-stage { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.garden-reading { break-inside: avoid; }
+.garden-reading p { margin: .5em 0; }
+.garden-reading + .garden-reading { border-top: 1px solid var(--border); margin-top: 1em; }
+.garden-transfer .secondary { display: block; width: 100%; text-align: start; }
+@media (prefers-reduced-motion: no-preference) {
+  .garden-focus { transition: x var(--dur-base), y var(--dur-base), width var(--dur-base), height var(--dur-base); }
+}
+.garden-reading table { width: 100%; min-width: 0; table-layout: fixed; }
+.garden-reading th, .garden-reading td { padding: .25em; overflow-wrap: anywhere; white-space: normal; text-align: start; }
+.garden-reading thead th:first-child { width: 36%; }

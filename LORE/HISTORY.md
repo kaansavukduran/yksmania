@@ -354,3 +354,22 @@ Fotoğraf görüntüleyicisi açılırken tarayıcının doğal odak geçmişini
 MEBİ TYT Fizik fiziksel 191–201. sayfalardaki kırmızı ve mor odak, özel ışınlar, gerçek ve sanal mercek görüntüleri, prizma yönleri, boya ve ışık renkleri, yansıma ve filtreler ders ile Kopya Kağıdı’na bağlandı. İlk ve son filtre çıkışları aynı hesapla çiziliyor. [Kaynak ve öğrenci akışları](../docs/TTKB2026_TYT_FIZIK.md#merceğin-eğriliği-ve-bağıl-indisi)
 
 0.937.1 optik adayında özel ayna ışınlarının yeni açıklaması öğrenci görünümüne taşındı. Onaylı ham dersin parmak izi ve bölüm sırası korunur. Ayrıntılı anlatım ve Kopya Kağıdı aynı revizyonu gösterir. [Kaynak kayıt denetimi](../tests/special-mirror-paths.test.ts)
+
+## 0.1114.0 ve ilk Anatomy adayları · Önceki devir
+
+- 0.1114.0 alpha, [PR #45](https://github.com/kaansavukduran/yksmania/pull/45) ile ana dala alındı. Windows/Linux sürümü ve iki web yayını 2a4c3229 kaydından doğrulandı. Forge planının F0–F7 aşamaları uygulandı: hareket zemini, cevap koreografisi, figür geçişleri ve ortak etkileşim parçaları, sayfa sayfa ders oynatıcısı, sonuca bağlı tekrar ve ustalık zinciri, katı deneme ve otopsi, günlük paket ve seri, ustalık haritası, Akademi yolu, hızlı açılış. [Forge planı ve denetim](../docs/FORGE_PLAN.md)
+- 0.1114.0 yayınında 513 çalışma planı konusu ve 535 hikâye var. F5c ile AYT Geometri katı cisimler (2 konu) ve AYT Matematik türev uygulamaları planın sonuna eklendi; üçünün videosu ve hikâyesi henüz yok. 2018–2026 YKS dizinindeki 1.845 kayıt ders ve fiziksel kitapçık sayfası açar. [Konu tablosu](../docs/KONU_KAPSAMI.md) · [ÖSYM dizini](../docs/OSYM_SAYACI.md)
+- Canlı web sürümünü iki yayın hedefinin sürüm dosyasından ayrı oku. [GitHub Pages](https://kaansavukduran.github.io/yksmania/version.json) · [Cloudflare](https://yksmania.pages.dev/version.json) · [Actions](https://github.com/kaansavukduran/yksmania/actions)
+- Anatomy sırası TYT-TUR-07 / detail-274 paragrafta sıralama, ardından AYT Edebiyat şiir bilgisi, nefron, titrasyon, mercek ve izohips. 0.1114.1 paragraf adayı [PR #46](https://github.com/kaansavukduran/yksmania/pull/46) içinde. Ünite sayımına iki üretim adresinde kabul edildikten sonra girer. [Plan ve devam noktası](../docs/ANATOMY_FORGE.md) · [Üniteler](../docs/ANATOMY_UNITELER.md)
+- 0.1114.2 şiir adayında AYT-EDE-01 yeni 514. çalışma konusu. Beş soru, iki örnek, hece ve kafiye atölyesi ile ayrı Kopya Kağıdı bulunur. Dört sonraki pilotun ders ve kağıt eşleşmeleri aşağıdaki devirde. [Kaynak, kabul ve açık işler](../docs/ANATOMY_FORGE.md)
+- Önceki açık işler: yeni üç AYT konusuna video ve hikâye, içeriğin derse göre bölünmesi, Electron ve Capacitor cihaz denemesi. İçerik sırası değişmedi: İkizkenar Üçgen 5.2 fiziksel 7 ve 11. [Yayın kapıları](OPS.md) · [Sürüm kayıtları](HISTORY.md)
+
+- 0.1114.3 adayında nefron, büret, optik ray ve izohips kesiti çalışmaları ders ve kağıda bağlı. Dört kağıdın çevrimdışı soğuk açılışı ve büretin zaman denemesi dahil beş öğrenci akışı geçti. Sekiz yüzeyin 32 genişlik ölçümü ve ciddi/kritik erişilebilirlik denetimi geçti. Son yayım 0.1114.0. [Açık denetimler ve sıra](../docs/ANATOMY_FORGE.md)
+
+### 13 Aralık 2026 · Mobil menü ve ders tuşları
+
+[0.1115.0 adayının](https://github.com/kaansavukduran/yksmania/pull/51) ilk kaydı `30c3e9ecb89b13d56176fa85c6e270748ea0f0c9` üzerinde 902 dosyada 8.851 birim testi ve 27 tarayıcı senaryosu geçti. Sonraki iki denetim ayrı sorunlar buldu.
+
+- Menü açıkken sağ ok ve PageDown, görünmeyen dersi 1. sayfadan 3. sayfaya ilerletiyordu. Menü artık pencere düzeyindeki ders, cevap ve yardım kısayollarını durdurur. F odak moduna, Escape menü düğmesine döner. [Ders](../tests/e2e/lesson-player-f3.spec.ts) · [Şık ve ipucu](../tests/e2e/question-tools-042.spec.ts)
+- Marka denetiminde iki bağlantı aynı anda eşleşti. Dar ekranda yalnızca etkin bölüm erişilebilirlik ağacına katılır. Logo ve tam sözcükler gerektiğinde alt satıra yerleşir. [Altı tema, 320 piksel, büyük yazı ve çevrimdışı kayıt](../tests/e2e/osym-brand044.spec.ts)
+- Düzeltmeden sonra üretim derlemesinde dört hedef senaryo geçti. Çevrimdışı önbellekte 584 varlık ve 80.325.027 bayt ölçüldü. Tam güncel test ve yayın durumunu ilgili PR ve ana dalda ayrıca denetle.
