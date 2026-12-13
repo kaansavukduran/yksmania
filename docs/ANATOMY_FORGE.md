@@ -319,3 +319,29 @@ Konu Anlatımı → Atölyeli konular → “davulcuya” yolunda ders başlığ
 13 Aralık 2026 üretim derlemesinde 584 çevrimdışı varlık, 80.547.404 bayt. İçerik ve tip denetimleri, dokuz dosyada 4.277 test ve 15 Chromium senaryosu geçti. 320 pikselde %200 arayüz ve %150 yazıyla menüde bölünen sözcük kalmadı. Üç yeni atölye 320, 375, 430 ve 1360 pikselde yatay taşma olmadan açıldı.
 
 [Atölye çizelgesi](anatomy/atolyeler.csv) her kayıtta ders, etkinlik ve kağıt adresini birlikte verir. 29 dersin 30 bağlantısından 25’i TYT Türkçededir. İki ders aynı çalışmayı paylaşır. TYT-TUR-01 ile TYT-TUR-22 arasındaki her başlığın bir etkinliği var. Bütün kazanımların, PDF sayfalarının ve yayınların tamamı için ayrı kanıt gerekir. Önceki ekran ölçümleri tarihsel olarak korunur.
+
+### İki canlı yayının kontrolü · 0.1114.3
+
+13 Aralık 2026. [#48](https://github.com/kaansavukduran/yksmania/pull/48) · `6787ce7b3580dd8b9fcf911c341cd0df2d0bfc5d` · [CI](https://github.com/kaansavukduran/yksmania/actions/runs/49051513831) · [Masaüstü paketleri](https://github.com/kaansavukduran/yksmania/actions/runs/49055903675)
+
+| Ders ve Kopya Kağıdı | GitHub Pages | Cloudflare Pages | Ölçüm |
+| --- | --- | --- | --- |
+| Nefron, detail-320 | [Açıldı](https://kaansavukduran.github.io/yksmania/#/lesson?id=nefron-isleyisi) | [Açıldı](https://yksmania.pages.dev/#/lesson?id=nefron-isleyisi) | Geri emilim 80’den 90 mg/dk’ya çıkınca atım 25’ten 15 mg/dk’ya indi. |
+| Titrasyon, detail-435 | [Açıldı](https://kaansavukduran.github.io/yksmania/#/lesson?id=ayt-titrasyon) | [Açıldı](https://yksmania.pages.dev/#/lesson?id=ayt-titrasyon) | 24,9 / 25 / 25,1 mL ile eşdeğerlik noktasının iki yanı karşılaştırıldı. |
+| İnce kenarlı mercek, detail-136 | [Açıldı](https://kaansavukduran.github.io/yksmania/#/lesson?id=mercekler) | [Açıldı](https://yksmania.pages.dev/#/lesson?id=mercekler) | Cisim 2F, F ve F/2 konumlarına taşındı. |
+| İzohips, detail-76 | [Açıldı](https://kaansavukduran.github.io/yksmania/#/lesson?id=harita-bilgisi) | [Açıldı](https://yksmania.pages.dev/#/lesson?id=harita-bilgisi) | A ve B yükseklikleri yer değiştirdi. |
+
+Her alan adında sürüm dosyası ayrı okundu. Chromium’da her ders ve kağıt aynı adreste ağ kapalıyken yeniden açıldı. Bir önceki sürümde o sitede saklanan deneme notları korundu. İki sitenin kayıtları birbirinden bağımsız.
+
+### Sayı atölyeleri · 0.1115.7 adayı
+
+| Başlık | Derste ve kağıtta | Sınanacak ayrım |
+| --- | --- | --- |
+| [TYT-MAT-01](anatomy/tyt-mat-01.md) | `temel-kavramlar`, 194 | Kesri ve kökü aynı eksene taşı. Tanımsız bir ifadeye nokta çizilmez. |
+| [TYT-MAT-02](anatomy/tyt-mat-02.md) | `tek-cift-isaret`, 195 ve `ardisik-sayilar`, 196 | Zıt işaretli birimleri eşleştir. Ardışık toplama bir blok ekle. |
+| [TYT-MAT-03](anatomy/tyt-mat-03.md) | `sayi-basamaklari`, 199 | Bir boncuğu taşımakla 10 birliği bir onluğa çevirmeyi ayır. |
+| [TYT-MAT-04](anatomy/tyt-mat-04.md) | `asal-sayilar`, 197 ve `bolme-bolunebilme`, 200 | Aynı sayıda karoyla dikdörtgen kur, artanları say. |
+| [TYT-MAT-05](anatomy/tyt-mat-05.md) | `ebob-ekok`, 201 | İki şeridi kalansız kes. 6 ve 9 saniyelik ritimlerde başlangıçtan sonraki ilk ortak vuruş 18. saniyededir. |
+| [TYT-MAT-06](anatomy/tyt-mat-06.md) | `rasyonel-sayilar`, 202 | Şeridi üç kez katlayıp bir bölü sekizi 0,125 ile eşleştir. |
+
+13 Aralık 2026. 14 dosyada 4.299 test, içerik ve tip denetimleri, 584 varlıklı üretim derlemesi (80.610.601 bayt) ve 18 Chromium senaryosu geçti. Sekiz derste 320, 375, 430 ve 1360 pikselde 32 ölçümde taşma yok. İlk denemede kesir sürgüsü iki piksel taşıyordu. Tarayıcının varsayılan kenar boşluğu kaldırıldı. Büyük yazıda “Çalışmaya başla” düğmesinde ilk sözcüğün bölünmesi iç boşluk daraltılarak düzeltildi. Aynı plan sayfası 320 pikselde %200 arayüz ve %150 yazıyla tekrar sınandı. Çalışma dalındaki bu ölçümler iki canlı adresin kabulünden ayrı tutulur.
