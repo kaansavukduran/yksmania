@@ -1,3 +1,17 @@
+import MirrorSeatFigure from "../MirrorSeatFigure";
+import { mirrorSeatTitle } from "../mirrorSeat";
+import PrismDialFigure from "../PrismDialFigure";
+import { prismDialTitle } from "../prismDial";
+import ScreenProbeFigure from "../ScreenProbeFigure";
+import { screenProbeTitle } from "../screenProbe";
+import { WaterGatesFigure, SignalGatesFigure } from "../WaveGatesFigure";
+import { waterGatesTitle, signalGatesTitle } from "../waveGates";
+import CrestTrackerFigure from "../CrestTrackerFigure";
+import { crestTrackerTitle } from "../crestTracker";
+import { overflowCatchTitle } from "../overflowCatch";
+import OverflowCatchFigure from "../OverflowCatchFigure";
+import PressureMatchFigure from "../PressureMatchFigure";
+import { pressureMatchTitle } from "../pressureMatch";
 import HeatBridgeFigure from "../HeatBridgeFigure";
 import { heatBridgeTitle } from "../heatBridge";
 import CrateHoistFigure from "../CrateHoistFigure";
@@ -183,6 +197,14 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "duzlem-ayna": { [mirrorSeatTitle]: MirrorSeatFigure },
+  "prizmalar-renkler": { [prismDialTitle]: PrismDialFigure },
+  "golge-yari-golge": { [screenProbeTitle]: ScreenProbeFigure },
+  "ses-deprem-dalgalari": { [signalGatesTitle]: SignalGatesFigure },
+  "su-dalgalari": { [waterGatesTitle]: WaterGatesFigure },
+  "yay-dalgalari": { [crestTrackerTitle]: CrestTrackerFigure },
+  "sivilarin-kaldirma-kuvveti": { [overflowCatchTitle]: OverflowCatchFigure },
+  "basinc": { [pressureMatchTitle]: PressureMatchFigure },
   "isi-ve-sicaklik": { [heatBridgeTitle]: HeatBridgeFigure },
   "enerji-ve-hareket": { [crateHoistTitle]: CrateHoistFigure },
   "genlesme": { [thermalSwitchTitle]: ThermalSwitchFigure },

@@ -1,3 +1,5 @@
+import { waterGatesSupplement, signalGatesSupplement } from "./waveGates";
+import { mirrorSeatSupplement } from "./mirrorSeat";
 import { heatBridgeNote } from "./heatBridge";
 import { crateHoistSupplement } from "./crateHoist";
 import {thermalSwitchSupplement,twinIceSupplement} from "./heatBench";
@@ -304,13 +306,16 @@ import { liquidLayersSupplements } from "./buoyancyImmiscibleLayers";
 import { boatCargoSupplement } from "./buoyancyBoatCargo";
 import { buoyancyForceSourceSupplements } from "./buoyancySourceForceExamples";
 import { buoyancySourceReviewSupplement } from "./buoyancySourceReview";
+import { overflowCatchSupplement } from "./overflowCatch";
 import { sourceBuoyancyTransferSupplements } from "./sourceBuoyancyTransfer";
 import { buoyancyMethodExceptions } from "./sourceBuoyancyMethods";
 import { sailPressureExample, sailPressureSection } from "./mebiSailPressure";
 import { flowPressureObservationSupplements } from "./flowPressureObservations";
+import { pressureMatchNote } from "./pressureMatch";
 import { ductPressureSupplement } from "./ductPressure";
 import { seismicIntensitySupplement } from "./mebiSeismicIntensity";
 import { acousticObservationSupplements } from "./mebiAcousticObservations";
+import { crestTrackerSupplement } from "./crestTracker";
 import { playedGuitarSupplement } from "./guitarStringObservation";
 import { microwaveOvenPhotoSupplement } from "./mebiMicrowaveOven";
 import { parabolicWaterSupplement } from "./parabolicWater";
@@ -435,6 +440,7 @@ import { depth217Supplements } from "./depth217";
 import { covalentPrefixSupplement, depth220Supplements, mebiCovalentNamesSupplement } from "./depth220";
 import { atomModelSupplement210, depth210Supplements, disciplineSupplement210, pictogramSupplement210 } from "./depth210";
 import { depth213Supplements } from "./depth213";
+import { screenProbeSupplement } from "./screenProbe";
 import { lampPhotometryExample, lampPhotometrySection } from "./mebiLampPhotometry";
 import { spherePhotometrySupplement } from "./mebiSpherePhotometry";
 import { lightBeamDistanceExample, lightBeamDistanceSection } from "./mebiLightBeamDistance";
@@ -1362,7 +1368,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [ambulanceLetteringExample],
     summary: "Aynalanmış yazıda E gibi asimetrik harfler de ters görünür. Ambulansın üzerindeki yazıyla yatay yansımasını karşılaştır.",
-  }],
+  }, mirrorSeatSupplement],
   "golge-yari-golge": [...depth213Supplements["golge-yari-golge"], verticalShadowSupplement, equalShadowSupplement, {
     title: "Tek noktasal kaynakta sınırlar",
     figureTitle: "Tek noktasal kaynakta sınırlar",
@@ -1397,7 +1403,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [litSphereExample],
     summary: "Işık yukarıdan ve bakış yandan gelirse görünen diskin üst yarısı aydınlıktır. Görünen alan bakış yönüne bağlıdır.",
-  }],
+  }, screenProbeSupplement],
   "isik-bilgisi": [...depth213Supplements["isik-bilgisi"], spherePhotometrySupplement, {
     title: "Açıyı yüzeyle değil normalle ölç",
     figureTitle: "Açıyı yüzeyle değil normalle ölç",
@@ -2166,6 +2172,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     },
     ...icePressureSupplements,
     ductPressureSupplement,
+    pressureMatchNote,
   ],
   "sivilarin-kaldirma-kuvveti": [{
     title: "Arşimet: yer değiştiren sıvının ağırlığı",
@@ -2181,7 +2188,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [sailPressureExample],
     summary: "Yelkenin ileri bileşeninden suyun sürüklemesini çıkar. Bu modelde suyun yanal etkisi yelkenin enine bileşenini dengeler.",
-  }, ...flowPressureObservationSupplements],
+  }, ...flowPressureObservationSupplements, overflowCatchSupplement],
   "dalgalara-giris": [{
     title: "Genlik ile tepeden çukura uzaklık farklıdır",
     figureTitle: "Genlik ile tepeden çukura uzaklık farklıdır",
@@ -2191,7 +2198,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Genlik düşeyde denge ile tepe arasındadır. Dalga boyu yatayda ardışık iki tepe arasındadır.",
   }, playedGuitarSupplement, microwaveOvenPhotoSupplement],
-  "su-dalgalari": [parabolicWaterSupplement],
+  "yay-dalgalari": [crestTrackerSupplement],
+  "su-dalgalari": [parabolicWaterSupplement, waterGatesSupplement],
   "ses-deprem-dalgalari": [{
     ...bottlePitchSection,
     appendSection: true,
@@ -2244,7 +2252,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [earthquakeProtectionExample],
     summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
-  }, ...soundPitchSupplements, ...acousticObservationSupplements, seismicIntensitySupplement],
+  }, ...soundPitchSupplements, ...acousticObservationSupplements, seismicIntensitySupplement, signalGatesSupplement],
   "enzimler": [enzymeTemperatureSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",

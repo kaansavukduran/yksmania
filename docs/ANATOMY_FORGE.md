@@ -455,3 +455,8 @@ Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç
 - İlk tam test 9.654 geçti, 2 kaldı. Pusula ve genleşme eklerini ve faktöriyel kağıdındaki ayrı kukla başlığını önceki tablo ve örneklerle birlikte sıralı doğruladık. Bu iki dosya dahil 22 dosyada 4.610 test, yeni derleme ve 10 çevrimdışı tarayıcı akışı geçti. Bu sonuç tam paketin yeniden geçtiği anlamına gelmez.
 - #60 üzerindeki ek fiil testinde ekran okuyucu adı görünen yüzdeyi içermiyordu. 320 pikselde arayüz %200 ve metin %150 ile aynı hata yeniden üretildi. Dört düğmede ad görünen kare ve yüzdeyle başlıyor. Aynı senaryo ile çevrimdışı dört kare denetimi geçti. #55 ve sonrasına aynı iki dosya taşındı.
 - 0.1114.4 Pages işi 13 Aralık 05.26 UTC itibarıyla çalışıyor. Bu adayın üretim kabulü açık.
+
+### TYT-FIZ-13–20 · 0.1115.22 adayı
+
+- Basınç, taşırma kabı, yay, su ve ses dalgaları, gölge, düzlem ayna, mercek ve prizma dersleri ayrı ayrı açılabiliyor. TTKB fiziksel sayfa 166 sınırına göre ayna sabit, öğrencinin göz konumu değişiyor. Ders ile kağıt aynı hesapları kullanıyor. 20 ana fizik başlığında en az bir bağlantı var. Alt konuların ve PDF’lerin tamlık kararı ayrı.
+- Prizma sürgüsü 270 pikselde 2 piksel taşıyordu. Kenar payı düzeltildi. Dört kukla düğmesinin erişilebilir adı görünür metniyle eşleştirildi. 115 bağlantı, koyu normal ve açık büyük yazı koşullarında tekrar tarandı. 230 görünümde aynı denetimler temiz. Beş dosyada 4.437 odaklı test ve 14 tarayıcı senaryosu geçti. 587 dosyalık web paketi üretildi. Uzak CI ve iki üretim yayını bekliyor.

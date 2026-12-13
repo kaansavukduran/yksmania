@@ -1,3 +1,10 @@
+import { mirrorSeatTitle } from "../mirrorSeat";
+import { prismDialTitle } from "../prismDial";
+import { screenProbeTitle } from "../screenProbe";
+import { waterGatesTitle, signalGatesTitle } from "../waveGates";
+import { crestTrackerTitle } from "../crestTracker";
+import { overflowCatchTitle } from "../overflowCatch";
+import { pressureMatchTitle } from "../pressureMatch";
 import { heatBridgeTitle } from "../heatBridge";
 import { crateHoistTitle } from "../crateHoist";
 import {twinIceTitle,thermalSwitchTitle} from "../heatBench";
@@ -185,6 +192,14 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "genlesme": [thermalSwitchTitle],
   "enerji-ve-hareket": [crateHoistTitle],
   "isi-ve-sicaklik": [heatBridgeTitle],
+  "basinc": [pressureMatchTitle],
+  "sivilarin-kaldirma-kuvveti": [overflowCatchTitle],
+  "yay-dalgalari": [crestTrackerTitle],
+  "su-dalgalari": [waterGatesTitle],
+  "ses-deprem-dalgalari": [signalGatesTitle],
+  "golge-yari-golge": [screenProbeTitle],
+  "prizmalar-renkler": [prismDialTitle],
+  "duzlem-ayna": [mirrorSeatTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
