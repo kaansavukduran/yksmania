@@ -1,3 +1,11 @@
+import StickerOrderFigure from "../StickerOrderFigure";
+import { stickerOrderTitle } from "../stickerOrder";
+import { inputRuleTitle } from "../inputRule";
+import { InputRuleFigure, FactorRuleFigure } from "../InputRuleFigure";
+import PairBoardFigure from "../PairBoardFigure";
+import { pairBoardTitle } from "../pairBoard";
+import RehearsalSetsFigure from "../RehearsalSetsFigure";
+import { rehearsalSetsTitle } from "../rehearsalSets";
 import CardRulesFigure from "../CardRulesFigure";
 import { cardRulesTitle } from "../cardRules";
 import RainChartFigure from "../RainChartFigure";
@@ -105,6 +113,9 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "ayt-fonksiyonlar": { [stickerOrderTitle]: StickerOrderFigure },
+  "kartezyen-carpim": { [pairBoardTitle]: PairBoardFigure },
+  "kumeler": { [rehearsalSetsTitle]: RehearsalSetsFigure },
   "isci-problemleri": { [wallRatesTitle]: WallRatesFigure },
   "havuz-problemleri": { [tankRatesTitle]: TankRatesFigure },
   "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
@@ -155,8 +166,10 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
 };
 
 export const sectionInteractiveTables: InteractiveSections = {
+  "ayt-fonksiyonlar": { [inputRuleTitle]: InputRuleFigure },
   "mantik-onerme": { [cardRulesTitle]: CardRulesFigure },
-  "grafik-problemleri": { [rainChartTitle]: RainChartFigure },
+  "grafik-problemleri": { [rainChartTitle]: RainChartFigure, [inputRuleTitle]: InputRuleFigure },
+  "carpanlara-ayirma": { [inputRuleTitle]: FactorRuleFigure },
   [ledgerLessonId]: { [ledgerTitle]: LedgerEvidenceFigure },
   "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },

@@ -1,3 +1,7 @@
+import { stickerOrderSupplement } from "./stickerOrder";
+import { inputRuleSupplement, factorRuleSupplement } from "./inputRule";
+import { pairBoardSupplement } from "./pairBoard";
+import { rehearsalSetsSupplement } from "./rehearsalSets";
 import { cardRulesSupplement } from "./cardRules";
 import { rainChartSupplement } from "./rainChart";
 import { wallRatesNote, tankRatesNote } from "./valveBench";
@@ -2533,7 +2537,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "−2≤x<1 için x+2, 1≤x≤3 için 2x+2. x=1 sınırında (1,3) açık, (1,4) dolu, g(1)=4.",
     appendSection: true,
-  }, functionTransformationSupplement, compositionFromGraphSupplement],
+  }, functionTransformationSupplement, compositionFromGraphSupplement, inputRuleSupplement, stickerOrderSupplement],
   "turev-teget": [derivativeSignSupplement, gardenAreaSupplement, {
     title: derivativeZeroTitle,
     figureTitle: derivativeZeroTitle,
@@ -3789,7 +3793,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kılavuzu aynı x’e yerleştir. Noktaların y değerlerini oku. Kesişimin iki yanında sırayı ayrı denetle.",
     appendSection: true,
     examples: [chartOrderExample],
-  }, rainChartSupplement],
+  }, rainChartSupplement, inputRuleSupplement],
   "ebob-ekok": [ebobSpreadsheetSupplement, stripPulseSupplement],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement, factorialMultipleSupplement],
   "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement],
@@ -3802,7 +3806,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "u=x² için (u−1)(u−4)=0. x²=1 veya x²=4. Kökler −2, −1, 1 ve 2.",
     appendSection: true,
-  }, algebraTilesSupplement],
+  }, algebraTilesSupplement, factorRuleSupplement],
   "tyt-geo-silindir-koni-kure-040": [{
     title: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     figureTitle: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
@@ -3927,7 +3931,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     table: productSetTable,
     appendSection: true,
     examples: [productGridExample],
-  }],
+  }, pairBoardSupplement],
   "asal-sayilar": [...numberDepth202Supplements["asal-sayilar"], {
     title: primePairTitle,
     figureTitle: primePairTitle,
@@ -4001,7 +4005,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, digitSetsSupplement, lightGridSupplement, {
+  }, rehearsalSetsSupplement, digitSetsSupplement, lightGridSupplement, {
     title: primeRegionsTitle,
     figureTitle: primeRegionsTitle,
     paragraphs: [

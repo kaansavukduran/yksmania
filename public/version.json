@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.12",
+  "version": "0.1115.13",
   "channel": "alpha",
   "notes": {
-    "tr": "İki işçinin aynı duvarda nasıl ilerlediğini izle. Depodaki vanaları ayarla, yağmur verisini grafiğe taşı ve bağlaç değişince hangi kartların sonucunun değiştiğini bul.",
-    "en": "Share a wall, change the flow into a tank, plot rainfall and compare truth values when a connective changes."
+    "tr": "Prova gruplarındaki öğrencileri taşı, sıralı ikilinin yerini seç. Fonksiyonun girdisini değiştir ve iki işlemin sırasını ters çevirince sonucun neden değiştiğini gör.",
+    "en": "Move students between rehearsal groups, locate ordered pairs, plot the output of a function and swap the order of two operations."
   }
 }

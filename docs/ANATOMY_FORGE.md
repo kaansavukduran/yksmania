@@ -391,3 +391,9 @@ TYT-MAT-19–21. Dört derste duvar alanını, depodaki suyu, yağmur grafiğini
 Üretim derlemesi 587 dosya ve 80.759.116 bayt. İlk uygulamada tahmin satırı sabit çizim dizinini de istiyordu. Düzeltme sonrası Sözcükte Yapı doğrudan atölye bağlantısında üç çevrimdışı yenilemede etkileşimli bileşen yüklendi, sabit dizin istenmedi. Önceki sürümde üç denemenin her birinde 4.979.668 baytlık dizin de istenmişti. Toplam çevrimdışı önbellek ayrı ölçülür.
 
 İlk denetim iki sahnede tüm düğmelerin seçili başladığını, büyük yazıda bağlaç sütununun 3 piksel taştığını, iki grafikte etiketlerin yaklaştığını buldu. Başlangıç durumu, sütunlar ve etiketler düzeltildi. Aynı kontroller, 4.346 birim testi ve beş tarayıcı senaryosu geçti. Açık karşılaştırma paneliyle 12 yerleşim kontrolü geçti.
+
+### Kümelerden ters işleme · 0.1115.13 adayı
+
+TYT-MAT-22–25 için beş ders ve altı bağlantı. İki ders önceki atölyesini koruyor. Fonksiyonlar dersinde hem girdi grafiği hem iki işlemi ters sırayla geri alma var. [Mevcut ders köprüsü](anatomy/tyt-mat-25.md) yeni bir TYT konu kaydı sayılmıyor.
+
+İlk derlemede küme anahtarları geniş bir dizge tipine dönüşüyordu. İkililerin tipleri korundu. İşaretli hücrede yeni bir görsel rolü iki çizimi dört gibi gösterdi. Sembolü ekran okuyucuya metinle verdik, iki çizim ve iki adlandırılmış hücreyi ayrı ayrı denetledik. Denetim, üretim derlemesi, 4.334 birim testi, 6 tarayıcı senaryosu ve üç genişlikte sekiz bağlantının 24 açık karşılaştırması geçti. 587 çevrimdışı dosya ve 80.794.801 bayt.

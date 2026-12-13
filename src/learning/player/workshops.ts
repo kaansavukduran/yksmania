@@ -1,3 +1,7 @@
+import { stickerOrderTitle } from "../stickerOrder";
+import { inputRuleTitle } from "../inputRule";
+import { pairBoardTitle } from "../pairBoard";
+import { rehearsalSetsTitle } from "../rehearsalSets";
 import { cardRulesTitle } from "../cardRules";
 import { rainChartTitle } from "../rainChart";
 import { wallRatesTitle, tankRatesTitle } from "../valveBench";
@@ -89,7 +93,7 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "uslu-sayilar": [exponentRailTitle],
   "bilimsel-gosterim-katsayi": [exponentRailTitle],
   "koklu-sayilar": [caliperTitle],
-  "carpanlara-ayirma": [algebraTilesTitle],
+  "carpanlara-ayirma": [algebraTilesTitle, inputRuleTitle],
   "oran-oranti": [recipeMeasuresTitle],
   "sayi-problemleri": [wholeTrayTitle],
   "kesir-problemleri": [shareTrayTitle],
@@ -101,8 +105,11 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "hiz-problemleri": [coastalChaseTitle],
   "isci-problemleri": [wallRatesTitle],
   "havuz-problemleri": [tankRatesTitle],
-  "grafik-problemleri": [rainChartTitle],
+  "grafik-problemleri": [rainChartTitle, inputRuleTitle],
   "mantik-onerme": [cardRulesTitle],
+  "kumeler": [rehearsalSetsTitle],
+  "kartezyen-carpim": [pairBoardTitle],
+  "ayt-fonksiyonlar": [inputRuleTitle, stickerOrderTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
