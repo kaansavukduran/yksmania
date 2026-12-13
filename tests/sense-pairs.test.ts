@@ -15,6 +15,7 @@ describe("TYT-TUR-03 · İki cümleye dayanan anlam ilişkisi", () => {
     it("uses distinct original phrases in " + pair.right.scene, () => {
       for (const usage of [pair.left, pair.right]) {
         const sentence = usage.before + usage.word + usage.after;
+        expect(sentence.indexOf(usage.clues[0])).toBeLessThan(sentence.indexOf(usage.clues[1]));
         const fragments = [usage.word, ...usage.clues];
         for (const fragment of fragments) expect(sentence.split(fragment)).toHaveLength(2);
         for (const a of fragments) for (const b of fragments) if (a !== b) expect(a).not.toContain(b);

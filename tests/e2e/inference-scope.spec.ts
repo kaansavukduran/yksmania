@@ -26,6 +26,7 @@ test("distinguishes a necessary result from one possible count on both piers off
   const slider = figure.getByRole("slider");
   const active = figure.locator('[data-active="true"]');
   const [boats, lights] = reports;
+  await expect(figure).toContainText(boats.snapshot);
   await expect(check).toBeDisabled();
   await expect(result).toBeEmpty();
   await press(boats.detail);
@@ -57,6 +58,8 @@ test("distinguishes a necessary result from one possible count on both piers off
   await check.press("Enter");
   await expect(result).toContainText(boats.claims[1].reason);
   await press(lights.title);
+  await expect(figure).toContainText(lights.snapshot);
+  await expect(figure).not.toContainText(boats.snapshot);
   await expect(check).toBeDisabled();
   await expect(result).toBeEmpty();
   await press(lights.evidence);
@@ -87,6 +90,7 @@ test("distinguishes a necessary result from one possible count on both piers off
   await expect(sheet.getByRole("button")).toHaveCount(0);
   await expect(sheet.getByRole("slider")).toHaveCount(0);
   for (const report of reports) {
+    await expect(sheet).toContainText(report.snapshot);
     await expect(sheet.getByRole("img", { name: "Çözülmüş örnek. " + report.describe(report.limit) })
       .locator('[data-active="true"]')).toHaveCount(report.limit);
     for (const claim of report.claims) await expect(sheet).toContainText(claim.reason);

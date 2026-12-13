@@ -19,6 +19,7 @@ export interface Report {
   scene: "boats" | "lights";
   title: string;
   evidence: string;
+  snapshot: string;
   detail: string;
   detailHint: string;
   bound: "minimum" | "maximum";
@@ -32,6 +33,7 @@ export const reports: Report[] = [
   {
     scene: "boats", title: "Sabah seferi",
     evidence: "İskeledeki altı tekneden en az dördü denize açıldı.",
+    snapshot: "Çizim, teknelerin yola çıktığı anı gösterir. Not, sonradan kaçının döndüğünü söylemez.",
     detail: "İskele saat sekizde açıldı.",
     detailHint: "İskelenin açılış saati, toplam kaç teknenin denize açıldığını belirlemez.",
     bound: "minimum", limit: 4, countLabel: "Denize açılan tekne sayısı",
@@ -40,7 +42,7 @@ export const reports: Report[] = [
       { text: "Tam dört tekne denize açıldı.", holds: n => n === 4,
         reason: "Dört tekne açılmış olabilir. Beş tekne de “en az dört” koşuluna uyar. Beşinci tekne, tam dört yargısının kesin olmadığını gösterir." },
       { text: "Teknelerin çoğu denize açıldı.", holds: n => n > total / 2,
-        reason: "Altının yarısı üçtür. İzin verilen en küçük sayı bile üçü geçtiği için çoğunluk her durumda denizdedir." },
+        reason: "Altının yarısı üçtür. En az dört tekne yola çıktığı için teknelerin çoğu denize açılmıştır. Sonradan dönmeleri bu sonucu değiştirmez." },
       { text: "En fazla üç tekne denize açıldı.", holds: n => n <= 3,
         reason: "Üç ve daha küçük sayılar, cümlenin verdiği alt sınırın dışında kalır." },
     ],
@@ -48,6 +50,7 @@ export const reports: Report[] = [
   {
     scene: "lights", title: "Akşam ışıkları",
     evidence: "İskeledeki altı lambadan en çok ikisi yandı.",
+    snapshot: "Çizim, görevlinin düğmeye bastığı anı gösterir. Sonradan hangi lambaların söndüğünü bilmiyoruz.",
     detail: "Lambaları geçen hafta boyadılar.",
     detailHint: "Boyama zamanı, kaç lambanın yandığını göstermez.",
     bound: "maximum", limit: 2, countLabel: "Yanan lamba sayısı",

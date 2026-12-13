@@ -247,5 +247,6 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 
 13 Aralık 2026 yerel üretim denetimi
 
-- İçerik denetimi ve derleme geçti. 584 çevrimdışı varlık 80.378.234 bayt tuttu. Dokuz dosyada 147 birim testi ve beş Chromium senaryosu geçti. [Ders ve kağıt bağlantıları](../tests/workshop-navigation.test.ts) · [Klavye ve çevrimdışı okuma](../tests/e2e/sense-pairs.spec.ts)
+- İçerik denetimi ve derleme geçti. 584 çevrimdışı varlık 80.378.676 bayt tuttu. Dokuz dosyada 147 birim testi ve beş Chromium senaryosu geçti. [Ders ve kağıt bağlantıları](../tests/workshop-navigation.test.ts) · [Klavye ve çevrimdışı okuma](../tests/e2e/sense-pairs.spec.ts)
 - Dört çizim 320, 375, 430 ve 1360 pikselde yatay sayfa taşması olmadan açıldı. İkinci tarayıcı kontrolünde TYT-TUR-01–06 etkinlikleri ve altı çözümlü kağıt çevrimiçi ve çevrimdışı yeniden açıldı. Bir ölçümde kağıt beş saniyede hazır olmadı. Aynı derlemede yeniden yükleme ve notu okuma geçti. Uzak CI ve her iki canlı site için ayrı kabul gerekiyor.
+- Bağımsız incelemede bir teknenin denize açıldıktan sonra geri dönebileceği görüldü. Çizim artık yola çıkış anını açıklıyor. Çoğunluk yargısı, o an gerçekleşen olaya dayanıyor. Sözlükte ayraçlar iki yaprakta da okuma sırasına göre yer değiştiriyor. İki durum ilk denetimdeki testlere eklenip aynı girişlerden yeniden sınandı.

@@ -6,6 +6,7 @@ import "./inferenceScope.css";
 function WorkedExample({ report }: { report: Report }) {
   return <div className="inference-example">
     <p><strong>{report.evidence}</strong></p>
+    <p>{report.snapshot}</p>
     <InferencePier report={report} count={report.limit} worked />
     <p>Çizimdeki sınır durumunda {report.describe(report.limit)}</p>
     <p>Metne uyan sayılar {inferenceRange(report, report.claims[0]).allowed.join(", ")}.</p>
@@ -40,6 +41,7 @@ function Investigation({ report }: { report: Report }) {
           onClick={() => { setClaimIndex(i); setGuess(null); setChecked(false); }}>{option.text}</button>
       )}</div>
     </fieldset>
+    <p>{report.snapshot}</p>
     <InferencePier report={report} count={count} />
     <label>{report.countLabel}
       <input type="range" min={0} max={total} step={1} value={count}

@@ -108,6 +108,11 @@ export function SenseBook({ pair, choices, guess, correct }: {
   pair: SensePair; choices: (string | null)[]; guess: Relation | null; correct: boolean;
 }) {
   const describe = (index: number) => choices[index] ?? "Kanıt seçilmedi";
+  // Each leaf has two positions in reading order. The right leaf is mirrored.
+  const marks = [pair.left, pair.right].map((usage, i) => {
+    const last = choices[i] === usage.clues[1];
+    return last !== (i === 1) ? 112 : 0;
+  });
   return <svg className="sense-book" role="img" viewBox="0 0 352 136"
     aria-label={`${pair.word}. İlk kanıt: ${describe(0)}. İkinci kanıt: ${describe(1)}. ${correct ? "Doğrulanan ilişki" : "Tahmin"}: ${guess ? relations[guess] : "Seçilmedi"}.`}
     stroke="#293e42" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.6">
@@ -120,7 +125,8 @@ export function SenseBook({ pair, choices, guess, correct }: {
         <path d="M14 8Q112 1 176 14V123Q113 111 14 117Z" fill="#fff5d9" />
         <path d="M161 12L176 14V123L161 121Z" fill="#e7d5ad" stroke="none" />
         <path d="M25 15Q100 10 151 17M25 110Q99 105 151 111" stroke="#b79761" fill="none" strokeWidth="1" />
-        {choices[i] && <path d="M24 6H39V31L31 25L24 31Z" fill="#cc5537" data-bookmark={i} />}
+        {choices[i] && <path d="M24 6H39V31L31 25L24 31Z" fill="#cc5537" data-bookmark={i}
+          transform={`translate(${marks[i]} 0)`} />}
       </g>
       <g transform={`translate(${i === 0 ? 33 : 207} 19)`}><Vignette scene={i === 0 ? pair.left.scene : pair.right.scene} /></g>
     </g>)}
