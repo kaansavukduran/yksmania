@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.7",
+  "version": "0.1115.8",
   "channel": "alpha",
   "notes": {
-    "tr": "Kesri sayı doğrusuna yerleştir, karekökü pergelle taşı. İşaretli bloklarla toplamı denetle. Abaküste bir boncuğu başka basamağa taşımakla on birliği bir onlukta gruplamayı karşılaştır. Karolarla çarpanları bul, iki şeritte EBOB’u ve ritimde EKOK’u dene. Bir kesri katlayarak ondalık gösterimiyle eşleştir.",
-    "en": "Place fractions and roots on a number line. Pair signed blocks and check consecutive sums. On an abacus, compare moving one bead with regrouping ten ones as a ten. Find factor pairs with tiles, explore the GCD on two strips and the LCM with beats, then match a folded fraction to a decimal."
+    "tr": "Terazinin iki kefesinden yük al, bozulan dengeyi düzelt ve kutunun kütlesini sınayarak bul. Sayı doğrusunda aralıkların uçlarını açıp kapat. Cetvelin sıfırını kaydırıp iki işaret arasındaki uzaklığın neden değişmediğini gör.",
+    "en": "Balance the pans to find the mass of a box. Move interval endpoints and test which values fit, then slide the zero on a ruler to see why the distance between two marks stays the same."
   }
 }

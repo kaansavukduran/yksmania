@@ -345,3 +345,13 @@ Her alan adında sürüm dosyası ayrı okundu. Chromium’da her ders ve kağı
 | [TYT-MAT-06](anatomy/tyt-mat-06.md) | `rasyonel-sayilar`, 202 | Şeridi üç kez katlayıp bir bölü sekizi 0,125 ile eşleştir. |
 
 13 Aralık 2026. 14 dosyada 4.299 test, içerik ve tip denetimleri, 584 varlıklı üretim derlemesi (80.610.601 bayt) ve 18 Chromium senaryosu geçti. Sekiz derste 320, 375, 430 ve 1360 pikselde 32 ölçümde taşma yok. İlk denemede kesir sürgüsü iki piksel taşıyordu. Tarayıcının varsayılan kenar boşluğu kaldırıldı. Büyük yazıda “Çalışmaya başla” düğmesinde ilk sözcüğün bölünmesi iç boşluk daraltılarak düzeltildi. Aynı plan sayfası 320 pikselde %200 arayüz ve %150 yazıyla tekrar sınandı. Çalışma dalındaki bu ölçümler iki canlı adresin kabulünden ayrı tutulur.
+
+### Denge, aralık ve uzaklık · 0.1115.8 adayı
+
+| Başlık | Ders ve kağıt | Kontrol |
+| --- | --- | --- |
+| [TYT-MAT-07](anatomy/tyt-mat-07.md) | `birinci-dereceden-denklemler`, 203 | İki kefeden aynı ağırlığı çıkar. Yalnız bir kefeden alırsan denge bozulur. Bir kefede yalnız kutular, ötekinde yalnız ağırlıklar kalınca böl. |
+| [TYT-MAT-08](anatomy/tyt-mat-08.md) | `basit-esitsizlikler`, 204 | Sınırları sürükle. Bir noktayı, boş kümeyi ve tam sayı içermeyen aralığı ayır. |
+| [TYT-MAT-09](anatomy/tyt-mat-09.md) | `mutlak-deger`, 205 | Cetvelin sıfırını kaydır. İşaretlerin koordinatları değişir, aralarındaki uzaklık sabit kalır. |
+
+13 Aralık 2026. 9 dosyada 4.294 test ve beş Chromium senaryosu geçti. Derleme 584 çevrimdışı varlık ve 80.640.169 bayt içeriyor. Üç ders ve kağıdı çevrimdışıyken sınandı. 320, 375, 430 ve 1360 pikselde sayfada yatay taşma yok. Cetvelin hareket payı için çizilen dış rakamların görünür alanın dışında kaldığı ölçüldü. Görünür cetvel SVG kesitiyle sınırlı. Kayıtlar, yayın ve konu kapsamı ayrı izleniyor.

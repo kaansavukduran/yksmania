@@ -1,5 +1,7 @@
 import HeadlineFrameFigure from "../HeadlineFrameFigure";
 import { headlineTitle } from "../headlineFrame";
+import PanBalanceFigure from "../PanBalanceFigure";
+import { panBalanceTitle } from "../panBalance";
 import FactorTilesFigure from "../FactorTilesFigure";
 import { factorTilesTitle } from "../factorTiles";
 import FerrySentenceFigure from "../FerrySentenceFigure";
@@ -25,6 +27,8 @@ import { SignedParityFigure, ConsecutiveSumFigure } from "../SignedBlocksFigure"
 import SensePairsFigure from "../SensePairsFigure";
 import { sensePairsTitle } from "../sensePairs";
 import { CurtainCopulaFigure, CurtainVerbalFigure } from "../CurtainGrammarFigure";
+import { gateTitle } from "../intervalGates";
+import IntervalGatesFigure from "../IntervalGatesFigure";
 import { curtainCopulaTitle, curtainVerbalTitle } from "../curtainGrammar";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
@@ -460,6 +464,8 @@ import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler"
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
 import { geographyBranchesFigure, geographyBranchesTitle } from "../geographyBranches";
+import MovingZeroFigure from "../MovingZeroFigure";
+import { movingZeroTitle } from "../movingZero";
 import { roadDistancesFigure, roadDistancesTitle } from "../perpendicularRoadDistances";
 import { beadRepeatFigure, beadRepeatTitle } from "../beadRepeat";
 import { compositionFromGraphFigure, compositionFromGraphTitle } from "../compositionFromGraph";
@@ -1172,6 +1178,7 @@ type InteractiveSections = Record<string, Record<string, ComponentType<{ referen
 export const sectionInteractiveDiagrams: InteractiveSections = {
   "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
   "asal-sayilar": { [factorTilesTitle]: FactorTilesFigure },
+  "birinci-dereceden-denklemler": { [panBalanceTitle]: PanBalanceFigure },
   "bolme-bolunebilme": { [factorTilesTitle]: FactorTilesFigure },
   "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },
   "cumlenin-ogeleri": { [sentenceGroupsTitle]: SentenceGroupsFigure },
@@ -1182,9 +1189,11 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
   "noktalama-isaretleri": { [commaRailTitle]: CommaRailFigure },
   "yazim-kurallari": { [spellingPaletteTitle]: SpellingPaletteFigure },
   "fiiller": { [verbDialTitle]: VerbDialFigure },
+  "basit-esitsizlikler": { [gateTitle]: IntervalGatesFigure },
   "ek-fiil": { [curtainCopulaTitle]: CurtainCopulaFigure },
   "fiilimsiler": { [curtainVerbalTitle]: CurtainVerbalFigure },
   "isimler-isim-tamlamasi": { [nounPhraseTitle]: NounPhraseFigure },
+  "mutlak-deger": { [movingZeroTitle]: MovingZeroFigure },
   "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
   "rasyonel-sayilar": { [foldedStripTitle]: FoldedStripFigure },
   "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },

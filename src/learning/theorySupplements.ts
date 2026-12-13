@@ -2,6 +2,7 @@ import { headlineSupplement } from "./headlineFrame";
 import { idiomComparisonSupplement } from "./idiomComparison";
 import { inferenceScopeSupplement } from "./inferenceScope";
 import { sensePairsSupplement } from "./sensePairs";
+import { panBalanceSupplement } from "./panBalance";
 import { factorTilesSupplement } from "./factorTiles";
 import { ferrySentenceSupplement } from "./ferrySentence";
 import { passageLayersSupplement } from "./passageLayers";
@@ -308,6 +309,7 @@ import { parallelDopplerSupplement } from "./parallelDoppler";
 import { mediterraneanCoastsSupplement } from "./mediterraneanCoasts";
 import { lifeExpectancySupplement } from "./lifeExpectancyMap";
 import { geographyBranchesSupplement } from "./geographyBranches";
+import { movingZeroSupplement } from "./movingZero";
 import { roadDistancesSupplement } from "./perpendicularRoadDistances";
 import { beadRepeatSupplement } from "./beadRepeat";
 import { compositionFromGraphSupplement } from "./compositionFromGraph";
@@ -325,6 +327,7 @@ import { serpentineCabinetSupplement } from "./serpentineCabinet";
 import { membraneCrossSectionSupplement } from "./membraneCrossSection";
 import { rulerMarginsExample, rulerMarginsTitle, transferBalanceExample, transferBalanceTitle } from "./rulerAndBalance";
 import { stackExample, stackTitle, tradeExample, tradeTable, tradeTitle } from "./priceAndStack";
+import { gateSupplement } from "./intervalGates";
 import { branchingOrderExample, branchingOrderTitle, staircasePathsExample, staircasePathsTitle } from "./branchingPaths";
 import { keypadExample, keypadTitle, scalesExample, scalesTable, scalesTitle } from "./keypadAndMeasurements";
 import { equalShadowsExample, equalShadowsTitle, layeredFoldExample, layeredFoldTitle } from "./shadowsAndFolds";
@@ -1204,7 +1207,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...geometryDepth206Supplements,
   ...geometryDepth205Supplements,
   ...depth207Supplements,
-  "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement],
+  "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement, movingZeroSupplement],
   ...depth208Supplements,
   "tek-cift-isaret": [...numberDepth202Supplements["tek-cift-isaret"], signedSupplement],
   "ardisik-sayilar": [...depth208Supplements["ardisik-sayilar"], runSupplement],
@@ -2017,7 +2020,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Ok zincirinin zorunlu kıldığı sırayı kur. Sırası belirsiz değerler aynı iki yer arasında değişiyorsa toplamları sabit kalır.",
     appendSection: true,
     examples: [branchingOrderExample],
-  }],
+  }, gateSupplement],
   "birinci-dereceden-denklemler": [...depth207Supplements["birinci-dereceden-denklemler"], {
     title: transferBalanceTitle,
     figureTitle: transferBalanceTitle,
@@ -2028,7 +2031,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Başlangıç kefeleri eşitse, sağdan sola m gram taşındıktan sonra dengeyi kurmak için sağa 2m gram eklenmiş olmalıdır.",
     appendSection: true,
     examples: [transferBalanceExample],
-  }],
+  }, panBalanceSupplement],
   "rasyonel-sayilar": [...depth208Supplements["rasyonel-sayilar"], {
     title: fractionOfPieceTitle,
     figureTitle: fractionOfPieceTitle,

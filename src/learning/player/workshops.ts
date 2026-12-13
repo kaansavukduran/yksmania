@@ -18,6 +18,9 @@ import { morphemeTitle } from "../morphemeStrip";
 import { passageLayersTitle } from "../passageLayers";
 import { nounPhraseTitle, adjectivePhraseTitle } from "../phraseWorkshop";
 import { questionRoleTitle } from "../questionRole";
+import { gateTitle } from "../intervalGates";
+import { movingZeroTitle } from "../movingZero";
+import { panBalanceTitle } from "../panBalance";
 import { paragraphLinkTitle } from "../paragraphLinks";
 import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
 import { sensePairsTitle } from "../sensePairs";
@@ -68,6 +71,9 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "bolme-bolunebilme": [factorTilesTitle],
   "ebob-ekok": [stripPulseTitle],
   "rasyonel-sayilar": [foldedStripTitle],
+  "birinci-dereceden-denklemler": [panBalanceTitle],
+  "basit-esitsizlikler": [gateTitle],
+  "mutlak-deger": [movingZeroTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
