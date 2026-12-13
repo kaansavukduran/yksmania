@@ -1,0 +1,74 @@
+.mole-tray {
+  max-width: 42rem;
+  margin: 1rem auto;
+  padding: clamp(0.55rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.mole-tray figcaption,
+.mole-tray legend {
+  font-weight: 700;
+}
+.mole-tray svg {
+  display: block;
+  width: 100%;
+  max-width: 27rem;
+  height: auto;
+  margin: 0.8rem auto;
+}
+.mole-tray p {
+  margin: 0.65rem 0;
+}
+.mole-tray fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0.75rem 0;
+}
+.mole-tray legend,
+.mole-tray label {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.5rem;
+}
+.mole-tray input,
+.mole-tray select {
+  min-height: 44px;
+  display: block;
+  max-width: 100%;
+}
+.mole-tray input {
+  width: 100%;
+  margin: 0;
+}
+.mole-tray .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  padding: 0.35rem 0.6rem;
+  white-space: normal;
+}
+.mole-tray [aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  border-color: var(--highlight);
+}
+.mole-tray table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.mole-tray caption,
+.mole-tray th,
+.mole-tray td {
+  text-align: start;
+}
+.mole-tray th,
+.mole-tray td {
+  padding: 0.2em;
+  border-bottom: 1px solid var(--border);
+}
+.mole-tray thead th:first-child { width: 29%; }
+.mole-tray thead th:nth-child(2) { width: 15%; }

@@ -1,0 +1,27 @@
+.syrup-mixer {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.syrup-mixer figcaption, .syrup-mixer legend { font-weight: 650; }
+.syrup-mixer fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.syrup-mixer legend { padding: 0; max-width: 100%; }
+.syrup-mixer .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.syrup-mixer [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.syrup-mixer svg { display: block; width: 100%; height: auto; max-width: 24rem; margin: .75rem auto; }
+.syrup-mixer label { display: block; }
+.syrup-mixer input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.syrup-mixer p { margin: .5em 0; }
+.syrup-reading { font-variant-numeric: tabular-nums; }
+.syrup-mixer[data-mode="solved"] { break-inside: avoid; }

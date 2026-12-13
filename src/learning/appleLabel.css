@@ -1,0 +1,14 @@
+.apple-label { margin: 1em 0; max-inline-size: 47rem; min-inline-size: 0; overflow-wrap: anywhere; }
+.apple-label :is(figcaption, legend) { font-weight: 700; margin-block-end: .4em; }
+.apple-label fieldset { min-inline-size: 0; border: 0; padding: 0; margin: .5em 0; }
+.apple-label button { min-block-size: 44px; white-space: normal; max-inline-size: 100%; margin: .15em; }
+.apple-label [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.apple-label-paper { border: 1px solid currentColor; border-block-start: .4em double currentColor; padding: .4em .7em; border-radius: .4em; }
+.apple-label-paper p, .apple-label p { margin-block: .5em; }
+.apple-label-samples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5em; max-inline-size: 25rem; }
+.apple-label-sample { min-inline-size: 0; }
+.apple-label-sample strong, .apple-label-sample span { display: block; }
+.apple-label-sample svg { display: block; width: 100%; height: auto; margin-block: .25em; }
+.apple-label-worked { padding-block: .65em; border-block-start: 1px solid currentColor; break-inside: avoid; }
+@media (max-width: 28em) { .apple-label-samples { gap: .35em; } }
+@media print { .apple-label-samples { max-inline-size: 9cm; print-color-adjust: exact; } }

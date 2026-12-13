@@ -16,6 +16,7 @@ import {
   type FigureDef,
   type V,
 } from "./figureKit";
+import { sectorMetrics } from "../sectorStrip";
 import { hangingChordTitle } from "../hangingChordTeaching";
 import { hangingChordFigure } from "./hangingChord";
 
@@ -501,23 +502,22 @@ const daire: Record<string, FigureDef> = {
     param: { label: "dilim", min: 4, max: 24, step: 2, init: 8, unit: "" },
     draw: (n) => {
       const r = 2;
-      const w = (Math.PI * r) / (n / 2);
+      const { halfChord, height, sagitta } = sectorMetrics(r, n);
       const half = 180 / n;
       const els: El[] = [];
       for (let i = 0; i < n; i++) {
         const up = i % 2 === 0;
-        const x = (i * w) / 2;
-        const o = up ? v(x + w / 2, 0) : v(x + w / 2, r);
+        const o = v((i + 1) * halfChord, up ? 0 : height);
         const dir = up ? 90 : -90;
         els.push(sector(o, r, dir - half, dir + half, up ? "b" : "c"));
       }
       return {
         els: [
           ...els,
-          txt(v((Math.PI * r) / 2 + w / 4, -0.3), "≈ πr", "s", { small: true, bold: true }),
-          txt(v(-0.2, r / 2), "r", "w", { small: true, bold: true }),
+          txt(v(((n + 1) * halfChord) / 2, -sagitta - 0.3), "≈ πr", "s", { small: true, bold: true }),
+          txt(v(-0.2, height / 2), "≈ r", "w", { small: true, bold: true }),
         ],
-        readout: [`Alan ≈ πr · r = πr² (dilim sayısı ${n})`],
+        readout: [`Alan = πr² = 4π birim². ${n} dilim de aynı alanı kaplar.`],
       };
     },
   },

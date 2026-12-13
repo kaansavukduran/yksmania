@@ -1,0 +1,38 @@
+.factor-tiles {
+  min-inline-size: 0;
+  max-inline-size: 42rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.factor-tiles figcaption, .factor-tiles legend { font-weight: 700; }
+.factor-tiles fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em;
+  padding: 0;
+  margin: .85em 0;
+  min-inline-size: 0;
+  border: 0;
+}
+.factor-tiles legend { max-inline-size: 100%; margin-block-end: .45em; padding: 0; }
+.factor-tiles button {
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  white-space: normal;
+}
+.factor-tiles button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.factor-tiles svg { display: block; width: 100%; height: auto; margin: .6em auto 0; max-width: 26rem; }
+.factor-tiles .factor-equation { text-align: center; margin: .35em auto; font-variant-numeric: tabular-nums; }
+.factor-tiles details { margin-block-end: 1.5em; }
+.factor-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15em, 100%), 1fr));
+  gap: 1em;
+}
+.factor-comparison > div { break-inside: avoid; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .factor-tile { transition: transform .2s ease-out; }
+}
+@media print {
+  .factor-tiles svg { max-width: 7cm; print-color-adjust: exact; }
+}

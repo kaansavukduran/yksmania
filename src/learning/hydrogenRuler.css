@@ -1,0 +1,11 @@
+.hydrogen-ruler { max-inline-size: 56rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.hydrogen-ruler :is(figcaption, legend) { margin-block-end: .35em; font-weight: 700; }
+.hydrogen-ruler svg { display: block; inline-size: min(100%, 33rem); block-size: auto; margin-block: .45em; }
+.hydrogen-ruler input[type="range"] { margin-inline: 0; display: block; inline-size: min(100%, 33rem); box-sizing: border-box; min-block-size: 44px; }
+.hydrogen-ruler fieldset { margin: .5em 0; padding: 0; border: 0; min-inline-size: 0; }
+.hydrogen-ruler button { min-block-size: 44px; max-inline-size: 100%; margin: .15em; white-space: normal; }
+.hydrogen-ruler [aria-pressed="true"] { text-decoration: underline; box-shadow: inset 0 0 0 2px currentColor; }
+.hydrogen-ruler p { margin-block: .55em; }
+.hydrogen-ruler-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1em; }
+.hydrogen-ruler-pair > div { min-inline-size: 0; break-inside: avoid; }
+@media print { .hydrogen-ruler svg { max-inline-size: 10cm; print-color-adjust: exact; } }

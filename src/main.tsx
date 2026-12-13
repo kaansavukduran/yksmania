@@ -10,6 +10,16 @@ import "./style.css";
 import "./motion/tokens.css";
 import App from "./App";
 import { Provider } from "./store";
+import { Theory } from "./pages/routes";
+
+// On a lesson reload the target is already known. Start its cached imports
+// alongside profile restoration. RouteBoundary still owns retry and errors.
+if (location.hash.startsWith("#/lesson?")) {
+  void Theory.preload().catch(() => undefined);
+  if (new URLSearchParams(location.hash.slice("#/lesson?".length)).has("workshop")) {
+    void import("./learning/sectionFigures/interactive").catch(() => undefined);
+  }
+}
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <Provider>

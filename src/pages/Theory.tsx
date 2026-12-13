@@ -99,11 +99,13 @@ const VideoRecommendations031 = lazy(() =>
 );
 export function Theory({
   id,
+  workshop,
   practice,
   navigate,
   reviewStage,
 }: {
   id: string;
+  workshop?: string;
   practice: (lesson: Lesson) => void;
   navigate: (r: string) => void;
   reviewStage?: ReviewStage;
@@ -255,8 +257,9 @@ export function Theory({
           {!player && objectives}
           {guide ? (
             <GuidedReading
-              key={guide.id}
+              key={JSON.stringify([guide.id, workshop])}
               guide={guide}
+              workshop={workshop}
               mode={mode}
               onModeChange={setMode}
               heading={l(lesson.title)}

@@ -1,0 +1,11 @@
+.special-ratio { margin: 1rem auto; max-inline-size: 37rem; overflow-wrap: anywhere; min-inline-size: 0; }
+.special-ratio :is(figcaption, legend, caption) { font-weight: 700; max-inline-size: 100%; padding: 0; margin-bottom: .45em; }
+.special-ratio fieldset { min-inline-size: 0; margin: .85em 0; border: 0; padding: 0; }
+.special-ratio button { min-height: 44px; min-width: 46px; max-width: 100%; white-space: normal; margin: 0 .3em .3em 0; padding: .4em .65em; }
+.special-ratio [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; text-underline-offset: .15em; }
+.special-ratio svg { display: block; width: 100%; max-width: 26rem; height: auto; margin: .7em auto; }
+.special-ratio p { margin-block: .5em; }
+.special-ratio table { width: 100%; table-layout: fixed; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.special-ratio table :is(th,td) { text-align: center; padding: .25em .1em; border-block-end: 1px solid var(--border); }
+.special-ratio tr[aria-current="true"] { outline: 2px solid var(--highlight); outline-offset: -2px; font-weight: 700; }
+@media print { .special-ratio svg { max-width: 8cm; print-color-adjust: exact; } }

@@ -45,6 +45,20 @@ for (const width of [1280, 320])
     const answers = page.locator(".answer");
     expect(await answers.count()).toBeGreaterThanOrEqual(3);
 
+    if (width === 320) {
+      const menu = page.getByRole("button", { name: "Menüyü aç" });
+      await menu.press("Enter");
+      await expect(page.locator(".sidebar")).toHaveClass(/menu-open/);
+      await page.keyboard.press("1");
+      await page.keyboard.press("h");
+      await page.keyboard.press("Escape");
+      await expect(menu).toBeFocused();
+      await expect(answers.nth(0)).toHaveAttribute("aria-pressed", "false");
+      const draft = (await stored(page)).draft;
+      expect(draft?.selected).toEqual(before.draft?.selected);
+      expect(draft?.helpLevel ?? 0).toEqual(before.draft?.helpLevel ?? 0);
+    }
+
     // Strike out B, then choosing it lifts the strike.
     const strikeB = page.getByRole("button", { name: "B şıkkını ele", exact: true });
     await strikeB.click();

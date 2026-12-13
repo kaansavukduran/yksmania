@@ -1,8 +1,11 @@
+import { APP_VERSION } from "../src/version";
 import { describe, expect, it } from "vitest";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { lessons, subjects } from "../src/domain/content";
 import curriculum from "../src/data/curriculum.json";
 import { lessonGuides } from "../src/learning/guides";
+import { lessonTopic, studyTopics } from "../src/domain/studyPlan";
+import { workshopTitles } from "../src/learning/player/workshops";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { foundationLessons } from "../src/learning/foundations";
 import { localizedQuestionView } from "../src/domain/questionPresentation";
@@ -190,6 +193,66 @@ function markdown(data: ReturnType<typeof compute>) {
 }
 
 describe("ilerleme tablosu", () => {
+  it("counts workshop routes separately from unique study topics", () => {
+    const topics = studyTopics.filter(t => /^(tyt|ayt)-/.test(t.subjectId));
+    const covered = new Set<string>();
+    const counts = new Map<string, number>();
+    for (const [id, titles] of Object.entries(workshopTitles)) {
+      const topic = topics.find(t => t.id === lessonTopic[id]);
+      expect(topic, id).toBeDefined();
+      covered.add(topic!.id);
+      const subject = topic!.subjectId;
+      counts.set(subject, (counts.get(subject) ?? 0) + titles.length);
+    }
+    const groups = subjects.map(subject => {
+      const group = topics.filter(t => t.subjectId === subject.id);
+      const pending = group.filter(t => !covered.has(t.id));
+      return { name: subject.exam + " " + subject.name.tr, total: group.length,
+        linked: group.length - pending.length, pending, links: counts.get(subject.id) ?? 0 };
+    }).filter(g => g.total);
+    expect(groups.reduce((n, g) => n + g.total, 0)).toBe(topics.length);
+    expect(groups.reduce((n, g) => n + g.linked, 0)).toBe(covered.size);
+    const sum = groups.reduce((n, g) => n + g.links, 0);
+    const summary = [
+      "# Derslere göre atölyeler",
+      "",
+      `Sürüm ${APP_VERSION} · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu anlatımları](../KONU_KAPSAMI.md)`,
+      "",
+      "Çalışma konuları kendi kimlikleriyle birer kez sayılır. Aynı konuya bağlı farklı deneyler ayrı bağlantılardır. Atölyesi bulunmayan bir derste başka görseller olabilir. Bu tablo kaynak PDF, müfredat veya yayın kabulü ölçmez. Temel İnşa ve henüz çalışma planına girmeyen öneriler bu sayılara dahil değildir.",
+      "",
+      "| Ders | Çalışma konusu | Atölyeli konu | Atölyesiz konu | Bağlantı | İlk atölyesiz konu |",
+      "| --- | ---: | ---: | ---: | ---: | --- |",
+      ...groups.map(g => `| ${g.name} | ${g.total} | ${g.linked} | ${g.pending.length} | ${g.links} | ${g.pending[0]?.title.replaceAll("|", "∣") ?? "—"} |`),
+      `| **Toplam** | **${topics.length}** | **${covered.size}** | **${topics.length - covered.size}** | **${sum}** | |`,
+      "",
+    ].join("\n");
+    const path = "docs/anatomy/atolye-kapsami.md";
+    if (process.env.UPDATE_PROGRESS) writeFileSync(path, summary);
+    expect(readFileSync(path, "utf8")).toBe(summary);
+  });
+
+  it("lists each classroom workshop and the matching study sheet in the same build", () => {
+    const rows = Object.entries(workshopTitles).flatMap(([id, titles]) => {
+      const lesson = lessons.find(item => item.id === id)!;
+      const subject = subjects.find(item => item.id === lesson.subjectId)!;
+      const topicId = lessonTopic[id];
+      expect(topicId, id).toBeTruthy();
+      expect(new Set(titles).size, id).toBe(titles.length);
+      return titles.map(title => [
+        subject.exam, subject.name.tr, topicId, lesson.title.tr, title,
+        `#/lesson?id=${encodeURIComponent(id)}&workshop=${encodeURIComponent(title)}`,
+        `#/cheatsheets?topic=${encodeURIComponent(topicId)}`,
+      ]);
+    });
+    const path = "docs/anatomy/atolyeler.csv";
+    const labels = ["Sınav", "Ders", "Çalışma kimliği", "Anlatım", "Atölye", "Etkinlik rotası", "Kopya Kağıdı rotası"];
+    const csv = [labels, ...rows].map(row => row.map(value =>
+      /[",\n\r]/.test(value) ? '"' + value.replaceAll('"', '""') + '"' : value,
+    ).join(",")).join("\n") + "\n";
+    if (process.env.UPDATE_PROGRESS) writeFileSync(path, csv);
+    expect(readFileSync(path, "utf8"), "Atölyeleri güncellemek için npm run progress çalıştır").toBe(csv);
+  });
+
   it("docs/ILERLEME.json and docs/ILERLEME.md match the code", () => {
     const data = compute();
     expect(data.totals.questions).toBe(lessons.reduce((n, lesson) => n + lesson.questions.length, 0));

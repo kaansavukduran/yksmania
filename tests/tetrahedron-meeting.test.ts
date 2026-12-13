@@ -1,3 +1,4 @@
+import { windowLotteryTitle } from "../src/learning/windowLottery";
 import { expect, it } from "vitest";
 import { topicPatternSummary } from "../src/domain/osymPatterns";
 import { osymRows } from "../src/learning/osym";
@@ -30,8 +31,8 @@ it("enumerates all nine equally likely tetrahedron routes and draws each outcome
 it("keeps the earlier probability example and binds the new one to the sheet and official page", () => {
   const lesson = "tyt-mat-olasilik-kaynak-036";
   const topic = `topic-${lesson}`;
-  expect(studyGuide(lesson)?.sections.slice(-5).map(({ title }) => title))
-    .toEqual([experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle, conditionalGridTitle, matchingGridTitle]);
+  expect(studyGuide(lesson)?.sections.slice(-6).map(({ title }) => title))
+    .toEqual([experimentalProbabilityTitle, tetraMeetingTitle, scalesTitle, conditionalGridTitle, matchingGridTitle, windowLotteryTitle]);
   expect(studyCheatSheet(topic)?.examples.find(({ title }) => title === tetraMeetingExampleTitle)?.stepFigures)
     .toEqual([tetraMeetingTitle, undefined, undefined]);
   expect(topicPatternSummary(osymRows, topic, "AYT")?.matches).toContainEqual(expect.objectContaining({

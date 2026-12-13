@@ -1,0 +1,62 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { xp } from "../../src/domain/scheduler";
+import { crestTrackerTitle } from "../../src/learning/crestTracker";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+test("Yayda iki ilerleme yönünü ve genliği kare kare çevrimdışı karşılaştır", async ({ page, context }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=yay-dalgalari");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: crestTrackerTitle, exact: true }).press("Enter");
+  const figure = page.locator(".crest-tracker");
+  const status = figure.getByRole("status");
+  const button = (name: string) => figure.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const layout = async () => {
+    expect(await figure.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".crest-tracker" })).issues).toEqual([]);
+  };
+  await expect(button("Önceki kare")).toBeDisabled();
+  await expect(status).toContainText("yukarı yaklaşık 9,42 cm/s");
+  const wave = figure.locator("[data-spring]");
+  const shape = await wave.getAttribute("points");
+  await press("Sola");
+  await expect(wave).toHaveAttribute("points", shape!);
+  await expect(status).toContainText("aşağı yaklaşık 9,42 cm/s");
+  await press("3 cm");
+  await expect(status).toContainText("aşağı yaklaşık 4,71 cm/s");
+  await press("Sağa");
+  for (let i=0; i<=8; i++) {
+    if (i) await press("Sonraki kare");
+    await expect(status).toContainText("Tepe " + (30 + 15*i) + " cm konumunda. Hızı sağa 30 cm/s.");
+    await expect(figure.locator("[data-ring]")).toHaveAttribute("cx", "138");
+    await expect(figure.locator("[data-motion]")).toHaveCount(i % 4 === 2 ? 0 : 1);
+    if (i === 2 || i === 6) await expect(status).toContainText("Düşey hızı 0 cm/s");
+    await layout();
+  }
+  await expect(button("Sonraki kare")).toBeDisabled();
+  await press("Önceki kare");
+  await expect(status).toContainText("Geçen süre · 3,5 s");
+  await press("Başa dön");
+  await expect(status).toContainText("yukarı yaklaşık 4,71 cm/s");
+  const axe = await new AxeBuilder({ page }).include(".crest-tracker").analyze();
+  expect(axe.violations.filter(v => ["serious", "critical"].includes(v.impact ?? ""))).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-128");
+  await expect(figure.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(figure.getByRole("status")).toContainText(["Tepe 30 cm konumunda", "Tepe 60 cm konumunda"]);
+  await expect(figure.locator("input, button")).toHaveCount(0);
+  await layout();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});
