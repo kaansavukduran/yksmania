@@ -1,4 +1,6 @@
+import { carbonatePairsSupplement } from "../src/learning/carbonatePairs";
 import { describe, expect, it } from "vitest";
+import { atomRowsSupplement } from "../src/learning/atomRows";
 import { phaseReadingExample, protonTransferTable, protonTransferTitle, reactionNotationTable, reactionNotationTitle } from "../src/learning/mebiReactionNotation";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -76,7 +78,13 @@ describe("TYT Kimya depth 0.221", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const workshop = id === "tepkimeler-denklemler" ? atomRowsSupplement : id === "sinirlayici-bilesen" ? carbonatePairsSupplement : undefined;
+      if (workshop) {
+        expect(shown.sections.at(-1)).toMatchObject({
+          title: workshop.title, figureTitle: workshop.figureTitle, paragraphs: workshop.paragraphs,
+        });
+      }
+      const last = shown.sections.at(workshop ? -2 : -1)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -86,17 +94,26 @@ describe("TYT Kimya depth 0.221", () => {
       expect(last.table!.rows.length).toBeLessThanOrEqual(8);
       expect(last.table!.headers.length).toBeLessThanOrEqual(5);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      const expectedExamples = id === "tepkimeler-denklemler" ? [...examples, phaseReadingExample] : examples;
+      const expectedExamples = [...examples, ...(id === "tepkimeler-denklemler" ? [phaseReadingExample] : []), ...(workshop?.examples ?? [])];
       expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
       expect(shown.examples).toHaveLength(raw.examples.length + expectedExamples.length);
       const source = id === "tepkimeler-denklemler"
         ? { title: reactionNotationTitle, table: reactionNotationTable, examples: [phaseReadingExample] }
         : id === "tepkime-turleri" ? { title: protonTransferTitle, table: protonTransferTable } : undefined;
-      expect(theorySupplements[id]).toEqual(source ? [added, expect.objectContaining({ ...source, figureTitle: source.title })] : [added]);
+      expect(theorySupplements[id]).toEqual([
+        added,
+        ...(source ? [expect.objectContaining({ ...source, figureTitle: source.title })] : []),
+        ...(workshop ? [workshop] : []),
+      ]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      if (workshop) {
+        expect(sheet.sections.at(-1)).toMatchObject({
+          title: workshop.title, figureTitle: workshop.figureTitle, text: [workshop.summary],
+        });
+      }
+      const sheetSection = sheet.sections.at(workshop ? -2 : -1)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);

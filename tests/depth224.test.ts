@@ -1,3 +1,7 @@
+import { sampleWindowSupplement } from "../src/learning/sampleWindow";
+import { dilutionCylinderSupplement } from "../src/learning/dilutionCylinder";
+import { grainSortNote } from "../src/learning/grainSort";
+import { waterReportNote, reportExample } from "../src/learning/waterReport";
 import { acidDepositionExample } from "../src/learning/mebiAcidDeposition";
 import { aqueousExample, aqueousParticlesTitle, aqueousTable, mixtureSizeTable, mixtureSizeTitle, purityPhasesTable, purityPhasesTitle } from "../src/learning/mebiAqueousParticles";
 import { comparedSolutionsExample, comparedSolutionsTable, comparedSolutionsTitle } from "../src/learning/mebiComparedSolutions";
@@ -76,43 +80,53 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title))).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === supplement.table)).toHaveLength(1);
-      const section = shown.sections.at(-1)!;
+      const workshop = id === "su-hayat-cevre" ? waterReportNote
+        : id === "karisim-sinif-cozunme" ? sampleWindowSupplement
+        : id === "cozelti-derisimi" ? dilutionCylinderSupplement
+        : id === "koligatif-ayirma" ? grainSortNote : undefined;
+      const tail = [...examples, ...(workshop?.examples ?? [])];
+      const last224 = workshop ? -2 : -1;
+      if (workshop) expect(shown.sections.at(-1)).toMatchObject({ title: workshop.title, figureTitle: workshop.title });
+      const section = shown.sections.at(last224)!;
       expect(section.title).toBe(supplement.title);
       expect(section.figureTitle).toBe(supplement.title);
       expect(section.table?.layout).toBe("table");
       expect(section.table!.rows.length).toBeLessThanOrEqual(8);
       expect(section.table!.headers.length).toBeLessThanOrEqual(5);
       section.table!.rows.forEach((row) => expect(row).toHaveLength(section.table!.headers.length));
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(-tail.length)).toEqual(tail);
       expect(shown.examples.slice(0, raw.examples.length)).toEqual(raw.examples);
-      expect(shown.examples.slice(raw.examples.length, -2)).toEqual(sourceExamples[id] ?? []);
+      expect(shown.examples.slice(raw.examples.length, -tail.length)).toEqual(sourceExamples[id] ?? []);
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const key of ["title", "prompt", "strategy", "answer", "check", "pitfall"] as const) expect(example[key].length).toBeGreaterThan(5);
         expect(`${example.title} ${example.prompt}`).not.toMatch(/ÖSYM|resmî|resmi|çıkmış/i);
       }
       expect(JSON.stringify({ supplement, examples })).not.toMatch(/NaN|undefined|Infinity|\[object/);
-      expect(theorySupplements[id]!.at(-1)).toBe(supplement);
+      expect(theorySupplements[id]!.at(last224)).toBe(supplement);
       if (id === "karisim-sinif-cozunme") {
         expect(theorySupplements[id]).toEqual([
           expect.objectContaining({ title: purityPhasesTitle, table: purityPhasesTable }),
           expect.objectContaining({ title: mixtureSizeTitle, figureTitle: mixtureSizeTitle, table: mixtureSizeTable }),
           expect.objectContaining({ title: aqueousParticlesTitle, figureTitle: aqueousParticlesTitle, table: aqueousTable, examples: [aqueousExample] }),
           expect.objectContaining({ title: waterConductivityTitle, table: waterConductivityTable }),
-          supplement,
+          supplement, sampleWindowSupplement,
         ]);
       } else if (id === "cozelti-derisimi") {
         expect(theorySupplements[id]).toEqual([expect.objectContaining({
           title: comparedSolutionsTitle, figureTitle: comparedSolutionsTitle, table: comparedSolutionsTable, examples: [comparedSolutionsExample],
-        }), supplement]);
+        }), supplement, dilutionCylinderSupplement]);
       } else if (id === "koligatif-ayirma") {
         expect(theorySupplements[id]).toEqual([
           expect.objectContaining({ title: brineThresholdTitle, figureTitle: brineThresholdTitle, table: brineThresholdTable }),
           expect.objectContaining({ title: separationFamiliesTitle, figureTitle: separationFamiliesTitle, table: separationFamiliesTable }),
           expect.objectContaining({ title: membraneSeparationTitle, figureTitle: membraneSeparationTitle, examples: [membraneSeparationExample] }),
           expect.objectContaining({ title: metalMeltingTitle, figureTitle: metalMeltingTitle, table: metalMeltingTable }),
-          supplement,
+          supplement, grainSortNote,
         ]);
+      } else if (id === "su-hayat-cevre") {
+        expect(theorySupplements[id]).toEqual([waterSupplement224, waterReportNote]);
+        expect(waterReportNote.examples).toEqual([reportExample]);
       } else expect(theorySupplements[id]).toHaveLength(1);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
@@ -120,8 +134,11 @@ describe("depth 0.224.0 TYT Kimya karışım, derişim, ayırma, su ve çevre", 
       expect(sheetSection.table).toBe(supplement.table);
       expect(sheetSection.figureTitle).toBe(supplement.figureTitle);
       expect(sheetSection.text).toEqual([supplement.summary]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-tail.length).map(({ title }) => title)).toEqual(tail.map(({ title }) => title));
+      expect(sheet.cautions.slice(-tail.length)).toEqual(tail.map(({ pitfall }) => pitfall));
+      if (workshop) expect(sheet.sections.at(-1)).toMatchObject({
+        title: workshop.title, figureTitle: workshop.figureTitle, text: [workshop.summary],
+      });
     }
   });
 

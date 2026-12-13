@@ -103,7 +103,7 @@ TYT;Fizik;Sıvılarda kaldırma kuvveti;detail-126;sivilarin-kaldirma-kuvveti;10
 TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;27;18;27;16;1;3;dalga-mikseri;26;14;16;19;16;11;11
 TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;18;15;18;13;1;4;yay-ucun-tersligi;17;16;14;11;14;9;9
 TYT;Kimya;Fiziksel ve Kimyasal Değişimler;detail-160;fiziksel-kimyasal-degisimler;104;13;8;13;6;1;2;kar-tanesinin-kimligi;5;5;0;2;0;4;4
-TYT;Kimya;Maddenin halleri;detail-161;maddenin-halleri;105;14;8;14;5;1;3;kiran-kapisi;7;4;3;4;3;3;3
+TYT;Kimya;Maddenin halleri;detail-161;maddenin-halleri;105;15;9;15;6;1;3;kiran-kapisi;8;5;3;5;3;3;3
 TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;16;6;16;2;1;7;yas-farki-saatcisi;6;6;0;2;0;3;3
 TYT;Matematik;Yüzde Problemleri;detail-213;yuzde-problemleri;107;15;8;15;2;1;7;eski-etiket-yanilgisi;5;5;0;2;0;2;2
 TYT;Matematik;Kar Zarar Problemleri;detail-214;kar-zarar-problemleri;108;17;9;17;3;1;7;duble-etiket-defteri;9;9;2;4;2;5;5
@@ -137,12 +137,12 @@ TYT;Biyoloji;Kan Grupları;detail-28;kan-gruplari;135;9;7;9;7;1;4;kan-labinin-uc
 TYT;Biyoloji;Eşeyin Belirlenmesi X ve Y Kromozomları;detail-29;eseyin-belirlenmesi;136;9;7;9;7;1;5;x-y-postasinin-ayri-rotalari;5;3;1;2;1;1;1
 TYT;Biyoloji;Soy Ağaçları;detail-30;soy-agaclari;137;11;8;11;8;1;3;soy-agacinin-bos-isaretleri;7;7;5;3;5;3;3
 TYT;Tarih;II. Dünya Savaşı Sürecinde ve Sonrasında Türkiye ve Dünya;detail-249;ikinci-dunya-savasi-sonrasi;138;20;15;20;15;1;1;baris-arsivinin-ikinci-kapisi;14;14;9;10;9;10;10
-TYT;Kimya;Su, Hayat ve Çevre Kimyası;detail-167;su-hayat-cevre;139;10;9;10;9;3;2;muslugun-su-butcesi;7;7;3;4;3;5;5
-TYT;Kimya;Kütle korunumu ve sabit oranlar kanunu;detail-168;kutle-korunumu-sabit-oran;140;10;7;10;7;1;4;kapali-kutunun-artani;6;4;1;2;1;3;3
+TYT;Kimya;Su, Hayat ve Çevre Kimyası;detail-167;su-hayat-cevre;139;11;10;11;10;3;2;muslugun-su-butcesi;8;8;3;5;3;5;5
+TYT;Kimya;Kütle korunumu ve sabit oranlar kanunu;detail-168;kutle-korunumu-sabit-oran;140;11;8;11;8;1;4;kapali-kutunun-artani;7;5;1;3;1;3;3
 TYT;Kimya;Sabit oranlar kanunu sınırlayıcı ( aşırı ) madde problemleri;detail-169;sinirlayici-artan-madde;141;10;6;10;6;1;2;kurabiye-modelinin-siniri;4;4;0;1;0;2;2
 TYT;Kimya;Katlı oranlar kanunu;detail-170;katli-oranlar;142;10;6;10;6;1;3;oran-terazisinin-sabit-kefesi;6;6;0;2;0;2;2
 TYT;Kimya;Mol kavramı mol tanecik ilişkisi;detail-171;mol;143;8;5;8;5;1;4;avogadronun-sayim-bileti;3;3;0;2;0;3;3
-TYT;Kimya;Mol tanecik ilişkisi;detail-172;mol-tanecik-iliskisi;144;10;6;10;6;1;3;sayim-gisesinin-atom-listesi;6;6;0;1;0;1;1
+TYT;Kimya;Mol tanecik ilişkisi;detail-172;mol-tanecik-iliskisi;144;11;7;11;7;1;3;sayim-gisesinin-atom-listesi;7;7;0;2;0;1;1
 TYT;Coğrafya;Doğa ve insan - Coğrafyanın Bölümleri;detail-37;doga-insan-cografya;145;11;7;11;7;1;2;uc-cetvelli-akarsu-mufettisi;8;8;2;3;2;2;2
 TYT;Coğrafya;Coğrafyanın Tarihi Gelişimi;detail-38;cografyanin-tarihi-gelisimi;146;8;8;8;8;1;1;pusulanin-karisan-muze-etiketi;5;5;0;1;0;0;0
 TYT;Coğrafya;Yerel saat ve hesaplama;detail-39;yerel-saat;147;8;6;8;6;1;1;meridyen-vapurunun-kacirdigi-gece;5;3;0;1;0;0;0
@@ -174,10 +174,10 @@ AYT;Biyoloji;Sinir Sistemi Aksiyon Potansiyeli;detail-286;sinir-sistemi-aksiyon-
 AYT;Biyoloji;Sinir Sistemi Ön Beyin;detail-287;sinir-sistemi-on-beyin;173;9;4;9;4;1;3;on-beyindeki-yanlis-gise;5;5;0;4;0;0;0
 AYT;Fizik;Vektörler;detail-358;vektorler;174;9;4;9;4;2;6;vektor-postasinin-iki-izi;6;5;0;2;0;0;0
 TYT;Kimya;Gerçek kütle / AKB / normal koşullarda hacim;detail-174;gercek-kutle-akb-nk;175;9;6;9;6;1;3;normal-kosulun-balon-kapisi;4;3;0;1;0;1;1
-TYT;Kimya;Kimyasal tepkimeler ve denklemler;detail-175;tepkimeler-denklemler;176;9;7;9;7;1;4;atom-deposunun-muhurleri;7;7;1;2;1;2;2
+TYT;Kimya;Kimyasal tepkimeler ve denklemler;detail-175;tepkimeler-denklemler;176;10;8;10;8;1;4;atom-deposunun-muhurleri;8;8;1;3;1;2;2
 TYT;Kimya;Kimyasal tepkime türleri;detail-176;tepkime-turleri;177;9;6;9;6;1;3;cozeltinin-coken-dilekcesi;6;6;0;2;0;2;2
 TYT;Kimya;Denklemli miktar geçiş hesaplamaları;detail-177;denklemli-miktar-gecisi;178;9;6;9;6;1;4;katsayi-koprusunun-gecisi;6;6;0;1;0;1;1
-TYT;Kimya;Sınırlayıcı bileşen hesaplamaları;detail-178;sinirlayici-bilesen;179;9;6;9;6;2;3;az-gorunen-malzemelerin-duellosu;5;5;0;1;0;1;1
+TYT;Kimya;Sınırlayıcı bileşen hesaplamaları;detail-178;sinirlayici-bilesen;179;10;7;10;7;2;3;az-gorunen-malzemelerin-duellosu;6;6;0;2;0;1;1
 TYT;Kimya;Kimyasal hesaplamalar katı kütlesi değişim problemleri;detail-179;kati-kutlesi-degisimi;180;9;6;9;6;1;1;katinin-kayip-kutlesi;5;5;0;1;0;1;1
 TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;10;7;10;7;1;3;iklim-jurisinin-iki-ekseni;8;8;1;2;1;2;2
 TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;12;9;12;9;1;3;dagin-yagmur-semsiyesi;10;10;3;4;3;4;4
@@ -192,8 +192,8 @@ TYT;Kimya;Safsızlık problemleri;detail-181;safsizlik-problemleri;190;9;6;9;6;1
 AYT;Fizik;Bağıl hareket;detail-359;bagil-hareket;191;9;4;9;4;1;4;hareketli-peronun-sifir-kamerasi;5;5;0;1;0;0;0
 TYT;Kimya;Atom kütlesi hesaplama problemleri;detail-182;atom-kutlesi-hesaplari;192;9;7;9;7;1;2;izotop-kefelerinin-oylamasi;4;4;1;2;1;2;2
 TYT;Kimya;Kimyasal hesaplamalar karışım problemleri;detail-183;tepkimeli-karisim;193;9;6;9;6;1;4;iki-gazin-bilet-denetimi;5;5;0;1;0;1;1
-TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;11;7;11;7;1;5;korsan-suspansiyonun-lambasi;8;8;1;3;1;5;5
-TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;10;7;10;7;1;4;tuz-kulesinin-yuzde-defteri;8;8;1;2;1;2;2
+TYT;Kimya;Karışımların sınıflandırılması / çözünme süreci;detail-184;karisim-sinif-cozunme;194;12;8;12;8;1;5;korsan-suspansiyonun-lambasi;9;9;1;4;1;5;5
+TYT;Kimya;Çözeltilerde derişim;detail-185;cozelti-derisimi;195;11;8;11;8;1;4;tuz-kulesinin-yuzde-defteri;9;9;1;3;1;2;2
 AYT;Fizik;Nehir problemleri;detail-360;nehir-problemleri;196;8;4;8;4;1;3;nehir-biletinin-iki-rotasi;4;4;0;1;0;0;0
 TYT;Matematik;Veri Analizi (İstatistik);detail-225;veri-analizi;197;17;10;17;10;1;3;ortanca-bilet-kuyrugu;7;7;1;3;1;1;1
 TYT;Coğrafya;İç kuvvetler;detail-47;ic-kuvvetler;198;9;6;9;6;1;3;sarsinti-postasinin-dik-izi;7;5;0;1;0;1;1
@@ -206,8 +206,8 @@ AYT;Biyoloji;Endokrin Sistem Tiroit;detail-293;endokrin-tiroit;204;11;4;11;4;1;4
 TYT;Coğrafya;Dış kuvvetler Karstik şekiller;detail-51;karstik-sekiller;205;8;4;8;4;1;1;magara-avizesinin-taban-ikizi;3;3;0;1;0;0;0
 TYT;Coğrafya;Rüzgar ve buzul;detail-52;ruzgar-ve-buzul;206;8;4;8;4;1;2;moren-kuryesinin-kayip-tasiyicisi;4;3;0;1;0;0;0
 TYT;Coğrafya;Dalga ve Akıntılar - Kıyı tipleri;detail-53;dalga-akinti-kiyi-tipleri;207;8;4;8;4;1;2;kiyi-baginin-iki-ucu;4;4;0;1;0;0;0
-TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;19;7;19;7;1;6;damitma-kulesinin-secimi;9;9;1;5;1;4;4
-TYT;Kimya;Asit baz ve tuzlar genel özellikler;detail-187;asit-baz-tuz-ozellikleri;209;14;6;14;6;1;5;turnusol-kontesinin-uc-kabi;8;8;0;5;0;4;4
+TYT;Kimya;Koligatif özellikler / karışımların ayrılması;detail-186;koligatif-ayirma;208;20;8;20;8;1;6;damitma-kulesinin-secimi;10;10;1;6;1;4;4
+TYT;Kimya;Asit baz ve tuzlar genel özellikler;detail-187;asit-baz-tuz-ozellikleri;209;14;6;14;6;1;5;turnusol-kontesinin-uc-kabi;9;9;0;6;0;4;4
 TYT;Kimya;Asit baz tepkimeleri;detail-188;asit-baz-tepkimeleri;210;13;6;13;6;1;4;notrlesme-masasinin-seyircileri;6;6;0;1;0;1;1
 AYT;Fizik;Newton hareket yasaları;detail-361;ayt-newton-hareket-yasalari;211;10;4;10;4;2;1;makara-bekcisinin-tek-denklemi;5;5;0;1;0;0;0
 AYT;Fizik;Bir boyutta sabit ivmeli hareket;detail-362;bir-boyutta-sabit-ivmeli-hareket;212;9;4;9;4;1;4;yon-defterinin-kare-muhru;4;2;0;1;0;0;0
@@ -238,7 +238,7 @@ TYT;Coğrafya;Dünya'da topraklar;detail-58;dunya-topraklari;236;12;4;12;4;1;3;t
 AYT;Fizik;Yatay atış hareketi;detail-366;yatay-atis;237;10;4;10;4;1;3;iki-misketin-ayni-zili;4;4;0;1;0;0;0
 AYT;Fizik;Eğik atış hareketi;detail-367;egik-atis;238;10;4;10;4;1;3;birbirini-tamamlayan-top-izleri;1;1;0;1;0;0;0
 TYT;Kimya;Polimerler, Kozmetik Ürünler ve İlaçlar;detail-192;polimer-kozmetik-ilac;239;15;8;15;8;1;3;polimer-ustasinin-tekrar-kalibi;10;10;2;6;2;6;6
-TYT;Kimya;Polimer - hazır gıda - ilaç - yağ;detail-193;polimer-gida-ilac-yag;240;14;7;14;7;1;3;kantin-etiketinin-gizli-paydasi;9;9;1;5;1;3;3
+TYT;Kimya;Polimer - hazır gıda - ilaç - yağ;detail-193;polimer-gida-ilac-yag;240;15;8;15;8;1;3;kantin-etiketinin-gizli-paydasi;10;10;1;6;1;3;3
 AYT;Biyoloji;Destek Hareket Sistemi Kas Doku;detail-304;kas-doku;241;23;4;23;4;2;4;kas-rafina-sigan-kayan-ipler;13;11;0;12;0;0;0
 AYT;Fizik;Enerji ve hareket;detail-368;ayt-enerji-hareket;242;15;4;15;4;2;2;yay-bankasinin-dort-kat-fisi;5;1;0;1;0;0;0
 AYT;Kimya;Modern atom teorisi / elektron dizilimi;detail-408;ayt-modern-atom-elektron-dizilimi;243;11;4;11;4;2;4;orbital-pansiyonunun-ilk-odasi;2;2;0;1;0;0;0

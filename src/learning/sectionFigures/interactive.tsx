@@ -1,3 +1,25 @@
+import PhPaperFigure from "../PhPaperFigure";
+import { dailyPhTitle } from "../mebiIndicatorReadings";
+import AppleLabelFigure from "../AppleLabelFigure";
+import { appleLabelTitle } from "../appleLabel";
+import GrainSortFigure from "../GrainSortFigure";
+import { grainSortTitle } from "../grainSort";
+import { DilutionCylinderFigure } from "../DilutionCylinderFigure";
+import { dilutionCylinderTitle } from "../dilutionCylinder";
+import SampleWindowFigure from "../SampleWindowFigure";
+import { sampleWindowTitle } from "../sampleWindow";
+import CarbonatePairsFigure from "../CarbonatePairsFigure";
+import { carbonatePairsTitle } from "../carbonatePairs";
+import AtomRowsFigure from "../AtomRowsFigure";
+import { atomRowsTitle } from "../atomRows";
+import { MoleTrayFigure } from "../MoleTrayFigure";
+import { moleTrayTitle } from "../moleTray";
+import SealedVialFigure from "../SealedVialFigure";
+import { sealedVialTitle } from "../sealedVial";
+import WaterReportFigure from "../WaterReportFigure";
+import { waterReportTitle } from "../waterReport";
+import PhaseTraceFigure from "../PhaseTraceFigure";
+import { phaseTraceTitle } from "../phaseTrace";
 import AtomTrailFigure from "../AtomTrailFigure";
 import { atomTrailTitle } from "../atomTrail";
 import PairLoupeFigure from "../PairLoupeFigure";
@@ -209,6 +231,17 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "asit-baz-tuz-ozellikleri": { [dailyPhTitle]: PhPaperFigure },
+  "polimer-gida-ilac-yag": { [appleLabelTitle]: AppleLabelFigure },
+  "koligatif-ayirma": { [grainSortTitle]: GrainSortFigure },
+  "cozelti-derisimi": { [dilutionCylinderTitle]: DilutionCylinderFigure },
+  "karisim-sinif-cozunme": { [sampleWindowTitle]: SampleWindowFigure },
+  "sinirlayici-bilesen": { [carbonatePairsTitle]: CarbonatePairsFigure },
+  "tepkimeler-denklemler": { [atomRowsTitle]: AtomRowsFigure },
+  "mol-tanecik-iliskisi": { [moleTrayTitle]: MoleTrayFigure },
+  "kutle-korunumu-sabit-oran": { [sealedVialTitle]: SealedVialFigure },
+  "su-hayat-cevre": { [waterReportTitle]: WaterReportFigure },
+  "maddenin-halleri": { [phaseTraceTitle]: PhaseTraceFigure },
   "fiziksel-kimyasal-degisimler": { [atomTrailTitle]: AtomTrailFigure },
   "zayif-etkilesimler": { [pairLoupeTitle]: PairLoupeFigure },
   "iyonlasma-enerjisi": { [ionizationGateTitle]: IonizationGateFigure },

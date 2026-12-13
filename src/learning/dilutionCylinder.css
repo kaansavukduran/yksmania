@@ -1,0 +1,80 @@
+.dilution-cylinder {
+  max-width: 42rem;
+  margin: 1rem auto;
+  padding: clamp(0.55rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.dilution-cylinder figcaption,
+.dilution-cylinder legend {
+  font-weight: 700;
+}
+.dilution-cylinder svg {
+  display: block;
+  width: 100%;
+  max-width: 27rem;
+  height: auto;
+  margin: 0.8rem auto;
+}
+.dilution-cylinder p {
+  margin: 0.65rem 0;
+}
+.dilution-cylinder fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0.75rem 0;
+}
+.dilution-cylinder legend,
+.dilution-cylinder label {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.5rem;
+}
+.dilution-cylinder input,
+.dilution-cylinder select {
+  min-height: 44px;
+  display: block;
+  max-width: 100%;
+}
+.dilution-cylinder input {
+  width: 100%;
+  margin: 0;
+}
+.dilution-cylinder .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  padding: 0.35rem 0.6rem;
+  white-space: normal;
+}
+.dilution-cylinder [aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  border-color: var(--highlight);
+}
+.dilution-cylinder table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.dilution-cylinder caption,
+.dilution-cylinder th,
+.dilution-cylinder td {
+  text-align: start;
+}
+.dilution-cylinder th,
+.dilution-cylinder td {
+  padding: 0.2em;
+  border-bottom: 1px solid var(--border);
+}
+
+.dilution-cylinder th:first-child {
+  width: 42%;
+}
+
+.dilution-targets { display: flex; flex-wrap: wrap; gap: .4em; margin-block: .4em; }
+.dilution-targets button { min-height: 44px; max-width: 100%; white-space: normal; }
+.dilution-targets [aria-pressed="true"] { text-decoration: underline; box-shadow: inset 0 0 0 2px currentColor; }

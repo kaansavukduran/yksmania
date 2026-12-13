@@ -1,3 +1,13 @@
+import { appleLabelSupplement } from "./appleLabel";
+import { grainSortNote } from "./grainSort";
+import { dilutionCylinderSupplement } from "./dilutionCylinder";
+import { sampleWindowSupplement } from "./sampleWindow";
+import { carbonatePairsSupplement } from "./carbonatePairs";
+import { atomRowsSupplement } from "./atomRows";
+import { moleTraySupplement } from "./moleTray";
+import { sealedVialSupplement } from "./sealedVial";
+import { waterReportNote } from "./waterReport";
+import { phaseTraceSupplement } from "./phaseTrace";
 import { pairLoupeSupplement } from "./pairLoupe";
 import { waterGatesSupplement, signalGatesSupplement } from "./waveGates";
 import { mirrorSeatSupplement } from "./mirrorSeat";
@@ -1532,6 +1542,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Bitkisel göstergede iki örnek renk karşılaştırılır. Kesin pH için kalibrasyon veya uygun ölçüm gerekir.",
   }, {
     title: dailyPhTitle,
+    figureTitle: dailyPhTitle,
     paragraphs: ["Tablo, belirli örneklere ait kaynak değerlerini karşılaştırır. Bazı ürünler farklı bileşimde satılır. Tablodaki sayıyı her ürüne aynı pH etiketi olarak uygulama."],
     summary: "Örnek pH’ları değerlendirirken bileşim, sıcaklık ve derişimi dikkate al.",
     table: dailyPhTable,
@@ -1603,6 +1614,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth217Supplements,
   ...depth218Supplements,
   ...depth219Supplements,
+  "mol-tanecik-iliskisi": [...depth219Supplements["mol-tanecik-iliskisi"], moleTraySupplement],
   ...depth220Supplements,
   "zayif-etkilesimler": [...depth220Supplements["zayif-etkilesimler"], pairLoupeSupplement],
   "iyonik-bag-ve-guclu-etkilesimler": [...depth220Supplements["iyonik-bag-ve-guclu-etkilesimler"], ionicTransferSupplement, naclCellSupplement],
@@ -1610,6 +1622,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "kovalent-adlandirma-metalik-bag": [...depth220Supplements["kovalent-adlandirma-metalik-bag"], covalentPrefixSupplement, mebiCovalentNamesSupplement],
   "hidrojen-bagi": [...depth220Supplements["hidrojen-bagi"], hydrideBoilingSupplement, hydrogenDonorSupplement],
   ...depth221Supplements,
+  "sinirlayici-bilesen": [...depth221Supplements["sinirlayici-bilesen"], carbonatePairsSupplement],
   "tepkimeler-denklemler": [...depth221Supplements["tepkimeler-denklemler"], {
     title: reactionNotationTitle,
     figureTitle: reactionNotationTitle,
@@ -1617,7 +1630,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Ok yönü, katsayı, formül ve hâl etiketi ayrı bilgi verir. Gaz miktarına yalnız gaz fazındaki türleri kat.",
     table: reactionNotationTable,
     examples: [phaseReadingExample],
-  }],
+  }, atomRowsSupplement],
   "tepkime-turleri": [...depth221Supplements["tepkime-turleri"], {
     title: protonTransferTitle,
     figureTitle: protonTransferTitle,
@@ -1670,7 +1683,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kapta kalan madde kütlesi = başlangıç + giren − çıkan. Yalnız katının tartıldığı düzende gazları giriş ve çıkışta ayrıca say.",
     table: conservationBoundaryTable,
     examples: [conservationBoundaryExample],
-  }],
+  }, sealedVialSupplement],
   "katli-oranlar": [...depth222Supplements["katli-oranlar"], {
     title: multipleRatiosTitle,
     figureTitle: multipleRatiosTitle,
@@ -1680,9 +1693,10 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   }],
   ...depth223Supplements,
   "katilar-viskozite": [...depth223Supplements["katilar-viskozite"], ...crystalPhotoSupplements],
-  "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements],
+  "maddenin-halleri": [phaseParticleSupplement, phaseApplicationsSupplement, ...mebiAirSupplements, phaseTraceSupplement],
   "fiziksel-kimyasal-degisimler": [...depth223Supplements["fiziksel-kimyasal-degisimler"], ...mebiChangeSupplements, atomTrailSupplement],
   ...depth224Supplements,
+  "su-hayat-cevre": [...depth224Supplements["su-hayat-cevre"], waterReportNote],
   "cozelti-derisimi": [{
     title: comparedSolutionsTitle,
     figureTitle: comparedSolutionsTitle,
@@ -1691,7 +1705,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Örneklerin çözeltisi 120 g. 6, 12 ve 18 g çözünen sırasıyla %5, %10 ve %15 verir. Ortadaki kap ilkinden derişik, sonuncusundan seyreltiktir.",
     table: comparedSolutionsTable,
     examples: [comparedSolutionsExample],
-  }, ...depth224Supplements["cozelti-derisimi"]],
+  }, ...depth224Supplements["cozelti-derisimi"], dilutionCylinderSupplement],
   "koligatif-ayirma": [{
     title: brineThresholdTitle,
     figureTitle: brineThresholdTitle,
@@ -1719,7 +1733,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["Beş saf metal aynı sıcaklık eksenindedir. Okul kaynağındaki yuvarlanmış değer ile RSC referansı ayrı sütunlarda yazılır. Alaşımın erime davranışı bileşime bağlıdır. Bir soruda sıcaklık verilmişse o sayıyı kullan."],
     summary: "RSC sıralaması cıva, galyum, çinko, altın, tungsten. Bu eşikler saf metallere aittir. Alaşımın erime aralığı ayrıca belirlenir.",
     table: metalMeltingTable,
-  }, ...depth224Supplements["koligatif-ayirma"]],
+  }, ...depth224Supplements["koligatif-ayirma"], grainSortNote],
   "hal-degisimi": [twinIceSupplement],
   genlesme: [...depth214Supplements.genlesme, thermalSwitchSupplement],
   "gazlar-hal-degisim-plazma": [...depth223Supplements["gazlar-hal-degisim-plazma"], pureWaterPhaseEnergySupplement],
@@ -1748,7 +1762,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     paragraphs: ["µS/cm elektriksel iletkenlik birimidir. Bu örnek tablosunda ölçüm sıcaklıkları verilmediği için değerler su türlerinin sabit özellikleri sayılmaz. EPA damıtık su için yaklaşık 0,5–3 µS/cm örnek aralığı verir. Ölçümleri aynı sıcaklıkta veya sıcaklığa göre düzeltilmiş olarak kıyasla."],
     summary: "İletkenlik µS/cm ile yazılır. İyonlar ve sıcaklık ölçümü etkiler. Aynı tür suyun farklı örneklerinde değer değişebilir.",
     table: waterConductivityTable,
-  }, ...depth224Supplements["karisim-sinif-cozunme"]],
+  }, ...depth224Supplements["karisim-sinif-cozunme"], sampleWindowSupplement],
   ...depth225Supplements,
   "polimer-kozmetik-ilac": [{
     title: "Bir veya birden fazla monomer",
@@ -1817,7 +1831,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Yağda ısı, oksijen, ışık ve ısıl geçmiş ayrı etkenlerdir. Aynı yağ türünde koşullar değiştirilerek nitel karşılaştırma yapılabilir.",
     table: oilHandlingTable,
     examples: [oilHandlingExample],
-  }, ...depth225Supplements["polimer-gida-ilac-yag"]],
+  }, ...depth225Supplements["polimer-gida-ilac-yag"], appleLabelSupplement],
   ...depth226Supplements,
   "ek-fiil": [...depth226Supplements["ek-fiil"], curtainCopulaSupplement],
   fiilimsiler: [...depth226Supplements.fiilimsiler, curtainVerbalSupplement],

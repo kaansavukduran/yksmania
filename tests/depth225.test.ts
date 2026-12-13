@@ -1,3 +1,4 @@
+import { appleLabelSupplement } from "../src/learning/appleLabel";
 import { gasRecordsSupplement } from "../src/learning/gasRecords";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
@@ -60,7 +61,8 @@ describe("TYT Kimya depth 0.225", () => {
       expect(sectionFigureGuideIds, id).toContain(id);
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
-      const workshop = id === "simyadan-kimyaya" ? gasRecordsSupplement : undefined;
+      const workshop = id === "simyadan-kimyaya" ? gasRecordsSupplement
+        : id === "polimer-gida-ilac-yag" ? appleLabelSupplement : undefined;
       const later = workshop ? [workshop.title] : [];
       const orderedExamples = [...examples, ...(workshop?.examples ?? [])];
       expect(shown.sections.slice(-1 - later.length).map(s => s.title)).toEqual([added.title, ...later]);
@@ -144,6 +146,7 @@ describe("TYT Kimya depth 0.225", () => {
       oilAppearanceTitle,
       "Hidrojenleme ile bozulmayı karıştırma",
       resinSupplement225.title,
+      appleLabelSupplement.title,
     ]);
   });
 

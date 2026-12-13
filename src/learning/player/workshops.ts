@@ -1,3 +1,14 @@
+import { dailyPhTitle } from "../mebiIndicatorReadings";
+import { appleLabelTitle } from "../appleLabel";
+import { grainSortTitle } from "../grainSort";
+import { dilutionCylinderTitle } from "../dilutionCylinder";
+import { sampleWindowTitle } from "../sampleWindow";
+import { carbonatePairsTitle } from "../carbonatePairs";
+import { atomRowsTitle } from "../atomRows";
+import { moleTrayTitle } from "../moleTray";
+import { sealedVialTitle } from "../sealedVial";
+import { waterReportTitle } from "../waterReport";
+import { phaseTraceTitle } from "../phaseTrace";
 import { atomTrailTitle } from "../atomTrail";
 import { pairLoupeTitle } from "../pairLoupe";
 import { ionizationGateTitle } from "../ionizationGate";
@@ -212,6 +223,17 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "iyonlasma-enerjisi": [ionizationGateTitle],
   "zayif-etkilesimler": [pairLoupeTitle],
   "fiziksel-kimyasal-degisimler": [atomTrailTitle],
+  "maddenin-halleri": [phaseTraceTitle],
+  "su-hayat-cevre": [waterReportTitle],
+  "kutle-korunumu-sabit-oran": [sealedVialTitle],
+  "mol-tanecik-iliskisi": [moleTrayTitle],
+  "tepkimeler-denklemler": [atomRowsTitle],
+  "sinirlayici-bilesen": [carbonatePairsTitle],
+  "karisim-sinif-cozunme": [sampleWindowTitle],
+  "cozelti-derisimi": [dilutionCylinderTitle],
+  "koligatif-ayirma": [grainSortTitle],
+  "polimer-gida-ilac-yag": [appleLabelTitle],
+  "asit-baz-tuz-ozellikleri": [dailyPhTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
