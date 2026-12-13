@@ -153,7 +153,23 @@ for (const subject of [
           .allTextContents();
         await openRecall(page);
         const recalls = page.locator(".guide-recall details");
-        await expect(recalls).toHaveCount(4);
+        // Each Turkish guide has four core prompts and a distinct workshop prompt.
+        await expect(recalls).toHaveCount(5);
+        await expect(recalls.locator("summary")).toHaveText(
+          pack.id === "ses-bilgisi" ? [
+            "Burnu ile bekliyor niçin aynı ses olayı değildir?",
+            "Kitapta sözcüğünde değişen ses kökte mi ektedir?",
+            "Bir sözcük büyük uyuma uyup küçük uyuma uymayabilir mi?",
+            "Ulama yazıda yeni bir harf üretir mi?",
+            "“Kanadı boyadım.” ve “Anıtı gördüm.” cümlelerinde iki sözcüğün de sonuna -ı geldi. Yumuşama hangisinde var?",
+          ] : [
+            "Her ek almış sözcük türemiş midir?",
+            "Tür değişmiyorsa yapım eki olamaz mı?",
+            "İyelik ve belirtme aynı sözcükte bulunabilir mi?",
+            "Yardım etmek ayrı yazıldığı için basit midir?",
+            "“Sevgi çiçekleri suladı.” ile “Sevgi’nin çiçekleri soldu.” cümlelerinde çiçekleri sözcüğü aynı görevi mi üstleniyor?",
+          ],
+        );
         for (const recall of await recalls.all()) {
           await recall.locator("summary").click();
           await expect(recall.locator("p")).not.toBeEmpty();
