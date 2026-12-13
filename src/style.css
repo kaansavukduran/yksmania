@@ -1060,6 +1060,25 @@ small,
 .course-heading .hourglass-pause {
   grid-area: 1 / 2 / 3;
 }
+.workshop-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.workshop-filter input[type="checkbox"] {
+  flex: none;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  min-height: 0;
+  margin: 0;
+  accent-color: var(--highlight);
+}
+.workshop-filter:has(:checked) {
+  color: var(--highlight);
+}
 .course-toolbar .search {
   width: min(24rem, 100%);
   background: var(--surface-2);
@@ -2457,7 +2476,8 @@ progress::-moz-progress-bar {
 }
 @media (max-width: 560px) {
   .course-toolbar .segmented {
-    width: 100%;
+    flex: 1 0 min(9rem, 100%);
+    width: auto;
   }
   .main-content {
     padding: 1.4rem var(--page-gutter) 2rem;

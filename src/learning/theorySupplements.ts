@@ -5,6 +5,7 @@ import { sensePairsSupplement } from "./sensePairs";
 import { passageLayersSupplement } from "./passageLayers";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
+import { nounPhraseSupplement, adjectivePhraseSupplement } from "./phraseWorkshop";
 import { lensRailTitle } from "./lensRail";
 import { buretWorkshopTitle } from "./buretWorkshop";
 import { suffixPressSupplement } from "./suffixPress";
@@ -422,10 +423,12 @@ import { depth224Supplements } from "./depth224";
 import { depth225Supplements, historySupplement225, notationSupplement225 } from "./depth225";
 import { depth226Supplements } from "./depth226";
 import { morphemeSupplement } from "./morphemeStrip";
+import { fableSupplement } from "./fableLinks";
 import { supportSupplement } from "./supportClips";
 import { depth227Supplements } from "./depth227";
 import { paragraphLinkSupplement } from "./paragraphLinks";
 import { depth229Supplements } from "./depth229";
+import { questionRoleSupplement } from "./questionRole";
 import { depth228Supplements, timeSupplement228 } from "./depth228";
 import { anatolianTeachersSection } from "./anatolianTeachers";
 import { ottomanCivilizationOverviewSection } from "./ottomanCivilizationAreas";
@@ -1727,15 +1730,20 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "deyimler-ve-atasozleri": [...depth226Supplements["deyimler-ve-atasozleri"], idiomComparisonSupplement],
   "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
+  "isimler-isim-tamlamasi": [nounPhraseSupplement],
+  "sifatlar": [adjectivePhraseSupplement],
   "yardimci-dusunce": [...depth227Supplements["yardimci-dusunce"], supportSupplement],
   "cumlede-anlam": [...depth227Supplements["cumlede-anlam"], inferenceScopeSupplement],
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
   "sozcukte-anlam": [wordContextSupplement, sensePairsSupplement],
   "sozcukte-yapi": [morphemeSupplement],
+  "edat-baglac-unlem": [fableSupplement],
   "paragrafta-konu": [headlineSupplement],
   "paragrafta-anlatim-bicimleri": [...depth229Supplements["paragrafta-anlatim-bicimleri"], passageLayersSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],
+  "zamirler": [questionRoleSupplement],
+  "zarflar": [questionRoleSupplement],
   ...depth228Supplements,
   "sultan-osmanli-merkez-teskilati": [
     ...depth228Supplements["sultan-osmanli-merkez-teskilati"],

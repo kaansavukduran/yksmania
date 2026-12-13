@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.2",
+  "version": "0.1115.3",
   "channel": "alpha",
   "notes": {
-    "tr": "Türkçe derslerinde bir paragrafın dayanağını değiştir, kitap ve anıt sözcüklerine ek getirip sesleri karşılaştır. Davuldan davulcuya geçerken hangi ekin yeni bir sözcük yaptığını gör. Üç etkinliğin çözümlü örnekleri Kopya Kağıtlarında da var.",
-    "en": "Change the evidence in a paragraph, compare how Turkish consonants respond to suffixes, and build words one suffix at a time. Each workshop has worked examples in the study sheets."
+    "tr": "Konu Anlatımı’nda Atölyeli konular seçeneğini işaretle. Tamlayanı değiştirip kapağı taşı, “ne” ile sorulan iki soruyu karşılaştır ve baykuşun masalında sözcüklerin görevini dene.",
+    "en": "Filter lessons by workshop, move a lid by changing a noun phrase, compare question words, and explore how short words change the meaning of a fable."
   }
 }
