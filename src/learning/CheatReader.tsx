@@ -1,4 +1,5 @@
-import { lazy, Suspense, useState } from "react";
+import { ReaderFigure as SectionFigure } from "./sectionFigures/ReaderFigure";
+import { Suspense, useState } from "react";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { useApp } from "../store";
 import { lessonById } from "../domain/content";
@@ -10,9 +11,6 @@ import { GuideTable } from "./GuideTable";
 import { workshopLink, workshopTitles } from "./player/workshops";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 
-const SectionFigure = lazy(() =>
-  import("./sectionFigures/registry").then((module) => ({ default: module.SectionFigure })),
-);
 
 /*
  * "Kendini sına": the right-hand side of each formula (text after "=" up to

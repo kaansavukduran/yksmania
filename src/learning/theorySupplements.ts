@@ -1,3 +1,6 @@
+import { cardRulesSupplement } from "./cardRules";
+import { rainChartSupplement } from "./rainChart";
+import { wallRatesNote, tankRatesNote } from "./valveBench";
 import { coastalChaseSupplement } from "./coastalChase";
 import { syrupSupplement } from "./syrupMixer";
 import { ribbonSupplement } from "./priceRibbon";
@@ -3631,7 +3634,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "120 g %20 ile 80 g %40 birleşirse 56 g şeker ve 144 g su olur. Oran 56/200=%28.",
     appendSection: true,
   }, syrupSupplement],
-  "isci-problemleri": [{
+  "isci-problemleri": [wallRatesNote, {
     title: "İş payı grafiğinde eğimleri topla",
     figureTitle: "İş payı grafiğinde eğimleri topla",
     paragraphs: [
@@ -3681,7 +3684,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [apertureExample],
     appendSection: true,
   }],
-  "havuz-problemleri": [{
+  "havuz-problemleri": [tankRatesNote, {
     title: "Gecikmiş açılış yeni evre başlatır",
     figureTitle: "Gecikmiş açılış yeni evre başlatır",
     paragraphs: [
@@ -3786,7 +3789,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kılavuzu aynı x’e yerleştir. Noktaların y değerlerini oku. Kesişimin iki yanında sırayı ayrı denetle.",
     appendSection: true,
     examples: [chartOrderExample],
-  }],
+  }, rainChartSupplement],
   "ebob-ekok": [ebobSpreadsheetSupplement, stripPulseSupplement],
   "tyt-mat-ebob-ekok-kaynak-034": [ebobSpreadsheetSupplement, factorialMultipleSupplement],
   "tyt-mat-faktoriyel-kaynak-033": [factorialMultipleSupplement],
@@ -3988,7 +3991,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Karşı örnek genel iddianın öncüllerini sağlar ve sonucunu yanlış yapar.",
     table: counterexampleTable,
     examples: [divisorCounterexample],
-  }],
+  }, cardRulesSupplement],
   "kumeler": [{
     title: "Üç kümenin ayrık bölgelerini içten dışa doldur",
     figureTitle: "Üç kümenin ayrık bölgelerini içten dışa doldur",

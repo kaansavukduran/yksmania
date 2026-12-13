@@ -1,3 +1,4 @@
+import { ReaderFigure as SectionFigure } from "./sectionFigures/ReaderFigure";
 import { typeset } from "../domain/typeset";
 import { lessonTopic } from "../domain/studyPlan";
 import { translate } from "../i18n";
@@ -12,9 +13,6 @@ import { VisualLab } from "./VisualLab";
 import { sectionFigureGuideIds } from "./sectionFigures/figureGuideIds";
 import { placesIn } from "./geo/gazetteer";
 const PlaceMap = lazy(() => import("./geo/PlaceMap"));
-const SectionFigure = lazy(() =>
-  import("./sectionFigures/registry").then((m) => ({ default: m.SectionFigure })),
-);
 import type { LessonGuide, WorkedExample } from "./guides/types";
 import { resolveGuideStep } from "./guides/position";
 import { geometryFoundation031Ids } from "../data/supplementalTopics031";
@@ -575,7 +573,7 @@ export function GuidedReading({
               ) : section.prediction ? (
                 <SectionPrediction prediction={section.prediction} />
               ) : (
-                sectionFigureGuideIds.has(guide.id) && (
+                sectionFigureGuideIds.has(guide.id) && !workshops.some(page => page.index === i) && (
                   <FigurePrompt guideId={guide.id} title={section.figureTitle ?? section.title} />
                 )
               )}

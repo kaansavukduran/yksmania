@@ -383,3 +383,11 @@ Konu Anlatımı → Atölyeli konular → Birinci dereceden denklemler → Teraz
 TYT-MAT-16–18 için yüzde, kâr ve zarar, faiz, karışım ve hız dersleri aynı veriden şekli ve açıklamayı üretir. Öğrenci zamdan sonra hangi tutarın esas alındığını, şeker oranına hangi kütlenin katkı yaptığını ve gecikmeli kalkan aracın buluşma noktasını görür. Her sahnede ayrı çözümlü kağıt var.
 
 Yerel üretim derlemesi, denetim ve 4.343 birim testi geçti. Şeker oranı yazımı ve başlangıçta konum ile grafik arasında fark yaratan geçiş düzeltildi. Dört genişlikte 20 düzen kontrolü yapıldı. Dar ekranda konum eksenindeki etiket aralığı düzeltildikten sonra altı dersin üç genişlikte açık karşılaştırması geçti. İlk tarayıcı turunda çevrimdışı yenilemede Türkçe çizimi bir kez beş saniyede görünmedi. Beklenti değişmeden dört izole tekrar ve aynı dokuz test birlikte geçti. İlk gecikmenin nedeni kesinleşmedi. Uzak doğrulama ve ana dal yayını ayrı izleniyor.
+
+### İş, debi, grafik ve bağlaçlar · 0.1115.12 adayı
+
+TYT-MAT-19–21. Dört derste duvar alanını, depodaki suyu, yağmur grafiğini ve doğruluk tablosunu dene. Havuz uygulaması ek bir modeldir. [Program kapsamı](anatomy/tyt-mat-19.md) bu ayrımı açıklar. İlk açılışta B kapalı. Öğrenci ikinci boyacıyı çalıştırarak veya ikinci girişi açarak farkı ölçer.
+
+Üretim derlemesi 587 dosya ve 80.759.116 bayt. İlk uygulamada tahmin satırı sabit çizim dizinini de istiyordu. Düzeltme sonrası Sözcükte Yapı doğrudan atölye bağlantısında üç çevrimdışı yenilemede etkileşimli bileşen yüklendi, sabit dizin istenmedi. Önceki sürümde üç denemenin her birinde 4.979.668 baytlık dizin de istenmişti. Toplam çevrimdışı önbellek ayrı ölçülür.
+
+İlk denetim iki sahnede tüm düğmelerin seçili başladığını, büyük yazıda bağlaç sütununun 3 piksel taştığını, iki grafikte etiketlerin yaklaştığını buldu. Başlangıç durumu, sütunlar ve etiketler düzeltildi. Aynı kontroller, 4.346 birim testi ve beş tarayıcı senaryosu geçti. Açık karşılaştırma paneliyle 12 yerleşim kontrolü geçti.

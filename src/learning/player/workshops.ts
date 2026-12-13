@@ -1,3 +1,6 @@
+import { cardRulesTitle } from "../cardRules";
+import { rainChartTitle } from "../rainChart";
+import { wallRatesTitle, tankRatesTitle } from "../valveBench";
 import { coastalChaseTitle } from "../coastalChase";
 import { syrupTitle } from "../syrupMixer";
 import { rollbackTitle, saleFloorTitle, yieldBaseTitle } from "../priceRibbon";
@@ -96,6 +99,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "faiz-problemleri": [yieldBaseTitle],
   "karisim-problemleri": [syrupTitle],
   "hiz-problemleri": [coastalChaseTitle],
+  "isci-problemleri": [wallRatesTitle],
+  "havuz-problemleri": [tankRatesTitle],
+  "grafik-problemleri": [rainChartTitle],
+  "mantik-onerme": [cardRulesTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

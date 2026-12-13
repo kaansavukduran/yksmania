@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.11",
+  "version": "0.1115.12",
   "channel": "alpha",
   "notes": {
-    "tr": "Yüzde değişiminde hangi fiyatı temel aldığını fiş üzerinde gör. Şurupları tartıp şeker oranını ayarla. Otobüs ve bisikletlinin kalkış saatlerini değiştirerek buluşma anını yol ve grafikte karşılaştır.",
-    "en": "See which amount each percentage applies to on a receipt. Weigh two syrups and predict their sugar content. Change departure times and compare the meeting point on the road and graph."
+    "tr": "İki işçinin aynı duvarda nasıl ilerlediğini izle. Depodaki vanaları ayarla, yağmur verisini grafiğe taşı ve bağlaç değişince hangi kartların sonucunun değiştiğini bul.",
+    "en": "Share a wall, change the flow into a tank, plot rainfall and compare truth values when a connective changes."
   }
 }
