@@ -2350,6 +2350,22 @@ progress::-moz-progress-bar {
   .sidebar.menu-open {
     transform: translateX(0);
   }
+  .brand-row,
+  .brand,
+  .mobile-brand {
+    flex-wrap: wrap;
+  }
+  .brand,
+  .mobile-brand {
+    overflow-wrap: normal;
+  }
+  .brand {
+    flex: 1 1 min-content;
+  }
+  .brand-row .icon-button {
+    align-self: flex-start;
+    margin-inline-start: auto;
+  }
   .sidebar nav {
     flex-direction: column;
     flex-wrap: nowrap;

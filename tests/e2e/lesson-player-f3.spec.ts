@@ -61,6 +61,25 @@ test("mobile navigation, focus mode and large text keep the study controls usabl
   expect(panel.x + panel.width).toBeLessThanOrEqual(1024);
 });
 
+test("an open drawer keeps page keys out of the lesson and its saved place", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 810 });
+  await page.goto("/#/lesson?id=cembersel-hareket");
+  const progress = page.getByRole("progressbar", { name: "Anlatımda konum" });
+  await expect(progress).toHaveAttribute("aria-valuenow", "1");
+  const menu = page.getByRole("button", { name: "Menüyü aç" });
+  await menu.press("Enter");
+  await expect(page.locator('.sidebar [aria-current="page"]')).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await page.keyboard.press("PageDown");
+  await page.keyboard.press("Escape");
+  await expect(menu).toBeFocused();
+  await expect(progress).toHaveAttribute("aria-valuenow", "1");
+  await page.reload();
+  await expect(progress).toHaveAttribute("aria-valuenow", "1");
+  await page.locator("body").press("ArrowRight");
+  await expect(progress).toHaveAttribute("aria-valuenow", "2");
+});
+
 async function openContents(page: Page, target: string) {
   const drawer = page.locator(".player-drawer");
   if (!(await drawer.evaluate((d) => (d as HTMLDetailsElement).open))) await drawer.locator("> summary").click();
