@@ -1,0 +1,14 @@
+.beacon-ray { margin: 1em 0; min-inline-size: 0; max-inline-size: 46rem; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.beacon-ray :is(legend, figcaption) { padding: 0; margin-block-end: .5em; font-weight: 700; max-inline-size: 100%; }
+.beacon-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); gap: 1em; }
+.beacon-pair > div { min-inline-size: 0; break-inside: avoid; }
+.beacon-map { display: block; width: 100%; max-width: 24rem; height: auto; margin: .35em auto .6em; }
+.beacon-reading p { margin: .45em 0; }
+.beacon-ray fieldset { min-inline-size: 0; padding: 0; margin: 0 0 .75em; border: 0; }
+.beacon-ray label { display: block; }
+.beacon-ray input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.beacon-ray :is([role="group"], .beacon-crossing fieldset) { display: flex; flex-wrap: wrap; gap: .45em; margin-block-end: .8em; }
+.beacon-ray button { min-block-size: 44px; min-inline-size: 0; max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.beacon-ray button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.beacon-crossing { margin-block-start: 1em; padding-block-start: 1em; border-block-start: 1px dashed currentColor; }
+@media print { .beacon-map { max-width: 7cm; print-color-adjust: exact; } }

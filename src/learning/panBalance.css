@@ -1,0 +1,45 @@
+.pan-balance {
+  min-inline-size: 0;
+  max-inline-size: 44rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.pan-balance figcaption, .pan-balance legend { font-weight: 700; }
+.pan-balance fieldset, .pan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em;
+  padding: 0;
+  margin: .85em 0;
+  min-inline-size: 0;
+  border: 0;
+}
+.pan-balance legend { max-inline-size: 100%; padding: 0; margin-block-end: .4em; }
+.pan-balance button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-inline-size: 100%;
+  min-block-size: 44px;
+}
+.pan-balance button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.pan-balance svg { width: 100%; height: auto; display: block; margin: .5rem auto 0; max-width: 26rem; }
+.pan-beam { transform-origin: 180px 47px; }
+.pan-balance .pan-equation { text-align: center; margin: .3em 0 .5em; font-size: 1.2em; }
+.pan-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: 1em;
+}
+.pan-steps > div { break-inside: avoid; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .pan-beam, :root[data-motion="on"] .pan-hanger {
+    transition: transform .23s ease-in-out;
+  }
+}
+@media print {
+  .pan-balance svg { max-width: 7cm; print-color-adjust: exact; }
+}

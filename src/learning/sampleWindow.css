@@ -1,0 +1,15 @@
+.sample-window { max-inline-size: 48rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.sample-window :is(legend, figcaption) { padding: 0; margin-block-end: .6em; font-weight: 700; max-inline-size: 100%; }
+.sample-window fieldset { display: flex; flex-wrap: wrap; gap: .45em; min-inline-size: 0; padding: 0; margin: 0 0 .85em; border: 0; }
+.sample-window button { min-block-size: 44px; min-inline-size: min(44px, 100%); max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.sample-window button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.sample-window p { margin-block: .5em; }
+.sample-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr)); align-items: start; gap: .8em; }
+.sample-pair > div { min-inline-size: 0; break-inside: avoid; }
+.sample-pair svg { width: 100%; height: auto; margin-inline: auto; max-width: 25rem; display: block; }
+.sample-window[data-mode="sheet"] svg { margin-block: .6em; }
+.sample-air { border-block-start: 1px dashed currentColor; margin-block-start: 1em; padding-block-start: 1em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .sample-window[data-mode="lesson"] [data-view] { transition: y .15s linear, height .15s linear; }
+}
+@media print { .sample-window svg { max-width: 8cm; print-color-adjust: exact; } }

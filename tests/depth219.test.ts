@@ -1,3 +1,5 @@
+import { moleTraySupplement } from "../src/learning/moleTray";
+import { sealedVialSupplement } from "../src/learning/sealedVial";
 import { describe, expect, it } from "vitest";
 import { conservationBoundaryExample, conservationBoundaryTable, conservationBoundaryTitle } from "../src/learning/mebiConservationBoundary";
 import { silverMassExample, silverMassTable, silverMassTitle } from "../src/learning/mebiMolQuantities";
@@ -47,8 +49,11 @@ describe("TYT Kimya depth 0.219.0", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(raw.sections.some(({ table }) => table === added.table)).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
-      expect(shown.sections).toHaveLength(raw.sections.length + 1);
-      const last = shown.sections.at(-1)!;
+      const workshop = id === "mol-tanecik-iliskisi" ? moleTraySupplement
+        : id === "kutle-korunumu-sabit-oran" ? sealedVialSupplement : undefined;
+      expect(shown.sections).toHaveLength(raw.sections.length + (workshop ? 2 : 1));
+      if (workshop) expect(shown.sections.at(-1)).toMatchObject({ title: workshop.title, figureTitle: workshop.title });
+      const last = shown.sections.at(workshop ? -2 : -1)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -65,15 +70,16 @@ describe("TYT Kimya depth 0.219.0", () => {
         : id === "atom-kutlesi-hesaplari"
           ? { title: silverMassTitle, table: silverMassTable, example: silverMassExample }
           : undefined;
-      const expectedExamples = source ? [...examples, source.example] : examples;
+      const expectedExamples = [...examples, ...(source ? [source.example] : []), ...(workshop?.examples ?? [])];
       expect(shown.examples.slice(raw.examples.length)).toEqual(expectedExamples);
       expect(shown.examples).toHaveLength(raw.examples.length + expectedExamples.length);
-      expect(theorySupplements[id]).toEqual(source ? [added, expect.objectContaining({
+      expect(theorySupplements[id]).toEqual([added, ...(source ? [expect.objectContaining({
         title: source.title, figureTitle: source.title, table: source.table, examples: [source.example],
-      })] : [added]);
+      })] : []), ...(workshop ? [workshop] : [])]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      if (workshop) expect(sheet.sections.at(-1)).toMatchObject({ title: workshop.title, figureTitle: workshop.title });
+      const sheetSection = sheet.sections.at(workshop ? -2 : -1)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(added.table);
       expect(sheetSection.text).toEqual([added.summary]);

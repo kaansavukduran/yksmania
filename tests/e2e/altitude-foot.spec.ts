@@ -1,0 +1,70 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { xp } from "../../src/domain/scheduler";
+import { altitudeFootTitle } from "../../src/learning/altitudeFoot";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({storageState:{cookies:[],origins:[]}});
+test("moves the altitude foot on a 25 cm ruler offline and opens its worked sheet", async ({page,context}) => {
+  test.setTimeout(120000);
+  await page.setViewportSize({width:320, height:900});
+  await prepare(page,true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=tyt-geo-dik-ucgen-031");
+  await page.getByText("Araçlar ve içindekiler",{exact:true}).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button",{name:altitudeFootTitle,exact:true}).press("Enter");
+
+  const figure = page.locator(".altitude-foot");
+  const slider = figure.getByRole("slider",{name:"B’den H’ye uzaklık (cm)"});
+  const button = (name: string) => figure.getByRole("button",{name, exact:true});
+  const audit = async () => {
+    expect(await figure.evaluate(el => el.scrollWidth <= el.clientWidth+1)).toBe(true);
+    expect(await page.evaluate(svgLayoutAudit,{scope:".altitude-foot"})).toMatchObject({issues:[]});
+    const result = await new AxeBuilder({page}).include(".altitude-foot").analyze();
+    expect(result.violations.filter(v => v.impact==="serious" || v.impact==="critical")).toEqual([]);
+  };
+  await expect(figure).toContainText("AB = 7 cm · AC = 24 cm · AH = 6,72 cm");
+  await expect(figure).toContainText("49 + 576 = 625");
+  await audit();
+  await slider.press("ArrowRight");
+  await expect(slider).toHaveValue("1.97");
+  await expect(figure).toContainText("AB ≈ 7,02 cm");
+  await button("BH = 9 cm").press("Enter");
+  await expect(figure).toContainText("AB = 15 cm · AC = 20 cm · AH = 12 cm");
+  await button("H’yi yansıt").press("Enter");
+  await expect(figure).toContainText("AB = 20 cm · AC = 15 cm · AH = 12 cm");
+  await button("Orta nokta").press("Enter");
+  await expect(slider).toHaveValue("12.5");
+  await expect(figure).toContainText("AH = 12,5 cm");
+  await slider.press("End");
+  await expect(figure).toContainText("AB = 24 cm · AC = 7 cm · AH = 6,72 cm");
+  await audit();
+  const rail = figure.locator(".altitude-foot-track");
+  await rail.scrollIntoViewIfNeeded();
+  const box = await rail.boundingBox();
+  if (!box) throw new Error("Cetvel görünür olmalı.");
+  await page.mouse.move(box.x+box.width*.92, box.y+box.height/2);
+  await page.mouse.down();
+  await page.mouse.move(box.x+box.width*.35, box.y+box.height/2,{steps:3});
+  await page.mouse.up();
+  // Pointer coordinates may be rounded to device pixels on a narrow screen.
+  const moved = Number(await slider.inputValue());
+  expect(moved).toBeGreaterThan(8.4);
+  expect(moved).toBeLessThan(9.1);
+
+  await page.goto("./#/cheatsheets?topic=topic-tyt-geo-dik-ucgen-031");
+  await expect(page.locator(".cheat-section .altitude-foot")).toBeVisible();
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(figure.getByRole("slider")).toHaveCount(0);
+  await expect(figure.getByRole("button")).toHaveCount(0);
+  await expect(figure).toContainText("AH = 6,72 cm");
+  await expect(figure).toContainText("225 + 400 = 625");
+  await audit();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

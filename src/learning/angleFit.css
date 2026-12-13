@@ -1,0 +1,30 @@
+.angle-fit {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.angle-fit figcaption, .angle-fit legend { font-weight: 650; }
+.angle-fit fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.angle-fit legend { padding: 0; max-width: 100%; }
+.angle-fit .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.angle-fit [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.angle-fit svg { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.angle-fit label { display: block; margin-top: .5em; }
+.angle-fit input { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; }
+.angle-fit p { margin: .5em 0; }
+.angle-reading { font-variant-numeric: tabular-nums; }
+.angle-fit[data-mode="solved"] { break-inside: avoid; }
+@media (prefers-reduced-motion: no-preference) {
+  .angle-fit .angle-copy { transition: transform 300ms ease-out; }
+}

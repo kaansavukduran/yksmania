@@ -1,0 +1,11 @@
+.grain-sort { min-width: 0; max-width: 43rem; margin: 1em 0; overflow-wrap: anywhere; }
+.grain-sort figcaption { font-weight: 700; }
+.grain-sort svg { display: block; width: 100%; height: auto; background: #f1f6fb; border-radius: .75em; margin: .5em auto; }
+.grain-station { max-width: 27rem; margin: .75em auto; break-inside: avoid; }
+.grain-station p { margin: .4em 0; }
+.grain-outputs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); text-align: center; gap: .5em; }
+.grain-tools { display: flex; flex-wrap: wrap; gap: .5em; }
+.grain-tools button { flex: 1 1 auto; min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.grain-tools button[aria-pressed=true] { text-decoration: underline; text-underline-offset: .14em; box-shadow: inset 0 0 0 2px currentColor; }
+.grain-paper { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17em),1fr)); gap: .75em; }
+@media print { .grain-sort svg { print-color-adjust: exact; } }

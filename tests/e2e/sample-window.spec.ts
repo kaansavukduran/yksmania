@@ -1,0 +1,95 @@
+import { expect, test, type Locator } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { cleanAirQuestion, sampleWindow, sampleWindowTitle } from "../../src/learning/sampleWindow";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("compares a sample to its full vessel and reopens both magnified regions offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./" + workshopLink("karisim-sinif-cozunme", sampleWindowTitle));
+
+  const scene = page.locator('.sample-window[data-mode="lesson"]');
+  const question = scene.locator(".sample-pair");
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const check = question.getByRole("button", { name: "Kararı kontrol et" });
+  const feedback = question.getByRole("status");
+  const detail = question.locator("[data-detail]");
+  const fit = async (area: Locator) => {
+    expect(await area.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  };
+
+  await expect(button("A · Şekerli su")).toHaveAttribute("aria-pressed", "true");
+  await expect(button("Üst örnek")).toHaveAttribute("aria-pressed", "true");
+  await expect(question.locator("[data-view]")).toHaveCSS("transition-duration", "0s");
+  await expect(detail).toHaveAttribute("data-detail", "solution");
+  await press("Heterojen");
+  await expect(feedback).toBeEmpty();
+  await check.press("Enter");
+  await expect(feedback).toContainText("Yeniden düşün.");
+  await press("Homojen");
+  await expect(feedback).toBeEmpty();
+  await expect(scene).not.toContainText(sampleWindow(0, 1).why);
+  await check.press("Enter");
+  await expect(feedback).toContainText("Doğru.");
+  await press("Dip örneği");
+  await expect(feedback).toBeEmpty();
+  await expect(check).toBeDisabled();
+  await expect(detail).toHaveAttribute("data-detail", "lattice");
+  await press("Heterojen");
+  await check.press("Enter");
+  await expect(feedback).toContainText(sampleWindow(0, 2).why);
+  await press("Tüm kap");
+  await expect(detail).toHaveAttribute("data-detail", "crystals");
+  await press("B · Süt");
+  await expect(detail).toHaveAttribute("data-detail", "plain");
+  await press("Gözlem yetersiz");
+  await check.press("Enter");
+  await expect(feedback).toContainText("Doğru.");
+  await press("Üst örnek");
+  await expect(question.locator("[data-drop]")).toHaveCount(7);
+  await press("Heterojen");
+  await check.press("Enter");
+  await expect(feedback).toContainText(sampleWindow(1, 1).why);
+  await fit(scene);
+  await press("C · Şekerli su");
+  await press("Dip örneği");
+  await expect(detail).toHaveAttribute("data-detail", "solution");
+  await expect(check).toBeDisabled();
+
+  const transfer = scene.locator(".sample-air");
+  const transferFeedback = transfer.getByRole("status");
+  const verify = transfer.getByRole("button", { name: "Kararı kontrol et" });
+  const correct = cleanAirQuestion.options[cleanAirQuestion.correct];
+  await press(cleanAirQuestion.options[2].text);
+  await verify.press("Enter");
+  await expect(transferFeedback).toContainText(cleanAirQuestion.options[2].why);
+  await press(correct.text);
+  await expect(transferFeedback).toBeEmpty();
+  await expect(transfer).not.toContainText(correct.why);
+  await verify.press("Enter");
+  await expect(transferFeedback).toContainText(correct.why);
+  await press(cleanAirQuestion.options[0].text);
+  await expect(transferFeedback).toBeEmpty();
+
+  await page.goto("./#/cheatsheets?topic=detail-184");
+  const sheet = page.locator('.cheat-section .sample-window[data-mode="sheet"]');
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("Üst örnek · Homojen");
+  await expect(sheet).toContainText("Dip örneği · Heterojen");
+  await expect(sheet).not.toContainText(correct.why);
+  await fit(sheet);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

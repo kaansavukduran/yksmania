@@ -1,0 +1,13 @@
+.print-blocks { margin: 1rem auto; padding: clamp(.5rem,2vw,1rem); max-width: 42rem; border: 1px solid var(--border); border-radius: .85rem; overflow-wrap: anywhere; }
+.print-blocks figcaption, .print-blocks legend { font-weight: 700; }
+.print-blocks svg { display: block; width: 100%; max-width: 27rem; height: auto; margin: .75rem auto; }
+.print-blocks p { margin: .5rem 0; }
+.print-blocks fieldset { min-width: 0; margin: .8rem 0; padding: 0; border: 0; }
+.print-blocks legend { max-width: 100%; }
+.print-blocks .secondary { min-height: 44px; max-width: 100%; margin: .2rem .25rem 0 0; padding: .45rem .6rem; white-space: normal; }
+.print-blocks [aria-pressed="true"] { border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em; }
+.print-blocks .print-reading { padding-inline-start: .75rem; border-inline-start: 3px solid var(--highlight); font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .print-blocks .print-die { transition: transform .18s ease; }
+}
+.print-blocks[data-mode="solved"] { break-inside: avoid; }

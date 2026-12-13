@@ -1,3 +1,5 @@
+import { mirrorSeatSupplement } from "../src/learning/mirrorSeat";
+import { screenProbeSupplement } from "../src/learning/screenProbe";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -280,8 +282,8 @@ describe("depth 0.213.0 TYT Fizik optik", () => {
       const shown = studyGuide(id)!;
       const later: readonly { title: string; appendSection?: boolean; examples?: readonly WorkedExample[] }[] =
         id === "isik-bilgisi" ? lightAdditions :
-        id === "golge-yari-golge" ? shadowAdditions :
-        id === "duzlem-ayna" ? mirrorAdditions :
+        id === "golge-yari-golge" ? [...shadowAdditions, screenProbeSupplement] :
+        id === "duzlem-ayna" ? [...mirrorAdditions, mirrorSeatSupplement] :
         id === "kuresel-aynalar" ? sphericalAdditions :
         id === "isigin-kirilmasi" ? refractionAdditions : [];
       const appendedSections = later.filter(({ appendSection }) => appendSection);

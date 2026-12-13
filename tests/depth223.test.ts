@@ -1,3 +1,4 @@
+import { atomTrailSupplement } from "../src/learning/atomTrail";
 import { phaseTimeExample } from "../src/learning/mebiPhaseTime";
 import { pistonCompressionExample } from "../src/learning/mebiGasMeasurements";
 import { feltTemperatureExample } from "../src/learning/mebiFeltTemperature";
@@ -48,7 +49,7 @@ describe("TYT Kimya maddenin hâlleri derinleştirmesi 0.223.0", () => {
       const raw = lessonGuides.get(id)!;
       expect(raw, id).toBeDefined();
       const shown = studyGuide(id)!;
-      const later = id === "fiziksel-kimyasal-degisimler" ? mebiChangeSupplements
+      const later = id === "fiziksel-kimyasal-degisimler" ? [...mebiChangeSupplements, atomTrailSupplement]
         : id === "katilar-viskozite" ? crystalPhotoSupplements
           : id === "gazlar-hal-degisim-plazma" ? [pureWaterPhaseEnergySupplement] : [];
       const laterTitles = later.map(({ title }) => title);

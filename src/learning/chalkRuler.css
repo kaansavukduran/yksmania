@@ -1,0 +1,18 @@
+.chalk-ruler { max-inline-size: 48rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.chalk-ruler :is(legend, figcaption) { padding: 0; margin-block-end: .6em; font-weight: 700; max-inline-size: 100%; }
+.chalk-ruler fieldset { display: flex; flex-wrap: wrap; gap: .4em; min-inline-size: 0; border: 0; padding: 0; margin: 0; }
+.chalk-ruler button { min-block-size: 44px; min-inline-size: min(44px, 100%); max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.chalk-ruler button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.ruler-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16em), 1fr)); gap: .8em; }
+.ruler-pair > div { break-inside: avoid; min-inline-size: 0; }
+.chalk-ruler svg { display: block; width: 100%; height: auto; margin: .6em auto 0; }
+.chalk-ruler p { margin: .5em 0; }
+.ruler-track { max-inline-size: 30rem; margin: .75em auto; }
+.ruler-track input[type="range"] { display: block; box-sizing: border-box; min-width: 0; width: calc(75% + 16px); min-height: 44px; margin-inline: auto; }
+.ruler-nudge { display: flex; gap: .4em; flex-wrap: wrap; justify-content: space-between; }
+.ruler-clip { margin-block-start: 1em; padding-block-start: 1em; border-block-start: 1px dashed currentColor; }
+.ruler-clip fieldset { margin-block-end: .7em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .chalk-ruler[data-mode="lesson"] [data-pointer] { transition: transform .12s ease-out; }
+}
+@media print { .chalk-ruler svg { max-width: 9cm; print-color-adjust: exact; } }

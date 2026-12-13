@@ -1,0 +1,76 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { xp } from "../../src/domain/scheduler";
+import { headlineTitle, passages } from "../../src/learning/headlineFrame";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("tries a narrow, excessive and fitting title and opens both solved passages offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=paragrafta-konu");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: headlineTitle, exact: true }).press("Enter");
+  const scene = page.locator(".headline-frame");
+  const film = scene.getByRole("img");
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const check = button("Gerekçeyi gör");
+  const [seed, sound] = passages;
+  const bounds = async () => {
+    expect(await scene.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    const report = await new AxeBuilder({ page }).include(".headline-frame").analyze();
+    expect(report.violations.filter(v => ["serious", "critical"].includes(v.impact ?? ""))).toEqual([]);
+  };
+
+  await expect(check).toBeDisabled();
+  await press(seed.titles[0].text);
+  await expect(check).toBeDisabled();
+  await expect(film).toHaveAccessibleName(/Yalnız 2\. cümle/);
+  await expect(film.locator('[data-framed="yes"]')).toHaveCount(1);
+  await expect(scene.locator('li[data-covered="true"]')).toHaveText(seed.sentences[1]);
+  await press(seed.ideas[0].text);
+  await check.press("Enter");
+  await expect(scene).toContainText(seed.titles[0].why);
+  await expect(scene).not.toContainText(seed.ideas[0].why);
+  await press(seed.titles[2].text);
+  await expect(scene).not.toContainText(seed.titles[0].why);
+  await expect(film).toHaveAccessibleName(/metnin dışına taşıdığını/);
+  await expect(film.locator('[data-framed="yes"]')).toHaveCount(3);
+  const outside = (await film.locator(".headline-stop").first().boundingBox())!;
+  await press(seed.titles[1].text);
+  const exact = (await film.locator(".headline-stop").first().boundingBox())!;
+  expect(exact.x).toBeGreaterThan(outside.x);
+  await check.press("Enter");
+  await expect(scene).toContainText(seed.ideas[0].why);
+  await press(seed.ideas[2].text);
+  await expect(scene).not.toContainText(seed.ideas[2].why);
+  await check.press("Enter");
+  await expect(scene).toContainText(seed.topic);
+  await expect(scene).toContainText(seed.ideas[2].why);
+  await press(sound.name);
+  await expect(check).toBeDisabled();
+  await expect(film.locator('[data-framed="yes"]')).toHaveCount(0);
+  await press(sound.titles[2].text);
+  await press(sound.ideas[0].text);
+  await check.press("Enter");
+  await expect(scene).toContainText(sound.ideas[0].why);
+  await bounds();
+
+  await page.goto("./#/cheatsheets?topic=detail-281");
+  await expect(page.locator(".cheat-section .headline-frame")).toBeVisible();
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(film).toHaveCount(2);
+  await expect(scene.getByRole("button")).toHaveCount(0);
+  for (const p of passages) await expect(scene).toContainText(p.topic);
+  await bounds();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

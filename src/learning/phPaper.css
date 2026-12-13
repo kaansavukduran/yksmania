@@ -1,0 +1,31 @@
+.ph-paper {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.ph-paper figcaption, .ph-paper legend { font-weight: 650; }
+.ph-paper fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.ph-paper legend { padding: 0; max-width: 100%; }
+.ph-paper .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.ph-paper [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.ph-paper svg { display:block; width:100%; max-width:26rem; height:auto; margin:.65em auto; }
+.ph-paper p { margin:.5em 0; }
+.ph-paper select {
+  display:block; width:100%; min-width:0; max-width:100%; min-height:44px;
+  font:inherit; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:.5em;
+}
+.ph-paper button span {
+  display:inline-block; width:.85em; height:.85em; border-radius:.2em; margin-right:.35em;
+  border:1px solid currentColor;
+}

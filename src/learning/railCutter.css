@@ -1,0 +1,11 @@
+.rail-cutter { margin: 1rem auto; padding: clamp(.5rem,2vw,1rem); max-width: 42rem; border: 1px solid var(--border); border-radius: .85rem; overflow-wrap: anywhere; }
+.rail-cutter p { margin: .5rem 0; }
+.rail-cutter svg { display: block; width: 100%; height: auto; max-width: 33rem; margin: .8rem auto; }
+.rail-cutter legend, .rail-cutter figcaption { font-weight: 700; }
+.rail-cutter fieldset { padding: 0; border: 0; min-width: 0; margin: .8rem 0; }
+.rail-cutter legend { max-width: 100%; }
+.rail-cutter .secondary { min-height: 44px; max-width: 100%; margin: .2rem .25rem 0 0; padding: .4rem .65rem; white-space: normal; }
+.rail-cutter [aria-pressed="true"] { border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em; }
+.rail-cutter input { display: block; min-width: 0; min-height: 44px; width: 100%; margin: 0; }
+.rail-reading { border-inline-start: 3px solid var(--highlight); padding-inline-start: .75rem; font-variant-numeric: tabular-nums; }
+.rail-cutter[data-mode="solved"] { break-inside: avoid; }
