@@ -157,8 +157,10 @@
   max-width: 100%;
   flex-wrap: wrap;
 }
-.pack-foundations {
+.today-pack .pack-foundations {
   margin-top: 0.3rem;
+  flex-wrap: nowrap;
+  text-align: left;
 }
 .today-pack .hero-story {
   margin: 0.4rem 0 0;

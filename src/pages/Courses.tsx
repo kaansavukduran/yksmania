@@ -3,7 +3,7 @@ import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "../learning/geometryCircle040";
 import { lessonGuides } from "../learning/guides";
 import { workshopTitles } from "../learning/player/workshops";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { motionAllowed } from "../motion/motion";
 import { Search, ChevronDown, ArrowRight } from "lucide-react";
 import { useApp } from "../store";
@@ -49,11 +49,28 @@ export function Courses({
   mode?: "theory" | "questions";
 }) {
   const { t, l } = useApp();
-  const [exam, setExam] = useState("TYT");
-  const [search, setSearch] = useState("");
-  const [filterWorkshops, setFilterWorkshops] = useState(false);
+  const saved = typeof window === "undefined" ? undefined : window.history.state?.courseList;
+  const back = saved?.mode === mode ? saved : undefined;
+  const [exam, setExam] = useState(back?.exam === "AYT" ? "AYT" : "TYT");
+  const [search, setSearch] = useState<string>(typeof back?.search === "string" ? back.search : "");
+  const [filterWorkshops, setFilterWorkshops] = useState(back?.filterWorkshops === true);
   const workshopsOnly = mode === "theory" && filterWorkshops;
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(typeof back?.open === "string" ? back.open : null);
+  // Remember only this browser history entry. A fresh visit to the catalogue
+  // should not inherit a previous subject, query or workshop filter.
+  function remember(lessonId: string) {
+    const courseList = { mode, exam, search, filterWorkshops, open, lessonId };
+    window.history.replaceState({ ...window.history.state, courseList }, "");
+  }
+  const returnTo = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!returnTo.current) return;
+    const frame = requestAnimationFrame(() => {
+      returnTo.current?.focus({ preventScroll: true });
+      returnTo.current?.scrollIntoView({ block: "center" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
   // Telefonda açılan dersin içeriği ekranın altında kalabilir (üstteki açık
   // ders kapanınca sayfa da kayar). Açılan başlığı görünür alana getir; odağı
   // açma düğmesinde bırak.
@@ -205,32 +222,40 @@ export function Courses({
                   )}
                   {!!ready.length && (
                     <div className="ready-topic-list">
-                      <h3>
-                        {t(
-                          mode === "theory"
-                            ? "readyNarratives"
-                            : "readyQuestionSets",
-                        )}
-                      </h3>
+                      <h3>{t(workshopsOnly ? "workshopsOnly" : mode === "theory" ? "readyNarratives" : "readyQuestionSets")}</h3>
                       {ready.map((lesson) => (
-                        <button
-                          className="ready-topic"
-                          data-lesson-id={lesson.id}
-                          key={lesson.id}
-                          onClick={() => start(lesson)}
-                        >
-                          <span>
-                            {l(lesson.title)}
-                            <small>
-                              {mode === "theory"
-                                ? `${lessonGuides.get(lesson.id)?.minutes ?? lesson.minutes} ${t("minutes")}`
-                                : `${lesson.questions.length} ${isSourceQuestionLesson(lesson.id) ? "kaynak sorusu" : t("originalQuestions")}`}
-                              {mode === "theory" && workshopTitles[lesson.id]?.length > 0 &&
-                                ` · ${workshopTitles[lesson.id].length} ${t("workshopCount")}`}
-                            </small>
-                          </span>
-                          <ArrowRight size={18} />
-                        </button>
+                        <Fragment key={lesson.id}>
+                          <button
+                            className={workshopsOnly ? "ready-topic has-workshops" : "ready-topic"}
+                            data-lesson-id={lesson.id}
+                            ref={back?.lessonId === lesson.id ? returnTo : undefined}
+                            onClick={() => { remember(lesson.id); start(lesson); }}
+                          >
+                            <span>
+                              {l(lesson.title)}
+                              <small>
+                                {mode === "theory"
+                                  ? `${lessonGuides.get(lesson.id)?.minutes ?? lesson.minutes} ${t("minutes")}`
+                                  : `${lesson.questions.length} ${isSourceQuestionLesson(lesson.id) ? "kaynak sorusu" : t("originalQuestions")}`}
+                                {mode === "theory" && workshopTitles[lesson.id]?.length > 0 &&
+                                  ` · ${workshopTitles[lesson.id].length} ${t("workshopCount")}`}
+                              </small>
+                            </span>
+                            <ArrowRight size={18} />
+                          </button>
+                          {workshopsOnly && (
+                            <div className="course-workshops">
+                              {workshopTitles[lesson.id].map(title => (
+                                <a key={title}
+                                  href={`#/lesson?id=${encodeURIComponent(lesson.id)}&workshop=${encodeURIComponent(title)}`}
+                                  onClick={() => remember(lesson.id)}>
+                                  {title}
+                                  <ArrowRight size={16} aria-hidden="true" />
+                                </a>
+                              ))}
+                            </div>
+                          )}
+                        </Fragment>
                       ))}
                     </div>
                   )}

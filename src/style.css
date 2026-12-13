@@ -2366,7 +2366,8 @@ progress::-moz-progress-bar {
     padding: 1rem;
     gap: 1rem;
     transform: translateX(-100%);
-    width: min(18rem, calc(100vw - 1rem));
+    padding-inline: min(1rem, 4vw);
+    width: min(18rem, calc(100vw - 12px));
     transition: transform var(--dur-base) var(--ease-out);
     border-inline-end: 1px solid var(--border);
   }
@@ -2390,14 +2391,20 @@ progress::-moz-progress-bar {
     margin-inline-start: auto;
   }
   .sidebar nav {
+    container-type: inline-size;
     flex-direction: column;
     flex-wrap: nowrap;
   }
   .nav-item {
     justify-content: start;
-    gap: 0.8rem;
-    padding: 0.65rem 0.8rem;
+    gap: min(0.8rem, 3vw);
+    padding: 0.65rem min(0.8rem, 3vw);
     width: 100%;
+  }
+  @container (width < 10em) {
+    .sidebar nav .nav-item svg {
+      display: none;
+    }
   }
   .sidebar-bottom {
     margin: auto 0 0;
@@ -2828,6 +2835,29 @@ progress::-moz-progress-bar {
   display: block;
   color: var(--muted);
   margin-top: 0.25rem;
+}
+.ready-topic.has-workshops {
+  border-bottom: 0;
+  padding-bottom: 0.2rem;
+}
+.course-workshops {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.course-workshops a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  gap: 0.6rem;
+  overflow-wrap: anywhere;
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  font-size: 0.94em;
+  font-weight: 600;
+}
+.course-workshops svg {
+  flex: none;
 }
 .shared-course-links ul {
   list-style: none;

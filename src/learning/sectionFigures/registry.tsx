@@ -496,6 +496,12 @@ import MorphemeStripFigure from "../MorphemeStripFigure";
 import { fableTitle } from "../fableLinks";
 import FableLinksFigure from "../FableLinksFigure";
 import { kiteTitle } from "../kiteVoice";
+import { commaRailTitle } from "../commaRail";
+import CommaRailFigure from "../CommaRailFigure";
+import SpellingPaletteFigure from "../SpellingPaletteFigure";
+import { spellingPaletteTitle } from "../spellingPalette";
+import LedgerEvidenceFigure from "../LedgerEvidenceFigure";
+import { ledgerLessonId, ledgerTitle } from "../ledgerEvidence";
 import KiteVoiceFigure from "../KiteVoiceFigure";
 import { gardenTitle } from "../gardenScope";
 import GardenScopeFigure from "../GardenScopeFigure";
@@ -1158,6 +1164,8 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
   "edat-baglac-unlem": { [fableTitle]: FableLinksFigure },
   "fiilde-cati": { [kiteTitle]: KiteVoiceFigure },
+  "noktalama-isaretleri": { [commaRailTitle]: CommaRailFigure },
+  "yazim-kurallari": { [spellingPaletteTitle]: SpellingPaletteFigure },
   "fiiller": { [verbDialTitle]: VerbDialFigure },
   "ek-fiil": { [curtainCopulaTitle]: CurtainCopulaFigure },
   "fiilimsiler": { [curtainVerbalTitle]: CurtainVerbalFigure },
@@ -1174,6 +1182,7 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
 };
 
 export const sectionInteractiveTables: InteractiveSections = {
+  [ledgerLessonId]: { [ledgerTitle]: LedgerEvidenceFigure },
   "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },

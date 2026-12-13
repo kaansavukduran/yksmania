@@ -305,3 +305,17 @@ Dört ders ve karşılık gelen kağıtlar çevrimdışı sınandı. İçerik de
 | [TYT-TUR-19](anatomy/tyt-tur-19.md) | `anlatim-bozukluklari`, detail-265 | Sulama kaydını değiştirmeden “sadece” sözcüğünü kişiyle ya da çiçekle ilişkilendir. |
 
 13 Aralık 2026 yerel denetimi. İçerik denetimi, dokuz dosyada 4.283 test, ilerleme üretimi ve dört çevrimdışı Chromium senaryosu geçti. Üç ders ve çözümlü kağıt aynı modelleri kullanıyor. 320, 375, 430 ve 1360 pikselde 12 ölçümde yatay taşma görülmedi. Çevrimdışı paket 584 varlık, 80.521.178 bayt. CI ve iki canlı yayını ayrıca doğrula.
+
+### Yazım, noktalama ve veri okuma · 0.1115.6 adayı
+
+| Konu | Derste ve kağıtta | Deneme |
+| --- | --- | --- |
+| [TYT-TUR-20](anatomy/tyt-tur-20.md) | `yazim-kurallari`, detail-263 | Daldaki çiçekle kumaşın rengini karşılaştır. Ayrı ve bitişik yazımın gerekçesini bul. |
+| [TYT-TUR-21](anatomy/tyt-tur-21.md) | `noktalama-isaretleri`, detail-264 | Virgülü taşı. İşi yapan kişi ve söz grupları nasıl değişiyor? |
+| [TYT-TUR-22](anatomy/tyt-tur-22.md) | `metin-tablo-gorsel-yorumlama`, detail-282 | Gazetedeki iddiaya karşılık gelen iki hücreyi seç. Veri eksikliğiyle sıfırı ayır. |
+
+Konu Anlatımı → Atölyeli konular → “davulcuya” yolunda ders başlığı dersi, altındaki bağlantı doğrudan atölyeyi açar. Geri döndüğünde sınav, arama, açık ders ve klavye odağı korunur. Atölye bağlantısını açmak son okunan sayfayı değiştirmez. Büyük yazıda menü sözcüklerini bölen iç boşluk ve dar ekranda tek başına satıra düşen ok düzeltildi. Tablo etkinliğinde 270 piksele sığmayan 295 piksellik seçim kutusu yerini satıra uyabilen üç düğmeye bıraktı.
+
+13 Aralık 2026 üretim derlemesinde 584 çevrimdışı varlık, 80.547.404 bayt. İçerik ve tip denetimleri, dokuz dosyada 4.277 test ve 15 Chromium senaryosu geçti. 320 pikselde %200 arayüz ve %150 yazıyla menüde bölünen sözcük kalmadı. Üç yeni atölye 320, 375, 430 ve 1360 pikselde yatay taşma olmadan açıldı.
+
+[Atölye çizelgesi](anatomy/atolyeler.csv) her kayıtta ders, etkinlik ve kağıt adresini birlikte verir. 29 dersin 30 bağlantısından 25’i TYT Türkçededir. İki ders aynı çalışmayı paylaşır. TYT-TUR-01 ile TYT-TUR-22 arasındaki her başlığın bir etkinliği var. Bütün kazanımların, PDF sayfalarının ve yayınların tamamı için ayrı kanıt gerekir. Önceki ekran ölçümleri tarihsel olarak korunur.

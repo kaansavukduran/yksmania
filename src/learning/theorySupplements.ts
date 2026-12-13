@@ -6,6 +6,8 @@ import { ferrySentenceSupplement } from "./ferrySentence";
 import { passageLayersSupplement } from "./passageLayers";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
+import { spellingPaletteSupplement } from "./spellingPalette";
+import { ledgerLessonId, ledgerSupplement } from "./ledgerEvidence";
 import { verbDialSupplement } from "./verbDial";
 import { nounPhraseSupplement, adjectivePhraseSupplement } from "./phraseWorkshop";
 import { lensRailTitle } from "./lensRail";
@@ -428,6 +430,7 @@ import { curtainCopulaSupplement, curtainVerbalSupplement } from "./curtainGramm
 import { depth226Supplements } from "./depth226";
 import { morphemeSupplement } from "./morphemeStrip";
 import { fableSupplement } from "./fableLinks";
+import { commaSupplement } from "./commaRail";
 import { kiteSupplement } from "./kiteVoice";
 import { gardenSupplement } from "./gardenScope";
 import { supportSupplement } from "./supportClips";
@@ -1740,6 +1743,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement, sentenceGroupsSupplement],
   ...depth227Supplements,
   "fiiller": [verbDialSupplement],
+  "yazim-kurallari": [spellingPaletteSupplement],
+  [ledgerLessonId]: [ledgerSupplement],
   "isimler-isim-tamlamasi": [nounPhraseSupplement],
   "sifatlar": [adjectivePhraseSupplement],
   "yardimci-dusunce": [...depth227Supplements["yardimci-dusunce"], supportSupplement],
@@ -1751,6 +1756,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "edat-baglac-unlem": [fableSupplement],
   "fiilde-cati": [kiteSupplement],
   "anlatim-bozukluklari": [gardenSupplement],
+  "noktalama-isaretleri": [commaSupplement],
   "paragrafta-konu": [headlineSupplement],
   "paragrafta-anlatim-bicimleri": [...depth229Supplements["paragrafta-anlatim-bicimleri"], passageLayersSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],

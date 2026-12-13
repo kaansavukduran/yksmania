@@ -177,9 +177,11 @@ export function GuidedReading({
   tools,
   endSlot,
   onAtEndChange,
+  workshop,
   notices = [],
 }: {
   guide: LessonGuide;
+  workshop?: string;
   recallSupplement?: ReactNode;
   sectionActivity?: { title: string; content: ReactNode };
   /** Okuma biçimini Theory tutar; verilmezse bileşen kendi durumunu kullanır. */
@@ -203,6 +205,7 @@ export function GuidedReading({
     sectionCount: 0,
   });
   const stages = guide.sections.length + 2;
+  const workshops = workshopPages(guide);
   const step = resolveGuideStep(
     guide.id,
     journey.step,
@@ -228,7 +231,10 @@ export function GuidedReading({
   // The page position belongs to one guide. Theory remounts this reader per
   // lesson; the id check also keeps a reused instance from carrying one
   // lesson's page number into another.
-  const [position, setPosition] = useState({ id: guide.id, page: step });
+  // A shared workshop link is a temporary view. Only an explicit page
+  // turn may replace the student's saved place in the lesson.
+  const entry = workshops.find(item => item.title === workshop)?.index ?? step;
+  const [position, setPosition] = useState({ id: guide.id, page: entry });
   const current = position.id === guide.id ? position.page : step;
   const setCurrent = (page: number) =>
     setPosition((cur) =>
@@ -272,7 +278,7 @@ export function GuidedReading({
   }, [atEnd, onAtEndChange]);
   // A page opened or turned stays aligned (even while lazy figures load)
   // until the learner scrolls, touches or clicks.
-  const pinned = useRef<number | null>(step > 0 ? step : null);
+  const pinned = useRef<number | null>(entry > 0 ? entry : null);
   function setJourney(changes: Partial<typeof journey>) {
     persistJourney({
       ...changes,
@@ -304,7 +310,7 @@ export function GuidedReading({
   // Reopen the last turned page without moving keyboard focus, and keep the
   // pinned page aligned while content above it finishes loading.
   useEffect(() => {
-    pinned.current = step > 0 ? step : null;
+    pinned.current = entry > 0 ? entry : null;
     const align = () => {
       if (pinned.current === null) return;
       document.getElementById(pageId(pinned.current))?.scrollIntoView({ block: "start" });
@@ -384,7 +390,6 @@ export function GuidedReading({
         ? "Birlikte çöz"
         : "Bakmadan hatırla";
 
-  const workshops = workshopPages(guide);
   const workshopNav = workshops.length > 0 && (
     <details className="workshop-nav">
       <summary>{workshops.length === 1 ? "Atölye" : `Atölyeler (${workshops.length})`}</summary>

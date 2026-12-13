@@ -1,6 +1,7 @@
 import { morphemeSupplement } from "../src/learning/morphemeStrip";
 import { questionRoleSupplement } from "../src/learning/questionRole";
 import { fableSupplement } from "../src/learning/fableLinks";
+import { commaSupplement } from "../src/learning/commaRail";
 import { kiteSupplement } from "../src/learning/kiteVoice";
 import { gardenSupplement } from "../src/learning/gardenScope";
 import { headlineSupplement } from "../src/learning/headlineFrame";
@@ -8,6 +9,7 @@ import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { sensePairsSupplement } from "../src/learning/sensePairs";
 import { wordContextSupplement } from "../src/learning/wordContext";
+import { spellingPaletteSupplement } from "../src/learning/spellingPalette";
 import { verbDialSupplement } from "../src/learning/verbDial";
 import { nounPhraseSupplement, adjectivePhraseSupplement } from "../src/learning/phraseWorkshop";
 import { studyGuide } from "../src/learning/guides";
@@ -46,6 +48,10 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
     expectedSections.push({ title: gardenSupplement.title, text: [gardenSupplement.summary] });
     expect(sheet.sections.at(-1)?.figureTitle).toBe(gardenSupplement.figureTitle);
   }
+  if (topicId === "detail-264") {
+    expectedSections.push({ title: commaSupplement.title, text: [commaSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(commaSupplement.figureTitle);
+  }
   if (topicId === "detail-266") {
     expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });
     expectedSections.push({ title: sensePairsSupplement.title, text: [sensePairsSupplement.summary] });
@@ -56,6 +62,10 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
     const workshop = topicId === "detail-252" ? nounPhraseSupplement : adjectivePhraseSupplement;
     expectedSections.push({ title: workshop.title, text: [workshop.summary] });
     expect(sheet.sections.at(-1)?.figureTitle).toBe(workshop.figureTitle);
+  }
+  if (topicId === "detail-263") {
+    expectedSections.push({ title: spellingPaletteSupplement.title, text: [spellingPaletteSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(spellingPaletteSupplement.figureTitle);
   }
   if (topicId === "detail-281") {
     expectedSections.push({ title: headlineSupplement.title, text: [headlineSupplement.summary] });

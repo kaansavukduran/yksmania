@@ -654,6 +654,7 @@ export default function App() {
           ) : path === "/lesson" ? (
             <Theory
               id={new URLSearchParams(route.split("?")[1]).get("id") ?? ""}
+              workshop={new URLSearchParams(route.split("?")[1]).get("workshop") ?? undefined}
               practice={(l) => {
                 void start(l, undefined, true);
               }}
