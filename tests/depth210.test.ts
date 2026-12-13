@@ -1,3 +1,5 @@
+import { hydrogenRulerSupplement } from "../src/learning/hydrogenRuler";
+import { labelMatchNote } from "../src/learning/labelMatch";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -27,11 +29,15 @@ describe("TYT Kimya depth 0.210.0", () => {
       expect(sectionFigureGuideIds, id).toContain(id);
       const raw = lessonGuides.get(id)!;
       const shown = studyGuide(id)!;
+      const workshop = id === "atom-modelleri" ? hydrogenRulerSupplement : id === "kimya-guvenlik" ? labelMatchNote : undefined;
+      const later = workshop ? [workshop.title] : [];
+      const orderedExamples = [...examples, ...(workshop?.examples ?? [])];
+      expect(shown.sections.slice(-1 - later.length).map(s => s.title)).toEqual([added.title, ...later]);
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const last = shown.sections.at(-1)!;
+      const last = shown.sections.at(-1 - later.length)!;
       expect(last.title).toBe(added.title);
       expect(last.figureTitle).toBe(added.title);
       expect(added.figureTitle).toBe(added.title);
@@ -39,22 +45,21 @@ describe("TYT Kimya depth 0.210.0", () => {
       expect(last.table?.layout).toBe("table");
       expect(last.table!.rows.length).toBeGreaterThan(3);
       expect(last.table!.rows.every((row) => row.length === last.table!.headers.length)).toBe(true);
-      expect(shown.examples.slice(-2)).toEqual(examples);
+      expect(shown.examples.slice(-orderedExamples.length)).toEqual(orderedExamples);
       // Display-only copy revisions may reword raw steps; identity and order stay.
       expect(shown.examples.slice(0, raw.examples.length).map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
       expect(shown.examples).toHaveLength(raw.examples.length + (theorySupplements[id] ?? []).reduce((n, s) => n + (s.examples?.length ?? 0), 0));
-      // Earlier supplements of the lesson stay; the new one is last.
-      expect(theorySupplements[id]!.at(-1)).toBe(added);
+      expect(theorySupplements[id]!.at(-1 - later.length)).toBe(added);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      const sheetSection = sheet.sections.at(-1)!;
+      const sheetSection = sheet.sections.at(-1 - later.length)!;
       expect(sheetSection.title).toBe(added.title);
       expect(sheetSection.table).toBe(last.table);
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheetText(sheet)).toContain(added.table.rows[0][0]);
-      expect(sheet.examples.slice(-2).map(({ title }) => title)).toEqual(examples.map(({ title }) => title));
-      expect(sheet.cautions.slice(-2)).toEqual(examples.map(({ pitfall }) => pitfall));
+      expect(sheet.examples.slice(-orderedExamples.length).map(({ title }) => title)).toEqual(orderedExamples.map(({ title }) => title));
+      expect(sheet.cautions.slice(-orderedExamples.length)).toEqual(orderedExamples.map(({ pitfall }) => pitfall));
       for (const example of examples) {
         expect(example.steps.length).toBeGreaterThanOrEqual(3);
         for (const field of [example.title, example.prompt, example.strategy, example.answer, example.check, example.pitfall]) expect(field.trim().length).toBeGreaterThan(10);

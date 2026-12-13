@@ -1,0 +1,7 @@
+# TYT-FIZ-11 · Elektrik akımı, direnç ve devreler
+
+Elektrik akımı dersinde **Aynı iki direnci yeniden bağlayınca ölçü aleti ne gösterir?** bölümünü aç. Deney panosunda 4,5 V ideal pil kutusu ve 150 Ω ile 300 Ω’luk iki direnç bulunur. Seri veya paralel bağlantıyı seç. Ampermetreyi seçtiğinde alet, istediğin koldaki iletkenin arasına girer. Voltmetreyi seçtiğinde ölçüm uçları kaynak veya direnç uçlarına bağlanır. Devreyi değiştirirken seçtiğin alet ve ölçüm yeri korunur. [Ders](https://kaansavukduran.github.io/yksmania/#/lesson?id=elektrik-akimi)
+
+Seri devrede ana akım ve iki direncin akımı 10 mA’dır. Direnç uçlarında 1,5 V ve 3 V ölçülür. Paralel devrede her iki direncin gerilimi 4,5 V’tur. 150 Ω kolundaki 30 mA ile 300 Ω kolundaki 15 mA, ana kolda 45 mA olur. Kaynağın iç direnci ve tellerin direnci ihmal edilmiştir. Kopya Kağıdı iki farklı alet bağlantısını çizer ve her iki devrenin altı akım/gerilim okumasını da verir. [Kopya Kağıdı](https://kaansavukduran.github.io/yksmania/#/cheatsheets?topic=detail-123)
+
+TTKB 2026 YKS Fizik programının 162. sayfasındaki 10.1.2.1(a–c) ampermetre ve voltmetrenin direnç özellikleri ile görevlerini, basit devrelerde Ohm yasasını ve eşdeğer direnç, akım, potansiyel fark hesaplarını kapsar. Özgün ölçüm düzeni aynı iki direncin bağlantı biçimini değiştirerek bu ilişkileri karşılaştırır. [TTKB 2026, s. 162](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=162)

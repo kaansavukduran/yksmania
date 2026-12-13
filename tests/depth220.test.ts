@@ -12,6 +12,7 @@ import { depthFigures220 } from "../src/learning/sectionFigures/depthFigures220"
 import { PAULING_EN209 } from "../src/learning/depth209";
 import { ionicTransferSupplement } from "../src/learning/mebiIonicLewisTransfer";
 import { naclCellSupplement } from "../src/learning/mebiNaClCell";
+import { pairLoupeSupplement } from "../src/learning/pairLoupe";
 import { mebiIonicNameSupplements } from "../src/learning/mebiIonicNames";
 import type { WorkedExample } from "../src/learning/guides/types";
 import {
@@ -31,6 +32,7 @@ const lessons220 = {
 const laterSourceAdditions: Partial<Record<string, readonly { title: string; examples?: readonly WorkedExample[] }[]>> = {
   "iyonik-bag-ve-guclu-etkilesimler": [ionicTransferSupplement, naclCellSupplement],
   "iyonik-bilesik-adlandirma": mebiIonicNameSupplements,
+  "zayif-etkilesimler": [pairLoupeSupplement],
   "kovalent-adlandirma-metalik-bag": [covalentPrefixSupplement, mebiCovalentNamesSupplement],
   "hidrojen-bagi": [hydrideBoilingSupplement, hydrogenDonorSupplement],
 };

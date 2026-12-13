@@ -1,0 +1,11 @@
+.atom-rows { margin: 1em auto; min-inline-size: 0; max-inline-size: 36rem; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.atom-rows figcaption { font-weight: 700; }
+.atom-rows p { margin-block: .5em; }
+.atom-rows fieldset { margin: .5em 0; min-inline-size: 0; padding: 0; border: 0; }
+.atom-rows legend { max-inline-size: 100%; padding: 0; }
+.atom-rows fieldset div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6em), 1fr)); gap: .45em; }
+.atom-rows label { display: grid; gap: .2em; min-width: 0; }
+.atom-rows :is(select,button) { min-height: 44px; min-width: 0; max-width: 100%; white-space: normal; }
+.atom-rows button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.atom-rows svg { display: block; width: 100%; max-width: 31rem; height: auto; margin: .6em auto; }
+@media print { .atom-rows svg { max-width: 10cm; print-color-adjust: exact; } }

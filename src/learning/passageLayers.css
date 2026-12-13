@@ -1,0 +1,24 @@
+.passage-layers { min-width: 0; max-width: 46rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.passage-layers figcaption { font-weight: 700; }
+.passage-layers fieldset { min-inline-size: 0; margin: .85rem 0; border: 0; padding: 0; }
+.passage-layers legend { margin-block-end: .45em; padding: 0; font-weight: 650; }
+.passage-layers .passage-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.passage-layers button { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: start; }
+.passage-layers button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; text-underline-offset: .18em; }
+.passage-layers .passage-lines { display: grid; gap: .35em; }
+.passage-layers .passage-lines button {
+  display: grid;
+  grid-template-columns: 1.25em minmax(0, 1fr);
+  align-items: baseline;
+  line-height: 1.55;
+  padding: .45em .6em;
+  font: inherit;
+}
+.passage-layers .passage-lines button span { font-weight: 700; }
+.passage-layers .passage-reader { display: block; width: min(100%, 32rem); height: auto; margin: 1rem auto; }
+.passage-layers .passage-example { break-inside: avoid; margin-block: 1.4rem; }
+.passage-layers mark { color: inherit; background: transparent; text-decoration: underline; text-underline-offset: .2em; font-weight: 650; }
+@media (max-width: 440px) {
+  .passage-layers .passage-lines button { display: block; padding-inline: .3em; }
+  .passage-layers .passage-lines button span { margin-inline-end: .5em; }
+}
