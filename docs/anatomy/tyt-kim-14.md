@@ -1,0 +1,13 @@
+# TYT-KIM-14 · Derişim ifadeleri
+
+[Çözeltilerde derişim dersi](#/lesson?id=cozelti-derisimi) · [Kopya Kağıdı](#/cheatsheets?topic=detail-185)
+
+**İki çözeltide aynı 30 mL etanol.** Her iki hazırlamada başlangıçta aynı sıcaklıkta 30 mL saf etanol ölçülür. Homojen çözeltinin son hacmi su eklenerek işaretine tamamlanır. A her zaman 100 mL, B ise 75–300 mL aralığında seçilen hacimdedir. Dereceli kaplar aynı ölçeği kullanır. Eşit kesitte hacim, sıvı yüksekliğiyle orantılıdır. Renk iki çözeltide de yalnızca sıvı sınırını okunur kılar. Çözünen miktarını göstermek için renk kullanılmaz.
+
+**Öğrencinin deneyi.** B için seçilen hacim, başka bir hazırlamayı gösterir. Çözeltiden sıvı çekildiği veya yalnız suyun buharlaştırıldığı varsayılmaz. Karşılaştırma açıldığında her kaptan alınabilecek homojen 25 mL’lik bir örneğin içerdiği saf etanol eşdeğeri ayrı bir ölçekte gösterilir. Bu varsayımsal örnek hesabından sonra kaptaki hacim değişmez. Buharlaşma ve madde kaybı yoktur. Paydada son çözelti hacmi kullanılır. Başlangıçtaki saf etanolle eklenen su hacimleri doğrudan toplanmaz.
+
+**Çözümlü örnek.** A ve B kaplarında sırasıyla 100 ve 150 mL son çözelti vardır. Hacimce etanol yüzdeleri %30 ve %20’dir. Eşit 25 mL örnekler için saf etanol eşdeğerleri 7,5 ve 5 mL olur. İki kaptaki toplam etanol miktarı hâlâ eşittir. Aktarım etkinliği, öğrencinin farklı bir etikete uygun son hacmi kendisinin seçmesini ve kontrol etmesini ister.
+
+TTKB 2026 belgesinin fiziksel ve basılı 190. sayfası metin ile sayfa görüntüsünden okundu. 10.2.1.3 maddesinde günlük sulu çözeltiler, hacimce yüzde derişim, çözelti hazırlama ve simülasyon birlikte yer alır. OpenStax Chemistry 2e’de hacimce yüzde tanımı ve etanol içeren çözeltinin hesabı kontrol edildi. Önceki hacimce yüzde tablosu, kütlece yüzde gösterimi ve molar seyreltme örnekleri korunur. Bu atölye iki eşit çözünen miktarını ve iki eşit çözelti örneğini yan yana okumayı çalıştırır. [TTKB 2026, s. 190](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=190) · [OpenStax Chemistry 2e, §3.4](https://openstax.org/books/chemistry-2e/pages/3-4-other-units-for-solution-concentrations)
+
+Dört birim testi 10 son hacimde etanolün korunmasını, 25 mL örneğin hesabını, her iki ölçekteki işaretleri ve çözümlü kâğıdı denetler. Chromium’da 320, 375 ve 1280 px genişlikte onar ayarın iki çizimi incelendi. 60 SVG yerleşim kontrolünde sorun görülmedi. Klavye, hedef geri bildirimi, çevrimdışı ders ve kâğıt, öğrenme kaydı ve XP için normal tarayıcı akışı ayrı testtedir. [Birim testleri](../../tests/dilution-cylinder.test.ts) · [Çevrimdışı dersten Kopya Kağıdı’na](../../tests/e2e/dilution-cylinder.spec.ts)

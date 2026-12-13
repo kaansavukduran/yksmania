@@ -1,0 +1,15 @@
+.living-pairs { max-inline-size: 48rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.living-pairs :is(legend, figcaption) { padding: 0; margin-block-end: .55em; font-weight: 700; max-inline-size: 100%; }
+.living-pairs fieldset { display: flex; flex-wrap: wrap; gap: .4em; min-inline-size: 0; padding: 0; margin: 0 0 .75em; border: 0; }
+.living-pairs button { min-block-size: 44px; min-inline-size: min(44px, 100%); max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.living-pairs button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.living-pairs p { margin-block: .55em; }
+.living-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); align-items: start; gap: .85em; margin-block-end: .8em; }
+.living-pair > div { min-inline-size: 0; break-inside: avoid; }
+.living-pairs svg { display: block; width: 100%; height: auto; margin: .4em auto; max-width: 24rem; }
+.living-transfer { border-block-start: 1px dashed currentColor; padding-block-start: 1em; margin-block-start: 1em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .living-pairs[data-mode="lesson"] [data-after] { animation: reveal-pair .2s ease-out; }
+  @keyframes reveal-pair { from { opacity: .25; transform: translateX(-4px); } to { opacity: 1; transform: translateX(0); } }
+}
+@media print { .living-pairs svg { max-width: 8cm; print-color-adjust: exact; } }

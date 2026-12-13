@@ -35,6 +35,7 @@ type SingleSourceQuestionFigureSpec = FigureDescription &
         kind: "geometry";
         viewBox: readonly [number, number, number, number];
         grid?: { from: Coordinate; to: Coordinate; cell: number };
+        shaded?: readonly (readonly Coordinate[])[];
         segments?: readonly {
           from: Coordinate;
           to: Coordinate;
@@ -285,6 +286,7 @@ function geometryIsFinite(
       (finitePoint(figure.grid.from) && finitePoint(figure.grid.to) &&
         figure.grid.to[0] > figure.grid.from[0] && figure.grid.to[1] > figure.grid.from[1] &&
         Number.isFinite(figure.grid.cell) && figure.grid.cell > 0)) &&
+    (figure.shaded ?? []).every((region) => region.length >= 3 && region.every(finitePoint)) &&
     (figure.segments ?? []).every(
       (line) => finitePoint(line.from) && finitePoint(line.to),
     ) &&
@@ -389,6 +391,10 @@ export function SourceQuestionFigure({
               />
             </>
           )}
+          {figure.shaded?.map((region, i) => (
+            <polygon key={i} points={region.map(point => point.join(",")).join(" ")}
+              fill="var(--accent)" fillOpacity={0.21} />
+          ))}
           {(figure.segments ?? []).map((line, i) => (
             <line
               key={`line-${i}`}

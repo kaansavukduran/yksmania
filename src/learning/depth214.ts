@@ -1,3 +1,4 @@
+import { prismDialSupplement } from "./prismDial";
 import { expansionWorkedSupplement, magnetWorkedSupplement } from "./foundationPhysicsWorkedExamples";
 import type { GuideSection, WorkedExample } from "./guides/types";
 import { lightColorMixTitle, paintColorMixExample, paintColorMixSection } from "./mebiColorMix";
@@ -679,7 +680,7 @@ export const depth214Supplements = {
     summary: "İlk filtrenin bıraktığı şeritleri ikinci filtrenin girişine yaz. Macenta → mavi düzeneğinde son çıkış mavi, sarı → macenta düzeneğinde kırmızıdır. İkinci filtreye gelmeyen şerit tekrar oluşmaz.",
     appendSection: true as const,
     examples: [serialFilterExample],
-  }, filterSupplement214],
+  }, filterSupplement214, prismDialSupplement],
   "miknatislar-ve-manyetik-alan": [magnetSupplement214, magnetWorkedSupplement],
   genlesme: [expansionSupplement214, expansionWorkedSupplement],
 };

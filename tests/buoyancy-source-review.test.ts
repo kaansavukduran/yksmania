@@ -1,3 +1,4 @@
+import { overflowCatchSupplement } from "../src/learning/overflowCatch";
 import { expect, it } from "vitest";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { studyGuide } from "../src/learning/guides";
@@ -22,7 +23,7 @@ it("binds the same current source exercises and worked examples to both readers"
   ];
   expect(expectedExamples).toHaveLength(4);
   expect(expectedExamples.map(({ scopeNote }) => scopeNote)).toEqual(["Ek pratik", "Ek pratik", "Ek pratik", "Ek pratik"]);
-  const expectedOrder = [...expectedExamples, sailPressureExample];
+  const expectedOrder = [...expectedExamples, sailPressureExample, ...overflowCatchSupplement.examples];
   expect(guide.examples.slice(-expectedOrder.length)).toEqual(expectedOrder);
 
   const sheetExamples = sheet.examples.slice(-expectedOrder.length);

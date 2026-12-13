@@ -1,0 +1,26 @@
+.seed-trays {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.seed-trays figcaption, .seed-trays legend { font-weight: 650; }
+.seed-trays fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.seed-trays legend { padding: 0; max-width: 100%; }
+.seed-trays .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.seed-trays [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+
+.seed-trays svg { display: block; width: 100%; height: auto; max-width: 28rem; margin: .75rem auto; }
+.seed-trays label { display: block; }
+.seed-trays input[type="range"] { display: block; width: 100%; min-height: 44px; margin: 0; }
+.seed-trays p { margin: .5em 0; }
+.tray-reading { margin-top: .75em; break-inside: avoid; }

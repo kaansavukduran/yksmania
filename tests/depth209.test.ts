@@ -1,3 +1,4 @@
+import { ionizationGateSupplement } from "../src/learning/ionizationGate";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -44,8 +45,8 @@ describe("TYT Kimya periyodik sistem derinleştirmesi 0.209.0", () => {
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
-      const additionalSections = id === "iyonlasma-enerjisi" ? [ionizationSeriesTitle] : [];
-      const additionalExamples = id === "iyonlasma-enerjisi" ? [ionizationSourceExample] : [];
+      const additionalSections = id === "iyonlasma-enerjisi" ? [ionizationSeriesTitle, ionizationGateSupplement.title] : [];
+      const additionalExamples = id === "iyonlasma-enerjisi" ? [ionizationSourceExample, ...ionizationGateSupplement.examples] : [];
       const legacySection = shown.sections.length - 1 - additionalSections.length;
       const legacyExample = shown.examples.length - 2 - additionalExamples.length;
       const last = shown.sections[legacySection];
@@ -60,7 +61,7 @@ describe("TYT Kimya periyodik sistem derinleştirmesi 0.209.0", () => {
       expect(shown.examples.slice(0, legacyExample)).toEqual(revised.examples);
       expect(shown.sections.slice(0, legacySection)).toEqual(revised.sections);
       expect(shown.sections.slice(legacySection + 1).map(({ title }) => title)).toEqual(additionalSections);
-      if (additionalSections.length) expect(shown.sections.at(-1)?.table).toBe(ionizationSourceTable);
+      if (additionalSections.length) expect(shown.sections.at(-2)?.table).toBe(ionizationSourceTable);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
       expect(theorySupplements[id]![0]).toBe(added);
       expect(theorySupplements[id]!.map(({ title }) => title)).toEqual([added.title, ...additionalSections]);
@@ -74,7 +75,7 @@ describe("TYT Kimya periyodik sistem derinleştirmesi 0.209.0", () => {
       expect(sheetSection.text).toEqual([added.summary]);
       expect(sheetSection.figureTitle).toBe(added.figureTitle);
       expect(sheet.sections.slice(sheetSectionIndex + 1).map(({ title }) => title)).toEqual(additionalSections);
-      if (additionalSections.length) expect(sheet.sections.at(-1)?.table).toBe(ionizationSourceTable);
+      if (additionalSections.length) expect(sheet.sections.at(-2)?.table).toBe(ionizationSourceTable);
       expect(added.summary.length).toBeLessThan(330);
       const expectedExamples = [...examples, ...additionalExamples];
       expect(sheet.examples.slice(-expectedExamples.length).map(({ title }) => title)).toEqual(expectedExamples.map(({ title }) => title));

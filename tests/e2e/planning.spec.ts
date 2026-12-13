@@ -343,6 +343,24 @@ test("YKS-009 an open offline app replans across midnight and refreshes when ret
     "2026-11-14",
   );
 });
+test("Aion sits to the right of the Today message and looks back at it on phones", async ({ page }) => {
+  const row = page.locator(".today-pack .companion-row");
+  const actor = row.locator(".aion-sprite");
+  await expect(actor).toHaveAttribute("data-facing", "left");
+  await expect(actor).toHaveCSS("scale", "1");
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [320, 375, 414, 430, 560]) {
+    await page.setViewportSize({ width, height: 900 });
+    const mascot = (await actor.boundingBox())!;
+    const message = (await row.locator(".companion-talk").boundingBox())!;
+    const bounds = (await row.boundingBox())!;
+    expect(mascot.x).toBeGreaterThan(message.x + message.width);
+    expect(mascot.x + mascot.width).toBeLessThanOrEqual(bounds.x + bounds.width);
+    expect(mascot.y).toBeLessThan(message.y + message.height);
+    expect(mascot.y + mascot.height).toBeGreaterThan(message.y);
+  }
+});
+
 test("new plan, trees and dates stay usable at 320px and 200% UI / 150% text offline", async ({
   page,
   context,
@@ -366,6 +384,8 @@ test("new plan, trees and dates stay usable at 320px and 200% UI / 150% text off
     if (route === "Bugün") {
       const progress = await page.locator(".hero-progress-chip").boundingBox();
       const mascot = await page.locator(".hero .aion-sprite").boundingBox();
+      const message = await page.locator(".hero .companion-talk").boundingBox();
+      expect(mascot!.x).toBeGreaterThan(message!.x + message!.width);
       expect(progress!.y + progress!.height).toBeLessThanOrEqual(mascot!.y);
       const firstWordLines = await page.locator(".hero .primary span").evaluate((label) => {
         const range = document.createRange();

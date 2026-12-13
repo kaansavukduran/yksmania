@@ -1,0 +1,90 @@
+import { expect, test, type Locator } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { crateHoistTitle, curtainQuestion } from "../../src/learning/crateHoist";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("compares equal vertical work over three durations and reads the worked recording offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./" + workshopLink("enerji-ve-hareket", crateHoistTitle));
+  const scene = page.locator('.crate-hoist[data-mode="lesson"]');
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const audit = async (area: Locator) => {
+    expect(await area.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".crate-hoist", explore: false })).issues).toEqual([]);
+  };
+
+  const clock = scene.getByRole("slider", { name: "Geçen süre" });
+  const a = scene.locator('[data-crate="A"]');
+  const b = scene.locator('[data-crate="B"]');
+  await expect(button("2 s")).toHaveAttribute("aria-pressed", "true");
+  await expect(a).toHaveAttribute("transform", "translate(0 201)");
+  await expect(b).toHaveAttribute("transform", "translate(0 117)");
+  await expect(a).toHaveCSS("transition-duration", "0s");
+  await expect(scene).toContainText("A · 2 m · 120 J");
+  await expect(scene).not.toContainText("İpin ortalama gücü");
+  await clock.press("ArrowRight");
+  await expect(scene).toContainText("A · 3 m · 180 J");
+  await expect(b).toHaveAttribute("transform", "translate(0 117)");
+  await press("1 s ilerle");
+  await expect(a).toHaveAttribute("transform", "translate(0 117)");
+  await expect(scene).toContainText("240 J ÷ 2 s = 120 W");
+  await expect(scene).toContainText("B denemesinde ip aynı işi yarı sürede");
+  await expect(scene.locator("[data-second]")).toHaveCount(6);
+  await audit(scene);
+
+  await press("4 s");
+  await expect(button("4 s")).toHaveAttribute("aria-pressed", "true");
+  await expect(scene).toContainText("Süreler eşit.");
+  await press("8 s");
+  await expect(button("8 s")).toHaveAttribute("aria-pressed", "true");
+  await expect(scene).not.toContainText("Süreler eşit.");
+  await expect(b).toHaveAttribute("transform", "translate(0 201)");
+  await press("Başa dön");
+  await expect(a).toHaveAttribute("transform", "translate(0 285)");
+  await expect(b).toHaveAttribute("transform", "translate(0 285)");
+  await press("1 s ilerle");
+  await expect(scene).toContainText("B · 0,5 m · 30 J");
+  await press("Son kareye git");
+  await expect(scene).toContainText("240 J ÷ 8 s = 30 W");
+  await expect(scene).toContainText("A denemesinde ip aynı işi yarı sürede");
+  await expect(scene.locator("[data-second]")).toHaveCount(12);
+  await audit(scene);
+
+  const feedback = scene.getByRole("status");
+  const correct = curtainQuestion.options[curtainQuestion.correct];
+  await press(curtainQuestion.options[0].text);
+  await expect(feedback).toBeEmpty();
+  await press("Yanıtı kontrol et");
+  await expect(feedback).toContainText(curtainQuestion.options[0].why);
+  await press(correct.text);
+  await expect(feedback).toBeEmpty();
+  await expect(scene).not.toContainText(correct.why);
+  await press("Yanıtı kontrol et");
+  await expect(feedback).toContainText(correct.why);
+  await press(curtainQuestion.options[1].text);
+  await expect(feedback).toBeEmpty();
+
+  await page.goto("./#/cheatsheets?topic=detail-118");
+  const sheet = page.locator('.cheat-section .crate-hoist[data-mode="sheet"]');
+  await expect(sheet.getByRole("img")).toHaveCount(3);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(3);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("A · 2 m · 120 J");
+  await expect(sheet).toContainText("240 J ÷ 2 s = 120 W");
+  await expect(sheet).not.toContainText(correct.why);
+  await audit(sheet);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

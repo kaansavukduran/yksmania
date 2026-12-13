@@ -1,0 +1,94 @@
+import { expect, test, type Locator } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { overflowCatchTitle, probeQuestion } from "../../src/learning/overflowCatch";
+import { workshopLink } from "../../src/learning/player/workshops";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("keeps overflow on lifting the block, then compares both half-immersions offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./" + workshopLink("sivilarin-kaldirma-kuvveti", overflowCatchTitle));
+  const scene = page.locator('.overflow-catch[data-mode="lesson"]');
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const audit = async (area: Locator) => {
+    expect(await area.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".overflow-catch", explore: false })).issues).toEqual([]);
+  };
+  const depth = scene.getByRole("slider", { name: "Alt yüzün sudaki derinliği" });
+  const svg = scene.getByRole("img");
+  const level = svg.locator("[data-surface]");
+  const cup = svg.locator("[data-volume]");
+  const read = async (ml: number, lift: number, tension: number) => {
+    await expect(cup).toHaveAttribute("height", String(ml * .08));
+    await expect(scene).toContainText("Yan kap " + ml + " mL");
+    await expect(scene).toContainText("Kaldırma " + lift + " N");
+    await expect(scene).toContainText("Dinamometre " + tension + " N");
+  };
+
+  await expect(button("Yarıya kadar")).toHaveAttribute("aria-pressed", "true");
+  await expect(cup).toHaveCSS("transition-duration", "0s");
+  await read(500, 5, 11);
+  await expect(level).toHaveAttribute("y1", "170");
+  await press("Tam batır");
+  await expect(button("Tam batır")).toHaveAttribute("aria-pressed", "true");
+  await read(1000, 10, 6);
+  await expect(svg.locator("[data-pressure]")).toHaveCount(1);
+  await press("Daha derine");
+  await expect(svg.locator("[data-pressure]")).toHaveCount(2);
+  await expect(svg.locator("[data-block]")).toHaveAttribute("transform", "translate(76 202)");
+  await read(1000, 10, 6);
+  await audit(scene);
+  await press("Yarıya kadar");
+  await read(1000, 5, 11);
+  await expect(level).toHaveAttribute("y1", "180");
+  await expect(scene).toContainText("Taşan su yan kapta kaldı.");
+  await depth.press("ArrowLeft");
+  await expect(depth).toHaveAttribute("aria-valuetext", "4 cm");
+  await expect(button("Yarıya kadar")).toHaveAttribute("aria-pressed", "false");
+  await read(1000, 4, 12);
+  await press("Yüzeye getir");
+  await read(1000, 0, 16);
+  await expect(level).toHaveAttribute("y1", "190");
+  await press("Tam batır");
+  await read(1000, 10, 6);
+  await press("Kabı doldur ve başa dön");
+  await read(0, 0, 16);
+  await expect(level).toHaveAttribute("y1", "170");
+  await audit(scene);
+
+  const feedback = scene.getByRole("status");
+  const correct = probeQuestion.options[probeQuestion.correct];
+  await press(probeQuestion.options[0].text);
+  await expect(feedback).toBeEmpty();
+  await press("Yanıtı kontrol et");
+  await expect(feedback).toContainText(probeQuestion.options[0].why);
+  await press(correct.text);
+  await expect(feedback).toBeEmpty();
+  await expect(scene).not.toContainText(correct.why);
+  await press("Yanıtı kontrol et");
+  await expect(feedback).toContainText(correct.why);
+  await press(probeQuestion.options[2].text);
+  await expect(feedback).toBeEmpty();
+
+  await page.goto("./#/cheatsheets?topic=detail-126");
+  const sheet = page.locator('.cheat-section .overflow-catch[data-mode="sheet"]');
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("Yan kap 500 mL");
+  await expect(sheet).toContainText("Yan kap 1000 mL");
+  await expect(sheet).not.toContainText(correct.why);
+  await audit(sheet);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

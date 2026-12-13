@@ -1,0 +1,9 @@
+.pair-loupe { max-inline-size: 37rem; min-inline-size: 0; margin: 1em auto; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.pair-loupe :is(figcaption, legend) { max-inline-size: 100%; font-weight: 700; padding: 0; }
+.pair-loupe p { margin-block: .45em; }
+.pair-loupe fieldset { min-inline-size: 0; margin: .4em 0; border: 0; padding: 0; }
+.pair-loupe button { min-height: 44px; white-space: normal; max-width: 100%; margin: .25em .35em .25em 0; padding: .35em .6em; }
+.pair-loupe [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.pair-loupe svg { display: block; height: auto; width: 100%; max-width: 30rem; margin: .7em auto; }
+@media print { .pair-sample { break-inside: avoid; } .pair-loupe svg { max-width: 9cm; print-color-adjust: exact; } }
+.pair-loupe input[type="range"] { margin-inline: 0; width: 100%; min-height: 44px; display: block; }

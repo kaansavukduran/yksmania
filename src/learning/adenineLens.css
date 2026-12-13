@@ -1,0 +1,9 @@
+.adenine-lens { margin: 1em auto; min-width: 0; max-width: 34rem; overflow-wrap: anywhere; }
+.adenine-lens figcaption { font-weight: 700; }
+.adenine-lens p { margin-block: .55em; }
+.adenine-lens fieldset { margin: .45em 0; min-width: 0; border: 0; padding: 0; }
+.adenine-lens legend { max-width: 100%; padding: 0; }
+.adenine-lens button { min-height: 44px; max-width: 100%; white-space: normal; margin: .2em .3em .2em 0; padding: .4em .6em; }
+.adenine-lens [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.adenine-lens svg { width: 100%; max-width: 28rem; height: auto; display: block; margin: .6em auto; }
+@media print { .adenine-lens svg { max-width: 10cm; print-color-adjust: exact; } }

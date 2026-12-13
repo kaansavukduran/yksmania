@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
+import { passageLayersSupplement } from "../src/learning/passageLayers";
 import { paragraphLinkSupplement } from "../src/learning/paragraphLinks";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
@@ -71,7 +72,8 @@ describe("TYT Türkçe paragraf derinleştirmesi 0.229.0", () => {
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
       const revised = studyGuideWithSourceRevisions(id)!;
       const sectionIndex = revised.sections.length;
-      const later = id === "paragrafta-siralama" ? [paragraphLinkSupplement] : [];
+      const later = id === "paragrafta-siralama" ? [paragraphLinkSupplement]
+        : id === "paragrafta-anlatim-bicimleri" ? [passageLayersSupplement] : [];
       expect(shown.sections.slice(sectionIndex).map(({ title }) => title)).toEqual([added, ...later].map(({ title }) => title));
       const last = shown.sections[sectionIndex];
       expect(last.title).toBe(added.title);

@@ -1,0 +1,79 @@
+.visual-transfer,
+.story-help {
+  margin-block: 1rem;
+  padding-block: 0.65rem;
+  border-block: 1px solid var(--border);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.visual-transfer summary,
+.story-help button {
+  min-height: 44px;
+}
+.visual-transfer summary {
+  cursor: pointer;
+  color: var(--accent);
+  padding-block: 0.6rem;
+  font-weight: 650;
+}
+.visual-transfer input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--accent);
+}
+.visual-transfer output {
+  display: block;
+  font-weight: 700;
+}
+.story-help .story-controls {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.story-help button {
+  max-width: 100%;
+  white-space: normal;
+}
+.story-help .story-step {
+  padding: 0.7rem 0;
+}
+.story-help .story-step + .story-step {
+  border-top: 1px solid var(--border);
+}
+.story-help .story-step p {
+  margin-block: 0.3rem;
+}
+.story-help .story-counter {
+  color: var(--accent);
+  font-weight: 650;
+}
+.story-equation {
+  font-size: 1.25em;
+  line-height: 1.85;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.story-equation span {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.story-graphic {
+  display: block;
+  width: min(100%, 25rem);
+  margin-inline: auto;
+}
+.story-graphic text {
+  fill: currentColor;
+  font:
+    600 15px system-ui,
+    sans-serif;
+  text-anchor: middle;
+}
+.story-graphic .story-focus {
+  stroke: var(--accent);
+  stroke-width: 3;
+}

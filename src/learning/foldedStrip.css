@@ -1,0 +1,19 @@
+.folded-strip { margin: 1rem 0; min-width: 0; max-width: 42rem; overflow-wrap: anywhere; }
+.folded-strip svg { width: min(100%, 32rem); display: block; height: auto; margin: .8rem auto; }
+.folded-strip fieldset { min-inline-size: 0; border: 0; padding: 0; margin: .8rem 0; }
+.folded-strip figcaption, .folded-strip legend { padding: 0; font-weight: 700; }
+.folded-strip .strip-controls { display: flex; flex-wrap: wrap; gap: .4rem; margin-block: .6rem; }
+.folded-strip button { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: start; }
+.folded-strip button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .2em; box-shadow: inset 0 0 0 2px currentColor; }
+.folded-strip input[type="range"] { display: block; width: min(100%, 29rem); margin: .4rem auto; min-height: 44px; }
+.folded-strip .ribbon-task { border-block-start: 1px solid var(--border); margin-top: .9rem; }
+.folded-strip .paper-flap { transform: scaleX(-1); }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .folded-strip:has(.strip-controls) .paper-flap { animation: paper-half-fold .65s ease-in-out; }
+  :root[data-motion="on"] .folded-strip .decimal-pin { transition: transform .12s ease-out; }
+}
+@keyframes paper-half-fold {
+  from { transform: scaleX(1) skewY(0deg); }
+  50% { transform: scaleX(0) skewY(-16deg); }
+  to { transform: scaleX(-1) skewY(0deg); }
+}

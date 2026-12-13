@@ -1,3 +1,4 @@
+import { VisualTransfer } from "../learning/VisualTransfer";
 import { typeset } from "../domain/typeset";
 import { clarifiedQuestionView } from "../domain/questionPresentation";
 import { ChevronDown, Footprints, Lightbulb } from "lucide-react";
@@ -274,6 +275,7 @@ export function QuestionHelp({
       </h3>
       {answerLine}
       {guidance && Autopsy({ question, guidance, show, route })}
+      {sourcePresentation?.stepFigures && <VisualTransfer questionId={question.id} />}
     </section>
   );
 
