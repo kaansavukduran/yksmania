@@ -1,0 +1,9 @@
+.bond-window { min-inline-size: 0; max-inline-size: 45rem; margin: 1em 0; overflow-wrap: anywhere; }
+.bond-window :is(figcaption, legend) { font-weight: 700; margin-block-end: .35em; }
+.bond-window fieldset { display: flex; flex-wrap: wrap; gap: .4em; min-inline-size: 0; margin: .5em 0; border: 0; padding: 0; }
+.bond-window button { max-inline-size: 100%; min-block-size: 44px; white-space: normal; overflow-wrap: anywhere; }
+.bond-window [aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.bond-window svg { display: block; inline-size: min(100%, 29rem); block-size: auto; }
+.bond-window p { margin-block: .45em; }
+.bond-window-worked { max-inline-size: 36rem; border-block-start: 1px solid currentColor; padding-block: .65em; break-inside: avoid; }
+@media print { .bond-window svg { max-inline-size: 9cm; print-color-adjust: exact; } }

@@ -1,3 +1,15 @@
+import AdenineLensFigure from "../AdenineLensFigure";
+import { adenineLensTitle } from "../adenineLens";
+import BondWindowFigure from "../BondWindowFigure";
+import { bondWindowTitle } from "../bondWindow";
+import LightPairsFigure from "../LightPairsFigure";
+import { lightPairsTitle } from "../lightPairs";
+import LivingPairsFigure from "../LivingPairsFigure";
+import { livingPairsTitle } from "../livingPairs";
+import { CellWaterFigure, CellMineralFigure } from "../LeafCellRolesFigure";
+import { cellWaterTitle, cellMineralTitle } from "../leafCellRoles";
+import { ActivityCluesFigure, VitaminCluesFigure } from "../ActivityCluesFigure";
+import { activityCluesTitle, vitaminCluesTitle } from "../activityClues";
 import PhPaperFigure from "../PhPaperFigure";
 import { dailyPhTitle } from "../mebiIndicatorReadings";
 import AppleLabelFigure from "../AppleLabelFigure";
@@ -231,6 +243,14 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "nukleik-asitler": { [adenineLensTitle]: AdenineLensFigure },
+  "karbohidratlar": { [bondWindowTitle]: BondWindowFigure },
+  "bilimsel-yontem": { [lightPairsTitle]: LightPairsFigure },
+  "canli-ozellikleri": { [livingPairsTitle]: LivingPairsFigure },
+  "mineraller": { [cellMineralTitle]: CellMineralFigure },
+  "su-asit-baz-tuz": { [cellWaterTitle]: CellWaterFigure },
+  "vitaminler": { [vitaminCluesTitle]: VitaminCluesFigure },
+  "enzimler": { [activityCluesTitle]: ActivityCluesFigure },
   "asit-baz-tuz-ozellikleri": { [dailyPhTitle]: PhPaperFigure },
   "polimer-gida-ilac-yag": { [appleLabelTitle]: AppleLabelFigure },
   "koligatif-ayirma": { [grainSortTitle]: GrainSortFigure },

@@ -1,3 +1,9 @@
+import { adenineLensSupplement } from "./adenineLens";
+import { bondWindowSupplement } from "./bondWindow";
+import { lightPairsNote } from "./lightPairs";
+import { livingPairsSupplement } from "./livingPairs";
+import { cellWaterSupplement, cellMineralSupplement } from "./leafCellRoles";
+import { activityCluesSupplement, vitaminCluesSupplement } from "./activityClues";
 import { appleLabelSupplement } from "./appleLabel";
 import { grainSortNote } from "./grainSort";
 import { dilutionCylinderSupplement } from "./dilutionCylinder";
@@ -2274,7 +2280,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [earthquakeProtectionExample],
     summary: "Sarsıntıda çök, başını ve boynunu koruyarak kapan ve sağlam bir eşya varsa tutun. Tahliye için sarsıntının bitmesini bekle.",
   }, ...soundPitchSupplements, ...acousticObservationSupplements, seismicIntensitySupplement, signalGatesSupplement],
-  "enzimler": [enzymeTemperatureSupplement],
+  "enzimler": [enzymeTemperatureSupplement, activityCluesSupplement],
+  "vitaminler": [vitaminCluesSupplement],
+  "nukleik-asitler": [adenineLensSupplement],
   "kemosentez-enerji-karbon": [{
     title: "Elektron akışı ATP ve indirgeme gücü sağlar",
     figureTitle: "Elektron akışı ATP ve indirgeme gücü sağlar",
@@ -2873,7 +2881,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       layout: "table",
     },
     appendSection: true,
-  }],
+  }, bondWindowSupplement],
   "newton": [...forceClassificationSupplements, gravityPairSupplement, forceResultantSupplement, ...threeForcesSupplements, weightLatitudeSupplement, seatForcePairSupplement, frictionDirectionSupplement, {
     title: "Yatay ve düşey kuvvetleri ayrı topla",
     figureTitle: "Yatay ve düşey kuvvetleri ayrı topla",
@@ -2959,7 +2967,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "100 g ve 800 J için A 2 °C, B 4 °C ısınır. Hâl değişimi yoksa ΔT=Q/(m·c). Sıcaklık artışı ile verilen enerjiyi ayır.",
     appendSection: true,
-  }],
+  }, cellWaterSupplement],
   "dogrusal-hareket": [{
     title: "Hız sıfırı geçince alanı ayrı hesapla",
     figureTitle: "Hız sıfırı geçince alanı ayrı hesapla",
@@ -3015,7 +3023,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "5/10=%50 ve 0,8/1=%80. Ham miktarı daha az olanı seçmek yanlış sonuç verir. Karşılanan gereksinim en az olan X sınırlayıcıdır.",
     appendSection: true,
-  }],
+  }, cellMineralSupplement],
   "madde-ozkutle": [massBalanceSupplement, phaseParticleSupplement, volumeUnitSupplement, solidMeasuresSupplement, equalMassDensitySupplement, densityGraphsSupplement, oilAndWaterSupplement, mixtureDensitySupplement, ...densityObservationSupplements, ...densityMaterialSupplements, equalVolumeMetalsSupplement, supportScalingSupplement, ...supportObservationSupplements, ...surfaceObservationSupplements, surfaceForceSupplement, capillaryLevelsSupplement, wettingAngleSupplement, ...wettingObservationSupplements, {
     title: "Eksenler değişince eğimin birimi değişir",
     figureTitle: "Eksenler değişince eğimin birimi değişir",
@@ -3087,7 +3095,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       layout: "table",
     },
     appendSection: true,
-  }],
+  }, lightPairsNote],
   "fizik-bilimine-giris": [{
     ...physicsBranchesSection,
     summary: "Alt alanı, soruda ölçülen veya açıklanan olay belirler. Mekanikte hareket ve denge, termodinamikte ısı aktarımı, optikte ışığın yolu incelenir. Sekiz dalı örnek sorularla karşılaştır.",
@@ -3181,7 +3189,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       ],
       layout: "table",
     },
-  }],
+  }, livingPairsSupplement],
   "temel-kavramlar": [{
     title: "Sayı kümelerinde önce değeri hesapla",
     figureTitle: "Sayı kümelerinde önce değeri hesapla",

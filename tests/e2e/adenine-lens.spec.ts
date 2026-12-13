@@ -1,0 +1,66 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { xp } from "../../src/domain/scheduler";
+import { adenineLensTitle } from "../../src/learning/adenineLens";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+import { svgLayoutAudit } from "./helpers/svgAudit";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+test("Adeninli kartlarda ipuçlarını açıp kapat, yalnız kanıta uyan yapıları ayır", async ({ page, context }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=nukleik-asitler");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: adenineLensTitle, exact: true }).press("Enter");
+  const figure = page.locator(".adenine-lens");
+  const status = figure.getByRole("status");
+  const button = (name: string) => figure.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const layout = async () => {
+    expect(await figure.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    expect((await page.evaluate(svgLayoutAudit, { scope: ".adenine-lens" })).issues).toEqual([]);
+  };
+  const sugar = "Şeker türü", phosphate = "Fosfat sayısı";
+  const verify = async (text: string, tags: string[]) => {
+    await expect(status).toContainText(text);
+    await expect(figure.locator("[data-phosphate]")).toHaveCount(5);
+    expect(await figure.locator('[data-match="true"]').evaluateAll(rows =>
+      rows.map(el => el.getAttribute("data-card")))).toEqual(tags);
+    await layout();
+  };
+  await verify("Üç aday da uyuyor", ["DNA", "RNA", "ATP"]);
+  await press(sugar);
+  await verify("RNA birimi ve ATP kaldı", ["RNA","ATP"]);
+  await press(phosphate);
+  await verify("Tek aday ATP.", ["ATP"]);
+  await expect(status).toContainText("Adenin · Riboz · 3 fosfat");
+  await press(sugar);
+  await verify("Tek aday ATP.", ["ATP"]);
+  await press("Kart 2");
+  await expect(button(phosphate)).toHaveAttribute("aria-pressed", "false");
+  await verify("Üç aday da uyuyor", ["DNA", "RNA", "ATP"]);
+  await press(sugar);
+  await verify("Tek aday DNA birimi.", ["DNA"]);
+  await press("Kart 3");
+  await expect(button(sugar)).toHaveAttribute("aria-pressed", "false");
+  await press(phosphate);
+  await verify("DNA birimi ve RNA birimi kaldı", ["DNA","RNA"]);
+  await press(sugar);
+  await verify("Tek aday RNA birimi.", ["RNA"]);
+  const axe = await new AxeBuilder({ page }).include(".adenine-lens").analyze();
+  expect(axe.violations.filter(v => ["serious", "critical"].includes(v.impact ?? ""))).toEqual([]);
+  await page.goto("./#/cheatsheets?topic=detail-10");
+  await expect(figure.getByText("Riboz ve tek fosfat hangi adayı bırakır?", { exact: true })).toBeVisible();
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(figure.getByRole("status")).toContainText("Adenin · Riboz · 1 fosfat");
+  await expect(figure.locator("input, button")).toHaveCount(0);
+  await verify("Tek aday RNA birimi.", ["RNA"]);
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

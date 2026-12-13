@@ -389,6 +389,8 @@ small,
 .primary:enabled:hover {
   filter: brightness(0.96);
 }
+/* Standalone controls in a workshop inherit its theme. Keep diagram-specific styles stronger. */
+:where(.player-scene:has(> .workshop-compare) > figure) button:where([type="button"]:not([class])),
 .secondary {
   background: var(--surface-2);
   border: 1px solid var(--border);
@@ -397,6 +399,7 @@ small,
   border-radius: var(--control-radius);
   line-height: 1.4;
 }
+:where(.player-scene:has(> .workshop-compare) > figure) button:where([type="button"]:not([class]):enabled:hover),
 .secondary:hover,
 .icon-button:hover {
   background: var(--hover-bg, var(--border));

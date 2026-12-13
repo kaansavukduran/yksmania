@@ -1,0 +1,51 @@
+.leaf-cell-roles {
+  max-width: 42rem;
+  margin: 1rem auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.leaf-cell-roles figcaption,
+.leaf-cell-roles legend {
+  font-weight: 700;
+}
+.leaf-cell-roles svg {
+  display: block;
+  width: 100%;
+  max-width: 27rem;
+  height: auto;
+  margin: 0.7rem auto;
+}
+.leaf-cell-roles p,
+.leaf-cell-roles h4 {
+  margin: 0.6rem 0;
+}
+.leaf-cell-roles fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0.75rem 0;
+}
+.leaf-cell-roles legend {
+  max-width: 100%;
+  padding: 0;
+}
+.leaf-cell-roles .secondary {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.2rem 0.25rem 0.15rem 0;
+  padding: 0.35rem 0.65rem;
+  white-space: normal;
+}
+.leaf-cell-roles [aria-pressed="true"] {
+  border-color: var(--highlight);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.leaf-cell-roles section {
+  break-inside: avoid;
+}
+.leaf-cell-roles input[type="range"] {
+  margin: 0;
+}

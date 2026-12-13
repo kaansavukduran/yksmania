@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.24",
+  "version": "0.1115.25",
   "channel": "alpha",
   "notes": {
-    "tr": "Isı ile sıcaklığı ayır, su raporlarını karşılaştır ve kapalı bir kapta atomları say. On bir kimya atölyesinde mol, çözelti, ayırma, pH ve gıda etiketlerini çevrimdışı da incele.",
-    "en": "Explore eleven chemistry workshops on phase changes, water reports, conservation, the mole, reaction ratios, mixtures, acidity and food labels. Worked sheets are available offline."
+    "tr": "Bir yaprak hücresine yakından bak. Suyun etkisini incele, vitaminleri görevleriyle eşleştir ve deney sonuçlarını Kopya Kağıtları ile karşılaştır.",
+    "en": "Explore a leaf cell, compare the roles of water and vitamins, and check your observations against the study sheets."
   }
 }

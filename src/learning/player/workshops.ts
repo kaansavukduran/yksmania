@@ -1,3 +1,9 @@
+import { adenineLensTitle } from "../adenineLens";
+import { bondWindowTitle } from "../bondWindow";
+import { lightPairsTitle } from "../lightPairs";
+import { livingPairsTitle } from "../livingPairs";
+import { cellWaterTitle, cellMineralTitle } from "../leafCellRoles";
+import { activityCluesTitle, vitaminCluesTitle } from "../activityClues";
 import { dailyPhTitle } from "../mebiIndicatorReadings";
 import { appleLabelTitle } from "../appleLabel";
 import { grainSortTitle } from "../grainSort";
@@ -234,6 +240,14 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "koligatif-ayirma": [grainSortTitle],
   "polimer-gida-ilac-yag": [appleLabelTitle],
   "asit-baz-tuz-ozellikleri": [dailyPhTitle],
+  "enzimler": [activityCluesTitle],
+  "vitaminler": [vitaminCluesTitle],
+  "su-asit-baz-tuz": [cellWaterTitle],
+  "mineraller": [cellMineralTitle],
+  "canli-ozellikleri": [livingPairsTitle],
+  "bilimsel-yontem": [lightPairsTitle],
+  "karbohidratlar": [bondWindowTitle],
+  "nukleik-asitler": [adenineLensTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

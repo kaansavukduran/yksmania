@@ -26,6 +26,13 @@ test("steps through heat and particle motion independently and reverses an elect
   await expect(button("Buz ve su")).toHaveAttribute("aria-pressed", "true");
   await expect(scene.locator("[data-temperature]")).toHaveCSS("transition-duration", "0s");
   await expect(water).toHaveCount(12);
+  const surface = (el: Element) => {
+    const style = getComputedStyle(el);
+    return [style.backgroundColor, style.color, style.borderRadius, style.borderTopWidth];
+  };
+  const heatStyle = await button("Isı ver").evaluate(surface);
+  expect(heatStyle).toEqual(await button("Isı çek").evaluate(surface));
+  expect(heatStyle[2]).not.toBe("0px");
   await expect(scene).toContainText("0 °C · 9 buz · 3 sıvı");
   await press("Isı ver");
   await press("Isı ver");
