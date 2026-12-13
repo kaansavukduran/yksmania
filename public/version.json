@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.0",
+  "version": "0.1115.1",
   "channel": "alpha",
   "notes": {
-    "tr": "Geniş ekranda açıklamayı okurken çizimi yanında inceleyebilirsin. Telefonda tek sütunda ilerle, üstteki ayar düğmesinden görünümü değiştir. Koyu temada seçili ders ve ana işlem turuncuyla belirginleşir.",
-    "en": "Read explanations alongside diagrams on wide screens. On phones, follow the lesson in one column and open settings from the top bar. Orange highlights the current section and primary action in dark mode."
+    "tr": "Atölye kısayoluyla dersin içindeki uygulamaya geç. İki cümlede bir sözcüğün anlamını karşılaştır, iskeledeki teknelerle çıkarım yap, paragrafı kapsayan başlığı seç ve yardımcı düşüncenin hangi cümleye dayandığını bul.",
+    "en": "Open a workshop from the lesson. Compare word meanings, test an inference at a pier, choose a heading that fits the passage and find which sentence supports a detail."
   }
 }

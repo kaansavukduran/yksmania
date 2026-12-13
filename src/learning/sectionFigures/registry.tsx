@@ -1,5 +1,11 @@
+import HeadlineFrameFigure from "../HeadlineFrameFigure";
+import { headlineTitle } from "../headlineFrame";
 import IdiomComparison from "../IdiomComparisonFigure";
 import { idiomComparisonTitle } from "../idiomComparison";
+import InferenceScopeFigure from "../InferenceScopeFigure";
+import { inferenceScopeTitle } from "../inferenceScope";
+import SensePairsFigure from "../SensePairsFigure";
+import { sensePairsTitle } from "../sensePairs";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
 import ContourProfileFigure from "../ContourProfileFigure";
@@ -469,6 +475,8 @@ import { chemistryFigures061TytLab } from "./chemistryFigures061TytLab";
 import { biologyFigures061TytLife } from "./biologyFigures061TytLife";
 import { biologyFigures061TytEnv } from "./biologyFigures061TytEnv";
 import { turkishFigures061Paragraph } from "./turkishFigures061Paragraph";
+import SupportClipsFigure from "../SupportClipsFigure";
+import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
 import { turkishFigures061Meaning } from "./turkishFigures061Meaning";
 import { turkishFigures061Grammar } from "./turkishFigures061Grammar";
@@ -1118,12 +1126,15 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 };
 
 export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+  "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
   "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
-  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
+  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure, [sensePairsTitle]: SensePairsFigure },
+  "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
   "mercekler": { [lensRailTitle]: LensRailFigure },
+  "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
   "harita-bilgisi": { [contourProfileTitle]: ContourProfileFigure },
   "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },

@@ -33,6 +33,37 @@
   min-width: 0;
   flex: 1 1 12rem;
 }
+.workshop-nav {
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.workshop-nav > summary {
+  color: var(--highlight);
+  font-size: 0.9em;
+  font-weight: 650;
+  min-height: 44px;
+  padding: 0.65em 0.25em;
+  cursor: pointer;
+}
+.workshop-nav[open] {
+  flex-basis: 100%;
+}
+.workshop-nav > button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 0.75em;
+  border-block-start: 1px solid var(--border);
+  color: var(--text);
+}
+.workshop-nav > button svg {
+  flex: none;
+  color: var(--highlight);
+}
+@media print {
+  .workshop-nav { display: none; }
+}
 .player-drawer > summary,
 .player-info > summary {
   display: inline-flex;

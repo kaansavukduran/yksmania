@@ -233,3 +233,19 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 - **Sürüm ayrımı**. 0.1114.2 `f81dd6e65147d7d541dbfafe0148e2c2550e3834` için [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47752500489), [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47761049390) ve [altı masaüstü dosyası](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.2-alpha.1) doğrulandı. Cloudflare dağıtımı aynı kayıtta yeniden çalıştı. İki adreste 4 + 3 hece, ortak “aş” sesi, çözümlü kağıt, önceki sürümün notu ve yeni not çevrimdışı denetlendi.
 - **Dört sahne**. #48 ana dal kaydı `6787ce7b3580dd8b9fcf911c341cd0df2d0bfc5d`. 0.1114.3 önizlemesinde nefron bilançosu 25’ten 15 mg/dk’ya indi. Bürette 24,9 / 25 / 25,1 mL için pH 3,70 / 7,00 / 10,30 okundu. Mercekte 2F, F ve F/2 denendi. Kesit tersine çevrildiğinde aynı noktanın yüksekliği değişmedi. Dört ders ve kağıt çevrimdışı açıldı. İki canlı adresin kabulü ayrıca kaydedilecek.
 - **Arayüz kabulü**. 0.1115.0 için içerik denetimi ve üretim derlemesi geçti. Çevrimdışı önbellekte 584 varlık ve 80.324.496 bayt ölçüldü. Chromium’da ders, zamanlayıcı, çevrimdışı kayıt, puan, yazı tipi, odak ve menü için 27 senaryo geçti. [Gezinme ve okuma testleri](../tests/e2e/lesson-player-f3.spec.ts)
+
+### Türkçe anlam atölyeleri
+
+0.1115.1 adayı, [arayüz çalışmasının](https://github.com/kaansavukduran/yksmania/pull/51) `30c3e9ecb89b13d56176fa85c6e270748ea0f0c9` kaydına dayanır. **Konu Anlatımı → TYT → Türkçe** yolunu izle, konuyu aç ve **Atölye** menüsünden etkinliği seç. Sözcükte Anlam’da iki seçenek var. Menü başlığın güncel konumunu bulur. Okuma biçimin ve önceki ders kayıtların korunur.
+
+| Etkinlik | Ders | Kağıt | Karşılaştırma |
+| --- | --- | --- | --- |
+| [TYT-TUR-03](anatomy/tyt-tur-03.md) | `sozcukte-anlam` | detail-266 | İkinci cümle değişince “çay” aynı anlamı koruyor mu? |
+| [TYT-TUR-04](anatomy/tyt-tur-04.md) | `cumlede-anlam` | detail-268 | Hangi sayı kesin, hangisi yalnızca mümkün? |
+| [TYT-TUR-05](anatomy/tyt-tur-05.md) | `paragrafta-konu` | detail-281 | Başlık, paragrafın hangi bölümünü dışarıda bırakıyor? |
+| [TYT-TUR-06](anatomy/tyt-tur-06.md) | `yardimci-dusunce` | detail-271 | Son kanıt da çıkarıldığında hangi düşünce desteksiz kalıyor? |
+
+13 Aralık 2026 yerel üretim denetimi
+
+- İçerik denetimi ve derleme geçti. 584 çevrimdışı varlık 80.378.234 bayt tuttu. Dokuz dosyada 147 birim testi ve beş Chromium senaryosu geçti. [Ders ve kağıt bağlantıları](../tests/workshop-navigation.test.ts) · [Klavye ve çevrimdışı okuma](../tests/e2e/sense-pairs.spec.ts)
+- Dört çizim 320, 375, 430 ve 1360 pikselde yatay sayfa taşması olmadan açıldı. İkinci tarayıcı kontrolünde TYT-TUR-01–06 etkinlikleri ve altı çözümlü kağıt çevrimiçi ve çevrimdışı yeniden açıldı. Bir ölçümde kağıt beş saniyede hazır olmadı. Aynı derlemede yeniden yükleme ve notu okuma geçti. Uzak CI ve her iki canlı site için ayrı kabul gerekiyor.

@@ -21,6 +21,7 @@ import { RecallCheckCard, revealIn } from "./RecallCheckCard";
 import { ReadingPrediction, RecallGroups } from "./RecallGroups";
 import { animate, duration, easing } from "../motion/motion";
 import { readGuideMode, writeGuideMode, type GuideMode } from "./player/mode";
+import { workshopPages } from "./player/workshops";
 import { authoredPrediction, buildScenes, ratingCounts, recallCards, weakCards } from "./player/adapters";
 import { RecallDeck, RetrievalCard, RoundSummary } from "./player/Retrieval";
 import { ExamplePlayer } from "./player/ExamplePlayer";
@@ -383,6 +384,24 @@ export function GuidedReading({
         ? "Birlikte çöz"
         : "Bakmadan hatırla";
 
+  const workshops = workshopPages(guide);
+  const workshopNav = workshops.length > 0 && (
+    <details className="workshop-nav">
+      <summary>{workshops.length === 1 ? "Atölye" : `Atölyeler (${workshops.length})`}</summary>
+      {workshops.map(({ title, index }) => (
+        <button key={title} type="button" className="text-button" aria-current={current === index ? "page" : undefined}
+          onClick={(event) => {
+            const list = event.currentTarget.closest("details");
+            if (list) list.open = false;
+            jump(index);
+          }}>
+          {typeset(title)}
+          <ArrowRight size={16} aria-hidden="true" />
+        </button>
+      ))}
+    </details>
+  );
+
   const modeSwitch = (
     <div className="segmented guide-modes" role="group" aria-label="Okuma biçimi">
       <button type="button" className={paged ? "active" : ""} aria-pressed={paged} onClick={() => setMode("page")}>
@@ -458,6 +477,7 @@ export function GuidedReading({
               </details>
             </div>
           </details>
+          {workshopNav}
         </div>
         <div className="player-bar journey-sticky">
           <div
@@ -655,6 +675,7 @@ export function GuidedReading({
           <ArrowRight size={17} aria-hidden="true" />
         </button>
       </nav>
+      {workshopNav}
       {contents}
       {shown(0) && guide.quickReference && (
         <section className="guide-section">
