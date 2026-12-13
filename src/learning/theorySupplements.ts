@@ -1,3 +1,6 @@
+import { algebraTilesSupplement } from "./algebraTiles";
+import { caliperSupplement } from "./rootCaliper";
+import { exponentRailSupplement } from "./exponentRail";
 import { headlineSupplement } from "./headlineFrame";
 import { idiomComparisonSupplement } from "./idiomComparison";
 import { inferenceScopeSupplement } from "./inferenceScope";
@@ -1205,6 +1208,8 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...numberDepth202Supplements,
   ...geometryDepth203Supplements,
   ...geometryDepth206Supplements,
+  "uslu-sayilar": [...geometryDepth206Supplements["uslu-sayilar"], exponentRailSupplement],
+  "bilimsel-gosterim-katsayi": [exponentRailSupplement],
   ...geometryDepth205Supplements,
   ...depth207Supplements,
   "mutlak-deger": [...depth207Supplements["mutlak-deger"], roadDistancesSupplement, movingZeroSupplement],
@@ -3355,7 +3360,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Önce yükseklik aralığını yaz. Pozitif uçları karele ve kökün içindeki sayıyı çıkan aralıkla karşılaştır.",
     appendSection: true,
     examples: [rootHeightExample],
-  }],
+  }, caliperSupplement],
   "oran-oranti": [{
     title: "Pompa sayısını değiştir, sabit işi koru",
     figureTitle: "Pompa sayısını değiştir, sabit işi koru",
@@ -3788,7 +3793,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "u=x² için (u−1)(u−4)=0. x²=1 veya x²=4. Kökler −2, −1, 1 ve 2.",
     appendSection: true,
-  }],
+  }, algebraTilesSupplement],
   "tyt-geo-silindir-koni-kure-040": [{
     title: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",
     figureTitle: "Kâğıdı iki yönde sar ve hacimleri karşılaştır",

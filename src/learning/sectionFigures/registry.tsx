@@ -1,3 +1,9 @@
+import AlgebraTilesFigure from "../AlgebraTilesFigure";
+import { algebraTilesTitle } from "../algebraTiles";
+import { caliperTitle } from "../rootCaliper";
+import RootCaliperFigure from "../RootCaliperFigure";
+import ExponentRailFigure from "../ExponentRailFigure";
+import { exponentRailTitle } from "../exponentRail";
 import HeadlineFrameFigure from "../HeadlineFrameFigure";
 import { headlineTitle } from "../headlineFrame";
 import PanBalanceFigure from "../PanBalanceFigure";
@@ -1178,6 +1184,10 @@ type InteractiveSections = Record<string, Record<string, ComponentType<{ referen
 export const sectionInteractiveDiagrams: InteractiveSections = {
   "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
   "asal-sayilar": { [factorTilesTitle]: FactorTilesFigure },
+  "uslu-sayilar": { [exponentRailTitle]: ExponentRailFigure },
+  "bilimsel-gosterim-katsayi": { [exponentRailTitle]: ExponentRailFigure },
+  "koklu-sayilar": { [caliperTitle]: RootCaliperFigure },
+  "carpanlara-ayirma": { [algebraTilesTitle]: AlgebraTilesFigure },
   "birinci-dereceden-denklemler": { [panBalanceTitle]: PanBalanceFigure },
   "bolme-bolunebilme": { [factorTilesTitle]: FactorTilesFigure },
   "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },

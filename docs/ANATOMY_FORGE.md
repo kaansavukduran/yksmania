@@ -355,3 +355,11 @@ Her alan adında sürüm dosyası ayrı okundu. Chromium’da her ders ve kağı
 | [TYT-MAT-09](anatomy/tyt-mat-09.md) | `mutlak-deger`, 205 | Cetvelin sıfırını kaydır. İşaretlerin koordinatları değişir, aralarındaki uzaklık sabit kalır. |
 
 13 Aralık 2026. 9 dosyada 4.294 test ve beş Chromium senaryosu geçti. Derleme 584 çevrimdışı varlık ve 80.640.169 bayt içeriyor. Üç ders ve kağıdı çevrimdışıyken sınandı. 320, 375, 430 ve 1360 pikselde sayfada yatay taşma yok. Cetvelin hareket payı için çizilen dış rakamların görünür alanın dışında kaldığı ölçüldü. Görünür cetvel SVG kesitiyle sınırlı. Kayıtlar, yayın ve konu kapsamı ayrı izleniyor.
+
+### Kuvvet ve alan · 0.1115.9 adayı
+
+- [TYT-MAT-10](anatomy/tyt-mat-10.md) · Üslü sayılar (206) ve bilimsel gösterim (207) ortak basamak cetvelini kullanır. Üs −1’den 1’e geçerken fark 2 olur. Değeri sabit tutmak için katsayı 100’e bölünür. Çözümlü kağıtta iki deney karşılaştırılır.
+- [TYT-MAT-11](anatomy/tyt-mat-11.md) · Köklü sayılarda (208) 10 cm²’lik tek karenin kenarı 31 ile 32 mm arasındadır. Dört tanesini kare oluşturacak şekilde birleştir. Yeni kenar 63 ile 64 mm arasındadır.
+- [TYT-MAT-12](anatomy/tyt-mat-12.md) · Çarpanlara ayırma (221) çalışmasında 8 uzun karo iki kenara dağıtılır. 15 birim kare 3 × 5 köşeyi, 16 birim kare 4 × 4 köşeyi doldurur. Şekilde x bir uzunluktur. Özdeşlik her gerçek x için geçerlidir.
+
+13 Aralık 2026. 9 dosyada 4.305 test ve beş Chromium senaryosu geçti. 584 çevrimdışı varlık, 80.667.781 bayt. Dört derste 320, 375, 430 ve 1360 pikselde 16 ölçüm yapıldı. Yatay taşma görülmedi. Üç atölyenin çevrimdışı işlemleri ve kağıtları sınandı. Arşiv ve iki canlı yayının kabulü ayrı izlenir.

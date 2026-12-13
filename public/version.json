@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.8",
+  "version": "0.1115.9",
   "channel": "alpha",
   "notes": {
-    "tr": "Terazinin iki kefesinden yük al, bozulan dengeyi düzelt ve kutunun kütlesini sınayarak bul. Sayı doğrusunda aralıkların uçlarını açıp kapat. Cetvelin sıfırını kaydırıp iki işaret arasındaki uzaklığın neden değişmediğini gör.",
-    "en": "Balance the pans to find the mass of a box. Move interval endpoints and test which values fit, then slide the zero on a ruler to see why the distance between two marks stays the same."
+    "tr": "Üssü bir artırınca sayı neden on katına çıkıyor? Rakamları basamak cetvelinde izle. Dört kareyi iki sıra ve iki sütuna dizip büyük karenin kenarını ölç. Cebir karolarını döndürerek dikdörtgenin kenarlarından çarpanları bul.",
+    "en": "Slide digits along the place-value rail to explore powers of ten. Measure a square made of four tiles. Rotate algebra tiles to read factors from the sides of a rectangle."
   }
 }

@@ -1,3 +1,6 @@
+import { algebraTilesTitle } from "../algebraTiles";
+import { caliperTitle } from "../rootCaliper";
+import { exponentRailTitle } from "../exponentRail";
 import { beadExchangeTitle } from "../beadExchange";
 import { buretWorkshopTitle } from "../buretWorkshop";
 import { commaRailTitle } from "../commaRail";
@@ -74,6 +77,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "birinci-dereceden-denklemler": [panBalanceTitle],
   "basit-esitsizlikler": [gateTitle],
   "mutlak-deger": [movingZeroTitle],
+  "uslu-sayilar": [exponentRailTitle],
+  "bilimsel-gosterim-katsayi": [exponentRailTitle],
+  "koklu-sayilar": [caliperTitle],
+  "carpanlara-ayirma": [algebraTilesTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],
