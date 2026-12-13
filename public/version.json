@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.6",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Atölyeyi doğrudan arama sonucundan aç, geri dönünce ders seçimin ve araman korunsun. Renk adlarının yazımını, virgülün anlamı nasıl değiştirdiğini ve bir haberin tablodaki kanıtını incele.",
+    "en": "Open workshops directly from search and return to your filters. Compare compound colour names, comma placement and the evidence behind a news claim."
   }
 }

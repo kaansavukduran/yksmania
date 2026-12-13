@@ -1,9 +1,33 @@
+import HeadlineFrameFigure from "../HeadlineFrameFigure";
+import { headlineTitle } from "../headlineFrame";
+import FerrySentenceFigure from "../FerrySentenceFigure";
+import SentenceGroupsFigure from "../SentenceGroupsFigure";
+import { sentenceGroupsTitle } from "../sentenceGroups";
+import { ferrySentenceTitle } from "../ferrySentence";
+import IdiomComparison from "../IdiomComparisonFigure";
+import { idiomComparisonTitle } from "../idiomComparison";
+import InferenceScopeFigure from "../InferenceScopeFigure";
+import { inferenceScopeTitle } from "../inferenceScope";
+import PassageLayersFigure from "../PassageLayersFigure";
+import { passageLayersTitle } from "../passageLayers";
+import VerbDialFigure from "../VerbDialFigure";
+import { verbDialTitle } from "../verbDial";
+import QuestionRoleFigure from "../QuestionRoleFigure";
+import { questionRoleTitle } from "../questionRole";
+import SensePairsFigure from "../SensePairsFigure";
+import { sensePairsTitle } from "../sensePairs";
+import { CurtainCopulaFigure, CurtainVerbalFigure } from "../CurtainGrammarFigure";
+import { curtainCopulaTitle, curtainVerbalTitle } from "../curtainGrammar";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
+import SuffixPressFigure from "../SuffixPressFigure";
+import { suffixPressTitle } from "../suffixPress";
 import ContourProfileFigure from "../ContourProfileFigure";
 import { contourProfileTitle } from "../contourProfile";
 import LensRailFigure from "../LensRailFigure";
 import { lensRailTitle } from "../lensRail";
+import { AdjectivePhraseFigure, NounPhraseFigure } from "../PhraseWorkshopFigure";
+import { adjectivePhraseTitle, nounPhraseTitle } from "../phraseWorkshop";
 import BuretWorkshopFigure from "../BuretWorkshopFigure";
 import { buretWorkshopTitle } from "../buretWorkshop";
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
@@ -467,6 +491,22 @@ import { chemistryFigures061TytLab } from "./chemistryFigures061TytLab";
 import { biologyFigures061TytLife } from "./biologyFigures061TytLife";
 import { biologyFigures061TytEnv } from "./biologyFigures061TytEnv";
 import { turkishFigures061Paragraph } from "./turkishFigures061Paragraph";
+import { morphemeTitle } from "../morphemeStrip";
+import MorphemeStripFigure from "../MorphemeStripFigure";
+import { fableTitle } from "../fableLinks";
+import FableLinksFigure from "../FableLinksFigure";
+import { kiteTitle } from "../kiteVoice";
+import { commaRailTitle } from "../commaRail";
+import CommaRailFigure from "../CommaRailFigure";
+import SpellingPaletteFigure from "../SpellingPaletteFigure";
+import { spellingPaletteTitle } from "../spellingPalette";
+import LedgerEvidenceFigure from "../LedgerEvidenceFigure";
+import { ledgerLessonId, ledgerTitle } from "../ledgerEvidence";
+import KiteVoiceFigure from "../KiteVoiceFigure";
+import { gardenTitle } from "../gardenScope";
+import GardenScopeFigure from "../GardenScopeFigure";
+import SupportClipsFigure from "../SupportClipsFigure";
+import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
 import { turkishFigures061Meaning } from "./turkishFigures061Meaning";
 import { turkishFigures061Grammar } from "./turkishFigures061Grammar";
@@ -1115,7 +1155,35 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
-export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
+
+export const sectionInteractiveDiagrams: InteractiveSections = {
+  "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
+  "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },
+  "cumlenin-ogeleri": { [sentenceGroupsTitle]: SentenceGroupsFigure },
+  "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
+  "edat-baglac-unlem": { [fableTitle]: FableLinksFigure },
+  "fiilde-cati": { [kiteTitle]: KiteVoiceFigure },
+  "noktalama-isaretleri": { [commaRailTitle]: CommaRailFigure },
+  "yazim-kurallari": { [spellingPaletteTitle]: SpellingPaletteFigure },
+  "fiiller": { [verbDialTitle]: VerbDialFigure },
+  "ek-fiil": { [curtainCopulaTitle]: CurtainCopulaFigure },
+  "fiilimsiler": { [curtainVerbalTitle]: CurtainVerbalFigure },
+  "isimler-isim-tamlamasi": { [nounPhraseTitle]: NounPhraseFigure },
+  "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
+  "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
+  "ses-bilgisi": { [suffixPressTitle]: SuffixPressFigure },
+  "sifatlar": { [adjectivePhraseTitle]: AdjectivePhraseFigure },
+  "sozcukte-anlam": { [sensePairsTitle]: SensePairsFigure },
+  "sozcukte-yapi": { [morphemeTitle]: MorphemeStripFigure },
+  "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
+  "zamirler": { [questionRoleTitle]: QuestionRoleFigure },
+  "zarflar": { [questionRoleTitle]: QuestionRoleFigure },
+};
+
+export const sectionInteractiveTables: InteractiveSections = {
+  [ledgerLessonId]: { [ledgerTitle]: LedgerEvidenceFigure },
+  "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
@@ -1147,8 +1215,8 @@ export function SectionFigure({
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
-  const Table = sectionInteractiveTables[guideId]?.[title];
-  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table reference={reference} /></>;
+  const Interactive = sectionInteractiveTables[guideId]?.[title] ?? sectionInteractiveDiagrams[guideId]?.[title];
+  if (Interactive) return <>{label && <p className="small muted">{label}</p>}<Interactive reference={reference} /></>;
   if (!def && !photo) return null;
   return (
     <>
