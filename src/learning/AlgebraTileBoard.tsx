@@ -24,7 +24,8 @@ export function AlgebraTileBoard({ layout }: { layout: Layout }) {
     <rect x="7" y="7" width="346" height="330" fill={`url(#${grid})`} />
     <g className="algebra-piece" style={{ transform: translate(left, top) }}>
       <g stroke="#d2e9ed" strokeWidth="1.5" fill="none">
-        <path d={`M0 -5V-12H${width}V-5M-5 0H-12V${height}H-5`} />
+        <path d={`M0 -5V-12H${width}V-5`} />
+        <path d={`M-5 0H-12V${height}H-5`} />
       </g>
       <g textAnchor="middle" fill="#fff" fontWeight="700" fontSize="19">
         <text x={width / 2} y="-18">{layout.widthLabel}</text>
@@ -56,7 +57,10 @@ export function AlgebraTileBoard({ layout }: { layout: Layout }) {
       return <g key={bar.id} className="algebra-piece" data-bar={bar.id} data-angle={bar.angle}
         style={{ transform: `${center} rotate(${bar.angle}deg)` }}>
         <rect x={-unit / 2} y={-side / 2} width={unit} height={side} rx="3" fill="#6ddbbe" stroke="#114447" strokeWidth="2" />
-        <path d={`M-7 ${-side / 2 + 5}h14M-7 ${side / 2 - 5}h14`} stroke="#dbfff5" strokeWidth="2" />
+        <g stroke="#dbfff5" strokeWidth="2">
+          <path d={`M-7 ${-side / 2 + 5}h14`} />
+          <path d={`M-7 ${side / 2 - 5}h14`} />
+        </g>
         <text className="algebra-piece" style={{ transform: `rotate(${-bar.angle}deg)` }}
           y="5" textAnchor="middle" fill="#102f32" fontSize="17" fontWeight="700">x</text>
       </g>;
