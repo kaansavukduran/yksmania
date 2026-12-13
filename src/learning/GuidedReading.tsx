@@ -1,4 +1,6 @@
 import { typeset } from "../domain/typeset";
+import { lessonTopic } from "../domain/studyPlan";
+import { translate } from "../i18n";
 import { GuideTable } from "./GuideTable";
 import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "./geometryCircle040";
@@ -167,6 +169,23 @@ function PageTurn({ next, title, onTurn }: { next: number; title: string; onTurn
   );
 }
 
+function WorkshopComparison({ id, title }: { id: string; title: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details className="workshop-compare" onToggle={e => setOpen(e.currentTarget.open)}>
+      <summary>{translate("compareWorkshop")}</summary>
+      {open && (
+        <Suspense fallback={<p role="status">{translate("loading")}</p>}>
+          <SectionFigure reference guideId={id} title={title} />
+          <a className="workshop-jump" href={`#/cheatsheets?topic=${encodeURIComponent(lessonTopic[id])}`}>
+            {translate("openFullSheet")} <ArrowRight size={17} aria-hidden="true" />
+          </a>
+        </Suspense>
+      )}
+    </details>
+  );
+}
+
 export function GuidedReading({
   guide,
   recallSupplement,
@@ -206,6 +225,10 @@ export function GuidedReading({
   });
   const stages = guide.sections.length + 2;
   const workshops = workshopPages(guide);
+  const comparison = (index: number) => {
+    const page = workshops.find(item => item.index === index);
+    return page && <WorkshopComparison key={page.title} id={guide.id} title={page.title} />;
+  };
   const step = resolveGuideStep(
     guide.id,
     journey.step,
@@ -576,6 +599,7 @@ export function GuidedReading({
                 {sectionActivity?.title === section.title && sectionActivity.content}
                 {i === visualSection && !labBeforeSectionFigure && visualLab}
               </Suspense>
+              {comparison(i)}
               {checks.map((check, order) =>
                 check.after === i ? (
                   <RetrievalCard key={cards.mid[order].key} card={cards.mid[order]} onRate={rate} />
@@ -719,6 +743,7 @@ export function GuidedReading({
                 {sectionActivity?.title === section.title && sectionActivity.content}
                 {i === visualSection && !labBeforeSectionFigure && visualLab}
               </Suspense>
+              {comparison(i)}
               {checks
                 .filter((check) => check.after === i)
                 .map((check) => (

@@ -2844,7 +2844,24 @@ progress::-moz-progress-bar {
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--border);
 }
-.course-workshops a {
+.workshop-compare {
+  border-block-start: 1px solid var(--border);
+  margin-block: .75rem;
+  min-inline-size: 0;
+}
+.workshop-compare > summary {
+  padding-block: .7rem;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.workshop-compare[open] > summary {
+  margin-block-end: .5rem;
+}
+.course-workshops a,
+a.workshop-jump {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2856,8 +2873,12 @@ progress::-moz-progress-bar {
   font-size: 0.94em;
   font-weight: 600;
 }
-.course-workshops svg {
+.course-workshops svg,
+.workshop-jump svg {
   flex: none;
+}
+@media print {
+  .workshop-compare, .workshop-jump { display: none !important; }
 }
 .shared-course-links ul {
   list-style: none;

@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.9",
+  "version": "0.1115.10",
   "channel": "alpha",
   "notes": {
-    "tr": "Üssü bir artırınca sayı neden on katına çıkıyor? Rakamları basamak cetvelinde izle. Dört kareyi iki sıra ve iki sütuna dizip büyük karenin kenarını ölç. Cebir karolarını döndürerek dikdörtgenin kenarlarından çarpanları bul.",
-    "en": "Slide digits along the place-value rail to explore powers of ten. Measure a square made of four tiles. Rotate algebra tiles to read factors from the sides of a rectangle."
+    "tr": "Atölyeden ayrılmadan Kopya Kağıdındaki çözümlü çizimi aç. Çizimi kapattığında denemen aynı yerde kalır. Kopya Kağıdındaki Atölyede dene bağlantısıyla ilgili dersin doğrudan o bölümüne geç.",
+    "en": "Compare your trial with the worked drawing without leaving the lesson. From the sheet, jump straight to the matching workshop."
   }
 }

@@ -88,6 +88,10 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "harita-bilgisi": [contourProfileTitle],
 };
 
+export function workshopLink(lessonId: string, title: string) {
+  return `#/lesson?id=${encodeURIComponent(lessonId)}&workshop=${encodeURIComponent(title)}`;
+}
+
 export function workshopPages(guide: LessonGuide) {
   const titles = workshopTitles[guide.id];
   if (!titles) return [];

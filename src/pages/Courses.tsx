@@ -2,7 +2,7 @@ import { normalizeSearchText } from "../domain/searchText";
 import { geometryExpansion032Ids } from "../data/supplementalTopics032";
 import { geometryCircle040Ids } from "../learning/geometryCircle040";
 import { lessonGuides } from "../learning/guides";
-import { workshopTitles } from "../learning/player/workshops";
+import { workshopLink, workshopTitles } from "../learning/player/workshops";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { motionAllowed } from "../motion/motion";
 import { Search, ChevronDown, ArrowRight } from "lucide-react";
@@ -247,7 +247,7 @@ export function Courses({
                             <div className="course-workshops">
                               {workshopTitles[lesson.id].map(title => (
                                 <a key={title}
-                                  href={`#/lesson?id=${encodeURIComponent(lesson.id)}&workshop=${encodeURIComponent(title)}`}
+                                  href={workshopLink(lesson.id, title)}
                                   onClick={() => remember(lesson.id)}>
                                   {title}
                                   <ArrowRight size={16} aria-hidden="true" />
