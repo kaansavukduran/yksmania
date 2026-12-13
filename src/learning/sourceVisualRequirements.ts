@@ -9,6 +9,8 @@ export interface RequiredSourceVisuals {
 // These are the reviewed roles the current app must display. Keep this list
 // independent of the renderer's figure bindings and of frozen question data.
 const requirements = new Map<string, RequiredSourceVisuals>([
+  ["cell-1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
+  ["cell-2", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["area-1", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["area-2", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],
   ["area-3", { stem: true, hint: true, stepIndexes: [0, 1, 2] }],

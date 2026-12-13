@@ -1,6 +1,6 @@
 # Derslere göre atölyeler
 
-Sürüm 0.1115.27 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu anlatımları](../KONU_KAPSAMI.md)
+Sürüm 0.1115.28 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu anlatımları](../KONU_KAPSAMI.md)
 
 Çalışma konuları kendi kimlikleriyle birer kez sayılır. Aynı konuya bağlı farklı deneyler ayrı bağlantılardır. Atölyesi bulunmayan bir derste başka görseller olabilir. Bu tablo kaynak PDF, müfredat veya yayın kabulü ölçmez. Temel İnşa ve henüz çalışma planına girmeyen öneriler bu sayılara dahil değildir.
 
@@ -11,7 +11,7 @@ Sürüm 0.1115.27 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu
 | TYT Geometri | 19 | 18 | 1 | 19 | Dik prizmalar: açınım, alan ve hacim |
 | TYT Fizik | 24 | 20 | 4 | 22 | Dalgalara giriş |
 | TYT Kimya | 55 | 17 | 38 | 17 | Kimya disiplinleri |
-| TYT Biyoloji | 36 | 8 | 28 | 8 | Lipitler - Yağlar |
+| TYT Biyoloji | 36 | 9 | 27 | 9 | Lipitler - Yağlar |
 | TYT Tarih | 24 | 0 | 24 | 0 | Tarih ve Zaman |
 | TYT Coğrafya | 40 | 1 | 39 | 1 | Doğa ve insan - Coğrafyanın Bölümleri |
 | TYT Felsefe | 17 | 0 | 17 | 0 | Felsefeyi Tanıma |
@@ -22,4 +22,4 @@ Sürüm 0.1115.27 · [Ders ve Kopya Kağıdı adresleri](atolyeler.csv) · [Konu
 | AYT Kimya | 55 | 1 | 54 | 1 | Modern atom teorisi / elektron dizilimi |
 | AYT Biyoloji | 75 | 1 | 74 | 1 | ATP ve Metabolizma |
 | AYT Türk Dili ve Edebiyatı | 1 | 1 | 0 | 1 | — |
-| **Toplam** | **514** | **133** | **381** | **140** | |
+| **Toplam** | **514** | **134** | **380** | **141** | |

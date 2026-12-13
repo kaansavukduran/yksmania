@@ -1,0 +1,76 @@
+.cell-section {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  margin: 1rem 0;
+}
+.cell-section figcaption,
+.cell-section label {
+  font-weight: 650;
+}
+.cell-section fieldset {
+  margin: 0;
+  padding: 0.5rem 0;
+  min-inline-size: 0;
+  border: none;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.cell-section legend {
+  padding: 0;
+  max-width: 100%;
+  white-space: normal;
+}
+.cell-section button {
+  min-height: 44px;
+  white-space: normal;
+  max-width: 100%;
+}
+.cell-section button[aria-pressed="true"] {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+  font-weight: 700;
+}
+.cell-section button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.cell-section label,
+.cell-section input {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+.cell-section input {
+  min-height: 44px;
+  accent-color: var(--accent);
+}
+.cell-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  align-items: start;
+  gap: 0.7rem;
+  margin-top: 0.8rem;
+}
+.cell-pair > div {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  align-items: end;
+  row-gap: 0.3rem;
+  text-align: center;
+  min-width: 0;
+}
+.cell-pair svg {
+  display: block;
+  width: min(100%, 18rem);
+  margin: 0.4rem auto;
+}
+.cell-section:has(input) [data-part] {
+  cursor: pointer;
+}
+.cell-pair span {
+  align-self: start;
+  font-weight: 650;
+  color: var(--accent);
+}

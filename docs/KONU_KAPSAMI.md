@@ -1,6 +1,6 @@
 # TYT ve AYT konu kapsamı
 
-Uygulama sürümü 0.1115.27. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
+Uygulama sürümü 0.1115.28. Her satır çalışma planındaki bir konuyu ve normal girişte açılan ilk konu anlatımını esas alır.
 
 | Ders | Konu | Anlatım | Çözümlü örnek | Yerleşik Kopya Kağıdı | Video | Hikâye bağlı konu | Kısmi kaynak kağıdı aktarımı |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -68,7 +68,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | TYT Geometri | 231 | 17 | 1 | 17 | 98 | 17 |
 | TYT Fizik | 325 | 45 | 2 | 46 | 97 | 46 |
 | TYT Kimya | 536 | 4 | 1 | 5 | 142 | 5 |
-| TYT Biyoloji | 515 | 5 | 0 | 5 | 131 | 5 |
+| TYT Biyoloji | 515 | 7 | 0 | 7 | 130 | 7 |
 | TYT Tarih | 396 | 18 | 0 | 18 | 63 | 18 |
 | TYT Coğrafya | 400 | 6 | 0 | 6 | 122 | 6 |
 | TYT Felsefe | 190 | 0 | 0 | 0 | 26 | 0 |
@@ -79,7 +79,7 @@ Sayılar soru bankasındaki kartları rolüne göre gösterir. Konu figürüne a
 | AYT Kimya | 680 | 2 | 0 | 2 | 85 | 2 |
 | AYT Biyoloji | 907 | 8 | 0 | 8 | 248 | 8 |
 | AYT Türk Dili ve Edebiyatı | 5 | 0 | 0 | 0 | 0 | 0 |
-| **Toplam** | 6864 | 147 | 5 | 149 | 1483 | 131 |
+| **Toplam** | 6864 | 149 | 5 | 151 | 1482 | 133 |
 
 Bağlı figür sayısı kaynak incelemesinin tamamlanma oranını göstermez. Kaynak görseli, çözüm ve erişilebilirlik kabulü ders dosyalarında kayıtlıdır.
 

@@ -1,3 +1,5 @@
+import { cellSectionTitle } from "../cellSection";
+import CellSectionFigure from "../CellSectionFigure";
 import AdenineLensFigure from "../AdenineLensFigure";
 import { adenineLensTitle } from "../adenineLens";
 import BondWindowFigure from "../BondWindowFigure";
@@ -243,6 +245,7 @@ import { supportTitle } from "../supportClips";
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "hucre-organelleri": { [cellSectionTitle]: CellSectionFigure },
   "nukleik-asitler": { [adenineLensTitle]: AdenineLensFigure },
   "karbohidratlar": { [bondWindowTitle]: BondWindowFigure },
   "bilimsel-yontem": { [lightPairsTitle]: LightPairsFigure },
