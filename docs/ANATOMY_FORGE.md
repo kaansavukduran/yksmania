@@ -460,3 +460,5 @@ Yerel check, 4.381 test, üretim derlemesi, dört çevrimdışı senaryo ve üç
 
 - Basınç, taşırma kabı, yay, su ve ses dalgaları, gölge, düzlem ayna, mercek ve prizma dersleri ayrı ayrı açılabiliyor. TTKB fiziksel sayfa 166 sınırına göre ayna sabit, öğrencinin göz konumu değişiyor. Ders ile kağıt aynı hesapları kullanıyor. 20 ana fizik başlığında en az bir bağlantı var. Alt konuların ve PDF’lerin tamlık kararı ayrı.
 - Prizma sürgüsü 270 pikselde 2 piksel taşıyordu. Kenar payı düzeltildi. Dört kukla düğmesinin erişilebilir adı görünür metniyle eşleştirildi. 115 bağlantı, koyu normal ve açık büyük yazı koşullarında tekrar tarandı. 230 görünümde aynı denetimler temiz. Beş dosyada 4.437 odaklı test ve 14 tarayıcı senaryosu geçti. 587 dosyalık web paketi üretildi. Uzak CI ve iki üretim yayını bekliyor.
+
+- Tam yerel koşuda 9.695 test geçti. İki eski test örnek ve grafik sırasının sonuna yeni etkinlikleri katmıyordu. Önceki bütün örnek, çözüm adımı ve grafik denetimlerini koruyarak son sıralarına yeni kayıtları ekledik. Aynı iki dosyayla iki ilgili atölye yeniden sınandı, 10 test geçti. Bu tekrar tam koşu yerine sayılmaz.
