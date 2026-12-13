@@ -1,3 +1,7 @@
+import { headlineSupplement } from "./headlineFrame";
+import { idiomComparisonSupplement } from "./idiomComparison";
+import { inferenceScopeSupplement } from "./inferenceScope";
+import { sensePairsSupplement } from "./sensePairs";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
 import { lensRailTitle } from "./lensRail";
@@ -415,6 +419,7 @@ import { depth223Supplements } from "./depth223";
 import { depth224Supplements } from "./depth224";
 import { depth225Supplements, historySupplement225, notationSupplement225 } from "./depth225";
 import { depth226Supplements } from "./depth226";
+import { supportSupplement } from "./supportClips";
 import { depth227Supplements } from "./depth227";
 import { paragraphLinkSupplement } from "./paragraphLinks";
 import { depth229Supplements } from "./depth229";
@@ -1716,11 +1721,15 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     examples: [oilHandlingExample],
   }, ...depth225Supplements["polimer-gida-ilac-yag"]],
   ...depth226Supplements,
+  "deyimler-ve-atasozleri": [...depth226Supplements["deyimler-ve-atasozleri"], idiomComparisonSupplement],
   "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
   ...depth227Supplements,
+  "yardimci-dusunce": [...depth227Supplements["yardimci-dusunce"], supportSupplement],
+  "cumlede-anlam": [...depth227Supplements["cumlede-anlam"], inferenceScopeSupplement],
   "paragrafa-giris": [...depth227Supplements["paragrafa-giris"], paragraphAudienceSupplement],
   ...depth229Supplements,
-  "sozcukte-anlam": [wordContextSupplement],
+  "sozcukte-anlam": [wordContextSupplement, sensePairsSupplement],
+  "paragrafta-konu": [headlineSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],
   ...depth228Supplements,
   "sultan-osmanli-merkez-teskilati": [

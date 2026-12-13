@@ -1,5 +1,7 @@
+import { headlineSupplement } from "../src/learning/headlineFrame";
 import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
+import { sensePairsSupplement } from "../src/learning/sensePairs";
 import { wordContextSupplement } from "../src/learning/wordContext";
 import { studyGuide } from "../src/learning/guides";
 import { sectionFigureDefinition } from "../src/learning/sectionFigures/registry";
@@ -15,7 +17,13 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
   const expectedSections = previous.sections.map(({ figureTitle: _, ...section }) => section);
   if (topicId === "detail-266") {
     expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });
-    expect(sheet.sections.at(-1)?.figureTitle).toBe(wordContextSupplement.figureTitle);
+    expectedSections.push({ title: sensePairsSupplement.title, text: [sensePairsSupplement.summary] });
+    expect(sheet.sections.at(-2)?.figureTitle).toBe(wordContextSupplement.figureTitle);
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(sensePairsSupplement.figureTitle);
+  }
+  if (topicId === "detail-281") {
+    expectedSections.push({ title: headlineSupplement.title, text: [headlineSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(headlineSupplement.figureTitle);
   }
   expect(sheet.sections.map(({ figureTitle: _, ...section }) => section)).toEqual(expectedSections);
   expect(sheet.examples).toEqual(previous.examples);

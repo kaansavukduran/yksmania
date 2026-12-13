@@ -1,3 +1,11 @@
+import HeadlineFrameFigure from "../HeadlineFrameFigure";
+import { headlineTitle } from "../headlineFrame";
+import IdiomComparison from "../IdiomComparisonFigure";
+import { idiomComparisonTitle } from "../idiomComparison";
+import InferenceScopeFigure from "../InferenceScopeFigure";
+import { inferenceScopeTitle } from "../inferenceScope";
+import SensePairsFigure from "../SensePairsFigure";
+import { sensePairsTitle } from "../sensePairs";
 import WordContextFigure from "../WordContextFigure";
 import { wordContextTitle } from "../wordContext";
 import ContourProfileFigure from "../ContourProfileFigure";
@@ -467,6 +475,8 @@ import { chemistryFigures061TytLab } from "./chemistryFigures061TytLab";
 import { biologyFigures061TytLife } from "./biologyFigures061TytLife";
 import { biologyFigures061TytEnv } from "./biologyFigures061TytEnv";
 import { turkishFigures061Paragraph } from "./turkishFigures061Paragraph";
+import SupportClipsFigure from "../SupportClipsFigure";
+import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
 import { turkishFigures061Meaning } from "./turkishFigures061Meaning";
 import { turkishFigures061Grammar } from "./turkishFigures061Grammar";
@@ -1115,7 +1125,17 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
-export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
+
+export const sectionInteractiveDiagrams: InteractiveSections = {
+  "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
+  "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
+  "sozcukte-anlam": { [sensePairsTitle]: SensePairsFigure },
+  "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
+};
+
+export const sectionInteractiveTables: InteractiveSections = {
+  "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
   "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
@@ -1147,8 +1167,8 @@ export function SectionFigure({
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
-  const Table = sectionInteractiveTables[guideId]?.[title];
-  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table reference={reference} /></>;
+  const Interactive = sectionInteractiveTables[guideId]?.[title] ?? sectionInteractiveDiagrams[guideId]?.[title];
+  if (Interactive) return <>{label && <p className="small muted">{label}</p>}<Interactive reference={reference} /></>;
   if (!def && !photo) return null;
   return (
     <>
