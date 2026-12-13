@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.4",
+  "version": "0.1115.5",
   "channel": "alpha",
   "notes": {
-    "tr": "Kip ve kişi halkalarını çevirip fiili değiştir. Tiyatro perdesiyle ek fiil ve fiilimsi görevlerini karşılaştır. Uçurtmayı onaranın adı geri çekilince etken ve edilgen cümlelerde ne değiştiğini gör.",
-    "en": "Turn two dials to conjugate a verb. Use a theatre curtain to compare predicates and verbals, then repair a kite in active and passive sentences."
+    "tr": "Cümlede yüklemden yola çıkıp söz gruplarını bul. Vapurda yüklemin yerini değiştir. Bahçedeki kaydı inceleyip “sadece” sözcüğünü doğru yere yerleştir. Üç dersin Kopya Kağıdında da örnek çözüm var.",
+    "en": "Start at the predicate to find sentence parts. Move it on the ferry and place “only” to match the garden record. All three lessons include a worked review sheet."
   }
 }

@@ -2,6 +2,7 @@ import { headlineSupplement } from "./headlineFrame";
 import { idiomComparisonSupplement } from "./idiomComparison";
 import { inferenceScopeSupplement } from "./inferenceScope";
 import { sensePairsSupplement } from "./sensePairs";
+import { ferrySentenceSupplement } from "./ferrySentence";
 import { passageLayersSupplement } from "./passageLayers";
 import { wordContextSupplement } from "./wordContext";
 import { contourProfileTitle } from "./contourProfile";
@@ -220,6 +221,7 @@ import { assistedReproductionSupplement, embryonicAssistedReproductionSupplement
 import { stomaClosureSupplements } from "./stomaClosureEvidence";
 import { transpirationConditionsSupplement } from "./transpirationConditions";
 import { fullPredicateSupplement } from "./sentencePredicateEvidence";
+import { sentenceGroupsSupplement } from "./sentenceGroups";
 import { codonDirectionsTitle } from "./sectionFigures/codonDirections";
 import { intentEvidenceTable, intentEvidenceTitle } from "./intentEvidence";
 import { regionalRuleSupplement } from "./regionalRuleEvidence";
@@ -427,6 +429,7 @@ import { depth226Supplements } from "./depth226";
 import { morphemeSupplement } from "./morphemeStrip";
 import { fableSupplement } from "./fableLinks";
 import { kiteSupplement } from "./kiteVoice";
+import { gardenSupplement } from "./gardenScope";
 import { supportSupplement } from "./supportClips";
 import { depth227Supplements } from "./depth227";
 import { paragraphLinkSupplement } from "./paragraphLinks";
@@ -1732,8 +1735,9 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   ...depth226Supplements,
   "ek-fiil": [...depth226Supplements["ek-fiil"], curtainCopulaSupplement],
   fiilimsiler: [...depth226Supplements.fiilimsiler, curtainVerbalSupplement],
+  "cumle-turleri": [...depth226Supplements["cumle-turleri"], ferrySentenceSupplement],
   "deyimler-ve-atasozleri": [...depth226Supplements["deyimler-ve-atasozleri"], idiomComparisonSupplement],
-  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement],
+  "cumlenin-ogeleri": [...depth226Supplements["cumlenin-ogeleri"], fullPredicateSupplement, sentenceGroupsSupplement],
   ...depth227Supplements,
   "fiiller": [verbDialSupplement],
   "isimler-isim-tamlamasi": [nounPhraseSupplement],
@@ -1746,6 +1750,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
   "sozcukte-yapi": [morphemeSupplement],
   "edat-baglac-unlem": [fableSupplement],
   "fiilde-cati": [kiteSupplement],
+  "anlatim-bozukluklari": [gardenSupplement],
   "paragrafta-konu": [headlineSupplement],
   "paragrafta-anlatim-bicimleri": [...depth229Supplements["paragrafta-anlatim-bicimleri"], passageLayersSupplement],
   "paragrafta-siralama": [...depth229Supplements["paragrafta-siralama"], paragraphLinkSupplement],

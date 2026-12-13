@@ -2,6 +2,7 @@ import { morphemeSupplement } from "../src/learning/morphemeStrip";
 import { questionRoleSupplement } from "../src/learning/questionRole";
 import { fableSupplement } from "../src/learning/fableLinks";
 import { kiteSupplement } from "../src/learning/kiteVoice";
+import { gardenSupplement } from "../src/learning/gardenScope";
 import { headlineSupplement } from "../src/learning/headlineFrame";
 import { expect, it } from "vitest";
 import { builtInCheatSheets, studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -40,6 +41,10 @@ it.each(tytTurkishStudySheetFigures)("keeps the text and binds its matching revi
   if (topicId === "detail-258") {
     expectedSections.push({ title: kiteSupplement.title, text: [kiteSupplement.summary] });
     expect(sheet.sections.at(-1)?.figureTitle).toBe(kiteSupplement.figureTitle);
+  }
+  if (topicId === "detail-265") {
+    expectedSections.push({ title: gardenSupplement.title, text: [gardenSupplement.summary] });
+    expect(sheet.sections.at(-1)?.figureTitle).toBe(gardenSupplement.figureTitle);
   }
   if (topicId === "detail-266") {
     expectedSections.push({ title: wordContextSupplement.title, text: [wordContextSupplement.summary] });

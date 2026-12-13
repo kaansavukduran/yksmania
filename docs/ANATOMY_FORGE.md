@@ -295,3 +295,13 @@ Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örne
 | [TYT-TUR-16](anatomy/tyt-tur-16.md) | `fiilde-cati`, detail-258 | Uçurtma onarımını etken ve edilgen cümlelerle anlat. Özneyle işi yapanı karşılaştır. |
 
 Dört ders ve karşılık gelen kağıtlar çevrimdışı sınandı. İçerik denetimi, dokuz dosyada 4.275 test, ilerleme üretimi ve dört Chromium senaryosu geçti. 320, 375, 430 ve 1360 pikselde 16 ölçümde yatay taşma görülmedi. Üretim derlemesi 584 varlık, 80.485.531 bayt. Atölyeler öğrencinin bağımsız başarı kaydını değiştirmez. Bu sayılar dört dersin etkinliklerine ait. Ana dalın ve iki üretim adresinin kabulü ayrıca gerekir.
+
+### Cümle atölyeleri · 0.1115.5 adayı
+
+| Konu | Derste ve kağıtta | Deneme |
+| --- | --- | --- |
+| [TYT-TUR-17](anatomy/tyt-tur-17.md) | `cumlenin-ogeleri`, detail-261 | Tepsinin kimden kime geçtiğini takip et. Her iki cümledeki beş ögenin sınırlarını bul. |
+| [TYT-TUR-18](anatomy/tyt-tur-18.md) | `cumle-turleri`, detail-262 | Vapur biletinde yüklemi taşı. Yer, tür ve olumluluk değişimlerinde hangi sınıflandırma sabit kalıyor? |
+| [TYT-TUR-19](anatomy/tyt-tur-19.md) | `anlatim-bozukluklari`, detail-265 | Sulama kaydını değiştirmeden “sadece” sözcüğünü kişiyle ya da çiçekle ilişkilendir. |
+
+13 Aralık 2026 yerel denetimi. İçerik denetimi, dokuz dosyada 4.283 test, ilerleme üretimi ve dört çevrimdışı Chromium senaryosu geçti. Üç ders ve çözümlü kağıt aynı modelleri kullanıyor. 320, 375, 430 ve 1360 pikselde 12 ölçümde yatay taşma görülmedi. Çevrimdışı paket 584 varlık, 80.521.178 bayt. CI ve iki canlı yayını ayrıca doğrula.

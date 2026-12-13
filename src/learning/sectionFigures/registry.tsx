@@ -1,5 +1,9 @@
 import HeadlineFrameFigure from "../HeadlineFrameFigure";
 import { headlineTitle } from "../headlineFrame";
+import FerrySentenceFigure from "../FerrySentenceFigure";
+import SentenceGroupsFigure from "../SentenceGroupsFigure";
+import { sentenceGroupsTitle } from "../sentenceGroups";
+import { ferrySentenceTitle } from "../ferrySentence";
 import IdiomComparison from "../IdiomComparisonFigure";
 import { idiomComparisonTitle } from "../idiomComparison";
 import InferenceScopeFigure from "../InferenceScopeFigure";
@@ -493,6 +497,8 @@ import { fableTitle } from "../fableLinks";
 import FableLinksFigure from "../FableLinksFigure";
 import { kiteTitle } from "../kiteVoice";
 import KiteVoiceFigure from "../KiteVoiceFigure";
+import { gardenTitle } from "../gardenScope";
+import GardenScopeFigure from "../GardenScopeFigure";
 import SupportClipsFigure from "../SupportClipsFigure";
 import { supportTitle } from "../supportClips";
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
@@ -1146,6 +1152,9 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
 type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
+  "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
+  "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },
+  "cumlenin-ogeleri": { [sentenceGroupsTitle]: SentenceGroupsFigure },
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
   "edat-baglac-unlem": { [fableTitle]: FableLinksFigure },
   "fiilde-cati": { [kiteTitle]: KiteVoiceFigure },

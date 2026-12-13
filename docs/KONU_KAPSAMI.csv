@@ -182,8 +182,8 @@ TYT;Kimya;Kimyasal hesaplamalar katı kütlesi değişim problemleri;detail-179;
 TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;10;7;10;7;1;3;iklim-jurisinin-iki-ekseni;8;8;1;2;1;2;2
 TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;12;9;12;9;1;3;dagin-yagmur-semsiyesi;10;10;3;4;3;4;4
 TYT;Coğrafya;Dünyanın Tektonik oluşumu;detail-46;dunyanin-tektonik-olusumu;183;10;6;10;6;1;2;okyanus-sirtinin-cift-damgasi;7;5;0;1;0;1;1
-TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;10;7;10;7;1;4;cumle-vincinin-tam-yuku;3;3;2;2;2;2;2
-TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;9;6;9;6;1;4;cumlenin-dort-yonlu-bileti;5;5;0;1;0;1;1
+TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;11;7;11;7;1;4;cumle-vincinin-tam-yuku;4;4;2;3;2;2;2
+TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;10;6;10;6;1;4;cumlenin-dort-yonlu-bileti;6;6;0;2;0;1;1
 AYT;Biyoloji;Sinir Sistemi Orta ve Arka Beyin;detail-288;sinir-sistemi-orta-arka-beyin;186;9;4;9;4;1;3;beyincigin-sarsilan-kamerasi;5;5;0;2;0;0;0
 AYT;Biyoloji;Sinir Sistemi Omurilik;detail-289;sinir-sistemi-omurilik;187;9;5;9;5;1;3;refleks-otobusunun-kisa-duragi;5;5;1;3;1;0;0
 AYT;Biyoloji;Sinir Sistemi ÇSS ve Hastalıklar;detail-290;sinir-sistemi-css-hastaliklar;188;13;4;13;4;1;3;sinir-aginin-iki-haber-servisi;9;7;0;6;0;0;0
@@ -230,7 +230,7 @@ AYT;Biyoloji;Destek Hareket Sistemi Kıkırdak ve Eklem;detail-303;destek-hareke
 TYT;Kimya;Asit ve bazların metallerle tepkimeleri;detail-189;asit-baz-metaller;229;13;6;13;6;1;3;metal-kapisinin-elektron-fisi;7;7;0;2;0;2;2
 TYT;Kimya;Hayatımızdaki asit ve bazlar;detail-190;hayatimizda-asit-baz;230;14;7;14;7;1;4;kirec-arsivinin-uc-kimligi;8;8;1;4;1;5;5
 TYT;Kimya;Sabun, Deterjan ve Temizlik Maddeleri;detail-191;sabun-deterjan-temizlik;231;19;8;19;8;1;3;yagli-tabagin-kacis-tuneli;11;8;2;6;2;3;3
-TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;cumle-doktorunun-cift-olcusu;4;4;0;1;0;0;0
+TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;19;6;19;6;1;4;cumle-doktorunun-cift-olcusu;5;5;0;2;0;0;0
 AYT;Fizik;Atış hareketleri serbest düşme ve limit hız;detail-364;serbest-dusme-limit-hiz;233;10;4;10;4;1;2;ruzgar-kutusunun-sabit-ibresi;4;4;0;1;0;0;0
 AYT;Fizik;Düşey atış hareketleri;detail-365;dusey-atis;234;10;4;10;4;1;2;tepede-duran-saatin-hatasi;4;4;0;1;0;0;0
 TYT;Coğrafya;Türkiye'de sular;detail-57;turkiye-sulari;235;13;4;13;4;1;1;nehir-pasaportunun-acik-kapisi;7;5;0;1;0;2;2

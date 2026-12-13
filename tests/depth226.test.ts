@@ -1,6 +1,8 @@
 import { idiomComparisonSupplement } from "../src/learning/idiomComparison";
 import { fullPredicateSupplement } from "../src/learning/sentencePredicateEvidence";
+import { sentenceGroupsSupplement } from "../src/learning/sentenceGroups";
 import { curtainCopulaSupplement, curtainVerbalSupplement } from "../src/learning/curtainGrammar";
+import { ferrySentenceSupplement } from "../src/learning/ferrySentence";
 import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -85,8 +87,9 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(shown.sections.slice(0, raw.sections.length)).toEqual(raw.sections);
       const addedPredicate = id === "cumlenin-ogeleri" ? fullPredicateSupplement : undefined;
       const curtain = id === "ek-fiil" ? curtainCopulaSupplement : id === "fiilimsiler" ? curtainVerbalSupplement : undefined;
-      const lastSupplement = id === "deyimler-ve-atasozleri" ? idiomComparisonSupplement : addedPredicate ?? curtain;
-      const expectedSupplements = lastSupplement ? [added, lastSupplement] : [added];
+      const extra = addedPredicate ? sentenceGroupsSupplement : id === "cumle-turleri" ? ferrySentenceSupplement : curtain;
+      const lastSupplement = id === "deyimler-ve-atasozleri" ? idiomComparisonSupplement : extra;
+      const expectedSupplements = [added, ...(addedPredicate ? [addedPredicate] : []), ...(lastSupplement ? [lastSupplement] : [])];
       const appendedSections = expectedSupplements.map(section => section.title);
       const appendedExamples = addedPredicate ? [...examples, ...addedPredicate.examples] : [...examples];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appendedSections);
@@ -105,11 +108,11 @@ describe("TYT Türkçe depth 0.226", () => {
       expect(theorySupplements[id]).toEqual(expectedSupplements);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
-      if (curtain) {
+      if (extra) {
         expect(sheet.sections.at(-1)).toMatchObject({
-          title: curtain.title, figureTitle: curtain.figureTitle, text: [curtain.summary],
+          title: extra.title, figureTitle: extra.figureTitle, text: [extra.summary],
         });
-        expect(shown.sections.at(-1)).toMatchObject({ title: curtain.title, figureTitle: curtain.figureTitle });
+        expect(shown.sections.at(-1)).toMatchObject({ title: extra.title, figureTitle: extra.figureTitle });
       }
       if (id === "deyimler-ve-atasozleri") {
         expect(sheet.sections.at(-1)).toMatchObject({
