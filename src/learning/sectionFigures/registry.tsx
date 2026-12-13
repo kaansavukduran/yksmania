@@ -1,11 +1,5 @@
-import WordContextFigure from "../WordContextFigure";
-import { wordContextTitle } from "../wordContext";
-import ContourProfileFigure from "../ContourProfileFigure";
-import { contourProfileTitle } from "../contourProfile";
-import LensRailFigure from "../LensRailFigure";
-import { lensRailTitle } from "../lensRail";
-import BuretWorkshopFigure from "../BuretWorkshopFigure";
-import { buretWorkshopTitle } from "../buretWorkshop";
+import { interactiveFor } from "./interactive";
+export { sectionInteractiveTables, sectionInteractiveDiagrams } from "./interactive";
 import { pressureInstrumentPhotos } from "./pressureInstrumentPhotos";
 import { icePressureObservationPhotos } from "./icePressureObservationPhotos";
 import { flowPressureObservationPhotos } from "./flowPressureObservationPhotos";
@@ -86,8 +80,7 @@ import { compactBonePhotos } from "./compactBonePhotos";
 import { bloodMicroscopyPhotos } from "./bloodMicroscopyPhotos";
 import { innateDefensePhotos } from "./innateDefensePhotos";
 import { humanAirwayImages } from "./humanAirwayImages";
-import { PlasmaSerumTable } from "./bloodObservationFigures";
-import { plasmaSerumTitle } from "../bloodObservationEvidence";
+
 import { motionHealthPhotos } from "./motionHealthPhotos";
 import { populationFieldPhotos } from "./populationFieldPhotos";
 import { communityMutualismPhotos } from "./communityMutualismPhotos";
@@ -103,8 +96,7 @@ import { portPhotos } from "../ottomanPortEvidence";
 import { fleetAndArmyImages } from "../ottomanFleetAndArmyEvidence";
 import { enderunLibraryPhoto } from "../ottomanEnderunPhoto";
 import { banyaBashiPhoto, banyaBashiPhotoLicence, banyaBashiPhotoSource, banyaBashiTitle } from "../rumeliSettlementContinuity";
-import { OttomanClaimCheck, ottomanClaimCheckTitle } from "../ottomanClaimCheck";
-import { EnderunFieldChoices, enderunFieldChoicesTitle } from "../enderunFieldChoices";
+
 import { bayezidPortraitImage, bayezidPortraitTitle, bayezidPortraitSource, bayezidPortraitLicence } from "../bayezidPortraitEvidence";
 import { timurManuscriptImage, timurManuscriptTitle, timurMuseumRecord, timurOpenAccess } from "../timurManuscriptEvidence";
 import { bayezidCommonsSource, bayezidPaintingTitle } from "../fetretPoliticalCentres";
@@ -114,19 +106,12 @@ import { spermMicrographTitle } from "../spermControlObservation";
 import { leafEdgeDropsTitle } from "../xylemCapillaryEvidence";
 import { leafEdgeDropsPhoto } from "./xylemCapillaryFigures";
 import { chemistryHistoryPortraitImages } from "./chemistryHistoryPortraitImages";
-import { periodicMapTitle } from "../mebiPeriodicTable";
-import { PeriodicTableFigure } from "./mebiPeriodicTableFigure";
-import { ParagraphLinksFigure } from "../ParagraphLinksFigure";
-import { PoetryRhythmFigure } from "../PoetryRhythmFigure";
-import NephronMassFigure from "../NephronMassFigure";
-import { nephronMassTitle } from "../urinaryEvidence";
-import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
-import { paragraphLinkTitle } from "../paragraphLinks";
-import type { ComponentType } from "react";
+
 import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThresholdTitle } from "../weeklyTime";
 import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
 import { equalGroupTitle, packageChoiceTitle, paintedRowTitle } from "../constraintGroups";
 import { equalGroupFigure, packageChoiceFigure, paintedRowFigure } from "./constraintGroupsFigures";
+
 import { carryValuesTitle, fourOperationBoardTitle, polygonRuleTitle } from "../numberPlacements";
 import { carryValuesFigure, fourOperationBoardFigure, polygonRuleFigure } from "./numberPlacementsFigures";
 import { archDiagonalTitle, concentricSlicesTitle, equalWireArcsTitle } from "../circleMeasurements";
@@ -426,6 +411,7 @@ import { parallelDopplerFigure, parallelDopplerTitle } from "../parallelDoppler"
 import { mediterraneanCoastsFigure, mediterraneanCoastsTitle } from "../mediterraneanCoasts";
 import { lifeExpectancyMap, lifeExpectancyMapTitle } from "../lifeExpectancyMap";
 import { geographyBranchesFigure, geographyBranchesTitle } from "../geographyBranches";
+
 import { roadDistancesFigure, roadDistancesTitle } from "../perpendicularRoadDistances";
 import { beadRepeatFigure, beadRepeatTitle } from "../beadRepeat";
 import { compositionFromGraphFigure, compositionFromGraphTitle } from "../compositionFromGraph";
@@ -439,6 +425,7 @@ import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
 import { mathFigures062TytNumbers } from "./mathFigures062TytNumbers";
+
 import { mathFigures062TytRational } from "./mathFigures062TytRational";
 import { mathFigures062TytAlgebra } from "./mathFigures062TytAlgebra";
 import { mathFigures062TytCounting } from "./mathFigures062TytCounting";
@@ -467,6 +454,7 @@ import { chemistryFigures061TytLab } from "./chemistryFigures061TytLab";
 import { biologyFigures061TytLife } from "./biologyFigures061TytLife";
 import { biologyFigures061TytEnv } from "./biologyFigures061TytEnv";
 import { turkishFigures061Paragraph } from "./turkishFigures061Paragraph";
+
 import { turkishFigures061Structure } from "./turkishFigures061Structure";
 import { turkishFigures061Meaning } from "./turkishFigures061Meaning";
 import { turkishFigures061Grammar } from "./turkishFigures061Grammar";
@@ -1115,20 +1103,6 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
-export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
-  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
-  "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
-  [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
-  "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
-  "mercekler": { [lensRailTitle]: LensRailFigure },
-  "harita-bilgisi": { [contourProfileTitle]: ContourProfileFigure },
-  "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
-  "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
-  "osmanli-kurulus-siyaseti": { [ottomanClaimCheckTitle]: OttomanClaimCheck },
-  "sultan-osmanli-merkez-teskilati": { [enderunFieldChoicesTitle]: EnderunFieldChoices },
-  "dolasim-kan-doku": { [plasmaSerumTitle]: PlasmaSerumTable },
-};
-
 export function sectionFigureDefinition(guideId: string, title: string) {
   return publishedSectionFigures[guideId]?.[title] ?? sectionFigures[guideId]?.[title];
 }
@@ -1147,8 +1121,8 @@ export function SectionFigure({
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
-  const Table = sectionInteractiveTables[guideId]?.[title];
-  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table reference={reference} /></>;
+  const Interactive = interactiveFor(guideId, title);
+  if (Interactive) return <>{label && <p className="small muted">{label}</p>}<Interactive reference={reference} /></>;
   if (!def && !photo) return null;
   return (
     <>

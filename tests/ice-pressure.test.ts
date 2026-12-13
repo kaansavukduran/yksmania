@@ -1,3 +1,4 @@
+import { pressureMatchTitle } from "../src/learning/pressureMatch";
 import { expect, it } from "vitest";
 import { ductPressureTitle } from "../src/learning/ductPressure";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
@@ -15,11 +16,12 @@ it("wires the pressure example to the same decreasing graph in both readers", ()
   const guide = studyGuide("basinc")!;
   const sheet = studyCheatSheet("detail-125")!;
   for (const reader of [guide, sheet]) {
-    expect(reader.sections.slice(-4).map(({ figureTitle }) => figureTitle)).toEqual([
+    expect(reader.sections.slice(-5).map(({ figureTitle }) => figureTitle)).toEqual([
       icePressureScaleTitle,
       snowyMountainPhotoTitle,
       snowFootprintPhotoTitle,
       ductPressureTitle,
+      pressureMatchTitle,
     ]);
   }
   expect(guide.examples.find(({ title }) => title === icePressureExampleTitle)?.steps[1].figureTitle).toBe(icePressureScaleTitle);

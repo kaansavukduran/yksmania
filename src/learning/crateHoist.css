@@ -1,0 +1,19 @@
+.crate-hoist { max-inline-size: 48rem; min-inline-size: 0; margin: 1em 0; overflow-wrap: anywhere; }
+.crate-hoist :is(legend, figcaption, label) { padding: 0; margin-block-end: .6em; font-weight: 700; max-inline-size: 100%; }
+.crate-hoist :is(fieldset, .hoist-buttons) { display: flex; flex-wrap: wrap; gap: .4em; min-inline-size: 0; border: 0; padding: 0; margin: 0 0 .8em; }
+.crate-hoist button { min-block-size: 44px; min-inline-size: min(44px, 100%); max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.crate-hoist button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.hoist-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); align-items: start; gap: 1em; }
+.hoist-pair > div { min-inline-size: 0; break-inside: avoid; }
+.crate-hoist svg { width: 100%; height: auto; display: block; }
+.hoist-scene { max-width: 23rem; margin-inline: auto; }
+.hoist-work { max-width: 20rem; margin-bottom: .6em; }
+.crate-hoist p { margin-block: .6em; }
+.crate-hoist input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; margin: .35em 0; }
+.hoist-records p { padding-inline-start: .6em; border-inline-start: .35em solid #ed9254; }
+.hoist-records p + p { border-color: #53bdb0; }
+.hoist-curtain { margin-block-start: 1em; padding-block-start: 1em; border-block-start: 1px dashed currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .crate-hoist[data-mode="lesson"] :is([data-crate], [data-rope]) { transition: transform .22s linear; }
+}
+@media print { .hoist-scene { max-width: 8cm; } .crate-hoist svg { print-color-adjust: exact; } }

@@ -1,0 +1,81 @@
+import { expect, test } from "@playwright/test";
+import { xp } from "../../src/domain/scheduler";
+import { birthdayTimelineTitle, otherBirthdays } from "../../src/learning/birthdayTimeline";
+import { learning, prepare, storage } from "./helpers/revisedCourse";
+
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test("tracks the same age gap across different birthdays with the keyboard offline", async ({ page, context }) => {
+  test.setTimeout(100_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await prepare(page, true);
+  const before = await storage(page);
+  await context.setOffline(true);
+  await page.goto("./#/lesson?id=yas-problemleri");
+  await page.getByText("Araçlar ve içindekiler", { exact: true }).press("Enter");
+  const toc = page.locator(".guide-contents details");
+  if (await toc.getAttribute("open") === null) await toc.locator("summary").press("Enter");
+  await toc.getByRole("button", { name: birthdayTimelineTitle, exact: true }).press("Enter");
+
+  const scene = page.locator(".birthday-timeline");
+  const button = (name: string) => scene.getByRole("button", { name, exact: true });
+  const press = (name: string) => button(name).press("Enter");
+  const fits = async () => expect(await scene.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  const image = scene.getByRole("img");
+  const marker = (who: string) => image.locator('[data-birth="' + who + '"]').evaluate(el => {
+    const m = (el as SVGGElement).getCTM()!;
+    return m.e / m.a;
+  });
+  const slider = scene.getByRole("slider", { name: "Ortak tarih" });
+  await expect(slider).toHaveAttribute("aria-valuetext", "1 Şubat 2026");
+  await expect(image.locator(".birthday-pair")).toHaveCSS("transition-duration", "0s");
+  await slider.press("ArrowRight");
+  await expect(image).toHaveAccessibleName(/1 Mart 2026.+192 aylık.+138 aylık/);
+  await expect(scene).toContainText("16 − 11 = 5");
+  const march = await marker("umut");
+  expect(await marker("nil") - march).toBeCloseTo(180);
+  await press("Umut’un doğum günü");
+  await expect(scene).toContainText("16 − 12 = 4");
+  expect(await marker("umut") - march).toBeCloseTo(20);
+  expect(await marker("nil") - march).toBeCloseTo(200);
+  await press("Bir yıl ileri");
+  await expect(slider).toHaveAttribute("aria-valuetext", "1 Eylül 2027");
+  expect(await marker("umut") - march).toBeCloseTo(60);
+  await slider.press("End");
+  await expect(button("Bir ay sonra")).toBeDisabled();
+  await slider.press("Home");
+  await expect(button("Bir ay önce")).toBeDisabled();
+
+  const status = scene.getByRole("status");
+  const check = button("Yaş farkını kontrol et");
+  const wrong = otherBirthdays.options[0];
+  const correct = otherBirthdays.options[otherBirthdays.correct];
+  await expect(check).toBeDisabled();
+  await press(wrong.text);
+  await expect(status).toBeEmpty();
+  await check.press("Enter");
+  await expect(status).toContainText(wrong.why);
+  await press(correct.text);
+  await expect(status).toBeEmpty();
+  await expect(scene).not.toContainText(correct.why);
+  await check.press("Enter");
+  await expect(status).toContainText(correct.why);
+  await fits();
+  await press(wrong.text);
+  await expect(status).toBeEmpty();
+
+  await page.goto("./#/cheatsheets?topic=detail-212");
+  const sheet = page.locator(".cheat-section .birthday-timeline");
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  expect((await page.reload())?.fromServiceWorker()).toBe(true);
+  await expect(sheet.getByRole("img")).toHaveCount(2);
+  await expect(sheet.getByRole("button")).toHaveCount(0);
+  await expect(sheet).toContainText("192 − 138 = 54 ay");
+  await expect(sheet).toContainText("198 − 144 = 54 ay");
+  await expect(sheet).not.toContainText(correct.why);
+  await fits();
+  const after = await storage(page);
+  expect(learning(after)).toEqual(learning(before));
+  expect(xp(after)).toBe(xp(before));
+});

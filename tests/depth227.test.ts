@@ -1,7 +1,9 @@
+import { supportSupplement } from "../src/learning/supportClips";
 import { describe, expect, it } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { lessonGuides, studyGuide, studyGuideWithSourceRevisions } from "../src/learning/guides";
+import { inferenceScopeSupplement } from "../src/learning/inferenceScope";
 import { paragraphAudienceSupplement } from "../src/learning/paragraphAudienceEvidence";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
@@ -55,7 +57,9 @@ describe("TYT Türkçe cümlede anlam ve paragraf yapısı derinleştirmesi 0.22
       const shown = studyGuide(id)!;
       const revised = studyGuideWithSourceRevisions(id)!;
       const audience = id === "paragrafa-giris" ? paragraphAudienceSupplement : undefined;
-      const sectionTitles = audience ? [added.title, audience.title] : [added.title];
+      const extra = id === "yardimci-dusunce" ? supportSupplement
+        : id === "cumlede-anlam" ? inferenceScopeSupplement : audience;
+      const sectionTitles = extra ? [added.title, extra.title] : [added.title];
       const addedExamples = audience ? [...examples, ...audience.examples] : examples;
       expect(raw.sections.some(({ title }) => title === added.title), id).toBe(false);
       expect(raw.examples.some(({ title }) => examples.some((e) => e.title === title)), id).toBe(false);
@@ -74,7 +78,7 @@ describe("TYT Türkçe cümlede anlam ve paragraf yapısı derinleştirmesi 0.22
       expect(shown.sections.slice(0, revised.sections.length)).toEqual(revised.sections);
       expect(shown.sections.slice(revised.sections.length).map(({ title }) => title)).toEqual(sectionTitles);
       expect(revised.examples.map(({ title }) => title)).toEqual(raw.examples.map(({ title }) => title));
-      expect(theorySupplements[id]).toEqual(audience ? [added, audience] : [added]);
+      expect(theorySupplements[id]).toEqual(extra ? [added, extra] : [added]);
       const sheet = studyCheatSheet(lessonTopic[id])!;
       expect(sheet.lessonId).toBe(id);
       expect(sheet.sections.slice(-sectionTitles.length).map(({ title }) => title)).toEqual(sectionTitles);
