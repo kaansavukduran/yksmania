@@ -7,6 +7,7 @@ import { lessonTopic } from "../src/domain/studyPlan";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
 import { sectionFigureGuideIds } from "../src/learning/sectionFigures/figureGuideIds";
 import { SectionFigureView } from "../src/learning/sectionFigures/figureKit";
+import { lensRailTitle } from "../src/learning/lensRail";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { compassBearingSupplement } from "../src/learning/compassBearing";
 import { earthFieldSupplements } from "../src/learning/earthFieldEvidence";
@@ -66,6 +67,7 @@ describe("depth 0.214.0 TYT Fizik", () => {
         { ...lensColorsSection, examples: [lensColorsExample] },
         { ...lensRaysSection, examples: [lensRaysExample] },
         supplement,
+        { title: lensRailTitle, figureTitle: lensRailTitle, appendSection: true as const },
       ] : id === "prizmalar-renkler" ? [
         {
           title: lightColorMixTitle,

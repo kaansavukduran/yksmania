@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lessonGuides, studyGuide } from "../src/learning/guides";
 import { studyCheatSheet } from "../src/learning/cheatsheetContent";
 import { lessonTopic } from "../src/domain/studyPlan";
+import { contourProfileTitle } from "../src/learning/contourProfile";
 import { floodMapExample, floodMapTitle } from "../src/learning/floodMapLayers";
 import { theorySupplements } from "../src/learning/theorySupplements";
 import { sectionFigures } from "../src/learning/sectionFigures/registry";
@@ -33,7 +34,7 @@ describe("TYT Coğrafya depth 0.231", () => {
       expect(raw.sections.some(({ table }) => table !== undefined), id).toBe(false);
       expect(shown.sections.slice(0, raw.sections.length).map(({ title }) => title)).toEqual(raw.sections.map(({ title }) => title));
       const hasFloodMap = id === "harita-bilgisi";
-      const appendedTitles = hasFloodMap ? [added.title, floodMapTitle] : [added.title];
+      const appendedTitles = hasFloodMap ? [added.title, floodMapTitle, contourProfileTitle] : [added.title];
       const appendedExamples = hasFloodMap ? [...examples, floodMapExample] : [...examples];
       expect(shown.sections.slice(raw.sections.length).map(({ title }) => title)).toEqual(appendedTitles);
       expect(shown.sections.filter(({ table }) => table === added.table)).toHaveLength(1);
@@ -51,6 +52,9 @@ describe("TYT Coğrafya depth 0.231", () => {
       expect(theorySupplements[id]).toHaveLength(appendedTitles.length);
       expect(theorySupplements[id]?.[0]).toBe(added);
       if (hasFloodMap) {
+        expect(theorySupplements[id]?.[2]).toMatchObject({
+          title: contourProfileTitle, figureTitle: contourProfileTitle, appendSection: true,
+        });
         expect(theorySupplements[id]?.[1]).toMatchObject({
           title: floodMapTitle,
           figureTitle: floodMapTitle,
