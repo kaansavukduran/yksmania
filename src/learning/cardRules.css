@@ -1,0 +1,34 @@
+.card-rules { margin: 1em 0; min-inline-size: 0; max-inline-size: 46rem; overflow-wrap: anywhere; }
+.card-rules :is(legend, figcaption, caption) {
+  font-weight: 700;
+  text-align: start;
+  padding: 0;
+  max-inline-size: 100%;
+  margin-block-end: .5em;
+}
+.card-rules .card-pairs { display: grid; gap: 1em; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); }
+.card-rules .card-pairs > * { min-inline-size: 0; break-inside: avoid; }
+.card-rules fieldset { display: flex; flex-wrap: wrap; gap: .4em; border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.card-rules button { min-inline-size: 0; min-height: 44px; max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.card-rules button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; text-decoration: underline; }
+.card-rules table { border-collapse: collapse; width: 100%; table-layout: fixed; margin-block: .75em; font-variant-numeric: tabular-nums; }
+.card-rules table :is(th, td) { padding: .2em .08em; vertical-align: middle; text-align: center; border-block-end: 1px solid var(--border, currentColor); }
+.card-rules table th:first-child { width: 31%; }
+.card-rules thead th:nth-child(2), .card-rules thead th:nth-child(3) { width: 13%; }
+.card-rules table :is(th, td):nth-child(4) { border-inline-start: 1px solid var(--border, currentColor); }
+.card-rules table td:nth-child(n+4) { font-weight: 700; }
+.card-rules tr[data-changed="true"] td:nth-child(n+4) {
+  text-decoration: underline double;
+  text-underline-offset: .18em;
+  background: color-mix(in srgb, currentColor 11%, transparent);
+}
+.card-rules th button { padding: .15em; width: 100%; display: block; position: relative; }
+.card-rules th svg { display: block; width: 100%; max-width: 4.5rem; height: auto; margin: auto; }
+.card-rules th button[aria-pressed="true"] svg { transform: rotate(-6deg) translateY(-2px); }
+.card-rules th button[aria-pressed="true"]::after { content: " ✓"; }
+.card-rules .card-verdict p { margin: .4em 0; }
+.card-rules .card-transfer { margin-block-start: 1em; padding-block-start: 1em; border-block-start: 1px dashed currentColor; }
+.card-rules .card-transfer fieldset { margin-block-end: .65em; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .card-rules th svg { transition: transform .18s ease-out; }
+}

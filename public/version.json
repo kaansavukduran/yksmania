@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.13",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Prova gruplarındaki öğrencileri taşı, sıralı ikilinin yerini seç. Fonksiyonun girdisini değiştir ve iki işlemin sırasını ters çevirince sonucun neden değiştiğini gör.",
+    "en": "Move students between rehearsal groups, locate ordered pairs, plot the output of a function and swap the order of two operations."
   }
 }

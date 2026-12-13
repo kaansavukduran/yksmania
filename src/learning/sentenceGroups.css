@@ -1,0 +1,15 @@
+.sentence-groups { max-width: 44rem; min-width: 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.sentence-groups .bakery-scene { display: block; width: min(100%, 30rem); height: auto; margin: .5rem auto; }
+.sentence-groups fieldset { min-inline-size: 0; border: 0; padding: 0; margin: .85rem 0; }
+.sentence-groups figcaption, .sentence-groups legend { font-weight: 700; }
+.sentence-groups legend { padding: 0; margin-bottom: .4em; }
+.sentence-groups fieldset > div, .sentence-groups .group-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+.sentence-groups button { white-space: normal; overflow-wrap: anywhere; text-align: start; max-width: 100%; min-height: 44px; }
+.sentence-groups button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .2em; box-shadow: inset 0 0 0 2px currentColor; }
+.sentence-groups .group-words button[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
+.sentence-groups .group-evidence, .sentence-groups .group-example + .group-example { border-block-start: 1px solid var(--border); margin-top: .75rem; }
+.sentence-groups dd { margin-inline-start: 0; margin-block-end: .8rem; }
+.sentence-groups h3 { scroll-margin-top: 6rem; }
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="on"] .sentence-groups .bakery-tray { transition: transform .6s ease-in-out; }
+}
