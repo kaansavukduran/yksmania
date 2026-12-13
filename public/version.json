@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.4",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Kip ve kişi halkalarını çevirip fiili değiştir. Tiyatro perdesiyle ek fiil ve fiilimsi görevlerini karşılaştır. Uçurtmayı onaranın adı geri çekilince etken ve edilgen cümlelerde ne değiştiğini gör.",
+    "en": "Turn two dials to conjugate a verb. Use a theatre curtain to compare predicates and verbals, then repair a kite in active and passive sentences."
   }
 }

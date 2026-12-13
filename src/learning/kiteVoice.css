@@ -1,0 +1,30 @@
+.kite-voice {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.kite-voice figcaption, .kite-voice legend { font-weight: 650; }
+.kite-voice fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.kite-voice legend { padding: 0; max-width: 100%; }
+.kite-voice .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.kite-voice [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.kite-stage { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.kite-reading { break-inside: avoid; }
+.kite-reading p { margin: .5em 0; }
+.kite-reading + .kite-reading { border-top: 1px solid var(--border); margin-top: 1em; }
+.kite-transfer label { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35em; margin: .6em 0; }
+.kite-transfer select { width: auto; min-width: 0; max-width: 100%; min-height: 44px; }
+@keyframes kite-trace { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .kite-line { animation: kite-trace var(--dur-base) var(--ease-out); }
+}
