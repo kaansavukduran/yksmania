@@ -1,3 +1,5 @@
+import { rainChartTitle } from "../src/learning/rainChart";
+import { inputRuleTitle } from "../src/learning/inputRule";
 import { createHash } from "node:crypto";
 import { expect, it } from "vitest";
 import { lessonById } from "../src/domain/content";
@@ -61,8 +63,15 @@ it("adds a distinct quick sheet after the original guide and preserves question 
       guide.sections.slice(0, 8).some(({ title }) => title === caption),
     ).toBe(true);
   }
-  expect(studyGuide(id)?.sections.at(-1)).toMatchObject({ title: chartOrderTitle, figureTitle: chartOrderTitle });
-  expect(studyCheatSheet(topic)?.examples.at(-1)).toMatchObject({
+  const ordered = [chartOrderTitle, rainChartTitle, inputRuleTitle];
+  const displayedSheet = studyCheatSheet(topic)!;
+  for (const sections of [studyGuide(id)!.sections, displayedSheet.sections]) {
+    expect(sections.slice(-ordered.length).map(({ title, figureTitle }) => [title, figureTitle]))
+      .toEqual(ordered.map(title => [title, title]));
+  }
+  const appended = ["İki sulama günü", "Eksi birin görüntüsü"];
+  expect(displayedSheet.examples.slice(-appended.length).map(example => example.title)).toEqual(appended);
+  expect(displayedSheet.examples.at(-1 - appended.length)).toMatchObject({
     title: chartOrderExampleTitle, stepFigures: [chartOrderTitle, undefined, undefined],
   });
   expect(sheet.sections).toHaveLength(15);
