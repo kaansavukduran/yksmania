@@ -38,7 +38,7 @@ test("moves the stage and spotlight, corrects both analyses and reads the worked
       if (!transfer && workshop === copula) {
         for (const i of [0, 3]) {
           const gap = openingFrames[row.kind][i];
-          await select(figure, (i + 1) + ". kare, açıklık yüzde " + gap);
+          await select(figure, (i + 1) + ". kare %" + gap + " açıklık");
           await expect(image).toHaveAccessibleName("Perde açıklığı, çizimde yüzde " + gap + ".");
           await expect.poll(() => image.evaluate(svg => {
             const edge = (side: string) => svg.querySelector('[data-side="' + side + '"]')!.getBoundingClientRect();
