@@ -1131,19 +1131,25 @@ const publishedSectionFigures: Record<string, Record<string, FigureDef>> = {
   "sayi-problemleri": { "Kapasite eşitliği birimlerin oranını buldurur": capacityWithBoxExample },
 };
 
-export const sectionInteractiveTables: Record<string, Record<string, ComponentType<{reference?: boolean}>>> = {
+type InteractiveSections = Record<string, Record<string, ComponentType<{ reference?: boolean }>>>;
+
+export const sectionInteractiveDiagrams: InteractiveSections = {
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
-  "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
-  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure, [sensePairsTitle]: SensePairsFigure },
-  "sozcukte-yapi": { [morphemeTitle]: MorphemeStripFigure },
-  "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
   "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
+  "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
+  "ses-bilgisi": { [suffixPressTitle]: SuffixPressFigure },
+  "sozcukte-anlam": { [sensePairsTitle]: SensePairsFigure },
+  "sozcukte-yapi": { [morphemeTitle]: MorphemeStripFigure },
+  "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
+};
+
+export const sectionInteractiveTables: InteractiveSections = {
+  "deyimler-ve-atasozleri": { [idiomComparisonTitle]: IdiomComparison },
+  "sozcukte-anlam": { [wordContextTitle]: WordContextFigure },
   "paragrafta-siralama": { [paragraphLinkTitle]: ParagraphLinksFigure },
   [poetryLessonId]: { [poetryFigureTitle]: PoetryRhythmFigure },
-  "ses-bilgisi": { [suffixPressTitle]: SuffixPressFigure },
   "ayt-titrasyon": { [buretWorkshopTitle]: BuretWorkshopFigure },
   "mercekler": { [lensRailTitle]: LensRailFigure },
-  "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
   "harita-bilgisi": { [contourProfileTitle]: ContourProfileFigure },
   "nefron-isleyisi": { [nephronMassTitle]: NephronMassFigure },
   "periyodik-sistem": { [periodicMapTitle]: PeriodicTableFigure },
@@ -1170,8 +1176,8 @@ export function SectionFigure({
 }) {
   const def = sectionFigureDefinition(guideId, title);
   const photo = sectionImageFigures.get(guideId)?.get(title);
-  const Table = sectionInteractiveTables[guideId]?.[title];
-  if (Table) return <>{label && <p className="small muted">{label}</p>}<Table reference={reference} /></>;
+  const Interactive = sectionInteractiveTables[guideId]?.[title] ?? sectionInteractiveDiagrams[guideId]?.[title];
+  if (Interactive) return <>{label && <p className="small muted">{label}</p>}<Interactive reference={reference} /></>;
   if (!def && !photo) return null;
   return (
     <>
