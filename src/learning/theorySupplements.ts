@@ -658,6 +658,8 @@ interface TheorySupplement {
   summary?: string;
   appendSection?: true;
   sheetTitle?: string;
+  /** Give an existing lesson section a separate worked panel on its sheet. */
+  appendSheetTitle?: string;
   tableLayout?: "table";
   table?: GuideSection["table"];
   workedStep?: { title: string; index: number };
@@ -2372,7 +2374,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ...geometryDepth205Supplements["tyt-geo-ucgen-merkezleri-031"],
     equilateralDistancesSupplement,
   ],
-  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], rodCompassNote, {
+  "tyt-geo-ucgen-esitsizligi-031": [...depth207Supplements["tyt-geo-ucgen-esitsizligi-031"], {
     title: reciprocalHeightsTitle,
     figureTitle: reciprocalHeightsTitle,
     paragraphs: [
@@ -2382,7 +2384,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kenarları yüksekliklerin tersiyle oranla. En uzun kenarı, öteki iki kenarın toplamıyla karşılaştır.",
     appendSection: true,
     examples: [heightExample],
-  }],
+  }, rodCompassNote],
   "tyt-geo-dik-ucgen-031": [
     ...geometryDepth205Supplements["tyt-geo-dik-ucgen-031"],
     ...rightTriangleProofSupplements,
@@ -2395,7 +2397,6 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     rightTriangleMethodsSupplement,
     rightTrianglePracticeSupplement,
     ladderSupplement,
-    specialRatioSupplement,
     ...rightTriangleTransferSupplements,
     ...rightTriangleAreaProjectionSupplements,
     triangleTrigSignsSupplement,
@@ -2411,6 +2412,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
       appendSection: true,
       examples: [sensorRightTriangleExample],
     },
+    specialRatioSupplement,
     altitudeFootSupplement,
   ],
   "tyt-geo-dortgen-hiyerarsi-032": [
@@ -3182,7 +3184,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     appendSection: true,
     examples: [polygonProductsExample],
   }, setCompassSupplement],
-  "tyt-geo-acilar-kaynak-pekitirme-032": [beaconRaySupplement, {
+  "tyt-geo-acilar-kaynak-pekitirme-032": [{
     title: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     figureTitle: "Karşı kenarı ve ona ait yüksekliği eşleştir",
     paragraphs: [
@@ -3191,7 +3193,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "a=|BC|, b=|CA|, c=|AB|. Taban değişince ona dik yüksekliği seç. Aynı üçgende 4·4/2=5·3,2/2=8 cm².",
     appendSection: true,
-  }],
+  }, beaconRaySupplement],
   "tyt-mat-permutasyon-kaynak-032": [rowNote("pair"), {
     title: "Birbirinden ayrı kişilere ayrı boşluklar ver",
     figureTitle: "Birbirinden ayrı kişilere ayrı boşluklar ver",
@@ -4023,7 +4025,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, rehearsalSetsSupplement, digitSetsSupplement, lightGridSupplement, {
+  }, digitSetsSupplement, lightGridSupplement, {
     title: primeRegionsTitle,
     figureTitle: primeRegionsTitle,
     paragraphs: [
@@ -4033,7 +4035,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kesişimde iki bölünebilme koşulu birlikte sağlanır. Fark varsa çıkarılan kümenin çemberi dışında kal.",
     examples: [primeRegionsExample],
     appendSection: true,
-  }],
+  }, rehearsalSetsSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
