@@ -215,3 +215,69 @@ Sözcükte Anlam dersi `sozcukte-anlam`, kağıdı `detail-266`. 2026 TTKB belge
 **Önce yayın.** PR #46'nın ana dal CI sonucunu ve aynı SHA için Pages, Cloudflare ve Release kayıtlarını oku. İki üretim adresinde `#/lesson?id=paragrafta-siralama` ve `#/cheatsheets?topic=detail-274` içinde yeni atölyeyi aç. Eski kullanıcı notunu aynı site adresinde yeniden denetle. Açık PR #47 için kendi sürümünün CI sonucuyla devam et.
 
 **Sıradaki içerik** TYT-TUR-02, `detail-267`, `deyimler-ve-atasozleri`. Önceki sekiz kalıplık ders korunur. Yeni işlemde öğrenci bir deyimi aynı anlamdaki yalın ifadeyle aynı cümlede değiştirip olaya ve anlatım etkisine bakacak. Kullanım ve anlamları dersin doğrulanmış örnekleriyle denetle. TYT-TUR-03 için çok anlamlılık ve anlam ilişkileri ayrıca izlenecek. Bu turdaki sahne sayısı bütün kazanımların tamamlanma sayısından ayrı tutulur.
+
+### Deyimin anlamı ve anlatım etkisi · TYT-TUR-02
+
+`deyimler-ve-atasozleri` dersinde ve `detail-267` kağıdında **Aynı olayı iki söyleyişle oku** bölümünü aç. Olay sabit kalırken öğrencinin seçtiği söz cümleyi, anlam ilişkisindeki kişileri ve açıklamayı birlikte değiştirir. İki deyim ve bir atasözü üzerinden anlamı koruyan bir karşılığı ve anlamı değiştiren yakın bir sözü karşılaştır. Deyimler önceki sekiz örneğin üzerine eklenir. TTKB 2026 belgesinin fiziksel ve basılı 8. sayfasındaki A.2.10 kazanımı, üslubu incelerken deyimlere ve söz seçimine dikkat edilmesini istiyor. Üç öğretim örneği özgündür. 2027 için yıl bazında resmî kapsam kapanışı ayrıca beklenir. [TTKB, s. 8](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf#page=8)
+
+Paragraf sürümü 0.1114.1, iki canlı sitede gerçek derste ve Kopya Kağıdı'nda kabul edildi. Önceki test notu her iki kökende çevrimdışı okunabildi. Şiir PR'ı #47 doğrulanmış aday `934df0ae` ile birleşti. Ana dal `f81dd6e65147d7d541dbfafe0148e2c2550e3834` için [CI ve yayın sırası](https://github.com/kaansavukduran/yksmania/actions/runs/47752500489) izlenir. Dört fen/coğrafya atölyesi #48, Sözcükte Anlam #49, ardından bu ders yayımlanır. [Paragraf kabulü](https://github.com/kaansavukduran/yksmania/pull/46) · [Dar ekran ve temalar](https://github.com/kaansavukduran/yksmania/pull/49)
+
+Bu grubun ardından **TYT-TUR-03** için çok anlamlılık ve eş seslilik örneklerinin gerçek ders kimlikleri karşılaştırılacak. Bir sözcüğün üç bağlamda okunması ve kalıbın yalın karşılığıyla sınanması o ayrı üniteye otomatik kapsam kazandırmaz.
+
+### Kadıköy ders yerleşimi
+
+13 Aralık 2026. 0.1115.0 arayüz adayı, #50 üzerindeki `a7939d0938016f287b90ed50fe8392520000fe68` kaydından ilerler. Yeni ders veya ünite sayılmaz. Koyu temada ana işlem turuncu, düşünme sorusu mavi çizgili. Diğer temalar kendi işlem renklerini korur. [Kaynaklar](../CREDITS.md)
+
+- **Ders**. [Nefron](https://kaansavukduran.github.io/yksmania/#/lesson?id=nefron-isleyisi) dersinin ilk sayfasında 1360 pikselde metin solda ve şekil sağda. 430, 375 ve 320 pikselde aynı şekil metni izler. Anlatım sayfasının kendi genişliği belirleyicidir. “Tümünü gör” ve baskı tek sütunda kalır.
+- **Gezinme**. Kayıt ve bağlantı simgeleri ile Ayarlar telefonda üstte. Tek menü, arayüz ve yazı boyutlarına göre daralır. Menüden F ile odağa geçerken içerik kilitli kalıyordu. Menü artık kapanır. Escape menü düğmesine döner. Ders seçicisinde TYT ve AYT yan yana kalır. Yüksek ölçekte satır değiştiren zamanlayıcının açılır paneli ekranın solundan taşıyordu. 770, 851, 1024, 1280 ve 1366 pikselde panel yeniden ölçüldü.
+- **Sürüm ayrımı**. 0.1114.2 `f81dd6e65147d7d541dbfafe0148e2c2550e3834` için [CI](https://github.com/kaansavukduran/yksmania/actions/runs/47752500489), [Pages](https://github.com/kaansavukduran/yksmania/actions/runs/47761049390) ve [altı masaüstü dosyası](https://github.com/kaansavukduran/yksmania/releases/tag/v0.1114.2-alpha.1) doğrulandı. Cloudflare dağıtımı aynı kayıtta yeniden çalıştı. İki adreste 4 + 3 hece, ortak “aş” sesi, çözümlü kağıt, önceki sürümün notu ve yeni not çevrimdışı denetlendi.
+- **Dört sahne**. #48 ana dal kaydı `6787ce7b3580dd8b9fcf911c341cd0df2d0bfc5d`. 0.1114.3 önizlemesinde nefron bilançosu 25’ten 15 mg/dk’ya indi. Bürette 24,9 / 25 / 25,1 mL için pH 3,70 / 7,00 / 10,30 okundu. Mercekte 2F, F ve F/2 denendi. Kesit tersine çevrildiğinde aynı noktanın yüksekliği değişmedi. Dört ders ve kağıt çevrimdışı açıldı. İki canlı adresin kabulü ayrıca kaydedilecek.
+- **Arayüz kabulü**. 0.1115.0 için içerik denetimi ve üretim derlemesi geçti. Çevrimdışı önbellekte 584 varlık ve 80.324.496 bayt ölçüldü. Chromium’da ders, zamanlayıcı, çevrimdışı kayıt, puan, yazı tipi, odak ve menü için 27 senaryo geçti. [Gezinme ve okuma testleri](../tests/e2e/lesson-player-f3.spec.ts)
+
+### Türkçe anlam atölyeleri
+
+0.1115.1 adayı, [arayüz çalışmasının](https://github.com/kaansavukduran/yksmania/pull/51) `30c3e9ecb89b13d56176fa85c6e270748ea0f0c9` kaydına dayanır. **Konu Anlatımı → TYT → Türkçe** yolunu izle, konuyu aç ve **Atölye** menüsünden etkinliği seç. Sözcükte Anlam’da iki seçenek var. Menü başlığın güncel konumunu bulur. Okuma biçimin ve önceki ders kayıtların korunur.
+
+| Etkinlik | Ders | Kağıt | Karşılaştırma |
+| --- | --- | --- | --- |
+| [TYT-TUR-03](anatomy/tyt-tur-03.md) | `sozcukte-anlam` | detail-266 | İkinci cümle değişince “çay” aynı anlamı koruyor mu? |
+| [TYT-TUR-04](anatomy/tyt-tur-04.md) | `cumlede-anlam` | detail-268 | Hangi sayı kesin, hangisi yalnızca mümkün? |
+| [TYT-TUR-05](anatomy/tyt-tur-05.md) | `paragrafta-konu` | detail-281 | Başlık, paragrafın hangi bölümünü dışarıda bırakıyor? |
+| [TYT-TUR-06](anatomy/tyt-tur-06.md) | `yardimci-dusunce` | detail-271 | Son kanıt da çıkarıldığında hangi düşünce desteksiz kalıyor? |
+
+13 Aralık 2026 yerel üretim denetimi
+
+- İçerik denetimi ve derleme geçti. 584 çevrimdışı varlık 80.378.676 bayt tuttu. Dokuz dosyada 147 birim testi ve beş Chromium senaryosu geçti. [Ders ve kağıt bağlantıları](../tests/workshop-navigation.test.ts) · [Klavye ve çevrimdışı okuma](../tests/e2e/sense-pairs.spec.ts)
+- Dört çizim 320, 375, 430 ve 1360 pikselde yatay sayfa taşması olmadan açıldı. İkinci tarayıcı kontrolünde TYT-TUR-01–06 etkinlikleri ve altı çözümlü kağıt çevrimiçi ve çevrimdışı yeniden açıldı. Bir ölçümde kağıt beş saniyede hazır olmadı. Aynı derlemede yeniden yükleme ve notu okuma geçti. Uzak CI ve her iki canlı site için ayrı kabul gerekiyor.
+- Bağımsız incelemede bir teknenin denize açıldıktan sonra geri dönebileceği görüldü. Çizim artık yola çıkış anını açıklıyor. Çoğunluk yargısı, o an gerçekleşen olaya dayanıyor. Sözlükte ayraçlar iki yaprakta da okuma sırasına göre yer değiştiriyor. İki durum ilk denetimdeki testlere eklenip aynı girişlerden yeniden sınandı.
+
+### Anlatım, ses ve yapı
+
+[Arayüz](https://github.com/kaansavukduran/yksmania/pull/51) `0b2271e392b9e342ea6e988e28dc9efe89923d7f` ile [ilk dört etkinlik](https://github.com/kaansavukduran/yksmania/pull/52) `4512780e8fa1dd742723943e2b656633fd3543c1` bir arada sınandı. İkinci derlemede 80.379.207 bayt ve 584 önbellek varlığı ölçüldü. Menü, altı temada marka, kayıtlı konu konumu, yardım ve atölyeler için 10 Chromium senaryosu geçti.
+
+0.1115.2 adayında **Konu Anlatımı → TYT → Türkçe** altında şu üç konuya girip **Atölye** bölümünü aç.
+
+| Ders ve dayanak | Kopya Kağıdı | Etkileşim |
+| --- | --- | --- |
+| [Paragrafta anlatım biçimleri](anatomy/tyt-tur-08.md) | detail-277 | Örneği karşılaştırmayla değiştir. Yazarın amacının hangi cümlelerden anlaşıldığını bul. |
+| [Ses bilgisi](anatomy/tyt-tur-09.md) | detail-250 | “Kitabı” ve “kitapta” biçimlerinde değişen harfin ekin mi, sözcüğün mü parçası olduğunu gör. |
+| [Sözcükte yapı](anatomy/tyt-tur-10.md) | detail-251 | Davuldan davulcuya geç. “Davulcuları” biçimini iki cümlede karşılaştır. |
+
+13 Aralık 2026 yerel üretim denetiminde üç ders ve kağıt çevrimdışı yeniden açıldı. İçerik denetimi, 13 dosyada 327 birim testi, ilerleme tablosu ve üç Chromium senaryosu geçti. Çizimlerde 320, 375, 430 ve 1360 pikselde yatay taşma görülmedi. Derlemede 584 varlık ve 80.413.829 bayt ölçüldü. Bu üç etkinliğin iki canlı adreste doğrulanması ve ilgili kazanımların kalan çalışmaları açık.
+
+### Atölyeli konuları bul
+
+0.1115.3 adayında **Konu Anlatımı → Atölyeli konular → Türkçe** yolunu izle. Sınavı değiştirdiğinde seçim korunur. Ders ve atölye adıyla arayabilirsin. Örneğin “davulcuya” yazınca Sözcükte Yapı dersi gelir. Soru setleri kendi bölümünde kalır.
+
+| Konu | Ders ve kağıt | Öğrenci neyi deniyor? |
+| --- | --- | --- |
+| [TYT-TUR-11](anatomy/tyt-tur-11.md) | `isimler-isim-tamlamasi`, detail-252 ve `sifatlar`, detail-253 | Tamlayan değişince kapak hangi nesneye ait oluyor? Sıfatın yeri değişince hangi parça renkleniyor? |
+| [TYT-TUR-12](anatomy/tyt-tur-12.md) | `zamirler`, detail-254 ve `zarflar`, detail-255 | “Ne” sorusuna karşılık olarak ad mı, neden mi gerekiyor? |
+| [TYT-TUR-13](anatomy/tyt-tur-13.md) | `edat-baglac-unlem`, detail-256 | “İle” iki özneyi mi bağlıyor, kullanılan aracı mı belirtiyor? Ünlem değişince anlatıcının tepkisi ne oluyor? |
+
+13 Aralık 2026 kontrolü
+
+- [İlk dört atölyenin CI sonuçları](https://github.com/kaansavukduran/yksmania/actions/runs/49054042401) dört çizimin etkileşimli tablo olarak kaydedildiğini gösterdi. Tablolarda başlık ve hücre denetimleri korundu. Çizimlere ders, kağıt, etiket ve kontrol denetimi eklendi. [#52](https://github.com/kaansavukduran/yksmania/pull/52) `247f5b6dba830d1719b4da48ebc5d83493a19602` için aynı iki dosyada 4.198 test geçti.
+- [#53](https://github.com/kaansavukduran/yksmania/pull/53) `8c1a374004a257cc5a59e9eb4b83fd1532a8fdc0` ile çizimlerin hem derste hem kağıtta sayılması korundu. Ses bilgisinde ilk denemenin cevabını gösteren “kitap” örneği girişte “kalem” olarak değişti. Çözümlü kağıtta kitap örneği korunuyor. Çevrimdışı akış yeniden geçti.
+- 0.1115.3 uygulama ağacı `33b4e4fb` için dokuz dosyada 4.270 birim testi, içerik denetimi ve üretim derlemesi geçti. 584 varlık 80.450.224 bayt. Beş yeni dersin 320, 375, 430 ve 1360 pikselde toplam 20 ölçümünde yatay taşma görülmedi. Altı Chromium senaryosu filtreyi, iki sınavın atölye listesini, çevrimdışı dersleri, kağıtları ve öğrenme kayıtlarını denetledi.
+- Toplam 19 ders adresinde 20 etkinlik bağlantısı var. İki ders aynı “ne” alıştırmasını paylaşır. Etkinlik bağlantıları, güncel PDF veya tamamlanmış ünite sayısı olarak sayılmaz. Adayların tam CI ve iki üretim kabulü ayrı izlenir.

@@ -1,0 +1,52 @@
+import { buretWorkshopTitle } from "../buretWorkshop";
+import { contourProfileTitle } from "../contourProfile";
+import { fableTitle } from "../fableLinks";
+import { headlineTitle } from "../headlineFrame";
+import { idiomComparisonTitle } from "../idiomComparison";
+import { inferenceScopeTitle } from "../inferenceScope";
+import { lensRailTitle } from "../lensRail";
+import { morphemeTitle } from "../morphemeStrip";
+import { passageLayersTitle } from "../passageLayers";
+import { nounPhraseTitle, adjectivePhraseTitle } from "../phraseWorkshop";
+import { questionRoleTitle } from "../questionRole";
+import { paragraphLinkTitle } from "../paragraphLinks";
+import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
+import { sensePairsTitle } from "../sensePairs";
+import { suffixPressTitle } from "../suffixPress";
+import { supportTitle } from "../supportClips";
+import { nephronMassTitle } from "../urinaryEvidence";
+import { wordContextTitle } from "../wordContext";
+import type { LessonGuide } from "../guides/types";
+
+// Resolve actual section positions, never persist another page index. Import
+// only the titles so the reader does not eagerly load the drawing registry.
+export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
+  "sozcukte-anlam": [wordContextTitle, sensePairsTitle],
+  "deyimler-ve-atasozleri": [idiomComparisonTitle],
+  "cumlede-anlam": [inferenceScopeTitle],
+  "paragrafta-konu": [headlineTitle],
+  "yardimci-dusunce": [supportTitle],
+  "paragrafta-siralama": [paragraphLinkTitle],
+  "paragrafta-anlatim-bicimleri": [passageLayersTitle],
+  "ses-bilgisi": [suffixPressTitle],
+  "sozcukte-yapi": [morphemeTitle],
+  "isimler-isim-tamlamasi": [nounPhraseTitle],
+  "sifatlar": [adjectivePhraseTitle],
+  "zamirler": [questionRoleTitle],
+  "zarflar": [questionRoleTitle],
+  "edat-baglac-unlem": [fableTitle],
+  [poetryLessonId]: [poetryFigureTitle],
+  "nefron-isleyisi": [nephronMassTitle],
+  "ayt-titrasyon": [buretWorkshopTitle],
+  "mercekler": [lensRailTitle],
+  "harita-bilgisi": [contourProfileTitle],
+};
+
+export function workshopPages(guide: LessonGuide) {
+  const titles = workshopTitles[guide.id];
+  if (!titles) return [];
+  return guide.sections.flatMap((section, index) => {
+    const title = section.figureTitle ?? section.title;
+    return titles.includes(title) ? [{ index, title }] : [];
+  });
+}
