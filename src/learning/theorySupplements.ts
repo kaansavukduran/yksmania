@@ -652,6 +652,8 @@ interface TheorySupplement {
   summary?: string;
   appendSection?: true;
   sheetTitle?: string;
+  /** Give an existing lesson section a separate worked panel on its sheet. */
+  appendSheetTitle?: string;
   tableLayout?: "table";
   table?: GuideSection["table"];
   workedStep?: { title: string; index: number };
@@ -4014,7 +4016,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     ],
     summary: "Üçlü 3. Tam iki 16. Yalnız A, B, C sırasıyla 10, 6 ve 6. Birleşim 41, dışarıda 9.",
     appendSection: true,
-  }, rehearsalSetsSupplement, digitSetsSupplement, lightGridSupplement, {
+  }, digitSetsSupplement, lightGridSupplement, {
     title: primeRegionsTitle,
     figureTitle: primeRegionsTitle,
     paragraphs: [
@@ -4024,7 +4026,7 @@ export const theorySupplements: Readonly<Record<string, readonly TheorySupplemen
     summary: "Kesişimde iki bölünebilme koşulu birlikte sağlanır. Fark varsa çıkarılan kümenin çemberi dışında kal.",
     examples: [primeRegionsExample],
     appendSection: true,
-  }],
+  }, rehearsalSetsSupplement],
   "tyt-geo-piramitler-032": [{
     title: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
     figureTitle: "Altıgen piramitte üç uzunluğun uçlarını karşılaştır",
