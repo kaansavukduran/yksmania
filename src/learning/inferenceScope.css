@@ -1,0 +1,18 @@
+.inference-scope { min-width: 0; max-width: 46rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.inference-scope figcaption, .inference-scope dt { font-weight: 700; }
+.inference-scope fieldset { margin: .8rem 0; min-inline-size: 0; padding: 0; border: 0; }
+.inference-scope legend { padding: 0; margin-block-end: .4em; font-weight: 650; }
+.inference-scope .inference-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.inference-scope button { min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: start; }
+.inference-scope button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px currentColor;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.inference-scope .inference-pier { display: block; width: 100%; height: auto; border-radius: .5rem; margin-block: 1rem; }
+.inference-scope label { display: block; }
+.inference-scope input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; margin: 0; accent-color: var(--accent); }
+.inference-scope .inference-trial { margin-top: 0; }
+.inference-scope .inference-example { break-inside: avoid; margin-block: 1.25rem; }
+.inference-scope dd { margin: .3rem 0 .9rem; }
+.inference-scope dt { border-block-start: 1px solid var(--border); padding-block-start: .6rem; }

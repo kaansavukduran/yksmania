@@ -1,8 +1,8 @@
 {
-  "version": "0.1114.4",
+  "version": "0.1115.11",
   "channel": "alpha",
   "notes": {
-    "tr": "Sözcükte Anlam dersinde “kök” sözcüğünü üç ayrı bağlamda oku. Kanıtını ve anlam tahminini seç, aralarındaki bağı çizimde gör. Kopya Kağıdı üç okumayı yan yana gösterir.",
-    "en": "Explore three meanings of the Turkish word kök. Select textual evidence and a meaning, then inspect their connection. The study sheet compares all three readings."
+    "tr": "Yüzde değişiminde hangi fiyatı temel aldığını fiş üzerinde gör. Şurupları tartıp şeker oranını ayarla. Otobüs ve bisikletlinin kalkış saatlerini değiştirerek buluşma anını yol ve grafikte karşılaştır.",
+    "en": "See which amount each percentage applies to on a receipt. Weigh two syrups and predict their sugar content. Change departure times and compare the meeting point on the road and graph."
   }
 }

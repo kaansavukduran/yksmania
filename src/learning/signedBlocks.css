@@ -1,0 +1,29 @@
+.signed-blocks {
+  margin: 1.25rem auto;
+  max-width: 42rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.signed-blocks figcaption, .signed-blocks legend { font-weight: 650; }
+.signed-blocks fieldset { margin: .75em 0; padding: 0; border: 0; min-width: 0; }
+.signed-blocks legend { padding: 0; max-width: 100%; }
+.signed-blocks .secondary {
+  min-height: 44px; max-width: calc(100% - .25em); white-space: normal;
+  margin: .25em .25em 0 0; padding: .4em .65em;
+}
+.signed-blocks [aria-pressed="true"] {
+  border-color: var(--highlight); text-decoration: underline; text-underline-offset: .2em;
+}
+.signed-block-stage { display: block; width: 100%; height: auto; max-width: 26rem; margin: .75rem auto; }
+.signed-reading { break-inside: avoid; }
+.signed-reading p { margin: .5em 0; }
+.signed-reading + .signed-reading { border-top: 1px solid var(--border); margin-top: 1em; }
+.signed-blocks input[type="range"] { display: block; width: 100%; min-width: 0; min-height: 44px; }
+@keyframes signed-enter { from { transform: translateY(-4px); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: no-preference) {
+  .signed-stack { animation: signed-enter var(--dur-base) var(--ease-out); }
+}

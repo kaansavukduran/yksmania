@@ -4,15 +4,15 @@ TYT;Kimya;Kimya disiplinleri;detail-140;kimya-disiplinleri;2;11;6;11;5;1;3;biles
 TYT;Kimya;Kimyanın sembolik dili;detail-141;sembolik-dil;3;12;7;12;5;1;3;harf-etiketi-kapisi;6;5;0;4;0;6;6
 TYT;Kimya;Kimyada iş sağlığı ve güvenliği;detail-142;kimya-guvenlik;4;15;7;15;6;1;3;etiket-bekcisinin-isi;12;12;2;8;2;8;8
 TYT;Kimya;Atom modelleri;detail-143;atom-modelleri;5;9;5;9;4;1;3;folyodaki-az-sapanlar;5;5;0;3;0;1;1
-TYT;Matematik;Temel Kavramlar;detail-194;temel-kavramlar;6;14;12;14;10;1;5;sifir-bolen-gise;11;11;6;8;6;4;4
-TYT;Matematik;Tek Çift Pozitif Negatif Sayılar;detail-195;tek-cift-isaret;7;7;6;7;4;1;5;tek-turnike;5;4;0;1;0;3;3
-TYT;Matematik;Ardışık Sayılar;detail-196;ardisik-sayilar;8;8;7;8;4;1;5;merdiven-numaracisi;7;7;0;2;0;1;1
-TYT;Matematik;Asal Sayılar;detail-197;asal-sayilar;9;8;7;8;5;1;6;asal-cadiri;7;7;1;1;1;2;2
+TYT;Matematik;Temel Kavramlar;detail-194;temel-kavramlar;6;15;13;15;11;1;5;sifir-bolen-gise;12;12;6;9;6;4;4
+TYT;Matematik;Tek Çift Pozitif Negatif Sayılar;detail-195;tek-cift-isaret;7;8;7;8;5;1;5;tek-turnike;6;5;0;2;0;3;3
+TYT;Matematik;Ardışık Sayılar;detail-196;ardisik-sayilar;8;9;8;9;5;1;5;merdiven-numaracisi;8;8;0;3;0;1;1
+TYT;Matematik;Asal Sayılar;detail-197;asal-sayilar;9;9;7;9;5;1;6;asal-cadiri;8;8;1;2;1;2;2
 TYT;Matematik;Faktöriyel Kavramı;detail-198;faktoriyel;10;7;7;7;4;1;7;bos-raf-bekcisi;5;5;0;1;0;1;1
 TYT;Biyoloji;Canlıların Karakteristik Özellikleri;detail-1;canli-ozellikleri;11;20;6;20;6;1;5;tostun-canlilik-ifadesi;4;4;0;1;0;1;1
 TYT;Biyoloji;Bilimsel Yöntem ve Çalışma Basamakları;detail-2;bilimsel-yontem;12;23;6;23;6;1;4;fasulye-dedektifinin-ikinci-saksisi;9;9;0;1;0;1;1
 TYT;Biyoloji;Mineraller;detail-3;mineraller;13;23;6;23;6;1;3;mineral-deposunun-kayip-anahtari;5;5;0;1;0;0;0
-TYT;Matematik;Sayı Basamakları;detail-199;sayi-basamaklari;14;20;8;20;8;1;6;rakam-turnikesi;7;6;2;3;2;0;0
+TYT;Matematik;Sayı Basamakları;detail-199;sayi-basamaklari;14;21;8;21;8;1;6;rakam-turnikesi;8;7;2;4;2;0;0
 TYT;Tarih;Tarih ve Zaman;detail-226;tarih-zaman;15;17;6;17;6;1;4;takvim-gozcusunun-dorduncu-kapisi;3;3;0;2;0;3;3
 TYT;Tarih;İnsanlığın İlk Dönemleri;detail-227;insanligin-ilk-donemleri;16;20;6;20;6;1;3;kazi-cadirinin-uc-ayri-izi;4;3;0;1;0;2;2
 TYT;Fizik;Fizik Bilimine Giriş;detail-114;fizik-bilimine-giris;17;29;12;29;12;1;5;fizik-kayar-cetvel;12;12;4;6;4;4;4
@@ -31,15 +31,15 @@ TYT;Kimya;Atom türleri izotop izoton izobar izoelektronik;detail-145;izotop-izo
 TYT;Kimya;Periyodik cetvel genel özellikler;detail-146;periyodik-sistem;30;13;6;13;4;1;3;tablonun-adres-karti;9;7;0;5;0;6;6
 TYT;Fizik;Newton hareket yasaları;detail-117;newton;31;22;13;22;11;1;3;iki-ekibin-arabasi;20;16;10;12;10;6;6
 TYT;Fizik;Enerji ve hareket;detail-118;enerji-ve-hareket;32;32;15;32;15;1;4;havada-tutulan-canta;28;20;8;8;8;7;7
-TYT;Matematik;Bölme Bölünebilme Kuralları;detail-200;bolme-bolunebilme;33;21;9;21;9;1;6;kalan-treni;7;4;3;3;3;4;4
-TYT;Matematik;Ebob Ekok;detail-201;ebob-ekok;34;19;7;19;7;1;6;iki-zilin-bulusmasi;2;2;1;1;1;1;1
-TYT;Matematik;Rasyonel Sayılar;detail-202;rasyonel-sayilar;35;12;9;12;5;1;6;pasta-kesim-tezgahi;6;6;1;2;1;1;1
-TYT;Türkçe;Ses bilgisi;detail-250;ses-bilgisi;36;11;12;11;2;1;4;sahap-gumrugunde-sesin-yeri;3;3;0;1;0;2;2
-TYT;Türkçe;Sözcükte yapı;detail-251;sozcukte-yapi;37;12;12;12;2;1;5;ek-fabrikasinin-iki-muhru;7;7;0;1;0;2;2
+TYT;Matematik;Bölme Bölünebilme Kuralları;detail-200;bolme-bolunebilme;33;22;9;22;9;1;6;kalan-treni;8;5;3;4;3;4;4
+TYT;Matematik;Ebob Ekok;detail-201;ebob-ekok;34;20;8;20;8;1;6;iki-zilin-bulusmasi;3;3;1;2;1;1;1
+TYT;Matematik;Rasyonel Sayılar;detail-202;rasyonel-sayilar;35;13;9;13;5;1;6;pasta-kesim-tezgahi;7;7;1;3;1;1;1
+TYT;Türkçe;Ses bilgisi;detail-250;ses-bilgisi;36;12;12;12;2;1;4;sahap-gumrugunde-sesin-yeri;4;4;0;2;0;2;2
+TYT;Türkçe;Sözcükte yapı;detail-251;sozcukte-yapi;37;13;12;13;2;1;5;ek-fabrikasinin-iki-muhru;8;8;0;2;0;2;2
 TYT;Biyoloji;Enzimler;detail-8;enzimler;38;21;7;21;7;2;5;enzim-firininin-sicaklik-grafigi;6;5;2;3;2;1;1
 TYT;Biyoloji;Vitaminler;detail-9;vitaminler;39;20;6;20;6;1;5;iki-vitamin-cekmecesi;6;6;1;1;1;0;0
-TYT;Matematik;Birinci Dereceden Denklemler;detail-203;birinci-dereceden-denklemler;40;8;8;8;5;1;6;payda-freni;6;6;1;2;1;2;2
-TYT;Matematik;Basit Eşitsizlikler;detail-204;basit-esitsizlikler;41;9;8;9;5;1;7;eksi-ayna-gecidi;7;7;1;2;1;1;1
+TYT;Matematik;Birinci Dereceden Denklemler;detail-203;birinci-dereceden-denklemler;40;9;8;9;5;1;6;payda-freni;7;7;1;3;1;2;2
+TYT;Matematik;Basit Eşitsizlikler;detail-204;basit-esitsizlikler;41;10;9;10;6;1;7;eksi-ayna-gecidi;8;8;1;3;1;1;1
 TYT;Tarih;Yerleşme ve Devletleşme Sürecinde Selçuklu;detail-232;selcuklu-yerlesme-devletlesme;42;20;6;20;6;1;4;selcuklu-cizelgesinin-uc-duragi;4;4;0;1;0;0;0
 TYT;Kimya;Katman elektron dizilimi;detail-147;katman-elektron-dizilimi;43;7;5;7;4;1;2;elektron-katlarinin-asansoru;6;6;0;1;0;2;2
 TYT;Tarih;Beylikten Devlete Osmanlı Siyaseti;detail-233;osmanli-kurulus-siyaseti;44;31;19;31;19;1;5;sogut-arsivinin-iki-kurulus-kayitcisi;16;12;16;13;16;8;8
@@ -61,23 +61,23 @@ TYT;Kimya;Kovalent bağ / polar apolar bağ;detail-155;kovalent-bag-polar-apolar
 TYT;Kimya;Moleküllerde polarlık apolarlık;detail-156;molekullerde-polarlik-apolarlik;60;11;6;11;3;1;4;oklarin-geometri-yarisi;2;2;1;1;1;2;2
 TYT;Fizik;Genleşme;detail-120;genlesme;61;9;6;9;4;1;4;rayin-bir-milimetresi;9;4;1;1;1;1;1
 TYT;Fizik;Isı ve Sıcaklık: Hâl Değişimi;detail-121;hal-degisimi;62;9;7;9;4;1;3;buzun-sabit-satiri;8;4;2;2;2;2;2
-TYT;Matematik;Mutlak Değer;detail-205;mutlak-deger;63;10;8;10;5;1;7;eksi-yutan-ayna;4;4;2;2;2;1;1
-TYT;Matematik;Üslü Sayılar;detail-206;uslu-sayilar;64;10;6;10;4;1;7;parantez-roketi;2;2;0;1;0;1;1
+TYT;Matematik;Mutlak Değer;detail-205;mutlak-deger;63;11;8;11;5;1;7;eksi-yutan-ayna;5;5;2;3;2;1;1
+TYT;Matematik;Üslü Sayılar;detail-206;uslu-sayilar;64;11;6;11;4;1;7;parantez-roketi;3;3;0;2;0;1;1
 TYT;Biyoloji;Hücre Zarında Madde Alışverişleri;detail-12;hucre-zarinda-madde-alisverisleri;65;14;9;14;7;2;4;kantin-tostu;9;7;5;4;5;3;3
 TYT;Biyoloji;Canlıların Sınıflandırılması;detail-13;canlilarin-siniflandirilmasi;66;11;6;11;4;1;4;yarasanin-ucus-dosyasinda-kok;9;7;0;1;0;2;2
 TYT;Fizik;Durgun elektrik;detail-122;durgun-elektrik;67;17;13;17;11;1;3;yuklu-kurelerin-tokalasmasi;13;13;10;9;10;9;9
 TYT;Fizik;Elektrik akımı;detail-123;elektrik-akimi;68;32;25;36;24;1;4;seri-yolun-lambalari;27;24;21;24;21;22;22
-TYT;Türkçe;İsimler / isim tamlaması;detail-252;isimler-isim-tamlamasi;69;11;5;11;2;1;4;tamlamanin-iskele-zinciri;7;6;0;1;0;0;0
-TYT;Türkçe;Sıfatlar;detail-253;sifatlar;70;11;5;11;2;1;4;kirmizi-fenerin-adresi;8;7;0;1;0;0;0
-TYT;Türkçe;Zamirler;detail-254;zamirler;71;10;5;10;2;1;4;o-davasinin-kayip-adi;9;9;0;1;0;0;0
-TYT;Matematik;Bilimsel Gösterim ve Katsayı;detail-207;bilimsel-gosterim-katsayi;72;11;8;11;2;1;2;virgul-kargo;5;5;0;1;0;1;1
+TYT;Türkçe;İsimler / isim tamlaması;detail-252;isimler-isim-tamlamasi;69;12;5;12;2;1;4;tamlamanin-iskele-zinciri;8;7;0;2;0;0;0
+TYT;Türkçe;Sıfatlar;detail-253;sifatlar;70;12;5;12;2;1;4;kirmizi-fenerin-adresi;9;8;0;2;0;0;0
+TYT;Türkçe;Zamirler;detail-254;zamirler;71;11;5;11;2;1;4;o-davasinin-kayip-adi;10;10;0;2;0;0;0
+TYT;Matematik;Bilimsel Gösterim ve Katsayı;detail-207;bilimsel-gosterim-katsayi;72;12;8;12;2;1;2;virgul-kargo;6;6;0;2;0;1;1
 TYT;Fizik;Mıknatıslar ve manyetik alan;detail-124;miknatislar-ve-manyetik-alan;73;33;15;33;13;1;3;bolunen-miknatis;28;17;13;24;13;6;6
 TYT;Tarih;Sultan ve Osmanlı Merkez Teşkilatı;detail-237;sultan-osmanli-merkez-teskilati;74;14;10;14;8;1;3;divan-evrakinin-yanlis-masasi;10;8;4;7;4;7;7
 TYT;Tarih;Klasik Çağda Osmanlı Toplum Düzeni;detail-238;klasik-cag-osmanli-toplum-duzeni;75;11;6;11;4;1;3;vakif-degirmeninin-gelir-oku;4;4;0;1;0;1;1
 TYT;Tarih;Değişen Dünya Dengeleri Osmanlı;detail-239;degisen-dunya-dengeleri-osmanli;76;12;6;12;4;1;3;antlasma-masasinin-kaymayan-tarihleri;4;3;0;1;0;1;1
-TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;18;9;18;4;1;7;kok-ayiran-golem;13;8;2;3;2;2;2
-TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi;2;2;0;1;0;2;2
-TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;24;18;24;15;1;7;sira-tutan-parantez;16;16;14;13;14;6;6
+TYT;Matematik;Köklü Sayılar;detail-208;koklu-sayilar;77;19;10;19;5;1;7;kok-ayiran-golem;14;9;2;4;2;2;2
+TYT;Matematik;Oran Orantı;detail-209;oran-oranti;78;16;7;16;2;1;7;ters-oranti-cambazi;3;3;0;2;0;2;2
+TYT;Matematik;Sayı Problemleri;detail-210;sayi-problemleri;79;25;19;25;16;1;7;sira-tutan-parantez;17;17;14;14;14;6;6
 TYT;Biyoloji;Virüsler;detail-14;virusler;80;10;6;10;4;1;4;hucre-kapisinda-kapsit-karti;6;4;0;2;0;2;2
 TYT;Biyoloji;Bakteri ve Arke;detail-15;bakteri-ve-arke;81;9;6;9;4;1;4;uc-ust-alemin-gise-karti;4;4;0;1;0;1;1
 TYT;Biyoloji;Protista;detail-16;protista;82;9;6;9;4;1;4;tatli-su-otobusunun-kofulu;3;2;0;1;0;1;1
@@ -85,13 +85,13 @@ TYT;Biyoloji;Bitki;detail-17;bitkiler;83;9;6;9;4;1;5;tohum-pasaportunun-yumurtal
 TYT;Biyoloji;Mantar;detail-18;mantarlar;84;9;6;9;4;1;4;mantar-sefinin-dis-mutfagi;7;7;0;1;0;1;1
 TYT;Biyoloji;Omurgasızlar;detail-19;omurgasizlar;85;11;6;11;4;1;3;alti-bacakli-bilet-kontrolu;6;6;0;1;0;1;1
 TYT;Biyoloji;Omurgalılar;detail-20;omurgalilar;86;11;6;11;4;1;2;baligin-tek-turlu-kalbi;3;2;0;1;0;1;1
-TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;15;7;15;4;1;7;kesir-devi-ikinci-tabak;5;3;0;2;0;3;3
+TYT;Matematik;Kesir Problemleri;detail-211;kesir-problemleri;87;16;8;16;5;1;7;kesir-devi-ikinci-tabak;6;4;0;3;0;3;3
 TYT;Tarih;Değişim Çağında Avrupa ve Osmanlı;detail-240;degisim-caginda-avrupa-osmanli;88;11;6;11;4;2;4;matbaanin-denetimli-haberi;4;4;0;1;0;1;1
 TYT;Tarih;Devrimler Çağında Değişen Devlet Toplum;detail-241;devrimler-caginda-devlet-toplum;89;11;6;11;4;1;4;anayasa-dosyasinin-kayip-yili;7;7;0;1;0;1;1
 TYT;Tarih;Uluslararası İlişkilerde Denge Stratejisi;detail-242;denge-stratejisi;90;11;6;11;4;2;3;denge-masasinin-donen-destegi;9;7;0;1;0;1;1
 TYT;Tarih;XIX ve XX. Yüzyılda Değişen Sosyoekonomik Hayat;detail-243;degisen-sosyoekonomik-hayat;91;11;6;11;4;1;3;borc-defterinin-ikinci-sayfasi;5;5;0;1;0;1;1
 TYT;Kimya;Kovalent bileşiklerde isimlendirme / metalik bağ;detail-157;kovalent-adlandirma-metalik-bag;92;11;6;11;4;1;3;on-ek-yazicisinin-oyunu;4;4;0;2;0;3;3
-TYT;Türkçe;Zarflar;detail-255;zarflar;93;10;5;10;2;1;3;zarfin-baglandigi-kapi;4;3;0;1;0;0;0
+TYT;Türkçe;Zarflar;detail-255;zarflar;93;11;5;11;2;1;3;zarfin-baglandigi-kapi;5;4;0;2;0;0;0
 TYT;Biyoloji;Hücre Bölünmeleri - Mitoz;detail-21;mitoz;94;11;6;11;4;1;5;okul-kedisinin-kromozom-yoklamasi;4;4;0;1;0;1;1
 TYT;Biyoloji;Eşeysiz Üreme;detail-22;eseysiz-ureme;95;11;6;11;4;1;5;tomurcugun-tek-kisilik-bileti;4;2;0;1;0;1;1
 TYT;Biyoloji;Hücre Bölünmeleri - Mayoz;detail-23;mayoz;96;11;6;11;4;1;6;kromozom-dansinda-ilk-ayrilis;5;5;0;1;0;1;1
@@ -104,27 +104,27 @@ TYT;Fizik;Dalgalara giriş;detail-127;dalgalara-giris;102;27;18;27;16;1;3;dalga-
 TYT;Fizik;Yay dalgaları;detail-128;yay-dalgalari;103;17;14;17;12;1;4;yay-ucun-tersligi;16;15;14;10;14;9;9
 TYT;Kimya;Fiziksel ve Kimyasal Değişimler;detail-160;fiziksel-kimyasal-degisimler;104;12;7;12;5;1;2;kar-tanesinin-kimligi;4;4;0;1;0;4;4
 TYT;Kimya;Maddenin halleri;detail-161;maddenin-halleri;105;14;8;14;5;1;3;kiran-kapisi;7;4;3;4;3;3;3
-TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;15;6;15;2;1;7;yas-farki-saatcisi;5;5;0;1;0;3;3
-TYT;Matematik;Yüzde Problemleri;detail-213;yuzde-problemleri;107;15;8;15;2;1;7;eski-etiket-yanilgisi;4;4;0;1;0;2;2
-TYT;Matematik;Kar Zarar Problemleri;detail-214;kar-zarar-problemleri;108;17;9;17;3;1;7;duble-etiket-defteri;8;8;2;3;2;5;5
-TYT;Matematik;Faiz Problemleri;detail-215;faiz-problemleri;109;14;7;14;7;1;1;faiz-kum-saati;4;4;0;1;0;2;2
-TYT;Matematik;Karışım Problemleri;detail-216;karisim-problemleri;110;15;6;15;6;1;7;serbetin-seker-sayaci;2;2;0;1;0;3;3
+TYT;Matematik;Yaş Problemleri;detail-212;yas-problemleri;106;16;6;16;2;1;7;yas-farki-saatcisi;6;6;0;2;0;3;3
+TYT;Matematik;Yüzde Problemleri;detail-213;yuzde-problemleri;107;15;8;15;2;1;7;eski-etiket-yanilgisi;5;5;0;2;0;2;2
+TYT;Matematik;Kar Zarar Problemleri;detail-214;kar-zarar-problemleri;108;17;9;17;3;1;7;duble-etiket-defteri;9;9;2;4;2;5;5
+TYT;Matematik;Faiz Problemleri;detail-215;faiz-problemleri;109;14;7;14;7;1;1;faiz-kum-saati;5;5;0;2;0;2;2
+TYT;Matematik;Karışım Problemleri;detail-216;karisim-problemleri;110;16;7;16;7;1;7;serbetin-seker-sayaci;3;3;0;2;0;3;3
 TYT;Tarih;Milli Mücadele Dönemi;detail-245;milli-mucadele;111;11;6;11;6;6;4;kongre-pusulasinin-iki-odagi;5;5;0;1;0;1;1
 TYT;Kimya;Katılar / viskozite;detail-162;katilar-viskozite;112;14;7;14;7;1;4;bal-akis-kronometresi;9;5;2;5;2;1;1
 TYT;Kimya;Buharlaşma / buhar basıncı;detail-163;buharlasma-buhar-basinci;113;9;8;9;8;1;3;buhar-kabinda-iki-yon;5;4;2;3;2;3;3
 TYT;Kimya;Kaynama , bağıl nem , sıvılar karma test;detail-164;kaynama-bagil-nem;114;10;8;10;8;1;3;zirvenin-kaynama-derecesi;7;6;2;4;2;3;3
 TYT;Tarih;Atatürkçülük ve Türk İnkılabı;detail-246;ataturkculuk-inkilap;115;11;6;11;6;3;3;inkilap-atolyesinin-egitim-panosu;2;2;0;1;0;1;1
 TYT;Kimya;Gazlar , hal değişim grafiği , plazma;detail-165;gazlar-hal-degisim-plazma;116;11;8;11;8;1;3;plazmanin-yuk-sayaci;8;8;2;5;2;5;5
-TYT;Türkçe;Edat / bağlaç / ünlem;detail-256;edat-baglac-unlem;117;10;5;10;5;1;4;ile-ajani-iki-gorevde;4;4;0;1;0;0;0
+TYT;Türkçe;Edat / bağlaç / ünlem;detail-256;edat-baglac-unlem;117;11;5;11;5;1;4;ile-ajani-iki-gorevde;5;5;0;2;0;0;0
 TYT;Biyoloji;Eşeyli Üreme;detail-24;eseyli-ureme;118;9;6;9;6;1;5;zigot-gisesinin-takim-defteri;4;3;0;1;0;1;1
 TYT;Biyoloji;Kalıtıma Giriş;detail-25;kalitima-giris;119;9;6;9;6;1;5;lokus-kutuphane-numarasi;5;5;0;1;0;1;1
 TYT;Biyoloji;Mendel Genetiği;detail-26;mendel-genetigi;120;9;6;9;6;1;5;bezelyenin-dort-kutulu-daveti;7;6;0;2;0;1;1
 TYT;Matematik;İşçi Problemleri;detail-217;isci-problemleri;121;16;6;16;6;1;7;usta-hiz-takimi;2;2;0;1;0;2;2
 TYT;Matematik;İşçi - Havuz Problemleri;detail-218;havuz-problemleri;122;15;6;15;6;1;7;kacakli-havuz;5;4;1;1;1;2;2
-TYT;Matematik;Hız Problemleri;detail-219;hiz-problemleri;123;16;7;16;7;1;7;iki-trenin-randevusu;5;5;1;2;1;3;3
-TYT;Türkçe;Fiiller;detail-257;fiiller;124;10;5;10;5;1;4;kip-saatinin-bes-kolu;4;4;0;1;0;0;0
+TYT;Matematik;Hız Problemleri;detail-219;hiz-problemleri;123;17;7;17;7;1;7;iki-trenin-randevusu;6;6;1;3;1;3;3
+TYT;Türkçe;Fiiller;detail-257;fiiller;124;11;5;11;5;1;4;kip-saatinin-bes-kolu;5;5;0;2;0;0;0
 TYT;Kimya;Doğa ve kimya;detail-166;doga-ve-kimya;125;10;9;10;9;1;3;golun-oksijen-nobeti;7;6;3;4;3;4;4
-TYT;Türkçe;Fiilde çatı;detail-258;fiilde-cati;126;10;5;10;5;1;3;catidaki-gorunmeyen-boyaci;8;7;0;1;0;0;0
+TYT;Türkçe;Fiilde çatı;detail-258;fiilde-cati;126;11;5;11;5;1;3;catidaki-gorunmeyen-boyaci;9;8;0;2;0;0;0
 TYT;Fizik;Su dalgaları;detail-129;su-dalgalari;127;20;17;20;17;1;4;sigin-dalga-araligi;19;16;25;15;25;10;10
 TYT;Fizik;Ses ve deprem dalgaları;detail-130;ses-deprem-dalgalari;128;30;18;30;18;1;4;yankinin-iki-yolu;26;18;18;22;18;6;6
 TYT;Fizik;Işık bilgisi;detail-131;isik-bilgisi;129;13;10;13;10;1;3;uzaktaki-luks-lambasi;9;8;5;7;5;2;2
@@ -147,7 +147,7 @@ TYT;Coğrafya;Doğa ve insan - Coğrafyanın Bölümleri;detail-37;doga-insan-co
 TYT;Coğrafya;Coğrafyanın Tarihi Gelişimi;detail-38;cografyanin-tarihi-gelisimi;146;8;8;8;8;1;1;pusulanin-karisan-muze-etiketi;5;5;0;1;0;0;0
 TYT;Coğrafya;Yerel saat ve hesaplama;detail-39;yerel-saat;147;8;6;8;6;1;1;meridyen-vapurunun-kacirdigi-gece;5;3;0;1;0;0;0
 TYT;Matematik;Grafik Problemleri;detail-220;grafik-problemleri;148;16;7;16;7;1;6;bilet-sutunlari;5;5;1;2;1;2;2
-TYT;Matematik;Çarpanlara Ayırma;detail-221;carpanlara-ayirma;149;18;12;18;12;1;5;ozdeslik-kazani;5;4;0;1;0;1;1
+TYT;Matematik;Çarpanlara Ayırma;detail-221;carpanlara-ayirma;149;19;12;19;12;1;5;ozdeslik-kazani;6;5;0;2;0;1;1
 TYT;Matematik;Kümeler;detail-222;kumeler;150;16;9;16;9;1;7;calisan-kulupler;5;5;4;4;4;2;2
 TYT;Kimya;Mol kütle ilişkisi;detail-173;mol-kutle-iliskisi;151;10;6;10;6;1;3;terazinin-mol-etiketi;6;6;0;1;0;1;1
 TYT;Biyoloji;Ekoloji Giriş;detail-31;ekoloji-giris;152;9;6;9;6;1;4;gol-sayacinin-dort-cercevesi;2;2;0;1;0;1;1
@@ -166,8 +166,8 @@ TYT;Matematik;Mantık Önerme;detail-224;mantik-onerme;164;14;8;14;8;1;6;mantik-
 TYT;Fizik;Işığın kırılması;detail-135;isigin-kirilmasi;165;22;16;22;16;1;1;normalin-yakinina;22;13;11;14;11;4;4
 TYT;Fizik;Mercekler;detail-136;mercekler;166;10;9;10;9;1;4;gozlukcunun-yakinsakligi;10;7;5;5;5;1;1
 TYT;Fizik;Prizmalar ve renkler;detail-137;prizmalar-renkler;167;23;17;23;17;1;2;filtrenin-renk-defteri;19;16;11;16;11;3;3
-TYT;Türkçe;Ek fiil;detail-259;ek-fiil;168;9;6;9;6;1;3;ek-fiilin-iki-turnikesi;6;6;0;1;0;2;2
-TYT;Türkçe;Fiilimsiler;detail-260;fiilimsiler;169;9;6;9;6;1;4;fiilimsi-atolyesinin-uc-kalibi;5;5;0;1;0;1;1
+TYT;Türkçe;Ek fiil;detail-259;ek-fiil;168;10;6;10;6;1;3;ek-fiilin-iki-turnikesi;7;7;0;2;0;2;2
+TYT;Türkçe;Fiilimsiler;detail-260;fiilimsiler;169;10;6;10;6;1;4;fiilimsi-atolyesinin-uc-kalibi;6;6;0;2;0;1;1
 AYT;Biyoloji;Genetik Çeşitlilik;detail-284;genetik-cesitlilik;170;9;4;9;4;1;2;cesitliligin-yeni-kutu-ve-eski-parcalari;5;3;0;1;0;0;0
 AYT;Biyoloji;Sinir Sistemi Nöron ve Glialar;detail-285;sinir-sistemi-noron-ve-glialar;171;10;5;10;5;1;3;noronun-uc-durakli-kargosu;6;6;1;3;1;0;0
 AYT;Biyoloji;Sinir Sistemi Aksiyon Potansiyeli;detail-286;sinir-sistemi-aksiyon-potansiyeli;172;11;5;11;5;1;4;sinir-hackorun-iki-esik-bileti;4;4;1;4;1;0;0
@@ -182,8 +182,8 @@ TYT;Kimya;Kimyasal hesaplamalar katı kütlesi değişim problemleri;detail-179;
 TYT;Coğrafya;Büyük İklim Tipleri;detail-44;buyuk-iklim-tipleri;181;10;7;10;7;1;3;iklim-jurisinin-iki-ekseni;8;8;1;2;1;2;2
 TYT;Coğrafya;Türkiye İklimi;detail-45;turkiye-iklimi;182;12;9;12;9;1;3;dagin-yagmur-semsiyesi;10;10;3;4;3;4;4
 TYT;Coğrafya;Dünyanın Tektonik oluşumu;detail-46;dunyanin-tektonik-olusumu;183;10;6;10;6;1;2;okyanus-sirtinin-cift-damgasi;7;5;0;1;0;1;1
-TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;10;7;10;7;1;4;cumle-vincinin-tam-yuku;3;3;2;2;2;2;2
-TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;9;6;9;6;1;4;cumlenin-dort-yonlu-bileti;5;5;0;1;0;1;1
+TYT;Türkçe;Cümlenin öğeleri;detail-261;cumlenin-ogeleri;184;11;7;11;7;1;4;cumle-vincinin-tam-yuku;4;4;2;3;2;2;2
+TYT;Türkçe;Cümle türleri;detail-262;cumle-turleri;185;10;6;10;6;1;4;cumlenin-dort-yonlu-bileti;6;6;0;2;0;1;1
 AYT;Biyoloji;Sinir Sistemi Orta ve Arka Beyin;detail-288;sinir-sistemi-orta-arka-beyin;186;9;4;9;4;1;3;beyincigin-sarsilan-kamerasi;5;5;0;2;0;0;0
 AYT;Biyoloji;Sinir Sistemi Omurilik;detail-289;sinir-sistemi-omurilik;187;9;5;9;5;1;3;refleks-otobusunun-kisa-duragi;5;5;1;3;1;0;0
 AYT;Biyoloji;Sinir Sistemi ÇSS ve Hastalıklar;detail-290;sinir-sistemi-css-hastaliklar;188;13;4;13;4;1;3;sinir-aginin-iki-haber-servisi;9;7;0;6;0;0;0
@@ -218,8 +218,8 @@ AYT;Biyoloji;Endokrin Sistem Epifiz;detail-297;endokrin-epifiz;216;9;4;9;4;1;2;e
 AYT;Biyoloji;Duyu Organları Deri;detail-298;duyu-organlari-deri;217;14;4;14;4;1;3;derinin-dort-ayri-haber-zili;7;5;0;6;0;0;0
 AYT;Biyoloji;Duyu Organları Dil Burun;detail-299;duyu-organlari-dil-burun;218;11;4;11;4;1;3;aromanin-iki-biletli-seferi;6;4;0;3;0;0;0
 AYT;Biyoloji;Duyu Organları Göz;detail-300;duyu-organlari-goz;219;20;4;20;4;2;4;mercek-projektorunun-erken-odagi;6;6;0;6;0;2;2
-TYT;Türkçe;Yazım kuralları;detail-263;yazim-kurallari;220;20;6;20;6;1;5;de-da-isyancilarinin-kapi-kontrolu;4;4;0;1;0;0;0
-TYT;Türkçe;Noktalama işaretleri;detail-264;noktalama-isaretleri;221;18;6;18;6;1;5;soru-isaretinin-tek-mektubu;4;2;0;1;0;0;0
+TYT;Türkçe;Yazım kuralları;detail-263;yazim-kurallari;220;21;6;21;6;1;5;de-da-isyancilarinin-kapi-kontrolu;5;5;0;2;0;0;0
+TYT;Türkçe;Noktalama işaretleri;detail-264;noktalama-isaretleri;221;19;6;19;6;1;5;soru-isaretinin-tek-mektubu;5;3;0;2;0;0;0
 TYT;Coğrafya;Türkiye'de Dış Kuvvetler;detail-54;turkiye-dis-kuvvetler;222;8;4;8;4;1;3;peri-bacasinin-dayanikli-sapkasi;6;6;0;1;0;0;0
 TYT;Coğrafya;Türkiye'nin yer şekilleri;detail-55;turkiye-yer-sekilleri;223;8;4;8;4;1;2;platonun-kesik-kenarli-tabagi;5;5;0;1;0;0;0
 TYT;Coğrafya;Dünya'da sular;detail-56;dunyada-sular;224;8;4;8;4;1;2;gollerin-ortak-su-defteri;2;2;0;1;0;0;0
@@ -230,7 +230,7 @@ AYT;Biyoloji;Destek Hareket Sistemi Kıkırdak ve Eklem;detail-303;destek-hareke
 TYT;Kimya;Asit ve bazların metallerle tepkimeleri;detail-189;asit-baz-metaller;229;13;6;13;6;1;3;metal-kapisinin-elektron-fisi;7;7;0;2;0;2;2
 TYT;Kimya;Hayatımızdaki asit ve bazlar;detail-190;hayatimizda-asit-baz;230;14;7;14;7;1;4;kirec-arsivinin-uc-kimligi;8;8;1;4;1;5;5
 TYT;Kimya;Sabun, Deterjan ve Temizlik Maddeleri;detail-191;sabun-deterjan-temizlik;231;19;8;19;8;1;3;yagli-tabagin-kacis-tuneli;11;8;2;6;2;3;3
-TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;18;6;18;6;1;4;cumle-doktorunun-cift-olcusu;4;4;0;1;0;0;0
+TYT;Türkçe;Anlatım bozuklukları;detail-265;anlatim-bozukluklari;232;19;6;19;6;1;4;cumle-doktorunun-cift-olcusu;5;5;0;2;0;0;0
 AYT;Fizik;Atış hareketleri serbest düşme ve limit hız;detail-364;serbest-dusme-limit-hiz;233;10;4;10;4;1;2;ruzgar-kutusunun-sabit-ibresi;4;4;0;1;0;0;0
 AYT;Fizik;Düşey atış hareketleri;detail-365;dusey-atis;234;10;4;10;4;1;2;tepede-duran-saatin-hatasi;4;4;0;1;0;0;0
 TYT;Coğrafya;Türkiye'de sular;detail-57;turkiye-sulari;235;13;4;13;4;1;1;nehir-pasaportunun-acik-kapisi;7;5;0;1;0;2;2
@@ -256,12 +256,12 @@ AYT;Kimya;Gazların özellikleri ve gaz yasaları;detail-413;ayt-gaz-ozellikleri
 AYT;Kimya;Gaz yasaları;detail-414;ayt-gaz-yasalari;255;12;4;12;4;2;4;pistonun-sikisan-basinci;1;1;0;1;0;0;0
 AYT;Biyoloji;Sindirim Sistemi Ağız Yutak Yemek Borusu;detail-305;sindirim-agiz-yutak-yemek-borusu;256;18;4;18;4;1;4;lokmanin-ters-yuruyen-bandi;10;8;0;9;0;0;0
 AYT;Biyoloji;Sindirim Sistemi Mide;detail-306;sindirim-mide;257;14;4;14;4;1;3;midenin-cift-kilitli-enzim-kutusu;7;3;0;4;0;0;0
-TYT;Türkçe;Sözcükte anlam;detail-266;sozcukte-anlam;258;22;6;22;6;1;4;agir-sozun-terazi-kaydi;6;6;0;2;0;0;0
+TYT;Türkçe;Sözcükte anlam;detail-266;sozcukte-anlam;258;23;6;23;6;1;4;agir-sozun-terazi-kaydi;7;7;0;3;0;0;0
 AYT;Biyoloji;Sindirim Sistemi Bağırsaklar;detail-307;sindirim-bagirsaklar;259;15;4;15;4;1;3;villus-bankasinin-iki-kasasi;9;5;0;9;0;1;1
 AYT;Biyoloji;Sindirim Sistemi Enzimler ve Hormonal Düzenleme;detail-308;sindirim-enzimler-hormonlar;260;12;4;12;4;1;3;sekretinin-asit-telegrami;6;1;0;2;0;4;4
 AYT;Biyoloji;Sindirim Sistemi Karaciğer ve Safra Kesesi;detail-309;sindirim-karaciger-safra;261;12;4;12;4;1;3;safra-kesesinin-ustlenmedigi-is;6;3;0;4;0;0;0
-TYT;Türkçe;Deyimler ve Atasözleri;detail-267;deyimler-ve-atasozleri;262;13;6;13;6;1;1;atasozu-ve-deyimin-iskele-kaydi;5;5;0;1;0;1;1
-TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;22;6;22;6;1;4;amac-isaretinin-basilmayan-muhru;5;5;0;1;0;1;1
+TYT;Türkçe;Deyimler ve Atasözleri;detail-267;deyimler-ve-atasozleri;262;14;6;14;6;1;1;atasozu-ve-deyimin-iskele-kaydi;6;6;0;2;0;1;1
+TYT;Türkçe;Cümlede anlam;detail-268;cumlede-anlam;263;23;6;23;6;1;4;amac-isaretinin-basilmayan-muhru;6;6;0;2;0;1;1
 AYT;Fizik;İtme ve momentum;detail-369;itme-momentum;264;10;4;10;4;3;4;geri-seken-kutunun-eksi-fisi;4;3;0;1;0;0;0
 AYT;Fizik;Kesişen kuvvetlerin dengesi;detail-370;kesisen-kuvvetler-dengesi;265;10;4;10;4;2;3;simetrik-askinin-kalan-oku;4;4;0;1;0;0;0
 AYT;Biyoloji;Sindirim Sistemi Pankreas;detail-310;sindirim-pankreas;266;10;4;10;4;1;3;pankreasin-iki-sevk-etiketi;5;2;0;3;0;0;0
@@ -288,7 +288,7 @@ AYT;Biyoloji;Dolaşım Sistemi Kan Doku;detail-313;dolasim-kan-doku;286;18;4;18;
 AYT;Biyoloji;Lenf Sistemi;detail-314;lenf-sistemi;287;16;4;16;4;1;5;lenf-kapisinin-tek-yonlu-fisi;8;5;0;5;0;2;2
 AYT;Biyoloji;Bağışıklık Sistemi;detail-315;bagisiklik-sistemi;288;18;4;18;4;2;5;bagisiklik-arsivinin-tanidik-karti;11;6;0;8;0;2;2
 TYT;Türkçe;Paragrafta ana düşünce;detail-270;paragraf;289;17;8;17;8;1;3;ana-dusuncenin-kayip-kargosu;4;4;0;1;0;0;0
-TYT;Türkçe;Paragrafta yardımcı düşünce;detail-271;yardimci-dusunce;290;16;6;16;6;1;3;fotokopi-arsivi;5;5;0;1;0;1;1
+TYT;Türkçe;Paragrafta yardımcı düşünce;detail-271;yardimci-dusunce;290;17;6;17;6;1;3;fotokopi-arsivi;6;6;0;2;0;1;1
 AYT;Geometri;Doğrunun Analitiği;detail-404;dogrunun-analitigi;291;23;10;23;10;1;4;egim-terazisinin-ters-orani;19;6;2;3;2;0;0
 AYT;Biyoloji;Solunum Sistemi Organlar;detail-316;solunum-organlar;292;23;4;23;4;1;4;alveolun-ince-gumruk-kapisi;19;12;0;18;0;2;2
 AYT;Biyoloji;Solunum Sistemi Soluk Alışverişi;detail-317;soluk-alisverisi;293;12;4;12;4;1;2;diyaframin-ters-basincli-kubbesi;9;7;0;4;0;0;0
@@ -383,7 +383,7 @@ AYT;Kimya;Elektrokimyasal piller;detail-440;elektrokimyasal-piller;381;18;5;18;5
 AYT;Kimya;Pil gerilimine etki eden faktörler ve derişim pilleri;detail-441;pil-gerilimi-derisim-pilleri;382;15;4;15;4;1;5;bakir-ikizlerinin-derisim-kavgasi;3;3;0;1;0;0;0
 AYT;Kimya;Elektroliz;detail-442;elektroliz;383;15;4;15;4;1;4;elektrolizde-yer-degistiren-isaret;1;1;0;1;0;0;0
 AYT;Fizik;Basit harmonik hareket;detail-390;basit-harmonik-hareket;384;19;7;19;7;3;4;sarkacin-ortadaki-en-hizli-karti;2;2;3;1;3;1;1
-TYT;Türkçe;Paragrafta anlatım biçimleri;detail-277;paragrafta-anlatim-bicimleri;385;19;6;19;6;1;4;anlatim-kursusunun-iki-feneri;4;4;0;1;0;1;1
+TYT;Türkçe;Paragrafta anlatım biçimleri;detail-277;paragrafta-anlatim-bicimleri;385;20;6;20;6;1;4;anlatim-kursusunun-iki-feneri;5;5;0;2;0;1;1
 TYT;Felsefe;Rönesans Felsefesi;detail-109;ronesans-felsefesi;386;17;6;17;6;1;2;ceviri-masasinin-acilan-penceresi;9;9;0;1;0;1;1
 TYT;Felsefe;15–17. Yüzyıl Felsefesi: Hümanizm, Bilimsel Yöntem, Kartezyen Düşünce ve Hukuk Felsefesi;detail-110;15-17-yuzyil-felsefesi;387;28;6;28;6;2;1;sozlesme-salonunun-haritasiz-ulkesi;4;4;0;1;0;0;0
 TYT;Felsefe;Aydınlanma Felsefesi;detail-111;aydinlanma-felsefesi;388;19;6;19;6;1;2;akil-fenerinin-kendi-prizi;5;5;0;1;0;1;1
@@ -439,7 +439,7 @@ TYT;Din Kültürü;Kur'anda geçen bazı kavramlar;detail-88;kur-anda-gecen-bazi
 TYT;Din Kültürü;İnanç ile ilgili meseleler;detail-89;inanc-ile-ilgili-meseleler;438;25;6;25;6;1;1;kararsiz-pusulanin-iki-sorusu;4;4;0;1;0;0;0
 TYT;Din Kültürü;Dünya ve ahiret;detail-90;dunya-ve-ahiret;439;20;6;20;6;1;1;toplanma-salonunun-yanlis-adi;4;4;0;1;0;0;0
 TYT;Türkçe;Paragrafta çoklu sorular;detail-280;paragrafta-coklu-sorular;440;18;6;18;6;1;3;tek-metnin-iki-isaretcisi;4;4;0;1;0;0;0
-TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;18;6;18;6;1;2;konu-defterinin-daralan-cercevesi;3;3;0;1;0;0;0
+TYT;Türkçe;Paragrafta konu;detail-281;paragrafta-konu;441;19;6;19;6;1;2;konu-defterinin-daralan-cercevesi;4;4;0;2;0;0;0
 AYT;Biyoloji;Bitkisel Organlar - Gövde;detail-347;ayt-govde-yapisi;442;26;6;26;6;1;3;govde-haritasinin-dagilan-demeti;14;5;0;11;0;0;0
 AYT;Biyoloji;Bitkisel Organlar - Yaprak;detail-348;ayt-yaprak-yapisi;443;28;6;28;6;1;3;yapragin-uc-katli-isyeri;13;3;0;9;0;1;1
 AYT;Biyoloji;Bitkilerde Madde Taşınması;detail-349;bitki-madde-tasinmasi;444;29;8;29;8;1;7;ksilemin-yukaridan-ceken-ipi;10;8;6;9;6;3;3
@@ -466,7 +466,7 @@ AYT;Kimya;Karboksilik asitler;detail-458;ayt-karboksilik-asitler;464;22;5;22;5;1
 AYT;Kimya;Esterler;detail-459;ayt-esterler;465;20;5;20;5;1;3;ester-arsivinin-iki-kok-karti;1;1;0;1;0;0;0
 AYT;Fizik;Compton Saçılması ve De Broglie Dalga Boyu;detail-402;compton-debroglie;466;18;6;18;6;1;4;sacilan-fotonun-uzayan-izi;4;4;0;1;0;0;0
 AYT;Fizik;Modern fiziğin teknolojideki uygulamaları;detail-403;modern-fizik-teknoloji;467;26;7;26;7;1;4;yanki-postasinin-gidis-donusu;6;5;1;1;1;1;1
-TYT;Türkçe;Metin, Tablo ve Görsel Yorumlama;detail-282;metin-tablo-gorsel-yorumlama;468;18;8;18;8;1;1;infografigin-kayip-olcegi;7;6;2;2;2;2;2
+TYT;Türkçe;Metin, Tablo ve Görsel Yorumlama;detail-282;metin-tablo-gorsel-yorumlama;468;19;8;19;8;1;1;infografigin-kayip-olcegi;8;7;2;3;2;2;2
 AYT;Matematik;Belirsiz İntegral;detail-477;ayt-belirsiz-integral;469;14;6;14;6;1;3;integral-ailesinin-asma-kilidi;1;1;0;1;0;0;0
 AYT;Matematik;Belirli İntegral;detail-478;ayt-belirli-integral;470;16;8;16;8;1;3;geri-giden-vagonun-birikim-fisi;4;4;2;2;2;0;0
 AYT;Matematik;Alan ve Riemann;detail-479;ayt-alan-riemann;471;17;8;17;8;1;5;dikdortgen-iscisinin-sol-ucu;6;6;2;2;2;0;0
