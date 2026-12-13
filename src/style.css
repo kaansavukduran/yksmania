@@ -4682,6 +4682,7 @@ progress::-moz-progress-bar {
 }
 .model-control input[type="range"] {
   width: 100%;
+  margin-inline: 0;
   display: block;
 }
 .model-exact input {

@@ -1,5 +1,7 @@
 import HeadlineFrameFigure from "../HeadlineFrameFigure";
 import { headlineTitle } from "../headlineFrame";
+import FactorTilesFigure from "../FactorTilesFigure";
+import { factorTilesTitle } from "../factorTiles";
 import FerrySentenceFigure from "../FerrySentenceFigure";
 import SentenceGroupsFigure from "../SentenceGroupsFigure";
 import { sentenceGroupsTitle } from "../sentenceGroups";
@@ -7,6 +9,8 @@ import { ferrySentenceTitle } from "../ferrySentence";
 import IdiomComparison from "../IdiomComparisonFigure";
 import { idiomComparisonTitle } from "../idiomComparison";
 import InferenceScopeFigure from "../InferenceScopeFigure";
+import { stripPulseTitle } from "../stripPulse";
+import StripPulseFigure from "../StripPulseFigure";
 import { inferenceScopeTitle } from "../inferenceScope";
 import PassageLayersFigure from "../PassageLayersFigure";
 import { passageLayersTitle } from "../passageLayers";
@@ -14,6 +18,10 @@ import VerbDialFigure from "../VerbDialFigure";
 import { verbDialTitle } from "../verbDial";
 import QuestionRoleFigure from "../QuestionRoleFigure";
 import { questionRoleTitle } from "../questionRole";
+import SetCompassFigure from "../SetCompassFigure";
+import { setCompassTitle } from "../setCompass";
+import { signedTitle, runTitle } from "../signedBlocks";
+import { SignedParityFigure, ConsecutiveSumFigure } from "../SignedBlocksFigure";
 import SensePairsFigure from "../SensePairsFigure";
 import { sensePairsTitle } from "../sensePairs";
 import { CurtainCopulaFigure, CurtainVerbalFigure } from "../CurtainGrammarFigure";
@@ -151,6 +159,8 @@ import { overlapWindowTitle, weeklyOffsetTitle, weeklyScheduleTitle, weeklyThres
 import { overlapWindowFigure, weeklyOffsetFigure, weeklyScheduleFigure, weeklyThresholdFigure } from "./weeklyTimeFigures";
 import { equalGroupTitle, packageChoiceTitle, paintedRowTitle } from "../constraintGroups";
 import { equalGroupFigure, packageChoiceFigure, paintedRowFigure } from "./constraintGroupsFigures";
+import BeadExchangeFigure from "../BeadExchangeFigure";
+import { beadExchangeTitle } from "../beadExchange";
 import { carryValuesTitle, fourOperationBoardTitle, polygonRuleTitle } from "../numberPlacements";
 import { carryValuesFigure, fourOperationBoardFigure, polygonRuleFigure } from "./numberPlacementsFigures";
 import { archDiagonalTitle, concentricSlicesTitle, equalWireArcsTitle } from "../circleMeasurements";
@@ -463,6 +473,8 @@ import { mathFigures060TytAlgebra } from "./mathFigures060TytAlgebra";
 import { mathFigures060TytData } from "./mathFigures060TytData";
 import { capacityWithBoxExample, delayedInlet, mathFigures060TytProblems } from "./mathFigures060TytProblems";
 import { mathFigures062TytNumbers } from "./mathFigures062TytNumbers";
+import FoldedStripFigure from "../FoldedStripFigure";
+import { foldedStripTitle } from "../foldedStrip";
 import { mathFigures062TytRational } from "./mathFigures062TytRational";
 import { mathFigures062TytAlgebra } from "./mathFigures062TytAlgebra";
 import { mathFigures062TytCounting } from "./mathFigures062TytCounting";
@@ -1159,9 +1171,12 @@ type InteractiveSections = Record<string, Record<string, ComponentType<{ referen
 
 export const sectionInteractiveDiagrams: InteractiveSections = {
   "anlatim-bozukluklari": { [gardenTitle]: GardenScopeFigure },
+  "asal-sayilar": { [factorTilesTitle]: FactorTilesFigure },
+  "bolme-bolunebilme": { [factorTilesTitle]: FactorTilesFigure },
   "cumle-turleri": { [ferrySentenceTitle]: FerrySentenceFigure },
   "cumlenin-ogeleri": { [sentenceGroupsTitle]: SentenceGroupsFigure },
   "cumlede-anlam": { [inferenceScopeTitle]: InferenceScopeFigure },
+  "ebob-ekok": { [stripPulseTitle]: StripPulseFigure },
   "edat-baglac-unlem": { [fableTitle]: FableLinksFigure },
   "fiilde-cati": { [kiteTitle]: KiteVoiceFigure },
   "noktalama-isaretleri": { [commaRailTitle]: CommaRailFigure },
@@ -1171,11 +1186,16 @@ export const sectionInteractiveDiagrams: InteractiveSections = {
   "fiilimsiler": { [curtainVerbalTitle]: CurtainVerbalFigure },
   "isimler-isim-tamlamasi": { [nounPhraseTitle]: NounPhraseFigure },
   "paragrafta-anlatim-bicimleri": { [passageLayersTitle]: PassageLayersFigure },
+  "rasyonel-sayilar": { [foldedStripTitle]: FoldedStripFigure },
   "paragrafta-konu": { [headlineTitle]: HeadlineFrameFigure },
+  "sayi-basamaklari": { [beadExchangeTitle]: BeadExchangeFigure },
   "ses-bilgisi": { [suffixPressTitle]: SuffixPressFigure },
   "sifatlar": { [adjectivePhraseTitle]: AdjectivePhraseFigure },
   "sozcukte-anlam": { [sensePairsTitle]: SensePairsFigure },
   "sozcukte-yapi": { [morphemeTitle]: MorphemeStripFigure },
+  "temel-kavramlar": { [setCompassTitle]: SetCompassFigure },
+  "tek-cift-isaret": { [signedTitle]: SignedParityFigure },
+  "ardisik-sayilar": { [runTitle]: ConsecutiveSumFigure },
   "yardimci-dusunce": { [supportTitle]: SupportClipsFigure },
   "zamirler": { [questionRoleTitle]: QuestionRoleFigure },
   "zarflar": { [questionRoleTitle]: QuestionRoleFigure },

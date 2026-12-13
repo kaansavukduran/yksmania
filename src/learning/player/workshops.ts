@@ -1,9 +1,12 @@
+import { beadExchangeTitle } from "../beadExchange";
 import { buretWorkshopTitle } from "../buretWorkshop";
 import { commaRailTitle } from "../commaRail";
 import { contourProfileTitle } from "../contourProfile";
 import { curtainCopulaTitle, curtainVerbalTitle } from "../curtainGrammar";
 import { fableTitle } from "../fableLinks";
+import { factorTilesTitle } from "../factorTiles";
 import { ferrySentenceTitle } from "../ferrySentence";
+import { foldedStripTitle } from "../foldedStrip";
 import { gardenTitle } from "../gardenScope";
 import { headlineTitle } from "../headlineFrame";
 import { idiomComparisonTitle } from "../idiomComparison";
@@ -19,7 +22,10 @@ import { paragraphLinkTitle } from "../paragraphLinks";
 import { poetryFigureTitle, poetryLessonId } from "../poetryRhythm";
 import { sensePairsTitle } from "../sensePairs";
 import { sentenceGroupsTitle } from "../sentenceGroups";
+import { setCompassTitle } from "../setCompass";
+import { runTitle, signedTitle } from "../signedBlocks";
 import { spellingPaletteTitle } from "../spellingPalette";
+import { stripPulseTitle } from "../stripPulse";
 import { suffixPressTitle } from "../suffixPress";
 import { supportTitle } from "../supportClips";
 import { nephronMassTitle } from "../urinaryEvidence";
@@ -54,6 +60,14 @@ export const workshopTitles: Readonly<Record<string, readonly string[]>> = {
   "yazim-kurallari": [spellingPaletteTitle],
   "noktalama-isaretleri": [commaRailTitle],
   [ledgerLessonId]: [ledgerTitle],
+  "temel-kavramlar": [setCompassTitle],
+  "tek-cift-isaret": [signedTitle],
+  "ardisik-sayilar": [runTitle],
+  "sayi-basamaklari": [beadExchangeTitle],
+  "asal-sayilar": [factorTilesTitle],
+  "bolme-bolunebilme": [factorTilesTitle],
+  "ebob-ekok": [stripPulseTitle],
+  "rasyonel-sayilar": [foldedStripTitle],
   [poetryLessonId]: [poetryFigureTitle],
   "nefron-isleyisi": [nephronMassTitle],
   "ayt-titrasyon": [buretWorkshopTitle],

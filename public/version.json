@@ -1,8 +1,8 @@
 {
-  "version": "0.1115.6",
+  "version": "0.1115.7",
   "channel": "alpha",
   "notes": {
-    "tr": "Atölyeyi doğrudan arama sonucundan aç, geri dönünce ders seçimin ve araman korunsun. Renk adlarının yazımını, virgülün anlamı nasıl değiştirdiğini ve bir haberin tablodaki kanıtını incele.",
-    "en": "Open workshops directly from search and return to your filters. Compare compound colour names, comma placement and the evidence behind a news claim."
+    "tr": "Kesri sayı doğrusuna yerleştir, karekökü pergelle taşı. İşaretli bloklarla toplamı denetle. Abaküste bir boncuğu başka basamağa taşımakla on birliği bir onlukta gruplamayı karşılaştır. Karolarla çarpanları bul, iki şeritte EBOB’u ve ritimde EKOK’u dene. Bir kesri katlayarak ondalık gösterimiyle eşleştir.",
+    "en": "Place fractions and roots on a number line. Pair signed blocks and check consecutive sums. On an abacus, compare moving one bead with regrouping ten ones as a ten. Find factor pairs with tiles, explore the GCD on two strips and the LCM with beats, then match a folded fraction to a decimal."
   }
 }
